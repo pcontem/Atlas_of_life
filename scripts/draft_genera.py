@@ -85,13 +85,18 @@ def formations(R, g, keep=None, genus_level=True):
     return out
 
 
+def col_authority(a):
+    """'Linnaeus, 1758' (Catalogue of Life) -> 'Linnaeus 1758', the atlas form (G4, G6)."""
+    return re.sub(r",\s*(\d{4})", r" \1", (a or "").strip())
+
+
 def authority(attr):
     return (attr or "").strip()
 
 
 def species(R, g, keep=None):
     if not R["sp"].get(g) and R.get("col", {}).get(g):  # living genus without PBDB species: accepted living species of COL
-        return [dict(name=x["name"], authority=authority(x.get("authority")), first_ma=None, last_ma=None, interval="",
+        return [dict(name=x["name"], authority=col_authority(x.get("authority")), first_ma=None, last_ma=None, interval="",
                      reference="") for x in R["col"][g]["species"] if keep is None or x["name"].split()[-1] in keep]
     out = []
     for s in sorted(R["sp"].get(g, []), key=lambda s: s["taxon_name"]):
@@ -330,7 +335,7 @@ def write(R, vol, batch, force=False):
                                 + f" and its accepted living species (downloaded {R['col_date']}).", url=c["url"]))
             h.setdefault("extant", True)
             if not r:
-                h.setdefault("authority", authority(c.get("authority")).strip("()"))
+                h.setdefault("authority", col_authority(c.get("authority")).strip("()"))
                 h.setdefault("first_ma", 0.0117); h.setdefault("last_ma", 0.0); h.setdefault("early_interval", "Holocene")
                 h.setdefault("age_note", "Living genus without fossil occurrences in PBDB; shown from the Holocene to the present.")
                 h.setdefault("notes", []).append("Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.")
