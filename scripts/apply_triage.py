@@ -10,7 +10,9 @@ date and time, applied in that order — a later decision on the same image repl
                    {"src": "oa", "key": "PMC9892002 Extended Data Fig. 1", "kind": "life", "caption": "..."}],
         "reject": ["File:...", "PMC... Fig. 3"],
         "clear":  ["File:..."],            # decision withdrawn
-        "review": {"https://commons.wikimedia.org/wiki/File:X.jpg": "accepted"}}}}
+        "review": {"https://commons.wikimedia.org/wiki/File:X.jpg": "accepted"},
+        "retype": {"<page of an image in the entry>": "fossil"},   # wrong kind: move it to another kind
+        "remove": ["<page of an image in the entry>"]}}}          # misidentified or not acceptable: take it out
 and edits entries/<volume>/genera/<Genus>.yaml with the same code as `draft_genera.py addimg|addoa`
 (CLAUDE.md §4.4 I1-I3, I5): at most 8 images per kind, photos only for living genera, only allowed licences,
 `review: unreviewed` for new images. Images are downloaded afterwards by `scripts/media.py fetch` (GitHub
@@ -42,7 +44,7 @@ def merged(vol):
     state = {}
     for b in sorted((ROOT / "data/triage" / f"{vol}_decisions").glob("*.json")):
         for g, d in json.loads(b.read_text()).get("genera", {}).items():
-            s = state.setdefault(g, {"items": {}, "review": {}})
+            s = state.setdefault(g, {"items": {}, "review": {}, "edit": {}})
             for a in d.get("add") or []:
                 s["items"][a["key"]] = a
             for k in d.get("reject") or []:
@@ -50,7 +52,12 @@ def merged(vol):
             for k in d.get("clear") or []:
                 s["items"].pop(k, None)
             s["review"].update(d.get("review") or {})
-    return {g: {"add": [a for a in s["items"].values() if not a.get("reject")], "review": s["review"]} for g, s in state.items()}
+            for pg, k in (d.get("retype") or {}).items():
+                s["edit"][pg] = {"kind": k}
+            for pg in d.get("remove") or []:
+                s["edit"][pg] = {"remove": True}
+    return {g: {"add": [a for a in s["items"].values() if not a.get("reject")], "review": s["review"], "edit": s["edit"]}
+            for g, s in state.items()}
 
 
 def apply(vol, dry=False):
@@ -62,8 +69,8 @@ def apply(vol, dry=False):
     log, changed = [], 0
     for g, d in sorted(decisions.items()):
         p = ROOT / "entries" / vol / "genera" / f"{g}.yaml"
-        adds, revs = d.get("add") or [], d.get("review") or {}
-        if not (adds or revs):
+        adds, revs, edits = d.get("add") or [], d.get("review") or {}, d.get("edit") or {}
+        if not (adds or revs or edits):
             continue
         if not p.exists():
             log.append(f"- **{g}**: no entry yet — {len(adds)} image(s) stay pending")
@@ -116,6 +123,31 @@ def apply(vol, dry=False):
                 log.append(f"- {g}: skipped {key} — unknown source {a.get('src')!r}"); continue
             log.append(f"- {g}: added {key} as `{kind}`")
             changed += 1
+        if edits:
+            e = load(p)
+            imgs, n = e.get("images") or [], 0
+            for i in list(imgs):
+                v = edits.get(i.get("page"))
+                if not v:
+                    continue
+                name = i.get("file") or i.get("page")
+                if v.get("remove"):
+                    imgs.remove(i)
+                    log.append(f"- {g}: {name} removed from the entry")
+                    n += 1
+                elif v.get("kind") in KINDS and v["kind"] != i.get("kind"):
+                    k = v["kind"]
+                    if k == "photo" and not e.get("extant"):
+                        log.append(f"- {g}: {name} not moved to `photo` — only for living genera"); continue
+                    if sum(1 for x in imgs if x.get("kind") == k) >= 8:
+                        log.append(f"- {g}: {name} not moved to `{k}` — already 8 (I1)"); continue
+                    log.append(f"- {g}: {name} `{i.get('kind')}` → `{k}`")
+                    i["kind"], i["review"] = k, "unreviewed"
+                    n += 1
+            if n and not dry:
+                e["images"] = imgs
+                save(p, e)
+            changed += n
         if revs and not dry:
             e = load(p)
             n = 0

@@ -461,3 +461,10 @@ Living genera get their photographs primarily from Wikimedia Commons; iNaturalis
 only fill what Commons lacks. The triage page and `draft_genera.py` list Commons candidates first. The living-only harvest
 now reads Commons again (`Category:<Genus>` and sub-categories) for living genera harvested before that option existed.
 A proposal to accept every Creative Commons licence (NC and ND) was withdrawn by the owner the same day: rule I3 is unchanged.
+
+## 2026-11-28 — Change the kind of an image, or remove it, from the triage page (owner)
+
+The owner found misidentified images in entries. The triage page's review section for images already in an entry now
+also offers the four kinds (move a misclassified image; it returns to `unreviewed`) and "✕ remove" (misidentified or not
+acceptable; it is taken out of the entry and shown as rejected among the candidates). Decision files carry them as
+`retype` and `remove`; `apply_triage.py` applies them (photo only for living genera, at most 8 per kind).

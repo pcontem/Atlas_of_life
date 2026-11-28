@@ -252,7 +252,7 @@ comparison charts, AI-generated images, and photos of other taxa.
   manifest, media branch), then commit the entry and `media/manifest.json` as usual.
 - **Image triage page** (`tools/triage/atlas-image-picker.html`, owner, 2026-11-19; renamed from `index.html` 2026-11-22): the usual way to choose images. The owner's choices
   arrive as `data/triage/<volume>_decisions/*.json` on a `triage/…` branch; `triage-apply.yml` applies them and opens
-  a PR. They count as the visual check below. When a request mentions images chosen there, do not re-select them.
+  a PR. They count as the visual check below. When a request mentions images chosen there, do not re-select them. The review row of an image already in an entry can also change its kind or remove it (misidentified images; `retype` / `remove` in the decision file, owner, 2026-11-28).
 - Finding images: Commons categories `Category:<Genus>` and its sub-categories ("… fossils",
   "… life restorations", "… skeletal mounts", "… skulls"); every candidate is checked visually
   before it is added (keep a contact sheet), and gets `review: unreviewed`. Second source:
