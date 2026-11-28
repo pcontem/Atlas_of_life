@@ -152,11 +152,13 @@ async function readBatches() {
 function fold(batches) {
   const st = {};
   for (const b of batches) for (const [g, d] of Object.entries(b.genera || {})) {
-    const s = st[g] ||= { items: {}, review: {} };
+    const s = st[g] ||= { items: {}, review: {}, edit: {} };
     for (const a of d.add || []) s.items[a.key] = { src: a.src, kind: a.kind, caption: a.caption };
     for (const k of d.reject || []) s.items[k] = { reject: true };
     for (const k of d.clear || []) delete s.items[k];
     Object.assign(s.review, d.review || {});
+    for (const [pg, k] of Object.entries(d.retype || {})) s.edit[pg] = { kind: k };
+    for (const pg of d.remove || []) s.edit[pg] = { remove: true };
   }
   return st;
 }
@@ -191,28 +193,37 @@ async function load() {
 }
 
 // ---- decisions -------------------------------------------------------------------------------
-function decision(g, key) {
+function decision(g, key, page) {
   const l = LOCALD[g]?.items;
   if (l && key in l) return l[key];  // null = withdrawn in this session
-  return SAVED[g]?.items[key] || null;
+  return SAVED[g]?.items[key] || (page && SAVED[g]?.edit?.[page]?.remove ? { reject: true } : null);  // removed from the entry earlier
 }
 function review(g, page, orig) { return LOCALD[g]?.review?.[page] ?? SAVED[g]?.review?.[page] ?? orig; }
 function setDecision(g, key, val) {
-  const s = LOCALD[g] ||= { items: {}, review: {} };
+  const s = LOCALD[g] ||= { items: {}, review: {}, edit: {} };
   const before = SAVED[g]?.items[key] || null;
   if (JSON.stringify(val) === JSON.stringify(before)) delete s.items[key]; else s.items[key] = val;
   tidy(g); persist();
 }
 function setReview(g, page, val, orig) {
-  const s = LOCALD[g] ||= { items: {}, review: {} };
+  const s = LOCALD[g] ||= { items: {}, review: {}, edit: {} };
   const before = SAVED[g]?.review?.[page] ?? orig;
   if (val === before) delete s.review[page]; else s.review[page] = val;
   tidy(g); persist();
 }
-function tidy(g) { const s = LOCALD[g]; if (s && !Object.keys(s.items).length && !Object.keys(s.review).length) delete LOCALD[g]; }
+// an image already in the entry: change its kind (misclassified) or remove it (misidentified, wrong taxon)
+function edit(g, page) { const l = LOCALD[g]?.edit; if (l && page in l) return l[page]; return SAVED[g]?.edit?.[page] || null; }
+function setEdit(g, page, val) {
+  const s = LOCALD[g] ||= { items: {}, review: {}, edit: {} }; s.edit ||= {};
+  const before = SAVED[g]?.edit?.[page] || null;
+  if (JSON.stringify(val) === JSON.stringify(before)) delete s.edit[page]; else s.edit[page] = val;
+  tidy(g); persist();
+}
+const n0 = o => Object.keys(o || {}).length;
+function tidy(g) { const s = LOCALD[g]; if (s && !n0(s.items) && !n0(s.review) && !n0(s.edit)) delete LOCALD[g]; }
 function persist() { localStorage.setItem(storeKey(), JSON.stringify(LOCALD)); counter(); }
 function counter() {
-  const n = Object.values(LOCALD).reduce((a, s) => a + Object.keys(s.items).length + Object.keys(s.review).length, 0);
+  const n = Object.values(LOCALD).reduce((a, s) => a + n0(s.items) + n0(s.review) + n0(s.edit), 0);
   $("#count").textContent = n ? `${n} change(s) in ${Object.keys(LOCALD).length} genera — not sent yet` : "No unsent changes";
   $("#send").disabled = $("#discard").disabled = !n;
 }
@@ -220,7 +231,7 @@ function counter() {
 function cands(g) { return [...g.commons.map(c => ({ ...c, src: "commons" })), ...g.oa.map(c => ({ ...c, src: "oa" }))]; }
 const relHidden = c => (c.other || []).length && !$("#showrel").checked;  // pictures of relatives (scripts/triage_data.py)
 function visible(g) { return cands(g).filter(c => !c.inentry && !relHidden(c)); }
-function undecided(g) { return visible(g).filter(c => c.ok && !decision(g.name, c.key)).length; }
+function undecided(g) { return visible(g).filter(c => c.ok && !decision(g.name, c.key, c.page)).length; }
 
 // ---- list ------------------------------------------------------------------------------------
 function renderList() {
@@ -259,12 +270,16 @@ function show(i) {
     <div class="meta">${esc(g.family || "")} · <a href="${wiki}" target="_blank" rel="noopener">Commons category</a></div>`;
   if (!g.has_entry) h += `<div class="warn">This genus has no entry yet. Images you choose are stored and added when its entry is written.</div>`;
   if (g.existing.length) {
-    h += `<h3>Already in the entry — review</h3><div class="grid">` + g.existing.map(x => {
-      const r = review(g.name, x.page, x.review);
-      return `<div class="card st-inentry"><div class="pic" data-big="${esc(x.url)}" data-cap="${esc(x.caption)}"><img loading="lazy" src="${esc(x.url)}" data-orig="${esc(x.url)}" alt=""></div>
-      <div class="info"><span class="tag k-${x.kind}">${x.kind}</span><span class="cap">${esc(x.caption)}</span><span class="by">${esc(x.artist)} · ${esc(x.license)}</span></div>
+    h += `<h3>Already in the entry — review, change the kind or remove</h3><div class="grid">` + g.existing.map(x => {
+      const r = review(g.name, x.page, x.review), ed = edit(g.name, x.page);
+      return `<div class="card ${ed?.remove ? "st-reject" : "st-inentry"}"><div class="pic" data-big="${esc(x.url)}" data-cap="${esc(x.caption)}"><img loading="lazy" src="${esc(x.url)}" data-orig="${esc(x.url)}" alt=""></div>
+      <div class="info"><span class="tag k-${x.kind}">${x.kind}${ed?.kind && ed.kind !== x.kind ? " → " + ed.kind : ""}${ed?.remove ? " → removed" : ""}</span><span class="cap">${esc(x.caption)}</span><span class="by">${esc(x.artist)} · ${esc(x.license)}</span></div>
       <div class="btns">${["accepted", "outdated", "unreviewed"].map(v =>
-        `<button class="k-${v} ${r === v ? "on" : ""}" data-review="${v}" data-page="${esc(x.page)}" data-orig="${x.review}">${v}</button>`).join("")}</div></div>`;
+        `<button class="k-${v} ${r === v ? "on" : ""}" data-review="${v}" data-page="${esc(x.page)}" data-orig="${x.review}">${v}</button>`).join("")}</div>
+      <div class="btns" title="Wrong kind? Pick the right one. Wrong taxon or not acceptable? Remove it from the entry.">${KINDS.map(k =>
+        `<button class="k-${k} ${(ed?.kind || x.kind) === k && !ed?.remove ? "on" : ""}" data-retype="${k}" data-page="${esc(x.page)}" data-orig="${x.kind}"
+          ${k === "photo" && !g.extant ? "disabled" : ""}>${k}</button>`).join("")}
+        <button class="k-reject ${ed?.remove ? "on" : ""}" data-remove="1" data-page="${esc(x.page)}">✕ remove</button></div></div>`;
     }).join("") + `</div>`;
   }
   const c = visible(g);  // those already in the entry are reviewed above
@@ -279,7 +294,7 @@ function show(i) {
 }
 
 function card(x) {
-  const g = DATA.genera[cur], d = decision(g.name, x.key);
+  const g = DATA.genera[cur], d = decision(g.name, x.key, x.page);
   const st = x.inentry ? "inentry" : d ? (d.reject ? "reject" : d.kind) : "";
   const thumb = x.src === "commons" ? x.thumb : x.img;
   const big = x.src === "commons" ? x.thumb.replace("/330px-", "/1280px-") : x.img;
@@ -321,6 +336,13 @@ $("#view").addEventListener("click", e => {
   const b = e.target.closest("button");
   if (!b) return;
   const g = DATA.genera[cur];
+  if (b.dataset.retype || b.dataset.remove) {
+    const pg = b.dataset.page, cur0 = edit(g.name, pg);
+    let val;
+    if (b.dataset.remove) val = cur0?.remove ? null : { remove: true };
+    else val = b.dataset.retype === b.dataset.orig ? null : { kind: b.dataset.retype };
+    setEdit(g.name, pg, val); const y = $("#view").scrollTop; show(cur); $("#view").scrollTop = y; return;
+  }
   if (b.dataset.review) { setReview(g.name, b.dataset.page, b.dataset.review, b.dataset.orig); const y = $("#view").scrollTop; show(cur); $("#view").scrollTop = y; return; }
   const el = b.closest(".card[data-key]");
   if (el) { focus = [...document.querySelectorAll(".card[data-key]")].indexOf(el); choose(el, b.dataset.kind); }
@@ -374,7 +396,8 @@ document.addEventListener("keydown", e => {
 function batch() {
   const genera = {};
   for (const [g, s] of Object.entries(LOCALD)) {
-    const d = { add: [], reject: [], clear: [], review: { ...s.review } };
+    const d = { add: [], reject: [], clear: [], review: { ...s.review }, retype: {}, remove: [] };
+    for (const [pg, v] of Object.entries(s.edit || {})) { if (v?.remove) d.remove.push(pg); else if (v?.kind) d.retype[pg] = v.kind; }
     for (const [key, v] of Object.entries(s.items)) {
       if (v === null) d.clear.push(key); else if (v.reject) d.reject.push(key); else d.add.push({ key, ...v });
     }
@@ -408,9 +431,10 @@ $("#send").onclick = async () => {
       method: "PUT", body: JSON.stringify({ message: `Image triage: ${cfg.vol}, ${n} genera`, content: btoa(bin), branch }) });
     // keep the sent decisions as the known state, so the page stays consistent until the PR is merged
     for (const [g, s] of Object.entries(LOCALD)) {
-      const t = SAVED[g] ||= { items: {}, review: {} };
+      const t = SAVED[g] ||= { items: {}, review: {}, edit: {} };
       for (const [k, v] of Object.entries(s.items)) { if (v === null) delete t.items[k]; else t.items[k] = v; }
       Object.assign(t.review, s.review);
+      t.edit ||= {}; for (const [k, v] of Object.entries(s.edit || {})) { if (v === null) delete t.edit[k]; else t.edit[k] = v; }
     }
     LOCALD = {}; persist(); show(cur);
     const u = `https://github.com/${cfg.repo}`;

@@ -611,6 +611,20 @@ def main():
         pb = json.loads((raw / "pbdb_genera.json").read_text())["records"] if (raw / "pbdb_genera.json").exists() else []
         living = (set(col) | {r["taxon_name"] for r in pb if r.get("is_extant") in ("extant", True, 1, "1")}) - written_genera(other_than=vol)
         nsp = {g: max(len(col.get(g, {}).get("species", [])), 1) for g in living}
+        # living genera harvested before this option existed read only the article's pictures: read Commons again for
+        # them, now with Category:<Genus> and its species sub-categories, and merge the new files into commons.json
+        again = sorted(living - set(new))
+        if again:
+            cj = json.loads((raw / "commons.json").read_text())
+            pages = json.loads((raw / "wiki.json").read_text())["pages"] if (raw / "wiki.json").exists() else {}
+            for t, f in commons(pages, again, nsp, set(again)).items():
+                o = cj["files"].setdefault(t, f)
+                if o is not f:
+                    o["genera"] = sorted(set(o.get("genera", [])) | set(f["genera"]))
+                    o["found"] = list(dict.fromkeys(o.get("found", []) + f.get("found", [])))
+            cj.setdefault("living_refresh", []).append(dict(downloaded=TODAY, genera=len(again)))
+            w("commons.json", cj)
+            print(f"Commons read again for {len(again)} living genera already harvested")
         inat = L.inat_photos(fetch_json, sorted(living), bases, cap=lambda g: cap_for(nsp.get(g, 0)))
         w("inat.json", dict(downloaded=TODAY, source=INAT_SOURCE, files=inat))
         if sheet_dir:

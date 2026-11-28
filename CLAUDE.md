@@ -252,7 +252,7 @@ comparison charts, AI-generated images, and photos of other taxa.
   manifest, media branch), then commit the entry and `media/manifest.json` as usual.
 - **Image triage page** (`tools/triage/atlas-image-picker.html`, owner, 2026-11-19; renamed from `index.html` 2026-11-22): the usual way to choose images. The owner's choices
   arrive as `data/triage/<volume>_decisions/*.json` on a `triage/…` branch; `triage-apply.yml` applies them and opens
-  a PR. They count as the visual check below. When a request mentions images chosen there, do not re-select them.
+  a PR. They count as the visual check below. When a request mentions images chosen there, do not re-select them. The review row of an image already in an entry can also change its kind or remove it (misidentified images; `retype` / `remove` in the decision file, owner, 2026-11-28).
 - Finding images: Commons categories `Category:<Genus>` and its sub-categories ("… fossils",
   "… life restorations", "… skeletal mounts", "… skulls"); every candidate is checked visually
   before it is added (keep a contact sheet), and gets `review: unreviewed`. Second source:
@@ -578,7 +578,7 @@ non-extinct genus the **Catalogue of Life** (latest release, ChecklistBank datas
 other genus (Wikipedia, Commons, PhyloPic), and collects photographs of all living genera of the volume from **iNaturalist**
 (`inat.json`: the genus's taxon photos and each species' default photo, only CC0 / CC BY / CC BY-SA, at most max(15, species)
 per genus), in the layout of `commons.json`, so contact sheets, `draft_genera.py` and the triage page use them like Commons
-files. Living genera now also read `Category:<Genus>` on Commons. `"living_only": true` does this on a volume already
+files. Living genera now also read `Category:<Genus>` on Commons; the living-only run reads it again for living genera harvested before that option existed. **Images come primarily from Commons** (owner, 2026-11-28): the triage page and `draft_genera.py` list Commons candidates first and use iNaturalist photographs only to fill what Commons lacks. `"living_only": true` does this on a volume already
 harvested (contact sheets on `sheets/<volume>-living`). Code: `scripts/fetch/living.py`, offline tests `tests/test_living.py`.
 Entries of living genera without a PBDB record take authority and species from COL (cited as a `database` source), age
 Holocene–present and no formations.

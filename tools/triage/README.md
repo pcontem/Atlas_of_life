@@ -14,6 +14,9 @@ request for review.
    `Esc` close. Edit the caption in the box if needed (English, short: what and where).
 5. Images already in an entry are shown at the top with **accepted / outdated / unreviewed** (CLAUDE.md §4.4 I4:
    a `life` restoration is accepted only when it matches current knowledge; `restoration_checks` of the volume).
+   Below them, a second row changes the **kind** of an image that was misclassified (for example a photo of a mount
+   filed as `life`; it goes back to `unreviewed`), and **✕ remove** takes a misidentified or unacceptable image out of
+   the entry (it is then shown as rejected among the candidates). Click again to undo before sending.
 6. **Send to GitHub** — needs a token (see below). Choices are kept in the browser until they are sent;
    **Download JSON** saves them as a file instead.
 

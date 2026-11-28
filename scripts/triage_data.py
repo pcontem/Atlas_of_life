@@ -102,7 +102,8 @@ def build(vol):
         shown = {i.get("page") for i in (e or {}).get("images") or []}
         shown_files = {i.get("file") for i in (e or {}).get("images") or []}
         cands = []
-        for title, f in by_genus.get(name, []):
+        # Commons first, iNaturalist photographs after (owner, 2026-11-28: images come primarily from Commons)
+        for title, f in sorted(by_genus.get(name, []), key=lambda x: x[1].get("source") == "iNaturalist"):
             lic = clean_license(f.get("LicenseShortName"))
             cands.append(dict(key=title, thumb=f["thumb"], page=f["page"], w=f.get("width"), h=f.get("height"),
                               artist=text(f.get("Artist"), 90), license=f.get("LicenseShortName") or "?",
