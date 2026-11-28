@@ -1,7 +1,7 @@
 /* Atlas of Life — Clade entry page and the basic page for groups without an entry. */
 /* ---------- clade entry ---------- */
 function allGenera(id){const out=[];(function r(k){const n=byId[k];if(n.type==="genus")out.push(n);else children[k].forEach(r)})(id);return out}
-function thumb(g){const im=(g.images||[])[0];if(im)return `<div class="th" style="background-image:url('${thumbSrc(g.name,im)}')"></div>`;
+function thumb(g){const im=repImg(g);if(im)return `<div class="th" style="background-image:url('${thumbSrc(g.name,im)}')"></div>`;
   return `<div class="th">${g.silhouette?`<img src="${silSrc(g.silhouette)}" alt="">`:""}</div>`}
 function renderClade(id){const c=byId[id],gs=allGenera(id),s=c.stat;
   const direct=children[id].filter(k=>byId[k].type==="genus");
@@ -10,7 +10,7 @@ function renderClade(id){const c=byId[id],gs=allGenera(id),s=c.stat;
   h+=`<div class="grid"><div><div class="card"><h3>Diagnostic features</h3><ul class="diag">${c.diag.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div></div><div><div class="card"><h3>Notes on classification</h3><p style="margin:0">${esc(c.notes)}</p></div></div></div>`;
   h+=`<p class="note" style="margin:-6px 0 14px">How these genera are spread through time: <a style="cursor:pointer" onclick="TLV='ranges';TLRES='genus';location.hash='time'">see the Timeline</a>.</p>`;
   const sub=children[id].filter(k=>byId[k].type==="clade");
-  if(sub.length)h+=`<div class="card"><h3>Subgroups</h3><div class="members">${sub.map(k=>{const sc=byId[k];const rep=allGenera(k).find(g=>g.images&&g.images.some(i=>i.kind==="life"))||allGenera(k)[0];return `<div class="mem" onclick="go('${k}')">${rep?thumb(rep):""}<div class="nm">${esc(sc.name)}<small>${sc.stat.g} genera</small></div></div>`}).join("")}</div></div>`;
+  if(sub.length)h+=`<div class="card"><h3>Subgroups</h3><div class="members">${sub.map(k=>{const sc=byId[k];const ag=allGenera(k),rep=ag.find(g=>(g.images||[]).some(i=>i.kind==="photo"))||ag.find(g=>(g.images||[]).some(i=>i.kind==="life"))||ag[0];return `<div class="mem" onclick="go('${k}')">${rep?thumb(rep):""}<div class="nm">${esc(sc.name)}<small>${sc.stat.g} genera</small></div></div>`}).join("")}</div></div>`;
   // genera sitting directly in this clade: those with an uncertain position are shown apart, as "Incertae sedis"
   const gcard=(title,ks,note)=>ks.length?`<div class="card"><h3>${title}</h3>${note?`<p class="note" style="margin:-4px 0 10px">${note}</p>`:""}<div class="members">${ks.sort().map(k=>{const g=byId[k];return `<div class="mem" onclick="go('${k}')">${thumb(g)}<div class="nm"><i>${esc(k)}</i><small>${esc(g.early)}</small></div></div>`}).join("")}</div></div>`:"";
   h+=gcard("Genera placed directly here",direct.filter(k=>!byId[k].isd),"");

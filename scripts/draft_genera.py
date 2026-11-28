@@ -167,9 +167,10 @@ def auto_images(R, g, maxn=8):
             kd = "photo" if f.get("source") == "iNaturalist" or not kd else kd
         if kd:
             out.append((k, kd))
-    # Commons first; iNaturalist photographs only fill what Commons lacks (owner, 2026-11-28)
+    # photographs before life restorations (owner, 2026-11-28); within each group Commons first,
+    # iNaturalist photographs only fill what Commons lacks (owner, 2026-11-28)
     inat = {k for k, (t, f) in enumerate(files_of(R, g), 1) if f.get("source") == "iNaturalist"}
-    return sorted(out, key=lambda x: x[0] in inat)[:maxn]
+    return sorted(out, key=lambda x: (x[1] != "photo", x[0] in inat))[:maxn]
 
 
 def auto_original(R, g):

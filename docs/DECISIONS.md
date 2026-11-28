@@ -468,3 +468,11 @@ The owner found misidentified images in entries. The triage page's review sectio
 also offers the four kinds (move a misclassified image; it returns to `unreviewed`) and "✕ remove" (misidentified or not
 acceptable; it is taken out of the entry and shown as rejected among the candidates). Decision files carry them as
 `retype` and `remove`; `apply_triage.py` applies them (photo only for living genera, at most 8 per kind).
+
+## 2026-11-28 — Photographs before life restorations; photos in the genus spotlight (owner)
+
+For living genera a photograph of the animal now outranks a life restoration everywhere one picture stands for the
+genus: the representative image of the index record (`genus_index` in `build.py`: photo → life not `outdated` → any
+life → first image), the thumbnails of clade subgroups, Biota and formation lists (`repImg` in `core.js`), and the
+gallery suggestions of `draft_genera.py` (photographs first; Commons before iNaturalist within each kind). The Genus
+spotlight of the Index now also takes genera whose picture is a photograph, not only those with a life restoration.

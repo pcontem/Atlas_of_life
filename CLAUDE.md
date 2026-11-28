@@ -260,6 +260,9 @@ comparison charts, AI-generated images, and photos of other taxa.
   per article; captions screened to drop phylogenies, maps, charts, CT renderings, schematic
   comparisons and figures of other taxa).
 - **I6 S** Every genus has at least one image.
+- **Representative picture** (owner, 2026-11-28): wherever one picture stands for a genus (index record, spotlight, tree,
+  cards, clade subgroups, Biota and formation lists) a `photo` comes before a `life` restoration (`genus_index` in
+  `build.py`, `repImg` in `core.js`); `draft_genera.py` also suggests photographs before the other kinds.
 - **I7 E** `external`: artwork that may not be copied (e.g. DeviantArt, ArtStation, personal
   sites, journal figures under restrictive licences) is only **linked**, never downloaded:
   `kind`, `title`, `artist`, `site`, `url` (https, the artwork's own page), `accessed`
@@ -487,7 +490,8 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   (and the text being typed). Time = an ICS interval name or an age/range in Ma, matched when the
   stratigraphic range overlaps it. A type filter (Full entries / Clades / Genera / All) applies on top. Sidebar search with keyboard support.
   **Genus spotlight** (owner, 2026-11-21): a side column of the Index (above the list on narrow screens) with 25
-  random genera that have a full entry and a `life` image that is not `outdated`: 4:3 thumbnail (`thumbSrc`), genus
+  random genera that have a full entry and a `photo` or a `life` image that is not `outdated` (photographs of living genera
+  count, owner 2026-11-28): 4:3 thumbnail (`thumbSrc`), genus
   name and parent clade; click opens the entry. It follows the stacked filters (re-drawn when a chip changes) and has a
   ↻ Shuffle button. The column is part of the page and scrolls together with the list (owner, 2026-11-21: not fixed on screen); 170 px wide below 1250 px, and narrower than 700 px it becomes a row above the list.
 - **Biota** (third mode in the top bar, `#biota`, deep link `#biota/<formation id>`): a **search
