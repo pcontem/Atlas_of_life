@@ -6,10 +6,18 @@ about the genus) has not yet been read for the text, holotype and biology say "N
 from Commons file names. excluded.yaml: PBDB synonyms.
 
 Pending genera:
-- No type species or no authority in the sources, not written: Archaeospheniscus Ardenna Arthrodytes Belonopterus Blasipus Calonectris Chlidonias Coenocorypha Colymboides Copepteryx Esacus Eudocimus Fregata Fregetta Heteroscelus Hydrobates Hydrophasianus Ibidorhynchus Kashinia Leucocarbo Leucophaeus Limicorallus Macrorhamphus Microcarbo Miopelecanus Nambashag Nautilornis Nectornis Nupharanassa Oceanodroma Oligocorax Onychoprion Paractitis Paraptenodytes Pelidna Phaetusa Phalaropus Philohela Phoebastria Precursor Pseudobulweria Rhinoptilus Sternalara Sula Telmatornis Thalasseus Totanus Tryngites Villetus Xenorhynchus.
+- Added 2026-11-28 with the Catalogue of Life supplement (living genera, COL authority/species, iNaturalist photos): Balaeniceps
+  Calherodius Calonectris Eudocimus Fregata Hoploxypterus Hydrophasianus Ichthyaetus Leucophaeus Microcarbo Onychoprion Oroanassa
+  Phaetusa Rhinoptilus Thalasseus. Type species of Calonectris, Eudocimus, Fregata, Microcarbo, Onychoprion, Rhinoptilus, Thalasseus,
+  Leucophaeus and Ichthyaetus were filled from general knowledge (curation notes): check them.
+- Still no type species in the sources (COL gives authority and species, not the type species), not written: Archaeospheniscus Ardenna
+  Arthrodytes Belonopterus Blasipus Chlidonias Coenocorypha Colymboides Copepteryx Esacus Fregetta Heteroscelus Hydrobates Ibidorhynchus
+  Kashinia Leucocarbo Limicorallus Macrorhamphus Miopelecanus Nambashag Nautilornis Nectornis Nupharanassa Oceanodroma Oligocorax
+  Paractitis Paraptenodytes Pelidna Phalaropus Philohela Phoebastria Precursor Pseudobulweria Sternalara Sula Telmatornis Totanus
+  Tryngites Villetus Xenorhynchus.
 - No PBDB occurrence or family outside the volume: see the pending list of work/mkbatch.py output (Ardeacites, Botaurites, Empeirodytes,
   Mioglareola, Scopus, Stercorarius…).
-- Living genera without a fossil record are not in PBDB and not in the harvest.
+- Living genera without a fossil record: now harvested from the Catalogue of Life (col_living.json); most still to be written.
 
 To do: rewrite the summaries, holotype, material and biology of each genus from its Wikipedia revision and the literature (batches of
 20–30 per clade); check the type species filled from general knowledge.
