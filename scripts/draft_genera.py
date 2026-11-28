@@ -152,8 +152,11 @@ def living(R, g):
     return g in R.get("col", {}) or (R["gen"].get(g) or {}).get("is_extant") == "extant"
 
 
-def auto_images(R, g, maxn=8):
-    """Suggested gallery: candidates named after the genus, not charts/maps/models, kind guessed from the text."""
+def auto_images(R, g, maxn=None):
+    """Suggested gallery: candidates named after the genus, not charts/maps/models, kind guessed from the text.
+    At most max(15, number of species) images (owner, 2026-11-28: room for one picture per species)."""
+    if maxn is None:
+        maxn = max(15, len(species(R, g)))
     out = []
     for k, (t, f) in enumerate(files_of(R, g), 1):
         lic = f.get("LicenseShortName", "")

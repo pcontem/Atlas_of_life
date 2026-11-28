@@ -215,7 +215,7 @@ vernacular forms are simply corrected in the entries and **not** listed.
 
 ### 4.4 Images
 
-Each genus has a **gallery**: any number of images per kind up to 8 (I1 E), never the same
+Each genus has a **gallery**: any number of images per kind up to 15, or up to the number of its species when that is larger, so every species can have a picture (I1 E, owner 2026-11-28), never the same
 Commons file twice. Kinds: `photo` (photograph of a living animal — living genera only), `life` (life restoration), `fossil` (photo of the actual fossil, a
 cast or a mount, or a scientific figure of the specimen), `skeletal` (skeletal reconstruction).
 The site shows one tab per kind with thumbnails. Not accepted at all: museum models and
@@ -262,7 +262,7 @@ comparison charts, AI-generated images, and photos of other taxa.
 - **I6 S** Every genus has at least one image.
 - **Representative picture** (owner, 2026-11-28): wherever one picture stands for a genus (index record, spotlight, tree,
   cards, clade subgroups, Biota and formation lists) a `photo` comes before a `life` restoration (`genus_index` in
-  `build.py`, `repImg` in `core.js`); `draft_genera.py` also suggests photographs before the other kinds.
+  `build.py`, `repImg` in `core.js`); `draft_genera.py` also suggests photographs before the other kinds (at most max(15, species) suggestions).
 - **I7 E** `external`: artwork that may not be copied (e.g. DeviantArt, ArtStation, personal
   sites, journal figures under restrictive licences) is only **linked**, never downloaded:
   `kind`, `title`, `artist`, `site`, `url` (https, the artwork's own page), `accessed`

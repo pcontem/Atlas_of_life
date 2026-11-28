@@ -476,3 +476,10 @@ genus: the representative image of the index record (`genus_index` in `build.py`
 life → first image), the thumbnails of clade subgroups, Biota and formation lists (`repImg` in `core.js`), and the
 gallery suggestions of `draft_genera.py` (photographs first; Commons before iNaturalist within each kind). The Genus
 spotlight of the Index now also takes genera whose picture is a photograph, not only those with a life restoration.
+
+## 2026-11-28 — Up to 15 images per kind, or one per species (owner)
+
+The gallery limit (I1) rises from 8 to 15 images per kind; a genus with more than 15 species may hold as many images
+of a kind as it has species, so every species can be shown. `validate.py` (`max_per_kind`), `apply_triage.py` and the
+suggestions of `draft_genera.py` use the same limit, which matches the iNaturalist harvest (max(15, species) photos
+per genus).
