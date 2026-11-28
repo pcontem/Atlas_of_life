@@ -157,7 +157,7 @@ def auto_images(R, g, maxn=8):
     out = []
     for k, (t, f) in enumerate(files_of(R, g), 1):
         lic = f.get("LicenseShortName", "")
-        if not re.match(r"(CC0|Public domain|CC BY(-SA)? \d|CC BY-SA \d|CC BY \d|PD)", lic, re.I) or "NC" in lic or "ND" in lic:
+        if not re.match(r"(CC0|Public domain|CC BY(-NC)?(-SA|-ND)? \d|PD)", lic, re.I):
             continue
         if BAD_IMG.search(t) or BAD_IMG.search(f.get("ImageDescription", "")[:80]) or (g.lower() not in (t + f.get("ImageDescription", "")).lower()
                                                                                       and f.get("source") != "iNaturalist"):
@@ -238,6 +238,18 @@ def cite_text(c):
     return " ".join(b for b in bits if b and b != ".")
 
 
+OA_LICENSE = re.compile(r"^cc(0| by(-nc)?(-sa|-nd)?)$")
+
+
+def oa_license(lic):
+    """Europe PMC article licence ('cc by-nc-sa', 'cc0') -> atlas label ('CC BY-NC-SA 4.0', 'CC0'), or None.
+    Europe PMC gives no version; 4.0 is assumed, as before for CC BY."""
+    lic = (lic or "").strip().lower()
+    if not OA_LICENSE.match(lic):
+        return None
+    return "CC0" if lic == "cc0" else lic.upper() + " 4.0"
+
+
 def license_url(f):
     u = f.get("LicenseUrl") or ""
     return u.replace("http://", "https://")
@@ -279,7 +291,7 @@ def addoa(vol, specs):
         page = f"https://doi.org/{f['doi']}" if f.get("doi") else f"https://europepmc.org/article/PMC/{f['pmcid']}"
         if any(x.get("file") == f"{f['pmcid']} {f['label']}" for x in e.get("images") or []):
             continue
-        lic = {"cc by": "CC BY 4.0", "cc0": "CC0"}.get((f.get("license") or "").lower(), f.get("license", ""))
+        lic = oa_license(f.get("license")) or f.get("license", "")
         m = re.match(r"^(.*?)\.?\s(\d{4})\.\s", f.get("cite") or "")
         authors, year = (m.group(1), m.group(2)) if m else (f.get("cite", ""), "")
         journal = (f.get("cite") or "").rstrip(". ").split(". ")[-1]

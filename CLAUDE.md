@@ -224,14 +224,15 @@ comparison charts, AI-generated images, and photos of other taxa.
 
 - **I2 E** Every image has `url`, `page`, `artist`, `license`, `caption`. `page` is the Wikimedia
   Commons file page, the iNaturalist photo page `https://www.inaturalist.org/photos/<id>` (photographs of living
-  genera, owner 2026-11-28; only photos whose own licence is CC0, CC BY or CC BY-SA, version 4.0 on iNaturalist),
+  genera, owner 2026-11-28; only photos whose own licence is CC0 or a Creative Commons licence, version 4.0 on iNaturalist),
   or `https://doi.org/<doi>` for a figure from an open-access article (then
   `file` = `<PMCID> <figure label>`, `artist` = the article's authors with journal and year, the
   caption starts with the figure label and short citation, and the article is also listed in the
   genus `sources` as `literature`). If Commons names no author, write `Unknown (...)` and why.
-- **I3 E** Allowed licences: CC0, public domain, CC BY, CC BY-SA (any version, including national ports such as CC BY 2.5 AR).
-  Non-commercial (CC BY-NC*) is tolerated only for PhyloPic silhouettes and is an **S** issue to
-  replace. No-derivatives (ND) and "all rights reserved" are never allowed.
+- **I3 E** Allowed licences: CC0, public domain and every Creative Commons licence — CC BY, CC BY-SA, CC BY-ND,
+  CC BY-NC, CC BY-NC-SA, CC BY-NC-ND (any version, including national ports such as CC BY 2.5 AR; owner, 2026-11-28).
+  "All rights reserved" and other non-CC terms are never allowed. While the atlas carries NC images it must stay
+  non-commercial; ND images are only converted and resized (WebP, 800 px, thumbnails), never cropped or edited.
 - **I4** `review`: `unreviewed | accepted | outdated`. **S:** every `life` image must be `accepted`.
   A life restoration is `accepted` only when it matches current knowledge. General criteria (every
   group): anatomy and proportions consistent with the known material; body covering agrees with the
@@ -256,7 +257,7 @@ comparison charts, AI-generated images, and photos of other taxa.
 - Finding images: Commons categories `Category:<Genus>` and its sub-categories ("… fossils",
   "… life restorations", "… skeletal mounts", "… skulls"); every candidate is checked visually
   before it is added (keep a contact sheet), and gets `review: unreviewed`. Second source:
-  figures of CC BY / CC0 open-access articles found through Europe PMC (article licence checked
+  figures of CC0 / Creative Commons open-access articles found through Europe PMC (article licence checked
   per article; captions screened to drop phylogenies, maps, charts, CT renderings, schematic
   comparisons and figures of other taxa).
 - **I6 S** Every genus has at least one image.
@@ -266,10 +267,10 @@ comparison charts, AI-generated images, and photos of other taxa.
   (YYYY-MM-DD), `review` (same scale as I4). Max 6 per genus; shown under the gallery as
   "More reconstructions elsewhere". No permission requests: anything that would need one is a link.
 - Free sources besides Commons (copy allowed, licence checked per item and recorded): figures of
-  open-access papers under CC BY (PLOS ONE, PeerJ, Scientific Reports, Royal Society Open Science,
+  open-access papers under a CC licence (PLOS ONE, PeerJ, Scientific Reports, Royal Society Open Science,
   Acta Palaeontologica Polonica, Fossil Record, Frontiers…; cite the paper in `caption`),
   Smithsonian Open Access (CC0), Biodiversity Heritage Library (public domain, fossil plates
-  only), Flickr/Openverse items under CC BY or CC BY-SA, PhyloPic.
+  only), Flickr/Openverse items under a CC licence, PhyloPic.
 - Silhouettes come from PhyloPic, with `attribution`, `license`, `page`; `genus_level: false`
   means it depicts a relative (the site says so). Size diagram: a 1.8 m human beside a schematic
   pterosaur scaled to the maximum wingspan; for
@@ -576,7 +577,7 @@ in `harvest_request.json` (`--living`, comma-separated names that COL uses, such
 non-extinct genus the **Catalogue of Life** (latest release, ChecklistBank dataset 3LR) lists under those taxa
 (`col_living.json`: authority, family, order, accepted living species, COL link), harvests the ones PBDB lacks like any
 other genus (Wikipedia, Commons, PhyloPic), and collects photographs of all living genera of the volume from **iNaturalist**
-(`inat.json`: the genus's taxon photos and each species' default photo, only CC0 / CC BY / CC BY-SA, at most max(15, species)
+(`inat.json`: the genus's taxon photos and each species' default photo, only CC0 / Creative Commons, at most max(15, species)
 per genus), in the layout of `commons.json`, so contact sheets, `draft_genera.py` and the triage page use them like Commons
 files. Living genera now also read `Category:<Genus>` on Commons. `"living_only": true` does this on a volume already
 harvested (contact sheets on `sheets/<volume>-living`). Code: `scripts/fetch/living.py`, offline tests `tests/test_living.py`.

@@ -27,7 +27,7 @@ pre-filled GitHub issue:
 - **Submit a review** — you checked part or all of an entry against its sources. Say which parts
   (scope) and your verdict: *accepted*, *needs changes* or *rejected*.
 - **Review or suggest an image** — judge a life restoration against current knowledge, flag an
-  outdated one, or propose a new openly licensed image (CC0, public domain, CC BY, CC BY-SA).
+  outdated one, or propose a new openly licensed image (CC0, public domain or any Creative Commons licence).
   There are no tick boxes: describe your assessment and its sources in the text. Points worth
   looking at for each group are listed under `restoration_checks` in that volume's
   `entries/<volume>/_volume.yaml`, as guidance only.

@@ -20,8 +20,8 @@ IMAGE_KINDS = {"photo", "life", "fossil", "skeletal"}
 IMAGE_REVIEW = {"unreviewed", "accepted", "outdated"}
 MAX_PER_KIND = 8
 SOURCE_KINDS = {"original", "literature", "database", "encyclopedia"}
-LICENSE_OK = re.compile(r"^(CC0|Public domain|CC BY(-SA)? \d\.\d( [A-Za-z]{2,3})?)$")  # national ports allowed (owner, 2026-11-25)
-SIL_LICENSE_OK = re.compile(r"creativecommons\.org/(publicdomain|licenses/by(-sa)?/)")
+LICENSE_OK = re.compile(r"^(CC0|Public domain|CC BY(-NC)?(-SA|-ND)? \d\.\d( [A-Za-z]{2,3})?)$")  # any CC licence, national ports too (owner, 2026-11-25, 2026-11-28)
+SIL_LICENSE_OK = re.compile(r"creativecommons\.org/(publicdomain|licenses/by(-nc)?(-sa|-nd)?/)")
 CURATION = {"draft", "checked"}
 ORIGINS = {"ai-draft", "human"}
 VERDICTS = {"accepted", "changes", "rejected"}
@@ -158,7 +158,7 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
                 and not re.match(r"https://www\.inaturalist\.org/photos/\d+$", pg):
             err("I2", iw, "page must be the Wikimedia Commons file page, the open-access article's DOI link or the iNaturalist photo page")
         if not LICENSE_OK.match(i.get("license") or ""):
-            err("I3", iw, f"licence '{i.get('license')}' not allowed (CC0, public domain, CC BY, CC BY-SA)")
+            err("I3", iw, f"licence '{i.get('license')}' not allowed (CC0, public domain or a Creative Commons licence)")
         if i.get("review") not in IMAGE_REVIEW:
             err("I4", iw, f"review must be one of {sorted(IMAGE_REVIEW)}")
         elif i.get("kind") == "life" and i["review"] != "accepted":
@@ -192,9 +192,7 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
     sil = e.get("silhouette")
     if sil:
         lic = sil.get("license") or ""
-        if "/by-nc" in lic and "-nd" not in lic:
-            strict("I3", w, f"silhouette is non-commercial only ({lic}); replace with a CC0/BY/BY-SA one if available")
-        elif not SIL_LICENSE_OK.search(lic):
+        if not SIL_LICENSE_OK.search(lic):
             err("I3", w, f"silhouette licence not allowed: {lic}")
         if not sil.get("attribution"):
             err("I2", w, "silhouette without attribution")

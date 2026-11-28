@@ -104,7 +104,7 @@ def apply(vol, dry=False):
                 if idx is None:
                     log.append(f"- {g}: skipped {key} — not among the harvested article figures"); continue
                 f = figs[idx - 1]
-                if (f.get("license") or "").lower() not in ("cc by", "cc0"):
+                if not dg.oa_license(f.get("license")):
                     log.append(f"- {g}: skipped {key} — licence {f.get('license')!r} not allowed (I3)"); continue
                 if any(i.get("file") == key for i in imgs):
                     log.append(f"- {g}: {key} is already in the entry"); continue

@@ -454,3 +454,11 @@ dataset 3LR), accepted non-extinct genera under the volume's living base taxa, w
 group). Images: Wikimedia Commons, now including `Category:<Genus>` for living genera, and iNaturalist photographs whose own
 licence is CC0, CC BY or CC BY-SA (iNaturalist applies version 4.0), `inat.json`. Rule I2 now also accepts the iNaturalist photo page
 as `page`. Entries of living genera that PBDB does not list cite COL as a database source; age Holocene–present, no formations.
+
+## 2026-11-28 — Any Creative Commons licence for images (owner)
+
+Rule I3 now accepts every Creative Commons licence (BY, BY-SA, BY-ND, BY-NC, BY-NC-SA, BY-NC-ND), besides CC0 and public
+domain, for gallery images, silhouettes, start-page pictures, iNaturalist photos and Europe PMC article figures. Reason: most
+iNaturalist photographs are CC BY-NC, so living genera had very few usable photos. Consequences: while the atlas carries NC
+images it must stay non-commercial; ND images are only converted to WebP and resized (format and size changes are not
+adaptations in the Creative Commons FAQ), never cropped or edited. The S warning on NC silhouettes is dropped.

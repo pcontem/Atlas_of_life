@@ -13,7 +13,8 @@ import html, json, pathlib, re, sys
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-LICENSE_OK = re.compile(r"^(CC0|CC BY(?:-SA)? \d\.\d(?: [A-Za-z]{2,3})?)")
+LICENSE_OK = re.compile(r"^(CC0|CC BY(?:-NC)?(?:-SA|-ND)? \d\.\d(?: [A-Za-z]{2,3})?)")
+OA_OK = re.compile(r"^cc(0| by(-nc)?(-sa|-nd)?)$")  # Europe PMC article licences
 
 
 def clean_license(name):
@@ -115,7 +116,7 @@ def build(vol):
             lic = (f.get("license") or "").lower()
             figs.append(dict(key=key, img=f["img"], page=f"https://doi.org/{f['doi']}" if f.get("doi") else f"https://europepmc.org/article/PMC/{f['pmcid']}",
                              cite=text(f.get("cite"), 160), label=f["label"], caption=text(f.get("caption"), 300),
-                             license=f.get("license") or "?", ok=lic in ("cc by", "cc0"), inentry=key in shown_files,
+                             license=f.get("license") or "?", ok=bool(OA_OK.match(lic)), inentry=key in shown_files,
                              other=relatives(name, f.get("caption") or "", own, epithets, allnames)))
         if not (cands or figs or e):
             continue

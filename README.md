@@ -52,6 +52,6 @@ docs/                  QUEUE.md (clade work queue, generated), CONSOLIDATION.md 
 ## Credits and licences
 
 Text: written for this atlas from the cited sources. Images keep their own licences (CC0,
-public domain, CC BY, CC BY-SA; some PhyloPic silhouettes CC BY-NC), credited on each entry.
+public domain or a Creative Commons licence, including NC and ND ones), credited on each entry.
 Data: Paleobiology Database (CC BY 4.0), English Wikipedia (CC BY-SA 4.0).
 d3.js © Mike Bostock, ISC licence (`site/vendor/`).
