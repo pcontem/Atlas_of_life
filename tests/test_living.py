@@ -46,8 +46,7 @@ def fake_inat(url, params=None):
         return dict(results=[dict(id=10, name=params["q"], rank="genus")])
     if url.endswith("/taxa/10"):
         return dict(results=[dict(taxon_photos=[dict(photo=photo(1, "cc-by"), taxon=dict(name="Anas platyrhynchos")),
-                                                dict(photo=photo(2, "cc-by-nc"), taxon=dict(name="Anas acuta")),
-                                                dict(photo=photo(4, None), taxon=dict(name="Anas acuta"))])])
+                                                dict(photo=photo(2, "cc-by-nc"), taxon=dict(name="Anas acuta"))])])
     if params.get("parent_id") == 10:
         return dict(results=[dict(name="Anas crecca", default_photo=photo(3, "cc0")), dict(name="Anas x", default_photo=photo(1, "cc-by"))])
     return {}
@@ -55,13 +54,12 @@ def fake_inat(url, params=None):
 
 def test_inat():
     f = L.inat_photos(fake_inat, ["Anas"], ["Aves"])
-    assert set(f) == {"File:iNaturalist photo 1", "File:iNaturalist photo 2", "File:iNaturalist photo 3"}, f   # all-rights-reserved photo dropped, duplicate kept once
+    assert set(f) == {"File:iNaturalist photo 1", "File:iNaturalist photo 3"}, f   # NC photo dropped, duplicate kept once
     a = f["File:iNaturalist photo 1"]
     assert a["LicenseShortName"] == "CC BY 4.0" and a["page"] == "https://www.inaturalist.org/photos/1"
     assert a["url"].endswith("/large.jpg") and a["thumb"].endswith("/medium.jpg") and (a["width"], a["height"]) == (1024, 768)
     assert a["Artist"] == "Jane Roe" and a["genera"] == ["Anas"] and a["source"] == "iNaturalist"
     assert f["File:iNaturalist photo 3"]["LicenseShortName"] == "CC0"
-    assert f["File:iNaturalist photo 2"]["LicenseShortName"] == "CC BY-NC 4.0"
 
 
 if __name__ == "__main__":

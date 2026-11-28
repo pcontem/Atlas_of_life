@@ -17,11 +17,11 @@ Writes data/raw/<volume>/ (provenance; never edited by hand):
   phylopic.json       per genus: the PhyloPic silhouette of the genus, or of the closest relative found
   col_living.json     with --living: living genera of the Catalogue of Life under the given taxa (authority, family,
                       accepted living species); those PBDB lacks are harvested too (Wikipedia, Commons, PhyloPic)
-  inat.json           with --living: CC0 / Creative Commons photographs of the living genera from iNaturalist, in the
+  inat.json           with --living: CC0 / CC BY / CC BY-SA photographs of the living genera from iNaturalist, in the
                       record layout of commons.json (scripts/fetch/living.py)
   papers.json         with --papers: per genus, scientific articles that name it (OpenAlex + Europe PMC): citation, DOI,
                       year, open-access status and licence, abstract (to find the primary literature; never copied into entries)
-  oa_figures.json     with --papers (or --oa on data already harvested): figures of CC0 / Creative Commons articles naming the genus
+  oa_figures.json     with --papers (or --oa on data already harvested): figures of CC BY / CC0 articles naming the genus
 and, with --sheets, one contact sheet per genus (numbered thumbnails of every candidate image) for visual review.
 Genus entries are never written here: they are drafted and curated by hand (CLAUDE.md §4).
 """
@@ -367,7 +367,7 @@ EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 
 def oa_one(g, max_articles=4):
     import xml.etree.ElementTree as ET
-    q = f'"{g}" AND OPEN_ACCESS:y AND (' + " OR ".join(f'LICENSE:"{x}"' for x in CC_ARTICLE) + ")"
+    q = f'"{g}" AND OPEN_ACCESS:y AND (LICENSE:"cc by" OR LICENSE:"cc0")'
     r = fetch_json(f"{EPMC}/search", dict(query=q, resultType="core", format="json", pageSize=25)) or {}
     arts = [a for a in r.get("resultList", {}).get("result", []) if a.get("pmcid")]
     arts.sort(key=lambda a: (g.lower() not in (a.get("title") or "").lower(), -int(a.get("pubYear") or 0)))
@@ -396,7 +396,7 @@ def oa_one(g, max_articles=4):
 
 
 def oa_figures(names, max_articles=4):
-    """Figures that mention the genus in their caption, from CC0 / Creative Commons open-access articles in Europe PMC
+    """Figures that mention the genus in their caption, from CC BY / CC0 open-access articles in Europe PMC
     (8 genera at a time)."""
     from concurrent.futures import ThreadPoolExecutor
     out = {}
@@ -535,8 +535,7 @@ def all_names(raw):
 
 
 COL_SOURCE = "Catalogue of Life, latest release (ChecklistBank dataset 3LR), https://api.checklistbank.org/dataset/3LR"
-INAT_SOURCE = "iNaturalist API v1 (taxon photos and species default photos; CC0 and Creative Commons photos only)"
-CC_ARTICLE = ("cc0", "cc by", "cc by-sa", "cc by-nd", "cc by-nc", "cc by-nc-sa", "cc by-nc-nd")
+INAT_SOURCE = "iNaturalist API v1 (taxon photos and species default photos; CC0, CC BY and CC BY-SA photos only)"
 
 
 def written_genera(other_than=None):

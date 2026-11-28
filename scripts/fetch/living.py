@@ -4,7 +4,7 @@ PBDB only knows living genera that have a fossil record, so the harvest adds the
 the Catalogue of Life (latest release, ChecklistBank dataset 3LR) lists under the volume's living base taxa, with
 their authority, family and accepted living species. Photographs of living animals come from Wikimedia Commons
 (harvest.commons) and from iNaturalist: the genus's taxon photos and the default photo of each species, kept only
-when the photo itself is CC0 or under a Creative Commons licence (iNaturalist applies version 4.0 of the Creative Commons
+when the photo itself is CC0, CC BY or CC BY-SA (iNaturalist applies version 4.0 of the Creative Commons
 licences). iNaturalist candidates are written in the same record layout as commons.json, so contact sheets,
 scripts/draft_genera.py and the triage page treat them like Commons files; their `page` is the iNaturalist photo page.
 
@@ -17,11 +17,7 @@ COL = "https://api.checklistbank.org/dataset/3LR"
 INAT = "https://api.inaturalist.org/v1"
 INAT_OK = {"cc0": ("CC0", "https://creativecommons.org/publicdomain/zero/1.0/"),
            "cc-by": ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"),
-           "cc-by-sa": ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"),
-           "cc-by-nd": ("CC BY-ND 4.0", "https://creativecommons.org/licenses/by-nd/4.0/"),
-           "cc-by-nc": ("CC BY-NC 4.0", "https://creativecommons.org/licenses/by-nc/4.0/"),
-           "cc-by-nc-sa": ("CC BY-NC-SA 4.0", "https://creativecommons.org/licenses/by-nc-sa/4.0/"),
-           "cc-by-nc-nd": ("CC BY-NC-ND 4.0", "https://creativecommons.org/licenses/by-nc-nd/4.0/")}
+           "cc-by-sa": ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/")}
 
 
 def _usage(item):
