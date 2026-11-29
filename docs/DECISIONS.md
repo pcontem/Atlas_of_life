@@ -505,3 +505,19 @@ the second erased the 2,451 Aves III files and `pages.yml` failed on main (`medi
 push` now adds to the new snapshot every file of the current `media` branch that the checkout lacks, and media-fetch runs
 `media.py pull missing-ok`, which reports missing files instead of failing so that `fetch` downloads them again. Files
 no manifest uses may now stay on the branch; R2 still holds only the manifest's files (`media.py sync`).
+
+## 2026-11-29 — Central entry registry with a NEXT section
+Owner (2026-11-29): the production queue (`docs/QUEUE_GENERA.md`) said “0 / 2337 genera have an entry” although 3,187 genus
+entries exist. `queue.py` only sees the genus nodes still in `data/tree/backbone.json`, and a node is removed when its entry
+is written, so written genera never counted; it also knew nothing of thin drafts or of harvested genera left without an entry,
+and the committed file was days out of date because nothing ran it. New `scripts/registry.py` writes `docs/REGISTRY.md` and
+`data/registry.json` from the entries themselves: every genus and clade entry with its content level (**full** = holotype,
+material and biology written; **partial** = one or two still “Not given / Not read”; **thin** = all three missing or marked
+*Thin draft*) and review status, a summary per volume, and a **NEXT** section of ordered work units (at most 30 genera each):
+genera to write (backbone nodes inside a volume, and harvested genera — PBDB valid names without the ichno/form flags I/F,
+Wikipedia-only and Catalogue of Life genera — with no entry, excluded name or node anywhere, counted once in the smallest
+harvest), thin drafts to rewrite and partial entries to complete (grouped by clade, depth-first), images (genera without one,
+life restorations not yet accepted), and scope checks (harvested genera whose PBDB family is not a clade of the volume).
+Volumes go oldest first. `build.py` now runs `queue.py` and `registry.py`, `check.yml` fails when their output is stale,
+and the workflows that rebuild or harvest commit them. `docs/NEXT.md` stays hand-written (reasons, open questions);
+QUEUE.md / QUEUE_GENERA.md remain the lists for the tree outline outside the volumes.

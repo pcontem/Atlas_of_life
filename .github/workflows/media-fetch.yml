@@ -37,6 +37,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add entries media/manifest.json data/raw/paleomaps site/data.json site/life.json site/g site/paleo
+          git add entries media/manifest.json data/raw/paleomaps site/data.json site/life.json site/g site/paleo docs/REGISTRY.md docs/QUEUE.md docs/QUEUE_GENERA.md data/registry.json
           git diff --cached --quiet || git commit -m "Fetch new images into the media store" -m "Automated by .github/workflows/media-fetch.yml."
           git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push

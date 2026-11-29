@@ -1,3 +1,7 @@
+> **Work list:** the ordered units of what to do next (genera to write, thin drafts to rewrite, images…) are generated in
+> [`REGISTRY.md`](REGISTRY.md#next). This file keeps the hand-written notes per volume: why genera were left out and the open
+> questions for the owner.
+
 # Next steps — Aves IV (Telluraves without Passeriformes)
 
 Done (2026-11-29): census, harvest (PBDB, Catalogue of Life, Wikipedia-only genera, papers), clade sources; 41 clade entries; 333 genus
