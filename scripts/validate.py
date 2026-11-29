@@ -18,7 +18,12 @@ MEDIA = json.loads((ROOT / "media/manifest.json").read_text()) if (ROOT / "media
 COMPLETENESS = {"complete", "near-complete", "partial", "fragmentary", "multiple"}
 IMAGE_KINDS = {"photo", "life", "fossil", "skeletal"}
 IMAGE_REVIEW = {"unreviewed", "accepted", "outdated"}
-MAX_PER_KIND = 8
+MAX_PER_KIND = 15  # images per kind; genera with more species may have one per species (owner, 2026-11-28)
+
+
+def max_per_kind(e):
+    """I1 limit for a genus: 15 images per kind, or the number of its species when that is larger."""
+    return max(MAX_PER_KIND, len(e.get("species") or []))
 SOURCE_KINDS = {"original", "literature", "database", "encyclopedia"}
 LICENSE_OK = re.compile(r"^(CC0|Public domain|CC BY(-SA)? \d\.\d( [A-Za-z]{2,3})?)$")  # national ports allowed (owner, 2026-11-25)
 SIL_LICENSE_OK = re.compile(r"creativecommons\.org/(publicdomain|licenses/by(-sa)?/)")
@@ -167,9 +172,10 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
         if loc.relative_to(SITE).as_posix() not in MEDIA:
             err("I5", iw, f"image not in media/manifest.json: {loc.relative_to(ROOT)} (add it to site/ and run scripts/media.py push)")
     per_kind = collections.Counter(i.get("kind") for i in imgs)
+    lim = max_per_kind(e)
     for k, c in per_kind.items():
-        if c > MAX_PER_KIND:
-            err("I1", w, f"{c} images of kind '{k}' (max {MAX_PER_KIND})")
+        if c > lim:
+            err("I1", w, f"{c} images of kind '{k}' (max {lim}: 15, or one per species)")
     if len({i.get("file") for i in imgs}) < len(imgs):
         err("I1", w, "the same image file is listed twice")
     if not imgs:

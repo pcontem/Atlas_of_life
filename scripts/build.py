@@ -75,8 +75,13 @@ INDEX_KEYS = ("name", "clade", "isd", "sum", "ws", "len", "kg", "extant", "fad",
 
 def genus_index(g, vol):
     """The light record every view needs (lists, tree, timeline, maps); the full entry is in site/g/<Name>.json.
-    `images` holds only the representative image (first life restoration, else the first image)."""
-    rep = next((i for k in ("photo", "life") for i in g["images"] if i["kind"] == k), g["images"][0] if g["images"] else None)
+    `images` holds only the representative image: a photograph first (living genera), then a life restoration that is
+    not outdated, then any life restoration, else the first image (owner, 2026-11-28: photos before restorations)."""
+    imgs = g["images"]
+    rep = (next((i for i in imgs if i["kind"] == "photo"), None)
+           or next((i for i in imgs if i["kind"] == "life" and i.get("review") != "outdated"), None)
+           or next((i for i in imgs if i["kind"] == "life"), None)
+           or (imgs[0] if imgs else None))
     r = {k: g[k] for k in INDEX_KEYS if k in g}
     r.update(vol=vol, nsp=len(g["species"]), st=g["cur"]["status"], images=[rep] if rep else [],
              formations=[dict(ids=f["ids"], country=f["country"]) for f in g["formations"]])

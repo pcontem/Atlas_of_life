@@ -30,6 +30,8 @@ const MB=()=>LOCALMEDIA?"":(D&&D.media_base)||"";
 const imgPath=(g,im)=>im.local||imgKey(g,im.kind);
 const imgSrc=(g,im)=>MB()+imgPath(g,im);
 const thumbSrc=(g,im)=>MB()+"img/thumb/"+imgPath(g,im).slice(4);/* 240-px copy made by scripts/media.py, for lists, cards and maps *//* gallery images carry their own local path */
+/* representative picture of a genus: a photograph (living genera) before a life restoration (owner, 2026-11-28) */
+const repImg=g=>{const I=g.images||[];return I.find(i=>i.kind==="photo")||I.find(i=>i.kind==="life"&&i.review!=="outdated")||I.find(i=>i.kind==="life")||I[0]};
 const silSrc=s=>s?MB()+"sil/"+s.page.split("/images/")[1]+".webp":null;
 
 

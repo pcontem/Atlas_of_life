@@ -5,7 +5,7 @@ function renderFormation(fid){const f=(D.formations||[]).find(x=>x.id===fid);
   if(!f){$("#view").innerHTML=`<div class="empty">No formation entry “${esc(fid)}”.</div>`;return}
   const e=BT.envClass(f),gs=f.genera.map(n=>byId[n]).filter(Boolean),ts=Object.keys(f.pp||{}).map(Number).sort((a,b)=>a-b);
   const mid=ts.length?ts[Math.floor((ts.length-1)/2)]:null,age=v=>{const a=ivAt(v,"age");return a?a.name:""};
-  const thumb=g=>{const im=(g.images||[]).find(i=>i.kind==="life")||(g.images||[])[0];
+  const thumb=g=>{const im=repImg(g);
     return im?`<img src="${thumbSrc(g.name,im)}" alt="" style="max-height:96px;max-width:100%;opacity:1">`:(g.silhouette?`<img src="${silSrc(g.silhouette)}" alt="">`:"")};
   let h=`<div class="ficha"><div class="crumbs"><a onclick="location.hash='formations'">Formations</a> › ${esc(f.country)} · <a onclick="location.hash='biota/${f.id}'">show in Biota</a></div>
     <h2>${esc(f.name)}${/^Unnamed|Group \(/.test(f.name)?"":` <span class="fsub">Formation</span>`}</h2>

@@ -14,7 +14,7 @@ date and time, applied in that order — a later decision on the same image repl
         "retype": {"<page of an image in the entry>": "fossil"},   # wrong kind: move it to another kind
         "remove": ["<page of an image in the entry>"]}}}          # misidentified or not acceptable: take it out
 and edits entries/<volume>/genera/<Genus>.yaml with the same code as `draft_genera.py addimg|addoa`
-(CLAUDE.md §4.4 I1-I3, I5): at most 8 images per kind, photos only for living genera, only allowed licences,
+(CLAUDE.md §4.4 I1-I3, I5): at most max(15, number of species) images per kind, photos only for living genera, only allowed licences,
 `review: unreviewed` for new images. Images are downloaded afterwards by `scripts/media.py fetch` (GitHub
 Actions). It is safe to run again: what an entry already shows is skipped. `reject` only hides candidates in the
 tool. Genera without an entry yet stay pending in the file.
@@ -83,8 +83,9 @@ def apply(vol, dry=False):
                 log.append(f"- {g}: skipped {key} — unknown kind {kind!r}"); continue
             if kind == "photo" and not e.get("extant"):
                 log.append(f"- {g}: skipped {key} — `photo` is only for living genera (I-rules, §4.4)"); continue
-            if sum(1 for i in imgs if i["kind"] == kind) >= 8:
-                log.append(f"- {g}: skipped {key} — already 8 {kind} images (I1)"); continue
+            lim = max(15, len(e.get("species") or []))
+            if sum(1 for i in imgs if i["kind"] == kind) >= lim:
+                log.append(f"- {g}: skipped {key} — already {lim} {kind} images (I1)"); continue
             if a.get("src") == "commons":
                 files = dg.files_of(R, g)
                 idx = next((n for n, (t, _) in enumerate(files, 1) if t == key), None)
@@ -139,8 +140,9 @@ def apply(vol, dry=False):
                     k = v["kind"]
                     if k == "photo" and not e.get("extant"):
                         log.append(f"- {g}: {name} not moved to `photo` — only for living genera"); continue
-                    if sum(1 for x in imgs if x.get("kind") == k) >= 8:
-                        log.append(f"- {g}: {name} not moved to `{k}` — already 8 (I1)"); continue
+                    lim = max(15, len(e.get("species") or []))
+                    if sum(1 for x in imgs if x.get("kind") == k) >= lim:
+                        log.append(f"- {g}: {name} not moved to `{k}` — already {lim} (I1)"); continue
                     log.append(f"- {g}: {name} `{i.get('kind')}` → `{k}`")
                     i["kind"], i["review"] = k, "unreviewed"
                     n += 1
