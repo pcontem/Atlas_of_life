@@ -559,3 +559,15 @@ Owner: resolve the open points of the two units.
   something else (homonyms such as the emperor Qianlong, Saint Columba or Picus of Roman myth: no taxon word in the
   lead and the genus name not in brackets there). Files from Commons categories are kept; the owner still judges them.
   58 genera of eleven volumes lose such candidates. The 22 new entries of the two units are on the triage page.
+
+## 2026-11-29 — Units write-marginocephalia-01, write-thyreophora-01, write-ornithischia-01, write-ornithopoda-01
+The four Ornithischia write units (21 names) were done together, after extra harvests of the backbone genera with the
+current harvester (Wikipedia retry, papers; contact sheets off).
+- Written (10): Cryptarcus, Miragaia, Minmi (incertae sedis in Thyreophora: Parankylosauria in a recent analysis),
+  Zhongyuansaurus, Denversaurus, Jinzhousaurus, Changchunsaurus, Paludohadros, Koutalisaurus (validity disputed), and
+  Paulodon, the 2025 genus for Iguanodon galvensis, which Iguanodon no longer lists (M3).
+- `excluded.yaml` (5): Eucentrosaurus (→ Centrosaurus), Sauraechmodon (→ Echinodon, in the Heterodontosauria volume),
+  Proiguanodon (nomen nudum), Chialingosaurus and Ferganocephale (nomina dubia).
+- `not_written.yaml` (6): Hylosaurus (variant of Hylaeosaurus), Euskelesaurus, Priodontosaurus, Nectosaurus and
+  Huaxiazhulong (no source), Krzyzanowskisaurus (an archosaur tooth taxon outside the Ornithischia volumes).
+- Backbone nodes removed: Huaxiazhulong (no source) and Chialingosaurus (excluded); the written genera replace theirs.

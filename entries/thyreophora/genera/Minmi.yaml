@@ -1,0 +1,68 @@
+name: Minmi
+rank: genus
+parent: thyreophora
+incertae_sedis: true
+placement_note: Long treated as an ankylosaurian (Molnar 1980); a recent phylogenetic analysis recovered it in Parankylosauria,
+  outside Stegosauria and Ankylosauria (English Wikipedia revision 1385791090).
+authority: Molnar 1980
+type_species: Minmi paravertebra
+type_species_note: Wikipedia revision 1385791090 (the only species, named by Molnar in 1980).
+summary: Small, long-limbed armoured thyreophoran from the Early Cretaceous Bungil Formation of Queensland, the
+  first thyreophoran found in the Southern Hemisphere.
+size:
+  length_m: [3, 3]
+  mass_kg: [300, 300]
+  note: Estimate by Paul (2016), via English Wikipedia revision 1385791090.
+age:
+  first_ma: 121.4
+  last_ma: 113.2
+  early_interval: Aptian
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: No PBDB record under this name in the harvest. The Minmi Member of the Bungil Formation was recalibrated
+    to the Aptian (English Wikipedia revision 1385791090); the ICS Aptian is used here.
+species:
+- name: Minmi paravertebra
+  authority: Molnar 1980
+  first_ma: null
+  last_ma: null
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Bungil
+  group: Blythesdale
+  members: [Minmi]
+  country: Australia
+  regions: [Queensland]
+  interval: Hauterivian–Early Aptian
+  occurrences: 1
+  ma: [119.57, 132.6]
+  id: bungil-australia
+fossil_material:
+  holotype: QM F10329, a partial skeleton without the skull (eleven back vertebrae, ribs, right hindlimb and belly
+    armour plates) from the Minmi Member of the Bungil Formation near Roma, Queensland.
+  material: The holotype only; the complete skeleton QM F1801, long referred to Minmi, was named as a separate genus
+    in 2015.
+  completeness: partial
+  exceptional: ''
+biology: A low browser and grazer of plants growing near the ground, including seeds, fruit, flowering plants and
+  ferns (Molnar and Clifford 2000).
+images: []
+sources:
+- kind: original
+  text: 'Molnar, R.E. 1980. An ankylosaur (Ornithischia: Reptilia) from the Lower Cretaceous of southern Queensland.
+    Memoirs of the Queensland Museum 20: 65–75.'
+- kind: literature
+  text: 'Molnar, R.E.; Frey, E. 1987. The paravertebral elements of the Australian ankylosaur Minmi (Reptilia: Ornithischia,
+    Cretaceous). Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen 175(1): 19–37. doi:10.1127/njgpa/175/1987/19'
+- kind: encyclopedia
+  text: Wikipedia contributors. “Minmi paravertebra”. English Wikipedia, revision 1385791090.
+  url: https://en.wikipedia.org/w/index.php?title=Minmi_paravertebra&oldid=1385791090
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - No PBDB record in the harvest; the Bungil Formation has no formation entry yet, so formations are left empty.
+  reviews: []

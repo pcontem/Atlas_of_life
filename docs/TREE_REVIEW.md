@@ -943,3 +943,10 @@ Halcyornithidae directly in Psittacopasserae).
   `g-wudinglong` (Massospondylidae) came from the first prototype; extra harvests of 2026-11-29 found no PBDB record,
   English Wikipedia page or article for any of them, so nothing about them can be sourced (CLAUDE.md §3, rule 1). They are
   listed in `data/census/not_written.yaml` (reason `no source`) and return with an entry once a source is read.
+
+## 2026-11-29 — Ornithischia: nodes without a source or excluded
+- `g-huaxiazhulong` (Ankylosauridae) removed: no PBDB, Wikipedia or literature record (listed in not_written.yaml).
+- `g-chialingosaurus` (Stegosauridae) removed: a nomen dubium (English Wikipedia revision 1387399148), now in the
+  Thyreophora `excluded.yaml`.
+- Minmi, a node in Ankylosauria, becomes an entry placed incertae sedis in Thyreophora (Parankylosauria outside
+  Ankylosauria and Stegosauria in a recent analysis, via English Wikipedia revision 1385791090).
