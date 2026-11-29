@@ -1,0 +1,75 @@
+name: Camelotia
+rank: genus
+parent: sauropodiformes
+incertae_sedis: true
+placement_note: Generally placed as a derived non-sauropod sauropodomorph close to Sauropoda, sometimes in Melanorosauridae
+  near Melanorosaurus; its exact position is debated (English Wikipedia revision 1388160334).
+authority: Galton 1985
+type_species: Camelotia borealis
+type_species_note: The only valid species listed by PBDB.
+summary: Large-bodied sauropodomorph from the Rhaetian Westbury Formation of southwest England, among the largest
+  of the Triassic.
+size:
+  length_m: [8, 10]
+  mass_kg: [3800, 3800]
+  note: Estimates given by English Wikipedia (revision 1388160334).
+age:
+  first_ma: 205.7
+  last_ma: 201.4
+  early_interval: Rhaetian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Camelotia borealis
+  authority: Galton 1985
+  first_ma: 205.7
+  last_ma: 201.4
+  interval: Rhaetian
+  reference: original description
+formations:
+- formation: Westbury
+  group: Penarth
+  members: [Wedmore Stone]
+  country: United Kingdom
+  regions: [England]
+  interval: Rhaetian
+  occurrences: 2
+  ma: [201.4, 205.7]
+  id: westbury-united-kingdom
+fossil_material:
+  holotype: A series of bones in the NHMUK believed to be one individual (NHMUK PV R 2870–2874 and R 2876–2878),
+    with four dorsal and five caudal vertebrae, rib and chevron fragments, pubis, ischium, femur, partial tibia
+    and two toe bones.
+  material: The holotype series; other large bones from the same Wedmore quarry were first described by Seeley in
+    1898.
+  completeness: partial
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3d97dd93-8302-48f3-9da9-be0891dd46ff/vector.svg
+  png: https://images.phylopic.org/images/3d97dd93-8302-48f3-9da9-be0891dd46ff/raster/512x122.png
+  page: https://www.phylopic.org/images/3d97dd93-8302-48f3-9da9-be0891dd46ff
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Melanorosaurus readi
+  matched: Sauropodiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'P. M. Galton. 1985. Notes on the Melanorosauridae, a family of large prosauropod dinosaurs (Saurischia:
+    Sauropodomorpha). Géobios 18(5):671-676'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Camelotia (downloaded 2026-11-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Camelotia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Camelotia”. English Wikipedia, revision 1388160334.
+  url: https://en.wikipedia.org/w/index.php?title=Camelotia&oldid=1388160334
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: []
+  reviews: []

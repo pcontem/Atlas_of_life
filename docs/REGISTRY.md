@@ -10,7 +10,7 @@ Content level: **full** = holotype, material and biology written from the source
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Pterosauria (`pterosauria`) | 2026-11-15 | 126 | 126 | 0 | 0 | 0 | 21 | 17 | 130 | 0 |
 | Pseudosuchia (`pseudosuchia`) | 2026-11-17 | 510 | 506 | 3 | 1 | 0 | 59 | 195 | 202 | 0 |
-| Sauropodomorpha (`sauropodomorpha`) | 2026-11-21 | 329 | 201 | 128 | 0 | 0 | 21 | 57 | 242 | 31 |
+| Sauropodomorpha (`sauropodomorpha`) | 2026-11-21 | 347 | 203 | 143 | 1 | 0 | 21 | 75 | 242 | 0 |
 | Marginocephalia (`marginocephalia`) | 2026-11-22 | 102 | 102 | 0 | 0 | 0 | 9 | 8 | 75 | 2 |
 | Thyreophora (`thyreophora`) | 2026-11-22 | 97 | 97 | 0 | 0 | 0 | 7 | 14 | 81 | 10 |
 | Heterodontosauria (`heterodontosauria`) | 2026-11-24 | 8 | 8 | 0 | 0 | 0 | 1 | 0 | 6 | 0 |
@@ -24,7 +24,7 @@ Content level: **full** = holotype, material and biology written from the source
 | Aves III (pigeons, cuckoos, nightbirds, rails and relatives) (`aves3`) | 2026-11-29 | 296 | 0 | 0 | 296 | 0 | 30 | 69 | 19 | 114 |
 | Aves IV (landbirds without passerines) (`aves4`) | 2026-11-29 | 333 | 0 | 0 | 333 | 0 | 41 | 83 | 47 | 144 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **3191** | **1385** | **535** | **1271** | **0** | **370** | **836** | **1399** | **482** |
+| **Total** | | **3209** | **1387** | **550** | **1272** | **0** | **370** | **854** | **1399** | **451** |
 
 ## NEXT
 
@@ -32,20 +32,16 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 24 | 482 |
-| Thin drafts to rewrite | 53 | 1271 |
-| Partial entries to complete | 24 | 535 |
-| Images | 15 | 836 |
+| Genera to write | 22 | 451 |
+| Thin drafts to rewrite | 54 | 1272 |
+| Partial entries to complete | 25 | 550 |
+| Images | 15 | 854 |
 | Scope checks | 12 | 381 |
 
 ### 1. Genera to write
 
 _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.md for why each was left out._
 
-- [ ] **`write-sauropodomorpha-01`** — Write missing genera of Sauropodomorpha (30)
-  Ahvaytum, Bellusaurus, Bicharracosaurus, Camelotia, Ceratocaudia, Coloradia, Dachongosaurus, Damalasaurus, Dyslocosaurus, Eosauropoda, Galveosaurus, Huayracursor, Huryacursor, Jichuanlong, Kholumolumo, Microdontosaurus, Microsaurops, Nagatitan, Nopcsaspondylus, Nyana, Oshanosaurus, Qianlong, Sanpasaurus, Saturnalia, Tapinosaurus, Tiamat, Uragasaurus, Wamweracaudia, Wudinglong, Yuanmousaurus
-- [ ] **`write-sauropodomorpha-02`** — Write missing genera of Sauropodomorpha (1)
-  Zigongosaurus
 - [ ] **`write-marginocephalia-01`** — Write missing genera of Marginocephalia (2)
   Cryptarcus, Eucentrosaurus
 - [ ] **`write-thyreophora-01`** — Write missing genera of Thyreophora (10)
@@ -97,6 +93,8 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
 
 - [ ] **`thin-pseudosuchia-01`** — Rewrite thin drafts — Pseudosuchia: Goniopholididae (1)
   Symptosuchus
+- [ ] **`thin-sauropodomorpha-01`** — Rewrite thin drafts — Sauropodomorpha: Sauropodomorpha (1)
+  Qianlong
 - [ ] **`thin-theropoda1-01`** — Rewrite thin drafts — Theropoda I: Theropoda, Neotheropoda, Abelisauridae, Brachyrostra, Furileusauria (30)
   Afromimus, Erythrovenator, Shuangbaisaurus, Sinosaurus, Notatesseraeraptor, Velocipes, Abelisaurus, Eoabelisaurus, Indosuchus, Kurupi, Lametasaurus, Niebla, Rugops, Spectrovenator, Xenotarsosaurus, Arcovenator, Dahalokely, Ekrixinatosaurus, Genusaurus, Rajasaurus, Skorpiovenator, Thanos, Aucasaurus, Caletodraco, Carnotaurus, Elemgasem, Koleken, Pycnonemosaurus, Quilmesaurus, Viavenator
 - [ ] **`thin-theropoda1-02`** — Rewrite thin drafts — Theropoda I: Ceratosauridae, Noasauridae, Tetanurae, Avetheropoda, Allosauroidea, Allosauridae, Carcharodontosauria (27)
@@ -208,16 +206,18 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
 
 - [ ] **`partial-pseudosuchia-01`** — Complete partial entries — Pseudosuchia: Alligatorinae, Gavialoidea, Gavialidae (3)
   Arambourgia, Ferganosuchus, Dollosuchus
-- [ ] **`partial-sauropodomorpha-01`** — Complete partial entries — Sauropodomorpha: Sauropodomorpha, Massospondylidae, Plateosauridae, Riojasauridae, Sauropodiformes (26)
-  Asylosaurus, Efraasia, Gyposaurus, Lamplughsaura, Pantydraco, Tuebingosaurus, Xiangyunloong, Ignavusaurus, Massospondylus, Pradhania, Plateosaurus, Ruehleia, Xixiposaurus, Eucnemesaurus, Aardonyx, Antetonitrus, Irisosaurus, Jingshanosaurus, Ledumahadi, Leonerasaurus, Lessemsaurus, Mussaurus, Pulanesaura, Sefapanosaurus, Xingxiulong, Yunnanosaurus
-- [ ] **`partial-sauropodomorpha-02`** — Complete partial entries — Sauropodomorpha: Sauropoda, Diplodocoidea, Dicraeosauridae, Diplodocinae, Rebbachisauridae (29)
-  Archaeodontosaurus, Barapasaurus, Cetiosaurus, Chebsaurus, Ferganasaurus, Gongxianosaurus, Jobaria, Kotasaurus, Lapparentosaurus, Ohmdenosaurus, Patagosaurus, Quaesitosaurus, Rhoetosaurus, Tazoudasaurus, Vulcanodon, Amphicoelias, Cetiosauriscus, Amargatitanis, Dicraeosaurus, Pilmatueia, Diplodocus, Amazonsaurus, Cathartesaura, Cienciargentina, Itapeuasaurus, Lavocatisaurus, Nigersaurus, Rebbachisaurus, Tataouinea
-- [ ] **`partial-sauropodomorpha-03`** — Complete partial entries — Sauropodomorpha: Macronaria, Brachiosauridae, Euhelopodidae, Titanosauria (30)
-  Aragosaurus, Camarasaurus, Dasosaurus, Fukuititan, Fusuisaurus, Haestasaurus, Huanghetitan, Jiangxititan, Liaoningotitan, Oceanotitan, Pelorosaurus, Sibirotitan, Tastavinsaurus, Tehuelchesaurus, Yunmenglong, Cedarosaurus, Galvesaurus, Sonorasaurus, Ruyangosaurus, Tambatitanis, Tangvayosaurus, Aeolosaurus, Ampelosaurus, Andesaurus, Antarctosaurus, Baalsaurus, Barrosasaurus, Bonitasaura, Brasilotitan, Bravasaurus
-- [ ] **`partial-sauropodomorpha-04`** — Complete partial entries — Sauropodomorpha: Titanosauria, Lognkosauria (29)
-  Diamantinasaurus, Dreadnoughtus, Epachthosaurus, Garrigatitan, Gondwanatitan, Jainosaurus, Kaijutitan, Lirainosaurus, Magyarosaurus, Malarguesaurus, Muyelensaurus, Normanniasaurus, Paralititan, Pitekunsaurus, Puertasaurus, Punatitan, Rinconsaurus, Rukwatitan, Sarmientosaurus, Shingopana, Sonidosaurus, Tengrisaurus, Triunfosaurus, Uberabatitan, Vahiny, Futalognkosaurus, Mendozasaurus, Quetecsaurus, Traukutitan
-- [ ] **`partial-sauropodomorpha-05`** — Complete partial entries — Sauropodomorpha: Saltasauroidea, Mamenchisauridae, Turiasauria, Unaysauridae (14)
-  Abditosaurus, Rapetosaurus, Rocasaurus, Tapuiasaurus, Udelartitan, Yamanasaurus, Chuanjiesaurus, Jingiella, Mamenchisaurus, Omeisaurus, Losillasaurus, Moabosaurus, Jaklapallisaurus, Unaysaurus
+- [ ] **`partial-sauropodomorpha-01`** — Complete partial entries — Sauropodomorpha: Sauropodomorpha, Massospondylidae, Plateosauridae, Riojasauridae (18)
+  Ahvaytum, Asylosaurus, Efraasia, Gyposaurus, Huayracursor, Kholumolumo, Lamplughsaura, Nyana, Pantydraco, Tuebingosaurus, Xiangyunloong, Ignavusaurus, Massospondylus, Pradhania, Plateosaurus, Ruehleia, Xixiposaurus, Eucnemesaurus
+- [ ] **`partial-sauropodomorpha-02`** — Complete partial entries — Sauropodomorpha: Sauropodiformes, Sauropoda (30)
+  Aardonyx, Antetonitrus, Camelotia, Irisosaurus, Jingshanosaurus, Ledumahadi, Leonerasaurus, Lessemsaurus, Mussaurus, Pulanesaura, Sefapanosaurus, Xingxiulong, Yunnanosaurus, Archaeodontosaurus, Barapasaurus, Bellusaurus, Cetiosaurus, Chebsaurus, Ferganasaurus, Gongxianosaurus, Jobaria, Kotasaurus, Lapparentosaurus, Ohmdenosaurus, Patagosaurus, Quaesitosaurus, Rhoetosaurus, Sanpasaurus, Tazoudasaurus, Vulcanodon
+- [ ] **`partial-sauropodomorpha-03`** — Complete partial entries — Sauropodomorpha: Diplodocoidea, Dicraeosauridae, Diplodocinae, Rebbachisauridae (15)
+  Amphicoelias, Cetiosauriscus, Dyslocosaurus, Amargatitanis, Dicraeosaurus, Pilmatueia, Diplodocus, Amazonsaurus, Cathartesaura, Cienciargentina, Itapeuasaurus, Lavocatisaurus, Nigersaurus, Rebbachisaurus, Tataouinea
+- [ ] **`partial-sauropodomorpha-04`** — Complete partial entries — Sauropodomorpha: Macronaria, Brachiosauridae, Euhelopodidae, Titanosauria (30)
+  Aragosaurus, Bicharracosaurus, Camarasaurus, Ceratocaudia, Dasosaurus, Fukuititan, Fusuisaurus, Haestasaurus, Huanghetitan, Jiangxititan, Liaoningotitan, Oceanotitan, Pelorosaurus, Sibirotitan, Tastavinsaurus, Tehuelchesaurus, Yunmenglong, Cedarosaurus, Galvesaurus, Sonorasaurus, Nagatitan, Ruyangosaurus, Tambatitanis, Tangvayosaurus, Aeolosaurus, Ampelosaurus, Andesaurus, Antarctosaurus, Baalsaurus, Barrosasaurus
+- [ ] **`partial-sauropodomorpha-05`** — Complete partial entries — Sauropodomorpha: Titanosauria (29)
+  Bonitasaura, Brasilotitan, Bravasaurus, Diamantinasaurus, Dreadnoughtus, Epachthosaurus, Garrigatitan, Gondwanatitan, Jainosaurus, Kaijutitan, Lirainosaurus, Magyarosaurus, Malarguesaurus, Muyelensaurus, Normanniasaurus, Paralititan, Pitekunsaurus, Puertasaurus, Punatitan, Rinconsaurus, Rukwatitan, Sarmientosaurus, Shingopana, Sonidosaurus, Tengrisaurus, Tiamat, Triunfosaurus, Uberabatitan, Vahiny
+- [ ] **`partial-sauropodomorpha-06`** — Complete partial entries — Sauropodomorpha: Lognkosauria, Saltasauroidea, Mamenchisauridae, Turiasauria, Unaysauridae (21)
+  Futalognkosaurus, Mendozasaurus, Quetecsaurus, Traukutitan, Abditosaurus, Rapetosaurus, Rocasaurus, Tapuiasaurus, Udelartitan, Yamanasaurus, Chuanjiesaurus, Jingiella, Mamenchisaurus, Omeisaurus, Uragasaurus, Wamweracaudia, Yuanmousaurus, Losillasaurus, Moabosaurus, Jaklapallisaurus, Unaysaurus
 - [ ] **`partial-ornithischia-01`** — Complete partial entries — Basal Ornithischia: Ornithischia (12)
   Archaeocursor, Enigmacursor, Gongbusaurus, Kulindadromeus, Kulindapteryx, Laquintasaura, Minimocursor, Nanosaurus, Pulaosaurus, Sanxiasaurus, Xiaosaurus, Yandusaurus
 - [ ] **`partial-ornithopoda-01`** — Complete partial entries — Ornithopoda: Ornithopoda, Iguanodontia, Euiguanodontia, Ankylopollexia, Styracosterna, Hadrosauroidea (30)
@@ -263,8 +263,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Arcticodactylus, Austriadraco, Cacibupteryx, Cascocauda, Cathayopterus, Gegepterus, Hongshanopterus, Huanhepterus, Jianchangopterus, Linlongopterus, Makrodactylus, Normannognathus, Orientognathus, Prejanopterus, Pterorhynchus, Skiphosoura, Yixianopterus
 - [ ] **`images-pseudosuchia-01`** — Images of Pseudosuchia: 195 genera without image, 202 life restorations not yet accepted (I4) (195)
   Acherontisuchus, Adzhosuchus, Aenigmaspina, Aetobarbakinoides, Albertosuchus, Aldabrachampsus, Amargasuchus, Antecrocodylus, Antusuchus, Apachesuchus, Aprosuchus, Artzosuchus, Asifcroco, Atlantosuchus, Baharijodon, Barcinosuchus, Barrosasuchus, Basutodon, Bayomesasuchus, Borealosuchus, Bottosaurus, Brachygnathosuchus, Brachyuranochampsa, Brasilosuchus, Brillanceausuchus, Brochuchus, Bystrowisuchus, Calsoyasuchus, Calyptosuchus, Candidodon, Carinthiasuchus, Caririsuchus, Caryonosuchus, Cassissuchus, Centenariosuchus, Charactosuchus, Chiayusuchus, Chilenosuchus, Chrysochampsa, Coahomasuchus, Coelosuchus, Colhuehuapisuchus, Coringasuchus, Coronelsuchus, Ctenosuchus, Culebrasuchus, Cynodontosuchus, Dadagavialis, Deltasuchus, Denazinosuchus, Dianchungosaurus, Dianosuchus, Dolichochampsa, Dollosuchoides, Dollosuchus, Dorbignysuchus, Dyoplax, Dzungarisuchus, Edentosuchus, Energosuchus, Entradasuchus, Eoneustes, Eopneumatosuchus, Eosphorosuchus, Eothoracosaurus, Eptalofosuchus, Eurycephalosuchus, Ferganosuchus, Galahadosuchus, Gasparinisuchus, Gilchristosuchus, Globidentosuchus, Gorgetosuchus, Hadongsuchus, Haematosaurus, Harpacochampsa, Hemiprotosuchus, Herugavialis, Hesperogavialis, Hoplitosuchus, Hylaeochampsa, Ibirasuchus, Ieldraan, Ilchunaia, Induszalim, Karatausuchus, Khoratosuchus, Khuzdarcroco, Kinesuchus, Kocurypelta, Krabisuchus, Kuttanacaiman, Kuttysuchus, Kyasuchus, Labidiosuchus, Labrujasuchus, Langstonia, Lavocatchampsa, Lianghusuchus, Listrognathosuchus, Llanosuchus, Lorosuchus, Lucasuchus, Luciasuchus, Lusitanisuchus, Malawisuchus, Mandrasuchus, Maroccosuchus, Massaliasuchus, Melitosaurus, Menatalligator, Meridiosaurus, Miadanasuchus, Microsuchus, Montealtosuchus, Nominosuchus, Notochampsa, Ocepesuchus, Olkasuchus, Opisuchus, Orthogenysuchus, Paarthurnax, Pabwehshi, Pachycheilosuchus, Pagosvenator, Paluxysuchus, Paranasuchus, Paratomistoma, Patagosuchus, Pehuenchesuchus, Pepesuchus, Phosphatosaurus, Phyllodontosuchus, Pietraroiasuchus, Pinacosuchus, Prodiplocynodon, Proexochokefalos, Pseudogavialis, Qianshanosuchus, Redondasuchus, Redondavenator, Rhamphostomopsis, Rimasuchus, Rioarribasuchus, Rugosuchus, Rukwasuchus, Sabinosuchus, Sabresuchus, Sacacosuchus, Sakhibaghoon, Scolomastax, Scolotosuchus, Scythosuchus, Shantungosuchus, Shartegosuchus, Sierritasuchus, Siquisiquesuchus, Sissokosuchus, Smok, Sokotosuchus, Stegomosuchus, Stenomyti, Stromerosuchus, Sulaimanisuchus, Symptosuchus, Tadzhikosuchus, Taihangosuchus, Tainrakuasuchus, Tarsomordeo, Tecovasuchus, Telkaralura, Thikarisuchus, Tienosuchus, Tikisuchus, Tilemsisuchus, Titanochampsa, Turcosuchus, Tzaganosuchus, Unasuchus, Varanosuchus, Vectisuchus, Vjushkovisaurus, Vytshegdosuchus, Wadisuchus, Wahasuchus, Wanosuchus, Wargosuchus, Woodbinesuchus, Yanjisuchus, Zaraasuchus, Zatomus, Zholsuchus, Zhyrasuchus, Zosuchus, Zulmasuchus
-- [ ] **`images-sauropodomorpha-01`** — Images of Sauropodomorpha: 57 genera without image, 242 life restorations not yet accepted (I4) (57)
-  Agnosphitys, Chinshakiangosaurus, Choconsaurus, Chucarosaurus, Comahuesaurus, Daanosaurus, Dashanpusaurus, Eomamenchisaurus, Ferganasaurus, Fushanosaurus, Garrigatitan, Gobititan, Gongxianosaurus, Hudiesaurus, Itapeuasaurus, Jaklapallisaurus, Jiangxititan, Kaijutitan, Laplatasaurus, Lohuecotitan, Malarguesaurus, Mbiresaurus, Mendozasaurus, Menucocelsior, Mnyamawamtuka, Muyelensaurus, Nambalia, Narambuenatitan, Narindasaurus, Ninjatitan, Normanniasaurus, Oplosaurus, Padillasaurus, Panamericansaurus, Petrobrasaurus, Pitekunsaurus, Protognathosaurus, Punatitan, Qijianglong, Rayososaurus, Ruixinia, Schleitheimia, Sefapanosaurus, Shingopana, Sibirotitan, Sonidosaurus, Sonorasaurus, Tengrisaurus, Tonganosaurus, Triunfosaurus, Vahiny, Venenosaurus, Volgatitan, Volkheimeria, Xixiposaurus, Yamanasaurus, Yunmenglong
+- [ ] **`images-sauropodomorpha-01`** — Images of Sauropodomorpha: 75 genera without image, 242 life restorations not yet accepted (I4) (75)
+  Agnosphitys, Ahvaytum, Bellusaurus, Bicharracosaurus, Camelotia, Ceratocaudia, Chinshakiangosaurus, Choconsaurus, Chucarosaurus, Comahuesaurus, Daanosaurus, Dashanpusaurus, Dyslocosaurus, Eomamenchisaurus, Ferganasaurus, Fushanosaurus, Garrigatitan, Gobititan, Gongxianosaurus, Huayracursor, Hudiesaurus, Itapeuasaurus, Jaklapallisaurus, Jiangxititan, Kaijutitan, Kholumolumo, Laplatasaurus, Lohuecotitan, Malarguesaurus, Mbiresaurus, Mendozasaurus, Menucocelsior, Mnyamawamtuka, Muyelensaurus, Nagatitan, Nambalia, Narambuenatitan, Narindasaurus, Ninjatitan, Normanniasaurus, Nyana, Oplosaurus, Padillasaurus, Panamericansaurus, Petrobrasaurus, Pitekunsaurus, Protognathosaurus, Punatitan, Qianlong, Qijianglong, Rayososaurus, Ruixinia, Sanpasaurus, Saturnalia, Schleitheimia, Sefapanosaurus, Shingopana, Sibirotitan, Sonidosaurus, Sonorasaurus, Tengrisaurus, Tiamat, Tonganosaurus, Triunfosaurus, Uragasaurus, Vahiny, Venenosaurus, Volgatitan, Volkheimeria, Wamweracaudia, Xixiposaurus, Yamanasaurus, Yuanmousaurus, Yunmenglong, Zigongosaurus
 - [ ] **`images-marginocephalia-01`** — Images of Marginocephalia: 8 genera without image, 75 life restorations not yet accepted (I4) (8)
   Beg, Coronosaurus, Gremlin, Gryphoceratops, Navajoceratops, Serendipaceratops, Sphaerotholus, Unescoceratops
 - [ ] **`images-thyreophora-01`** — Images of Thyreophora: 14 genera without image, 81 life restorations not yet accepted (I4) (14)
@@ -334,6 +334,12 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Proalligator | `pseudosuchia` | no source | PBDB lists it in Alligatoridae (Ambrosetti 1890; Langston 1965) with no species or occurrence; no Wikipedia page. |
 | Browniella | `pseudosuchia` | other volume | Named by Broom in 1913 for specimens close to Euparkeria; an archosauriform outside Pseudosuchia, so it belongs with Euparkeria (its Wikipedia page redirects there). |
 | Rileyasuchus | `pseudosuchia` | other volume | A phytosaur (outside Pseudosuchia in the atlas tree), best regarded as a nomen dubium because its type material is a chimera of a phytosaur humerus and Thecodontosaurus vertebrae (Benton et al. 2000); for the phytosaurs' excluded names. |
+| Galveosaurus | `sauropodomorpha` | misspelling | Variant spelling of Galvesaurus (both published for the same Spanish brachiosaurid); the entry is Galvesaurus. |
+| Jichuanlong | `sauropodomorpha` | no source | Genus node of the tree outline (Mamenchisauridae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. It stays a backbone node until a source is read. |
+| Tapinosaurus | `sauropodomorpha` | no source | PBDB lists a sauropod genus Tapinosaurus Rabeck 1925 with one occurrence; its Wikipedia title redirects to the dinocephalian Tapinocephalus, so there is no page about it. |
+| Wudinglong | `sauropodomorpha` | no source | Genus node of the tree outline (Massospondylidae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. It stays a backbone node until a source is read. |
+| Eosauropoda | `sauropodomorpha` | not a genus | Bonaparte's 1986 name for a grade or clade of early sauropods, filed by PBDB as a genus with no species or occurrence; no Wikipedia page. |
+| Coloradia | `sauropodomorpha` | replaced name | Bonaparte's 1979 name for Coloradia brevis; preoccupied (a moth genus, Blake 1863), so replaced by Coloradisaurus (Lambert 1983), which has an entry. |
 
 ## All entries by volume
 
@@ -425,27 +431,27 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Shuvosauridae**: ●Effigia, ●Labrujasuchus ⌀, ●Shuvosaurus, ●Sillosuchus, ●Sonselasuchus
 - **Revueltosauridae**: ●Revueltosaurus
 
-### Sauropodomorpha (`sauropodomorpha`) — 329 genera, 21 clades
+### Sauropodomorpha (`sauropodomorpha`) — 347 genera, 21 clades
 
-- **Sauropodomorpha**: ●Agnosphitys ⌀, ●Anchisaurus, ●Arcusaurus, ◐Asylosaurus, ●Bagualosaurus, ●Buriolestes, ●Chromogisaurus, ◐Efraasia, ●Eoraptor, ●Guaibasaurus, ◐Gyposaurus, ◐Lamplughsaura, ●Mbiresaurus ⌀, ●Musankwa, ●Nambalia ⌀, ●Pampadromaeus, ●Panphagia, ◐Pantydraco, ●Thecodontosaurus, ◐Tuebingosaurus, ◐Xiangyunloong, ●Yimenosaurus
+- **Sauropodomorpha**: ●Agnosphitys ⌀, ◐Ahvaytum ⌀, ●Anchisaurus, ●Arcusaurus, ◐Asylosaurus, ●Bagualosaurus, ●Buriolestes, ●Chromogisaurus, ◐Efraasia, ●Eoraptor, ●Guaibasaurus, ◐Gyposaurus, ◐Huayracursor ⌀, ◐Kholumolumo ⌀, ◐Lamplughsaura, ●Mbiresaurus ⌀, ●Musankwa, ●Nambalia ⌀, ◐Nyana ⌀, ●Pampadromaeus, ●Panphagia, ◐Pantydraco, ○Qianlong ⌀, ●Saturnalia ⌀, ●Thecodontosaurus, ◐Tuebingosaurus, ◐Xiangyunloong, ●Yimenosaurus
 - **Massospondylidae**: ●Adeopapposaurus, ●Coloradisaurus, ●Glacialisaurus, ◐Ignavusaurus, ●Leyesaurus, ●Lufengosaurus, ◐Massospondylus, ●Ngwevu, ◐Pradhania, ●Sarahsaurus
 - **Plateosauridae**: ●Issi, ●Plateosauravus, ◐Plateosaurus, ◐Ruehleia, ◐Xixiposaurus ⌀
 - **Riojasauridae**: ◐Eucnemesaurus, ●Riojasaurus
-- **Sauropodiformes**: ◐Aardonyx, ◐Antetonitrus, ●Blikanasaurus, ●Ingentia, ◐Irisosaurus, ◐Jingshanosaurus, ◐Ledumahadi, ◐Leonerasaurus, ◐Lessemsaurus, ●Lishulong, ●Melanorosaurus, ●Meroktenos, ◐Mussaurus, ◐Pulanesaura, ●Schleitheimia ⌀, ◐Sefapanosaurus ⌀, ●Seitaad, ◐Xingxiulong, ●Yizhousaurus, ◐Yunnanosaurus
-- **Sauropoda**: ●Amygdalodon, ◐Archaeodontosaurus, ●Bagualia, ◐Barapasaurus, ●Cardiodon, ◐Cetiosaurus, ◐Chebsaurus, ●Chinshakiangosaurus ⌀, ●Dashanpusaurus ⌀, ●Dystrophaeus, ◐Ferganasaurus ⌀, ●Fushanosaurus ⌀, ◐Gongxianosaurus ⌀, ●Huashanosaurus, ●Isanosaurus, ●Janenschia, ●Jinchuanloong, ◐Jobaria, ◐Kotasaurus, ◐Lapparentosaurus, ●Nebulasaurus, ◐Ohmdenosaurus, ●Oplosaurus ⌀, ◐Patagosaurus, ●Perijasaurus, ●Protognathosaurus ⌀, ◐Quaesitosaurus, ◐Rhoetosaurus, ●Shunosaurus, ●Spinophorosaurus, ◐Tazoudasaurus, ●Volkheimeria ⌀, ◐Vulcanodon
-- **Diplodocoidea**: ◐Amphicoelias, ◐Cetiosauriscus, ●Haplocanthosaurus, ●Kaatedocus, ●Lingwulong
+- **Sauropodiformes**: ◐Aardonyx, ◐Antetonitrus, ●Blikanasaurus, ◐Camelotia ⌀, ●Ingentia, ◐Irisosaurus, ◐Jingshanosaurus, ◐Ledumahadi, ◐Leonerasaurus, ◐Lessemsaurus, ●Lishulong, ●Melanorosaurus, ●Meroktenos, ◐Mussaurus, ◐Pulanesaura, ●Schleitheimia ⌀, ◐Sefapanosaurus ⌀, ●Seitaad, ◐Xingxiulong, ●Yizhousaurus, ◐Yunnanosaurus
+- **Sauropoda**: ●Amygdalodon, ◐Archaeodontosaurus, ●Bagualia, ◐Barapasaurus, ◐Bellusaurus ⌀, ●Cardiodon, ◐Cetiosaurus, ◐Chebsaurus, ●Chinshakiangosaurus ⌀, ●Dashanpusaurus ⌀, ●Dystrophaeus, ◐Ferganasaurus ⌀, ●Fushanosaurus ⌀, ◐Gongxianosaurus ⌀, ●Huashanosaurus, ●Isanosaurus, ●Janenschia, ●Jinchuanloong, ◐Jobaria, ◐Kotasaurus, ◐Lapparentosaurus, ●Nebulasaurus, ◐Ohmdenosaurus, ●Oplosaurus ⌀, ◐Patagosaurus, ●Perijasaurus, ●Protognathosaurus ⌀, ◐Quaesitosaurus, ◐Rhoetosaurus, ◐Sanpasaurus ⌀, ●Shunosaurus, ●Spinophorosaurus, ◐Tazoudasaurus, ●Volkheimeria ⌀, ◐Vulcanodon
+- **Diplodocoidea**: ◐Amphicoelias, ◐Cetiosauriscus, ◐Dyslocosaurus ⌀, ●Haplocanthosaurus, ●Kaatedocus, ●Lingwulong
 - **Dicraeosauridae**: ●Amargasaurus, ◐Amargatitanis, ●Athenar, ●Bajadasaurus, ●Brachytrachelopan, ◐Dicraeosaurus, ◐Pilmatueia, ●Smitanosaurus, ●Suuwassea
 - **Diplodocidae**
 - **Apatosaurinae**: ●Apatosaurus, ●Brontosaurus
 - **Diplodocinae**: ●Ardetosaurus, ●Barosaurus, ●Dinheirosaurus, ◐Diplodocus, ●Galeamopus, ●Leinkupal, ●Supersaurus, ●Tornieria
 - **Rebbachisauridae**: ●Agustinia, ◐Amazonsaurus, ●Astigmasaura, ●Campananeyen, ◐Cathartesaura, ◐Cienciargentina, ●Comahuesaurus ⌀, ●Demandasaurus, ●Histriasaurus, ◐Itapeuasaurus ⌀, ●Katepensaurus, ◐Lavocatisaurus, ●Limaysaurus, ●Maraapunisaurus, ◐Nigersaurus, ●Rayososaurus ⌀, ◐Rebbachisaurus, ●Sidersaura, ◐Tataouinea, ●Xenoposeidon, ●Zapalasaurus
-- **Macronaria**: ●Abrosaurus, ●Angolatitan, ◐Aragosaurus, ●Astrophocaudia, ●Atlasaurus, ●Australodocus, ●Brontomerus, ◐Camarasaurus, ●Chubutisaurus, ◐Dasosaurus, ●Dongbeititan, ●Duriatitan, ●Europasaurus, ●Europatitan, ◐Fukuititan, ◐Fusuisaurus, ●Gannansaurus, ●Garumbatitan, ◐Haestasaurus, ◐Huanghetitan, ●Jiangshanosaurus, ◐Jiangxititan ⌀, ◐Liaoningotitan, ●Ligabuesaurus, ●Liubangosaurus, ●Lourinhasaurus, ◐Oceanotitan, ●Ornithopsis, ●Padillasaurus ⌀, ◐Pelorosaurus, ●Sauroposeidon, ◐Sibirotitan ⌀, ◐Tastavinsaurus, ◐Tehuelchesaurus, ●Wintonotitan, ◐Yunmenglong ⌀, ●Yuzhoulong
+- **Macronaria**: ●Abrosaurus, ●Angolatitan, ◐Aragosaurus, ●Astrophocaudia, ●Atlasaurus, ●Australodocus, ◐Bicharracosaurus ⌀, ●Brontomerus, ◐Camarasaurus, ◐Ceratocaudia ⌀, ●Chubutisaurus, ◐Dasosaurus, ●Dongbeititan, ●Duriatitan, ●Europasaurus, ●Europatitan, ◐Fukuititan, ◐Fusuisaurus, ●Gannansaurus, ●Garumbatitan, ◐Haestasaurus, ◐Huanghetitan, ●Jiangshanosaurus, ◐Jiangxititan ⌀, ◐Liaoningotitan, ●Ligabuesaurus, ●Liubangosaurus, ●Lourinhasaurus, ◐Oceanotitan, ●Ornithopsis, ●Padillasaurus ⌀, ◐Pelorosaurus, ●Sauroposeidon, ◐Sibirotitan ⌀, ◐Tastavinsaurus, ◐Tehuelchesaurus, ●Wintonotitan, ◐Yunmenglong ⌀, ●Yuzhoulong
 - **Brachiosauridae**: ●Abydosaurus, ●Brachiosaurus, ◐Cedarosaurus, ◐Galvesaurus, ●Giraffatitan, ●Lusotitan, ◐Sonorasaurus ⌀, ●Soriatitan, ●Venenosaurus ⌀, ●Vouivria
-- **Euhelopodidae**: ●Daxiatitan, ●Erketu, ●Euhelopus, ●Gobititan ⌀, ●Huabeisaurus, ●Phuwiangosaurus, ●Qiaowanlong, ●Ruixinia ⌀, ◐Ruyangosaurus, ●Silutitan, ◐Tambatitanis, ◐Tangvayosaurus, ●Xianshanosaurus, ●Yongjinglong
-- **Titanosauria**: ●Abdarainurus, ●Aegyptosaurus, ◐Aeolosaurus, ◐Ampelosaurus, ◐Andesaurus, ◐Antarctosaurus, ●Arackar, ●Argyrosaurus, ●Arrudatitan, ●Atacamatitan, ●Atsinganosaurus, ◐Baalsaurus, ●Baotianmansaurus, ◐Barrosasaurus, ●Baurutitan, ◐Bonitasaura, ●Borealosaurus, ◐Brasilotitan, ◐Bravasaurus, ●Bustingorrytitan, ●Caieiria, ●Chadititan, ●Choconsaurus ⌀, ●Chucarosaurus ⌀, ◐Diamantinasaurus, ●Dongyangosaurus, ◐Dreadnoughtus, ●Dzharatitanis, ●Elaltitan, ◐Epachthosaurus, ●Gandititan, ◐Garrigatitan ⌀, ◐Gondwanatitan, ●Hamititan, ●Inawentu, ◐Jainosaurus, ◐Kaijutitan ⌀, ●Karongasaurus, ●Laplatasaurus ⌀, ◐Lirainosaurus, ●Lohuecotitan ⌀, ◐Magyarosaurus, ◐Malarguesaurus ⌀, ●Malawisaurus, ●Mansourasaurus, ●Maxakalisaurus, ●Menucocelsior ⌀, ●Mnyamawamtuka ⌀, ●Mongolosaurus, ◐Muyelensaurus ⌀, ●Narambuenatitan ⌀, ●Ninjatitan ⌀, ◐Normanniasaurus ⌀, ●Notocolossus, ●Nullotitan, ●Overosaurus, ●Paludititan, ●Panamericansaurus ⌀, ◐Paralititan, ●Pellegrinisaurus, ●Petrobrasaurus ⌀, ◐Pitekunsaurus ⌀, ◐Puertasaurus, ◐Punatitan ⌀, ◐Rinconsaurus, ◐Rukwatitan, ◐Sarmientosaurus, ●Savannasaurus, ◐Shingopana ⌀, ◐Sonidosaurus ⌀, ◐Tengrisaurus ⌀, ◐Triunfosaurus ⌀, ◐Uberabatitan, ●Uriash, ◐Vahiny ⌀, ●Yeneen
+- **Euhelopodidae**: ●Daxiatitan, ●Erketu, ●Euhelopus, ●Gobititan ⌀, ●Huabeisaurus, ◐Nagatitan ⌀, ●Phuwiangosaurus, ●Qiaowanlong, ●Ruixinia ⌀, ◐Ruyangosaurus, ●Silutitan, ◐Tambatitanis, ◐Tangvayosaurus, ●Xianshanosaurus, ●Yongjinglong
+- **Titanosauria**: ●Abdarainurus, ●Aegyptosaurus, ◐Aeolosaurus, ◐Ampelosaurus, ◐Andesaurus, ◐Antarctosaurus, ●Arackar, ●Argyrosaurus, ●Arrudatitan, ●Atacamatitan, ●Atsinganosaurus, ◐Baalsaurus, ●Baotianmansaurus, ◐Barrosasaurus, ●Baurutitan, ◐Bonitasaura, ●Borealosaurus, ◐Brasilotitan, ◐Bravasaurus, ●Bustingorrytitan, ●Caieiria, ●Chadititan, ●Choconsaurus ⌀, ●Chucarosaurus ⌀, ◐Diamantinasaurus, ●Dongyangosaurus, ◐Dreadnoughtus, ●Dzharatitanis, ●Elaltitan, ◐Epachthosaurus, ●Gandititan, ◐Garrigatitan ⌀, ◐Gondwanatitan, ●Hamititan, ●Inawentu, ◐Jainosaurus, ◐Kaijutitan ⌀, ●Karongasaurus, ●Laplatasaurus ⌀, ◐Lirainosaurus, ●Lohuecotitan ⌀, ◐Magyarosaurus, ◐Malarguesaurus ⌀, ●Malawisaurus, ●Mansourasaurus, ●Maxakalisaurus, ●Menucocelsior ⌀, ●Mnyamawamtuka ⌀, ●Mongolosaurus, ◐Muyelensaurus ⌀, ●Narambuenatitan ⌀, ●Ninjatitan ⌀, ◐Normanniasaurus ⌀, ●Notocolossus, ●Nullotitan, ●Overosaurus, ●Paludititan, ●Panamericansaurus ⌀, ◐Paralititan, ●Pellegrinisaurus, ●Petrobrasaurus ⌀, ◐Pitekunsaurus ⌀, ◐Puertasaurus, ◐Punatitan ⌀, ◐Rinconsaurus, ◐Rukwatitan, ◐Sarmientosaurus, ●Savannasaurus, ◐Shingopana ⌀, ◐Sonidosaurus ⌀, ◐Tengrisaurus ⌀, ◐Tiamat ⌀, ◐Triunfosaurus ⌀, ◐Uberabatitan, ●Uriash, ◐Vahiny ⌀, ●Yeneen
 - **Lognkosauria**: ●Argentinosaurus, ●Austroposeidon, ●Drusilasaura, ◐Futalognkosaurus, ◐Mendozasaurus ⌀, ●Patagotitan, ◐Quetecsaurus, ◐Traukutitan
 - **Saltasauroidea**: ◐Abditosaurus, ●Alamosaurus, ●Bonatitan, ●Ibirania, ●Igai, ●Isisaurus, ●Nemegtosaurus, ●Neuquensaurus, ●Opisthocoelicaudia, ●Qunkasaura, ◐Rapetosaurus, ◐Rocasaurus, ●Saltasaurus, ◐Tapuiasaurus, ●Titanomachya, ◐Udelartitan, ◐Yamanasaurus ⌀, ●Zhuchengtitan
-- **Mamenchisauridae**: ●Analong, ●Anhuilong, ◐Chuanjiesaurus, ●Daanosaurus ⌀, ●Eomamenchisaurus ⌀, ●Huangshanlong, ●Hudiesaurus ⌀, ◐Jingiella, ●Klamelisaurus, ◐Mamenchisaurus, ◐Omeisaurus, ●Qijianglong ⌀, ●Rhomaleopakhus, ●Tienshanosaurus, ●Tonganosaurus ⌀, ●Tongnanlong, ●Volgatitan ⌀, ●Xinjiangtitan
+- **Mamenchisauridae**: ●Analong, ●Anhuilong, ◐Chuanjiesaurus, ●Daanosaurus ⌀, ●Eomamenchisaurus ⌀, ●Huangshanlong, ●Hudiesaurus ⌀, ◐Jingiella, ●Klamelisaurus, ◐Mamenchisaurus, ◐Omeisaurus, ●Qijianglong ⌀, ●Rhomaleopakhus, ●Tienshanosaurus, ●Tonganosaurus ⌀, ●Tongnanlong, ◐Uragasaurus ⌀, ●Volgatitan ⌀, ◐Wamweracaudia ⌀, ●Xinjiangtitan, ◐Yuanmousaurus ⌀, ●Zigongosaurus ⌀
 - **Turiasauria**: ●Amanzia, ◐Losillasaurus, ●Mierasaurus, ◐Moabosaurus, ●Narindasaurus ⌀, ●Tendaguria, ●Turiasaurus, ●Zby
 - **Unaysauridae**: ◐Jaklapallisaurus ⌀, ●Macrocollum, ◐Unaysaurus
 

@@ -1,0 +1,78 @@
+name: Dyslocosaurus
+rank: genus
+parent: diplodocoidea
+incertae_sedis: true
+placement_note: Named as a diplodocid (McIntosh et al. 1992), placed by PBDB in Dicraeosauridae, and suggested to
+  be a chimera of titanosaur and theropod bones (Sereno and Wilson 1998); English Wikipedia revision 1362752908.
+authority: Mcintosh et al. 1992
+type_species: Dyslocosaurus polyonychius
+type_species_note: The only valid species listed by PBDB.
+summary: Poorly known diplodocoid sauropod from Wyoming, probably Late Jurassic, whose provenance and identity are
+  uncertain.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 154.8
+  last_ma: 143.1
+  early_interval: Kimmeridgian
+  late_interval: Tithonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dyslocosaurus polyonychius
+  authority: Mcintosh et al. 1992
+  first_ma: 154.8
+  last_ma: 143.1
+  interval: Kimmeridgian–Tithonian
+  reference: original description
+formations:
+- formation: Morrison
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Kimmeridgian–Tithonian
+  occurrences: 1
+  ma: [143.1, 154.8]
+  id: morrison-united-states
+fossil_material:
+  holotype: AC 663 (Amherst College), limb and foot bones labelled only "Lance Creek", Wyoming.
+  material: Only the holotype; one toe bone may come from another individual, which casts doubt on its supposed
+    extra foot claws.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3f22e916-0cfc-4e9d-922b-7f47f72b8306/vector.svg
+  png: https://images.phylopic.org/images/3f22e916-0cfc-4e9d-922b-7f47f72b8306/raster/512x147.png
+  page: https://www.phylopic.org/images/3f22e916-0cfc-4e9d-922b-7f47f72b8306
+  attribution: Will Toosey
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Dicraeosaurus
+  matched: Dicraeosauridae
+  genus_level: false
+sources:
+- kind: original
+  text: J. S. Mcintosh, W. P. Coombs, and D. A. Russell. 1992. A new diplodocid sauropod (Dinosauria) from Wyoming,
+    U.S.A. Journal of Vertebrate Paleontology 12(2):158-167
+- kind: literature
+  text: Emanuel Tschopp, Octávio Mateus, Roger Benson 2015. A specimen-level phylogenetic analysis and taxonomic
+    revision of Diplodocidae (Dinosauria, Sauropoda). PeerJ. doi:10.7717/peerj.857
+  url: https://doi.org/10.7717/peerj.857
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dyslocosaurus (downloaded 2026-11-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dyslocosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dyslocosaurus”. English Wikipedia, revision 1362752908.
+  url: https://en.wikipedia.org/w/index.php?title=Dyslocosaurus&oldid=1362752908
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Its age is uncertain; McIntosh et al. (1992) argued for the Late Jurassic, Loomis thought it came from the Lance
+    Formation (Maastrichtian).
+  reviews: []

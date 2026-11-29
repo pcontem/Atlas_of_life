@@ -2,6 +2,16 @@
 > [`REGISTRY.md`](REGISTRY.md#next). This file keeps the hand-written notes per volume: why genera were left out and the open
 > questions for the owner.
 
+# Sauropodomorpha — unit write-sauropodomorpha-01 (2026-11-29)
+
+Done: 18 genus entries, 6 names to `excluded.yaml`, 6 to `data/census/not_written.yaml` (docs/DECISIONS.md, same date).
+Open:
+- Images: none of the 18 has images yet; the extra harvest added Commons candidates for all of them (no contact sheets,
+  so `sheets/sauropodomorpha` was kept): choose them on the triage page.
+- Qianlong is a thin draft from PBDB and the title of Han et al. (2023); its Wikipedia page was not reached.
+- Zigongosaurus has no PBDB occurrence and no formation; Dyslocosaurus's age and identity are disputed (possible chimera).
+- Jichuanlong and Wudinglong stay in the tree outline without any source (as Crocodileimus and Domicosuchus).
+
 # Pseudosuchia — unit write-pseudosuchia-01 (2026-11-29)
 
 Done: Dollosuchus, Ferganosuchus, Langstonia, Symptosuchus written (thin or partial, no images on Commons); 10 names to

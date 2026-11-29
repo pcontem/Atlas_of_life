@@ -1,0 +1,73 @@
+name: Huayracursor
+rank: genus
+parent: sauropodomorpha
+incertae_sedis: false
+placement_note: ''
+authority: Hechenleitner et al. 2025
+type_species: Huayracursor jaguensis
+type_species_note: The only valid species listed by PBDB.
+summary: Early long-necked sauropodomorph from the Carnian Santo Domingo Formation of La Rioja, Argentina, the earliest
+  branch of Bagualosauria.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 237
+  last_ma: 205.7
+  early_interval: Carnian
+  late_interval: Norian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Huayracursor jaguensis
+  authority: Hechenleitner et al. 2025
+  first_ma: 237
+  last_ma: 205.7
+  interval: Carnian–Norian
+  reference: original description
+formations:
+- formation: Santo Domingo
+  group: ''
+  members: []
+  country: Argentina
+  regions: [La Rioja]
+  interval: Carnian–Norian
+  occurrences: 1
+  ma: [205.7, 237.0]
+  id: santo-domingo-argentina
+fossil_material:
+  holotype: CRILAR-Pv 151, a nearly complete articulated skeleton with skull remains, from near Vinchina, La Rioja
+    Province.
+  material: Only the holotype.
+  completeness: near-complete
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8f3e5723-986f-4f1d-9292-ff041ce176ca/vector.svg
+  png: https://images.phylopic.org/images/8f3e5723-986f-4f1d-9292-ff041ce176ca/raster/512x334.png
+  page: https://www.phylopic.org/images/8f3e5723-986f-4f1d-9292-ff041ce176ca
+  attribution: Marmelad
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Eoraptor lunensis
+  matched: Sauropodomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: E. M. Hechenleitner, A. G. Martinelli, and S. Rocher, L. E. Fiorelli, M. Juarez, J. R. A. Taborda, J. B.
+    Desojo. 2025. A long-necked early dinosaur from a newly discovered Upper Triassic basin in the Andes. Nature
+    648(8094):634–639
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Huayracursor (downloaded 2026-11-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Huayracursor
+- kind: encyclopedia
+  text: Wikipedia contributors. “Huayracursor”. English Wikipedia, revision 1366624102.
+  url: https://en.wikipedia.org/w/index.php?title=Huayracursor&oldid=1366624102
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Replaces the misspelt backbone node "Huryacursor" (Plateosauridae); placement from Hechenleitner et al. (2025).
+  reviews: []

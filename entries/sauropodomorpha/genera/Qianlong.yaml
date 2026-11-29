@@ -1,0 +1,72 @@
+name: Qianlong
+rank: genus
+parent: sauropodomorpha
+incertae_sedis: false
+placement_note: ''
+authority: Han et al. 2023
+type_species: Qianlong shouhu
+type_species_note: The only valid species listed by PBDB.
+summary: Early Jurassic sauropodomorph from the Ziliujing Formation of China, described in 2023 with fossils of
+  leathery eggs.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 199.5
+  last_ma: 192.9
+  early_interval: Sinemurian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Qianlong shouhu
+  authority: Han et al. 2023
+  first_ma: 199.5
+  last_ma: 192.9
+  interval: Sinemurian
+  reference: original description
+formations:
+- formation: Ziliujing
+  group: ''
+  members: [Zhenzhuchong]
+  country: China
+  regions: ['Guizhou ']
+  interval: Sinemurian
+  occurrences: 1
+  ma: [192.9, 199.5]
+  id: ziliujing-china
+fossil_material:
+  holotype: Not given in the sources used.
+  material: 'Not given in the sources used: the original article reports exceptional fossils together with leathery
+    eggs.'
+  completeness: multiple
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8f3e5723-986f-4f1d-9292-ff041ce176ca/vector.svg
+  png: https://images.phylopic.org/images/8f3e5723-986f-4f1d-9292-ff041ce176ca/raster/512x334.png
+  page: https://www.phylopic.org/images/8f3e5723-986f-4f1d-9292-ff041ce176ca
+  attribution: Marmelad
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Eoraptor lunensis
+  matched: Sauropodomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: F. Han, Y. Yu, and S. Zhang, R. Zeng, X. Wang, H. Cai, T. Wu, Y. Wen, S. Cai, C. Li, R. Wu, Q. Zhao and
+    X. Xu. 2023. Exceptional early Jurassic fossils with leathery eggs shed light on dinosaur reproductive biology.
+    National Science Review (nwad258)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Qianlong (downloaded 2026-11-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Qianlong
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Thin draft from PBDB and the title of the original article only; English Wikipedia has no page reached by the
+    harvest ("Qianlong" is the emperor). Read Han et al. (2023).
+  - Completeness 'multiple' is a placeholder; check Han et al. (2023).
+  reviews: []

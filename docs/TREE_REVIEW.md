@@ -933,3 +933,7 @@ Halcyornithidae directly in Psittacopasserae).
   (PBDB Psittaciformes) → Psittacopasserae, with the Halcyornithidae revision.
 - Not separated (M6, fewer than two genera written): Tytonidae, Protostrigidae, Todidae, Strigopidae, Idiornithidae, Upupidae,
   Phoeniculidae, Bucorvidae, Coraciidae, Capitonidae, Megalaimidae, Semnornithidae.
+
+## 2026-11-29 — Sauropodomorpha: misspelt node removed
+- `g-huryacursor` ("Huryacursor", in Plateosauridae) removed: a misspelling of Huayracursor, now an entry placed in
+  Sauropodomorpha as the earliest branch of Bagualosauria (Hechenleitner et al. 2025, Nature).

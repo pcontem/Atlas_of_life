@@ -1,7 +1,9 @@
 # Names a harvest lists that get neither an entry nor an excluded.yaml item, and why (read by scripts/registry.py,
 # which keeps them out of NEXT and lists them under "Left out on purpose" in docs/REGISTRY.md).
 # excluded.yaml holds only real, published names whose validity is rejected (CLAUDE.md §4.3); this file holds the rest:
-#   misspelling   a misspelling of another name (corrected, never listed in excluded.yaml)
+#   misspelling   a misspelling or variant spelling of a name that has an entry (never listed in excluded.yaml)
+#   replaced name a preoccupied name replaced by a new name that has an entry (the entry gives the history)
+#   not a genus   a PBDB "genus" record that is really a clade or another rank
 #   ichnotaxon    a trace or egg form-genus that PBDB does not flag (volumes leave ichno- and oogenera out)
 #   other volume  the name belongs outside the volume that harvested it (it is written, or excluded, there)
 #   no source     nothing beyond a compendium listing to write from: back to NEXT once a source is found (remove the item)
@@ -63,3 +65,38 @@
   note: Genus node of the tree outline (Crocodylomorpha) from the first prototype; the harvest of 2026-11-29 found no PBDB
     record, English Wikipedia page or article naming it. It stays a backbone node until a source is read.
   source: harvest of 2026-11-29 (data/raw/pseudosuchia, "added")
+- name: Coloradia
+  volume: sauropodomorpha
+  reason: replaced name
+  note: Bonaparte's 1979 name for Coloradia brevis; preoccupied (a moth genus, Blake 1863), so replaced by Coloradisaurus
+    (Lambert 1983), which has an entry.
+  source: J. F. Bonaparte 1979 (PBDB primary reference); English Wikipedia, Coloradia (moth), revision 1288869170
+- name: Galveosaurus
+  volume: sauropodomorpha
+  reason: misspelling
+  note: Variant spelling of Galvesaurus (both published for the same Spanish brachiosaurid); the entry is Galvesaurus.
+  source: English Wikipedia, Galvesaurus, revision 1353080701
+- name: Eosauropoda
+  volume: sauropodomorpha
+  reason: not a genus
+  note: Bonaparte's 1986 name for a grade or clade of early sauropods, filed by PBDB as a genus with no species or
+    occurrence; no Wikipedia page.
+  source: Paleobiology Database (downloaded 2026-11-22)
+- name: Tapinosaurus
+  volume: sauropodomorpha
+  reason: no source
+  note: PBDB lists a sauropod genus Tapinosaurus Rabeck 1925 with one occurrence; its Wikipedia title redirects to the
+    dinocephalian Tapinocephalus, so there is no page about it.
+  source: Paleobiology Database (downloaded 2026-11-22)
+- name: Jichuanlong
+  volume: sauropodomorpha
+  reason: no source
+  note: Genus node of the tree outline (Mamenchisauridae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia
+    page or article naming it. It stays a backbone node until a source is read.
+  source: harvest of 2026-11-29 (data/raw/sauropodomorpha, "added")
+- name: Wudinglong
+  volume: sauropodomorpha
+  reason: no source
+  note: Genus node of the tree outline (Massospondylidae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia
+    page or article naming it. It stays a backbone node until a source is read.
+  source: harvest of 2026-11-29 (data/raw/sauropodomorpha, "added")
