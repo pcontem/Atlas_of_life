@@ -1,0 +1,72 @@
+name: Qinornis
+rank: genus
+parent: ornithurae
+incertae_sedis: true
+placement_note: Its describer thought it either a juvenile modern bird or an adult non-neornithine; Mayr (2007)
+  found it an adult non-neornithine similar to Apsaravis (English Wikipedia revision 1283318358).
+authority: Xue 1995
+type_species: Qinornis paleocenica
+type_species_note: The only valid species listed by PBDB.
+summary: Ornithuran bird from the early Paleocene Fangou Formation of Shaanxi, China, possibly a non-neornithine
+  bird that survived the end-Cretaceous extinction.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 66
+  last_ma: 61.66
+  early_interval: Danian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Qinornis paleocenica
+  authority: Xue 1995
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: original description
+formations:
+- formation: Fangou
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Early Paleocene
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: fangou-china
+fossil_material:
+  holotype: A partial hind limb and foot, the only specimen, from Luonan County.
+  material: Only the holotype; its foot bones are not fully fused to one another.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/923c4e0e-5a3c-4def-bc20-d66ea617ecc9/vector.svg
+  png: https://images.phylopic.org/images/923c4e0e-5a3c-4def-bc20-d66ea617ecc9/raster/512x427.png
+  page: https://www.phylopic.org/images/923c4e0e-5a3c-4def-bc20-d66ea617ecc9
+  attribution: Ognimdo2002
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Qinornis paleocenica
+  matched: Qinornis
+  genus_level: true
+sources:
+- kind: original
+  text: X. Xue. 1995. Qinornis paleocenica - a Paleocene bird discovered in China. Courier Forschungsinstitut Senckenberg
+    181:89-93
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Qinornis (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Qinornis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Qinornis”. English Wikipedia, revision 1283318358.
+  url: https://en.wikipedia.org/w/index.php?title=Qinornis&oldid=1283318358
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Paleocene; it stays in the Avialae volume (non-crown birds) only if Mayr's non-neornithine reading holds.
+  reviews: []

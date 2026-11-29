@@ -950,3 +950,7 @@ Halcyornithidae directly in Psittacopasserae).
   Thyreophora `excluded.yaml`.
 - Minmi, a node in Ankylosauria, becomes an entry placed incertae sedis in Thyreophora (Parankylosauria outside
   Ankylosauria and Stegosauria in a recent analysis, via English Wikipedia revision 1385791090).
+
+## 2026-11-29 — Theropoda: Ubirajara removed
+- `g-ubirajara` (Compsognathidae) removed: an informal name whose manuscript was withdrawn before publication (English
+  Wikipedia, Ubirajara jubatus, revision 1383645964); now a nomen nudum in the Theropoda I `excluded.yaml`.

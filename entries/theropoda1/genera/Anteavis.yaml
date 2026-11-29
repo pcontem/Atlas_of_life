@@ -1,0 +1,72 @@
+name: Anteavis
+rank: genus
+parent: theropoda
+incertae_sedis: false
+placement_note: ''
+authority: Martínez et al. 2025
+type_species: Anteavis crurilongus
+type_species_note: The only valid species listed by PBDB.
+summary: Early theropod from the late Carnian Cancha de Bochas Member of the Ischigualasto Formation, Argentina,
+  with unexpectedly derived features.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 237
+  last_ma: 227.3
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Anteavis crurilongus
+  authority: Martínez et al. 2025
+  first_ma: 237
+  last_ma: 227.3
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Ischigualasto
+  group: ''
+  members: [Cancha de Bochas]
+  country: Argentina
+  regions: [San Juan]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: ischigualasto-argentina
+fossil_material:
+  holotype: PVSJ 1085, a partial skeleton with skull bones (left maxilla, right dentary, prefrontal, palate parts),
+    neck, back, sacral and tail vertebrae, forelimb pieces, a complete pelvis and most of the hindlimbs.
+  material: Only the holotype, a single individual.
+  completeness: partial
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/08c1a92c-4c36-43fe-b524-fc23d2cf8072/vector.svg
+  png: https://images.phylopic.org/images/08c1a92c-4c36-43fe-b524-fc23d2cf8072/raster/512x97.png
+  page: https://www.phylopic.org/images/08c1a92c-4c36-43fe-b524-fc23d2cf8072
+  attribution: FunkMonk [Michael B.H.] (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Zupaysaurus rougieri
+  matched: Theropoda
+  genus_level: false
+sources:
+- kind: original
+  text: R. N. Martínez, C. E. Colombi, and M. D. Ezcurra, D. O. Abelín, I. Cerda, O. A. Alcober. 2025. A Carnian
+    theropod with unexpectedly derived features during the first dinosaur radiation. Nature Ecology & Evolution
+    9:2238-2247
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anteavis (downloaded 2026-11-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anteavis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Anteavis”. English Wikipedia, revision 1380144718.
+  url: https://en.wikipedia.org/w/index.php?title=Anteavis&oldid=1380144718
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: []
+  reviews: []

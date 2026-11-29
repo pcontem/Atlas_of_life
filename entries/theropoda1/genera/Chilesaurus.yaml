@@ -1,0 +1,79 @@
+name: Chilesaurus
+rank: genus
+parent: theropoda
+incertae_sedis: true
+placement_note: Usually considered a theropod, perhaps a tetanuran (Novas et al. 2015), but some authors place it
+  near Ornithischia (Baron and Barrett 2017, Ornithoscelida); English Wikipedia revision 1355642666.
+authority: Novas et al. 2015
+type_species: Chilesaurus diegosuarezi
+type_species_note: Wikipedia revision 1355642666 (the only species).
+summary: Plant-eating dinosaur from the Late Jurassic Toqui Formation of Chile, with a mix of theropod, ornithischian
+  and sauropodomorph traits.
+size:
+  length_m: [3.2, 3.2]
+  note: Length of the largest, presumably adult, specimen.
+age:
+  first_ma: 149.2
+  last_ma: 143.1
+  early_interval: Tithonian
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: No PBDB record under this name in the harvest. The Toqui Formation layer is late Tithonian (English Wikipedia
+    revision 1355642666); the ICS Tithonian is used here.
+species:
+- name: Chilesaurus diegosuarezi
+  authority: Novas et al. 2015
+  first_ma: null
+  last_ma: null
+  interval: Tithonian
+  reference: original description
+formations:
+- formation: Toqui
+  group: ''
+  members: []
+  country: Chile
+  regions: [Aysén]
+  interval: Tithonian
+  occurrences: null
+  ma: [143.1, 149.2]
+  id: toqui-chile
+fossil_material:
+  holotype: SNGM-1935, an articulated, fairly complete skeleton with skull of a juvenile, lacking the feet and most
+    of the tail.
+  material: The holotype and four other partial skeletons of individuals of different ages, found from 2004 in the
+    Aysén Region.
+  completeness: multiple
+  exceptional: ''
+biology: A herbivore.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c83ecb00-a9fb-4d7a-abc3-dedf528e6efb/vector.svg
+  png: https://images.phylopic.org/images/c83ecb00-a9fb-4d7a-abc3-dedf528e6efb/raster/512x240.png
+  page: https://www.phylopic.org/images/c83ecb00-a9fb-4d7a-abc3-dedf528e6efb
+  attribution: Liam Edward
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Chilesaurus diegosuarezi
+  matched: Chilesaurus
+  genus_level: true
+sources:
+- kind: original
+  text: 'Novas, F. E.; Salgado, L.; Suárez, M.; Agnolín, F. L.; Ezcurra, M. N. D.; Chimento, N. S. R.; de la Cruz,
+    R.; Isasi, M. P.; Vargas, A. O.; Rubilar-Rogers, D. 2015. An enigmatic plant-eating theropod from the Late Jurassic
+    period of Chile. Nature 522(7556): 331–334. doi:10.1038/nature14307'
+- kind: literature
+  text: 'Baron, Matthew G.; Barrett, Paul M. 2018. Support for the placement of Chilesaurus within Ornithischia:
+    a reply to Müller et al. Biology Letters 14(3). doi:10.1098/rsbl.2018.0002'
+- kind: literature
+  text: 'Suárez, Manuel; De La Cruz, Rita; Fanning, Mark; Novas, Fernando; Salgado, Leonardo 2015. Tithonian age
+    of dinosaur fossils in central Patagonian, Chile: U–Pb SHRIMP geochronology. International Journal of Earth
+    Sciences 105(8): 2273–2284. doi:10.1007/s00531-015-1287-7'
+- kind: encyclopedia
+  text: Wikipedia contributors. “Chilesaurus”. English Wikipedia, revision 1355642666.
+  url: https://en.wikipedia.org/w/index.php?title=Chilesaurus&oldid=1355642666
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: []
+  reviews: []
