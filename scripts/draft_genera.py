@@ -76,6 +76,8 @@ def formations(R, g, keep=None, genus_level=True):
         mxs = [num(r[10]) for r in rows if num(r[10]) is not None]
         mns = [num(r[11]) for r in rows if num(r[11]) is not None]
         mx, mn = (max(mxs) if mxs else None), (min(mns) if mns else None)
+        if mn is None and mx is not None and any("Holocene" in (r[9] or r[8] or "") for r in rows):
+            mn = 0.0  # PBDB leaves the minimum age empty for beds that reach the present
         older = max(rows, key=lambda r: float(r[10] or 0))
         younger = min(rows, key=lambda r: float(r[11] or 999))
         out.append(dict(formation=form, group=next((r[5] for r in rows if r[5]), ""),
@@ -162,6 +164,8 @@ def auto_images(R, g, maxn=None):
         lic = f.get("LicenseShortName", "")
         if not re.match(r"(CC0|Public domain|CC BY(-SA)? \d|CC BY-SA \d|CC BY \d|PD)", lic, re.I) or "NC" in lic or "ND" in lic:
             continue
+        if re.search(r"\.(mp3|ogg|oga|wav|flac|webm|ogv|midi?|opus|m4a|pdf|djvu)$", t, re.I):
+            continue  # sound and video files of the Commons category are not images
         if BAD_IMG.search(t) or BAD_IMG.search(f.get("ImageDescription", "")[:80]) or (g.lower() not in (t + f.get("ImageDescription", "")).lower()
                                                                                       and f.get("source") != "iNaturalist"):
             continue

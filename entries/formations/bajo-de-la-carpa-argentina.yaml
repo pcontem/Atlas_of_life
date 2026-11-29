@@ -6,8 +6,8 @@ country: Argentina
 regions: [Neuquén, Río Negro]
 location:
   lat: -38.941
-  lng: -68.058
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  lng: -68.234
+  basis: median of 23 PBDB collections that yielded the atlas genera
 age:
   first_ma: 85.7
   last_ma: 83.6
@@ -16,13 +16,20 @@ environment:
 - terrestrial indet.
 - fluvial indet.
 - levee
-- fluvial-lacustrine indet.
 - fluvial-deltaic indet.
+- interdune
+- fluvial-lacustrine indet.
 lithology: [sandstone, not reported, siltstone, mudstone]
 pbdb_collections:
+- '13305'
+- '32368'
+- '45407'
 - '47796'
 - '47797'
+- '47798'
 - '47808'
+- '51569'
+- '51581'
 - '56157'
 - '84309'
 - '112698'
@@ -32,7 +39,11 @@ pbdb_collections:
 - '114765'
 - '118195'
 - '147178'
+- '176562'
+- '196207'
 - '197477'
+- '235260'
+- '281173'
 includes: []
 summary: ''
 paleoenvironment: ''

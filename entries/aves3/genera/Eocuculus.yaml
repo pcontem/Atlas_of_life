@@ -1,0 +1,78 @@
+name: Eocuculus
+rank: genus
+parent: cuculiformes
+incertae_sedis: false
+placement_note: ''
+authority: Chandler 1999
+type_species: Eocuculus cherpinae
+type_species_note: The only valid species listed by PBDB.
+summary: Extinct cuckoo genus recorded in PBDB from the Priabonian–Rupelian of France, United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 37
+  last_ma: 27.3
+  early_interval: Priabonian
+  late_interval: Rupelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eocuculus cherpinae
+  authority: Chandler 1999
+  first_ma: 37
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: original description
+formations:
+- formation: Campagne-Calavon
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: MP 23
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: campagne-calavon-france
+- formation: Florissant
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Late Chadronian
+  occurrences: 1
+  ma: [33.9, 37.0]
+  id: florissant-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/61ddd908-b19d-4769-a1b3-0243d4b13431/vector.svg
+  png: https://images.phylopic.org/images/61ddd908-b19d-4769-a1b3-0243d4b13431/raster/750x1024.png
+  page: https://www.phylopic.org/images/61ddd908-b19d-4769-a1b3-0243d4b13431
+  attribution: Nicolas Huet le Jeune and Jean-Gabriel Prêtre (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Neomorphus geoffroyi
+  matched: Cuculidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. M. Chandler. 1999. Fossil birds of Florissant, Colorado: with a description of a new genus and species
+    of cuckoo. National Park Service Paleontological Research, Volume 4. Geologic Resources Division Technical Report
+    NPS/NRGRD/GRDTR-99/03'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eocuculus (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eocuculus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

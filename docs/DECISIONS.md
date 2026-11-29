@@ -483,3 +483,13 @@ The gallery limit (I1) rises from 8 to 15 images per kind; a genus with more tha
 of a kind as it has species, so every species can be shown. `validate.py` (`max_per_kind`), `apply_triage.py` and the
 suggestions of `draft_genera.py` use the same limit, which matches the iNaturalist harvest (max(15, species) photos
 per genus).
+## 2026-11-29 — Aves III volume: several top clades, living species from COL
+Volume `entries/aves3` (owner, 2026-11-28: the next two volumes continue the birds). It holds the Neoaves outside Telluraves that are
+not in Aves II: Mirandornithes, Columbimorphae, Otidimorphae, Strisores, Opisthocomiformes, Gruiformes and Eurypygimorphae. Recent
+genome studies disagree on how these groups are related, so by M2 each sits directly in Neoaves (Aves II). `root` in `_volume.yaml` may
+therefore be a list of top clades, each with `parent: null`, all attached to `attach_to` (`validate.py` V1/C1 accept a list).
+Genus drafts of living genera list the accepted living species of the Catalogue of Life plus the PBDB species that COL does not list
+(fossil species). Type species are taken from the taxobox of the cited Wikipedia revision, also when it gives the original combination
+(the species of the genus with the same epithet), or from the only species, or from the only species named by the same author in the same
+year as the genus, always with a type_species_note; genera with none of these are left pending, not filled from general knowledge.
+`draft_genera.py`: PBDB leaves the minimum age empty for beds reaching the present; such formation items now get 0 instead of null.

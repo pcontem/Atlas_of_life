@@ -46,6 +46,16 @@ aves2:
   pbdb: Charadriiformes,Gaviiformes,Sphenisciformes,Procellariiformes,Ciconiiformes,Pelecaniformes,Suliformes
   wikipedia: { categories: [Charadriiformes, Laridae, Scolopacidae, Charadriidae, Alcidae, Gaviiformes, Sphenisciformes, Spheniscidae, Procellariiformes, Procellariidae, Diomedeidae, Ciconiiformes, Ciconiidae, Pelecaniformes, Ardeidae, Threskiornithidae, Pelecanidae, Suliformes, Sulidae, Phalacrocoracidae, Fregatidae], depth: 2, probe: [Larus, Pinguinus, Spheniscus, Diomedea, Pelecanus, Ardea, Gavia, Ciconia] }
   literature: [charadriiform, shorebird, penguin, procellariiform, seabird, pelecaniform, suliform, loon]
+aves3:
+  # Aves III (owner, 2026-11-28): the Neoaves outside Telluraves not in Aves II, fossil and living genera: Mirandornithes (flamingos, grebes), Columbimorphae (pigeons, sandgrouse, mesites), Otidimorphae (bustards, cuckoos, turacos), Strisores (nightjars, swifts, hummingbirds and relatives), Opisthocomiformes, Gruiformes, Phaethontiformes, Eurypygiformes.
+  pbdb: Phoenicopteriformes,Podicipediformes,Columbiformes,Pterocliformes,Mesitornithiformes,Otidiformes,Cuculiformes,Musophagiformes,Caprimulgiformes,Apodiformes,Opisthocomiformes,Gruiformes,Phaethontiformes,Eurypygiformes
+  wikipedia: { categories: [Phoenicopteriformes, Podicipediformes, Columbiformes, Columbidae, Pterocliformes, Mesitornithiformes, Otidiformes, Cuculiformes, Cuculidae, Musophagiformes, Strisores, Caprimulgiformes, Caprimulgidae, Apodiformes, Apodidae, Trochilidae, Opisthocomiformes, Gruiformes, Rallidae, Gruidae, Phaethontiformes, Eurypygiformes], depth: 2, probe: [Columba, Raphus, Cuculus, Trochilus, Apus, Grus, Phoenicopterus, Podiceps] }
+  literature: [columbiform, pigeon, cuckoo, hummingbird, swift, nightjar, gruiform, rail, flamingo, grebe, sandgrouse, bustard]
+aves4:
+  # Aves IV (owner, 2026-11-28): Telluraves without Passeriformes, fossil and living genera: Accipitrimorphae (hawks, New World vultures), owls, Coraciimorphae (mousebirds, cuckoo-roller, trogons, hornbills, rollers, kingfishers, woodpeckers and relatives) and Australaves outside Passeriformes (seriemas, falcons, parrots).
+  pbdb: Accipitriformes,Cathartiformes,Strigiformes,Coliiformes,Leptosomiformes,Trogoniformes,Bucerotiformes,Coraciiformes,Piciformes,Cariamiformes,Falconiformes,Psittaciformes
+  wikipedia: { categories: [Telluraves, Accipitriformes, Accipitridae, Cathartiformes, Strigiformes, Strigidae, Coliiformes, Leptosomiformes, Trogoniformes, Bucerotiformes, Coraciiformes, Alcedinidae, Piciformes, Picidae, Cariamiformes, Phorusrhacidae, Falconiformes, Falconidae, Psittaciformes, Psittacidae], depth: 2, probe: [Aquila, Bubo, Buceros, Alcedo, Picus, Falco, Ara, Phorusrhacos] }
+  literature: [accipitriform, raptor, owl, strigiform, coraciiform, piciform, woodpecker, parrot, psittaciform, falcon, phorusrhacid, terror bird]
 avialae:
   # Mesozoic Avialae (volume plan of 2026-11-25, third volume): birds and their stem outside the crown. PBDB keeps most birds under Aves, outside its Avialae, so both are taken and the crown (Neornithes) is removed; Mesozoic crown birds (Vegavis, Asteriornis…) come from the Wikipedia stage categories (Category:Ornithurae is not used: it holds Category:Birds) and are a scope question for the owner.
   pbdb: Avialae,Aves^Neornithes

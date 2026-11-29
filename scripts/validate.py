@@ -254,7 +254,7 @@ def check_clade(e, path, clade_ids, root):
         err("C1", w, "id must be lowercase")
     if e.get("rank") != "clade":
         err("C1", w, "rank must be 'clade'")
-    if e.get("id") == root:
+    if e.get("id") in root:
         if e.get("parent") is not None:
             err("C1", w, "the volume root has parent: null (attach_to in _volume.yaml places it)")
     elif e.get("parent") not in clade_ids:
@@ -307,8 +307,10 @@ def check_volume(vdir, backbone, all_names):
     genera = {p: yaml.safe_load(p.read_text()) for p in sorted((vdir / "genera").glob("*.yaml"))}
     excluded = yaml.safe_load((vdir / "excluded.yaml").read_text()) or []
     clade_ids = {c["id"] for c in clades.values()}
-    if v["root"] not in clade_ids:
-        err("V1", vdir.name, f"root '{v['root']}' has no clade file")
+    roots = v["root"] if isinstance(v["root"], list) else [v["root"]]  # several top clades when no single clade unites them
+    for r in roots:
+        if r not in clade_ids:
+            err("V1", vdir.name, f"root '{r}' has no clade file")
     other_roots = {yaml.safe_load(q.read_text())["id"] for q in vdir.parent.glob("*/clades/*.yaml") if q.parts[-3] not in ("tree", vdir.name)}
     if v["attach_to"] not in backbone and v["attach_to"] not in other_roots:  # a volume may attach to a clade of another volume
         err("V1", vdir.name, f"attach_to '{v['attach_to']}' is not in data/tree/backbone.json")
@@ -322,7 +324,7 @@ def check_volume(vdir, backbone, all_names):
             err("X2", f"excluded {x.get('name')}", f"parent '{x.get('parent')}' must be a clade or genus of this volume")
         ex_names.add(x.get("name"))
     for p, c in clades.items():
-        check_clade(c, p, clade_ids, v["root"])
+        check_clade(c, p, clade_ids, roots)
     for p, g in genera.items():
         check_genus(g, p, clade_ids, ex_names, v.get("size_measure", "wingspan"))
         all_names[g["name"]].append(vdir.name)

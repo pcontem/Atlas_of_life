@@ -3,18 +3,27 @@ name: Unnamed beds, Gypsum Ridge
 rank: formation
 group: ''
 country: United States
-regions: [Alaska, California, Florida, Maine, North Carolina]
+regions:
+- Alaska
+- California
+- Colorado
+- Florida
+- Georgia
+- Maine
+- North Carolina
+- Oregon
+- Virginia
 location:
   lat: 34.383
   lng: -116.183
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 1.4
   last_ma: 0.21
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [alluvial fan]
 lithology: [sandstone]
-pbdb_collections: ['28221']
+pbdb_collections: ['28221', '28222']
 includes: []
 summary: ''
 paleoenvironment: ''

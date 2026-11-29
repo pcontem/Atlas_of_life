@@ -1,3 +1,24 @@
+# Next steps — Aves III (pigeons, cuckoos, nightbirds, rails and relatives)
+
+Done (2026-11-29): census, harvest (PBDB, Catalogue of Life, Wikipedia-only genera, papers), clade sources; 30 clade entries; 296 genus
+drafts (thin drafts from PBDB and Catalogue of Life data, marked in curation.notes; living genera list the COL living species plus the
+PBDB fossil species); excluded.yaml (PBDB synonyms); tree changes in docs/TREE_REVIEW.md. Images, silhouettes and palaeo-positions
+come from media-fetch.yml. The volume has seven top clades placed directly in Neoaves (`root` is a list, docs/DECISIONS.md).
+
+Pending genera:
+- No type species in the sources (taxobox missing or naming a species COL does not list in the genus), not written: Aegotheles Aerodramus Aeronautes Alectroenas Aletornis Alopecoenas Amazilia Anthocephala Anthracothorax Anthropoides Antigone Antrostomus Aptornis Apus Aramides Aramus Archaeotrogon Archilochus Augastes Balearica Basilinna Belgirallus Cacomantis Calliphlox Caloenas Calothorax Campylopterus Centropus Chaetura Chalcites Chalcophaps Chlamydotis Chlorestes Chlorostilbon Chordeiles Coccycua Colibri Columba Columbina Coua Crinifer Cypsiurus Didunculus Doryfera Dryolimnas Ducula Elliotomyia Eriocnemis Eudynamys Eulampis Eupodotis Eurostopodus Florisuga Gallicolumba Gallinula Gallirallus Geococcyx Geopelia Geotrygon Glaucis Goura Grus Gymnocrex Heliomaster Hemiprocne Heterotetrax Hirundapus Hydropsalis Hypotaenidia Latipons Lesbia Leucolia Leucosarcia Lewinia Ludiortyx Lurocalis Menelikornis Mentocrex Metallura Musophaga Mustelirallus Neotis Nesoenas Nesophlox Nyctidromus Ocreatus Oreotrochilus Oxypogon Palaeogrus Pampa Pampusana Paraclaravis Pardirallus Phaethornis Phapitreron Phaps Podargus Podilymbus Poliocephalus Polytmus Procypseloides Quercyrallus Reinwardtoena Rollandia Rufirallus Sarothrura Saucerottia Sephanoides Spilopelia Stephanoxis Streptopelia Systellura Tachybaptus Thalurania Threnetes Topaza Turtur Urosticte Zapornia Zenaida Zentrygon.
+- No age in PBDB (fossil genera with no dated occurrence): Arenicolumba Asiavis Capellirallus Creccoides Didus Dynamopteryx Fulicaletornis Gerandia Gnotornis Homopelia Itardiornis Jungornis Lithophaps Microtribonyx Miofulica Miootis Namibiavis Necrornis Nesolimnas Nesophalaris Palaeoaramides Palaeolimnas Palescyvus Pediorallus Phoeniconotius Pliogrus Primophaps Promusophaga Protogrus Quipollornis Rallicrex Rupelrallus Scaniacypselus Sonogrus Tiliornis Veflintornis Xenorhynchopsis.
+- No species with an authority in PBDB or COL: Adelalopus Anisolornis Atlantisia Neococcyx Youngornis.
+- Wikipedia-only genera (census), not yet written (need manual age and species): Baselrallus Chambicuculus Diargyria Hunucornis
+  Leakeyornis Litorallus Macrodipteryx Minggangia Miodytes Nahmavis Palaeogeranos Papulavis Priscaweka Ramosomyia Shargaotis Songzia
+  Tongoenas, and living genera such as Calothorax, Coccycua, Hydropsalis, Lurocalis, Nyctidromus (COL/Wikipedia without type species).
+- Geranoididae (Geranoides, Paragrus, Palaeophasianus…) and Eonessa, left out of Aves I, are still not in any volume.
+- Wikipedia categories that do not exist (census): Pterocliformes (Pteroclidiformes), Mesitornithiformes, Strisores, Trochilidae
+  (Hummingbirds), Eurypygiformes — fix in data/census/sources.yaml before the next census.
+
+To do: rewrite the summaries, holotype, material and biology from the Wikipedia revisions and the literature (batches of 20–30 per
+clade); run the triage page for aves3 (images were chosen from file names).
+
 # Next steps — Aves II (waterbirds and shorebirds)
 
 Done (2026-11-28): census, harvest, clade sources; 28 clade entries; 277 genus drafts. Because of the size of the volume, every genus

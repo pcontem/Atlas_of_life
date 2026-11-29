@@ -1,0 +1,67 @@
+name: Eocrex
+rank: genus
+parent: rallidae
+incertae_sedis: false
+placement_note: ''
+authority: Wetmore 1931
+type_species: Eocrex primus
+type_species_note: The only valid species listed by PBDB.
+summary: Extinct rail genus recorded in PBDB from the Ypresian–Lutetian of United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 56
+  last_ma: 45.9
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eocrex primus
+  authority: Wetmore 1931
+  first_ma: 56
+  last_ma: 45.9
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Wasatch
+  group: ''
+  members: [Cathedral Bluffs Tongue]
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian–Bridgerian
+  occurrences: 1
+  ma: [45.9, 56.0]
+  id: wasatch-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d5194798-0b50-4a79-8b3d-e6efe468c5ab/vector.svg
+  png: https://images.phylopic.org/images/d5194798-0b50-4a79-8b3d-e6efe468c5ab/raster/512x382.png
+  page: https://www.phylopic.org/images/d5194798-0b50-4a79-8b3d-e6efe468c5ab
+  attribution: T. Michael Keesey (vectorization) and HuttyMcphoo (photography)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gallirallus australis
+  matched: Rallidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Wetmore. 1931. Two primitive rails from the Eocene of Colorado and Wyoming. Condor 33(3):107-109
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eocrex (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eocrex
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

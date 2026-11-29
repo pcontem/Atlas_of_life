@@ -897,3 +897,21 @@ Threskiornithidae, Pelecanidae, hamerkop directly; Suliformes → Sulidae, Phala
   volume), Gallornis, Cladornis and Cruschedula, Palaeochenoides (pelagornithid relative), Eocathartes (page redirects to Strigogyps),
   and genera of families outside this volume (Elopterygidae, Dakotornithidae, Marinavidae, Protoplotidae, Rhegminornithidae,
   Scaniornithidae, Tytthostonychidae).
+
+## 2026-11-29 — Aves III volume (pigeons, cuckoos, nightbirds, rails and relatives)
+Sources: English Wikipedia clade revisions (data/raw/tree/clade_sources_2026-11-29_aves3.json) checked against PBDB families
+(data/raw/aves3/pbdb_genera.json) and Catalogue of Life families (col_living.json). Seven top clades directly in Neoaves (Aves II):
+Mirandornithes (Phoenicopteriformes → Phoenicopteridae, Palaelodidae; Podicipediformes), Columbimorphae (Columbiformes,
+Pterocliformes, Mesitornithiformes), Otidimorphae (Otidiformes, Cuculiformes, Musophagiformes), Strisores (Caprimulgidae,
+Podargidae; potoos, oilbird and owlet-nightjars directly; Apodiformes → Apodidae, Trochilidae, Aegialornithidae; treeswifts,
+Jungornithidae and Eocypselus directly), Opisthocomiformes, Gruiformes (Rallidae, Gruidae, Aramidae, Heliornithidae,
+Messelornithidae; trumpeters, flufftails, Nesotrochis, Eogruidae and Parvigruidae directly) and Eurypygimorphae (Phaethontiformes
+with Prophaethontidae; Eurypygiformes).
+- Kept against PBDB: Musophagidae (PBDB Cuculiformes) → Musophagiformes, with the Musophagiformes revision; Eurypygidae (PBDB
+  Gruiformes) → Eurypygiformes, with the Eurypygiformes revision; Dididae and Peristeridae (PBDB families) → Columbiformes, as
+  members of Columbidae in the Columbidae revision.
+- Moved to Aves IV (Cariamiformes, with the Cariamiformes revision): Phorusrhacidae, Bathornithidae, Idiornithidae, Hermosiornithidae,
+  Ameghinornithidae and Salmilidae, which PBDB lists under Gruiformes; Lavocatavis (PBDB Gruiformes, no family), described as a
+  phorusrhacid.
+- Not separated (M6, fewer than two genera written): Aegothelidae, Nyctibiidae, Steatornithidae, Hemiprocnidae, Jungornithidae,
+  Psophiidae, Sarothruridae, Rhynochetidae, Prophaethontidae and the coucal/ani families inside Cuculiformes.

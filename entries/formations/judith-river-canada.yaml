@@ -5,20 +5,32 @@ group: Montana
 country: Canada
 regions: [Saskatchewan]
 location:
-  lat: 48.933
-  lng: -110.45
-  basis: median of 15 PBDB collections that yielded the atlas genera
+  lat: 47.808
+  lng: -109.592
+  basis: median of 25 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"channel"', fine channel fill, crevasse splay]
-lithology: [not reported, mudstone, sandstone, claystone]
+environment:
+- terrestrial indet.
+- '"channel"'
+- channel lag
+- crevasse splay
+- fine channel fill
+- coastal indet.
+- levee
+lithology: [not reported, sandstone, mudstone, claystone]
 pbdb_collections:
+- '14434'
 - '14437'
 - '14446'
+- '14457'
+- '14462'
 - '14470'
+- '14490'
 - '14491'
+- '14492'
 - '14494'
 - '48620'
 - '50825'
@@ -29,7 +41,12 @@ pbdb_collections:
 - '50830'
 - '50906'
 - '50907'
+- '59217'
+- '60518'
 - '61452'
+- '64643'
+- '69213'
+- '75030'
 includes: []
 summary: ''
 paleoenvironment: ''
