@@ -17,10 +17,11 @@ age:
   last_ma: 11.0
   early_interval: Aquitanian
   late_interval: Tortonian
-  pbdb_occurrences: 1
-  note: From the PBDB occurrence filed under Langstonia (Pebas, Peru, Aquitanian–Burdigalian) and the PBDB occurrences
-    of its species, still filed as Sebecus huilensis (Serravallian–Tortonian); English Wikipedia (revision 1382249727)
-    places the type material in the Laventan, Middle Miocene.
+  pbdb_occurrences: 5
+  note: 'From PBDB: four occurrences of its species, still filed as Sebecus huilensis (Laventan, Serravallian–Tortonian,
+    Villavieja Formation and other Honda Group beds of Colombia, and Peru), and one occurrence of cf. Langstonia
+    sp. from the Pebas Formation of Peru (Aquitanian–Burdigalian, Colhuehuapian). English Wikipedia (revision 1382249727)
+    places the type material in the Laventan.'
 species:
 - name: Langstonia huilensis
   authority: (Langston 1965)
@@ -29,6 +30,15 @@ species:
   interval: Serravallian–Tortonian
   reference: original description
 formations:
+- formation: Villavieja
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 2
+  ma: [11.0, 13.8]
+  id: villavieja-colombia
 - formation: Pebas
   group: ''
   members: []
@@ -83,9 +93,9 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - Ages and the Pebas formation come from the single PBDB occurrence filed under Langstonia (Aquitanian–Burdigalian,
-    Peru); Wikipedia places the type material in the Laventan (Middle Miocene) of the Villavieja Formation, Colombia,
-    and PBDB's occurrences of Sebecus huilensis are Serravallian–Tortonian. Reconcile the age and add the Colombian
-    formation.
   - Some authors keep the species in Sebecus (Wikipedia revision 1382249727).
+  - The Villavieja item uses the two PBDB occurrences of Sebecus huilensis from that formation (PBDB still files
+    the species under Sebecus); one Honda Group occurrence without a formation and one Peruvian occurrence are not
+    linked yet.
+  - The Pebas item rests on a single PBDB occurrence identified only as cf. Langstonia sp.
   reviews: []

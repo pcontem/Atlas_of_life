@@ -6,22 +6,21 @@
 
 Done: 18 genus entries, 6 names to `excluded.yaml`, 6 to `data/census/not_written.yaml` (docs/DECISIONS.md, same date).
 Open:
-- Images: none of the 18 has images yet; the extra harvest added Commons candidates for all of them (no contact sheets,
-  so `sheets/sauropodomorpha` was kept): choose them on the triage page.
+- Images: none of the 18 has images yet; their Commons candidates are on the triage page (volume sauropodomorpha).
 - Qianlong is a thin draft from PBDB and the title of Han et al. (2023); its Wikipedia page was not reached.
 - Zigongosaurus has no PBDB occurrence and no formation; Dyslocosaurus's age and identity are disputed (possible chimera).
-- Jichuanlong and Wudinglong stay in the tree outline without any source (as Crocodileimus and Domicosuchus).
+- Jichuanlong and Wudinglong: backbone nodes removed (no source), see docs/DECISIONS.md.
 
 # Pseudosuchia — unit write-pseudosuchia-01 (2026-11-29)
 
 Done: Dollosuchus, Ferganosuchus, Langstonia, Symptosuchus written (thin or partial, no images on Commons); 10 names to
 `excluded.yaml`, 10 to `data/census/not_written.yaml` (see docs/DECISIONS.md, same date).
 Open:
-- None of the four has a formation entry: Dollosuchus (Bracklesham Beds), Ferganosuchus and Symptosuchus have no PBDB
-  occurrence; Langstonia's only PBDB occurrence is Pebas (Peru), while its type comes from the Villavieja Formation (Colombia).
+- Dollosuchus (Bracklesham Beds), Ferganosuchus and Symptosuchus have no PBDB occurrence and no formation; Langstonia now
+  has Villavieja (Colombia) besides the uncertain Pebas record. Images for the four: triage page (volume pseudosuchia).
 - Five junior synonyms rest only on Wikipedia redirects (Caimanosuchus, Eocenosuchus, Isselosaurus, Rhabdosaurus,
   Baroqueosuchus); a literature reference would make them firmer.
-- Crocodileimus and Domicosuchus stay in the tree outline without any source: keep them, or remove the nodes?
+- Crocodileimus and Domicosuchus: backbone nodes removed (no source), see docs/DECISIONS.md.
 
 # Next steps — Aves IV (Telluraves without Passeriformes)
 
