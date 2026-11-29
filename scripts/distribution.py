@@ -22,7 +22,7 @@ RAW = ROOT / "data/raw/gbif/distribution.json"
 def countries_of(r):
     total = r.get("records") or 0
     keep = sorted(c for c, n in (r.get("countries") or {}).items()
-                  if n >= MIN_RECORDS and n >= MIN_SHARE * total)
+                  if c != "ZZ" and n >= MIN_RECORDS and n >= MIN_SHARE * total)  # ZZ = GBIF "unknown country"
     intro = sorted(c for c in keep if (r.get("introduced") or {}).get(c, 0) * 2 >= r["countries"][c])
     return keep, intro
 
@@ -40,7 +40,7 @@ def block(r, downloaded, old):
              basis=(f"GBIF occurrence records per country, wild records only (observations and preserved specimens; "
                     f"no fossil or captive records), downloaded {downloaded}; a country is listed with at least "
                     f"{MIN_RECORDS} records and {MIN_SHARE:.1%} of the genus's records."),
-             note=old.get("note", ""))
+             note=old.get("note") or ("" if keep else "No country reaches the threshold of 5 wild GBIF records and 0.1 % of the genus's records."))
     return d
 
 
