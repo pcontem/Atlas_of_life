@@ -96,6 +96,20 @@ def build(vol):
         for g in f["genera"]:
             by_genus.setdefault(g, []).append((title, f))
     out = []
+    # Commons files found only through the Wikipedia article (2026-11-29) are dropped when that article is about something
+    # else (homonyms: the emperor Qianlong, the constellation Apus, the goddess Eos); Commons categories are kept.
+    wiki = j("wiki.json")["pages"] if (raw / "wiki.json").exists() else {}
+    def stale(name, title, f):
+        w = wiki.get(name) or {}
+        if f.get("found") != ["wikipedia"] or not w:
+            return False
+        head = (w.get("text") or "")[:600]
+        lead = head[:300].lower()
+        about_taxon = (w.get("about_genus") or re.search(rf"\([^)]*\b{re.escape(name)}\b[^)]*\)|^{re.escape(name)} [a-z]{{3,}} is", head[:400])
+                       or any(k in lead for k in ("genus", "species", "family", "extinct", "fossil", "saur", "bird", "crocodil", "reptile")))
+        if not about_taxon:
+            return True  # about something else: no taxon words and the name not in brackets in its lead
+        return False
     col = j("col_living.json")["genera"] if (raw / "col_living.json").exists() else {}  # living genera PBDB lacks
     for name in sorted(set(genera) | set(entries) | set(col)):
         e = entries.get(name)
@@ -104,6 +118,8 @@ def build(vol):
         cands = []
         # Commons first, iNaturalist photographs after (owner, 2026-11-28: images come primarily from Commons)
         for title, f in sorted(by_genus.get(name, []), key=lambda x: x[1].get("source") == "iNaturalist"):
+            if stale(name, title, f) and f["page"] not in shown:
+                continue
             lic = clean_license(f.get("LicenseShortName"))
             cands.append(dict(key=title, thumb=f["thumb"], page=f["page"], w=f.get("width"), h=f.get("height"),
                               artist=text(f.get("Artist"), 90), license=f.get("LicenseShortName") or "?",

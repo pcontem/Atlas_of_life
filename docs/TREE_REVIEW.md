@@ -937,3 +937,9 @@ Halcyornithidae directly in Psittacopasserae).
 ## 2026-11-29 — Sauropodomorpha: misspelt node removed
 - `g-huryacursor` ("Huryacursor", in Plateosauridae) removed: a misspelling of Huayracursor, now an entry placed in
   Sauropodomorpha as the earliest branch of Bagualosauria (Hechenleitner et al. 2025, Nature).
+
+## 2026-11-29 — Genus nodes without any source removed
+- `g-crocodileimus` (Atoposauridae), `g-domicosuchus` (Crocodylomorpha), `g-jichuanlong` (Mamenchisauridae) and
+  `g-wudinglong` (Massospondylidae) came from the first prototype; extra harvests of 2026-11-29 found no PBDB record,
+  English Wikipedia page or article for any of them, so nothing about them can be sourced (CLAUDE.md §3, rule 1). They are
+  listed in `data/census/not_written.yaml` (reason `no source`) and return with an entry once a source is read.

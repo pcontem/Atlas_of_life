@@ -547,3 +547,15 @@ Microdontosaurus and Oshanosaurus (Zhao 1983/1985). 6 to `data/census/not_writte
 `replaced name` (Coloradia, preoccupied, now Coloradisaurus) and `not a genus` (Eosauropoda): Galveosaurus (variant
 spelling of Galvesaurus), Tapinosaurus (no page), and the backbone nodes Jichuanlong and Wudinglong (no source found).
 The backbone node "Huryacursor" was a misspelling of Huayracursor and is removed (docs/TREE_REVIEW.md).
+
+## 2026-11-29 — Open points of units write-pseudosuchia-01 and write-sauropodomorpha-01
+Owner: resolve the open points of the two units.
+- The four prototype genus nodes with no source at all (Crocodileimus, Domicosuchus, Jichuanlong, Wudinglong) are removed
+  from `data/tree/backbone.json` (CLAUDE.md §3, rule 1); they stay listed in `data/census/not_written.yaml` and return with
+  an entry when a source is read (docs/TREE_REVIEW.md).
+- Langstonia gets the Villavieja Formation (Colombia) from the two PBDB occurrences of its species, which PBDB still files
+  as Sebecus huilensis; its age and occurrence count now include the species' four occurrences.
+- Image triage: `triage_data.py` no longer offers the Commons files found only through a Wikipedia article that is about
+  something else (homonyms such as the emperor Qianlong, the goddess Eos or the planet-named Circus: no taxon word in the
+  lead and the genus name not in brackets there). Files from Commons categories are kept; the owner still judges them.
+  58 genera of eleven volumes lose such candidates. The 22 new entries of the two units are on the triage page.
