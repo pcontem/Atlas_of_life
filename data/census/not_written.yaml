@@ -1,0 +1,65 @@
+# Names a harvest lists that get neither an entry nor an excluded.yaml item, and why (read by scripts/registry.py,
+# which keeps them out of NEXT and lists them under "Left out on purpose" in docs/REGISTRY.md).
+# excluded.yaml holds only real, published names whose validity is rejected (CLAUDE.md §4.3); this file holds the rest:
+#   misspelling   a misspelling of another name (corrected, never listed in excluded.yaml)
+#   ichnotaxon    a trace or egg form-genus that PBDB does not flag (volumes leave ichno- and oogenera out)
+#   other volume  the name belongs outside the volume that harvested it (it is written, or excluded, there)
+#   no source     nothing beyond a compendium listing to write from: back to NEXT once a source is found (remove the item)
+# Each item: name, volume (the harvest that lists it), reason, note (what the source says), source.
+- name: Capellineosuchus
+  volume: pseudosuchia
+  reason: misspelling
+  note: Romer's misspelling of Capelliniosuchus, a mosasaur first thought to be a metriorhynchid; not a pseudosuchian.
+  source: English Wikipedia, Capelliniosuchus, revision 1282828136
+- name: Browniella
+  volume: pseudosuchia
+  reason: other volume
+  note: Named by Broom in 1913 for specimens close to Euparkeria; an archosauriform outside Pseudosuchia, so it belongs
+    with Euparkeria (its Wikipedia page redirects there).
+  source: English Wikipedia, Euparkeria, revision 1379854986
+- name: Rileyasuchus
+  volume: pseudosuchia
+  reason: other volume
+  note: A phytosaur (outside Pseudosuchia in the atlas tree), best regarded as a nomen dubium because its type material is
+    a chimera of a phytosaur humerus and Thecodontosaurus vertebrae (Benton et al. 2000); for the phytosaurs' excluded names.
+  source: English Wikipedia, Rileyasuchus, revision 1334298360
+- name: Mehliella
+  volume: pseudosuchia
+  reason: ichnotaxon
+  note: Named for the first crocodylian trace reported from the Cretaceous Dakota Group of Colorado (Lockley 2010, PBDB
+    reference); PBDB does not flag it as an ichnogenus.
+  source: 'Lockley, M. G. 2010. A solution to the Mehliella mystery: tracking, naming, identifying and measuring the first
+    crocodylian trace reported from the Cretaceous (Dakota Group, Colorado). Crocodyle Tracks and Traces (via PBDB,
+    downloaded 2026-11-17)'
+- name: Lupersuchus
+  volume: pseudosuchia
+  reason: no source
+  note: PBDB lists it in Rauisuchidae from Carroll (1988) only, with no authority, species or occurrence; no Wikipedia page.
+  source: Paleobiology Database (downloaded 2026-11-17)
+- name: Peipesuchus
+  volume: pseudosuchia
+  reason: no source
+  note: PBDB lists it in Crocodylia from Sepkoski (2002) only, with no authority, species or occurrence; no Wikipedia page.
+  source: Paleobiology Database (downloaded 2026-11-17)
+- name: Pinaosuchus
+  volume: pseudosuchia
+  reason: no source
+  note: PBDB lists it in Goniopholididae from Carroll (1988) only, with no authority, species or occurrence; no Wikipedia page.
+  source: Paleobiology Database (downloaded 2026-11-17)
+- name: Proalligator
+  volume: pseudosuchia
+  reason: no source
+  note: PBDB lists it in Alligatoridae (Ambrosetti 1890; Langston 1965) with no species or occurrence; no Wikipedia page.
+  source: Paleobiology Database (downloaded 2026-11-17)
+- name: Crocodileimus
+  volume: pseudosuchia
+  reason: no source
+  note: Genus node of the tree outline (Atoposauridae) from the first prototype; the harvest of 2026-11-29 found no PBDB
+    record, English Wikipedia page or article naming it. It stays a backbone node until a source is read.
+  source: harvest of 2026-11-29 (data/raw/pseudosuchia, "added")
+- name: Domicosuchus
+  volume: pseudosuchia
+  reason: no source
+  note: Genus node of the tree outline (Crocodylomorpha) from the first prototype; the harvest of 2026-11-29 found no PBDB
+    record, English Wikipedia page or article naming it. It stays a backbone node until a source is read.
+  source: harvest of 2026-11-29 (data/raw/pseudosuchia, "added")
