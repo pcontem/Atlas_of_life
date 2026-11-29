@@ -1,0 +1,68 @@
+name: Heterostrix
+rank: genus
+parent: strigiformes
+incertae_sedis: false
+placement_note: ''
+authority: Kurochkin and Dyke 2011
+type_species: Heterostrix tatsinensis
+type_species_note: The only valid species listed by PBDB.
+summary: Extinct heterostrigid genus recorded in PBDB from the Rupelian of Mongolia.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Heterostrix tatsinensis
+  authority: Kurochkin and Dyke 2011
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Hsanda Gol
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: hsanda-gol-mongolia
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b4f3d9fb-4b03-4cba-89ee-039256936b6a/vector.svg
+  png: https://images.phylopic.org/images/b4f3d9fb-4b03-4cba-89ee-039256936b6a/raster/645x1024.png
+  page: https://www.phylopic.org/images/b4f3d9fb-4b03-4cba-89ee-039256936b6a
+  attribution: John Gould & Henry C. Richter
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Phodilus badius
+  matched: Strigiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'E. N. Kurochkin and G. J. Dyke. 2011. The First Fossil Owls (Aves: Strigiformes) from the Paleogene of
+    Asia and a Review of the Fossil Record of Strigiformes. Paleontological Journal 45(4):445-458'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heterostrix (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heterostrix
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

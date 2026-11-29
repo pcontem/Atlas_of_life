@@ -915,3 +915,21 @@ with Prophaethontidae; Eurypygiformes).
   phorusrhacid.
 - Not separated (M6, fewer than two genera written): Aegothelidae, Nyctibiidae, Steatornithidae, Hemiprocnidae, Jungornithidae,
   Psophiidae, Sarothruridae, Rhynochetidae, Prophaethontidae and the coucal/ani families inside Cuculiformes.
+
+## 2026-11-29 — Aves IV volume (Telluraves without Passeriformes)
+Sources: English Wikipedia clade revisions (data/raw/tree/clade_sources_2026-11-29_aves4.json) checked against PBDB families
+(data/raw/aves4/pbdb_genera.json, and data/raw/aves3/pbdb_genera.json for the cariamiforms) and Catalogue of Life families. Root
+Telluraves attached to Neoaves (Aves II); the backbone node Passeriformes moved from Neoaves to Psittacopasserae. Structure:
+Telluraves → Accipitrimorphae (Cathartiformes → Cathartidae, Teratornithidae; Accipitriformes → Accipitridae, osprey and secretarybird
+directly), Strigiformes (Strigidae, Sophiornithidae; barn owls and other families directly), Coraciimorphae (Coliiformes,
+Leptosomiformes, Trogoniformes, Bucerotiformes → Bucerotidae; Coraciiformes → Alcedinidae, Momotidae, Brachypteraciidae, Meropidae;
+Piciformes → Picidae, Bucconidae, Ramphastidae, Galbulidae, Lybiidae, Indicatoridae), Australaves (Cariamiformes → Cariamidae,
+Phorusrhacidae, Bathornithidae; Falconiformes → Falconidae; Psittacopasserae → Psittaciformes → Psittaculidae, Psittacidae, Cacatuidae,
+Halcyornithidae directly in Psittacopasserae).
+- Kept against PBDB: Phorusrhacidae, Bathornithidae, Idiornithidae, Hermosiornithidae, Ameghinornithidae, Salmilidae (PBDB
+  Gruiformes) → Cariamiformes, with the Cariamiformes revision; Lavocatavis → Phorusrhacidae; Teratornithidae (PBDB Falconiformes) →
+  Cathartiformes, with the Cathartiformes and Teratornithidae revisions; Sagittariidae and Pandionidae (PBDB Falconiformes) →
+  Accipitriformes, with the Accipitriformes revision; Buteonidae (PBDB family) → Accipitridae; Halcyornithidae and Messelasturidae
+  (PBDB Psittaciformes) → Psittacopasserae, with the Halcyornithidae revision.
+- Not separated (M6, fewer than two genera written): Tytonidae, Protostrigidae, Todidae, Strigopidae, Idiornithidae, Upupidae,
+  Phoeniculidae, Bucorvidae, Coraciidae, Capitonidae, Megalaimidae, Semnornithidae.

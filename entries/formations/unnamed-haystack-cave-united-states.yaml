@@ -3,18 +3,28 @@ name: Unnamed beds, Haystack Cave
 rank: formation
 group: ''
 country: United States
-regions: [Alaska, Colorado, Virginia, Wyoming]
+regions:
+- Alaska
+- California
+- Colorado
+- Florida
+- Hawaii
+- New Mexico
+- Ohio
+- Utah
+- Virginia
+- Wyoming
 location:
   lat: 38.483
   lng: -107.15
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [cave]
 lithology: [siltstone]
-pbdb_collections: ['74954']
+pbdb_collections: ['74953', '74954']
 includes: []
 summary: ''
 paleoenvironment: ''

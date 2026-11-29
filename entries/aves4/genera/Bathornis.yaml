@@ -1,0 +1,157 @@
+name: Bathornis
+rank: genus
+parent: bathornithidae
+incertae_sedis: false
+placement_note: ''
+authority: Wetmore 1927
+type_species: Bathornis veredus
+type_species_note: Taxobox of Wikipedia revision 1320555512, which names the type species in its original combination
+  Bathornis veredus; type designation not checked.
+summary: Extinct bathornithid genus recorded in PBDB from the Lutetian–Burdigalian of United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 45.9
+  last_ma: 18.5
+  early_interval: Lutetian
+  late_interval: Burdigalian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Bathornis celeripes
+  authority: Wetmore 1933
+  first_ma: 33.9
+  last_ma: 31.8
+  interval: Rupelian
+  reference: ''
+- name: Bathornis cursor
+  authority: Wetmore 1933
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Bathornis fricki
+  authority: Cracraft 1968
+  first_ma: 29.5
+  last_ma: 18.5
+  interval: Rupelian–Burdigalian
+  reference: ''
+- name: Bathornis geographicus
+  authority: Wetmore 1942
+  first_ma: 31.8
+  last_ma: 29.5
+  interval: Rupelian
+  reference: ''
+- name: Bathornis grallator
+  authority: (Wetmore 1944)
+  first_ma: 45.9
+  last_ma: 39.7
+  interval: Lutetian–Bartonian
+  reference: ''
+- name: Bathornis minor
+  authority: Cracraft 1971
+  first_ma: 29.5
+  last_ma: 24.7
+  interval: Rupelian–Chattian
+  reference: ''
+- name: Bathornis veredus
+  authority: Wetmore 1927
+  first_ma: 37
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Chadron
+  group: ''
+  members: [Crazy Johnson]
+  country: United States
+  regions: [Colorado, Nebraska, South Dakota]
+  interval: Chadronian
+  occurrences: 4
+  ma: [33.9, 37.0]
+  id: chadron-united-states
+- formation: Brule
+  group: ''
+  members: [Poleslide, Scenic]
+  country: United States
+  regions: [South Dakota]
+  interval: Orellan–Whitneyan
+  occurrences: 3
+  ma: [29.5, 33.9]
+  id: brule-united-states
+- formation: Washakie
+  group: ''
+  members: [Adobe Town]
+  country: United States
+  regions: [Wyoming]
+  interval: Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: washakie-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Arikareean
+  occurrences: 1
+  ma: [18.5, 29.5]
+  id: unnamed-willow-creek-united-states
+- formation: Sharps
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Geringian
+  occurrences: 1
+  ma: [24.7, 29.5]
+  id: sharps-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images:
+- kind: life
+  file: Bathornis grallator restoration.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bathornis_grallator_restoration.jpg/960px-Bathornis_grallator_restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Bathornis_grallator_restoration.jpg
+  artist: El fosilmaníaco
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2018-06-08'
+  caption: 'Life restoration: Bathornis grallator restoration.'
+  width: 2500
+  height: 2146
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/feb8e7c3-483d-4f78-8d9e-5618e96102e7/vector.svg
+  png: https://images.phylopic.org/images/feb8e7c3-483d-4f78-8d9e-5618e96102e7/raster/565x1024.png
+  page: https://www.phylopic.org/images/feb8e7c3-483d-4f78-8d9e-5618e96102e7
+  attribution: Kai Caspar
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Psophia crepitans
+  matched: Gruiformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. Wetmore. 1927. Fossil Birds from the Oligocene of Colorado. Proceedings of the Colorado Museum of Natural
+    History 7(2):3-13
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bathornis (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bathornis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bathornis”. English Wikipedia, revision 1320555512.
+  url: https://en.wikipedia.org/w/index.php?title=Bathornis&oldid=1320555512
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text;
+    complete from the original description.'
+  - PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
+  reviews: []

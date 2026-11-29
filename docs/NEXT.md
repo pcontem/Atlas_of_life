@@ -1,3 +1,27 @@
+# Next steps — Aves IV (Telluraves without Passeriformes)
+
+Done (2026-11-29): census, harvest (PBDB, Catalogue of Life, Wikipedia-only genera, papers), clade sources; 41 clade entries; 333 genus
+drafts (thin drafts from PBDB and Catalogue of Life data, marked in curation.notes), 21 of them cariamiforms harvested with Aves III
+(PBDB keeps them in Gruiformes); excluded.yaml (17 PBDB synonyms); tree changes in docs/TREE_REVIEW.md. The backbone node Passeriformes
+now hangs from Psittacopasserae. Images, silhouettes and palaeo-positions come from media-fetch.yml. This branch is stacked on the
+Aves III branch.
+
+Pending genera:
+- No type species in the sources, not written: Actenoides Aegolius Agapornis Alexandrinus Alisterus Anodorhynchus Anthracoceros Apaloderma Ara Aratinga Astur Atelornis Aulacorhynchus Aviceda Bolborhynchus Brachygalba Brachypteracias Bubo Bucorvus Buteogallus Cacatua Caloramphus Calyptorhynchus Campethera Capito Caracara Cariama Celeus Ceyx Chalcopsitta Charmosyna Chloroceryle Chondrohierax Circus Clanga Conuropsis Coracopsis Corythornis Cyanoliseus Cyanoramphus Dacelo Dendrocoptes Dendropicos Dinopium Dryobates Dynamopterus Eclectus Elanus Electron Eos Eostrix Eubucco Eupsittula Falco Garganoaetus Glaucidium Glossopsitta Grallistrix Gymnobucco Gymnogyps Gyps Gypsornis Halcyon Haliaeetus Haliastur Harpactes Harpagus Horizocerus Idiornis Ketupa Leptodon Lophoceros Lophopsittacus Lophospiza Loriculus Megaceryle Megascops Meiglyptes Melierax Merops Micrastur Microhierax Micropsitta Microspizias Milvago Monasa Morphnus Myiopsitta Necrobyas Nelepsittacus Nestor Ninox Northiella Palaeoborus Palaeotodus Pandion Parabuteo Pardipicus Parvipsitta Pelargopsis Pernis Pezoporus Phalcoboenus Phodilus Phoeniculus Piculus Pionites Platycercus Pogoniulus Poicephalus Polihierax Polytelis Primocolius Prioniturus Pristineanis Proictinia Promilio Prosopeia Prosybris Protostrix Psephotellus Pseudastur Pseudeos Psilopsiagon Psilopterus Psittacara Psittacella Psittaculirostris Psittinus Pteroglossus Pulchrapollia Pulsatrix Pyrilia Pyrrhura Rhabdotorrhinus Rhinopomastus Rhynchopsitta Sarcoramphus Saudareos Semnornis Sphyrapicus Stactolaema Strix Surnia Talantatos Tanygnathus Tanysiptera Todiramphus Tricholaema Trogon Tyto Vini Yungipicus Zanda.
+- No age in PBDB: Alasio Ameghinia Archaeopsittacus Arikarornis Avolatavis Badrostes Basityto Calohierax Cathartidarum Conurus Diatopornis Falconidarum Gigantohierax Homalopus Intulula Lagopterus Limnatornis Liornis Masillacolius Miocariama Mioglaux Neanis Necrastur Noriegavis Oblitavis Occitaniavis Palaeohierax Palaeopicus Palaeoplancus Palaeornis Palaetus Paracoracias Paratrogon Pelargopappus Protornis Selenornis Similiornis Sylphornis Taphetus Tapinopus Ueekenkcoracias Uroaetus Vulturidarum Xenopsitta.
+- No species with an authority in PBDB or COL: Aquifavus Baza Ceophloeus Cryptoglaux Diatropornis Hypomorphnus Nocturnavis Oligosylphe Oscaravis Pliopicus Speotyto.
+- Wikipedia-only genera (census), not yet written: Aizenogyps Brasilogyps Eschatornis Gobicathartes Jacamatia Khwenena Masillaraptor
+  Masillatrogon Messelirrisor Mioaetus Miocoracias Namapsitta Pleistovultur Psilopterus Ukugyps Yarquen Ypresicolius, and living
+  genera without a type species in the sources (Actenoides, Capito, Monasa, Pulsatrix, Tricholaema…).
+- Badiostes and Thegornis: authority taken from the PBDB primary reference (Ameghino 1894), to check.
+- Wikipedia categories that do not exist (census): Telluraves, Leptosomiformes.
+
+Open questions for the owner:
+- Halcyornithidae and the messelasturids sit in Psittacopasserae (PBDB: Psittaciformes), as the cited revision treats them as close to
+  both parrots and passerines.
+
+To do: rewrite the summaries, holotype, material and biology from the sources (batches of 20–30 per clade); triage page for aves4.
+
 # Next steps — Aves III (pigeons, cuckoos, nightbirds, rails and relatives)
 
 Done (2026-11-29): census, harvest (PBDB, Catalogue of Life, Wikipedia-only genera, papers), clade sources; 30 clade entries; 296 genus

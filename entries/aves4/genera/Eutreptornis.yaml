@@ -1,0 +1,72 @@
+name: Eutreptornis
+rank: genus
+parent: bathornithidae
+incertae_sedis: false
+placement_note: ''
+authority: Cracraft 1971
+type_species: Eutreptornis uintae
+type_species_note: The only valid species listed by PBDB.
+summary: Extinct bathornithid genus recorded in PBDB from the Lutetian–Bartonian of United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 45.9
+  last_ma: 39.7
+  early_interval: Lutetian
+  late_interval: Bartonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eutreptornis uintae
+  authority: Cracraft 1971
+  first_ma: 45.9
+  last_ma: 39.7
+  interval: Lutetian–Bartonian
+  reference: original description
+formations:
+- formation: Uinta
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: uinta-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/feb8e7c3-483d-4f78-8d9e-5618e96102e7/vector.svg
+  png: https://images.phylopic.org/images/feb8e7c3-483d-4f78-8d9e-5618e96102e7/raster/565x1024.png
+  page: https://www.phylopic.org/images/feb8e7c3-483d-4f78-8d9e-5618e96102e7
+  attribution: Kai Caspar
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Psophia crepitans
+  matched: Gruiformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. Cracraft. 1971. Systematics and Evolution of the Gruiformes (Class Aves) 2. Additional Comments on the
+    Bathornithidae, with descriptions of new species. American Museum Novitates (2449):1-13
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eutreptornis (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eutreptornis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eutreptornis”. English Wikipedia, revision 1165386680.
+  url: https://en.wikipedia.org/w/index.php?title=Eutreptornis&oldid=1165386680
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text;
+    complete from the original description.'
+  - PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
+  reviews: []
