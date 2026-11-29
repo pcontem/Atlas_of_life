@@ -1,0 +1,70 @@
+name: Eutelornis
+rank: genus
+parent: anatidae
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1894
+type_species: Eutelornis patagonicus
+type_species_note: 'Monotypic genus: the only species listed by PBDB; type designation not checked.'
+summary: Fossil genus of Anatidae known from the Burdigalian, with 1 PBDB occurrence.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 17.5
+  last_ma: 16.3
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eutelornis patagonicus
+  authority: Ameghino 1894
+  first_ma: 17.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Santa Cruz
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Santacrucian
+  occurrences: 1
+  ma: [16.3, 17.5]
+  id: santa-cruz-argentina
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/504ca091-5816-47bf-9331-fe223de2490d/vector.svg
+  png: https://images.phylopic.org/images/504ca091-5816-47bf-9331-fe223de2490d/raster/512x354.png
+  page: https://www.phylopic.org/images/504ca091-5816-47bf-9331-fe223de2490d
+  attribution: Gabriela Palomo-Munoz
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Dendrocygna autumnalis
+  matched: Anatidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1894. Sur les oiseaux fossiles de Patagonie; et la faune mammalogique des couches à Pyrotherium.
+    Boletin del Instituto Geographico Argentino 15:501-660
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eutelornis (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eutelornis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  - Completeness 'fragmentary' is a placeholder; check the original description.
+  - Authority taken from the PBDB primary reference (Ameghino 1894), as PBDB gives none; check.
+  reviews: []

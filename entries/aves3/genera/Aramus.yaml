@@ -1,0 +1,110 @@
+name: Aramus
+rank: genus
+parent: aramidae
+incertae_sedis: false
+placement_note: ''
+authority: Viellot 1816
+type_species: Aramus guarauna
+type_species_note: 'Monotypic genus: the only species listed by the Catalogue of Life; type designation not checked.'
+summary: Living genus of Aramidae with a single species listed by the Catalogue of Life.
+extant: true
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 13.8
+  last_ma: 0
+  early_interval: Serravallian
+  late_interval: Holocene
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Aramus guarauna
+  authority: (Linnaeus 1762)
+  first_ma: 0.129
+  last_ma: 0
+  interval: Late Pleistocene–Holocene
+  reference: original description
+- name: Aramus paludigrus
+  authority: Rasmussen 1997
+  first_ma: 13.8
+  last_ma: 11
+  interval: Serravallian–Tortonian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [California, Florida]
+  interval: Late Pleistocene
+  occurrences: 5
+  ma: [0.0117, 0.129]
+  id:
+  - peace-river-united-states
+  - unnamed-ichetucknee-river-united-states
+  - unnamed-la-brea-tar-pits-united-states
+  - unnamed-rock-springs-united-states
+  - unnamed-seminole-field-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Venezuela
+  regions: [Zulia]
+  interval: Late Pleistocene
+  occurrences: 2
+  ma: [0.0117, 0.129]
+  id: unnamed-mene-de-inciarte-tar-seep-venezuela
+- formation: Snake Creek
+  group: ''
+  members: [Laucomer]
+  country: United States
+  regions: [Nebraska]
+  interval: Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: snake-creek-united-states
+- formation: La Victoria
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 1
+  ma: [11.0, 13.8]
+  id: la-victoria-colombia
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: multiple
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/fbacf8e2-b3ce-4582-80d6-2e898f71c405/vector.svg
+  png: https://images.phylopic.org/images/fbacf8e2-b3ce-4582-80d6-2e898f71c405/raster/512x393.png
+  page: https://www.phylopic.org/images/fbacf8e2-b3ce-4582-80d6-2e898f71c405
+  attribution: lwolfartist (photograph), T. Michael Keesey (vectorization)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Aramus guarauna
+  matched: Aramus
+  genus_level: true
+sources:
+- kind: original
+  text: A. Wetmore. 1926. Descriptions of additional fossil birds from the Miocene of Nebraska. American Museum
+    Novitates 211:1-5
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aramus (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aramus
+- kind: database
+  text: Catalogue of Life, latest release — Aramus Vieillot, 1816 and its accepted living species (downloaded 2026-11-28).
+  url: https://www.catalogueoflife.org/data/taxon/ZQH
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete
+    from the original description.'
+  reviews: []
