@@ -498,3 +498,10 @@ year as the genus, always with a type_species_note; genera with none of these ar
 Volume `entries/aves4` (owner, 2026-11-28): Telluraves without Passeriformes, root Telluraves attached to Neoaves (Aves II). The
 passerines stay a backbone node, now under Psittacopasserae, until their own volume. Cariamiform genera harvested with Aves III (PBDB
 keeps them in Gruiformes) are written here from the Aves III raw data. Same drafting rules as Aves III.
+
+## 2026-11-29 — The media branch keeps files other branches need
+Two media-fetch runs (Aves III and Aves IV branches) each replaced the `media` branch with their own checkout's images, so
+the second erased the 2,451 Aves III files and `pages.yml` failed on main (`media.py pull` found them missing). `media.py
+push` now adds to the new snapshot every file of the current `media` branch that the checkout lacks, and media-fetch runs
+`media.py pull missing-ok`, which reports missing files instead of failing so that `fetch` downloads them again. Files
+no manifest uses may now stay on the branch; R2 still holds only the manifest's files (`media.py sync`).

@@ -27,7 +27,7 @@ jobs:
         env: { VOL: "${{ inputs.volume }}", MEDIA_REMOTE: "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" }
         run: |
           [ -z "$VOL" ] && [ -f media/fetch_request.json ] && VOL=$(python3 -c "import json;print(json.load(open('media/fetch_request.json')).get('volume',''))")
-          python3 scripts/media.py pull
+          python3 scripts/media.py pull missing-ok
           python3 scripts/media.py fetch $VOL
           python3 scripts/fmt.py
           python3 scripts/media.py push

@@ -99,6 +99,21 @@ def push():
     with tempfile.TemporaryDirectory() as tmp:
         for d in ("img", "sil"):
             shutil.copytree(SITE / d, pathlib.Path(tmp) / d)
+        # keep the files already on the media branch that this checkout lacks: another branch's manifest may still need
+        # them (two media-fetch runs on different branches would otherwise erase each other's images, 2026-11-29)
+        try:
+            git("fetch", "-q", "--depth", "1", remote, "media")
+            with tarfile.open(fileobj=io.BytesIO(git("archive", "FETCH_HEAD", "img", "sil"))) as t:
+                kept = 0
+                for m in t.getmembers():
+                    dest = pathlib.Path(tmp) / m.name
+                    if m.isfile() and ".." not in m.name and not dest.exists():
+                        dest.parent.mkdir(parents=True, exist_ok=True)
+                        dest.write_bytes(t.extractfile(m).read())
+                        kept += 1
+                print(f"kept {kept} file(s) of the media branch not in this checkout")
+        except SystemExit:
+            print("no media branch yet")
         (pathlib.Path(tmp) / "README.md").write_text(
             "Images of the Atlas of Life site (served under site/). Replaced on every update by "
             "`python3 scripts/media.py push` on main; do not edit here.\n")
@@ -110,7 +125,9 @@ def push():
     print("media branch replaced with the current images")
 
 
-def pull():
+def pull(mode=""):
+    """`pull missing-ok` (media-fetch): report files missing from the media branch instead of failing, so `fetch`
+    can download them again."""
     git("fetch", "-q", "--depth", "1", "origin", "media")
     tar = git("archive", "FETCH_HEAD", "img", "sil")
     man = json.loads(MAN.read_text())
@@ -119,6 +136,12 @@ def pull():
             if m.isfile() and m.name in man and ".." not in m.name:  # only files the manifest knows
                 (SITE / m.name).parent.mkdir(parents=True, exist_ok=True)
                 (SITE / m.name).write_bytes(t.extractfile(m).read())
+    if mode == "missing-ok":
+        try:
+            verify()
+        except SystemExit as e:
+            print(f"{e}; media.py fetch downloads them again")
+        return
     verify()
 
 
