@@ -16,15 +16,15 @@ Content level: **full** = holotype, material and biology written from the source
 | Heterodontosauria (`heterodontosauria`) | 2026-11-24 | 8 | 8 | 0 | 0 | 0 | 1 | 0 | 6 | 0 |
 | Basal Ornithischia (`ornithischia`) | 2026-11-24 | 17 | 5 | 12 | 0 | 0 | 1 | 3 | 14 | 0 |
 | Ornithopoda (`ornithopoda`) | 2026-11-24 | 202 | 62 | 140 | 0 | 0 | 16 | 33 | 131 | 0 |
-| Theropoda I (`theropoda1`) | 2026-11-26 | 254 | 5 | 38 | 211 | 0 | 36 | 25 | 164 | 12 |
-| Avialae (`avialae`) | 2026-11-27 | 200 | 73 | 117 | 10 | 0 | 21 | 98 | 96 | 3 |
-| Theropoda II (`theropoda2`) | 2026-11-27 | 204 | 202 | 2 | 0 | 0 | 15 | 39 | 119 | 2 |
+| Theropoda I (`theropoda1`) | 2026-11-26 | 258 | 6 | 41 | 211 | 0 | 36 | 29 | 164 | 0 |
+| Avialae (`avialae`) | 2026-11-27 | 202 | 73 | 119 | 10 | 0 | 21 | 100 | 96 | 0 |
+| Theropoda II (`theropoda2`) | 2026-11-27 | 204 | 202 | 2 | 0 | 0 | 15 | 39 | 119 | 0 |
 | Aves I (Palaeognathae and Galloanserae) (`aves1`) | 2026-11-28 | 226 | 0 | 98 | 128 | 0 | 27 | 98 | 47 | 75 |
 | Aves II (waterbirds and shorebirds) (`aves2`) | 2026-11-28 | 292 | 0 | 0 | 292 | 0 | 28 | 102 | 26 | 80 |
 | Aves III (pigeons, cuckoos, nightbirds, rails and relatives) (`aves3`) | 2026-11-29 | 296 | 0 | 0 | 296 | 0 | 30 | 69 | 19 | 114 |
 | Aves IV (landbirds without passerines) (`aves4`) | 2026-11-29 | 333 | 0 | 0 | 333 | 0 | 41 | 83 | 47 | 144 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **3219** | **1390** | **557** | **1272** | **0** | **370** | **864** | **1399** | **430** |
+| **Total** | | **3225** | **1391** | **562** | **1272** | **0** | **370** | **870** | **1399** | **413** |
 
 ## NEXT
 
@@ -32,22 +32,16 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 18 | 430 |
+| Genera to write | 15 | 413 |
 | Thin drafts to rewrite | 54 | 1272 |
-| Partial entries to complete | 27 | 557 |
-| Images | 15 | 864 |
+| Partial entries to complete | 27 | 562 |
+| Images | 15 | 870 |
 | Scope checks | 12 | 381 |
 
 ### 1. Genera to write
 
 _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.md for why each was left out._
 
-- [ ] **`write-theropoda1-01`** — Write missing genera of Theropoda I (12)
-  Altispinax, Anteavis, Chilesaurus, Eodromaeus, Himeoolithus, Ornithomimidorum, Ovoraptor, Protoavis, Teihivenator, Tromerosaurus, Ubirajara, Yaverlandia
-- [ ] **`write-avialae-01`** — Write missing genera of Avialae (3)
-  Bellulia, Guildavis, Qinornis
-- [ ] **`write-theropoda2-01`** — Write missing genera of Theropoda II (2)
-  Ingenia, Nemegtia
 - [ ] **`write-aves1-01`** — Write missing genera of Aves I (Palaeognathae and Galloanserae) (30)
   Ameripodius, Aminornis, Anserobranta, Archaealectrornis, Archaeophasianus, Argillipes, Bambusicola, Bucephala, Caccabis, Callipepla, Callonetta, Chaulelasmus, Chauna, Chenalopex, Chenornis, Chloephaga, Crypturellus, Cyanochen, Cygnanser, Cygnavus, Cygnopterus, Cygnus, Dendrocygna, Emeus, Emuarius, Eoneornis, Eonessa, Eortyx, Ergilornis, Erismatura
 - [ ] **`write-aves1-02`** — Write missing genera of Aves I (Palaeognathae and Galloanserae) (30)
@@ -226,20 +220,20 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Acristavus, Ahshislesaurus, Anasazisaurus, Augustynolophus, Brachylophosaurus, Coahuilasaurus, Edmontosaurus, Gongshuilong, Gryposaurus, Huallasaurus, Kamuysaurus, Kelumapusaura, Kerberosaurus, Kritosaurus, Laiyangosaurus, Maiasaura, Naashoibitosaurus, Ornatops, Probrachylophosaurus, Prosaurolophus, Rhinorex, Saurolophus, Secernosaurus, Shantungosaurus, Ugrunaaluk, Wulagasaurus, Barilium, Iguanodon
 - [ ] **`partial-ornithopoda-05`** — Complete partial entries — Ornithopoda: Dryosauridae, Elasmaria, Rhabdodontomorpha, Tenontosauridae, Thescelosauridae (25)
   Dryosaurus, Dysalotosaurus, Elrhazosaurus, Valdosaurus, Chakisaurus, Mahuidacursor, Emiliasaura, Foskeia, Rhabdodon, Zalmoxes, Tenontosaurus, Albertadromeus, Changmiania, Doolysaurus, Fona, Haya, Jeholosaurus, Koreanosaurus, Nevadadromeus, Orodromeus, Oryctodromeus, Parksosaurus, Thescelosaurus, Yueosaurus, Zephyrosaurus
-- [ ] **`partial-theropoda1-01`** — Complete partial entries — Theropoda I: Neotheropoda, Ceratosauria, Abelisauridae, Brachyrostra, Furileusauria, Ceratosauridae, Noasauridae, Metriacanthosauridae, Ornithomimosauria (30)
-  Liliensternus, Zupaysaurus, Ceratosaurus, Genyodectes, Saltriovenator, Spinostropheus, Chenanisaurus, Kryptops, Tarascosaurus, Tralkasaurus, Vitosaura, Guemesia, Ilokelesia, Indosaurus, Majungasaurus, Rahiolisaurus, Llukalkan, Fosterovenator, Berthasaura, Deltadromeus, Elaphrosaurus, Huinculsaurus, Kiyacursor, Laevisuchus, Ligabueino, Limusaurus, Masiakasaurus, Noasaurus, Shidaisaurus, Shenzhousaurus
-- [ ] **`partial-theropoda1-02`** — Complete partial entries — Theropoda I: Tyrannosauroidea, Coelophysoidea, Coelophysidae (8)
-  Calamosaurus, Dracoraptor, Gojirasaurus, Lophostropheus, Pendraig, Sarcosaurus, Procompsognathus, Segisaurus
+- [ ] **`partial-theropoda1-01`** — Complete partial entries — Theropoda I: Theropoda, Neotheropoda, Ceratosauria, Abelisauridae, Brachyrostra, Furileusauria, Ceratosauridae, Noasauridae (30)
+  Anteavis, Eodromaeus, Liliensternus, Zupaysaurus, Ceratosaurus, Genyodectes, Saltriovenator, Spinostropheus, Chenanisaurus, Kryptops, Tarascosaurus, Tralkasaurus, Vitosaura, Guemesia, Ilokelesia, Indosaurus, Majungasaurus, Rahiolisaurus, Llukalkan, Fosterovenator, Berthasaura, Deltadromeus, Elaphrosaurus, Huinculsaurus, Kiyacursor, Laevisuchus, Ligabueino, Limusaurus, Masiakasaurus, Noasaurus
+- [ ] **`partial-theropoda1-02`** — Complete partial entries — Theropoda I: Metriacanthosauridae, Ornithomimosauria, Tyrannosauroidea, Albertosaurinae, Coelophysoidea, Coelophysidae (11)
+  Shidaisaurus, Shenzhousaurus, Calamosaurus, Tromerosaurus, Dracoraptor, Gojirasaurus, Lophostropheus, Pendraig, Sarcosaurus, Procompsognathus, Segisaurus
 - [ ] **`partial-avialae-01`** — Complete partial entries — Avialae: Avialae, Jeholornithiformes, Pygostylia, Confuciusornithidae, Jinguofortisidae, Ornithothoraces, Enantiornithes (30)
   Alcmonavis, Cretaaviculus, Fukuipteryx, Ilerdopteryx, Mystiornis, Praeornis, Yandangornis, Neimengornis, Evgenavis, Changchengornis, Yangavis, Chongmingia, Cratonavis, Liaoningornis, Zhyraornis, Abavornis, Alexornis, Catenoleimus, Cathayornis, Concornis, Dalingheornis, Dapingfangornis, Dunhuangia, Elbretornis, Enantiornis, Eocathayornis, Eoenantiornis, Explorornis, Flexomornis, Gobipipus
 - [ ] **`partial-avialae-02`** — Complete partial entries — Avialae: Enantiornithes (30)
   Gobipteryx, Grabauornis, Gracilornis, Gretcheniao, Gurilynia, Halimornis, Holbotia, Huoshanornis, Iberomesornis, Imparavis, Incolornis, Jibeinia, Junornis, Kizylkumavis, Lectavis, Lenesornis, Linyiornis, Longchengornis, Magnusavis, Martinavis, Monoenantiornis, Musivavis, Nanantius, Navaornis, Noguerornis, Novavis, Otogornis, Paraprotopteryx, Parvavis, Protopteryx
 - [ ] **`partial-avialae-03`** — Complete partial entries — Avialae: Enantiornithes, Avisauridae, Bohaiornithidae, Longipterygidae, Pengornithidae (22)
   Pterygornis, Sazavis, Sinornis, Tenuicruris, Vescornis, Xiangornis, Yatenavis, Yuanjiawaornis, Yungavolucris, Bauxitornis, Mirarce, Neuquenornis, Beiguornis, Longusunguis, Parabohaiornis, Shenqiornis, Zhouornis, Chromeornis, Longirostravis, Rapaxavis, Eopengornis, Pengornis
-- [ ] **`partial-avialae-04`** — Complete partial entries — Avialae: Ornithuromorpha, Gansuidae, Hongshanornithidae, Ornithurae, Hesperornithes (30)
-  Alamitornis, Antarcticavis, Apsaravis, Bellulornis, Changmaornis, Chaoyangia, Dingavis, Jianchangornis, Jiuquanornis, Juehuaornis, Kaririavis, Kunpengornis, Patagopteryx, Yumenornis, Iteravis, Khinganornis, Shuilingornis, Parahongshanornis, Apatornis, Austinornis, Ceramornis, Cerebavis, Cimolopteryx, Kookne, Lamarqueavis, Limenavis, Enaliornis, Fumicollis, Parahesperornis, Pasquiaornis
-- [ ] **`partial-avialae-05`** — Complete partial entries — Avialae: Ichthyornithes, Schizoouridae, Songlingornithidae (5)
-  Janavis, Schizooura, Abitusavis, Similiyanornis, Songlingornis
+- [ ] **`partial-avialae-04`** — Complete partial entries — Avialae: Ornithuromorpha, Gansuidae, Hongshanornithidae, Ornithurae (28)
+  Alamitornis, Antarcticavis, Apsaravis, Bellulornis, Changmaornis, Chaoyangia, Dingavis, Jianchangornis, Jiuquanornis, Juehuaornis, Kaririavis, Kunpengornis, Patagopteryx, Yumenornis, Iteravis, Khinganornis, Shuilingornis, Parahongshanornis, Apatornis, Austinornis, Ceramornis, Cerebavis, Cimolopteryx, Guildavis, Kookne, Lamarqueavis, Limenavis, Qinornis
+- [ ] **`partial-avialae-05`** — Complete partial entries — Avialae: Hesperornithes, Ichthyornithes, Schizoouridae, Songlingornithidae (9)
+  Enaliornis, Fumicollis, Parahesperornis, Pasquiaornis, Janavis, Schizooura, Abitusavis, Similiyanornis, Songlingornis
 - [ ] **`partial-theropoda2-01`** — Complete partial entries — Theropoda II: Alvarezsauria (2)
   Shishugounykus, Xiyunykus
 - [ ] **`partial-aves1-01`** — Complete partial entries — Aves I (Palaeognathae and Galloanserae): Anatidae (30)
@@ -270,10 +264,10 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Gongbusaurus, Kulindapteryx, Xiaosaurus
 - [ ] **`images-ornithopoda-01`** — Images of Ornithopoda: 33 genera without image, 131 life restorations not yet accepted (I4) (33)
   Anabisetia, Calvarius, Cariocecus, Changchunsaurus, Datonglong, Daurosaurus, Eousdryosaurus, Gongpoquansaurus, Iyuku, Jeyawati, Jintasaurus, Jinzhousaurus, Koutalisaurus, Lapampasaurus, Levnesovia, Magnamanus, Mahuidacursor, Mochlodon, Morrosaurus, Nanyangosaurus, Napaisaurus, Notohypsilophodon, Oblitosaurus, Osmakasaurus, Paludohadros, Paulodon, Penelopognathus, Plesiohadros, Proa, Protohadros, Riabininohadros, Sektensaurus, Shuangmiaosaurus
-- [ ] **`images-theropoda1-01`** — Images of Theropoda I: 25 genera without image, 164 life restorations not yet accepted (I4) (25)
-  Afromimus, Genusaurus, Huinculsaurus, Iberospinus, Juratyrant, Kurupi, Lametasaurus, Llukalkan, Lophostropheus, Lusovenator, Megapnosaurus, Niebla, Notatesseraeraptor, Pandoravenator, Shanyangosaurus, Shuangbaisaurus, Thanos, Tototlmimus, Tralkasaurus, Unquillosaurus, Vayuraptor, Xenotarsosaurus, Xunmenglong, Yunyangosaurus, Zhuchengtyrannus
-- [ ] **`images-avialae-01`** — Images of Avialae: 98 genera without image, 96 life restorations not yet accepted (I4) (98)
-  Abavornis, Abitusavis, Alamitornis, Alethoalaornis, Ambiortus, Antarcticavis, Apsaravis, Asiahesperornis, Austinornis, Baptornis, Beiguornis, Bellulornis, Boluochia, Brevidentavis, Canadaga, Catenoleimus, Ceramornis, Cerebavis, Chaoyangia, Chromeornis, Cimolopteryx, Concornis, Cretaaviculus, Dalingheornis, Dapingfangornis, Dingavis, Dunhuangia, Elbretornis, Elsornis, Enaliornis, Enantiophoenix, Eocathayornis, Explorornis, Fortunguavis, Gettyia, Gobipipus, Grabauornis, Gracilornis, Gurilynia, Halimornis, Holbotia, Houornis, Huoshanornis, Iaceornis, Ilerdopteryx, Imparavis, Incolornis, Jianchangornis, Jiuquanornis, Judinornis, Juehuaornis, Kaririavis, Khinganornis, Kompsornis, Kuszholia, Lenesornis, Limenavis, Linyiornis, Longchengornis, Longicrusavis, Martinavis, Meemannavis, Mengciusornis, Microenantiornis, Monoenantiornis, Musivavis, Neimengornis, Neuquenornis, Noguerornis, Omnivoropteryx, Otogornis, Parabohaiornis, Parahongshanornis, Paraprotopteryx, Pasquiaornis, Piscivoravis, Piscivorenantiornis, Praeornis, Pterygornis, Schizooura, Shangyang, Shenqiornis, Shuilingornis, Similiyanornis, Songlingornis, Tianyuornis, Vescornis, Vorona, Xiangornis, Xinghaiornis, Yangavis, Yatenavis, Yuanjiawaornis, Yuezhuornis, Yuornis, Zhengheornis, Zhongjianornis, Zhyraornis
+- [ ] **`images-theropoda1-01`** — Images of Theropoda I: 29 genera without image, 164 life restorations not yet accepted (I4) (29)
+  Afromimus, Anteavis, Chilesaurus, Eodromaeus, Genusaurus, Huinculsaurus, Iberospinus, Juratyrant, Kurupi, Lametasaurus, Llukalkan, Lophostropheus, Lusovenator, Megapnosaurus, Niebla, Notatesseraeraptor, Pandoravenator, Shanyangosaurus, Shuangbaisaurus, Thanos, Tototlmimus, Tralkasaurus, Tromerosaurus, Unquillosaurus, Vayuraptor, Xenotarsosaurus, Xunmenglong, Yunyangosaurus, Zhuchengtyrannus
+- [ ] **`images-avialae-01`** — Images of Avialae: 100 genera without image, 96 life restorations not yet accepted (I4) (100)
+  Abavornis, Abitusavis, Alamitornis, Alethoalaornis, Ambiortus, Antarcticavis, Apsaravis, Asiahesperornis, Austinornis, Baptornis, Beiguornis, Bellulornis, Boluochia, Brevidentavis, Canadaga, Catenoleimus, Ceramornis, Cerebavis, Chaoyangia, Chromeornis, Cimolopteryx, Concornis, Cretaaviculus, Dalingheornis, Dapingfangornis, Dingavis, Dunhuangia, Elbretornis, Elsornis, Enaliornis, Enantiophoenix, Eocathayornis, Explorornis, Fortunguavis, Gettyia, Gobipipus, Grabauornis, Gracilornis, Guildavis, Gurilynia, Halimornis, Holbotia, Houornis, Huoshanornis, Iaceornis, Ilerdopteryx, Imparavis, Incolornis, Jianchangornis, Jiuquanornis, Judinornis, Juehuaornis, Kaririavis, Khinganornis, Kompsornis, Kuszholia, Lenesornis, Limenavis, Linyiornis, Longchengornis, Longicrusavis, Martinavis, Meemannavis, Mengciusornis, Microenantiornis, Monoenantiornis, Musivavis, Neimengornis, Neuquenornis, Noguerornis, Omnivoropteryx, Otogornis, Parabohaiornis, Parahongshanornis, Paraprotopteryx, Pasquiaornis, Piscivoravis, Piscivorenantiornis, Praeornis, Pterygornis, Qinornis, Schizooura, Shangyang, Shenqiornis, Shuilingornis, Similiyanornis, Songlingornis, Tianyuornis, Vescornis, Vorona, Xiangornis, Xinghaiornis, Yangavis, Yatenavis, Yuanjiawaornis, Yuezhuornis, Yuornis, Zhengheornis, Zhongjianornis, Zhyraornis
 - [ ] **`images-theropoda2-01`** — Images of Theropoda II: 39 genera without image, 119 life restorations not yet accepted (I4) (39)
   Achillesaurus, Albinykus, Almas, Anomalipes, Anzu, Aorun, Bradycneme, Ceratonykus, Dinevenator, Dzharaonyx, Elopteryx, Eosinopteryx, Fujianvenator, Ganzhousaurus, Infernogallus, Jian, Jiangxisaurus, Kank, Khulsanurus, Koparion, Kuru, Leptorhynchos, Luoyanggia, Mahakala, Manipulonyx, Mei, Migmanychion, Ningyuansaurus, Norellraptor, Ornithodesmus, Qiupanykus, Shishugounykus, Shixinggia, Talos, Tugulusaurus, Xixianykus, Yi, Zanabazar, Zhongornis
 - [ ] **`images-aves1-01`** — Images of Aves I (Palaeognathae and Galloanserae): 98 genera without image, 47 life restorations not yet accepted (I4) (98)
@@ -320,6 +314,7 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 
 | Name | Volume | Reason | Note |
 |---|---|---|---|
+| Bellulia | `avialae` | replaced name | Preoccupied by a moth genus (Fibiger 2008); renamed Bellulornis by its authors (Wang, Zhou and Zhou 2016, doi:10.1111/zoj.12397), which has an entry. |
 | Krzyzanowskisaurus | `ornithischia` | other volume | A tooth taxon from the Chinle Formation first called a probable ornithischian; Irmis et al. (2006) challenged the ornithischian feature it rests on, so it is an archosaur of uncertain position, outside the Ornithischia volumes. |
 | Nectosaurus | `ornithopoda` | no source | PBDB lists a hadrosaurid Nectosaurus Versluys 1910 with no species or occurrence; the English Wikipedia page of that name is about a Triassic thalattosaur (Merriam), so nothing about the hadrosaurid can be sourced. |
 | Mehliella | `pseudosuchia` | ichnotaxon | Named for the first crocodylian trace reported from the Cretaceous Dakota Group of Colorado (Lockley 2010, PBDB reference); PBDB does not flag it as an ichnogenus. |
@@ -338,6 +333,11 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Wudinglong | `sauropodomorpha` | no source | Genus node of the tree outline (Massospondylidae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. Its backbone node was removed on 2026-11-29 (no source, golden rule 1); add it back with an entry when a source is read. |
 | Eosauropoda | `sauropodomorpha` | not a genus | Bonaparte's 1986 name for a grade or clade of early sauropods, filed by PBDB as a genus with no species or occurrence; no Wikipedia page. |
 | Coloradia | `sauropodomorpha` | replaced name | Bonaparte's 1979 name for Coloradia brevis; preoccupied (a moth genus, Blake 1863), so replaced by Coloradisaurus (Lambert 1983), which has an entry. |
+| Himeoolithus | `theropoda1` | ichnotaxon | An egg form-genus, named for exceptionally small theropod eggs from the Lower Cretaceous Ohyamashimo Formation of Japan (Tanaka et al. 2020); PBDB does not flag it as an oogenus. |
+| Ornithomimidorum | `theropoda1` | no source | PBDB lists it in Ornithomimidae from Huene (1926) only, with no species or occurrence; no Wikipedia page. |
+| Yaverlandia | `theropoda1` | other volume | Known from two partial skulls from the Wessex Formation (Isle of Wight); first called a pachycephalosaur, then a possible maniraptoran, and in 2026 (Naish and Sweetman) found enigmatic, with features also seen in crocodyliforms, so no volume can place it yet. |
+| Ingenia | `theropoda2` | replaced name | Barsbold's 1981 oviraptorid name, preoccupied by a nematode genus; its species, Ingenia yanshini, is now listed under Heyuannia (H. yanshini), which has an entry. |
+| Nemegtia | `theropoda2` | replaced name | Preoccupied by an ostracod genus and replaced by Nemegtomaia (Lü et al. 2005), which has an entry. |
 | Hylosaurus | `thyreophora` | misspelling | Variant of Hylaeosaurus (Mantell 1833); its Wikipedia title redirects to Hylaeosaurus, which has an entry. |
 | Euskelesaurus | `thyreophora` | no source | PBDB lists Euskelesaurus Huxley 1866 in Stegosauria with no species or occurrence, citing Huxley's 1866 paper on large dinosaur remains from the Stormberg (the paper that named the sauropodomorph Euskelosaurus); no Wikipedia page. |
 | Huaxiazhulong | `thyreophora` | no source | Genus node of the tree outline (Ankylosauridae) from the first prototype; the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. Its backbone node was removed on 2026-11-29 (no source, golden rule 1); add it back with an entry when a source is read. |
@@ -506,9 +506,9 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Tenontosauridae**: ●Convolosaurus, ◐Tenontosaurus
 - **Thescelosauridae**: ◐Albertadromeus, ●Changchunsaurus ⌀, ◐Changmiania, ◐Doolysaurus, ◐Fona, ◐Haya, ◐Jeholosaurus, ◐Koreanosaurus, ◐Nevadadromeus, ◐Orodromeus, ◐Oryctodromeus, ◐Parksosaurus, ◐Thescelosaurus, ◐Yueosaurus, ◐Zephyrosaurus
 
-### Theropoda I (`theropoda1`) — 254 genera, 36 clades
+### Theropoda I (`theropoda1`) — 258 genera, 36 clades
 
-- **Theropoda**: ○Afromimus ⌀, ○Erythrovenator, ○Shuangbaisaurus ⌀, ○Sinosaurus
+- **Theropoda**: ○Afromimus ⌀, ◐Anteavis ⌀, ●Chilesaurus ⌀, ◐Eodromaeus ⌀, ○Erythrovenator, ○Shuangbaisaurus ⌀, ○Sinosaurus
 - **Neotheropoda**: ●Dilophosaurus, ●Dracovenator, ◐Liliensternus, ○Notatesseraeraptor ⌀, ○Velocipes, ◐Zupaysaurus
 - **Averostra**
 - **Ceratosauria**: ◐Ceratosaurus, ◐Genyodectes, ◐Saltriovenator, ◐Spinostropheus
@@ -532,7 +532,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Tyrannosauroidea**: ○Alectrosaurus, ○Appalachiosaurus, ◐Calamosaurus, ○Dilong, ○Dryptosaurus, ○Eotyrannus, ○Jinbeisaurus, ○Juratyrant ⌀, ○Khankhuuluu, ○Moros, ○Nanotyrannus, ○Raptorex, ○Stokesosaurus, ○Suskityrannus, ○Timurlengia, ○Xiongguanlong
 - **Proceratosauridae**: ○Guanlong, ○Kileskus, ○Proceratosaurus, ○Sinotyrannus, ○Yutyrannus
 - **Tyrannosauridae**: ○Alioramus, ○Bagaraatan, ○Bistahieversor, ○Labocania, ○Qianzhousaurus
-- **Albertosaurinae**: ○Albertosaurus, ○Gorgosaurus
+- **Albertosaurinae**: ○Albertosaurus, ○Gorgosaurus, ◐Tromerosaurus ⌀
 - **Tyrannosaurinae**: ○Asiatyrannus, ○Daspletosaurus, ○Dynamoterror, ○Lythronax, ○Nanuqsaurus, ○Tarbosaurus, ○Teratophoneus, ○Thanatotheristes, ○Tyrannosaurus, ○Zhuchengtyrannus ⌀
 - **Megalosauroidea**: ○Sciurumimus, ○Streptospondylus
 - **Megalosauridae**: ○Afrovenator, ○Dubreuillosaurus, ○Duriavenator, ○Eustreptospondylus, ○Leshansaurus, ○Magnosaurus, ○Megalosaurus, ○Piveteausaurus, ○Torvosaurus, ○Wiehenvenator
@@ -545,7 +545,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Coelophysoidea**: ◐Dracoraptor, ◐Gojirasaurus, ◐Lophostropheus ⌀, ◐Pendraig, ◐Sarcosaurus
 - **Coelophysidae**: ●Camposaurus, ●Coelophysis, ○Lepidus, ○Lucianovenator, ●Megapnosaurus ⌀, ○Panguraptor, ○Powellvenator, ◐Procompsognathus, ◐Segisaurus
 
-### Avialae (`avialae`) — 200 genera, 21 clades
+### Avialae (`avialae`) — 202 genera, 21 clades
 
 - **Avialae**: ◐Alcmonavis, ●Baminornis, ◐Cretaaviculus ⌀, ◐Fukuipteryx, ◐Ilerdopteryx ⌀, ◐Mystiornis, ◐Praeornis ⌀, ◐Yandangornis, ●Yuezhuornis ⌀, ●Zhengheornis ⌀
 - **Archaeopterygidae**: ●Archaeopteryx, ●Wellnhoferia
@@ -563,7 +563,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Ornithuromorpha**: ◐Alamitornis ⌀, ○Ambiortus ⌀, ◐Antarcticavis ⌀, ◐Apsaravis ⌀, ●Archaeorhynchus, ◐Bellulornis ⌀, ●Brevidentavis ⌀, ◐Changmaornis, ◐Chaoyangia ⌀, ◐Dingavis ⌀, ●Eogranivora, ●Gargantuavis, ●Hollanda, ◐Jianchangornis ⌀, ◐Jiuquanornis ⌀, ◐Juehuaornis ⌀, ◐Kaririavis ⌀, ◐Kunpengornis, ●Meemannavis ⌀, ◐Patagopteryx, ●Piscivoravis ⌀, ○Vorona ⌀, ●Xinghaiornis ⌀, ●Yixianornis, ◐Yumenornis, ●Zhongjianornis ⌀
 - **Gansuidae**: ●Changzuiornis, ●Gansus, ◐Iteravis, ◐Khinganornis ⌀, ◐Shuilingornis ⌀
 - **Hongshanornithidae**: ●Archaeornithura, ●Hongshanornis, ●Longicrusavis ⌀, ◐Parahongshanornis ⌀, ●Tianyuornis ⌀
-- **Ornithurae**: ◐Apatornis, ◐Austinornis ⌀, ◐Ceramornis ⌀, ◐Cerebavis ⌀, ◐Cimolopteryx ⌀, ●Iaceornis ⌀, ◐Kookne, ○Kuszholia ⌀, ◐Lamarqueavis, ◐Limenavis ⌀, ●Tingmiatornis
+- **Ornithurae**: ◐Apatornis, ◐Austinornis ⌀, ◐Ceramornis ⌀, ◐Cerebavis ⌀, ◐Cimolopteryx ⌀, ◐Guildavis ⌀, ●Iaceornis ⌀, ◐Kookne, ○Kuszholia ⌀, ◐Lamarqueavis, ◐Limenavis ⌀, ◐Qinornis ⌀, ●Tingmiatornis
 - **Hesperornithes**: ○Asiahesperornis ⌀, ●Baptornis ⌀, ●Brodavis, ●Canadaga ⌀, ○Chupkaornis, ◐Enaliornis ⌀, ◐Fumicollis, ●Hesperornis, ○Judinornis ⌀, ◐Parahesperornis, ◐Pasquiaornis ⌀, ●Potamornis
 - **Ichthyornithes**: ●Ichthyornis, ◐Janavis
 - **Schizoouridae**: ●Mengciusornis ⌀, ◐Schizooura ⌀

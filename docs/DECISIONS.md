@@ -571,3 +571,14 @@ current harvester (Wikipedia retry, papers; contact sheets off).
 - `not_written.yaml` (6): Hylosaurus (variant of Hylaeosaurus), Euskelesaurus, Priodontosaurus, Nectosaurus and
   Huaxiazhulong (no source), Krzyzanowskisaurus (an archosaur tooth taxon outside the Ornithischia volumes).
 - Backbone nodes removed: Huaxiazhulong (no source) and Chialingosaurus (excluded); the written genera replace theirs.
+
+## 2026-11-29 — Units write-theropoda1-01, write-avialae-01, write-theropoda2-01 (17 names)
+Done together after extra harvests of the backbone and unharvested genera (current harvester, contact sheets off).
+- Written (6): Eodromaeus and Chilesaurus (both incertae sedis in Theropoda), Tromerosaurus (Albertosaurinae), Anteavis,
+  Guildavis and Qinornis (both incertae sedis in Ornithurae; Qinornis is Paleocene and stays in Avialae on Mayr's 2007
+  reading as a non-neornithine).
+- `excluded.yaml` (5): Protoavis, Altispinax (nomina dubia), Teihivenator and Ubirajara (nomina nuda: not validly
+  published), Ovoraptor (→ Velociraptor, in Theropoda II).
+- `not_written.yaml` (6): Himeoolithus (egg form-genus), Ornithomimidorum (no source), Ingenia, Nemegtia and Bellulia
+  (replaced names: Heyuannia, Nemegtomaia, Bellulornis), Yaverlandia (identity unresolved, no volume can place it).
+- Backbone node Ubirajara removed; the written genera replace theirs.

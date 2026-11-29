@@ -2,6 +2,13 @@
 > [`REGISTRY.md`](REGISTRY.md#next). This file keeps the hand-written notes per volume: why genera were left out and the open
 > questions for the owner.
 
+# Theropoda I, Avialae, Theropoda II — write units (2026-11-29)
+
+Done: 6 entries, 5 names to excluded.yaml, 6 to not_written.yaml (docs/DECISIONS.md, same date). Images: triage page.
+Open:
+- Eodromaeus, Chilesaurus and Tromerosaurus have no PBDB record in the harvests: ages and formations come from Wikipedia.
+- Qinornis is Paleocene: if it proves a neornithine, it moves to an Aves volume.
+
 # Ornithischia — the four write units (2026-11-29)
 
 Done: 10 entries, 5 names to excluded.yaml, 6 to not_written.yaml (docs/DECISIONS.md, same date). Images: triage page.

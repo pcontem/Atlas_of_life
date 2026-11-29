@@ -1,0 +1,72 @@
+name: Eodromaeus
+rank: genus
+parent: theropoda
+incertae_sedis: true
+placement_note: Described as one of the oldest true theropods (Martinez et al. 2011); later analyses differ on whether
+  it is a theropod (English Wikipedia revision 1375018151 calls it a probable basal theropod).
+authority: Martinez et al. 2011
+type_species: Eodromaeus murphi
+type_species_note: Wikipedia revision 1375018151 (the only species).
+summary: Small early dinosaur, probably a basal theropod, from the Carnian Ischigualasto Formation of San Juan,
+  Argentina.
+size:
+  length_m: [1.2, 1.2]
+  mass_kg: [4.5, 7.1]
+  note: About 1.2 m (press release); mass 4.5–6.8 kg, or 7.1 kg after Benson et al. (2018).
+age:
+  first_ma: 237.0
+  last_ma: 227.3
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: No PBDB record under this name in the harvest. English Wikipedia (revision 1375018151) gives the Carnian
+    Ischigualasto Formation; the ICS Carnian is used here.
+species:
+- name: Eodromaeus murphi
+  authority: Martinez et al. 2011
+  first_ma: null
+  last_ma: null
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Ischigualasto
+  group: ''
+  members: [Valle de la Luna, La Peña, Cancha de Bochas]
+  country: Argentina
+  regions: [San Juan]
+  interval: Carnian
+  occurrences: null
+  ma: [227.3, 237.0]
+  id: ischigualasto-argentina
+fossil_material:
+  holotype: PVSJ 560, a crushed but nearly complete articulated skeleton from the base of the Valle de la Luna Member.
+  material: Six specimens from three members of the Ischigualasto Formation (PVSJ 560, 561, 562, 563, 534 and 877).
+  completeness: multiple
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/540e9a55-77c9-4754-ad84-3ec003c6ace8/vector.svg
+  png: https://images.phylopic.org/images/540e9a55-77c9-4754-ad84-3ec003c6ace8/raster/512x207.png
+  page: https://www.phylopic.org/images/540e9a55-77c9-4754-ad84-3ec003c6ace8
+  attribution: Conty (Modified)
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Eodromaeus murphi
+  matched: Eodromaeus
+  genus_level: true
+  w: 512
+  h: 207
+sources:
+- kind: literature
+  text: 'Benson, Roger B. J.; Hunt, Gene; Carrano, Matthew T.; Campione, Nicolás 2018. Cope''s rule and the adaptive
+    landscape of dinosaur body size evolution. Palaeontology 61(1): 13–48. doi:10.1111/pala.12329'
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eodromaeus”. English Wikipedia, revision 1375018151.
+  url: https://en.wikipedia.org/w/index.php?title=Eodromaeus&oldid=1375018151
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: []
+  reviews: []
