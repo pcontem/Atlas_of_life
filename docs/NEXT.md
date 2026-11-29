@@ -4,7 +4,7 @@
 
 # Ornithischia — the four write units (2026-11-29)
 
-Done: 14 entries, 6 names to excluded.yaml, 6 to not_written.yaml (docs/DECISIONS.md, same date). Images: triage page.
+Done: 10 entries, 5 names to excluded.yaml, 6 to not_written.yaml (docs/DECISIONS.md, same date). Images: triage page.
 Open:
 - Zhongyuansaurus (2 PBDB occurrences) and Denversaurus (16) have no occurrence rows in the harvests, so no formations;
   Koutalisaurus has no PBDB occurrence (Tremp, Spain); Minmi's Bungil Formation is new.

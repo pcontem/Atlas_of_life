@@ -563,10 +563,10 @@ Owner: resolve the open points of the two units.
 ## 2026-11-29 — Units write-marginocephalia-01, write-thyreophora-01, write-ornithischia-01, write-ornithopoda-01
 The four Ornithischia write units (21 names) were done together, after extra harvests of the backbone genera with the
 current harvester (Wikipedia retry, papers; contact sheets off).
-- Written (14): Cryptarcus, Miragaia, Minmi (incertae sedis in Thyreophora: Parankylosauria in a recent analysis),
+- Written (10): Cryptarcus, Miragaia, Minmi (incertae sedis in Thyreophora: Parankylosauria in a recent analysis),
   Zhongyuansaurus, Denversaurus, Jinzhousaurus, Changchunsaurus, Paludohadros, Koutalisaurus (validity disputed), and
   Paulodon, the 2025 genus for Iguanodon galvensis, which Iguanodon no longer lists (M3).
-- `excluded.yaml` (6): Eucentrosaurus (→ Centrosaurus), Sauraechmodon (→ Echinodon, in the Heterodontosauria volume),
+- `excluded.yaml` (5): Eucentrosaurus (→ Centrosaurus), Sauraechmodon (→ Echinodon, in the Heterodontosauria volume),
   Proiguanodon (nomen nudum), Chialingosaurus and Ferganocephale (nomina dubia).
 - `not_written.yaml` (6): Hylosaurus (variant of Hylaeosaurus), Euskelesaurus, Priodontosaurus, Nectosaurus and
   Huaxiazhulong (no source), Krzyzanowskisaurus (an archosaur tooth taxon outside the Ornithischia volumes).
