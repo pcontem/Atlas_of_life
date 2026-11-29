@@ -2,6 +2,16 @@
 > [`REGISTRY.md`](REGISTRY.md#next). This file keeps the hand-written notes per volume: why genera were left out and the open
 > questions for the owner.
 
+# Ornithischia — the four write units (2026-11-29)
+
+Done: 14 entries, 6 names to excluded.yaml, 6 to not_written.yaml (docs/DECISIONS.md, same date). Images: triage page.
+Open:
+- Zhongyuansaurus (2 PBDB occurrences) and Denversaurus (16) have no occurrence rows in the harvests, so no formations;
+  Koutalisaurus has no PBDB occurrence (Tremp, Spain); Minmi's Bungil Formation is new.
+- Zhongyuansaurus junchangi (2025) is not in PBDB: add it with its authority from the 2025 paper.
+- Iguanodon still lists the Camarillas Formation occurrences, which may belong to Paulodon galvensis.
+- Paulodon is a 2025 split that paleontologists have questioned; keep an eye on it.
+
 # Sauropodomorpha — unit write-sauropodomorpha-01 (2026-11-29)
 
 Done: 18 genus entries, 6 names to `excluded.yaml`, 6 to `data/census/not_written.yaml` (docs/DECISIONS.md, same date).
