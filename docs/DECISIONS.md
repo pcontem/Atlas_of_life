@@ -521,3 +521,16 @@ life restorations not yet accepted), and scope checks (harvested genera whose PB
 Volumes go oldest first. `build.py` now runs `queue.py` and `registry.py`, `check.yml` fails when their output is stale,
 and the workflows that rebuild or harvest commit them. `docs/NEXT.md` stays hand-written (reasons, open questions);
 QUEUE.md / QUEUE_GENERA.md remain the lists for the tree outline outside the volumes.
+
+## 2026-11-29 — Names left out on purpose are recorded (unit write-pseudosuchia-01)
+The first NEXT unit listed 24 Pseudosuchia names the volume had left out in November without a record, so the registry
+counted them as still to write. Checked one by one against the harvest (PBDB records, fixed Wikipedia revisions):
+4 valid genera written (Dollosuchus, Ferganosuchus, Langstonia, Symptosuchus); 10 invalid names added to
+`entries/pseudosuchia/excluded.yaml` (Steneosaurus, Fenhosuchus, Pliogonodon and Oweniasuchus as nomina dubia;
+Thecachampsoides, Caimanosuchus, Eocenosuchus, Isselosaurus, Rhabdosaurus and Baroqueosuchus as junior synonyms, the last
+five from Wikipedia redirects, as in Aves I); the other 10 go to the new `data/census/not_written.yaml`, for names that
+§4.3 keeps out of `excluded.yaml`: a misspelling (Capellineosuchus), an ichnotaxon PBDB does not flag (Mehliella), names
+of other groups (Browniella, Rileyasuchus) and names with nothing to write from (Lupersuchus, Peipesuchus, Pinaosuchus,
+Proalligator, and the prototype backbone nodes Crocodileimus and Domicosuchus, for which an extra harvest found no PBDB,
+Wikipedia or literature record). `registry.py` leaves these names out of NEXT and lists them under "Left out on purpose";
+a `no source` name returns to NEXT when its item is removed.

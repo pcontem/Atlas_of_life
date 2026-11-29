@@ -2,6 +2,17 @@
 > [`REGISTRY.md`](REGISTRY.md#next). This file keeps the hand-written notes per volume: why genera were left out and the open
 > questions for the owner.
 
+# Pseudosuchia — unit write-pseudosuchia-01 (2026-11-29)
+
+Done: Dollosuchus, Ferganosuchus, Langstonia, Symptosuchus written (thin or partial, no images on Commons); 10 names to
+`excluded.yaml`, 10 to `data/census/not_written.yaml` (see docs/DECISIONS.md, same date).
+Open:
+- None of the four has a formation entry: Dollosuchus (Bracklesham Beds), Ferganosuchus and Symptosuchus have no PBDB
+  occurrence; Langstonia's only PBDB occurrence is Pebas (Peru), while its type comes from the Villavieja Formation (Colombia).
+- Five junior synonyms rest only on Wikipedia redirects (Caimanosuchus, Eocenosuchus, Isselosaurus, Rhabdosaurus,
+  Baroqueosuchus); a literature reference would make them firmer.
+- Crocodileimus and Domicosuchus stay in the tree outline without any source: keep them, or remove the nodes?
+
 # Next steps — Aves IV (Telluraves without Passeriformes)
 
 Done (2026-11-29): census, harvest (PBDB, Catalogue of Life, Wikipedia-only genera, papers), clade sources; 41 clade entries; 333 genus

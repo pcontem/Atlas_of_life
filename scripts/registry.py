@@ -15,6 +15,9 @@ Content level of a genus entry (it says how much of the entry is written, not wh
            data only).
 Review status (draft / checked) is separate and comes from curation.status (CLAUDE.md §4.6).
 
+Names listed in data/census/not_written.yaml (misspellings, ichnotaxa, other volumes, no source) are left out of NEXT
+and shown under "Left out on purpose".
+
 A harvested genus is *pending* when a harvest of a volume lists it as a valid body-fossil genus (PBDB accepted
 name without the ichno/form flags I/F), a Wikipedia-only genus or a Catalogue of Life living genus, and it has
 no entry, no excluded name and no backbone node anywhere in the atlas. A genus harvested by several volumes is
@@ -128,9 +131,15 @@ def main(quiet=False):
     clade_vol = {c["id"]: c["volume"] for c in clades}
     clade_name = {c["id"]: c["name"] for c in clades}
 
+    nw = yaml.load((ROOT / "data/census/not_written.yaml").read_text(), Loader=LOADER) or [] \
+        if (ROOT / "data/census/not_written.yaml").exists() else []
+    not_written = [dict(name=x["name"], volume=x.get("volume", ""), reason=x.get("reason", ""), note=x.get("note", ""))
+                   for x in nw]
+    nw_names = {x["name"] for x in not_written}
     # genus nodes of the backbone that sit inside a volume clade: written together with that volume
     waiting = [dict(name=r[1], node=r[0], parent=r[2], volume=clade_vol[r[2]])
-               for r in backbone if r[5] == "g" and r[2] in clade_vol and clade_vol[r[2]] != "tree"]
+               for r in backbone if r[5] == "g" and r[2] in clade_vol and clade_vol[r[2]] != "tree"
+               and r[1] not in nw_names]
     bb_names = {r[1] for r in backbone if r[5] == "g"}
 
     # harvested genera without an entry anywhere
@@ -144,7 +153,7 @@ def main(quiet=False):
         vol_cids[c["volume"]].add(c["id"])
     pending = []
     for n, v in sorted(owner.items()):
-        if n in entry_names or n in excluded or n in bb_names:
+        if n in entry_names or n in excluded or n in bb_names or n in nw_names:
             continue
         r = recs.get(n, {})
         tag = src[(v, n)]
@@ -220,7 +229,8 @@ def main(quiet=False):
 
     reg = dict(levels=dict(full="holotype, material and biology written", partial="one or two still missing",
                            thin="all missing or marked Thin draft"),
-               summary=summ, next=nxt, pending=pending, waiting=waiting, genera=genera, clades=clades)
+               summary=summ, next=nxt, pending=pending, waiting=waiting, not_written=not_written,
+               genera=genera, clades=clades)
     (ROOT / "data/registry.json").write_text(dump(reg))
     write_md(reg, vols, vol_order, clade_name)
     if not quiet:
@@ -296,6 +306,16 @@ def write_md(reg, vols, vol_order, clade_name):
                 w(f"  {', '.join(u['items'])}")
         w("")
 
+    if reg["not_written"]:
+        w("## Left out on purpose\n")
+        w("Harvested names that get neither an entry nor an `excluded.yaml` item "
+          "([`data/census/not_written.yaml`](../data/census/not_written.yaml)); a `no source` name goes back to NEXT when "
+          "its item is removed.\n")
+        w("| Name | Volume | Reason | Note |")
+        w("|---|---|---|---|")
+        for x in sorted(reg["not_written"], key=lambda x: (x["volume"], x["reason"], x["name"])):
+            w(f"| {x['name']} | `{x['volume']}` | {x['reason']} | {' '.join(str(x['note']).split())} |")
+        w("")
     w("## All entries by volume\n")
     w("Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.\n")
     mark = {"full": "●", "partial": "◐", "thin": "○"}
