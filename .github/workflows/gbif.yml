@@ -1,0 +1,57 @@
+name: gbif
+# Present-day distribution of the living genera from GBIF (scripts/fetch/gbif.py), written into the entries by
+# scripts/distribution.py, then fmt/build; commits data/raw/gbif/ and the entries to the branch it ran on.
+# Run from Actions → gbif → Run workflow (all living genera, or a list), or by pushing a change to
+# data/raw/gbif_request.json on any branch ({"genera": ""} = all; "A,B" = only these).
+on:
+  push:
+    branches-ignore: [main]  # a merge must not run it again
+    paths: [data/raw/gbif_request.json]
+  workflow_dispatch:
+    inputs:
+      genera: { description: "Genera (comma-separated; empty = every living genus)", required: false, default: "" }
+  schedule:
+    - cron: "41 3 5 * *"   # monthly refresh (runs on the default branch: opens a pull request)
+permissions: { contents: write, pull-requests: write }
+jobs:
+  gbif:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pyyaml pillow
+      - name: Offline tests
+        run: python3 tests/test_gbif.py
+      - name: Parameters
+        env: { GENERA_IN: "${{ inputs.genera }}" }
+        run: |
+          G="$GENERA_IN"
+          if [ -z "$G" ] && [ -f data/raw/gbif_request.json ] && [ "${{ github.event_name }}" = "push" ]; then
+            G=$(python3 -c "import json;print(json.load(open('data/raw/gbif_request.json')).get('genera',''))")
+          fi
+          echo "GENERA=$G" >> "$GITHUB_ENV"
+      - name: GBIF counts
+        run: python3 -u scripts/fetch/gbif.py $(echo "$GENERA" | tr ',' ' ')
+      - name: Write the entries and build
+        run: |
+          python3 scripts/distribution.py
+          python3 scripts/fmt.py
+          python3 scripts/build.py
+          python3 scripts/validate.py | tail -3
+      - name: Commit to the branch
+        if: github.event_name != 'schedule'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/gbif entries site/data.json site/life.json site/g data/triage docs/REGISTRY.md docs/QUEUE.md docs/QUEUE_GENERA.md data/registry.json
+          git diff --cached --quiet || git commit -m "GBIF distribution of the living genera" -m "Automated by .github/workflows/gbif.yml."
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push
+      - uses: peter-evans/create-pull-request@v6
+        if: github.event_name == 'schedule'
+        with:
+          branch: data/gbif-refresh
+          title: "Refresh GBIF distributions"
+          commit-message: "Refresh GBIF distributions of the living genera"
+          body: "Monthly refresh by .github/workflows/gbif.yml (data/raw/gbif, entries' distribution blocks)."

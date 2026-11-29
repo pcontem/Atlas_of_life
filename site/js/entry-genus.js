@@ -40,6 +40,18 @@ function sizeDiagram(g){
   note="Brown outline: schematic pterosaur scaled to the maximum wingspan (not genus-specific). Human figure 1.8 m. ";
   return svg+`<p class="note">${note}${esc(g.wsnote||"")}</p>`+side}
 
+/* ---------- present-day distribution (living genera; GBIF) ---------- */
+const REGIONS={AFRICA:"Africa",ASIA:"Asia",EUROPE:"Europe",LATIN_AMERICA:"Latin America and the Caribbean",NORTH_AMERICA:"North America",OCEANIA:"Oceania",ANTARCTICA:"Antarctica"};
+function distCard(d){
+  const by={};d.countries.forEach(c=>(by[c.region||""]=by[c.region||""]||[]).push(c));
+  const order=Object.keys(REGIONS).concat([""]).filter(r=>by[r]);
+  let h=`<div class="card"><h3>Present-day distribution${d.countries.length?` <span class="note">(${d.countries.length} ${d.countries.length===1?"country":"countries"})</span>`:""}</h3>`;
+  if(d.summary)h+=`<p>${esc(d.summary)}</p>`;
+  if(d.countries.length){h+=`<dl class="kv">${order.map(r=>`<dt>${esc(REGIONS[r]||"Other")}</dt><dd>${by[r].sort((a,b)=>a.name.localeCompare(b.name)).map(c=>esc(c.name)+(c.intro?` <span class="note">(introduced)</span>`:"")).join(", ")}</dd>`).join("")}</dl>`}
+  if(d.note)h+=`<p class="note">${esc(d.note)}</p>`;
+  h+=`<p class="note">Countries with wild records in GBIF${d.n?` (${d.n.toLocaleString("en")} records)`:""}; an approximation of the range, not a range map. ${d.key?`<a href="https://www.gbif.org/species/${d.key}" target="_blank" rel="noopener">GBIF</a>`:""}</p></div>`;
+  return h}
+
 /* ---------- genus entry ---------- */
 function renderFicha(id){const n=byId[id];if(id==="vida"&&D.home)return renderHome();if(!n.ficha)return renderBasic(id);if(n.type==="clade")return n.scope==="tree"||allGenera(id).some(g=>!g.ficha)?renderTreeClade(id):renderClade(id); // a volume still being written keeps the outline view until all its genera have entries
   
@@ -71,7 +83,8 @@ function renderFicha(id){const n=byId[id];if(id==="vida"&&D.home)return renderHo
   h+=`<div class="card"><h3>Classification</h3><p style="margin:0 0 6px">${pathC.map(c=>`<a style="cursor:pointer" onclick="go('${c.id}')">${esc(c.name)}</a>`).join(" › ")}</p>${g.isnote?`<p class="note" style="margin:0">${esc(g.isnote)}</p>`:""}</div>`;
   h+=`</div></div>`;
   // formations
-  h+=g.formations.length?`<div class="card"><h3>Geological formations (${g.formations.length})</h3><table><tr><th>Formation</th><th>Member / unit</th><th>Country · region</th><th>Interval</th><th>Occ.</th></tr>${g.formations.map(f=>`<tr><td>${(f.ids||[]).filter(Boolean).length?(f.ids.length===1?`<a style="cursor:pointer" onclick="location.hash='formation/${f.ids[0]}'">${esc(f.formation)}</a>`:`${esc(f.formation)} <span class="note">(${f.ids.map(i=>{const x=(D.formations||[]).find(y=>y.id===i);return `<a style="cursor:pointer" onclick="location.hash='formation/${i}'">${esc(x?x.name:i)}</a>`}).join(", ")})</span>`):esc(f.formation)}${f.group?` <span class="note">(${esc(f.group)} Gr.)</span>`:""}</td><td>${esc(f.members.join(", "))}</td><td>${esc(f.country)}${f.regions.length?" · "+esc(f.regions.join(", ")):""}</td><td>${esc(f.interval)}${f.ma?` <span class="note">${f.ma[1]}–${f.ma[0]} Ma</span>`:""}</td><td>${f.n??""}</td></tr>`).join("")}</table><p class="note">Occurrences from the Paleobiology Database unless noted; “Unnamed unit” = no formation recorded.</p></div>`:`<div class="card"><h3>Geological formations</h3><p class="note">No formation is recorded for this genus yet (see the curation notes).</p></div>`;
+  h+=g.formations.length?`<div class="card"><h3>Geological formations (${g.formations.length})</h3><table><tr><th>Formation</th><th>Member / unit</th><th>Country · region</th><th>Interval</th><th>Occ.</th></tr>${g.formations.map(f=>`<tr><td>${(f.ids||[]).filter(Boolean).length?(f.ids.length===1?`<a style="cursor:pointer" onclick="location.hash='formation/${f.ids[0]}'">${esc(f.formation)}</a>`:`${esc(f.formation)} <span class="note">(${f.ids.map(i=>{const x=(D.formations||[]).find(y=>y.id===i);return `<a style="cursor:pointer" onclick="location.hash='formation/${i}'">${esc(x?x.name:i)}</a>`}).join(", ")})</span>`):esc(f.formation)}${f.group?` <span class="note">(${esc(f.group)} Gr.)</span>`:""}</td><td>${esc(f.members.join(", "))}</td><td>${esc(f.country)}${f.regions.length?" · "+esc(f.regions.join(", ")):""}</td><td>${esc(f.interval)}${f.ma?` <span class="note">${f.ma[1]}–${f.ma[0]} Ma</span>`:""}</td><td>${f.n??""}</td></tr>`).join("")}</table><p class="note">Occurrences from the Paleobiology Database unless noted; “Unnamed unit” = no formation recorded.</p></div>`:`<div class="card"><h3>Geological formations</h3><p class="note">${g.extant&&!g.pbdb_occ?"No fossil record of this living genus in the Paleobiology Database.":"No formation is recorded for this genus yet (see the curation notes)."}</p></div>`;
+  if(g.dist)h+=distCard(g.dist);
   // species
   h+=`<div class="card"><h3>Species (${g.species.length})</h3><table><tr><th>Species</th><th>Authority</th><th>Interval</th></tr>${g.species.map(s=>`<tr><td><i>${esc(s.name)}</i></td><td>${esc(s.author)}</td><td>${esc(s.interval)}${s.fad?` <span class="note">${fmtMa(s.fad)}–${fmtMa(s.lad)}</span>`:""}</td></tr>`).join("")}</table><p class="note">Valid species only; nomina dubia are listed under “Excluded names”.</p></div>`;
   h+=`<div class="card"><h3>Sources</h3>${sources(g.sources)}</div>${curCard(g.cur,g.name,true)}</div>`;

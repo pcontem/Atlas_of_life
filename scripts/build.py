@@ -60,8 +60,20 @@ def genus_to_site(e):
         g["silhouette"] = e["silhouette"]
     if e.get("external"):
         g["external"] = e["external"]
+    if e.get("distribution"):  # present-day distribution of living genera (GBIF, scripts/distribution.py)
+        d = e["distribution"]
+        name = lambda c: (COUNTRY_NAMES.get(c) or {}).get("name", c)
+        region = lambda c: (COUNTRY_NAMES.get(c) or {}).get("region", "")
+        g["dist"] = dict(summary=d.get("summary", ""), note=d.get("note", ""), basis=d.get("basis", ""), n=d.get("records", 0),
+                         key=d.get("gbif_key"),
+                         countries=[dict(c=c, name=name(c), region=region(c), intro=c in (d.get("introduced") or []))
+                                    for c in d.get("countries") or []])
     g["cur"] = curation_to_site(e)
     return g
+
+
+_cn = ROOT / "data/raw/gbif/countries.json"
+COUNTRY_NAMES = json.loads(_cn.read_text())["countries"] if _cn.exists() else {}
 
 
 def curation_to_site(e):

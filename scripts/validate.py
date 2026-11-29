@@ -71,6 +71,10 @@ def check_sources(where, sources, need_original):
         strict("S2", where, "only secondary sources (database/encyclopedia); add primary literature")
 
 
+_cf = pathlib.Path(__file__).resolve().parents[1] / "data/raw/gbif/countries.json"
+COUNTRIES = set(json.loads(_cf.read_text())["countries"]) if _cf.exists() else set()
+
+
 def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
     n = e.get("name", "?")
     w = f"genus {n}"
@@ -135,7 +139,8 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
         err("G9", w, "age.early_interval is empty")
     if not a.get("pbdb_occurrences") and not (a.get("note") or "").strip():
         err("G9", w, "age not from PBDB occurrences: age.note must say where it comes from")
-    if not e.get("formations"):  # relaxed 2026-11-21 (owner): allowed while drafting, if a curation note says why
+    no_fossils = e.get("extant") is True and not a.get("pbdb_occurrences")  # owner, 2026-11-29: normal, not an issue
+    if not e.get("formations") and not no_fossils:  # relaxed 2026-11-21 (owner): allowed while drafting, if a curation note says why
         if not (e.get("curation") or {}).get("notes"):
             err("G10", w, "no geological formation: add a curation note saying why (and what is known about the locality)")
         else:
@@ -143,6 +148,28 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
     for f in e.get("formations") or []:
         if not f.get("formation") or not f.get("country"):
             err("G10", w, "formation without name or country")
+    # D1/D2 present-day distribution of living genera (owner, 2026-11-29; GBIF, scripts/distribution.py)
+    dist = e.get("distribution")
+    if dist is not None:
+        if not isinstance(dist, dict) or not isinstance(dist.get("countries"), list):
+            err("D1", w, "distribution needs a countries list")
+        else:
+            bad = [c for c in dist["countries"] + (dist.get("introduced") or [])
+                   if not (isinstance(c, str) and len(c) == 2 and c.isupper() and (not COUNTRIES or c in COUNTRIES))]
+            if bad:
+                err("D1", w, f"distribution: unknown ISO 3166 country codes {bad}")
+            if not set(dist.get("introduced") or []) <= set(dist["countries"]):
+                err("D1", w, "distribution: every introduced country must also be listed in countries")
+            if not (dist.get("basis") or "").strip():
+                err("D1", w, "distribution needs a basis (where the list comes from)")
+            if not dist["countries"] and not (dist.get("note") or "").strip():
+                err("D1", w, "distribution: an empty country list needs a note saying why")
+            if dist.get("gbif_key") and not any("gbif.org" in (x.get("url") or "") for x in e.get("sources") or []):
+                err("D1", w, "distribution from GBIF: list the GBIF database source")
+        if e.get("extant") is not True:
+            err("D1", w, "distribution is for living genera (extant: true)")
+    elif e.get("extant") is True:
+        strict("D2", w, "living genus without a present-day distribution (run .github/workflows/gbif.yml)")
     fm = e.get("fossil_material") or {}
     if not (fm.get("holotype") or "").strip() or not (fm.get("material") or "").strip():
         err("G11", w, "fossil_material needs holotype and material")
