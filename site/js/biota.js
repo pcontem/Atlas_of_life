@@ -157,7 +157,7 @@ const BT=(()=>{const ZMAX=96;let T=null,selF=null,openF=null,openC=null,lastK=1,
     s.querySelectorAll(".bfl").forEach(d=>{d.onclick=()=>openCard(d.dataset.f);d.ondblclick=()=>location.hash="formation/"+d.dataset.f})}
   function formationCard(f){const e=envOf(f);
     const gs=f.genera.map(n=>byId[n]).filter(Boolean);
-    const thumb=g=>{const im=(g.images||[]).find(i=>i.kind==="life")||(g.images||[])[0];return im?`<img src="${thumbSrc(g.name,im)}" alt="">`:(g.silhouette?`<img class="sil" src="${silSrc(g.silhouette)}" alt="">`:"")};
+    const thumb=g=>{const im=repImg(g);return im?`<img src="${thumbSrc(g.name,im)}" alt="">`:(g.silhouette?`<img class="sil" src="${silSrc(g.silhouette)}" alt="">`:"")};
     const tsn=v=>{const a=ivAt(v,"age");return a?a.name:""};
     return `<button class="bback">← All formations at ${T} Ma</button>
       <h2>${esc(f.name)}</h2><a class="bopen" href="#formation/${f.id}">Open the full entry →</a><div class="note">${f.group?esc(f.group)+" Group · ":""}${esc(f.country)}${f.regions.length?" ("+esc(f.regions.join(", "))+")":""}</div>

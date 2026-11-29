@@ -469,6 +469,20 @@ also offers the four kinds (move a misclassified image; it returns to `unreviewe
 acceptable; it is taken out of the entry and shown as rejected among the candidates). Decision files carry them as
 `retype` and `remove`; `apply_triage.py` applies them (photo only for living genera, at most 8 per kind).
 
+## 2026-11-28 — Photographs before life restorations; photos in the genus spotlight (owner)
+
+For living genera a photograph of the animal now outranks a life restoration everywhere one picture stands for the
+genus: the representative image of the index record (`genus_index` in `build.py`: photo → life not `outdated` → any
+life → first image), the thumbnails of clade subgroups, Biota and formation lists (`repImg` in `core.js`), and the
+gallery suggestions of `draft_genera.py` (photographs first; Commons before iNaturalist within each kind). The Genus
+spotlight of the Index now also takes genera whose picture is a photograph, not only those with a life restoration.
+
+## 2026-11-28 — Up to 15 images per kind, or one per species (owner)
+
+The gallery limit (I1) rises from 8 to 15 images per kind; a genus with more than 15 species may hold as many images
+of a kind as it has species, so every species can be shown. `validate.py` (`max_per_kind`), `apply_triage.py` and the
+suggestions of `draft_genera.py` use the same limit, which matches the iNaturalist harvest (max(15, species) photos
+per genus).
 ## 2026-11-29 — Aves III volume: several top clades, living species from COL
 Volume `entries/aves3` (owner, 2026-11-28: the next two volumes continue the birds). It holds the Neoaves outside Telluraves that are
 not in Aves II: Mirandornithes, Columbimorphae, Otidimorphae, Strisores, Opisthocomiformes, Gruiformes and Eurypygimorphae. Recent
