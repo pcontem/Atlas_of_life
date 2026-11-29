@@ -1,0 +1,88 @@
+name: Saturnalia
+rank: genus
+parent: sauropodomorpha
+incertae_sedis: false
+placement_note: ''
+authority: Langer et al. 1999
+type_species: Saturnalia tupiniquim
+type_species_note: The only valid species listed by PBDB.
+summary: Small, early bipedal sauropodomorph from the Carnian Santa Maria Formation of southern Brazil, one of the
+  earliest known dinosaurs.
+size:
+  length_m: [1.5, 1.5]
+  mass_kg: [4, 11]
+  note: Estimates given by English Wikipedia (revision 1385829415).
+age:
+  first_ma: 237
+  last_ma: 227.3
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Saturnalia tupiniquim
+  authority: Langer et al. 1999
+  first_ma: 237
+  last_ma: 205.7
+  interval: Carnian–Norian
+  reference: original description
+formations:
+- formation: Santa Maria
+  group: Rosário do Sul
+  members: [Alemoa]
+  country: Brazil
+  regions: [Rio Grande do Sul]
+  interval: Carnian–Norian
+  occurrences: 2
+  ma: [205.7, 237.0]
+  id: santa-maria-brazil
+- formation: Pebbly Arkose
+  group: Karoo
+  members: []
+  country: Zimbabwe
+  regions: [Mashonaland Central]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: pebbly-arkose-zimbabwe
+fossil_material:
+  holotype: MCP 3844-PV, a partial skeleton with most of the presacral vertebrae, the sacrum, both girdles, right
+    humerus, part of the right ulna, left femur and most of the right hindlimb.
+  material: Three well-preserved partial skeletons (holotype and paratypes, one with a partial skull) and disarticulated
+    remains of at least three more individuals from the Wald Sanga site near Santa Maria.
+  completeness: multiple
+  exceptional: ''
+biology: Probably a carnivore or omnivore eating insects or small vertebrates; its small head on a long neck may
+  have let it strike fast at elusive prey. It may have been prey for Staurikosaurus.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/714874fa-9247-42bd-bcc9-9d10f1acad56/vector.svg
+  png: https://images.phylopic.org/images/714874fa-9247-42bd-bcc9-9d10f1acad56/raster/512x136.png
+  page: https://www.phylopic.org/images/714874fa-9247-42bd-bcc9-9d10f1acad56
+  attribution: Ricardo N. Martinez & Oscar A. Alcober
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Panphagia protos
+  matched: Saturnaliidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'Langer, Max C.; Abdala, Fernando; Richter, Martha; Benton, Michael J. 1999. A sauropodomorph dinosaur from
+    the Upper Triassic (Carnian) of southern Brazil. Comptes Rendus de l''Académie des Sciences. Série 2a. Sciences
+    de la Terre et des Planètes 329(7): 511–517. doi:10.1016/S1251-8050(00)80025-7'
+- kind: literature
+  text: 'Bronzati, Mario; Müller, Rodrigo T.; Langer, Max C. 2019. Skull remains of the dinosaur Saturnalia tupiniquim
+    (Late Triassic, Brazil): With comments on the early evolution of sauropodomorph feeding behaviour. PLOS ONE
+    14(9). doi:10.1371/journal.pone.0221387'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Saturnalia (downloaded 2026-11-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Saturnalia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Saturnalia tupiniquim”. English Wikipedia, revision 1385829415.
+  url: https://en.wikipedia.org/w/index.php?title=Saturnalia_tupiniquim&oldid=1385829415
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: []
+  reviews: []

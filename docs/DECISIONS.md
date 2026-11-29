@@ -534,3 +534,16 @@ of other groups (Browniella, Rileyasuchus) and names with nothing to write from 
 Proalligator, and the prototype backbone nodes Crocodileimus and Domicosuchus, for which an extra harvest found no PBDB,
 Wikipedia or literature record). `registry.py` leaves these names out of NEXT and lists them under "Left out on purpose";
 a `no source` name returns to NEXT when its item is removed.
+
+## 2026-11-29 — Unit write-sauropodomorpha-01 (31 names)
+The 31 Sauropodomorpha names of the unit were checked against a fresh extra harvest (current harvester: Wikipedia retry
+as "<Genus> (dinosaur)", papers, open-access figures; contact sheets off to keep `sheets/sauropodomorpha`). Most were valid
+genera the first harvest (2026-11-22) had matched to the wrong Wikipedia page or that were named after the volume was
+written. 18 entries written: Ahvaytum, Bellusaurus, Bicharracosaurus, Camelotia, Ceratocaudia, Dyslocosaurus, Huayracursor,
+Kholumolumo, Nagatitan, Nyana, Qianlong (PBDB and the original article only), Sanpasaurus, Saturnalia, Tiamat, Uragasaurus,
+Wamweracaudia, Yuanmousaurus, Zigongosaurus; no images yet (to be chosen on the triage page). 6 names to `excluded.yaml`:
+Nopcsaspondylus (nomen dubium), Microsaurops (redirects to Microcoelus), and the nomina nuda Dachongosaurus, Damalasaurus,
+Microdontosaurus and Oshanosaurus (Zhao 1983/1985). 6 to `data/census/not_written.yaml`, which gains two reasons,
+`replaced name` (Coloradia, preoccupied, now Coloradisaurus) and `not a genus` (Eosauropoda): Galveosaurus (variant
+spelling of Galvesaurus), Tapinosaurus (no page), and the backbone nodes Jichuanlong and Wudinglong (no source found).
+The backbone node "Huryacursor" was a misspelling of Huayracursor and is removed (docs/TREE_REVIEW.md).
