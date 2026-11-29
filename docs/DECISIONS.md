@@ -556,6 +556,6 @@ Owner: resolve the open points of the two units.
 - Langstonia gets the Villavieja Formation (Colombia) from the two PBDB occurrences of its species, which PBDB still files
   as Sebecus huilensis; its age and occurrence count now include the species' four occurrences.
 - Image triage: `triage_data.py` no longer offers the Commons files found only through a Wikipedia article that is about
-  something else (homonyms such as the emperor Qianlong, the goddess Eos or the planet-named Circus: no taxon word in the
+  something else (homonyms such as the emperor Qianlong, Saint Columba or Picus of Roman myth: no taxon word in the
   lead and the genus name not in brackets there). Files from Commons categories are kept; the owner still judges them.
   58 genera of eleven volumes lose such candidates. The 22 new entries of the two units are on the triage page.
