@@ -58,18 +58,7 @@ images:
   width: 1758
   height: 2277
   review: unreviewed
-- kind: photo
-  file: White rumped needletails.ogg
-  url: https://upload.wikimedia.org/wikipedia/commons/d/d8/White_rumped_needletails.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  page: https://commons.wikimedia.org/wiki/File:White_rumped_needletails.ogg
-  artist: Shyamal
-  license: CC BY-SA 4.0
-  license_url: https://creativecommons.org/licenses/by-sa/4.0
-  date: '2022-03-12'
-  caption: 'Photograph: White rumped needletails.'
-  width: 0
-  height: 0
-  review: unreviewed
+  local: img/gallery/Zoonavena_001.webp
 - kind: photo
   file: Zoonavena thomensis 469100403.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/3/37/Zoonavena_thomensis_469100403.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -82,6 +71,7 @@ images:
   width: 816
   height: 544
   review: unreviewed
+  local: img/gallery/Zoonavena_002.webp
 - kind: photo
   file: Zoonavena thomensis Keulemans.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Zoonavena_thomensis_Keulemans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -94,15 +84,8 @@ images:
   width: 908
   height: 1472
   review: unreviewed
-silhouette:
-  src: https://images.phylopic.org/images/b7ef1f85-e91c-43d4-addc-0308290ada03/vector.svg
-  png: null
-  page: https://www.phylopic.org/images/b7ef1f85-e91c-43d4-addc-0308290ada03
-  attribution: Richard J. Harris
-  license: https://creativecommons.org/publicdomain/mark/1.0/
-  depicts: Acharia stimulea
-  matched: Apodidae
-  genus_level: false
+  local: img/gallery/Zoonavena_003.webp
+silhouette: null
 sources:
 - kind: database
   text: Catalogue of Life, latest release — Zoonavena Mathews, 1918 and its accepted living species (downloaded
@@ -120,4 +103,5 @@ curation:
   - 'Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read
     for the text; complete from the original description.'
   - 'Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.'
+  - PhyloPic silhouette suggested by the harvest could not be fetched into the media store; find another.
   reviews: []

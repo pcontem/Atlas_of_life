@@ -111,6 +111,7 @@ images:
   width: 580
   height: 740
   review: unreviewed
+  local: img/gallery/Crex_001.webp
 - kind: photo
   file: Corncrake.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/9/91/Corncrake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -123,6 +124,7 @@ images:
   width: 680
   height: 800
   review: unreviewed
+  local: img/gallery/Crex_002.webp
 - kind: photo
   file: Crex crex MWNH 0070.JPG
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Crex_crex_MWNH_0070.JPG/960px-Crex_crex_MWNH_0070.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -135,6 +137,7 @@ images:
   width: 4288
   height: 2848
   review: unreviewed
+  local: img/gallery/Crex_003.webp
 - kind: life
   file: Crex crex00.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Crex_crex00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -147,6 +150,7 @@ images:
   width: 1102
   height: 1440
   review: unreviewed
+  local: img/gallery/Crex_004.webp
 - kind: photo
   file: CrexCrex2019 3.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/CrexCrex2019_3.png/960px-CrexCrex2019_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -159,6 +163,7 @@ images:
   width: 3507
   height: 2480
   review: unreviewed
+  local: img/gallery/Crex_005.webp
 - kind: photo
   file: Ruisrääkkä.JPG
   url: https://upload.wikimedia.org/wikipedia/commons/7/76/Ruisr%C3%A4%C3%A4kk%C3%A4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -171,15 +176,8 @@ images:
   width: 1600
   height: 1067
   review: unreviewed
-silhouette:
-  src: https://images.phylopic.org/images/7a4b472d-93f6-489e-a5e4-b81295a32e29/vector.svg
-  png: null
-  page: https://www.phylopic.org/images/7a4b472d-93f6-489e-a5e4-b81295a32e29
-  attribution: Michael Day
-  license: https://creativecommons.org/publicdomain/zero/1.0/
-  depicts: Crex crex
-  matched: Crex
-  genus_level: true
+  local: img/gallery/Crex_006.webp
+silhouette: null
 sources:
 - kind: original
   text: 'J. F. Clements, T. S. Schulenberg, and M. J. Iliff, D. Roberson, T. A. Fredericks, B. L. Sullivan, C. L.
@@ -198,4 +196,5 @@ curation:
   notes:
   - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
     original description.'
+  - PhyloPic silhouette suggested by the harvest could not be fetched into the media store; find another.
   reviews: []

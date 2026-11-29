@@ -117,15 +117,7 @@ images:
   height: 919
   review: unreviewed
   local: img/gallery/Bucco_005.webp
-silhouette:
-  src: https://images.phylopic.org/images/812def48-e791-47b2-886d-bfbf3ac80f2f/vector.svg
-  png: null
-  page: https://www.phylopic.org/images/812def48-e791-47b2-886d-bfbf3ac80f2f
-  attribution: Matt Wilkins (Photo by Len Blumin)
-  license: https://creativecommons.org/licenses/by/3.0/
-  depicts: Malacoptila panamensis
-  matched: Bucconidae
-  genus_level: false
+silhouette: null
 sources:
 - kind: database
   text: Catalogue of Life, latest release — Bucco Brisson, 1760 and its accepted living species (downloaded 2026-11-28).
@@ -142,4 +134,5 @@ curation:
   - 'Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read
     for the text; complete from the original description.'
   - 'Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.'
+  - PhyloPic silhouette suggested by the harvest could not be fetched into the media store; find another.
   reviews: []

@@ -161,6 +161,8 @@ def auto_images(R, g, maxn=8):
         lic = f.get("LicenseShortName", "")
         if not re.match(r"(CC0|Public domain|CC BY(-SA)? \d|CC BY-SA \d|CC BY \d|PD)", lic, re.I) or "NC" in lic or "ND" in lic:
             continue
+        if re.search(r"\.(mp3|ogg|oga|wav|flac|webm|ogv|midi?|opus|m4a|pdf|djvu)$", t, re.I):
+            continue  # sound and video files of the Commons category are not images
         if BAD_IMG.search(t) or BAD_IMG.search(f.get("ImageDescription", "")[:80]) or (g.lower() not in (t + f.get("ImageDescription", "")).lower()
                                                                                       and f.get("source") != "iNaturalist"):
             continue

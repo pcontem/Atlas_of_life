@@ -46,6 +46,7 @@ images:
   width: 607
   height: 407
   review: unreviewed
+  local: img/gallery/Schoutedenapus_001.webp
 - kind: photo
   file: Schoutedenapus myoptilus 9175019.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/4/4c/Schoutedenapus_myoptilus_9175019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -58,15 +59,8 @@ images:
   width: 1152
   height: 768
   review: unreviewed
-silhouette:
-  src: https://images.phylopic.org/images/b7ef1f85-e91c-43d4-addc-0308290ada03/vector.svg
-  png: null
-  page: https://www.phylopic.org/images/b7ef1f85-e91c-43d4-addc-0308290ada03
-  attribution: Richard J. Harris
-  license: https://creativecommons.org/publicdomain/mark/1.0/
-  depicts: Acharia stimulea
-  matched: Apodidae
-  genus_level: false
+  local: img/gallery/Schoutedenapus_002.webp
+silhouette: null
 sources:
 - kind: database
   text: Catalogue of Life, latest release — Schoutedenapus De Roo, 1968 and its accepted living species (downloaded
@@ -81,4 +75,5 @@ curation:
   - 'Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete
     from the original description.'
   - 'Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.'
+  - PhyloPic silhouette suggested by the harvest could not be fetched into the media store; find another.
   reviews: []

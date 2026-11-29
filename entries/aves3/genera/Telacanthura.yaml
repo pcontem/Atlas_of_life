@@ -52,6 +52,7 @@ images:
   width: 852
   height: 1397
   review: unreviewed
+  local: img/gallery/Telacanthura_001.webp
 - kind: photo
   file: Telacanthura ussheri 190401899.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/d/de/Telacanthura_ussheri_190401899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -64,6 +65,7 @@ images:
   width: 654
   height: 870
   review: unreviewed
+  local: img/gallery/Telacanthura_002.webp
 - kind: photo
   file: iNaturalist photo 190401899
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/190401899/large.jpeg
@@ -76,15 +78,8 @@ images:
   width: 654
   height: 870
   review: unreviewed
-silhouette:
-  src: https://images.phylopic.org/images/b7ef1f85-e91c-43d4-addc-0308290ada03/vector.svg
-  png: null
-  page: https://www.phylopic.org/images/b7ef1f85-e91c-43d4-addc-0308290ada03
-  attribution: Richard J. Harris
-  license: https://creativecommons.org/publicdomain/mark/1.0/
-  depicts: Acharia stimulea
-  matched: Apodidae
-  genus_level: false
+  local: img/gallery/Telacanthura_003.webp
+silhouette: null
 sources:
 - kind: database
   text: Catalogue of Life, latest release — Telacanthura Mathews, 1918 and its accepted living species (downloaded
@@ -102,4 +97,5 @@ curation:
   - 'Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read
     for the text; complete from the original description.'
   - 'Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.'
+  - PhyloPic silhouette suggested by the harvest could not be fetched into the media store; find another.
   reviews: []
