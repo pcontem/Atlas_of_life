@@ -468,3 +468,14 @@ The owner found misidentified images in entries. The triage page's review sectio
 also offers the four kinds (move a misclassified image; it returns to `unreviewed`) and "✕ remove" (misidentified or not
 acceptable; it is taken out of the entry and shown as rejected among the candidates). Decision files carry them as
 `retype` and `remove`; `apply_triage.py` applies them (photo only for living genera, at most 8 per kind).
+
+## 2026-11-29 — Aves III volume: several top clades, living species from COL
+Volume `entries/aves3` (owner, 2026-11-28: the next two volumes continue the birds). It holds the Neoaves outside Telluraves that are
+not in Aves II: Mirandornithes, Columbimorphae, Otidimorphae, Strisores, Opisthocomiformes, Gruiformes and Eurypygimorphae. Recent
+genome studies disagree on how these groups are related, so by M2 each sits directly in Neoaves (Aves II). `root` in `_volume.yaml` may
+therefore be a list of top clades, each with `parent: null`, all attached to `attach_to` (`validate.py` V1/C1 accept a list).
+Genus drafts of living genera list the accepted living species of the Catalogue of Life plus the PBDB species that COL does not list
+(fossil species). Type species are taken from the taxobox of the cited Wikipedia revision, also when it gives the original combination
+(the species of the genus with the same epithet), or from the only species, or from the only species named by the same author in the same
+year as the genus, always with a type_species_note; genera with none of these are left pending, not filled from general knowledge.
+`draft_genera.py`: PBDB leaves the minimum age empty for beds reaching the present; such formation items now get 0 instead of null.
