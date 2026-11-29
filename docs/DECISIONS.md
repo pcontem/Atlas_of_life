@@ -493,3 +493,8 @@ Genus drafts of living genera list the accepted living species of the Catalogue 
 (the species of the genus with the same epithet), or from the only species, or from the only species named by the same author in the same
 year as the genus, always with a type_species_note; genera with none of these are left pending, not filled from general knowledge.
 `draft_genera.py`: PBDB leaves the minimum age empty for beds reaching the present; such formation items now get 0 instead of null.
+
+## 2026-11-29 — Aves IV volume
+Volume `entries/aves4` (owner, 2026-11-28): Telluraves without Passeriformes, root Telluraves attached to Neoaves (Aves II). The
+passerines stay a backbone node, now under Psittacopasserae, until their own volume. Cariamiform genera harvested with Aves III (PBDB
+keeps them in Gruiformes) are written here from the Aves III raw data. Same drafting rules as Aves III.

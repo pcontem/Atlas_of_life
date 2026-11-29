@@ -1,0 +1,83 @@
+name: Pliogyps
+rank: genus
+parent: cathartidae
+incertae_sedis: false
+placement_note: ''
+authority: Tordoff 1959
+type_species: Pliogyps fisheri
+type_species_note: The only species named by the same author in the same year as the genus; type designation not
+  checked.
+summary: Extinct New World vulture genus recorded in PBDB from the Serravallian–Calabrian of United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 12.5
+  last_ma: 1.4
+  early_interval: Serravallian
+  late_interval: Calabrian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pliogyps charon
+  authority: Becker 1986
+  first_ma: 12.5
+  last_ma: 9.4
+  interval: Serravallian–Tortonian
+  reference: ''
+- name: Pliogyps fisheri
+  authority: Tordoff 1959
+  first_ma: 4.7
+  last_ma: 1.4
+  interval: Zanclean–Calabrian
+  reference: original description
+formations:
+- formation: Rexroad
+  group: ''
+  members: [upper]
+  country: United States
+  regions: [Kansas]
+  interval: Blancan
+  occurrences: 1
+  ma: [1.4, 4.7]
+  id: rexroad-united-states
+- formation: Alachua
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida]
+  interval: Late Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: alachua-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6bea3d43-f525-48c1-89b9-f5bafda1293c/vector.svg
+  png: https://images.phylopic.org/images/6bea3d43-f525-48c1-89b9-f5bafda1293c/raster/589x1024.png
+  page: https://www.phylopic.org/images/6bea3d43-f525-48c1-89b9-f5bafda1293c
+  attribution: Andy Wilson
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Coragyps atratus
+  matched: Cathartidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pliogyps (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pliogyps
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

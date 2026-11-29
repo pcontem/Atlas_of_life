@@ -1,0 +1,93 @@
+name: Primotrogon
+rank: genus
+parent: trogoniformes
+incertae_sedis: false
+placement_note: ''
+authority: Mayr 1999
+type_species: Primotrogon wintersteini
+type_species_note: The only species named by the same author in the same year as the genus; type designation not
+  checked.
+summary: Extinct trogon genus recorded in PBDB from the Lutetian–Rupelian of France, Germany.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 48.07
+  last_ma: 27.3
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Primotrogon pumilio
+  authority: Mayr 2005
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: ''
+- name: Primotrogon wintersteini
+  authority: Mayr 1999
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: MP 22–MP 24
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-luberon-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
+- formation: Messel
+  group: ''
+  members: []
+  country: Germany
+  regions: [Hessen]
+  interval: MP 11
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: messel-germany
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/25400287-1b39-4f8d-aa99-7e08478da5b7/vector.svg
+  png: https://images.phylopic.org/images/25400287-1b39-4f8d-aa99-7e08478da5b7/raster/538x1536.png
+  page: https://www.phylopic.org/images/25400287-1b39-4f8d-aa99-7e08478da5b7
+  attribution: Keith Murdock (photo), John E. McCormack, Michael G. Harvey, Brant C. Faircloth, Nicholas G. Crawford,
+    Travis C. Glenn, Robb T. Brumfield & T. Michael Keesey
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Trogon personatus
+  matched: Trogonidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. Mayr. 1999. A new trogon from the Middle Oligocene of Céreste, France. The Auk 116(2):427-434
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Primotrogon (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Primotrogon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

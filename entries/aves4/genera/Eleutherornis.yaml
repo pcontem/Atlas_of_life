@@ -1,0 +1,84 @@
+name: Eleutherornis
+rank: genus
+parent: phorusrhacidae
+incertae_sedis: false
+placement_note: ''
+authority: Schaub 1940
+type_species: Eleutherornis helveticus
+type_species_note: The only species named by the same author in the same year as the genus; type designation not
+  checked.
+summary: Extinct phorusrhacid genus recorded in PBDB from the Lutetian–Bartonian of Switzerland, France.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 48.07
+  last_ma: 37.71
+  early_interval: Lutetian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eleutherornis cotei
+  authority: (Galliard 1936)
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: ''
+- name: Eleutherornis helveticus
+  authority: (Schaub 1940)
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Switzerland
+  regions: [Baselland]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: unnamed-egerkingen-gamma-fissure-switzerland
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Rhone]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: unnamed-lissieu-lutetian-france
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4138d1ef-052c-4e7f-bf50-f23a3daa6233/vector.svg
+  png: https://images.phylopic.org/images/4138d1ef-052c-4e7f-bf50-f23a3daa6233/raster/956x1024.png
+  page: https://www.phylopic.org/images/4138d1ef-052c-4e7f-bf50-f23a3daa6233
+  attribution: Thomas W. LaBarge
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Psilopterus lemoinei
+  matched: Phorusrhacidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eleutherornis (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eleutherornis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  - PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
+  reviews: []

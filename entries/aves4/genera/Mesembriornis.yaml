@@ -1,0 +1,140 @@
+name: Mesembriornis
+rank: genus
+parent: cariamiformes
+incertae_sedis: false
+placement_note: ''
+authority: Moreno 1889
+type_species: Mesembriornis milneedwardsi
+type_species_note: Taxobox of Wikipedia revision 1313977176.
+summary: Extinct hermosiornithid genus recorded in PBDB from the Tortonian–Zanclean of Argentina.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 8
+  last_ma: 3.6
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Mesembriornis milneedwardsi
+  authority: (Moreno 1889)
+  first_ma: 5
+  last_ma: 3.8
+  interval: Zanclean
+  reference: original description
+- name: Mesembriornis quatrefagesi
+  authority: Moreno and Mercerat 1891
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Mesembriornis quatrefragesi
+  authority: Moreno and Mercerat 1891
+  first_ma: 23.04
+  last_ma: 13.82
+  interval: Aquitanian–Langhian
+  reference: ''
+- name: Mesembriornis studeri
+  authority: Moreno and Mercerat 1891
+  first_ma: 23.04
+  last_ma: 13.82
+  interval: Aquitanian–Langhian
+  reference: ''
+formations:
+- formation: Monte Hermoso
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Montehermosan
+  occurrences: 4
+  ma: [3.8, 5.0]
+  id: monte-hermoso-argentina
+- formation: Irene
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Early Pliocene
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: irene-argentina
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images:
+- kind: life
+  file: Life restorations of Phorusrhacidae and Brontornis.png
+  url: https://upload.wikimedia.org/wikipedia/commons/3/30/Life_restorations_of_Phorusrhacidae_and_Brontornis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Life_restorations_of_Phorusrhacidae_and_Brontornis.png
+  artist: Herculano Alvarenga, Elizabeth Hofling, E. Brettas
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2003'
+  caption: 'Life restoration: Life restorations of Phorusrhacidae and Brontornis.'
+  width: 1378
+  height: 1048
+  review: unreviewed
+  local: img/gallery/Mesembriornis_001.webp
+- kind: fossil
+  file: Mesembriornis bones.png
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7a/Mesembriornis_bones.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Mesembriornis_bones.png
+  artist: Moreno & Mercerat
+  license: Public domain
+  license_url: ''
+  date: '1891'
+  caption: 'Fossil: Mesembriornis bones.'
+  width: 587
+  height: 767
+  review: unreviewed
+  local: img/gallery/Mesembriornis_002.webp
+- kind: fossil
+  file: Mesembriornis milneedwardsi skull.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mesembriornis_milneedwardsi_skull.jpg/960px-Mesembriornis_milneedwardsi_skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Mesembriornis_milneedwardsi_skull.jpg
+  artist: Amphicoelias
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2013-01-13'
+  caption: 'Fossil: Mesembriornis milneedwardsi skull.'
+  width: 2129
+  height: 973
+  review: unreviewed
+  local: img/gallery/Mesembriornis_003.webp
+silhouette:
+  src: https://images.phylopic.org/images/cd7a2bed-677d-4f93-b4d5-40d0ace6fa82/vector.svg
+  png: https://images.phylopic.org/images/cd7a2bed-677d-4f93-b4d5-40d0ace6fa82/raster/953x1024.png
+  page: https://www.phylopic.org/images/cd7a2bed-677d-4f93-b4d5-40d0ace6fa82
+  attribution: Ferran Sayol
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Mesembriornis
+  matched: Mesembriornis
+  genus_level: true
+  w: 558
+  h: 600
+sources:
+- kind: original
+  text: F. P. Moreno. 1889. Breve reseña de los progresos del Museo de la Plata, durante el segundo semestre de
+    1888. Boletin del Museo de La Plata 2:1-44
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mesembriornis (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesembriornis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mesembriornis”. English Wikipedia, revision 1313977176.
+  url: https://en.wikipedia.org/w/index.php?title=Mesembriornis&oldid=1313977176
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text;
+    complete from the original description.'
+  - PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
+  reviews: []

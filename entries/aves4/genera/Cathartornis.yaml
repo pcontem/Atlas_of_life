@@ -1,0 +1,68 @@
+name: Cathartornis
+rank: genus
+parent: teratornithidae
+incertae_sedis: false
+placement_note: ''
+authority: Miller 1910
+type_species: Cathartornis gracilis
+type_species_note: The only valid species listed by PBDB.
+summary: Extinct teratorn genus recorded in PBDB from the Late Pleistocene of United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 0.129
+  last_ma: 0.0117
+  early_interval: Late Pleistocene
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Cathartornis gracilis
+  authority: Miller 1910
+  first_ma: 0.129
+  last_ma: 0.0117
+  interval: Late Pleistocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Late Pleistocene
+  occurrences: 1
+  ma: [0.0117, 0.129]
+  id: unnamed-la-brea-tar-pits-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c27cd313-a0fb-45ef-ae18-0d5fe3102fbd/vector.svg
+  png: https://images.phylopic.org/images/c27cd313-a0fb-45ef-ae18-0d5fe3102fbd/raster/512x459.png
+  page: https://www.phylopic.org/images/c27cd313-a0fb-45ef-ae18-0d5fe3102fbd
+  attribution: Jaime Chirinos (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Argentavis magnificens
+  matched: Teratornithidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. H. Miller. 1910. The condor-like vultures of Rancho La Brea. University of California Publications Bulletin
+    of the Department of Geology 6(1):1-19
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cathartornis (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cathartornis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

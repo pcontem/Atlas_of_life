@@ -1,0 +1,74 @@
+name: Lavocatavis
+rank: genus
+parent: phorusrhacidae
+incertae_sedis: false
+placement_note: ''
+authority: Mourer-Chauvire et al. 2011
+type_species: Lavocatavis africana
+type_species_note: The only valid species listed by PBDB.
+summary: Extinct phorusrhacid genus recorded in PBDB from the Ypresian–Lutetian of Algeria.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Lavocatavis africana
+  authority: Mourer-Chauvire et al. 2011
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Glib Zegdou
+  group: ''
+  members: [middle]
+  country: Algeria
+  regions: [Bechar region]
+  interval: Ypresian–Lutetian
+  occurrences: 1
+  ma: [41.03, 56.0]
+  id: glib-zegdou-algeria
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6a60a014-a518-4940-af33-d3a136882456/vector.svg
+  png: https://images.phylopic.org/images/6a60a014-a518-4940-af33-d3a136882456/raster/512x467.png
+  page: https://www.phylopic.org/images/6a60a014-a518-4940-af33-d3a136882456
+  attribution: Guillermo Menéndez (photograph), T. Michael Keesey (vectorization)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Chunga burmeisteri
+  matched: Cariamae
+  genus_level: false
+  w: 512
+  h: 467
+sources:
+- kind: original
+  text: C. Mourer-Chauvire, R. Tabuce, and M. Mahboubi, M. Adaci, M. Bensalah. 2011. A Phororhacoid bird from the
+    Eocene of Africa. Naturwissenschaften 98:815-823
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lavocatavis (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lavocatavis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lavocatavis”. English Wikipedia, revision 1313900101.
+  url: https://en.wikipedia.org/w/index.php?title=Lavocatavis&oldid=1313900101
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text;
+    complete from the original description.'
+  - PBDB lists no family; placed in Phorusrhacidae as in its description (Mourer-Chauviré et al. 2011); check.
+  reviews: []

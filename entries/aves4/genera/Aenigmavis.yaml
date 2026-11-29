@@ -1,0 +1,83 @@
+name: Aenigmavis
+rank: genus
+parent: cariamiformes
+incertae_sedis: false
+placement_note: ''
+authority: Peters 1987
+type_species: Aenigmavis sapea
+type_species_note: The only valid species listed by PBDB.
+summary: Extinct ameghinornithid genus recorded in PBDB from the Lutetian–Bartonian of Germany.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 48.07
+  last_ma: 37.71
+  early_interval: Lutetian
+  late_interval: Bartonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aenigmavis sapea
+  authority: Peters 1987
+  first_ma: 48.07
+  last_ma: 37.71
+  interval: Lutetian–Bartonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Hesse]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: messel-germany
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images:
+- kind: fossil
+  file: Aenigmavis sapea 1.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/37/Aenigmavis_sapea_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Aenigmavis_sapea_1.jpg
+  artist: Ghedoghedo
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-08-19'
+  caption: 'Fossil: Aenigmavis sapea 1.'
+  width: 1536
+  height: 2048
+  review: unreviewed
+  local: img/gallery/Aenigmavis_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/feb8e7c3-483d-4f78-8d9e-5618e96102e7/vector.svg
+  png: https://images.phylopic.org/images/feb8e7c3-483d-4f78-8d9e-5618e96102e7/raster/565x1024.png
+  page: https://www.phylopic.org/images/feb8e7c3-483d-4f78-8d9e-5618e96102e7
+  attribution: Kai Caspar
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Psophia crepitans
+  matched: Gruiformes
+  genus_level: false
+  w: 331
+  h: 600
+sources:
+- kind: original
+  text: J. Mlikovsky. 2002. Cenozoic Birds of the World.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aenigmavis (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aenigmavis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  - PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
+  reviews: []
