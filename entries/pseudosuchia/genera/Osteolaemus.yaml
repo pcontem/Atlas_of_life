@@ -36,6 +36,16 @@ formations:
   occurrences: 1
   ma: [3.6, 5.333]
   id: sinda-beds-dr-congo
+distribution:
+  summary: ''
+  countries: [BJ, CD, CF, CG, CI, CM, GA, GH, GN, GQ, LR, NG, SL, US, ZA, ZZ]
+  introduced: []
+  records: 1182
+  gbif_key: 2441384
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Living genus — the name-bearing type of the type species is not covered by the sources used.
   material: Living species; PBDB records only a few fossil or subfossil occurrences.
@@ -107,6 +117,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Osteolaemus”. English Wikipedia, revision 1373775266.
   url: https://en.wikipedia.org/w/index.php?title=Osteolaemus&oldid=1373775266
+- kind: database
+  text: GBIF.org — occurrence records of Osteolaemus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2441384
 curation:
   status: draft
   origin: ai-draft

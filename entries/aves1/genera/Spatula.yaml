@@ -247,6 +247,52 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.129]
   id: unnamed-curata-cave-mousterian-ii-romania
+distribution:
+  summary: ''
+  countries:
+  - AE
+  - AR
+  - AT
+  - AU
+  - BE
+  - CA
+  - CH
+  - CL
+  - CN
+  - CO
+  - CR
+  - CZ
+  - DE
+  - DK
+  - EE
+  - ES
+  - FI
+  - FR
+  - GB
+  - IL
+  - IN
+  - IT
+  - JP
+  - MX
+  - NL
+  - 'NO'
+  - NZ
+  - PE
+  - PL
+  - PT
+  - RU
+  - SE
+  - TR
+  - TW
+  - US
+  - ZA
+  introduced: []
+  records: 11620520
+  gbif_key: 4850990
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -308,6 +354,9 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Spatula (downloaded 2026-11-27).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spatula
+- kind: database
+  text: GBIF.org — occurrence records of Spatula per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/4850990
 curation:
   status: draft
   origin: ai-draft

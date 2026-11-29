@@ -212,6 +212,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.129]
   id: unnamed-cueva-de-nerja-spain
+distribution:
+  summary: ''
+  countries: [AX, BE, CA, DE, DK, EE, ES, FI, FO, FR, GB, GL, IE, IM, IS, NL, 'NO', PL, PT, SE, US]
+  introduced: []
+  records: 720019
+  gbif_key: 2481308
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -250,6 +260,9 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Alca (downloaded 2026-11-27).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Alca
+- kind: database
+  text: GBIF.org — occurrence records of Alca per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2481308
 curation:
   status: draft
   origin: ai-draft

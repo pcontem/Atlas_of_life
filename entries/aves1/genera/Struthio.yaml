@@ -570,6 +570,16 @@ formations:
   occurrences: 1
   ma: [0.774, 3.6]
   id: pinjor-india
+distribution:
+  summary: ''
+  countries: [AU, BW, ET, KE, MA, NA, SZ, TZ, UG, US, ZA, ZW]
+  introduced: []
+  records: 147366
+  gbif_key: 2495148
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -637,6 +647,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Ostrich”. English Wikipedia, revision 1386482027.
   url: https://en.wikipedia.org/w/index.php?title=Ostrich&oldid=1386482027
+- kind: database
+  text: GBIF.org — occurrence records of Struthio per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2495148
 curation:
   status: draft
   origin: ai-draft

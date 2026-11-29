@@ -35,6 +35,16 @@ formations:
   occurrences: 1
   ma: [2.58, 23.04]
   id: unnamed-curtis-flats-united-states
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 11118089
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -58,6 +68,9 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Chloroenas (downloaded 2026-11-28).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chloroenas
+- kind: database
+  text: GBIF.org — occurrence records of Chloroenas per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/11118089
 curation:
   status: draft
   origin: ai-draft

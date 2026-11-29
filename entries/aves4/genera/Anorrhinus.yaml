@@ -39,6 +39,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BN, ID, IN, LA, MM, MY, TH, VN]
+  introduced: []
+  records: 12223
+  gbif_key: 2475926
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -141,6 +151,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Anorrhinus”. English Wikipedia, revision 1379631173.
   url: https://en.wikipedia.org/w/index.php?title=Anorrhinus&oldid=1379631173
+- kind: database
+  text: GBIF.org — occurrence records of Anorrhinus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2475926
 curation:
   status: draft
   origin: ai-draft

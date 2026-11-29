@@ -340,6 +340,16 @@ formations:
   occurrences: 1
   ma: [0.129, 2.58]
   id: unnamed-archi-italy
+distribution:
+  summary: ''
+  countries: [AU, BE, CA, DE, DK, ES, FO, FR, GB, IE, IM, IS, IT, MA, NA, NL, 'NO', NZ, PT, SE, US, ZA]
+  introduced: []
+  records: 2405764
+  gbif_key: 2480962
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -378,6 +388,9 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Morus (downloaded 2026-11-27).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Morus
+- kind: database
+  text: GBIF.org — occurrence records of Morus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2480962
 curation:
   status: draft
   origin: ai-draft

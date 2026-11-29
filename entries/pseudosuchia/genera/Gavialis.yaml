@@ -61,6 +61,16 @@ formations:
   occurrences: 1
   ma: [2.58, 3.6]
   id: tatrot-india
+distribution:
+  summary: ''
+  countries: [ID, IN, NP, ZZ]
+  introduced: []
+  records: 1426
+  gbif_key: 2441359
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Living genus — the name-bearing type of the type species is not covered by the sources used.
   material: The living gharial, Siwalik fossils now referred to G. gangeticus, and G. bengawanicus from the Pleistocene
@@ -133,6 +143,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Gavialis”. English Wikipedia, revision 1336219093.
   url: https://en.wikipedia.org/w/index.php?title=Gavialis&oldid=1336219093
+- kind: database
+  text: GBIF.org — occurrence records of Gavialis per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2441359
 curation:
   status: draft
   origin: ai-draft

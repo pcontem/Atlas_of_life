@@ -80,6 +80,16 @@ formations:
   occurrences: 1
   ma: [5.333, 11.63]
   id: adu-asa-ethiopia
+distribution:
+  summary: ''
+  countries: [BJ, BW, ET, GH, GM, KE, MW, MZ, NA, RW, SN, SZ, TD, TZ, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 202317
+  gbif_key: 2498289
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -145,6 +155,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Spur-winged goose”. English Wikipedia, revision 1387265614.
   url: https://en.wikipedia.org/w/index.php?title=Spur-winged_goose&oldid=1387265614
+- kind: database
+  text: GBIF.org — occurrence records of Plectropterus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2498289
 curation:
   status: draft
   origin: ai-draft

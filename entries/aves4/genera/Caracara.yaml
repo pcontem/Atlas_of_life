@@ -139,6 +139,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.129]
   id: unnamed-cueva-torano-utuado-district-puerto-rico
+distribution:
+  summary: ''
+  countries: [AR, AW, BO, BQ, BR, BZ, CL, CO, CR, CU, CW, EC, FK, GT, GY, HN, MX, NI, PA, PE, PY, SV, US, UY, VE]
+  introduced: []
+  records: 1193760
+  gbif_key: 2480984
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -167,6 +177,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Caracara Merrem, 1826 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/3H8X
+- kind: database
+  text: GBIF.org — occurrence records of Caracara per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2480984
 curation:
   status: draft
   origin: ai-draft

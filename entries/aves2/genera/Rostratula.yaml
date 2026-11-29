@@ -41,6 +41,17 @@ formations:
   occurrences: 1
   ma: [3.6, 5.333]
   id: varswater-south-africa
+distribution:
+  summary: ''
+  countries: [AU, BD, BW, CN, EG, GH, GM, HK, ID, IL, IN, JP, KE, KH, KR, LK, MG, MY, MZ, NA, NG, NP, PH, SG, SN,
+    TH, TW, TZ, UG, VN, ZA, ZM, ZW]
+  introduced: []
+  records: 81845
+  gbif_key: 2482028
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -106,6 +117,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Rostratula”. English Wikipedia, revision 1355554992.
   url: https://en.wikipedia.org/w/index.php?title=Rostratula&oldid=1355554992
+- kind: database
+  text: GBIF.org — occurrence records of Rostratula per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2482028
 curation:
   status: draft
   origin: ai-draft

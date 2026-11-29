@@ -27,6 +27,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [CO, EC, PE, VE]
+  introduced: []
+  records: 19995
+  gbif_key: 2476237
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -126,6 +136,9 @@ sources:
   text: Catalogue of Life, latest release — Lafresnaya Bonaparte, 1850 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/62W24
+- kind: database
+  text: GBIF.org — occurrence records of Lafresnaya per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2476237
 curation:
   status: draft
   origin: ai-draft

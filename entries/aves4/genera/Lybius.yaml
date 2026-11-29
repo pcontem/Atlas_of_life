@@ -92,6 +92,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BF, BJ, BW, CD, CI, CM, ET, GH, GM, KE, MW, MZ, NA, NG, RW, SN, SZ, TZ, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 336740
+  gbif_key: 2478991
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -167,6 +177,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Lybius”. English Wikipedia, revision 1354835614.
   url: https://en.wikipedia.org/w/index.php?title=Lybius&oldid=1354835614
+- kind: database
+  text: GBIF.org — occurrence records of Lybius per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2478991
 curation:
   status: draft
   origin: ai-draft

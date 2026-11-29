@@ -60,6 +60,62 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-monte-di-tuda-france
+distribution:
+  summary: ''
+  countries:
+  - AE
+  - AT
+  - AX
+  - BE
+  - BG
+  - BY
+  - CH
+  - CN
+  - CY
+  - CZ
+  - DE
+  - DK
+  - EE
+  - ES
+  - ET
+  - FI
+  - FR
+  - GB
+  - GE
+  - GR
+  - HK
+  - HR
+  - HU
+  - IL
+  - IN
+  - IT
+  - JP
+  - KE
+  - LT
+  - LU
+  - MA
+  - MN
+  - NL
+  - 'NO'
+  - NP
+  - PL
+  - PT
+  - RU
+  - SE
+  - SI
+  - SK
+  - TH
+  - TR
+  - TW
+  - UA
+  - ZA
+  introduced: []
+  records: 644338
+  gbif_key: 2478152
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -194,6 +250,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Jynx Linnaeus, 1758 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/5737
+- kind: database
+  text: GBIF.org — occurrence records of Jynx per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2478152
 curation:
   status: draft
   origin: ai-draft

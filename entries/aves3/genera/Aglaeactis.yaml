@@ -45,6 +45,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BO, CO, EC, PE]
+  introduced: []
+  records: 37547
+  gbif_key: 2476303
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -172,6 +182,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Aglaeactis”. English Wikipedia, revision 1379780806.
   url: https://en.wikipedia.org/w/index.php?title=Aglaeactis&oldid=1379780806
+- kind: database
+  text: GBIF.org — occurrence records of Aglaeactis per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2476303
 curation:
   status: draft
   origin: ai-draft

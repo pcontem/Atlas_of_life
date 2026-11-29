@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [GT, MX]
+  introduced: []
+  records: 2133
+  gbif_key: 2482288
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -52,6 +62,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Horned guan”. English Wikipedia, revision 1379748703.
   url: https://en.wikipedia.org/w/index.php?title=Horned_guan&oldid=1379748703
+- kind: database
+  text: GBIF.org — occurrence records of Oreophasis per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2482288
 curation:
   status: draft
   origin: ai-draft
