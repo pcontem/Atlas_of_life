@@ -14,7 +14,7 @@ Writes  site/data.json  (the index every view needs: clades, light genus records
 
 Never edit site/data.json or site/life.json by hand: they are overwritten here.
 """
-import json, pathlib, sys
+import json, os, pathlib, sys
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -226,6 +226,11 @@ def main():
     sys.path.insert(0, str(ROOT / "scripts"))
     import triage_data
     triage_data.main(quiet=True)
+    # the work lists follow the entries too: the clade queues and the central entry registry (docs/REGISTRY.md)
+    import runpy, registry
+    os.environ["QUEUE_QUIET"] = "1"
+    runpy.run_path(str(ROOT / "scripts/queue.py"), run_name="queue")
+    registry.main(quiet=True)
     print(f"built: {len(genera)} genera, {len(clades)} clades, {len(excluded)} excluded names, {len(formations)} formations, {len(tree)} tree nodes")
 
 

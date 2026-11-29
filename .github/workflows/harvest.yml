@@ -67,6 +67,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add "data/raw/$VOL"
+          python3 scripts/registry.py   # the harvest changes the genera still to write (docs/REGISTRY.md)
+          git add "data/raw/$VOL" docs/REGISTRY.md data/registry.json
           git diff --cached --quiet || git commit -m "Harvest raw data for the $VOL volume" -m "Automated by .github/workflows/harvest.yml."
           git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push

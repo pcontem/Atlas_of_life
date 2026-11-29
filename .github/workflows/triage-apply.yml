@@ -47,7 +47,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add entries media/manifest.json data/triage site/data.json site/life.json site/g
+          git add entries media/manifest.json data/triage site/data.json site/life.json site/g docs/REGISTRY.md docs/QUEUE.md docs/QUEUE_GENERA.md data/registry.json
           git diff --cached --quiet || git commit -m "Apply image triage decisions" -m "Automated by .github/workflows/triage-apply.yml."
           git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push
           if [ "$GITHUB_REF_NAME" != "main" ] && [ -z "$(gh pr list --head "$GITHUB_REF_NAME" --json number -q '.[].number')" ]; then
