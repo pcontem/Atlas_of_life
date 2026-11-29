@@ -35,16 +35,17 @@ function mkFilter(f){const v=(f.v||"").trim();if(!v)return null;
     return{test:n=>inC.has(n.id),label:`Inside <b>${esc(c.name)}</b>`}}
   const t=parseTime(v);if(!t||t.bad)return null;
   return{test:n=>{const a=ageOf(n);return a&&a[0]>t.top&&a[1]<t.base},label:`Lived in <b>${esc(t.label)}</b>`,time:true}}
-/* Genus spotlight: a side column of genera with a life reconstruction (thumbnail + name); click opens the entry.
+/* Genus spotlight: a side column of genera with a photograph or a life reconstruction (thumbnail + name); click opens the entry.
+   A photograph is shown before a restoration (owner, 2026-11-28).
    It follows the active filters of the Index and can be shuffled. */
 let SPOT=[],SPOTKEY=null;const SPOTN=25;
-const spotImg=n=>(n.images||[]).find(i=>i.kind==="life"&&i.review!=="outdated");
+const spotImg=n=>{const I=n.images||[];return I.find(i=>i.kind==="photo")||I.find(i=>i.kind==="life"&&i.review!=="outdated")};
 function spotPick(tests){const pool=ALL.filter(n=>n.type==="genus"&&n.ficha&&spotImg(n)&&tests.every(F=>F.test(n)));
   for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
   SPOT=pool.slice(0,SPOTN);SPOTPOOL=pool.length}
 let SPOTPOOL=0;
 function drawSpot(){const el=$("#spotlist");if(!el)return;
-  el.innerHTML=SPOT.length?SPOT.map(n=>`<a class="sc" onclick="go('${n.id}')" title="Open the entry of ${esc(n.name)}"><div class="sci" style="background-image:url('${esc(thumbSrc(n.name,spotImg(n)))}')"></div><div class="sct"><i>${esc(n.name)}</i><small>${esc(parentName(n))}</small></div></a>`).join(""):`<p class="note">No genus with a life reconstruction matches the current filters.</p>`}
+  el.innerHTML=SPOT.length?SPOT.map(n=>`<a class="sc" onclick="go('${n.id}')" title="Open the entry of ${esc(n.name)}"><div class="sci" style="background-image:url('${esc(thumbSrc(n.name,spotImg(n)))}')"></div><div class="sct"><i>${esc(n.name)}</i><small>${esc(parentName(n))}</small></div></a>`).join(""):`<p class="note">No genus with a photograph or a life reconstruction matches the current filters.</p>`}
 function renderIndex(){
   const modes=[["name","Name"],["clade","Clade"],["time","Time"]];
   const ph={name:"Name contains…",clade:"Clade (e.g. Tapejaridae)…",time:"Interval (Aptian, Late Jurassic…) or Ma (125, 150-140)…"};
@@ -56,7 +57,7 @@ function renderIndex(){
     <div id="ixchips" class="ixchips"></div>
     <div class="ixbar" style="margin-top:0"><span class="seg">${[["ficha","Full entries"],["clade","Clades"],["genus","Genera"],["all","All"]].map(([k,l])=>`<button data-f="${k}" class="${IDXF===k?"on":""}">${l}</button>`).join("")}</span><span id="ixn" class="note"></span></div>
     <p id="ixinfo" class="note"></p><div id="ixletters" class="ixletters"></div><div id="ixlist"></div></div>
-    <aside class="spot"><div class="spoth"><h3>Genus spotlight</h3><button id="spotbtn" class="ixbtn" title="Show other genera">↻ Shuffle</button></div><div id="spotlist"></div><p class="note spotn">Life reconstructions of genera with a full entry. Follows the filters; click to open.</p></aside></div>`;
+    <aside class="spot"><div class="spoth"><h3>Genus spotlight</h3><button id="spotbtn" class="ixbtn" title="Show other genera">↻ Shuffle</button></div><div id="spotlist"></div><p class="note spotn">Photographs and life reconstructions of genera with a full entry. Follows the filters; click to open.</p></aside></div>`;
   const draw=()=>{const act=IDXFIL.map(f=>({f,F:mkFilter(f)})).filter(x=>x.F);const live=mkFilter({m:IDXM,v:IDXQ});
     $("#ixchips").innerHTML=act.map((x,i)=>`<span class="chip"><span class="cm">${x.f.m}</span>${x.F.label}<a title="Remove" data-rm="${IDXFIL.indexOf(x.f)}">✕</a></span>`).join("")+(act.length>1?`<a class="chipclr" id="ixclr">clear all</a>`:"");
     $("#ixchips").querySelectorAll("[data-rm]").forEach(a=>a.onclick=()=>{IDXFIL.splice(+a.dataset.rm,1);draw()});

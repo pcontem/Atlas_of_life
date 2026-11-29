@@ -152,8 +152,11 @@ def living(R, g):
     return g in R.get("col", {}) or (R["gen"].get(g) or {}).get("is_extant") == "extant"
 
 
-def auto_images(R, g, maxn=8):
-    """Suggested gallery: candidates named after the genus, not charts/maps/models, kind guessed from the text."""
+def auto_images(R, g, maxn=None):
+    """Suggested gallery: candidates named after the genus, not charts/maps/models, kind guessed from the text.
+    At most max(15, number of species) images (owner, 2026-11-28: room for one picture per species)."""
+    if maxn is None:
+        maxn = max(15, len(species(R, g)))
     out = []
     for k, (t, f) in enumerate(files_of(R, g), 1):
         lic = f.get("LicenseShortName", "")
@@ -167,9 +170,10 @@ def auto_images(R, g, maxn=8):
             kd = "photo" if f.get("source") == "iNaturalist" or not kd else kd
         if kd:
             out.append((k, kd))
-    # Commons first; iNaturalist photographs only fill what Commons lacks (owner, 2026-11-28)
+    # photographs before life restorations (owner, 2026-11-28); within each group Commons first,
+    # iNaturalist photographs only fill what Commons lacks (owner, 2026-11-28)
     inat = {k for k, (t, f) in enumerate(files_of(R, g), 1) if f.get("source") == "iNaturalist"}
-    return sorted(out, key=lambda x: x[0] in inat)[:maxn]
+    return sorted(out, key=lambda x: (x[1] != "photo", x[0] in inat))[:maxn]
 
 
 def auto_original(R, g):
