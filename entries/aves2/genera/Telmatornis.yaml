@@ -1,0 +1,78 @@
+name: Telmatornis
+rank: genus
+parent: charadriiformes
+incertae_sedis: false
+placement_note: ''
+authority: Marsh 1870
+type_species: Telmatornis priscus
+type_species_note: 'Monotypic genus: the only species listed by PBDB; type designation not checked.'
+summary: Fossil genus of Charadriiformes known from the Maastrichtian, with 7 PBDB occurrences.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 72.2
+  last_ma: 61.66
+  early_interval: Maastrichtian
+  late_interval: Danian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Telmatornis affinis
+  authority: Marsh 1870
+  first_ma: 72.2
+  last_ma: 61.66
+  interval: Maastrichtian–Danian
+  reference: ''
+- name: Telmatornis priscus
+  authority: Marsh 1870
+  first_ma: 72.2
+  last_ma: 61.66
+  interval: Maastrichtian–Danian
+  reference: original description
+formations:
+- formation: Hornerstown
+  group: Rancocas
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Late Maastrichtian–Early Paleocene
+  occurrences: 7
+  ma: [61.66, 72.2]
+  id: hornerstown-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8cec794d-6310-4ead-927c-5994dd487270/vector.svg
+  png: https://images.phylopic.org/images/8cec794d-6310-4ead-927c-5994dd487270/raster/512x437.png
+  page: https://www.phylopic.org/images/8cec794d-6310-4ead-927c-5994dd487270
+  attribution: Cristian Gutierrez-Ibanez
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Glareola isabella
+  matched: Charadriiformes
+  genus_level: false
+sources:
+- kind: original
+  text: O. C. Marsh. 1870. Notice of some fossil birds, from the Cretaceous and Tertiary formations of the United
+    States. American Journal of Science and Arts, series 2 49(145):205-217
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Telmatornis (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Telmatornis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Telmatornis”. English Wikipedia, revision 1387077207.
+  url: https://en.wikipedia.org/w/index.php?title=Telmatornis&oldid=1387077207
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text;
+    complete from the original description.'
+  - Completeness 'fragmentary' is a placeholder; check the original description.
+  reviews: []

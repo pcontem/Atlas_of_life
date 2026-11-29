@@ -1,0 +1,69 @@
+name: Actiornis
+rank: genus
+parent: pelecaniformes
+incertae_sedis: false
+placement_note: ''
+authority: Lydekker 1891
+type_species: Actiornis anglicus
+type_species_note: 'Monotypic genus: the only species listed by PBDB; type designation not checked.'
+summary: Fossil genus of Pelecaniformes known from the Priabonian, with 1 PBDB occurrence.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 37.71
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Actiornis anglicus
+  authority: Lydekker 1891
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Headon Beds
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Eocene
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: headon-beds-united-kingdom
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d0508bc3-dec1-40ee-85b1-a09b11a097b5/vector.svg
+  png: https://images.phylopic.org/images/d0508bc3-dec1-40ee-85b1-a09b11a097b5/raster/512x393.png
+  page: https://www.phylopic.org/images/d0508bc3-dec1-40ee-85b1-a09b11a097b5
+  attribution: Arthur Grosset (photo), John E. McCormack, Michael G. Harvey, Brant C. Faircloth, Nicholas G. Crawford,
+    Travis C. Glenn, Robb T. Brumfield & T. Michael Keesey
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Scopus umbretta
+  matched: Pelecaniformes
+  genus_level: false
+sources:
+- kind: original
+  text: S. L. Olson. 1985. The fossil record of birds. Avian Biology VIII:79-256
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Actiornis (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Actiornis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  - Completeness 'fragmentary' is a placeholder; check the original description.
+  reviews: []

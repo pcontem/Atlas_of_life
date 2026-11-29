@@ -1,0 +1,71 @@
+name: Eonessa
+rank: genus
+parent: anatidae
+incertae_sedis: false
+placement_note: ''
+authority: Wetmore 1938
+type_species: Eonessa anaticula
+type_species_note: 'Monotypic genus: the only species listed by PBDB; type designation not checked.'
+summary: Fossil genus of Anatidae known from the Lutetian, with 1 PBDB occurrence.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 45.9
+  last_ma: 39.7
+  early_interval: Lutetian
+  late_interval: Bartonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eonessa anaticula
+  authority: Wetmore 1938
+  first_ma: 45.9
+  last_ma: 39.7
+  interval: Lutetian–Bartonian
+  reference: original description
+formations:
+- formation: Uinta
+  group: ''
+  members: [lower Myton]
+  country: United States
+  regions: [Utah]
+  interval: Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: uinta-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/504ca091-5816-47bf-9331-fe223de2490d/vector.svg
+  png: https://images.phylopic.org/images/504ca091-5816-47bf-9331-fe223de2490d/raster/512x354.png
+  page: https://www.phylopic.org/images/504ca091-5816-47bf-9331-fe223de2490d
+  attribution: Gabriela Palomo-Munoz
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Dendrocygna autumnalis
+  matched: Anatidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Wetmore. 1938. A fossil duck from the Eocene of Utah. Journal of Paleontology 12(3):280-283
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eonessa (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eonessa
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eonessa”. English Wikipedia, revision 1322427036.
+  url: https://en.wikipedia.org/w/index.php?title=Eonessa&oldid=1322427036
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text;
+    complete from the original description.'
+  - Completeness 'fragmentary' is a placeholder; check the original description.
+  reviews: []

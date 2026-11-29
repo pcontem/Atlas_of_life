@@ -1,0 +1,98 @@
+name: Sarcoramphus
+rank: genus
+parent: cathartidae
+incertae_sedis: false
+placement_note: ''
+authority: Dumeril 1806
+type_species: Sarcoramphus papa
+type_species_note: 'Monotypic genus: the only species listed by the Catalogue of Life; type designation not checked.'
+summary: Living genus of Cathartidae with a single species listed by the Catalogue of Life.
+extant: true
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 0.4
+  last_ma: 0
+  early_interval: Chibanian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Sarcoramphus fischeri
+  authority: Campbell 1979
+  first_ma: 0.129
+  last_ma: 0.0117
+  interval: Late Pleistocene
+  reference: ''
+- name: Sarcoramphus kernensis
+  authority: (Miller 1931)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Sarcoramphus papa
+  authority: (Linnaeus 1758)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Peru
+  regions: []
+  interval: Late Pleistocene
+  occurrences: 1
+  ma: [0.0117, 0.129]
+  id: unnamed-talara-tar-seeps-peru
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Venezuela
+  regions: [Zulia]
+  interval: Late Pleistocene
+  occurrences: 1
+  ma: [0.0117, 0.129]
+  id: unnamed-mene-de-inciarte-tar-seep-venezuela
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: multiple
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a449055-2cc5-4a19-ae64-650abc1bcadf/vector.svg
+  png: https://images.phylopic.org/images/1a449055-2cc5-4a19-ae64-650abc1bcadf/raster/512x163.png
+  page: https://www.phylopic.org/images/1a449055-2cc5-4a19-ae64-650abc1bcadf
+  attribution: Andy Wilson
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sarcoramphus papa
+  matched: Sarcoramphus
+  genus_level: true
+  w: 512
+  h: 163
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sarcoramphus (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sarcoramphus
+- kind: database
+  text: Catalogue of Life, latest release — Sarcoramphus Duméril, 1805 and its accepted living species (downloaded
+    2026-11-28).
+  url: https://www.catalogueoflife.org/data/taxon/7CGS
+- kind: encyclopedia
+  text: Wikipedia contributors. “Sarcoramphus”. English Wikipedia, revision 1386290179.
+  url: https://en.wikipedia.org/w/index.php?title=Sarcoramphus&oldid=1386290179
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read
+    for the text; complete from the original description.'
+  reviews: []

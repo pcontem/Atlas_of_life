@@ -582,3 +582,18 @@ Done together after extra harvests of the backbone and unharvested genera (curre
 - `not_written.yaml` (6): Himeoolithus (egg form-genus), Ornithomimidorum (no source), Ingenia, Nemegtia and Bellulia
   (replaced names: Heyuannia, Nemegtomaia, Bellulornis), Yaverlandia (identity unresolved, no volume can place it).
 - Backbone node Ubirajara removed; the written genera replace theirs.
+
+## 2026-11-29 — Bird write units: drafts by rule, synonyms by redirect
+Owner: resolve all the bird units (about 410 names). A generator (work/aves_gen.py, not committed, like the earlier batch
+helpers) applies the Aves III/IV drafting rules to every pending name and writes thin drafts only where they hold:
+- Type species read from the taxobox of a Wikipedia page about the genus in its usual bird form, "<vernacular>|<binomial>"
+  or "<binomial> (<vernacular>)", including the link target of "[[<target>|<shown>]]"; a binomial in another genus (the
+  original combination) is matched to the current species with the same epithet stem; candidates must be known genus names,
+  so vernaculars such as "Black francolin" are never read as binomials. Then "type species is ..." in the page text, then
+  the only species. Otherwise the genus stays pending (never filled from general knowledge).
+- Ages: PBDB occurrences; for fossil genera without any, the ICS units named in the taxobox fossil range of a page about
+  the genus (rule M5), with an age note.
+Result: 92 thin drafts (56 living genera). 16 names whose Wikipedia title redirects to a genus with an entry, or to a page
+that places them in one (the tattlers "formerly had their own genus, Heteroscelus"), go to the senior genus's
+excluded.yaml as junior synonyms. Three unnamed formation entries left without genera by the regrouping of shared PBDB
+collections were removed. The remaining names and their reasons are listed in docs/NEXT.md.
