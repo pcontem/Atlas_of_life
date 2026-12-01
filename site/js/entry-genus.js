@@ -42,12 +42,29 @@ function sizeDiagram(g){
 
 /* ---------- present-day distribution (living genera; GBIF) ---------- */
 const REGIONS={AFRICA:"Africa",ASIA:"Asia",EUROPE:"Europe",LATIN_AMERICA:"Latin America and the Caribbean",NORTH_AMERICA:"North America",OCEANIA:"Oceania",ANTARCTICA:"Antarctica"};
+let WORLD=null;
+function distMap(el,d){ // countries with wild GBIF records, drawn from site/world.json (Natural Earth outlines) in the Equal Earth projection
+  WORLD=WORLD||fetch("world.json").then(r=>{if(!r.ok)throw r.status;return r.json()});
+  WORLD.then(w=>{if(!el.isConnected)return;
+    const W=760,H=400,proj=d3.geoEqualEarth().fitExtent([[4,4],[W-4,H-4]],{type:"Sphere"}),path=d3.geoPath(proj).pointRadius(0);
+    const on={};d.countries.forEach(c=>on[c.c]=c);
+    let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Countries with wild GBIF records" style="width:100%;height:auto;display:block"><path d="${path({type:"Sphere"})}" fill="#e4edf0" stroke="var(--line)"/>`;
+    const small=[];
+    w.features.forEach(f=>{const c=on[f.properties.c];
+      svg+=`<path d="${path(f)||""}" fill="${c?(c.intro?"#d9892b":"var(--accent2)"):"var(--paper2)"}" stroke="${c?"#fff":"var(--line)"}" stroke-width="${c?.4:.3}">${c?`<title>${esc(c.name)}${c.intro?" (introduced)":""}</title>`:""}</path>`;
+      if(c&&path.area(f)<25){const p=proj(d3.geoCentroid(f));if(p)small.push([p,c])}});
+    small.forEach(([p,c])=>svg+=`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.5" fill="none" stroke="${c.intro?"#d9892b":"var(--accent2)"}" stroke-width="1.4"><title>${esc(c.name)}${c.intro?" (introduced)":""}</title></circle>`);
+    el.innerHTML=svg+`</svg><p class="note" style="margin:4px 0 8px"><span style="color:var(--accent2)">■</span> with wild records${d.countries.some(c=>c.intro)?` · <span style="color:#d9892b">■</span> mostly introduced`:""} · rings mark countries too small to see. Outlines: Natural Earth (public domain).</p>`;
+  }).catch(()=>{el.innerHTML=`<p class="note">The map could not be loaded.</p>`});
+  return ""}
 function distCard(d){
   const by={};d.countries.forEach(c=>(by[c.region||""]=by[c.region||""]||[]).push(c));
   const order=Object.keys(REGIONS).concat([""]).filter(r=>by[r]);
   let h=`<div class="card"><h3>Present-day distribution${d.countries.length?` <span class="note">(${d.countries.length} ${d.countries.length===1?"country":"countries"})</span>`:""}</h3>`;
   if(d.summary)h+=`<p>${esc(d.summary)}</p>`;
-  if(d.countries.length){h+=`<dl class="kv">${order.map(r=>`<dt>${esc(REGIONS[r]||"Other")}</dt><dd>${by[r].sort((a,b)=>a.name.localeCompare(b.name)).map(c=>esc(c.name)+(c.intro?` <span class="note">(introduced)</span>`:"")).join(", ")}</dd>`).join("")}</dl>`}
+  if(d.countries.length){h+=`<div id="distmap" style="margin:6px 0"></div>`;
+    setTimeout(()=>{const el=document.getElementById("distmap");if(el)distMap(el,d)},0);
+    h+=`<dl class="kv">${order.map(r=>`<dt>${esc(REGIONS[r]||"Other")}</dt><dd>${by[r].sort((a,b)=>a.name.localeCompare(b.name)).map(c=>esc(c.name)+(c.intro?` <span class="note">(introduced)</span>`:"")).join(", ")}</dd>`).join("")}</dl>`}
   if(d.note)h+=`<p class="note">${esc(d.note)}</p>`;
   h+=`<p class="note">Countries with wild records in GBIF${d.n?` (${d.n.toLocaleString("en")} records)`:""}; an approximation of the range, not a range map. ${d.key?`<a href="https://www.gbif.org/species/${d.key}" target="_blank" rel="noopener">GBIF</a>`:""}</p></div>`;
   return h}
