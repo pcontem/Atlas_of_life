@@ -3,12 +3,11 @@
  "date": "2026-12-01",
  "since": 2023,
  "config": {
-  "pbdb": "Acanthisittidae,Eurylaimidae,Calyptomenidae,Philepittidae,Sapayoidae,Pittidae,Tyranni",
+  "pbdb": "Acanthisittidae,Eurylaimidae,Calyptomenidae,Philepittidae,Sapayoidae,Pittidae,Tyranni,Tyrannidae,Cotingidae,Pipridae,Tityridae,Oxyruncidae,Furnariidae,Dendrocolaptidae,Thamnophilidae,Formicariidae,Grallariidae,Rhinocryptidae,Conopophagidae",
   "wikipedia": {
    "categories": [
     "Acanthisittidae",
-    "Eurylaimides",
-    "Pittidae",
+    "Pittas",
     "Eurylaimidae",
     "Calyptomenidae",
     "Philepittidae",
@@ -50,12 +49,12 @@
   ]
  },
  "counts": {
-  "pbdb_valid": 7,
+  "pbdb_valid": 37,
   "pbdb_invalid": 0,
-  "wikipedia_pages": 1634,
-  "wikipedia_genera": 199,
+  "wikipedia_pages": 1675,
+  "wikipedia_genera": 201,
   "atlas_entries_in_group": 0,
-  "missing": 169,
+  "missing": 182,
   "form_taxa": 0,
   "missing_recent": 2,
   "waiting_in_backbone": 33,
@@ -290,16 +289,16 @@
   },
   {
    "name": "Pseudoseisuropsis",
-   "authority": "",
+   "authority": "Noriega 1991",
    "year": 1991,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Pseudoseisuropsis",
    "first_ma": null,
    "last_ma": null,
-   "parent": null,
-   "family": null,
+   "parent": "Furnariidae",
+   "family": "Furnariidae",
    "pbdb_invalid": null
   },
   {
@@ -444,16 +443,16 @@
   },
   {
    "name": "Scelorchilus",
-   "authority": "",
+   "authority": "Oberholser 1923",
    "year": 1923,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Scelorchilus",
    "first_ma": null,
    "last_ma": null,
-   "parent": null,
-   "family": null,
+   "parent": "Rhinocryptidae",
+   "family": "Rhinocryptidae",
    "pbdb_invalid": null
   },
   {
@@ -580,6 +579,20 @@
    "last_ma": null,
    "parent": null,
    "family": null,
+   "pbdb_invalid": null
+  },
+  {
+   "name": "Tolmarchus",
+   "authority": "Ridgway 1905",
+   "year": 1905,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": 0.21,
+   "last_ma": 0,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
    "pbdb_invalid": null
   },
   {
@@ -1060,16 +1073,16 @@
   },
   {
    "name": "Myiozetetes",
-   "authority": "",
+   "authority": "Sclater 1859",
    "year": 1859,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Myiozetetes",
-   "first_ma": null,
-   "last_ma": null,
-   "parent": null,
-   "family": null,
+   "first_ma": 0.129,
+   "last_ma": 0.0117,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
    "pbdb_invalid": null
   },
   {
@@ -1144,16 +1157,16 @@
   },
   {
    "name": "Myiodynastes",
-   "authority": "",
+   "authority": "Bonaparte 1857",
    "year": 1857,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Myiodynastes",
-   "first_ma": null,
-   "last_ma": null,
-   "parent": null,
-   "family": null,
+   "first_ma": 0.0117,
+   "last_ma": 0,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
    "pbdb_invalid": null
   },
   {
@@ -1171,17 +1184,45 @@
    "pbdb_invalid": null
   },
   {
-   "name": "Empidonax",
-   "authority": "",
+   "name": "Blacicus",
+   "authority": "Cabanis 1855",
    "year": 1855,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": 0.129,
+   "last_ma": 0,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
+   "pbdb_invalid": null
+  },
+  {
+   "name": "Contopus",
+   "authority": "Cabanis 1855",
+   "year": 1855,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": true,
+   "wikipedia": "Contopus",
+   "first_ma": 0.129,
+   "last_ma": 0,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
+   "pbdb_invalid": null
+  },
+  {
+   "name": "Empidonax",
+   "authority": "Cabanis 1855",
+   "year": 1855,
+   "recent": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Empidonax",
-   "first_ma": null,
-   "last_ma": null,
-   "parent": null,
-   "family": null,
+   "first_ma": 0.129,
+   "last_ma": 0.0117,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
    "pbdb_invalid": null
   },
   {
@@ -1270,16 +1311,16 @@
   },
   {
    "name": "Sayornis",
-   "authority": "",
+   "authority": "Bonaparte 1854",
    "year": 1854,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Sayornis",
-   "first_ma": null,
-   "last_ma": null,
-   "parent": null,
-   "family": null,
+   "first_ma": 2.58,
+   "last_ma": 0.0117,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
    "pbdb_invalid": null
   },
   {
@@ -1420,6 +1461,20 @@
    "last_ma": null,
    "parent": null,
    "family": null,
+   "pbdb_invalid": null
+  },
+  {
+   "name": "Pseudoseisura",
+   "authority": "Reichenbach 1853",
+   "year": 1853,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": null,
+   "last_ma": null,
+   "parent": "Furnariidae",
+   "family": "Furnariidae",
    "pbdb_invalid": null
   },
   {
@@ -1704,30 +1759,16 @@
   },
   {
    "name": "Myiarchus",
-   "authority": "",
+   "authority": "Cabanis 1844",
    "year": 1844,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Myiarchus",
-   "first_ma": null,
-   "last_ma": null,
-   "parent": null,
-   "family": null,
-   "pbdb_invalid": null
-  },
-  {
-   "name": "Anabacerthia",
-   "authority": "",
-   "year": 1841,
-   "recent": false,
-   "in_pbdb": false,
-   "in_wikipedia": true,
-   "wikipedia": "Anabacerthia",
-   "first_ma": null,
-   "last_ma": null,
-   "parent": null,
-   "family": null,
+   "first_ma": 0.129,
+   "last_ma": 0,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
    "pbdb_invalid": null
   },
   {
@@ -1773,17 +1814,31 @@
    "pbdb_invalid": null
   },
   {
-   "name": "Cinclodes",
-   "authority": "",
+   "name": "Arundinicola",
+   "authority": "d'Orbigny 1840",
    "year": 1840,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": 0.129,
+   "last_ma": 0.0117,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
+   "pbdb_invalid": null
+  },
+  {
+   "name": "Cinclodes",
+   "authority": "Gray 1840",
+   "year": 1840,
+   "recent": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Cinclodes",
-   "first_ma": null,
-   "last_ma": null,
-   "parent": null,
-   "family": null,
+   "first_ma": 1.75,
+   "last_ma": 0.4,
+   "parent": "Furnariidae",
+   "family": "Furnariidae",
    "pbdb_invalid": null
   },
   {
@@ -1798,6 +1853,20 @@
    "last_ma": null,
    "parent": null,
    "family": null,
+   "pbdb_invalid": null
+  },
+  {
+   "name": "Pachyramphus",
+   "authority": "Gould and Gray 1840",
+   "year": 1840,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": true,
+   "wikipedia": "Pachyramphus",
+   "first_ma": 0.0117,
+   "last_ma": 0,
+   "parent": "Tityridae",
+   "family": "Tityridae",
    "pbdb_invalid": null
   },
   {
@@ -1830,16 +1899,16 @@
   },
   {
    "name": "Myiobius",
-   "authority": "",
+   "authority": "Gray 1839",
    "year": 1839,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Myiobius",
    "first_ma": null,
    "last_ma": null,
-   "parent": null,
-   "family": null,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
    "pbdb_invalid": null
   },
   {
@@ -1872,16 +1941,16 @@
   },
   {
    "name": "Pyrocephalus",
-   "authority": "",
+   "authority": "Gould 1838",
    "year": 1838,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Pyrocephalus",
-   "first_ma": null,
-   "last_ma": null,
-   "parent": null,
-   "family": null,
+   "first_ma": 0.0117,
+   "last_ma": 0,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
    "pbdb_invalid": null
   },
   {
@@ -1942,16 +2011,16 @@
   },
   {
    "name": "Elaenia",
-   "authority": "",
+   "authority": "Sundeval 1836",
    "year": 1836,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Elaenia",
-   "first_ma": null,
-   "last_ma": null,
-   "parent": null,
-   "family": null,
+   "first_ma": 0.129,
+   "last_ma": 0.0117,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
    "pbdb_invalid": null
   },
   {
@@ -1980,6 +2049,20 @@
    "last_ma": null,
    "parent": null,
    "family": null,
+   "pbdb_invalid": null
+  },
+  {
+   "name": "Leptonyx",
+   "authority": "Swainson 1832",
+   "year": 1832,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": null,
+   "last_ma": null,
+   "parent": "Rhinocryptidae",
+   "family": "Rhinocryptidae",
    "pbdb_invalid": null
   },
   {
@@ -2025,6 +2108,20 @@
    "pbdb_invalid": null
   },
   {
+   "name": "Hylactes",
+   "authority": "King 1831",
+   "year": 1831,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": null,
+   "last_ma": null,
+   "parent": "Rhinocryptidae",
+   "family": "Rhinocryptidae",
+   "pbdb_invalid": null
+  },
+  {
    "name": "Merulaxis",
    "authority": "",
    "year": 1831,
@@ -2054,16 +2151,16 @@
   },
   {
    "name": "Pteroptochos",
-   "authority": "",
+   "authority": "Kittlitz 1830",
    "year": 1830,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Pteroptochos",
    "first_ma": null,
    "last_ma": null,
-   "parent": null,
-   "family": null,
+   "parent": "Rhinocryptidae",
+   "family": "Rhinocryptidae",
    "pbdb_invalid": null
   },
   {
@@ -2109,6 +2206,20 @@
    "pbdb_invalid": null
   },
   {
+   "name": "Pitangus",
+   "authority": "Swainson 1827",
+   "year": 1827,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": 0.129,
+   "last_ma": 0.0117,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
+   "pbdb_invalid": null
+  },
+  {
    "name": "Sclerurus",
    "authority": "",
    "year": 1827,
@@ -2120,6 +2231,20 @@
    "last_ma": null,
    "parent": null,
    "family": null,
+   "pbdb_invalid": null
+  },
+  {
+   "name": "Tyrannula",
+   "authority": "Swainson 1827",
+   "year": 1827,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": null,
+   "last_ma": null,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
    "pbdb_invalid": null
   },
   {
@@ -2179,6 +2304,20 @@
    "pbdb_invalid": null
   },
   {
+   "name": "Pachyrhynchus",
+   "authority": "Spix 1825",
+   "year": 1825,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": null,
+   "last_ma": null,
+   "parent": "Tityridae",
+   "family": "Tityridae",
+   "pbdb_invalid": null
+  },
+  {
    "name": "Drymophila",
    "authority": "",
    "year": 1824,
@@ -2222,16 +2361,16 @@
   },
   {
    "name": "Synallaxis",
-   "authority": "",
+   "authority": "Vieillot 1818",
    "year": 1818,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Synallaxis",
    "first_ma": null,
    "last_ma": null,
-   "parent": null,
-   "family": null,
+   "parent": "Furnariidae",
+   "family": "Furnariidae",
    "pbdb_invalid": null
   },
   {
@@ -2246,6 +2385,20 @@
    "last_ma": null,
    "parent": null,
    "family": null,
+   "pbdb_invalid": null
+  },
+  {
+   "name": "Furnarius",
+   "authority": "Vieillot 1816",
+   "year": 1816,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": null,
+   "last_ma": null,
+   "parent": "Furnariini",
+   "family": "Furnariidae",
    "pbdb_invalid": null
   },
   {
@@ -2278,16 +2431,16 @@
   },
   {
    "name": "Tityra",
-   "authority": "",
+   "authority": "Vieillot 1816",
    "year": 1816,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Tityra",
    "first_ma": null,
    "last_ma": null,
-   "parent": null,
-   "family": null,
+   "parent": "Tityridae",
+   "family": "Tityridae",
    "pbdb_invalid": null
   },
   {
@@ -2375,17 +2528,31 @@
    "pbdb_invalid": null
   },
   {
+   "name": "Tyrannus",
+   "authority": "Linnaeus 1766",
+   "year": 1766,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": true,
+   "wikipedia": "Tyrannus",
+   "first_ma": 0.21,
+   "last_ma": 0,
+   "parent": "Tyrannidae",
+   "family": "Tyrannidae",
+   "pbdb_invalid": null
+  },
+  {
    "name": "Pipra",
-   "authority": "",
+   "authority": "Linnaeus 1764",
    "year": 1764,
    "recent": false,
-   "in_pbdb": false,
+   "in_pbdb": true,
    "in_wikipedia": true,
    "wikipedia": "Pipra",
    "first_ma": null,
    "last_ma": null,
-   "parent": null,
-   "family": null,
+   "parent": "Pipridae",
+   "family": "Pipridae",
    "pbdb_invalid": null
   },
   {
@@ -2400,6 +2567,20 @@
    "last_ma": null,
    "parent": null,
    "family": null,
+   "pbdb_invalid": null
+  },
+  {
+   "name": "Rupicola",
+   "authority": "Brisson 1760",
+   "year": 1760,
+   "recent": false,
+   "in_pbdb": true,
+   "in_wikipedia": false,
+   "wikipedia": null,
+   "first_ma": null,
+   "last_ma": null,
+   "parent": "Rupicolinae",
+   "family": "Cotingidae",
    "pbdb_invalid": null
   },
   {
@@ -2470,16 +2651,8 @@
  "atlas_unconfirmed": [],
  "atlas_pbdb_invalid": [],
  "literature_leads": [],
- "wikipedia_missing_categories": [
-  "Category:Eurylaimides",
-  "Category:Pittidae"
- ],
- "wikipedia_category_suggestions": {
-  "Category:Eurylaimides": [],
-  "Category:Pittidae": [
-   "Category:Pittas"
-  ]
- },
+ "wikipedia_missing_categories": [],
+ "wikipedia_category_suggestions": {},
  "wikipedia_layout": {
   "Category:Acanthisittidae": {
    "pages": 5,
@@ -2488,14 +2661,13 @@
    ],
    "skipped": []
   },
-  "Category:Eurylaimides": {
-   "pages": 0,
-   "subcats": [],
-   "skipped": []
-  },
-  "Category:Pittidae": {
-   "pages": 0,
-   "subcats": [],
+  "Category:Pittas": {
+   "pages": 2,
+   "subcats": [
+    "Category:Erythropitta",
+    "Category:Hydrornis",
+    "Category:Pitta (genus)"
+   ],
    "skipped": []
   },
   "Category:Eurylaimidae": {
@@ -2781,6 +2953,21 @@
    "subcats": [],
    "skipped": []
   },
+  "Category:Erythropitta": {
+   "pages": 14,
+   "subcats": [],
+   "skipped": []
+  },
+  "Category:Hydrornis": {
+   "pages": 15,
+   "subcats": [],
+   "skipped": []
+  },
+  "Category:Pitta (genus)": {
+   "pages": 21,
+   "subcats": [],
+   "skipped": []
+  },
   "Category:Eurylaimus": {
    "pages": 3,
    "subcats": [],
@@ -2816,15 +3003,6 @@
    "subcats": [
     "Category:Myiobius",
     "Category:Onychorhynchus"
-   ],
-   "skipped": []
-  },
-  "Category:Pittas": {
-   "pages": 2,
-   "subcats": [
-    "Category:Erythropitta",
-    "Category:Hydrornis",
-    "Category:Pitta (genus)"
    ],
    "skipped": []
   },
@@ -3339,7 +3517,7 @@
    "skipped": []
   },
   "Category:Anabacerthia": {
-   "pages": 6,
+   "pages": 0,
    "subcats": [],
    "skipped": []
   },
@@ -3717,7 +3895,7 @@
    "skipped": []
   },
   "Category:Grallaria": {
-   "pages": 0,
+   "pages": 49,
    "subcats": [],
    "skipped": []
   },
