@@ -27,6 +27,56 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries:
+  - AO
+  - BD
+  - BF
+  - BJ
+  - BW
+  - CD
+  - CG
+  - CN
+  - EG
+  - ET
+  - GH
+  - GM
+  - HK
+  - IL
+  - IN
+  - IQ
+  - IR
+  - JO
+  - KE
+  - KH
+  - KW
+  - LK
+  - MW
+  - MZ
+  - NA
+  - NG
+  - NP
+  - PK
+  - RW
+  - SN
+  - SZ
+  - TH
+  - TR
+  - TW
+  - TZ
+  - UG
+  - VN
+  - ZA
+  - ZM
+  - ZW
+  introduced: []
+  records: 510533
+  gbif_key: 2475678
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -157,6 +207,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Ceryle F. Boie, 1828 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/62JZB
+- kind: database
+  text: GBIF.org — occurrence records of Ceryle per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2475678
 curation:
   status: draft
   origin: ai-draft

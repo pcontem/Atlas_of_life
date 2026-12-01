@@ -57,6 +57,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BW, CD, CM, ET, GH, KE, NA, NG, SZ, TZ, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 291943
+  gbif_key: 2478889
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -150,6 +160,9 @@ sources:
   text: Catalogue of Life, latest release — Trachyphonus Ranzani, 1821 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/7YDS
+- kind: database
+  text: GBIF.org — occurrence records of Trachyphonus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2478889
 curation:
   status: draft
   origin: ai-draft

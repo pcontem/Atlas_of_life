@@ -27,6 +27,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [ID, PG]
+  introduced: []
+  records: 1582
+  gbif_key: 2480173
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -62,6 +72,9 @@ sources:
   text: Catalogue of Life, latest release — Oreopsittacus Salvadori, 1877 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/69N2
+- kind: database
+  text: GBIF.org — occurrence records of Oreopsittacus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2480173
 curation:
   status: draft
   origin: ai-draft
@@ -70,5 +83,4 @@ curation:
   notes:
   - 'Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete
     from the original description.'
-  - 'Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.'
   reviews: []

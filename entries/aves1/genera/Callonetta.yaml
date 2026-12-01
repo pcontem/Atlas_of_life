@@ -35,6 +35,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.4]
   id: pampean-argentina
+distribution:
+  summary: ''
+  countries: [AR, AT, BE, BO, BR, CH, DE, ES, FR, GB, IL, IT, NL, PT, PY, US, UY, ZA]
+  introduced: []
+  records: 35892
+  gbif_key: 2498383
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -65,6 +75,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Ringed teal”. English Wikipedia, revision 1315356039.
   url: https://en.wikipedia.org/w/index.php?title=Ringed_teal&oldid=1315356039
+- kind: database
+  text: GBIF.org — occurrence records of Callonetta per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2498383
 curation:
   status: draft
   origin: ai-draft

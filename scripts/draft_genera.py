@@ -348,7 +348,7 @@ def write(R, vol, batch, force=False):
                 h.setdefault("authority", col_authority(c.get("authority")).strip("()"))
                 h.setdefault("first_ma", 0.0117); h.setdefault("last_ma", 0.0); h.setdefault("early_interval", "Holocene")
                 h.setdefault("age_note", "Living genus without fossil occurrences in PBDB; shown from the Holocene to the present.")
-                h.setdefault("notes", []).append("Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.")
+                # no fossil record is normal for a living genus (owner, 2026-11-29): no curation note, no formation needed
         if w and not w.get("missing") and h.get("use_wiki", True):
             sources.append(dict(kind="encyclopedia", text=f"Wikipedia contributors. “{w['title']}”. English Wikipedia, revision {w['revid']}.",
                                 url=f"https://en.wikipedia.org/w/index.php?title={w['title'].replace(' ', '_')}&oldid={w['revid']}"))

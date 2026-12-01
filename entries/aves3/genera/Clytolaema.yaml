@@ -27,6 +27,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 16931
+  gbif_key: 2476729
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -76,6 +86,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Brazilian ruby”. English Wikipedia, revision 1379250380.
   url: https://en.wikipedia.org/w/index.php?title=Brazilian_ruby&oldid=1379250380
+- kind: database
+  text: GBIF.org — occurrence records of Clytolaema per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2476729
 curation:
   status: draft
   origin: ai-draft
@@ -84,5 +97,4 @@ curation:
   notes:
   - 'Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read
     for the text; complete from the original description.'
-  - 'Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.'
   reviews: []

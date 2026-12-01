@@ -27,6 +27,17 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BF, BJ, BW, CD, CM, ET, GH, GM, GN, GW, KE, MZ, NA, NE, NG, RW, SL, SN, SO, SS, SZ, TD, TG, TZ, UG,
+    ZA, ZM, ZW]
+  introduced: []
+  records: 72781
+  gbif_key: 2480714
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -135,6 +146,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Hooded vulture”. English Wikipedia, revision 1385827138.
   url: https://en.wikipedia.org/w/index.php?title=Hooded_vulture&oldid=1385827138
+- kind: database
+  text: GBIF.org — occurrence records of Necrosyrtes per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2480714
 curation:
   status: draft
   origin: ai-draft

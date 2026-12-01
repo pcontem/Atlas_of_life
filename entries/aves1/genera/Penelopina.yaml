@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [GT, HN, MX, NI, SV]
+  introduced: []
+  records: 11366
+  gbif_key: 2482285
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -91,11 +101,13 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Highland guan”. English Wikipedia, revision 1314705212.
   url: https://en.wikipedia.org/w/index.php?title=Highland_guan&oldid=1314705212
+- kind: database
+  text: GBIF.org — occurrence records of Penelopina per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2482285
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
-  notes:
-  - 'Living genus with no PBDB occurrence: formations left empty (no fossil record in PBDB).'
+  notes: []
   reviews: []

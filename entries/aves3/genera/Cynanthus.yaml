@@ -50,6 +50,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BZ, CR, GT, HN, MX, NI, SV, US]
+  introduced: []
+  records: 440223
+  gbif_key: 5228541
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -152,6 +162,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Cynanthus”. English Wikipedia, revision 1350338650.
   url: https://en.wikipedia.org/w/index.php?title=Cynanthus&oldid=1350338650
+- kind: database
+  text: GBIF.org — occurrence records of Cynanthus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/5228541
 curation:
   status: draft
   origin: ai-draft
@@ -160,5 +173,4 @@ curation:
   notes:
   - 'Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read
     for the text; complete from the original description.'
-  - 'Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.'
   reviews: []

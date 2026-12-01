@@ -87,6 +87,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BJ, BT, BW, CD, CF, CI, CM, CN, ET, GA, GH, GM, IN, KE, MW, MY, MZ, NA, NG, RW, SN, SZ, TZ, UG,
+    ZA, ZM, ZW]
+  introduced: []
+  records: 138630
+  gbif_key: 5429212
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -114,6 +125,9 @@ sources:
   text: Catalogue of Life, latest release — Indicator Stephens, 1815 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/5474
+- kind: database
+  text: GBIF.org — occurrence records of Indicator per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/5429212
 curation:
   status: draft
   origin: ai-draft

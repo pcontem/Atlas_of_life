@@ -27,6 +27,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, PY, UY]
+  introduced: []
+  records: 216991
+  gbif_key: 2496461
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -133,6 +143,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Guira R. Lesson, 1830 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/6369T
+- kind: database
+  text: GBIF.org — occurrence records of Guira per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2496461
 curation:
   status: draft
   origin: ai-draft

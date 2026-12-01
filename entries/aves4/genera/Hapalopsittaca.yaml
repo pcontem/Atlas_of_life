@@ -45,6 +45,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BO, CO, EC, PE, VE]
+  introduced: []
+  records: 4041
+  gbif_key: 2479468
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -173,6 +183,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Hapalopsittaca”. English Wikipedia, revision 1379738438.
   url: https://en.wikipedia.org/w/index.php?title=Hapalopsittaca&oldid=1379738438
+- kind: database
+  text: GBIF.org — occurrence records of Hapalopsittaca per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2479468
 curation:
   status: draft
   origin: ai-draft
@@ -181,5 +194,4 @@ curation:
   notes:
   - 'Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read
     for the text; complete from the original description.'
-  - 'Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.'
   reviews: []

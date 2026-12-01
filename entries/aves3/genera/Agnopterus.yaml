@@ -53,6 +53,16 @@ formations:
   occurrences: 1
   ma: [33.9, 37.71]
   id: unnamed-montmartre-france
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 4848579
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: No country reaches the threshold of 5 wild GBIF records and 0.1 % of the genus's records.
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -81,6 +91,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Agnopterus”. English Wikipedia, revision 1380559938.
   url: https://en.wikipedia.org/w/index.php?title=Agnopterus&oldid=1380559938
+- kind: database
+  text: GBIF.org — occurrence records of Agnopterus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/4848579
 curation:
   status: draft
   origin: ai-draft

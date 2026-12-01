@@ -597,3 +597,20 @@ Result: 92 thin drafts (56 living genera). 16 names whose Wikipedia title redire
 that places them in one (the tattlers "formerly had their own genus, Heteroscelus"), go to the senior genus's
 excluded.yaml as junior synonyms. Three unnamed formation entries left without genera by the regrouping of shared PBDB
 collections were removed. The remaining names and their reasons are listed in docs/NEXT.md.
+
+## 2026-11-29 — Present-day distribution of living genera from GBIF
+Owner: add the geographic distribution to the entries of living genera, from GBIF (IUCN and BirdLife range maps allow
+non-commercial use but forbid reposting and redistribution, also within derived works, which a public repository and a site
+that serves its data would do). New `scripts/fetch/gbif.py` (workflow `gbif.yml`, on demand and monthly), `scripts/distribution.py`
+and `tests/test_gbif.py` (also run by check.yml): GBIF backbone match of each living genus, wild occurrence records per country,
+and a `distribution` block in the entry (countries, introduced, records, GBIF key, basis, optional summary and note) with a GBIF
+database source. Rule: a country with at least 5 records and 0.1 % of the genus's records; introduced when half its records are
+flagged so. Validator D1 (E: codes, basis, note when empty, GBIF source) and D2 (S: living genus without distribution). The genus
+page gets a "Present-day distribution" card (countries grouped by GBIF region); country names from GBIF's country list.
+Owner, same day: a living genus without fossil occurrences is normal. G10 no longer asks a formation (nor a curation note) of a
+living genus with no PBDB occurrence, the genus page says "No fossil record of this living genus in the Paleobiology Database",
+`draft_genera.py` stops adding the note, and the 296 notes "Living genus with no PBDB record/occurrence: … formations left empty"
+were removed from the entries.
+
+## 2026-12-01 — GADM levels 1–3 tried and dropped
+Collecting GBIF counts and unit names per GADM level 1–3 made the run far too large (cancelled by the owner). The distribution stays at country level (2026-11-29 rule); the levels code was reverted.

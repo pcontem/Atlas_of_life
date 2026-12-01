@@ -39,6 +39,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BO, CO, EC, PE, VE]
+  introduced: []
+  records: 98283
+  gbif_key: 2476384
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -154,6 +164,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Aglaiocercus”. English Wikipedia, revision 1380747825.
   url: https://en.wikipedia.org/w/index.php?title=Aglaiocercus&oldid=1380747825
+- kind: database
+  text: GBIF.org — occurrence records of Aglaiocercus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2476384
 curation:
   status: draft
   origin: ai-draft
@@ -162,5 +175,4 @@ curation:
   notes:
   - 'Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read
     for the text; complete from the original description.'
-  - 'Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.'
   reviews: []

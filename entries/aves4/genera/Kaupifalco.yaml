@@ -27,6 +27,17 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BF, BJ, BW, CD, CI, CM, GA, GH, GM, GN, GW, KE, LR, MW, MZ, NA, NG, RW, SL, SN, SZ, TG, TZ, UG,
+    ZA, ZM, ZW]
+  introduced: []
+  records: 49701
+  gbif_key: 2480439
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -139,6 +150,9 @@ sources:
   text: Catalogue of Life, latest release — Kaupifalco Bonaparte, 1854 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/62W98
+- kind: database
+  text: GBIF.org — occurrence records of Kaupifalco per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2480439
 curation:
   status: draft
   origin: ai-draft
@@ -147,5 +161,4 @@ curation:
   notes:
   - 'Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete
     from the original description.'
-  - 'Living genus with no PBDB record: authority and species from the Catalogue of Life, formations left empty.'
   reviews: []

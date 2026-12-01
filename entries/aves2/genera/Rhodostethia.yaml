@@ -35,6 +35,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-extant-distribution-russia
+distribution:
+  summary: ''
+  countries: [BE, CA, DE, DK, EE, ES, FI, FR, GB, GL, IE, IS, JP, NL, 'NO', PL, RU, SE, SJ, US]
+  introduced: []
+  records: 11234
+  gbif_key: 2481217
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -87,6 +97,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Ross's gull”. English Wikipedia, revision 1367610077.
   url: https://en.wikipedia.org/w/index.php?title=Ross's_gull&oldid=1367610077
+- kind: database
+  text: GBIF.org — occurrence records of Rhodostethia per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/2481217
 curation:
   status: draft
   origin: ai-draft

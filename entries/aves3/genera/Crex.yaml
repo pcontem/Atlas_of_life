@@ -92,6 +92,17 @@ formations:
   occurrences: 1
   ma: [5.09, 8.725]
   id: unnamed-morskaya-2-locality-russia
+distribution:
+  summary: ''
+  countries: [AT, BE, BG, BW, BY, CG, CH, CZ, DE, DK, EE, FI, FR, GB, IE, IL, LT, LV, NA, NL, 'NO', PL, RU, SE,
+    SI, SK, TZ, UA, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 301271
+  gbif_key: 3242956
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -188,6 +199,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Crex Bechstein, 1803 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/3VRZ
+- kind: database
+  text: GBIF.org — occurrence records of Crex per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/3242956
 curation:
   status: draft
   origin: ai-draft

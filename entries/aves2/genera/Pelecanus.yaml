@@ -407,6 +407,17 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-alcacova-de-santarem-portugal
+distribution:
+  summary: ''
+  countries: [AU, AW, BG, BZ, CA, CL, CO, CR, CU, DO, EC, GM, GR, HN, IL, IN, JM, KE, LK, MX, NA, PA, PE, PR, RO,
+    SN, TR, TT, UG, US, VE, VI, ZA]
+  introduced: []
+  records: 5495011
+  gbif_key: 10650925
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -475,6 +486,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Pelican”. English Wikipedia, revision 1386482225.
   url: https://en.wikipedia.org/w/index.php?title=Pelican&oldid=1386482225
+- kind: database
+  text: GBIF.org — occurrence records of Pelecanus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/10650925
 curation:
   status: draft
   origin: ai-draft

@@ -162,6 +162,16 @@ formations:
   occurrences: 1
   ma: [0.774, 2.58]
   id: red-crag-united-kingdom
+distribution:
+  summary: ''
+  countries: [AX, CA, DE, DK, EE, FI, FO, GB, GL, IE, IM, IS, JP, NL, 'NO', RU, SE, SJ, US]
+  introduced: []
+  records: 1022737
+  gbif_key: 3241982
+  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
+    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
+    records.
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Living genus; fossil occurrences as listed in PBDB.
@@ -228,6 +238,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Cepphus”. English Wikipedia, revision 1380578538.
   url: https://en.wikipedia.org/w/index.php?title=Cepphus&oldid=1380578538
+- kind: database
+  text: GBIF.org — occurrence records of Cepphus per country (GBIF occurrence search, downloaded 2026-11-29).
+  url: https://www.gbif.org/species/3241982
 curation:
   status: draft
   origin: ai-draft
