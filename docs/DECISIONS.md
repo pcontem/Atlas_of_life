@@ -614,3 +614,6 @@ were removed from the entries.
 
 ## 2026-12-01 — GADM levels 1–3 tried and dropped
 Collecting GBIF counts and unit names per GADM level 1–3 made the run far too large (cancelled by the owner). The distribution stays at country level (2026-11-29 rule); the levels code was reverted.
+
+## 2026-12-01 — Distribution map on genus pages
+The Present-day distribution card shows a map of the countries with wild GBIF records (owner request). Outlines: Natural Earth 1:50m via the npm package `world-atlas` (public domain), converted by `scripts/make_worldmap.py` to `site/world.json` (~1 MB, loaded only when such a card is opened). Country level only, as the distribution data.
