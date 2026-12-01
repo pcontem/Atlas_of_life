@@ -612,5 +612,5 @@ living genus with no PBDB occurrence, the genus page says "No fossil record of t
 `draft_genera.py` stops adding the note, and the 296 notes "Living genus with no PBDB record/occurrence: … formations left empty"
 were removed from the entries.
 
-## 2026-12-01 — Distribution down to GADM levels 1–3
-Owner asked for the finest granularity GBIF offers. `gbif.py` now also counts wild records per GADM level 1–3 unit and caches unit names; `distribution.py` writes `distribution.regions` (≥5 records, name known); rule D1 checks them; the genus page lists them per country. Raw counts stay in `data/raw/gbif/distribution.json`, so thresholds can change.
+## 2026-12-01 — GADM levels 1–3 tried and dropped
+Collecting GBIF counts and unit names per GADM level 1–3 made the run far too large (cancelled by the owner). The distribution stays at country level (2026-11-29 rule); the levels code was reverted.

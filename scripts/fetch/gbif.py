@@ -14,15 +14,9 @@ For each genus:
    geospatial issue. Fossil specimens (FOSSIL_SPECIMEN) and captive animals (LIVING_SPECIMEN) are not counted.
 3. The same counts restricted to records flagged as introduced, invasive, naturalised or managed
    (establishmentMeans), to mark countries where the genus is not native.
-4. The same wild counts per GADM administrative unit as GBIF interprets them from the coordinates (owner, 2026-12-01:
-   the finest granularity GBIF offers): level 1 (states, provinces...), level 2 (counties, municipalities...) and level 3,
-   in `levels`. Names of the units (GBIF returns only the GADM code in the facet) are looked up once, from one record of
-   each unit, and kept in `gadm_names.json`; the lookup stops after GBIF_NAME_MINUTES (default 60) and resumes on the
-   next run, so a unit without a name yet stays out of the entries until it is resolved.
 The raw counts are kept, so the rule that turns them into a country list (scripts/distribution.py) can change.
 """
-import json, os, pathlib, sys, time, urllib.parse, urllib.request
-from concurrent.futures import ThreadPoolExecutor
+import json, pathlib, sys, time, urllib.parse, urllib.request
 from datetime import date
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -76,58 +70,6 @@ def country_counts(get, key, extra=None):
     return r.get("count", 0), out
 
 
-LEVELS = (1, 2, 3)
-PAGE = 1000          # facet values per request
-MAX_UNITS = 20000    # per genus and level, a safety stop
-
-
-def level_counts(get, key, level):
-    """GADM code -> wild record count for one administrative level (paged facet)."""
-    out, off = {}, 0
-    while off < MAX_UNITS:
-        p = dict(taxonKey=key, limit=0, facet=f"gadmLevel{level}Gid", facetLimit=PAGE, facetOffset=off,
-                 occurrenceStatus="PRESENT", hasGeospatialIssue="false", basisOfRecord=WILD)
-        r = get(f"{API}/occurrence/search", p) or {}
-        rows = [c for f in r.get("facets") or [] for c in f.get("counts") or []]
-        out.update({c["name"]: c["count"] for c in rows})
-        if len(rows) < PAGE:
-            break
-        off += PAGE
-    return out
-
-
-def unit_name(get, gid, level):
-    """The name GBIF gives a GADM unit, read from one occurrence record inside it."""
-    r = get(f"{API}/occurrence/search", dict(gadmGid=gid, limit=1, hasGeospatialIssue="false")) or {}
-    for rec in r.get("results") or []:
-        if rec.get(f"level{level}Gid") == gid and rec.get(f"level{level}Name"):
-            return rec[f"level{level}Name"]
-    return None
-
-
-def resolve_names(get, gen, names, minutes):
-    """Fill `names` (gid -> name) for every unit used by `gen`, within the time budget; returns how many are open."""
-    need = {}
-    for r in gen.values():
-        for lv, units in (r.get("levels") or {}).items():
-            for gid in units:
-                if gid not in names:
-                    need[gid] = int(lv)
-    todo = sorted(need, key=lambda g: (need[g], g))
-    end = time.time() + 60 * minutes
-    def one(gid):
-        if time.time() > end:
-            return gid, None
-        return gid, unit_name(get, gid, need[gid])
-    with ThreadPoolExecutor(6) as ex:
-        for i, (gid, nm) in enumerate(ex.map(one, todo)):
-            if nm:
-                names[gid] = nm
-            if i % 2000 == 0:
-                print(f"  names {i}/{len(todo)}")
-    return sum(1 for g in need if g not in names)
-
-
 def genus_record(get, genus, hints):
     m, why = match(get, genus, hints)
     if not m:
@@ -135,9 +77,8 @@ def genus_record(get, genus, hints):
     key = m["usageKey"]
     total, countries = country_counts(get, key)
     _, introduced = country_counts(get, key, dict(establishmentMeans=NOT_NATIVE))
-    levels = {str(lv): level_counts(get, key, lv) for lv in LEVELS}
     return dict(matched=True, key=key, family=m.get("family", ""), order=m.get("order", ""), cls=m.get("class", ""),
-                records=total, countries=countries, introduced=introduced, levels=levels)
+                records=total, countries=countries, introduced=introduced)
 
 
 def living_entries():
@@ -171,7 +112,7 @@ def living_entries():
 
 def countries(get):
     r = get(f"{API}/enumeration/country") or []
-    return {c["iso2"]: dict(name=c.get("title", c["iso2"]), region=c.get("gbifRegion", ""), iso3=c.get("iso3", "")) for c in r if c.get("iso2")}
+    return {c["iso2"]: dict(name=c.get("title", c["iso2"]), region=c.get("gbifRegion", "")) for c in r if c.get("iso2")}
 
 
 def main(args, get=fetch_json, out=ROOT / "data/raw/gbif"):
@@ -192,12 +133,6 @@ def main(args, get=fetch_json, out=ROOT / "data/raw/gbif"):
     f.write_text(json.dumps(dict(downloaded=today, source="GBIF.org occurrence search API", api=API,
                                  basis_of_record=WILD, not_native=NOT_NATIVE,
                                  genera=dict(sorted(gen.items()))), ensure_ascii=False, indent=1) + "\n")
-    nf = out / "gadm_names.json"
-    names = json.loads(nf.read_text()).get("names", {}) if nf.exists() else {}
-    open_ = resolve_names(get, gen, names, float(os.environ.get("GBIF_NAME_MINUTES", "60")))
-    nf.write_text(json.dumps(dict(downloaded=today, source="GBIF occurrence records (GADM names)", names=dict(sorted(names.items()))),
-                             ensure_ascii=False, indent=0) + "\n")
-    print(f"unit names: {len(names)} known, {open_} still to look up")
     cs = countries(get)
     if cs:
         (out / "countries.json").write_text(json.dumps(dict(downloaded=today, source="GBIF enumeration/country",

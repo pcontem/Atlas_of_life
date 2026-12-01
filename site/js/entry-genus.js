@@ -48,11 +48,6 @@ function distCard(d){
   let h=`<div class="card"><h3>Present-day distribution${d.countries.length?` <span class="note">(${d.countries.length} ${d.countries.length===1?"country":"countries"})</span>`:""}</h3>`;
   if(d.summary)h+=`<p>${esc(d.summary)}</p>`;
   if(d.countries.length){h+=`<dl class="kv">${order.map(r=>`<dt>${esc(REGIONS[r]||"Other")}</dt><dd>${by[r].sort((a,b)=>a.name.localeCompare(b.name)).map(c=>esc(c.name)+(c.intro?` <span class="note">(introduced)</span>`:"")).join(", ")}</dd>`).join("")}</dl>`}
-  if((d.regions||[]).length){const LV={1:"Level 1 (states, provinces…)",2:"Level 2 (counties, municipalities…)",3:"Level 3 (districts…)"};
-    const rc={};d.regions.forEach(([c,lv,nm,n])=>((rc[c]=rc[c]||{})[lv]=rc[c][lv]||[]).push([nm,n]));
-    const cn={};d.countries.forEach(c=>cn[c.c]=c.name);
-    h+=`<h4 style="margin:10px 0 4px">By administrative unit <span class="note">(${d.regions.length.toLocaleString("en")} units with wild GBIF records)</span></h4>`;
-    h+=Object.keys(rc).sort((a,b)=>(cn[a]||a).localeCompare(cn[b]||b)).map(c=>`<details><summary>${esc(cn[c]||c)} <span class="note">${[1,2,3].filter(l=>rc[c][l]).map(l=>rc[c][l].length+" at level "+l).join(" · ")}</span></summary>${[1,2,3].filter(l=>rc[c][l]).map(l=>`<p class="note" style="margin:6px 0 2px">${LV[l]}</p><p style="margin:0">${rc[c][l].sort((a,b)=>a[0].localeCompare(b[0])).map(([nm,n])=>`${esc(nm)} <span class="note">${n.toLocaleString("en")}</span>`).join(" · ")}</p>`).join("")}</details>`).join("")}
   if(d.note)h+=`<p class="note">${esc(d.note)}</p>`;
   h+=`<p class="note">Countries with wild records in GBIF${d.n?` (${d.n.toLocaleString("en")} records)`:""}; an approximation of the range, not a range map. ${d.key?`<a href="https://www.gbif.org/species/${d.key}" target="_blank" rel="noopener">GBIF</a>`:""}</p></div>`;
   return h}

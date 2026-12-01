@@ -33,7 +33,6 @@ jobs:
           fi
           echo "GENERA=$G" >> "$GITHUB_ENV"
       - name: GBIF counts
-        env: { GBIF_NAME_MINUTES: "70" }
         run: python3 -u scripts/fetch/gbif.py $(echo "$GENERA" | tr ',' ' ')
       - name: Write the entries and build
         run: |

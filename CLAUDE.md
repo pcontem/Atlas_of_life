@@ -133,7 +133,6 @@ distribution:                     # D1 E living genera only (extant: true); D2 S
   records: 123456                 #       wild GBIF records of the genus
   gbif_key: 2498                  #       GBIF backbone key; the GBIF database source is required with it
   basis: GBIF occurrence records per country, wild records only ... # D1 E
-  regions: []                     # D1 E  GADM units (levels 1-3: state/province, county, ...) with ≥5 wild records: gid, name, level, country (ISO alpha-2, listed above), records (owner, 2026-12-01)
   note: ''                        # D1 E  required when countries is empty (why: no GBIF match, ...)
 fossil_material:                  # G11 E holotype and material non-empty
   holotype: YPM 1117 skull (P. longiceps) — Smoky Hill Chalk, Niobrara Formation, Kansas.
@@ -619,7 +618,7 @@ occurrence status present; no geospatial issue), plus the counts flagged introdu
 `data/raw/gbif/distribution.json` and the country names (`countries.json`). `scripts/distribution.py` then writes each entry's
 `distribution`: a country counts with at least 5 records and 0.1 % of the genus's records; it is `introduced` when at least half its
 records are so flagged. The raw counts are kept, so the rule can change. Genus pages show the countries by region in a
-"Present-day distribution" card. **Finest granularity** (owner, 2026-12-01): the same counts are also taken per GADM unit as GBIF interprets them (levels 1–3: states/provinces, counties/municipalities, districts; `levels` in `distribution.json`). GBIF returns only the GADM code, so the name of each unit is looked up from one record and cached in `data/raw/gbif/gadm_names.json` (time-boxed by `GBIF_NAME_MINUTES`, resumed by the next run); `distribution.py` writes into `regions` the units with at least 5 wild records and a known name, inside a listed country. The genus page lists them under each country. A new living volume: run gbif.yml after its genus drafts are written.
+"Present-day distribution" card. A new living volume: run gbif.yml after its genus drafts are written.
 A living genus with no fossil record in PBDB is normal: no formation, no curation note (owner, 2026-11-29).
 
 **Census** (owner, 2026-11-21: no genus list is complete, every clade must be checked for new discoveries):
