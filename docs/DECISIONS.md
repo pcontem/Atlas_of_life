@@ -611,3 +611,6 @@ Owner, same day: a living genus without fossil occurrences is normal. G10 no lon
 living genus with no PBDB occurrence, the genus page says "No fossil record of this living genus in the Paleobiology Database",
 `draft_genera.py` stops adding the note, and the 296 notes "Living genus with no PBDB record/occurrence: … formations left empty"
 were removed from the entries.
+
+## 2026-12-01 — Distribution down to GADM levels 1–3
+Owner asked for the finest granularity GBIF offers. `gbif.py` now also counts wild records per GADM level 1–3 unit and caches unit names; `distribution.py` writes `distribution.regions` (≥5 records, name known); rule D1 checks them; the genus page lists them per country. Raw counts stay in `data/raw/gbif/distribution.json`, so thresholds can change.

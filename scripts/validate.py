@@ -164,6 +164,11 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
                 err("D1", w, "distribution needs a basis (where the list comes from)")
             if not dist["countries"] and not (dist.get("note") or "").strip():
                 err("D1", w, "distribution: an empty country list needs a note saying why")
+            for x in dist.get("regions") or []:
+                if not (isinstance(x, dict) and x.get("gid") and (x.get("name") or "").strip() and x.get("level") in (1, 2, 3)
+                        and isinstance(x.get("records"), int) and x.get("country") in dist["countries"]):
+                    err("D1", w, f"distribution: a region needs gid, name, level 1-3, records and a listed country: {x}")
+                    break
             if dist.get("gbif_key") and not any("gbif.org" in (x.get("url") or "") for x in e.get("sources") or []):
                 err("D1", w, "distribution from GBIF: list the GBIF database source")
         if e.get("extant") is not True:

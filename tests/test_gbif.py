@@ -1,4 +1,5 @@
 """Offline tests of scripts/fetch/gbif.py and scripts/distribution.py with fake GBIF answers."""
+import concurrent.futures.thread  # before scripts/ joins sys.path (scripts/queue.py would shadow the stdlib queue)
 import json, pathlib, sys, tempfile
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts/fetch"))
@@ -17,6 +18,12 @@ def fake(url, params=None):
                              family="Anatidae", order="Anseriformes", **{"class": "Aves"}),
                 "Dodo": dict(matchType="FUZZY", rank="GENUS"),
                 "Oldname": dict(matchType="EXACT", rank="GENUS", status="SYNONYM", kingdom="Animalia")}[params["name"]]
+    if url.endswith("/occurrence/search") and params.get("gadmGid"):
+        g = params["gadmGid"]
+        return dict(results=[{"level1Gid": "USA.5_1", "level1Name": "California", "level2Gid": "USA.5.1_1", "level2Name": "Alameda"}])
+    if url.endswith("/occurrence/search") and str(params.get("facet", "")).startswith("gadmLevel"):
+        lv = params["facet"][9]
+        return dict(count=10000, facets=[dict(field="x", counts=[dict(name={"1": "USA.5_1", "2": "USA.5.1_1", "3": "USA.5.1.1_1"}[lv], count=40)])])
     if url.endswith("/occurrence/search"):
         assert "FOSSIL_SPECIMEN" not in params["basisOfRecord"] and "LIVING_SPECIMEN" not in params["basisOfRecord"]
         if params.get("establishmentMeans"):
@@ -49,12 +56,22 @@ def test_rule():
     assert nb["countries"] == [] and "FUZZY" in nb["note"]
 
 
+def test_levels_and_names():
+    r = G.genus_record(fake, "Anas", {})
+    assert r["levels"]["1"] == {"USA.5_1": 40} and r["levels"]["2"] == {"USA.5.1_1": 40}, r["levels"]
+    names = {}
+    assert G.resolve_names(fake, {"Anas": r}, names, 1) == 1  # level 3 unit has no name in the fake record
+    assert names == {"USA.5_1": "California", "USA.5.1_1": "Alameda"}, names
+    b = D.block(r, "2026-12-01", None, names, {"USA": "US", "NZL": "NZ"})
+    assert [(x["gid"], x["country"], x["level"]) for x in b["regions"]] == [("USA.5_1", "US", 1), ("USA.5.1_1", "US", 2)], b
+
+
 def test_block_after_formations():
     e = D.with_block(dict(name="Anas", formations=[], fossil_material={}), dict(countries=["US"]))
     assert list(e) == ["name", "formations", "distribution", "fossil_material"]
 
 
 if __name__ == "__main__":
-    for t in (test_match_and_counts, test_rule, test_block_after_formations):
+    for t in (test_match_and_counts, test_rule, test_levels_and_names, test_block_after_formations):
         t()
     print("gbif tests passed")

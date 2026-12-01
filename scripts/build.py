@@ -67,7 +67,8 @@ def genus_to_site(e):
         g["dist"] = dict(summary=d.get("summary", ""), note=d.get("note", ""), basis=d.get("basis", ""), n=d.get("records", 0),
                          key=d.get("gbif_key"),
                          countries=[dict(c=c, name=name(c), region=region(c), intro=c in (d.get("introduced") or []))
-                                    for c in d.get("countries") or []])
+                                    for c in d.get("countries") or []],
+                         regions=[[x["country"], x["level"], x["name"], x["records"]] for x in d.get("regions") or []])
     g["cur"] = curation_to_site(e)
     return g
 
