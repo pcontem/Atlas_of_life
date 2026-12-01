@@ -1,0 +1,32 @@
+name: gbif-probe
+# Diagnostic only: runs scripts/fetch/gbif_probe.py for the genus:country pairs in data/raw/gbif_probe_request.json
+# ({"pairs": "Osteolaemus:US,Gavialis:US"}) on a branch and commits data/raw/gbif/probe_<date>.md.
+on:
+  push:
+    branches-ignore: [main]
+    paths: [data/raw/gbif_probe_request.json]
+  workflow_dispatch:
+    inputs:
+      pairs: { description: "Genus:country pairs, comma-separated", required: true }
+permissions: { contents: write }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Probe
+        env: { PAIRS_IN: "${{ inputs.pairs }}" }
+        run: |
+          P="$PAIRS_IN"
+          [ -z "$P" ] && P=$(python3 -c "import json;print(json.load(open('data/raw/gbif_probe_request.json'))['pairs'])")
+          python3 -u scripts/fetch/gbif_probe.py $(echo "$P" | tr ',' ' ') | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/gbif
+          git diff --cached --quiet || git commit -m "GBIF probe" -m "Automated by .github/workflows/gbif-probe.yml."
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push
