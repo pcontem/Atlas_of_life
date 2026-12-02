@@ -131,7 +131,7 @@ distribution:                     # D1 E living genera only (extant: true); D2 S
   summary: ''                     #       own words, sourced (Wikipedia "Distribution" section, literature); may be empty
   countries: [CA, MX, US]         # D1 E  ISO 3166 codes; from GBIF by scripts/distribution.py (see §7)
   introduced: []                  # D1 E  subset of countries where most records are flagged introduced/naturalised
-  records: 123456                 #       GBIF records counted (observations, or with specimens when observations are few)
+  records: 123456                 #       GBIF records counted (human and machine observations)
   gbif_key: 2498                  #       GBIF backbone key; the GBIF database source is required with it
   basis: GBIF occurrence records per country, wild records only ... # D1 E
   note: ''                        # D1 E  required when countries is empty (why: no GBIF match, ...)
@@ -619,10 +619,9 @@ present, no geospatial issue), with the counts flagged captive/cultivated/manage
 `data/raw/gbif/distribution.json` and the country names (`countries.json`). Not counted at all: material samples (GenBank, iBOL
 barcodes: the place is where the sample was deposited), plain occurrences, fossil and living specimens. `scripts/distribution.py`
 then writes each entry's `distribution` (owner, 2026-12-01, after zoo animals, GenBank samples and fossils catalogued as specimens
-put crocodiles in the United States): observations minus the captive-flagged ones; preserved specimens are added only when the
-genus has fewer than 50 such observations; a country counts with at least 5 records and 0.1 % of those counted, and is `introduced`
+put crocodiles in the United States): observations only (owner, 2026-12-02: museum specimens never count, not even for genera with few observations, since they are zoo animals, fossils and mislocated sheets as often as wild records; their counts stay in the raw file) minus the captive-flagged ones; a country counts with at least 5 records and 0.1 % of those counted, and is `introduced`
 when at least half its records are so flagged. `scripts/fetch/gbif_probe.py` (workflow `gbif-probe.yml`) shows why a country is
-listed for a genus. The raw counts are kept, so the rule can change. Genus pages show the countries by region in a
+listed for a genus; `gbif_probe_dist.py` shows what native-range data GBIF and the Catalogue of Life hold for a species (free text, often truncated or continent-wide: not usable as a filter, 2026-12-02). The raw counts are kept, so the rule can change. Genus pages show the countries by region in a
 "Present-day distribution" card, which starts with a **map** of the listed countries (`distMap` in `entry-genus.js`, `site/world.json`, Equal Earth projection like Biota; introduced countries in orange; countries too small to see get a ring; an approximation of the range, not a range map). A new living volume: run gbif.yml after its genus drafts are written.
 A living genus with no fossil record in PBDB is normal: no formation, no curation note (owner, 2026-11-29).
 

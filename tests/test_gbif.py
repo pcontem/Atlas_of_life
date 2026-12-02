@@ -49,12 +49,12 @@ def test_match_and_counts():
 def test_rule():
     r = G.genus_record(fake, "Anas", {})
     keep, intro = D.countries_of(r)
-    # observations are plentiful (9140 net), so the 500 specimens in BR do not count;
+    # only observations count: the 500 specimens in BR never do;
     # IS: 3 records; FR: 40 - 30 captive = 10 records but 0.1 % of 9110 is 9.1, so it stays (10 >= 9.1)
     assert keep == ["FR", "NZ", "US"], keep
     assert intro == ["NZ"], intro            # 60 of 100 New Zealand records are flagged as introduced
     few = {"obs": dict(countries={"US": 10}), "spec": dict(countries={"BR": 500})}
-    assert D.countries_of(few)[0] == ["BR", "US"]  # few observations: specimens count too
+    assert D.countries_of(few)[0] == ["US"]        # no fallback to specimens, however few the observations
     zoo = {"obs": dict(countries={"US": 80, "FR": 10}, captive={"FR": 10}), "spec": dict(countries={"FR": 99})}
     assert D.countries_of(zoo)[0] == ["US"]        # every French observation is a captive animal
     b = D.block(r, "2026-12-01", {"summary": "Kept.", "note": ""})
