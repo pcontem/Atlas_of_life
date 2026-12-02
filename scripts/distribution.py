@@ -4,9 +4,8 @@
     python3 scripts/distribution.py            # every entry with extant: true that GBIF data exist for
 
 Rule (owner, 2026-11-29; GBIF is the source; refined 2026-12-01 after zoo animals, GenBank samples and fossils catalogued
-as specimens put crocodiles in the wrong countries): count human and machine observations, minus those flagged captive,
-cultivated or managed; add preserved specimens (also minus captive ones) only when the genus has fewer than SPEC_FALLBACK
-observations. A country is listed when it has at least MIN_RECORDS of the records counted and at least MIN_SHARE of them;
+as specimens put crocodiles in the wrong countries): count human and machine observations only (2026-12-02: no museum specimens at all), minus those flagged captive,
+cultivated or managed. A country is listed when it has at least MIN_RECORDS of the records counted and at least MIN_SHARE of them;
 it is marked `introduced` when at least half its records are flagged introduced, invasive or naturalised. The block is
 placed after `formations`; a hand-written `summary` and `note` are kept. A GBIF `database` source is added (or refreshed).
 Genera GBIF does not match get an empty country list with the reason in `note`.
@@ -20,9 +19,6 @@ MIN_SHARE = 0.001
 RAW = ROOT / "data/raw/gbif/distribution.json"
 
 
-SPEC_FALLBACK = 50   # preserved specimens count only when the genus has fewer net observations than this
-
-
 def net(group):
     """Counts per country of one kind of record, without the records flagged captive, cultivated or managed."""
     return {c: n - (group.get("captive") or {}).get(c, 0) for c, n in (group.get("countries") or {}).items()
@@ -30,18 +26,11 @@ def net(group):
 
 
 def used(r):
-    """(counts per country, introduced counts, kinds used): observations; with specimens too if observations are scarce."""
-    obs, spec = net(r.get("obs") or {}), net(r.get("spec") or {})
-    kinds = ["obs"]
-    if sum(obs.values()) < SPEC_FALLBACK:
-        kinds.append("spec")
-    cnt, intro = {}, {}
-    for k in kinds:
-        g = {"obs": obs, "spec": spec}[k]
-        for c, n in g.items():
-            cnt[c] = cnt.get(c, 0) + n
-            intro[c] = intro.get(c, 0) + min(n, (r.get(k) or {}).get("introduced", {}).get(c, 0))
-    return cnt, intro, kinds
+    """(counts per country, introduced counts, kinds used): observations only (owner, 2026-12-02: no fallback to museum
+    specimens, which are zoo animals, fossils and mislocated sheets as often as wild records). The specimen counts stay in the raw file."""
+    cnt = net(r.get("obs") or {})
+    intro = {c: min(n, (r.get("obs") or {}).get("introduced", {}).get(c, 0)) for c, n in cnt.items()}
+    return cnt, intro, ["obs"]
 
 
 def countries_of(r):
@@ -65,11 +54,10 @@ def block(r, downloaded, old):
                  note=old.get("note") or f"Not mapped: {r.get('reason', 'no GBIF match')}.")
         return d
     keep, intro = countries_of(r)
-    kinds = used(r)[2]
-    what = "observations" if kinds == ["obs"] else "observations and preserved specimens (the genus has few observations)"
+    what = "human and machine observations"
     d.update(countries=keep, introduced=intro, records=records_of(r), gbif_key=r["key"],
              basis=(f"GBIF occurrence records per country, downloaded {downloaded}: {what}; not counted: records flagged captive, "
-                    f"cultivated or managed, GenBank and barcode samples, fossil and living specimens. A country is listed with at "
+                    f"cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A country is listed with at "
                     f"least {MIN_RECORDS} records and {MIN_SHARE:.1%} of those counted."),
              note=old.get("note") or ("" if keep else "No country reaches the threshold of 5 records and 0.1 % of the records counted."))
     return d
