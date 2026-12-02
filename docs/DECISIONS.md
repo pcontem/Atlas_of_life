@@ -637,3 +637,10 @@ of its species (iNaturalist homonyms) and old plates (Keulemans, Gould, Buller, 
 not suggested. When the PBDB reference of a genus does not carry the year of its authority, it is cited as literature, not
 as the original description. GBIF distribution of the new living genera waits until the GBIF wild-record rule
 (branch `data/gbif-wild-rule`) is on main.
+
+## 2026-12-02 — A missing type species no longer blocks a genus entry
+Owner (2026-12-02): genera whose type species is not in the sources used are written all the same; the type species is a
+pending item. `type_species` may be `''` in a draft: G5 now reports an empty value as a consolidation issue (S), not an error;
+a non-empty value must still belong to the genus (E). The draft carries a curation note starting "Type species pending:",
+with the name the cited taxobox gives when it is not among the listed species (synonym or older combination). Nothing is
+filled from memory (rule 3.2 unchanged). First applied to the 146 such genera of Aves V and Aves VI.
