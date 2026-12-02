@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, CL, PE, PY, UY]
+  introduced: []
+  records: 65334
+  gbif_key: 2485988
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -151,6 +161,9 @@ sources:
   text: Catalogue of Life, latest release — Phleocryptes Cabanis & Heine, 1860 and its accepted living species (downloaded
     2026-12-01).
   url: https://www.catalogueoflife.org/data/taxon/6NPJ
+- kind: database
+  text: GBIF.org — occurrence records of Phleocryptes per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2485988
 curation:
   status: draft
   origin: ai-draft

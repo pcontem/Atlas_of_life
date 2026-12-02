@@ -89,6 +89,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.129]
   id: tecolote-united-states
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 3638010
+  gbif_key: 2482394
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -223,6 +233,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Aphelocoma”. English Wikipedia, revision 1381323950.
   url: https://en.wikipedia.org/w/index.php?title=Aphelocoma&oldid=1381323950
+- kind: database
+  text: GBIF.org — occurrence records of Aphelocoma per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2482394
 curation:
   status: draft
   origin: ai-draft

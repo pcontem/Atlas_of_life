@@ -153,6 +153,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BF, BJ, BW, CD, CM, ET, GH, GM, GW, KE, MW, MZ, NA, NG, RW, SN, SZ, TZ, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 489398
+  gbif_key: 2484859
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -402,6 +412,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Laniarius”. English Wikipedia, revision 1380741111.
   url: https://en.wikipedia.org/w/index.php?title=Laniarius&oldid=1380741111
+- kind: database
+  text: GBIF.org — occurrence records of Laniarius per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2484859
 curation:
   status: draft
   origin: ai-draft

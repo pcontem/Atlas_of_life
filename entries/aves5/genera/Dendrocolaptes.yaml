@@ -50,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, BZ, CO, CR, EC, GF, GT, GY, HN, MX, NI, PA, PE, PY, SR, UY, VE]
+  introduced: []
+  records: 85434
+  gbif_key: 2485784
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -194,6 +204,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Dendrocolaptes”. English Wikipedia, revision 1379733463.
   url: https://en.wikipedia.org/w/index.php?title=Dendrocolaptes&oldid=1379733463
+- kind: database
+  text: GBIF.org — occurrence records of Dendrocolaptes per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2485784
 curation:
   status: draft
   origin: ai-draft

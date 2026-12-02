@@ -79,6 +79,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-kuukpak-canada
+distribution:
+  summary: ''
+  countries: [CA, FI, 'NO', RU, SE, US]
+  introduced: []
+  records: 537062
+  gbif_key: 2482435
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -186,6 +196,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Perisoreus”. English Wikipedia, revision 1379748489.
   url: https://en.wikipedia.org/w/index.php?title=Perisoreus&oldid=1379748489
+- kind: database
+  text: GBIF.org — occurrence records of Perisoreus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2482435
 curation:
   status: draft
   origin: ai-draft

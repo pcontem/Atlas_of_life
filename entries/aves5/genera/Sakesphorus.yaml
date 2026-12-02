@@ -33,6 +33,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, CO, GF, GY, PE, SR, TT, VE]
+  introduced: []
+  records: 49783
+  gbif_key: 2490047
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -148,6 +158,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Sakesphorus”. English Wikipedia, revision 1387235240.
   url: https://en.wikipedia.org/w/index.php?title=Sakesphorus&oldid=1387235240
+- kind: database
+  text: GBIF.org — occurrence records of Sakesphorus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2490047
 curation:
   status: draft
   origin: ai-draft
