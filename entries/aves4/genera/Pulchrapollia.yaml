@@ -1,0 +1,87 @@
+name: Pulchrapollia
+rank: genus
+parent: halcyornithidae
+incertae_sedis: false
+placement_note: ''
+authority: Dyke and Cooper 2000
+type_species: ''
+type_species_note: ''
+summary: Extinct halcyornithid genus recorded in PBDB from the Ypresian of United Kingdom, United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Pulchrapollia eximia
+  authority: Mayr and Kitchener 2024
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Pulchrapollia tenuipes
+  authority: Mayr and Kitchener 2024
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: London Clay
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Ypresian
+  occurrences: 3
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
+- formation: Nanjemoy
+  group: ''
+  members: [Potapaco]
+  country: United States
+  regions: [Virginia]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b985eefe-7873-437b-93b6-e06673df564c/vector.svg
+  png: https://images.phylopic.org/images/b985eefe-7873-437b-93b6-e06673df564c/raster/512x475.png
+  page: https://www.phylopic.org/images/b985eefe-7873-437b-93b6-e06673df564c
+  attribution: Ferran Sayol
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Nestor notabilis
+  matched: Psittaciformes
+  genus_level: false
+sources:
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pulchrapollia (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pulchrapollia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pulchrapollia”. English Wikipedia, revision 1291856789.
+  url: https://en.wikipedia.org/w/index.php?title=Pulchrapollia&oldid=1291856789
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: the taxobox of the cited Wikipedia revision gives Pulchrapollia gracilis, which is not
+    among the species listed here (synonym or older combination?); check and fill type_species.'
+  - 'Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text;
+    complete from the original description.'
+  - 'S2: the PBDB reference (G. Mayr and C. Mourer-Chauviré. 2004. Osteology and systematic position of the Eocene
+    Prim…) is not the naming work; add the original description.'
+  reviews: []

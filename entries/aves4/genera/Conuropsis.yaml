@@ -1,0 +1,120 @@
+name: Conuropsis
+rank: genus
+parent: psittacidae
+incertae_sedis: false
+placement_note: ''
+authority: Salvadori 1891
+type_species: ''
+type_species_note: ''
+summary: Living parrot genus recorded in PBDB.
+extant: true
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 18.5
+  last_ma: 0
+  early_interval: Burdigalian
+  late_interval: Holocene
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Conuropsis carolinensis
+  authority: (Linnaeus 1758)
+  first_ma: 0.774
+  last_ma: 0
+  interval: Chibanian–Holocene
+  reference: ''
+- name: Conuropsis fratercula
+  authority: Wetmore 1926
+  first_ma: 18.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: ''
+formations:
+- formation: Sheep Creek
+  group: ''
+  members: [middle]
+  country: United States
+  regions: [Nebraska]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: sheep-creek-united-states
+- formation: Okeechobee
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida]
+  interval: Middle Pleistocene
+  occurrences: 1
+  ma: [0.129, 0.774]
+  id: okeechobee-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Illinois]
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-cahokia-united-states
+distribution:
+  summary: ''
+  countries: [US]
+  introduced: []
+  records: 31
+  gbif_key: 2479448
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: multiple
+  exceptional: ''
+biology: Not given in the sources used.
+images:
+- kind: photo
+  file: Conuropsis carolinensis.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/0c/Conuropsis_carolinensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Conuropsis_carolinensis.jpg
+  artist: Paul Bartsch
+  license: Public domain
+  license_url: ''
+  date: '1906'
+  caption: 'Photograph: Conuropsis carolinensis.'
+  width: 836
+  height: 698
+  review: unreviewed
+  local: img/gallery/Conuropsis_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/07a8ddc3-6440-4ca8-80e6-ccdaa988a968/vector.svg
+  png: https://images.phylopic.org/images/07a8ddc3-6440-4ca8-80e6-ccdaa988a968/raster/690x1024.png
+  page: https://www.phylopic.org/images/07a8ddc3-6440-4ca8-80e6-ccdaa988a968
+  attribution: Ferran Sayol
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Amazona aestiva
+  matched: Psittacidae
+  genus_level: false
+sources:
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Conuropsis (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Conuropsis
+- kind: database
+  text: GBIF.org — occurrence records of Conuropsis per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2479448
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  - 'S2: the PBDB reference (R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.…) is not the naming work;
+    add the original description.'
+  reviews: []

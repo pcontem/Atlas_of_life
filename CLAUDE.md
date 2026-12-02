@@ -95,7 +95,7 @@ parent: pteranodontia             # G2 E  id of the most exclusive clade with co
 incertae_sedis: false             # G3 E  true when placement below `parent` is disputed
 placement_note: ''                # G3 E  required if incertae_sedis: which analyses disagree
 authority: Marsh 1876             # G4 E  "Author(s) year", as in PBDB / original description
-type_species: Pteranodon longiceps  # G5 E belongs to the genus · S: in species list and verified
+type_species: Pteranodon longiceps  # G5 E belongs to the genus · S: present (may be '' while pending, owner 2026-12-02), in species list and verified
 type_species_note: ''             # G5    how it was established if not from PBDB; empty = PBDB
 summary: One sentence.            # G7 E  non-empty · S: one sentence, ends with ".", ≤170 chars
 extant: false                     #       true for living genera (PBDB is_extant); makes its clades "living"

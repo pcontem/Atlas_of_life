@@ -1,0 +1,108 @@
+name: Colymboides
+rank: genus
+parent: gaviiformes
+incertae_sedis: false
+placement_note: ''
+authority: Milne-Edwards 1867
+type_species: ''
+type_species_note: ''
+summary: Extinct loon genus recorded in PBDB from the Rupelian–Langhian of Belgium, France, Germany.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 33.9
+  last_ma: 13.82
+  early_interval: Rupelian
+  late_interval: Langhian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Colymboides anglicus
+  authority: Lydekker 1891
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Colymboides metzleri
+  authority: Mayr 2004
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+- name: Colymboides minutus
+  authority: Milne-Edwards 1868
+  first_ma: 23.04
+  last_ma: 20.45
+  interval: Aquitanian
+  reference: ''
+formations:
+- formation: Pungo River
+  group: ''
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Aquitanian–Langhian
+  occurrences: 1
+  ma: [13.82, 23.04]
+  id: pungo-river-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-frauenweiler-germany
+- formation: Borgloon
+  group: Tongeren
+  members: [Boutersem Sand]
+  country: Belgium
+  regions: []
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: borgloon-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Auvergne]
+  interval: Aquitanian
+  occurrences: 1
+  ma: [20.45, 23.04]
+  id: unnamed-st-gerand-le-puy-france
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c001637a-6463-43aa-a0f6-e97cb41d13ab/vector.svg
+  png: https://images.phylopic.org/images/c001637a-6463-43aa-a0f6-e97cb41d13ab/raster/512x398.png
+  page: https://www.phylopic.org/images/c001637a-6463-43aa-a0f6-e97cb41d13ab
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Foro panarium
+  matched: Colymboides
+  genus_level: true
+sources:
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Colymboides (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Colymboides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  - 'S2: the PBDB reference (R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.…) is not the naming work;
+    add the original description.'
+  reviews: []

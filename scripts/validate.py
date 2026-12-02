@@ -94,8 +94,8 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
         err("G4", w, "authority must be 'Author(s) year'")
     ts = e.get("type_species") or ""
     sp = e.get("species") or []
-    if not ts:
-        err("G5", w, "type_species is empty")
+    if not ts:  # owner, 2026-12-02: a missing type species is a pending item, not an error
+        strict("G5", w, "type species not yet established (pending)")
     elif not ts.startswith(n + " "):
         err("G5", w, f"type species '{ts}' does not belong to {n}")
     if ts and sp and ts not in [s["name"] for s in sp]:

@@ -1,0 +1,90 @@
+name: Protostrix
+rank: genus
+parent: strigiformes
+incertae_sedis: false
+placement_note: ''
+authority: Wetmore 1933
+type_species: ''
+type_species_note: ''
+summary: Extinct strigifform genus recorded in PBDB from the Ypresian–Bartonian of United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 51.1
+  last_ma: 39.7
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Protostrix californiensis
+  authority: Howard 1965
+  first_ma: 45.9
+  last_ma: 39.7
+  interval: Lutetian–Bartonian
+  reference: ''
+- name: Protostrix leptosteus
+  authority: (Marsh 1871)
+  first_ma: 51.1
+  last_ma: 45.9
+  interval: Ypresian–Lutetian
+  reference: ''
+- name: Protostrix saurodosis
+  authority: (Wetmore 1921)
+  first_ma: 51.1
+  last_ma: 45.9
+  interval: Ypresian–Lutetian
+  reference: ''
+formations:
+- formation: Bridger
+  group: ''
+  members: [lower]
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 2
+  ma: [45.9, 51.1]
+  id: bridger-united-states
+- formation: Mission Valley
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Early Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: mission-valley-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6ce0f971-9d3c-4fb7-bb29-60e38cae7472/vector.svg
+  png: https://images.phylopic.org/images/6ce0f971-9d3c-4fb7-bb29-60e38cae7472/raster/512x400.png
+  page: https://www.phylopic.org/images/6ce0f971-9d3c-4fb7-bb29-60e38cae7472
+  attribution: Colin McElroy (vectorized by Andrew Schwartz)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Primoptynx poliotauros
+  matched: Protostrigidae
+  genus_level: false
+sources:
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protostrix (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protostrix
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  - 'S2: the PBDB reference (H. Howard. 1965. First record of avian fossils from the Eocene of California. Journal
+    of P…) is not the naming work; add the original description.'
+  reviews: []
