@@ -41,13 +41,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [CR, HN, NI, PA]
+  countries: [CR, HN, PA]
   introduced: []
-  records: 51010
+  records: 50333
   gbif_key: 3242599
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: observations; not counted: records flagged
+    captive, cultivated or managed, GenBank and barcode samples, fossil and living specimens. A country is listed
+    with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -101,7 +101,7 @@ sources:
   text: Wikipedia contributors. “Microchera”. English Wikipedia, revision 1379921138.
   url: https://en.wikipedia.org/w/index.php?title=Microchera&oldid=1379921138
 - kind: database
-  text: GBIF.org — occurrence records of Microchera per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Microchera per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/3242599
 curation:
   status: draft

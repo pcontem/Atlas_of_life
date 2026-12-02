@@ -29,13 +29,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [BN, CD, CM, GA, GH, ID, LR, MM, MY, SG, TH]
+  countries: [BN, ID, MM, MY, SG, TH]
   introduced: []
-  records: 4466
+  records: 4300
   gbif_key: 2476029
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: observations; not counted: records flagged
+    captive, cultivated or managed, GenBank and barcode samples, fossil and living specimens. A country is listed
+    with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -114,7 +114,7 @@ sources:
   text: Wikipedia contributors. “White-crowned hornbill”. English Wikipedia, revision 1383370912.
   url: https://en.wikipedia.org/w/index.php?title=White-crowned_hornbill&oldid=1383370912
 - kind: database
-  text: GBIF.org — occurrence records of Berenicornis per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Berenicornis per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2476029
 curation:
   status: draft

@@ -86,11 +86,11 @@ distribution:
   countries: [AD, AM, AT, AZ, BT, CH, CN, DE, DK, ES, ET, FR, GB, GE, GR, IN, IR, IT, KG, KZ, LS, MN, NL, NP, RU,
     TJ, TR, TZ, UZ, ZA]
   introduced: []
-  records: 105536
+  records: 104818
   gbif_key: 2480648
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: observations; not counted: records flagged
+    captive, cultivated or managed, GenBank and barcode samples, fossil and living specimens. A country is listed
+    with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -229,7 +229,7 @@ sources:
   text: Wikipedia contributors. “Bearded vulture”. English Wikipedia, revision 1386457117.
   url: https://en.wikipedia.org/w/index.php?title=Bearded_vulture&oldid=1386457117
 - kind: database
-  text: GBIF.org — occurrence records of Gypaetus per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Gypaetus per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2480648
 curation:
   status: draft

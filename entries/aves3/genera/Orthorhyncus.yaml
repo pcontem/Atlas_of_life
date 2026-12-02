@@ -40,11 +40,11 @@ distribution:
   summary: ''
   countries: [AG, AI, BB, BL, BQ, DM, GD, GP, KN, LC, MF, MQ, MS, PR, SX, VC, VG, VI]
   introduced: []
-  records: 44032
+  records: 42671
   gbif_key: 2476283
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: observations; not counted: records flagged
+    captive, cultivated or managed, GenBank and barcode samples, fossil and living specimens. A country is listed
+    with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -152,7 +152,7 @@ sources:
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/63H7X
 - kind: database
-  text: GBIF.org — occurrence records of Orthorhyncus per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Orthorhyncus per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2476283
 curation:
   status: draft
