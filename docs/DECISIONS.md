@@ -617,3 +617,6 @@ Collecting GBIF counts and unit names per GADM level 1–3 made the run far too 
 
 ## 2026-12-01 — Distribution map on genus pages
 The Present-day distribution card shows a map of the countries with wild GBIF records (owner request). Outlines: Natural Earth 1:50m via the npm package `world-atlas` (public domain), converted by `scripts/make_worldmap.py` to `site/world.json` (~1 MB, loaded only when such a card is opened). Country level only, as the distribution data.
+
+## 2026-12-01 — GBIF distribution: observations first, no samples, no captive
+The probe (`gbif_probe.py`) showed why implausible countries appeared (*Osteolaemus* in the United States: 29 GenBank/iBOL samples and zoo specimens; *Tomistoma*: Florida fossils catalogued as preserved specimens). New rule: count only human/machine observations minus captive/cultivated/managed ones; specimens only when the genus has fewer than 50 observations; no material samples or plain occurrences. Raw counts are kept per kind, so the rule can change again. Remaining known limit: captive animals that GBIF does not flag (zoo/farm observations on iNaturalist) still count.

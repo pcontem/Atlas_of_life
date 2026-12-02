@@ -287,11 +287,11 @@ distribution:
   - US
   - ZA
   introduced: []
-  records: 11620520
+  records: 11584780
   gbif_key: 4850990
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: observations; not counted: records flagged
+    captive, cultivated or managed, GenBank and barcode samples, fossil and living specimens. A country is listed
+    with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -355,7 +355,7 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Spatula (downloaded 2026-11-27).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spatula
 - kind: database
-  text: GBIF.org — occurrence records of Spatula per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Spatula per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/4850990
 curation:
   status: draft

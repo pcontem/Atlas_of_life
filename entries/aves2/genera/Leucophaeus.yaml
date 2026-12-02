@@ -63,11 +63,11 @@ distribution:
   summary: ''
   countries: [AR, AW, BQ, BS, BZ, CA, CL, CO, CR, CU, EC, FK, GT, HN, MX, PA, PE, PR, US]
   introduced: []
-  records: 3525332
+  records: 3516771
   gbif_key: 4352369
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: observations; not counted: records flagged
+    captive, cultivated or managed, GenBank and barcode samples, fossil and living specimens. A country is listed
+    with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -183,7 +183,7 @@ sources:
   text: Wikipedia contributors. “Leucophaeus”. English Wikipedia, revision 1379904172.
   url: https://en.wikipedia.org/w/index.php?title=Leucophaeus&oldid=1379904172
 - kind: database
-  text: GBIF.org — occurrence records of Leucophaeus per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Leucophaeus per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/4352369
 curation:
   status: draft
