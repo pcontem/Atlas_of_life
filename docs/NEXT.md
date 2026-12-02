@@ -11,7 +11,7 @@ curation.notes); 5 PBDB synonyms in the Aves V excluded.yaml. Images, silhouette
 media-fetch.yml. GBIF distribution: run gbif.yml for these volumes once the data/gbif-wild-rule branch is merged.
 
 Open:
-- Type species (owner, 2026-12-02): 71 Aves V and 74 Aves VI genera were written without a type species; each has a curation note "Type species pending" (G5 consolidation item). Fill from the original description or a checklist (Howard and Moore).
+- Type species (owner, 2026-12-02): 72 Aves V and 74 Aves VI genera were written without a type species; each has a curation note "Type species pending" (G5 consolidation item). Fill from the original description or a checklist (Howard and Moore).
 - Traversia (Lyall's wren): the Catalogue of Life lists it as living and the harvested Wikipedia page is the plant homonym;
   write by hand from the bird article.
 - Aves VI families with no genus yet, left out until their genera are harvested (their genera are not in the Catalogue of Life
