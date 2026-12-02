@@ -1,0 +1,75 @@
+name: Oligocorax
+rank: genus
+parent: phalacrocoracidae
+incertae_sedis: false
+placement_note: ''
+authority: Lambrecht 1933
+type_species: ''
+type_species_note: ''
+summary: Extinct cormorant genus recorded in PBDB from the Chattian of Germany.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Oligocorax littoralis
+  authority: (Milne-Edwards 1863)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Oligocorax stoeffelensis
+  authority: (Mayr 2007)
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+formations:
+- formation: Enspel
+  group: ''
+  members: []
+  country: Germany
+  regions: [Rheinland-Pfalz]
+  interval: MP 28
+  occurrences: 2
+  ma: [23.04, 27.3]
+  id: enspel-germany
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5e8fdb17-4d66-43b3-8fb0-d9db616ec431/vector.svg
+  png: https://images.phylopic.org/images/5e8fdb17-4d66-43b3-8fb0-d9db616ec431/raster/512x441.png
+  page: https://www.phylopic.org/images/5e8fdb17-4d66-43b3-8fb0-d9db616ec431
+  attribution: L. Shyamal
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Phalacrocorax fuscicollis
+  matched: Phalacrocoracidae
+  genus_level: false
+sources:
+- kind: original
+  text: K. Lambrecht. 1933. Handbuch der Palaeornithologie.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oligocorax (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oligocorax
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

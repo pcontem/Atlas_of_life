@@ -1,0 +1,85 @@
+name: Paraortyx
+rank: genus
+parent: galliformes
+incertae_sedis: false
+placement_note: ''
+authority: Gaillard 1908
+type_species: ''
+type_species_note: ''
+summary: Extinct galliform genus recorded in PBDB from the Rupelian of France, Germany.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Paraortyx brancoi
+  authority: Gaillard 1908
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Paraortyx lorteti
+  authority: Gaillard 1908
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Saxony]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-leipzig-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-baraval-france
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a93b67a0-15d5-4835-938b-212928ec6901/vector.svg
+  png: https://images.phylopic.org/images/a93b67a0-15d5-4835-938b-212928ec6901/raster/556x1024.png
+  page: https://www.phylopic.org/images/a93b67a0-15d5-4835-938b-212928ec6901
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Ortalis cinereiceps
+  matched: Galliformes
+  genus_level: false
+sources:
+- kind: original
+  text: C. Gaillard. 1908. Les oiseaux des phosphorites du Quercy [The birds from the Quercy phosphorites]. Annales
+    de l'Université de Lyon, nouvelle séries. 1. Sciences, Médecine 23:1-178
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paraortyx (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paraortyx
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

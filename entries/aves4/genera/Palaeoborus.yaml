@@ -1,0 +1,90 @@
+name: Palaeoborus
+rank: genus
+parent: accipitridae
+incertae_sedis: false
+placement_note: ''
+authority: Coues 1884
+type_species: ''
+type_species_note: ''
+summary: Extinct accipitrid genus recorded in PBDB from the Burdigalian–Serravallian of United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 18.5
+  last_ma: 12.5
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Palaeoborus howardae
+  authority: Wetmore 1936
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Palaeoborus rosatus
+  authority: Miller and Compton 1939
+  first_ma: 18.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: ''
+- name: Palaeoborus umbrosus
+  authority: (Cope 1874)
+  first_ma: 16.3
+  last_ma: 12.5
+  interval: Burdigalian–Serravallian
+  reference: ''
+formations:
+- formation: Batesland
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: batesland-united-states
+- formation: Tesuque
+  group: ''
+  members: [Skull Ridge]
+  country: United States
+  regions: [New Mexico]
+  interval: Early Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: tesuque-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e00734a7-e8a8-4fe5-b5a9-58d927ca451a/vector.svg
+  png: https://images.phylopic.org/images/e00734a7-e8a8-4fe5-b5a9-58d927ca451a/raster/546x1024.png
+  page: https://www.phylopic.org/images/e00734a7-e8a8-4fe5-b5a9-58d927ca451a
+  attribution: Lauren Anderson
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Buteo jamaicensis
+  matched: Accipitridae
+  genus_level: false
+sources:
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeoborus (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeoborus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  - 'S2: the PBDB reference (A. H. Miller and L. V. Compton. 1939. Two fossil birds from the Lower Miocene of South
+    Dak…) is not the naming work; add the original description.'
+  reviews: []

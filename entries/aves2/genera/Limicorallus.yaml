@@ -1,0 +1,84 @@
+name: Limicorallus
+rank: genus
+parent: phalacrocoracidae
+incertae_sedis: false
+placement_note: ''
+authority: Kurochkin 1968
+type_species: ''
+type_species_note: ''
+summary: Extinct cormorant genus recorded in PBDB from the Chattian–Aquitanian of Germany, Kazakhstan.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 27.3
+  last_ma: 22.4
+  early_interval: Chattian
+  late_interval: Aquitanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Limicorallus carbunculus
+  authority: Mayr 2009
+  first_ma: 23.04
+  last_ma: 22.4
+  interval: Aquitanian
+  reference: ''
+- name: Limicorallus saiensis
+  authority: (Kurochkin 1968)
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Rhineland-Palatinate]
+  interval: MN 1
+  occurrences: 1
+  ma: [22.4, 23.04]
+  id: unnamed-weisenau-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: [Aktyubinskaya]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: unnamed-lake-chelkar-teniz-kazakhstan
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5e8fdb17-4d66-43b3-8fb0-d9db616ec431/vector.svg
+  png: https://images.phylopic.org/images/5e8fdb17-4d66-43b3-8fb0-d9db616ec431/raster/512x441.png
+  page: https://www.phylopic.org/images/5e8fdb17-4d66-43b3-8fb0-d9db616ec431
+  attribution: L. Shyamal
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Phalacrocorax fuscicollis
+  matched: Phalacrocoracidae
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Kurochkin. 1968. New Oligocene birds from Kazakhstan. Paleontologicheski Zhurnal 92(101)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Limicorallus (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Limicorallus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

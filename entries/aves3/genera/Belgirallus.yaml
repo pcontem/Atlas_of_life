@@ -1,0 +1,85 @@
+name: Belgirallus
+rank: genus
+parent: rallidae
+incertae_sedis: false
+placement_note: ''
+authority: Mayr and Smith 2001
+type_species: ''
+type_species_note: ''
+summary: Extinct rail genus recorded in PBDB from the Rupelian of Belgium, Germany.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Belgirallus minutus
+  authority: Mayr and Smith 2001
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+- name: Belgirallus oligocaenus
+  authority: Mayr and Smith 2001
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+formations:
+- formation: Borgloon
+  group: ''
+  members: [Boutersem]
+  country: Belgium
+  regions: [Brabant]
+  interval: Rupelian
+  occurrences: 3
+  ma: [27.3, 33.9]
+  id: borgloon-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Hessen]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-hofheim-wallau-germany
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d5194798-0b50-4a79-8b3d-e6efe468c5ab/vector.svg
+  png: https://images.phylopic.org/images/d5194798-0b50-4a79-8b3d-e6efe468c5ab/raster/512x382.png
+  page: https://www.phylopic.org/images/d5194798-0b50-4a79-8b3d-e6efe468c5ab
+  attribution: T. Michael Keesey (vectorization) and HuttyMcphoo (photography)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gallirallus australis
+  matched: Rallidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'G. Mayr and R. Smith. 2001. Ducks, rails, and limicoline waders (Aves: Anseriformes, Gruiformes, Charadriiformes)
+    from the lowermost Oligocene of Belgium. Geobios 34(5):547-561'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Belgirallus (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Belgirallus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []
