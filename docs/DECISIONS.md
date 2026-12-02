@@ -623,3 +623,10 @@ The probe (`gbif_probe.py`) showed why implausible countries appeared (*Osteolae
 
 ## 2026-12-02 — Observations only; native-range filter not possible
 Museum specimens no longer count at all (the Tomistoma case: Florida fossils catalogued as specimens). Genera with no observation in a country simply do not list it. A native-range filter from GBIF/COL distributions was probed (`gbif_probe_dist.py`) and rejected: the data are free text ("Africa", "Global", country lists cut off after a few names, e.g. Osteolaemus 'Angola, Benin, Burkina Faso, Cameroon,'), without country codes, so using them as a filter would drop true countries.
+
+## 2026-12-02 — A missing type species no longer blocks a genus entry
+Owner (2026-12-02): genera whose type species is not in the sources used are written all the same; the type species is a
+pending item. `type_species` may be `''` in a draft: G5 now reports an empty value as a consolidation issue (S), not an error;
+a non-empty value must still belong to the genus (E). The draft carries a curation note starting "Type species pending:",
+with the name the cited taxobox gives when it is not among the listed species (synonym or older combination). Nothing is
+filled from memory (rule 3.2 unchanged). First applied to the 146 such genera of Aves V and Aves VI.
