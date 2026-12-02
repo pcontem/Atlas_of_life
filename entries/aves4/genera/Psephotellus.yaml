@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 59697
+  gbif_key: 4851321
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -99,6 +109,9 @@ sources:
   text: Catalogue of Life, latest release — Psephotellus Mathews, 1913 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/C3HGP
+- kind: database
+  text: GBIF.org — occurrence records of Psephotellus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/4851321
 curation:
   status: draft
   origin: ai-draft

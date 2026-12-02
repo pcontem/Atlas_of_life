@@ -53,6 +53,16 @@ formations:
   occurrences: 1
   ma: [2.58, 3.6]
   id: hagerman-united-states
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, BZ, CL, CO, CR, CU, EC, GT, MX, NI, PE, PY, US, UY]
+  introduced: []
+  records: 99499
+  gbif_key: 2474706
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -224,6 +234,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Pardirallus”. English Wikipedia, revision 1379748427.
   url: https://en.wikipedia.org/w/index.php?title=Pardirallus&oldid=1379748427
+- kind: database
+  text: GBIF.org — occurrence records of Pardirallus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2474706
 curation:
   status: draft
   origin: ai-draft

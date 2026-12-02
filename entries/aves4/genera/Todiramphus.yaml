@@ -254,6 +254,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-ritidian-cave-1-unit-1-gu
+distribution:
+  summary: ''
+  countries: [AU, BD, FJ, ID, IN, KH, MP, MY, NC, NF, NZ, PG, PH, PW, SB, SG, TH, TL, VN, VU]
+  introduced: []
+  records: 929070
+  gbif_key: 2475686
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -460,6 +470,9 @@ sources:
   text: Catalogue of Life, latest release — Todiramphus R. Lesson, 1827 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/648GS
+- kind: database
+  text: GBIF.org — occurrence records of Todiramphus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2475686
 curation:
   status: draft
   origin: ai-draft

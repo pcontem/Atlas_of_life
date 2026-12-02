@@ -114,6 +114,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-hopoate-to
+distribution:
+  summary: ''
+  countries: [AU, BD, CN, HK, ID, IN, KH, LA, LK, MM, MY, NP, PG, PH, SG, TH, VN]
+  introduced: []
+  records: 577858
+  gbif_key: 2496248
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -258,6 +268,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Cacomantis”. English Wikipedia, revision 1379730780.
   url: https://en.wikipedia.org/w/index.php?title=Cacomantis&oldid=1379730780
+- kind: database
+  text: GBIF.org — occurrence records of Cacomantis per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2496248
 curation:
   status: draft
   origin: ai-draft

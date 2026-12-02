@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 67445
+  gbif_key: 4851231
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -54,6 +64,9 @@ sources:
   text: Catalogue of Life, latest release — Parvipsitta Mathews, 1916 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/C3XVT
+- kind: database
+  text: GBIF.org — occurrence records of Parvipsitta per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/4851231
 curation:
   status: draft
   origin: ai-draft

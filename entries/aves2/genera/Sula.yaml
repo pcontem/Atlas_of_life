@@ -410,6 +410,61 @@ formations:
   occurrences: 1
   ma: [2.58, 3.6]
   id: caracoles-peru
+distribution:
+  summary: ''
+  countries:
+  - AG
+  - AI
+  - AU
+  - BQ
+  - BR
+  - BS
+  - BZ
+  - CL
+  - CO
+  - CR
+  - CV
+  - CW
+  - CX
+  - DO
+  - EC
+  - FJ
+  - GD
+  - GP
+  - ID
+  - IL
+  - JP
+  - KY
+  - LC
+  - MF
+  - MP
+  - MS
+  - MX
+  - NC
+  - NF
+  - OM
+  - PA
+  - PE
+  - PF
+  - PG
+  - PR
+  - SH
+  - SX
+  - TT
+  - TW
+  - UM
+  - US
+  - VC
+  - VE
+  - VG
+  - VI
+  introduced: []
+  records: 884116
+  gbif_key: 2480966
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -563,6 +618,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Sula Brisson, 1760 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/7Q76
+- kind: database
+  text: GBIF.org — occurrence records of Sula per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2480966
 curation:
   status: draft
   origin: ai-draft

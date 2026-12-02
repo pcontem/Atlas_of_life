@@ -53,6 +53,59 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.129]
   id: unnamed-curata-cave-mousterian-ii-romania
+distribution:
+  summary: ''
+  countries:
+  - AE
+  - AT
+  - BE
+  - BG
+  - CH
+  - CN
+  - CY
+  - CZ
+  - DE
+  - DK
+  - EE
+  - ES
+  - FI
+  - FR
+  - GB
+  - GE
+  - GR
+  - HU
+  - ID
+  - IL
+  - IN
+  - IR
+  - IT
+  - KR
+  - LK
+  - MM
+  - MY
+  - NL
+  - 'NO'
+  - NP
+  - PH
+  - PL
+  - PS
+  - PT
+  - RU
+  - SE
+  - SG
+  - TH
+  - TR
+  - TW
+  - UA
+  - VN
+  - ZA
+  introduced: []
+  records: 984580
+  gbif_key: 2480419
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -78,6 +131,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Pernis Cuvier, 1816 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/6LNQ
+- kind: database
+  text: GBIF.org — occurrence records of Pernis per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2480419
 curation:
   status: draft
   origin: ai-draft

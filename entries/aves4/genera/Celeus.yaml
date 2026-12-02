@@ -98,6 +98,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, BZ, CO, CR, EC, GF, GT, GY, HN, MX, NI, PA, PE, PY, SR, TT, VE]
+  introduced: []
+  records: 166539
+  gbif_key: 2478432
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -131,6 +141,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Celeus F. Boie, 1831 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/3JZP
+- kind: database
+  text: GBIF.org — occurrence records of Celeus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2478432
 curation:
   status: draft
   origin: ai-draft

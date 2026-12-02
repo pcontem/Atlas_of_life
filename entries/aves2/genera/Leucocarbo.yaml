@@ -119,6 +119,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.129]
   id: hillgrove-new-zealand
+distribution:
+  summary: ''
+  countries: [AQ, AR, AU, CL, EC, FK, GS, NZ, PE, TF]
+  introduced: []
+  records: 105365
+  gbif_key: 4848922
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -265,6 +275,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Blue-eyed shag”. English Wikipedia, revision 1354421972.
   url: https://en.wikipedia.org/w/index.php?title=Blue-eyed_shag&oldid=1354421972
+- kind: database
+  text: GBIF.org — occurrence records of Leucocarbo per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/4848922
 curation:
   status: draft
   origin: ai-draft

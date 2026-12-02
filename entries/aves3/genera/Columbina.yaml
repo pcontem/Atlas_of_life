@@ -172,6 +172,52 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.129]
   id: unnamed-patton-s-fissure-cayman-brac-ky
+distribution:
+  summary: ''
+  countries:
+  - AR
+  - AW
+  - BB
+  - BM
+  - BO
+  - BQ
+  - BR
+  - BS
+  - BZ
+  - CL
+  - CO
+  - CR
+  - CU
+  - CW
+  - DO
+  - EC
+  - GD
+  - GF
+  - GP
+  - GT
+  - GY
+  - HN
+  - JM
+  - KY
+  - MX
+  - NI
+  - PA
+  - PE
+  - PR
+  - PY
+  - SR
+  - SV
+  - TT
+  - US
+  - UY
+  - VE
+  introduced: []
+  records: 3195188
+  gbif_key: 2495852
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -326,6 +372,9 @@ sources:
   text: Catalogue of Life, latest release — Columbina von Spix, 1825 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/3SN5
+- kind: database
+  text: GBIF.org — occurrence records of Columbina per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2495852
 curation:
   status: draft
   origin: ai-draft

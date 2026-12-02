@@ -43,6 +43,16 @@ formations:
   id:
   - unnamed-le-pouce-mountain-mauritius
   - unnamed-mare-aux-songes-swamp-mauritius
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 4851297
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -81,6 +91,9 @@ sources:
   text: Catalogue of Life, latest release — Lophopsittacus A. Newton, 1875 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/C3M2N
+- kind: database
+  text: GBIF.org — occurrence records of Lophopsittacus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/4851297
 curation:
   status: draft
   origin: ai-draft

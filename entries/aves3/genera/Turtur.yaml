@@ -50,6 +50,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BF, BJ, BW, CD, CF, CG, CI, CM, ET, GA, GH, GM, GN, GQ, GW, KE, LR, MW, MZ, NA, NG, RW, SL, SN,
+    SZ, TG, TZ, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 345348
+  gbif_key: 5231786
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -177,6 +188,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Turtur Boddaert, 1783 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/83WY
+- kind: database
+  text: GBIF.org — occurrence records of Turtur per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/5231786
 curation:
   status: draft
   origin: ai-draft

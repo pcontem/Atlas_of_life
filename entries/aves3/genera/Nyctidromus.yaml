@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, BZ, CO, CR, EC, GF, GT, GY, HN, MX, NI, PA, PE, PY, SR, SV, TT, US, VE]
+  introduced: []
+  records: 242330
+  gbif_key: 2496989
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -131,6 +141,9 @@ sources:
   text: Catalogue of Life, latest release — Nyctidromus Gould, 1838 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/65ZS
+- kind: database
+  text: GBIF.org — occurrence records of Nyctidromus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2496989
 curation:
   status: draft
   origin: ai-draft

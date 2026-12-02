@@ -216,6 +216,16 @@ formations:
   occurrences: 1
   ma: [4.7, 9.4]
   id: siesta-united-states
+distribution:
+  summary: ''
+  countries: [BE, CA, DE, DK, EE, FI, FR, GB, NL, 'NO', PL, RU, SE, US]
+  introduced: []
+  records: 10949696
+  gbif_key: 2498324
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -294,6 +304,9 @@ sources:
   text: Catalogue of Life, latest release — Bucephala S. F. Baird, 1858 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/62H58
+- kind: database
+  text: GBIF.org — occurrence records of Bucephala per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2498324
 curation:
   status: draft
   origin: ai-draft

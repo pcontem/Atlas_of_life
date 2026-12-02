@@ -144,6 +144,16 @@ formations:
   occurrences: 1
   ma: [5.333, 11.63]
   id: adu-asa-ethiopia
+distribution:
+  summary: ''
+  countries: [AE, AZ, BD, BT, CN, CY, GE, GU, HK, IL, IN, IQ, IR, KH, LK, MM, NA, NP, PK, PS, TH, TR, US, VN]
+  introduced: []
+  records: 79009
+  gbif_key: 5227810
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -223,6 +233,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Francolinus”. English Wikipedia, revision 1380727488.
   url: https://en.wikipedia.org/w/index.php?title=Francolinus&oldid=1380727488
+- kind: database
+  text: GBIF.org — occurrence records of Francolinus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/5227810
 curation:
   status: draft
   origin: ai-draft

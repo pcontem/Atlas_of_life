@@ -701,6 +701,66 @@ formations:
   occurrences: 1
   ma: [0.0, 2.58]
   id: unnamed-las-breas-de-san-felipe-cuba
+distribution:
+  summary: ''
+  countries:
+  - AR
+  - AT
+  - AU
+  - BE
+  - BG
+  - BR
+  - BZ
+  - CA
+  - CH
+  - CL
+  - CN
+  - CO
+  - CR
+  - CU
+  - CY
+  - CZ
+  - DE
+  - DK
+  - EC
+  - EE
+  - ES
+  - FI
+  - FR
+  - GB
+  - GR
+  - HU
+  - IE
+  - IL
+  - IM
+  - IN
+  - IT
+  - KR
+  - MA
+  - MX
+  - NL
+  - 'NO'
+  - NZ
+  - PA
+  - PE
+  - PL
+  - PR
+  - PT
+  - RO
+  - RU
+  - SE
+  - TR
+  - TW
+  - UA
+  - US
+  - ZA
+  introduced: []
+  records: 18809193
+  gbif_key: 2480996
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -987,6 +1047,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Falco Linnaeus, 1758 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/62SZ6
+- kind: database
+  text: GBIF.org — occurrence records of Falco per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2480996
 curation:
   status: draft
   origin: ai-draft

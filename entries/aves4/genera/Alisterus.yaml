@@ -47,6 +47,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.129]
   id: unnamed-pyramids-cave-australia
+distribution:
+  summary: ''
+  countries: [AU, PG]
+  introduced: []
+  records: 434877
+  gbif_key: 2479924
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -269,6 +279,9 @@ sources:
   text: Catalogue of Life, latest release — Alisterus Mathews, 1911 and its accepted living species (downloaded
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/RYT
+- kind: database
+  text: GBIF.org — occurrence records of Alisterus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2479924
 curation:
   status: draft
   origin: ai-draft

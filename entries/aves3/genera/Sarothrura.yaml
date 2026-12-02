@@ -74,6 +74,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BJ, BW, CD, CF, CG, CI, CM, GA, GH, GM, GQ, GW, KE, LR, MG, MW, MZ, NG, RW, SL, SZ, TZ, UG, ZA,
+    ZM, ZW]
+  introduced: []
+  records: 27933
+  gbif_key: 5228156
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -139,6 +150,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Flufftail”. English Wikipedia, revision 1369638909.
   url: https://en.wikipedia.org/w/index.php?title=Flufftail&oldid=1369638909
+- kind: database
+  text: GBIF.org — occurrence records of Sarothrura per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/5228156
 curation:
   status: draft
   origin: ai-draft

@@ -101,6 +101,16 @@ formations:
   occurrences: 2
   ma: [0.0, 0.129]
   id: unnamed-cueva-clara-puerto-rico
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, BS, BZ, CA, CO, CR, CU, DO, GT, HN, MX, PA, PE, PR, PY, US, VE]
+  introduced: []
+  records: 357715
+  gbif_key: 4843144
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -273,6 +283,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Antrostomus”. English Wikipedia, revision 1387217378.
   url: https://en.wikipedia.org/w/index.php?title=Antrostomus&oldid=1387217378
+- kind: database
+  text: GBIF.org — occurrence records of Antrostomus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/4843144
 curation:
   status: draft
   origin: ai-draft

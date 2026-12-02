@@ -98,6 +98,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.129]
   id: unnamed-h-bernard-wilkinson-quarry-bm
+distribution:
+  summary: ''
+  countries: [AT, AX, BR, CA, CH, CR, CZ, DE, DK, EE, ES, FI, FR, GT, MX, NL, 'NO', PL, RU, SE, US]
+  introduced: []
+  records: 432075
+  gbif_key: 8095667
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -282,6 +292,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Aegolius”. English Wikipedia, revision 1379780762.
   url: https://en.wikipedia.org/w/index.php?title=Aegolius&oldid=1379780762
+- kind: database
+  text: GBIF.org — occurrence records of Aegolius per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/8095667
 curation:
   status: draft
   origin: ai-draft
