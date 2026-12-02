@@ -617,3 +617,23 @@ Collecting GBIF counts and unit names per GADM level 1–3 made the run far too 
 
 ## 2026-12-01 — Distribution map on genus pages
 The Present-day distribution card shows a map of the countries with wild GBIF records (owner request). Outlines: Natural Earth 1:50m via the npm package `world-atlas` (public domain), converted by `scripts/make_worldmap.py` to `site/world.json` (~1 MB, loaded only when such a card is opened). Country level only, as the distribution data.
+
+## 2026-12-02 — Aves V and Aves VI: the first passerine volumes
+Owner (2026-12-01): prepare two more volumes of about 300–400 genera overnight. Passeriformes, the only bird group left, is
+split along its main lineages (~1,400 living genera in all):
+- **Aves V** (`entries/aves5`): the passerines outside the songbirds — New Zealand wrens (Acanthisittidae), Old World
+  suboscines (Eurylaimides) and New World suboscines (Tyranni, with Tyrannida and Furnariida). Three top clades placed
+  directly in Passeriformes (`root` is a list, as in Aves III). 356 names harvested (PBDB has no Tyranni record, so the
+  suboscine families are named one by one in the census and harvest).
+- **Aves VI** (`entries/aves6`): the songbirds (Passeri, root) outside Passerida — lyrebirds, scrubbirds, bowerbirds and
+  Australasian treecreepers placed directly in Passeri; Meliphagoidea; Pomatostomidae; Orthonychidae; Corvides; and
+  Passerides with its families outside Passerida (Callaeidae, Notiomystidae, Melanocharitidae, Cnemophilidae). 282 names.
+  Passerida (~800 living genera) stay for two or three later volumes.
+Same drafting rules as Aves III/IV (2026-11-29), with three additions: a Wikipedia page counts as being about the genus when
+its taxobox names the genus even under a vernacular title ("Shrike-tyrant" for Agriornis), but not when its text never
+mentions birds (homonyms such as the plant genus Traversia); a binomial in another genus in the taxobox is matched by the
+epithet stem without the Latin ending (fusca/fuscus); candidate images named after a binomial of the genus that is not one
+of its species (iNaturalist homonyms) and old plates (Keulemans, Gould, Buller, "Extinct birds" 1907, pre-1950 dates) are
+not suggested. When the PBDB reference of a genus does not carry the year of its authority, it is cited as literature, not
+as the original description. GBIF distribution of the new living genera waits until the GBIF wild-record rule
+(branch `data/gbif-wild-rule`) is on main.

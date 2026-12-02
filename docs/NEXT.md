@@ -2,6 +2,38 @@
 > [`REGISTRY.md`](REGISTRY.md#next). This file keeps the hand-written notes per volume: why genera were left out and the open
 > questions for the owner.
 
+
+# Aves V and Aves VI — passerine volumes (2026-12-02)
+
+Done: census, harvest (PBDB, Catalogue of Life, Wikipedia-only genera, papers), clade sources; Aves V: 23 clade entries, 260
+genus drafts; Aves VI: 44 clade entries, 166 genus drafts (thin drafts from PBDB and Catalogue of Life data, marked in
+curation.notes); 5 PBDB synonyms in the Aves V excluded.yaml. Images, silhouettes and palaeo-positions come from
+media-fetch.yml. GBIF distribution: run gbif.yml for these volumes once the data/gbif-wild-rule branch is merged.
+
+Open:
+- Traversia (Lyall's wren): the Catalogue of Life lists it as living and the harvested Wikipedia page is the plant homonym;
+  write by hand from the bird article.
+- Aves VI families with no genus yet, left out until their genera are harvested (their genera are not in the Catalogue of Life
+  families requested): Dasyornithidae (Dasyornis: no type species), Pityriasidae (Pityriasis), Oreoicidae (Aleadryas,
+  Ornorectes, Oreoica), Eulacestomatidae (Eulacestoma), Rhagologidae (Rhagologus). Rerun the harvest with `"extra"` or the COL
+  taxa where COL keeps them.
+- Living genera without a type species in the sources: the same question as for Aves I–IV (Howard and Moore checklist).
+- Wikipedia-only names of Aves VI are mostly vernacular titles (Chough, Currawong, Fantail…), not genera: check before writing.
+
+## Aves V (suboscines and New Zealand wrens): pending names
+- No type species in the sources (72): Acrochordopus Akletos Asthenes Attila Automolus Campylorhamphus Carpornis Casiornis Cercomacroides Chloropipo Cnipodectes Conopias Corapipo Cotinga Cryptopipo Dendrocolaptes Dendroma Drymophila Erythropitta Euchrepomis Eurylaimus Formicarius Formicivora Geositta Gymnopithys Hydrornis Inezia Laniisoma Laniocera Lathrotriccus Lessonia Lipaugus Lophotriccus Machaeropterus Margarornis Mecocerculus Myiodynastes Myiopagis Myiophobus Myiornis Myiotheretes Myrmelastes Myrmotherula Oncostoma Oneillornis Onychorhynchus Pachyramphus Percnostola Phibalura Philepitta Phyllomyias Pipreola Pitangus Pitta Poecilotriccus Polystictus Procnias Pseudocolaptes Pseudoseisuropsis Pyriglena Pyrocephalus Ramphotrigon Rupicola Sarcophanops Serilophus Sublegatus Tarphonomus Thamnistes Thamnophilus Tyranneutes Tyranniscus Xipholena.
+- Wikipedia-only genus (no PBDB or COL record) (16): Antpipit Becard Cacholote Canastero Crosnoornis Hornero Jamninkaornis Kingbird Pewee Plantcutter Purpletuft Spadebill Stipplethroat Tuftedcheek Umbrellabird Wieslochia.
+- PBDB synonym (excluded.yaml) (6): Blacicus Hylactes Leptonyx Pachyrhynchus Tolmarchus Tyrannula.
+- No year in the authority (1): Pachyplichas.
+- Extinct genus listed as living by COL; Wikipedia title is a plant homonym (write by hand) (1): Traversia.
+
+## Aves VI (songbirds outside Passerida): pending names
+- No type species in the sources (74): Acanthorhynchus Aethomyias Arses Artamus Batis Bolemoreus Chenorhamphus Chlorophoneus Cissa Clytorhynchus Cnemophilus Colluricincla Coloeus Coracina Crypsirina Cyanocorax Cyanolanius Cyanopica Dasyornis Diphyllodes Epimachus Gavicalis Gerygone Glycifohia Grallina Hemipus Hylacola Hypothymis Lalage Lanius Lichenostomus Lichmera Lobotos Malaconotus Malurus Manorina Manucodia Melanocharis Melionyx Meliphaga Microptilotis Monarcha Nesoptilotis Newtonia Oriolus Paradigalla Paramythia Philemon Philentoma Phylidonyris Pica Pitohui Platysmurus Platysteira Pomatostomus Protocitta Psophodes Pteruthius Ptilotula Pycnoptilus Pycnopygius Ramsayornis Rhamphocharis Rhipidura Sphecotheres Stomiopera Strepera Sugomel Telophorus Territornis Timeliopsis Urocissa Vireo Xanthotis.
+- Wikipedia-only genus (no PBDB or COL record) (28): Aeviperditus Analisoma Ceblepyris Chough Crateroscelis Currawong Edolisoma Erythrocercus Fantail Figbird Friarbird Grasswren Helmetshrike Lyrebird Manucode Minivet Miostrepera Pachysylvia Pardalote Peppershrike Pinarostola Shrikebill Shrikethrush Silktail Spinebill Todopsis Tunchiornis Woodswallow.
+- PBDB synonym (excluded.yaml) (9): Atrichia Lanivireo Lawrencia Miocorax Monarcharses Myiolestes Ocypterus Oxynotus Ptilotis.
+- No species with an authority in PBDB or COL (1): Cyanocephalus.
+- Fossil genus without PBDB occurrence (no age) (4): Kurrartapu Longmornis Miocorvus Palaeocorax.
+
 # Aves I–IV — write units (2026-11-29)
 
 Done: 92 thin drafts (56 living genera) and 16 junior synonyms to excluded.yaml (docs/DECISIONS.md, same date). The

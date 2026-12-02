@@ -954,3 +954,14 @@ Halcyornithidae directly in Psittacopasserae).
 ## 2026-11-29 — Theropoda: Ubirajara removed
 - `g-ubirajara` (Compsognathidae) removed: an informal name whose manuscript was withdrawn before publication (English
   Wikipedia, Ubirajara jubatus, revision 1383645964); now a nomen nudum in the Theropoda I `excluded.yaml`.
+
+## 2026-12-02 — Passeriformes: Aves V and Aves VI
+- Backbone nodes `passeriformes__acanthisittidae`, `passeriformes__eurylaimides`, `passeriformes__tyranni` and their family
+  nodes replaced by the Aves V clades (acanthisittidae, eurylaimides, tyranni, …); their genus nodes still without an entry
+  now hang from the volume families.
+- Tyranni split into Tyrannida and Furnariida, and Eurylaimides into five families, following the English Wikipedia revisions
+  of those clades (data/raw/tree/clade_sources_2026-12-02_aves5.json).
+- Aves VI: Passeri with Meliphagoidea, Corvides and Passerides as in the cited revisions (clade_sources_2026-12-02_aves6.json).
+  Cracticidae (a family in the Catalogue of Life and PBDB) is treated as the subfamily Cracticinae of Artamidae, as in the
+  cited revision; Falcunculus and Prionops (Pachycephalidae and Vangidae in the Catalogue of Life) are placed in their own
+  families Falcunculidae and Prionopidae, as in the cited revisions (literature wins).

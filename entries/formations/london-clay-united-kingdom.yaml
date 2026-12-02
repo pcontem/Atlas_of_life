@@ -3,16 +3,21 @@ name: London Clay
 rank: formation
 group: Thames
 country: United Kingdom
-regions: [England, Sussex, United Kingdom]
+regions: [England, Sussex, United Kingdom, Wales]
 location:
-  lat: 51.413
-  lng: 0.775
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  lat: 51.458
+  lng: 0.804
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore, deep subtidal shelf, terrestrial indet.]
+environment:
+- marine indet.
+- offshore
+- marginal marine indet.
+- terrestrial indet.
+- deep subtidal shelf
 lithology: [claystone, not reported, '"siliciclastic"']
 pbdb_collections:
 - '8050'
@@ -27,6 +32,7 @@ pbdb_collections:
 - '215472'
 - '216089'
 - '216091'
+- '224382'
 - '227361'
 includes:
 - PBDB collection “London Wall” has no formation but is a locality of the London Clay.
