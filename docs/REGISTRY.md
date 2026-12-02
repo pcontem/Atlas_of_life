@@ -20,7 +20,7 @@ Content level: **full** = holotype, material and biology written from the source
 | Avialae (`avialae`) | 2026-11-27 | 203 | 73 | 119 | 11 | 0 | 21 | 101 | 96 | 0 |
 | Theropoda II (`theropoda2`) | 2026-11-27 | 204 | 202 | 2 | 0 | 0 | 15 | 39 | 119 | 0 |
 | Aves I (Palaeognathae and Galloanserae) (`aves1`) | 2026-11-28 | 308 | 0 | 98 | 210 | 0 | 27 | 132 | 52 | 29 |
-| Aves II (waterbirds and shorebirds) (`aves2`) | 2026-11-28 | 334 | 0 | 0 | 334 | 0 | 28 | 135 | 27 | 31 |
+| Aves II (waterbirds and shorebirds) (`aves2`) | 2026-11-28 | 334 | 0 | 0 | 334 | 0 | 28 | 135 | 27 | 32 |
 | Aves III (pigeons, cuckoos, nightbirds, rails and relatives) (`aves3`) | 2026-11-29 | 421 | 0 | 0 | 421 | 0 | 30 | 98 | 26 | 37 |
 | Aves IV (landbirds without passerines) (`aves4`) | 2026-11-29 | 492 | 0 | 0 | 492 | 0 | 41 | 137 | 58 | 40 |
 | Aves V (suboscines and New Zealand wrens) (`aves5`) | 2026-12-02 | 331 | 0 | 0 | 331 | 0 | 23 | 13 | 4 | 2 |
@@ -28,7 +28,7 @@ Content level: **full** = holotype, material and biology written from the source
 | Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies) (`aves7`) | 2026-12-02 | 426 | 0 | 0 | 426 | 0 | 53 | 56 | 29 | 0 |
 | Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies) (`aves8`) | 2026-12-02 | 399 | 0 | 0 | 399 | 0 | 36 | 38 | 15 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **5030** | **1391** | **562** | **3077** | **0** | **527** | **1149** | **1483** | **143** |
+| **Total** | | **5030** | **1391** | **562** | **3077** | **0** | **527** | **1149** | **1483** | **144** |
 
 ## NEXT
 
@@ -36,11 +36,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 9 | 143 |
+| Genera to write | 9 | 144 |
 | Thin drafts to rewrite | 119 | 3077 |
 | Partial entries to complete | 27 | 562 |
 | Images | 19 | 1149 |
-| Scope checks | 16 | 309 |
+| Scope checks | 16 | 308 |
 
 ### 1. Genera to write
 
@@ -49,9 +49,9 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
 - [ ] **`write-aves1-01`** — Write missing genera of Aves I (Palaeognathae and Galloanserae) (29)
   Aminornis, Anserobranta, Archaealectrornis, Archaeophasianus, Caccabis, Chaulelasmus, Chenalopex, Chenornis, Cygnanser, Cygnavus, Eortyx, Ergilornis, Erismatura, Marila, Metapteryx, Miogallus, Olar, Paracygnopterus, Pediocaetes, Percolinus, Pirortyx, Pleistoanser, Proergilornis, Pseudapteryx, Ptenornis, Quercymegapodius, Roveretornis, Schaubortyx, Teleornis
 - [ ] **`write-aves2-01`** — Write missing genera of Aves II (waterbirds and shorebirds) (30)
-  Ardeacites, Ardeagrandis, Argyrodyptes, Blasipus, Botaurites, Enkurosula, Gaviella, Gaviota, Himantopodarum, Hydrotherikornis, Ibidorhynchus, Kashinia, Limosavis, Liptornis, Macrorhamphus, Milnea, Miocorax, Mioglareola, Ocyplanus, Paractitis, Pelargodes, Pelidna, Philohela, Pseudolarus, Pseudosterna, Pseudotantalus, Squatarola, Tonniornis, Valenticarbo, Xenorhynchus
-- [ ] **`write-aves2-02`** — Write missing genera of Aves II (waterbirds and shorebirds) (1)
-  Zeltornis
+  Ardeacites, Ardeagrandis, Argyrodyptes, Blasipus, Botaurites, Enkurosula, Gaviella, Gaviota, Himantopodarum, Hydrotherikornis, Ibidorhynchus, Kashinia, Limosavis, Liptornis, Macrorhamphus, Milnea, Miocorax, Mioglareola, Nahmavis, Ocyplanus, Paractitis, Pelargodes, Pelidna, Philohela, Pseudolarus, Pseudosterna, Pseudotantalus, Squatarola, Tonniornis, Valenticarbo
+- [ ] **`write-aves2-02`** — Write missing genera of Aves II (waterbirds and shorebirds) (2)
+  Xenorhynchus, Zeltornis
 - [ ] **`write-aves3-01`** — Write missing genera of Aves III (pigeons, cuckoos, nightbirds, rails and relatives) (30)
   Adelalopus, Ameghinia, Anisolornis, Arenicolumba, Asiavis, Creccoides, Dynamopteryx, Fulicaletornis, Gerandia, Gnotornis, Homopelia, Jungornis, Liornis, Lithophaps, Microtribonyx, Miofulica, Miootis, Namibiavis, Neococcyx, Nesolimnas, Nesophalaris, Oblitavis, Occitaniavis, Palaeoaramides, Palaeolimnas, Palescyvus, Pediorallus, Phoeniconotius, Pliogrus, Protogrus
 - [ ] **`write-aves3-02`** — Write missing genera of Aves III (pigeons, cuckoos, nightbirds, rails and relatives) (7)
@@ -431,8 +431,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Shuuvuia
 - [ ] **`scope-aves1-01`** — Check scope: harvested with Aves I (Palaeognathae and Galloanserae), family outside its clades (42)
   Asteriornis, Caerulonettion, Cassowary, Centuriavis, Chachalaca, Chambiortyx, Eider, Eogeranoides, Eopavo, Galligeranoides, Gallopheasant, Garganornis, Geranodornis, Geranoides, Gracilisgallus, Heteroanser, Lavadytis, Lophogallus, Megalocoturnix, Meterchen, Notochen, Orientornis, Ostrich, Panraogallus, Paragrus, Peafowl, Pochard, Proagriocharis, Proceriavis, Rustaviornis, Saintandrea, Scoter, Scrubfowl, Shandongornis, Shanxiornis, Taubacrex, Tegulavis, Tinamou, Titanoperdix, Tologuica, Wunketru, Zqueheanas
-- [ ] **`scope-aves2-01`** — Check scope: harvested with Aves II (waterbirds and shorebirds), family outside its clades (38)
-  Auk, Australarus, Bavaricarbo, Bimbisula, Booby, Buttonquail, Ciconiopsis, Darter, Eocathartes, Eociconia, Frigatebird, Fucadytes, Fulmar, Gallornis, Gannet, Gerandibis, Giganhinga, Hesperoburhinus, Kittiwake, Loon, Lophiornis, Minggangia, Mollymawk, Nahmavis, Nasidytes, Nyctisoma, Oystercatcher, Paludiavis, Pelican, Pratincole, Scandiavis, Scaniornis, Sheathbill, Spoonbill, Stilt, Turnstone, Xenerodiops, Xenibis
+- [ ] **`scope-aves2-01`** — Check scope: harvested with Aves II (waterbirds and shorebirds), family outside its clades (37)
+  Auk, Australarus, Bavaricarbo, Bimbisula, Booby, Buttonquail, Ciconiopsis, Darter, Eocathartes, Eociconia, Frigatebird, Fucadytes, Fulmar, Gallornis, Gannet, Gerandibis, Giganhinga, Hesperoburhinus, Kittiwake, Loon, Lophiornis, Minggangia, Mollymawk, Nasidytes, Nyctisoma, Oystercatcher, Paludiavis, Pelican, Pratincole, Scandiavis, Scaniornis, Sheathbill, Spoonbill, Stilt, Turnstone, Xenerodiops, Xenibis
 - [ ] **`scope-aves3-01`** — Check scope: harvested with Aves III (pigeons, cuckoos, nightbirds, rails and relatives), family outside its clades (25)
   Baselrallus, Chambicuculus, Coot, Coucal, Diargyria, Flufftail, Hunucornis, Koel, Leakeyornis, Litorallus, Macrodipteryx, Miodytes, Moorhen, Palaeogeranos, Papulavis, Priscaweka, Quipollornis, Ramosomyia, Roadrunner, Shargaotis, Songzia, Swamphen, Tongoenas, Tropicbird, Woodnymph
 - [ ] **`scope-aves4-01`** — Check scope: harvested with Aves IV (landbirds without passerines), family outside its clades (27)
