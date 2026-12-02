@@ -668,3 +668,12 @@ the genera no batch reached; a `not_written.yaml` item with reason `no source` n
 page shows "age not yet established" when an entry has no age. A source stays required (S1): a name no source gives is
 not a valid genus.
 
+## 2026-12-02 — Coverage check of a clade: missing lineages and the harvests that fill them
+Owner (2026-12-02): a tool that checks whether a clade, usually larger than a volume, is complete in the atlas (no lineage
+missing) and reports the missing lineages so a harvest can be run for each. `scripts/fetch/coverage.py` /
+`.github/workflows/coverage.yml` reuse the atlas.py census and triage, look every valid genus up across all volumes, group
+by order and family, and write ready `atlas_request.json` lines: new volumes for missing lineages, `"merge": true` additions
+for partial ones (new in atlas.py: merge keeps a volume's raw files and adds to them). First dry run on the Aves V raw data:
+331 of 334 valid genera covered; Pachyplichas, Traversia and Pseudoseisuropsis missing — genera held back for lack of
+information, which the rule of the same day no longer allows.
+

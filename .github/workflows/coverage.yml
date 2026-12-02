@@ -1,0 +1,56 @@
+name: coverage
+# Is a clade complete in the atlas? (owner, 2026-12-02; scripts/fetch/coverage.py). Census of the clade (PBDB, GBIF,
+# Catalogue of Life; Wikipedia and literature on request), every valid genus looked up across all volumes, lineages
+# (order → family) marked complete / partial / missing, and the atlas.yml requests that fill the gaps.
+# Writes data/raw/coverage/<tag>/coverage_<date>.{json,md} to the branch it ran on; the report is in the run summary.
+# Run from Actions → coverage → Run workflow, or by pushing a change to data/raw/coverage_request.json on any branch:
+#   {"clade": "Aves", "exclude": "", "wiki": false, "literature": false, "cap": 400, "run": 1}
+on:
+  push:
+    branches-ignore: [main]
+    paths: [data/raw/coverage_request.json]
+  workflow_dispatch:
+    inputs:
+      clade: { description: "Clade(s) to check, comma-separated", required: true }
+      exclude: { description: "Clades left out, comma-separated", required: false, default: "" }
+      wiki: { description: "Also read Wikipedia categories (slow for very large clades)", required: false, default: "false" }
+permissions: { contents: write }
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pyyaml
+      - name: Offline tests
+        run: python3 tests/test_coverage.py
+      - name: Parameters
+        env: { CLADE: "${{ inputs.clade }}", EXCL: "${{ inputs.exclude }}", WIKI: "${{ inputs.wiki }}" }
+        run: |
+          if [ -z "$CLADE" ]; then
+            python3 - >> "$GITHUB_ENV" <<'PY'
+          import json; r = json.load(open("data/raw/coverage_request.json"))
+          b = lambda k: str(bool(r.get(k, False))).lower()
+          print(f"CLADE={r['clade']}\nEXCL={r.get('exclude', '')}\nWIKI={b('wiki')}\nLIT={b('literature')}\nCAP={r.get('cap', 400)}\nPBDB={r.get('pbdb', '')}\nLIVING={r.get('living', '')}")
+          PY
+          else
+            { echo "CLADE=$CLADE"; echo "EXCL=$EXCL"; echo "WIKI=$WIKI"; echo "LIT=false"; echo "CAP=400"; } >> "$GITHUB_ENV"
+          fi
+      - name: Coverage
+        run: |
+          args=("$CLADE" --cap "$CAP")
+          [ -n "$EXCL" ] && args+=(--exclude "$EXCL")
+          [ -n "$PBDB" ] && args+=(--pbdb "$PBDB")
+          [ -n "$LIVING" ] && args+=(--living "$LIVING")
+          [ "$WIKI" = "true" ] && args+=(--wiki)
+          [ "$LIT" = "true" ] && args+=(--literature)
+          python3 -u scripts/fetch/coverage.py "${args[@]}"
+      - name: Commit the report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/coverage
+          git diff --cached --quiet || git commit -m "Coverage of $CLADE" -m "Automated by .github/workflows/coverage.yml."
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push

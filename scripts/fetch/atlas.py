@@ -2,7 +2,7 @@
 
     python3 scripts/fetch/atlas.py <volume> --clade A[,B…] [--exclude X[,Y…]] [--pbdb BASE] [--living COL taxa]
                                    [--extra A,B] [--genera A,B] [--sheets DIR] [--since YEAR] [--no-oa]
-                                   [--stop census|collect]
+                                   [--stop census|collect] [--merge]
     python3 scripts/fetch/atlas.py <volume> --volume-only     # rebuild volume.json from data already collected (offline)
 
 Runs in GitHub Actions (.github/workflows/atlas.yml, triggered by data/raw/atlas_request.json): the maintainers'
@@ -130,7 +130,7 @@ def wiki_config(vol, clades, families, terms=None):
     return dict(wikipedia=dict(categories=cats, depth=2), literature=terms or clades), "clades and families (automatic)"
 
 
-def run_census(vol, clades, exclude, base, since, atlas, net=NET, living_bases=None):
+def run_census(vol, clades, exclude, base, since, atlas, net=NET, living_bases=None, wiki_on=True, lit_on=True):
     print("PBDB…", flush=True)
     gen, species, inv = net.pbdb(base)
     pbv = {r["taxon_name"]: r for r in gen}
@@ -168,14 +168,15 @@ def run_census(vol, clades, exclude, base, since, atlas, net=NET, living_bases=N
     print("Wikipedia…", flush=True)
     cfg, cfg_from = wiki_config(vol, clades, families)
     w = cfg.get("wikipedia") or {}
-    pages, missing_cats, truncated, _ = net.wiki_pages(w.get("categories", []), w.get("depth", 2)) if w.get("categories") else ({}, [], False, {})
+    pages, missing_cats, truncated, _ = (net.wiki_pages(w.get("categories", []), w.get("depth", 2)) if w.get("categories") and wiki_on
+                                         else ({}, [], False, {}))
     cand = {}
     for t in pages:
         n = C.title_to_name(t)
         if n:
             cand.setdefault(n, t)
     vouched = set(pbv) | set(col)
-    texts = net.wiki_texts(sorted(t for n, t in cand.items() if n not in vouched))
+    texts = net.wiki_texts(sorted(t for n, t in cand.items() if n not in vouched)) if cand else {}
     wiki = {}
     for n, t in cand.items():
         if n in vouched:
@@ -190,7 +191,7 @@ def run_census(vol, clades, exclude, base, since, atlas, net=NET, living_bases=N
 
     print("Literature leads…", flush=True)
     leads = []
-    for p in net.literature(cfg.get("literature") or clades, since):
+    for p in net.literature(cfg.get("literature") or clades, since) if lit_on else []:
         for n in C.genus_leads(p["title"]):
             leads.append(dict(name=n, **p))
     return dict(volume=vol, clades=clades, exclude=exclude, pbdb_base=base, date=TODAY, since=since,
@@ -303,6 +304,36 @@ def report(c, t):
 
 
 # ---------------------------------------------------------------- 3. collection
+MERGE_LISTS_BY = {"records": "taxon_name"}
+
+
+def merge(old, new):
+    """New data into old data of the same file layout (for "merge": genera added to a volume already harvested, so its
+    raw files keep the genera they had): dicts of genera, pages, files… are updated; record lists are joined by name;
+    plain lists (occurrence rows, leads) are joined without duplicates; dates and other scalars take the new value."""
+    if isinstance(old, dict) and isinstance(new, dict):
+        out = dict(old)
+        for k, v in new.items():
+            out[k] = merge(old[k], v) if k in old and isinstance(old[k], (dict, list)) and type(old[k]) is type(v) else v
+            if k in MERGE_LISTS_BY and isinstance(v, list) and isinstance(old.get(k), list):
+                key = MERGE_LISTS_BY[k]
+                have = {x.get(key): x for x in old[k] if isinstance(x, dict)}
+                have.update({x.get(key): x for x in v if isinstance(x, dict)})
+                out[k] = list(have.values())
+        return out
+    if isinstance(old, list) and isinstance(new, list):
+        seen = {json.dumps(x, sort_keys=True) for x in old}
+        return old + [x for x in new if json.dumps(x, sort_keys=True) not in seen]
+    return new
+
+
+def writer(raw, merging):
+    def w(name, obj):
+        f = raw / name
+        if merging and f.exists():
+            obj = merge(json.loads(f.read_text()), obj)
+        f.write_text(json.dumps(obj, ensure_ascii=False, indent=0))
+    return w
 def gbif_distribution(names, hints):
     import gbif as G
     out = {}
@@ -327,10 +358,10 @@ def merge_gbif(gen):
                                  not_native=G.NOT_NATIVE, genera=dict(sorted(allg.items()))), ensure_ascii=False, indent=1) + "\n")
 
 
-def collect(vol, c, t, sheet_dir=None, only=None, oa=True):
+def collect(vol, c, t, sheet_dir=None, only=None, oa=True, merging=False):
     raw = ROOT / "data/raw" / vol
     raw.mkdir(parents=True, exist_ok=True)
-    w = lambda name, obj: (raw / name).write_text(json.dumps(obj, ensure_ascii=False, indent=0))
+    w = writer(raw, merging)
     v = t["valid"]
     names = sorted(n for n in v if not only or n in only)
     living = {n for n in names if v[n]["extant"]}
@@ -444,7 +475,7 @@ def wiki_bits(w):
     return " ".join(sents[:5])[:900], " ".join(x for x in sents[5:] if FACT.search(x))[:1400]
 
 
-def build_volume(vol, census=None):
+def build_volume(vol, census=None, merging=False):
     """data/raw/<vol>/volume.json from the collected files (offline)."""
     import draft_genera as D
     raw = ROOT / "data/raw" / vol
@@ -551,6 +582,14 @@ def build_volume(vol, census=None):
                                   "images", "silhouette", "distribution")}),
                rule="Every genus here is written, whatever its gaps: a gap becomes a pending item of the entry (owner, 2026-12-02).",
                genera=out)
+    if merging and (raw / "volume.json").exists():  # keep the genera of earlier runs, recount
+        old = json.loads((raw / "volume.json").read_text())
+        doc["genera"] = dict(sorted(dict(old.get("genera", {}), **out).items()))
+        allg = doc["genera"].values()
+        doc["clades"] = list(dict.fromkeys(old.get("clades", []) + doc["clades"]))
+        doc["counts"].update(valid=len(doc["genera"]), extinct=sum(not x["extant"] for x in allg), living=sum(x["extant"] for x in allg),
+                             with_entry=sum(x["has_entry"] for x in allg),
+                             gaps={k: sum(k in x["gaps"] for x in allg) for k in doc["counts"]["gaps"]})
     (raw / "volume.json").write_text(json.dumps(doc, ensure_ascii=False, indent=0))
     print(f"volume.json: {len(out)} genera; gaps: " + ", ".join(f"{k} {n}" for k, n in doc["counts"]["gaps"].items() if n))
     return doc
@@ -582,6 +621,9 @@ def main():
     raw.mkdir(parents=True, exist_ok=True)
     cj = dict({k: c[k] for k in ("volume", "clades", "exclude", "pbdb_base", "date", "since", "wikipedia_config",
                                  "wikipedia_missing_categories", "gbif_missing", "col_bases")}, **t)
+    merging = "--merge" in a
+    if merging and (raw / "census.json").exists():
+        cj = merge(json.loads((raw / "census.json").read_text()), cj)
     (raw / "census.json").write_text(json.dumps(cj, ensure_ascii=False, indent=1))
     md = report(c, t)
     (raw / "census.md").write_text(md + "\n")
@@ -592,10 +634,10 @@ def main():
     print(md.split("\n\n")[1], flush=True)
     if arg(a, "--stop") == "census":
         return
-    collect(vol, c, t, sheet_dir, only, oa="--no-oa" not in a)
+    collect(vol, c, t, sheet_dir, only, oa="--no-oa" not in a, merging=merging)
     if arg(a, "--stop") == "collect":
         return
-    build_volume(vol, cj)
+    build_volume(vol, dict(cj, valid={n: x for n, x in t["valid"].items() if not only or n in only}), merging=merging)
 
 
 if __name__ == "__main__":

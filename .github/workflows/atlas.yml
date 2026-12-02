@@ -8,7 +8,8 @@ name: atlas
 # Optional keys: "pbdb" (PBDB base when it differs from clade minus exclude), "living" (Catalogue of Life taxa, when
 # they differ from the clades), "extra" (names to add after checking: doubtful names, literature leads), "genera"
 # (collect only these), "sheets" (default true), "oa" (open-access figures, default true), "since" (census leads),
-# "stop" ("census" to stop after the census and triage, e.g. to size a volume before deciding its scope).
+# "stop" ("census" to stop after the census and triage, e.g. to size a volume before deciding its scope), "merge" (true:
+# add the genera to a volume already harvested, keeping its raw files; the coverage report proposes these requests).
 on:
   push:
     branches-ignore: [main]  # a merge must not run it again
@@ -41,12 +42,12 @@ jobs:
           import json; r = json.load(open("data/raw/atlas_request.json"))
           g = lambda k, d="": str(r.get(k, d)).lower() if isinstance(r.get(k, d), bool) else str(r.get(k, d))
           for k, e in (("volume", "VOL"), ("clade", "CLADE"), ("exclude", "EXCL"), ("extra", "EXTRA"), ("stop", "STOP"), ("pbdb", "PBDB"),
-                       ("living", "LIVING"), ("genera", "GENERA"), ("since", "SINCE")):
+                       ("living", "LIVING"), ("genera", "GENERA"), ("since", "SINCE"), ("run", "RUN")):
               print(f"{e}={g(k)}")
-          print(f"SHEETS={g('sheets', True)}\nOA={g('oa', True)}")
+          print(f"SHEETS={g('sheets', True)}\nOA={g('oa', True)}\nMERGE={g('merge', False)}")
           PY
           else
-            { echo "VOL=$VOL"; echo "CLADE=$CLADE"; echo "EXCL=$EXCL"; echo "EXTRA=$EXTRA"; echo "STOP=$STOP"; echo "SHEETS=true"; echo "OA=true"; } >> "$GITHUB_ENV"
+            { echo "VOL=$VOL"; echo "CLADE=$CLADE"; echo "EXCL=$EXCL"; echo "EXTRA=$EXTRA"; echo "STOP=$STOP"; echo "SHEETS=true"; echo "OA=true"; echo "MERGE=false"; } >> "$GITHUB_ENV"
           fi
       - name: Census, triage, collection, volume file
         run: |
@@ -60,6 +61,7 @@ jobs:
           [ -n "$STOP" ] && args+=(--stop "$STOP")
           [ "$SHEETS" = "true" ] && args+=(--sheets /tmp/sheets)
           [ "$OA" = "true" ] || args+=(--no-oa)
+          [ "$MERGE" = "true" ] && args+=(--merge)
           python3 -u scripts/fetch/atlas.py "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()
@@ -70,7 +72,7 @@ jobs:
           [ -d /tmp/sheets ] || exit 0
           cd /tmp/sheets && git init -q -b sheets && git add -A
           git -c user.name=github-actions[bot] -c user.email=41898283+github-actions[bot]@users.noreply.github.com commit -qm "Contact sheets of $VOL"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "sheets:sheets/$VOL"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "sheets:sheets/$VOL$([ "$MERGE" = "true" ] && echo "-add-${RUN:-$GITHUB_RUN_NUMBER}")"
       - name: Commit raw data
         if: always()
         run: |
