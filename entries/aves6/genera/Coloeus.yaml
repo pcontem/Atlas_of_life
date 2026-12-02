@@ -51,6 +51,7 @@ images:
   width: 1200
   height: 900
   review: unreviewed
+  local: img/gallery/Coloeus_001.webp
 - kind: photo
   file: iNaturalist photo 136673409
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/136673409/large.jpg
@@ -63,6 +64,7 @@ images:
   width: 1024
   height: 1024
   review: unreviewed
+  local: img/gallery/Coloeus_002.webp
 - kind: photo
   file: iNaturalist photo 203533809
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/203533809/large.jpg
@@ -75,6 +77,7 @@ images:
   width: 1024
   height: 736
   review: unreviewed
+  local: img/gallery/Coloeus_003.webp
 silhouette:
   src: https://images.phylopic.org/images/04896387-a505-4330-b76a-aee36dfc9457/vector.svg
   png: https://images.phylopic.org/images/04896387-a505-4330-b76a-aee36dfc9457/raster/512x480.png
@@ -84,6 +87,8 @@ silhouette:
   depicts: Coloeus monedula
   matched: Coloeus
   genus_level: true
+  w: 512
+  h: 480
 sources:
 - kind: database
   text: Catalogue of Life, latest release — Coloeus Kaup, 1829 and its accepted living species (downloaded 2026-12-01).
