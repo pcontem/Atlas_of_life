@@ -77,7 +77,7 @@ function renderFicha(id){const n=byId[id];if(id==="vida"&&D.home)return renderHo
   const g=n;
   const imgs=g.images||[];let gi=0;
   const pathC=path(id).slice(0,-1).filter(c=>c.ficha);
-  let h=`<div class="ficha">${crumbs(id)}<h2><i>${esc(g.name)}</i></h2><div class="auth">${esc(g.author||"")} · ${esc(g.early)}${g.late?"–"+esc(g.late):""} · ${fmtMa(g.fad)}–${fmtMa(g.lad)}</div>`;
+  let h=`<div class="ficha">${crumbs(id)}<h2><i>${esc(g.name)}</i></h2><div class="auth">${esc(g.author||"")} · ${g.fad==null?"age not yet established":`${esc(g.early)}${g.late?"–"+esc(g.late):""} · ${fmtMa(g.fad)}–${fmtMa(g.lad)}`}</div>`;
   h+=`${g.type_species?`<span class="badge">Type species: <i>${esc(g.type_species)}</i></span>`:""}<span class="badge">${esc(g.completeness)} material</span>`;
   if(g.isd)h+=`<span class="badge warn">incertae sedis in ${esc(byId[g.clade].name)}</span>`;
   h+=curBadge(g.cur);
@@ -95,7 +95,8 @@ function renderFicha(id){const n=byId[id];if(id==="vida"&&D.home)return renderHo
   h+=`<div class="card"><h3>Size</h3>${sizeDiagram(g)}</div>`;
   h+=`<div class="card"><h3>Biology</h3><p style="margin:0">${esc(g.biology)}</p></div>`;
   h+=`</div><div>`;
-  h+=`<div class="card"><h3>Time range</h3><div class="tl">${timeline([[g.fad,g.lad,era(g.fad)[3]]],48)}</div>${g.dates_note?`<p class="note">${esc(g.dates_note)}</p>`:""}</div>`;
+  h+=g.fad==null?`<div class="card"><h3>Time range</h3><p class="note">${esc(g.dates_note||"Age not yet established.")}</p></div>`
+    :`<div class="card"><h3>Time range</h3><div class="tl">${timeline([[g.fad,g.lad,era(g.fad)[3]]],48)}</div>${g.dates_note?`<p class="note">${esc(g.dates_note)}</p>`:""}</div>`;
   h+=`<div class="card"><h3>Fossil material</h3><dl class="kv"><dt>Holotype</dt><dd>${esc(g.holotype)}</dd><dt>Known material</dt><dd>${esc(g.material)}</dd><dt>Completeness</dt><dd>${esc(g.completeness)}</dd>${g.exceptional?`<dt>Exceptional</dt><dd>${esc(g.exceptional)}</dd>`:""}</dl></div>`;
   h+=`<div class="card"><h3>Classification</h3><p style="margin:0 0 6px">${pathC.map(c=>`<a style="cursor:pointer" onclick="go('${c.id}')">${esc(c.name)}</a>`).join(" › ")}</p>${g.isnote?`<p class="note" style="margin:0">${esc(g.isnote)}</p>`:""}</div>`;
   h+=`</div></div>`;
