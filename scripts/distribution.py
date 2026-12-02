@@ -3,12 +3,12 @@
 
     python3 scripts/distribution.py            # every entry with extant: true that GBIF data exist for
 
-Rule (owner, 2026-11-29; GBIF is the source): a country is listed when GBIF holds at least MIN_RECORDS wild records of
-the genus there and they are at least MIN_SHARE of the genus's wild records, so vagrants, mislabelled records and stray
-captive animals do not make a country; it is marked `introduced` when at least half of its records are flagged as
-introduced, invasive, naturalised or managed. The block is placed after `formations`; a hand-written `summary` and
-`note` are kept. A GBIF `database` source is added (or refreshed). Genera GBIF does not match get an empty country
-list with the reason in `note`.
+Rule (owner, 2026-11-29; GBIF is the source; refined 2026-12-01 after zoo animals, GenBank samples and fossils catalogued
+as specimens put crocodiles in the wrong countries): count human and machine observations only (2026-12-02: no museum specimens at all), minus those flagged captive,
+cultivated or managed. A country is listed when it has at least MIN_RECORDS of the records counted and at least MIN_SHARE of them;
+it is marked `introduced` when at least half its records are flagged introduced, invasive or naturalised. The block is
+placed after `formations`; a hand-written `summary` and `note` are kept. A GBIF `database` source is added (or refreshed).
+Genera GBIF does not match get an empty country list with the reason in `note`.
 """
 import json, pathlib, sys
 import yaml
@@ -19,12 +19,30 @@ MIN_SHARE = 0.001
 RAW = ROOT / "data/raw/gbif/distribution.json"
 
 
+def net(group):
+    """Counts per country of one kind of record, without the records flagged captive, cultivated or managed."""
+    return {c: n - (group.get("captive") or {}).get(c, 0) for c, n in (group.get("countries") or {}).items()
+            if n - (group.get("captive") or {}).get(c, 0) > 0}
+
+
+def used(r):
+    """(counts per country, introduced counts, kinds used): observations only (owner, 2026-12-02: no fallback to museum
+    specimens, which are zoo animals, fossils and mislocated sheets as often as wild records). The specimen counts stay in the raw file."""
+    cnt = net(r.get("obs") or {})
+    intro = {c: min(n, (r.get("obs") or {}).get("introduced", {}).get(c, 0)) for c, n in cnt.items()}
+    return cnt, intro, ["obs"]
+
+
 def countries_of(r):
-    total = r.get("records") or 0
-    keep = sorted(c for c, n in (r.get("countries") or {}).items()
-                  if c != "ZZ" and n >= MIN_RECORDS and n >= MIN_SHARE * total)  # ZZ = GBIF "unknown country"
-    intro = sorted(c for c in keep if (r.get("introduced") or {}).get(c, 0) * 2 >= r["countries"][c])
+    cnt, intro_n, _ = used(r)
+    total = sum(n for c, n in cnt.items())
+    keep = sorted(c for c, n in cnt.items() if c != "ZZ" and n >= MIN_RECORDS and n >= MIN_SHARE * total)  # ZZ = unknown country
+    intro = sorted(c for c in keep if intro_n.get(c, 0) * 2 >= cnt[c])
     return keep, intro
+
+
+def records_of(r):
+    return sum(used(r)[0].values())
 
 
 def block(r, downloaded, old):
@@ -36,11 +54,12 @@ def block(r, downloaded, old):
                  note=old.get("note") or f"Not mapped: {r.get('reason', 'no GBIF match')}.")
         return d
     keep, intro = countries_of(r)
-    d.update(countries=keep, introduced=intro, records=r.get("records", 0), gbif_key=r["key"],
-             basis=(f"GBIF occurrence records per country, wild records only (observations and preserved specimens; "
-                    f"no fossil or captive records), downloaded {downloaded}; a country is listed with at least "
-                    f"{MIN_RECORDS} records and {MIN_SHARE:.1%} of the genus's records."),
-             note=old.get("note") or ("" if keep else "No country reaches the threshold of 5 wild GBIF records and 0.1 % of the genus's records."))
+    what = "human and machine observations"
+    d.update(countries=keep, introduced=intro, records=records_of(r), gbif_key=r["key"],
+             basis=(f"GBIF occurrence records per country, downloaded {downloaded}: {what}; not counted: records flagged captive, "
+                    f"cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A country is listed with at "
+                    f"least {MIN_RECORDS} records and {MIN_SHARE:.1%} of those counted."),
+             note=old.get("note") or ("" if keep else "No country reaches the threshold of 5 records and 0.1 % of the records counted."))
     return d
 
 

@@ -12,6 +12,8 @@ media-fetch.yml. GBIF distribution: run gbif.yml for these volumes once the data
 
 Open:
 - Type species (owner, 2026-12-02): 72 Aves V and 74 Aves VI genera were written without a type species; each has a curation note "Type species pending" (G5 consolidation item). Fill from the original description or a checklist (Howard and Moore).
+
+- Type species (owner, 2026-12-02): 71 Aves V and 74 Aves VI genera were written without a type species; each has a curation note "Type species pending" (G5 consolidation item). Fill from the original description or a checklist (Howard and Moore).
 - Traversia (Lyall's wren): the Catalogue of Life lists it as living and the harvested Wikipedia page is the plant homonym;
   write by hand from the bird article.
 - Aves VI families with no genus yet, left out until their genera are harvested (their genera are not in the Catalogue of Life
@@ -29,10 +31,24 @@ Open:
 
 ## Aves VI (songbirds outside Passerida): pending names
 - No type species in the sources (74): Acanthorhynchus Aethomyias Arses Artamus Batis Bolemoreus Chenorhamphus Chlorophoneus Cissa Clytorhynchus Cnemophilus Colluricincla Coloeus Coracina Crypsirina Cyanocorax Cyanolanius Cyanopica Dasyornis Diphyllodes Epimachus Gavicalis Gerygone Glycifohia Grallina Hemipus Hylacola Hypothymis Lalage Lanius Lichenostomus Lichmera Lobotos Malaconotus Malurus Manorina Manucodia Melanocharis Melionyx Meliphaga Microptilotis Monarcha Nesoptilotis Newtonia Oriolus Paradigalla Paramythia Philemon Philentoma Phylidonyris Pica Pitohui Platysmurus Platysteira Pomatostomus Protocitta Psophodes Pteruthius Ptilotula Pycnoptilus Pycnopygius Ramsayornis Rhamphocharis Rhipidura Sphecotheres Stomiopera Strepera Sugomel Telophorus Territornis Timeliopsis Urocissa Vireo Xanthotis.
+
 - Wikipedia-only genus (no PBDB or COL record) (28): Aeviperditus Analisoma Ceblepyris Chough Crateroscelis Currawong Edolisoma Erythrocercus Fantail Figbird Friarbird Grasswren Helmetshrike Lyrebird Manucode Minivet Miostrepera Pachysylvia Pardalote Peppershrike Pinarostola Shrikebill Shrikethrush Silktail Spinebill Todopsis Tunchiornis Woodswallow.
 - PBDB synonym (excluded.yaml) (9): Atrichia Lanivireo Lawrencia Miocorax Monarcharses Myiolestes Ocypterus Oxynotus Ptilotis.
 - No species with an authority in PBDB or COL (1): Cyanocephalus.
 - Fossil genus without PBDB occurrence (no age) (4): Kurrartapu Longmornis Miocorvus Palaeocorax.
+
+
+# Aves I–IV and Avialae — genera without a type species (2026-12-02)
+
+Owner (2026-12-02): a missing type species no longer keeps a genus out (docs/DECISIONS.md). The genera that the 2026-11-29
+write units left out only for this reason are now written as thin drafts with `type_species: ''` and a curation note starting
+"Type species pending:" (Aves I 63, Aves II 23, Aves III 107, Aves IV 123, Avialae 1; living ones also have a Holocene age).
+The "No type species … not written" lists below are therefore out of date for those names. Left for hand work:
+- Garganoaetus (Aves IV): a Miocene eagle that PBDB marks as extant by mistake and with no occurrence record (no age).
+- Names that still lack an authority with a year, a PBDB occurrence (fossils) or a clade of the volume for their lineage
+  (Geranoididae, Palaeotididae, Eleutherornithidae, Ciconiiformes, Torotigidae, Scaniornithidae…): see docs/REGISTRY.md.
+- Junior synonyms found on the way went to the volumes' excluded.yaml.
+- Some "unnamed beds" formation entries were renamed because new genera moved the median site of their collections.
 
 # Aves I–IV — write units (2026-11-29)
 

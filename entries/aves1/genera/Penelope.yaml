@@ -75,11 +75,11 @@ distribution:
   summary: ''
   countries: [AR, BO, BR, BZ, CO, CR, EC, GF, GT, GY, HN, MX, PA, PE, PY, SR, UY, VE]
   introduced: []
-  records: 306432
+  records: 302659
   gbif_key: 2482191
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -119,7 +119,7 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Penelope (downloaded 2026-11-27).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Penelope
 - kind: database
-  text: GBIF.org — occurrence records of Penelope per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Penelope per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2482191
 curation:
   status: draft

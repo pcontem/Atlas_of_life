@@ -32,9 +32,9 @@ distribution:
   introduced: []
   records: 0
   gbif_key: 8481566
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: No country reaches the threshold of 5 wild GBIF records and 0.1 % of the genus's records.
 fossil_material:
   holotype: Not given in the sources used.
@@ -60,7 +60,7 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Chenopis (downloaded 2026-11-27).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chenopis
 - kind: database
-  text: GBIF.org — occurrence records of Chenopis per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Chenopis per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/8481566
 curation:
   status: draft

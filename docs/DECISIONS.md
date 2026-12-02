@@ -638,6 +638,13 @@ not suggested. When the PBDB reference of a genus does not carry the year of its
 as the original description. GBIF distribution of the new living genera waits until the GBIF wild-record rule
 (branch `data/gbif-wild-rule`) is on main.
 
+
+## 2026-12-01 — GBIF distribution: observations first, no samples, no captive
+The probe (`gbif_probe.py`) showed why implausible countries appeared (*Osteolaemus* in the United States: 29 GenBank/iBOL samples and zoo specimens; *Tomistoma*: Florida fossils catalogued as preserved specimens). New rule: count only human/machine observations minus captive/cultivated/managed ones; specimens only when the genus has fewer than 50 observations; no material samples or plain occurrences. Raw counts are kept per kind, so the rule can change again. Remaining known limit: captive animals that GBIF does not flag (zoo/farm observations on iNaturalist) still count.
+
+## 2026-12-02 — Observations only; native-range filter not possible
+Museum specimens no longer count at all (the Tomistoma case: Florida fossils catalogued as specimens). Genera with no observation in a country simply do not list it. A native-range filter from GBIF/COL distributions was probed (`gbif_probe_dist.py`) and rejected: the data are free text ("Africa", "Global", country lists cut off after a few names, e.g. Osteolaemus 'Angola, Benin, Burkina Faso, Cameroon,'), without country codes, so using them as a filter would drop true countries.
+
 ## 2026-12-02 — A missing type species no longer blocks a genus entry
 Owner (2026-12-02): genera whose type species is not in the sources used are written all the same; the type species is a
 pending item. `type_species` may be `''` in a draft: G5 now reports an empty value as a consolidation issue (S), not an error;

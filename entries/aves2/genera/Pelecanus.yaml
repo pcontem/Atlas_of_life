@@ -412,11 +412,11 @@ distribution:
   countries: [AU, AW, BG, BZ, CA, CL, CO, CR, CU, DO, EC, GM, GR, HN, IL, IN, JM, KE, LK, MX, NA, PA, PE, PR, RO,
     SN, TR, TT, UG, US, VE, VI, ZA]
   introduced: []
-  records: 5495011
+  records: 5470699
   gbif_key: 10650925
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -487,7 +487,7 @@ sources:
   text: Wikipedia contributors. “Pelican”. English Wikipedia, revision 1386482225.
   url: https://en.wikipedia.org/w/index.php?title=Pelican&oldid=1386482225
 - kind: database
-  text: GBIF.org — occurrence records of Pelecanus per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Pelecanus per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/10650925
 curation:
   status: draft

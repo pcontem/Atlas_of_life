@@ -12,6 +12,8 @@ regions:
 - Florida
 - Georgia
 - Hawaii
+- Illinois
+- Kansas
 - Maine
 - Maryland
 - Massachusetts
@@ -23,20 +25,21 @@ regions:
 - Pennsylvania
 - South Carolina
 - Texas
+- Utah
 - Virginia
 - Washington
 - Wyoming
 location:
-  lat: 30.17
-  lng: -83.958
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 30.152
+  lng: -83.962
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [pond]
-lithology: [sandstone]
-pbdb_collections: ['227368']
+environment: [fluvial indet., pond]
+lithology: [not reported, sandstone]
+pbdb_collections: ['74294', '227368']
 includes: []
 summary: ''
 paleoenvironment: ''

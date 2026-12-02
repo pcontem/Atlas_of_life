@@ -119,11 +119,11 @@ distribution:
   countries: [AR, AW, BO, BQ, BR, BS, BZ, CO, CR, CW, EC, GF, GT, GY, HN, JM, KY, MX, NI, PA, PE, PY, SR, SV, TT,
     US, UY, VE]
   introduced: []
-  records: 1132928
+  records: 1123822
   gbif_key: 2496059
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -260,7 +260,7 @@ sources:
   text: Wikipedia contributors. “Leptotila”. English Wikipedia, revision 1380713075.
   url: https://en.wikipedia.org/w/index.php?title=Leptotila&oldid=1380713075
 - kind: database
-  text: GBIF.org — occurrence records of Leptotila per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Leptotila per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2496059
 curation:
   status: draft

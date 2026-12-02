@@ -973,11 +973,11 @@ distribution:
   countries: [AR, AT, AU, BE, CA, CH, CL, CN, CZ, DE, DK, EE, ES, FI, FR, GB, IE, IL, IN, IS, IT, JP, KR, MX, NL,
     'NO', NZ, PL, PT, RU, SE, TW, US, ZA]
   introduced: []
-  records: 52548514
+  records: 52402135
   gbif_key: 2498056
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -1075,7 +1075,7 @@ sources:
   text: Wikipedia contributors. “Anas”. English Wikipedia, revision 1387169203.
   url: https://en.wikipedia.org/w/index.php?title=Anas&oldid=1387169203
 - kind: database
-  text: GBIF.org — occurrence records of Anas per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Anas per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2498056
 curation:
   status: draft

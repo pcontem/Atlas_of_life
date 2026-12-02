@@ -333,11 +333,11 @@ distribution:
   countries: [AR, AU, BR, BW, BZ, CO, CR, CU, EC, GM, GT, ID, IN, KE, KH, KY, LK, MX, MY, NA, NP, PA, PE, SN, TH,
     TT, UG, US, VE, ZA, ZM, ZW]
   introduced: []
-  records: 2228534
+  records: 2219353
   gbif_key: 2482079
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -406,7 +406,7 @@ sources:
   text: Wikipedia contributors. “Anhinga”. English Wikipedia, revision 1387169527.
   url: https://en.wikipedia.org/w/index.php?title=Anhinga&oldid=1387169527
 - kind: database
-  text: GBIF.org — occurrence records of Anhinga per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Anhinga per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2482079
 curation:
   status: draft

@@ -1,0 +1,76 @@
+name: Tinamisornis
+rank: genus
+parent: tinamidae
+incertae_sedis: false
+placement_note: ''
+authority: Rovereto 1914
+type_species: ''
+type_species_note: ''
+summary: Extinct bird genus recorded in PBDB from the Zanclean of Argentina.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 5
+  last_ma: 3.8
+  early_interval: Zanclean
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Tinamisornis intermedius
+  authority: Rovereto 1914
+  first_ma: 5
+  last_ma: 3.8
+  interval: Zanclean
+  reference: ''
+- name: Tinamisornis parvulus
+  authority: Rovereto 1914
+  first_ma: 5
+  last_ma: 3.8
+  interval: Zanclean
+  reference: ''
+formations:
+- formation: Monte Hermoso
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Montehermosan
+  occurrences: 2
+  ma: [3.8, 5.0]
+  id: monte-hermoso-argentina
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c8a2a294-252e-49f0-91a4-9ec4cae5d044/vector.svg
+  png: https://images.phylopic.org/images/c8a2a294-252e-49f0-91a4-9ec4cae5d044/raster/909x1024.png
+  page: https://www.phylopic.org/images/c8a2a294-252e-49f0-91a4-9ec4cae5d044
+  attribution: George Edward Lodge
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Tinamus major
+  matched: Tinamidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. Rovereto. 1914. Los Estratos Araucanos y sus fósiles. Anales del Museo de Historia Natural de Buenos
+    Aire 25:1-247
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tinamisornis (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tinamisornis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

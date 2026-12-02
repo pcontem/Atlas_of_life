@@ -35,14 +35,14 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AO, BF, BJ, BW, CD, CI, CM, DZ, ET, GH, GM, GW, KE, MW, MZ, NA, NE, NG, RW, SD, SN, SZ, TD, TG, TZ,
-    UG, ZA, ZM, ZW]
+  countries: [BF, BJ, BW, CD, CI, CM, DZ, ET, GH, GM, GW, KE, MW, MZ, NA, NE, NG, RW, SN, SZ, TD, TG, TZ, UG, ZA,
+    ZM, ZW]
   introduced: []
-  records: 12911
+  records: 12371
   gbif_key: 2497650
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -172,7 +172,7 @@ sources:
   text: Wikipedia contributors. “Ptilopsis”. English Wikipedia, revision 1385827578.
   url: https://en.wikipedia.org/w/index.php?title=Ptilopsis&oldid=1385827578
 - kind: database
-  text: GBIF.org — occurrence records of Ptilopsis per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Ptilopsis per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2497650
 curation:
   status: draft

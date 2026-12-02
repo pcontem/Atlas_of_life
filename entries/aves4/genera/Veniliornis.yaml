@@ -109,11 +109,11 @@ distribution:
   summary: ''
   countries: [AR, BO, BR, CL, CO, CR, EC, GF, GY, PA, PE, PY, SR, TT, UY, VE]
   introduced: []
-  records: 230271
+  records: 224685
   gbif_key: 2478338
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -244,7 +244,7 @@ sources:
   text: Wikipedia contributors. “Veniliornis”. English Wikipedia, revision 1385817301.
   url: https://en.wikipedia.org/w/index.php?title=Veniliornis&oldid=1385817301
 - kind: database
-  text: GBIF.org — occurrence records of Veniliornis per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Veniliornis per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2478338
 curation:
   status: draft

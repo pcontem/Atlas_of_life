@@ -41,13 +41,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [BJ, BW, CD, CF, CG, CI, CM, GA, GH, GQ, KE, LR, MW, MZ, NA, NE, NG, SL, SN, TZ, UG, ZA, ZM, ZW]
+  countries: [BJ, BW, CD, CF, CG, CI, CM, GA, GH, GQ, KE, MW, MZ, NA, NE, NG, SL, SN, TZ, UG, ZA, ZM, ZW]
   introduced: []
-  records: 4345
+  records: 4225
   gbif_key: 2497868
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -176,7 +176,7 @@ sources:
     2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/63T8Q
 - kind: database
-  text: GBIF.org — occurrence records of Scotopelia per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Scotopelia per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2497868
 curation:
   status: draft

@@ -1,0 +1,84 @@
+name: Gypsornis
+rank: genus
+parent: cariamidae
+incertae_sedis: false
+placement_note: ''
+authority: Milne-Edwards 1868
+type_species: ''
+type_species_note: ''
+summary: Extinct seriema genus recorded in PBDB from the Ypresian–Priabonian of France, United Kingdom.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Gypsornis cuvieri
+  authority: Milne-Edwards 1869
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: ''
+- name: Gypsornis venablesi
+  authority: (Harrison and Walker 1977)
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Ile-de-France Region]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: unnamed-montmartre-france
+- formation: London Clay
+  group: Thames
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/694ae92f-857d-4675-838b-2a9f8fa65583/vector.svg
+  png: https://images.phylopic.org/images/694ae92f-857d-4675-838b-2a9f8fa65583/raster/761x1024.png
+  page: https://www.phylopic.org/images/694ae92f-857d-4675-838b-2a9f8fa65583
+  attribution: George Edward Lodge (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Cariama cristata
+  matched: Cariamidae
+  genus_level: false
+sources:
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gypsornis (downloaded 2026-11-28).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gypsornis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  - 'S2: the PBDB reference (R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.…) is not the naming work;
+    add the original description.'
+  reviews: []

@@ -117,13 +117,13 @@ formations:
   id: koobi-fora-kenya
 distribution:
   summary: ''
-  countries: [BJ, CD, CF, CG, CI, CM, GA, GH, LR, NG, SL, TZ, US]
+  countries: [BJ, CD, CG, CI, GA, GH]
   introduced: []
-  records: 623
+  records: 209
   gbif_key: 2441402
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Living genus — the name-bearing type of the type species is not covered by the sources used.
@@ -198,7 +198,7 @@ sources:
   text: Wikipedia contributors. “Mecistops”. English Wikipedia, revision 1380324562.
   url: https://en.wikipedia.org/w/index.php?title=Mecistops&oldid=1380324562
 - kind: database
-  text: GBIF.org — occurrence records of Mecistops per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Mecistops per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2441402
 curation:
   status: draft

@@ -1,0 +1,76 @@
+name: Nautilornis
+rank: genus
+parent: alcidae
+incertae_sedis: false
+placement_note: ''
+authority: Wetmore 1926
+type_species: ''
+type_species_note: ''
+summary: Extinct auk genus recorded in PBDB from the Ypresian–Priabonian of United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Nautilornis avus
+  authority: Wetmore 1926
+  first_ma: 56
+  last_ma: 33.9
+  interval: Ypresian–Priabonian
+  reference: ''
+- name: Nautilornis proavitus
+  authority: Wetmore 1926
+  first_ma: 56
+  last_ma: 33.9
+  interval: Ypresian–Priabonian
+  reference: ''
+formations:
+- formation: Green River
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Eocene
+  occurrences: 2
+  ma: [33.9, 56.0]
+  id: green-river-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/90bc3aa1-5134-44cb-9676-4afee85506b7/vector.svg
+  png: https://images.phylopic.org/images/90bc3aa1-5134-44cb-9676-4afee85506b7/raster/512x454.png
+  page: https://www.phylopic.org/images/90bc3aa1-5134-44cb-9676-4afee85506b7
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Miocepphus blowi
+  matched: Alcidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Wetmore. 1926. Fossil birds formt he Green River deposits of eastern Utah. Annals of the Carnegie Museum
+    16(3-4):391-402
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nautilornis (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nautilornis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []
