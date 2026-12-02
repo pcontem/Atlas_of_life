@@ -638,6 +638,7 @@ not suggested. When the PBDB reference of a genus does not carry the year of its
 as the original description. GBIF distribution of the new living genera waits until the GBIF wild-record rule
 (branch `data/gbif-wild-rule`) is on main.
 
+
 ## 2026-12-01 — GBIF distribution: observations first, no samples, no captive
 The probe (`gbif_probe.py`) showed why implausible countries appeared (*Osteolaemus* in the United States: 29 GenBank/iBOL samples and zoo specimens; *Tomistoma*: Florida fossils catalogued as preserved specimens). New rule: count only human/machine observations minus captive/cultivated/managed ones; specimens only when the genus has fewer than 50 observations; no material samples or plain occurrences. Raw counts are kept per kind, so the rule can change again. Remaining known limit: captive animals that GBIF does not flag (zoo/farm observations on iNaturalist) still count.
 
