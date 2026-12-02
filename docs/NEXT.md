@@ -2,6 +2,37 @@
 > [`REGISTRY.md`](REGISTRY.md#next). This file keeps the hand-written notes per volume: why genera were left out and the open
 > questions for the owner.
 
+
+# Aves V and Aves VI — passerine volumes (2026-12-02)
+
+Done: census, harvest (PBDB, Catalogue of Life, Wikipedia-only genera, papers), clade sources; Aves V: 23 clade entries, 260
+genus drafts; Aves VI: 44 clade entries, 166 genus drafts (thin drafts from PBDB and Catalogue of Life data, marked in
+curation.notes); 5 PBDB synonyms in the Aves V excluded.yaml. Images, silhouettes and palaeo-positions come from
+media-fetch.yml. GBIF distribution: run gbif.yml for these volumes once the data/gbif-wild-rule branch is merged.
+
+Open:
+- Type species (owner, 2026-12-02): 71 Aves V and 74 Aves VI genera were written without a type species; each has a curation note "Type species pending" (G5 consolidation item). Fill from the original description or a checklist (Howard and Moore).
+- Traversia (Lyall's wren): the Catalogue of Life lists it as living and the harvested Wikipedia page is the plant homonym;
+  write by hand from the bird article.
+- Aves VI families with no genus yet, left out until their genera are harvested (their genera are not in the Catalogue of Life
+  families requested): Dasyornithidae (Dasyornis: no type species), Pityriasidae (Pityriasis), Oreoicidae (Aleadryas,
+  Ornorectes, Oreoica), Eulacestomatidae (Eulacestoma), Rhagologidae (Rhagologus). Rerun the harvest with `"extra"` or the COL
+  taxa where COL keeps them.
+- Living genera without a type species in the sources: the same question as for Aves I–IV (Howard and Moore checklist).
+- Wikipedia-only names of Aves VI are mostly vernacular titles (Chough, Currawong, Fantail…), not genera: check before writing.
+
+## Aves V (suboscines and New Zealand wrens): pending names
+- Wikipedia-only genus (no PBDB or COL record) (16): Antpipit Becard Cacholote Canastero Crosnoornis Hornero Jamninkaornis Kingbird Pewee Plantcutter Purpletuft Spadebill Stipplethroat Tuftedcheek Umbrellabird Wieslochia.
+- PBDB synonym (excluded.yaml) (6): Blacicus Hylactes Leptonyx Pachyrhynchus Tolmarchus Tyrannula.
+- No year in the authority (1): Pachyplichas.
+- Extinct genus listed as living by COL; Wikipedia title is a plant homonym (write by hand) (1): Traversia.
+
+## Aves VI (songbirds outside Passerida): pending names
+- Wikipedia-only genus (no PBDB or COL record) (28): Aeviperditus Analisoma Ceblepyris Chough Crateroscelis Currawong Edolisoma Erythrocercus Fantail Figbird Friarbird Grasswren Helmetshrike Lyrebird Manucode Minivet Miostrepera Pachysylvia Pardalote Peppershrike Pinarostola Shrikebill Shrikethrush Silktail Spinebill Todopsis Tunchiornis Woodswallow.
+- PBDB synonym (excluded.yaml) (9): Atrichia Lanivireo Lawrencia Miocorax Monarcharses Myiolestes Ocypterus Oxynotus Ptilotis.
+- No species with an authority in PBDB or COL (1): Cyanocephalus.
+- Fossil genus without PBDB occurrence (no age) (4): Kurrartapu Longmornis Miocorvus Palaeocorax.
+
 # Aves I–IV and Avialae — genera without a type species (2026-12-02)
 
 Owner (2026-12-02): a missing type species no longer keeps a genus out (docs/DECISIONS.md). The genera that the 2026-11-29
