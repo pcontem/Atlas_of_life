@@ -77,7 +77,7 @@ def place(vol, V, r=None):
     order (in that order), else the volume root, incertae sedis, with the placement left pending."""
     names, roots = volume_clades(vol)
     pl = (V or {}).get("placement") or {}
-    for k in (pl.get("pbdb_parent"), (r or {}).get("parent_name"), pl.get("family"), (r or {}).get("family"), pl.get("order"),
+    for k in (pl.get("family"), pl.get("pbdb_parent"), (r or {}).get("parent_name"), (r or {}).get("family"), pl.get("order"),
               (r or {}).get("order"), pl.get("wikipedia_parent")):
         if k and k.lower() in names:
             return names[k.lower()], False, ""
@@ -92,8 +92,11 @@ def auto_summary(g, V, extant, early, late, fm):
     what = f"{'a living' if extant else 'an extinct'} genus" + (f" of {fam}" if fam and fam != "NO_FAMILY_SPECIFIED" else "")
     when = "" if extant or not early else f" from the {early}{'–' + late if late and late != early else ''}"
     where = sorted({f["country"] for f in fm if f.get("country")})[:3]
-    s = f"{g} is {what}{when}" + (f" of {', '.join(where)}" if where and not extant else "") + "."
-    return s if len(s) <= 170 else f"{g} is {what}."
+    sp = (V or {}).get("species") or []
+    n = f" with {len(sp)} {'living ' if extant else ''}species in the sources" if len(sp) > 1 else (
+        f" known from the species {sp[0]['name']}" if len(sp) == 1 and extant is not None else "")
+    s = f"{g} is {what}{when}" + (f" of {', '.join(where)}" if where and not extant else "") + n + "."
+    return s if len(s) <= 170 else (f"{g} is {what}{n}." if len(f"{g} is {what}{n}.") <= 170 else f"{g} is {what}.")
 
 
 def files_of(R, g):
@@ -383,6 +386,11 @@ def write(R, vol, batch, force=False):
             h.update(first_ma=a["first_ma"], last_ma=a["last_ma"], early_interval=a["early"])
             h.setdefault("late_interval", a["late"])
             h.setdefault("age_note", f"Age from {a['source']}.")
+        if h.get("first_ma") is None and V.get("age") and V["age"].get("first_ma") is not None and r.get("firstapp_max_ma") is None:
+            a = V["age"]  # PBDB lists the genus without an age (a living genus without fossils): the volume.json age
+            h.update(first_ma=a["first_ma"], last_ma=a["last_ma"], early_interval=a["early"])
+            h.setdefault("late_interval", a["late"])
+            h.setdefault("age_note", f"Age from {a['source']}.")
         if h.get("original"):
             sources.append(dict(kind="original", text=cite_text(cites[h["original"] - 1])))
         elif r.get("primary_reference") and not h.get("pbdb_ref_is_literature"):
@@ -456,6 +464,9 @@ def write(R, vol, batch, force=False):
         fms = h.get("formations") or [f for f in formations(R, g, keep, h.get("genus_level_occs", True))
                                        if not h.get("named_formations_only") or f["formation"] != "Unnamed unit"]
         auth = h.get("authority") or authority(r.get("taxon_attr")).strip("()")
+        if auth and not re.search(r"\b(1[7-9]\d\d|20\d\d)\b", auth):  # a name without the year does not meet G4
+            pending.append(f"authority year (the sources give only '{auth}')")
+            auth = ""
         if not auth:
             pending.append("authority")
         if not ts:
@@ -494,7 +505,7 @@ def write(R, vol, batch, force=False):
                                       completeness=h.get("completeness") or "unknown", exceptional=h.get("exceptional", "")),
                  biology=h.get("biology") or "", images=images)
         s = R["sil"].get(g)
-        if s and not h.get("no_silhouette"):
+        if s and s.get("png") and not h.get("no_silhouette"):  # PhyloPic offers no raster for some images: nothing to download
             e["silhouette"] = dict(src=s["vector"] or s["png"], png=s["png"], page=s["page"], attribution=s["attribution"],
                                    license=s["license"], depicts=s.get("depicts") or s["matched"], matched=s["matched"],
                                    genus_level=s["genus_level"])

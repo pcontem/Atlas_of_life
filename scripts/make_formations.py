@@ -218,7 +218,7 @@ def main():
                           lng=med([float(r["lng"]) for r in sel]) if sel else None,
                           basis=f"median of {len(sel)} {basis}" if sel else "no coordinates in PBDB"),
             age=dict(first_ma=max(m[1] for m in d["ma"] or d["gen_ma"]),
-                     last_ma=min(m[0] for m in d["ma"] or d["gen_ma"]),
+                     last_ma=min((m[0] if m[0] is not None else 0) for m in d["ma"] or d["gen_ma"]),  # an open lower limit is the present
                      note=e.get("age", {}).get("note", "") or ("Span of the PBDB ages of the beds that yielded the atlas genera."
                           if d["ma"] else "No PBDB age for these beds: span of the age of the atlas genera found here.")),
             environment=[k for k, _ in env.most_common()],

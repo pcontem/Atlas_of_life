@@ -25,8 +25,10 @@ Content level: **full** = holotype, material and biology written from the source
 | Aves IV (landbirds without passerines) (`aves4`) | 2026-11-29 | 492 | 0 | 0 | 492 | 0 | 41 | 137 | 58 | 40 |
 | Aves V (suboscines and New Zealand wrens) (`aves5`) | 2026-12-02 | 331 | 0 | 0 | 331 | 0 | 23 | 13 | 4 | 2 |
 | Aves VI (songbirds outside Passerida) (`aves6`) | 2026-12-02 | 240 | 0 | 0 | 240 | 0 | 45 | 21 | 12 | 4 |
+| Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies) (`aves7`) | 2026-12-02 | 426 | 0 | 0 | 426 | 0 | 53 | 56 | 29 | 0 |
+| Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies) (`aves8`) | 2026-12-02 | 399 | 0 | 0 | 399 | 0 | 36 | 38 | 15 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **4205** | **1391** | **562** | **2252** | **0** | **438** | **1055** | **1439** | **143** |
+| **Total** | | **5030** | **1391** | **562** | **3077** | **0** | **527** | **1149** | **1483** | **143** |
 
 ## NEXT
 
@@ -35,10 +37,10 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 9 | 143 |
-| Thin drafts to rewrite | 87 | 2252 |
+| Thin drafts to rewrite | 119 | 3077 |
 | Partial entries to complete | 27 | 562 |
-| Images | 17 | 1055 |
-| Scope checks | 14 | 277 |
+| Images | 19 | 1149 |
+| Scope checks | 16 | 309 |
 
 ### 1. Genera to write
 
@@ -241,6 +243,70 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Melitograis, Microptilotis, Myza, Myzomela, Nesoptilotis, Oreornis, Philemon, Phylidonyris, Plectorhyncha, Prosthemadera, Ptiloprora, Ptilotula, Purnella, Pycnopygius, Ramsayornis, Stomiopera, Stresemannia, Sugomel, Territornis, Timeliopsis, Trichodere, Vosea, Xanthotis, Pardalotus, Menura, Orthonyx, Callaeas, Philesturnus, Cnemophilus, Loboparadisea
 - [ ] **`thin-aves6-09`** — Rewrite thin drafts — Aves VI (songbirds outside Passerida): Melanocharitidae, Notiomystidae, Pomatostomidae, Ptilonorhynchidae (16)
   Melanocharis, Oedistoma, Rhamphocharis, Toxorhamphus, Notiomystis, Garritornis, Pomatostomus, Ailuroedus, Amblyornis, Archboldia, Chlamydera, Prionodura, Ptilonorhynchus, Scenopoeetes, Sericuloides, Sericulus
+- [ ] **`thin-aves7-01`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Arcanatoridae, Bombycillidae, Dulidae, Hylocitreidae, Hypocoliidae, Mohoidae, Ptiliogonatidae, Chaetopidae, Elachuridae, Hyliotidae, Buphagidae, Cinclidae, Mimidae, Muscicapidae (30)
+  Arcanator, Kakamega, Modulatrix, Bombycilla, Dulus, Hylocitrea, Hypocolius, Chaetoptila, Moho, Phainopepla, Phainoptila, Ptiliogonys, Chaetops, Elachura, Hyliota, Buphagus, Cinclus, Allenia, Cinclocerthia, Dumetella, Margarops, Melanoptila, Melanotis, Mimus, Oreoscoptes, Ramphocinclus, Toxostoma, Alethe, Anthipes, Artomyias
+- [ ] **`thin-aves7-02`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Muscicapidae (30)
+  Brachypteryx, Bradornis, Calliope, Campicoloides, Cercotrichas, Chaimarrornis, Chamaetylas, Cichladusa, Cinclidium, Copsychus, Cossypha, Cossyphicula, Cyanoptila, Cyornis, Dessonornis, Dioptrornis, Emarginata, Empidornis, Enicurus, Erithacus, Erythropygia, Eumyias, Ficedula, Fraseria, Heinrichia, Heteroxenicus, Hodgsonius, Humblotia, Irania, Larvivora
+- [ ] **`thin-aves7-03`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Muscicapidae (30)
+  Leonardina, Luscinia, Melaenornis, Monticola, Muscicapa, Muscicapella, Myiomela, Myioparus, Myophonus, Myrmecocichla, Namibornis, Niltava, Oenanthe, Pentholaea, Phoenicurus, Pinarochroa, Pogonocichla, Pseudalethe, Rhinomyias, Rhyacornis, Saxicola, Saxicoloides, Sheppardia, Sholicola, Sigelus, Stiphrornis, Swynnertonia, Tarsiger, Thamnolaea, Trichixos
+- [ ] **`thin-aves7-04`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Muscicapidae, Sturnidae (30)
+  Tychaedon, Vauriella, Xenocopsychus, Acridotheres, Agropsar, Ampeliceps, Aplonis, Arizelopsar, Basilornis, Cinnyricinclus, Creatophora, Cryptopsar, Dobrosturnus, Enodes, Fregilupus, Goodfellowia, Gracula, Gracupica, Grafisia, Hartlaubius, Hylopsar, Lamprotornis, Leucopsar, Mino, Necropsar, Neocichla, Notopholia, Onychognathus, Pastor, Pholia
+- [ ] **`thin-aves7-05`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Sturnidae (11)
+  Poeoptera, Rhabdornis, Sarcops, Saroglossa, Scissirostrum, Speculipastor, Spodiopsar, Streptocitta, Sturnia, Sturnornis, Sturnus
+- [ ] **`thin-aves7-06`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Turdidae (20)
+  Catharus, Chlamydochaera, Cichlopsis, Cochoa, Entomodestes, Geokichla, Grandala, Hylocichla, Ixoreus, Meridiocichla, Myadestes, Neocossyphus, Phaeornis, Pinarornis, Ridgwayia, Sialia, Stizorhina, Turdicus, Turdus, Zoothera
+- [ ] **`thin-aves7-07`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Paridae, Remizidae, Stenostiridae, Promeropidae, Regulidae (25)
+  Baeolophus, Cephalopyrus, Cyanistes, Lophophanes, Machlolophus, Melaniparus, Melanochlora, Palaegithalus, Pardaliparus, Parus, Periparus, Poecile, Pseudopodoces, Sittiparus, Sylviparus, Anthoscopus, Auriparus, Remiz, Chelidorhynx, Culicicapa, Elminia, Stenostira, Promerops, Corthylio, Regulus
+- [ ] **`thin-aves7-08`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Acrocephalidae, Aegithalidae (11)
+  Acrocephalus, Calamonastides, Chloropeta, Graueria, Hippolais, Iduna, Nesillas, Aegithalos, Leptopoecile, Psaltria, Psaltriparus
+- [ ] **`thin-aves7-09`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Alaudidae (26)
+  Alaemon, Alauda, Alaudala, Amirafra, Ammomanes, Ammomanopsis, Calandrella, Calendulauda, Certhilauda, Chersomanes, Chersophilus, Corypha, Eremalauda, Eremarida, Eremophila, Eremopterix, Galerida, Heteromirafra, Lullula, Melanocorypha, Mirafra, Otocoris, Pinarocorys, Plocealauda, Ramphocoris, Spizocorys
+- [ ] **`thin-aves7-10`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Bernieridae, Cettiidae (16)
+  Bernieria, Crossleyia, Cryptosylvicola, Hartertula, Oxylabes, Randia, Thamnornis, Xanthomixis, Abroscopus, Cettia, Hemitesia, Horornis, Phyllergates, Tesia, Tickellia, Urosphena
+- [ ] **`thin-aves7-11`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Cisticolidae, Donacobiidae, Erythrocercidae (30)
+  Apalis, Artisornis, Bathmocercus, Calamonastes, Camaroptera, Cisticola, Drymocichla, Eminia, Eremomela, Euryptila, Heliolais, Hypergerus, Incana, Malcorus, Micromacronus, Neomixis, Oreolais, Oreophilais, Orthotomus, Phragmacia, Phyllolais, Poliolais, Prinia, Scepomycter, Schistolais, Spiloptila, Urolais, Urorhipis, Donacobius, Erythrocercus
+- [ ] **`thin-aves7-12`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Hirundinidae, Hyliidae (24)
+  Alopochelidon, Atronanus, Atticora, Cecropis, Cheramoeca, Delichon, Hirundo, Miochelidon, Neophedina, Orochelidon, Petrochelidon, Phedina, Phedinopsis, Progne, Psalidoprocne, Pseudhirundo, Pseudochelidon, Ptyonoprogne, Pygochelidon, Riparia, Stelgidopteryx, Tachycineta, Hylia, Pholidornis
+- [ ] **`thin-aves7-13`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Leiothrichidae (17)
+  Actinodura, Alcippe, Argya, Cutia, Garrulax, Grammatoptila, Heterophasia, Ianthocincla, Laniellus, Leioptila, Leiothrix, Liocichla, Minla, Montecincla, Pterorhinus, Trochalopteron, Turdoides
+- [ ] **`thin-aves7-14`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Locustellidae, Macrosphenidae, Nicatoridae, Panuridae (23)
+  Amphilais, Bowdleria, Bradypterus, Buettikoferella, Chaetornis, Cincloramphus, Elaphrornis, Helopsaltes, Locustella, Malia, Megalurulus, Megalurus, Poodytes, Robsonius, Schoenicola, Achaetops, Cryptillas, Macrosphenus, Melocichla, Sphenoeacus, Sylvietta, Nicator, Panurus
+- [ ] **`thin-aves7-15`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Paradoxornithidae, Pellorneidae, Phylloscopidae, Pnoepygidae, Pycnonotidae (30)
+  Chamaea, Chrysomma, Fulvetta, Lioparus, Moupinia, Myzornis, Paradoxornis, Rhopophilus, Suthora, Gampsorhynchus, Graminicola, Gypsophila, Illadopsis, Kenopia, Laticilla, Malacocincla, Malacopteron, Napothera, Pellorneum, Ptilocichla, Schoeniparus, Turdinus, Phylloscopus, Seicercus, Pnoepyga, Acritillas, Alcurus, Alophoixus, Andropadus, Arizelocichla
+- [ ] **`thin-aves7-16`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Pycnonotidae, Scotocercidae, Sylviidae (30)
+  Atimastillas, Baeopogon, Bleda, Brachypodius, Calyptocichla, Chlorocichla, Criniger, Euptilotus, Eurillas, Hemixos, Hypsipetes, Iole, Ixodia, Ixonotus, Ixos, Microtarsus, Neolestes, Nok, Phyllastrephus, Poliolophus, Pycnonotus, Rubigula, Setornis, Spizixos, Stelgidillas, Thescelocichla, Tricholestes, Scotocerca, Curruca, Sylvia
+- [ ] **`thin-aves7-17`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Timaliidae, Zosteropidae (27)
+  Cyanoderma, Dumetia, Erythrogenys, Macronus, Melanocichla, Mixornis, Pomatorhinus, Spelaeornis, Stachyris, Timalia, Apalopteron, Chlorocharis, Cleptornis, Dasycrotapha, Heleia, Lophozosterops, Madanga, Megazosterops, Oculocincta, Rukia, Staphida, Sterrhoptilus, Tephrozosterops, Woodfordia, Yuhina, Zosterops, Zosterornis
+- [ ] **`thin-aves7-18`** — Rewrite thin drafts — Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): Petroicidae, Picathartidae, Eupetidae (16)
+  Amalocichla, Drymodes, Eopsaltria, Eugerygone, Heteromyias, Melanodryas, Microeca, Monachella, Pachycephalopsis, Peneoenanthe, Peneothello, Petroica, Poecilodryas, Tregellasia, Picathartes, Eupetes
+- [ ] **`thin-aves8-01`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Certhiidae, Polioptilidae, Salpornithidae, Sittidae, Tichodromidae, Troglodytidae, Calcariidae (30)
+  Certhia, Microbates, Polioptila, Ramphocaenus, Salpornis, Sitta, Tichodroma, Campylorhynchus, Cantorchilus, Catherpes, Cinnycerthia, Cistothorus, Cyphorhinus, Ferminia, Henicorhina, Hylorchilus, Microcerculus, Nannus, Odontorchilus, Pheugopedius, Salpinctes, Thryomanes, Thryophilus, Thryorchilus, Thryothorus, Troglodytes, Uropsila, Calcarius, Plectrophenax, Rhynchophanes
+- [ ] **`thin-aves8-02`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Cardinalidae, Chloropseidae, Dicaeidae, Emberizidae, Estrildidae (30)
+  Amaurospiza, Cardinalis, Caryothraustes, Chlorothraupis, Cyanocompsa, Cyanoloxia, Driophlox, Granatellus, Habia, Passerina, Periporphyrus, Pheucticus, Piranga, Rhodothraupis, Spiza, Chloropsis, Dicaeum, Prionochilus, Emberiza, Fringillaria, Melophus, Pampaemberiza, Schoeniclus, Amadina, Amandava, Clytospiza, Coccopygia, Cryptospiza, Emblema, Erythrura
+- [ ] **`thin-aves8-03`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Estrildidae, Fringillidae (30)
+  Estrilda, Euodice, Euschistospiza, Glaucestrilda, Granatina, Heteromunia, Hypargos, Lagonosticta, Lemuresthes, Lonchura, Mandingoa, Mayrimunia, Neochmia, Nesocharis, Nigrita, Odontospiza, Oreostruthus, Ortygospiza, Padda, Paludipasser, Parmoptila, Poephila, Pyrenestes, Pytilia, Spermestes, Spermophaga, Stagonopleura, Taeniopygia, Uraeginthus, Acanthis
+- [ ] **`thin-aves8-04`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Fringillidae (30)
+  Agraphospiza, Aidemedia, Akialoa, Bucanetes, Callacanthis, Carduelis, Carpodacus, Chloridops, Chloris, Chlorodrepanis, Chlorophonia, Chrysocorythus, Ciridops, Coccothraustes, Crithagra, Drepanis, Eophona, Euphonia, Fringilla, Haemorhous, Hemignathus, Hesperiphona, Heterorhynchus, Himatione, Leucosticte, Linaria, Linurgus, Loxia, Loxioides, Loxops
+- [ ] **`thin-aves8-05`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Fringillidae, Icteridae (30)
+  Magumma, Melamprosops, Mycerobas, Oreomystis, Palaeostruthus, Palmeria, Paroreomyza, Pinicola, Procarduelis, Pseudonestor, Psittirostra, Pyrrhoplectes, Pyrrhula, Rhodacanthis, Rhodopechys, Rhodospiza, Rhynchostruthus, Serinus, Spinus, Telespiza, Vangulifer, Vestiaria, Viridonia, Xestospiza, Agelaioides, Agelaius, Agelasticus, Amblycercus, Amblyramphus, Anumara
+- [ ] **`thin-aves8-06`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Icteridae (30)
+  Cacicus, Cassiculus, Cassidix, Chrysomus, Cremaster, Curaeus, Dives, Dolichonyx, Euphagus, Gnorimopsar, Gymnomystax, Hypopyrrhus, Icterus, Lampropsar, Leistes, Macroagelaius, Megaquiscalus, Molothrus, Nesopsar, Oreopsar, Pandanaris, Psarocolius, Pseudoleistes, Ptiloxena, Pyelorhamphus, Quiscalus, Scolecophagus, Sturnella, Xanthocephalus, Xanthopsar
+- [ ] **`thin-aves8-07`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Icteriidae, Irenidae, Mitrospingidae, Motacillidae, Nectariniidae, Nesospingidae (28)
+  Icteria, Irena, Lamprospiza, Mitrospingus, Orthogonys, Amaurocichla, Anthus, Dendronanthus, Macronyx, Motacilla, Tmetothylacus, Aethopyga, Anabathmis, Anthobaphes, Anthreptes, Arachnothera, Chalcomitra, Chalcoparia, Cinnyris, Cyanomitra, Deleornis, Drepanorhynchus, Dreptes, Hedydipna, Hypogramma, Leptocoma, Nectarinia, Nesospingus
+- [ ] **`thin-aves8-08`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Parulidae (18)
+  Basileuterus, Cardellina, Catharopeza, Geothlypis, Helmitheros, Leiothlypis, Leucopeza, Limnothlypis, Mniotilta, Myioborus, Myiothlypis, Oporornis, Oreothlypis, Parkesia, Protonotaria, Seiurus, Setophaga, Vermivora
+- [ ] **`thin-aves8-09`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Passerellidae (30)
+  Aimophila, Ammodramus, Ammospiza, Amphispiza, Amphispizopsis, Arremon, Arremonops, Artemisiospiza, Atlapetes, Calamospiza, Centronyx, Chlorospingus, Chondestes, Junco, Melospiza, Melozone, Oreothraupis, Oriturus, Passerculus, Passerella, Peucaea, Pezopetes, Pipilo, Pooecetes, Rhynchospiza, Spizella, Spizelloides, Torreornis, Xenospiza, Zonotrichia
+- [ ] **`thin-aves8-10`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Passeridae, Peucedramidae, Phaenicophilidae, Ploceidae, Prunellidae, Rhodinocichlidae, Spindalidae (30)
+  Carpospiza, Gymnoris, Histurgops, Hypocryptadius, Montifringilla, Onychostruthus, Passer, Petronia, Philetairus, Plocepasser, Pseudonigrita, Pyrgilauda, Peucedramus, Microligea, Phaenicophilus, Xenoligea, Amblyospiza, Anaplectes, Brachycope, Bubalornis, Dinemellia, Euplectes, Foudia, Malimbus, Ploceus, Quelea, Sporopipes, Prunella, Rhodinocichla, Spindalis
+- [ ] **`thin-aves8-11`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Teretistridae, Thraupidae (30)
+  Teretistris, Acanthidops, Anisognathus, Asemospiza, Bangsia, Buthraupis, Calochaetes, Camarhynchus, Castanozoster, Catamblyrhynchus, Catamenia, Certhidea, Chalcothraupis, Charitospiza, Chlorochrysa, Chlorophanes, Chlorornis, Chrysothlypis, Cissopis, Cnemathraupis, Cnemoscopus, Coereba, Compsothraupis, Conirostrum, Conothraupis, Coryphaspiza, Coryphospingus, Creurgops, Cyanerpes, Cyanicterus
+- [ ] **`thin-aves8-12`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Thraupidae (30)
+  Cypsnagra, Dacnis, Diglossa, Diuca, Donacospiza, Dubusia, Emberizoides, Embernagra, Eucometis, Euneornis, Geospiza, Geospizopsis, Gubernatrix, Haplospiza, Heliothraupis, Hemithraupis, Heterospingus, Idiopsar, Incaspiza, Iridophanes, Iridosornis, Ixothraupis, Kleinothraupis, Lanio, Lophospingus, Loriotus, Loxigilla, Loxipasser, Melanodera, Melanospiza
+- [ ] **`thin-aves8-13`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Thraupidae (30)
+  Melopyrrha, Microspingus, Nemosia, Neothraupis, Nephelornis, Nesospiza, Orchesticus, Parkerthraustes, Paroaria, Phonipara, Phrygilus, Piezorina, Pinaroloxias, Pipraeidea, Platyspiza, Poecilostreptus, Poospiza, Poospizopsis, Porphyrospiza, Pseudosaltator, Pseudospingus, Ramphocelus, Rauenia, Rhodospingus, Rhopospina, Rowettia, Saltator, Saltatricula, Schistochlamys, Sericossypha
+- [ ] **`thin-aves8-14`** — Rewrite thin drafts — Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): Thraupidae, Urocynchramidae, Viduidae, Zeledoniidae (23)
+  Sicalis, Sphenopsis, Sporathraupis, Sporophila, Stephanophorus, Stilpnia, Tachyphonus, Tangara, Tephrophilus, Tersina, Thlypopsis, Thraupis, Tiaris, Trichothraupis, Urothraupis, Volatinia, Wetmorethraupis, Xenodacnis, Xenospingus, Urocynchramus, Anomalospiza, Vidua, Zeledonia
 
 ### 3. Partial entries to complete
 
@@ -338,6 +404,10 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Acrochordopus, Ampelornis, Aprositornis, Cymbirhynchus, Guyramemua, Kuiornis, Masius, Neophilydor, Pseudopipra, Radinopsyche, Sakesphoroides, Sylviorthorhynchus, Tumbezia
 - [ ] **`images-aves6-01`** — Images of Aves VI (songbirds outside Passerida): 21 genera without image, 12 life restorations not yet accepted (I4) (21)
   Androphobus, Chenorhamphus, Cissomela, Glycifohia, Guadalcanaria, Leptopterus, Megalampitta, Microptilotis, Miocitta, Neosericornis, Nesoptilotis, Oreocharis, Oreornis, Protocitta, Pyrrholaemus, Rhamphocharis, Scenopoeetes, Sericuloides, Stresemannia, Turnagra, Vosea
+- [ ] **`images-aves7-01`** — Images of Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies): 56 genera without image, 29 life restorations not yet accepted (I4) (56)
+  Alcurus, Amirafra, Amphilais, Arizelopsar, Artomyias, Bowdleria, Brachypodius, Buettikoferella, Calamonastides, Calliope, Chaetornis, Chelidorhynx, Chlamydochaera, Chloropeta, Cinclidium, Dessonornis, Dioptrornis, Dobrosturnus, Dumetia, Eremarida, Erythropygia, Euptilotus, Grammatoptila, Helopsaltes, Hemitesia, Hylia, Kenopia, Leioptila, Lioparus, Megalurulus, Meridiocichla, Mino, Miochelidon, Myioparus, Neophedina, Oculocincta, Oreophilais, Otocoris, Pentholaea, Phaeornis, Poliolophus, Poodytes, Pseudalethe, Ptiliogonys, Rhinomyias, Rhyacornis, Robsonius, Seicercus, Staphida, Stelgidillas, Stenostira, Trichixos, Turdicus, Tychaedon, Urorhipis, Vauriella
+- [ ] **`images-aves8-01`** — Images of Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies): 38 genera without image, 15 life restorations not yet accepted (I4) (38)
+  Aidemedia, Amaurocichla, Amphispizopsis, Brachycope, Cassiculus, Cassidix, Castanozoster, Centronyx, Chalcoparia, Ciridops, Coryphaspiza, Cremaster, Driophlox, Fringillaria, Glaucestrilda, Granatina, Heterorhynchus, Hypogramma, Ixothraupis, Lemuresthes, Megaquiscalus, Melophus, Nannus, Onychostruthus, Orchesticus, Padda, Palaeostruthus, Pampaemberiza, Pandanaris, Pyelorhamphus, Rhodacanthis, Rhodinocichla, Salpinctes, Scolecophagus, Tephrophilus, Vangulifer, Vestiaria, Xestospiza
 
 ### 5. Scope checks
 
@@ -369,8 +439,12 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Aizenogyps, Aracari, Brasilogyps, Eschatornis, Falcon, Gobicathartes, Honeybird, Hoopoe, Jacamatia, Khwenena, Kookaburra, Masillaraptor, Masillatrogon, Messelirrisor, Mioaetus, Miocoracias, Namapsitta, Nannopsittacus, Pleistovultur, Pogonornis, Sapsucker, Tinkerbird, Trachylaemus, Ukugyps, Wryneck, Yarquen, Ypresicolius
 - [ ] **`scope-aves5-01`** — Check scope: harvested with Aves V (suboscines and New Zealand wrens), family outside its clades (16)
   Antpipit, Becard, Cacholote, Canastero, Crosnoornis, Hornero, Jamninkaornis, Kingbird, Pewee, Plantcutter, Purpletuft, Spadebill, Stipplethroat, Tuftedcheek, Umbrellabird, Wieslochia
-- [ ] **`scope-aves6-01`** — Check scope: harvested with Aves VI (songbirds outside Passerida), family outside its clades (29)
-  Aeviperditus, Analisoma, Ceblepyris, Chough, Crateroscelis, Currawong, Edolisoma, Erythrocercus, Fantail, Figbird, Friarbird, Grasswren, Helmetshrike, Kurrartapu, Lyrebird, Manucode, Minivet, Miostrepera, Pachysylvia, Pardalote, Peppershrike, Pinarostola, Shrikebill, Shrikethrush, Silktail, Spinebill, Todopsis, Tunchiornis, Woodswallow
+- [ ] **`scope-aves6-01`** — Check scope: harvested with Aves VI (songbirds outside Passerida), family outside its clades (28)
+  Aeviperditus, Analisoma, Ceblepyris, Chough, Crateroscelis, Currawong, Edolisoma, Fantail, Figbird, Friarbird, Grasswren, Helmetshrike, Kurrartapu, Lyrebird, Manucode, Minivet, Miostrepera, Pachysylvia, Pardalote, Peppershrike, Pinarostola, Shrikebill, Shrikethrush, Silktail, Spinebill, Todopsis, Tunchiornis, Woodswallow
+- [ ] **`scope-aves7-01`** — Check scope: harvested with Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies), family outside its clades (10)
+  Barwing, Bristlebill, Dipper, Forktail, Kempiella, Oxpecker, Sugarbird, Tailorbird, Trembler, Wheatear
+- [ ] **`scope-aves8-01`** — Check scope: harvested with Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies), family outside its clades (23)
+  Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 
 ## Left out on purpose
 
@@ -862,6 +936,101 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Notiomystidae**: ○Notiomystis
 - **Pomatostomidae**: ○Garritornis, ○Pomatostomus
 - **Ptilonorhynchidae**: ○Ailuroedus, ○Amblyornis, ○Archboldia, ○Chlamydera, ○Prionodura, ○Ptilonorhynchus, ○Scenopoeetes ⌀, ○Sericuloides ⌀, ○Sericulus
+
+### Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies) (`aves7`) — 426 genera, 53 clades
+
+- **Passerida**
+- **Arcanatoridae**: ○Arcanator, ○Kakamega, ○Modulatrix
+- **Bombycilloidea**
+- **Bombycillidae**: ○Bombycilla
+- **Dulidae**: ○Dulus
+- **Hylocitreidae**: ○Hylocitrea
+- **Hypocoliidae**: ○Hypocolius
+- **Mohoidae**: ○Chaetoptila, ○Moho
+- **Ptiliogonatidae**: ○Phainopepla, ○Phainoptila, ○Ptiliogonys ⌀
+- **Chaetopidae**: ○Chaetops
+- **Elachuridae**: ○Elachura
+- **Hyliotidae**: ○Hyliota
+- **Muscicapoidea**
+- **Buphagidae**: ○Buphagus
+- **Cinclidae**: ○Cinclus
+- **Mimidae**: ○Allenia, ○Cinclocerthia, ○Dumetella, ○Margarops, ○Melanoptila, ○Melanotis, ○Mimus, ○Oreoscoptes, ○Ramphocinclus, ○Toxostoma
+- **Muscicapidae**: ○Alethe, ○Anthipes, ○Artomyias ⌀, ○Brachypteryx, ○Bradornis, ○Calliope ⌀, ○Campicoloides, ○Cercotrichas, ○Chaimarrornis, ○Chamaetylas, ○Cichladusa, ○Cinclidium ⌀, ○Copsychus, ○Cossypha, ○Cossyphicula, ○Cyanoptila, ○Cyornis, ○Dessonornis ⌀, ○Dioptrornis ⌀, ○Emarginata, ○Empidornis, ○Enicurus, ○Erithacus, ○Erythropygia ⌀, ○Eumyias, ○Ficedula, ○Fraseria, ○Heinrichia, ○Heteroxenicus, ○Hodgsonius, ○Humblotia, ○Irania, ○Larvivora, ○Leonardina, ○Luscinia, ○Melaenornis, ○Monticola, ○Muscicapa, ○Muscicapella, ○Myiomela, ○Myioparus ⌀, ○Myophonus, ○Myrmecocichla, ○Namibornis, ○Niltava, ○Oenanthe, ○Pentholaea ⌀, ○Phoenicurus, ○Pinarochroa, ○Pogonocichla, ○Pseudalethe ⌀, ○Rhinomyias ⌀, ○Rhyacornis ⌀, ○Saxicola, ○Saxicoloides, ○Sheppardia, ○Sholicola, ○Sigelus, ○Stiphrornis, ○Swynnertonia, ○Tarsiger, ○Thamnolaea, ○Trichixos ⌀, ○Tychaedon ⌀, ○Vauriella ⌀, ○Xenocopsychus
+- **Sturnidae**: ○Acridotheres, ○Agropsar, ○Ampeliceps, ○Aplonis, ○Arizelopsar ⌀, ○Basilornis, ○Cinnyricinclus, ○Creatophora, ○Cryptopsar, ○Dobrosturnus ⌀, ○Enodes, ○Fregilupus, ○Goodfellowia, ○Gracula, ○Gracupica, ○Grafisia, ○Hartlaubius, ○Hylopsar, ○Lamprotornis, ○Leucopsar, ○Mino ⌀, ○Necropsar, ○Neocichla, ○Notopholia, ○Onychognathus, ○Pastor, ○Pholia, ○Poeoptera, ○Rhabdornis, ○Sarcops, ○Saroglossa, ○Scissirostrum, ○Speculipastor, ○Spodiopsar, ○Streptocitta, ○Sturnia, ○Sturnornis, ○Sturnus
+- **Turdidae**: ○Catharus, ○Chlamydochaera ⌀, ○Cichlopsis, ○Cochoa, ○Entomodestes, ○Geokichla, ○Grandala, ○Hylocichla, ○Ixoreus, ○Meridiocichla ⌀, ○Myadestes, ○Neocossyphus, ○Phaeornis ⌀, ○Pinarornis, ○Ridgwayia, ○Sialia, ○Stizorhina, ○Turdicus ⌀, ○Turdus, ○Zoothera
+- **Paroidea**
+- **Paridae**: ○Baeolophus, ○Cephalopyrus, ○Cyanistes, ○Lophophanes, ○Machlolophus, ○Melaniparus, ○Melanochlora, ○Palaegithalus, ○Pardaliparus, ○Parus, ○Periparus, ○Poecile, ○Pseudopodoces, ○Sittiparus, ○Sylviparus
+- **Remizidae**: ○Anthoscopus, ○Auriparus, ○Remiz
+- **Stenostiridae**: ○Chelidorhynx ⌀, ○Culicicapa, ○Elminia, ○Stenostira ⌀
+- **Promeropidae**: ○Promerops
+- **Regulidae**: ○Corthylio, ○Regulus
+- **Sylvioidea**
+- **Acrocephalidae**: ○Acrocephalus, ○Calamonastides ⌀, ○Chloropeta ⌀, ○Graueria, ○Hippolais, ○Iduna, ○Nesillas
+- **Aegithalidae**: ○Aegithalos, ○Leptopoecile, ○Psaltria, ○Psaltriparus
+- **Alaudidae**: ○Alaemon, ○Alauda, ○Alaudala, ○Amirafra ⌀, ○Ammomanes, ○Ammomanopsis, ○Calandrella, ○Calendulauda, ○Certhilauda, ○Chersomanes, ○Chersophilus, ○Corypha, ○Eremalauda, ○Eremarida ⌀, ○Eremophila, ○Eremopterix, ○Galerida, ○Heteromirafra, ○Lullula, ○Melanocorypha, ○Mirafra, ○Otocoris ⌀, ○Pinarocorys, ○Plocealauda, ○Ramphocoris, ○Spizocorys
+- **Bernieridae**: ○Bernieria, ○Crossleyia, ○Cryptosylvicola, ○Hartertula, ○Oxylabes, ○Randia, ○Thamnornis, ○Xanthomixis
+- **Cettiidae**: ○Abroscopus, ○Cettia, ○Hemitesia ⌀, ○Horornis, ○Phyllergates, ○Tesia, ○Tickellia, ○Urosphena
+- **Cisticolidae**: ○Apalis, ○Artisornis, ○Bathmocercus, ○Calamonastes, ○Camaroptera, ○Cisticola, ○Drymocichla, ○Eminia, ○Eremomela, ○Euryptila, ○Heliolais, ○Hypergerus, ○Incana, ○Malcorus, ○Micromacronus, ○Neomixis, ○Oreolais, ○Oreophilais ⌀, ○Orthotomus, ○Phragmacia, ○Phyllolais, ○Poliolais, ○Prinia, ○Scepomycter, ○Schistolais, ○Spiloptila, ○Urolais, ○Urorhipis ⌀
+- **Donacobiidae**: ○Donacobius
+- **Erythrocercidae**: ○Erythrocercus
+- **Hirundinidae**: ○Alopochelidon, ○Atronanus, ○Atticora, ○Cecropis, ○Cheramoeca, ○Delichon, ○Hirundo, ○Miochelidon ⌀, ○Neophedina ⌀, ○Orochelidon, ○Petrochelidon, ○Phedina, ○Phedinopsis, ○Progne, ○Psalidoprocne, ○Pseudhirundo, ○Pseudochelidon, ○Ptyonoprogne, ○Pygochelidon, ○Riparia, ○Stelgidopteryx, ○Tachycineta
+- **Hyliidae**: ○Hylia ⌀, ○Pholidornis
+- **Leiothrichidae**: ○Actinodura, ○Alcippe, ○Argya, ○Cutia, ○Garrulax, ○Grammatoptila ⌀, ○Heterophasia, ○Ianthocincla, ○Laniellus, ○Leioptila ⌀, ○Leiothrix, ○Liocichla, ○Minla, ○Montecincla, ○Pterorhinus, ○Trochalopteron, ○Turdoides
+- **Locustellidae**: ○Amphilais ⌀, ○Bowdleria ⌀, ○Bradypterus, ○Buettikoferella ⌀, ○Chaetornis ⌀, ○Cincloramphus, ○Elaphrornis, ○Helopsaltes ⌀, ○Locustella, ○Malia, ○Megalurulus ⌀, ○Megalurus, ○Poodytes ⌀, ○Robsonius ⌀, ○Schoenicola
+- **Macrosphenidae**: ○Achaetops, ○Cryptillas, ○Macrosphenus, ○Melocichla, ○Sphenoeacus, ○Sylvietta
+- **Nicatoridae**: ○Nicator
+- **Panuridae**: ○Panurus
+- **Paradoxornithidae**: ○Chamaea, ○Chrysomma, ○Fulvetta, ○Lioparus ⌀, ○Moupinia, ○Myzornis, ○Paradoxornis, ○Rhopophilus, ○Suthora
+- **Pellorneidae**: ○Gampsorhynchus, ○Graminicola, ○Gypsophila, ○Illadopsis, ○Kenopia ⌀, ○Laticilla, ○Malacocincla, ○Malacopteron, ○Napothera, ○Pellorneum, ○Ptilocichla, ○Schoeniparus, ○Turdinus
+- **Phylloscopidae**: ○Phylloscopus, ○Seicercus ⌀
+- **Pnoepygidae**: ○Pnoepyga
+- **Pycnonotidae**: ○Acritillas, ○Alcurus ⌀, ○Alophoixus, ○Andropadus, ○Arizelocichla, ○Atimastillas, ○Baeopogon, ○Bleda, ○Brachypodius ⌀, ○Calyptocichla, ○Chlorocichla, ○Criniger, ○Euptilotus ⌀, ○Eurillas, ○Hemixos, ○Hypsipetes, ○Iole, ○Ixodia, ○Ixonotus, ○Ixos, ○Microtarsus, ○Neolestes, ○Nok, ○Phyllastrephus, ○Poliolophus ⌀, ○Pycnonotus, ○Rubigula, ○Setornis, ○Spizixos, ○Stelgidillas ⌀, ○Thescelocichla, ○Tricholestes
+- **Scotocercidae**: ○Scotocerca
+- **Sylviidae**: ○Curruca, ○Sylvia
+- **Timaliidae**: ○Cyanoderma, ○Dumetia ⌀, ○Erythrogenys, ○Macronus, ○Melanocichla, ○Mixornis, ○Pomatorhinus, ○Spelaeornis, ○Stachyris, ○Timalia
+- **Zosteropidae**: ○Apalopteron, ○Chlorocharis, ○Cleptornis, ○Dasycrotapha, ○Heleia, ○Lophozosterops, ○Madanga, ○Megazosterops, ○Oculocincta ⌀, ○Rukia, ○Staphida ⌀, ○Sterrhoptilus, ○Tephrozosterops, ○Woodfordia, ○Yuhina, ○Zosterops, ○Zosterornis
+- **Petroicidae**: ○Amalocichla, ○Drymodes, ○Eopsaltria, ○Eugerygone, ○Heteromyias, ○Melanodryas, ○Microeca, ○Monachella, ○Pachycephalopsis, ○Peneoenanthe, ○Peneothello, ○Petroica, ○Poecilodryas, ○Tregellasia
+- **Picathartidae**: ○Picathartes
+- **Eupetidae**: ○Eupetes
+
+### Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies) (`aves8`) — 399 genera, 36 clades
+
+- **Certhioidea**
+- **Certhiidae**: ○Certhia
+- **Polioptilidae**: ○Microbates, ○Polioptila, ○Ramphocaenus
+- **Salpornithidae**: ○Salpornis
+- **Sittidae**: ○Sitta
+- **Tichodromidae**: ○Tichodroma
+- **Troglodytidae**: ○Campylorhynchus, ○Cantorchilus, ○Catherpes, ○Cinnycerthia, ○Cistothorus, ○Cyphorhinus, ○Ferminia, ○Henicorhina, ○Hylorchilus, ○Microcerculus, ○Nannus ⌀, ○Odontorchilus, ○Pheugopedius, ○Salpinctes ⌀, ○Thryomanes, ○Thryophilus, ○Thryorchilus, ○Thryothorus, ○Troglodytes, ○Uropsila
+- **Passeroidea**
+- **Calcariidae**: ○Calcarius, ○Plectrophenax, ○Rhynchophanes
+- **Cardinalidae**: ○Amaurospiza, ○Cardinalis, ○Caryothraustes, ○Chlorothraupis, ○Cyanocompsa, ○Cyanoloxia, ○Driophlox ⌀, ○Granatellus, ○Habia, ○Passerina, ○Periporphyrus, ○Pheucticus, ○Piranga, ○Rhodothraupis, ○Spiza
+- **Chloropseidae**: ○Chloropsis
+- **Dicaeidae**: ○Dicaeum, ○Prionochilus
+- **Emberizidae**: ○Emberiza, ○Fringillaria ⌀, ○Melophus ⌀, ○Pampaemberiza ⌀, ○Schoeniclus
+- **Estrildidae**: ○Amadina, ○Amandava, ○Clytospiza, ○Coccopygia, ○Cryptospiza, ○Emblema, ○Erythrura, ○Estrilda, ○Euodice, ○Euschistospiza, ○Glaucestrilda ⌀, ○Granatina ⌀, ○Heteromunia, ○Hypargos, ○Lagonosticta, ○Lemuresthes ⌀, ○Lonchura, ○Mandingoa, ○Mayrimunia, ○Neochmia, ○Nesocharis, ○Nigrita, ○Odontospiza, ○Oreostruthus, ○Ortygospiza, ○Padda ⌀, ○Paludipasser, ○Parmoptila, ○Poephila, ○Pyrenestes, ○Pytilia, ○Spermestes, ○Spermophaga, ○Stagonopleura, ○Taeniopygia, ○Uraeginthus
+- **Fringillidae**: ○Acanthis, ○Agraphospiza, ○Aidemedia ⌀, ○Akialoa, ○Bucanetes, ○Callacanthis, ○Carduelis, ○Carpodacus, ○Chloridops, ○Chloris, ○Chlorodrepanis, ○Chlorophonia, ○Chrysocorythus, ○Ciridops ⌀, ○Coccothraustes, ○Crithagra, ○Drepanis, ○Eophona, ○Euphonia, ○Fringilla, ○Haemorhous, ○Hemignathus, ○Hesperiphona, ○Heterorhynchus ⌀, ○Himatione, ○Leucosticte, ○Linaria, ○Linurgus, ○Loxia, ○Loxioides, ○Loxops, ○Magumma, ○Melamprosops, ○Mycerobas, ○Oreomystis, ○Palaeostruthus ⌀, ○Palmeria, ○Paroreomyza, ○Pinicola, ○Procarduelis, ○Pseudonestor, ○Psittirostra, ○Pyrrhoplectes, ○Pyrrhula, ○Rhodacanthis ⌀, ○Rhodopechys, ○Rhodospiza, ○Rhynchostruthus, ○Serinus, ○Spinus, ○Telespiza, ○Vangulifer ⌀, ○Vestiaria ⌀, ○Viridonia, ○Xestospiza ⌀
+- **Icteridae**: ○Agelaioides, ○Agelaius, ○Agelasticus, ○Amblycercus, ○Amblyramphus, ○Anumara, ○Cacicus, ○Cassiculus ⌀, ○Cassidix ⌀, ○Chrysomus, ○Cremaster ⌀, ○Curaeus, ○Dives, ○Dolichonyx, ○Euphagus, ○Gnorimopsar, ○Gymnomystax, ○Hypopyrrhus, ○Icterus, ○Lampropsar, ○Leistes, ○Macroagelaius, ○Megaquiscalus ⌀, ○Molothrus, ○Nesopsar, ○Oreopsar, ○Pandanaris ⌀, ○Psarocolius, ○Pseudoleistes, ○Ptiloxena, ○Pyelorhamphus ⌀, ○Quiscalus, ○Scolecophagus ⌀, ○Sturnella, ○Xanthocephalus, ○Xanthopsar
+- **Icteriidae**: ○Icteria
+- **Irenidae**: ○Irena
+- **Mitrospingidae**: ○Lamprospiza, ○Mitrospingus, ○Orthogonys
+- **Motacillidae**: ○Amaurocichla ⌀, ○Anthus, ○Dendronanthus, ○Macronyx, ○Motacilla, ○Tmetothylacus
+- **Nectariniidae**: ○Aethopyga, ○Anabathmis, ○Anthobaphes, ○Anthreptes, ○Arachnothera, ○Chalcomitra, ○Chalcoparia ⌀, ○Cinnyris, ○Cyanomitra, ○Deleornis, ○Drepanorhynchus, ○Dreptes, ○Hedydipna, ○Hypogramma ⌀, ○Leptocoma, ○Nectarinia
+- **Nesospingidae**: ○Nesospingus
+- **Parulidae**: ○Basileuterus, ○Cardellina, ○Catharopeza, ○Geothlypis, ○Helmitheros, ○Leiothlypis, ○Leucopeza, ○Limnothlypis, ○Mniotilta, ○Myioborus, ○Myiothlypis, ○Oporornis, ○Oreothlypis, ○Parkesia, ○Protonotaria, ○Seiurus, ○Setophaga, ○Vermivora
+- **Passerellidae**: ○Aimophila, ○Ammodramus, ○Ammospiza, ○Amphispiza, ○Amphispizopsis ⌀, ○Arremon, ○Arremonops, ○Artemisiospiza, ○Atlapetes, ○Calamospiza, ○Centronyx ⌀, ○Chlorospingus, ○Chondestes, ○Junco, ○Melospiza, ○Melozone, ○Oreothraupis, ○Oriturus, ○Passerculus, ○Passerella, ○Peucaea, ○Pezopetes, ○Pipilo, ○Pooecetes, ○Rhynchospiza, ○Spizella, ○Spizelloides, ○Torreornis, ○Xenospiza, ○Zonotrichia
+- **Passeridae**: ○Carpospiza, ○Gymnoris, ○Histurgops, ○Hypocryptadius, ○Montifringilla, ○Onychostruthus ⌀, ○Passer, ○Petronia, ○Philetairus, ○Plocepasser, ○Pseudonigrita, ○Pyrgilauda
+- **Peucedramidae**: ○Peucedramus
+- **Phaenicophilidae**: ○Microligea, ○Phaenicophilus, ○Xenoligea
+- **Ploceidae**: ○Amblyospiza, ○Anaplectes, ○Brachycope ⌀, ○Bubalornis, ○Dinemellia, ○Euplectes, ○Foudia, ○Malimbus, ○Ploceus, ○Quelea, ○Sporopipes
+- **Prunellidae**: ○Prunella
+- **Rhodinocichlidae**: ○Rhodinocichla ⌀
+- **Spindalidae**: ○Spindalis
+- **Teretistridae**: ○Teretistris
+- **Thraupidae**: ○Acanthidops, ○Anisognathus, ○Asemospiza, ○Bangsia, ○Buthraupis, ○Calochaetes, ○Camarhynchus, ○Castanozoster ⌀, ○Catamblyrhynchus, ○Catamenia, ○Certhidea, ○Chalcothraupis, ○Charitospiza, ○Chlorochrysa, ○Chlorophanes, ○Chlorornis, ○Chrysothlypis, ○Cissopis, ○Cnemathraupis, ○Cnemoscopus, ○Coereba, ○Compsothraupis, ○Conirostrum, ○Conothraupis, ○Coryphaspiza ⌀, ○Coryphospingus, ○Creurgops, ○Cyanerpes, ○Cyanicterus, ○Cypsnagra, ○Dacnis, ○Diglossa, ○Diuca, ○Donacospiza, ○Dubusia, ○Emberizoides, ○Embernagra, ○Eucometis, ○Euneornis, ○Geospiza, ○Geospizopsis, ○Gubernatrix, ○Haplospiza, ○Heliothraupis, ○Hemithraupis, ○Heterospingus, ○Idiopsar, ○Incaspiza, ○Iridophanes, ○Iridosornis, ○Ixothraupis ⌀, ○Kleinothraupis, ○Lanio, ○Lophospingus, ○Loriotus, ○Loxigilla, ○Loxipasser, ○Melanodera, ○Melanospiza, ○Melopyrrha, ○Microspingus, ○Nemosia, ○Neothraupis, ○Nephelornis, ○Nesospiza, ○Orchesticus ⌀, ○Parkerthraustes, ○Paroaria, ○Phonipara, ○Phrygilus, ○Piezorina, ○Pinaroloxias, ○Pipraeidea, ○Platyspiza, ○Poecilostreptus, ○Poospiza, ○Poospizopsis, ○Porphyrospiza, ○Pseudosaltator, ○Pseudospingus, ○Ramphocelus, ○Rauenia, ○Rhodospingus, ○Rhopospina, ○Rowettia, ○Saltator, ○Saltatricula, ○Schistochlamys, ○Sericossypha, ○Sicalis, ○Sphenopsis, ○Sporathraupis, ○Sporophila, ○Stephanophorus, ○Stilpnia, ○Tachyphonus, ○Tangara, ○Tephrophilus ⌀, ○Tersina, ○Thlypopsis, ○Thraupis, ○Tiaris, ○Trichothraupis, ○Urothraupis, ○Volatinia, ○Wetmorethraupis, ○Xenodacnis, ○Xenospingus
+- **Urocynchramidae**: ○Urocynchramus
+- **Viduidae**: ○Anomalospiza, ○Vidua
+- **Zeledoniidae**: ○Zeledonia
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 37 clades
 
