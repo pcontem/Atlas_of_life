@@ -1,0 +1,80 @@
+name: Cremaster
+rank: genus
+parent: icteridae
+incertae_sedis: false
+placement_note: ''
+authority: Brodkorb 1959
+type_species: Cremaster tytthus
+type_species_note: The only valid species.
+summary: Cremaster is an extinct genus of Icteridae from the Late Pleistocene of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 0.129
+  last_ma: 0.0117
+  early_interval: Late Pleistocene
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cremaster tytthus
+  authority: Brodkorb 1959
+  first_ma: 0.129
+  last_ma: 0.0117
+  interval: Late Pleistocene
+  reference: original description
+formations:
+- formation: Wicomico
+  group: ''
+  members: [Arredondo]
+  country: United States
+  regions: [Florida]
+  interval: Late Pleistocene
+  occurrences: 1
+  ma: [0.0117, 0.129]
+  id: wicomico-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida]
+  interval: Late Pleistocene
+  occurrences: 1
+  ma: [0.0117, 0.129]
+  id: unnamed-haile-xib-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f783a5c3-8f88-442d-9005-42791b943d7a/vector.svg
+  png: https://images.phylopic.org/images/f783a5c3-8f88-442d-9005-42791b943d7a/raster/653x1024.png
+  page: https://www.phylopic.org/images/f783a5c3-8f88-442d-9005-42791b943d7a
+  attribution: Matt Wilkins
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Xanthocephalus xanthocephalus
+  matched: Icteridae
+  genus_level: false
+sources:
+- kind: original
+  text: P. Brodkorb. 1959. The Pleistocene avifauna of Arredondo, Florida. Bulletin of the Florida State Museum,
+    Biological Sciences 4(9):269-291
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cremaster (downloaded 2026-12-02).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cremaster
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cremaster”. English Wikipedia, revision 1167172079.
+  url: https://en.wikipedia.org/w/index.php?title=Cremaster&oldid=1167172079
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
