@@ -96,7 +96,7 @@ def push():
     import os
     # in GitHub Actions the checkout's credentials do not apply to the temporary repository: pass a token URL
     remote = os.environ.get("MEDIA_REMOTE") or git("remote", "get-url", "origin").decode().strip()
-    with tempfile.TemporaryDirectory() as tmp:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:  # git may still be writing in .git (2026-12-02)
         for d in ("img", "sil"):
             shutil.copytree(SITE / d, pathlib.Path(tmp) / d)
         # keep the files already on the media branch that this checkout lacks: another branch's manifest may still need
@@ -121,7 +121,7 @@ def push():
         git("add", "-A", cwd=tmp)
         git("-c", "user.name=atlas-media", "-c", "user.email=atlas-media@users.noreply.github.com",
             "commit", "-q", "-m", "Site images snapshot", cwd=tmp)
-        git("-c", "push.negotiate=true", "push", "-q", "-f", remote, "media:media", cwd=tmp)
+        git("-c", "gc.auto=0", "-c", "maintenance.auto=false", "-c", "push.negotiate=true", "push", "-q", "-f", remote, "media:media", cwd=tmp)
     print("media branch replaced with the current images")
 
 
