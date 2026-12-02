@@ -1,0 +1,125 @@
+name: Paraptenodytes
+rank: genus
+parent: sphenisciformes
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1891
+type_species: ''
+type_species_note: ''
+summary: Extinct penguin genus recorded in PBDB from the Aquitanian–Burdigalian of Argentina.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 23.04
+  last_ma: 15.98
+  early_interval: Aquitanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Paraptenodytes antarcticus
+  authority: (Moreno and Mercerat 1891)
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+- name: Paraptenodytes brodkorbi
+  authority: Simpson 1972
+  first_ma: 23.04
+  last_ma: 20.45
+  interval: Aquitanian
+  reference: ''
+- name: Paraptenodytes crassus
+  authority: (Ameghino 1905)
+  first_ma: 23.04
+  last_ma: 15.98
+  interval: Aquitanian–Burdigalian
+  reference: ''
+- name: Paraptenodytes curtus
+  authority: (Ameghino 1901)
+  first_ma: 23.04
+  last_ma: 15.98
+  interval: Aquitanian–Burdigalian
+  reference: ''
+- name: Paraptenodytes robustus
+  authority: (Ameghino 1894)
+  first_ma: 23.04
+  last_ma: 15.98
+  interval: Aquitanian–Burdigalian
+  reference: ''
+formations:
+- formation: Gaiman
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Burdigalian
+  occurrences: 4
+  ma: [15.98, 20.45]
+  id: gaiman-argentina
+- formation: Monte Leon
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Aquitanian
+  occurrences: 4
+  ma: [20.45, 23.04]
+  id: monte-leon-argentina
+- formation: Santa Cruz
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Santacrucian
+  occurrences: 1
+  ma: [16.3, 17.5]
+  id: santa-cruz-argentina
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images:
+- kind: fossil
+  file: Paraptenodytes.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Paraptenodytes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Paraptenodytes.jpg
+  artist: Martn Chavez Paleoaeolos
+  license: Public domain
+  license_url: ''
+  date: 2007-05
+  caption: 'Fossil: Paraptenodytes.'
+  width: 304
+  height: 742
+  review: unreviewed
+  local: img/gallery/Paraptenodytes_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/21c50828-58d8-42df-9219-2c1b0fb57c99/vector.svg
+  png: https://images.phylopic.org/images/21c50828-58d8-42df-9219-2c1b0fb57c99/raster/792x1024.png
+  page: https://www.phylopic.org/images/21c50828-58d8-42df-9219-2c1b0fb57c99
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aptenodytes patagonicus
+  matched: Spheniscidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1891. Enumeracion de las aves fosiles de la Republica Argentina. Revista Argentina de Historia
+    Naturales 1:441-453
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paraptenodytes (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paraptenodytes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  reviews: []

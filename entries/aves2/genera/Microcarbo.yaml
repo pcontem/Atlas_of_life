@@ -74,9 +74,7 @@ formations:
   interval: Holocene
   occurrences: 2
   ma: [null, 0.0117]
-  id:
-  - unnamed-duiker-eiland-south-africa
-  - unnamed-stofbergsfontein-south-africa
+  id: [unnamed-duiker-eiland-south-africa, unnamed-duinefontein-2-south-africa]
 - formation: Unnamed unit
   group: ''
   members: []
@@ -173,11 +171,11 @@ distribution:
   - ZM
   - ZW
   introduced: []
-  records: 2245110
+  records: 2224343
   gbif_key: 8296977
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -254,7 +252,7 @@ sources:
   text: Wikipedia contributors. “Microcarbo”. English Wikipedia, revision 1352680606.
   url: https://en.wikipedia.org/w/index.php?title=Microcarbo&oldid=1352680606
 - kind: database
-  text: GBIF.org — occurrence records of Microcarbo per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Microcarbo per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/8296977
 curation:
   status: draft

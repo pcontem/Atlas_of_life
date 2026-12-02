@@ -131,7 +131,7 @@ distribution:                     # D1 E living genera only (extant: true); D2 S
   summary: ''                     #       own words, sourced (Wikipedia "Distribution" section, literature); may be empty
   countries: [CA, MX, US]         # D1 E  ISO 3166 codes; from GBIF by scripts/distribution.py (see §7)
   introduced: []                  # D1 E  subset of countries where most records are flagged introduced/naturalised
-  records: 123456                 #       wild GBIF records of the genus
+  records: 123456                 #       GBIF records counted (human and machine observations)
   gbif_key: 2498                  #       GBIF backbone key; the GBIF database source is required with it
   basis: GBIF occurrence records per country, wild records only ... # D1 E
   note: ''                        # D1 E  required when countries is empty (why: no GBIF match, ...)
@@ -614,11 +614,14 @@ The Pages workflow runs `scripts/media.py pull` before publishing, unless the im
 not used): `.github/workflows/gbif.yml` (Actions → gbif → Run workflow, a change to `data/raw/gbif_request.json` on a branch, or
 monthly on main with a pull request) runs `scripts/fetch/gbif.py` for every genus entry with `extant: true`: an exact, accepted
 GBIF backbone genus match (kingdom Animalia, with the class and the family or order of the entry's clades as hints) and the counts
-of wild occurrence records per country (observations, preserved specimens, material samples; no fossil or captive records;
-occurrence status present; no geospatial issue), plus the counts flagged introduced, invasive, naturalised or managed →
-`data/raw/gbif/distribution.json` and the country names (`countries.json`). `scripts/distribution.py` then writes each entry's
-`distribution`: a country counts with at least 5 records and 0.1 % of the genus's records; it is `introduced` when at least half its
-records are so flagged. The raw counts are kept, so the rule can change. Genus pages show the countries by region in a
+of occurrence records per country, kept apart for human/machine **observations** and **preserved specimens** (occurrence status
+present, no geospatial issue), with the counts flagged captive/cultivated/managed and flagged introduced/invasive/naturalised →
+`data/raw/gbif/distribution.json` and the country names (`countries.json`). Not counted at all: material samples (GenBank, iBOL
+barcodes: the place is where the sample was deposited), plain occurrences, fossil and living specimens. `scripts/distribution.py`
+then writes each entry's `distribution` (owner, 2026-12-01, after zoo animals, GenBank samples and fossils catalogued as specimens
+put crocodiles in the United States): observations only (owner, 2026-12-02: museum specimens never count, not even for genera with few observations, since they are zoo animals, fossils and mislocated sheets as often as wild records; their counts stay in the raw file) minus the captive-flagged ones; a country counts with at least 5 records and 0.1 % of those counted, and is `introduced`
+when at least half its records are so flagged. `scripts/fetch/gbif_probe.py` (workflow `gbif-probe.yml`) shows why a country is
+listed for a genus; `gbif_probe_dist.py` shows what native-range data GBIF and the Catalogue of Life hold for a species (free text, often truncated or continent-wide: not usable as a filter, 2026-12-02). The raw counts are kept, so the rule can change. Genus pages show the countries by region in a
 "Present-day distribution" card, which starts with a **map** of the listed countries (`distMap` in `entry-genus.js`, `site/world.json`, Equal Earth projection like Biota; introduced countries in orange; countries too small to see get a ring; an approximation of the range, not a range map). A new living volume: run gbif.yml after its genus drafts are written.
 A living genus with no fossil record in PBDB is normal: no formation, no curation note (owner, 2026-11-29).
 

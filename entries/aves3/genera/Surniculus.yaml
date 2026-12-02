@@ -49,11 +49,11 @@ distribution:
   summary: ''
   countries: [BD, BT, CN, HK, ID, IN, KH, LA, LK, MM, MY, NP, PH, SG, TH, TW, VN]
   introduced: []
-  records: 41716
+  records: 40833
   gbif_key: 2496505
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -145,7 +145,7 @@ sources:
   text: Wikipedia contributors. “Surniculus”. English Wikipedia, revision 1379927213.
   url: https://en.wikipedia.org/w/index.php?title=Surniculus&oldid=1379927213
 - kind: database
-  text: GBIF.org — occurrence records of Surniculus per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Surniculus per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2496505
 curation:
   status: draft

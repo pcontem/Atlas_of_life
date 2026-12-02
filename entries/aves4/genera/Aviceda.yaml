@@ -52,14 +52,14 @@ formations:
   id: unnamed-lower-cooper-river-australia
 distribution:
   summary: ''
-  countries: [AU, BD, BJ, CD, CN, GH, HK, ID, IN, KE, KH, LA, LK, MG, MM, MW, MY, MZ, NA, NG, NP, PG, SB, SG, TH,
+  countries: [AU, BD, BJ, CN, GH, HK, ID, IN, KE, KH, LA, LK, MG, MM, MW, MY, MZ, NA, NG, NP, PG, SB, SG, SZ, TH,
     TW, TZ, UG, VN, ZA, ZM, ZW]
   introduced: []
-  records: 90095
+  records: 86602
   gbif_key: 2480703
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -91,7 +91,7 @@ sources:
   text: Wikipedia contributors. “Aviceda”. English Wikipedia, revision 1379689668.
   url: https://en.wikipedia.org/w/index.php?title=Aviceda&oldid=1379689668
 - kind: database
-  text: GBIF.org — occurrence records of Aviceda per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Aviceda per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2480703
 curation:
   status: draft

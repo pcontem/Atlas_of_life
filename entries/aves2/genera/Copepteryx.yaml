@@ -1,0 +1,115 @@
+name: Copepteryx
+rank: genus
+parent: plotopteridae
+incertae_sedis: false
+placement_note: ''
+authority: Olson and Hasegawa 1996
+type_species: ''
+type_species_note: ''
+summary: Extinct plotopterid genus recorded in PBDB from the Chattian of Japan.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Copepteryx hexeris
+  authority: Olson and Hasegawa 1996
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+- name: Copepteryx titan
+  authority: Olson and Hasegawa 1996
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+formations:
+- formation: Ainoshima
+  group: Ashiya
+  members: []
+  country: Japan
+  regions: [Fukuoka]
+  interval: Chattian
+  occurrences: 2
+  ma: [23.04, 27.3]
+  id: ainoshima-japan
+- formation: Yamaga
+  group: Ashiya
+  members: [Orio]
+  country: Japan
+  regions: [Fukuoka]
+  interval: Late Oligocene
+  occurrences: 2
+  ma: [23.04, 27.3]
+  id: yamaga-japan
+- formation: Waita
+  group: Ashiya
+  members: []
+  country: Japan
+  regions: [Fukuoka]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: waita-japan
+- formation: Asagai Sandstone
+  group: ''
+  members: []
+  country: Japan
+  regions: [Fukushima]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: asagai-sandstone-japan
+- formation: Unnamed unit
+  group: Nishisonogi
+  members: []
+  country: Japan
+  regions: [Nagasaki]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: nishisonogi-group-japan
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ce1deb29-e295-4b58-aab2-b8a6132cce53/vector.svg
+  png: https://images.phylopic.org/images/ce1deb29-e295-4b58-aab2-b8a6132cce53/raster/654x1024.png
+  page: https://www.phylopic.org/images/ce1deb29-e295-4b58-aab2-b8a6132cce53
+  attribution: 'Jon Hill (Photo by Benjamint444: http://en.wikipedia.org/wiki/File:Blue-footed-booby.jpg)'
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Sula nebouxii
+  matched: Suliformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'S. L. Olson and Y. Hasegawa. 1996. A new genus and two new species of gigantic Plotopteridae from Japan
+    (Aves: Pelecaniformes). Journal of Vertebrate Paleontology 16(4):742-751'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Copepteryx (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Copepteryx
+- kind: encyclopedia
+  text: Wikipedia contributors. “Copepteryx”. English Wikipedia, revision 1380576649.
+  url: https://en.wikipedia.org/w/index.php?title=Copepteryx&oldid=1380576649
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text;
+    complete from the original description.'
+  reviews: []

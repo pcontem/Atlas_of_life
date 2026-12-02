@@ -1,0 +1,94 @@
+name: Graculavus
+rank: genus
+parent: charadriiformes
+incertae_sedis: false
+placement_note: ''
+authority: Marsh 1872
+type_species: ''
+type_species_note: ''
+summary: Extinct charadriiform genus recorded in PBDB from the Maastrichtian–Danian of United States.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 72.2
+  last_ma: 61.66
+  early_interval: Maastrichtian
+  late_interval: Danian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Graculavus augustus
+  authority: Hope 1999
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: ''
+- name: Graculavus pumilus
+  authority: Marsh 1872
+  first_ma: 72.2
+  last_ma: 61.66
+  interval: Maastrichtian–Danian
+  reference: ''
+- name: Graculavus velox
+  authority: (Marsh 1872)
+  first_ma: 72.2
+  last_ma: 61.66
+  interval: Maastrichtian–Danian
+  reference: ''
+formations:
+- formation: Hornerstown
+  group: Rancocas
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Late Maastrichtian–Early Paleocene
+  occurrences: 2
+  ma: [61.66, 72.2]
+  id: hornerstown-united-states
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Lancian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: lance-united-states
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: fragmentary
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8cec794d-6310-4ead-927c-5994dd487270/vector.svg
+  png: https://images.phylopic.org/images/8cec794d-6310-4ead-927c-5994dd487270/raster/512x437.png
+  page: https://www.phylopic.org/images/8cec794d-6310-4ead-927c-5994dd487270
+  attribution: Cristian Gutierrez-Ibanez
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Glareola isabella
+  matched: Charadriiformes
+  genus_level: false
+sources:
+- kind: original
+  text: O. C. Marsh. 1872. Preliminary description of Hesperornis regalis, with notices of four other new species
+    of Cretaceous birds. The American Journal of Science and Arts, series 3 3(13-18):360-365
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Graculavus (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Graculavus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Graculavus”. English Wikipedia, revision 1299912066.
+  url: https://en.wikipedia.org/w/index.php?title=Graculavus&oldid=1299912066
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text;
+    complete from the original description.'
+  reviews: []

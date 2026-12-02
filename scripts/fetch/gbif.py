@@ -58,9 +58,14 @@ def match(get, genus, hints):
     return m, None
 
 
-def country_counts(get, key, extra=None):
+OBS = ["HUMAN_OBSERVATION", "MACHINE_OBSERVATION"]
+SPEC = ["PRESERVED_SPECIMEN"]
+CAPTIVE_DEGREE = ["CAPTIVE", "CULTIVATED", "MANAGED"]
+
+
+def country_counts(get, key, basis, extra=None):
     p = dict(taxonKey=key, limit=0, facet="country", facetLimit=300, occurrenceStatus="PRESENT",
-             hasGeospatialIssue="false", basisOfRecord=WILD)
+             hasGeospatialIssue="false", basisOfRecord=basis)
     p.update(extra or {})
     r = get(f"{API}/occurrence/search", p) or {}
     out = {}
@@ -70,15 +75,23 @@ def country_counts(get, key, extra=None):
     return r.get("count", 0), out
 
 
+def group_counts(get, key, basis):
+    """Counts per country for one kind of record: all, flagged captive/managed/cultivated, flagged introduced."""
+    total, countries = country_counts(get, key, basis)
+    _, c1 = country_counts(get, key, basis, dict(degreeOfEstablishment=CAPTIVE_DEGREE))
+    _, c2 = country_counts(get, key, basis, dict(establishmentMeans=["MANAGED"]))
+    captive = {c: max(c1.get(c, 0), c2.get(c, 0)) for c in set(c1) | set(c2)}  # the union is at least the larger of the two
+    _, intro = country_counts(get, key, basis, dict(establishmentMeans=["INTRODUCED", "INVASIVE", "NATURALISED"]))
+    return dict(records=total, countries=countries, captive=captive, introduced=intro)
+
+
 def genus_record(get, genus, hints):
     m, why = match(get, genus, hints)
     if not m:
         return dict(matched=False, reason=why)
     key = m["usageKey"]
-    total, countries = country_counts(get, key)
-    _, introduced = country_counts(get, key, dict(establishmentMeans=NOT_NATIVE))
     return dict(matched=True, key=key, family=m.get("family", ""), order=m.get("order", ""), cls=m.get("class", ""),
-                records=total, countries=countries, introduced=introduced)
+                obs=group_counts(get, key, OBS), spec=group_counts(get, key, SPEC))
 
 
 def living_entries():

@@ -33,6 +33,18 @@ Open:
 - No species with an authority in PBDB or COL (1): Cyanocephalus.
 - Fossil genus without PBDB occurrence (no age) (4): Kurrartapu Longmornis Miocorvus Palaeocorax.
 
+# Aves I–IV and Avialae — genera without a type species (2026-12-02)
+
+Owner (2026-12-02): a missing type species no longer keeps a genus out (docs/DECISIONS.md). The genera that the 2026-11-29
+write units left out only for this reason are now written as thin drafts with `type_species: ''` and a curation note starting
+"Type species pending:" (Aves I 63, Aves II 23, Aves III 107, Aves IV 123, Avialae 1; living ones also have a Holocene age).
+The "No type species … not written" lists below are therefore out of date for those names. Left for hand work:
+- Garganoaetus (Aves IV): a Miocene eagle that PBDB marks as extant by mistake and with no occurrence record (no age).
+- Names that still lack an authority with a year, a PBDB occurrence (fossils) or a clade of the volume for their lineage
+  (Geranoididae, Palaeotididae, Eleutherornithidae, Ciconiiformes, Torotigidae, Scaniornithidae…): see docs/REGISTRY.md.
+- Junior synonyms found on the way went to the volumes' excluded.yaml.
+- Some "unnamed beds" formation entries were renamed because new genera moved the median site of their collections.
+
 # Aves I–IV — write units (2026-11-29)
 
 Done: 92 thin drafts (56 living genera) and 16 junior synonyms to excluded.yaml (docs/DECISIONS.md, same date). The

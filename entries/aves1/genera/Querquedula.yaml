@@ -1,0 +1,127 @@
+name: Querquedula
+rank: genus
+parent: anatidae
+incertae_sedis: false
+placement_note: ''
+authority: Stephens 1826
+type_species: ''
+type_species_note: ''
+summary: Living anatid genus recorded in PBDB.
+extant: true
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 23.04
+  last_ma: 0
+  early_interval: Aquitanian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Querquedula floridiana
+  authority: Shufeldt 1917
+  first_ma: 0.129
+  last_ma: 0.0117
+  interval: Late Pleistocene
+  reference: ''
+- name: Querquedula integra
+  authority: (Miller 1944)
+  first_ma: 18.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: ''
+- name: Querquedula pullulans
+  authority: Brodkorb 1961
+  first_ma: 12.5
+  last_ma: 9.4
+  interval: Serravallian–Tortonian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Arizona, California, Florida]
+  interval: Neogene–Late Pleistocene
+  occurrences: 5
+  ma: [0.0117, 23.04]
+  id:
+  - unnamed-benson-south-2-united-states
+  - unnamed-la-brea-tar-pits-united-states
+  - unnamed-melbourne-no-2-bed-united-states
+  - unnamed-seminole-field-united-states
+  - unnamed-vero-united-states
+- formation: Batesland
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: batesland-united-states
+- formation: Juntura
+  group: ''
+  members: []
+  country: United States
+  regions: [Oregon]
+  interval: Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: juntura-united-states
+- formation: Hagerman
+  group: ''
+  members: []
+  country: United States
+  regions: [Idaho]
+  interval: Late Pliocene
+  occurrences: 1
+  ma: [2.58, 3.6]
+  id: hagerman-united-states
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 4847550
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: Not given in the sources used.
+  material: Not given in the sources used.
+  completeness: multiple
+  exceptional: ''
+biology: Not given in the sources used.
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/504ca091-5816-47bf-9331-fe223de2490d/vector.svg
+  png: https://images.phylopic.org/images/504ca091-5816-47bf-9331-fe223de2490d/raster/512x354.png
+  page: https://www.phylopic.org/images/504ca091-5816-47bf-9331-fe223de2490d
+  attribution: Gabriela Palomo-Munoz
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Dendrocygna autumnalis
+  matched: Anatidae
+  genus_level: false
+sources:
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Querquedula (downloaded 2026-11-27).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Querquedula
+- kind: database
+  text: GBIF.org — occurrence records of Querquedula per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/4847550
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species
+    from the original description or a checklist.'
+  - 'Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the
+    original description.'
+  - 'S2: the PBDB reference (R. W. Shufeldt. 1917. Fossil birds found at Vero, Florida. Florida State Geological
+    Survey…) is not the naming work; add the original description.'
+  reviews: []

@@ -120,48 +120,14 @@ formations:
   id: unnamed-kuukpak-canada
 distribution:
   summary: ''
-  countries:
-  - AE
-  - AR
-  - AU
-  - BE
-  - CA
-  - CL
-  - CN
-  - CR
-  - DE
-  - DK
-  - EC
-  - EE
-  - ES
-  - FI
-  - FR
-  - GB
-  - GL
-  - HK
-  - ID
-  - IL
-  - IS
-  - JP
-  - MX
-  - NL
-  - 'NO'
-  - OM
-  - PE
-  - PT
-  - RU
-  - SE
-  - SJ
-  - TH
-  - TW
-  - US
-  - ZA
+  countries: [AE, AR, AU, BE, CA, CL, CN, CR, DE, DK, EC, EE, ES, FI, FR, GB, HK, ID, IL, IS, JP, MX, NL, 'NO',
+    OM, PE, PT, RU, SE, SJ, TH, TW, US, ZA]
   introduced: []
-  records: 1091772
+  records: 1073312
   gbif_key: 9549339
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -196,7 +162,7 @@ sources:
   text: Wikipedia contributors. “Phalarope”. English Wikipedia, revision 1354638159.
   url: https://en.wikipedia.org/w/index.php?title=Phalarope&oldid=1354638159
 - kind: database
-  text: GBIF.org — occurrence records of Phalaropus per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Phalaropus per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/9549339
 curation:
   status: draft

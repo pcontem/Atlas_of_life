@@ -43,11 +43,11 @@ distribution:
   summary: ''
   countries: [AO, BI, CD, CF, CG, CI, CM, GA, GH, GN, GQ, KE, LR, MW, MZ, NG, RW, SL, TZ, UG, ZM]
   introduced: []
-  records: 7829
+  records: 7505
   gbif_key: 2496489
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -100,7 +100,7 @@ sources:
   text: Wikipedia contributors. “Cercococcyx”. English Wikipedia, revision 1379732927.
   url: https://en.wikipedia.org/w/index.php?title=Cercococcyx&oldid=1379732927
 - kind: database
-  text: GBIF.org — occurrence records of Cercococcyx per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Cercococcyx per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2496489
 curation:
   status: draft

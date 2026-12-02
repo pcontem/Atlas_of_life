@@ -39,11 +39,11 @@ distribution:
   summary: ''
   countries: [AR, BO, BR, CL, PY, UY]
   introduced: []
-  records: 2633
+  records: 2343
   gbif_key: 2482026
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -110,7 +110,7 @@ sources:
   text: Wikipedia contributors. “South American painted-snipe”. English Wikipedia, revision 1340609580.
   url: https://en.wikipedia.org/w/index.php?title=South_American_painted-snipe&oldid=1340609580
 - kind: database
-  text: GBIF.org — occurrence records of Nycticryphes per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Nycticryphes per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/2482026
 curation:
   status: draft

@@ -39,11 +39,11 @@ distribution:
   summary: ''
   countries: [BE, CN, DE, DK, FR, GB, HK, IN, JP, KR, MN, NL, 'NO', NP, PH, PL, RU, SE, TH, TW, US]
   introduced: []
-  records: 25122
+  records: 23883
   gbif_key: 4843694
-  basis: GBIF occurrence records per country, wild records only (observations and preserved specimens; no fossil
-    or captive records), downloaded 2026-11-29; a country is listed with at least 5 records and 0.1% of the genus's
-    records.
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: Not given in the sources used.
@@ -111,7 +111,7 @@ sources:
   text: Wikipedia contributors. “Sibirionetta”. English Wikipedia, revision 1361903479.
   url: https://en.wikipedia.org/w/index.php?title=Sibirionetta&oldid=1361903479
 - kind: database
-  text: GBIF.org — occurrence records of Sibirionetta per country (GBIF occurrence search, downloaded 2026-11-29).
+  text: GBIF.org — occurrence records of Sibirionetta per country (GBIF occurrence search, downloaded 2026-12-02).
   url: https://www.gbif.org/species/4843694
 curation:
   status: draft
