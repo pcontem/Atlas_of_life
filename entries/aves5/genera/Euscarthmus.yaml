@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, CO, EC, PE, PY, UY, VE]
+  introduced: []
+  records: 29499
+  gbif_key: 2483317
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -205,6 +215,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Euscarthmus”. English Wikipedia, revision 1385813675.
   url: https://en.wikipedia.org/w/index.php?title=Euscarthmus&oldid=1385813675
+- kind: database
+  text: GBIF.org — occurrence records of Euscarthmus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2483317
 curation:
   status: draft
   origin: ai-draft

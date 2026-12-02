@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, CO, EC, PA, PY, US, UY, VE]
+  introduced: []
+  records: 260176
+  gbif_key: 2482933
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -99,6 +109,9 @@ sources:
   text: Catalogue of Life, latest release — Machetornis G. R. Gray, 1841 and its accepted living species (downloaded
     2026-12-01).
   url: https://www.catalogueoflife.org/data/taxon/5J4K
+- kind: database
+  text: GBIF.org — occurrence records of Machetornis per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2482933
 curation:
   status: draft
   origin: ai-draft

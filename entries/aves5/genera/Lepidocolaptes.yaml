@@ -87,6 +87,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, BZ, CO, CR, EC, GT, GY, HN, MX, NI, PA, PE, PY, SR, SV, TT, UY, VE]
+  introduced: []
+  records: 423809
+  gbif_key: 2486010
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -268,6 +278,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Lepidocolaptes”. English Wikipedia, revision 1319564380.
   url: https://en.wikipedia.org/w/index.php?title=Lepidocolaptes&oldid=1319564380
+- kind: database
+  text: GBIF.org — occurrence records of Lepidocolaptes per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2486010
 curation:
   status: draft
   origin: ai-draft

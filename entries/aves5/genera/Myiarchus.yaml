@@ -180,6 +180,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.129]
   id: unnamed-cueva-clara-puerto-rico
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, BS, BZ, CA, CO, CR, CU, DO, EC, GT, HN, JM, MX, NI, PA, PE, PR, SV, US, VE]
+  introduced: []
+  records: 5356381
+  gbif_key: 2483527
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -404,6 +414,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Myiarchus”. English Wikipedia, revision 1379257963.
   url: https://en.wikipedia.org/w/index.php?title=Myiarchus&oldid=1379257963
+- kind: database
+  text: GBIF.org — occurrence records of Myiarchus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2483527
 curation:
   status: draft
   origin: ai-draft

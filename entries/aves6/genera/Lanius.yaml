@@ -286,6 +286,80 @@ formations:
   occurrences: 1
   ma: [0.0117, 2.58]
   id: unnamed-petralona-cave-greece
+distribution:
+  summary: ''
+  countries:
+  - AE
+  - AM
+  - AT
+  - AX
+  - BD
+  - BE
+  - BG
+  - BT
+  - CA
+  - CH
+  - CN
+  - CY
+  - CZ
+  - DE
+  - DK
+  - EE
+  - ES
+  - ET
+  - FI
+  - FR
+  - GB
+  - GE
+  - GR
+  - HK
+  - HR
+  - HU
+  - IL
+  - IN
+  - IT
+  - JP
+  - KE
+  - KH
+  - KR
+  - KW
+  - LK
+  - MA
+  - MX
+  - MY
+  - NA
+  - NL
+  - 'NO'
+  - NP
+  - OM
+  - PH
+  - PL
+  - PS
+  - PT
+  - RO
+  - RS
+  - RU
+  - SA
+  - SE
+  - SG
+  - SK
+  - TH
+  - TR
+  - TW
+  - TZ
+  - UA
+  - UG
+  - US
+  - VN
+  - ZA
+  - ZW
+  introduced: []
+  records: 6514532
+  gbif_key: 2483315
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -506,6 +580,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Lanius Linnaeus, 1758 and its accepted living species (downloaded 2026-12-01).
   url: https://www.catalogueoflife.org/data/taxon/62XLP
+- kind: database
+  text: GBIF.org — occurrence records of Lanius per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2483315
 curation:
   status: draft
   origin: ai-draft

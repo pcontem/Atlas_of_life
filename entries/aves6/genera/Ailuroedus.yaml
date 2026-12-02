@@ -81,6 +81,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, ID, PG]
+  introduced: []
+  records: 89803
+  gbif_key: 2494794
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -185,6 +195,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Ailuroedus”. English Wikipedia, revision 1379257594.
   url: https://en.wikipedia.org/w/index.php?title=Ailuroedus&oldid=1379257594
+- kind: database
+  text: GBIF.org — occurrence records of Ailuroedus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2494794
 curation:
   status: draft
   origin: ai-draft

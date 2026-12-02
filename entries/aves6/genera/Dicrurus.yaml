@@ -171,6 +171,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BD, BT, BW, CN, GH, GM, HK, ID, IN, KE, KH, LA, LK, MG, MM, MY, MZ, NA, NG, NP, PG, PH, PK, SG,
+    SZ, TH, TW, TZ, UG, VN, ZA, ZM, ZW]
+  introduced: []
+  records: 3157810
+  gbif_key: 2493960
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -459,6 +470,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Drongo”. English Wikipedia, revision 1382281129.
   url: https://en.wikipedia.org/w/index.php?title=Drongo&oldid=1382281129
+- kind: database
+  text: GBIF.org — occurrence records of Dicrurus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2493960
 curation:
   status: draft
   origin: ai-draft

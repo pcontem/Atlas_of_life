@@ -194,6 +194,73 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries:
+  - AT
+  - AU
+  - BD
+  - BE
+  - BG
+  - BT
+  - BW
+  - CH
+  - CN
+  - CZ
+  - DE
+  - DK
+  - EE
+  - ES
+  - ET
+  - FI
+  - FR
+  - GE
+  - GH
+  - GR
+  - HR
+  - HU
+  - ID
+  - IL
+  - IN
+  - IT
+  - KE
+  - KH
+  - KR
+  - LK
+  - MM
+  - MY
+  - MZ
+  - NA
+  - NG
+  - NL
+  - NP
+  - PH
+  - PL
+  - PT
+  - RO
+  - RS
+  - RU
+  - SE
+  - SG
+  - SK
+  - SZ
+  - TH
+  - TR
+  - TW
+  - TZ
+  - UA
+  - UG
+  - VN
+  - ZA
+  - ZM
+  - ZW
+  introduced: []
+  records: 2227073
+  gbif_key: 2488947
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -558,6 +625,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Oriolus”. English Wikipedia, revision 1379748367.
   url: https://en.wikipedia.org/w/index.php?title=Oriolus&oldid=1379748367
+- kind: database
+  text: GBIF.org — occurrence records of Oriolus per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2488947
 curation:
   status: draft
   origin: ai-draft

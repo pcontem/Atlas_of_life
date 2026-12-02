@@ -69,6 +69,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BF, BJ, BW, CD, CI, CM, ET, GA, GH, GM, KE, MW, MZ, NA, NG, SN, SZ, TZ, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 92984
+  gbif_key: 2484836
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -171,6 +181,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Helmetshrike”. English Wikipedia, revision 1371354161.
   url: https://en.wikipedia.org/w/index.php?title=Helmetshrike&oldid=1371354161
+- kind: database
+  text: GBIF.org — occurrence records of Prionops per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2484836
 curation:
   status: draft
   origin: ai-draft

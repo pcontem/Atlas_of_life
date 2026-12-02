@@ -41,6 +41,16 @@ formations:
   occurrences: 3
   ma: [0.0117, 0.129]
   id: [unnamed-devil-s-tower-rock-shelter-gi, unnamed-gorham-cave-gi]
+distribution:
+  summary: ''
+  countries: [CN, ES, HK, JP, KR, MN, PT, RU, TW]
+  introduced: []
+  records: 348473
+  gbif_key: 2482433
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -104,6 +114,9 @@ sources:
   text: Catalogue of Life, latest release — Cyanopica Bonaparte, 1850 and its accepted living species (downloaded
     2026-12-01).
   url: https://www.catalogueoflife.org/data/taxon/3XPS
+- kind: database
+  text: GBIF.org — occurrence records of Cyanopica per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2482433
 curation:
   status: draft
   origin: ai-draft

@@ -362,6 +362,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BD, BT, CN, GH, HK, ID, IN, KE, KH, LK, MG, MY, NC, NP, PG, PH, PW, RE, SB, TH, TW, UG, VN, ZA]
+  introduced: []
+  records: 1402559
+  gbif_key: 2482359
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-02: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: Not given in the sources used.
   material: Not given in the sources used.
@@ -727,6 +737,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Coracina”. English Wikipedia, revision 1383203004.
   url: https://en.wikipedia.org/w/index.php?title=Coracina&oldid=1383203004
+- kind: database
+  text: GBIF.org — occurrence records of Coracina per country (GBIF occurrence search, downloaded 2026-12-02).
+  url: https://www.gbif.org/species/2482359
 curation:
   status: draft
   origin: ai-draft
