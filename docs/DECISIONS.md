@@ -651,3 +651,20 @@ pending item. `type_species` may be `''` in a draft: G5 now reports an empty val
 a non-empty value must still belong to the genus (E). The draft carries a curation note starting "Type species pending:",
 with the name the cited taxobox gives when it is not among the listed species (synonym or older combination). Nothing is
 filled from memory (rule 3.2 unchanged). First applied to the 146 such genera of Aves V and Aves VI.
+
+## 2026-12-02 — One command for a new volume; no valid genus left out for lack of information
+Owner (2026-12-02): the harvest is one process the owner starts with a clade (or a fraction of a large clade): a census in
+PBDB, GBIF and Wikipedia (and the Catalogue of Life for living genera), a triage that keeps the valid genera, a collection of
+the data and images the atlas needs, and a raw volume file from which the AI drafts are written; fossil and living genera
+go through the same steps. Implemented as `scripts/fetch/atlas.py` and `.github/workflows/atlas.yml`
+(`data/raw/atlas_request.json`); output `data/raw/<vol>/census.{json,md}` and `volume.json` beside the files harvest.py
+always wrote. Validity: PBDB valid, an English Wikipedia genus article (2026-11-27) or COL living genus, any one is enough;
+GBIF-only names are listed as doubtful, not collected, because the GBIF backbone keeps many fossil names no other source
+accepts. Owner: "não deixe de criar fichas de gêneros válidos por falta de alguma informação específica" — extending the
+type-species decision of the same day, G4 (empty authority), G9 (no age; age.note required), G11 (holotype/material empty,
+completeness `unknown`) and G12 (empty biology) become consolidation issues instead of errors; `draft_genera.py write` fills
+whatever a batch lacks from volume.json and records the rest as a "PENDING" curation note; `draft_genera.py fill` writes
+the genera no batch reached; a `not_written.yaml` item with reason `no source` no longer keeps a valid genus out. The genus
+page shows "age not yet established" when an entry has no age. A source stays required (S1): a name no source gives is
+not a valid genus.
+

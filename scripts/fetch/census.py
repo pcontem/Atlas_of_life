@@ -48,7 +48,8 @@ def year_of(text):
 def title_to_name(title):
     """A page title that can be a genus name: one capitalised word, optionally with a '(genus)'-style tag."""
     m = re.fullmatch(r"([A-Z][a-z]{2,})(?: \(([^)]*)\))?", title or "")
-    if not m or (m.group(2) and not re.search(r"genus|extinct|fossil|reptile|dinosaur|pterosaur|crocodyl|archosaur", m.group(2))):
+    if not m or (m.group(2) and not re.search(r"genus|extinct|fossil|reptile|dinosaur|pterosaur|crocodyl|archosaur|bird|animal|mammal|amphibian|frog|"
+                                         r"fish|snake|lizard|turtle|insect|beetle|spider|crustacean|mollusc|gastropod", m.group(2))):
         return None
     return m.group(1)
 

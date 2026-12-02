@@ -90,7 +90,9 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
         err("G3", w, "incertae_sedis must be true or false")
     if e.get("incertae_sedis") and not (e.get("placement_note") or "").strip():
         err("G3", w, "incertae sedis needs a placement_note explaining the conflicting placements")
-    if not YEAR.search(e.get("authority") or ""):
+    if not (e.get("authority") or "").strip():  # owner, 2026-12-02: missing information is a pending item, not an error
+        strict("G4", w, "authority not yet established (pending)")
+    elif not YEAR.search(e.get("authority") or ""):
         err("G4", w, "authority must be 'Author(s) year'")
     ts = e.get("type_species") or ""
     sp = e.get("species") or []
@@ -107,7 +109,9 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
     for s in sp:
         if not s["name"].startswith(n + " "):
             err("G6", w, f"species '{s['name']}' does not start with the genus name")
-        if not YEAR.search(s.get("authority") or ""):
+        if not (s.get("authority") or "").strip():
+            strict("G6", w, f"species '{s['name']}' has no authority yet (pending)")
+        elif not YEAR.search(s.get("authority") or ""):
             err("G6", w, f"species '{s['name']}' has no authority year")
     sm = (e.get("summary") or "").strip()
     if not sm:
@@ -133,10 +137,15 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
     a = e.get("age") or {}
     fa, la = a.get("first_ma"), a.get("last_ma")
     living = e.get("extant") is True or "Holocene" in (a.get("late_interval"), a.get("early_interval"))  # living, or extinct within the Holocene
-    if not (isinstance(fa, (int, float)) and isinstance(la, (int, float)) and fa >= la and (la > 0 or (living and la == 0))):
-        err("G9", w, f"age first_ma ≥ last_ma > 0 required (last_ma = 0 only for living or Holocene genera), got {fa}, {la}")
-    if not a.get("early_interval"):
-        err("G9", w, "age.early_interval is empty")
+    if fa is None and la is None:  # owner, 2026-12-02: no source gave an age yet; written anyway, pending
+        if not (a.get("note") or "").strip():
+            err("G9", w, "age not established: age.note must say so (pending)")
+        strict("G9", w, "age not yet established (pending)")
+    else:
+        if not (isinstance(fa, (int, float)) and isinstance(la, (int, float)) and fa >= la and (la > 0 or (living and la == 0))):
+            err("G9", w, f"age first_ma ≥ last_ma > 0 required (last_ma = 0 only for living or Holocene genera), got {fa}, {la}")
+        if not a.get("early_interval"):
+            err("G9", w, "age.early_interval is empty")
     if not a.get("pbdb_occurrences") and not (a.get("note") or "").strip():
         err("G9", w, "age not from PBDB occurrences: age.note must say where it comes from")
     no_fossils = e.get("extant") is True and not a.get("pbdb_occurrences")  # owner, 2026-11-29: normal, not an issue
@@ -171,12 +180,14 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
     elif e.get("extant") is True:
         strict("D2", w, "living genus without a present-day distribution (run .github/workflows/gbif.yml)")
     fm = e.get("fossil_material") or {}
-    if not (fm.get("holotype") or "").strip() or not (fm.get("material") or "").strip():
-        err("G11", w, "fossil_material needs holotype and material")
-    if fm.get("completeness") not in COMPLETENESS:
-        err("G11", w, f"completeness must be one of {sorted(COMPLETENESS)}")
+    if not (fm.get("holotype") or "").strip() or not (fm.get("material") or "").strip():  # pending (owner, 2026-12-02)
+        strict("G11", w, "holotype or material not yet described (pending)")
+    if fm.get("completeness") == "unknown":
+        strict("G11", w, "completeness not yet established (pending)")
+    elif fm.get("completeness") not in COMPLETENESS:
+        err("G11", w, f"completeness must be one of {sorted(COMPLETENESS | {'unknown'})}")
     if not (e.get("biology") or "").strip():
-        err("G12", w, "biology is empty")
+        strict("G12", w, "biology not yet written (pending)")
     imgs = e.get("images") or []
     for i in imgs:
         iw = f"{w} image {i.get('file')}"

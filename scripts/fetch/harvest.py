@@ -225,21 +225,27 @@ def wiki(names, titles=None):
     return res
 
 
-def wiki_retry(wk):
-    """Genera whose page is missing, a disambiguation page or not about the genus (Mei, Yi, Anzu…): ask again for
-    "<Genus> (dinosaur)" and keep the answer only when that page is about the genus."""
+RETRY_TAGS = ("genus", "dinosaur", "bird", "reptile", "animal", "mammal", "pterosaur")
+
+
+def wiki_retry(wk, tags=RETRY_TAGS):
+    """Genera whose page is missing, a disambiguation page or not about the genus (Mei, Yi, Anzu, Rhea…): ask again
+    for "<Genus> (<tag>)", one tag after the other, and keep the first answer that is about the genus."""
     bad = [g for g, w in wk.items() if w.get("missing") or w.get("disambiguation") or not w.get("about_genus")]
-    if not bad:
-        return []
-    new = wiki(bad, {g: f"{g} (dinosaur)" for g in bad})
-    # a page asked for as "<Genus> (dinosaur)" is about the genus when it calls itself a genus near the start
+    fixed = []
+    # a page asked for as "<Genus> (<tag>)" is about the genus when it calls itself a genus near the start
     ok = lambda w: w.get("about_genus") or re.search(r"\bgenus\b", w.get("text", "")[:700])
-    fixed = [g for g, w in new.items() if not w.get("missing") and not w.get("disambiguation") and ok(w)]
-    for g in fixed:
-        new[g]["about_genus"] = True
-    for g in fixed:
-        wk[g] = new[g]
-    print(f"  wikipedia retry: {len(fixed)} of {len(bad)} pages found as '<Genus> (dinosaur)'")
+    for tag in tags:
+        if not bad:
+            break
+        new = wiki(bad, {g: f"{g} ({tag})" for g in bad})
+        for g, w in new.items():
+            if not w.get("missing") and not w.get("disambiguation") and ok(w):
+                w["about_genus"] = True
+                wk[g] = w
+                fixed.append(g)
+        bad = [g for g in bad if g not in fixed]
+    print(f"  wikipedia retry: {len(fixed)} pages found as '<Genus> (<tag>)'; {len(bad)} still without a genus article")
     return fixed
 
 
@@ -439,6 +445,8 @@ def oa_sheet(g, figs, outdir):
 # ---------- scientific articles (OpenAlex + Europe PMC) ----------
 OPENALEX = "https://api.openalex.org/works"
 FOSSIL_WORDS = "(dinosaur OR dinosaurs OR theropod OR fossil OR Cretaceous OR Jurassic OR Triassic OR Paleocene OR Eocene OR Miocene)"
+# living genera (owner, 2026-12-02: fossil and living genera go through the same survey): words of taxonomy and biology
+LIVING_WORDS = "(species OR taxonomy OR phylogeny OR phylogenetic OR systematics OR genus OR distribution OR ecology OR fossil)"
 
 
 def _abstract(inv):
@@ -448,11 +456,11 @@ def _abstract(inv):
     return " ".join(w for _, w in pos)
 
 
-def papers_one(g, per_source=12):
+def papers_one(g, per_source=12, words=FOSSIL_WORDS):
     """Articles whose title or abstract names the genus, with a fossil word to drop homonyms. Abstracts are cut to
     1500 characters so the file stays small; the full text is read from the DOI when an entry is written."""
     out = {}
-    r = fetch_json(OPENALEX, {"filter": f'title_and_abstract.search:"{g}" AND {FOSSIL_WORDS}', "sort": "publication_year:desc",
+    r = fetch_json(OPENALEX, {"filter": f'title_and_abstract.search:"{g}" AND {words}', "sort": "publication_year:desc",
                               "per-page": per_source, "mailto": "atlas-of-life@users.noreply.github.com"}) or {}
     for wk in r.get("results", []):
         doi = (wk.get("doi") or "").replace("https://doi.org/", "").lower() or None
@@ -465,7 +473,7 @@ def papers_one(g, per_source=12):
                         license=(wk.get("primary_location") or {}).get("license"), cited_by=wk.get("cited_by_count"),
                         in_title=g.lower() in (wk.get("display_name") or "").lower(),
                         abstract=_abstract(wk.get("abstract_inverted_index"))[:1500], found_in=["openalex"])
-    r = fetch_json(f"{EPMC}/search", dict(query=f'(TITLE:"{g}" OR ABSTRACT:"{g}") AND {FOSSIL_WORDS}', resultType="core",
+    r = fetch_json(f"{EPMC}/search", dict(query=f'(TITLE:"{g}" OR ABSTRACT:"{g}") AND {words}', resultType="core",
                                           format="json", pageSize=per_source, sort="P_PDATE_D desc")) or {}
     for a in r.get("resultList", {}).get("result", []):
         doi = (a.get("doi") or "").lower() or None
@@ -485,11 +493,13 @@ def papers_one(g, per_source=12):
     return sorted(out.values(), key=lambda x: (not x["in_title"], -(x["year"] or 0)))
 
 
-def papers(names):
+def papers(names, living=()):
+    """Articles per genus; living genera are searched with words of taxonomy and biology instead of fossil words."""
     from concurrent.futures import ThreadPoolExecutor
     out = {}
+    one = lambda g: papers_one(g, words=LIVING_WORDS if g in living else FOSSIL_WORDS)
     with ThreadPoolExecutor(6) as ex:
-        for k, (g, ps) in enumerate(zip(names, ex.map(papers_one, names))):
+        for k, (g, ps) in enumerate(zip(names, ex.map(one, names))):
             out[g] = ps
             if k % 25 == 0:
                 print(f"  papers {k}/{len(names)}", flush=True)

@@ -2,6 +2,14 @@
 
     python3 scripts/draft_genera.py <volume> dossier Genus [Genus ...]   # print everything known about each genus
     python3 scripts/draft_genera.py <volume> write <batch.yaml>          # write entries from a batch file
+    python3 scripts/draft_genera.py <volume> card Genus [Genus ...]      # the genus record of volume.json, compact
+    python3 scripts/draft_genera.py <volume> todo                        # valid genera of volume.json without an entry
+    python3 scripts/draft_genera.py <volume> fill [Genus ...]            # write every remaining valid genus from data alone
+
+Owner, 2026-12-02: no valid genus is left without an entry for lack of a piece of information. `write` fills whatever
+a batch leaves out from data/raw/<volume>/volume.json (scripts/fetch/atlas.py) and records the rest as pending
+items (curation notes; the validator reports them as consolidation issues, not errors). `fill` writes the genera
+that the AI batches did not reach, from the data alone, so the volume always ends with an entry for every valid genus.
 
 The dossier is for reading: PBDB record, species, occurrences by formation, the fixed Wikipedia revision (text,
 taxobox, citations), Commons candidates (numbered as on the contact sheet) and the PhyloPic silhouette.
@@ -10,6 +18,7 @@ A batch file holds the hand-written part of each entry — what has to be read a
     Genus:
       parent: <clade id>          incertae_sedis / placement_note (optional)
       summary, length_m, mass_kg, size_note, holotype, material, completeness, exceptional, biology
+      (every field is optional: what is missing becomes a pending item)
       type_species (only if PBDB/taxobox lack it, with type_species_note)
       images: [[<n on the contact sheet>, kind, caption], ...]
       literature: [<n of the Wikipedia citation>, ...]   original: <n of the citation that named it> (if PBDB lacks it)
@@ -44,6 +53,47 @@ def raw(vol):
                 sil=j("phylopic.json")["silhouettes"],
                 pbdb_date=j("pbdb_genera.json")["downloaded"],
                 papers=j("papers.json")["papers"] if (d / "papers.json").exists() else {})
+
+
+def vraw(vol):
+    """data/raw/<vol>/volume.json genera ({} for volumes harvested before atlas.py)."""
+    f = ROOT / "data/raw" / vol / "volume.json"
+    return json.loads(f.read_text())["genera"] if f.exists() else {}
+
+
+def volume_clades(vol):
+    """{lower-case clade name or id: id} of the volume's clade entries, and the volume's root ids."""
+    names = {}
+    for p in (ROOT / "entries" / vol / "clades").glob("*.yaml"):
+        c = yaml.safe_load(p.read_text()) or {}
+        names[(c.get("name") or "").lower()] = c.get("id")
+        names[(c.get("id") or "").lower()] = c.get("id")
+    root = (yaml.safe_load((ROOT / "entries" / vol / "_volume.yaml").read_text()) or {}).get("root")
+    return names, root if isinstance(root, list) else [root]
+
+
+def place(vol, V, r=None):
+    """(parent, incertae_sedis, placement_note): the nearest volume clade named after the genus's PBDB parent, family or
+    order (in that order), else the volume root, incertae sedis, with the placement left pending."""
+    names, roots = volume_clades(vol)
+    pl = (V or {}).get("placement") or {}
+    for k in (pl.get("pbdb_parent"), (r or {}).get("parent_name"), pl.get("family"), (r or {}).get("family"), pl.get("order"),
+              (r or {}).get("order"), pl.get("wikipedia_parent")):
+        if k and k.lower() in names:
+            return names[k.lower()], False, ""
+    where = ", ".join(f"{a} {b}" for a, b in (("family", pl.get("family")), ("order", pl.get("order"))) if b)
+    return roots[0], True, ("Placement within the volume not yet established (pending)" + (f"; the sources place it in {where}." if where else "."))
+
+
+def auto_summary(g, V, extant, early, late, fm):
+    """One sentence from the data alone, for genera that no batch reached."""
+    pl = (V or {}).get("placement") or {}
+    fam = pl.get("family") or pl.get("order") or ""
+    what = f"{'a living' if extant else 'an extinct'} genus" + (f" of {fam}" if fam and fam != "NO_FAMILY_SPECIFIED" else "")
+    when = "" if extant or not early else f" from the {early}{'–' + late if late and late != early else ''}"
+    where = sorted({f["country"] for f in fm if f.get("country")})[:3]
+    s = f"{g} is {what}{when}" + (f" of {', '.join(where)}" if where and not extant else "") + "."
+    return s if len(s) <= 170 else f"{g} is {what}."
 
 
 def files_of(R, g):
@@ -311,9 +361,14 @@ def addoa(vol, specs):
 
 
 def write(R, vol, batch, force=False):
-    B = yaml.safe_load(pathlib.Path(batch).read_text())
+    B = yaml.safe_load(pathlib.Path(batch).read_text()) if isinstance(batch, (str, pathlib.Path)) else batch
     out = ROOT / "entries" / vol / "genera"
+    out.mkdir(parents=True, exist_ok=True)
+    VV = vraw(vol)
     for g, h in B.items():
+        h = dict(h or {})
+        V = VV.get(g) or {}
+        pending = []
         p = out / f"{g}.yaml"
         if p.exists() and not force:
             print(f"skip {g}: entry exists (use --force)")
@@ -321,6 +376,13 @@ def write(R, vol, batch, force=False):
         r, w = R["gen"].get(g, {}), R["wiki"].get(g, {})  # r is {} for genera PBDB does not list as valid
         cites = w.get("cites", [])
         sources = []
+        if not r and V.get("authority") and not h.get("authority"):  # genus without PBDB record: authority of volume.json
+            h["authority"] = V["authority"]["value"]
+        if not r and not R.get("col", {}).get(g) and V.get("age") and h.get("first_ma") is None:  # age from the taxobox
+            a = V["age"]
+            h.update(first_ma=a["first_ma"], last_ma=a["last_ma"], early_interval=a["early"])
+            h.setdefault("late_interval", a["late"])
+            h.setdefault("age_note", f"Age from {a['source']}.")
         if h.get("original"):
             sources.append(dict(kind="original", text=cite_text(cites[h["original"] - 1])))
         elif r.get("primary_reference") and not h.get("pbdb_ref_is_literature"):
@@ -355,6 +417,11 @@ def write(R, vol, batch, force=False):
         keep = h.get("species")
         sp = h["species_manual"] if h.get("species_manual") else species(R, g, keep)  # species_manual: dicts, for genera without PBDB data
         ts = h.get("type_species") or ""
+        if not sp and V.get("type_species"):  # no species list anywhere: at least the type species the source names
+            sp = [dict(name=V["type_species"]["value"], authority="", first_ma=None, last_ma=None, interval="", reference="")]
+        if not ts and V.get("type_species") and any(x["name"] == V["type_species"]["value"] for x in sp):
+            ts = V["type_species"]["value"]
+            h.setdefault("type_species_note", f"{V['type_species']['source'][0].upper()}{V['type_species']['source'][1:]}.")
         if not ts:  # from the taxobox of the fixed Wikipedia revision, else the only valid PBDB species
             tb = re.sub(r"\{\{[^}]*\}\}|'|\[|\]", "", (w.get("taxobox") or {}).get("type_species", "")).strip()
             if w.get("about_genus") and re.fullmatch(rf"{g} [a-z]+", tb) and any(x["name"] == tb for x in sp):
@@ -380,8 +447,36 @@ def write(R, vol, batch, force=False):
         files = files_of(R, g)
         images = [image(files, n, kind, ", ".join(str(c) for c in cap), h.get("artists", {}).get(n))
                   for n, kind, *cap in h.get("images", [])]
+        if not h.get("parent"):
+            h["parent"], isd, pn = place(vol, V, r)
+            h.setdefault("incertae_sedis", isd)
+            h.setdefault("placement_note", pn)
+            if isd:
+                pending.append("placement")
+        fms = h.get("formations") or [f for f in formations(R, g, keep, h.get("genus_level_occs", True))
+                                       if not h.get("named_formations_only") or f["formation"] != "Unnamed unit"]
+        auth = h.get("authority") or authority(r.get("taxon_attr")).strip("()")
+        if not auth:
+            pending.append("authority")
+        if not ts:
+            pending.append("type species")
+        if not sp:
+            pending.append("species list")
+        if (fa if fa is not None else h.get("first_ma")) is None:
+            pending.append("age")
+            h.setdefault("age_note", "Age not yet established: no harvested source (PBDB, Catalogue of Life, Wikipedia) gives one (pending).")
+        if not fms and not h.get("extant"):
+            pending.append("geological formation")
+        if not h.get("summary"):
+            h["summary"] = auto_summary(g, V, h.get("extant"), early or h.get("early_interval", ""), late or h.get("late_interval", ""), fms)
+            pending.append("summary written from the data alone; to be rewritten from the sources")
+        for k in ("holotype", "material", "biology"):
+            if not (h.get(k) or "").strip():
+                pending.append(k)
+        if not h.get("completeness"):
+            pending.append("completeness")
         e = dict(name=g, rank="genus", parent=h["parent"], incertae_sedis=bool(h.get("incertae_sedis")),
-                 placement_note=h.get("placement_note", ""), authority=h.get("authority") or authority(r.get("taxon_attr")).strip("()"),
+                 placement_note=h.get("placement_note", ""), authority=auth,
                  type_species=ts, type_species_note=h.get("type_species_note", ""), summary=h["summary"])
         if h.get("extant"):  # set by hand: PBDB's flag is wrong for some fossil and ichno genera
             e["extant"] = True
@@ -394,20 +489,90 @@ def write(R, vol, batch, force=False):
                           early_interval=early or h.get("early_interval", ""),
                           late_interval=late if late != early else "",
                           pbdb_occurrences=nocc, note=h.get("age_note", "")),
-                 species=sp, formations=h.get("formations") or [f for f in formations(R, g, keep, h.get("genus_level_occs", True))
-                                                                if not h.get("named_formations_only") or f["formation"] != "Unnamed unit"],
-                 fossil_material=dict(holotype=h["holotype"], material=h["material"], completeness=h["completeness"],
-                                      exceptional=h.get("exceptional", "")),
-                 biology=h["biology"], images=images)
+                 species=sp, formations=fms,
+                 fossil_material=dict(holotype=h.get("holotype") or "", material=h.get("material") or "",
+                                      completeness=h.get("completeness") or "unknown", exceptional=h.get("exceptional", "")),
+                 biology=h.get("biology") or "", images=images)
         s = R["sil"].get(g)
         if s and not h.get("no_silhouette"):
             e["silhouette"] = dict(src=s["vector"] or s["png"], png=s["png"], page=s["page"], attribution=s["attribution"],
                                    license=s["license"], depicts=s.get("depicts") or s["matched"], matched=s["matched"],
                                    genus_level=s["genus_level"])
+        if not sources and V.get("papers"):  # no database or encyclopedia record: the articles that name it
+            for x in V["papers"][:3]:
+                sources.append(dict(kind="literature", text=f"{(x.get('authors') or '').rstrip('.')} {x.get('year')}. {x['title'].rstrip('.')}."
+                                    + (f" doi:{x['doi']}" if x.get("doi") else ""), **({"url": f"https://doi.org/{x['doi']}"} if x.get("doi") else {})))
         e["sources"] = sources
-        e["curation"] = dict(status="draft", origin="ai-draft", checked_by="", checked_on="", notes=h.get("notes", []), reviews=[])
+        notes = list(h.get("notes", []))
+        for c in V.get("conflicts", []):
+            notes.append(f"Sources disagree on validity: {c}.")
+        if pending:
+            notes.append("PENDING (not given by the harvested sources): " + "; ".join(pending) + ".")
+        e["curation"] = dict(status="draft", origin="ai-draft", checked_by="", checked_on="", notes=notes, reviews=[])
         p.write_text(yaml.safe_dump(e, allow_unicode=True, sort_keys=False, width=120))
         print("wrote", p.relative_to(ROOT))
+
+
+def card(vol, names):
+    """Compact genus records of volume.json, for drafting with few tokens."""
+    VV = vraw(vol)
+    for g in names:
+        V = VV.get(g)
+        if not V:
+            print(f"##### {g}: not in volume.json")
+            continue
+        a, au, ts = V.get("age") or {}, V.get("authority") or {}, V.get("type_species") or {}
+        print(f"##### {g} | {'living' if V['extant'] else 'extinct'} | {au.get('value', '?')} | type {ts.get('value', '?')} | "
+              f"{a.get('early', '')}–{a.get('late', '')} {a.get('first_ma')}–{a.get('last_ma')} Ma ({a.get('source', 'no age')}) | "
+              f"sources {','.join(V['sources'])} | GAPS {','.join(V['gaps']) or 'none'}")
+        print("  placement:", json.dumps(V["placement"], ensure_ascii=False), "| conflicts:", "; ".join(V["conflicts"]) or "none")
+        print("  sp:", "; ".join(f"{x['name'].split()[-1]} {x['authority']}" for x in V["species"][:30]))
+        print("  fm:", "; ".join(f"{f['formation']} ({f['country']}, {f['interval']}, {f['n']})" for f in V["formations"][:5]))
+        if V.get("distribution"):
+            print("  dist:", ",".join(V["distribution"]["countries"][:40]))
+        wk = V.get("wikipedia")
+        if wk:
+            print(f"  WIKI {wk['title']} rev {wk['revid']} | ORIG? {wk['original_guess']}")
+            print("  LEAD:", wk["lead"][:700])
+            print("  MORE:", wk["facts"][:1200])
+            print("  CITES:", " | ".join(f"[{c['n']}] {c['who'][:14]} {c['year']} {c['title'][:45]}" for c in V["citations"][:9]))
+        elif V.get("pbdb_reference"):
+            print("  PBDB ref:", V["pbdb_reference"][:220])
+        if V["papers"]:
+            print("  PAPERS:", " | ".join(f"[p{x['n']}] {x['year']} {x['authors'][:16]} {x['title'][:60]}" for x in V["papers"][:5]))
+            for x in V["papers"][:2]:
+                if x.get("abstract"):
+                    print(f"  ABS p{x['n']}:", x["abstract"][:600])
+        im = V["images"]
+        print(f"  IMG {im['candidates']} candidates; auto:", " | ".join(f"{k}:{kd}:{t[:30]}" for k, kd, t in im["suggested"]))
+        if V.get("silhouette"):
+            print(f"  SIL: {V['silhouette']['matched']}{'' if V['silhouette']['genus_level'] else ' (relative)'}")
+
+
+def todo(vol):
+    """Valid genera of volume.json that have no entry in any volume yet."""
+    have = {p.stem for p in (ROOT / "entries").glob("*/genera/*.yaml")}
+    return sorted(g for g in vraw(vol) if g not in have)
+
+
+def fill(R, vol, names=None):
+    """Write every remaining valid genus from the data alone (owner, 2026-12-02): authority, ages, species, formations,
+    sources, suggested images and silhouette come from the raw data; the prose fields stay pending."""
+    VV = vraw(vol)
+    batch = {}
+    for g in names or todo(vol):
+        V = VV.get(g) or {}
+        orig = (V.get("wikipedia") or {}).get("original_guess")
+        h = dict(images=[[k, kd, g] for k, kd, _ in (V.get("images") or {}).get("suggested", [])[:6]],
+                 literature=[c["n"] for c in V.get("citations", []) if c.get("doi") and c["n"] != orig][:4],
+                 size_note="No size given in the harvested sources (pending).")
+        if orig and not R["gen"].get(g, {}).get("primary_reference"):
+            h["original"] = orig
+        if V.get("extant"):
+            h["extant"] = True
+        batch[g] = h
+    write(R, vol, batch)
+    print(f"fill: {len(batch)} entries written from the data alone")
 
 
 def synonyms(R, vol, extra=None):
@@ -454,3 +619,9 @@ if __name__ == "__main__":
         synonyms(R, vol, yaml.safe_load(pathlib.Path(rest[0]).read_text()) if rest else None)
     elif cmd == "write":
         write(R, vol, rest[0], force="--force" in rest)
+    elif cmd == "card":
+        card(vol, rest)
+    elif cmd == "todo":
+        print(" ".join(todo(vol)))
+    elif cmd == "fill":
+        fill(R, vol, rest or None)

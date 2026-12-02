@@ -1,0 +1,82 @@
+name: atlas
+# One command for a new volume (owner, 2026-12-02): census → triage → collection → raw volume file, fossil and living
+# genera alike (scripts/fetch/atlas.py). Commits data/raw/<volume>/ (census.json, census.md, volume.json and the files
+# harvest.py always wrote) and the GBIF distribution of the living genera to the branch it ran on; contact sheets go
+# to the branch sheets/<volume>. The census report is shown in the run summary.
+# Run from Actions → atlas → Run workflow, or by pushing a change to data/raw/atlas_request.json on any branch:
+#   {"volume": "aves7", "clade": "Passerida", "exclude": "Sylvioidea", "run": 1}
+# Optional keys: "pbdb" (PBDB base when it differs from clade minus exclude), "living" (Catalogue of Life taxa, when
+# they differ from the clades), "extra" (names to add after checking: doubtful names, literature leads), "genera"
+# (collect only these), "sheets" (default true), "oa" (open-access figures, default true), "since" (census leads),
+# "stop" ("census" to stop after the census and triage, e.g. to size a volume before deciding its scope).
+on:
+  push:
+    branches-ignore: [main]  # a merge must not run it again
+    paths: [data/raw/atlas_request.json]
+  workflow_dispatch:
+    inputs:
+      volume: { description: "Volume folder (entries/<volume>)", required: true }
+      clade: { description: "Clade(s) to investigate, comma-separated", required: true }
+      exclude: { description: "Clades left out (the fraction of a large clade), comma-separated", required: false, default: "" }
+      extra: { description: "Names to add after checking (comma-separated)", required: false, default: "" }
+      stop: { description: "Stop after: census, collect, or empty (everything)", required: false, default: "" }
+permissions: { contents: write }
+concurrency: { group: "atlas-${{ github.ref }}", cancel-in-progress: false }
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pyyaml pillow
+      - name: Offline tests
+        run: python3 tests/test_atlas.py && python3 tests/test_census.py && python3 tests/test_living.py
+      - name: Parameters
+        env: { VOL: "${{ inputs.volume }}", CLADE: "${{ inputs.clade }}", EXCL: "${{ inputs.exclude }}", EXTRA: "${{ inputs.extra }}", STOP: "${{ inputs.stop }}" }
+        run: |
+          if [ -z "$VOL" ]; then
+            python3 - >> "$GITHUB_ENV" <<'PY'
+          import json; r = json.load(open("data/raw/atlas_request.json"))
+          g = lambda k, d="": str(r.get(k, d)).lower() if isinstance(r.get(k, d), bool) else str(r.get(k, d))
+          for k, e in (("volume", "VOL"), ("clade", "CLADE"), ("exclude", "EXCL"), ("extra", "EXTRA"), ("stop", "STOP"), ("pbdb", "PBDB"),
+                       ("living", "LIVING"), ("genera", "GENERA"), ("since", "SINCE")):
+              print(f"{e}={g(k)}")
+          print(f"SHEETS={g('sheets', True)}\nOA={g('oa', True)}")
+          PY
+          else
+            { echo "VOL=$VOL"; echo "CLADE=$CLADE"; echo "EXCL=$EXCL"; echo "EXTRA=$EXTRA"; echo "STOP=$STOP"; echo "SHEETS=true"; echo "OA=true"; } >> "$GITHUB_ENV"
+          fi
+      - name: Census, triage, collection, volume file
+        run: |
+          args=("$VOL" --clade "$CLADE")
+          [ -n "$EXCL" ] && args+=(--exclude "$EXCL")
+          [ -n "$PBDB" ] && args+=(--pbdb "$PBDB")
+          [ -n "$LIVING" ] && args+=(--living "$LIVING")
+          [ -n "$EXTRA" ] && args+=(--extra "$EXTRA")
+          [ -n "$GENERA" ] && args+=(--genera "$GENERA")
+          [ -n "$SINCE" ] && args+=(--since "$SINCE")
+          [ -n "$STOP" ] && args+=(--stop "$STOP")
+          [ "$SHEETS" = "true" ] && args+=(--sheets /tmp/sheets)
+          [ "$OA" = "true" ] || args+=(--no-oa)
+          python3 -u scripts/fetch/atlas.py "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "raw-${{ env.VOL }}", path: "data/raw/${{ env.VOL }}", retention-days: 30 }
+      - name: Contact sheets to the branch sheets/<volume>
+        if: always() && env.SHEETS == 'true'
+        run: |
+          [ -d /tmp/sheets ] || exit 0
+          cd /tmp/sheets && git init -q -b sheets && git add -A
+          git -c user.name=github-actions[bot] -c user.email=41898283+github-actions[bot]@users.noreply.github.com commit -qm "Contact sheets of $VOL"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "sheets:sheets/$VOL"
+      - name: Commit raw data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          python3 scripts/registry.py || true   # the harvest changes the genera still to write (docs/REGISTRY.md)
+          git add "data/raw/$VOL" data/raw/gbif docs/REGISTRY.md data/registry.json
+          git diff --cached --quiet || git commit -m "Atlas census and raw data for the $VOL volume" -m "Automated by .github/workflows/atlas.yml."
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push
