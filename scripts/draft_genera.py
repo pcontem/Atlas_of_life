@@ -505,7 +505,7 @@ def write(R, vol, batch, force=False):
                                       completeness=h.get("completeness") or "unknown", exceptional=h.get("exceptional", "")),
                  biology=h.get("biology") or "", images=images)
         s = R["sil"].get(g)
-        if s and not h.get("no_silhouette"):
+        if s and s.get("png") and not h.get("no_silhouette"):  # PhyloPic offers no raster for some images: nothing to download
             e["silhouette"] = dict(src=s["vector"] or s["png"], png=s["png"], page=s["page"], attribution=s["attribution"],
                                    license=s["license"], depicts=s.get("depicts") or s["matched"], matched=s["matched"],
                                    genus_level=s["genus_level"])
