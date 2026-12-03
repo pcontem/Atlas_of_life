@@ -33,6 +33,9 @@ sessions cannot reach these sites. Fossil and living genera go through the same 
 Writes data/raw/<volume>/census.json and census.md (the run summary). Nothing in entries/ is changed.
 """
 import datetime, json, os, pathlib, re, sys, time, types
+# The standard library's queue (used by ThreadPoolExecutor) must be loaded before scripts/ goes on sys.path:
+# scripts/queue.py would otherwise shadow it (run 46992757109 failed with "queue has no attribute SimpleQueue").
+import queue, concurrent.futures.thread  # noqa: F401,E401
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
