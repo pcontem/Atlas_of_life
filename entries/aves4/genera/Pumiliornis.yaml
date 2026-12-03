@@ -1,0 +1,72 @@
+name: Pumiliornis
+rank: genus
+parent: psittacopasserae
+incertae_sedis: true
+placement_note: Psittacopedidae, which Mayr (2015) found closer to the passerines and Zygodactylidae than to parrots
+  (English Wikipedia, Psittacopes); the family has no clade entry yet.
+authority: Mayr 1999
+type_species: Pumiliornis tessellatus
+type_species_note: The only valid species.
+summary: Pumiliornis is an extinct genus of Psittacopedidae from the Ypresian–Lutetian of Germany, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pumiliornis tessellatus
+  authority: Mayr 1999
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Nanjemoy
+  group: ''
+  members: [Potapaco]
+  country: United States
+  regions: [Virginia]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
+- formation: Messel
+  group: ''
+  members: []
+  country: Germany
+  regions: [Hessen]
+  interval: MP 11
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: messel-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Mayr. 1999. Pumiliornis tessellatus n. gen. n. sp., a new enigmatic bird from the Middle Eocene of Grube
+    Messel (Hessen, Germany). Courier Forschungsinstitut Senckenberg 216:75-83
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pumiliornis (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pumiliornis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pumiliornis”. English Wikipedia, revision 1380012979.
+  url: https://en.wikipedia.org/w/index.php?title=Pumiliornis&oldid=1380012979
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

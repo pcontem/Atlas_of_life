@@ -1,0 +1,79 @@
+name: Eobucco
+rank: genus
+parent: coliiformes
+incertae_sedis: true
+placement_note: Sandcoleidae, the extinct long-billed family of mousebirds (English Wikipedia, Coliiformes); the
+  family has no clade entry yet.
+authority: Feduccia and Martin 1976
+type_species: Eobucco brodkorbi
+type_species_note: The only valid species.
+summary: Eobucco is an extinct genus of Sandcoleidae from the Thanetian–Bartonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 57.5
+  last_ma: 37.71
+  early_interval: Thanetian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eobucco brodkorbi
+  authority: Feduccia and Martin 1976
+  first_ma: 48.07
+  last_ma: 37.71
+  interval: Lutetian–Bartonian
+  reference: original description
+formations:
+- formation: Bridger
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: bridger-united-states
+- formation: Willwood
+  group: ''
+  members: [Sand Coulee beds]
+  country: United States
+  regions: [Wyoming]
+  interval: Clarkforkian
+  occurrences: 1
+  ma: [56.0, 57.5]
+  id: willwood-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bce4f847-cea7-4e51-910e-fa29cd44f4d1/vector.svg
+  png: https://images.phylopic.org/images/bce4f847-cea7-4e51-910e-fa29cd44f4d1/raster/512x178.png
+  page: https://www.phylopic.org/images/bce4f847-cea7-4e51-910e-fa29cd44f4d1
+  attribution: Enoch Joseph Wetsy (photo), John E. McCormack, Michael G. Harvey, Brant C. Faircloth, Nicholas G.
+    Crawford, Travis C. Glenn, Robb T. Brumfield & T. Michael Keesey
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Urocolius indicus
+  matched: Sandcoleiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. Feduccia and L. D. Martin. 1976. The Eocene zygodactyl birds of North America (Aves: Piciformes). Smithsonian
+    Contributions to Paleobiology 27:101-110'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eobucco (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eobucco
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

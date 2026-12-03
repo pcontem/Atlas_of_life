@@ -3,6 +3,28 @@
 > questions for the owner.
 
 
+# Aves IX and the Aves gap harvest (2026-12-03)
+
+Done: census of the whole of Aves (data/raw/aves9, run 47024431987), 308 genus drafts from the data alone
+(aves1 79, aves2 47, aves3 53, aves4 91, aves5 2, aves6 9, aves8 1, aves9 23, avialae 3), the Aves IX volume with 5 clade entries, 31 names added to excluded.yaml
+files, 54 names to not_written.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every draft is thin (written by `draft_genera.py` from PBDB, Wikipedia and paper data): summary, holotype, material,
+  completeness and biology are pending, as listed in each entry's PENDING curation note; many lack type species and ages.
+- Obsolete names excluded on the owner's word, publication still to cite (and senior genus to add as `parent`):
+  Marila, Erismatura, Chaulelasmus, Olar, Pelidna, Squatarola, Baza, Cyanocephalus, Cryptoglaux, Ceophloeus.
+- No source in the harvest (not_written.yaml, reason "no source"); find a publication or article, then add them with `extra`:
+  Aequornis, Archaealectrornis, Archaeoganga, Archaeophasianus, Blasipus, Boutersema, Camusia, Certhiops, Eobalearica, Eoeurypyga, Eopteryx, Eupterornis, Gryzaja, Guguschia, Henocitta, Hoatzi, Ioriotis, Leptoganga, Masillastur, Mioaegypius, Miopica, Mirolia, Murunkus, Neortyx, Ninoxornis, Palaeonerpes, Paleophasianus, Paracygnus, Paranavis, Parasarcoramphus, Parvulivenator, Pastushkinia, Pelargosteon, Petrosushkinia, Pirortyx, Pleotis, Proaestrelata, Proanser, Proherodius, Qiluornis, Rupelornis, Schaubortyx, Stintonornis, Umulavis, Wyomingcypselus.
+- Disputed or thin validity kept as entries with notes: Eogeranoides (possible synonym of Paragrus), Geranoides (possible
+  synonym of Palaeophasianus, itself in Aves I), Nesolimnas and Limosavis (GBIF: synonyms of Gallirallus and Graculavus), Minerva
+  (PBDB: nomen dubium), Cathartidarum, Falconidarum, Himantopodarum, Vulturidarum (genitive-plural names: check availability).
+- Living genera of this harvest (Calyptophilus, Phyllaemulor, Pityriasis, Platylophus): run gbif.yml for their distribution (D2).
+- Traversia: written in Aves V as extinct (Lyall's wren); the harvested Wikipedia page is the plant homonym, so it cites PBDB only.
+- Families placed as incertae sedis without a clade entry (Psittacopedidae, Sandcoleidae, Messelirrisoridae, Morsoravidae,
+  Fluvioviridavidae, Nyctibiidae, Balaenicipitidae, Protostrigidae, Orthocnemidae…): clade entries need a harvest of their
+  Wikipedia articles (clade sources) before they can be written.
+
 # Aves V and Aves VI — passerine volumes (2026-12-02)
 
 Done: census, harvest (PBDB, Catalogue of Life, Wikipedia-only genera, papers), clade sources; Aves V: 23 clade entries, 260

@@ -1,0 +1,68 @@
+name: Hebe
+rank: genus
+parent: psittacopasserae
+incertae_sedis: true
+placement_note: Passeriformes (perching birds) of uncertain family; Passeriformes has no clade entry in a volume,
+  so the genus sits in Psittacopasserae. PBDB places these fossil feathers in Pteroptochidae (tapaculos).
+authority: Shufeldt 1913
+type_species: Hebe schucherti
+type_species_note: The only valid species.
+summary: Hebe is an extinct genus of Pteroptochidae from the Ypresian–Lutetian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 51.1
+  last_ma: 45.9
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Hebe schucherti
+  authority: (Shufeldt 1913)
+  first_ma: 51.1
+  last_ma: 45.9
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Green River
+  group: ''
+  members: [Laney]
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: green-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ee6da2e5-95c1-431c-876f-9c6d7650ee97/vector.svg
+  png: https://images.phylopic.org/images/ee6da2e5-95c1-431c-876f-9c6d7650ee97/raster/534x1024.png
+  page: https://www.phylopic.org/images/ee6da2e5-95c1-431c-876f-9c6d7650ee97
+  attribution: Emily Willoughby
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Sayornis phoebe
+  matched: Passeriformes
+  genus_level: false
+sources:
+- kind: original
+  text: R. W. Shufeldt. 1913. Fossil feathers and some heretofore undescribed fossil birds. Journal of Geology 21(7):628-652
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hebe (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hebe
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

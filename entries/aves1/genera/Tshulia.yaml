@@ -1,0 +1,69 @@
+name: Tshulia
+rank: genus
+parent: aves
+incertae_sedis: true
+placement_note: PBDB places it only in Aves; no harvested source gives its family or order.
+authority: Nessov 1988
+type_species: Tshulia litorea
+type_species_note: The only valid species.
+summary: Tshulia is an extinct genus from the Thanetian of Kazakhstan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 56
+  early_interval: Thanetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tshulia litorea
+  authority: Nessov 1988
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: [Chimkent]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: unnamed-zhylga-1a-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6add767f-6ff7-486e-b4d5-ddce60fb8409/vector.svg
+  png: https://images.phylopic.org/images/6add767f-6ff7-486e-b4d5-ddce60fb8409/raster/1017x1024.png
+  page: https://www.phylopic.org/images/6add767f-6ff7-486e-b4d5-ddce60fb8409
+  attribution: Sheatherius
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Lithornis
+  matched: Aves
+  genus_level: false
+sources:
+- kind: original
+  text: L. A. Nessov. 1988. Novye ptitsy Mela i Paleogena spedney Azii i Kazakhstana i usloviya na mestakh ikh obitaniya
+    [New Cretaceous and Paleogene birds from Central Asia and Kazakhstan and their environments]. Trudy Zoologicheskogo
+    Instituta Akademiy Nauk SSSR 182:116-123
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tshulia (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tshulia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

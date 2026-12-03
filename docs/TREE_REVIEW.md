@@ -965,3 +965,26 @@ Halcyornithidae directly in Psittacopasserae).
   Cracticidae (a family in the Catalogue of Life and PBDB) is treated as the subfamily Cracticinae of Artamidae, as in the
   cited revision; Falcunculus and Prionops (Pachycephalidae and Vangidae in the Catalogue of Life) are placed in their own
   families Falcunculidae and Prionopidae, as in the cited revisions (literature wins).
+
+## 2026-12-03 — Aves IX: bird lineages without a volume (gap harvest of the whole of Aves)
+- New volume Aves IX (`entries/aves9`) attached to Aves (clade of Aves I), with five families whose place among the crown
+  birds is disputed in the cited sources, each attached directly to Aves: Pelagornithidae (sister of waterfowl in Bourdon 2005
+  and stem-anseriforms in the Anseriformes revision; own order Odontopterygiformes in PBDB), Geranoididae (Gruoidea or
+  outside it, or close to the palaeognath Palaeotididae per Mayr 2019; Struthioniformes in PBDB), Zygodactylidae (tentatively
+  Piciformes in the Piciformes revision; close to passerines per Mayr 2015), Qianshanornithidae (cariamiform-like, affinities
+  ambiguous) and Xenerodiopidae (own family, or a synonym of Ardeidae).
+- Families with an agreed order go into that order's clade of the existing volumes, as incertae sedis with the family named in
+  `placement_note` (no clade entry yet): Psittacopedidae → Psittacopasserae (Mayr 2015); Sandcoleidae → Coliiformes
+  (Coliiformes revision); Messelirrisoridae and Laurillardiidae → Bucerotiformes (Bucerotiformes revision); Songziidae →
+  Gruiformes (Gruiformes revision); Orthocnemidae → Cariamiformes (Elaphrocnemus revision; PBDB: Ralliformes); Juncitarsus →
+  Mirandornithes; Sylphornis → Piciformes; Morsoravidae → Neoaves; Fluvioviridavidae → Aves; Quercypsitta → Psittaciformes
+  (Wikipedia: Quercypsittidae, an early parrot offshoot; PBDB: Zygodactylidae); Serudaptus and Pseudasturides →
+  Halcyornithidae (Wikipedia; PBDB: Zygodactylidae and Psittaciformes).
+- Passerines of uncertain family (Jamna, Wieslochia, Crosnoornis, Jamninkaornis, Resoviaornis, Winnicavis, Kischinskinia,
+  Yunnanus, Aeviperditus, Hebe) sit in Psittacopasserae (Aves IV), the deepest clade with an entry that holds Passeriformes,
+  which has no clade entry in any volume.
+- Literature over PBDB in genus placements: Taubacrex (Quercymegapodiidae, Galliformes; PBDB Rallidae), Hydrotherikornis
+  (pan-Alcidae; PBDB Procellariiformes), Querandiornis (Tinamidae; PBDB Aves), Eociconia (Ciconiidae; PBDB Aves), Liptornis
+  (uncertain affinities; PBDB Anhingidae), Neanis (Coraciimorphae; PBDB Coraciiformes), Masillaraptor (Falconiformes; PBDB
+  Accipitriformes), Aizenogyps (Cathartidae; PBDB Falconiformes), Galligeranoides (Geranoididae; PBDB Palaeotididae).
+- PBDB "Aves" genera of Mesozoic age (Platanavis, Proornis) and the Cretaceous Gallornis go to Avialae instead of crown Aves.
