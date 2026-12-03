@@ -1,0 +1,78 @@
+name: Saxochelys
+rank: genus
+parent: baenidae
+incertae_sedis: false
+placement_note: ''
+authority: Lyson et al. 2019
+type_species: Saxochelys gilberti
+type_species_note: The only valid species.
+summary: Saxochelys is an extinct genus of Baenidae from the Maastrichtian–Danian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 63.4
+  early_interval: Maastrichtian
+  late_interval: Danian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Saxochelys gilberti
+  authority: Lyson et al. 2019
+  first_ma: 72.2
+  last_ma: 63.4
+  interval: Maastrichtian–Danian
+  reference: original description
+formations:
+- formation: Hell Creek
+  group: Montana
+  members: []
+  country: United States
+  regions: [North Dakota, South Dakota]
+  interval: Late Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
+- formation: Fort Union
+  group: ''
+  members: []
+  country: United States
+  regions: [North Dakota]
+  interval: Puercan
+  occurrences: 1
+  ma: [63.4, 66.0]
+  id: fort-union-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d/vector.svg
+  png: https://images.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d/raster/512x127.png
+  page: https://www.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Baenidae
+  matched: Baenidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'T. R. Lyson, J. L. Sayler, and W. G. joyce. 2019. A new Baenid turtle, Saxochelys Gilberti, gen. et sp.
+    nov., from the uppermost Cretaceous (Maastrichtian) Hell Creek Formation: Sexual Dimorphism and Spatial Niche
+    Partitioning within the most speciose group of Late Cretaceous turtles. Journal of Vertebrate Paleontology e1662428:1-18'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Saxochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Saxochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

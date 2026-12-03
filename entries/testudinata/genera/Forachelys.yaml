@@ -1,0 +1,68 @@
+name: Forachelys
+rank: genus
+parent: geoemydidae
+incertae_sedis: false
+placement_note: ''
+authority: Bourque 2022
+type_species: Forachelys woodi
+type_species_note: The only valid species.
+summary: Forachelys is an extinct genus of Geoemydidae from the Burdigalian of Panama.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 18.5
+  last_ma: 16.3
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Forachelys woodi
+  authority: Bourque 2022
+  first_ma: 18.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Culebra
+  group: ''
+  members: [upper]
+  country: Panama
+  regions: []
+  interval: Early Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: culebra-panama
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21/vector.svg
+  png: https://images.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21/raster/512x392.png
+  page: https://www.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21
+  attribution: Idamara Fernandes Santa Cruz
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhinoclemmys punctularia
+  matched: Geoemydidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. R. Bourque. 2022. A ptychogastrine (Testudines, Geoemydidae) from the early Miocene of Panama and a review
+    of Miocene testudinoids from Central America. Bulletin of the Florida Museum of Natural History 59(2):16-44
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Forachelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Forachelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

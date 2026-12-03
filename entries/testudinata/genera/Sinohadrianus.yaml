@@ -1,0 +1,83 @@
+name: Sinohadrianus
+rank: genus
+parent: testudinidae
+incertae_sedis: false
+placement_note: ''
+authority: Ping 1929
+type_species: ''
+type_species_note: ''
+summary: Sinohadrianus is an extinct genus of Testudinidae from the Lutetian–Rupelian of China, Japan with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 27.3
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Sinohadrianus ezoensis
+  authority: Shikama 1953
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: ''
+- name: Sinohadrianus sichuanensis
+  authority: (Ping 1929)
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: ''
+formations:
+- formation: Hetaoyuan
+  group: ''
+  members: []
+  country: China
+  regions: [Henan]
+  interval: Late Eocene–Early Oligocene
+  occurrences: 1
+  ma: [27.3, 37.71]
+  id: hetaoyuan-china
+- formation: Bibai
+  group: Ishikari
+  members: []
+  country: Japan
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: bibai-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6/vector.svg
+  png: https://images.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6/raster/512x275.png
+  page: https://www.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6
+  attribution: Andrew A. Farke
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Gopherus agassizii
+  matched: Testudinidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. Ping. 1929. A new fossil land turtle form Honan. Bulletin of the Geological Society of China 8(1):231-243
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sinohadrianus (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sinohadrianus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

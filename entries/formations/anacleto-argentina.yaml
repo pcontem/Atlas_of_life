@@ -7,20 +7,20 @@ regions: [Mendoza, Neuquén, Río Negro]
 location:
   lat: -38.81
   lng: -68.082
-  basis: median of 15 PBDB collections that yielded the atlas genera
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- terrestrial indet.
 - fluvial indet.
+- terrestrial indet.
 - '"floodplain"'
 - lacustrine - small
+- coarse channel fill
+- wet floodplain
 - pond
 - crevasse splay
-- wet floodplain
-- coarse channel fill
 lithology: [sandstone, mudstone, not reported, siltstone]
 pbdb_collections:
 - '28461'
@@ -37,6 +37,8 @@ pbdb_collections:
 - '91171'
 - '117447'
 - '118212'
+- '132353'
+- '132358'
 - '239490'
 includes: []
 summary: ''

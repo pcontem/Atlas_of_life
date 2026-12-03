@@ -1,0 +1,33 @@
+id: selma-group-united-states
+name: Selma Group (beds not assigned to a formation)
+rank: formation
+group: Selma
+country: United States
+regions: [Alabama, Kansas, Nebraska, South Dakota]
+location:
+  lat: 32.42
+  lng: -87.197
+  basis: median of 3 PBDB collections that yielded the atlas genera
+age:
+  first_ma: 85.7
+  last_ma: 72.2
+  note: Span of the PBDB ages of the beds that yielded the atlas genera.
+environment: [carbonate indet.]
+lithology: ['"limestone"']
+pbdb_collections: ['81927', '81971', '81972']
+includes:
+- PBDB places these beds in the Selma Group without naming the formation.
+summary: ''
+paleoenvironment: ''
+sources:
+- kind: database
+  text: Paleobiology Database — collections of the Selma Group (beds not assigned to a formation) (coordinates,
+    environment, lithology; downloaded 2026-11-16).
+  url: https://paleobiodb.org/classic/displayCollResults?formation=
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: []
+  reviews: []

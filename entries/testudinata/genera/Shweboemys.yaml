@@ -1,0 +1,77 @@
+name: Shweboemys
+rank: genus
+parent: podocnemididae
+incertae_sedis: false
+placement_note: ''
+authority: Swinton 1939
+type_species: Shweboemys pilgrimi
+type_species_note: The only valid species.
+summary: Shweboemys is an extinct genus of Podocnemididae from the Turonian–Calabrian of India, Myanmar.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 93.9
+  last_ma: 0.774
+  early_interval: Turonian
+  late_interval: Calabrian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Shweboemys pilgrimi
+  authority: Swinton 1939
+  first_ma: 15.98
+  last_ma: 0.774
+  interval: Langhian–Calabrian
+  reference: original description
+formations:
+- formation: Irrawaddy
+  group: ''
+  members: []
+  country: Myanmar
+  regions: [Sagaing, Tebignan]
+  interval: Middle Miocene–Early Pleistocene
+  occurrences: 2
+  ma: [0.774, 15.98]
+  id: irrawaddy-myanmar
+- formation: Kunnam
+  group: Uttattur
+  members: []
+  country: India
+  regions: [Tamil Nadu]
+  interval: Early Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: kunnam-india
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747/vector.svg
+  png: https://images.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747/raster/512x228.png
+  page: https://www.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747
+  attribution: Haplochromis
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Podocnemis unifilis
+  matched: Podocnemididae
+  genus_level: false
+sources:
+- kind: original
+  text: W. E. Swinton. 1939. A new fossil fresh-water tortoise from Burma. Records of the Geological Survey of India
+    74(4):548-551
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Shweboemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Shweboemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

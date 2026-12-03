@@ -1,0 +1,82 @@
+name: Carteremys
+rank: genus
+parent: bothremydidae
+incertae_sedis: false
+placement_note: ''
+authority: Williams 1953
+type_species: Carteremys leithii
+type_species_note: The only valid species.
+summary: Carteremys is an extinct genus of Bothremydidae from the Maastrichtian of India.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Carteremys leithii
+  authority: (Carter 1852)
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Lameta
+  group: ''
+  members: []
+  country: India
+  regions: [Maharashtra]
+  interval: Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: lameta-india
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: India
+  regions: [Madhya Pradesh]
+  interval: Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: unnamed-kisalpuri-india
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6/vector.svg
+  png: https://images.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6/raster/512x259.png
+  page: https://www.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6
+  attribution: François-Louis PELISSIER
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Foxemys mechinorum
+  matched: Bothremydidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. Williams. 1953. ''Hydraspis" leithii (Carter) in the Eocene of India is a Pelomedusid. Breviora 13:1-12
+- kind: literature
+  text: Walter G. Joyce 2020. A revision of the pelomedusoid turtle ''Jainemys pisdurensis'' from the Late Cretaceous
+    (Maastrichtian) Lameta Formation of India. PeerJ 8. doi:10.7717/peerj.9330
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Carteremys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Carteremys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Carteremys”. English Wikipedia, revision 1351471088.
+  url: https://en.wikipedia.org/w/index.php?title=Carteremys&oldid=1351471088
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

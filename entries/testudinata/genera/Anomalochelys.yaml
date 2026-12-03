@@ -1,0 +1,72 @@
+name: Anomalochelys
+rank: genus
+parent: nanhsiungchelyidae
+incertae_sedis: false
+placement_note: ''
+authority: Hirayama et al. 2001
+type_species: Anomalochelys angulata
+type_species_note: The only valid species.
+summary: Anomalochelys is an extinct genus of Nanhsiungchelyidae from the Cenomanian of Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Anomalochelys angulata
+  authority: Hirayama et al. 2001
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Japan
+  regions: [Hokkaido]
+  interval: Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-tosano-sawa-river-tomiuchi-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/50b328e6-1dd2-49be-9b0c-e5810aa189f3/vector.svg
+  png: https://images.phylopic.org/images/50b328e6-1dd2-49be-9b0c-e5810aa189f3/raster/512x122.png
+  page: https://www.phylopic.org/images/50b328e6-1dd2-49be-9b0c-e5810aa189f3
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Basilemys
+  matched: Nanhsiungchelyidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. Hirayama, K. Sakurai, T. Chitoku, G. Kawakami, and N. Kito. 2001. Anomalochelys angulata, an unusual
+    land turtle of family Nanhsiungchelyidae (superfamily Trionychoidea; order Testudines) from the Upper Cretaceous
+    of Hokkaido, North Japan. Russian Journal of Herpetology 8(2):127-138
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anomalochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anomalochelys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Anomalochelys”. English Wikipedia, revision 1282227098.
+  url: https://en.wikipedia.org/w/index.php?title=Anomalochelys&oldid=1282227098
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

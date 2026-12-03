@@ -1,0 +1,77 @@
+name: Pseudochrysemys
+rank: genus
+parent: emydidae
+incertae_sedis: false
+placement_note: ''
+authority: Sukhanov and Narmandakh 1976
+type_species: Pseudochrysemys gobiensis
+type_species_note: The only valid species.
+summary: Pseudochrysemys is an extinct genus of Emydidae from the Cenomanian–Ypresian of Mongolia, Uzbekistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 48.07
+  early_interval: Cenomanian
+  late_interval: Ypresian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pseudochrysemys gobiensis
+  authority: Sukhanov and Narmandakh 1976
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Naran Bulak
+  group: ''
+  members: [Bumban]
+  country: Mongolia
+  regions: [Southern Mongolia]
+  interval: Bumbanian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: naran-bulak-mongolia
+- formation: Khodzhakul
+  group: ''
+  members: []
+  country: Uzbekistan
+  regions: [Navoi]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: khodzhakul-uzbekistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a6160a0-c1c0-456a-af04-43bb365b3e87/vector.svg
+  png: https://images.phylopic.org/images/1a6160a0-c1c0-456a-af04-43bb365b3e87/raster/512x467.png
+  page: https://www.phylopic.org/images/1a6160a0-c1c0-456a-af04-43bb365b3e87
+  attribution: Brian O'Meara
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Chrysemys picta
+  matched: Emydidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. Dashzeveg and M. C. McKenna. 1977. Tarsioid primate from the Early Tertiary of the Mongolian People’s
+    Republic. Acta Palaeontologica Polonica 22(2):119-137
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudochrysemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudochrysemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

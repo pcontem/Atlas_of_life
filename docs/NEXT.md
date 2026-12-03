@@ -3,6 +3,24 @@
 > questions for the owner.
 
 
+# Testudinata — turtles (2026-12-03)
+
+Done: harvest (atlas.yml, PBDB, Wikipedia, GBIF; run 47191175959), 84 clade entries, 674 genus drafts from the data alone,
+120 names to excluded.yaml, 11 to not_written.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft: summary, size, holotype, material, completeness and biology pending (curation notes); 278 lack a
+  type species, 62 an age, 80 formations, and 346 have no Wikipedia article.
+- The Catalogue of Life returned 0 genera for `Testudines` (COL taxon 477), so living genera that PBDB does not list (no fossil
+  record) may be missing; PBDB gave 123 living genera. Run the atlas request again with `"living"` set to the turtle families, or a
+  coverage check of Testudines (coverage.yml), then write the missing genera (`merge`).
+- Species lists come from PBDB as harvested and may include junior synonyms of living species (Chelonia lists 27 names).
+- Placement of stem lineages (Macrobaenidae, Sinemydidae, Xinjiangchelyidae, Sandownidae, Paracryptodira, Thalassochelydia,
+  Eucryptodira) is approximate: check Evers and Benson (2019) and Joyce (2017). 17 clades have no Wikipedia article and rest on PBDB.
+- Genera that PBDB lists as Testudinata but the literature places outside it (Pantestudines: Odontochelys; Eunotosaurus and
+  Pappochelys are not in the harvest) need a clade for stem-turtles outside Testudinata.
+- Changisaurus (PBDB: Thalassemydidae, named in a paper on a "new Lacertilia") and Therezinosaurus (a spelling of a theropod) should be checked.
+
 # Aves IX and the Aves gap harvest (2026-12-03)
 
 Done: census of the whole of Aves (data/raw/aves9, run 47024431987), 308 genus drafts from the data alone

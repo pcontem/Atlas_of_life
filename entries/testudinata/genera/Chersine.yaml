@@ -1,0 +1,86 @@
+name: Chersine
+rank: genus
+parent: testudinidae
+incertae_sedis: false
+placement_note: ''
+authority: Merrem 1820
+type_species: ''
+type_species_note: ''
+summary: Chersine is a living genus of Testudinidae with 2 living species in the sources.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 4.16
+  last_ma: 0
+  early_interval: Zanclean
+  late_interval: Gelasian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Chersine khosatzkyi
+  authority: Redkozubov et al. 2020
+  first_ma: 4.16
+  last_ma: 3.55
+  interval: Zanclean–Piacenzian
+  reference: ''
+- name: Chersine lunellensis
+  authority: (Almera and Bofill 1903)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Guadix
+  group: ''
+  members: []
+  country: Spain
+  regions: [Granada]
+  interval: Gelasian
+  occurrences: 1
+  ma: [1.8, 2.58]
+  id: guadix-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Moldova
+  regions: []
+  interval: MN 15
+  occurrences: 1
+  ma: [3.55, 4.16]
+  id: unnamed-musait-moldova-moldova
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6/vector.svg
+  png: https://images.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6/raster/512x275.png
+  page: https://www.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6
+  attribution: Andrew A. Farke
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Gopherus agassizii
+  matched: Testudinidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. Pérez-García. 2017. The Iberian fossil record of turtles: an update. Journal of Iberian Geology'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chersine (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chersine
+- kind: encyclopedia
+  text: Wikipedia contributors. “Hermann's tortoise”. English Wikipedia, revision 1381950850.
+  url: https://en.wikipedia.org/w/index.php?title=Hermann's_tortoise&oldid=1381950850
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

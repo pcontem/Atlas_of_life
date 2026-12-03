@@ -3,18 +3,28 @@ name: Unnamed beds, Lusk
 rank: formation
 group: ''
 country: United States
-regions: [Alabama, Alaska, California, Florida, Maryland, Virginia, Wyoming]
+regions:
+- Alabama
+- Alaska
+- California
+- Florida
+- Maryland
+- Montana
+- Nebraska
+- South Dakota
+- Virginia
+- Wyoming
 location:
   lat: 43.0
   lng: -104.5
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 33.9
   last_ma: 31.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: []
-pbdb_collections: ['17134']
+pbdb_collections: ['17134', '17152']
 includes: []
 summary: ''
 paleoenvironment: ''

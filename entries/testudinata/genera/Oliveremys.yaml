@@ -1,0 +1,86 @@
+name: Oliveremys
+rank: genus
+parent: trionychidae
+incertae_sedis: false
+placement_note: ''
+authority: Vitek 2011
+type_species: Oliveremys uintaensis
+type_species_note: The only valid species.
+summary: Oliveremys is an extinct genus of Trionychidae from the Ypresian–Bartonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 51.1
+  last_ma: 39.7
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Oliveremys uintaensis
+  authority: (Cope 1873)
+  first_ma: 51.1
+  last_ma: 39.7
+  interval: Ypresian–Bartonian
+  reference: original description
+formations:
+- formation: Uinta
+  group: ''
+  members: [Wagonhound]
+  country: United States
+  regions: [Utah]
+  interval: Uintan
+  occurrences: 4
+  ma: [39.7, 45.9]
+  id: uinta-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: bridger-united-states
+- formation: Washakie
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: washakie-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4b08d3a3-4307-4e0a-aaf0-826b78ecaf0c/vector.svg
+  png: https://images.phylopic.org/images/4b08d3a3-4307-4e0a-aaf0-826b78ecaf0c/raster/833x1024.png
+  page: https://www.phylopic.org/images/4b08d3a3-4307-4e0a-aaf0-826b78ecaf0c
+  attribution: Armin Reindl
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Drazinderetes
+  matched: Trionychidae
+  genus_level: false
+sources:
+- kind: original
+  text: N. S. Vitek. 2011. Insights into the Taxonomy and Systematics of North American Eocene Soft-Shelled Turtles
+    from a Well-Preserved Specimen. Bulletin of the Peabody Museum of Natural History 52(2):189-208
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oliveremys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oliveremys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

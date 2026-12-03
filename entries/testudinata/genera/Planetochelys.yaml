@@ -1,0 +1,110 @@
+name: Planetochelys
+rank: genus
+parent: pankinosternoidea
+incertae_sedis: false
+placement_note: ''
+authority: Weems 1988
+type_species: ''
+type_species_note: ''
+summary: Planetochelys is an extinct genus from the Thanetian–Ypresian of United States with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 51.1
+  early_interval: Thanetian
+  late_interval: Ypresian
+  pbdb_occurrences: 23
+  note: ''
+species:
+- name: Planetochelys dithyros
+  authority: Hutchison 2013
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+- name: Planetochelys savoiei
+  authority: Weems 1988
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: ''
+formations:
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 15
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+- formation: Wasatch
+  group: ''
+  members: [Alkali Creek Tongue, Main Body]
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 4
+  ma: [51.1, 56.0]
+  id: wasatch-united-states
+- formation: San Jose
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Wasatchian
+  occurrences: 2
+  ma: [51.1, 56.0]
+  id: san-jose-united-states
+- formation: Wind River
+  group: ''
+  members: [Lysite]
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: wind-river-united-states
+- formation: Aquia
+  group: ''
+  members: [Piscataway]
+  country: United States
+  regions: [Virginia]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: aquia-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/75fcb75e-fc29-4e0d-a8ab-715e10017a60/vector.svg
+  png: https://images.phylopic.org/images/75fcb75e-fc29-4e0d-a8ab-715e10017a60/raster/512x211.png
+  page: https://www.phylopic.org/images/75fcb75e-fc29-4e0d-a8ab-715e10017a60
+  attribution: Patricia Holroyd
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dermatemys mawii
+  matched: Pankinosternoidea
+  genus_level: false
+sources:
+- kind: original
+  text: R. E. Weems. 1988. Paleocene turtles from the Aquia and Brightseat Formations, with a discussion of their
+    bearing on sea turtle evolution and phylogeny. Proceedings of the Biological Society of Washington 101(1):109-145
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Planetochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Planetochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

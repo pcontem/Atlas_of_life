@@ -988,3 +988,12 @@ Halcyornithidae directly in Psittacopasserae).
   (uncertain affinities; PBDB Anhingidae), Neanis (Coraciimorphae; PBDB Coraciiformes), Masillaraptor (Falconiformes; PBDB
   Accipitriformes), Aizenogyps (Cathartidae; PBDB Falconiformes), Galligeranoides (Geranoididae; PBDB Palaeotididae).
 - PBDB "Aves" genera of Mesozoic age (Platanavis, Proornis) and the Cretaceous Gallornis go to Avialae instead of crown Aves.
+
+## 2026-12-03 — Testudinata volume (turtles)
+- The backbone leaf `testudines` ("Testudines (turtles)", under Archelosauria) is removed: the new volume `testudinata` attaches
+  to `archelosauria` and holds `testudines` as the crown group (Perichelydia > Testudines > Pleurodira, Cryptodira), source:
+  English Wikipedia revisions of Testudinata, Mesochelydia and Perichelydia (Joyce 2017 names).
+- PBDB parents kept against the literature: Chelonioidea (PBDB: in Cryptodira) sits in Durocryptodira; Trionychoidea in Cryptodira
+  outside Durocryptodira; the PBDB order Testudines is split: its stem-turtle members go to Mesochelydia or Perichelydia.
+- Analyses disagree on Macrobaenidae, Sinemydidae, Xinjiangchelyidae, Sandownidae, Paracryptodira and Thalassochelydia (stem
+  cryptodires or outside the crown group): they stay directly in Mesochelydia (M2).

@@ -1,0 +1,97 @@
+name: Chitracephalus
+rank: genus
+parent: cryptodira
+incertae_sedis: false
+placement_note: ''
+authority: Dollo 1884
+type_species: Chitracephalus dumonii
+type_species_note: The only valid species.
+summary: Chitracephalus is an extinct genus from the Hauterivian–Aptian of Belgium, Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 132.6
+  last_ma: 113.2
+  early_interval: Hauterivian
+  late_interval: Aptian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Chitracephalus dumonii
+  authority: Dollo 1885
+  first_ma: 132.6
+  last_ma: 113.2
+  interval: Hauterivian–Aptian
+  reference: original description
+formations:
+- formation: Sainte-Barbe Clays
+  group: Wealden
+  members: []
+  country: Belgium
+  regions: [Hainaut]
+  interval: Barremian–Early Aptian
+  occurrences: 1
+  ma: [119.57, 125.77]
+  id: sainte-barbe-clays-belgium
+- formation: Pinilla de los Moros
+  group: Urbión
+  members: []
+  country: Spain
+  regions: [Castilla y León]
+  interval: Late Hauterivian–Early Barremian
+  occurrences: 1
+  ma: [121.4, 132.6]
+  id: pinilla-de-los-moros-spain
+- formation: Unnamed unit
+  group: Enciso
+  members: []
+  country: Spain
+  regions: [La Rioja]
+  interval: Barremian–Aptian
+  occurrences: 1
+  ma: [113.2, 125.77]
+  id: enciso-group-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Chitracephalus dumonii.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Chitracephalus_dumonii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Chitracephalus_dumonii.jpg
+  artist: Ghedoghedo
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-08-11'
+  caption: Chitracephalus
+  width: 1010
+  height: 1048
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Cryptodira
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chitracephalus (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chitracephalus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

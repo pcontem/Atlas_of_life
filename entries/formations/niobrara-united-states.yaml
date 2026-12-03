@@ -3,22 +3,28 @@ name: Niobrara
 rank: formation
 group: Colorado
 country: United States
-regions: [Kansas]
+regions: [Alabama, Kansas, Nebraska, South Dakota]
 location:
-  lat: 38.906
-  lng: -100.725
-  basis: median of 47 PBDB collections that yielded the atlas genera
+  lat: 38.893
+  lng: -100.7
+  basis: median of 59 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 89.8
-  last_ma: 83.6
+  first_ma: 100.5
+  last_ma: 9.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore indet., marine indet., carbonate indet.]
-lithology: [not reported, chalk, '"shale"', '"carbonate"']
+environment: [marine indet., offshore indet., carbonate indet., terrestrial indet.]
+lithology: [not reported, chalk, '"shale"', '"limestone"']
 pbdb_collections:
 - '13301'
+- '18282'
+- '25071'
 - '28369'
+- '38720'
+- '38721'
 - '49040'
 - '49045'
+- '81970'
+- '82002'
 - '84697'
 - '84698'
 - '85238'
@@ -48,10 +54,16 @@ pbdb_collections:
 - '93422'
 - '94652'
 - '101104'
+- '123574'
 - '132510'
 - '132511'
+- '167919'
 - '174624'
 - '188486'
+- '203738'
+- '203740'
+- '203741'
+- '203742'
 - '231052'
 - '231053'
 - '231054'
@@ -62,7 +74,8 @@ pbdb_collections:
 - '231059'
 - '231925'
 - '277426'
-includes: []
+includes:
+- PBDB collection “Niobrara River (Sheridan County)” has no formation but is a locality of the Niobrara.
 summary: ''
 paleoenvironment: ''
 sources:

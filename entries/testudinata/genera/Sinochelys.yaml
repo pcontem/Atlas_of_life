@@ -1,0 +1,85 @@
+name: Sinochelys
+rank: genus
+parent: sinochelyidae
+incertae_sedis: false
+placement_note: ''
+authority: Wiman 1930
+type_species: Sinochelys applanata
+type_species_note: The only valid species.
+summary: Sinochelys is an extinct genus of Sinochelyidae from the Berriasian–Maastrichtian of China, Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 143.1
+  last_ma: 66
+  early_interval: Berriasian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Sinochelys applanata
+  authority: Wiman 1930
+  first_ma: 143.1
+  last_ma: 66
+  interval: Berriasian–Maastrichtian
+  reference: original description
+formations:
+- formation: Mengyin
+  group: ''
+  members: []
+  country: China
+  regions: [Shandong]
+  interval: Berriasian–Valanginian
+  occurrences: 2
+  ma: [132.6, 143.1]
+  id: mengyin-china
+- formation: Minhe
+  group: ''
+  members: []
+  country: China
+  regions: [Gansu]
+  interval: Campanian–Maastrichtian
+  occurrences: 2
+  ma: [66.0, 83.6]
+  id: minhe-china
+- formation: Okurodani
+  group: Tetori
+  members: []
+  country: Japan
+  regions: [Gifu]
+  interval: Late Hauterivian–Aptian
+  occurrences: 1
+  ma: [113.2, 132.6]
+  id: okurodani-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Testudines
+  genus_level: false
+sources:
+- kind: original
+  text: C. Wiman. 1930. Fossile Schildfröten aus China. Palaeontologica Sinica C 6(3):1-55
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sinochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sinochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

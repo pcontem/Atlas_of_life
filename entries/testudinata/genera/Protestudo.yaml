@@ -1,0 +1,106 @@
+name: Protestudo
+rank: genus
+parent: testudinidae
+incertae_sedis: false
+placement_note: ''
+authority: Chkhikvadze 1970
+type_species: Protestudo bessarabica
+type_species_note: The only valid species.
+summary: Protestudo is an extinct genus of Testudinidae from the Aquitanian–Messinian of Kazakhstan, Moldova, Turkey.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Protestudo bessarabica
+  authority: (Riabinin 1918)
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Moldova
+  regions: [Chișinău, Tighina Departement]
+  interval: Serravallian–Late Miocene
+  occurrences: 4
+  ma: [5.333, 13.82]
+  id:
+  - unnamed-cioburciu-moldova
+  - unnamed-otovasca-middle-and-upper-sarmation-moldova
+- formation: Akzhar
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: [East Kasakhstan]
+  interval: Early Miocene
+  occurrences: 1
+  ma: [15.98, 23.04]
+  id: akzhar-kazakhstan
+- formation: Chersonian
+  group: Balta
+  members: []
+  country: Moldova
+  regions: []
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: chersonian-moldova
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Ukraine
+  regions: [Odessa]
+  interval: MN 12
+  occurrences: 1
+  ma: [6.965, 7.9]
+  id: unnamed-belka-ukraine
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Turkey
+  regions: [Konya]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: unnamed-kayadibi-turkey
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6/vector.svg
+  png: https://images.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6/raster/512x275.png
+  page: https://www.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6
+  attribution: Andrew A. Farke
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Gopherus agassizii
+  matched: Testudinidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. V. Syromyatnikova, T. V. Krakhmalnaya, V.M. Chkhikvadze, and I.G. Danilov. 2019. Turtles Protestudo bessarabica
+    from the Late Miocene of Ukraine. Paleontological Magazine 6:91-104
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protestudo (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protestudo
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

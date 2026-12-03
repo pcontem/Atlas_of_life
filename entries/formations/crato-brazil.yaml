@@ -5,9 +5,9 @@ group: Santana
 country: Brazil
 regions: [Ceara, Ceará]
 location:
-  lat: -7.124
-  lng: -39.697
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: -7.125
+  lng: -39.696
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 119.57
   last_ma: 113.2
@@ -15,11 +15,13 @@ age:
 environment:
 - lacustrine - large
 - terrestrial indet.
-- lagoonal/restricted shallow subtidal
 - lacustrine indet.
-lithology: [lime mudstone, '"limestone"', not reported]
-pbdb_collections: ['77891', '102227', '114920', '116148', '169901', '190135']
-includes: []
+- lagoonal/restricted shallow subtidal
+- marine indet.
+lithology: [not reported, '"limestone"', lime mudstone]
+pbdb_collections: ['77891', '83306', '102227', '114920', '116148', '169901', '190135']
+includes:
+- PBDB collection “Crato” has no formation but is a locality of the Crato.
 summary: ''
 paleoenvironment: ''
 sources:

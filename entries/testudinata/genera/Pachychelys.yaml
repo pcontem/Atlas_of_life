@@ -1,0 +1,68 @@
+name: Pachychelys
+rank: genus
+parent: testudines
+incertae_sedis: false
+placement_note: ''
+authority: van Beneden 1871
+type_species: Pachychelys robusta
+type_species_note: The only valid species.
+summary: Pachychelys is an extinct genus from the Tortonian–Piacenzian of Belgium.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 2.58
+  early_interval: Tortonian
+  late_interval: Piacenzian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pachychelys robusta
+  authority: van Beneden 1871
+  first_ma: 11.63
+  last_ma: 2.58
+  interval: Tortonian–Piacenzian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Late Miocene–Late Pliocene
+  occurrences: 1
+  ma: [2.58, 11.63]
+  id: unnamed-anvers-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Testudines
+  genus_level: false
+sources:
+- kind: original
+  text: M. P. J. van Beneden. 1871. Les reptiles fossiles en Belgique. Bulletins de l'Académie royale des sciences,
+    des lettres et des beaux-arts de Belgique 31:9-16
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pachychelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pachychelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,109 @@
+name: Chisternon
+rank: genus
+parent: baenidae
+incertae_sedis: false
+placement_note: ''
+authority: Leidy 1872
+type_species: Chisternon undatum
+type_species_note: The only valid species.
+summary: Chisternon is an extinct genus of Baenidae from the Ypresian–Bartonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 37.71
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 18
+  note: ''
+species:
+- name: Chisternon undatum
+  authority: (Leidy 1871)
+  first_ma: 51.1
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: original description
+formations:
+- formation: Bridger
+  group: ''
+  members: [lower, upper]
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian–Middle Eocene
+  occurrences: 9
+  ma: [37.71, 51.1]
+  id: bridger-united-states
+- formation: Uinta
+  group: ''
+  members: [Myton, Wagonhound]
+  country: United States
+  regions: [Utah]
+  interval: Uintan
+  occurrences: 5
+  ma: [39.7, 45.9]
+  id: uinta-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 3
+  ma: [45.9, 51.1]
+  id: [bridger-united-states, unnamed-hams-fork-united-states]
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: WDC - Chisternon undatum.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/WDC_-_Chisternon_undatum.jpg/960px-WDC_-_Chisternon_undatum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:WDC_-_Chisternon_undatum.jpg
+  artist: CryolophosaurusEllioti
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2023-06-12'
+  caption: Chisternon
+  width: 4032
+  height: 3024
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d/vector.svg
+  png: https://images.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d/raster/512x127.png
+  page: https://www.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Baenidae
+  matched: Baenidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chisternon (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chisternon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Chisternon”. English Wikipedia, revision 1258215057.
+  url: https://en.wikipedia.org/w/index.php?title=Chisternon&oldid=1258215057
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

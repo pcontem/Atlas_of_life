@@ -5,24 +5,27 @@ group: ''
 country: Venezuela
 regions: [Falcon, Falcón]
 location:
-  lat: 11.224
-  lng: -70.247
-  basis: median of 25 PBDB collections that yielded the atlas genera
+  lat: 11.217
+  lng: -70.259
+  basis: median of 28 PBDB collections that yielded the atlas genera
 age:
   first_ma: 15.98
-  last_ma: 5.333
+  last_ma: 5.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
 - fluvial-deltaic indet.
 - coastal indet.
-- '"channel"'
 - delta plain
-lithology: [mudstone, sandstone, claystone, '"siliciclastic"']
+- '"channel"'
+lithology: [mudstone, '"siliciclastic"', claystone, sandstone]
 pbdb_collections:
 - '63520'
 - '92751'
+- '99401'
+- '99402'
 - '99403'
+- '99404'
 - '136776'
 - '136777'
 - '143319'

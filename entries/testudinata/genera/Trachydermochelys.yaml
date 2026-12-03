@@ -1,0 +1,77 @@
+name: Trachydermochelys
+rank: genus
+parent: helochelydridae
+incertae_sedis: false
+placement_note: ''
+authority: Seeley 1869
+type_species: Trachydermochelys phlyctaenus
+type_species_note: The only valid species.
+summary: Trachydermochelys is an extinct genus of Helochelydridae from the Albian of Spain, United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Trachydermochelys phlyctaenus
+  authority: Seeley 1869
+  first_ma: 106.3
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Escucha
+  group: ''
+  members: [Lower]
+  country: Spain
+  regions: [Aragón]
+  interval: Early Albian–Middle Albian
+  occurrences: 1
+  ma: [106.3, 113.2]
+  id: escucha-spain
+- formation: West Melbury Marly Chalk
+  group: Chalk
+  members: [Cambridge Greensand]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Albian
+  occurrences: 1
+  ma: [100.5, 106.3]
+  id: west-melbury-marly-chalk-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e951f537-8e12-4cb0-8278-a510fb258579/vector.svg
+  png: https://images.phylopic.org/images/e951f537-8e12-4cb0-8278-a510fb258579/raster/512x202.png
+  page: https://www.phylopic.org/images/e951f537-8e12-4cb0-8278-a510fb258579
+  attribution: François-Louis PELISSIER
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Solemys gaudryi
+  matched: Helochelydridae
+  genus_level: false
+sources:
+- kind: original
+  text: J. B. Delair. 1958. The Mesozoic reptiles of Dorset. Part one. Proceedings of the Dorset Natural History
+    and Archaeological Society 79:47-72
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trachydermochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trachydermochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

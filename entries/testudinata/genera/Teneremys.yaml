@@ -1,0 +1,68 @@
+name: Teneremys
+rank: genus
+parent: podocnemidera
+incertae_sedis: false
+placement_note: ''
+authority: Broin 1980
+type_species: Teneremys lapparenti
+type_species_note: The only valid species.
+summary: Teneremys is an extinct genus from the Aptian–Albian of Niger.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 121.4
+  last_ma: 100.5
+  early_interval: Aptian
+  late_interval: Albian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Teneremys lapparenti
+  authority: de Broin 1980
+  first_ma: 121.4
+  last_ma: 100.5
+  interval: Aptian–Albian
+  reference: original description
+formations:
+- formation: Elrhaz
+  group: Tegama
+  members: []
+  country: Niger
+  regions: [Agadez]
+  interval: Aptian–Albian
+  occurrences: 5
+  ma: [100.5, 121.4]
+  id: elrhaz-niger
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Testudines
+  genus_level: false
+sources:
+- kind: original
+  text: W. G. Joyce, J. F. Parham, and J. A. Gauthier. 2004. Developing a protocol for the conversion of rank-based
+    taxon names to phylogenetically defined clade names, as exemplified by turtles. Journal of Paleontology 78(5):989-1013
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Teneremys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Teneremys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

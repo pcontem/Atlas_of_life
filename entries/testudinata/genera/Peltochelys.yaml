@@ -1,0 +1,98 @@
+name: Peltochelys
+rank: genus
+parent: compsemydidae
+incertae_sedis: false
+placement_note: ''
+authority: Dollo 1884
+type_species: Peltochelys duchastelii
+type_species_note: The only valid species.
+summary: Peltochelys is an extinct genus of Compsemydidae from the Kimmeridgian–Aptian of Belgium, Germany, Portugal.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 154.8
+  last_ma: 119.57
+  early_interval: Kimmeridgian
+  late_interval: Aptian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Peltochelys duchastelii
+  authority: Dollo 1885
+  first_ma: 154.8
+  last_ma: 119.57
+  interval: Kimmeridgian–Aptian
+  reference: original description
+formations:
+- formation: Sainte-Barbe Clays
+  group: Wealden
+  members: []
+  country: Belgium
+  regions: [Hainaut]
+  interval: Barremian–Early Aptian
+  occurrences: 2
+  ma: [119.57, 125.77]
+  id: sainte-barbe-clays-belgium
+- formation: Unnamed unit
+  group: ''
+  members: [Buckerberg]
+  country: Germany
+  regions: [Lower Saxony]
+  interval: Berriasian
+  occurrences: 1
+  ma: [137.05, 143.1]
+  id: unnamed-bock-s-pit-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Portugal
+  regions: []
+  interval: Late Kimmeridgian–Early Tithonian
+  occurrences: 1
+  ma: [145.06, 152.21]
+  id: unnamed-lourinha-turtle-locality-portugal
+- formation: Alcobaça
+  group: ''
+  members: []
+  country: Portugal
+  regions: [Centro]
+  interval: Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 154.8]
+  id: alcobaca-portugal
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Peltochelys duchasteli.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Peltochelys_duchasteli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Peltochelys_duchasteli.jpg
+  artist: Ghedoghedo
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2011-08-11'
+  caption: Peltochelys
+  width: 1042
+  height: 1000
+  review: unreviewed
+sources:
+- kind: original
+  text: W. G. Joyce, J. F. Parham, and J. A. Gauthier. 2004. Developing a protocol for the conversion of rank-based
+    taxon names to phylogenetically defined clade names, as exemplified by turtles. Journal of Paleontology 78(5):989-1013
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Peltochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Peltochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

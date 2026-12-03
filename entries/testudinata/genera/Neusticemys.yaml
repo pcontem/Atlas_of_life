@@ -1,0 +1,71 @@
+name: Neusticemys
+rank: genus
+parent: thalassochelydia
+incertae_sedis: false
+placement_note: ''
+authority: Fernandez and de la Fuente 1993
+type_species: Neusticemys neuquina
+type_species_note: The only valid species.
+summary: Neusticemys is an extinct genus from the Tithonian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 149.2
+  last_ma: 143.1
+  early_interval: Tithonian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Neusticemys neuquina
+  authority: (Fernandez and de la Fuente 1988)
+  first_ma: 149.2
+  last_ma: 143.1
+  interval: Tithonian
+  reference: original description
+formations:
+- formation: Vaca Muerta
+  group: ''
+  members: [Las Catutos]
+  country: Argentina
+  regions: [Neuquen, Neuquén]
+  interval: Early Tithonian–Late Tithonian
+  occurrences: 4
+  ma: [143.1, 149.2]
+  id: vaca-muerta-argentina
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Neuquén]
+  interval: Late Tithonian
+  occurrences: 1
+  ma: [143.1, 145.06]
+  id: unnamed-cajon-de-almanza-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. S. Fernandez and M. S. de la Fuente. 1993. Las tortugas casiquélidias de las calizas litográficas titonianas
+    del área Los Catutos Argentina. Ameghiniana 30(3):283-295
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neusticemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neusticemys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Neusticemys”. English Wikipedia, revision 1374699274.
+  url: https://en.wikipedia.org/w/index.php?title=Neusticemys&oldid=1374699274
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

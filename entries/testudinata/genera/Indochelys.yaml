@@ -1,0 +1,68 @@
+name: Indochelys
+rank: genus
+parent: mesochelydia
+incertae_sedis: false
+placement_note: ''
+authority: Datta et al. 2000
+type_species: Indochelys spatulata
+type_species_note: The only valid species.
+summary: Indochelys is an extinct genus from the Toarcian–Aalenian of India.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 184.2
+  last_ma: 170.9
+  early_interval: Toarcian
+  late_interval: Aalenian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Indochelys spatulata
+  authority: Datta et al. 2000
+  first_ma: 184.2
+  last_ma: 170.9
+  interval: Toarcian–Aalenian
+  reference: original description
+formations:
+- formation: Kota
+  group: Gondwana
+  members: [Upper]
+  country: India
+  regions: [Maharastra, Telengana]
+  interval: Toarcian–Aalenian
+  occurrences: 2
+  ma: [170.9, 184.2]
+  id: kota-india
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6feb3a0f-8635-410d-845a-3d189691141b/vector.svg
+  png: https://images.phylopic.org/images/6feb3a0f-8635-410d-845a-3d189691141b/raster/512x187.png
+  page: https://www.phylopic.org/images/6feb3a0f-8635-410d-845a-3d189691141b
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Kayentachelys aprix
+  matched: Mesochelydia
+  genus_level: false
+sources:
+- kind: original
+  text: P. M. Datta, P. Manna, S. C. Ghosh, and D. P. Das. 2000. The first Jurassic turtle from India. Palaeontology
+    43(1):99-109
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Indochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Indochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
