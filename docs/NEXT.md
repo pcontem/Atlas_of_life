@@ -5,7 +5,7 @@
 
 # Testudinata — turtles (2026-12-03)
 
-Done: harvest (atlas.yml, PBDB, Wikipedia, GBIF; run 47191175959), 84 clade entries, 674 genus drafts from the data alone,
+Done: harvest (atlas.yml, PBDB, Wikipedia, GBIF; run 47191175959), 84 clade entries, 673 genus drafts from the data alone,
 120 names to excluded.yaml, 11 to not_written.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml.
 
 Open:
