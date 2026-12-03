@@ -1,4 +1,4 @@
-## Atlas census: aves9 — Aves (2026-12-02)
+## Atlas census: aves9 — Aves (2026-12-03)
 
 **393 valid genera** (366 extinct, 27 living; 0 already have an entry), 200 doubtful, 7185 rejected, 3147 left to other volumes.
 
