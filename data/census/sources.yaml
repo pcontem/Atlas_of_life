@@ -71,3 +71,8 @@ avialae:
   pbdb: Avialae,Aves^Neornithes
   wikipedia: { categories: [Avialae, Archaeopterygidae, Jeholornithiformes, Confuciusornithiformes, Sapeornithiformes, Enantiornithes, Hesperornithes, Cimolopterygidae, Songlingornithidae, Hongshanornithidae, Cretaceous birds, Jurassic birds], depth: 3, probe: [Archaeopteryx, Jeholornis, Confuciusornis, Sapeornis, Longipteryx, Hesperornis, Ichthyornis, Vegavis] }
   literature: [avialan, enantiornithine, ornithuromorph, confuciusornithid, jeholornithid, hesperornithine, Mesozoic bird, Cretaceous bird]
+aves9:
+  # Gap volume of Aves (owner, 2026-12-03): every valid bird genus still without an entry after Aves I-VIII, from the coverage check of 2026-12-02 (data/raw/coverage/aves on branch data/aves-coverage) and the Wikipedia list of fossil bird genera. Census of the whole of Aves: genera with an entry in another volume are left there, so only the missing ones are collected. Genera of families already in a volume are written into that volume; families without any entry (Pelagornithidae, Zygodactylidae, Psittacopedidae, Sandcoleidae...) form the aves9 volume.
+  pbdb: Aves
+  wikipedia: { categories: [Prehistoric bird genera, Paleocene birds, Eocene birds, Oligocene birds, Miocene birds, Pliocene birds, Pleistocene birds, Pelagornithidae, Zygodactylidae, Sandcoleidae, Psittacopedidae, Geranoididae], depth: 2, probe: [Pelagornis, Zygodactylus, Sandcoleus, Psittacopes, Geranoides, Juncitarsus, Vastanavis, Asteriornis] }
+  literature: [fossil bird, Paleogene bird, Eocene bird, Oligocene bird, Miocene bird, stem-group, neornithine]

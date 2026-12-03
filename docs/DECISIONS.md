@@ -677,3 +677,18 @@ for partial ones (new in atlas.py: merge keeps a volume's raw files and adds to 
 331 of 334 valid genera covered; Pachyplichas, Traversia and Pseudoseisuropsis missing — genera held back for lack of
 information, which the rule of the same day no longer allows.
 
+## 2026-12-03 — Aves IX: the gap harvest of Aves is written across the bird volumes
+Owner (2026-12-03, scheduled task): the atlas.yml census of the whole of Aves (`data/raw/aves9`) collects only the valid
+genera without an entry; every one is written. Rule G2 keeps a genus in the volume of its clade, so the drafts go into the
+volume that holds their family or deepest agreed clade (aves1: 79, aves2: 47, aves3: 53, aves4: 91, aves5: 2, aves6: 9, aves8: 1, aves9: 23, avialae: 3); only
+families whose place among the crown birds is disputed form the new volume Aves IX, attached to Aves (docs/TREE_REVIEW.md).
+Families of an agreed order with no clade entry are not created: their genera sit in that order as incertae sedis, the
+family named in `placement_note` (no diagnosis can be written for them from the harvested texts). `draft_genera.py write`
+takes `raw_vol` so one harvest can write into several volumes. Junior synonyms whose senior genus a harvested source names
+(Wikipedia taxobox or text, GBIF backbone, PBDB) go to that volume's excluded.yaml; the obsolete names the owner listed
+as junior synonyms but for which no harvested source names the senior genus (Marila, Erismatura, Chaulelasmus, Olar, Pelidna, Squatarola, Baza, Cyanocephalus, Cryptoglaux, Ceophloeus) go to excluded.yaml under
+their PBDB family, with the reference marked pending. Names with no harvested source at all (45, from the Wikipedia
+list of fossil bird genera), misspellings, non-genera and non-birds misfiled under Aves in PBDB go to
+`data/census/not_written.yaml`; a source found later brings them back (CLAUDE.md §7: only a source is irreplaceable).
+Also fixed: `scripts/fetch/atlas.py` loads the standard library's `queue` before putting `scripts/` on the path
+(scripts/queue.py shadowed it and stopped the first aves9 run).

@@ -1,0 +1,73 @@
+name: Dolichopterus
+rank: genus
+parent: aves
+incertae_sedis: true
+placement_note: PBDB places it only in Aves; no harvested source gives its family or order.
+authority: Milne-Edwards 1867
+type_species: Dolichopterus viator
+type_species_note: The only valid species listed by PBDB.
+summary: Dolichopterus is an extinct genus from the Rupelian of France.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dolichopterus viator
+  authority: Milne-Edwards 1867
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Auvergne Region]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-ronzon-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a0445bdf-486e-46c9-b6f5-648732c94990/vector.svg
+  png: https://images.phylopic.org/images/a0445bdf-486e-46c9-b6f5-648732c94990/raster/893x1024.png
+  page: https://www.phylopic.org/images/a0445bdf-486e-46c9-b6f5-648732c94990
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Dolichopterus macrochirus
+  matched: Dolichopterus
+  genus_level: true
+  w: 523
+  h: 600
+sources:
+- kind: original
+  text: S. Olson. 1978. The nomenclatural status of the taxa of fossil birds attributed to Auguste Aymard. Proceedings
+    of the Biological Society of Washington 91(2):444-449
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dolichopterus (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dolichopterus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - 'Images: the harvested Commons files of this name show the eurypterid homonym Dolichopterus, so none is used;
+    images of the bird pending.'
+  reviews: []

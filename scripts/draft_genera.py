@@ -363,11 +363,13 @@ def addoa(vol, specs):
         print("added", g, n)
 
 
-def write(R, vol, batch, force=False):
+def write(R, vol, batch, force=False, raw_vol=None):
+    """raw_vol: the harvest the data come from when it differs from the volume written to (a gap harvest such as
+    aves9 writes genera into the volumes that hold their clades, rule G2)."""
     B = yaml.safe_load(pathlib.Path(batch).read_text()) if isinstance(batch, (str, pathlib.Path)) else batch
     out = ROOT / "entries" / vol / "genera"
     out.mkdir(parents=True, exist_ok=True)
-    VV = vraw(vol)
+    VV = vraw(raw_vol or vol)
     for g, h in B.items():
         h = dict(h or {})
         V = VV.get(g) or {}

@@ -1,0 +1,70 @@
+name: Calcardea
+rank: genus
+parent: telluraves
+incertae_sedis: true
+placement_note: The sources place it only in Telluraves (PBDB), without a family in the atlas.
+authority: Gingerich 1987
+type_species: Calcardea junnei
+type_species_note: The only valid species.
+summary: Calcardea is an extinct genus from the Ypresian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Calcardea junnei
+  authority: Gingerich 1987
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Early Eocene
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: willwood-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bce4f847-cea7-4e51-910e-fa29cd44f4d1/vector.svg
+  png: https://images.phylopic.org/images/bce4f847-cea7-4e51-910e-fa29cd44f4d1/raster/512x178.png
+  page: https://www.phylopic.org/images/bce4f847-cea7-4e51-910e-fa29cd44f4d1
+  attribution: Enoch Joseph Wetsy (photo), John E. McCormack, Michael G. Harvey, Brant C. Faircloth, Nicholas G.
+    Crawford, Travis C. Glenn, Robb T. Brumfield & T. Michael Keesey
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Urocolius indicus
+  matched: Telluraves
+  genus_level: false
+sources:
+- kind: original
+  text: P. D. Gingerich. 1987. Early Eocene bats (Mammalia, Chiroptera) and other vertebrates in freshwater limestones
+    of the Willlwood Formation, Clark's Fork Basin, Wyoming. Contributions from the Museum of Paleontology, University
+    of Michigan 27(11):275-320
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Calcardea (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Calcardea
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

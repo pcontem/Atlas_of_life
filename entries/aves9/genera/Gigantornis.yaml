@@ -1,0 +1,93 @@
+name: Gigantornis
+rank: genus
+parent: pelagornithidae
+incertae_sedis: false
+placement_note: ''
+authority: Andrews 1916
+type_species: Gigantornis eaglesomei
+type_species_note: The only valid species.
+summary: Gigantornis is an extinct genus of Pelagornithidae from the Lutetian–Bartonian of Nigeria, Togo.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 37.71
+  early_interval: Lutetian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Gigantornis eaglesomei
+  authority: Andrews 1916
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: original description
+formations:
+- formation: Ameki
+  group: Bende-Ameki
+  members: []
+  country: Nigeria
+  regions: []
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: ameki-nigeria
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Togo
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: unnamed-kpogame-hahotoe-togo
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Necromantis reconstruction.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Necromantis_reconstruction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Necromantis_reconstruction.jpg
+  artist: Cathartornis
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2020-11-16'
+  caption: Gigantornis
+  width: 750
+  height: 1007
+  review: unreviewed
+  local: img/gallery/Gigantornis_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/4855548e-cad1-4071-91f2-e865b2f3e632/vector.svg
+  png: https://images.phylopic.org/images/4855548e-cad1-4071-91f2-e865b2f3e632/raster/512x369.png
+  page: https://www.phylopic.org/images/4855548e-cad1-4071-91f2-e865b2f3e632
+  attribution: Diego Ortega and T. Michael Keesey
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Pelagornis chilensis
+  matched: Pelagornithidae
+  genus_level: false
+sources:
+- kind: original
+  text: "C. W. Andrews. 1916. Note on the Sternum of a large Carinate Bird from the\r\n(?) Eocene of Southern Nigeri.\
+    \ Proceedings of the Zoological Society of London 1916:519-524"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gigantornis (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gigantornis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Gigantornis”. English Wikipedia, revision 1354737898.
+  url: https://en.wikipedia.org/w/index.php?title=Gigantornis&oldid=1354737898
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

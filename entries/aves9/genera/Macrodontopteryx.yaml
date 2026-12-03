@@ -1,0 +1,80 @@
+name: Macrodontopteryx
+rank: genus
+parent: pelagornithidae
+incertae_sedis: false
+placement_note: ''
+authority: Harrison and Walker 1976
+type_species: Macrodontopteryx oweni
+type_species_note: The only valid species.
+summary: Macrodontopteryx is an extinct genus of Pelagornithidae from the Ypresian–Lutetian of Belgium, United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Macrodontopteryx oweni
+  authority: Harrison and Walker 1976
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: London Clay
+  group: Thames
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
+- formation: Brussels
+  group: ''
+  members: []
+  country: Belgium
+  regions: []
+  interval: Lutetian
+  occurrences: 2
+  ma: [41.03, 48.07]
+  id: brussels-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4855548e-cad1-4071-91f2-e865b2f3e632/vector.svg
+  png: https://images.phylopic.org/images/4855548e-cad1-4071-91f2-e865b2f3e632/raster/512x369.png
+  page: https://www.phylopic.org/images/4855548e-cad1-4071-91f2-e865b2f3e632
+  attribution: Diego Ortega and T. Michael Keesey
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Pelagornis chilensis
+  matched: Pelagornithidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'J. O. Harrison and C. A. Walker. 1976. A review of the bony-toothed birds (Odontopterygiformes): With descriptions
+    of some new species. Tertiary Research Special Paper 2:1-62'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Macrodontopteryx (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Macrodontopteryx
+- kind: encyclopedia
+  text: Wikipedia contributors. “Macrodontopteryx”. English Wikipedia, revision 1203256970.
+  url: https://en.wikipedia.org/w/index.php?title=Macrodontopteryx&oldid=1203256970
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
