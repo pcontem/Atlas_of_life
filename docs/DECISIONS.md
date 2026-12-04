@@ -740,3 +740,21 @@ now opens the found clade only three levels down (its subgroups, theirs and the 
 opened by double-click), collapses the rest and centres the result. A **Show** button next to Search does the same for the
 selected clade (`SHOW_DEPTH` in `tree-of-life.js`; links from other views that open a group in the tree use the same rule).
 
+## 2026-12-04 — Turtle phylogeny: Testudinata inside Pantestudines; families hold their type genera
+Owner (2026-12-04) found two kinds of error in the new volumes. (1) Pantestudines (Archosauromorpha volume) held only
+Pappochelys and Eorhynchochelys, while the Testudinata volume hung from Archelosauria beside it: the Testudinata volume now
+attaches to `pantestudines` (a volume may attach to a clade of another volume), so the whole turtle line is one clade; Odontochelys,
+outside Testudinata in the cited revision, moves from the Testudinata root to Pantestudines (incertae sedis). (2) Families
+built from PBDB did not hold their type genus (Proganochelyidae held only Ypomonetikochelys, Proganochelys sat at the
+Testudinata root). A family-group name is founded on its type genus (ICZN), so the type genus always sits in its family when
+both are in the atlas. Moved, each with the family named in its cited Wikipedia revision: Proganochelys → Proganochelyidae,
+Australochelys and Palaeochersis → Australochelyidae, Pelomedusa → Pelomedusidae (was in Panpleurodira), Toxochelys →
+Toxochelyidae, Thalassemys → Thalassemydidae, Compsemys → Compsemydidae, Peiropemys → Peiropemydidae, Eurysternum →
+Eurysternidae; also Chersobius (a living tortoise left at the root) → Testudinidae and, in Theropoda I, Ceratosaurus →
+Ceratosauridae. Desmatochelyidae (PBDB only, no literature) is removed: its type genus Desmatochelys is a protostegid in the
+cited revision, and Atlantochelys and Neptunochelys sit in Chelonioidea as incertae sedis. Spelling duplicates merged
+(Podocnemidoidae → Podocnemidoidea, Dermochelyoidae → Dermochelyoidea); ranks contradicted by the name corrected
+(Kinosternoidea superfamily, Terrestria unranked clade). `validate.py` now lists (T2, consolidation) every family-group clade
+whose type genus has an entry outside it; the check matches names by their stem, so it also lists a few unrelated
+look-alikes (Picidae / Pica), which are left as they are.
+
