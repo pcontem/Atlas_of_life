@@ -300,8 +300,9 @@ Open for the owner:
 - Asilisaurus, Sacisaurus, Mystriosuchus and Protome (backbone genera the census did not list; reason not checked) were requested as a merge run of atlas.yml
   (`atlas_request.json` run 2, extra names); when the run has committed their raw data, write them with `draft_genera.py` into silesauridae / parasuchidae. Their
   backbone nodes wait under those clades until then.
-- The three working groups (archosauromorpha-incertae, archosauriformes-incertae, avemetatarsalia-incertae) are not taxa; move genera out as a recent phylogeny places them
-  (Ezcurra 2016, Nesbitt et al. 2015, Kammerer et al. 2015 are the studies the cited Wikipedia revisions follow).
+- Genera of uncertain position sit directly in Archosauromorpha, Archosauriformes and Avemetatarsalia as incertae sedis (the three working
+  groups were removed on 2026-12-04, rule T1); move each into a clade as a recent phylogeny places it (Ezcurra 2016, Nesbitt et al. 2015,
+  Kammerer et al. 2015 are the studies the cited Wikipedia revisions follow).
 - Doubtful genera written because Wikipedia recognises them while PBDB calls them nomina dubia: Gwyneddosaurus, Picrodon, Tsylmosuchus, Wangisuchus, Gamosaurus, Jaikosuchus
   (the last two are PBDB synonyms of Chasmatosuchus); check each against recent literature (M1).
 - Ancistrodon (age Ypresian in PBDB, no Wikipedia text), Soumyasaurus and Rewasaurus (no Wikipedia text): placement and age are pending.

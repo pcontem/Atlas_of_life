@@ -75,7 +75,7 @@ _cf = pathlib.Path(__file__).resolve().parents[1] / "data/raw/gbif/countries.jso
 COUNTRIES = set(json.loads(_cf.read_text())["countries"]) if _cf.exists() else set()
 
 
-def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
+def check_genus(e, path, clade_ids, excluded_names, measure="wingspan", attach=None):
     n = e.get("name", "?")
     w = f"genus {n}"
     if path.stem != n:
@@ -84,8 +84,10 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan"):
         err("G1", w, "also listed in excluded.yaml")
     if e.get("rank") != "genus":
         err("G1", w, "rank must be 'genus'")
-    if e.get("parent") not in clade_ids:
-        err("G2", w, f"parent '{e.get('parent')}' is not a clade of this volume")
+    # a genus whose place inside the volume's real clade is unknown sits directly in it (attach_to), never in a
+    # working group (owner, 2026-12-04; T1)
+    if e.get("parent") not in clade_ids and e.get("parent") != attach:
+        err("G2", w, f"parent '{e.get('parent')}' is not a clade of this volume nor its attach_to clade")
     if e.get("incertae_sedis") not in (True, False):
         err("G3", w, "incertae_sedis must be true or false")
     if e.get("incertae_sedis") and not (e.get("placement_note") or "").strip():
@@ -284,8 +286,22 @@ def check_curation(w, c):
         strict("Q1", w, "draft: " + ("; ".join(c.get("notes") or []) or "not yet checked"))
 
 
+# informal groupings are not taxa (T1, owner 2026-12-04): no "X of uncertain position", "Basal X", "Other X", "X and Y"
+INFORMAL = re.compile(r"uncertain|incertae|unplaced|unidentified|\bbasal\b|\bearly\b|\bother\b|relatives|\band\b|"
+                      r"working group|informal", re.I)
+PORTUGUESE = re.compile(r"[ãõç]|ção\b|\b(da|das|do|dos|de|com|linhagem|animais|répteis|basais|afins|afinidade|posição|incerta|"
+                        r"planilha|parentes|não)\b", re.I)
+
+
 def check_clade(e, path, clade_ids, root):
     w = f"clade {e.get('id')}"
+    for f in ("id", "name"):
+        s = str(e.get(f) or "").replace("-", " ")
+        if INFORMAL.search(s):
+            err("T1", w, f"{f} '{e.get(f)}' is an informal grouping, not a taxon: put its genera directly in the real clade "
+                         "with incertae_sedis: true")
+        if PORTUGUESE.search(s):
+            err("L1", w, f"{f} '{e.get(f)}' is not in English")
     if path.stem != e.get("id"):
         err("C1", w, f"file name {path.name} must be {e.get('id')}.yaml")
     if e.get("id") != (e.get("id") or "").lower():
@@ -358,13 +374,13 @@ def check_volume(vdir, backbone, all_names):
             err("X1", f"excluded {x.get('name')}", f"status must be one of {sorted(EXCLUDED_STATUS)}")
         if not (x.get("ref") or x.get("source")):
             err("X1", f"excluded {x.get('name')}", "needs ref or source")
-        if x.get("parent") not in clade_ids and x.get("parent") not in {g["name"] for g in genera.values()}:
+        if x.get("parent") not in clade_ids | {v["attach_to"]} and x.get("parent") not in {g["name"] for g in genera.values()}:
             err("X2", f"excluded {x.get('name')}", f"parent '{x.get('parent')}' must be a clade or genus of this volume")
         ex_names.add(x.get("name"))
     for p, c in clades.items():
         check_clade(c, p, clade_ids, roots)
     for p, g in genera.items():
-        check_genus(g, p, clade_ids, ex_names, v.get("size_measure", "wingspan"))
+        check_genus(g, p, clade_ids, ex_names, v.get("size_measure", "wingspan"), v["attach_to"])
         all_names[g["name"]].append(vdir.name)
     # every clade reaches the root and holds at least one genus
     parent = {c["id"]: c["parent"] for c in clades.values()}

@@ -29,12 +29,12 @@ Content level: **full** = holotype, material and biology written from the source
 | Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies) (`aves8`) | 2026-12-02 | 400 | 0 | 0 | 400 | 0 | 36 | 38 | 15 | 0 |
 | Aves IX (extinct bird lineages without a volume) (`aves9`) | 2026-12-03 | 23 | 0 | 0 | 23 | 0 | 5 | 15 | 6 | 0 |
 | Testudinata (turtles and their shelled relatives) (`testudinata`) | 2026-12-03 | 673 | 0 | 0 | 673 | 0 | 84 | 432 | 71 | 0 |
-| Archosauriformes (early archosauriforms outside Archosauria) (`archosauriformes`) | 2026-12-04 | 108 | 0 | 0 | 108 | 0 | 9 | 52 | 59 | 2 |
-| Archosauromorpha (early archosauromorphs outside Archosauriformes) (`archosauromorpha`) | 2026-12-04 | 74 | 0 | 0 | 74 | 0 | 13 | 27 | 67 | 0 |
-| Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (`avemetatarsalia`) | 2026-12-04 | 30 | 0 | 0 | 30 | 0 | 4 | 5 | 30 | 2 |
+| Archosauriformes (early archosauriforms outside Archosauria) (`archosauriformes`) | 2026-12-04 | 108 | 0 | 0 | 108 | 0 | 8 | 52 | 59 | 2 |
+| Archosauromorpha (early archosauromorphs outside Archosauriformes) (`archosauromorpha`) | 2026-12-04 | 74 | 0 | 0 | 74 | 0 | 12 | 27 | 67 | 0 |
+| Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (`avemetatarsalia`) | 2026-12-04 | 30 | 0 | 0 | 30 | 0 | 3 | 5 | 30 | 2 |
 | Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) | 2026-12-04 | 11 | 0 | 0 | 11 | 0 | 2 | 0 | 19 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **6238** | **1391** | **562** | **4285** | **0** | **644** | **1923** | **1754** | **8** |
+| **Total** | | **6238** | **1391** | **562** | **4285** | **0** | **641** | **1923** | **1754** | **8** |
 
 ## NEXT
 
@@ -387,17 +387,17 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Arganarhinus, Belodon, Calamosuchus, Centemodon, Compsosaurus, Diandongosuchus, Francosuchus, Heterodontosuchus, Mesorhinosuchus, Omosaurus, Palaeoctonus, Phytosaurus, Suchoprion
 - [ ] **`thin-archosauriformes-03`** — Rewrite thin drafts — Archosauriformes (early archosauriforms outside Archosauria): Parasuchidae, Euparkeriidae, Doswelliidae, Proterochampsia (30)
   Angistorhinopsis, Angistorhinus, Brachysuchus, Coburgosuchus, Colossosuchus, Ebrachosuchus, Jupijkam, Leptosuchus, Machaeroprosopus, Nicrosaurus, Paleorhinus, Parasuchus, Pravusuchus, Primisuchus, Redondasaurus, Rutiodon, Smilosuchus, Volcanosuchus, Wannia, Euparkeria, Halazhaisuchus, Osmolskina, Ankylosuchus, Doswellia, Jaxtasuchus, Polymorphodon, Rugarhynchos, Thuringopelta, Vancleavea, Barberenachampsa
-- [ ] **`thin-archosauriformes-04`** — Rewrite thin drafts — Archosauriformes (early archosauriforms outside Archosauria): Proterochampsidae, Archosauriforms of uncertain position (30)
+- [ ] **`thin-archosauriformes-04`** — Rewrite thin drafts — Archosauriformes (early archosauriforms outside Archosauria): Proterochampsidae, Archosauriformes (30)
   Cerritosaurus, Chanaresuchus, Gualosuchus, Proterochampsa, Pseudochampsa, Retymaijychampsa, Rhadinosuchus, Sphodrosaurus, Stenoscelida, Tropidosuchus, Antarctanax, Asperoris, Avalonianus, Barberenasuchus, Clarencea, Collilongus, Crosbysaurus, Cuyosuchus, Doniceps, Dorosuchus, Graoullyodon, Heteropelta, Incertovenator, Jushatyria, Kalisuchus, Kranosaura, Kuruxuchampsa, Litorosuchus, Lucianosaurus, Marcianosuchus
-- [ ] **`thin-archosauriformes-05`** — Rewrite thin drafts — Archosauriformes (early archosauriforms outside Archosauria): Archosauriforms of uncertain position (17)
+- [ ] **`thin-archosauriformes-05`** — Rewrite thin drafts — Archosauriformes (early archosauriforms outside Archosauria): Archosauriformes (17)
   Picrodon, Pinheirochampsa, Protecovasaurus, Rewasaurus, Sikannisuchus, Silescelida, Syntomiprosopus, Tecovasaurus, Termatosaurus, Teyujagua, Triopticus, Tsylmosuchus, Uatchitodon, Vigilosaurus, Vitalia, Wangisuchus, Zanclodon
 - [ ] **`thin-archosauromorpha-01`** — Rewrite thin drafts — Archosauromorpha (early archosauromorphs outside Archosauriformes): Pantestudines, Rhynchosauria, Rhynchosauridae, Hyperodapedontinae, Stenaulorhynchinae, Azendohsauridae, Teraterpetidae (26)
   Eorhynchochelys, Pappochelys, Eohyosaurus, Howesia, Mesosuchus, Noteosuchus, Bentonyx, Fodonyx, Langeronyx, Rhynchosaurus, Hyperodapedon, Isalorhynchus, Oryctorhynchus, Teyumbaita, Ammorhynchus, Brasinorhynchus, Elorhynchus, Mesodapedon, Stenaulorhynchus, Azendohsaurus, Malerisaurus, Otischalkia, Pamelaria, Puercosuchus, Shringasaurus, Teraterpeton
 - [ ] **`thin-archosauromorpha-02`** — Rewrite thin drafts — Archosauromorpha (early archosauromorphs outside Archosauriformes): Trilophosauridae, Tanystropheidae, Prolacertidae (29)
   Anisodontosaurus, Coelodontognathus, Rutiotomodon, Spinosuchus, Tricuspisaurus, Trilophosaurus, Variodens, Akidostropheus, Amotosaurus, Augustaburiania, Cosesaurus, Dinocephalosaurus, Elessaurus, Gwyneddosaurus, Langobardisaurus, Luxisaurus, Macrocnemus, Ozimek, Protanystropheus, Raibliania, Sclerostropheus, Sharovipteryx, Simonettoia, Tanystropheus, Tanytrachelos, Kadimakara, Malutinisuchus, Prolacerta, Vritramimosaurus
-- [ ] **`thin-archosauromorpha-03`** — Rewrite thin drafts — Archosauromorpha (early archosauromorphs outside Archosauriformes): Helveticosauridae, Early archosauromorphs of uncertain position (19)
+- [ ] **`thin-archosauromorpha-03`** — Rewrite thin drafts — Archosauromorpha (early archosauromorphs outside Archosauriformes): Helveticosauridae, Archosauromorpha (19)
   Eusaurosphargis, Helveticosaurus, Aenigmastropheus, Aphelosaurus, Arctosaurus, Boreopricea, Czatkowiella, Eorasaurus, Fuyuansaurus, Jesairosaurus, Mecistotrachelos, Microcnemus, Pectodens, Prolacertoides, Protorosaurus, Rhombopholis, Tasmaniosaurus, Tridentinosaurus, Xenodiphyodon
-- [ ] **`thin-avemetatarsalia-01`** — Rewrite thin drafts — Avemetatarsalia I (early bird-line archosaurs outside Dinosauria): Silesauridae, Lagerpetidae, Aphanosauria, Early avemetatarsalians of uncertain position (30)
+- [ ] **`thin-avemetatarsalia-01`** — Rewrite thin drafts — Avemetatarsalia I (early bird-line archosaurs outside Dinosauria): Silesauridae, Lagerpetidae, Aphanosauria, Avemetatarsalia (30)
   Amanasaurus, Eucoelophysis, Gamatavus, Gondwanax, Ignotosaurus, Itaguyra, Kwanasaurus, Lewisuchus, Lutungutali, Silesaurus, Technosaurus, Dromomeron, Faxinalipterus, Ixalerpeton, Kongonaphon, Lagerpeton, Scleromochlus, Venetoraptor, Dongusuchus, Mambachiton, Spondylosoma, Teleocrater, Yarasuchus, Alwalkeria, Ancistrodon, Lagosuchus, Marasuchus, Nyasasaurus, Saltopus, Soumyasaurus
 - [ ] **`thin-herrerasauria-01`** — Rewrite thin drafts — Herrerasauria (early carnivorous dinosaurs): Herrerasauria, Herrerasauridae (11)
   Caseosaurus, Chindesaurus, Daemonosaurus, Maleriraptor, Nhandumirim, Ptychotherates, Tawa, Gnathovorax, Herrerasaurus, Sanjuansaurus, Staurikosaurus
@@ -1299,7 +1299,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Proganochelyidae**: ○Ypomonetikochelys ⌀
 - **Proterochersidae**: ○Bartassochersis, ○Chinlechelys ⌀, ○Cryptochersis ⌀, ○Keuperotesta ⌀, ○Proterochersis, ○Thaichelys
 
-### Archosauriformes (early archosauriforms outside Archosauria) (`archosauriformes`) — 108 genera, 9 clades
+### Archosauriformes (early archosauriforms outside Archosauria) (`archosauriformes`) — 108 genera, 8 clades
 
 - **Proterosuchidae**: ○Archosaurus, ○Blomosuchus ⌀, ○Chasmatosuchus, ○Gamosaurus ⌀, ○Jaikosuchus ⌀, ○Proterosuchus, ○Samsarasuchus, ○Sarmatosuchus, ○Vonhuenia ⌀
 - **Erythrosuchidae**: ○Bharitalasuchus, ○Chalishevia ⌀, ○Erythrosuchus, ○Fugusuchus ⌀, ○Garjainia, ○Guchengosuchus, ○Shansisuchus, ○Uralosaurus ⌀, ○Vjushkovia
@@ -1309,9 +1309,9 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Doswelliidae**: ○Ankylosuchus ⌀, ○Doswellia, ○Jaxtasuchus, ○Polymorphodon, ○Rugarhynchos ⌀, ○Thuringopelta ⌀, ○Vancleavea
 - **Proterochampsia**: ○Barberenachampsa ⌀
 - **Proterochampsidae**: ○Cerritosaurus, ○Chanaresuchus, ○Gualosuchus, ○Proterochampsa, ○Pseudochampsa, ○Retymaijychampsa, ○Rhadinosuchus ⌀, ○Sphodrosaurus ⌀, ○Stenoscelida, ○Tropidosuchus
-- **Archosauriforms of uncertain position**: ○Antarctanax ⌀, ○Asperoris, ○Avalonianus ⌀, ○Barberenasuchus ⌀, ○Clarencea ⌀, ○Collilongus, ○Crosbysaurus, ○Cuyosuchus ⌀, ○Doniceps ⌀, ○Dorosuchus ⌀, ○Graoullyodon ⌀, ○Heteropelta, ○Incertovenator, ○Jushatyria ⌀, ○Kalisuchus, ○Kranosaura ⌀, ○Kuruxuchampsa ⌀, ○Litorosuchus ⌀, ○Lucianosaurus ⌀, ○Marcianosuchus, ○Picrodon ⌀, ○Pinheirochampsa ⌀, ○Protecovasaurus ⌀, ○Rewasaurus ⌀, ○Sikannisuchus ⌀, ○Silescelida, ○Syntomiprosopus ⌀, ○Tecovasaurus ⌀, ○Termatosaurus, ○Teyujagua, ○Triopticus ⌀, ○Tsylmosuchus ⌀, ○Uatchitodon ⌀, ○Vigilosaurus ⌀, ○Vitalia ⌀, ○Wangisuchus, ○Zanclodon
+- **Archosauriformes**: ○Antarctanax ⌀, ○Asperoris, ○Avalonianus ⌀, ○Barberenasuchus ⌀, ○Clarencea ⌀, ○Collilongus, ○Crosbysaurus, ○Cuyosuchus ⌀, ○Doniceps ⌀, ○Dorosuchus ⌀, ○Graoullyodon ⌀, ○Heteropelta, ○Incertovenator, ○Jushatyria ⌀, ○Kalisuchus, ○Kranosaura ⌀, ○Kuruxuchampsa ⌀, ○Litorosuchus ⌀, ○Lucianosaurus ⌀, ○Marcianosuchus, ○Picrodon ⌀, ○Pinheirochampsa ⌀, ○Protecovasaurus ⌀, ○Rewasaurus ⌀, ○Sikannisuchus ⌀, ○Silescelida, ○Syntomiprosopus ⌀, ○Tecovasaurus ⌀, ○Termatosaurus, ○Teyujagua, ○Triopticus ⌀, ○Tsylmosuchus ⌀, ○Uatchitodon ⌀, ○Vigilosaurus ⌀, ○Vitalia ⌀, ○Wangisuchus, ○Zanclodon
 
-### Archosauromorpha (early archosauromorphs outside Archosauriformes) (`archosauromorpha`) — 74 genera, 13 clades
+### Archosauromorpha (early archosauromorphs outside Archosauriformes) (`archosauromorpha`) — 74 genera, 12 clades
 
 - **Pantestudines**: ○Eorhynchochelys, ○Pappochelys
 - **Rhynchosauria**: ○Eohyosaurus ⌀, ○Howesia, ○Mesosuchus, ○Noteosuchus
@@ -1325,14 +1325,14 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Tanystropheidae**: ○Akidostropheus ⌀, ○Amotosaurus, ○Augustaburiania ⌀, ○Cosesaurus, ○Dinocephalosaurus, ○Elessaurus, ○Gwyneddosaurus ⌀, ○Langobardisaurus, ○Luxisaurus ⌀, ○Macrocnemus, ○Ozimek, ○Protanystropheus, ○Raibliania, ○Sclerostropheus, ○Sharovipteryx, ○Simonettoia, ○Tanystropheus, ○Tanytrachelos
 - **Prolacertidae**: ○Kadimakara, ○Malutinisuchus ⌀, ○Prolacerta, ○Vritramimosaurus ⌀
 - **Helveticosauridae**: ○Eusaurosphargis, ○Helveticosaurus
-- **Early archosauromorphs of uncertain position**: ○Aenigmastropheus, ○Aphelosaurus ⌀, ○Arctosaurus, ○Boreopricea ⌀, ○Czatkowiella ⌀, ○Eorasaurus, ○Fuyuansaurus ⌀, ○Jesairosaurus, ○Mecistotrachelos, ○Microcnemus ⌀, ○Pectodens, ○Prolacertoides, ○Protorosaurus, ○Rhombopholis ⌀, ○Tasmaniosaurus, ○Tridentinosaurus, ○Xenodiphyodon ⌀
+- **Archosauromorpha**: ○Aenigmastropheus, ○Aphelosaurus ⌀, ○Arctosaurus, ○Boreopricea ⌀, ○Czatkowiella ⌀, ○Eorasaurus, ○Fuyuansaurus ⌀, ○Jesairosaurus, ○Mecistotrachelos, ○Microcnemus ⌀, ○Pectodens, ○Prolacertoides, ○Protorosaurus, ○Rhombopholis ⌀, ○Tasmaniosaurus, ○Tridentinosaurus, ○Xenodiphyodon ⌀
 
-### Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (`avemetatarsalia`) — 30 genera, 4 clades
+### Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (`avemetatarsalia`) — 30 genera, 3 clades
 
 - **Silesauridae**: ○Amanasaurus, ○Eucoelophysis ⌀, ○Gamatavus, ○Gondwanax, ○Ignotosaurus, ○Itaguyra ⌀, ○Kwanasaurus, ○Lewisuchus, ○Lutungutali, ○Silesaurus, ○Technosaurus ⌀
 - **Lagerpetidae**: ○Dromomeron, ○Faxinalipterus, ○Ixalerpeton, ○Kongonaphon, ○Lagerpeton, ○Scleromochlus, ○Venetoraptor
 - **Aphanosauria**: ○Dongusuchus, ○Mambachiton, ○Spondylosoma, ○Teleocrater, ○Yarasuchus
-- **Early avemetatarsalians of uncertain position**: ○Alwalkeria, ○Ancistrodon ⌀, ○Lagosuchus, ○Marasuchus, ○Nyasasaurus, ○Saltopus, ○Soumyasaurus ⌀
+- **Avemetatarsalia**: ○Alwalkeria, ○Ancistrodon ⌀, ○Lagosuchus, ○Marasuchus, ○Nyasasaurus, ○Saltopus, ○Soumyasaurus ⌀
 
 ### Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) — 11 genera, 2 clades
 
