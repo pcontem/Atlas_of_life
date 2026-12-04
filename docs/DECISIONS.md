@@ -692,3 +692,19 @@ list of fossil bird genera), misspellings, non-genera and non-birds misfiled und
 `data/census/not_written.yaml`; a source found later brings them back (CLAUDE.md §7: only a source is irreplaceable).
 Also fixed: `scripts/fetch/atlas.py` loads the standard library's `queue` before putting `scripts/` on the path
 (scripts/queue.py shadowed it and stopped the first aves9 run).
+
+## 2026-12-04 — Archosauromorpha harvest written as four volumes
+Owner (2026-12-04, request "next two volumes"; Testudinata is the other, on its own branch): the atlas.yml census of Archosauromorpha minus Pseudosuchia,
+Pterosauria, Ornithischia, Sauropodomorpha, Theropoda, Aves and Avialae (`data/raw/archosauromorpha`) lists 889 valid genera, of which 674 are turtles
+(PBDB puts Testudinata under Archosauromorpha; they form the Testudinata volume). The 227 others are written in four volumes because a volume has one
+`attach_to` and the groups sit in different places of the tree: **Archosauromorpha** (rhynchosaurs, allokotosaurs, tanystropheids, prolacertids,
+helveticosaurids, the shell-less stem-turtles Pappochelys and Eorhynchochelys, early archosauromorphs of uncertain position; attached to Archosauromorpha),
+**Archosauriformes** (proterosuchids, erythrosuchids, euparkeriids, doswelliids, proterochampsians, phytosaurs; attached to Archosauriformes),
+**Avemetatarsalia I** (silesaurids, lagerpetids, aphanosaurs and other early bird-line archosaurs; attached to Avemetatarsalia) and **Herrerasauria** (attached to Saurischia).
+Archeopelta and Tarjadia (erpetosuchids), Euscolosuchus and Dasygnathoides belong to Pseudosuchia and were written there (rule G2).
+Genera whose position is not settled in the cited sources sit in three working groups (`archosauromorpha-incertae`, `archosauriformes-incertae`,
+`avemetatarsalia-incertae`: informal, flagged as such in their entries, not taxa) with `incertae_sedis: true`; the backbone's clades of the same groups and the genus nodes
+of the written genera were removed (G1). Backbone genera that the census did not list (Asilisaurus, Sacisaurus, Mystriosuchus, Protome; the reason was not checked, the
+PBDB base excludes several neighbouring clades) were requested through a merge run of atlas.yml; until it is written their backbone nodes wait under their new clade.
+Lagerpetids stay with Avemetatarsalia although 2020 fossils suggest they are pterosauromorphs (Wikipedia, Lagerpetidae revision cited in the entry).
+Tooling: `scripts/make_formations.py` now visits volumes written from the harvest of another volume (`SHARED_RAW`), otherwise their genus items got no formation links.

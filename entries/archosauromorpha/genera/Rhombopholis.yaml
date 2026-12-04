@@ -1,0 +1,71 @@
+name: Rhombopholis
+rank: genus
+parent: archosauromorpha-incertae
+incertae_sedis: true
+placement_note: Placement below Archosauromorpha is not resolved in the cited sources (incertae sedis within Archosauromorpha).
+authority: Owen 1866
+type_species: Rhombopholis scutulata
+type_species_note: The only valid species.
+summary: Rhombopholis is an extinct genus from the Anisian–Ladinian of United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 247
+  last_ma: 237
+  early_interval: Anisian
+  late_interval: Ladinian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Rhombopholis scutulata
+  authority: (Owen 1842)
+  first_ma: 247
+  last_ma: 237
+  interval: Anisian–Ladinian
+  reference: original description
+formations:
+- formation: Bromsgrove Sandstone
+  group: Sherwood Sandstone
+  members: [Finstall]
+  country: United Kingdom
+  regions: [England]
+  interval: Anisian–Middle Triassic
+  occurrences: 3
+  ma: [237.0, 247.0]
+  id: bromsgrove-sandstone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dec8dce0-d6f0-41a7-a9de-992fc558c341/vector.svg
+  png: https://images.phylopic.org/images/dec8dce0-d6f0-41a7-a9de-992fc558c341/raster/512x96.png
+  page: https://www.phylopic.org/images/dec8dce0-d6f0-41a7-a9de-992fc558c341
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Prolacerta broomi
+  matched: Prolacertiformes
+  genus_level: false
+sources:
+- kind: original
+  text: M. J. Benton and A. D. Walker. 1996. Rhombopholis, a prolacertiform reptile from the Middle Triassic of
+    England. Palaeontology 39(3):763-782
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rhombopholis (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhombopholis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rhombopholis”. English Wikipedia, revision 1282987446.
+  url: https://en.wikipedia.org/w/index.php?title=Rhombopholis&oldid=1282987446
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

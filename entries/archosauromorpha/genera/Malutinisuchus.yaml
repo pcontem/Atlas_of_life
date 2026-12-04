@@ -1,0 +1,84 @@
+name: Malutinisuchus
+rank: genus
+parent: prolacertidae
+incertae_sedis: true
+placement_note: PBDB lists it in Prolacertidae, but the cited Wikipedia revision says only Prolacerta and Kadimakara
+  are well supported members (incertae sedis within Prolacertidae).
+authority: Ochev 1986
+type_species: Malutinisuchus gratus
+type_species_note: The only valid species.
+summary: Malutinisuchus is an extinct genus of Prolacertidae from the Ladinian of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 241.464
+  last_ma: 237
+  early_interval: Ladinian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Malutinisuchus gratus
+  authority: Ochev 1986
+  first_ma: 241.464
+  last_ma: 237
+  interval: Ladinian
+  reference: original description
+formations:
+- formation: Bukobay
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg]
+  interval: Ladinian
+  occurrences: 1
+  ma: [237.0, 241.464]
+  id: bukobay-russia
+- formation: Nadkrasnokamenskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Komi]
+  interval: Ladinian
+  occurrences: 1
+  ma: [237.0, 241.464]
+  id: nadkrasnokamenskaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dec8dce0-d6f0-41a7-a9de-992fc558c341/vector.svg
+  png: https://images.phylopic.org/images/dec8dce0-d6f0-41a7-a9de-992fc558c341/raster/512x96.png
+  page: https://www.phylopic.org/images/dec8dce0-d6f0-41a7-a9de-992fc558c341
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Prolacerta broomi
+  matched: Prolacertidae
+  genus_level: false
+sources:
+- kind: original
+  text: V. G. Ochev. 1986. [On Middle Triassic reptiles of the southern Cis-Urals]. Ezhegodnik Vsesoyuznogo Paleontologicheskogo
+    Obshchesiva 29:171-180
+- kind: literature
+  text: 'Shishkin, M.A. 2006. Differentiation of tetrapod communities and some aspects of biotic events in the early
+    triassic of Eastern Europe. Paleontological Journal 40(1): 1–10. doi:10.1134/S0031030106010011'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Malutinisuchus (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Malutinisuchus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Malutinisuchus”. English Wikipedia, revision 1282987321.
+  url: https://en.wikipedia.org/w/index.php?title=Malutinisuchus&oldid=1282987321
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -5,16 +5,18 @@ group: ''
 country: United States
 regions: [Wyoming]
 location:
-  lat: 41.278
+  lat: 41.254
   lng: -110.418
-  basis: median of 16 PBDB collections that yielded the atlas genera
+  basis: median of 20 PBDB collections that yielded the atlas genera
 age:
   first_ma: 51.1
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet., crevasse splay]
-lithology: [not reported, sandstone, mudstone]
+lithology: [not reported, '"siliciclastic"', mudstone, sandstone]
 pbdb_collections:
+- '16200'
+- '16201'
 - '16210'
 - '16228'
 - '16236'
@@ -29,6 +31,8 @@ pbdb_collections:
 - '81455'
 - '81456'
 - '81457'
+- '81458'
+- '97759'
 - '106325'
 - '144593'
 includes: []
