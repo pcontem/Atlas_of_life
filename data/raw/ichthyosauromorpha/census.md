@@ -1,6 +1,6 @@
 ## Atlas census: ichthyosauromorpha — Ichthyosauromorpha, Hupehsuchia, Thalattosauria (2026-12-04)
 
-**126 valid genera** (126 extinct, 0 living; 0 already have an entry), 0 doubtful, 30 rejected, 0 left to other volumes.
+**127 valid genera** (127 extinct, 0 living; 0 already have an entry), 0 doubtful, 29 rejected, 0 left to other volumes.
 
 - Sources: PBDB 136 valid + 11 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 0 living genera; Wikipedia 116 genus articles (categories: clades and families (automatic)).
 - Valid through one source only: PBDB 11, Wikipedia 17, COL 0.
@@ -23,7 +23,6 @@
 |---|---|
 | *Ancanamunia* | PBDB: subjective synonym of Ophthalmosaurus |
 | *Anhuisaurus* | PBDB: subjective synonym of Chaohusaurus |
-| *Chaohusaurus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Chensaurus* | PBDB: subjective synonym of Chaohusaurus |
 | *Chonespondylus* | PBDB: subjective synonym of Cymbospondylus |
 | *Delphinosaurus* | PBDB: subjective synonym of Californosaurus |
