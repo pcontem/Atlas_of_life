@@ -479,8 +479,9 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   the tip labels give every tip the colour of the **least inclusive open group** that contains it
   (open sub-groups are drawn first so each group's own tips are contiguous), named outside;
   single click = select; double click = open/close a clade; **Search** (ranked
-  suggestions, clades first, arrows + Enter) opens all sub-clades of the found clade, collapses the
-  rest, selects it and centres the whole sub-tree on screen; **Prune** closes everything
+  suggestions, clades first, arrows + Enter) opens the found clade three levels down (its subgroups, their
+  subgroups and the next level; owner 2026-12-04), collapses the rest, selects it and centres the sub-tree on screen;
+  **Show** does the same for the selected clade; **Prune** closes everything
   except the path to the selected node. An entry is opened from the top bar (Encyclopedia) or by
   double-clicking the info card of the selected node; double-clicking a tree node never opens it.
 - Timeline: follows the selected entry. Two modes, **Ranges** and **Diversity**, plus a
