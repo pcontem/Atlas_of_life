@@ -1,22 +1,23 @@
 name: Notochelys
 rank: genus
-parent: protostegidae
+parent: geoemydidae
 incertae_sedis: false
 placement_note: ''
-authority: Owen 1882
+authority: Gray 1863
 type_species: Notochelys platynota
 type_species_note: The only valid species.
-summary: Notochelys is an extinct genus of Protostegidae from the Albian.
+summary: A genus with a single living species, the Malayan flat-shelled turtle of the Malay Peninsula and the Malay Archipelago.
+extant: true
 size:
   length_m: null
-  note: No size given in the harvested sources (pending).
+  note: No length given in the harvested sources (pending).
 age:
-  first_ma: 106.3
-  last_ma: 100.5
-  early_interval: Albian
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
   late_interval: ''
-  pbdb_occurrences: 6
-  note: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
 species:
 - name: Notochelys platynota
   authority: Gray 1834
@@ -25,39 +26,79 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries:
+  - ID
+  - MY
+  - TH
+  introduced: []
+  records: 91
+  gbif_key: 3239035
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-04: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
-images: []
+biology: A freshwater turtle of lowland forests and wetlands, including streams and small creeks, also found in canals of
+  oil palm plantations in Indonesia. Hunting for meat reduced its population by an estimated 30 % over three generations according
+  to the 2018 IUCN assessment cited by Wikipedia.
+images:
+- kind: photo
+  file: Notochelys platynota 109870849.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Notochelys_platynota_109870849.jpg/960px-Notochelys_platynota_109870849.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Notochelys_platynota_109870849.jpg
+  artist: Jan Vršovský
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2014-09-04'
+  caption: Malayan flat-shelled turtle (Notochelys platynota) in Indonesia
+  width: 2048
+  height: 1366
+  review: unreviewed
 silhouette:
-  src: https://images.phylopic.org/images/570767d9-cc21-4aae-9281-128d04ccf193/vector.svg
-  png: https://images.phylopic.org/images/570767d9-cc21-4aae-9281-128d04ccf193/raster/512x359.png
-  page: https://www.phylopic.org/images/570767d9-cc21-4aae-9281-128d04ccf193
-  attribution: Smokeybjb (original drawing)
-  license: https://creativecommons.org/licenses/by-sa/3.0/
-  depicts: Santanachelys gaffneyi
-  matched: Protostegidae
+  src: https://images.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21/vector.svg
+  png: https://images.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21/raster/512x392.png
+  page: https://www.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21
+  attribution: Idamara Fernandes Santa Cruz
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhinoclemmys punctularia
+  matched: Geoemydidae
   genus_level: false
 sources:
 - kind: original
-  text: R. Lydekker. 1889. Note on some points in the nomenclature of fossil reptiles and amphibians, with preliminary
-    notices of two new species. Geological Magazine, decade 3 6:325-326
+  text: R. Lydekker. 1889. Note on some points in the nomenclature of fossil reptiles and amphibians, with preliminary notices
+    of two new species. Geological Magazine, decade 3 6:325-326
+- kind: literature
+  text: 'Fritz Uwe 2007. Checklist of Chelonians of the World. Vertebrate Zoology 57(2): 237–238. doi:10.3897/vz.57.e30895'
+- kind: literature
+  text: 'Turtle Taxonomy Working Group 18 J. Turtles of the World: Annotated Checklist and Atlas of Taxonomy, Synonymy, Distribution,
+    and Conservation Status (10th Ed.). Chelonian Research Foundation and Turtle Conservancy. doi:10.3854/crm.10.checklist.atlas.v10.2025'
 - kind: database
-  text: Paleobiology Database — taxon and occurrence records for Notochelys (downloaded 2026-12-03).
+  text: Paleobiology Database — taxon and occurrence records for Notochelys (downloaded 2026-12-04).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Notochelys
+- kind: database
+  text: Catalogue of Life, latest release — Notochelys and its accepted living species (downloaded 2026-12-04).
+  url: https://www.catalogueoflife.org/data/taxon/65B4
 - kind: encyclopedia
   text: Wikipedia contributors. “Malayan flat-shelled turtle”. English Wikipedia, revision 1386439762.
   url: https://en.wikipedia.org/w/index.php?title=Malayan_flat-shelled_turtle&oldid=1386439762
+- kind: database
+  text: GBIF.org — occurrence records of Notochelys per country (GBIF occurrence search, downloaded 2026-12-04).
+  url: https://www.gbif.org/species/3239035
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Sources disagree on validity: PBDB: replaced by Notochelone.'
-  - 'PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to
-    be rewritten from the sources; holotype; material; biology; completeness.'
+  - 'Rewritten 2026-12-05: the former draft mixed this living geoemydid (Notochelys Gray 1863) with Owen''s Cretaceous Notochelys,
+    a preoccupied name replaced by Notochelone (its own entry, Protostegidae). Wikipedia''s article is the species article
+    of this monotypic genus.'
+  - Image chosen from the file name, not yet checked on a contact sheet.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []
