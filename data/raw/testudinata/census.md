@@ -1,10 +1,10 @@
-## Atlas census: testudinata — Testudinata (2026-12-03)
+## Atlas census: testudinata — Testudinata (2026-12-04)
 
-**674 valid genera** (551 extinct, 123 living; 0 already have an entry), 0 doubtful, 131 rejected, 0 left to other volumes.
+**673 valid genera** (549 extinct, 124 living; 673 already have an entry), 0 doubtful, 132 rejected, 0 left to other volumes.
 
 - Sources: PBDB 771 valid + 44 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 0 living genera; Wikipedia 358 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 316, Wikipedia 12, COL 0.
-- PBDB base: `Testudinata`; COL bases: Testudines.
+- Valid through one source only: PBDB 315, Wikipedia 11, COL 0.
+- PBDB base: `Testudinata`; COL bases: Chelidae, Pelomedusidae, Podocnemididae, Carettochelyidae, Trionychidae, Cheloniidae, Dermochelyidae, Chelydridae, Dermatemydidae, Kinosternidae, Emydidae, Geoemydidae, Platysternidae, Testudinidae.
 - **GBIF has no backbone taxon named** Testudinata (give its families or orders as clades).
 - Wikipedia categories not found: Category:Meiolaniidae, Category:Eucryptodira.
 
@@ -13,7 +13,6 @@
 - *Gomphochelys* (wikipedia): PBDB: subjective synonym of Baptemys
 - *Hispaniachelys* (wikipedia): PBDB: nomen dubium Plesiochelyidae
 - *Macrocephalochelys* (wikipedia): PBDB: subjective synonym of Chelydropsis
-- *Notochelys* (wikipedia): PBDB: replaced by Notochelone
 - *Ranacephala* (wikipedia): PBDB: subjective synonym of Mesoclemmys
 - *Taraschelon* (wikipedia): PBDB: subjective synonym of Cheirogaster
 
@@ -21,137 +20,138 @@
 
 | Genus | Why |
 |---|---|
-| *Alamosemys* | PBDB: subjective synonym of Adocus |
-| *Altaytrionyx* | PBDB: nomen dubium Trionychidae |
-| *Amblypeza* | PBDB: subjective synonym of Taphrosphys |
+| *Alamosemys* | excluded.yaml: junior synonym |
+| *Altaytrionyx* | excluded.yaml: nomen dubium |
+| *Amblypeza* | excluded.yaml: junior synonym |
 | *Amblypus* | form taxon (ichnogenus or oogenus; PBDB flags IF) |
-| *Amphiemys* | PBDB: subjective synonym of Agomphus |
+| *Amphiemys* | excluded.yaml: junior synonym |
 | *Ancyropus* | form taxon (ichnogenus or oogenus; PBDB flags IF) |
-| *Anglocetus* | PBDB: subjective synonym of Eosphargis |
-| *Annemys* | PBDB: replaced by |
-| *Anthracochelys* | PBDB: nomen nudum Bergouniouxchelys |
-| *Apertotemporalis* | PBDB: nomen dubium Testudines |
-| *Apholidemys* | PBDB: nomen dubium Testudines |
-| *Archaeochelys* | PBDB: subjective synonym of Hylaeochelys |
-| *Aspilus* | PBDB: nomen dubium Trionychidae |
-| *Axestus* | PBDB: subjective synonym of Axestemys |
-| *Baicalemys* | PBDB: subjective synonym of Chrysemys |
-| *Bantuchelys* | PBDB: subjective synonym of Taphrosphys |
-| *Batoremys* | PBDB: nomen nudum Macrobaenidae |
-| *Batrachemys* | PBDB: subjective synonym of Mesoclemmys |
-| *Bellia* | PBDB: replaced by Siebenrockiella |
-| *Broilia* | PBDB: nomen dubium Chelydridae |
-| *Bufocephala* | PBDB: subjective synonym of Mesoclemmys |
-| *Bysmachelys* | PBDB: subjective synonym of Gopherus |
-| *Bystra* | PBDB: replaced by Floridemys |
-| *Calemys* | PBDB: subjective synonym of Glyptemys |
-| *Callichelys* | PBDB: subjective synonym of Trachemys |
-| *Caouana* | PBDB: subjective synonym of Caretta |
-| *Caryoderma* | PBDB: nomen dubium Testudinidae |
-| *Catapleura* | PBDB: subjective synonym of Euclastes |
-| *Caudochelys* | PBDB: subjective synonym of Hesperotestudo |
-| *Cephalochelys* | PBDB: subjective synonym of Lepidochelys |
-| *Charitemys* | PBDB: subjective synonym of Neurankylus |
-| *Charitonyx* | PBDB: nomen dubium Nanhsiungchelyidae |
-| *Cheliurus* | PBDB: nomen nudum Chelydra |
-| *Chelona* | PBDB: subjective synonym of Chelonia |
-| *Chelonias* | PBDB: nomen oblitum Dermochelys |
+| *Anglocetus* | excluded.yaml: junior synonym |
+| *Annemys* | not_written.yaml: replaced name |
+| *Anthracochelys* | excluded.yaml: nomen nudum |
+| *Apertotemporalis* | excluded.yaml: nomen dubium |
+| *Apholidemys* | excluded.yaml: nomen dubium |
+| *Archaeochelys* | excluded.yaml: junior synonym |
+| *Aspilus* | excluded.yaml: nomen dubium |
+| *Axestus* | excluded.yaml: junior synonym |
+| *Baicalemys* | excluded.yaml: junior synonym |
+| *Bantuchelys* | excluded.yaml: junior synonym |
+| *Batoremys* | excluded.yaml: nomen nudum |
+| *Batrachemys* | excluded.yaml: junior synonym |
+| *Bellia* | excluded.yaml: junior synonym |
+| *Broilia* | excluded.yaml: nomen dubium |
+| *Bufocephala* | excluded.yaml: junior synonym |
+| *Bysmachelys* | excluded.yaml: junior synonym |
+| *Bystra* | excluded.yaml: junior synonym |
+| *Calemys* | excluded.yaml: junior synonym |
+| *Callichelys* | excluded.yaml: junior synonym |
+| *Caouana* | excluded.yaml: junior synonym |
+| *Caryoderma* | excluded.yaml: nomen dubium |
+| *Catapleura* | excluded.yaml: junior synonym |
+| *Caudochelys* | excluded.yaml: junior synonym |
+| *Cephalochelys* | excluded.yaml: junior synonym |
+| *Charitemys* | excluded.yaml: junior synonym |
+| *Charitonyx* | excluded.yaml: nomen dubium |
+| *Cheliurus* | excluded.yaml: nomen nudum |
+| *Chelona* | excluded.yaml: junior synonym |
+| *Chelonias* | excluded.yaml: junior synonym |
 | *Chelonipus* | form taxon (ichnogenus or oogenus; PBDB flags IF) |
 | *Chelonoides* | form taxon (ichnogenus or oogenus; PBDB flags IF) |
-| *Chelonura* | PBDB: subjective synonym of Chelydra |
-| *Chelycarapookus* | PBDB: nomen dubium Testudinata |
-| *Chelyra* | PBDB: subjective synonym of Dermochelys |
-| *Chelytherium* | PBDB: subjective synonym of Proterochersis |
-| *Chorlakkichelys* | PBDB: nomen dubium Carettochelyidae |
-| *Cistudo* | PBDB: subjective synonym of Terrapene |
-| *Coriudo* | PBDB: objective synonym of Dermochelys |
-| *Crassachelys* | PBDB: nomen dubium Taphrosphyini |
-| *Crossochelys* | PBDB: subjective synonym of Niolamia |
-| *Cyclochelys* | PBDB: nomen nudum Bergouniouxchelys |
-| *Dacochelys* | PBDB: subjective synonym of Palemys |
-| *Dermatochelys* | PBDB: subjective synonym of Dermochelys |
-| *Dermochelis* | PBDB: subjective synonym of Dermochelys |
-| *Derrisemys* | PBDB: subjective synonym of Hutchemys |
-| *Devisia* | PBDB: subjective synonym of Chelydra |
-| *Digerrhum* | PBDB: subjective synonym of Pleurosternon |
-| *Dipsochelys* | PBDB: subjective synonym of Aldabrachelys |
+| *Chelonura* | excluded.yaml: junior synonym |
+| *Chelycarapookus* | excluded.yaml: nomen dubium |
+| *Chelyra* | excluded.yaml: junior synonym |
+| *Chelytherium* | excluded.yaml: junior synonym |
+| *Chorlakkichelys* | excluded.yaml: nomen dubium |
+| *Cistudo* | excluded.yaml: junior synonym |
+| *Coriudo* | excluded.yaml: junior synonym |
+| *Crassachelys* | excluded.yaml: nomen dubium |
+| *Crossochelys* | excluded.yaml: junior synonym |
+| *Cyclochelys* | excluded.yaml: nomen nudum |
+| *Dacochelys* | excluded.yaml: junior synonym |
+| *Dermatochelys* | excluded.yaml: junior synonym |
+| *Dermochelis* | excluded.yaml: junior synonym |
+| *Derrisemys* | excluded.yaml: junior synonym |
+| *Devisia* | excluded.yaml: junior synonym |
+| *Digerrhum* | excluded.yaml: junior synonym |
+| *Dipsochelys* | excluded.yaml: junior synonym |
 | *Emydhipus* | form taxon (ichnogenus or oogenus; PBDB flags IF) |
-| *Emysaurus* | PBDB: subjective synonym of Chelydra |
-| *Eochelys* | PBDB: objective synonym of Puppigerus |
-| *Euchelys* | PBDB: subjective synonym of Chelonia |
-| *Euclastochelys* | PBDB: nomen dubium Testudines |
-| *Eupachemys* | PBDB: nomen dubium Hesperotestudo |
-| *Eurotestudo* | PBDB: objective synonym of Chersine |
-| *Eurycephalochelys* | PBDB: subjective synonym of Axestemys |
-| *Eusarkia* | PBDB: nomen dubium Taphrosphyini |
-| *Francedebroinella* | PBDB: subjective synonym of Trionyx |
-| *Gafsachelys* | PBDB: nomen dubium Taphrosphyini |
-| *Gypochelys* | PBDB: subjective synonym of Macrochelys |
-| *Halichelys* | PBDB: subjective synonym of Caretta |
-| *Hanbogdemysa* | PBDB: nomen nudum Nanhsiungchelyidae |
-| *Heishanemys* | PBDB: subjective synonym of Sinochelys |
+| *Emysaurus* | excluded.yaml: junior synonym |
+| *Eochelys* | excluded.yaml: junior synonym |
+| *Euchelys* | excluded.yaml: junior synonym |
+| *Euclastochelys* | excluded.yaml: nomen dubium |
+| *Eupachemys* | excluded.yaml: nomen dubium |
+| *Eurotestudo* | excluded.yaml: junior synonym |
+| *Eurycephalochelys* | excluded.yaml: junior synonym |
+| *Eusarkia* | excluded.yaml: nomen dubium |
+| *Francedebroinella* | excluded.yaml: junior synonym |
+| *Gafsachelys* | excluded.yaml: nomen dubium |
+| *Gypochelys* | excluded.yaml: junior synonym |
+| *Halichelys* | excluded.yaml: junior synonym |
+| *Hanbogdemysa* | excluded.yaml: nomen nudum |
+| *Heishanemys* | excluded.yaml: junior synonym |
 | *Helcura* | form taxon (ichnogenus or oogenus; PBDB flags IF) |
-| *Helemys* | PBDB: nomen nudum Platychelys |
-| *Herpysmostes* | PBDB: subjective synonym of Eretmochelys |
-| *Homorophus* | PBDB: subjective synonym of Adocus |
-| *Karkaemys* | PBDB: subjective synonym of Bothremys |
-| *Leptochelys* | PBDB: nomen dubium Chelydridae |
-| *Megasternon* | PBDB: nomen nudum Testudinata |
-| *Megemys* | PBDB: subjective synonym of Chelonia |
-| *Mesochelys* | PBDB: subjective synonym of Pleurosternon |
-| *Mlynarskiella* | PBDB: nomen dubium Shachemydinae |
-| *Muehlbachia* | PBDB: nomen nudum Dortokidae |
-| *Murrhardtia* | PBDB: subjective synonym of Proterochersis |
-| *Mydasea* | PBDB: subjective synonym of Chelonia |
-| *Naiadochelys* | PBDB: nomen dubium Pelomedusoides |
-| *Nectemys* | PBDB: subjective synonym of Pseudemys |
-| *Nessovemys* | PBDB: subjective synonym of Sinochelys |
-| *Notomorpha* | PBDB: subjective synonym of Baptemys |
-| *Onychochelys* | PBDB: subjective synonym of Eretmochelys |
-| *Ophichelone* | PBDB: subjective synonym of Chelydra |
-| *Osteopygoides* | PBDB: subjective synonym of Euclastes |
-| *Padiochelys* | PBDB: nomen nudum Testudines |
-| *Paleotrionyx* | PBDB: nomen dubium Trionychinae |
-| *Pampaemys* | PBDB: subjective synonym of Euclastes |
-| *Parahydraspis* | PBDB: subjective synonym of Phrynops |
-| *Paralichelys* | PBDB: subjective synonym of Mauremys |
-| *Parathalassemys* | PBDB: subjective synonym of Thalassemys |
-| *Pelecomastes* | PBDB: subjective synonym of Elseya |
-| *Plastomenoides* | PBDB: subjective synonym of Hutchemys |
-| *Platychelone* | PBDB: nomen nudum Testudines |
-| *Platythyra* | PBDB: subjective synonym of Kinosternon |
-| *Pliochelys* | PBDB: nomen vanum Chelonioidea |
-| *Polythorax* | PBDB: nomen dubium Paracryptodira |
-| *Potamochelys* | PBDB: subjective synonym of Nigeremys |
-| *Prochonias* | PBDB: subjective synonym of Taphrosphys |
-| *Procyclanorbis* | PBDB: nomen dubium Trionychidae |
-| *Progonosaurus* | PBDB: nomen vanum Chelonioidea |
-| *Protochelys* | PBDB: nomen dubium Testudinata |
-| *Psammochelys* | PBDB: subjective synonym of Proganochelys |
-| *Pseudotestudo* | PBDB: subjective synonym of Testudo |
-| *Ptychemys* | PBDB: subjective synonym of Pseudemys |
-| *Rapara* | PBDB: subjective synonym of Chelydra |
-| *Redamia* | PBDB: subjective synonym of Trachemys |
-| *Ronella* | PBDB: subjective synonym of Dortoka |
-| *Salasemys* | PBDB: subjective synonym of Chitracephalus |
+| *Helemys* | excluded.yaml: nomen nudum |
+| *Herpysmostes* | excluded.yaml: junior synonym |
+| *Homorophus* | excluded.yaml: junior synonym |
+| *Karkaemys* | excluded.yaml: junior synonym |
+| *Leptochelys* | excluded.yaml: nomen dubium |
+| *Megasternon* | excluded.yaml: nomen nudum |
+| *Megemys* | excluded.yaml: junior synonym |
+| *Mesochelys* | excluded.yaml: junior synonym |
+| *Mlynarskiella* | excluded.yaml: nomen dubium |
+| *Muehlbachia* | excluded.yaml: nomen nudum |
+| *Murrhardtia* | excluded.yaml: junior synonym |
+| *Mydasea* | excluded.yaml: junior synonym |
+| *Naiadochelys* | excluded.yaml: nomen dubium |
+| *Nectemys* | excluded.yaml: junior synonym |
+| *Nessovemys* | excluded.yaml: junior synonym |
+| *Notomorpha* | excluded.yaml: junior synonym |
+| *Onychochelys* | excluded.yaml: junior synonym |
+| *Ophichelone* | excluded.yaml: junior synonym |
+| *Osteopygoides* | excluded.yaml: junior synonym |
+| *Padiochelys* | excluded.yaml: nomen nudum |
+| *Paleotrionyx* | excluded.yaml: nomen dubium |
+| *Pampaemys* | excluded.yaml: junior synonym |
+| *Parahydraspis* | excluded.yaml: junior synonym |
+| *Paralichelys* | excluded.yaml: junior synonym |
+| *Parathalassemys* | excluded.yaml: junior synonym |
+| *Pelecomastes* | excluded.yaml: junior synonym |
+| *Plastomenoides* | excluded.yaml: junior synonym |
+| *Platychelone* | excluded.yaml: nomen nudum |
+| *Platythyra* | excluded.yaml: junior synonym |
+| *Pliochelys* | excluded.yaml: nomen dubium |
+| *Polythorax* | excluded.yaml: nomen dubium |
+| *Potamochelys* | excluded.yaml: junior synonym |
+| *Prochonias* | excluded.yaml: junior synonym |
+| *Procyclanorbis* | excluded.yaml: nomen dubium |
+| *Progonosaurus* | excluded.yaml: nomen dubium |
+| *Protochelys* | excluded.yaml: nomen dubium |
+| *Psammochelys* | excluded.yaml: junior synonym |
+| *Pseudotestudo* | excluded.yaml: junior synonym |
+| *Ptychemys* | excluded.yaml: junior synonym |
+| *Rapara* | excluded.yaml: junior synonym |
+| *Redamia* | excluded.yaml: junior synonym |
+| *Ronella* | excluded.yaml: junior synonym |
+| *Salasemys* | excluded.yaml: junior synonym |
 | *Saltosauropus* | form taxon (ichnogenus or oogenus; PBDB flags I) |
-| *Saurochelys* | PBDB: subjective synonym of Chelydra |
-| *Scaptochelys* | PBDB: subjective synonym of Gopherus |
-| *Scutemys* | PBDB: subjective synonym of Sinochelys |
-| *Scytina* | PBDB: subjective synonym of Dermochelys |
-| *Sinamyda* | PBDB: subjective synonym of Trionyx |
-| *Sokotochelys* | PBDB: nomen dubium Testudines |
-| *Sphargis* | PBDB: subjective synonym of Dermochelys |
-| *Stegochelys* | PBDB: subjective synonym of Plesiochelys |
+| *Saurochelys* | excluded.yaml: junior synonym |
+| *Scaptochelys* | excluded.yaml: junior synonym |
+| *Scutemys* | excluded.yaml: junior synonym |
+| *Scytina* | excluded.yaml: junior synonym |
+| *Sinamyda* | excluded.yaml: junior synonym |
+| *Sokotochelys* | excluded.yaml: nomen dubium |
+| *Sphargis* | excluded.yaml: junior synonym |
+| *Stegochelys* | excluded.yaml: junior synonym |
 | *Testudofiexoolithus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Testudoolithus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Thalassochelys* | PBDB: subjective synonym of Caretta |
+| *Thalassochelys* | excluded.yaml: junior synonym |
+| *Therezinosaurus* | not_written.yaml: misspelling |
 | *Tiantaioolithus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Toxaspis* | PBDB: subjective synonym of Terrapene |
-| *Xerobates* | PBDB: subjective synonym of Gopherus |
-| *Yehguia* | PBDB: subjective synonym of Sinaspideretes |
-| *Zaisanonyx* | PBDB: nomen dubium Trionychidae |
-| *Zygoramma* | PBDB: subjective synonym of Adocus |
+| *Toxaspis* | excluded.yaml: junior synonym |
+| *Xerobates* | excluded.yaml: junior synonym |
+| *Yehguia* | excluded.yaml: junior synonym |
+| *Zaisanonyx* | excluded.yaml: nomen dubium |
+| *Zygoramma* | excluded.yaml: junior synonym |
 
 ### Literature leads (new names in titles; check each, then add with `extra`)
 
