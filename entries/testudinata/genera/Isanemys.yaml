@@ -1,0 +1,68 @@
+name: Isanemys
+rank: genus
+parent: adocidae
+incertae_sedis: false
+placement_note: ''
+authority: Tong et al. 2006
+type_species: Isanemys srisuki
+type_species_note: The only valid species.
+summary: Isanemys is an extinct genus of Adocidae from the Barremian of Thailand.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 121.4
+  early_interval: Barremian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Isanemys srisuki
+  authority: Tong et al. 2006
+  first_ma: 125.77
+  last_ma: 121.4
+  interval: Barremian
+  reference: original description
+formations:
+- formation: Sao Khua
+  group: Khorat
+  members: []
+  country: Thailand
+  regions: [Kalasin, Khon Kaen, Sakon Nakhon]
+  interval: Late Barremian
+  occurrences: 4
+  ma: [121.4, 125.77]
+  id: sao-khua-thailand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Adocidae
+  genus_level: false
+sources:
+- kind: original
+  text: H. Tong, E. Buffetaut, and V. Suteethorn. 2006. Isanemys, a new adocid turtle from the Sao Khua Formation
+    (Early Cretaceous) of the Khorat Plateau, northeastern Thailand. Fossil Turtle Research 1:128-137
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Isanemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Isanemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -18,7 +18,10 @@ regions:
 - Maryland
 - Massachusetts
 - Michigan
+- Mississippi
 - Montana
+- Nebraska
+- Nevada
 - New Jersey
 - New Mexico
 - Ohio
@@ -36,14 +39,14 @@ regions:
 location:
   lat: 29.8
   lng: -82.1
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.129
+  first_ma: 1.4
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: []
-pbdb_collections: ['20571', '20595']
+environment: [terrestrial indet., cave]
+lithology: [sandstone]
+pbdb_collections: ['20351', '20571', '20594', '20595']
 includes: []
 summary: ''
 paleoenvironment: ''

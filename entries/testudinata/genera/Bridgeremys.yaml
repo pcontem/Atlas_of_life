@@ -1,0 +1,97 @@
+name: Bridgeremys
+rank: genus
+parent: geoemydidae
+incertae_sedis: false
+placement_note: ''
+authority: Hutchison 2006
+type_species: Bridgeremys pusilla
+type_species_note: The only valid species.
+summary: Bridgeremys is an extinct genus of Geoemydidae from the Ypresian–Bartonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 51.1
+  last_ma: 39.7
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 67
+  note: ''
+species:
+- name: Bridgeremys pusilla
+  authority: (Hay 1908)
+  first_ma: 51.1
+  last_ma: 39.7
+  interval: Ypresian–Bartonian
+  reference: original description
+formations:
+- formation: Bridger
+  group: ''
+  members: [Blacks Fork, Cedar Mountain ("Bridger E"), Twin Buttes, lower]
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 44
+  ma: [45.9, 51.1]
+  id: bridger-united-states
+- formation: Uinta
+  group: ''
+  members: [Myton, Wagonhound]
+  country: United States
+  regions: [Utah]
+  interval: Uintan
+  occurrences: 21
+  ma: [39.7, 45.9]
+  id: uinta-united-states
+- formation: Aycross
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: aycross-united-states
+- formation: Fowkes
+  group: ''
+  members: [Bulldog Hollow]
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: fowkes-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21/vector.svg
+  png: https://images.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21/raster/512x392.png
+  page: https://www.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21
+  attribution: Idamara Fernandes Santa Cruz
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhinoclemmys punctularia
+  matched: Geoemydidae
+  genus_level: false
+  w: 512
+  h: 392
+sources:
+- kind: original
+  text: J. H. Hutchison. 2006. Bridgeremys (Geoemydidae,Testudines), a new genus from the middle Eocene of North
+    America. Fossil Turtle Research 1:63-83
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bridgeremys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bridgeremys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

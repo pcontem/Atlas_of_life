@@ -1,0 +1,85 @@
+name: Elkanemys
+rank: genus
+parent: podocnemidoidae
+incertae_sedis: false
+placement_note: ''
+authority: Maniel et al. 2021
+type_species: ''
+type_species_note: ''
+summary: Elkanemys is an extinct genus of Podocnemidoidae from the Albian–Coniacian of Argentina with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 85.7
+  early_interval: Albian
+  late_interval: Coniacian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Elkanemys caelestis
+  authority: Sarda and Maniel 2025
+  first_ma: 93.9
+  last_ma: 85.7
+  interval: Turonian–Coniacian
+  reference: ''
+- name: Elkanemys pritchardi
+  authority: Maniel et al. 2021
+  first_ma: 113.2
+  last_ma: 110.1
+  interval: Albian
+  reference: ''
+formations:
+- formation: Candeleros
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Río Negro]
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: candeleros-argentina
+- formation: Portezuelo
+  group: Neuquén
+  members: []
+  country: Argentina
+  regions: [Neuquén]
+  interval: Late Turonian–Early Coniacian
+  occurrences: 1
+  ma: [85.7, 93.9]
+  id: portezuelo-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Testudines
+  genus_level: false
+sources:
+- kind: original
+  text: I. J. Maniel, M. S. de la Fuente, and J. I. Canale. 2021. The first Cearachelyini (Pelomedusoides, Bothremydidae)
+    turtle from the Upper Cretaceous of Patagonia, and an overview of the occurrence and diversity of Pelomedusoides
+    in Patagonia. Cretaceous Research 125:1-13
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Elkanemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elkanemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

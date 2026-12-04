@@ -28,8 +28,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies) (`aves7`) | 2026-12-02 | 426 | 0 | 0 | 426 | 0 | 53 | 56 | 29 | 0 |
 | Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies) (`aves8`) | 2026-12-02 | 400 | 0 | 0 | 400 | 0 | 36 | 38 | 15 | 0 |
 | Aves IX (extinct bird lineages without a volume) (`aves9`) | 2026-12-03 | 23 | 0 | 0 | 23 | 0 | 5 | 15 | 6 | 0 |
+| Testudinata (turtles and their shelled relatives) (`testudinata`) | 2026-12-03 | 673 | 0 | 0 | 673 | 0 | 84 | 432 | 71 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **5338** | **1391** | **562** | **3385** | **0** | **532** | **1406** | **1506** | **4** |
+| **Total** | | **6011** | **1391** | **562** | **4058** | **0** | **616** | **1838** | **1577** | **4** |
 
 ## NEXT
 
@@ -38,9 +39,9 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 1 | 4 |
-| Thin drafts to rewrite | 134 | 3385 |
+| Thin drafts to rewrite | 159 | 4058 |
 | Partial entries to complete | 27 | 562 |
-| Images | 20 | 1406 |
+| Images | 21 | 1838 |
 | Scope checks | 16 | 173 |
 
 ### 1. Genera to write
@@ -322,6 +323,56 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Sicalis, Sphenopsis, Sporathraupis, Sporophila, Stephanophorus, Stilpnia, Tachyphonus, Tangara, Tephrophilus, Tersina, Thlypopsis, Thraupis, Tiaris, Trichothraupis, Urothraupis, Volatinia, Wetmorethraupis, Xenodacnis, Xenospingus, Urocynchramus, Anomalospiza, Vidua, Zeledonia
 - [ ] **`thin-aves9-01`** — Rewrite thin drafts — Aves IX (extinct bird lineages without a volume): Pelagornithidae, Geranoididae, Zygodactylidae, Qianshanornithidae, Xenerodiopidae (23)
   Caspiodontornis, Cyphornis, Dasornis, Gigantornis, Lutetodontopteryx, Macrodontopteryx, Odontopteryx, Osteodontornis, Pelagornis, Protodontopteryx, Pseudodontornis, Tympanonesiotes, Eogeranoides, Galligeranoides, Geranodornis, Geranoides, Paragrus, Eozygodactylus, Primoscens, Primozygodactylus, Zygodactylus, Qianshanornis, Xenerodiops
+- [ ] **`thin-testudinata-01`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Testudinata, Australochelyidae, Mesochelydia, Bashuchelyidae, Eucryptodira (27)
+  Aplax, Australochelys, Chengyuchelys, Chersobius, Cyrtura, Euryaspis, Hispaniachelys, Iserosaurus, Kansastega, Odontochelys, Palaeochersis, Platycheloides, Proganochelys, Siamochelys, Testudinites, Waluchelys, Condorchelys, Eileanchelys, Heckerochelys, Indochelys, Kayentachelys, Bashuchelys, Chuannanchelys, Borealochelys, Enaliochelys, Hoyasemys, Tienfucheloides
+- [ ] **`thin-testudinata-02`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Macrobaenidae, Pancryptodira, Paracryptodira (17)
+  Anatolemys, Appalachemys, Asiachelys, Aurorachelys, Changmachelys, Gallica, Hangaiemys, Judithemys, Kirgizemys, Macrobaena, Osteopygis, Oxemys, Undjulemys, Yakemys, Owadowia, Arundelemys, Compsemys
+- [ ] **`thin-testudinata-03`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Baenidae, Compsemydidae, Kallokibotiidae (28)
+  Arvinachelys, Baena, Boremys, Cedrobaena, Chisternon, Denazinemys, Edowa, Eubaena, Gamerabaena, Gehennachelys, Goleremys, Hayemys, Lakotemys, Neurankylus, Palatobaena, Peckemys, Plesiobaena, Probaena, Protobaena, Saxochelys, Scabremys, Stygiochelys, Thescelus, Trinitichelys, Berruchelus, Peltochelys, Tongemys, Kallokibotion
+- [ ] **`thin-testudinata-04`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Pleurosternidae, Perichelydia, Helochelydridae, Meiolaniformes, Meiolaniidae (30)
+  Ballerstedtia, Desmemys, Dinochelys, Dorsetochelys, Glyptops, Pleurosternon, Riodevemys, Selenemys, Toremys, Uluops, Spoochelys, Aragochersis, Helochelydra, Helochelys, Naomichelys, Plastremys, Solemys, Trachydermochelys, Tretosternon, Chubutemys, Otwayemys, Patagoniaemys, Peligrochelys, Trapalcochelys, Gaffneylania, Meiolania, Miolania, Ninjemys, Niolamia, Warkalania
+- [ ] **`thin-testudinata-05`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Panpleurodira, Dortokidae, Platychelyidae, Sichuanchelyidae, Testudines, Cryptodira, Durocryptodira, Chelonioidea, Dermochelyoidea (29)
+  Caribemys, Pelomedusa, Dortoka, Eodortoka, Notoemys, Platychelys, Laurasichersis, Mongolochelys, Sichuanchelys, Asturichelys, Entoplastrites, Glaucochelone, Larachelus, Oligochelone, Pachychelys, Protemys, Pseudosphargis, Tacuarembemys, Tomochelone, Triassochelys, Chitracephalus, Galvechelone, Polysternum, Toxochelys, Cimochelys, Kimurachelys, Leviathanochelys, Nichollsemys, Pygmaeochelys
+- [ ] **`thin-testudinata-06`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Dermochelyoidae, Dermochelyidae, Desmatochelyidae, Euclastidae, Pancheloniidae (30)
+  Alienochelys, Corsochelys, Ocepechelon, Arabemys, Cardiochelys, Cosmochelys, Dermochelys, Egyptemys, Eosphargis, Gigantochelys, Helianthochelys, Maorichelys, Mesodermochelys, Natemys, Psephophorus, Turgaiscapha, Ueloca, Zealosphargis, Atlantochelys, Neptunochelys, Erquelinnesia, Euclastes, Glossochelys, Mexichelys, Pacifichelys, Argillochelys, Australobaena, Carolinochelys, Peritresius, Prionochelys
+- [ ] **`thin-testudinata-07`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Cheloniidae (30)
+  Allopleuron, Ashleychelys, Bryochelys, Cabindachelys, Caretta, Chelone, Chelonia, Chelyopsis, Dollochelys, Eochelone, Eretmochelys, Gigantatypus, Glarichelys, Glyptochelone, Itilochelys, Kurobechelys, Lembonax, Lepidochelys, Lusochelys, Lytoloma, Marocokatognathus, Miocaretta, Natator, Osonachelus, Procolpochelys, Protosphargis, Protrachyaspis, Puppigerus, Rupelchelys, Syllomus
+- [ ] **`thin-testudinata-08`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Cheloniidae, Ctenochelyidae, Protostegidae, Toxochelyidae (29)
+  Tasbacka, Trachyaspis, Zangerlchelys, Asmodochelys, Ctenochelys, Archelon, Bouliachelys, Calcarichelys, Chelosphargis, Cratochelone, Desmatochelys, Microstega, Notochelone, Notochelys, Pneumatoarthrus, Protostega, Rhinochelys, Santanachelys, Teguliscapha, Terlinguachelys, Cynocercus, Lophochelys, Neurochelys, Oertelia, Porthochelys, Propleura, Rhetechelys, Thinochelys, Toxocheloides
+- [ ] **`thin-testudinata-09`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Panchelydridae, Chelydridae, Pankinosternoidea, Kinosternoidea, Dermatemydidae (24)
+  Denverus, Protochelydra, Chelydra, Chelydrasia, Chelydrops, Chelydropsis, Macrocephalochelys, Macrochelys, Planiplastron, Tavachelydra, Emarginachelys, Lutemys, Planetochelys, Tullochelys, Agomphus, Aromochelys, Baptemys, Cinosternum, Gomphochelys, Hoplochelys, Cardichelyon, Dermatemys, Kallistira, Peishanemys
+- [ ] **`thin-testudinata-10`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Kinosternidae, Testudinoidea, Haichemydidae (21)
+  Baltemys, Claudius, Kinosternon, Leiochelys, Staurotypus, Sternotherus, Xenochelys, Yelmochelys, Bergouniouxchelys, Borkenia, Cucullemys, Cuvierichelys, Euroemys, Francellia, Landreatchelys, Owenemys, Palaeomauremys, Promalacoclemmys, Provencemys, Wutuchelys, Haichemys
+- [ ] **`thin-testudinata-11`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Lindholmemydidae, Panemydidae, Emydidae (30)
+  Amuremys, Elkemys, Gravemys, Hokouchelys, Hongilemys, Jastmelchyi, Khodzhakulemys, Lindholmemys, Mongolemys, Paragravemys, Paramongolemys, Shandongemys, Tsaotanemys, Acherontemys, Psilosemys, Actinemys, Callagur, Chelonemys, Chelopus, Chinemys, Chrysemys, Clemmys, Deirochelys, Emyda, Emydoidea, Emys, Epiemys, Glyptemys, Graptemys, Grayemys
+- [ ] **`thin-testudinata-12`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Emydidae, Pangeoemydidae, Geoemydidae (30)
+  Gyremys, Hieremys, Hybemys, Kachuga, Lyssemys, Malaclemys, Malacoclemmys, Omegachelys, Palaeotheca, Polyechmatemys, Pseudemys, Pseudochrysemys, Pseudograptemys, Pyxidea, Sakya, Senryuemys, Shansiemys, Sharemys, Terrapene, Trachemys, Wilburemys, Banhxeochelys, Batagur, Bridgeremys, Clemmydopsis, Cuora, Cyclemys, Echmatemys, Forachelys, Geiselemys
+- [ ] **`thin-testudinata-13`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Geoemydidae, Pantestudinidae, Testudinidae (30)
+  Geoclemys, Geoemyda, Guangdongemys, Hardella, Heosemys, Hummelemys, Isometremys, Leucocephalon, Malayemys, Mauremys, Melanochelys, Merovemys, Morenia, Notapachemys, Ocadia, Orlitia, Palaeochelys, Pangshura, Progeoclemys, Ptychogaster, Rhinoclemmys, Sacalia, Siebenrockiella, Vijayachelys, Cymatholcus, Hadrianus, Oligopherus, Achilemys, Acinixys, Agrionemys
+- [ ] **`thin-testudinata-14`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Testudinidae (30)
+  Alatochelon, Aldabrachelys, Anhuichelys, Astrochelys, Barnesia, Cachuga, Cautleya, Centrochelys, Cheirogaster, Chelonoidis, Chersina, Chersine, Cylindraspis, Damonia, Eochersina, Eochersis, Ergilemys, Floridemys, Fontainechelon, Geochelone, Gigantochersina, Gopherus, Hesperotestudo, Homopus, Impregnochelys, Indotestudo, Juvemys, Kansuchelys, Kinixys, Malacochersus
+- [ ] **`thin-testudinata-15`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Testudinidae, Platysternidae, Sinochelyidae, Terrestria, Trionychoidea (25)
+  Manouria, Megalochelys, Mesochersus, Miotestudo, Namibchersus, Nicoria, Palaeoemys, Paleotestudo, Pelorochelon, Protestudo, Psammobates, Pyxis, Sinohadrianus, Solitudo, Stigmochelys, Stylemys, Taraschelon, Testudo, Titanochelon, Platysternon, Sukhan, Sinochelys, Colossochelys, Basilochelys, Sinaspideretes
+- [ ] **`thin-testudinata-16`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Adocidae, Nanhsiungchelyidae, Trionychia, Carettochelyidae (30)
+  Adocoides, Adocus, Ferganemys, Isanemys, Protoshachemys, Shachemys, Shineusemys, Anomalochelys, Basilemys, Bulganemys, Hanbogdemys, Jiangxichelys, Kharakhutulia, Nanhsiungchelys, Xianyuechelys, Yuchelys, Zangerlia, Kappachelys, Akrochelys, Allaeochelys, Anosteira, Burmemys, Byeoljubuchelys, Carettochelys, Eulalichelys, Hemichelys, Kizylkumemys, Kyzilkumemys, Pseudanosteira, Pseudotrionyx
+- [ ] **`thin-testudinata-17`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Pantrionychidae, Plastomenidae, Trionychidae (30)
+  Drazinderetes, Khunnuchelys, Murgonemys, Aspideretoides, Atoposemys, Gilmoremys, Helopanoplia, Hutchemys, Jimemys, Plastomenus, Amyda, Apalone, Aspideretes, Aspidonectes, Aulacochelys, Axestemys, Chitra, Conchochelys, Crassithecachelys, Cyclanorbis, Cycloderma, Dogania, Eugenechelys, Gobiapalone, Hummelichelys, Kuhnemys, Lissemys, Nemegtemys, Nilssonia, Oliveremys
+- [ ] **`thin-testudinata-18`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Trionychidae, Panchelidae (19)
+  Palaeoamyda, Palea, Paraplastomenus, Pelochelys, Pelodiscus, Perochelys, Petrochelys, Rafetoides, Rafetus, Striatochelys, Temnotrionyx, Trionyx, Ulutrionyx, Zangerlichelys, Bonapartemys, Linderochelys, Lomalatachelys, Palaeophrynops, Salamanchelys
+- [ ] **`thin-testudinata-19`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Chelidae (26)
+  Acanthochelys, Baalemys, Birlimarr, Calvarichelys, Chelodina, Chelus, Elseya, Elusor, Emydura, Flaviemys, Hydraspis, Hydromedusa, Iaremys, Mendozachelys, Mesoclemmys, Myuchelys, Phrynops, Platemys, Prochelidella, Pseudemydura, Ranacephala, Rheodytes, Rhinemys, Rionegrochelys, Wabanbara, Yaminuechelys
+- [ ] **`thin-testudinata-20`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Pelomedusoides, Araripemydidae, Euraxemydidae, Peiropemydidae, Pelomedusidae, Podocnemidera, Podocnemidoidae, Podocnemidoidea, Bothremydidae (30)
+  Apodichelys, Caririemys, Francemys, Itapecuruemys, Palaeaspis, Araripemys, Laganemys, Taquetochelys, Dirqadim, Euraxemys, Pricemys, Yuraramirim, Duerochelys, Latisternon, Pelusios, Teneremys, Amabilis, Elkanemys, Roxochelys, Nostimochelone, Abalakemys, Acleistochelys, Akoranemys, Algorachelus, Araiochelys, Arenila, Atolchelys, Azabbaremys, Bothremys, Carteremys
+- [ ] **`thin-testudinata-21`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Bothremydidae (30)
+  Cearachelys, Chedighaii, Chupacabrachelys, Elochelys, Eotaphrosphys, Foxemys, Galianemys, Gokakelys, Iberoccitanemys, Ilatardia, Inaechelys, Jainemys, Khargachelys, Kinkonychelys, Kurmademys, Labrostochelys, Motelomama, Nigeremys, Paiutemys, Palauchelys, Palemys, Phosphatochelys, Pleurochayah, Polysternon, Puentemys, Rhothonemys, Rosasia, Sankuchemys, Sindhochelys, Taphrosphys
+- [ ] **`thin-testudinata-22`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Bothremydidae, Podocnemididae (30)
+  Tartaruscola, Ummulisani, Zolhafah, Albertwoodemys, Andrewsemys, Apeshemys, Bairdemys, Bauruemys, Brontochelys, Cambaremys, Caninemys, Carbonemys, Cerrejonemys, Cordichelys, Dacquemys, Eocenochelus, Erymnochelys, Gestemys, Hamadachelys, Kenyemys, Lapparentemys, Latentemys, Lemurchelys, Mogharemys, Mokelemys, Neochelys, Papoulemys, Peiropemys, Peltocephalus, Piramys
+- [ ] **`thin-testudinata-23`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Podocnemididae, Podocnemidinura, Sahonachelyidae, Sandownidae, Sinemydidae (27)
+  Podocnemis, Ragechelus, Shakiremys, Shetwemys, Shweboemys, Stereogenys, Stupendemys, Syriemys, Turkanemys, Brasilemys, Portezueloemys, Sahonachelys, Sokatra, Angolachelys, Brachyopsemys, Leyvachelys, Sandownia, Dracochelys, Hongkongochelys, Jeholochelys, Liaochelys, Manchurochelys, Ordosemys, Sinemys, Wuguia, Xiaochelys, Yumenemys
+- [ ] **`thin-testudinata-24`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Thalassochelydia, Eurysternidae, Plesiochelyidae, Thalassemydidae (26)
+  Achelonia, Caesaria, Eurysternum, Hylaeochelys, Jurassichelon, Neusticemys, Solnhofia, Thalassemys, Tropidemys, Chelonides, Hydropelta, Idiochelys, Palaeomedusa, Parachelys, Craspedochelys, Globochelus, Plesiochelys, Portlandemys, Tholemys, Yanduchelys, Acichelys, Changisaurus, Pelobatochelys, Phyllemys, Sontiochelys, Yaxartemys
+- [ ] **`thin-testudinata-25`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Xinjiangchelyidae, Proganochelyidae, Proterochersidae (15)
+  Brodiechelys, Camerochelys, Kalasinemys, Phunoichelys, Protoxinjiangchelys, Shartegemys, Tienfuchelys, Xinjiangchelys, Ypomonetikochelys, Bartassochersis, Chinlechelys, Cryptochersis, Keuperotesta, Proterochersis, Thaichelys
 
 ### 3. Partial entries to complete
 
@@ -425,6 +476,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Aidemedia, Amaurocichla, Amphispizopsis, Brachycope, Cassiculus, Cassidix, Castanozoster, Centronyx, Chalcoparia, Ciridops, Coryphaspiza, Cremaster, Driophlox, Fringillaria, Glaucestrilda, Granatina, Heterorhynchus, Hypogramma, Ixothraupis, Lemuresthes, Megaquiscalus, Melophus, Nannus, Onychostruthus, Orchesticus, Padda, Palaeostruthus, Pampaemberiza, Pandanaris, Pyelorhamphus, Rhodacanthis, Rhodinocichla, Salpinctes, Scolecophagus, Tephrophilus, Vangulifer, Vestiaria, Xestospiza
 - [ ] **`images-aves9-01`** — Images of Aves IX (extinct bird lineages without a volume): 15 genera without image, 6 life restorations not yet accepted (I4) (15)
   Caspiodontornis, Cyphornis, Eogeranoides, Galligeranoides, Geranodornis, Geranoides, Lutetodontopteryx, Macrodontopteryx, Osteodontornis, Paragrus, Primoscens, Protodontopteryx, Pseudodontornis, Tympanonesiotes, Xenerodiops
+- [ ] **`images-testudinata-01`** — Images of Testudinata (turtles and their shelled relatives): 432 genera without image, 71 life restorations not yet accepted (I4) (432)
+  Abalakemys, Achelonia, Acichelys, Acinixys, Acleistochelys, Adocoides, Agomphus, Akoranemys, Akrochelys, Albertwoodemys, Algorachelus, Allaeochelys, Amuremys, Anatolemys, Andrewsemys, Anhuichelys, Anomalochelys, Apeshemys, Apodichelys, Appalachemys, Arabemys, Aragochersis, Araiochelys, Arenila, Aromochelys, Arundelemys, Arvinachelys, Ashleychelys, Asiachelys, Aspideretes, Aspidonectes, Asturichelys, Atolchelys, Atoposemys, Aulacochelys, Aurorachelys, Australobaena, Australochelys, Azabbaremys, Baalemys, Baena, Bairdemys, Ballerstedtia, Baltemys, Baptemys, Barnesia, Basilochelys, Bergouniouxchelys, Berruchelus, Birlimarr, Bonapartemys, Borealochelys, Boremys, Borkenia, Bothremys, Brachyopsemys, Brasilemys, Bridgeremys, Brontochelys, Bryochelys, Bulganemys, Burmemys, Cabindachelys, Cachuga, Calcarichelys, Calvarichelys, Cambaremys, Camerochelys, Cardichelyon, Cardiochelys, Carettochelys, Caribemys, Caririemys, Carolinochelys, Carteremys, Cearachelys, Cedrobaena, Cerrejonemys, Changisaurus, Changmachelys, Chedighaii, Cheirogaster, Chelonemys, Chelonides, Chelopus, Chelydrasia, Chelydrops, Chelyopsis, Chengyuchelys, Chersine, Chersobius, Chinlechelys, Chuannanchelys, Chubutemys, Cimochelys, Cinosternum, Clemmydopsis, Colossochelys, Compsemys, Conchochelys, Condorchelys, Corsochelys, Craspedochelys, Crassithecachelys, Cryptochersis, Cucullemys, Cymatholcus, Cynocercus, Cyrtura, Dacquemys, Damonia, Denazinemys, Denverus, Desmemys, Dirqadim, Dollochelys, Dortoka, Dracochelys, Drazinderetes, Duerochelys, Edowa, Egyptemys, Eileanchelys, Elkanemys, Elkemys, Emarginachelys, Emyda, Enaliochelys, Entoplastrites, Eocenochelus, Eochersina, Eochersis, Eodortoka, Eotaphrosphys, Epiemys, Eugenechelys, Eulalichelys, Euraxemys, Euryaspis, Ferganemys, Flaviemys, Floridemys, Fontainechelon, Forachelys, Francellia, Francemys, Gaffneylania, Gallica, Galvechelone, Gamerabaena, Gehennachelys, Geiselemys, Gestemys, Gigantochelys, Gigantochersina, Gilmoremys, Glaucochelone, Globochelus, Gobiapalone, Gokakelys, Goleremys, Gomphochelys, Gravemys, Grayemys, Guangdongemys, Gyremys, Hadrianus, Haichemys, Hamadachelys, Hanbogdemys, Hangaiemys, Hayemys, Heckerochelys, Helianthochelys, Helochelys, Helopanoplia, Hemichelys, Hieremys, Hispaniachelys, Hokouchelys, Hongilemys, Hongkongochelys, Hoplochelys, Hummelemys, Hummelichelys, Hutchemys, Hybemys, Hydraspis, Hydropelta, Hylaeochelys, Iaremys, Ilatardia, Impregnochelys, Inaechelys, Indochelys, Isanemys, Iserosaurus, Isometremys, Itapecuruemys, Itilochelys, Jastmelchyi, Jiangxichelys, Jimemys, Judithemys, Jurassichelon, Juvemys, Kachuga, Kalasinemys, Kallistira, Kallokibotion, Kansastega, Kansuchelys, Kappachelys, Kenyemys, Keuperotesta, Khargachelys, Khodzhakulemys, Kimurachelys, Kinkonychelys, Kirgizemys, Kizylkumemys, Kuhnemys, Kurmademys, Kurobechelys, Kyzilkumemys, Labrostochelys, Laganemys, Lakotemys, Landreatchelys, Larachelus, Latentemys, Latisternon, Laurasichersis, Leiochelys, Lembonax, Lemurchelys, Leucocephalon, Linderochelys, Lindholmemys, Lomalatachelys, Lophochelys, Lusochelys, Lutemys, Lyssemys, Macrobaena, Macrocephalochelys, Malacoclemmys, Maorichelys, Marocokatognathus, Mendozachelys, Merovemys, Mesochersus, Mexichelys, Microstega, Miocaretta, Miolania, Miotestudo, Mogharemys, Mokelemys, Mongolochelys, Motelomama, Murgonemys, Namibchersus, Natemys, Nemegtemys, Neptunochelys, Neurankylus, Neurochelys, Neusticemys, Nicoria, Nostimochelone, Notapachemys, Notochelys, Notoemys, Ocadia, Oertelia, Oligochelone, Oligopherus, Oliveremys, Omegachelys, Osonachelus, Owenemys, Oxemys, Pachychelys, Paiutemys, Palaeaspis, Palaeochelys, Palaeoemys, Palaeomauremys, Palaeophrynops, Palaeotheca, Palauchelys, Palemys, Paleotestudo, Papoulemys, Parachelys, Paragravemys, Paramongolemys, Paraplastomenus, Peckemys, Peiropemys, Peishanemys, Peligrochelys, Pelobatochelys, Pelorochelon, Petrochelys, Phosphatochelys, Phunoichelys, Phyllemys, Piramys, Planetochelys, Planiplastron, Plastremys, Platycheloides, Platychelys, Pleurochayah, Polyechmatemys, Polysternum, Portezueloemys, Porthochelys, Pricemys, Prionochelys, Probaena, Prochelidella, Progeoclemys, Promalacoclemmys, Propleura, Protemys, Protestudo, Protobaena, Protochelydra, Protoshachemys, Protoxinjiangchelys, Protrachyaspis, Provencemys, Pseudanosteira, Pseudochrysemys, Pseudograptemys, Pseudosphargis, Pseudotrionyx, Psilosemys, Puentemys, Pygmaeochelys, Ragechelus, Rhetechelys, Rhothonemys, Riodevemys, Rionegrochelys, Rosasia, Roxochelys, Rupelchelys, Sakya, Salamanchelys, Sankuchemys, Saxochelys, Scabremys, Selenemys, Senryuemys, Shachemys, Shandongemys, Shansiemys, Sharemys, Shartegemys, Shetwemys, Shineusemys, Shweboemys, Siamochelys, Sindhochelys, Sinochelys, Sinohadrianus, Sokatra, Solemys, Solitudo, Sontiochelys, Stereogenys, Stygiochelys, Sukhan, Syllomus, Tacuarembemys, Taquetochelys, Taraschelon, Tartaruscola, Tavachelydra, Teguliscapha, Temnotrionyx, Teneremys, Terlinguachelys, Testudinites, Thescelus, Thinochelys, Tholemys, Tienfucheloides, Tienfuchelys, Tomochelone, Tongemys, Toremys, Toxocheloides, Trachyaspis, Trachydermochelys, Trapalcochelys, Tretosternon, Triassochelys, Trinitichelys, Tropidemys, Tsaotanemys, Tullochelys, Turgaiscapha, Turkanemys, Ueloca, Uluops, Ulutrionyx, Ummulisani, Undjulemys, Wabanbara, Waluchelys, Warkalania, Wilburemys, Wutuchelys, Xenochelys, Xianyuechelys, Xinjiangchelys, Yaminuechelys, Yanduchelys, Yelmochelys, Ypomonetikochelys, Yuchelys, Yumenemys, Yuraramirim, Zangerlchelys, Zangerlichelys, Zealosphargis, Zolhafah
 
 ### 5. Scope checks
 
@@ -542,6 +595,18 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Wudinglong | `sauropodomorpha` | no source | Genus node of the tree outline (Massospondylidae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. Its backbone node was removed on 2026-11-29 (no source, golden rule 1); add it back with an entry when a source is read. |
 | Eosauropoda | `sauropodomorpha` | not a genus | Bonaparte's 1986 name for a grade or clade of early sauropods, filed by PBDB as a genus with no species or occurrence; no Wikipedia page. |
 | Coloradia | `sauropodomorpha` | replaced name | Bonaparte's 1979 name for Coloradia brevis; preoccupied (a moth genus, Blake 1863), so replaced by Coloradisaurus (Lambert 1983), which has an entry. |
+| Amblypus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
+| Ancyropus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
+| Chelonipus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
+| Chelonoides | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
+| Emydhipus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
+| Helcura | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
+| Saltosauropus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
+| Testudofiexoolithus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
+| Testudoolithus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
+| Tiantaioolithus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
+| Therezinosaurus | `testudinata` | misspelling | PBDB lists this variant spelling of Therizinosaurus (Maleev 1954), a theropod first thought to be a tortoise-like reptile; the genus has an entry in Theropoda II. |
+| Annemys | `testudinata` | replaced name | PBDB marks the name as replaced but names no replacement. |
 | Himeoolithus | `theropoda1` | ichnotaxon | An egg form-genus, named for exceptionally small theropod eggs from the Lower Cretaceous Ohyamashimo Formation of Japan (Tanaka et al. 2020); PBDB does not flag it as an oogenus. |
 | Ornithomimidorum | `theropoda1` | no source | PBDB lists it in Ornithomimidae from Huene (1926) only, with no species or occurrence; no Wikipedia page. |
 | Yaverlandia | `theropoda1` | other volume | Known from two partial skulls from the Wessex Formation (Isle of Wight); first called a pachycephalosaur, then a possible maniraptoran, and in 2026 (Naish and Sweetman) found enigmatic, with features also seen in crocodyliforms, so no volume can place it yet. |
@@ -1110,6 +1175,93 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Zygodactylidae**: ○Eozygodactylus, ○Primoscens ⌀, ○Primozygodactylus, ○Zygodactylus
 - **Qianshanornithidae**: ○Qianshanornis
 - **Xenerodiopidae**: ○Xenerodiops ⌀
+
+### Testudinata (turtles and their shelled relatives) (`testudinata`) — 673 genera, 84 clades
+
+- **Testudinata**: ○Aplax, ○Australochelys ⌀, ○Chengyuchelys ⌀, ○Chersobius ⌀, ○Cyrtura ⌀, ○Euryaspis ⌀, ○Hispaniachelys ⌀, ○Iserosaurus ⌀, ○Kansastega ⌀, ○Odontochelys, ○Palaeochersis, ○Platycheloides ⌀, ○Proganochelys, ○Siamochelys ⌀, ○Testudinites ⌀
+- **Australochelyidae**: ○Waluchelys ⌀
+- **Mesochelydia**: ○Condorchelys ⌀, ○Eileanchelys ⌀, ○Heckerochelys ⌀, ○Indochelys ⌀, ○Kayentachelys
+- **Bashuchelyidae**: ○Bashuchelys, ○Chuannanchelys ⌀
+- **Eucryptodira**: ○Borealochelys ⌀, ○Enaliochelys ⌀, ○Hoyasemys, ○Tienfucheloides ⌀
+- **Macrobaenidae**: ○Anatolemys ⌀, ○Appalachemys ⌀, ○Asiachelys ⌀, ○Aurorachelys ⌀, ○Changmachelys ⌀, ○Gallica ⌀, ○Hangaiemys ⌀, ○Judithemys ⌀, ○Kirgizemys ⌀, ○Macrobaena ⌀, ○Osteopygis, ○Oxemys ⌀, ○Undjulemys ⌀, ○Yakemys
+- **Pancryptodira**: ○Owadowia
+- **Paracryptodira**: ○Arundelemys ⌀, ○Compsemys ⌀
+- **Baenidae**: ○Arvinachelys ⌀, ○Baena ⌀, ○Boremys ⌀, ○Cedrobaena ⌀, ○Chisternon, ○Denazinemys ⌀, ○Edowa ⌀, ○Eubaena, ○Gamerabaena ⌀, ○Gehennachelys ⌀, ○Goleremys ⌀, ○Hayemys ⌀, ○Lakotemys ⌀, ○Neurankylus ⌀, ○Palatobaena, ○Peckemys ⌀, ○Plesiobaena, ○Probaena ⌀, ○Protobaena ⌀, ○Saxochelys ⌀, ○Scabremys ⌀, ○Stygiochelys ⌀, ○Thescelus ⌀, ○Trinitichelys ⌀
+- **Compsemydidae**: ○Berruchelus ⌀, ○Peltochelys, ○Tongemys ⌀
+- **Kallokibotiidae**: ○Kallokibotion ⌀
+- **Pleurosternidae**: ○Ballerstedtia ⌀, ○Desmemys ⌀, ○Dinochelys, ○Dorsetochelys, ○Glyptops, ○Pleurosternon, ○Riodevemys ⌀, ○Selenemys ⌀, ○Toremys ⌀, ○Uluops ⌀
+- **Perichelydia**: ○Spoochelys
+- **Helochelydridae**: ○Aragochersis ⌀, ○Helochelydra, ○Helochelys ⌀, ○Naomichelys, ○Plastremys ⌀, ○Solemys ⌀, ○Trachydermochelys ⌀, ○Tretosternon ⌀
+- **Meiolaniformes**: ○Chubutemys ⌀, ○Otwayemys, ○Patagoniaemys, ○Peligrochelys ⌀, ○Trapalcochelys ⌀
+- **Meiolaniidae**: ○Gaffneylania ⌀, ○Meiolania, ○Miolania ⌀, ○Ninjemys, ○Niolamia, ○Warkalania ⌀
+- **Panpleurodira**: ○Caribemys ⌀, ○Pelomedusa
+- **Dortokidae**: ○Dortoka ⌀, ○Eodortoka ⌀
+- **Platychelyidae**: ○Notoemys ⌀, ○Platychelys ⌀
+- **Sichuanchelyidae**: ○Laurasichersis ⌀, ○Mongolochelys ⌀, ○Sichuanchelys
+- **Testudines**: ○Asturichelys ⌀, ○Entoplastrites ⌀, ○Glaucochelone ⌀, ○Larachelus ⌀, ○Oligochelone ⌀, ○Pachychelys ⌀, ○Protemys ⌀, ○Pseudosphargis ⌀, ○Tacuarembemys ⌀, ○Tomochelone ⌀, ○Triassochelys ⌀
+- **Cryptodira**: ○Chitracephalus, ○Galvechelone ⌀, ○Polysternum ⌀
+- **Durocryptodira**: ○Toxochelys
+- **Chelonioidea**: ○Cimochelys ⌀, ○Kimurachelys ⌀, ○Leviathanochelys, ○Nichollsemys
+- **Dermochelyoidea**: ○Pygmaeochelys ⌀
+- **Dermochelyoidae**: ○Alienochelys, ○Corsochelys ⌀, ○Ocepechelon
+- **Dermochelyidae**: ○Arabemys ⌀, ○Cardiochelys ⌀, ○Cosmochelys, ○Dermochelys, ○Egyptemys ⌀, ○Eosphargis, ○Gigantochelys ⌀, ○Helianthochelys ⌀, ○Maorichelys ⌀, ○Mesodermochelys, ○Natemys ⌀, ○Psephophorus, ○Turgaiscapha ⌀, ○Ueloca ⌀, ○Zealosphargis ⌀
+- **Desmatochelyidae**: ○Atlantochelys, ○Neptunochelys ⌀
+- **Euclastidae**: ○Erquelinnesia, ○Euclastes, ○Glossochelys, ○Mexichelys ⌀, ○Pacifichelys
+- **Pancheloniidae**: ○Argillochelys, ○Australobaena ⌀, ○Carolinochelys ⌀, ○Peritresius, ○Prionochelys ⌀
+- **Cheloniidae**: ○Allopleuron, ○Ashleychelys ⌀, ○Bryochelys ⌀, ○Cabindachelys ⌀, ○Caretta, ○Chelone, ○Chelonia, ○Chelyopsis ⌀, ○Dollochelys ⌀, ○Eochelone, ○Eretmochelys, ○Gigantatypus, ○Glarichelys, ○Glyptochelone, ○Itilochelys ⌀, ○Kurobechelys ⌀, ○Lembonax ⌀, ○Lepidochelys, ○Lusochelys ⌀, ○Lytoloma, ○Marocokatognathus ⌀, ○Miocaretta ⌀, ○Natator, ○Osonachelus ⌀, ○Procolpochelys, ○Protosphargis, ○Protrachyaspis ⌀, ○Puppigerus, ○Rupelchelys ⌀, ○Syllomus ⌀, ○Tasbacka, ○Trachyaspis ⌀, ○Zangerlchelys ⌀
+- **Ctenochelyidae**: ○Asmodochelys, ○Ctenochelys
+- **Protostegidae**: ○Archelon, ○Bouliachelys, ○Calcarichelys ⌀, ○Chelosphargis, ○Cratochelone, ○Desmatochelys, ○Microstega ⌀, ○Notochelone, ○Notochelys ⌀, ○Pneumatoarthrus, ○Protostega, ○Rhinochelys, ○Santanachelys, ○Teguliscapha ⌀, ○Terlinguachelys ⌀
+- **Toxochelyidae**: ○Cynocercus ⌀, ○Lophochelys ⌀, ○Neurochelys ⌀, ○Oertelia ⌀, ○Porthochelys ⌀, ○Propleura ⌀, ○Rhetechelys ⌀, ○Thinochelys ⌀, ○Toxocheloides ⌀
+- **Panchelydridae**: ○Denverus ⌀, ○Protochelydra ⌀
+- **Chelydridae**: ○Chelydra, ○Chelydrasia ⌀, ○Chelydrops ⌀, ○Chelydropsis, ○Macrocephalochelys ⌀, ○Macrochelys, ○Planiplastron ⌀, ○Tavachelydra ⌀
+- **Pankinosternoidea**: ○Emarginachelys ⌀, ○Lutemys ⌀, ○Planetochelys ⌀, ○Tullochelys ⌀
+- **Kinosternoidea**: ○Agomphus ⌀, ○Aromochelys ⌀, ○Baptemys ⌀, ○Cinosternum ⌀, ○Gomphochelys ⌀, ○Hoplochelys ⌀
+- **Dermatemydidae**: ○Cardichelyon ⌀, ○Dermatemys, ○Kallistira ⌀, ○Peishanemys ⌀
+- **Kinosternidae**: ○Baltemys ⌀, ○Claudius, ○Kinosternon, ○Leiochelys ⌀, ○Staurotypus, ○Sternotherus, ○Xenochelys ⌀, ○Yelmochelys ⌀
+- **Testudinoidea**: ○Bergouniouxchelys ⌀, ○Borkenia ⌀, ○Cucullemys ⌀, ○Cuvierichelys, ○Euroemys, ○Francellia ⌀, ○Landreatchelys ⌀, ○Owenemys ⌀, ○Palaeomauremys ⌀, ○Promalacoclemmys ⌀, ○Provencemys ⌀, ○Wutuchelys ⌀
+- **Haichemydidae**: ○Haichemys ⌀
+- **Lindholmemydidae**: ○Amuremys ⌀, ○Elkemys ⌀, ○Gravemys ⌀, ○Hokouchelys ⌀, ○Hongilemys ⌀, ○Jastmelchyi ⌀, ○Khodzhakulemys ⌀, ○Lindholmemys ⌀, ○Mongolemys, ○Paragravemys ⌀, ○Paramongolemys ⌀, ○Shandongemys ⌀, ○Tsaotanemys ⌀
+- **Panemydidae**: ○Acherontemys, ○Psilosemys ⌀
+- **Emydidae**: ○Actinemys, ○Callagur, ○Chelonemys ⌀, ○Chelopus ⌀, ○Chinemys, ○Chrysemys, ○Clemmys, ○Deirochelys, ○Emyda ⌀, ○Emydoidea, ○Emys, ○Epiemys ⌀, ○Glyptemys, ○Graptemys, ○Grayemys ⌀, ○Gyremys ⌀, ○Hieremys ⌀, ○Hybemys ⌀, ○Kachuga ⌀, ○Lyssemys ⌀, ○Malaclemys, ○Malacoclemmys ⌀, ○Omegachelys ⌀, ○Palaeotheca ⌀, ○Polyechmatemys ⌀, ○Pseudemys, ○Pseudochrysemys ⌀, ○Pseudograptemys ⌀, ○Pyxidea, ○Sakya ⌀, ○Senryuemys ⌀, ○Shansiemys ⌀, ○Sharemys ⌀, ○Terrapene, ○Trachemys, ○Wilburemys ⌀
+- **Pangeoemydidae**: ○Banhxeochelys
+- **Geoemydidae**: ○Batagur, ○Bridgeremys ⌀, ○Clemmydopsis ⌀, ○Cuora, ○Cyclemys, ○Echmatemys, ○Forachelys ⌀, ○Geiselemys ⌀, ○Geoclemys, ○Geoemyda, ○Guangdongemys ⌀, ○Hardella, ○Heosemys, ○Hummelemys ⌀, ○Isometremys ⌀, ○Leucocephalon ⌀, ○Malayemys, ○Mauremys, ○Melanochelys, ○Merovemys ⌀, ○Morenia, ○Notapachemys ⌀, ○Ocadia ⌀, ○Orlitia, ○Palaeochelys ⌀, ○Pangshura, ○Progeoclemys ⌀, ○Ptychogaster, ○Rhinoclemmys, ○Sacalia, ○Siebenrockiella, ○Vijayachelys
+- **Pantestudinidae**: ○Cymatholcus ⌀, ○Hadrianus ⌀, ○Oligopherus ⌀
+- **Testudinidae**: ○Achilemys, ○Acinixys ⌀, ○Agrionemys, ○Alatochelon, ○Aldabrachelys, ○Anhuichelys ⌀, ○Astrochelys, ○Barnesia ⌀, ○Cachuga ⌀, ○Cautleya, ○Centrochelys, ○Cheirogaster ⌀, ○Chelonoidis, ○Chersina, ○Chersine ⌀, ○Cylindraspis, ○Damonia ⌀, ○Eochersina ⌀, ○Eochersis ⌀, ○Ergilemys, ○Floridemys ⌀, ○Fontainechelon ⌀, ○Geochelone, ○Gigantochersina ⌀, ○Gopherus, ○Hesperotestudo, ○Homopus, ○Impregnochelys ⌀, ○Indotestudo, ○Juvemys ⌀, ○Kansuchelys ⌀, ○Kinixys, ○Malacochersus, ○Manouria, ○Megalochelys, ○Mesochersus ⌀, ○Miotestudo ⌀, ○Namibchersus ⌀, ○Nicoria ⌀, ○Palaeoemys ⌀, ○Paleotestudo ⌀, ○Pelorochelon ⌀, ○Protestudo ⌀, ○Psammobates, ○Pyxis, ○Sinohadrianus ⌀, ○Solitudo ⌀, ○Stigmochelys, ○Stylemys, ○Taraschelon ⌀, ○Testudo, ○Titanochelon
+- **Platysternidae**: ○Platysternon, ○Sukhan ⌀
+- **Sinochelyidae**: ○Sinochelys ⌀
+- **Terrestria**: ○Colossochelys ⌀
+- **Trionychoidea**: ○Basilochelys ⌀, ○Sinaspideretes
+- **Adocidae**: ○Adocoides ⌀, ○Adocus, ○Ferganemys ⌀, ○Isanemys ⌀, ○Protoshachemys ⌀, ○Shachemys ⌀, ○Shineusemys ⌀
+- **Nanhsiungchelyidae**: ○Anomalochelys ⌀, ○Basilemys, ○Bulganemys ⌀, ○Hanbogdemys ⌀, ○Jiangxichelys ⌀, ○Kharakhutulia, ○Nanhsiungchelys, ○Xianyuechelys ⌀, ○Yuchelys ⌀, ○Zangerlia
+- **Trionychia**: ○Kappachelys ⌀
+- **Carettochelyidae**: ○Akrochelys ⌀, ○Allaeochelys ⌀, ○Anosteira, ○Burmemys ⌀, ○Byeoljubuchelys, ○Carettochelys ⌀, ○Eulalichelys ⌀, ○Hemichelys ⌀, ○Kizylkumemys ⌀, ○Kyzilkumemys ⌀, ○Pseudanosteira ⌀, ○Pseudotrionyx ⌀
+- **Pantrionychidae**: ○Drazinderetes ⌀, ○Khunnuchelys, ○Murgonemys ⌀
+- **Plastomenidae**: ○Aspideretoides, ○Atoposemys ⌀, ○Gilmoremys ⌀, ○Helopanoplia ⌀, ○Hutchemys ⌀, ○Jimemys ⌀, ○Plastomenus
+- **Trionychidae**: ○Amyda, ○Apalone, ○Aspideretes ⌀, ○Aspidonectes ⌀, ○Aulacochelys ⌀, ○Axestemys, ○Chitra, ○Conchochelys ⌀, ○Crassithecachelys ⌀, ○Cyclanorbis, ○Cycloderma, ○Dogania, ○Eugenechelys ⌀, ○Gobiapalone ⌀, ○Hummelichelys ⌀, ○Kuhnemys ⌀, ○Lissemys, ○Nemegtemys ⌀, ○Nilssonia, ○Oliveremys ⌀, ○Palaeoamyda, ○Palea, ○Paraplastomenus ⌀, ○Pelochelys, ○Pelodiscus, ○Perochelys, ○Petrochelys ⌀, ○Rafetoides, ○Rafetus, ○Striatochelys, ○Temnotrionyx ⌀, ○Trionyx, ○Ulutrionyx ⌀, ○Zangerlichelys ⌀
+- **Pleurodira**
+- **Panchelidae**: ○Bonapartemys ⌀, ○Linderochelys ⌀, ○Lomalatachelys ⌀, ○Palaeophrynops ⌀, ○Salamanchelys ⌀
+- **Chelidae**: ○Acanthochelys, ○Baalemys ⌀, ○Birlimarr ⌀, ○Calvarichelys ⌀, ○Chelodina, ○Chelus, ○Elseya, ○Elusor, ○Emydura, ○Flaviemys ⌀, ○Hydraspis ⌀, ○Hydromedusa, ○Iaremys ⌀, ○Mendozachelys ⌀, ○Mesoclemmys, ○Myuchelys, ○Phrynops, ○Platemys, ○Prochelidella ⌀, ○Pseudemydura, ○Ranacephala, ○Rheodytes, ○Rhinemys, ○Rionegrochelys ⌀, ○Wabanbara ⌀, ○Yaminuechelys ⌀
+- **Pelomedusoides**: ○Apodichelys ⌀, ○Caririemys ⌀, ○Francemys ⌀, ○Itapecuruemys ⌀, ○Palaeaspis ⌀
+- **Araripemydidae**: ○Araripemys, ○Laganemys ⌀, ○Taquetochelys ⌀
+- **Euraxemydidae**: ○Dirqadim ⌀, ○Euraxemys ⌀
+- **Peiropemydidae**: ○Pricemys ⌀, ○Yuraramirim ⌀
+- **Pelomedusidae**: ○Duerochelys ⌀, ○Latisternon ⌀, ○Pelusios
+- **Podocnemidera**: ○Teneremys ⌀
+- **Podocnemidoidae**: ○Amabilis, ○Elkanemys ⌀, ○Roxochelys ⌀
+- **Podocnemidoidea**: ○Nostimochelone ⌀
+- **Bothremydidae**: ○Abalakemys ⌀, ○Acleistochelys ⌀, ○Akoranemys ⌀, ○Algorachelus ⌀, ○Araiochelys ⌀, ○Arenila ⌀, ○Atolchelys ⌀, ○Azabbaremys ⌀, ○Bothremys ⌀, ○Carteremys ⌀, ○Cearachelys ⌀, ○Chedighaii ⌀, ○Chupacabrachelys, ○Elochelys, ○Eotaphrosphys ⌀, ○Foxemys, ○Galianemys, ○Gokakelys ⌀, ○Iberoccitanemys, ○Ilatardia ⌀, ○Inaechelys ⌀, ○Jainemys, ○Khargachelys ⌀, ○Kinkonychelys ⌀, ○Kurmademys ⌀, ○Labrostochelys ⌀, ○Motelomama ⌀, ○Nigeremys, ○Paiutemys ⌀, ○Palauchelys ⌀, ○Palemys ⌀, ○Phosphatochelys ⌀, ○Pleurochayah ⌀, ○Polysternon, ○Puentemys ⌀, ○Rhothonemys ⌀, ○Rosasia ⌀, ○Sankuchemys ⌀, ○Sindhochelys ⌀, ○Taphrosphys, ○Tartaruscola ⌀, ○Ummulisani ⌀, ○Zolhafah ⌀
+- **Podocnemididae**: ○Albertwoodemys ⌀, ○Andrewsemys ⌀, ○Apeshemys ⌀, ○Bairdemys ⌀, ○Bauruemys, ○Brontochelys ⌀, ○Cambaremys ⌀, ○Caninemys, ○Carbonemys, ○Cerrejonemys ⌀, ○Cordichelys, ○Dacquemys ⌀, ○Eocenochelus ⌀, ○Erymnochelys, ○Gestemys ⌀, ○Hamadachelys ⌀, ○Kenyemys ⌀, ○Lapparentemys, ○Latentemys ⌀, ○Lemurchelys ⌀, ○Mogharemys ⌀, ○Mokelemys ⌀, ○Neochelys, ○Papoulemys ⌀, ○Peiropemys ⌀, ○Peltocephalus, ○Piramys ⌀, ○Podocnemis, ○Ragechelus ⌀, ○Shakiremys, ○Shetwemys ⌀, ○Shweboemys ⌀, ○Stereogenys ⌀, ○Stupendemys, ○Syriemys, ○Turkanemys ⌀
+- **Podocnemidinura**: ○Brasilemys ⌀, ○Portezueloemys ⌀
+- **Sahonachelyidae**: ○Sahonachelys, ○Sokatra ⌀
+- **Sandownidae**: ○Angolachelys, ○Brachyopsemys ⌀, ○Leyvachelys, ○Sandownia
+- **Sinemydidae**: ○Dracochelys ⌀, ○Hongkongochelys ⌀, ○Jeholochelys, ○Liaochelys, ○Manchurochelys, ○Ordosemys, ○Sinemys, ○Wuguia, ○Xiaochelys, ○Yumenemys ⌀
+- **Thalassochelydia**: ○Achelonia ⌀, ○Caesaria, ○Eurysternum, ○Hylaeochelys ⌀, ○Jurassichelon ⌀, ○Neusticemys ⌀, ○Solnhofia, ○Thalassemys, ○Tropidemys ⌀
+- **Eurysternidae**: ○Chelonides ⌀, ○Hydropelta ⌀, ○Idiochelys, ○Palaeomedusa, ○Parachelys ⌀
+- **Plesiochelyidae**: ○Craspedochelys ⌀, ○Globochelus ⌀, ○Plesiochelys, ○Portlandemys, ○Tholemys ⌀, ○Yanduchelys ⌀
+- **Thalassemydidae**: ○Acichelys ⌀, ○Changisaurus ⌀, ○Pelobatochelys ⌀, ○Phyllemys ⌀, ○Sontiochelys ⌀, ○Yaxartemys
+- **Xinjiangchelyidae**: ○Brodiechelys, ○Camerochelys ⌀, ○Kalasinemys ⌀, ○Phunoichelys ⌀, ○Protoxinjiangchelys ⌀, ○Shartegemys ⌀, ○Tienfuchelys ⌀, ○Xinjiangchelys ⌀
+- **Proganochelyidae**: ○Ypomonetikochelys ⌀
+- **Proterochersidae**: ○Bartassochersis, ○Chinlechelys ⌀, ○Cryptochersis ⌀, ○Keuperotesta ⌀, ○Proterochersis, ○Thaichelys
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 37 clades
 

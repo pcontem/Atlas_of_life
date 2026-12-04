@@ -1,0 +1,77 @@
+name: Siamochelys
+rank: genus
+parent: testudinata
+incertae_sedis: false
+placement_note: ''
+authority: Tong et al. 2002
+type_species: Siamochelys peninsularis
+type_species_note: The only valid species.
+summary: Siamochelys is an extinct genus from the Aalenian–Callovian of Thailand.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 174.7
+  last_ma: 161.5
+  early_interval: Aalenian
+  late_interval: Callovian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Siamochelys peninsularis
+  authority: Tong et al. 2002
+  first_ma: 174.7
+  last_ma: 161.5
+  interval: Aalenian–Callovian
+  reference: original description
+formations:
+- formation: Khlong Min
+  group: Trang
+  members: []
+  country: Thailand
+  regions: [Krabi]
+  interval: Middle Jurassic–Late Jurassic
+  occurrences: 1
+  ma: [143.1, 174.7]
+  id: khlong-min-thailand
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Thailand
+  regions: [Changwat Nakhon Si Thammarat]
+  interval: Middle Jurassic
+  occurrences: 1
+  ma: [161.5, 174.7]
+  id: unnamed-mab-ching-thailand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f41ef99b-c2b8-49ca-be59-8b2b5a47e57f/vector.svg
+  png: https://images.phylopic.org/images/f41ef99b-c2b8-49ca-be59-8b2b5a47e57f/raster/512x281.png
+  page: https://www.phylopic.org/images/f41ef99b-c2b8-49ca-be59-8b2b5a47e57f
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Proganochelys quenstedti
+  matched: Testudinata
+  genus_level: false
+sources:
+- kind: original
+  text: H. Tong, E. Buffetaut, and V. Suteethorn. 2002. Middle Jurassic turtles from southern Thailand. Geological
+    Magazine 139(6):687-697
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Siamochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Siamochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

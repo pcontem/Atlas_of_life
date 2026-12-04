@@ -3,18 +3,30 @@ name: Unnamed beds, Villebramar
 rank: formation
 group: ''
 country: France
-regions: [Ile-de-France Region, 'Nouvelle-Aquitaine ', Quercy]
+regions:
+- Allier
+- Aquitaine
+- Auvergne
+- Auvergne-Rhône-Alpes
+- Centre-Val de Loire
+- Ile-de-France Region
+- Loir-et-Cher
+- Lot-et-Garonne
+- 'Nouvelle-Aquitaine '
+- Quercy
+- Quercy, Midi-Pyrenees Region
+- Tarn-et-Garonne
 location:
-  lat: 44.529
-  lng: 0.477
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 44.525
+  lng: 0.473
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 33.9
   last_ma: 27.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [not reported]
-pbdb_collections: ['183511']
+pbdb_collections: ['181116', '183511']
 includes: []
 summary: ''
 paleoenvironment: ''

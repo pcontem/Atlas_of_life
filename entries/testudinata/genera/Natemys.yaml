@@ -1,0 +1,86 @@
+name: Natemys
+rank: genus
+parent: dermochelyidae
+incertae_sedis: false
+placement_note: ''
+authority: Wood et al. 1996
+type_species: Natemys peruvianus
+type_species_note: The only valid species.
+summary: Natemys is an extinct genus of Dermochelyidae from the Rupelian–Tortonian of Peru, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 7.246
+  early_interval: Rupelian
+  late_interval: Tortonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Natemys peruvianus
+  authority: Wood et al. 1996
+  first_ma: 13.82
+  last_ma: 7.246
+  interval: Serravallian–Tortonian
+  reference: original description
+formations:
+- formation: Chandler Bridge
+  group: ''
+  members: []
+  country: United States
+  regions: [South Carolina]
+  interval: Chattian
+  occurrences: 2
+  ma: [23.04, 27.3]
+  id: chandler-bridge-united-states
+- formation: Ashley
+  group: ''
+  members: [Givhans Ferry, Runnymede Marl]
+  country: United States
+  regions: [South Carolina]
+  interval: Rupelian
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: ashley-united-states
+- formation: Pisco
+  group: ''
+  members: []
+  country: Peru
+  regions: [Ica]
+  interval: Serravallian–Tortonian
+  occurrences: 1
+  ma: [7.246, 13.82]
+  id: pisco-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a1fa1020-ec8e-4bb0-94e8-2f678c4fecac/vector.svg
+  png: https://images.phylopic.org/images/a1fa1020-ec8e-4bb0-94e8-2f678c4fecac/raster/512x317.png
+  page: https://www.phylopic.org/images/a1fa1020-ec8e-4bb0-94e8-2f678c4fecac
+  attribution: Neil Kelley
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dermochelys coriacea
+  matched: Dermochelyidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. C. Wood, J. Johnson-Gove, E. S. Gaffney, and K. F. Maley. 1996. Evolution and Phylogeny of Leatherback
+    Turtles (Dermochelyidae), with Descriptions of New Fossil Taxa. Chelonian Conservation and Biology 2(2):266-286
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Natemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Natemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

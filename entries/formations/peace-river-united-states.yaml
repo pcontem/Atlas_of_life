@@ -11,21 +11,28 @@ regions:
 - Colorado
 - Florida
 - Georgia
+- Indiana
+- Kansas
 - Maryland
 - Massachusetts
 - Michigan
+- Mississippi
+- Nebraska
 - New Mexico
 - Ohio
+- Oklahoma
 - Oregon
 - Pennsylvania
 - South Carolina
+- South Dakota
+- Tennessee
 - Texas
 - Virginia
 - florida
 location:
-  lat: 27.749
-  lng: -81.961
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lat: 27.806
+  lng: -81.943
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 11.63
   last_ma: 0.0117
@@ -36,8 +43,23 @@ environment:
 - marginal marine indet.
 - lagoonal
 - estuary/bay
+- marine indet.
 lithology: [sandstone, not reported, gravel, '"siliciclastic"']
-pbdb_collections: ['18535', '18556', '18573', '45452', '45469', '122350', '122351', '144200', '144202', '154804']
+pbdb_collections:
+- '18532'
+- '18535'
+- '18556'
+- '18573'
+- '18599'
+- '45452'
+- '45469'
+- '60036'
+- '67804'
+- '122350'
+- '122351'
+- '144200'
+- '144202'
+- '154804'
 includes:
 - PBDB collection “Peace River 3A” has no formation but is a locality of the Peace River.
 summary: ''

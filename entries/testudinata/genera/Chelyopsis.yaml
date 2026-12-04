@@ -1,0 +1,123 @@
+name: Chelyopsis
+rank: genus
+parent: cheloniidae
+incertae_sedis: false
+placement_note: ''
+authority: Smets 1887
+type_species: ''
+type_species_note: ''
+summary: Chelyopsis is an extinct genus of Cheloniidae from the Bartonian–Chattian of Belgium, Germany with 4 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 23.04
+  early_interval: Bartonian
+  late_interval: Chattian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Chelyopsis halleri
+  authority: Karl 1989
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+- name: Chelyopsis holsaticus
+  authority: Dames 1894
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+- name: Chelyopsis littoreus
+  authority: Van Beneden 1886
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+- name: Chelyopsis raabei
+  authority: Karl and Schleich 1994
+  first_ma: 41.03
+  last_ma: 33.9
+  interval: Bartonian–Priabonian
+  reference: ''
+formations:
+- formation: Rupel
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Early Oligocene
+  occurrences: 3
+  ma: [27.3, 33.9]
+  id: rupel-germany
+- formation: Boom
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: boom-belgium
+- formation: Bohlen
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: MP 22
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: bohlen-germany
+- formation: Gehlberg
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Bartonian–Priabonian
+  occurrences: 1
+  ma: [33.9, 41.03]
+  id: gehlberg-germany
+- formation: Sternberg
+  group: ''
+  members: [Sülstorf Beds]
+  country: Germany
+  regions: [Mecklenburg-Vorpommern]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: sternberg-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c23f793b-36fb-41fb-86b0-2b9eedf2593f/vector.svg
+  png: https://images.phylopic.org/images/c23f793b-36fb-41fb-86b0-2b9eedf2593f/raster/917x1024.png
+  page: https://www.phylopic.org/images/c23f793b-36fb-41fb-86b0-2b9eedf2593f
+  attribution: (after McCulloch 1908)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Natator depressus
+  matched: Cheloniidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chelyopsis (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chelyopsis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

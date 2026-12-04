@@ -1,0 +1,71 @@
+name: Khargachelys
+rank: genus
+parent: bothremydidae
+incertae_sedis: false
+placement_note: ''
+authority: AbdelGawad et al. 2023
+type_species: Khargachelys caironensis
+type_species_note: The only valid species.
+summary: Khargachelys is an extinct genus of Bothremydidae from the Campanian of Egypt.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Khargachelys caironensis
+  authority: AbdelGawad et al. 2023
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Quseir
+  group: ''
+  members: [Hindaw]
+  country: Egypt
+  regions: [New Valley]
+  interval: Middle Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: quseir-egypt
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6/vector.svg
+  png: https://images.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6/raster/512x259.png
+  page: https://www.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6
+  attribution: François-Louis PELISSIER
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Foxemys mechinorum
+  matched: Bothremydidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. AbdelGawad, A. Pérez-García, R. Hirayama, S. Mohesn, A.-A. Tantawy, and G. Abu El-Kheir. 2023. The First
+    Side-Necked Turtle (Pleurodira, Bothremydidae) from the Campanian (Late Cretaceous) of Egypt. Diversity 15:284:1-11
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Khargachelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Khargachelys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Khargachelys”. English Wikipedia, revision 1292234323.
+  url: https://en.wikipedia.org/w/index.php?title=Khargachelys&oldid=1292234323
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

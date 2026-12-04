@@ -1,0 +1,80 @@
+name: Eodortoka
+rank: genus
+parent: dortokidae
+incertae_sedis: false
+placement_note: ''
+authority: Pérez-García et al. 2014
+type_species: Eodortoka morellana
+type_species_note: The only valid species.
+summary: Eodortoka is an extinct genus of Dortokidae from the Barremian of Spain, United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 121.4
+  early_interval: Barremian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eodortoka morellana
+  authority: Pérez-García et al. 2014
+  first_ma: 125.77
+  last_ma: 121.4
+  interval: Barremian
+  reference: original description
+formations:
+- formation: Arcillas de Morella
+  group: ''
+  members: []
+  country: Spain
+  regions: [Valenciana]
+  interval: Late Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: arcillas-de-morella-spain
+- formation: Wessex
+  group: Wealden
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: wessex-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Testudines
+  genus_level: false
+sources:
+- kind: original
+  text: A. Pérez-García, J. M. Gasulla, and F. Ortega. 2014. Eodortoka morellana gen. et sp. nov., the first pan-pleurodiran
+    turtle (Dortokidae) defined in the Lower Cretaceous of Europe. Cretaceous Research 48:130-138
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eodortoka (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eodortoka
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eodortoka”. English Wikipedia, revision 1388145759.
+  url: https://en.wikipedia.org/w/index.php?title=Eodortoka&oldid=1388145759
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

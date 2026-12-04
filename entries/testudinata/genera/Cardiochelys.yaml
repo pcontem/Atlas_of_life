@@ -1,0 +1,78 @@
+name: Cardiochelys
+rank: genus
+parent: dermochelyidae
+incertae_sedis: false
+placement_note: ''
+authority: Moody 1993
+type_species: Cardiochelys rupeliensis
+type_species_note: The only valid species.
+summary: Cardiochelys is an extinct genus of Dermochelyidae from the Rupelian of Belgium, Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Cardiochelys rupeliensis
+  authority: (Van Beneden 1883)
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Boom
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Rupelian
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: boom-belgium
+- formation: Bohlen
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: MP 22
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: bohlen-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a1fa1020-ec8e-4bb0-94e8-2f678c4fecac/vector.svg
+  png: https://images.phylopic.org/images/a1fa1020-ec8e-4bb0-94e8-2f678c4fecac/raster/512x317.png
+  page: https://www.phylopic.org/images/a1fa1020-ec8e-4bb0-94e8-2f678c4fecac
+  attribution: Neil Kelley
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dermochelys coriacea
+  matched: Dermochelyidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. D. Gentry, M. E. Burns, J. A. Ebersole, K. A. Gregson, E. C. Martinez, and J. E. Parham. 2025. A new
+    leatherback marine turtle from the lower Oligocene of North America and a phylogenetic nomenclature for Dermochelyidae.
+    Palaeodiversity 18(1):127-149
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cardiochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cardiochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

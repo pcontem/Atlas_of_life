@@ -3,11 +3,17 @@ name: Djadokhta
 rank: formation
 group: ''
 country: Mongolia
-regions: [Omngov, Omnogov, Omnogov Aimag, Omnogov Aimak, Ömnögovi Aimag]
+regions:
+- Omngov
+- Omnogov
+- Omnogov (=Southern Gobi)
+- Omnogov Aimag
+- Omnogov Aimak
+- Ömnögovi Aimag
 location:
-  lat: 44.094
+  lat: 44.067
   lng: 103.267
-  basis: median of 37 PBDB collections that yielded the atlas genera
+  basis: median of 39 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
@@ -44,8 +50,10 @@ pbdb_collections:
 - '118259'
 - '127668'
 - '127678'
+- '127739'
 - '129749'
 - '130798'
+- '137600'
 - '163255'
 - '168808'
 - '168986'

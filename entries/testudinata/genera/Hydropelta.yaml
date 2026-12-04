@@ -1,0 +1,72 @@
+name: Hydropelta
+rank: genus
+parent: eurysternidae
+incertae_sedis: false
+placement_note: ''
+authority: Meyer 1850
+type_species: Hydropelta meyeri
+type_species_note: The only valid species.
+summary: Hydropelta is an extinct genus of Eurysternidae from the Kimmeridgian–Cenomanian of France, Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 152.21
+  last_ma: 93.9
+  early_interval: Kimmeridgian
+  late_interval: Cenomanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Hydropelta meyeri
+  authority: (Tholliere 1851)
+  first_ma: 152.21
+  last_ma: 149.2
+  interval: Kimmeridgian
+  reference: original description
+formations:
+- formation: Regensburger Grünsandstein
+  group: ''
+  members: [Quadersandstein]
+  country: Germany
+  regions: []
+  interval: Middle Cenomanian–Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: regensburger-grunsandstein-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Late Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 152.21]
+  id: unnamed-cerin-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'H.-V. Karl, G. Tichy, and D. Valdisberri. 2012. Sontiochelys cretacea Stache, 1905 and new description
+    of the families Eurysternidae Dollo, 1886 and Thalassemydidae Rutimeyer, 1873 (Testudines: Cryptodira). Studia
+    Geologica Salmanticensia 48(1):45-76'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hydropelta (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hydropelta
+- kind: encyclopedia
+  text: Wikipedia contributors. “Hydropelta”. English Wikipedia, revision 1061488141.
+  url: https://en.wikipedia.org/w/index.php?title=Hydropelta&oldid=1061488141
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

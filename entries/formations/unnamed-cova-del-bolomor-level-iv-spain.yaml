@@ -3,18 +3,29 @@ name: Unnamed beds, Cova del Bolomor level IV
 rank: formation
 group: ''
 country: Spain
-regions: [Burgos, Castilla-Leon, Granada, Mallorca, Murcia, Palencia, Valencia]
+regions:
+- Aragon
+- Burgos
+- Castilla-Leon
+- Catalonia
+- Granada
+- Malaga
+- Mallorca
+- Murcia
+- Palencia
+- Valencia
 location:
   lat: 39.079
   lng: -0.224
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  basis: median of 11 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.774
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [cave]
 lithology: [not reported]
-pbdb_collections: ['221415', '221420', '221421', '221426']
+pbdb_collections: ['205285', '221412', '221413', '221414', '221415', '221416', '221420', '221421', '221422', '221424',
+  '221426']
 includes: []
 summary: ''
 paleoenvironment: ''

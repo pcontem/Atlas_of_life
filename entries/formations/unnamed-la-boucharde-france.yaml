@@ -3,18 +3,22 @@ name: Unnamed beds, La Boucharde
 rank: formation
 group: ''
 country: France
-regions: [Languedoc-Roussillon, Occitanie, Provence-Alpes-Côte d'Azur]
+regions:
+- Languedoc-Roussillon
+- Occitanie
+- Provence-Alpes-Cote d'Azur
+- Provence-Alpes-Côte d'Azur
 location:
-  lat: 43.47
-  lng: 5.72
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 43.471
+  lng: 5.727
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., lacustrine indet., fluvial-lacustrine indet.]
+environment: [lacustrine indet., fluvial indet., fluvial-lacustrine indet.]
 lithology: [sandstone, not reported]
-pbdb_collections: ['48849', '59269', '220113']
+pbdb_collections: ['48849', '59269', '220113', '220117']
 includes: []
 summary: ''
 paleoenvironment: ''

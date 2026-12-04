@@ -1,0 +1,85 @@
+name: Rosasia
+rank: genus
+parent: bothremydidae
+incertae_sedis: false
+placement_note: ''
+authority: Costa 1940
+type_species: Rosasia soutoi
+type_species_note: The only valid species.
+summary: Rosasia is an extinct genus of Bothremydidae from the Maastrichtian–Danian of Brazil, Portugal.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 61.66
+  early_interval: Maastrichtian
+  late_interval: Danian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Rosasia soutoi
+  authority: Carrington da Costa 1940
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Argilas de Aveiro
+  group: ''
+  members: []
+  country: Portugal
+  regions: [Aveiro, Coimbra]
+  interval: Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: argilas-de-aveiro-portugal
+- formation: Maria Farinha
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Pernambuco]
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: maria-farinha-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6/vector.svg
+  png: https://images.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6/raster/512x259.png
+  page: https://www.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6
+  attribution: François-Louis PELISSIER
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Foxemys mechinorum
+  matched: Bothremydidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Carvalho, Anny Rafaela De Araújo; Ghilardi, Aline Marcele; Barreto, Alcina Magnólia Franca 2016. A new
+    side-neck turtle (Pelomedusoides: Bothremydidae) from the Early Paleocene (Danian) Maria Farinha Formation,
+    Paraíba Basin, Brazil. Zootaxa 4126(4): 491–513. doi:10.11646/zootaxa.4126.4.3'
+- kind: literature
+  text: 'Romano, Pedro S. R. 2016. The tale of the headless turtle. Zootaxa 4200(2): 327–330. doi:10.11646/zootaxa.4200.2.7'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rosasia (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rosasia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rosasia”. English Wikipedia, revision 1301196441.
+  url: https://en.wikipedia.org/w/index.php?title=Rosasia&oldid=1301196441
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

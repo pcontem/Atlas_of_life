@@ -1,0 +1,97 @@
+name: Platychelys
+rank: genus
+parent: platychelyidae
+incertae_sedis: false
+placement_note: ''
+authority: Wagner 1853
+type_species: Platychelys oberndorferi
+type_species_note: The only valid species.
+summary: Platychelys is an extinct genus of Platychelyidae from the Kimmeridgian–Tithonian of Germany, Portugal,
+  Switzerland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 154.8
+  last_ma: 145.06
+  early_interval: Kimmeridgian
+  late_interval: Tithonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Platychelys oberndorferi
+  authority: Wagner 1853
+  first_ma: 152.21
+  last_ma: 145.06
+  interval: Kimmeridgian–Tithonian
+  reference: original description
+formations:
+- formation: Painten
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bayern]
+  interval: Late Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 152.21]
+  id: painten-germany
+- formation: Reuchenette
+  group: ''
+  members: [Solothurn Turtle Limestone]
+  country: Switzerland
+  regions: [Solothurn]
+  interval: Late Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 152.21]
+  id: reuchenette-switzerland
+- formation: Alcobaça
+  group: ''
+  members: []
+  country: Portugal
+  regions: [Centro]
+  interval: Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 154.8]
+  id: alcobaca-portugal
+- formation: Solnhofen
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bavaria]
+  interval: Early Tithonian
+  occurrences: 1
+  ma: [145.06, 149.2]
+  id: altmuhltal-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Testudines
+  genus_level: false
+sources:
+- kind: original
+  text: A. v. Wagner. 1853. Beschreibung einer fossilen Schildkröte und etlicher anderer Reptilien-Ueberreste aus
+    den lithographischen Schiefern und dem Grünsandstein. Abhandlungen der Mathemat.-Physikalischen Classe de Königlich
+    Bayerischen Akademie der Wissenschaften 7:241-264
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Platychelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Platychelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

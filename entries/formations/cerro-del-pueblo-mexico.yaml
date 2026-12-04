@@ -5,23 +5,42 @@ group: Difunta
 country: Mexico
 regions: [Coahuila]
 location:
-  lat: 25.526
-  lng: -101.528
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lat: 25.5
+  lng: -101.4
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- coastal indet.
-- '"channel"'
 - estuary/bay
-- delta plain
 - marginal marine indet.
 - fluvial-deltaic indet.
-lithology: [mudstone, not reported, breccia, siltstone]
-pbdb_collections: ['24258', '59114', '68039', '76745', '136544', '154244', '170998', '179648', '277685', '278995']
+- coastal indet.
+- delta plain
+- '"channel"'
+lithology: [not reported, mudstone, '"shale"', breccia]
+pbdb_collections:
+- '24257'
+- '24258'
+- '24259'
+- '24260'
+- '24261'
+- '35360'
+- '59114'
+- '68039'
+- '76745'
+- '136544'
+- '154161'
+- '154244'
+- '170998'
+- '179648'
+- '179649'
+- '179650'
+- '179651'
+- '277685'
+- '278995'
 includes: []
 summary: ''
 paleoenvironment: ''

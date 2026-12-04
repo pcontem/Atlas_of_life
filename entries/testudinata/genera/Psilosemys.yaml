@@ -1,0 +1,76 @@
+name: Psilosemys
+rank: genus
+parent: panemydidae
+incertae_sedis: false
+placement_note: ''
+authority: Hutchison 2013
+type_species: Psilosemys wyomingensis
+type_species_note: The only valid species.
+summary: Psilosemys is an extinct genus of Panemydidae from the Ypresian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 51.1
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 19
+  note: ''
+species:
+- name: Psilosemys wyomingensis
+  authority: Hutchison 2013
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 11
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+- formation: Wasatch
+  group: ''
+  members: [Main Body]
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 8
+  ma: [51.1, 56.0]
+  id: wasatch-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a6160a0-c1c0-456a-af04-43bb365b3e87/vector.svg
+  png: https://images.phylopic.org/images/1a6160a0-c1c0-456a-af04-43bb365b3e87/raster/512x467.png
+  page: https://www.phylopic.org/images/1a6160a0-c1c0-456a-af04-43bb365b3e87
+  attribution: Brian O'Meara
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Chrysemys picta
+  matched: Panemydidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. H. Hutchison. 2013. New turtles from the Paleogene of North America. Morphology and Evolution of Turtles
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Psilosemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Psilosemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
