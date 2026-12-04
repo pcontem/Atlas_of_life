@@ -27,7 +27,7 @@ atlas = dict(entries={"Oldbird": "aves5", "Mine": "testvol"}, excluded={"Sunkus"
 P = lambda n, **k: dict(taxon_name=n, taxon_attr="Smith 2001", **k)
 c = dict(
     pbdb_genera=[P("Fossilus", firstapp_max_ma=50, lastapp_min_ma=40, family="Fooidae"), P("Livus", is_extant="extant"),
-                 P("Synus", difference="subjective synonym of", accepted_name="Fossilus"), P("Tracksus", flags="I"),
+                 P("Synus", difference="subjective synonym of", accepted_name="Fossilus"), P("Tracksus", flags="I"), P("Flaggedus", flags="F"),
                  P("Oldbird"), P("Mine"), P("Nosource"), P("Misspelt"), P("Sunkus")],
     pbdb_invalid=[P("Dubius", difference="nomen dubium"), P("Wikirescued", difference="nomen dubium")],
     gbif={"Livus": dict(status="ACCEPTED", family="Fooidae"), "Gbifonly": dict(status="ACCEPTED", family="Fooidae", authority="X 1900", key=1),
@@ -36,9 +36,9 @@ c = dict(
     wiki={"Wikius": dict(title="Wikius", genus=True), "Wikirescued": dict(title="Wikirescued", genus=True),
           "Notagenus": dict(title="Notagenus", genus=False)},
     leads=[dict(name="Newus", title="Newus bar gen. et sp. nov."), dict(name="Fossilus", title="x")])
-t = A.triage(c, atlas, "testvol", extra=["Ownerpick"])
+t = A.triage(c, atlas, "testvol", extra=["Ownerpick", "Flaggedus"])
 v = t["valid"]
-assert set(v) == {"Fossilus", "Livus", "Mine", "Nosource", "Colus", "Wikius", "Wikirescued", "Ownerpick"}, sorted(v)
+assert set(v) == {"Fossilus", "Livus", "Mine", "Nosource", "Colus", "Wikius", "Wikirescued", "Ownerpick", "Flaggedus"}, sorted(v)
 assert v["Livus"]["extant"] and v["Colus"]["extant"] and not v["Fossilus"]["extant"]
 assert v["Livus"]["sources"] == ["pbdb", "col", "gbif"] and v["Wikius"]["sources"] == ["wikipedia"]
 assert v["Mine"]["has_entry"] and v["Wikirescued"]["conflicts"] == ["PBDB: nomen dubium"]
