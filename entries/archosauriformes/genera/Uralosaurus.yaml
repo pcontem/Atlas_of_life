@@ -1,0 +1,71 @@
+name: Uralosaurus
+rank: genus
+parent: erythrosuchidae
+incertae_sedis: false
+placement_note: ''
+authority: Sennikov 1995
+type_species: Uralosaurus magnus
+type_species_note: The only valid species.
+summary: Uralosaurus is an extinct genus of Erythrosuchidae from the Anisian of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 247
+  last_ma: 241.464
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Uralosaurus magnus
+  authority: (Ochev 1980)
+  first_ma: 247
+  last_ma: 241.464
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Donguz
+  group: ''
+  members: []
+  country: Russia
+  regions: [Bashkortostan, Orenburg]
+  interval: Anisian
+  occurrences: 3
+  ma: [241.464, 247.0]
+  id: donguz-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/fee3938b-8b3a-4ddf-9bfe-68999d058d8c/vector.svg
+  png: https://images.phylopic.org/images/fee3938b-8b3a-4ddf-9bfe-68999d058d8c/raster/512x128.png
+  page: https://www.phylopic.org/images/fee3938b-8b3a-4ddf-9bfe-68999d058d8c
+  attribution: Mark Witton
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Garjainia madiba
+  matched: Erythrosuchidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. J. Gower and A. G. Sennikov. 2000. Early Archosaurs from Russia. The Age of Dinosaurs in Russia and Mongolia.
+    Cambridge University Press, Cambridge
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Uralosaurus (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Uralosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Uralosaurus”. English Wikipedia, revision 1282988505.
+  url: https://en.wikipedia.org/w/index.php?title=Uralosaurus&oldid=1282988505
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

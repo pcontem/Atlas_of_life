@@ -1,0 +1,70 @@
+name: Aphelosaurus
+rank: genus
+parent: archosauromorpha-incertae
+incertae_sedis: true
+placement_note: Placement below Archosauromorpha is not resolved in the cited sources (incertae sedis within Archosauromorpha).
+authority: Gervais 1858
+type_species: Aphelosaurus lutevensis
+type_species_note: The only valid species.
+summary: Aphelosaurus is an extinct genus of Protorosauridae from the Asselian of France.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 293.52
+  early_interval: Asselian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aphelosaurus lutevensis
+  authority: Gervais 1858
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: original description
+formations:
+- formation: Usclas-Saint-Privas
+  group: ''
+  members: []
+  country: France
+  regions: [Languedoc-Roussillon]
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: usclas-saint-privas-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dec8dce0-d6f0-41a7-a9de-992fc558c341/vector.svg
+  png: https://images.phylopic.org/images/dec8dce0-d6f0-41a7-a9de-992fc558c341/raster/512x96.png
+  page: https://www.phylopic.org/images/dec8dce0-d6f0-41a7-a9de-992fc558c341
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Prolacerta broomi
+  matched: Protorosauria
+  genus_level: false
+  w: 512
+  h: 96
+sources:
+- kind: original
+  text: P. Gervais. 1858. Description de l’Aphelosaurus lutevensis, saurien fossile des schistes permiens de Lodève.
+    Annales des Sciences naturelles, 4ème Série, Zoologie 10:233-235
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aphelosaurus (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aphelosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

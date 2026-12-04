@@ -292,3 +292,17 @@ Written: Infernogallus, Aorun, Norellraptor, Dinevenator, Kank, Manipulonyx, Fuj
 Excluded: Aurornis (synonym of Anchiornis), Heptasteornis, Ojoraptorsaurus, Dalianraptor, Kakuru, Tiantaisaurus.
 Open: no images yet (triage page); Shishugounykus holotype/material/biology from Qin et al. 2019; Chure 1994 for Koparion; Nanyuan and Sânpetru
 formations need entries (Fujianvenator, Bradycneme have none); Bradycneme may be a synonym of Elopteryx (Stoicescu et al. 2024); check Xenovenator for robustus.
+
+## Added 2026-12-04 (Archosauromorpha, Archosauriformes, Avemetatarsalia I and Herrerasauria volumes)
+Written from the harvest `data/raw/archosauromorpha` (census of 2026-12-03); the 674 turtle genera of the same harvest are the Testudinata volume (its own pull request).
+All 227 non-turtle genera have an entry; most prose fields (holotype, material, biology, size) are pending and carry PENDING curation notes.
+Open for the owner:
+- Asilisaurus, Sacisaurus, Mystriosuchus and Protome (backbone genera the census did not list; reason not checked) were requested as a merge run of atlas.yml
+  (`atlas_request.json` run 2, extra names); when the run has committed their raw data, write them with `draft_genera.py` into silesauridae / parasuchidae. Their
+  backbone nodes wait under those clades until then.
+- The three working groups (archosauromorpha-incertae, archosauriformes-incertae, avemetatarsalia-incertae) are not taxa; move genera out as a recent phylogeny places them
+  (Ezcurra 2016, Nesbitt et al. 2015, Kammerer et al. 2015 are the studies the cited Wikipedia revisions follow).
+- Doubtful genera written because Wikipedia recognises them while PBDB calls them nomina dubia: Gwyneddosaurus, Picrodon, Tsylmosuchus, Wangisuchus, Gamosaurus, Jaikosuchus
+  (the last two are PBDB synonyms of Chasmatosuchus); check each against recent literature (M1).
+- Ancistrodon (age Ypresian in PBDB, no Wikipedia text), Soumyasaurus and Rewasaurus (no Wikipedia text): placement and age are pending.
+- Clade texts were written from the cited Wikipedia revisions; Teraterpetidae has no article and needs a literature source.

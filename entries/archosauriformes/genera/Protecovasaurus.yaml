@@ -1,0 +1,80 @@
+name: Protecovasaurus
+rank: genus
+parent: archosauriformes-incertae
+incertae_sedis: true
+placement_note: Placement below Archosauriformes is not resolved in the cited sources (incertae sedis within Archosauriformes).
+authority: Heckert 2004
+type_species: Protecovasaurus lucasi
+type_species_note: The only valid species.
+summary: Protecovasaurus is an extinct genus from the Norian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 227.3
+  last_ma: 205.7
+  early_interval: Norian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Protecovasaurus lucasi
+  authority: Heckert 2004
+  first_ma: 227.3
+  last_ma: 205.7
+  interval: Norian
+  reference: original description
+formations:
+- formation: Tecovas
+  group: Chinle
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Norian
+  occurrences: 3
+  ma: [205.7, 227.3]
+  id: tecovas-united-states
+- formation: Colorado City
+  group: Dockum
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Carnian–Norian
+  occurrences: 1
+  ma: [205.7, 237.0]
+  id: colorado-city-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/50514508-25e9-4f5b-9fc8-17994dff3edb/vector.svg
+  png: https://images.phylopic.org/images/50514508-25e9-4f5b-9fc8-17994dff3edb/raster/512x104.png
+  page: https://www.phylopic.org/images/50514508-25e9-4f5b-9fc8-17994dff3edb
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Proterosuchus fergusi
+  matched: Archosauriformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. B. Heckert. 2004. Late Triassic microvertebrates from the lower Chinle Group (Otischalkian-Adamanian:
+    Carnian), southwestern U.S.A. New Mexico Museum of Natural History and Science Bulletin 27:1-170'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protecovasaurus (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protecovasaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Protecovasaurus”. English Wikipedia, revision 1337675605.
+  url: https://en.wikipedia.org/w/index.php?title=Protecovasaurus&oldid=1337675605
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

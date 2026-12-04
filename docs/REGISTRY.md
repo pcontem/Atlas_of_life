@@ -9,7 +9,7 @@ Content level: **full** = holotype, material and biology written from the source
 | Volume | Built | Genera | Full | Partial | Thin | Checked | Clades | No image | Life art not accepted | To write |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Pterosauria (`pterosauria`) | 2026-11-15 | 126 | 126 | 0 | 0 | 0 | 21 | 17 | 130 | 0 |
-| Pseudosuchia (`pseudosuchia`) | 2026-11-17 | 510 | 506 | 3 | 1 | 0 | 59 | 195 | 202 | 0 |
+| Pseudosuchia (`pseudosuchia`) | 2026-11-17 | 514 | 506 | 3 | 5 | 0 | 59 | 196 | 204 | 0 |
 | Sauropodomorpha (`sauropodomorpha`) | 2026-11-21 | 347 | 203 | 143 | 1 | 0 | 21 | 75 | 242 | 0 |
 | Marginocephalia (`marginocephalia`) | 2026-11-22 | 103 | 102 | 1 | 0 | 0 | 9 | 9 | 75 | 0 |
 | Thyreophora (`thyreophora`) | 2026-11-22 | 101 | 98 | 3 | 0 | 0 | 7 | 18 | 81 | 0 |
@@ -29,8 +29,12 @@ Content level: **full** = holotype, material and biology written from the source
 | Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies) (`aves8`) | 2026-12-02 | 400 | 0 | 0 | 400 | 0 | 36 | 38 | 15 | 0 |
 | Aves IX (extinct bird lineages without a volume) (`aves9`) | 2026-12-03 | 23 | 0 | 0 | 23 | 0 | 5 | 15 | 6 | 0 |
 | Testudinata (turtles and their shelled relatives) (`testudinata`) | 2026-12-03 | 673 | 0 | 0 | 673 | 0 | 84 | 432 | 71 | 0 |
+| Archosauriformes (early archosauriforms outside Archosauria) (`archosauriformes`) | 2026-12-04 | 108 | 0 | 0 | 108 | 0 | 9 | 52 | 59 | 2 |
+| Archosauromorpha (early archosauromorphs outside Archosauriformes) (`archosauromorpha`) | 2026-12-04 | 74 | 0 | 0 | 74 | 0 | 13 | 27 | 67 | 0 |
+| Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (`avemetatarsalia`) | 2026-12-04 | 30 | 0 | 0 | 30 | 0 | 4 | 5 | 30 | 2 |
+| Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) | 2026-12-04 | 11 | 0 | 0 | 11 | 0 | 2 | 0 | 19 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **6011** | **1391** | **562** | **4058** | **0** | **616** | **1838** | **1577** | **4** |
+| **Total** | | **6238** | **1391** | **562** | **4285** | **0** | **644** | **1923** | **1754** | **8** |
 
 ## NEXT
 
@@ -38,11 +42,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 1 | 4 |
-| Thin drafts to rewrite | 159 | 4058 |
+| Genera to write | 3 | 8 |
+| Thin drafts to rewrite | 169 | 4285 |
 | Partial entries to complete | 27 | 562 |
-| Images | 21 | 1838 |
-| Scope checks | 16 | 173 |
+| Images | 25 | 1923 |
+| Scope checks | 16 | 162 |
 
 ### 1. Genera to write
 
@@ -50,13 +54,17 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
 
 - [ ] **`write-aves1-01`** — Write missing genera of Aves I (Palaeognathae and Galloanserae) (4)
   Caccabis, Eortyx, Pediocaetes, Percolinus
+- [ ] **`write-archosauriformes-01`** — Write missing genera of Archosauriformes (early archosauriforms outside Archosauria) (2)
+  Mystriosuchus, Protome
+- [ ] **`write-avemetatarsalia-01`** — Write missing genera of Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (2)
+  Asilisaurus, Sacisaurus
 
 ### 2. Thin drafts to rewrite
 
 _read the cited Wikipedia revision and the primary paper (papers.json); write summary, holotype, material, biology; remove the Thin draft note._
 
-- [ ] **`thin-pseudosuchia-01`** — Rewrite thin drafts — Pseudosuchia: Goniopholididae (1)
-  Symptosuchus
+- [ ] **`thin-pseudosuchia-01`** — Rewrite thin drafts — Pseudosuchia: Pseudosuchia, Erpetosuchidae, Suchia, Goniopholididae (5)
+  Dasygnathoides, Archeopelta, Tarjadia, Euscolosuchus, Symptosuchus
 - [ ] **`thin-sauropodomorpha-01`** — Rewrite thin drafts — Sauropodomorpha: Sauropodomorpha (1)
   Qianlong
 - [ ] **`thin-theropoda1-01`** — Rewrite thin drafts — Theropoda I: Theropoda, Neotheropoda, Abelisauridae, Brachyrostra, Furileusauria (30)
@@ -373,6 +381,26 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Achelonia, Caesaria, Eurysternum, Hylaeochelys, Jurassichelon, Neusticemys, Solnhofia, Thalassemys, Tropidemys, Chelonides, Hydropelta, Idiochelys, Palaeomedusa, Parachelys, Craspedochelys, Globochelus, Plesiochelys, Portlandemys, Tholemys, Yanduchelys, Acichelys, Changisaurus, Pelobatochelys, Phyllemys, Sontiochelys, Yaxartemys
 - [ ] **`thin-testudinata-25`** — Rewrite thin drafts — Testudinata (turtles and their shelled relatives): Xinjiangchelyidae, Proganochelyidae, Proterochersidae (15)
   Brodiechelys, Camerochelys, Kalasinemys, Phunoichelys, Protoxinjiangchelys, Shartegemys, Tienfuchelys, Xinjiangchelys, Ypomonetikochelys, Bartassochersis, Chinlechelys, Cryptochersis, Keuperotesta, Proterochersis, Thaichelys
+- [ ] **`thin-archosauriformes-01`** — Rewrite thin drafts — Archosauriformes (early archosauriforms outside Archosauria): Proterosuchidae, Erythrosuchidae (18)
+  Archosaurus, Blomosuchus, Chasmatosuchus, Gamosaurus, Jaikosuchus, Proterosuchus, Samsarasuchus, Sarmatosuchus, Vonhuenia, Bharitalasuchus, Chalishevia, Erythrosuchus, Fugusuchus, Garjainia, Guchengosuchus, Shansisuchus, Uralosaurus, Vjushkovia
+- [ ] **`thin-archosauriformes-02`** — Rewrite thin drafts — Archosauriformes (early archosauriforms outside Archosauria): Phytosauria (13)
+  Arganarhinus, Belodon, Calamosuchus, Centemodon, Compsosaurus, Diandongosuchus, Francosuchus, Heterodontosuchus, Mesorhinosuchus, Omosaurus, Palaeoctonus, Phytosaurus, Suchoprion
+- [ ] **`thin-archosauriformes-03`** — Rewrite thin drafts — Archosauriformes (early archosauriforms outside Archosauria): Parasuchidae, Euparkeriidae, Doswelliidae, Proterochampsia (30)
+  Angistorhinopsis, Angistorhinus, Brachysuchus, Coburgosuchus, Colossosuchus, Ebrachosuchus, Jupijkam, Leptosuchus, Machaeroprosopus, Nicrosaurus, Paleorhinus, Parasuchus, Pravusuchus, Primisuchus, Redondasaurus, Rutiodon, Smilosuchus, Volcanosuchus, Wannia, Euparkeria, Halazhaisuchus, Osmolskina, Ankylosuchus, Doswellia, Jaxtasuchus, Polymorphodon, Rugarhynchos, Thuringopelta, Vancleavea, Barberenachampsa
+- [ ] **`thin-archosauriformes-04`** — Rewrite thin drafts — Archosauriformes (early archosauriforms outside Archosauria): Proterochampsidae, Archosauriforms of uncertain position (30)
+  Cerritosaurus, Chanaresuchus, Gualosuchus, Proterochampsa, Pseudochampsa, Retymaijychampsa, Rhadinosuchus, Sphodrosaurus, Stenoscelida, Tropidosuchus, Antarctanax, Asperoris, Avalonianus, Barberenasuchus, Clarencea, Collilongus, Crosbysaurus, Cuyosuchus, Doniceps, Dorosuchus, Graoullyodon, Heteropelta, Incertovenator, Jushatyria, Kalisuchus, Kranosaura, Kuruxuchampsa, Litorosuchus, Lucianosaurus, Marcianosuchus
+- [ ] **`thin-archosauriformes-05`** — Rewrite thin drafts — Archosauriformes (early archosauriforms outside Archosauria): Archosauriforms of uncertain position (17)
+  Picrodon, Pinheirochampsa, Protecovasaurus, Rewasaurus, Sikannisuchus, Silescelida, Syntomiprosopus, Tecovasaurus, Termatosaurus, Teyujagua, Triopticus, Tsylmosuchus, Uatchitodon, Vigilosaurus, Vitalia, Wangisuchus, Zanclodon
+- [ ] **`thin-archosauromorpha-01`** — Rewrite thin drafts — Archosauromorpha (early archosauromorphs outside Archosauriformes): Pantestudines, Rhynchosauria, Rhynchosauridae, Hyperodapedontinae, Stenaulorhynchinae, Azendohsauridae, Teraterpetidae (26)
+  Eorhynchochelys, Pappochelys, Eohyosaurus, Howesia, Mesosuchus, Noteosuchus, Bentonyx, Fodonyx, Langeronyx, Rhynchosaurus, Hyperodapedon, Isalorhynchus, Oryctorhynchus, Teyumbaita, Ammorhynchus, Brasinorhynchus, Elorhynchus, Mesodapedon, Stenaulorhynchus, Azendohsaurus, Malerisaurus, Otischalkia, Pamelaria, Puercosuchus, Shringasaurus, Teraterpeton
+- [ ] **`thin-archosauromorpha-02`** — Rewrite thin drafts — Archosauromorpha (early archosauromorphs outside Archosauriformes): Trilophosauridae, Tanystropheidae, Prolacertidae (29)
+  Anisodontosaurus, Coelodontognathus, Rutiotomodon, Spinosuchus, Tricuspisaurus, Trilophosaurus, Variodens, Akidostropheus, Amotosaurus, Augustaburiania, Cosesaurus, Dinocephalosaurus, Elessaurus, Gwyneddosaurus, Langobardisaurus, Luxisaurus, Macrocnemus, Ozimek, Protanystropheus, Raibliania, Sclerostropheus, Sharovipteryx, Simonettoia, Tanystropheus, Tanytrachelos, Kadimakara, Malutinisuchus, Prolacerta, Vritramimosaurus
+- [ ] **`thin-archosauromorpha-03`** — Rewrite thin drafts — Archosauromorpha (early archosauromorphs outside Archosauriformes): Helveticosauridae, Early archosauromorphs of uncertain position (19)
+  Eusaurosphargis, Helveticosaurus, Aenigmastropheus, Aphelosaurus, Arctosaurus, Boreopricea, Czatkowiella, Eorasaurus, Fuyuansaurus, Jesairosaurus, Mecistotrachelos, Microcnemus, Pectodens, Prolacertoides, Protorosaurus, Rhombopholis, Tasmaniosaurus, Tridentinosaurus, Xenodiphyodon
+- [ ] **`thin-avemetatarsalia-01`** — Rewrite thin drafts — Avemetatarsalia I (early bird-line archosaurs outside Dinosauria): Silesauridae, Lagerpetidae, Aphanosauria, Early avemetatarsalians of uncertain position (30)
+  Amanasaurus, Eucoelophysis, Gamatavus, Gondwanax, Ignotosaurus, Itaguyra, Kwanasaurus, Lewisuchus, Lutungutali, Silesaurus, Technosaurus, Dromomeron, Faxinalipterus, Ixalerpeton, Kongonaphon, Lagerpeton, Scleromochlus, Venetoraptor, Dongusuchus, Mambachiton, Spondylosoma, Teleocrater, Yarasuchus, Alwalkeria, Ancistrodon, Lagosuchus, Marasuchus, Nyasasaurus, Saltopus, Soumyasaurus
+- [ ] **`thin-herrerasauria-01`** — Rewrite thin drafts — Herrerasauria (early carnivorous dinosaurs): Herrerasauria, Herrerasauridae (11)
+  Caseosaurus, Chindesaurus, Daemonosaurus, Maleriraptor, Nhandumirim, Ptychotherates, Tawa, Gnathovorax, Herrerasaurus, Sanjuansaurus, Staurikosaurus
 
 ### 3. Partial entries to complete
 
@@ -439,8 +467,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
 
 - [ ] **`images-pterosauria-01`** — Images of Pterosauria: 17 genera without image, 130 life restorations not yet accepted (I4) (17)
   Arcticodactylus, Austriadraco, Cacibupteryx, Cascocauda, Cathayopterus, Gegepterus, Hongshanopterus, Huanhepterus, Jianchangopterus, Linlongopterus, Makrodactylus, Normannognathus, Orientognathus, Prejanopterus, Pterorhynchus, Skiphosoura, Yixianopterus
-- [ ] **`images-pseudosuchia-01`** — Images of Pseudosuchia: 195 genera without image, 202 life restorations not yet accepted (I4) (195)
-  Acherontisuchus, Adzhosuchus, Aenigmaspina, Aetobarbakinoides, Albertosuchus, Aldabrachampsus, Amargasuchus, Antecrocodylus, Antusuchus, Apachesuchus, Aprosuchus, Artzosuchus, Asifcroco, Atlantosuchus, Baharijodon, Barcinosuchus, Barrosasuchus, Basutodon, Bayomesasuchus, Borealosuchus, Bottosaurus, Brachygnathosuchus, Brachyuranochampsa, Brasilosuchus, Brillanceausuchus, Brochuchus, Bystrowisuchus, Calsoyasuchus, Calyptosuchus, Candidodon, Carinthiasuchus, Caririsuchus, Caryonosuchus, Cassissuchus, Centenariosuchus, Charactosuchus, Chiayusuchus, Chilenosuchus, Chrysochampsa, Coahomasuchus, Coelosuchus, Colhuehuapisuchus, Coringasuchus, Coronelsuchus, Ctenosuchus, Culebrasuchus, Cynodontosuchus, Dadagavialis, Deltasuchus, Denazinosuchus, Dianchungosaurus, Dianosuchus, Dolichochampsa, Dollosuchoides, Dollosuchus, Dorbignysuchus, Dyoplax, Dzungarisuchus, Edentosuchus, Energosuchus, Entradasuchus, Eoneustes, Eopneumatosuchus, Eosphorosuchus, Eothoracosaurus, Eptalofosuchus, Eurycephalosuchus, Ferganosuchus, Galahadosuchus, Gasparinisuchus, Gilchristosuchus, Globidentosuchus, Gorgetosuchus, Hadongsuchus, Haematosaurus, Harpacochampsa, Hemiprotosuchus, Herugavialis, Hesperogavialis, Hoplitosuchus, Hylaeochampsa, Ibirasuchus, Ieldraan, Ilchunaia, Induszalim, Karatausuchus, Khoratosuchus, Khuzdarcroco, Kinesuchus, Kocurypelta, Krabisuchus, Kuttanacaiman, Kuttysuchus, Kyasuchus, Labidiosuchus, Labrujasuchus, Langstonia, Lavocatchampsa, Lianghusuchus, Listrognathosuchus, Llanosuchus, Lorosuchus, Lucasuchus, Luciasuchus, Lusitanisuchus, Malawisuchus, Mandrasuchus, Maroccosuchus, Massaliasuchus, Melitosaurus, Menatalligator, Meridiosaurus, Miadanasuchus, Microsuchus, Montealtosuchus, Nominosuchus, Notochampsa, Ocepesuchus, Olkasuchus, Opisuchus, Orthogenysuchus, Paarthurnax, Pabwehshi, Pachycheilosuchus, Pagosvenator, Paluxysuchus, Paranasuchus, Paratomistoma, Patagosuchus, Pehuenchesuchus, Pepesuchus, Phosphatosaurus, Phyllodontosuchus, Pietraroiasuchus, Pinacosuchus, Prodiplocynodon, Proexochokefalos, Pseudogavialis, Qianshanosuchus, Redondasuchus, Redondavenator, Rhamphostomopsis, Rimasuchus, Rioarribasuchus, Rugosuchus, Rukwasuchus, Sabinosuchus, Sabresuchus, Sacacosuchus, Sakhibaghoon, Scolomastax, Scolotosuchus, Scythosuchus, Shantungosuchus, Shartegosuchus, Sierritasuchus, Siquisiquesuchus, Sissokosuchus, Smok, Sokotosuchus, Stegomosuchus, Stenomyti, Stromerosuchus, Sulaimanisuchus, Symptosuchus, Tadzhikosuchus, Taihangosuchus, Tainrakuasuchus, Tarsomordeo, Tecovasuchus, Telkaralura, Thikarisuchus, Tienosuchus, Tikisuchus, Tilemsisuchus, Titanochampsa, Turcosuchus, Tzaganosuchus, Unasuchus, Varanosuchus, Vectisuchus, Vjushkovisaurus, Vytshegdosuchus, Wadisuchus, Wahasuchus, Wanosuchus, Wargosuchus, Woodbinesuchus, Yanjisuchus, Zaraasuchus, Zatomus, Zholsuchus, Zhyrasuchus, Zosuchus, Zulmasuchus
+- [ ] **`images-pseudosuchia-01`** — Images of Pseudosuchia: 196 genera without image, 204 life restorations not yet accepted (I4) (196)
+  Acherontisuchus, Adzhosuchus, Aenigmaspina, Aetobarbakinoides, Albertosuchus, Aldabrachampsus, Amargasuchus, Antecrocodylus, Antusuchus, Apachesuchus, Aprosuchus, Artzosuchus, Asifcroco, Atlantosuchus, Baharijodon, Barcinosuchus, Barrosasuchus, Basutodon, Bayomesasuchus, Borealosuchus, Bottosaurus, Brachygnathosuchus, Brachyuranochampsa, Brasilosuchus, Brillanceausuchus, Brochuchus, Bystrowisuchus, Calsoyasuchus, Calyptosuchus, Candidodon, Carinthiasuchus, Caririsuchus, Caryonosuchus, Cassissuchus, Centenariosuchus, Charactosuchus, Chiayusuchus, Chilenosuchus, Chrysochampsa, Coahomasuchus, Coelosuchus, Colhuehuapisuchus, Coringasuchus, Coronelsuchus, Ctenosuchus, Culebrasuchus, Cynodontosuchus, Dadagavialis, Deltasuchus, Denazinosuchus, Dianchungosaurus, Dianosuchus, Dolichochampsa, Dollosuchoides, Dollosuchus, Dorbignysuchus, Dyoplax, Dzungarisuchus, Edentosuchus, Energosuchus, Entradasuchus, Eoneustes, Eopneumatosuchus, Eosphorosuchus, Eothoracosaurus, Eptalofosuchus, Eurycephalosuchus, Euscolosuchus, Ferganosuchus, Galahadosuchus, Gasparinisuchus, Gilchristosuchus, Globidentosuchus, Gorgetosuchus, Hadongsuchus, Haematosaurus, Harpacochampsa, Hemiprotosuchus, Herugavialis, Hesperogavialis, Hoplitosuchus, Hylaeochampsa, Ibirasuchus, Ieldraan, Ilchunaia, Induszalim, Karatausuchus, Khoratosuchus, Khuzdarcroco, Kinesuchus, Kocurypelta, Krabisuchus, Kuttanacaiman, Kuttysuchus, Kyasuchus, Labidiosuchus, Labrujasuchus, Langstonia, Lavocatchampsa, Lianghusuchus, Listrognathosuchus, Llanosuchus, Lorosuchus, Lucasuchus, Luciasuchus, Lusitanisuchus, Malawisuchus, Mandrasuchus, Maroccosuchus, Massaliasuchus, Melitosaurus, Menatalligator, Meridiosaurus, Miadanasuchus, Microsuchus, Montealtosuchus, Nominosuchus, Notochampsa, Ocepesuchus, Olkasuchus, Opisuchus, Orthogenysuchus, Paarthurnax, Pabwehshi, Pachycheilosuchus, Pagosvenator, Paluxysuchus, Paranasuchus, Paratomistoma, Patagosuchus, Pehuenchesuchus, Pepesuchus, Phosphatosaurus, Phyllodontosuchus, Pietraroiasuchus, Pinacosuchus, Prodiplocynodon, Proexochokefalos, Pseudogavialis, Qianshanosuchus, Redondasuchus, Redondavenator, Rhamphostomopsis, Rimasuchus, Rioarribasuchus, Rugosuchus, Rukwasuchus, Sabinosuchus, Sabresuchus, Sacacosuchus, Sakhibaghoon, Scolomastax, Scolotosuchus, Scythosuchus, Shantungosuchus, Shartegosuchus, Sierritasuchus, Siquisiquesuchus, Sissokosuchus, Smok, Sokotosuchus, Stegomosuchus, Stenomyti, Stromerosuchus, Sulaimanisuchus, Symptosuchus, Tadzhikosuchus, Taihangosuchus, Tainrakuasuchus, Tarsomordeo, Tecovasuchus, Telkaralura, Thikarisuchus, Tienosuchus, Tikisuchus, Tilemsisuchus, Titanochampsa, Turcosuchus, Tzaganosuchus, Unasuchus, Varanosuchus, Vectisuchus, Vjushkovisaurus, Vytshegdosuchus, Wadisuchus, Wahasuchus, Wanosuchus, Wargosuchus, Woodbinesuchus, Yanjisuchus, Zaraasuchus, Zatomus, Zholsuchus, Zhyrasuchus, Zosuchus, Zulmasuchus
 - [ ] **`images-sauropodomorpha-01`** — Images of Sauropodomorpha: 75 genera without image, 242 life restorations not yet accepted (I4) (75)
   Agnosphitys, Ahvaytum, Bellusaurus, Bicharracosaurus, Camelotia, Ceratocaudia, Chinshakiangosaurus, Choconsaurus, Chucarosaurus, Comahuesaurus, Daanosaurus, Dashanpusaurus, Dyslocosaurus, Eomamenchisaurus, Ferganasaurus, Fushanosaurus, Garrigatitan, Gobititan, Gongxianosaurus, Huayracursor, Hudiesaurus, Itapeuasaurus, Jaklapallisaurus, Jiangxititan, Kaijutitan, Kholumolumo, Laplatasaurus, Lohuecotitan, Malarguesaurus, Mbiresaurus, Mendozasaurus, Menucocelsior, Mnyamawamtuka, Muyelensaurus, Nagatitan, Nambalia, Narambuenatitan, Narindasaurus, Ninjatitan, Normanniasaurus, Nyana, Oplosaurus, Padillasaurus, Panamericansaurus, Petrobrasaurus, Pitekunsaurus, Protognathosaurus, Punatitan, Qianlong, Qijianglong, Rayososaurus, Ruixinia, Sanpasaurus, Saturnalia, Schleitheimia, Sefapanosaurus, Shingopana, Sibirotitan, Sonidosaurus, Sonorasaurus, Tengrisaurus, Tiamat, Tonganosaurus, Triunfosaurus, Uragasaurus, Vahiny, Venenosaurus, Volgatitan, Volkheimeria, Wamweracaudia, Xixiposaurus, Yamanasaurus, Yuanmousaurus, Yunmenglong, Zigongosaurus
 - [ ] **`images-marginocephalia-01`** — Images of Marginocephalia: 9 genera without image, 75 life restorations not yet accepted (I4) (9)
@@ -478,19 +506,26 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Caspiodontornis, Cyphornis, Eogeranoides, Galligeranoides, Geranodornis, Geranoides, Lutetodontopteryx, Macrodontopteryx, Osteodontornis, Paragrus, Primoscens, Protodontopteryx, Pseudodontornis, Tympanonesiotes, Xenerodiops
 - [ ] **`images-testudinata-01`** — Images of Testudinata (turtles and their shelled relatives): 432 genera without image, 71 life restorations not yet accepted (I4) (432)
   Abalakemys, Achelonia, Acichelys, Acinixys, Acleistochelys, Adocoides, Agomphus, Akoranemys, Akrochelys, Albertwoodemys, Algorachelus, Allaeochelys, Amuremys, Anatolemys, Andrewsemys, Anhuichelys, Anomalochelys, Apeshemys, Apodichelys, Appalachemys, Arabemys, Aragochersis, Araiochelys, Arenila, Aromochelys, Arundelemys, Arvinachelys, Ashleychelys, Asiachelys, Aspideretes, Aspidonectes, Asturichelys, Atolchelys, Atoposemys, Aulacochelys, Aurorachelys, Australobaena, Australochelys, Azabbaremys, Baalemys, Baena, Bairdemys, Ballerstedtia, Baltemys, Baptemys, Barnesia, Basilochelys, Bergouniouxchelys, Berruchelus, Birlimarr, Bonapartemys, Borealochelys, Boremys, Borkenia, Bothremys, Brachyopsemys, Brasilemys, Bridgeremys, Brontochelys, Bryochelys, Bulganemys, Burmemys, Cabindachelys, Cachuga, Calcarichelys, Calvarichelys, Cambaremys, Camerochelys, Cardichelyon, Cardiochelys, Carettochelys, Caribemys, Caririemys, Carolinochelys, Carteremys, Cearachelys, Cedrobaena, Cerrejonemys, Changisaurus, Changmachelys, Chedighaii, Cheirogaster, Chelonemys, Chelonides, Chelopus, Chelydrasia, Chelydrops, Chelyopsis, Chengyuchelys, Chersine, Chersobius, Chinlechelys, Chuannanchelys, Chubutemys, Cimochelys, Cinosternum, Clemmydopsis, Colossochelys, Compsemys, Conchochelys, Condorchelys, Corsochelys, Craspedochelys, Crassithecachelys, Cryptochersis, Cucullemys, Cymatholcus, Cynocercus, Cyrtura, Dacquemys, Damonia, Denazinemys, Denverus, Desmemys, Dirqadim, Dollochelys, Dortoka, Dracochelys, Drazinderetes, Duerochelys, Edowa, Egyptemys, Eileanchelys, Elkanemys, Elkemys, Emarginachelys, Emyda, Enaliochelys, Entoplastrites, Eocenochelus, Eochersina, Eochersis, Eodortoka, Eotaphrosphys, Epiemys, Eugenechelys, Eulalichelys, Euraxemys, Euryaspis, Ferganemys, Flaviemys, Floridemys, Fontainechelon, Forachelys, Francellia, Francemys, Gaffneylania, Gallica, Galvechelone, Gamerabaena, Gehennachelys, Geiselemys, Gestemys, Gigantochelys, Gigantochersina, Gilmoremys, Glaucochelone, Globochelus, Gobiapalone, Gokakelys, Goleremys, Gomphochelys, Gravemys, Grayemys, Guangdongemys, Gyremys, Hadrianus, Haichemys, Hamadachelys, Hanbogdemys, Hangaiemys, Hayemys, Heckerochelys, Helianthochelys, Helochelys, Helopanoplia, Hemichelys, Hieremys, Hispaniachelys, Hokouchelys, Hongilemys, Hongkongochelys, Hoplochelys, Hummelemys, Hummelichelys, Hutchemys, Hybemys, Hydraspis, Hydropelta, Hylaeochelys, Iaremys, Ilatardia, Impregnochelys, Inaechelys, Indochelys, Isanemys, Iserosaurus, Isometremys, Itapecuruemys, Itilochelys, Jastmelchyi, Jiangxichelys, Jimemys, Judithemys, Jurassichelon, Juvemys, Kachuga, Kalasinemys, Kallistira, Kallokibotion, Kansastega, Kansuchelys, Kappachelys, Kenyemys, Keuperotesta, Khargachelys, Khodzhakulemys, Kimurachelys, Kinkonychelys, Kirgizemys, Kizylkumemys, Kuhnemys, Kurmademys, Kurobechelys, Kyzilkumemys, Labrostochelys, Laganemys, Lakotemys, Landreatchelys, Larachelus, Latentemys, Latisternon, Laurasichersis, Leiochelys, Lembonax, Lemurchelys, Leucocephalon, Linderochelys, Lindholmemys, Lomalatachelys, Lophochelys, Lusochelys, Lutemys, Lyssemys, Macrobaena, Macrocephalochelys, Malacoclemmys, Maorichelys, Marocokatognathus, Mendozachelys, Merovemys, Mesochersus, Mexichelys, Microstega, Miocaretta, Miolania, Miotestudo, Mogharemys, Mokelemys, Mongolochelys, Motelomama, Murgonemys, Namibchersus, Natemys, Nemegtemys, Neptunochelys, Neurankylus, Neurochelys, Neusticemys, Nicoria, Nostimochelone, Notapachemys, Notochelys, Notoemys, Ocadia, Oertelia, Oligochelone, Oligopherus, Oliveremys, Omegachelys, Osonachelus, Owenemys, Oxemys, Pachychelys, Paiutemys, Palaeaspis, Palaeochelys, Palaeoemys, Palaeomauremys, Palaeophrynops, Palaeotheca, Palauchelys, Palemys, Paleotestudo, Papoulemys, Parachelys, Paragravemys, Paramongolemys, Paraplastomenus, Peckemys, Peiropemys, Peishanemys, Peligrochelys, Pelobatochelys, Pelorochelon, Petrochelys, Phosphatochelys, Phunoichelys, Phyllemys, Piramys, Planetochelys, Planiplastron, Plastremys, Platycheloides, Platychelys, Pleurochayah, Polyechmatemys, Polysternum, Portezueloemys, Porthochelys, Pricemys, Prionochelys, Probaena, Prochelidella, Progeoclemys, Promalacoclemmys, Propleura, Protemys, Protestudo, Protobaena, Protochelydra, Protoshachemys, Protoxinjiangchelys, Protrachyaspis, Provencemys, Pseudanosteira, Pseudochrysemys, Pseudograptemys, Pseudosphargis, Pseudotrionyx, Psilosemys, Puentemys, Pygmaeochelys, Ragechelus, Rhetechelys, Rhothonemys, Riodevemys, Rionegrochelys, Rosasia, Roxochelys, Rupelchelys, Sakya, Salamanchelys, Sankuchemys, Saxochelys, Scabremys, Selenemys, Senryuemys, Shachemys, Shandongemys, Shansiemys, Sharemys, Shartegemys, Shetwemys, Shineusemys, Shweboemys, Siamochelys, Sindhochelys, Sinochelys, Sinohadrianus, Sokatra, Solemys, Solitudo, Sontiochelys, Stereogenys, Stygiochelys, Sukhan, Syllomus, Tacuarembemys, Taquetochelys, Taraschelon, Tartaruscola, Tavachelydra, Teguliscapha, Temnotrionyx, Teneremys, Terlinguachelys, Testudinites, Thescelus, Thinochelys, Tholemys, Tienfucheloides, Tienfuchelys, Tomochelone, Tongemys, Toremys, Toxocheloides, Trachyaspis, Trachydermochelys, Trapalcochelys, Tretosternon, Triassochelys, Trinitichelys, Tropidemys, Tsaotanemys, Tullochelys, Turgaiscapha, Turkanemys, Ueloca, Uluops, Ulutrionyx, Ummulisani, Undjulemys, Wabanbara, Waluchelys, Warkalania, Wilburemys, Wutuchelys, Xenochelys, Xianyuechelys, Xinjiangchelys, Yaminuechelys, Yanduchelys, Yelmochelys, Ypomonetikochelys, Yuchelys, Yumenemys, Yuraramirim, Zangerlchelys, Zangerlichelys, Zealosphargis, Zolhafah
+- [ ] **`images-archosauriformes-01`** — Images of Archosauriformes (early archosauriforms outside Archosauria): 52 genera without image, 59 life restorations not yet accepted (I4) (52)
+  Angistorhinopsis, Ankylosuchus, Antarctanax, Avalonianus, Barberenachampsa, Barberenasuchus, Blomosuchus, Centemodon, Chalishevia, Clarencea, Coburgosuchus, Compsosaurus, Cuyosuchus, Doniceps, Dorosuchus, Francosuchus, Fugusuchus, Gamosaurus, Graoullyodon, Heterodontosuchus, Jaikosuchus, Jushatyria, Kranosaura, Kuruxuchampsa, Leptosuchus, Litorosuchus, Lucianosaurus, Mesorhinosuchus, Omosaurus, Palaeoctonus, Picrodon, Pinheirochampsa, Pravusuchus, Primisuchus, Protecovasaurus, Rewasaurus, Rhadinosuchus, Rugarhynchos, Sikannisuchus, Sphodrosaurus, Suchoprion, Syntomiprosopus, Tecovasaurus, Thuringopelta, Triopticus, Tsylmosuchus, Uatchitodon, Uralosaurus, Vigilosaurus, Vitalia, Vonhuenia, Wannia
+- [ ] **`images-archosauromorpha-01`** — Images of Archosauromorpha (early archosauromorphs outside Archosauriformes): 27 genera without image, 67 life restorations not yet accepted (I4) (27)
+  Akidostropheus, Ammorhynchus, Anisodontosaurus, Aphelosaurus, Augustaburiania, Boreopricea, Brasinorhynchus, Coelodontognathus, Czatkowiella, Elorhynchus, Eohyosaurus, Fodonyx, Fuyuansaurus, Gwyneddosaurus, Langeronyx, Luxisaurus, Malutinisuchus, Mesodapedon, Microcnemus, Otischalkia, Rhombopholis, Rutiotomodon, Spinosuchus, Tricuspisaurus, Variodens, Vritramimosaurus, Xenodiphyodon
+- [ ] **`images-avemetatarsalia-01`** — Images of Avemetatarsalia I (early bird-line archosaurs outside Dinosauria): 5 genera without image, 30 life restorations not yet accepted (I4) (5)
+  Ancistrodon, Eucoelophysis, Itaguyra, Soumyasaurus, Technosaurus
+- [ ] **`images-herrerasauria-01`** — Images of Herrerasauria (early carnivorous dinosaurs): 0 genera without image, 19 life restorations not yet accepted (I4) (0)
 
 ### 5. Scope checks
 
 _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)._
 
-- [ ] **`scope-pseudosuchia-01`** — Check scope: harvested with Pseudosuchia, family outside its clades (13)
-  Batrachopus, Cladeiodon, Coburgosuchus, Crocodilaemus, Lythrosuchus, Pallisteria, Pravusuchus, Promystriosuchus, Sericodon, Termatosaurus, Typlothorax, Volcanosuchus, Wannia
+- [ ] **`scope-pseudosuchia-01`** — Check scope: harvested with Pseudosuchia, family outside its clades (8)
+  Batrachopus, Cladeiodon, Crocodilaemus, Lythrosuchus, Pallisteria, Promystriosuchus, Sericodon, Typlothorax
 - [ ] **`scope-sauropodomorpha-01`** — Check scope: harvested with Sauropodomorpha, family outside its clades (22)
   Actiosaurus, Adamantisaurus, Ammosaurus, Austrosaurus, Balochisaurus, Datousaurus, Gspsaurus, Ikqaumishan, Imrankhanhero, Khanazeem, Khetranisaurus, Marisaurus, Mesetasaurus, Nicksaurus, Pakisaurus, Petrustitan, Phosphatotitan, Qaikshaheen, Qingxiusaurus, Saraikimasoom, Sulaimanisaurus, Wudingloong
 - [ ] **`scope-marginocephalia-01`** — Check scope: harvested with Marginocephalia, family outside its clades (1)
   Hanssuesia
-- [ ] **`scope-ornithischia-01`** — Check scope: harvested with Basal Ornithischia, family outside its clades (9)
-  Amanasaurus, Diodorus, Eucoelophysis, Eugongbusaurus, Gamatavus, Lutungutali, Sangonghesaurus, Soumyasaurus, Technosaurus
+- [ ] **`scope-ornithischia-01`** — Check scope: harvested with Basal Ornithischia, family outside its clades (3)
+  Diodorus, Eugongbusaurus, Sangonghesaurus
 - [ ] **`scope-ornithopoda-01`** — Check scope: harvested with Ornithopoda, family outside its clades (1)
   Proyandusaurus
 - [ ] **`scope-theropoda1-01`** — Check scope: harvested with Theropoda I, family outside its clades (2)
@@ -522,6 +557,7 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 
 | Name | Volume | Reason | Note |
 |---|---|---|---|
+| Iguanodonichnus | `archosauromorpha` | ichnotaxon | Footprint genus (PBDB: nomen dubium, Dinosauria) in the harvest of the Archosauromorpha volumes; trace-fossil names get no entry. |
 | Diatopornis | `aves9` | misspelling | PBDB record without author (only Carroll 1988) for Diatropornis Mourer-Chauviré 1985, which has an entry. |
 | Ibidorhynchus | `aves9` | misspelling | Variant spelling of Ibidorhyncha Vigors 1832 (ibisbill, Aves II), which has an entry; GBIF treats it as a synonym of Ibidorhyncha. |
 | Palaeosula | `aves9` | misspelling | Variant spelling of Paleosula Howard 1958 (Aves II), which has an entry; GBIF treats it as a synonym of Paleosula. |
@@ -645,12 +681,12 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Rhamphorhynchidae**: ●Angustinaripterus, ●Bellubrunnus, ●Cacibupteryx ⌀, ●Dearc, ●Dorygnathus, ●Orientognathus ⌀, ●Parapsicephalus, ●Pterorhynchus ⌀, ●Qinglongopterus, ●Rhamphorhynchus, ●Sericipterus
 - **Scaphognathidae**: ●Fenghuangopterus, ●Jianchangnathus, ●Jianchangopterus ⌀, ●Scaphognathus, ●Sordes
 
-### Pseudosuchia (`pseudosuchia`) — 510 genera, 59 clades
+### Pseudosuchia (`pseudosuchia`) — 514 genera, 59 clades
 
-- **Pseudosuchia**: ●Koilamasuchus, ●Mambawakale, ●Nundasuchus, ●Procerosuchus
-- **Erpetosuchidae**: ●Dyoplax ⌀, ●Erpetosuchus, ●Pagosvenator ⌀, ●Parringtonia
+- **Pseudosuchia**: ○Dasygnathoides, ●Koilamasuchus, ●Mambawakale, ●Nundasuchus, ●Procerosuchus
+- **Erpetosuchidae**: ○Archeopelta, ●Dyoplax ⌀, ●Erpetosuchus, ●Pagosvenator ⌀, ●Parringtonia, ○Tarjadia
 - **Ornithosuchidae**: ●Aenigmaspina ⌀, ●Dynamosuchus, ●Ornithosuchus, ●Riojasuchus, ●Venaticosuchus
-- **Suchia**: ●Basutodon ⌀, ●Decuriasuchus, ●Stagonosuchus, ●Ticinosuchus, ●Youngosuchus
+- **Suchia**: ●Basutodon ⌀, ●Decuriasuchus, ○Euscolosuchus ⌀, ●Stagonosuchus, ●Ticinosuchus, ●Youngosuchus
 - **Aetosauria**: ●Aetobarbakinoides ⌀, ●Aetosauroides, ●Chilenosuchus ⌀, ●Garzapelta, ●Hoplitosuchus ⌀, ●Polesinesuchus
 - **Aetosauridae**
 - **Aetosaurinae**: ●Aetosaurus, ●Coahomasuchus ⌀, ●Stenomyti ⌀
@@ -1262,6 +1298,46 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Xinjiangchelyidae**: ○Brodiechelys, ○Camerochelys ⌀, ○Kalasinemys ⌀, ○Phunoichelys ⌀, ○Protoxinjiangchelys ⌀, ○Shartegemys ⌀, ○Tienfuchelys ⌀, ○Xinjiangchelys ⌀
 - **Proganochelyidae**: ○Ypomonetikochelys ⌀
 - **Proterochersidae**: ○Bartassochersis, ○Chinlechelys ⌀, ○Cryptochersis ⌀, ○Keuperotesta ⌀, ○Proterochersis, ○Thaichelys
+
+### Archosauriformes (early archosauriforms outside Archosauria) (`archosauriformes`) — 108 genera, 9 clades
+
+- **Proterosuchidae**: ○Archosaurus, ○Blomosuchus ⌀, ○Chasmatosuchus, ○Gamosaurus ⌀, ○Jaikosuchus ⌀, ○Proterosuchus, ○Samsarasuchus, ○Sarmatosuchus, ○Vonhuenia ⌀
+- **Erythrosuchidae**: ○Bharitalasuchus, ○Chalishevia ⌀, ○Erythrosuchus, ○Fugusuchus ⌀, ○Garjainia, ○Guchengosuchus, ○Shansisuchus, ○Uralosaurus ⌀, ○Vjushkovia
+- **Phytosauria**: ○Arganarhinus, ○Belodon, ○Calamosuchus, ○Centemodon ⌀, ○Compsosaurus ⌀, ○Diandongosuchus, ○Francosuchus ⌀, ○Heterodontosuchus ⌀, ○Mesorhinosuchus ⌀, ○Omosaurus ⌀, ○Palaeoctonus ⌀, ○Phytosaurus, ○Suchoprion ⌀
+- **Parasuchidae**: ○Angistorhinopsis ⌀, ○Angistorhinus, ○Brachysuchus, ○Coburgosuchus ⌀, ○Colossosuchus, ○Ebrachosuchus, ○Jupijkam, ○Leptosuchus ⌀, ○Machaeroprosopus, ○Nicrosaurus, ○Paleorhinus, ○Parasuchus, ○Pravusuchus ⌀, ○Primisuchus ⌀, ○Redondasaurus, ○Rutiodon, ○Smilosuchus, ○Volcanosuchus, ○Wannia ⌀
+- **Euparkeriidae**: ○Euparkeria, ○Halazhaisuchus, ○Osmolskina
+- **Doswelliidae**: ○Ankylosuchus ⌀, ○Doswellia, ○Jaxtasuchus, ○Polymorphodon, ○Rugarhynchos ⌀, ○Thuringopelta ⌀, ○Vancleavea
+- **Proterochampsia**: ○Barberenachampsa ⌀
+- **Proterochampsidae**: ○Cerritosaurus, ○Chanaresuchus, ○Gualosuchus, ○Proterochampsa, ○Pseudochampsa, ○Retymaijychampsa, ○Rhadinosuchus ⌀, ○Sphodrosaurus ⌀, ○Stenoscelida, ○Tropidosuchus
+- **Archosauriforms of uncertain position**: ○Antarctanax ⌀, ○Asperoris, ○Avalonianus ⌀, ○Barberenasuchus ⌀, ○Clarencea ⌀, ○Collilongus, ○Crosbysaurus, ○Cuyosuchus ⌀, ○Doniceps ⌀, ○Dorosuchus ⌀, ○Graoullyodon ⌀, ○Heteropelta, ○Incertovenator, ○Jushatyria ⌀, ○Kalisuchus, ○Kranosaura ⌀, ○Kuruxuchampsa ⌀, ○Litorosuchus ⌀, ○Lucianosaurus ⌀, ○Marcianosuchus, ○Picrodon ⌀, ○Pinheirochampsa ⌀, ○Protecovasaurus ⌀, ○Rewasaurus ⌀, ○Sikannisuchus ⌀, ○Silescelida, ○Syntomiprosopus ⌀, ○Tecovasaurus ⌀, ○Termatosaurus, ○Teyujagua, ○Triopticus ⌀, ○Tsylmosuchus ⌀, ○Uatchitodon ⌀, ○Vigilosaurus ⌀, ○Vitalia ⌀, ○Wangisuchus, ○Zanclodon
+
+### Archosauromorpha (early archosauromorphs outside Archosauriformes) (`archosauromorpha`) — 74 genera, 13 clades
+
+- **Pantestudines**: ○Eorhynchochelys, ○Pappochelys
+- **Rhynchosauria**: ○Eohyosaurus ⌀, ○Howesia, ○Mesosuchus, ○Noteosuchus
+- **Rhynchosauridae**: ○Bentonyx, ○Fodonyx ⌀, ○Langeronyx ⌀, ○Rhynchosaurus
+- **Hyperodapedontinae**: ○Hyperodapedon, ○Isalorhynchus, ○Oryctorhynchus, ○Teyumbaita
+- **Stenaulorhynchinae**: ○Ammorhynchus ⌀, ○Brasinorhynchus ⌀, ○Elorhynchus ⌀, ○Mesodapedon ⌀, ○Stenaulorhynchus
+- **Allokotosauria**
+- **Azendohsauridae**: ○Azendohsaurus, ○Malerisaurus, ○Otischalkia ⌀, ○Pamelaria, ○Puercosuchus, ○Shringasaurus
+- **Teraterpetidae**: ○Teraterpeton
+- **Trilophosauridae**: ○Anisodontosaurus ⌀, ○Coelodontognathus ⌀, ○Rutiotomodon ⌀, ○Spinosuchus ⌀, ○Tricuspisaurus ⌀, ○Trilophosaurus, ○Variodens ⌀
+- **Tanystropheidae**: ○Akidostropheus ⌀, ○Amotosaurus, ○Augustaburiania ⌀, ○Cosesaurus, ○Dinocephalosaurus, ○Elessaurus, ○Gwyneddosaurus ⌀, ○Langobardisaurus, ○Luxisaurus ⌀, ○Macrocnemus, ○Ozimek, ○Protanystropheus, ○Raibliania, ○Sclerostropheus, ○Sharovipteryx, ○Simonettoia, ○Tanystropheus, ○Tanytrachelos
+- **Prolacertidae**: ○Kadimakara, ○Malutinisuchus ⌀, ○Prolacerta, ○Vritramimosaurus ⌀
+- **Helveticosauridae**: ○Eusaurosphargis, ○Helveticosaurus
+- **Early archosauromorphs of uncertain position**: ○Aenigmastropheus, ○Aphelosaurus ⌀, ○Arctosaurus, ○Boreopricea ⌀, ○Czatkowiella ⌀, ○Eorasaurus, ○Fuyuansaurus ⌀, ○Jesairosaurus, ○Mecistotrachelos, ○Microcnemus ⌀, ○Pectodens, ○Prolacertoides, ○Protorosaurus, ○Rhombopholis ⌀, ○Tasmaniosaurus, ○Tridentinosaurus, ○Xenodiphyodon ⌀
+
+### Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (`avemetatarsalia`) — 30 genera, 4 clades
+
+- **Silesauridae**: ○Amanasaurus, ○Eucoelophysis ⌀, ○Gamatavus, ○Gondwanax, ○Ignotosaurus, ○Itaguyra ⌀, ○Kwanasaurus, ○Lewisuchus, ○Lutungutali, ○Silesaurus, ○Technosaurus ⌀
+- **Lagerpetidae**: ○Dromomeron, ○Faxinalipterus, ○Ixalerpeton, ○Kongonaphon, ○Lagerpeton, ○Scleromochlus, ○Venetoraptor
+- **Aphanosauria**: ○Dongusuchus, ○Mambachiton, ○Spondylosoma, ○Teleocrater, ○Yarasuchus
+- **Early avemetatarsalians of uncertain position**: ○Alwalkeria, ○Ancistrodon ⌀, ○Lagosuchus, ○Marasuchus, ○Nyasasaurus, ○Saltopus, ○Soumyasaurus ⌀
+
+### Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) — 11 genera, 2 clades
+
+- **Herrerasauria**: ○Caseosaurus, ○Chindesaurus, ○Daemonosaurus, ○Maleriraptor, ○Nhandumirim, ○Ptychotherates, ○Tawa
+- **Herrerasauridae**: ○Gnathovorax, ○Herrerasaurus, ○Sanjuansaurus, ○Staurikosaurus
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 37 clades
 

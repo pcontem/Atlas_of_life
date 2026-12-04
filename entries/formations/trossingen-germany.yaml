@@ -5,16 +5,21 @@ group: Keuper
 country: Germany
 regions: [Baden-Württemberg, Bayern, Sachsen-Anhalt, Thuringia]
 location:
-  lat: 49.063
-  lng: 10.55
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  lat: 49.504
+  lng: 10.979
+  basis: median of 11 PBDB collections that yielded the atlas genera
 age:
   first_ma: 227.3
   last_ma: 201.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"floodplain"', lacustrine - small, delta plain]
-lithology: [marl, conglomerate, mudstone, claystone]
-pbdb_collections: ['22682', '22684', '48683', '48687', '48689', '48690', '48694', '75758', '139478']
+environment:
+- terrestrial indet.
+- '"floodplain"'
+- lacustrine - small
+- marginal marine indet.
+- delta plain
+lithology: [marl, conglomerate, claystone, mudstone]
+pbdb_collections: ['22682', '22684', '48683', '48687', '48689', '48690', '48694', '75758', '139478', '139485', '139489']
 includes: []
 summary: ''
 paleoenvironment: ''

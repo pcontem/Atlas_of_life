@@ -989,6 +989,18 @@ Halcyornithidae directly in Psittacopasserae).
   Accipitriformes), Aizenogyps (Cathartidae; PBDB Falconiformes), Galligeranoides (Geranoididae; PBDB Palaeotididae).
 - PBDB "Aves" genera of Mesozoic age (Platanavis, Proornis) and the Cretaceous Gallornis go to Avialae instead of crown Aves.
 
+## 2026-12-04 — Archosauromorpha, Archosauriformes, Avemetatarsalia I and Herrerasauria volumes
+Backbone nodes replaced by volume clades with entries (same ids or the family's plain name): Phytosauria, Parasuchidae, Proterosuchidae, Erythrosuchidae,
+Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Silesauridae, Herrerasauria, Herrerasauridae, and the genus nodes of every genus written
+(Garjania → Garjainia and Jaxtasaurus → Jaxtasuchus were misspelled backbone nodes). Structure follows the cited Wikipedia revisions:
+- **Flattened placements (approximation):** the volume Archosauriformes attaches to Archosauriformes, so Euparkeriidae, Doswelliidae and Proterochampsia no longer sit under
+  the backbone clade Eucrocopoda (a volume has one attachment); Proterochampsia and Doswelliidae are separate roots because the Wikipedia revision says their union is not settled.
+- Phytosauria stays outside Archosauria (as in the backbone note) although the most recent study cited keeps them in Pseudosuchia (M2); Parasuchidae is the clade of nearly all phytosaurs (Kammerer et al. 2015, via the Wikipedia revision), Diandongosuchus is the basal phytosaur outside it.
+- Sharovipteryx and Ozimek are placed in Tanystropheidae as incertae sedis (2019 analysis cited in the Sharovipterygidae revision); the family Sharovipterygidae has no clade here.
+- Prolacertidae is limited to Prolacerta and Kadimakara in the Wikipedia revision; Malutinisuchus and Vritramimosaurus, which PBDB lists in it, are incertae sedis there.
+- Archeopelta and Tarjadia: PBDB lists them in Doswelliidae; the Doswelliidae revision says they were redescribed as erpetosuchids, so they are written in the Pseudosuchia volume.
+- Otischalkia: PBDB places it with the rhynchosaurs, the Azendohsauridae revision with the azendohsaurids (dubious); the literature wins, incertae sedis in Azendohsauridae.
+- Kept against PBDB/Wikipedia lists but unresolved: Helveticosauridae (proposed family of marine reptiles) stays under Archosauromorpha only because PBDB lists it there.
 ## 2026-12-03 — Testudinata volume (turtles)
 - The backbone leaf `testudines` ("Testudines (turtles)", under Archelosauria) is removed: the new volume `testudinata` attaches
   to `archelosauria` and holds `testudines` as the crown group (Perichelydia > Testudines > Pleurodira, Cryptodira), source:

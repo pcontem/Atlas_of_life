@@ -122,6 +122,9 @@ def unnamed_unit(c, f):
 
 
 MEMBER_OF, FORM_NAMES, SITE_ID = {}, collections.defaultdict(set), {}
+# volumes written from the harvest of another volume (no data/raw/<volume>/ of their own): the genera's occurrences
+# and collections are read from every harvest anyway, so these volumes only need to be visited
+SHARED_RAW = {"archosauriformes", "avemetatarsalia", "herrerasauria"}
 
 
 def main():
@@ -129,7 +132,7 @@ def main():
     forms = {}
     for vol in sorted(p for p in (ROOT / "entries").iterdir() if (p / "genera").is_dir()):
         raw = ROOT / "data/raw" / vol.name
-        if not (raw / "pbdb_colls.json").exists():
+        if not (raw / "pbdb_colls.json").exists() and vol.name not in SHARED_RAW:
             continue
         # a genus may have been harvested with another volume (e.g. thescelosaurids written with the Ornithischia harvest
         # but placed in Ornithopoda): read the occurrences and collections of every volume; this volume's occurrences win
