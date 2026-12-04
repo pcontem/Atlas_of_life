@@ -7,8 +7,8 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,timer=null,pos={},layout="linear",
     return{id,children:ks.map(visTree)}}
   function render(focusId){
     $("#view").innerHTML=`<div id="cwrap"><svg id="csvg"><defs><clipPath id="cc"><circle r="10"/></clipPath></defs><g id="cg"></g></svg>
-      <div class="ctools"><span class="cbox"><input id="csearch" type="search" placeholder="Search a clade or genus…" autocomplete="off"><div id="cres"></div></span><button data-a="go">Search</button><button data-a="prune" title="Close every node except the path to the highlighted one">Prune</button><button data-a="root">Root</button><button data-a="collapse">Collapse all</button><button data-a="up" class="ronly" title="Centre the radial view on the parent group">↑ Parent group</button><span class="lay"><button data-l="linear">Linear</button><button data-l="radial">Radial</button></span></div>
-      <div class="chint">Search: opens all subgroups of a clade and collapses the rest · Prune: closes everything except the path to the highlighted node · Linear / Radial: switch the layout (radial is centred on the selected group; ↑ Parent group widens it) · Click: select · Double-click: open / close a group · Double-click the info card or switch to Encyclopedia (top menu) to read the selected node · Drag and scroll to move and zoom</div><div id="cinfo"></div></div>`;
+      <div class="ctools"><span class="cbox"><input id="csearch" type="search" placeholder="Search a clade or genus…" autocomplete="off"><div id="cres"></div></span><button data-a="go">Search</button><button data-a="show" title="Open the selected clade three levels down and collapse the rest">Show</button><button data-a="prune" title="Close every node except the path to the highlighted one">Prune</button><button data-a="root">Root</button><button data-a="collapse">Collapse all</button><button data-a="up" class="ronly" title="Centre the radial view on the parent group">↑ Parent group</button><span class="lay"><button data-l="linear">Linear</button><button data-l="radial">Radial</button></span></div>
+      <div class="chint">Search / Show: opens a clade three levels down and collapses the rest (Show acts on the selected clade) · Prune: closes everything except the path to the highlighted node · Linear / Radial: switch the layout (radial is centred on the selected group; ↑ Parent group widens it) · Click: select · Double-click: open / close a group · Double-click the info card or switch to Encyclopedia (top menu) to read the selected node · Drag and scroll to move and zoom</div><div id="cinfo"></div></div>`;
     svg=d3.select("#csvg");g=d3.select("#cg");
     zoom=d3.zoom().scaleExtent([0.08,3]).on("zoom",e=>{t=e.transform;g.attr("transform",t)});
     svg.call(zoom).on("dblclick.zoom",null);
@@ -36,7 +36,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,timer=null,pos={},layout="linear",
     document.querySelectorAll(".ctools button[data-a]").forEach(b=>b.onclick=()=>{const a=b.dataset.a;
       if(a==="go")runSearch();else if(a==="collapse"){open=new Set(["vida"]);rroot="vida";draw();center("vida")}
       else if(a==="root"){if(layout==="radial"){rroot="vida";draw();fit("vida")}else center("vida")}
-      else if(a==="up"){const p=byId[rroot].parent;if(p){rroot=p;open.add(p);draw();fit(p)}}else if(a==="prune")prune()});
+      else if(a==="up"){const p=byId[rroot].parent;if(p){rroot=p;open.add(p);draw();fit(p)}}else if(a==="prune")prune();else if(a==="show"){const id=sel||cur||"vida";if(byId[id])isolate(id)}});
     if(t)svg.call(zoom.transform,t);
     // sync with the encyclopedia: the entry being read becomes the highlighted node
     if(focusId&&byId[focusId]){reveal(focusId);sel=focusId;draw();center(focusId);info(focusId)}
@@ -93,8 +93,10 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,timer=null,pos={},layout="linear",
   }
   function center(id){const p=pos[id];if(!p)return;const r=$("#csvg").getBoundingClientRect(),k=t?Math.max(t.k,0.6):0.9;
     svg.call(zoom.transform,d3.zoomIdentity.translate(r.width*0.45-p[0]*k,r.height/2-p[1]*k).scale(k))}
+  const SHOW_DEPTH=3;
   function isolate(id){const n=byId[id];open=new Set();let p=byId[n.parent];while(p){open.add(p.id);p=byId[p.parent]}
-    if(n.type==="clade")(function r(k){if(byId[k].type!=="clade")return;open.add(k);children[k].forEach(r)})(id);
+    // open the clade and its subgroups down to SHOW_DEPTH levels below it (owner, 2026-12-04), the rest stays closed
+    if(n.type==="clade")(function r(k,d){if(byId[k].type!=="clade"||d>=SHOW_DEPTH)return;open.add(k);children[k].forEach(c=>r(c,d+1))})(id,0);
     sel=id;cur=id;setRoot(id);draw();fit(layout==="radial"?rroot:id);info(id)}
   // the radial view is drawn around one group: the selected clade, or the group of a selected genus
   function setRoot(id){const n=byId[id];rroot=n.type==="clade"?id:(n.parent||"vida");open.add(rroot)}

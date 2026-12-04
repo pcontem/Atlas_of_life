@@ -734,3 +734,9 @@ placement notes, so clade pages list them under "Incertae sedis". `validate.py`:
 `attach_to` clade as parent (G2, X2); clade entries whose id or name is an informal grouping are errors (T1), and so are clade
 names not in English (L1). This replaces the working-group paragraph of the Archosauromorpha harvest entry above.
 
+## 2026-12-04 — Tree of life: Search opens three levels; new Show button
+Owner (2026-12-04): searching a clade opened every subgroup down to the genera, which is unreadable for large clades. Search
+now opens the found clade only three levels down (its subgroups, theirs and the next level; deeper groups stay closed and can be
+opened by double-click), collapses the rest and centres the result. A **Show** button next to Search does the same for the
+selected clade (`SHOW_DEPTH` in `tree-of-life.js`; links from other views that open a group in the tree use the same rule).
+
