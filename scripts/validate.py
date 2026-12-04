@@ -403,6 +403,29 @@ def check_volume(vdir, backbone, all_names):
     for cid in clade_ids:
         if not used[cid]:
             err("C3", f"clade {cid}", "contains no genus")
+    # T2 (owner, 2026-12-04): a family-group clade holds its type genus when both are in the volume; matched by the stem of
+    # the name, so look-alikes (Picidae / Pica) show up too: consolidation warning, not an error
+    gpar = {g["name"]: g["parent"] for g in genera.values()}
+    def _anc(k):
+        seen = set()
+        while k and k not in seen:
+            seen.add(k)
+            k = parent.get(k)
+        return seen
+    for c in clades.values():
+        nm = c.get("name") or ""
+        for suf in ("idae", "inae", "oidea"):
+            if nm.endswith(suf) and not nm.startswith("Pan"):
+                st = nm[:-len(suf)]
+                cand = {st + e for e in ("us", "a", "es", "is", "on", "um", "ys", "x", "s", "ia", "ops", "o", "e", "as", "ax", "ix", "en")}
+                if st.endswith(("d", "t")):
+                    cand.add(st[:-1] + "s")
+                if st.endswith("ch"):
+                    cand.add(st[:-2] + "x")
+                for g in sorted(cand & set(gpar)):
+                    if c["id"] not in _anc(gpar[g]):
+                        strict("T2", f"clade {c['id']}", f"type genus {g} sits in '{gpar[g]}', outside the family-group clade it names")
+                break
     # English names everywhere in the tree backbone (names and notes)
     pt = re.compile(r"[ãõç]|ção\b|\b(da|das|do|dos|com|linhagem|animais|répteis|basais|afins|posição|incerta|planilha|parentes|não)\b", re.I)
     for node in backbone.values():

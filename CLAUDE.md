@@ -205,6 +205,10 @@ curation: {...}          # Q1
   unknown takes that clade as `parent` (a volume clade, or the volume's `attach_to` clade) with `incertae_sedis: true` and a
   `placement_note`; an excluded name may take the `attach_to` clade as `parent` too. Clade names are in English (L1 E).
   `validate.py` rejects both.
+- **T2 S (owner 2026-12-04)** A family-group clade (-idae, -inae, -oidea) holds its type genus whenever both are in the atlas:
+  the name is founded on that genus (ICZN). `validate.py` warns when it finds a genus named like the stem outside the clade
+  (look-alikes such as Picidae / *Pica* are warned too: ignore them). A volume may attach to a clade of another volume
+  (Testudinata hangs from Pantestudines of the Archosauromorpha volume).
 
 ### 4.2b Clade entries for the tree backbone (`entries/tree/clades/<id>.yaml`)
 
