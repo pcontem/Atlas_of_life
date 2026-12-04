@@ -1,6 +1,6 @@
 ## Atlas census: archosauromorpha — Archosauromorpha minus Pseudosuchia, Pterosauria, Ornithischia, Sauropodomorpha, Theropoda, Aves, Avialae (2026-12-03)
 
-**889 valid genera** (766 extinct, 123 living; 0 already have an entry), 0 doubtful, 226 rejected, 6 left to other volumes.
+**893 valid genera** (770 extinct, 123 living; 0 already have an entry), 0 doubtful, 226 rejected, 6 left to other volumes.
 
 - Sources: PBDB 1000 valid + 72 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 0 living genera; Wikipedia 159 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 734, Wikipedia 67, COL 0.
