@@ -1,9 +1,9 @@
 ## Atlas census: testudinata — Testudinata (2026-12-04)
 
-**673 valid genera** (549 extinct, 124 living; 673 already have an entry), 0 doubtful, 132 rejected, 0 left to other volumes.
+**673 valid genera** (548 extinct, 125 living; 673 already have an entry), 0 doubtful, 132 rejected, 0 left to other volumes.
 
-- Sources: PBDB 771 valid + 44 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 0 living genera; Wikipedia 358 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 315, Wikipedia 11, COL 0.
+- Sources: PBDB 771 valid + 44 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 96 living genera; Wikipedia 358 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 314, Wikipedia 9, COL 0.
 - PBDB base: `Testudinata`; COL bases: Chelidae, Pelomedusidae, Podocnemididae, Carettochelyidae, Trionychidae, Cheloniidae, Dermochelyidae, Chelydridae, Dermatemydidae, Kinosternidae, Emydidae, Geoemydidae, Platysternidae, Testudinidae.
 - **GBIF has no backbone taxon named** Testudinata (give its families or orders as clades).
 - Wikipedia categories not found: Category:Meiolaniidae, Category:Eucryptodira.
@@ -13,7 +13,7 @@
 - *Gomphochelys* (wikipedia): PBDB: subjective synonym of Baptemys
 - *Hispaniachelys* (wikipedia): PBDB: nomen dubium Plesiochelyidae
 - *Macrocephalochelys* (wikipedia): PBDB: subjective synonym of Chelydropsis
-- *Ranacephala* (wikipedia): PBDB: subjective synonym of Mesoclemmys
+- *Ranacephala* (wikipedia, col): PBDB: subjective synonym of Mesoclemmys
 - *Taraschelon* (wikipedia): PBDB: subjective synonym of Cheirogaster
 
 ### Rejected
