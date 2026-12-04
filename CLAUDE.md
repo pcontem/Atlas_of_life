@@ -200,6 +200,11 @@ curation: {...}          # Q1
 - **C4 E** `taxon_rank` (family, superfamily, suborder, order… or `unranked clade`) with
   `taxon_rank_source` (PBDB taxonomy or a publication). Used by the Timeline resolution menu.
 - **M6** Clades are only created when needed to place genera with consensus; no empty ranks.
+- **T1 E (volumes too, owner 2026-12-04)** No informal groupings as clade entries ("X of uncertain position",
+  "Basal X", "Early X", "Other X", "X and relatives", working groups): a genus whose place inside the volume's real clade is
+  unknown takes that clade as `parent` (a volume clade, or the volume's `attach_to` clade) with `incertae_sedis: true` and a
+  `placement_note`; an excluded name may take the `attach_to` clade as `parent` too. Clade names are in English (L1 E).
+  `validate.py` rejects both.
 
 ### 4.2b Clade entries for the tree backbone (`entries/tree/clades/<id>.yaml`)
 

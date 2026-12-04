@@ -723,3 +723,14 @@ are thin drafts written from the data alone (`draft_genera.py fill`): summary, s
 many, type species are pending. The 120 junior synonyms, nomina dubia and nomina nuda that PBDB lists go to excluded.yaml,
 with their senior genus or PBDB parent; Therezinosaurus (a spelling of the theropod Therizinosaurus) goes to not_written.yaml.
 Odontochelys is placed at the root as incertae sedis: the cited revision puts it outside Testudinata (Pantestudines).
+
+## 2026-12-04 — No working groups: genera of uncertain position sit in the real clade
+Owner (2026-12-04): the clades "Early archosauromorphs of uncertain position", "Archosauriforms of uncertain position" and
+"Early avemetatarsalians of uncertain position" broke two rules of the atlas: they were not taxa (false clades pooling unplaced
+forms, T1) and the tree names must be English and real. The three entries (`archosauromorpha-incertae`, `archosauriformes-incertae`,
+`avemetatarsalia-incertae`) were deleted; their 61 genera (17 + 37 + 7) and 13 excluded names now have the real clade (the volume's
+`attach_to`: Archosauromorpha, Archosauriformes, Avemetatarsalia) as `parent`, still with `incertae_sedis: true` and their
+placement notes, so clade pages list them under "Incertae sedis". `validate.py`: a genus or excluded name may take the volume's
+`attach_to` clade as parent (G2, X2); clade entries whose id or name is an informal grouping are errors (T1), and so are clade
+names not in English (L1). This replaces the working-group paragraph of the Archosauromorpha harvest entry above.
+
