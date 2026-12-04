@@ -3,27 +3,43 @@ name: Lewisville
 rank: formation
 group: Woodbine
 country: United States
-regions: [Texas]
+regions:
+- Arizona
+- California
+- Florida
+- Georgia
+- Kansas
+- Maryland
+- Mississippi
+- Nebraska
+- Nevada
+- New Mexico
+- Ohio
+- Pennsylvania
+- Tennessee
+- Texas
+- Virginia
 location:
-  lat: 32.981
+  lat: 32.997
   lng: -97.079
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
-  last_ma: 93.9
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - coastal indet.
-- delta plain
-- marginal marine indet.
-- estuary/bay
-- coarse channel fill
 - '"floodplain"'
-- deltaic indet.
 - terrestrial indet.
-lithology: [sandstone, siltstone, '"shale"', mudstone]
-pbdb_collections: ['24888', '94333', '102191', '102192', '113772', '113773', '172152', '172153', '224234']
-includes: []
+- delta plain
+- estuary/bay
+- deltaic indet.
+- coarse channel fill
+- marginal marine indet.
+lithology: [sandstone, siltstone, not reported, '"shale"']
+pbdb_collections: ['24888', '93527', '94333', '102191', '102192', '113772', '113773', '172152', '172153', '224234']
+includes:
+- PBDB collection “Lewisville Dam” has no formation but is a locality of the Lewisville.
 summary: ''
 paleoenvironment: ''
 sources:

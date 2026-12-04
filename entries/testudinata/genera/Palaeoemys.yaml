@@ -1,0 +1,102 @@
+name: Palaeoemys
+rank: genus
+parent: testudinidae
+incertae_sedis: false
+placement_note: ''
+authority: Schleich 1994
+type_species: ''
+type_species_note: ''
+summary: Palaeoemys is an extinct genus of Testudinidae from the Ypresian–Rupelian of France, Germany with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 27.3
+  early_interval: Ypresian
+  late_interval: Rupelian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Palaeoemys hessiaca
+  authority: Schleich 1994
+  first_ma: 48.07
+  last_ma: 27.3
+  interval: Lutetian–Rupelian
+  reference: ''
+- name: Palaeoemys occitana
+  authority: Hervet 2003
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Saint-Papoul
+  group: ''
+  members: []
+  country: France
+  regions: [Aude]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: saint-papoul-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Aude, Champagne-Ardenne]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: [unnamed-epernay-france, unnamed-la-borie-france]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Hesse]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-borken-germany
+- formation: Eifel
+  group: ''
+  members: []
+  country: Germany
+  regions: [Eifel]
+  interval: MP 13
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: eifel-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6/vector.svg
+  png: https://images.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6/raster/512x275.png
+  page: https://www.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6
+  attribution: Andrew A. Farke
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Gopherus agassizii
+  matched: Testudinidae
+  genus_level: false
+sources:
+- kind: original
+  text: S. Hervet. 2003. Deux nouvelles tortues de l’Éocène inférieur de Saint-Papoul (Aude, France). C. R. Palevol
+    2:617-624
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeoemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeoemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

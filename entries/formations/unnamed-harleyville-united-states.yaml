@@ -12,16 +12,21 @@ regions:
 - Florida
 - Georgia
 - Illinois
+- Indiana
 - Kansas
 - Maryland
 - Massachusetts
 - Michigan
+- Mississippi
+- Nebraska
 - New Jersey
 - New Mexico
 - Ohio
+- Oklahoma
 - Oregon
 - Pennsylvania
 - South Carolina
+- South Dakota
 - Tennessee
 - Texas
 - Virginia
@@ -29,14 +34,14 @@ regions:
 location:
   lat: 33.214
   lng: -80.448
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.129
+  first_ma: 1.4
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
+environment: [fissure fill, fluvial indet.]
 lithology: [gravel]
-pbdb_collections: ['152904']
+pbdb_collections: ['79919', '152904']
 includes: []
 summary: ''
 paleoenvironment: ''

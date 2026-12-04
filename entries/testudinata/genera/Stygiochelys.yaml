@@ -1,0 +1,95 @@
+name: Stygiochelys
+rank: genus
+parent: baenidae
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Stygiochelys estesi
+type_species_note: The only valid species.
+summary: Stygiochelys is an extinct genus of Baenidae from the Maastrichtian–Danian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 63.4
+  early_interval: Maastrichtian
+  late_interval: Danian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Stygiochelys estesi
+  authority: Gaffney and Hiatt 1971
+  first_ma: 72.2
+  last_ma: 63.4
+  interval: Maastrichtian–Danian
+  reference: original description
+formations:
+- formation: Denver
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Puercan
+  occurrences: 3
+  ma: [63.4, 66.0]
+  id: denver-united-states
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Lancian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: lance-united-states
+- formation: Hell Creek
+  group: Montana
+  members: [Upper]
+  country: United States
+  regions: [Montana]
+  interval: Lancian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
+- formation: Fort Union
+  group: ''
+  members: [Tullock]
+  country: United States
+  regions: [Montana]
+  interval: Puercan
+  occurrences: 1
+  ma: [63.4, 66.0]
+  id: fort-union-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d/vector.svg
+  png: https://images.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d/raster/512x127.png
+  page: https://www.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Baenidae
+  matched: Baenidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. S. Gaffney and R. Hiatt. 1971. A new baenid turtle From the Upper Cretaceous of Montana. American Museum
+    Novitates 2443:1-9
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stygiochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stygiochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): authority; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

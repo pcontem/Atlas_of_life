@@ -5,16 +5,36 @@ group: Rolling Downs
 country: Australia
 regions: [Queensland]
 location:
-  lat: -22.667
+  lat: -20.883
   lng: 141.5
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 113.2
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet., offshore, basinal (carbonate)]
-lithology: ['"limestone"', not reported, lime mudstone]
-pbdb_collections: ['47057', '85237', '100367', '100371', '122712', '235290', '236629']
+environment:
+- marine indet.
+- carbonate indet.
+- shallow subtidal indet.
+- basinal (carbonate)
+- offshore
+lithology: [not reported, '"limestone"', lime mudstone]
+pbdb_collections:
+- '47057'
+- '64811'
+- '85237'
+- '89951'
+- '100367'
+- '100371'
+- '110465'
+- '122712'
+- '129288'
+- '139918'
+- '235290'
+- '236629'
+- '238631'
+- '238632'
+- '238633'
 includes: []
 summary: ''
 paleoenvironment: ''

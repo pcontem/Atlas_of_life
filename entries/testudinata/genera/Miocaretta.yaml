@@ -1,0 +1,80 @@
+name: Miocaretta
+rank: genus
+parent: cheloniidae
+incertae_sedis: false
+placement_note: ''
+authority: Deraniyagala 1967
+type_species: Miocaretta lankae
+type_species_note: The only valid species.
+summary: Miocaretta is an extinct genus of Cheloniidae from the Aquitanian–Messinian of Sri Lanka.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Miocaretta lankae
+  authority: Deraniyagala 1967
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: original description
+formations:
+- formation: Jaffna
+  group: ''
+  members: [Malu Deposit]
+  country: Sri Lanka
+  regions: []
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: jaffna-sri-lanka
+- formation: Jaffna Limestone
+  group: ''
+  members: []
+  country: Sri Lanka
+  regions: [Puttalam]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: jaffna-limestone-sri-lanka
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c23f793b-36fb-41fb-86b0-2b9eedf2593f/vector.svg
+  png: https://images.phylopic.org/images/c23f793b-36fb-41fb-86b0-2b9eedf2593f/raster/917x1024.png
+  page: https://www.phylopic.org/images/c23f793b-36fb-41fb-86b0-2b9eedf2593f
+  attribution: (after McCulloch 1908)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Natator depressus
+  matched: Cheloniidae
+  genus_level: false
+sources:
+- kind: original
+  text: P. E. P. Deraniyagala. 1967. Some new Miocene vertebrates from Ceylon. Ceylon Association for the Advancement
+    of Science Proceedings 23:50
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Miocaretta (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miocaretta
+- kind: encyclopedia
+  text: Wikipedia contributors. “Miocaretta”. English Wikipedia, revision 1369335869.
+  url: https://en.wikipedia.org/w/index.php?title=Miocaretta&oldid=1369335869
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

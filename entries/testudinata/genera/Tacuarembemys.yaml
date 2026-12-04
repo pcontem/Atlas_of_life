@@ -1,0 +1,76 @@
+name: Tacuarembemys
+rank: genus
+parent: testudines
+incertae_sedis: false
+placement_note: ''
+authority: Perea et al. 2014
+type_species: Tacuarembemys kusterae
+type_species_note: The only valid species.
+summary: Tacuarembemys is an extinct genus from the Kimmeridgian–Tithonian of Uruguay.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 154.8
+  last_ma: 143.1
+  early_interval: Kimmeridgian
+  late_interval: Tithonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tacuarembemys kusterae
+  authority: Perea et al. 2014
+  first_ma: 154.8
+  last_ma: 143.1
+  interval: Kimmeridgian–Tithonian
+  reference: original description
+formations:
+- formation: Tacuarembó
+  group: ''
+  members: [Batoví]
+  country: Uruguay
+  regions: [Tacuarembó]
+  interval: Kimmeridgian–Tithonian
+  occurrences: 1
+  ma: [143.1, 154.8]
+  id: tacuarembo-uruguay
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Testudines
+  genus_level: false
+sources:
+- kind: original
+  text: D. Perea, M. Soto, J. Sterli, V. Mesa, P. Torino, G. Roland, and J. Da Silva. 2014. Tacuarembemys kusterae,
+    gen. et sp. nov., a new Late Jurassic-?earliest Cretaceous continental turtle from western Gondwana. Journal
+    of Vertebrate Paleontology 34(6):1329-1341
+- kind: literature
+  text: 'Perea, Daniel; Soto, Matías; Veroslavsky, Gerardo; Martínez, Sergio; Ubilla, Martín 2009. A Late Jurassic
+    fossil assemblage in Gondwana: Biostratigraphy and correlations of the Tacuarembó Formation, Parana Basin, Uruguay.
+    Journal of South American Earth Sciences 28(2): 168–179. doi:10.1016/j.jsames.2009.03.009'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tacuarembemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tacuarembemys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tacuarembemys”. English Wikipedia, revision 1357324422.
+  url: https://en.wikipedia.org/w/index.php?title=Tacuarembemys&oldid=1357324422
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

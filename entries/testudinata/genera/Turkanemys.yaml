@@ -1,0 +1,103 @@
+name: Turkanemys
+rank: genus
+parent: podocnemididae
+incertae_sedis: false
+placement_note: ''
+authority: Wood 2003
+type_species: Turkanemys pattersoni
+type_species_note: The only valid species.
+summary: Turkanemys is an extinct genus of Podocnemididae from the Tortonian–Piacenzian of Kenya.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 2.58
+  early_interval: Tortonian
+  late_interval: Piacenzian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Turkanemys pattersoni
+  authority: Wood 2003
+  first_ma: 11.63
+  last_ma: 2.58
+  interval: Tortonian–Piacenzian
+  reference: original description
+formations:
+- formation: Nachukui
+  group: ''
+  members: [Apak, Kaiyumung]
+  country: Kenya
+  regions: []
+  interval: Zanclean–Piacenzian
+  occurrences: 2
+  ma: [2.58, 5.333]
+  id: nachukui-kenya
+- formation: Nawata and Nachukui
+  group: Lothagam
+  members: [All]
+  country: Kenya
+  regions: []
+  interval: Messinian–Piacenzian
+  occurrences: 1
+  ma: [2.58, 7.246]
+  id: nawata-and-nachukui-kenya
+- formation: Nawata
+  group: ''
+  members: [Lower Nawata]
+  country: Kenya
+  regions: []
+  interval: Tortonian–Messinian
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: nawata-kenya
+- formation: Nawata or Nachukui
+  group: ''
+  members: [Upper Nawata and Apak]
+  country: Kenya
+  regions: []
+  interval: Messinian–Zanclean
+  occurrences: 1
+  ma: [3.6, 7.246]
+  id: nawata-or-nachukui-kenya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Early Pliocene
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: unnamed-kanaopi-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747/vector.svg
+  png: https://images.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747/raster/512x228.png
+  page: https://www.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747
+  attribution: Haplochromis
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Podocnemis unifilis
+  matched: Podocnemididae
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. C. Wood. 2003. Fossil turtles from Lothagam. Lothagam: the dawn of humanity in eastern Africa'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Turkanemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Turkanemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

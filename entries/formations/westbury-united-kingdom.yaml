@@ -3,19 +3,20 @@ name: Westbury
 rank: formation
 group: Penarth
 country: United Kingdom
-regions: [England]
+regions: [East Suffolk, England, Norfolk, Somerset, Suffolk]
 location:
-  lat: 51.601
+  lat: 51.6
   lng: -2.63
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 205.7
-  last_ma: 201.4
+  last_ma: 0.129
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet., coastal indet.]
-lithology: [conglomerate, '"limestone"']
-pbdb_collections: ['48644', '53829', '57958', '122362']
-includes: []
+lithology: [conglomerate, '"limestone"', not reported]
+pbdb_collections: ['48644', '53829', '57958', '122362', '195199']
+includes:
+- PBDB collection “Westbury-Sub-Mendip Cave” has no formation but is a locality of the Westbury.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -3,18 +3,29 @@ name: Black Creek Group (beds not assigned to a formation)
 rank: formation
 group: Black Creek
 country: United States
-regions: [Missouri, New Jersey, North Carolina]
+regions:
+- Georgia
+- Kansas
+- Missouri
+- Nebraska
+- New Jersey
+- New Mexico
+- North Carolina
+- North Dakota
+- Texas
+- Utah
+- Wyoming
 location:
-  lat: 34.554
-  lng: -78.454
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 34.799
+  lng: -78.338
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
-lithology: [not reported]
-pbdb_collections: ['106277']
+lithology: [siltstone, not reported]
+pbdb_collections: ['71141', '106277']
 includes:
 - PBDB places these beds in the Black Creek Group without naming the formation.
 summary: ''

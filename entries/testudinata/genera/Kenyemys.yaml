@@ -1,0 +1,95 @@
+name: Kenyemys
+rank: genus
+parent: podocnemididae
+incertae_sedis: false
+placement_note: ''
+authority: Wood 1983
+type_species: Kenyemys williamsi
+type_species_note: The only valid species.
+summary: Kenyemys is an extinct genus of Podocnemididae from the Tortonian–Piacenzian of Kenya.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 2.58
+  early_interval: Tortonian
+  late_interval: Piacenzian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Kenyemys williamsi
+  authority: Wood 1983
+  first_ma: 7.246
+  last_ma: 2.58
+  interval: Messinian–Piacenzian
+  reference: original description
+formations:
+- formation: Nawata
+  group: ''
+  members: [Lower Nawata]
+  country: Kenya
+  regions: []
+  interval: Tortonian–Messinian
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: nawata-kenya
+- formation: Nachukui
+  group: ''
+  members: [Apak]
+  country: Kenya
+  regions: []
+  interval: Zanclean–Piacenzian
+  occurrences: 1
+  ma: [2.58, 5.333]
+  id: nachukui-kenya
+- formation: Lothagam 1
+  group: Lothagam
+  members: [B and C]
+  country: Kenya
+  regions: [Turkana District]
+  interval: Messinian–Piacenzian
+  occurrences: 1
+  ma: [2.58, 7.246]
+  id: lothagam-1-kenya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Early Pliocene
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: unnamed-kanaopi-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747/vector.svg
+  png: https://images.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747/raster/512x228.png
+  page: https://www.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747
+  attribution: Haplochromis
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Podocnemis unifilis
+  matched: Podocnemididae
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. C. Wood. 1983. Kenyemys williamsi, a fossil pelomedusid turtle from the Pliocene of Kenya. Advances
+    in herpetology and evolutionary biology: Essays in honor of Ernest E. Williams'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kenyemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kenyemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -708,3 +708,18 @@ of the written genera were removed (G1). Backbone genera that the census did not
 PBDB base excludes several neighbouring clades) were requested through a merge run of atlas.yml; until it is written their backbone nodes wait under their new clade.
 Lagerpetids stay with Avemetatarsalia although 2020 fossils suggest they are pterosauromorphs (Wikipedia, Lagerpetidae revision cited in the entry).
 Tooling: `scripts/make_formations.py` now visits volumes written from the harvest of another volume (`SHARED_RAW`), otherwise their genus items got no formation links.
+## 2026-12-03 — Testudinata: turtles and their shelled relatives as one volume
+Owner (2026-12-03, overnight request): after Aves IX, the next volumes are the stem of Archosauria outside the volumes already
+written (Archosauromorpha) and the turtles (Testudinata), the other half of Archelosauria. Testudinata is written whole
+(674 valid genera in the harvest: 551 extinct, 123 living; 673 written, Therezinosaurus being a spelling of a theropod), without dividing, as Sauropodomorpha and Theropoda I were; ichnogenera and
+oogenera (11 names) stay out. The harvest (atlas.yml, `data/raw/testudinata`) used PBDB `Testudinata`, the Wikipedia turtle
+categories of `data/census/sources.yaml`, and `living: Testudines`. The volume attaches to Archelosauria; the backbone leaf
+`testudines` is removed because the volume now holds that clade (crown group) below Perichelydia (docs/TREE_REVIEW.md).
+The 84 clade entries follow PBDB's families and named clades, nested by the clade articles of fixed English Wikipedia revisions
+(clade sources: `data/raw/tree/clade_sources_2026-12-03_testudinata.json`); where PBDB and the literature disagree the
+literature wins, and stem groups whose place analyses dispute sit in Mesochelydia, the deepest clade they share (M2).
+PBDB "Pan-" clades (total groups, Joyce et al. 2004) are kept as clades above the families they contain. All 673 genera
+are thin drafts written from the data alone (`draft_genera.py fill`): summary, size, holotype, material, biology and, for
+many, type species are pending. The 120 junior synonyms, nomina dubia and nomina nuda that PBDB lists go to excluded.yaml,
+with their senior genus or PBDB parent; Therezinosaurus (a spelling of the theropod Therizinosaurus) goes to not_written.yaml.
+Odontochelys is placed at the root as incertae sedis: the cited revision puts it outside Testudinata (Pantestudines).

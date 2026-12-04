@@ -1,0 +1,77 @@
+name: Taquetochelys
+rank: genus
+parent: araripemydidae
+incertae_sedis: false
+placement_note: ''
+authority: Broin 1980
+type_species: Taquetochelys decorata
+type_species_note: The only valid species.
+summary: Taquetochelys is an extinct genus of Araripemydidae from the Tithonian–Albian of Morocco, Niger.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 145.06
+  last_ma: 100.5
+  early_interval: Tithonian
+  late_interval: Albian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Taquetochelys decorata
+  authority: de Broin 1980
+  first_ma: 121.4
+  last_ma: 100.5
+  interval: Aptian–Albian
+  reference: original description
+formations:
+- formation: Elrhaz
+  group: Tegama
+  members: []
+  country: Niger
+  regions: [Agadez]
+  interval: Aptian–Albian
+  occurrences: 2
+  ma: [100.5, 121.4]
+  id: elrhaz-niger
+- formation: Ksar Metlili
+  group: ''
+  members: []
+  country: Morocco
+  regions: [Oriental]
+  interval: Late Tithonian–Early Berriasian
+  occurrences: 1
+  ma: [141.0, 145.06]
+  id: ksar-metlili-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/18bbebd9-1de7-4273-8d15-b4738469892b/vector.svg
+  png: https://images.phylopic.org/images/18bbebd9-1de7-4273-8d15-b4738469892b/raster/512x357.png
+  page: https://www.phylopic.org/images/18bbebd9-1de7-4273-8d15-b4738469892b
+  attribution: Aline M. Ghilardi
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Araripemys
+  matched: Araripemydidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'E. S. Gaffney, H. Tong, and P. A. Meylan. 2006. Evolution of the side-necked turtles: The families Bothremydidae,
+    Euraxemydidae, and Araripemydidae. Bulletin of the American Museum of Natural History 300:1-318'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Taquetochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Taquetochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

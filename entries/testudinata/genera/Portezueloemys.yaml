@@ -1,0 +1,68 @@
+name: Portezueloemys
+rank: genus
+parent: podocnemidinura
+incertae_sedis: false
+placement_note: ''
+authority: de la Fuente 2003
+type_species: Portezueloemys patagonica
+type_species_note: The only valid species.
+summary: Portezueloemys is an extinct genus from the Turonian–Coniacian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 93.9
+  last_ma: 85.7
+  early_interval: Turonian
+  late_interval: Coniacian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Portezueloemys patagonica
+  authority: de la Fuente 2003
+  first_ma: 93.9
+  last_ma: 85.7
+  interval: Turonian–Coniacian
+  reference: original description
+formations:
+- formation: Portezuelo
+  group: Neuquén
+  members: []
+  country: Argentina
+  regions: [Neuquén]
+  interval: Late Turonian–Early Coniacian
+  occurrences: 1
+  ma: [85.7, 93.9]
+  id: portezuelo-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Testudines
+  genus_level: false
+sources:
+- kind: original
+  text: M. S. de la Fuente. 2003. Two new pleurodiran turtles from the Portezuelo Formation (Upper Cretaceous) of
+    Northern Patagonia, Argentina. Journal of Paleontology 77(3):559-575
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Portezueloemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Portezueloemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

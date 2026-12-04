@@ -1,0 +1,77 @@
+name: Merovemys
+rank: genus
+parent: geoemydidae
+incertae_sedis: false
+placement_note: ''
+authority: Hervet 2006
+type_species: Merovemys ploegi
+type_species_note: The only valid species.
+summary: Merovemys is an extinct genus of Geoemydidae from the Ypresian of France.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Merovemys ploegi
+  authority: Hervet 2006
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Argiles d'lignite du Soissonnais
+  group: ''
+  members: []
+  country: France
+  regions: [Oise]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: argiles-d-lignite-du-soissonnais-france
+- formation: Lignites de Soissonais
+  group: ''
+  members: []
+  country: France
+  regions: [Marne]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: lignites-de-soissonais-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21/vector.svg
+  png: https://images.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21/raster/512x392.png
+  page: https://www.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21
+  attribution: Idamara Fernandes Santa Cruz
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhinoclemmys punctularia
+  matched: Geoemydidae
+  genus_level: false
+sources:
+- kind: original
+  text: S. Hervet. 2006. The oldest European ptychogasterid turtle (Testudinoidea) from the lowermost Eocene amber
+    locality of Le Quesnoy (France, Ypresian, MP7). Journal of Vertebrate Paleontology 26(4):839-848
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Merovemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Merovemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

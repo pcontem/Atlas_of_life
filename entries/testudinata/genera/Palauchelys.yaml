@@ -1,0 +1,71 @@
+name: Palauchelys
+rank: genus
+parent: bothremydidae
+incertae_sedis: false
+placement_note: ''
+authority: López-Conde et al. 2021
+type_species: Palauchelys montellanoi
+type_species_note: The only valid species.
+summary: Palauchelys is an extinct genus of Bothremydidae from the Campanian–Maastrichtian of Mexico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Palauchelys montellanoi
+  authority: López-Conde et al. 2021
+  first_ma: 83.6
+  last_ma: 66
+  interval: Campanian–Maastrichtian
+  reference: original description
+formations:
+- formation: Olmos
+  group: Navarro
+  members: []
+  country: Mexico
+  regions: [Coahuila]
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: olmos-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6/vector.svg
+  png: https://images.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6/raster/512x259.png
+  page: https://www.phylopic.org/images/9ac0eb45-d161-41b4-a89e-f32092004ab6
+  attribution: François-Louis PELISSIER
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Foxemys mechinorum
+  matched: Bothremydidae
+  genus_level: false
+sources:
+- kind: original
+  text: O. A. López-Conde, A. Pérez-García, M. L. Chavarría-Arellano, and J. Alvarado-Ortega. 2021. A new bothremydid
+    turtle (Pleurodira) from the Olmos Formation (upper Campanian) of Coahuila, Mexico. Cretaceous Research 119:104710
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palauchelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palauchelys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Palauchelys”. English Wikipedia, revision 1371822356.
+  url: https://en.wikipedia.org/w/index.php?title=Palauchelys&oldid=1371822356
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

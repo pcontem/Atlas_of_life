@@ -1,0 +1,78 @@
+name: Yelmochelys
+rank: genus
+parent: kinosternidae
+incertae_sedis: false
+placement_note: ''
+authority: Brinkman et al. 2016
+type_species: Yelmochelys rosarioae
+type_species_note: The only valid species.
+summary: Yelmochelys is an extinct genus of Kinosternidae from the Campanian of Mexico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Yelmochelys rosarioae
+  authority: Brinkman et al. 2016
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Cerro del Pueblo
+  group: Difunta
+  members: []
+  country: Mexico
+  regions: [Coahuila]
+  interval: Late Campanian
+  occurrences: 5
+  ma: [72.2, 83.6]
+  id: cerro-del-pueblo-mexico
+- formation: Aguja
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Chihuahua]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: aguja-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/79f34209-1bfa-4cc0-94bb-2c78f2e90f0e/vector.svg
+  png: https://images.phylopic.org/images/79f34209-1bfa-4cc0-94bb-2c78f2e90f0e/raster/512x276.png
+  page: https://www.phylopic.org/images/79f34209-1bfa-4cc0-94bb-2c78f2e90f0e
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Claudius angustatus
+  matched: Kinosternidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. Brinkman, M. C. Aguillon-Martinez, J. H. Hutchison, and C. M. Brown. 2016. Yelmochelys rosarioae gen.
+    et sp. nov., a stem kinosternid (Testudines; Kinosternidae) from the Late Cretaceous of Coahuila, Mexico. PaleoBios
+    33:1-20
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Yelmochelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yelmochelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

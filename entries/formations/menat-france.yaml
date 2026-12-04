@@ -1,21 +1,54 @@
 id: menat-france
 name: Menat
 rank: formation
-group: ''
+group: Urgonian
 country: France
-regions: [Auvergne]
+regions:
+- Allier
+- Alpes-de-Haute Provence
+- Alsac
+- Alsace-Champagne-Ardenne-Lorraine
+- Aquitaine
+- Aquitaine Region
+- Aude
+- Auvergne
+- Bordeaux
+- Bouches du Rhone
+- Centre Region
+- Centre-Val de Loire
+- Champagne-Ardenne
+- Dordogne
+- Drome
+- Gers
+- Gironde
+- Haute-Garonne
+- Languedoc-Roussillon Region
+- Languedoc-Roussillon-Midi-Pyrénées
+- Loir-et-Cher
+- Lot-et-Garonne
+- Maine-et-Loire
+- Marne
+- Midi-Pyrenees Region
+- Oise
+- Picardie
+- Pyrénées-Orientales
+- Tarn
+- Tarn-et-Garonne
 location:
   lat: 46.105
   lng: 2.905
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 61.66
-  last_ma: 59.24
+  last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [crater lake]
-lithology: [diatomite]
-pbdb_collections: ['113685']
-includes: []
+environment: [crater lake, terrestrial indet.]
+lithology: [schist, diatomite, not reported]
+pbdb_collections: ['36688', '113685', '137805']
+includes:
+- PBDB collection “Menat (Dangeard Bakouline collection, Universite de Lyon 1)” has no formation but is a locality
+  of the Menat.
+- PBDB collection “Menat, west of Gannat” has no formation but is a locality of the Menat.
 summary: ''
 paleoenvironment: ''
 sources:

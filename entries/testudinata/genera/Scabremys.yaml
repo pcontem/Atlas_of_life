@@ -1,0 +1,78 @@
+name: Scabremys
+rank: genus
+parent: baenidae
+incertae_sedis: false
+placement_note: ''
+authority: Sullivan et al. 2012
+type_species: Scabremys ornata
+type_species_note: The only valid species.
+summary: Scabremys is an extinct genus of Baenidae from the Campanian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Scabremys ornata
+  authority: (Gilmore 1935)
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Kirtland
+  group: ''
+  members: [Hunter Wash]
+  country: United States
+  regions: [New Mexico]
+  interval: Late Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: kirtland-united-states
+- formation: Menefee
+  group: Mesaverde
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: menefee-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d/vector.svg
+  png: https://images.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d/raster/512x127.png
+  page: https://www.phylopic.org/images/1641779a-9760-4105-a2cd-2de185d5448d
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Baenidae
+  matched: Baenidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. M. Sullivan, S. E. Jasinski, and S. G. Lucas. 2012. Re-assessment of Late Campanian (Kirtlandian) turtles
+    from the Upper Cretaceous Fruitland and Kirtland formations, San Juan Basin, New Mexico, USA. Morphology and
+    Evolution of Turtles
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Scabremys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scabremys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,86 @@
+name: Ashleychelys
+rank: genus
+parent: cheloniidae
+incertae_sedis: false
+placement_note: ''
+authority: Weems and Sanders 2014
+type_species: Ashleychelys palmeri
+type_species_note: The only valid species.
+summary: Ashleychelys is an extinct genus of Cheloniidae from the Rupelian–Chattian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 23.04
+  early_interval: Rupelian
+  late_interval: Chattian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Ashleychelys palmeri
+  authority: Weems and Sanders 2014
+  first_ma: 33.9
+  last_ma: 23.04
+  interval: Rupelian–Chattian
+  reference: original description
+formations:
+- formation: Ashley
+  group: ''
+  members: []
+  country: United States
+  regions: [South Carolina]
+  interval: Rupelian
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: ashley-united-states
+- formation: Chandler Bridge
+  group: ''
+  members: ['1']
+  country: United States
+  regions: [South Carolina]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: chandler-bridge-united-states
+- formation: Old Church
+  group: Chesapeake
+  members: []
+  country: United States
+  regions: [Virginia]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: old-church-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c23f793b-36fb-41fb-86b0-2b9eedf2593f/vector.svg
+  png: https://images.phylopic.org/images/c23f793b-36fb-41fb-86b0-2b9eedf2593f/raster/917x1024.png
+  page: https://www.phylopic.org/images/c23f793b-36fb-41fb-86b0-2b9eedf2593f
+  attribution: (after McCulloch 1908)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Natator depressus
+  matched: Cheloniidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. E. Weems and A. E. Sanders. 2014. Oligocene Pancheloniid Sea Turtles from the Vicinity of Charleston,
+    South Carolina, U.S.A. Journal of Vertebrate Paleontology 34(1):80-99
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ashleychelys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ashleychelys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

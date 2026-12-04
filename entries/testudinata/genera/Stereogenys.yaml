@@ -1,0 +1,94 @@
+name: Stereogenys
+rank: genus
+parent: podocnemididae
+incertae_sedis: false
+placement_note: ''
+authority: Andrews 1901
+type_species: Stereogenys cromeri
+type_species_note: The only valid species.
+summary: Stereogenys is an extinct genus of Podocnemididae from the Lutetian–Burdigalian of Egypt, Oman, Saudi Arabia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 15.98
+  early_interval: Lutetian
+  late_interval: Burdigalian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Stereogenys cromeri
+  authority: Andrews 1901
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Qasr el-Sagha
+  group: ''
+  members: []
+  country: Egypt
+  regions: []
+  interval: Priabonian
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: qasr-el-sagha-egypt
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: [Zamora]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: corrales-spain
+- formation: Dam
+  group: ''
+  members: []
+  country: Saudi Arabia
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: dam-saudi-arabia
+- formation: Ashawaq
+  group: ''
+  members: [Shizar]
+  country: Oman
+  regions: [Dhofar]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: ashawaq-oman
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747/vector.svg
+  png: https://images.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747/raster/512x228.png
+  page: https://www.phylopic.org/images/51865a39-6564-4288-8124-741d011ee747
+  attribution: Haplochromis
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Podocnemis unifilis
+  matched: Podocnemididae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stereogenys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stereogenys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

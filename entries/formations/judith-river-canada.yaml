@@ -3,11 +3,11 @@ name: Judith River
 rank: formation
 group: Montana
 country: Canada
-regions: [Saskatchewan]
+regions: [Alberta, Saskatchewan]
 location:
   lat: 47.808
-  lng: -109.592
-  basis: median of 25 PBDB collections that yielded the atlas genera
+  lng: -109.637
+  basis: median of 29 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
@@ -16,15 +16,16 @@ environment:
 - terrestrial indet.
 - '"channel"'
 - levee
+- coastal indet.
 - fine channel fill
 - channel lag
-- coastal indet.
 - crevasse splay
 lithology: [not reported, sandstone, mudstone, claystone]
 pbdb_collections:
 - '14434'
 - '14437'
 - '14446'
+- '14452'
 - '14457'
 - '14462'
 - '14470'
@@ -41,13 +42,17 @@ pbdb_collections:
 - '50830'
 - '50906'
 - '50907'
+- '51682'
 - '59217'
 - '60518'
 - '61452'
 - '64643'
 - '69213'
 - '75030'
-includes: []
+- '177024'
+- '222122'
+includes:
+- PBDB collection “Whiterock Coulee (Judith River Group)” has no formation but is a locality of the Judith River.
 summary: ''
 paleoenvironment: ''
 sources:

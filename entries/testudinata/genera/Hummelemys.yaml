@@ -1,0 +1,86 @@
+name: Hummelemys
+rank: genus
+parent: geoemydidae
+incertae_sedis: false
+placement_note: ''
+authority: Hervet 2004
+type_species: Hummelemys ambigua
+type_species_note: The only valid species.
+summary: Hummelemys is an extinct genus of Geoemydidae from the Ypresian–Lutetian of France, Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Hummelemys ambigua
+  authority: Hervet 2004
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Sachsen-Anhalt]
+  interval: Lutetian
+  occurrences: 3
+  ma: [41.03, 48.07]
+  id: unnamed-geiseltal-mittelkohle-zone-iii-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [' Île-de-France', Picardy]
+  interval: Lutetian
+  occurrences: 2
+  ma: [41.03, 48.07]
+  id: [unnamed-guitrancourt-france, unnamed-jumencourt-france]
+- formation: Molasse de Carcassonne
+  group: ''
+  members: []
+  country: France
+  regions: [Occitanie]
+  interval: Ypresian–Lutetian
+  occurrences: 1
+  ma: [41.03, 56.0]
+  id: molasse-de-carcassonne-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21/vector.svg
+  png: https://images.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21/raster/512x392.png
+  page: https://www.phylopic.org/images/132dab1b-4945-49e5-9e30-6d348165ea21
+  attribution: Idamara Fernandes Santa Cruz
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhinoclemmys punctularia
+  matched: Geoemydidae
+  genus_level: false
+sources:
+- kind: original
+  text: S. Hervet. 2004. A new genus of 'Ptychogasteridae' (Chelonii, Testudinoidea) from the Geiseltal (Lutetian
+    of Germany). Comptes Rendu Palevol 3:125-132
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hummelemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hummelemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

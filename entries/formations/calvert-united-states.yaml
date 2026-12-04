@@ -5,23 +5,25 @@ group: Chesapeake
 country: United States
 regions: [Delaware, Maryland, Virginia]
 location:
-  lat: 38.168
-  lng: -76.831
-  basis: median of 24 PBDB collections that yielded the atlas genera
+  lat: 38.422
+  lng: -76.704
+  basis: median of 39 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 11.63
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- estuary/bay
 - marine indet.
+- estuary/bay
 - coastal indet.
-- offshore
-- offshore shelf
-- terrestrial indet.
 - foreshore
-lithology: [claystone, not reported, marl, conglomerate]
+- offshore
+- terrestrial indet.
+- transition zone/lower shoreface
+- offshore shelf
+lithology: [claystone, not reported, marl, sandstone]
 pbdb_collections:
+- '18518'
 - '18579'
 - '28368'
 - '45508'
@@ -31,20 +33,34 @@ pbdb_collections:
 - '57782'
 - '66065'
 - '70517'
+- '70817'
 - '70818'
+- '70819'
+- '70822'
 - '70823'
 - '70826'
 - '70827'
 - '70835'
+- '71533'
+- '71648'
+- '71796'
 - '71797'
+- '71798'
 - '71800'
+- '71810'
 - '79793'
+- '85360'
 - '89448'
 - '89454'
 - '89549'
 - '89550'
+- '100212'
+- '100213'
+- '100214'
 - '125137'
+- '126602'
 - '187324'
+- '201605'
 - '207008'
 includes: []
 summary: ''

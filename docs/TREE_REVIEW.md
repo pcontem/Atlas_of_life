@@ -1001,3 +1001,11 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
 - Archeopelta and Tarjadia: PBDB lists them in Doswelliidae; the Doswelliidae revision says they were redescribed as erpetosuchids, so they are written in the Pseudosuchia volume.
 - Otischalkia: PBDB places it with the rhynchosaurs, the Azendohsauridae revision with the azendohsaurids (dubious); the literature wins, incertae sedis in Azendohsauridae.
 - Kept against PBDB/Wikipedia lists but unresolved: Helveticosauridae (proposed family of marine reptiles) stays under Archosauromorpha only because PBDB lists it there.
+## 2026-12-03 — Testudinata volume (turtles)
+- The backbone leaf `testudines` ("Testudines (turtles)", under Archelosauria) is removed: the new volume `testudinata` attaches
+  to `archelosauria` and holds `testudines` as the crown group (Perichelydia > Testudines > Pleurodira, Cryptodira), source:
+  English Wikipedia revisions of Testudinata, Mesochelydia and Perichelydia (Joyce 2017 names).
+- PBDB parents kept against the literature: Chelonioidea (PBDB: in Cryptodira) sits in Durocryptodira; Trionychoidea in Cryptodira
+  outside Durocryptodira; the PBDB order Testudines is split: its stem-turtle members go to Mesochelydia or Perichelydia.
+- Analyses disagree on Macrobaenidae, Sinemydidae, Xinjiangchelyidae, Sandownidae, Paracryptodira and Thalassochelydia (stem
+  cryptodires or outside the crown group): they stay directly in Mesochelydia (M2).

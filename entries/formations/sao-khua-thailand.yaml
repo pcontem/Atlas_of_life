@@ -3,17 +3,22 @@ name: Sao Khua
 rank: formation
 group: Khorat
 country: Thailand
-regions: [Kalasin, Khon Kaen, Nong Bua Lam Phu, Sakon Nakhon, Udon Thani]
+regions: [Changwat, Kalasin, Khon Kaen, Nong Bua Lam Phu, Sakon Nakhon, Udon Thani]
 location:
   lat: 16.7
-  lng: 102.541
-  basis: median of 19 PBDB collections that yielded the atlas genera
+  lng: 102.547
+  basis: median of 23 PBDB collections that yielded the atlas genera
 age:
   first_ma: 125.77
   last_ma: 121.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"floodplain"', marine indet., wet floodplain]
-lithology: [claystone, sandstone, siltstone, not reported]
+environment:
+- terrestrial indet.
+- '"floodplain"'
+- wet floodplain
+- fluvial-lacustrine indet.
+- marine indet.
+lithology: [sandstone, claystone, siltstone, not reported]
 pbdb_collections:
 - '35973'
 - '36080'
@@ -29,7 +34,11 @@ pbdb_collections:
 - '36160'
 - '54005'
 - '79489'
+- '84443'
 - '116559'
+- '117466'
+- '140552'
+- '201767'
 - '201909'
 - '201910'
 - '204916'

@@ -1,0 +1,85 @@
+name: Oligopherus
+rank: genus
+parent: pantestudinidae
+incertae_sedis: false
+placement_note: ''
+authority: Hutchison 1996
+type_species: Oligopherus laticuneus
+type_species_note: The only valid species.
+summary: Oligopherus is an extinct genus of Pantestudinidae from the Rupelian–Burdigalian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 18.5
+  early_interval: Rupelian
+  late_interval: Burdigalian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Oligopherus laticuneus
+  authority: (Cope 1873)
+  first_ma: 33.9
+  last_ma: 18.5
+  interval: Rupelian–Burdigalian
+  reference: original description
+formations:
+- formation: Brule
+  group: ''
+  members: [Scenic]
+  country: United States
+  regions: [South Dakota, Wyoming]
+  interval: Orellan
+  occurrences: 5
+  ma: [31.8, 33.9]
+  id: brule-united-states
+- formation: Upper Harrison
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Arikareean
+  occurrences: 1
+  ma: [18.5, 29.5]
+  id: upper-harrison-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Orellan
+  occurrences: 1
+  ma: [31.8, 33.9]
+  id: unnamed-lusk-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6/vector.svg
+  png: https://images.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6/raster/512x275.png
+  page: https://www.phylopic.org/images/35c35a57-173f-424a-9f1a-8f4ccaddbae6
+  attribution: Andrew A. Farke
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Gopherus agassizii
+  matched: Pantestudinidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. H. Hutchison. 1996. Testudines. The Terrestrial Eocene-Oligocene Transition in North America
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oligopherus (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oligopherus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

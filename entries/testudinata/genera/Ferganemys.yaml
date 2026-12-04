@@ -1,0 +1,92 @@
+name: Ferganemys
+rank: genus
+parent: adocidae
+incertae_sedis: false
+placement_note: ''
+authority: Nessov and Yulinen 1977
+type_species: ''
+type_species_note: ''
+summary: Ferganemys is an extinct genus of Adocidae from the Albian–Cenomanian of Kyrgyzstan, Uzbekistan with 2
+  species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 93.9
+  early_interval: Albian
+  late_interval: Cenomanian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Ferganemys itemirensis
+  authority: Nesov 1981
+  first_ma: 106.3
+  last_ma: 93.9
+  interval: Albian–Cenomanian
+  reference: ''
+- name: Ferganemys verzilini
+  authority: Nesov and Khozatskii 1977
+  first_ma: 113.2
+  last_ma: 106.3
+  interval: Albian
+  reference: ''
+formations:
+- formation: Khodzhakul
+  group: ''
+  members: []
+  country: Uzbekistan
+  regions: [Karakalpakstan, Navoi]
+  interval: Early Cenomanian
+  occurrences: 7
+  ma: [93.9, 100.5]
+  id: khodzhakul-uzbekistan
+- formation: Unnamed unit
+  group: ''
+  members: [Kulbikin]
+  country: Uzbekistan
+  regions: [Karakalpakistan, Navoi]
+  interval: Albian–Cenomanian
+  occurrences: 3
+  ma: [93.9, 113.2]
+  id: [khodzhakul-uzbekistan, unnamed-itemir-i-uzbekistan]
+- formation: Alamyshik
+  group: ''
+  members: []
+  country: Kyrgyzstan
+  regions: [Osh]
+  interval: Early Albian–Middle Albian
+  occurrences: 1
+  ma: [106.3, 113.2]
+  id: alamyshik-kyrgyzstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/vector.svg
+  png: https://images.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47/raster/512x158.png
+  page: https://www.phylopic.org/images/0bdf6f08-3b9e-41a3-aec2-5ae1ee3f0a47
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Adocus
+  matched: Adocidae
+  genus_level: false
+sources:
+- kind: original
+  text: V. B. Sukhanov. 2000. Mesozoic turtles of Middle and Central Asia. The Age of Dinosaurs in Russia and Mongolia
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ferganemys (downloaded 2026-12-03).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ferganemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
