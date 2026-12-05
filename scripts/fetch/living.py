@@ -64,8 +64,10 @@ def col_genera(get, bases, skip=()):
         if not tid:
             print(f"  ! COL: no accepted taxon named {base}")
             continue
-        res = col_search(get, TAXON_ID=tid, rank="genus", status="accepted", extinct="false")
-        print(f"  COL {base} ({tid}): {len(res)} living genera")
+        # No extinct filter in the query: some COL sources (the Reptile Database, turtles 2026-12-04) leave the flag
+        # empty, and the server then drops every genus for extinct=false. Genera flagged extinct are dropped below.
+        res = col_search(get, TAXON_ID=tid, rank="genus", status="accepted")
+        print(f"  COL {base} ({tid}): {sum(not _usage(x)[4] for x in res)} living genera ({len(res)} accepted)")
         for item in res:
             i, sci, auth, rank, extinct, cl = _usage(item)
             if rank != "genus" or extinct or sci in skip or not re.fullmatch(r"[A-Z][a-z]+", sci or ""):
@@ -76,7 +78,7 @@ def col_genera(get, bases, skip=()):
     for k, (g, d) in enumerate(sorted(out.items())):
         if k % 100 == 0:
             print(f"  COL species {k}/{len(out)}", flush=True)
-        for item in col_search(get, TAXON_ID=d["col_id"], rank="species", status="accepted", extinct="false"):
+        for item in col_search(get, TAXON_ID=d["col_id"], rank="species", status="accepted"):
             _, sci, auth, rank, extinct, _ = _usage(item)
             if rank == "species" and not extinct and sci.startswith(g + " "):
                 d["species"].append(dict(name=sci, authority=auth))
