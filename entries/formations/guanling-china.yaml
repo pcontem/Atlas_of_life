@@ -5,16 +5,35 @@ group: ''
 country: China
 regions: [Guizhou, Yunnan]
 location:
-  lat: 25.467
-  lng: 104.471
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  lat: 24.885
+  lng: 104.328
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 247.0
   last_ma: 241.464
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., lagoonal/restricted shallow subtidal]
-lithology: ['"limestone"', not reported, lime mudstone, '"mixed carbonate-siliciclastic"']
-pbdb_collections: ['88049', '103539', '103987', '104825', '104866', '123839', '194784', '196553', '235296']
+environment:
+- marine indet.
+- shallow subtidal indet.
+- lagoonal/restricted shallow subtidal
+- carbonate indet.
+lithology: [lime mudstone, not reported, '"limestone"', '"mixed carbonate-siliciclastic"']
+pbdb_collections:
+- '88049'
+- '97946'
+- '98906'
+- '103539'
+- '103987'
+- '104825'
+- '104866'
+- '110023'
+- '123839'
+- '194777'
+- '194784'
+- '196553'
+- '232975'
+- '233825'
+- '235296'
 includes: []
 summary: ''
 paleoenvironment: ''

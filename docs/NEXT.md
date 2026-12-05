@@ -3,6 +3,25 @@
 > questions for the owner.
 
 
+# Sauropterygia — placodonts, nothosaurs, plesiosaurs, with Saurosphargidae (2026-12-05)
+
+Done: atlas.yml run (census PBDB + Wikipedia, collection), 27 clade entries written from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-04_marine.json), 241 genus drafts from the data alone with the placement chosen by hand
+(docs/TREE_REVIEW.md), 25 PBDB synonyms to excluded.yaml, 3 PBDB misspellings to not_written.yaml (Callowayosaurus, Polyptchodon,
+Chelyposuchus). Images, silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending); 67 lack a type species (PBDB gives none:
+  Elasmosaurus, Plesiosaurus…), 25 an age, 48 formations, 68 images.
+- Names kept because PBDB or Wikipedia treats them as valid, but described as dubious in their own revisions (M1 check):
+  Thaumatosaurus, Orophosaurus, Embaphias, Mauisaurus, Brimosaurus, Sinopliosaurus, Lamprosauroides, Eiectus, Goniosaurus, Polyptychodon
+  (PBDB: nomen vanum), Ischyrodon, Proneusticosaurus and Silvestrosaurus (PBDB synonyms), and the many old names PBDB keeps in
+  Plesiosauria without a family (Hexatarsostinus, Nothosaurops, Piptomerus, Oligosimus, Aptychodon, Crymocetus…).
+- No source text: Spatulidentatus (Wikipedia-only name, article not harvested); nine PBDB-only names have no age either.
+- Families not used as clades (M6, or analyses disagree): Pachypleurosauridae and Keichousauridae (genera in Pachypleurosauria),
+  Weddellonectia (in Elasmosauridae), Placodontiformes (Palatodonta incertae sedis in Sauropterygia), Pliosauroidea, Cryptoclidia,
+  Leptocleidia, Xenopsaria, polycotylid subfamilies.
+- Sthenarosaurus: PBDB plesiosauroid, its Wikipedia article a rhomaleosaurid; incertae sedis in Plesiosauria until checked.
 # Ichthyosauromorpha and Thalattosauria (2026-12-05)
 
 Done: atlas.yml runs 1–2 (census PBDB + Wikipedia, collection; run 2 adds Chaohusaurus, which PBDB wrongly flags as a form taxon:
@@ -319,9 +338,12 @@ formations need entries (Fujianvenator, Bradycneme have none); Bradycneme may be
 Written from the harvest `data/raw/archosauromorpha` (census of 2026-12-03); the 674 turtle genera of the same harvest are the Testudinata volume (its own pull request).
 All 227 non-turtle genera have an entry; most prose fields (holotype, material, biology, size) are pending and carry PENDING curation notes.
 Open for the owner:
-- Asilisaurus, Sacisaurus, Mystriosuchus and Protome (backbone genera the census did not list; reason not checked) were requested as a merge run of atlas.yml
-  (`atlas_request.json` run 2, extra names); when the run has committed their raw data, write them with `draft_genera.py` into silesauridae / parasuchidae. Their
-  backbone nodes wait under those clades until then.
+- Asilisaurus, Sacisaurus (Silesauridae) and Mystriosuchus, Protome (Parasuchidae) written on 2026-12-05 from the merge run 2 of
+  atlas.yml. PBDB keeps them outside the harvest base, so their ages, species and formations come from the cited Wikipedia revisions:
+  check them against PBDB; Mystriosuchus has no formation yet.
+- Eunotosaurus (requested 2026-12-05 for Pantestudines) was not written: the cited revision (1388163941) reports several studies
+  that place it among millerettid stem-reptiles rather than with turtles (its affinities are disputed), so it does not belong in this
+  volume. It waits for a volume or backbone node outside Archosauromorpha (Parareptilia / stem reptiles).
 - Genera of uncertain position sit directly in Archosauromorpha, Archosauriformes and Avemetatarsalia as incertae sedis (the three working
   groups were removed on 2026-12-04, rule T1); move each into a clade as a recent phylogeny places it (Ezcurra 2016, Nesbitt et al. 2015,
   Kammerer et al. 2015 are the studies the cited Wikipedia revisions follow).
