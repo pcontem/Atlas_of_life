@@ -7,7 +7,7 @@ regions: [England]
 location:
   lat: 50.734
   lng: -2.908
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
   first_ma: 205.7
   last_ma: 184.2
@@ -15,12 +15,32 @@ age:
 environment:
 - marine indet.
 - marginal marine indet.
+- carbonate indet.
 - offshore indet.
 - shallow subtidal indet.
-lithology: [marl, not reported, lime mudstone, wackestone]
-pbdb_collections: ['25838', '52260', '52749', '84559', '92715', '96467', '223809', '223810', '223811', '223812',
-  '223813', '229115']
+lithology: [marl, not reported, '"siliciclastic"', '"limestone"']
+pbdb_collections:
+- '25838'
+- '52260'
+- '52749'
+- '84559'
+- '90428'
+- '92715'
+- '96467'
+- '98103'
+- '114683'
+- '139701'
+- '176440'
+- '223809'
+- '223810'
+- '223811'
+- '223812'
+- '223813'
+- '227267'
+- '229115'
+- '276135'
 includes:
+- PBDB collection “Cornstone Ledge, Charmouth” has no formation but is a locality of the Charmouth Mudstone.
 - PBDB collection “soft-tissue Scelidosaurus site, Charmouth?” has no formation but is a locality of the Charmouth
   Mudstone.
 summary: ''

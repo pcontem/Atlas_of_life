@@ -1,0 +1,80 @@
+name: Barracudasaurus
+rank: genus
+parent: mixosauridae
+incertae_sedis: false
+placement_note: ''
+authority: Jiang et al. 2005
+type_species: Barracudasaurus maotaiensis
+type_species_note: The only valid species.
+summary: Barracudasaurus is an extinct genus of Mixosauridae from the Anisian–Ladinian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 247
+  last_ma: 237
+  early_interval: Anisian
+  late_interval: Ladinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Barracudasaurus maotaiensis
+  authority: (Young 1965)
+  first_ma: 247
+  last_ma: 237
+  interval: Anisian–Ladinian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Guizhou]
+  interval: Middle Triassic
+  occurrences: 1
+  ma: [237.0, 247.0]
+  id: unnamed-jenhui-china
+- formation: Guanling
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Guizhou]
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: guanling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cd989aa0-9d3d-44a7-847e-e1a9fb83f946/vector.svg
+  png: https://images.phylopic.org/images/cd989aa0-9d3d-44a7-847e-e1a9fb83f946/raster/512x121.png
+  page: https://www.phylopic.org/images/cd989aa0-9d3d-44a7-847e-e1a9fb83f946
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Mixosaurus cornalianus
+  matched: Mixosauridae
+  genus_level: false
+sources:
+- kind: original
+  text: D.-Y. Jiang, W.-C. Hao, M. W. Maisch, A. T. Matzke, and Y.-L. Sun. 2005. A basal mixosaurid ichthyosaur
+    from the Middle Triassic of China. Palaeontology 48(4):869-882
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Barracudasaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Barracudasaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Barracudasaurus”. English Wikipedia, revision 1370547677.
+  url: https://en.wikipedia.org/w/index.php?title=Barracudasaurus&oldid=1370547677
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

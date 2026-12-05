@@ -1,0 +1,71 @@
+name: Metashastasaurus
+rank: genus
+parent: shastasauridae
+incertae_sedis: false
+placement_note: ''
+authority: Nicholls and Manabe 2001
+type_species: Metashastasaurus neoscapularis
+type_species_note: The only valid species.
+summary: Metashastasaurus is an extinct genus of Shastasauridae from the Norian of Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 227.3
+  last_ma: 205.7
+  early_interval: Norian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Metashastasaurus neoscapularis
+  authority: (Mcgowan 1994)
+  first_ma: 227.3
+  last_ma: 205.7
+  interval: Norian
+  reference: original description
+formations:
+- formation: Pardonet
+  group: ''
+  members: ['"basal limestone"']
+  country: Canada
+  regions: [British Columbia]
+  interval: Norian
+  occurrences: 2
+  ma: [205.7, 227.3]
+  id: pardonet-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/83c83962-d551-42dd-a3b2-99346a89fc99/vector.svg
+  png: https://images.phylopic.org/images/83c83962-d551-42dd-a3b2-99346a89fc99/raster/512x124.png
+  page: https://www.phylopic.org/images/83c83962-d551-42dd-a3b2-99346a89fc99
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Shastasaurus sikanniensis
+  matched: Shastasauridae
+  genus_level: false
+sources:
+- kind: original
+  text: 'E. L. Nicholls and M. Manabe. 2001. A new genus of ichthyosaur from the Late Triassic Pardonet Formation
+    of British Columbia: bridging the Triassic-Jurassic gap. Canadian Journal of Earth Sciences 38:983-1002'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Metashastasaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Metashastasaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Callawayia”. English Wikipedia, revision 1345257243.
+  url: https://en.wikipedia.org/w/index.php?title=Callawayia&oldid=1345257243
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

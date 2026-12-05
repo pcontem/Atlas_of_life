@@ -1009,3 +1009,15 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   outside Durocryptodira; the PBDB order Testudines is split: its stem-turtle members go to Mesochelydia or Perichelydia.
 - Analyses disagree on Macrobaenidae, Sinemydidae, Xinjiangchelyidae, Sandownidae, Paracryptodira and Thalassochelydia (stem
   cryptodires or outside the crown group): they stay directly in Mesochelydia (M2).
+## 2026-12-05 — Ichthyosauromorpha and Thalattosauria volume
+- The backbone node `ichthyosauria` (under Diapsida, "position debated") and its genus node Ichthyosaurus are replaced by the volume
+  `ichthyosauromorpha`, attached to `diapsida`, with two roots: Ichthyosauromorpha and Thalattosauria (relationships of thalattosaurs
+  unresolved, Thalattosauria revision).
+- Structure from the cited revisions checked against PBDB: Ichthyosauromorpha > Hupehsuchia, Ichthyosauriformes > Omphalosauridae,
+  Ichthyopterygia > Ichthyosauria > Mixosauridae, Cymbospondylidae, Merriamosauria > Shastasauridae, Toretocnemidae, Parvipelvia >
+  Leptonectidae, Thunnosauria > Ichthyosauridae, Ophthalmosauridae (Ophthalmosaurinae, Platypterygiinae). Thalattosauria >
+  Askeptosauroidea (Askeptosauridae), Thalattosauroidea.
+- Literature over PBDB: Chaohusaurus and Tholodus (PBDB: Omphalosauridae) are early ichthyopterygians; Xinminosaurus (PBDB:
+  Omphalosauridae) a cymbospondylid; Malawania (PBDB: Thunnosauria) in Ichthyosauridae (Fischer et al. 2013); Leptonectes,
+  Eurhinosaurus and Excalibosaurus (PBDB: Neoichthyosauria) in Leptonectidae; Kazakhstanosaurus in Platypterygiinae.
+

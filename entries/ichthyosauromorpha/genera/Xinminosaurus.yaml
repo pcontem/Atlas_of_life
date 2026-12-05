@@ -1,0 +1,71 @@
+name: Xinminosaurus
+rank: genus
+parent: cymbospondylidae
+incertae_sedis: false
+placement_note: ''
+authority: Jiang et al. 2008
+type_species: Xinminosaurus catactes
+type_species_note: The only valid species.
+summary: Xinminosaurus is an extinct genus of Omphalosauridae from the Anisian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 244.4
+  last_ma: 243.43
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Xinminosaurus catactes
+  authority: Jiang et al. 2008
+  first_ma: 244.4
+  last_ma: 243.43
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Guanling
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Guizhou]
+  interval: Pelsonian
+  occurrences: 1
+  ma: [243.43, 244.4]
+  id: guanling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: D. Jiang, R. Motani, W. Hao, L. Schmitz, O. Rieppel, Y. Sun, and Z. Sun. 2008. New primitive ichthyosaurian
+    (Reptilia, Diapsida) from the Middle Triassic of Panxian, Guizhou, southwestern China and its position in the
+    Triassic biotic recovery. Progress in Natural Science 18:1315-1319
+- kind: literature
+  text: 'Mulder, Eric W. A.; Jagt, John W. M. 2019. ''''Globidens''''(?) ''''timorensis'''' E. VON HUENE, 1935:
+    Not a durophagous mosasaur, but an enigmatic Triassic ichthyosaur. Neues Jahrbuch für Geologie und Paläontologie
+    - Abhandlungen 293(1): 107–116. doi:10.1127/njgpa/2019/0835'
+- kind: literature
+  text: Ji, C.; Jiang, D. Y.; Motani, R.; Rieppel, O.; Hao, W. C.; Sun, Z. Y. 2016. Phylogeny of the Ichthyopterygia
+    incorporating recent discoveries from South China. Journal of Vertebrate Paleontology 36(1). doi:10.1080/02724634.2015.1025956
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Xinminosaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Xinminosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Xinminosaurus”. English Wikipedia, revision 1370547892.
+  url: https://en.wikipedia.org/w/index.php?title=Xinminosaurus&oldid=1370547892
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - PBDB lists it in Omphalosauridae; its Wikipedia article calls it a cymbospondylid.
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
