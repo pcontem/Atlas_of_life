@@ -1,0 +1,86 @@
+name: Pessopteryx
+rank: genus
+parent: ichthyosauria
+incertae_sedis: true
+placement_note: PBDB gives no family placed in a clade of this volume, or only a small family of its own; position
+  inside Ichthyosauria unresolved.
+authority: Wiman 1910
+type_species: Pessopteryx nisseri
+type_species_note: The only valid species.
+summary: Pessopteryx is an extinct genus of Merriamosauridae from the Olenekian–Anisian of Svalbard.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 248.6
+  last_ma: 241.464
+  early_interval: Olenekian
+  late_interval: Anisian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pessopteryx nisseri
+  authority: Wiman 1910
+  first_ma: 248.6
+  last_ma: 241.464
+  interval: Olenekian–Anisian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Svalbard
+  regions: []
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: unnamed-heimen-mount-svalbard
+- formation: Vikinghøgda
+  group: ''
+  members: [Vendomdalen]
+  country: Svalbard
+  regions: []
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: vikinghgda-svalbard
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8162d84e-4578-4adf-98d5-2faad56bba19/vector.svg
+  png: https://images.phylopic.org/images/8162d84e-4578-4adf-98d5-2faad56bba19/raster/512x102.png
+  page: https://www.phylopic.org/images/8162d84e-4578-4adf-98d5-2faad56bba19
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Cymbospondylus
+  matched: Ichthyosauria
+  genus_level: false
+sources:
+- kind: original
+  text: R. Motani. 1999. Phylogeny of the Ichthyopterygia. Journal of Vertebrate Paleontology 19(3):473-496
+- kind: literature
+  text: 'Maxwell, E. E.; Kear, B. P. 2013. Triassic ichthyopterygian assemblages of the Svalbard archipelago: A
+    reassessment of taxonomy and distribution. GFF 135(1): 85–94. doi:10.1080/11035897.2012.759145'
+- kind: literature
+  text: 'Sander, P. Martin; Ebbo, Luc; Liu, Jun; Qiao, Yu; Wolniewicz, Andrzej S. 2026. Omphalosauridae (Ichthyosauriformes):
+    enigmatic marine reptiles in the global recovery from the end‐Permian extinction. Biological Reviews. doi:10.1002/brv.70208'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pessopteryx (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pessopteryx
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pessopteryx”. English Wikipedia, revision 1379831102.
+  url: https://en.wikipedia.org/w/index.php?title=Pessopteryx&oldid=1379831102
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

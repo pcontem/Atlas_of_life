@@ -1,0 +1,90 @@
+name: Proteosaurus
+rank: genus
+parent: ichthyosauria
+incertae_sedis: true
+placement_note: PBDB gives no family placed in a clade of this volume, or only a small family of its own; position
+  inside Ichthyosauria unresolved.
+authority: Home 1819
+type_species: Proteosaurus platyodon
+type_species_note: The only valid species.
+summary: Proteosaurus is an extinct genus of Proteosauridae from the Hettangian–Sinemurian of Belgium, United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 201.4
+  last_ma: 192.9
+  early_interval: Hettangian
+  late_interval: Sinemurian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Proteosaurus platyodon
+  authority: (Conybeare 1822)
+  first_ma: 201.4
+  last_ma: 192.9
+  interval: Hettangian–Sinemurian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Lias
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Early Sinemurian
+  occurrences: 3
+  ma: [192.9, 199.5]
+  id: [charmouth-mudstone-united-kingdom, lias-group-united-kingdom]
+- formation: Blue Lias
+  group: Lias
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Hettangian
+  occurrences: 2
+  ma: [199.5, 201.4]
+  id: blue-lias-united-kingdom
+- formation: Luxembourg
+  group: ''
+  members: [Virton]
+  country: Belgium
+  regions: [Luxembourg]
+  interval: Late Sinemurian
+  occurrences: 1
+  ma: [192.9, 199.5]
+  id: luxembourg-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8162d84e-4578-4adf-98d5-2faad56bba19/vector.svg
+  png: https://images.phylopic.org/images/8162d84e-4578-4adf-98d5-2faad56bba19/raster/512x102.png
+  page: https://www.phylopic.org/images/8162d84e-4578-4adf-98d5-2faad56bba19
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Cymbospondylus
+  matched: Ichthyosauria
+  genus_level: false
+sources:
+- kind: original
+  text: E. Home. 1819. Reasons for giving the name Proteo-Saurus to the fossil skeleton which has been described.
+    Philosophical Transactions of the Royal Society of London 109:212-216
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proteosaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proteosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ichthyosaurus”. English Wikipedia, revision 1389452616.
+  url: https://en.wikipedia.org/w/index.php?title=Ichthyosaurus&oldid=1389452616
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

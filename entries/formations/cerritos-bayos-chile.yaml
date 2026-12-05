@@ -7,15 +7,16 @@ regions: [Antofagasta]
 location:
   lat: -22.563
   lng: -69.143
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 165.3
-  last_ma: 161.5
+  first_ma: 174.7
+  last_ma: 149.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet.]
-lithology: [marl]
-pbdb_collections: ['170680']
-includes: []
+environment: [carbonate indet., marginal marine indet.]
+lithology: ['"limestone"', marl]
+pbdb_collections: ['170680', '172173', '172174', '172175', '172176', '172177']
+includes:
+- PBDB collection “Cerritos Bayos (Caliza de Reineckia)” has no formation but is a locality of the Cerritos Bayos.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -220,7 +220,7 @@ def triage(c, atlas, vol, extra=()):
     for n in sorted(names):
         p, pi, g, w = pbv.get(n), pbi.get(n), gb.get(n), wiki.get(n) or {}
         rec = p or pi or {}
-        if C.is_form_taxon(rec):
+        if C.is_form_taxon(rec) and n not in extra:  # an "extra" name overrides a wrong PBDB flag (Chaohusaurus, 2026-12-05)
             rejected[n] = "form taxon (ichnogenus or oogenus; PBDB flags " + rec.get("flags", "") + ")"
             continue
         if n in atlas["entries"] and atlas["entries"][n] != vol:

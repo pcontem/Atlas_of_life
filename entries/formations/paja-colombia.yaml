@@ -6,15 +6,29 @@ country: Colombia
 regions: [Boyaca, Boyacá]
 location:
   lat: 5.633
-  lng: -73.567
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lng: -73.566
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 125.77
   last_ma: 113.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., marginal marine indet., offshore, coastal indet.]
-lithology: [claystone, '"carbonate"', siltstone, '"limestone"']
-pbdb_collections: ['55502', '72029', '127411', '172898', '176544', '191664', '209707', '209708', '217471', '233156']
+environment: [marine indet., marginal marine indet., coastal indet., offshore]
+lithology: [claystone, not reported, '"carbonate"', siltstone]
+pbdb_collections:
+- '55502'
+- '72029'
+- '127411'
+- '142346'
+- '172898'
+- '175725'
+- '176544'
+- '191664'
+- '209707'
+- '209708'
+- '217471'
+- '233156'
+- '278734'
+- '278735'
 includes: []
 summary: ''
 paleoenvironment: ''

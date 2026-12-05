@@ -22,6 +22,27 @@ Open:
   Weddellonectia (in Elasmosauridae), Placodontiformes (Palatodonta incertae sedis in Sauropterygia), Pliosauroidea, Cryptoclidia,
   Leptocleidia, Xenopsaria, polycotylid subfamilies.
 - Sthenarosaurus: PBDB plesiosauroid, its Wikipedia article a rhomaleosaurid; incertae sedis in Plesiosauria until checked.
+# Ichthyosauromorpha and Thalattosauria (2026-12-05)
+
+Done: atlas.yml runs 1–2 (census PBDB + Wikipedia, collection; run 2 adds Chaohusaurus, which PBDB wrongly flags as a form taxon:
+an "extra" name now overrides that flag), 23 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-04_marine.json), 124 genus drafts from the data alone with the placement chosen by hand
+(docs/TREE_REVIEW.md), 18 PBDB synonyms to excluded.yaml, 3 names to not_written.yaml (Nanchangasaurus and Naanchangasaurus, PBDB
+misspellings of Nanchangosaurus; Svalbardosaurus, reinterpreted as an amphibian). Images, silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft; 27 lack a type species, 3 an age, 18 formations, 35 images.
+- Wikipedia pages not reached by the harvest (no text): Utatsusaurus, Parvinatator, Mikadocephalus, Merriamosaurus, Proteosaurus,
+  Apatodonosaurus, Catutosaurus, Xiphodracon, Thalattosaurus, Ammonitritor, Lentamanusuchus (the last two are Wikipedia-only names:
+  check them first). A harvest.yml `wiki_retry` run would fill them.
+- Validity to check (M1): Grendelius, Myobradypterygius, Plutoniosaurus (PBDB: synonyms), Macropterygius, Pachygonosaurus, Pessosaurus
+  (PBDB: nomina dubia), Barracudasaurus (specimens referred to Mixosaurus panxianensis), Proteosaurus (Home 1819).
+- Microdontosaurus: PBDB synonym of Ophthalmosaurus, not added to excluded.yaml because the sauropodomorph nomen nudum of the same
+  name is already there (homonyms).
+- Families not used as clades (M6 or disputed): Grippiidae, Utatsusauridae, Parvinatatoridae, Thaisauridae, Quasianosteosauridae,
+  Wimaniidae, Guanlingsauridae, Merriamosauridae, Proteosauridae, Besanosauridae, Shonisauridae, Californosauridae, Thalattosauridae;
+  PBDB clades Nasorostra, Grippidia, Eoichthyosauria, Hueneosauria, Longipinnati, Euichthyosauria, Neoichthyosauria, Baracromia,
+  Hauffiopterygia.
 
 # Testudinata — turtles (2026-12-03)
 

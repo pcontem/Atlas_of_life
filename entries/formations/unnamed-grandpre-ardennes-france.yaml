@@ -3,18 +3,24 @@ name: Unnamed beds, Grandpré, Ardennes
 rank: formation
 group: ''
 country: France
-regions: [Champagne-Ardenne, Nord-Pas-de-Calais, Pas-de-Calais, Poitou-Charentes]
+regions:
+- Boulonnais
+- Champagne-Ardenne
+- Nord-Pas-de-Calais
+- Normandy
+- Pas-de-Calais
+- Poitou-Charentes
 location:
   lat: 49.333
   lng: 4.867
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 113.2
-  last_ma: 110.1
+  last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
+environment: [marginal marine indet., marine indet.]
 lithology: [sandstone]
-pbdb_collections: ['55335']
+pbdb_collections: ['55335', '141003']
 includes: []
 summary: ''
 paleoenvironment: ''

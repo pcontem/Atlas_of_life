@@ -5,17 +5,30 @@ group: Lias
 country: United Kingdom
 regions: [England, Scotland]
 location:
-  lat: 51.398
-  lng: -2.63
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  lat: 50.825
+  lng: -2.795
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 201.4
   last_ma: 174.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet., carbonate indet.]
 lithology: [not reported, '"limestone"', '"shale"']
-pbdb_collections: ['71400', '71401', '91706', '97907', '118938', '119084', '119085', '138246', '140697', '140698',
-  '142107']
+pbdb_collections:
+- '71400'
+- '71401'
+- '91706'
+- '97907'
+- '102274'
+- '118938'
+- '119084'
+- '119085'
+- '138246'
+- '140334'
+- '140697'
+- '140698'
+- '142107'
+- '227266'
 includes:
 - PBDB places these beds in the Lias Group without naming the formation.
 summary: ''

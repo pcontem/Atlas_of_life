@@ -33,9 +33,10 @@ Content level: **full** = holotype, material and biology written from the source
 | Archosauromorpha (early archosauromorphs outside Archosauriformes) (`archosauromorpha`) | 2026-12-04 | 74 | 0 | 0 | 74 | 0 | 12 | 27 | 67 | 0 |
 | Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (`avemetatarsalia`) | 2026-12-04 | 32 | 1 | 1 | 30 | 0 | 3 | 5 | 34 | 0 |
 | Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) | 2026-12-04 | 11 | 0 | 0 | 11 | 0 | 2 | 0 | 19 | 0 |
+| Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria (`ichthyosauromorpha`) | 2026-12-05 | 124 | 0 | 0 | 124 | 0 | 23 | 35 | 101 | 0 |
 | Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae (`sauropterygia`) | 2026-12-05 | 241 | 0 | 0 | 241 | 0 | 27 | 68 | 203 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **6483** | **1393** | **566** | **4524** | **0** | **665** | **1989** | **1965** | **4** |
+| **Total** | | **6607** | **1393** | **566** | **4648** | **0** | **688** | **2024** | **2066** | **4** |
 
 ## NEXT
 
@@ -44,9 +45,9 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 1 | 4 |
-| Thin drafts to rewrite | 179 | 4524 |
+| Thin drafts to rewrite | 184 | 4648 |
 | Partial entries to complete | 30 | 566 |
-| Images | 26 | 1989 |
+| Images | 27 | 2024 |
 | Scope checks | 16 | 162 |
 
 ### 1. Genera to write
@@ -398,6 +399,16 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Amanasaurus, Eucoelophysis, Gamatavus, Gondwanax, Ignotosaurus, Itaguyra, Kwanasaurus, Lewisuchus, Lutungutali, Silesaurus, Technosaurus, Dromomeron, Faxinalipterus, Ixalerpeton, Kongonaphon, Lagerpeton, Scleromochlus, Venetoraptor, Dongusuchus, Mambachiton, Spondylosoma, Teleocrater, Yarasuchus, Alwalkeria, Ancistrodon, Lagosuchus, Marasuchus, Nyasasaurus, Saltopus, Soumyasaurus
 - [ ] **`thin-herrerasauria-01`** — Rewrite thin drafts — Herrerasauria (early carnivorous dinosaurs): Herrerasauria, Herrerasauridae (11)
   Caseosaurus, Chindesaurus, Daemonosaurus, Maleriraptor, Nhandumirim, Ptychotherates, Tawa, Gnathovorax, Herrerasaurus, Sanjuansaurus, Staurikosaurus
+- [ ] **`thin-ichthyosauromorpha-01`** — Rewrite thin drafts — Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria: Ichthyosauromorpha, Hupehsuchia, Hupehsuchidae, Ichthyopterygia, Ichthyosauria, Cymbospondylidae (30)
+  Baisesaurus, Lentamanusuchus, Eohupehsuchus, Nanchangosaurus, Eretmorhipis, Hupehsuchus, Parahupehsuchus, Chaohusaurus, Grippia, Gulosaurus, Isfjordosaurus, Parvinatator, Quasianosteosaurus, Thaisaurus, Tholodus, Utatsusaurus, Cetarthrosaurus, Guanlingichthyosaurus, Macropterygius, Merriamosaurus, Mikadocephalus, Pachygonosaurus, Pessopteryx, Pessosaurus, Proteosaurus, Wimanius, Blezingeria, Cymbospondylus, Phantomosaurus, Xinminosaurus
+- [ ] **`thin-ichthyosauromorpha-02`** — Rewrite thin drafts — Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria: Merriamosauria, Parvipelvia, Leptonectidae, Thunnosauria, Ichthyosauridae (24)
+  Besanosaurus, Californosaurus, Callawayia, Guizhouichthyosaurus, Himalayasaurus, Thalattoarchon, Chacaicosaurus, Dearcmhara, Fernatator, Gadusaurus, Hauffiopteryx, Hudsonelpidia, Macgowania, Suevoleviathan, Temnodontosaurus, Eurhinosaurus, Excalibosaurus, Leptonectes, Wahlisaurus, Xiphodracon, Stenopterygius, Ichthyosaurus, Malawania, Protoichthyosaurus
+- [ ] **`thin-ichthyosauromorpha-03`** — Rewrite thin drafts — Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria: Ophthalmosauridae, Ophthalmosaurinae (22)
+  Apatodonosaurus, Argovisaurus, Arthropterygius, Baptanodon, Catutosaurus, Gengasaurus, Keilhauia, Kyhytysuka, Muiscasaurus, Nannopterygius, Sumpalla, Thalassodraco, Acamptonectes, Cryopterygius, Jabalisaurus, Janusaurus, Leninia, Mollesaurus, Ophthalmosaurus, Palvennia, Paraophthalmosaurus, Undorosaurus
+- [ ] **`thin-ichthyosauromorpha-04`** — Rewrite thin drafts — Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria: Platypterygiinae, Shastasauridae, Toretocnemidae, Mixosauridae (29)
+  Acuetzpalin, Aegirosaurus, Athabascasaurus, Brachypterygius, Caypullisaurus, Eternauta, Grendelius, Kazakhstanosaurus, Maiaspondylus, Myobradypterygius, Parrassaurus, Pervushovisaurus, Platypterygius, Plutoniosaurus, Simbirskiasaurus, Sisteronia, Sveltonectes, Guanlingsaurus, Ichthyotitan, Metashastasaurus, Shastasaurus, Shonisaurus, Qianichthyosaurus, Toretocnemus, Barracudasauroides, Barracudasaurus, Contectopalatus, Mixosaurus, Phalarodon
+- [ ] **`thin-ichthyosauromorpha-05`** — Rewrite thin drafts — Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria: Omphalosauridae, Thalattosauria, Askeptosauroidea, Askeptosauridae, Thalattosauroidea (19)
+  Ammonitritor, Cartorhynchus, Omphalosaurus, Sclerocormus, Wapitisaurus, Wayaosaurus, Endennasaurus, Anshunsaurus, Askeptosaurus, Miodentosaurus, Agkistrognathus, Clarazia, Concavispina, Gunakadeit, Hescheleria, Nectosaurus, Paralonectes, Thalattosaurus, Xinpusaurus
 - [ ] **`thin-sauropterygia-01`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Sauropterygia, Eosauropterygia, Nothosauroidea, Nothosauridae, Simosauridae (28)
   Atopodentatus, Palatodonta, Spatulidentatus, Corosaurus, Dawazisaurus, Diandongosaurus, Hispaniasaurus, Majiashanosaurus, Qianxisaurus, Wumengosaurus, Lijiangosaurus, Partanosaurus, Pontopus, Sanchiaosaurus, Brevicaudosaurus, Carinthiasaurus, Ceresiosaurus, Germanosaurus, Lamprosauroides, Lariosaurus, Metanothosaurus, Micronothosaurus, Nothosaurus, Phygosaurus, Silvestrosaurus, Conchiosaurus, Paludidraco, Simosaurus
 - [ ] **`thin-sauropterygia-02`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Pachypleurosauria, Pistosauroidea (28)
@@ -536,6 +547,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
 - [ ] **`images-avemetatarsalia-01`** — Images of Avemetatarsalia I (early bird-line archosaurs outside Dinosauria): 5 genera without image, 34 life restorations not yet accepted (I4) (5)
   Ancistrodon, Eucoelophysis, Itaguyra, Soumyasaurus, Technosaurus
 - [ ] **`images-herrerasauria-01`** — Images of Herrerasauria (early carnivorous dinosaurs): 0 genera without image, 19 life restorations not yet accepted (I4) (0)
+- [ ] **`images-ichthyosauromorpha-01`** — Images of Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria: 35 genera without image, 101 life restorations not yet accepted (I4) (35)
+  Acuetzpalin, Agkistrognathus, Ammonitritor, Apatodonosaurus, Barracudasaurus, Catutosaurus, Caypullisaurus, Concavispina, Dearcmhara, Eternauta, Fernatator, Gengasaurus, Guanlingichthyosaurus, Gulosaurus, Isfjordosaurus, Kazakhstanosaurus, Macropterygius, Merriamosaurus, Metashastasaurus, Mollesaurus, Muiscasaurus, Myobradypterygius, Palvennia, Paraophthalmosaurus, Pessopteryx, Pessosaurus, Phantomosaurus, Plutoniosaurus, Proteosaurus, Quasianosteosaurus, Simbirskiasaurus, Sveltonectes, Wapitisaurus, Wayaosaurus, Xinminosaurus
 - [ ] **`images-sauropterygia-01`** — Images of Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: 68 genera without image, 203 life restorations not yet accepted (I4) (68)
   Alexeyisaurus, Alzadasaurus, Anarosaurus, Bobosaurus, Borealonectes, Boyacasaurus, Ceraunosaurus, Charitosaurus, Chelyoposuchus, Chinchenia, Conchiosaurus, Corosaurus, Dactylosaurus, Diandongosaurus, Dianopachysaurus, Doliovertebra, Eurycleidus, Gallardosaurus, Germanosaurus, Goniosaurus, Hanosaurus, Hemilopas, Hexatarsostinus, Hispaniasaurus, Kwangsisaurus, Leivanectes, Lorrainosaurus, Makhaira, Marmornectes, Metanothosaurus, Micronothosaurus, Monquirasaurus, Namuncurania, Nothosaurops, Oligosimus, Orophosaurus, Palatodonta, Paludidraco, Panzhousaurus, Parahenodus, Partanosaurus, Phygosaurus, Piptomerus, Pontopus, Priscochelys, Proneusticosaurus, Protenodontosaurus, Psephosauriscus, Psephosaurus, Psilotrachelosaurus, Qianxisaurus, Rhaeticosaurus, Sanchiaosaurus, Scarrisaurus, Spatulidentatus, Stereosaurus, Strongylokrotaphus, Sulmosaurus, Tanaisosaurus, Taphrosaurus, Thalassiosaurus, Thalassonomosaurus, Thaumatodracon, Uronautes, Wangosaurus, Yunguisaurus, Yuzhoupliosaurus, Zahrisaurus
 
@@ -638,6 +651,9 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Fontinalis | `aves9` | other volume | PBDB files Fontinalis Lesquereux 1883 under Aves, but the name is a moss genus (English Wikipedia, “Fontinalis”); no bird genus of this name in the harvested sources. |
 | Plectophora | `aves9` | other volume | PBDB files Plectophora under Aves from a list of renamed homonyms of foraminifera (Loeblich & Tappan 1961); the Wikipedia page of the name is an orchid; no bird genus in the harvested sources. |
 | Bellulia | `avialae` | replaced name | Preoccupied by a moth genus (Fibiger 2008); renamed Bellulornis by its authors (Wang, Zhou and Zhou 2016, doi:10.1111/zoj.12397), which has an entry. |
+| Naanchangasaurus | `ichthyosauromorpha` | misspelling | PBDB spelling variant of Nanchangosaurus Wang 1959 (entry), without age or occurrences. |
+| Nanchangasaurus | `ichthyosauromorpha` | misspelling | PBDB spelling variant of Nanchangosaurus Wang 1959 (entry), without age or occurrences. |
+| Svalbardosaurus | `ichthyosauromorpha` | other volume | Its Wikipedia article (harvested 2026-12-04) says it was first identified as an ichthyosaur but later reinterpreted as an amphibian. |
 | Krzyzanowskisaurus | `ornithischia` | other volume | A tooth taxon from the Chinle Formation first called a probable ornithischian; Irmis et al. (2006) challenged the ornithischian feature it rests on, so it is an archosaur of uncertain position, outside the Ornithischia volumes. |
 | Nectosaurus | `ornithopoda` | no source | PBDB lists a hadrosaurid Nectosaurus Versluys 1910 with no species or occurrence; the English Wikipedia page of that name is about a Triassic thalattosaur (Merriam), so nothing about the hadrosaurid can be sourced. |
 | Mehliella | `pseudosuchia` | ichnotaxon | Named for the first crocodylian trace reported from the Cretaceous Dakota Group of Colorado (Lockley 2010, PBDB reference); PBDB does not flag it as an ichnogenus. |
@@ -1365,6 +1381,32 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 
 - **Herrerasauria**: ○Caseosaurus, ○Chindesaurus, ○Daemonosaurus, ○Maleriraptor, ○Nhandumirim, ○Ptychotherates, ○Tawa
 - **Herrerasauridae**: ○Gnathovorax, ○Herrerasaurus, ○Sanjuansaurus, ○Staurikosaurus
+
+### Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria (`ichthyosauromorpha`) — 124 genera, 23 clades
+
+- **Ichthyosauromorpha**: ○Baisesaurus, ○Lentamanusuchus
+- **Hupehsuchia**: ○Eohupehsuchus, ○Nanchangosaurus
+- **Hupehsuchidae**: ○Eretmorhipis, ○Hupehsuchus, ○Parahupehsuchus
+- **Ichthyosauriformes**
+- **Ichthyopterygia**: ○Chaohusaurus, ○Grippia, ○Gulosaurus ⌀, ○Isfjordosaurus ⌀, ○Parvinatator, ○Quasianosteosaurus ⌀, ○Thaisaurus, ○Tholodus, ○Utatsusaurus
+- **Ichthyosauria**: ○Cetarthrosaurus, ○Guanlingichthyosaurus ⌀, ○Macropterygius ⌀, ○Merriamosaurus ⌀, ○Mikadocephalus, ○Pachygonosaurus, ○Pessopteryx ⌀, ○Pessosaurus ⌀, ○Proteosaurus ⌀, ○Wimanius
+- **Cymbospondylidae**: ○Blezingeria, ○Cymbospondylus, ○Phantomosaurus ⌀, ○Xinminosaurus ⌀
+- **Merriamosauria**: ○Besanosaurus, ○Californosaurus, ○Callawayia, ○Guizhouichthyosaurus, ○Himalayasaurus, ○Thalattoarchon
+- **Parvipelvia**: ○Chacaicosaurus, ○Dearcmhara ⌀, ○Fernatator ⌀, ○Gadusaurus, ○Hauffiopteryx, ○Hudsonelpidia, ○Macgowania, ○Suevoleviathan, ○Temnodontosaurus
+- **Leptonectidae**: ○Eurhinosaurus, ○Excalibosaurus, ○Leptonectes, ○Wahlisaurus, ○Xiphodracon
+- **Thunnosauria**: ○Stenopterygius
+- **Ichthyosauridae**: ○Ichthyosaurus, ○Malawania, ○Protoichthyosaurus
+- **Ophthalmosauridae**: ○Apatodonosaurus ⌀, ○Argovisaurus, ○Arthropterygius, ○Baptanodon, ○Catutosaurus ⌀, ○Gengasaurus ⌀, ○Keilhauia, ○Kyhytysuka, ○Muiscasaurus ⌀, ○Nannopterygius, ○Sumpalla, ○Thalassodraco
+- **Ophthalmosaurinae**: ○Acamptonectes, ○Cryopterygius, ○Jabalisaurus, ○Janusaurus, ○Leninia, ○Mollesaurus ⌀, ○Ophthalmosaurus, ○Palvennia ⌀, ○Paraophthalmosaurus ⌀, ○Undorosaurus
+- **Platypterygiinae**: ○Acuetzpalin ⌀, ○Aegirosaurus, ○Athabascasaurus, ○Brachypterygius, ○Caypullisaurus ⌀, ○Eternauta ⌀, ○Grendelius, ○Kazakhstanosaurus ⌀, ○Maiaspondylus, ○Myobradypterygius ⌀, ○Parrassaurus, ○Pervushovisaurus, ○Platypterygius, ○Plutoniosaurus ⌀, ○Simbirskiasaurus ⌀, ○Sisteronia, ○Sveltonectes ⌀
+- **Shastasauridae**: ○Guanlingsaurus, ○Ichthyotitan, ○Metashastasaurus ⌀, ○Shastasaurus, ○Shonisaurus
+- **Toretocnemidae**: ○Qianichthyosaurus, ○Toretocnemus
+- **Mixosauridae**: ○Barracudasauroides, ○Barracudasaurus ⌀, ○Contectopalatus, ○Mixosaurus, ○Phalarodon
+- **Omphalosauridae**: ○Ammonitritor ⌀, ○Cartorhynchus, ○Omphalosaurus, ○Sclerocormus
+- **Thalattosauria**: ○Wapitisaurus ⌀, ○Wayaosaurus ⌀
+- **Askeptosauroidea**: ○Endennasaurus
+- **Askeptosauridae**: ○Anshunsaurus, ○Askeptosaurus, ○Miodentosaurus
+- **Thalattosauroidea**: ○Agkistrognathus ⌀, ○Clarazia, ○Concavispina ⌀, ○Gunakadeit, ○Hescheleria, ○Nectosaurus, ○Paralonectes, ○Thalattosaurus, ○Xinpusaurus
 
 ### Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae (`sauropterygia`) — 241 genera, 27 clades
 

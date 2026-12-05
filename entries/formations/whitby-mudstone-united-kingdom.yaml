@@ -7,15 +7,27 @@ regions: [England, Scotland]
 location:
   lat: 54.49
   lng: -0.615
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 184.2
   last_ma: 174.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet., offshore]
 lithology: ['"shale"', mudstone, not reported, '"siliciclastic"']
-pbdb_collections: ['90448', '90458', '90459', '90460', '90462', '102189', '118470', '118471', '118939', '122373',
-  '144583']
+pbdb_collections:
+- '90448'
+- '90458'
+- '90459'
+- '90460'
+- '90461'
+- '90462'
+- '102189'
+- '118470'
+- '118471'
+- '118939'
+- '122373'
+- '144583'
+- '220942'
 includes:
 - PBDB collection “Whitby (BMNH coll)” has no formation but is a locality of the Whitby Mudstone.
 - PBDB collection “Whitby, alum works rubbish heap” has no formation but is a locality of the Whitby Mudstone.
