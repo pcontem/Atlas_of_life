@@ -12,24 +12,29 @@ def usage(i, name, auth="", rank="genus", extinct=False, cl=()):
 
 
 def fake_col(url, params):
+    if params.get("extinct") == "false":  # like COL: records without an extinct flag are dropped by this filter
+        return dict(result=[], last=True, total=0)
     if params.get("type") == "EXACT":
         return dict(result=[usage("AV", params["q"], rank="class")], last=True, total=1)
     if params.get("rank") == "genus":
         return dict(result=[usage("G1", "Anas", "Linnaeus, 1758", cl=[("order", "Anseriformes"), ("family", "Anatidae")]),
-                            usage("G2", "Dodo", "x", extinct=True), usage("G3", "Struthio", "Linnaeus, 1758")], last=True, total=3)
+                            usage("G2", "Dodo", "x", extinct=True), usage("G3", "Struthio", "Linnaeus, 1758"),
+                            usage("G4", "Chelonia", "Brongniart, 1800", extinct=None)], last=True, total=4)
     if params.get("rank") == "species":
         sp = {"G1": [usage("S1", "Anas platyrhynchos", "Linnaeus, 1758", rank="species"), usage("S2", "Anas extincta", rank="species", extinct=True)],
-              "G3": [usage("S3", "Struthio camelus", "Linnaeus, 1758", rank="species")]}[params["TAXON_ID"]]
+              "G3": [usage("S3", "Struthio camelus", "Linnaeus, 1758", rank="species")],
+              "G4": [usage("S4", "Chelonia mydas", "(Linnaeus, 1758)", rank="species", extinct=None)]}[params["TAXON_ID"]]
         return dict(result=sp, last=True, total=len(sp))
     return {}
 
 
 def test_col():
     g = L.col_genera(fake_col, ["Aves"], skip={"Struthio"})
-    assert set(g) == {"Anas"}, g
+    assert set(g) == {"Anas", "Chelonia"}, g  # Chelonia: no extinct flag in COL, still living
     assert g["Anas"]["family"] == "Anatidae" and g["Anas"]["order"] == "Anseriformes"
     assert [s["name"] for s in g["Anas"]["species"]] == ["Anas platyrhynchos"]
     assert g["Anas"]["url"].endswith("/G1")
+    assert [s["name"] for s in g["Chelonia"]["species"]] == ["Chelonia mydas"]
 
 
 def photo(i, lic):
