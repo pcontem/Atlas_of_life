@@ -3,18 +3,48 @@ name: Muschelkalk Group (beds not assigned to a formation)
 rank: formation
 group: Muschelkalk
 country: Germany
-regions: [Baden-Württemberg]
+regions:
+- Baden-Württemberg
+- Baden-Württemburg
+- Bavaria
+- Bayern
+- Hessen
+- Niedersachsen
+- Sachsen-Anhalt
+- Thuringia
 location:
-  lat: 48.481
-  lng: 9.199
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 49.661
+  lng: 10.04
+  basis: median of 18 PBDB collections that yielded the atlas genera
 age:
   first_ma: 247.0
   last_ma: 237.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marine indet.]
-lithology: [not reported]
-pbdb_collections: ['182564', '187582']
+environment:
+- marine indet.
+- terrestrial indet.
+- carbonate indet.
+- shallow subtidal indet.
+lithology: [not reported, dolomite, '"limestone"', marl]
+pbdb_collections:
+- '66100'
+- '105334'
+- '138083'
+- '138084'
+- '138085'
+- '138086'
+- '138087'
+- '138089'
+- '138105'
+- '138106'
+- '138107'
+- '138108'
+- '138135'
+- '138136'
+- '139348'
+- '182564'
+- '187582'
+- '195570'
 includes:
 - PBDB places these beds in the Muschelkalk Group without naming the formation.
 summary: ''

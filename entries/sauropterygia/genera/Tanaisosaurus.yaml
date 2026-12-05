@@ -1,0 +1,68 @@
+name: Tanaisosaurus
+rank: genus
+parent: pistosauroidea
+incertae_sedis: false
+placement_note: ''
+authority: Sennikov 2001
+type_species: Tanaisosaurus kalandadzei
+type_species_note: The only valid species.
+summary: Tanaisosaurus is an extinct genus of Cymatosauridae from the Olenekian of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tanaisosaurus kalandadzei
+  authority: Sennikov 2001
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Lipovskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Volgograd]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: lipovskaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb/vector.svg
+  png: https://images.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb/raster/512x283.png
+  page: https://www.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Keichousaurus hui
+  matched: Eosauropterygia
+  genus_level: false
+sources:
+- kind: original
+  text: A. G. Sennikov. 2001. Discovery of a primitive sauropterygian from the Lower Triassic of the Donskaya Luka
+    (Don Basin) and the Range of Triassic marine reptiles in Russia. Paleontological Journal 35(3):301-309
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tanaisosaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tanaisosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

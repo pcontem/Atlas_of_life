@@ -1,0 +1,104 @@
+name: Hemilopas
+rank: genus
+parent: saurosphargidae
+incertae_sedis: false
+placement_note: ''
+authority: Meyer 1834
+type_species: Hemilopas mentzeli
+type_species_note: The only valid species.
+summary: Hemilopas is an extinct genus of Saurosphargidae from the Olenekian–Anisian of Poland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 248.6
+  last_ma: 241.464
+  early_interval: Olenekian
+  late_interval: Anisian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Hemilopas mentzeli
+  authority: Meyer 1847
+  first_ma: 248.6
+  last_ma: 241.464
+  interval: Olenekian–Anisian
+  reference: original description
+formations:
+- formation: Wellenkalk
+  group: ''
+  members: [Gogoliner Schichten]
+  country: Poland
+  regions: []
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: wellenkalk-poland
+- formation: Gogolin
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: gogolin-poland
+- formation: Chorzow
+  group: Muschelkalk
+  members: []
+  country: Poland
+  regions: [Opolskie]
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: chorzow-poland
+- formation: Röt
+  group: ''
+  members: []
+  country: Poland
+  regions: [Upper Silesia]
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: rot-poland
+- formation: Unnamed unit
+  group: Muschelkalk
+  members: []
+  country: Poland
+  regions: [Upper Silesia]
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: muschelkalk-group-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/73fbad1a-708c-4cae-a2e3-f88e38c86ecc/vector.svg
+  png: https://images.phylopic.org/images/73fbad1a-708c-4cae-a2e3-f88e38c86ecc/raster/512x407.png
+  page: https://www.phylopic.org/images/73fbad1a-708c-4cae-a2e3-f88e38c86ecc
+  attribution: Davide Vecchio
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sinosaurosphargis yunguiensis
+  matched: Saurosphargidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'O. Rieppel and R. Wild. 1996. A revision of the genus Nothosaurus (Reptilia: Sauropterygia) from the Germanic
+    Triassic, with comments on the status of Conchiosaurus clavatus. Fieldiana: Geology, new series 34:1-82'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hemilopas (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hemilopas
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

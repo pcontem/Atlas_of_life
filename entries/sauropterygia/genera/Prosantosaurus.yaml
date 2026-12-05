@@ -1,0 +1,84 @@
+name: Prosantosaurus
+rank: genus
+parent: pachypleurosauria
+incertae_sedis: false
+placement_note: ''
+authority: Klein et al. 2022
+type_species: Prosantosaurus scheffoldi
+type_species_note: The only valid species.
+summary: Prosantosaurus is an extinct genus from the Ladinian of Switzerland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 241.464
+  last_ma: 239.48
+  early_interval: Ladinian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Prosantosaurus scheffoldi
+  authority: Klein et al. 2022
+  first_ma: 241.464
+  last_ma: 239.48
+  interval: Ladinian
+  reference: original description
+formations:
+- formation: Prosanto
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Fassanian
+  occurrences: 1
+  ma: [239.48, 241.464]
+  id: prosanto-switzerland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Prosantosaurus scheffoldi.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Prosantosaurus_scheffoldi.png/960px-Prosantosaurus_scheffoldi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Prosantosaurus_scheffoldi.png
+  artist: Klein N., Furrer H., Ehrbar I., Torres Ladeira M., Richter H., Scheyer T. M.
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2022-07-13'
+  caption: Prosantosaurus
+  width: 1784
+  height: 2521
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb/vector.svg
+  png: https://images.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb/raster/512x283.png
+  page: https://www.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Keichousaurus hui
+  matched: Pachypleurosauria
+  genus_level: false
+sources:
+- kind: original
+  text: N. Klein, H. Furrer, I. Ehrbar, M. T. Ladeira, H. Richter, and T. M. Scheyer. 2022. A new pachypleurosaur
+    from the Early Ladinian Prosanto Formation in the Eastern Alps of Switzerland. Swiss Journal of Palaeontology
+    141(12):1-27
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prosantosaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prosantosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Prosantosaurus”. English Wikipedia, revision 1293370557.
+  url: https://en.wikipedia.org/w/index.php?title=Prosantosaurus&oldid=1293370557
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

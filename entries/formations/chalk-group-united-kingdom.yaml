@@ -3,18 +3,18 @@ name: Chalk Group (beds not assigned to a formation)
 rank: formation
 group: Chalk
 country: United Kingdom
-regions: [England]
+regions: [England, Scotland]
 location:
-  lat: 51.096
-  lng: 0.261
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 51.063
+  lng: -0.152
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
-  last_ma: 89.8
+  last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [basinal (carbonate)]
+environment: [basinal (carbonate), marine indet., terrestrial indet.]
 lithology: [chalk]
-pbdb_collections: ['92426', '92427']
+pbdb_collections: ['92426', '92427', '137411', '137423']
 includes:
 - PBDB places these beds in the Chalk Group without naming the formation.
 summary: ''

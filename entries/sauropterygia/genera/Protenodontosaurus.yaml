@@ -1,0 +1,76 @@
+name: Protenodontosaurus
+rank: genus
+parent: cyamodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Pinna 1990
+type_species: Protenodontosaurus italicus
+type_species_note: The only valid species.
+summary: Protenodontosaurus is an extinct genus from the Carnian of Italy.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 233.6
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Protenodontosaurus italicus
+  authority: Pinna 1990
+  first_ma: 237
+  last_ma: 233.6
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Rio del Lago
+  group: ''
+  members: []
+  country: Italy
+  regions: [Udine]
+  interval: Julian
+  occurrences: 1
+  ma: [233.6, 237.0]
+  id: rio-del-lago-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a4e86b85-978b-46a3-8ee6-e28c94f148e2/vector.svg
+  png: https://images.phylopic.org/images/a4e86b85-978b-46a3-8ee6-e28c94f148e2/raster/512x233.png
+  page: https://www.phylopic.org/images/a4e86b85-978b-46a3-8ee6-e28c94f148e2
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Paraplacodus broilii
+  matched: Placodontia
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Neenan, J. M.; Li, C.; Rieppel, O.; Bernardini, F.; Tuniz, C.; Muscio, G.; Scheyer, T. M. 2014. Unique
+    method of tooth replacement in durophagous placodont marine reptiles, with new data on the dentition of Chinese
+    taxa - Neenan - 2014 - Journal of Anatomy - Wiley Online Library. Journal of Anatomy 224(5): 603–613. doi:10.1111/joa.12162'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protenodontosaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protenodontosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Protenodontosaurus”. English Wikipedia, revision 1294763708.
+  url: https://en.wikipedia.org/w/index.php?title=Protenodontosaurus&oldid=1294763708
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Grouped with Cyamodus in Cyamodontidae by Pinna (1990), per the cited revision of the family; PBDB gives Placochelyida.
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -33,8 +33,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Archosauromorpha (early archosauromorphs outside Archosauriformes) (`archosauromorpha`) | 2026-12-04 | 74 | 0 | 0 | 74 | 0 | 12 | 27 | 67 | 0 |
 | Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (`avemetatarsalia`) | 2026-12-04 | 30 | 0 | 0 | 30 | 0 | 3 | 5 | 30 | 2 |
 | Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) | 2026-12-04 | 11 | 0 | 0 | 11 | 0 | 2 | 0 | 19 | 0 |
+| Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae (`sauropterygia`) | 2026-12-05 | 241 | 0 | 0 | 241 | 0 | 27 | 68 | 203 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **6238** | **1391** | **562** | **4285** | **0** | **638** | **1923** | **1754** | **8** |
+| **Total** | | **6479** | **1391** | **562** | **4526** | **0** | **665** | **1991** | **1957** | **8** |
 
 ## NEXT
 
@@ -43,9 +44,9 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 3 | 8 |
-| Thin drafts to rewrite | 169 | 4285 |
+| Thin drafts to rewrite | 179 | 4526 |
 | Partial entries to complete | 27 | 562 |
-| Images | 25 | 1923 |
+| Images | 26 | 1991 |
 | Scope checks | 16 | 162 |
 
 ### 1. Genera to write
@@ -401,6 +402,26 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Amanasaurus, Eucoelophysis, Gamatavus, Gondwanax, Ignotosaurus, Itaguyra, Kwanasaurus, Lewisuchus, Lutungutali, Silesaurus, Technosaurus, Dromomeron, Faxinalipterus, Ixalerpeton, Kongonaphon, Lagerpeton, Scleromochlus, Venetoraptor, Dongusuchus, Mambachiton, Spondylosoma, Teleocrater, Yarasuchus, Alwalkeria, Ancistrodon, Lagosuchus, Marasuchus, Nyasasaurus, Saltopus, Soumyasaurus
 - [ ] **`thin-herrerasauria-01`** — Rewrite thin drafts — Herrerasauria (early carnivorous dinosaurs): Herrerasauria, Herrerasauridae (11)
   Caseosaurus, Chindesaurus, Daemonosaurus, Maleriraptor, Nhandumirim, Ptychotherates, Tawa, Gnathovorax, Herrerasaurus, Sanjuansaurus, Staurikosaurus
+- [ ] **`thin-sauropterygia-01`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Sauropterygia, Eosauropterygia, Nothosauroidea, Nothosauridae, Simosauridae (28)
+  Atopodentatus, Palatodonta, Spatulidentatus, Corosaurus, Dawazisaurus, Diandongosaurus, Hispaniasaurus, Majiashanosaurus, Qianxisaurus, Wumengosaurus, Lijiangosaurus, Partanosaurus, Pontopus, Sanchiaosaurus, Brevicaudosaurus, Carinthiasaurus, Ceresiosaurus, Germanosaurus, Lamprosauroides, Lariosaurus, Metanothosaurus, Micronothosaurus, Nothosaurus, Phygosaurus, Silvestrosaurus, Conchiosaurus, Paludidraco, Simosaurus
+- [ ] **`thin-sauropterygia-02`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Pachypleurosauria, Pistosauroidea (28)
+  Anarosaurus, Charitosaurus, Chusaurus, Dactylosaurus, Dianmeisaurus, Dianopachysaurus, Doliovertebra, Hanosaurus, Honghesaurus, Keichousaurus, Luopingosaurus, Neusticosaurus, Odoiporosaurus, Pachypleurosaurus, Panzhousaurus, Prosantosaurus, Psilotrachelosaurus, Serpianosaurus, Augustasaurus, Bobosaurus, Chinchenia, Cymatosaurus, Kwangsisaurus, Pistosaurus, Proneusticosaurus, Tanaisosaurus, Wangosaurus, Yunguisaurus
+- [ ] **`thin-sauropterygia-03`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Plesiosauria (23)
+  Aptychodon, Bathyspondylus, Crymocetus, Embaphias, Eoplesiosaurus, Goniosaurus, Hexatarsostinus, Lindwurmia, Megalneusaurus, Namuncurania, Nothosaurops, Oligosimus, Orophosaurus, Piptomerus, Piratosaurus, Rhaeticosaurus, Scarrisaurus, Sthenarosaurus, Stratesaurus, Sulmosaurus, Taphrosaurus, Uronautes, Zahrisaurus
+- [ ] **`thin-sauropterygia-04`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Plesiosauroidea, Cryptoclididae, Elasmosauridae (30)
+  Franconiasaurus, Gondwananectes, Opallionectes, Plesionectes, Plesiopharos, Plesiopterys, Plesiosaurus, Westphaliasaurus, Abyssosaurus, Colymbosaurus, Cryptoclidus, Djupedalia, Kimmerosaurus, Muraenosaurus, Ophthalmothule, Pantosaurus, Picrocleidus, Spitrasaurus, Tatenectes, Tricleidus, Vinialesaurus, Albertonectes, Alexeyisaurus, Alzadasaurus, Aphrosaurus, Argentinonectes, Brimosaurus, Callawayasaurus, Cardiocorax, Chubutinectes
+- [ ] **`thin-sauropterygia-05`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Elasmosauridae (30)
+  Cimoliasaurus, Elasmosaurus, Eromangasaurus, Fluvionectes, Fresnosaurus, Futabasaurus, Gronausaurus, Hydrotherosaurus, Jucha, Kaiwhekea, Kawanectes, Lagenanectes, Leivanectes, Leurospondylus, Libonectes, Marambionectes, Mauisaurus, Morenosaurus, Nakonanectes, Ogmodirus, Plesioelasmosaurus, Scanisaurus, Stereosaurus, Styxosaurus, Terminonatator, Thalassiosaurus, Thalassomedon, Thalassonomosaurus, Traskasaura, Tuarangisaurus
+- [ ] **`thin-sauropterygia-06`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Elasmosauridae, Aristonectinae, Leptocleididae, Microcleididae, Plesiosauridae (19)
+  Vegasaurus, Wapuskanectes, Zarafasaura, Alexandronectes, Aristonectes, Morturneria, Wunyelfia, Brancasaurus, Hastanectes, Leptocleidus, Nichollssaura, Umoonasaurus, Vectocleidus, Eretmosaurus, Microcleidus, Seeleyosaurus, Hydrorion, Lusonectes, Thaumatosaurus
+- [ ] **`thin-sauropterygia-07`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Polycotylidae (18)
+  Ceraunosaurus, Dolichorhynchops, Edgarosaurus, Eopolycotylus, Georgiasaurus, Manemergus, Martinectes, Mauriciosaurus, Pahasapasaurus, Palmulasaurus, Plesiopleurodon, Polycotylus, Scalamagnus, Serpentisuchops, Sulcusuchus, Thililua, Trinacromerum, Unktaheela
+- [ ] **`thin-sauropterygia-08`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Pliosauridae, Thalassophonea (25)
+  Acostasaurus, Anguanax, Arminisaurus, Attenborosaurus, Boyacasaurus, Cryonectes, Eiectus, Hauffiosaurus, Marmornectes, Monquirasaurus, Pachycostasaurus, Polyptychodon, Sinopliosaurus, Stenorhynchosaurus, Strongylokrotaphus, Thalassiodracon, Eardasaurus, Gallardosaurus, Ischyrodon, Liopleurodon, Lorrainosaurus, Makhaira, Peloneustes, Pliosaurus, Simolestes
+- [ ] **`thin-sauropterygia-09`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Brachaucheninae, Rhomaleosauridae, Placodontia, Cyamodontoidea, Cyamodontidae, Henodontidae (28)
+  Brachauchenius, Discosaurus, Kronosaurus, Luskhan, Megacephalosaurus, Sachicasaurus, Anningasaura, Archaeonectrus, Atychodracon, Avalonnectes, Bishanopliosaurus, Borealonectes, Eurycleidus, Macroplata, Maresaurus, Meyerasaurus, Rhomaleosaurus, Thaumatodracon, Yuzhoupliosaurus, Pararcus, Macroplacus, Priscochelys, Cyamodus, Protenodontosaurus, Sinocyamodus, Chelyoposuchus, Henodus, Parahenodus
+- [ ] **`thin-sauropterygia-10`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Placochelyidae, Placodontoidea, Saurosphargidae (12)
+  Glyphoderma, Placochelys, Psephochelys, Psephoderma, Psephosauriscus, Psephosaurus, Paraplacodus, Placodus, Hemilopas, Largocephalosaurus, Prosaurosphargis, Sinosaurosphargis
 
 ### 3. Partial entries to complete
 
@@ -513,6 +534,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
 - [ ] **`images-avemetatarsalia-01`** — Images of Avemetatarsalia I (early bird-line archosaurs outside Dinosauria): 5 genera without image, 30 life restorations not yet accepted (I4) (5)
   Ancistrodon, Eucoelophysis, Itaguyra, Soumyasaurus, Technosaurus
 - [ ] **`images-herrerasauria-01`** — Images of Herrerasauria (early carnivorous dinosaurs): 0 genera without image, 19 life restorations not yet accepted (I4) (0)
+- [ ] **`images-sauropterygia-01`** — Images of Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: 68 genera without image, 203 life restorations not yet accepted (I4) (68)
+  Alexeyisaurus, Alzadasaurus, Anarosaurus, Bobosaurus, Borealonectes, Boyacasaurus, Ceraunosaurus, Charitosaurus, Chelyoposuchus, Chinchenia, Conchiosaurus, Corosaurus, Dactylosaurus, Diandongosaurus, Dianopachysaurus, Doliovertebra, Eurycleidus, Gallardosaurus, Germanosaurus, Goniosaurus, Hanosaurus, Hemilopas, Hexatarsostinus, Hispaniasaurus, Kwangsisaurus, Leivanectes, Lorrainosaurus, Makhaira, Marmornectes, Metanothosaurus, Micronothosaurus, Monquirasaurus, Namuncurania, Nothosaurops, Oligosimus, Orophosaurus, Palatodonta, Paludidraco, Panzhousaurus, Parahenodus, Partanosaurus, Phygosaurus, Piptomerus, Pontopus, Priscochelys, Proneusticosaurus, Protenodontosaurus, Psephosauriscus, Psephosaurus, Psilotrachelosaurus, Qianxisaurus, Rhaeticosaurus, Sanchiaosaurus, Scarrisaurus, Spatulidentatus, Stereosaurus, Strongylokrotaphus, Sulmosaurus, Tanaisosaurus, Taphrosaurus, Thalassiosaurus, Thalassonomosaurus, Thaumatodracon, Uronautes, Wangosaurus, Yunguisaurus, Yuzhoupliosaurus, Zahrisaurus
 
 ### 5. Scope checks
 
@@ -631,6 +654,9 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Wudinglong | `sauropodomorpha` | no source | Genus node of the tree outline (Massospondylidae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. Its backbone node was removed on 2026-11-29 (no source, golden rule 1); add it back with an entry when a source is read. |
 | Eosauropoda | `sauropodomorpha` | not a genus | Bonaparte's 1986 name for a grade or clade of early sauropods, filed by PBDB as a genus with no species or occurrence; no Wikipedia page. |
 | Coloradia | `sauropodomorpha` | replaced name | Bonaparte's 1979 name for Coloradia brevis; preoccupied (a moth genus, Blake 1863), so replaced by Coloradisaurus (Lambert 1983), which has an entry. |
+| Callowayosaurus | `sauropterygia` | misspelling | PBDB spelling variant of Callawayasaurus Carpenter 1999 (entry), without authority, age or occurrences. |
+| Chelyposuchus | `sauropterygia` | misspelling | PBDB spelling variant (Romer 1966) of Chelyoposuchus Kuhn 1939 (entry), without age or occurrences. |
+| Polyptchodon | `sauropterygia` | misspelling | PBDB spelling variant of Polyptychodon Owen 1841 (entry), without authority, age or occurrences. |
 | Amblypus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Ancyropus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Chelonipus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
@@ -1336,6 +1362,36 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 
 - **Herrerasauria**: ○Caseosaurus, ○Chindesaurus, ○Daemonosaurus, ○Maleriraptor, ○Nhandumirim, ○Ptychotherates, ○Tawa
 - **Herrerasauridae**: ○Gnathovorax, ○Herrerasaurus, ○Sanjuansaurus, ○Staurikosaurus
+
+### Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae (`sauropterygia`) — 241 genera, 27 clades
+
+- **Sauropterygia**: ○Atopodentatus, ○Palatodonta ⌀, ○Spatulidentatus ⌀
+- **Eosauropterygia**: ○Corosaurus ⌀, ○Dawazisaurus, ○Diandongosaurus ⌀, ○Hispaniasaurus ⌀, ○Majiashanosaurus, ○Qianxisaurus ⌀, ○Wumengosaurus
+- **Nothosauroidea**: ○Lijiangosaurus, ○Partanosaurus ⌀, ○Pontopus ⌀, ○Sanchiaosaurus ⌀
+- **Nothosauridae**: ○Brevicaudosaurus, ○Carinthiasaurus, ○Ceresiosaurus, ○Germanosaurus ⌀, ○Lamprosauroides, ○Lariosaurus, ○Metanothosaurus ⌀, ○Micronothosaurus ⌀, ○Nothosaurus, ○Phygosaurus ⌀, ○Silvestrosaurus
+- **Simosauridae**: ○Conchiosaurus ⌀, ○Paludidraco ⌀, ○Simosaurus
+- **Pachypleurosauria**: ○Anarosaurus ⌀, ○Charitosaurus ⌀, ○Chusaurus, ○Dactylosaurus ⌀, ○Dianmeisaurus, ○Dianopachysaurus ⌀, ○Doliovertebra ⌀, ○Hanosaurus ⌀, ○Honghesaurus, ○Keichousaurus, ○Luopingosaurus, ○Neusticosaurus, ○Odoiporosaurus, ○Pachypleurosaurus, ○Panzhousaurus ⌀, ○Prosantosaurus, ○Psilotrachelosaurus ⌀, ○Serpianosaurus
+- **Pistosauroidea**: ○Augustasaurus, ○Bobosaurus ⌀, ○Chinchenia ⌀, ○Cymatosaurus, ○Kwangsisaurus ⌀, ○Pistosaurus, ○Proneusticosaurus ⌀, ○Tanaisosaurus ⌀, ○Wangosaurus ⌀, ○Yunguisaurus ⌀
+- **Plesiosauria**: ○Aptychodon, ○Bathyspondylus, ○Crymocetus, ○Embaphias, ○Eoplesiosaurus, ○Goniosaurus ⌀, ○Hexatarsostinus ⌀, ○Lindwurmia, ○Megalneusaurus, ○Namuncurania ⌀, ○Nothosaurops ⌀, ○Oligosimus ⌀, ○Orophosaurus ⌀, ○Piptomerus ⌀, ○Piratosaurus, ○Rhaeticosaurus ⌀, ○Scarrisaurus ⌀, ○Sthenarosaurus, ○Stratesaurus, ○Sulmosaurus ⌀, ○Taphrosaurus ⌀, ○Uronautes ⌀, ○Zahrisaurus ⌀
+- **Plesiosauroidea**: ○Franconiasaurus, ○Gondwananectes, ○Opallionectes, ○Plesionectes, ○Plesiopharos, ○Plesiopterys, ○Plesiosaurus, ○Westphaliasaurus
+- **Cryptoclididae**: ○Abyssosaurus, ○Colymbosaurus, ○Cryptoclidus, ○Djupedalia, ○Kimmerosaurus, ○Muraenosaurus, ○Ophthalmothule, ○Pantosaurus, ○Picrocleidus, ○Spitrasaurus, ○Tatenectes, ○Tricleidus, ○Vinialesaurus
+- **Elasmosauridae**: ○Albertonectes, ○Alexeyisaurus ⌀, ○Alzadasaurus ⌀, ○Aphrosaurus, ○Argentinonectes, ○Brimosaurus, ○Callawayasaurus, ○Cardiocorax, ○Chubutinectes, ○Cimoliasaurus, ○Elasmosaurus, ○Eromangasaurus, ○Fluvionectes, ○Fresnosaurus, ○Futabasaurus, ○Gronausaurus, ○Hydrotherosaurus, ○Jucha, ○Kaiwhekea, ○Kawanectes, ○Lagenanectes, ○Leivanectes ⌀, ○Leurospondylus, ○Libonectes, ○Marambionectes, ○Mauisaurus, ○Morenosaurus, ○Nakonanectes, ○Ogmodirus, ○Plesioelasmosaurus, ○Scanisaurus, ○Stereosaurus ⌀, ○Styxosaurus, ○Terminonatator, ○Thalassiosaurus ⌀, ○Thalassomedon, ○Thalassonomosaurus ⌀, ○Traskasaura, ○Tuarangisaurus, ○Vegasaurus, ○Wapuskanectes, ○Zarafasaura
+- **Aristonectinae**: ○Alexandronectes, ○Aristonectes, ○Morturneria, ○Wunyelfia
+- **Leptocleididae**: ○Brancasaurus, ○Hastanectes, ○Leptocleidus, ○Nichollssaura, ○Umoonasaurus, ○Vectocleidus
+- **Microcleididae**: ○Eretmosaurus, ○Microcleidus, ○Seeleyosaurus
+- **Plesiosauridae**: ○Hydrorion, ○Lusonectes, ○Thaumatosaurus
+- **Polycotylidae**: ○Ceraunosaurus ⌀, ○Dolichorhynchops, ○Edgarosaurus, ○Eopolycotylus, ○Georgiasaurus, ○Manemergus, ○Martinectes, ○Mauriciosaurus, ○Pahasapasaurus, ○Palmulasaurus, ○Plesiopleurodon, ○Polycotylus, ○Scalamagnus, ○Serpentisuchops, ○Sulcusuchus, ○Thililua, ○Trinacromerum, ○Unktaheela
+- **Pliosauridae**: ○Acostasaurus, ○Anguanax, ○Arminisaurus, ○Attenborosaurus, ○Boyacasaurus ⌀, ○Cryonectes, ○Eiectus, ○Hauffiosaurus, ○Marmornectes ⌀, ○Monquirasaurus ⌀, ○Pachycostasaurus, ○Polyptychodon, ○Sinopliosaurus, ○Stenorhynchosaurus, ○Strongylokrotaphus ⌀, ○Thalassiodracon
+- **Thalassophonea**: ○Eardasaurus, ○Gallardosaurus ⌀, ○Ischyrodon, ○Liopleurodon, ○Lorrainosaurus ⌀, ○Makhaira ⌀, ○Peloneustes, ○Pliosaurus, ○Simolestes
+- **Brachaucheninae**: ○Brachauchenius, ○Discosaurus, ○Kronosaurus, ○Luskhan, ○Megacephalosaurus, ○Sachicasaurus
+- **Rhomaleosauridae**: ○Anningasaura, ○Archaeonectrus, ○Atychodracon, ○Avalonnectes, ○Bishanopliosaurus, ○Borealonectes ⌀, ○Eurycleidus ⌀, ○Macroplata, ○Maresaurus, ○Meyerasaurus, ○Rhomaleosaurus, ○Thaumatodracon ⌀, ○Yuzhoupliosaurus ⌀
+- **Placodontia**: ○Pararcus
+- **Cyamodontoidea**: ○Macroplacus, ○Priscochelys ⌀
+- **Cyamodontidae**: ○Cyamodus, ○Protenodontosaurus ⌀, ○Sinocyamodus
+- **Henodontidae**: ○Chelyoposuchus ⌀, ○Henodus, ○Parahenodus ⌀
+- **Placochelyidae**: ○Glyphoderma, ○Placochelys, ○Psephochelys, ○Psephoderma, ○Psephosauriscus ⌀, ○Psephosaurus ⌀
+- **Placodontoidea**: ○Paraplacodus, ○Placodus
+- **Saurosphargidae**: ○Hemilopas ⌀, ○Largocephalosaurus, ○Prosaurosphargis, ○Sinosaurosphargis
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 37 clades
 

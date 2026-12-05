@@ -7,7 +7,7 @@ regions: [England]
 location:
   lat: 50.734
   lng: -2.908
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 205.7
   last_ma: 184.2
@@ -15,11 +15,27 @@ age:
 environment:
 - marine indet.
 - marginal marine indet.
-- offshore indet.
 - shallow subtidal indet.
-lithology: [marl, not reported, lime mudstone, wackestone]
-pbdb_collections: ['25838', '52260', '52749', '84559', '92715', '96467', '223809', '223810', '223811', '223812',
-  '223813', '229115']
+- carbonate indet.
+- offshore indet.
+lithology: [marl, not reported, wackestone, mudstone]
+pbdb_collections:
+- '25838'
+- '52260'
+- '52749'
+- '84559'
+- '92715'
+- '96467'
+- '118472'
+- '118478'
+- '118882'
+- '138247'
+- '223809'
+- '223810'
+- '223811'
+- '223812'
+- '223813'
+- '229115'
 includes:
 - PBDB collection “soft-tissue Scelidosaurus site, Charmouth?” has no formation but is a locality of the Charmouth
   Mudstone.

@@ -3,17 +3,22 @@ name: Mooreville Chalk
 rank: formation
 group: Selma
 country: United States
-regions: [Alabama]
+regions: [Alabama, Arkansas]
 location:
-  lat: 32.798
-  lng: -87.958
-  basis: median of 31 PBDB collections that yielded the atlas genera
+  lat: 32.81
+  lng: -87.98
+  basis: median of 32 PBDB collections that yielded the atlas genera
 age:
   first_ma: 85.7
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet., offshore shelf, deep subtidal shelf]
-lithology: [chalk, '"limestone"', not reported, claystone]
+environment:
+- marine indet.
+- carbonate indet.
+- offshore shelf
+- terrestrial indet.
+- deep subtidal shelf
+lithology: [chalk, not reported, '"limestone"', claystone]
 pbdb_collections:
 - '52053'
 - '80890'
@@ -30,6 +35,7 @@ pbdb_collections:
 - '181177'
 - '181623'
 - '181624'
+- '189417'
 - '191172'
 - '192770'
 - '197308'

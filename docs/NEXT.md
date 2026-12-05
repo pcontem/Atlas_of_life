@@ -3,6 +3,26 @@
 > questions for the owner.
 
 
+# Sauropterygia — placodonts, nothosaurs, plesiosaurs, with Saurosphargidae (2026-12-05)
+
+Done: atlas.yml run (census PBDB + Wikipedia, collection), 27 clade entries written from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-04_marine.json), 241 genus drafts from the data alone with the placement chosen by hand
+(docs/TREE_REVIEW.md), 25 PBDB synonyms to excluded.yaml, 3 PBDB misspellings to not_written.yaml (Callowayosaurus, Polyptchodon,
+Chelyposuchus). Images, silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending); 67 lack a type species (PBDB gives none:
+  Elasmosaurus, Plesiosaurus…), 25 an age, 48 formations, 68 images.
+- Names kept because PBDB or Wikipedia treats them as valid, but described as dubious in their own revisions (M1 check):
+  Thaumatosaurus, Orophosaurus, Embaphias, Mauisaurus, Brimosaurus, Sinopliosaurus, Lamprosauroides, Eiectus, Goniosaurus, Polyptychodon
+  (PBDB: nomen vanum), Ischyrodon, Proneusticosaurus and Silvestrosaurus (PBDB synonyms), and the many old names PBDB keeps in
+  Plesiosauria without a family (Hexatarsostinus, Nothosaurops, Piptomerus, Oligosimus, Aptychodon, Crymocetus…).
+- No source text: Spatulidentatus (Wikipedia-only name, article not harvested); nine PBDB-only names have no age either.
+- Families not used as clades (M6, or analyses disagree): Pachypleurosauridae and Keichousauridae (genera in Pachypleurosauria),
+  Weddellonectia (in Elasmosauridae), Placodontiformes (Palatodonta incertae sedis in Sauropterygia), Pliosauroidea, Cryptoclidia,
+  Leptocleidia, Xenopsaria, polycotylid subfamilies.
+- Sthenarosaurus: PBDB plesiosauroid, its Wikipedia article a rhomaleosaurid; incertae sedis in Plesiosauria until checked.
+
 # Testudinata — turtles (2026-12-03)
 
 Done: harvest (atlas.yml, PBDB, Wikipedia, GBIF; run 47191175959), 84 clade entries, 673 genus drafts from the data alone,

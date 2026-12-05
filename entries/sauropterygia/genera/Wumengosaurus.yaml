@@ -1,0 +1,85 @@
+name: Wumengosaurus
+rank: genus
+parent: eosauropterygia
+incertae_sedis: true
+placement_note: PBDB places it in Eosauropterygia without a family; recent analyses disagree on the relationships
+  of early eosauropterygians.
+authority: Jiang et al. 2008
+type_species: Wumengosaurus delicatomandibularis
+type_species_note: The only valid species.
+summary: Wumengosaurus is an extinct genus from the Anisian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 247
+  last_ma: 241.464
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Wumengosaurus delicatomandibularis
+  authority: Jiang et al. 2008
+  first_ma: 247
+  last_ma: 241.464
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Guanling
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Guizhou]
+  interval: Anisian
+  occurrences: 2
+  ma: [241.464, 247.0]
+  id: guanling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Wumengosaurus.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Wumengosaurus.jpg/960px-Wumengosaurus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Wumengosaurus.jpg
+  artist: Jonathan Chen
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2024-01-08'
+  caption: Wumengosaurus
+  width: 4528
+  height: 2615
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb/vector.svg
+  png: https://images.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb/raster/512x283.png
+  page: https://www.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Keichousaurus hui
+  matched: Eosauropterygia
+  genus_level: false
+sources:
+- kind: original
+  text: D.- Y. Jiang, O. Rieppel, R. Motani, W.-C. Hao, Y.-L. Sun, L. Schmitz, and Z.-Y. Sun. 2008. A new Middle
+    Triassic eosauropterygian (Reptilia, Sauropterygia) from southwestern China. Journal of Vertebrate Paleontology
+    28(4):1055-1062
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Wumengosaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wumengosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Wumengosaurus”. English Wikipedia, revision 1332521348.
+  url: https://en.wikipedia.org/w/index.php?title=Wumengosaurus&oldid=1332521348
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

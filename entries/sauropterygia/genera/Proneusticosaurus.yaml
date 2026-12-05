@@ -1,0 +1,97 @@
+name: Proneusticosaurus
+rank: genus
+parent: pistosauroidea
+incertae_sedis: false
+placement_note: ''
+authority: Volz 1902
+type_species: ''
+type_species_note: ''
+summary: Proneusticosaurus is an extinct genus from the Anisian–Ladinian of Poland with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 247
+  last_ma: 237
+  early_interval: Anisian
+  late_interval: Ladinian
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Proneusticosaurus carinthiacus
+  authority: (Arthaber 1924)
+  first_ma: 241.464
+  last_ma: 237
+  interval: Ladinian
+  reference: ''
+- name: Proneusticosaurus madelungi
+  authority: Volz 1902
+  first_ma: 247
+  last_ma: 241.464
+  interval: Anisian
+  reference: ''
+- name: Proneusticosaurus silesiacus
+  authority: Volz 1902
+  first_ma: 247
+  last_ma: 241.464
+  interval: Anisian
+  reference: ''
+formations:
+- formation: Wellenkalk
+  group: ''
+  members: [Gogoliner Schichten]
+  country: Poland
+  regions: []
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: wellenkalk-poland
+- formation: Gogolin
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: gogolin-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7999c103-932b-4647-815b-711a1967f0f4/vector.svg
+  png: https://images.phylopic.org/images/7999c103-932b-4647-815b-711a1967f0f4/raster/512x123.png
+  page: https://www.phylopic.org/images/7999c103-932b-4647-815b-711a1967f0f4
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Pistosaurus longaevus
+  matched: Pistosauroidea
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: Klein, Nicole; Surmik, Dawid 2021. Bone histology of Proneusticosaurus (Diapsida, Eosauropterygia) from
+    the Middle Triassic of Poland reveals new insights into taxonomic affinities. Acta Palaeontologica Polonica
+    66. doi:10.4202/app.00850.2020
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proneusticosaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proneusticosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Proneusticosaurus”. English Wikipedia, revision 1294731367.
+  url: https://en.wikipedia.org/w/index.php?title=Proneusticosaurus&oldid=1294731367
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: PBDB: subjective synonym of Cymatosaurus.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
