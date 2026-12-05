@@ -16,8 +16,8 @@
 "census_date": "2026-12-05",
 "built": "2026-12-05",
 "counts": {
-"valid": 488,
-"extinct": 487,
+"valid": 491,
+"extinct": 490,
 "living": 1,
 "with_entry": 0,
 "gaps": {
@@ -3924,6 +3924,106 @@
 },
 "silhouette": {
 "matched": "Stahleckeriidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
+"Arisierpeton": {
+"name": "Arisierpeton",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Reisz 2019",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Arisierpeton simplex",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Arisierpeton simplex",
+"authority": "Reisz 2019",
+"first_ma": 290.1,
+"last_ma": 283.3
+}
+],
+"age": {
+"first_ma": 290.1,
+"last_ma": 283.3,
+"early": "Artinskian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "United States",
+"interval": "Artinskian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Caseidae",
+"family": "Caseidae",
+"order": "Cotylosauria",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. R. Reisz. 2019. A small caseid synapsid, Arisierpeton simplex gen. et sp. nov., from the early Permian of Oklahoma, with a discussion of synapsid diversity at the classic Richards Spur locality. PeerJ 7:e6615",
+"wikipedia": {
+"title": "Arisierpeton",
+"revid": 1313984850,
+"lead": "Arisierpeton is an extinct genus of synapsids from the Early Permian Garber Formation (Sumner Group) of Richards Spur, Oklahoma. It contains a single species, Arisierpeton simplex. == Etymology == The generic name honours Mr. Giuseppe Alberto Arisi, who found the material. The specific epithet refers to the relatively simpler morphology of the marginal dentition than in other Permian caseids.",
+"facts": "== Description == The holotype, GAA 00225-1, is a nearly complete right premaxilla. Several other specimens have been referred including: GAA 00242, a right premaxilla; GAA 00239, a right premaxillary fragment; GAA 00207, a left maxillary fragment; GAA 00225-2, a right maxillary fragment; GAA 00240, a left maxillary fragment with two teeth and fragments of two other teeth; GAA 00246-1, a partial left dentary with eight teeth; GAA 00246-2, a partial right dentary with 12 teeth or parts of teeth and GAA 00244, a series of three dorsal vertebrae. An autapomorphy of Arisierpeton is the presence of four premaxillary teeth all of the same size unlike most other caseasaurs, which have three or two premaxillary teeth, often with the first tooth being the largest tooth in the marginal dentition. On the anterior lateral surface of the maxilla a single large anteriorly oriented foramen is present in Arisierpeton, instead of a series of relatively large labial foramina situated along the external surface of the bone. The teeth of these dentaries are identical to those found on the maxillae. ==== Dentition ==== Most of the premaxillary teeth on all the known specimens are damaged near their tips but show clear evidence of tapering crownward. However, all of the preserved teeth also show that they are somewhat spatulate towards the tip of the crown and are unlikely to have had a pointed apex",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Riesz",
+"year": "2019",
+"title": "A small caseid synapsid, ''Arisierpeton simplex'' gen. et sp. nov., from the early Permian of Oklahoma, with a",
+"doi": "10.7717/peerj.6615"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "Robert Raphael Reisz",
+"title": "A small caseid synapsid,Arisierpeton simplex gen. et sp. nov., from the early Permian of Oklahoma, with a discussion of synapsid diversity a",
+"doi": "10.7717/peerj.6615",
+"oa": true,
+"in_title": true
+}
+],
+"images": {
+"candidates": 13,
+"suggested": [
+[
+2,
+"fossil",
+"Arisierpeton simplex dorsal vertebrae.png"
+],
+[
+4,
+"fossil",
+"Arisierpeton simplex, holotype specimen premaxilla.png"
+]
+],
+"oa_figures": 7,
+"sheet": "sheets/synapsida: Arisierpeton.jpg"
+},
+"silhouette": {
+"matched": "Caseidae",
 "genus_level": false
 },
 "distribution": null,
@@ -28359,6 +28459,180 @@
 "images"
 ]
 },
+"Lalieudorhynchus": {
+"name": "Lalieudorhynchus",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Werneburg et al. 2022",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Lalieudorhynchus gandi",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Lalieudorhynchus gandi",
+"authority": "Werneburg et al. 2022",
+"first_ma": 266.9,
+"last_ma": 259.857
+}
+],
+"age": {
+"first_ma": 266.9,
+"last_ma": 259.857,
+"early": "Wordian",
+"late": "Capitanian",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "La Lieude",
+"country": "France",
+"interval": "Wordian–Capitanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Caseidae",
+"family": "Caseidae",
+"order": "Cotylosauria",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. Werneburg, F. Spindler, J. Falconnet, J.-S. Steyer, M. Vianey-Liaud, and J. W. Schneider. 2022. A new caseid synapsid from the Permian (Guadalupian) of the Lodève basin (Occitanie, France). Palaeovertebrata 45(2):e2",
+"wikipedia": {
+"title": "Lalieudorhynchus",
+"revid": 1367498647,
+"lead": "Lalieudorhynchus is an extinct genus of caseid synapsids that lived during the Guadalupian (= Middle Permian) in what is now Southern France. The genus is only known by its type species, Lalieudorhynchus gandi, which was named in 2022 by Ralf Werneburg, Frederik Spindler, Jocelyn Falconnet, Jean-Sébastien Steyer, Monique Vianey-Liaud, and Joerg W. Schneider. Lalieudorhynchus is represented by a partial postcranial skeleton discovered in the Lodève basin in the central part of the Hérault department in the Occitanie region. It belongs to an individual measuring approximately 3.75 m (12.3 ft) in length.",
+"facts": "The holotype, represented by a series of bones cataloged UM-LIE 02–37, UM-LIE 39–41, UM-LIE 45 and UM-LIE 47, consists of about ten vertebrae (dorsal, sacral and caudal), about fifteen ribs, a complete right scapulocoracoid 50 cm (20 in) long, the dorsal branch of the left ilium, the right and left femora measuring 35.5 cm (14.0 in) long, and several foot bones (an astragalus, two tarsal elements and five phalanges). The total body length of this specimen is estimated at 3.75 m (12.3 ft). The holotype of Lalieudorhynchus shows a mixture of mature and immature characters throughout its skeleton indicating that this specimen was a late juvenile or a still growing young adult at the time of its death. This must have housed large digestive tract suggesting that the animal had to feed on a large quantity of plants with low nutritional value. The neural spines of the sacral and anterior caudal vertebrae have a cross section with a very thin keel-like process forwards, which starting above the prezygapophyses and running upwards along the entire vertical edge to the top of the neural spine. The middle caudal vertebrae have relatively long centra, elongated below their postzygapophyses, but with low neural arches, unlike Alierasaurus. Two parts of the glenoid fossa have an angle of approximately 130° as in C. The astragalus is nearly as broad as long in contrast to most other caseids, ",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Werneburg",
+"year": "2022",
+"title": "A new caseid synapsid from the Permian (Guadalupian) of the Lodève basin (Occitanie, France)",
+"doi": "10.18563/pv.45.2.e2"
+},
+{
+"n": 2,
+"who": "Olson",
+"year": "1968",
+"title": "The family Caseidae",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Lambertz",
+"year": "2016",
+"title": "A caseian point for the evolution of a diaphragm homologue among the earliest synapsids",
+"doi": "10.1111/nyas.13264"
+},
+{
+"n": 4,
+"who": "Angielczyk",
+"year": "2018",
+"title": "Handbook of Zoology : Mammalian Evolution, Diversity and Systematics",
+"doi": ""
+},
+{
+"n": 5,
+"who": "Reisz",
+"year": "2022",
+"title": "Cranial Anatomy of the Caseid Synapsid ''Cotylorhynchus romeri'', a Large Terrestrial Herbivore From the Lower",
+"doi": "10.3389/feart.2022.847560"
+},
+{
+"n": 6,
+"who": "McLoughlin",
+"year": "2001",
+"title": "The breakup history of Gondwana and its impact on pre-Cenozoic floristic provincialism",
+"doi": "10.1071/BT00023"
+},
+{
+"n": 7,
+"who": "Şengör",
+"year": "1987",
+"title": "Tectonics of the Tethysides: orogenic collage development in a collisional setting",
+"doi": "10.1146/annurev.ea.15.050187.001241"
+},
+{
+"n": 8,
+"who": "Schneider",
+"year": "2006",
+"title": "Permian climate development in the northern peri-Tethys area – The Lodève basin, French Massif Central, compar",
+"doi": "10.1016/j.palaeo.2006.03.057"
+},
+{
+"n": 9,
+"who": "Michel",
+"year": "2015",
+"title": "Chronostratigraphy and paleoclimatology of the Lodève Basin, France: evidence for a pan-tropical aridification",
+"doi": "10.1016/j.palaeo.2015.03.020"
+},
+{
+"n": 10,
+"who": "Kemp",
+"year": "2006",
+"title": "The origin and early radiation of the therapsid mammal-like reptiles : a palaeobiological hypothesis",
+"doi": "10.1111/j.1420-9101.2005.01076.x"
+},
+{
+"n": 11,
+"who": "Marchetti",
+"year": "2019",
+"title": "Permian-Triassic vertebrate footprints from South Africa: Ichnotaxonomy, producers and biostratigraphy through",
+"doi": "10.1016/j.gr.2019.03.009"
+},
+{
+"n": 12,
+"who": "Marchetti",
+"year": "2016",
+"title": "New occurrences of tetrapod ichnotaxa from the Permian Orobic Basin (Northern Italy) and critical discussion o",
+"doi": "10.1002/spp2.1045"
+},
+{
+"n": 13,
+"who": "Marchetti",
+"year": "2021",
+"title": "Extending the footprint record of Pareiasauromorpha to the Cisuralian : earlier appearance and wider palaeobio",
+"doi": "10.1002/spp2.1342"
+}
+],
+"papers": [],
+"images": {
+"candidates": 3,
+"suggested": [
+[
+1,
+"fossil",
+"Lalieudorhynchus gandi 1.jpg"
+],
+[
+2,
+"fossil",
+"Lalieudorhynchus gandi 2.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/synapsida: Lalieudorhynchus.jpg"
+},
+"silhouette": {
+"matched": "Caseidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Lamiasaurus": {
 "name": "Lamiasaurus",
 "extant": false,
@@ -51173,6 +51447,143 @@
 "gaps": [
 "images"
 ]
+},
+"Tapinocaninus": {
+"name": "Tapinocaninus",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Rubidge 1991",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Tapinocaninus pamelae",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Tapinocaninus pamelae",
+"authority": "Rubidge 1991",
+"first_ma": 266.9,
+"last_ma": 264.28
+}
+],
+"age": {
+"first_ma": 266.9,
+"last_ma": 264.28,
+"early": "Wordian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Abrahamskraal",
+"country": "South Africa",
+"interval": "Wordian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Tapinocephalinae",
+"family": "Tapinocephalidae",
+"order": "Cotylosauria",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "B. S. Rubidge. 1991. A new primitive dinocephalian mammal-like reptile from the Permian of southern Africa. Palaeontology 34:547-559",
+"wikipedia": {
+"title": "Tapinocaninus",
+"revid": 1359320709,
+"lead": "Tapinocaninus (Greek for \"humble\"- tapino, and \"canine\"- caninus) is an extinct genus of therapsids in the family Tapinocephalidae, of which it is the most basal member. Only one species is known, Tapinocaninus pamelae (meaning \"Pamela's humble canine\"). The species is named in honor of Rubidge's mother, Pamela. Fossils have been found dating from the Middle Permian (Wordian age). == Discovery == Tapinocaninus fossils were first found in the Eodicynodon Assemblage Zone of the Karoo deposits, in the Lower Beaufort Beds in Beaufort West.",
+"facts": "Five specimens are known, four found at Modderdrift farm and one found on Swartgrond farm. A holotype (NMQR 2987) and four paratypes (NMQR 2985, 2986, 3097 and ROZ K95). Two specimens were found by the director of the Bernard Price Institute for Paleontological Research (now the Evolutionary Studies Institute), Professor Bruce Rubidge. The excavation and preparation of NMQR 2986 the holotype NMQR 2987 was a large undertaking due to the large size of the specimens, and this process took place from 1985 to 2005. Air scribe machinery was used to prepare the specimens, along with manual tools such as a hammer and chisel in areas where matrix was more abundant. (1991) found that a synapomorphy of the two were the expanded heels on the incisor teeth. == Description == This species is known from several skulls, as most specimens found were lacking of the post cranial skeleton. It was a large animal, measuring 2.5m in length from snout to ilium. With classic regression formulas using the circumference of the humerus and femur bones, researchers approximated that they averaged a body mass of 892 kilograms (1,967 lb) for the taxon. The skull roof is majorly composed of the frontal, which extends between the orbital  and temporal fenestre. The temporal fenestra are bordered ventrally and posteriorly by the squamosal, and dorsally by the postorbital. The squamosal and postorbital touch alo",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "1991",
+"title": "A new primitive dinocephalian mammal-like reptile from the Permian of southern Africa",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Rubidge",
+"year": "2019",
+"title": "The postcranial skeleton of the basal tapinocephalid dinocephalian Tapinocaninus pamelae (Synapsida: Therapsid",
+"doi": "10.1080/14772019.2018.1559244"
+},
+{
+"n": 3,
+"who": "Sidney)",
+"year": "1995",
+"title": "Did mammals originate in Africa? : South African fossils and the Russian connection",
+"doi": ""
+},
+{
+"n": 4,
+"who": "Boonstra",
+"year": "1962",
+"title": "The dentition of the titanosuchian dinocephalins",
+"doi": ""
+},
+{
+"n": 5,
+"who": "Govender",
+"year": "July",
+"title": "The first complete vertebral column of a basal tapinocephalid dinocephalian (Synapsida : Therapsida)",
+"doi": ""
+},
+{
+"n": 6,
+"who": "Gregory",
+"year": "1926",
+"title": "The skeleton of Moschops capensis Broom, a dinocephalian reptile from the Permian of South Africa",
+"doi": ""
+},
+{
+"n": 7,
+"who": "Rubidge",
+"year": "2020",
+"title": "Biostratigraphy of the ''Eodicynodon'' Assemblage Zone (Beaufort Group, Karoo Supergroup), South Africa",
+"doi": "10.25131/sajg.123.0010"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 1990,
+"authors": "Bruce Sidney Rubidge",
+"title": "A new vertebrate biozone at the base of the Beaufort Group, Karoo sequence (South Africa)",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 6,
+"suggested": [
+[
+5,
+"life",
+"Tapinocaninus reconstruction.jpg"
+]
+],
+"oa_figures": 1,
+"sheet": "sheets/synapsida: Tapinocaninus.jpg"
+},
+"silhouette": {
+"matched": "Tapinocephalidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
 },
 "Tapinocephalus": {
 "name": "Tapinocephalus",

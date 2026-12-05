@@ -1,6 +1,6 @@
 ## Atlas census: synapsida — Caseasauria, Varanopidae, Ophiacodontidae, Edaphosauridae, Sphenacodontidae, Biarmosuchia, Dinocephalia, Anomodontia, Gorgonopsia, Therocephalia (2026-12-05)
 
-**488 valid genera** (487 extinct, 1 living; 0 already have an entry), 0 doubtful, 154 rejected, 1 left to other volumes.
+**491 valid genera** (490 extinct, 1 living; 0 already have an entry), 0 doubtful, 151 rejected, 1 left to other volumes.
 
 - Sources: PBDB 585 valid + 33 invalid names; GBIF 44 names (33 accepted); Catalogue of Life 1 living genera; Wikipedia 384 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 101, Wikipedia 48, COL 0.
@@ -57,7 +57,6 @@
 | *Anoplosuchus* | PBDB: subjective synonym of Estemmenosuchus |
 | *Archaeobelus* | PBDB: subjective synonym of Clepsydrops |
 | *Archaeosuchus* | PBDB: nomen dubium Anteosauria |
-| *Arisierpeton* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Arnognathus* | PBDB: invalid subgroup of Therocephalia |
 | *Asthenognathus* | PBDB: nomen dubium Gorgonopidae |
 | *Azarifeneria* | PBDB: subjective synonym of Placerias |
@@ -116,7 +115,6 @@
 | *Ictidoparia* | PBDB: nomen dubium Scaloposauridae |
 | *Karoopes* | form taxon (ichnogenus or oogenus; PBDB flags IF) |
 | *Kingoria* | PBDB: subjective synonym of Dicynodontoides |
-| *Lalieudorhynchus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Lanthanocephalus* | PBDB: replaced by Lanthanostegus |
 | *Leontocephalus* | PBDB: subjective synonym of Aelurognathus |
 | *Leptotracheliscops* | PBDB: subjective synonym of Gorgonops |
@@ -182,7 +180,6 @@
 | *Struthiocephalellus* | PBDB: subjective synonym of Struthiocephalus |
 | *Sycocephalus* | PBDB: subjective synonym of Scylacops |
 | *Tangagorgon* | PBDB: subjective synonym of Lycaenops |
-| *Tapinocaninus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Taurops* | PBDB: subjective synonym of Tapinocephalus |
 | *Tetraodon* | PBDB: subjective synonym of Sycosaurus |
 | *Tetraodontonius* | PBDB: subjective synonym of Sycosaurus |
