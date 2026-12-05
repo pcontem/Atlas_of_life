@@ -31,7 +31,7 @@ jobs:
           python3 scripts/media.py fetch $VOL
           python3 scripts/fmt.py
           python3 scripts/media.py push
-          python3 scripts/fetch/gplates.py
+          python3 scripts/fetch/gplates.py || echo "::warning::some palaeo-positions are still missing; run media-fetch again"
           python3 scripts/build.py
       - name: Commit
         run: |
