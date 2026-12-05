@@ -1009,3 +1009,13 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   outside Durocryptodira; the PBDB order Testudines is split: its stem-turtle members go to Mesochelydia or Perichelydia.
 - Analyses disagree on Macrobaenidae, Sinemydidae, Xinjiangchelyidae, Sandownidae, Paracryptodira and Thalassochelydia (stem
   cryptodires or outside the crown group): they stay directly in Mesochelydia (M2).
+## 2026-12-05 — Sauropterygia volume
+- The backbone node `sauropterygia` (under Diapsida) and its genus node Plesiosaurus are replaced by the volume `sauropterygia`,
+  attached to `diapsida`, with two roots: Sauropterygia and Saurosphargidae. Saurosphargidae is a separate root because analyses
+  disagree (sister of Thalattosauriformes in Li et al. 2014; inside Sauropterygia in Wolniewicz et al. 2023; both via the cited revision).
+- Structure from the cited revisions checked against PBDB: Sauropterygia > Placodontia (Placodontoidea, Cyamodontoidea) and
+  Eosauropterygia (Pachypleurosauria, Nothosauroidea, Pistosauroidea > Plesiosauria). Rhomaleosauridae, Pliosauridae and Plesiosauroidea
+  sit directly in Plesiosauria because analyses disagree on Pliosauroidea (Rhomaleosauridae revision).
+- Literature over PBDB: Placochelys, Psephoderma and Psephosauriscus in Placochelyidae (Placochelyidae revision); Protenodontosaurus in
+  Cyamodontidae (Pinna 1990, Cyamodontidae revision); Eretmosaurus in Microcleididae; Chelyoposuchus in Henodontidae.
+

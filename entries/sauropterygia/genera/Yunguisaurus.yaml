@@ -1,0 +1,87 @@
+name: Yunguisaurus
+rank: genus
+parent: pistosauroidea
+incertae_sedis: false
+placement_note: ''
+authority: Cheng et al. 2006
+type_species: Yunguisaurus liae
+type_species_note: The only valid species.
+summary: Yunguisaurus is an extinct genus from the Ladinian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 241.464
+  last_ma: 237
+  early_interval: Ladinian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Yunguisaurus liae
+  authority: Cheng et al. 2006
+  first_ma: 241.464
+  last_ma: 237
+  interval: Ladinian
+  reference: original description
+formations:
+- formation: Falang
+  group: ''
+  members: [Zhuganpo]
+  country: China
+  regions: [Guizhou, Yunnan]
+  interval: Ladinian
+  occurrences: 3
+  ma: [237.0, 241.464]
+  id: falang-china
+- formation: Zhuganpo
+  group: ''
+  members: []
+  country: China
+  regions: [Guizhou]
+  interval: Ladinian
+  occurrences: 1
+  ma: [237.0, 241.464]
+  id: zhuganpo-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7999c103-932b-4647-815b-711a1967f0f4/vector.svg
+  png: https://images.phylopic.org/images/7999c103-932b-4647-815b-711a1967f0f4/raster/512x123.png
+  page: https://www.phylopic.org/images/7999c103-932b-4647-815b-711a1967f0f4
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Pistosaurus longaevus
+  matched: Pistosauroidea
+  genus_level: false
+sources:
+- kind: original
+  text: Y.-N. Cheng, T. Sato, X.-C. Wu, and C. Li. 2006. First complete pistosauroid from the Triassic of China.
+    Journal of Vertebrate Paleontology 26(2):501-504
+- kind: literature
+  text: 'Sato, Tamaki; Cheng, Yen-Nien; Wu, Xiao-Chun; Li, Chun Sept. Osteology of Yunguisaurus Cheng et al ., 2006
+    (Reptilia; Sauropterygia), a Triassic Pistosauroid from China. Paleontological Research 14(3): 179–195. doi:10.2517/1342-8144-14.3.179'
+- kind: literature
+  text: 'Wang, Xue; Lu, Hao; Jiang, Da-Yong; Zhou, Min; Sun, Zuo-Yu 2020. A new specimen of Yunguisaurus (Reptilia;
+    Sauropterygia) from the Ladinian (Middle Triassic) Zhuganpo Member, Falang Formation, Guizhou, China and the
+    restudy of Dingxiaosaurus. Palaeoworld 29(1): 137–150. doi:10.1016/j.palwor.2019.05.006'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Yunguisaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yunguisaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Yunguisaurus”. English Wikipedia, revision 1349351345.
+  url: https://en.wikipedia.org/w/index.php?title=Yunguisaurus&oldid=1349351345
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -5,20 +5,21 @@ group: Wealden
 country: United Kingdom
 regions: [England]
 location:
-  lat: 50.621
-  lng: -1.372
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  lat: 50.623
+  lng: -1.377
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 139.1
   last_ma: 119.57
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- fluvial-lacustrine indet.
 - marine indet.
-- lagoonal
+- fluvial-lacustrine indet.
 - coastal indet.
-lithology: [not reported, '"shale"', claystone, '"limestone"']
+- estuary/bay
+- lagoonal
+lithology: [not reported, '"shale"', claystone, mudstone]
 pbdb_collections:
 - '13267'
 - '13268'
@@ -32,6 +33,7 @@ pbdb_collections:
 - '122888'
 - '127436'
 - '127437'
+- '137200'
 - '227658'
 includes:
 - Beds recorded without a formation in PBDB (300 yards west of Cowleaze Chine) belong to the Cowleaze Chine, a member

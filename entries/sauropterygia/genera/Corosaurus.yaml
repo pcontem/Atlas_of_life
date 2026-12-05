@@ -1,0 +1,80 @@
+name: Corosaurus
+rank: genus
+parent: eosauropterygia
+incertae_sedis: true
+placement_note: PBDB places it in Eosauropterygia without a family; recent analyses disagree on the relationships
+  of early eosauropterygians.
+authority: Case 1936
+type_species: Corosaurus alcovensis
+type_species_note: The only valid species.
+summary: Corosaurus is an extinct genus from the Olenekian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 248.6
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Corosaurus alcovensis
+  authority: Case 1936
+  first_ma: 248.6
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Crow Mountain
+  group: Chugwater
+  members: [Alcova Limestone]
+  country: United States
+  regions: [Wyoming]
+  interval: Spathian
+  occurrences: 4
+  ma: [247.0, 248.6]
+  id: crow-mountain-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb/vector.svg
+  png: https://images.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb/raster/512x283.png
+  page: https://www.phylopic.org/images/bc166d59-31c3-49fd-8538-0d6904b784cb
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Keichousaurus hui
+  matched: Eosauropterygia
+  genus_level: false
+  w: 512
+  h: 283
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Olivier Rieppel 1998. ''''Corosaurus alcovensis'''' Case and the phylogenetic interrelationships of Triassic
+    stem-group Sauropterygia. Zoological Journal of the Linnean Society 124(1): 1–41. doi:10.1111/j.1096-3642.1998.tb00568.x'
+- kind: literature
+  text: 'Scheyer, Torsten M.; Romano, Carlo; Jenks, Jim; Bucher, Hugo 19 M. Early Triassic Marine Biotic Recovery:
+    The Predators'' Perspective. PLOS ONE 9(3). doi:10.1371/journal.pone.0088987'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Corosaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Corosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Corosaurus”. English Wikipedia, revision 1368732561.
+  url: https://en.wikipedia.org/w/index.php?title=Corosaurus&oldid=1368732561
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

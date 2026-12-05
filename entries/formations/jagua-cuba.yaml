@@ -7,14 +7,18 @@ regions: [Pinar del Rio, Pinar del Río, Vinales]
 location:
   lat: 22.498
   lng: -83.5
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 161.5
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [platform/shelf-margin reef, marine indet., carbonate indet.]
+environment:
+- platform/shelf-margin reef
+- marine indet.
+- transition zone/lower shoreface
+- carbonate indet.
 lithology: ['"shale"', '"limestone"', not reported]
-pbdb_collections: ['45797', '90872', '137759', '138289', '138290', '237355']
+pbdb_collections: ['45797', '90435', '90872', '137759', '138289', '138290', '138291', '237355']
 includes:
 - Beds recorded without a formation in PBDB (Jagua Vieja) belong to the Jagua Vieja, a member of the Jagua Formation.
 summary: ''

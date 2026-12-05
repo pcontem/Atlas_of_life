@@ -1,0 +1,79 @@
+name: Germanosaurus
+rank: genus
+parent: nothosauridae
+incertae_sedis: false
+placement_note: ''
+authority: Nopcsa 1928
+type_species: Germanosaurus schafferi
+type_species_note: The only valid species listed by PBDB.
+summary: Germanosaurus is an extinct genus of Nothosauridae from the Anisian of Poland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 247
+  last_ma: 241.464
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Germanosaurus schafferi
+  authority: (Arthaber 1924)
+  first_ma: 247
+  last_ma: 241.464
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Gogolin
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: gogolin-poland
+- formation: Wellenkalk
+  group: ''
+  members: [Gogoliner Schichten]
+  country: Poland
+  regions: []
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: wellenkalk-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8f252288-5164-4105-b322-e417bf39fe2d/vector.svg
+  png: https://images.phylopic.org/images/8f252288-5164-4105-b322-e417bf39fe2d/raster/512x111.png
+  page: https://www.phylopic.org/images/8f252288-5164-4105-b322-e417bf39fe2d
+  attribution: Dan Niel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Nothosaurus mirabilis
+  matched: Nothosauridae
+  genus_level: false
+sources:
+- kind: original
+  text: C.-C. Young. 1965. On the new nothosaurs from Hupeh and Kweichou, China. Vertebrata PalAsiatica 9(4):337-356
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Germanosaurus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Germanosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Germanosaurus”. English Wikipedia, revision 1296304492.
+  url: https://en.wikipedia.org/w/index.php?title=Germanosaurus&oldid=1296304492
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

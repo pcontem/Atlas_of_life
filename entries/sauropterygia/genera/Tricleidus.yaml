@@ -1,0 +1,110 @@
+name: Tricleidus
+rank: genus
+parent: cryptoclididae
+incertae_sedis: false
+placement_note: ''
+authority: Andrews 1909
+type_species: Tricleidus seeleyi
+type_species_note: The only valid species.
+summary: Tricleidus is an extinct genus of Cryptoclididae from the Toarcian–Oxfordian of Norway, United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 184.2
+  last_ma: 154.8
+  early_interval: Toarcian
+  late_interval: Oxfordian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Tricleidus seeleyi
+  authority: Andrews 1909
+  first_ma: 165.3
+  last_ma: 161.5
+  interval: Callovian
+  reference: original description
+formations:
+- formation: Oxford Clay
+  group: Ancholme
+  members: [Peterborough]
+  country: United Kingdom
+  regions: [England]
+  interval: Callovian
+  occurrences: 2
+  ma: [161.5, 165.3]
+  id: oxford-clay-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Norway
+  regions: [Svalbard]
+  interval: Toarcian–Oxfordian
+  occurrences: 1
+  ma: [154.8, 184.2]
+  id: unnamed-agardhbukta-norway
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Tricleidus jaws.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/87/Tricleidus_jaws.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Tricleidus_jaws.jpg
+  artist: G. M. Woodward
+  license: Public domain
+  license_url: ''
+  date: '1910'
+  caption: Tricleidus
+  width: 770
+  height: 366
+  review: unreviewed
+  local: img/gallery/Tricleidus_001.webp
+- kind: life
+  file: Tricleidus seeleyi.png
+  url: https://upload.wikimedia.org/wikipedia/commons/2/21/Tricleidus_seeleyi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Tricleidus_seeleyi.png
+  artist: Connor Ashbridge
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2022-03-14'
+  caption: Tricleidus
+  width: 1046
+  height: 302
+  review: unreviewed
+  local: img/gallery/Tricleidus_002.webp
+silhouette:
+  src: https://images.phylopic.org/images/7a2bde74-56bf-45c2-9912-619fecd5a6cb/vector.svg
+  png: https://images.phylopic.org/images/7a2bde74-56bf-45c2-9912-619fecd5a6cb/raster/645x1024.png
+  page: https://www.phylopic.org/images/7a2bde74-56bf-45c2-9912-619fecd5a6cb
+  attribution: Gareth Monger
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Meyerasaurus victor
+  matched: Plesiosauria
+  genus_level: false
+sources:
+- kind: original
+  text: C. W. Andrews. 1909. On some new Plesiosauria from the Oxford Clay of Peterborough. Annals And Magazine
+    of Natural History 4:418-429
+- kind: literature
+  text: 'Ketchum, H. F. 2010. Global interrelationships of Plesiosauria (Reptilia, Sauropterygia) and the pivotal
+    role of taxon sampling in determining the outcome of phylogenetic analyses. Biological Reviews 85(2): 361–392.
+    doi:10.1111/j.1469-185X.2009.00107.x'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tricleidus (downloaded 2026-12-04).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tricleidus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tricleidus”. English Wikipedia, revision 1368543680.
+  url: https://en.wikipedia.org/w/index.php?title=Tricleidus&oldid=1368543680
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

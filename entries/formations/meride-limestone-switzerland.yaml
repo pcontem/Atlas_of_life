@@ -5,16 +5,19 @@ group: ''
 country: Switzerland
 regions: [Ticino]
 location:
-  lat: 45.903
-  lng: 8.948
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 45.9
+  lng: 8.946
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 241.464
   last_ma: 237.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, open shallow subtidal]
-lithology: [dolomite, '"limestone"']
-pbdb_collections: ['86841', '106697']
+environment:
+- carbonate indet.
+- open shallow subtidal
+- lagoonal/restricted shallow subtidal
+lithology: ['"limestone"', dolomite]
+pbdb_collections: ['86841', '106697', '110929']
 includes: []
 summary: ''
 paleoenvironment: ''
