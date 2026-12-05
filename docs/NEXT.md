@@ -317,9 +317,12 @@ formations need entries (Fujianvenator, Bradycneme have none); Bradycneme may be
 Written from the harvest `data/raw/archosauromorpha` (census of 2026-12-03); the 674 turtle genera of the same harvest are the Testudinata volume (its own pull request).
 All 227 non-turtle genera have an entry; most prose fields (holotype, material, biology, size) are pending and carry PENDING curation notes.
 Open for the owner:
-- Asilisaurus, Sacisaurus, Mystriosuchus and Protome (backbone genera the census did not list; reason not checked) were requested as a merge run of atlas.yml
-  (`atlas_request.json` run 2, extra names); when the run has committed their raw data, write them with `draft_genera.py` into silesauridae / parasuchidae. Their
-  backbone nodes wait under those clades until then.
+- Asilisaurus, Sacisaurus (Silesauridae) and Mystriosuchus, Protome (Parasuchidae) written on 2026-12-05 from the merge run 2 of
+  atlas.yml. PBDB keeps them outside the harvest base, so their ages, species and formations come from the cited Wikipedia revisions:
+  check them against PBDB; Mystriosuchus has no formation yet.
+- Eunotosaurus (requested 2026-12-05 for Pantestudines) was not written: the cited revision (1388163941) reports several studies
+  that place it among millerettid stem-reptiles rather than with turtles (its affinities are disputed), so it does not belong in this
+  volume. It waits for a volume or backbone node outside Archosauromorpha (Parareptilia / stem reptiles).
 - Genera of uncertain position sit directly in Archosauromorpha, Archosauriformes and Avemetatarsalia as incertae sedis (the three working
   groups were removed on 2026-12-04, rule T1); move each into a clade as a recent phylogeny places it (Ezcurra 2016, Nesbitt et al. 2015,
   Kammerer et al. 2015 are the studies the cited Wikipedia revisions follow).

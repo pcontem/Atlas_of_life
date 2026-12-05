@@ -4,23 +4,23 @@
 "Testudinata"
 ],
 "exclude": [],
-"census_date": "2026-12-03",
-"built": "2026-12-03",
+"census_date": "2026-12-04",
+"built": "2026-12-04",
 "counts": {
 "valid": 674,
-"extinct": 551,
-"living": 123,
-"with_entry": 0,
+"extinct": 549,
+"living": 125,
+"with_entry": 2,
 "gaps": {
 "authority": 4,
 "type_species": 278,
-"species": 76,
-"age": 62,
-"formations": 80,
+"species": 75,
+"age": 61,
+"formations": 78,
 "wikipedia": 346,
-"literature": 246,
-"images": 433,
-"silhouette": 45,
+"literature": 245,
+"images": 432,
+"silhouette": 44,
 "distribution": 30
 }
 },
@@ -21352,24 +21352,51 @@
 },
 "Chersobius": {
 "name": "Chersobius",
-"extant": false,
+"extant": true,
 "sources": [
-"wikipedia"
+"wikipedia",
+"col"
 ],
 "conflicts": [],
-"has_entry": false,
+"has_entry": true,
 "authority": {
 "value": "Fitzinger 1835",
 "source": "Wikipedia taxobox, revision 1319561570"
 },
 "type_species": null,
-"species": [],
-"age": null,
+"species": [
+{
+"name": "Chersobius boulengeri",
+"authority": "(Duerden 1906)",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Chersobius signatus",
+"authority": "(Gmelin 1789)",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Chersobius solus",
+"authority": "(Branch 2007)",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
 "formations": [],
 "placement": {
 "pbdb_parent": "",
-"family": "",
-"order": "",
+"family": "Testudinidae",
+"order": "Testudines",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "",
@@ -21403,22 +21430,100 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Oldřich Mudra",
+"title": "Keeping and Breeding Karoo Dwarf Tortoises (Chersobius boulengeri)",
+"doi": "10.5281/zenodo.21931139",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2023,
+"authors": "Loehr VJT, Keswick T, Barten N.",
+"title": "Karoo dwarf tortoises (Chersobius boulengeri) prefer and disperse doll's roses (Hermannia spp.)",
+"doi": null,
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2021,
+"authors": "Galosi L, Attili AR, Perrucci S, Origgi FC, Tambella AM, Ros",
+"title": "Health assessment of wild speckled dwarf tortoises, CHERSOBIUS SIGNATUS.",
+"doi": "10.1186/s12917-021-02800-5",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2018,
+"authors": "Loehr VJT.",
+"title": "Thermoregulatory challenges in the habitat of the world's smallest tortoise, Chersobius signatus.",
+"doi": "10.1016/j.jtherbio.2017.10.018",
+"oa": false,
+"in_title": true
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.u2vjmr",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.nvdeed",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.4txsnr",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.vb3vv7",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [],
 "oa_figures": 3,
 "sheet": "sheets/testudinata: Chersobius.jpg"
 },
-"silhouette": null,
-"distribution": null,
+"silhouette": {
+"matched": "Testudinidae",
+"genus_level": false
+},
+"distribution": {
+"gbif_key": 4819399,
+"countries": [
+"ZA"
+],
+"introduced": []
+},
 "gaps": [
-"species",
 "type_species",
-"age",
-"formations",
-"images",
-"silhouette"
+"images"
 ]
 },
 "Chinemys": {
@@ -59462,16 +59567,16 @@
 },
 "Notochelys": {
 "name": "Notochelys",
-"extant": false,
+"extant": true,
 "sources": [
-"wikipedia"
+"pbdb",
+"wikipedia",
+"col"
 ],
-"conflicts": [
-"PBDB: replaced by Notochelone"
-],
-"has_entry": false,
+"conflicts": [],
+"has_entry": true,
 "authority": {
-"value": "Owen 1882",
+"value": "Gray 1863",
 "source": "PBDB"
 },
 "type_species": {
@@ -59487,40 +59592,136 @@
 }
 ],
 "age": {
-"first_ma": 106.3,
-"last_ma": 100.5,
-"early": "Albian",
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
 "late": "",
-"source": "PBDB",
-"occurrences": 6
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
 },
 "formations": [],
 "placement": {
-"pbdb_parent": "Protostegidae",
-"family": "Protostegidae",
+"pbdb_parent": "Geoemydinae",
+"family": "Geoemydidae",
 "order": "Testudines",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. Lydekker. 1889. Note on some points in the nomenclature of fossil reptiles and amphibians, with preliminary notices of two new species. Geological Magazine, decade 3 6:325-326",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.eyesrq",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 95 species occurrences available in GBIF matching the query: { \"and\" : [ \"TaxonKey is Notochelys platynota\", \"HasCoordinate is true\" ] } The dataset includes 95 records from 5 constituent datasets; see https://api.gbif.org/v1/occurrence/download/0012591-261023074918325/datasets/export for details. Data from some individual datasets included in this download may be licensed under less restrictive terms."
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.fmhv2p",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 736333 species occurrences available in GBIF matching the query: { \"and\" : [ \"TaxonKey is one of (Naja sagittifera [Catalogue of Life], Naja samarensis [Catalogue of Life], Naja savannula [Catalogue of Life], Naja senegalensis [Catalogue of Life], Naja siamensis [Catalogue of Life], Naja sputatrix [Catalogue of Life], Naja subfulva [Catalogue of Life], Naja sumatrana [Catalogue of Life], Namazonurus campbelli [Catalogue of Life], Namazonurus lawrenci [Catalogue of Life], Namazonurus namaquensis [Catalogue of Life], Namazonurus peersi [Catalogue of Life], Namazonurus pustulatus [Catalogue of Life], Namibiana gracilior [Catalogue of Life], Namibiana labialis [Catalogue of "
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.db8xr9",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.j8pv2t",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.2q4ph5",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.kk5y2n",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.5s447d",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.6yhg7q",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
-"candidates": 3,
-"suggested": [],
+"candidates": 4,
+"suggested": [
+[
+1,
+"photo",
+"Notochelys platynota 109870849.jpg"
+],
+[
+2,
+"photo",
+"Notochelys platynota Hardwicke.jpg"
+],
+[
+4,
+"photo",
+"iNaturalist photo 109870849"
+]
+],
 "oa_figures": 1,
 "sheet": "sheets/testudinata: Notochelys.jpg"
 },
 "silhouette": {
-"matched": "Protostegidae",
+"matched": "Geoemydidae",
 "genus_level": false
 },
-"distribution": null,
+"distribution": {
+"gbif_key": 3239035,
+"countries": [
+"ID",
+"MY",
+"TH"
+],
+"introduced": []
+},
 "gaps": [
-"formations",
-"wikipedia",
-"literature",
-"images"
+"wikipedia"
 ]
 },
 "Notoemys": {
