@@ -758,3 +758,12 @@ cited revision, and Atlantochelys and Neptunochelys sit in Chelonioidea as incer
 whose type genus has an entry outside it; the check matches names by their stem, so it also lists a few unrelated
 look-alikes (Picidae / Pica), which are left as they are.
 
+
+## 2026-12-06 — Formations: a collection named after a formation must also be of its age
+Adding the Permian formations of the Synapsida I volume showed that rule (2) of `scripts/make_formations.py` (a PBDB collection
+without a formation goes to the formation whose name its collection name contains, same country) also needs the ages to agree:
+Pleistocene "Cutler Hammock" (Florida) had gone to the Permian Cutler Formation, "Torrejon Arroyo" to the Permian Arroyo Formation,
+and earlier Miocene bird sites at Lufeng (China) to the Jurassic Lufeng Formation, "Santa Fe River" sites to the Santa Fe
+Formation, and so on. The collection's beds must now overlap the age span of the formation's beds with atlas taxa (±5 Myr);
+otherwise the collection is placed by rules (3)–(4). Formation names read from PBDB occurrences are stripped of spaces (" Sydney
+Mines" had no coordinates). Two unnamed-bed entries left without genera by the change (Carrollton, Irvington) were removed (F3).

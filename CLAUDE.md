@@ -386,7 +386,8 @@ curation: {...}           # Q1
   **member** of another formation goes into that formation (Alum Shale → Whitby Mudstone, Sharon
   Springs → Pierre Shale). Beds without a formation are placed **per PBDB collection**: (1) member
   or collection name = a PBDB member of a formation → that formation; (2) collection name contains a
-  formation's name (same country) → that formation (Nusplingen quarry → Nusplingen Limestone);
+  formation's name (same country) and its beds overlap the formation's age (±5 Myr) → that formation (Nusplingen
+  quarry → Nusplingen Limestone; Pleistocene "Cutler Hammock" is not the Permian Cutler Formation);
   (3) PBDB gives a group → one entry "<Group> Group (beds not assigned to a formation)" per
   country; (4) otherwise one "Unnamed beds, <site>" entry per site (0.25° cell, 5-Myr age bucket).
   A genus item may then link several entries (`id: [a, b]`). Different formations are never merged.
