@@ -104,7 +104,11 @@ def unnamed_unit(c, f):
                             f"Beds recorded without a formation in PBDB ({c['collection_name']}) belong to the {mem}, a member of the {parent} Formation.")
         for n in sorted(FORM_NAMES.get(f["country"], ()), key=len, reverse=True):
             core = re.sub(r"(?i)\b(limestone|shale|clay|marls?|sandstone|mudstone|formation|beds?)\b", "", n).strip()
-            if len(core) > 4 and re.search(r"\b" + re.escape(core.lower()) + r"\b", (c.get("collection_name") or "").lower()):
+            lo, hi = FORM_AGE.get((f["country"], n), (None, None))
+            # the beds must also be of the formation's age (2026-12-06: Pleistocene "Cutler Hammock" went to the Permian
+            # Cutler Formation and "Torrejon Arroyo" to the Permian Arroyo Formation once those entered the atlas)
+            of_age = lo is None or (float(c["min_ma"]) <= hi + 5 and float(c["max_ma"]) >= lo - 5)
+            if len(core) > 4 and of_age and re.search(r"\b" + re.escape(core.lower()) + r"\b", (c.get("collection_name") or "").lower()):
                 return (slug(n + " " + f["country"]), n, [n],
                         f"PBDB collection “{c['collection_name']}” has no formation but is a locality of the {n}.")
         if c.get("geological_group"):
@@ -121,7 +125,7 @@ def unnamed_unit(c, f):
     return None
 
 
-MEMBER_OF, FORM_NAMES, SITE_ID = {}, collections.defaultdict(set), {}
+MEMBER_OF, FORM_NAMES, SITE_ID, FORM_AGE = {}, collections.defaultdict(set), {}, {}
 # volumes written from the harvest of another volume (no data/raw/<volume>/ of their own): the genera's occurrences
 # and collections are read from every harvest anyway, so these volumes only need to be visited
 SHARED_RAW = {"archosauriformes", "avemetatarsalia", "herrerasauria"}
@@ -143,7 +147,7 @@ def main():
             seen = collections.defaultdict(list)
             for r in json.loads((rd.parent / "pbdb_occs.json").read_text()):
                 p = r.split("|")
-                seen[p[0]].append(dict(form=p[3], cc=p[6], state=p[7], col=p[12].split(":")[1]))
+                seen[p[0]].append(dict(form=p[3].strip(), cc=p[6], state=p[7], col=p[12].split(":")[1]))
             for g, lst in seen.items():
                 occ.setdefault(g, lst) if g not in occ else None
         for gp in sorted((vol / "genera").glob("*.yaml")):
@@ -256,5 +260,9 @@ if __name__ == "__main__":
     for raw in (ROOT / "entries").glob("*/genera/*.yaml"):
         for f in yaml.safe_load(raw.read_text())["formations"]:
             if f["formation"] != "Unnamed unit":
-                FORM_NAMES[f["country"]].add(parts(f["formation"])[0])
+                n0 = parts(f["formation"])[0]
+                FORM_NAMES[f["country"]].add(n0)
+                if f.get("ma") and None not in f["ma"]:  # age span of the formation's beds with atlas taxa
+                    lo, hi = FORM_AGE.get((f["country"], n0), (min(f["ma"]), max(f["ma"])))
+                    FORM_AGE[(f["country"], n0)] = (min(lo, *f["ma"]), max(hi, *f["ma"]))
     main()
