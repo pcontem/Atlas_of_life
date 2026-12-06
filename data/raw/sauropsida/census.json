@@ -14,7 +14,7 @@
   "Eunotosaurus"
  ],
  "exclude": [],
- "pbdb_base": "Mesosauria,Eunotosaurus",
+ "pbdb_base": "Mesosauridae",
  "date": "2026-12-06",
  "since": 2023,
  "wikipedia_config": {
@@ -3031,6 +3031,54 @@
    "family": "Teleosauridae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
+  },
+  "Brasileosaurus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mesosauridae",
+   "order": "Cotylosauria",
+   "wikipedia": null
+  },
+  "Brazilosaurus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mesosauridae",
+   "order": "Cotylosauria",
+   "wikipedia": null
+  },
+  "Mesosaurus": {
+   "sources": [
+    "pbdb",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mesosauridae",
+   "order": "Cotylosauria",
+   "wikipedia": null
+  },
+  "Stereosternum": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mesosauridae",
+   "order": "Cotylosauria",
+   "wikipedia": null
   }
  },
  "doubtful": {
@@ -3109,7 +3157,7 @@
   "Microtheledon": "PBDB: nomen dubium Procolophoninae",
   "Naocephalus": "PBDB: nomen dubium Eolacertilia",
   "Neosauroides": "form taxon (ichnogenus or oogenus; PBDB flags IF)",
-  "Noteosaurus": "GBIF: doubtful",
+  "Noteosaurus": "PBDB: invalid subgroup of Mesosauridae; GBIF: doubtful",
   "Novapes": "form taxon (ichnogenus or oogenus; PBDB flags IF)",
   "Onychichnium": "form taxon (ichnogenus or oogenus; PBDB flags IF)",
   "Oolithes": "form taxon (ichnogenus or oogenus; PBDB flags F)",
@@ -3168,7 +3216,8 @@
   "Neustosaurus": "PBDB: nomen dubium Cricosaurus",
   "Palaeosaurus": "excluded.yaml: junior synonym",
   "Plerodon": "excluded.yaml: junior synonym",
-  "Steneosaurus": "excluded.yaml: nomen dubium"
+  "Steneosaurus": "excluded.yaml: nomen dubium",
+  "Ditrochosaurus": "PBDB: subjective synonym of Mesosaurus"
  },
  "other_volume": {
   "Anisodontosaurus": "archosauromorpha",

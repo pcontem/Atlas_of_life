@@ -35,8 +35,8 @@ Content level: **full** = holotype, material and biology written from the source
 | Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) | 2026-12-04 | 11 | 0 | 0 | 11 | 0 | 2 | 0 | 19 | 0 |
 | Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria (`ichthyosauromorpha`) | 2026-12-05 | 124 | 0 | 0 | 124 | 0 | 23 | 35 | 101 | 0 |
 | Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae (`sauropterygia`) | 2026-12-05 | 241 | 0 | 0 | 241 | 0 | 27 | 68 | 203 | 0 |
-| Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **6607** | **1393** | **566** | **4648** | **0** | **688** | **2024** | **2066** | **4** |
+| Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
+| **Total** | | **6607** | **1393** | **566** | **4648** | **0** | **686** | **2024** | **2066** | **4** |
 
 ## NEXT
 
@@ -672,6 +672,14 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Wudinglong | `sauropodomorpha` | no source | Genus node of the tree outline (Massospondylidae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. Its backbone node was removed on 2026-11-29 (no source, golden rule 1); add it back with an entry when a source is read. |
 | Eosauropoda | `sauropodomorpha` | not a genus | Bonaparte's 1986 name for a grade or clade of early sauropods, filed by PBDB as a genus with no species or occurrence; no Wikipedia page. |
 | Coloradia | `sauropodomorpha` | replaced name | Bonaparte's 1979 name for Coloradia brevis; preoccupied (a moth genus, Blake 1863), so replaced by Coloradisaurus (Lambert 1983), which has an entry. |
+| Acrodontosaurus | `sauropsida` | other volume | Mason 1869, named as an acrodont lizard ("saurian") from the Lower Chalk; belongs with Squamata, which has no volume yet. |
+| Apatomerus | `sauropsida` | other volume | Williston 1903, a femur first taken for a pterosaur, more likely part of a plesiosaur limb (English Wikipedia revision); check and add to the Sauropterygia volume. |
+| Dolichobrachium | `sauropsida` | other volume | A dubious poposaurid pseudosuchian according to its English Wikipedia revision; belongs to the Pseudosuchia volume. |
+| Embolophorus | `sauropsida` | other volume | Cope 1878, kept by PBDB only under Reptilia; English Wikipedia redirects it to Dimetrodon (Synapsida I volume); check whether it is a synonym. |
+| Glauconia | `sauropsida` | other volume | Gray 1845, kept by PBDB only under Reptilia; English Wikipedia redirects it to Leptotyphlops (blind snakes), so it belongs with Squamata, which has no volume yet. |
+| Ischyrotherium | `sauropsida` | other volume | Leidy 1856; reclassified by Cope as a sauropterygian (English Wikipedia revision); check and add to the Sauropterygia volume. |
+| Protolacerta | `sauropsida` | other volume | Casamiquela 1975, described as a lizard (Lacertilia) from the Lower Jurassic of Patagonia; belongs with Squamata, which has no volume yet. |
+| Styracocephalus | `sauropsida` | other volume | A dinocephalian therapsid, written in the Synapsida I volume; PBDB also lists it under Reptilia. |
 | Callowayosaurus | `sauropterygia` | misspelling | PBDB spelling variant of Callawayasaurus Carpenter 1999 (entry), without authority, age or occurrences. |
 | Chelyposuchus | `sauropterygia` | misspelling | PBDB spelling variant (Romer 1966) of Chelyoposuchus Kuhn 1939 (entry), without age or occurrences. |
 | Polyptchodon | `sauropterygia` | misspelling | PBDB spelling variant of Polyptychodon Owen 1841 (entry), without authority, age or occurrences. |
@@ -1438,7 +1446,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Placodontoidea**: ○Paraplacodus, ○Placodus
 - **Saurosphargidae**: ○Hemilopas ⌀, ○Largocephalosaurus, ○Prosaurosphargis, ○Sinosaurosphargis
 
-### Tree of life (backbone clades) (`tree`) — 0 genera, 37 clades
+### Tree of life (backbone clades) (`tree`) — 0 genera, 35 clades
 
 - **Amniota**
 - **Amorphea**
@@ -1456,11 +1464,9 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Chlorophyta**
 - **Chordata**
 - **Deuterostomia**
-- **Diapsida**
 - **Embryophyta**
 - **Eukaryota**
 - **ParaHoxozoa**
-- **Eureptilia**
 - **Gnathostomata**
 - **Holozoa**
 - **Metazoa**
