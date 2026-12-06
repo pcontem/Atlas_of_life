@@ -1,0 +1,84 @@
+name: Angonisaurus
+rank: genus
+parent: kannemeyeriiformes
+incertae_sedis: false
+placement_note: ''
+authority: Cox and Li 1983
+type_species: Angonisaurus cruickshanki
+type_species_note: The only valid species.
+summary: Angonisaurus is an extinct genus from the Anisian of Antarctica, Tanzania.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 247
+  last_ma: 241.464
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Angonisaurus cruickshanki
+  authority: Cox and Li 1983
+  first_ma: 247
+  last_ma: 241.464
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Manda Beds
+  group: ''
+  members: [Lifua]
+  country: Tanzania
+  regions: [Ruvuma]
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: manda-beds-tanzania
+- formation: Fremouw
+  group: ''
+  members: [Upper]
+  country: Antarctica
+  regions: []
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: fremouw-antarctica
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b348100c-7ba8-410d-90df-963064987089/vector.svg
+  png: https://images.phylopic.org/images/b348100c-7ba8-410d-90df-963064987089/raster/512x236.png
+  page: https://www.phylopic.org/images/b348100c-7ba8-410d-90df-963064987089
+  attribution: Tasman Dixon
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Placerias hesternus
+  matched: Kannemeyeriiformes
+  genus_level: false
+sources:
+- kind: original
+  text: C. B. Cox and J.-L. Li. 1983. A new genus of Triassic dicynodont from East Africa and its classification.
+    Palaeontology 26(2):389-406
+- kind: literature
+  text: 'Hancox, P. John; Angielczyk, Kenneth D.; Rubidge, Bruce S. 2013. Angonisaurus and Shansiodon, dicynodonts
+    (Therapsida, Anomodontia) from subzone C of the Cynognathus Assemblage Zone (Middle Triassic) of South Africa.
+    Journal of Vertebrate Paleontology 33(3): 655–676. doi:10.1080/02724634.2013.723551'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Angonisaurus (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Angonisaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Angonisaurus”. English Wikipedia, revision 1177354839.
+  url: https://en.wikipedia.org/w/index.php?title=Angonisaurus&oldid=1177354839
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

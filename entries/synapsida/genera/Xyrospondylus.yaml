@@ -1,0 +1,71 @@
+name: Xyrospondylus
+rank: genus
+parent: synapsida
+incertae_sedis: true
+placement_note: PBDB places it only in the "Pelycosauria" grade; its place among early synapsids is not settled.
+authority: Reisz et al. 1982
+type_species: Xyrospondylus ecordi
+type_species_note: The only valid species.
+summary: Xyrospondylus is an extinct genus from the Kasimovian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 306
+  last_ma: 303.7
+  early_interval: Kasimovian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Xyrospondylus ecordi
+  authority: (Peabody 1957)
+  first_ma: 306
+  last_ma: 303.7
+  interval: Kasimovian
+  reference: original description
+formations:
+- formation: Stanton
+  group: Lansing
+  members: [Rock Lake Shale]
+  country: United States
+  regions: [Kansas]
+  interval: Missourian
+  occurrences: 2
+  ma: [303.7, 306.0]
+  id: stanton-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/61c59b94-6b48-40b4-ada1-3cc6c7543604/vector.svg
+  png: https://images.phylopic.org/images/61c59b94-6b48-40b4-ada1-3cc6c7543604/raster/512x465.png
+  page: https://www.phylopic.org/images/61c59b94-6b48-40b4-ada1-3cc6c7543604
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Archaeovenator hamiltonensis
+  matched: Pelycosauria
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. R. Reisz, M. J. Heaton, and B. R. Pynn. 1982. Vertebrate Fauna of Late Pennsylvanian Rock Lake Shale
+    near Garnett, Kansas: Pelycosauria. Journal of Paleontology 56(3):741-750'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Xyrospondylus (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Xyrospondylus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Xyrospondylus”. English Wikipedia, revision 1283171322.
+  url: https://en.wikipedia.org/w/index.php?title=Xyrospondylus&oldid=1283171322
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

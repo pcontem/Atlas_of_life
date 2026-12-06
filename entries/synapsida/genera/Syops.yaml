@@ -1,0 +1,94 @@
+name: Syops
+rank: genus
+parent: dicynodontia
+incertae_sedis: false
+placement_note: ''
+authority: Kammerer et al. 2011
+type_species: Syops vanhoepeni
+type_species_note: The only valid species.
+summary: Syops is an extinct genus from the Wuchiapingian of Tanzania, Zambia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 259.857
+  last_ma: 254.14
+  early_interval: Wuchiapingian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Syops vanhoepeni
+  authority: (Boonstra 1938)
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: original description
+formations:
+- formation: Madumabisa Mudstone
+  group: ''
+  members: [Upper]
+  country: Zambia
+  regions: []
+  interval: Wuchiapingian
+  occurrences: 3
+  ma: [254.14, 259.857]
+  id: madumabisa-mudstone-zambia
+- formation: Usili
+  group: Songea
+  members: []
+  country: Tanzania
+  regions: [Ruvuma]
+  interval: Wuchiapingian
+  occurrences: 1
+  ma: [254.14, 259.857]
+  id: usili-tanzania
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ca37ddd6-e5e6-4404-b9b2-fcea425aaccd/vector.svg
+  png: https://images.phylopic.org/images/ca37ddd6-e5e6-4404-b9b2-fcea425aaccd/raster/512x187.png
+  page: https://www.phylopic.org/images/ca37ddd6-e5e6-4404-b9b2-fcea425aaccd
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Vivaxosaurus trautscholdi
+  matched: Dicynodontoidea
+  genus_level: false
+sources:
+- kind: original
+  text: C. F. Kammerer, K. D. Angielczyk, and J. Frobisch. 2011. A comprehensive taxonomic revision of Dicynodon
+    (Therapsida, Anomodontia) and its implications for dicynodont phylogeny, biogeography, and biostratigraphy.
+    Journal of Vertebrate Paleontology 31(Sup. to 6):1-158
+- kind: literature
+  text: Kammerer, C. F.; Fröbisch, J. R.; Angielczyk, K. D. 2013. On the Validity and Phylogenetic Position of Eubrachiosaurus
+    browni, a Kannemeyeriiform Dicynodont (Anomodontia) from Triassic North America. PLOS ONE 8(5). doi:10.1371/journal.pone.0064203
+- kind: literature
+  text: Kammerer, C.F.; Smith, R.M.H. 2017. An early geikiid dicynodont from the ''Tropidostoma'' Assemblage Zone
+    (late Permian) of South Africa. PeerJ 5. doi:10.7717/peerj.2913
+- kind: literature
+  text: 'Angielczyk, K.D.; Kammerer, C.F. 2017. The cranial morphology, phylogenetic position and biogeography of
+    the upper Permian dicynodont ''''Compsodon helmoedi'''' van Hoepen (Therapsida, Anomodontia). [[Palaeontological
+    Association 3(4): 513–545. doi:10.1002/spp2.1087'
+- kind: literature
+  text: Liu, Jun 2020. ''Taoheodon baizhijuni'', gen. et sp. nov. (Anomodontia, Dicynodontoidea), from the upper
+    Permian Sunjiagou Formation of China and its implications. Journal of Vertebrate Paleontology 40. doi:10.1080/02724634.2020.1762088
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Syops (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Syops
+- kind: encyclopedia
+  text: Wikipedia contributors. “Syops”. English Wikipedia, revision 1323911079.
+  url: https://en.wikipedia.org/w/index.php?title=Syops&oldid=1323911079
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

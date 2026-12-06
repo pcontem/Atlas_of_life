@@ -1,0 +1,83 @@
+name: Rechnisaurus
+rank: genus
+parent: kannemeyeriiformes
+incertae_sedis: false
+placement_note: ''
+authority: Chowdhury 1970
+type_species: Rechnisaurus cristarhynchus
+type_species_note: The only valid species.
+summary: Rechnisaurus is an extinct genus of Kannemeyeriidae from the Anisian of India, Tanzania.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 247
+  last_ma: 241.464
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Rechnisaurus cristarhynchus
+  authority: Chowdhury 1970
+  first_ma: 247
+  last_ma: 241.464
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Yerrapalli
+  group: ''
+  members: []
+  country: India
+  regions: [Andhra Pradesh]
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: yerrapalli-india
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Tanzania
+  regions: [Ruvuma]
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: manda-beds-tanzania
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b348100c-7ba8-410d-90df-963064987089/vector.svg
+  png: https://images.phylopic.org/images/b348100c-7ba8-410d-90df-963064987089/raster/512x236.png
+  page: https://www.phylopic.org/images/b348100c-7ba8-410d-90df-963064987089
+  attribution: Tasman Dixon
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Placerias hesternus
+  matched: Kannemeyeriiformes
+  genus_level: false
+sources:
+- kind: original
+  text: T. R. Chowdhury. 1970. Two new dicynodonts from the Triassic Yerrapalli Formation of central India. Palaeontology
+    13:133-144
+- kind: literature
+  text: 'Kammerer, Christian F.; Ordoñez, Maria de los Angeles 2021. Dicynodonts (Therapsida: Anomodontia) of South
+    America. Journal of South American Earth Sciences 108. doi:10.1016/j.jsames.2021.103171'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rechnisaurus (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rechnisaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rechnisaurus”. English Wikipedia, revision 1360731605.
+  url: https://en.wikipedia.org/w/index.php?title=Rechnisaurus&oldid=1360731605
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

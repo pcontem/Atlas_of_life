@@ -3,18 +3,28 @@ name: Ogallala Group (beds not assigned to a formation)
 rank: formation
 group: Ogallala
 country: United States
-regions: [California, Florida, Kansas, Mississippi, Nebraska, New Mexico, Oklahoma, Texas]
+regions:
+- Alabama
+- California
+- Florida
+- Kansas
+- Mississippi
+- Nebraska
+- New Mexico
+- Oklahoma
+- South Dakota
+- Texas
 location:
-  lat: 38.626
-  lng: -99.43
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 40.053
+  lng: -99.9
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 16.3
   last_ma: 4.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"channel"', fluvial indet.]
-lithology: [sandstone]
-pbdb_collections: ['18046', '27481']
+environment: [terrestrial indet., fluvial indet., '"channel"']
+lithology: [sandstone, not reported]
+pbdb_collections: ['18046', '18282', '27481']
 includes:
 - PBDB places these beds in the Ogallala Group without naming the formation.
 summary: ''

@@ -1,0 +1,80 @@
+name: Microsyodon
+rank: genus
+parent: anteosauria
+incertae_sedis: false
+placement_note: ''
+authority: Ivakhnenko 1995
+type_species: Microsyodon orlovi
+type_species_note: The only valid species.
+summary: Microsyodon is an extinct genus of Anteosauridae from the Kungurian–Roadian of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 277.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Microsyodon orlovi
+  authority: Ivakhnenko 1995
+  first_ma: 277.3
+  last_ma: 266.9
+  interval: Kungurian–Roadian
+  reference: original description
+formations:
+- formation: Baytugan
+  group: ''
+  members: []
+  country: Russia
+  regions: [Udmurtia]
+  interval: Ufimian–Late Kazanian
+  occurrences: 1
+  ma: [266.9, 277.3]
+  id: baytugan-russia
+- formation: Belebei
+  group: ''
+  members: []
+  country: Russia
+  regions: [Tatarstan]
+  interval: Ufimian–Late Kazanian
+  occurrences: 1
+  ma: [266.9, 277.3]
+  id: belebei-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a1f34a9d-fcf3-45e6-82b6-5b661bd8f138/vector.svg
+  png: https://images.phylopic.org/images/a1f34a9d-fcf3-45e6-82b6-5b661bd8f138/raster/512x209.png
+  page: https://www.phylopic.org/images/a1f34a9d-fcf3-45e6-82b6-5b661bd8f138
+  attribution: Dmitry Bogdanov/DiBgd (modified)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anteosaurus magnificus
+  matched: Anteosauridae
+  genus_level: false
+sources:
+- kind: original
+  text: M. F. Ivakhnenko. 2003. Eotherapsids from the East European Placket (Late Permian). Paleontological Journal
+    37(Suppl. 4):S339-S465
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Microsyodon (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microsyodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Microsyodon”. English Wikipedia, revision 1389561309.
+  url: https://en.wikipedia.org/w/index.php?title=Microsyodon&oldid=1389561309
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

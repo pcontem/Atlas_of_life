@@ -1030,3 +1030,20 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Omphalosauridae) a cymbospondylid; Malawania (PBDB: Thunnosauria) in Ichthyosauridae (Fischer et al. 2013); Leptonectes,
   Eurhinosaurus and Excalibosaurus (PBDB: Neoichthyosauria) in Leptonectidae; Kazakhstanosaurus in Platypterygiinae.
 
+## 2026-12-06 — Synapsida I volume
+- The backbone clades under Synapsida except Cynodontia (Caseasauria, Eothyrididae, Caseidae, Eupelycosauria, Varanopidae,
+  Ophiacodontidae, Edaphosauridae, Sphenacodontia, Sphenacodontidae, Therapsida, Biarmosuchia, Burnetiamorpha, Dinocephalia,
+  Estemmenosuchidae, Anteosauria, Tapinocephalia, Anomodontia, Dicynodontia, Kannemeyeriiformes, Theriodontia, Gorgonopsia,
+  Rubidgeinae, Eutheriodontia, Therocephalia, Lycosuchidae, Scylacosauridae, Eutherocephalia, Akidnognathidae) and their 187
+  genus nodes are replaced by the volume `synapsida` (attached to `synapsida`, roots Caseasauria and Eupelycosauria). Backbone
+  misspellings removed with their genus nodes: Hoffmeyria, Inostranscevia, Immpumlophantsi, Challibrachion, Viatkogodon,
+  Suchogorgodon. Cynodontia keeps its place, now under the volume clade Eutheriodontia.
+- Structure from the cited revisions checked against PBDB: Caseasauria > Eothyrididae, Caseidae; Eupelycosauria > Varanopidae,
+  Ophiacodontidae, Edaphosauridae, Sphenacodontia > Sphenacodontidae, Therapsida > Biarmosuchia (Burnetiamorpha), Dinocephalia
+  (Anteosauria, Tapinocephalidae, Titanosuchidae), Anomodontia (Venyukovioidea, Dicynodontia > Cistecephalidae, Kannemeyeriiformes),
+  Theriodontia > Gorgonopsia (Rubidgeinae), Eutheriodontia > Therocephalia (Lycosuchidae, Scylacosauridae, Eutherocephalia >
+  Akidnognathidae, Whaitsiidae, Bauriidae).
+- Literature over PBDB: Gorgonopsia in Theriodontia (PBDB: Therapsida); Pristerognathidae genera in Scylacosauridae (Pristerognathus
+  a scylacosaurid in the Scylacosauridae revision); Moschorhinidae and Annatherapsididae genera in Akidnognathidae; Phthinosuchidae,
+  Rhopalodontidae, Driveria, Mastersonia and Dimacrodon in Dinocephalia (queried ones incertae sedis, Dinocephalia revision);
+  Homodontosaurus among the eutherocephalians (Baurioidea revision); Scylacosaurus in Scylacosauridae (type genus).

@@ -1,0 +1,81 @@
+name: Peramodon
+rank: genus
+parent: dicynodontia
+incertae_sedis: false
+placement_note: ''
+authority: Kammerer et al. 2011
+type_species: Peramodon amalitzkii
+type_species_note: The only valid species.
+summary: Peramodon is an extinct genus from the Capitanian–Wuchiapingian of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 264.28
+  last_ma: 256.8
+  early_interval: Capitanian
+  late_interval: Wuchiapingian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Peramodon amalitzkii
+  authority: (Seeley 1908)
+  first_ma: 264.28
+  last_ma: 256.8
+  interval: Capitanian–Wuchiapingian
+  reference: original description
+formations:
+- formation: Salarevo
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkhangelsk]
+  interval: Late Severodvinian–Vyatkian
+  occurrences: 1
+  ma: [256.8, 264.28]
+  id: salarevo-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg]
+  interval: Late Severodvinian–Vyatkian
+  occurrences: 1
+  ma: [256.8, 264.28]
+  id: unnamed-pron-kino-pin-521-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ca37ddd6-e5e6-4404-b9b2-fcea425aaccd/vector.svg
+  png: https://images.phylopic.org/images/ca37ddd6-e5e6-4404-b9b2-fcea425aaccd/raster/512x187.png
+  page: https://www.phylopic.org/images/ca37ddd6-e5e6-4404-b9b2-fcea425aaccd
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Vivaxosaurus trautscholdi
+  matched: Dicynodontoidea
+  genus_level: false
+sources:
+- kind: original
+  text: C. F. Kammerer, K. D. Angielczyk, and J. Frobisch. 2011. A comprehensive taxonomic revision of Dicynodon
+    (Therapsida, Anomodontia) and its implications for dicynodont phylogeny, biogeography, and biostratigraphy.
+    Journal of Vertebrate Paleontology 31(Sup. to 6):1-158
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Peramodon (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Peramodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Peramodon”. English Wikipedia, revision 1283170678.
+  url: https://en.wikipedia.org/w/index.php?title=Peramodon&oldid=1283170678
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
