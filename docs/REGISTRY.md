@@ -48,7 +48,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 184 | 4648 |
 | Partial entries to complete | 30 | 566 |
 | Images | 27 | 2024 |
-| Scope checks | 16 | 162 |
+| Scope checks | 16 | 161 |
 
 ### 1. Genera to write
 
@@ -558,8 +558,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
 
 - [ ] **`scope-pseudosuchia-01`** — Check scope: harvested with Pseudosuchia, family outside its clades (8)
   Batrachopus, Cladeiodon, Crocodilaemus, Lythrosuchus, Pallisteria, Promystriosuchus, Sericodon, Typlothorax
-- [ ] **`scope-sauropodomorpha-01`** — Check scope: harvested with Sauropodomorpha, family outside its clades (22)
-  Actiosaurus, Adamantisaurus, Ammosaurus, Austrosaurus, Balochisaurus, Datousaurus, Gspsaurus, Ikqaumishan, Imrankhanhero, Khanazeem, Khetranisaurus, Marisaurus, Mesetasaurus, Nicksaurus, Pakisaurus, Petrustitan, Phosphatotitan, Qaikshaheen, Qingxiusaurus, Saraikimasoom, Sulaimanisaurus, Wudingloong
+- [ ] **`scope-sauropodomorpha-01`** — Check scope: harvested with Sauropodomorpha, family outside its clades (21)
+  Adamantisaurus, Ammosaurus, Austrosaurus, Balochisaurus, Datousaurus, Gspsaurus, Ikqaumishan, Imrankhanhero, Khanazeem, Khetranisaurus, Marisaurus, Mesetasaurus, Nicksaurus, Pakisaurus, Petrustitan, Phosphatotitan, Qaikshaheen, Qingxiusaurus, Saraikimasoom, Sulaimanisaurus, Wudingloong
 - [ ] **`scope-marginocephalia-01`** — Check scope: harvested with Marginocephalia, family outside its clades (1)
   Hanssuesia
 - [ ] **`scope-ornithischia-01`** — Check scope: harvested with Basal Ornithischia, family outside its clades (3)
