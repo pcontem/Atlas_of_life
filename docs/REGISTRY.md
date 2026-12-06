@@ -48,7 +48,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 184 | 4648 |
 | Partial entries to complete | 30 | 566 |
 | Images | 27 | 2024 |
-| Scope checks | 16 | 161 |
+| Scope checks | 16 | 159 |
 
 ### 1. Genera to write
 
@@ -556,8 +556,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
 
 _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)._
 
-- [ ] **`scope-pseudosuchia-01`** — Check scope: harvested with Pseudosuchia, family outside its clades (8)
-  Batrachopus, Cladeiodon, Crocodilaemus, Lythrosuchus, Pallisteria, Promystriosuchus, Sericodon, Typlothorax
+- [ ] **`scope-pseudosuchia-01`** — Check scope: harvested with Pseudosuchia, family outside its clades (6)
+  Batrachopus, Cladeiodon, Lythrosuchus, Pallisteria, Promystriosuchus, Typlothorax
 - [ ] **`scope-sauropodomorpha-01`** — Check scope: harvested with Sauropodomorpha, family outside its clades (21)
   Adamantisaurus, Ammosaurus, Austrosaurus, Balochisaurus, Datousaurus, Gspsaurus, Ikqaumishan, Imrankhanhero, Khanazeem, Khetranisaurus, Marisaurus, Mesetasaurus, Nicksaurus, Pakisaurus, Petrustitan, Phosphatotitan, Qaikshaheen, Qingxiusaurus, Saraikimasoom, Sulaimanisaurus, Wudingloong
 - [ ] **`scope-marginocephalia-01`** — Check scope: harvested with Marginocephalia, family outside its clades (1)

@@ -10,22 +10,23 @@
 "Weigeltisauridae",
 "Drepanosauromorpha",
 "Choristodera",
-"Kuehneosauridae"
+"Kuehneosauridae",
+"Eunotosaurus"
 ],
 "exclude": [],
 "census_date": "2026-12-06",
 "built": "2026-12-06",
 "counts": {
-"valid": 243,
-"extinct": 242,
+"valid": 246,
+"extinct": 245,
 "living": 1,
 "with_entry": 0,
 "gaps": {
 "authority": 7,
-"type_species": 50,
-"species": 34,
+"type_species": 51,
+"species": 35,
 "age": 16,
-"formations": 39,
+"formations": 41,
 "wikipedia": 48,
 "literature": 37,
 "images": 131,
@@ -39,7 +40,6 @@
 "name": "Abyssomedon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -78,8 +78,8 @@
 ],
 "placement": {
 "pbdb_parent": "Nyctiphruretidae",
-"family": "Nyctiphruretidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. MacDougall and R. R. Reisz. 2014. The first record of a nyctiphruretid parareptile from the Early Permian of North America, with a discussion of parareptilian temporal fenestration. Zoological Journal of the Linnean Society 172:616-630",
@@ -131,7 +131,6 @@
 "name": "Acadiella",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -170,8 +169,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "H.-D. Sues and D. Baird. 1998. Procolophonidae (Reptilia: Parareptilia) from the Upper Triassic Wolfville Formation of Nova Scotia, Canada. Journal of Vertebrate Paleontology 18(3):525-532",
@@ -191,7 +190,26 @@
 "doi": "10.1080/02724634.1998.10011079"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2015,
+"authors": "Laura-Ann Broom",
+"title": "The diversity of life in braided river systems during the Late Triassic at Burntcoat Head, Nova Scotia",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1998,
+"authors": "Hans‐Dieter Sues, Donald Baird",
+"title": "Procolophonidae (Reptilia: Parareptilia) from the Upper Triassic Wolfville Formation of Nova Scotia, Canada",
+"doi": "10.1080/02724634.1998.10011079",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -504,7 +522,6 @@
 "name": "Acleistorhinus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -543,8 +560,8 @@
 ],
 "placement": {
 "pbdb_parent": "Acleistorhinidae",
-"family": "Acleistorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. Daly. 1969. A new procolophonoid reptile from the Lower Permian of Oklahoma. Journal of Paleontology 43(3):676-687",
@@ -631,9 +648,7 @@
 "name": "Acrodenta",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -671,8 +686,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J.-M. Dutuit. 1976. Il est probable que les Rhynchocéphales sont représentés dans la faune du Trias marocain. Comptes Rendus Hebdomadaires des Séances de l'Academie des Sciences Paris, Série D 283:483-486",
@@ -1194,7 +1209,6 @@
 "name": "Ancistronychus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -1233,8 +1247,8 @@
 ],
 "placement": {
 "pbdb_parent": "Drepanosauromorpha",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "G. S. Gonçalves and C. A. Sidor. 2019. A new drepanosauromorph, Ancistronychus paradoxus n. gen. et sp.,from the Chinle Formation of Petrified Forest National Park, Arizona, USA. PaleoBios 36:1-10",
@@ -1316,7 +1330,6 @@
 "name": "Anomoiodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -1373,8 +1386,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. v. Huene. 1939. Ein neuer Procolophonide aus dem deutschen Buntsandstein. Neues Jahrbuch für Mineralogie, Geologie und Paläontologie, Beilagen-Band, Abteilung B 81:501-511",
@@ -1440,7 +1453,6 @@
 "name": "Anthodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -1515,8 +1527,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauria",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. Owen. 1876. Descriptive and Illustrated catalogue of the Fossil Reptilia of South Africa in the Collection of the British Museum of Natural History.",
@@ -1653,9 +1665,7 @@
 "name": "Anthracodromeus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -1693,8 +1703,8 @@
 ],
 "placement": {
 "pbdb_parent": "Protorothyrididae",
-"family": "Protorothyrididae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll and D. Baird. 1972. Carboniferous Stem-Reptiles of the Family Romeriidae. Bulletin of the Museum of Comparative Zoology 143(5):321-363",
@@ -1995,7 +2005,6 @@
 "name": "Araeoscelis",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2052,8 +2061,8 @@
 ],
 "placement": {
 "pbdb_parent": "Araeoscelidae",
-"family": "Araeoscelidae",
-"order": "Araeoscelidia",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. W. Williston. 1910. New Permian reptiles; rhachitomous vertebrae. Journal of Geology 18:585-600",
@@ -2232,7 +2241,6 @@
 "name": "Arganaceras",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2271,8 +2279,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauria",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "N.-E. Jalil and P. Janvier. 2005. Les pareiasaures (Amniota, Parareptilia) du Permien supérieur du Bassin d’Argana, Maroc. Geodiversitas 27(1):35-132",
@@ -2305,7 +2313,6 @@
 "name": "Australothyris",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2344,8 +2351,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonomorpha",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. P. Modesto, D. M. Scott, and R. R. Reisz. 2009. A new parareptile with temporal fenestration from the Middle Permian of South Africa. Canadian Journal of Earth Sciences 46(1):9-20",
@@ -2390,7 +2397,6 @@
 "name": "Avicranium",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2429,8 +2435,8 @@
 ],
 "placement": {
 "pbdb_parent": "Drepanosauridae",
-"family": "Drepanosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "A. C. Pritchard and S. J. Nesbitt. 2017. A bird-like skull in a Triassic diapsid reptile increases heterogeneity of the morphological and phylogenetic radiation of Diapsida. Royal Society Open Science 4:170499",
@@ -2527,9 +2533,7 @@
 "name": "Baeotherates",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -2567,8 +2571,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "W. J. May and R. L. Cifelli. 1998. Baeotherates fortsillensis, A New Captorhinid Reptile from the Fort Sill Fissures, Lower Permian of Oklahoma. Oklahoma Geology Notes 58:128-137",
@@ -2615,8 +2619,7 @@
 "name": "Balearosaurus",
 "extant": false,
 "sources": [
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -2640,7 +2643,7 @@
 "formations": [],
 "placement": {
 "pbdb_parent": "",
-"family": "Captorhinidae",
+"family": "",
 "order": "",
 "wikipedia_parent": ""
 },
@@ -2683,7 +2686,6 @@
 "name": "Barasaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2728,8 +2730,8 @@
 ],
 "placement": {
 "pbdb_parent": "Owenettidae",
-"family": "Owenettidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Piveteau. 1955. Existence d’un Reptile du groupe des Procolophonidés à Madagascar - Conséquences stratigraphiques et paléontologiques. Comptes Rendus Hebdomadaires des Séances de l’Academie des Sciences 241:1325-1327",
@@ -2875,7 +2877,6 @@
 "name": "Bashkyroleter",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2926,8 +2927,8 @@
 ],
 "placement": {
 "pbdb_parent": "Nycteroleteridae",
-"family": "Nycteroleteridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. F. Ivakhnenko. 1997. New Late Permian nycteroleterids from Eastern Europe. Paleontological Journal 31(5):552-558",
@@ -3046,7 +3047,6 @@
 "name": "Belebey",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -3112,8 +3112,8 @@
 ],
 "placement": {
 "pbdb_parent": "Belebeyinae",
-"family": "Bolosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. F. Ivakhnenko. 1973. New Cisuralian cotylosaurs. Paleontological Journal 7(2):247-249",
@@ -3277,7 +3277,6 @@
 "name": "Bolosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -3361,8 +3360,8 @@
 ],
 "placement": {
 "pbdb_parent": "Bolosaurinae",
-"family": "Bolosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. D. Cope. 1878. Descriptions of extinct Batrachia and Reptilia from the Permian formations of Texas. Proceedings of the American Philosophical Society 17:505-530",
@@ -3489,7 +3488,6 @@
 "name": "Bradysaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -3546,8 +3544,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauria",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "D. M. S. Watson. 1914. On the Nomenclature of the South-African Pariasaurians. The Annals and Magazine of Natural History, Eighth Series 14(79):98-102",
@@ -3744,7 +3742,26 @@
 "doi": "10.24072/pcjournal.620"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1981,
+"authors": "Harvey V. Thommasen, Robert L. Carroll",
+"title": "Broomia, the oldest known millerettid reptile",
+"doi": "10.5281/zenodo.16533215",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 1914,
+"authors": "",
+"title": "Broomia perplexa, gen. et sp. n., a Fossil Reptile from South Africa. D. M. S. Watson, M.Sc., F.Z.S., Lecturer on Vertebrate Palæontology in",
+"doi": "10.1111/j.1469-7998.1914.tb07723.x",
+"oa": true,
+"in_title": true
+}
+],
 "images": {
 "candidates": 14,
 "suggested": [
@@ -3778,9 +3795,7 @@
 "name": "Brouffia",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -3818,8 +3833,8 @@
 ],
 "placement": {
 "pbdb_parent": "Protorothyrididae",
-"family": "Protorothyrididae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll and D. Baird. 1972. Carboniferous Stem-Reptiles of the Family Romeriidae. Bulletin of the Museum of Comparative Zoology 143(5):321-363",
@@ -3915,7 +3930,6 @@
 "name": "Bunostegos",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -3954,8 +3968,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauria",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C. A. Sidor, D. C. Blackburn, and B. Gado. 2003. The vertebrate fauna of the Upper Permian of Niger - II, Preliminary description of a new pareiasaur. Palaeontologia Africana 39:45-52",
@@ -4418,9 +4432,7 @@
 "name": "Captorhinus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -4554,8 +4566,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. D. Cope. 1896. The reptilian order Cotylosauria. Proceedings of the American Philosophical Society 34:436-457",
@@ -4798,7 +4810,6 @@
 "name": "Carbonodraco",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -4837,8 +4848,8 @@
 ],
 "placement": {
 "pbdb_parent": "Acleistorhinidae",
-"family": "Acleistorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "A. Mann, E. J. McDaniel, E. R. McColville, and H. C. Maddin. 2019. Carbonodraco lundi gen et sp. nov., the oldest parareptile, from Linton, Ohio, and new insights into the early radiation of reptiles. Royal Society Open Science 6(11)",
@@ -4911,9 +4922,7 @@
 "name": "Cephalerpeton",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -4951,8 +4960,8 @@
 ],
 "placement": {
 "pbdb_parent": "Protorothyrididae",
-"family": "Protorothyrididae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Moodie. 1912. The Pennsylvanic Amphibia of the Mazon Creek, Illinois, Shales. Kansas University Science Bulletin 6(2):232-259",
@@ -5055,7 +5064,6 @@
 "name": "Champsosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -5313,8 +5321,8 @@
 ],
 "placement": {
 "pbdb_parent": "Neochoristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. D. Cope. 1876. On some extinct reptiles and Batrachia from the Judith River and Fox Hills Beds of Montana. Proceedings of the Academy of Natural Sciences of Philadelphia 28:340-359",
@@ -5880,9 +5888,7 @@
 "name": "Coelostegus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -5920,8 +5926,8 @@
 ],
 "placement": {
 "pbdb_parent": "Protorothyrididae",
-"family": "Protorothyrididae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll and D. Baird. 1972. Carboniferous Stem-Reptiles of the Family Romeriidae. Bulletin of the Museum of Comparative Zoology 143(5):321-363",
@@ -5980,6 +5986,15 @@
 "doi": "10.1080/10635150600755396",
 "oa": false,
 "in_title": false
+},
+{
+"n": 3,
+"year": 2006,
+"authors": "Müller J, Reisz RR.",
+"title": "The phylogeny of early eureptiles: comparing parsimony and Bayesian approaches in the investigation of a basal fossil clade.",
+"doi": "10.1080/10635150600755396",
+"oa": false,
+"in_title": false
 }
 ],
 "images": {
@@ -6010,9 +6025,7 @@
 "name": "Coelurosauravus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -6056,8 +6069,8 @@
 ],
 "placement": {
 "pbdb_parent": "Avicephala",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Eosuchia",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -6151,6 +6164,60 @@
 "doi": "10.1093/icb/icr090",
 "oa": false,
 "in_title": false
+},
+{
+"n": 3,
+"year": 2021,
+"authors": "Valentin Buffa, Eberhard Dino Frey, Jean‐Sébastien Steyer, M",
+"title": "Être dans le vent au Permien : rôle de la collerette chez les premiers reptiles planeurs (Diapsida, Weigeltisauridae)",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2021,
+"authors": "Adam C. Pritchard, Hans‐Dieter Sues, Diane M. Scott, Robert ",
+"title": "Osteology, relationships and functional morphology of Weigeltisaurus jaekeli (Diapsida, Weigeltisauridae) based on a complete skeleton from ",
+"doi": "10.7717/peerj.11413",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2021,
+"authors": "Adam C. Pritchard, Hans‐Dieter Sues, Diane M. Scott, Robert ",
+"title": "OSTEOLOGY, RELATIONSHIPS, AND FUNCTIONAL MORPHOLOGY OF WEIGELTISAURUS JAEKELI (DIAPSIDA, WEIGELTISAURIDAE) BASED ON A COMPLETE SKELETON FROM",
+"doi": "10.7934/p3656",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2011,
+"authors": "Jimmy A. McGuire, Robert Dudley",
+"title": "The Biology of Gliding in Flying Lizards (Genus Draco) and their Fossil and Extant Analogs",
+"doi": "10.1093/icb/icr090",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2007,
+"authors": "Nicholas C. Fraser, Paul E. Olsen, Alton C. Dooley, Timothy ",
+"title": "A new gliding tetrapod (Diapsida: ?Archosauromorpha) from the Upper Triassic (Carnian) of Virginia",
+"doi": "10.1671/0272-4634(2007)27[261:angtda]2.0.co;2",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2004,
+"authors": "Phil Senter",
+"title": "Phylogeny of Drepanosauridae (Reptilia: Diapsida)",
+"doi": "10.1017/s1477201904001427",
+"oa": false,
+"in_title": false
 }
 ],
 "images": {
@@ -6186,7 +6253,6 @@
 "name": "Coeruleodraco",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -6225,8 +6291,8 @@
 ],
 "placement": {
 "pbdb_parent": "Choristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. Matsumoto, L. Dong, Y. Wang, and S. E. Evans. 2019. The first record of a nearly complete choristodere (Reptilia: Diapsida) from the\r\nUpper Jurassic of Hebei Province, People’s Republic of China. Journal of Systematic Palaeontology",
@@ -6333,7 +6399,6 @@
 "name": "Coletta",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -6372,8 +6437,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C. E. Gow. 2000. A New Procolophonid (Parareptilia) from the Lystrosaurus Assemblage Zone, Beaufort Group, South Africa. Palaeontologia Africana 36:21-23",
@@ -6457,7 +6522,6 @@
 "name": "Colobomycter",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -6502,8 +6566,8 @@
 ],
 "placement": {
 "pbdb_parent": "Acleistorhinidae",
-"family": "Acleistorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. P. Vaughn. 1958. On a New Pelycosaur from the Lower Permian of Oklahoma, and on the Origin of the Family Caseidae. Journal of Paleontology 32(5):981-991",
@@ -6820,11 +6884,88 @@
 "images"
 ]
 },
+"Crocodilaemus": {
+"name": "Crocodilaemus",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Jourdan 1857",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Crocodilaemus robustus",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Crocodilaemus robustus",
+"authority": "Jourdan 1857",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 161.5,
+"last_ma": 143.1,
+"early": "Late Jurassic",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"[[Late Jurassic]]\", revision 1346568574"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "Teleosauridae",
+"family": "Teleosauridae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Crocodilaemus",
+"revid": 1346568574,
+"lead": "Crocodilaemus is an extinct genus of pholidosaurid mesoeucrocodylian. Fossils have been found from the Cerin Lagerstätte of eastern France and are of late Kimmeridgian age. The depositional environment in Cerin at the time is thought to have been the bottom of a lagoon that was enclosed by an emergent reef complex, evidence of the shallow tropical sea that covered much of western Europe during the Jurassic period. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Gaillard",
+"year": "2006",
+"title": "New jellyfish taxa from the Upper Jurassic lithographic limestones of Cerin (France): taphonomy and ecology",
+"doi": "10.1111/j.1475-4983.2006.00592.x"
+}
+],
+"papers": [],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+3,
+"fossil",
+"Crocodilaemus juvenile from Brunn.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/sauropsida: Crocodilaemus.jpg"
+},
+"silhouette": {
+"matched": "Teleosauridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"formations"
+]
+},
 "Cteniogenys": {
 "name": "Cteniogenys",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -6914,8 +7055,8 @@
 ],
 "placement": {
 "pbdb_parent": "Cteniogenyidae",
-"family": "Cteniogenyidae",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C. W. Gilmore. 1928. Fossil lizards of North America. Memoirs of the National Academy of Sciences 22(3):1-201",
@@ -7064,7 +7205,6 @@
 "name": "Delorhynchus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -7115,8 +7255,8 @@
 ],
 "placement": {
 "pbdb_parent": "Acleistorhinidae",
-"family": "Acleistorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. C. Fox. 1962. Two New Pelycosaurs from the Lower Permian of Oklahoma. University of Kansas Publications, Museum of Natural History 12(6):297-307",
@@ -7269,7 +7409,6 @@
 "name": "Deltavjatia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -7308,8 +7447,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauridae",
-"family": "Pareiasauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. S. Y. Lee. 1997. A taxonomic revision of pareiasaurian reptiles: implications for Permian terrestrial paleoecology. Modern Geology 21:231-298",
@@ -7476,7 +7615,6 @@
 "name": "Dolabrosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -7515,8 +7653,8 @@
 ],
 "placement": {
 "pbdb_parent": "Drepanosauridae",
-"family": "Drepanosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "D. S. Berman and R. R. Reisz. 1992. Dolabrosaurus aquatilis, a small lepidosauromorph reptile from the Upper Triassic Chinle Formation of north-central New Mexico. Journal of Paleontology 66(6):1001-1009",
@@ -7781,7 +7919,6 @@
 "name": "Drepanosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -7832,8 +7969,8 @@
 ],
 "placement": {
 "pbdb_parent": "Megalancosaurinae",
-"family": "Drepanosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -7929,6 +8066,51 @@
 "doi": "10.1016/j.cub.2016.07.084",
 "oa": false,
 "in_title": false
+},
+{
+"n": 4,
+"year": 2025,
+"authors": "Megan P. Sodano, Ben T. Kligman, Adam D. Marsh, Adam C. Prit",
+"title": "Gross anatomy and histological analysis of manual unguals of Drepanosauromorpha (Sauropsida: Diapsida) and description of a new taxon from t",
+"doi": "10.1002/ar.70057",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2023,
+"authors": "Isaac Pugh, Sterling J. Nesbitt, Andrew B. Heckert, René Lau",
+"title": "A new drepanosauromorph (Diapsida) from East–Central New Mexico and diversity of drepanosaur morphology and ecology at the Upper Triassic Ho",
+"doi": "10.1080/02724634.2024.2363202",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2020,
+"authors": "Xavier A. Jenkins, Adam C. Pritchard, Adam D. Marsh, Ben T. ",
+"title": "Using Manual Ungual Morphology to Predict Substrate Use in the Drepanosauromorpha and the Description of a New Species",
+"doi": "10.1080/02724634.2020.1810058",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2020,
+"authors": "Xavier A. Jenkins, Adam C. Pritchard, Adam D. Marsh, Ben T. ",
+"title": "Using Manual Ungual Morphology to Predict Substrate Use in the Drepanosauromorpha and the Description of a New Species",
+"doi": "10.6084/m9.figshare.13065929",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2019,
+"authors": "Gabriel Santos Gonçalves, Christian A. Sidor",
+"title": "A new drepanosauromorph, Ancistronychus paradoxus n. gen. et sp., from the Chinle Formation of Petrified Forest National Park, Arizona, USA",
+"doi": "10.5070/p9361046203",
+"oa": true,
+"in_title": false
 }
 ],
 "images": {
@@ -7969,7 +8151,6 @@
 "name": "Elginia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -8020,8 +8201,8 @@
 ],
 "placement": {
 "pbdb_parent": "Elginiidae",
-"family": "Elginiidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. T. Newton. 1893. On some New Reptiles from the Elgin Sandstones. Transactions of the Royal Society of London, Series B, Biological Sciences 184:431-503",
@@ -8118,7 +8299,44 @@
 "doi": "10.1002/spp2.70020"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Jun Liu, Gabriel S. Bever",
+"title": "The tetrapod fauna of the upper Permian Naobaogou Formation of China: a new species of Elginia (Parareptilia, Pareiasauria)",
+"doi": "10.1002/spp2.1105",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 1991,
+"authors": "William Desmond Maxwell",
+"title": "The pareiasaur Elginia from Elgin, north east Scotland, and the late Permian extinction event",
+"doi": null,
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2001,
+"authors": "Elena G. Kordikova, A J Khlyupin",
+"title": "First evidence of a neonate dentition in pareiasaurs from the Upper Permian of Russia",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1914,
+"authors": "D. M. S. Watson, George Hickling",
+"title": "IV.—On the Triassic and Permian Rocks of Moray",
+"doi": "10.1017/s0016756800153014",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 13,
 "suggested": [
@@ -8335,7 +8553,6 @@
 "name": "Emeroleter",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -8374,8 +8591,8 @@
 ],
 "placement": {
 "pbdb_parent": "Nycteroleteridae",
-"family": "Nycteroleteridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. F. Ivakhnenko. 1997. New Late Permian nycteroleterids from Eastern Europe. Paleontological Journal 31(5):552-558",
@@ -8436,7 +8653,6 @@
 "name": "Eomurruna",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -8475,8 +8691,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "T. Hamley, J. C. Cisneros, and R. Damiani. 2021. A procolophonid reptile from the Lower Triassic of\r\nAustralia. Zoological Journal of the Linnean Society 192:554-609",
@@ -8705,7 +8921,6 @@
 "name": "Erpetonyx",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -8744,8 +8959,8 @@
 ],
 "placement": {
 "pbdb_parent": "Bolosauria",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. P. Modesto, D. M. Scott, M. J. MacDougall, H.-D. Sues, D. C. Evans, and R. R. Reisz. 2015. The oldest parareptile and the early diversification of reptiles. Proceedings of the Royal Society B 282:20141912",
@@ -8889,9 +9104,7 @@
 "name": "Euconcordia",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -8929,8 +9142,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. R. Reisz, Y. Haridy, and J. Müller. 2016. Euconcordia nom. nov., a replacement name for the captorhinid eureptile Concordia Müller and Reisz, 2005 (non Kingsley, 1880), with new data on its dentition. Vertebrate Anatomy Morphology Palaeontology 3:1-6",
@@ -9005,7 +9218,6 @@
 "name": "Eudibamus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -9044,8 +9256,8 @@
 ],
 "placement": {
 "pbdb_parent": "Bolosauridae",
-"family": "Bolosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "D. S. Berman, R. R. Reisz, D. Scott, A. C. Henrici, S. S. Sumida, and T. Martens. 2000. Early Permian Bipedal Reptile. Science 290:969-972",
@@ -9153,7 +9365,6 @@
 "name": "Eumetabolodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -9198,8 +9409,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. L. Li. 1983. Tooth replacement in a new genus of procolophonid from the Early Triassic of China. Palaeontology 26(3):567-583",
@@ -9281,6 +9492,305 @@
 "distribution": null,
 "gaps": []
 },
+"Eunotosaurus": {
+"name": "Eunotosaurus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Seeley 1892",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Eunotosaurus africanus",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Eunotosaurus africanus",
+"authority": "Seeley 1892",
+"first_ma": 264.28,
+"last_ma": 259.857
+}
+],
+"age": {
+"first_ma": 264.28,
+"last_ma": 259.857,
+"early": "Capitanian",
+"late": "",
+"source": "PBDB",
+"occurrences": 7
+},
+"formations": [
+{
+"formation": "Abrahamskraal",
+"country": "South Africa",
+"interval": "Capitanian",
+"n": 5
+},
+{
+"formation": "Unnamed unit",
+"country": "South Africa",
+"interval": "Capitanian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Millerettidae",
+"family": "Millerettidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "H. G. Seeley. 1892. On a New Reptile from Welte Vreden (Beaufort West), Eunotosaurus africanus (Seeley). Quarterly Journal of the Geological Society of London 48:583-585",
+"wikipedia": {
+"title": "Eunotosaurus",
+"revid": 1388163941,
+"lead": "Eunotosaurus (Latin: stout-backed lizard) is an extinct genus of sauropsid (reptile, in the broad sense) of disputed affinities. It is known from the late Middle Permian (Capitanian stage) of the Karoo Supergroup of South Africa and the Mwesia Beds of Malawi. Its ribs are wide and flat, forming broad plates similar to a primitive turtle shell, and the vertebrae are comparable to those of some turtles. Accordingly, Eunotosaurus has often been considered a possible transitional fossil between turtles and their prehistoric ancestors. However, it is possible that these turtle-like features evolved independently of the same features in turtles, since other anatomical studies and phylogenetic analyses suggest Eunotosaurus may instead have been a 'parareptile', an early-diverging neodiapsid unrelated to turtles, or a synapsid.",
+"facts": "== History of study == Eunotosaurus was named in 1892 based on a specimen (now NHMUK PV R 1968 in the Natural History Museum, London) that Harry Seeley had obtained from Mr. Pienaar at the farm Weltevreden near Beaufort West, during his visit to South Africa in 1889. It was not until 1914 that it was proposed to be an ancestor of Chelonia, the turtle order. Eunotosaurus was considered the ancestor of turtles until the late 1940s. In his 1956 book Osteology of the Reptiles, American paleontologist Alfred Sherwood Romer claimed that Eunotosaurus could not be included within Chelonia based on the available evidence. Over a century after its naming, Eunotosaurus was known from fewer than a dozen specimens, with very little material known from the skull. Two additional skeletons were unearthed from the Karoo Supergroup and described in 1999. In 2024, an articulated Eunotosaurus fossil was described from the collections of the Cultural & Museum Centre Karonga in Malawi, having been discovered in 2016 by a herdsman in the Mwesia Beds of Karonga. == Description == Eunotosaurus reached up to 30 cm (12 in) in total body length. The ribs are T-shaped in cross-section, each having a broad, flat surface on the top and a narrow ridge running along its length on the bottom. Most ribs are fused to the vertebrae, but some smaller specimens of Eunotosaurus have rib pairs that articulate with the",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Seeley",
+"year": "1892",
+"title": "On a New Reptile from Welte Vreden (Beaufort West), ''Eunotosaurus africanus'' (Seeley)",
+"doi": "10.1144/GSL.JGS.1892.048.01-04.43"
+},
+{
+"n": 2,
+"who": "Watson",
+"year": "1914",
+"title": "''Eunotosaurus africanus'' Seeley and the ancestors of the Chelonia",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Burke",
+"year": "1991",
+"title": "The development and evolution of the turtle body plan: Inferring intrinsic aspects of the evolutionary process",
+"doi": "10.1093/icb/31.4.616"
+},
+{
+"n": 4,
+"who": "Sumida, Stuart S",
+"year": "2001",
+"title": "A Phylogenetic Perspective on Locomotory Strategies in Early Amniotes",
+"doi": "10.1093/icb/41.3.586"
+},
+{
+"n": 5,
+"who": "Romer",
+"year": "1956",
+"title": "Osteology of the Reptiles",
+"doi": ""
+},
+{
+"n": 6,
+"who": "Rubidge",
+"year": "1999",
+"title": "''Eunotosaurus africanus'' from the Ecca–Beaufort contact in Northern Cape Province, South Africa – implicatio",
+"doi": ""
+},
+{
+"n": 7,
+"who": "Day",
+"year": "2013",
+"title": "Biostratigraphic correlation in the Karoo: The case of the Middle Permian parareptile Eunotosaurus",
+"doi": "10.1590/sajs.2013/20120030"
+},
+{
+"n": 8,
+"who": "Day",
+"year": "2020",
+"title": "Biostratigraphy of the ''Endothiodon'' Assemblage Zone (Beaufort Group, Karoo Supergroup), South Africa",
+"doi": "10.25131/sajg.123.0011"
+},
+{
+"n": 9,
+"who": "Chindebvu",
+"year": "2024",
+"title": "The Mwesia Beds of northern Malawi in relation to the Tanganyika Problem",
+"doi": "10.1144/SP543-2022-243"
+},
+{
+"n": 10,
+"who": "",
+"year": "6 Au",
+"title": "The Rise of Reptiles. 320 Million Years of Evolution",
+"doi": ""
+},
+{
+"n": 11,
+"who": "Jenkins",
+"year": "2025",
+"title": "New information on the anatomically derived millerettid Milleretta rubidgei from the latest Permian based on µ",
+"doi": "10.1093/zoolinnean/zlaf004"
+},
+{
+"n": 12,
+"who": "Jenkins",
+"year": "2025",
+"title": "Evolutionary assembly of crown reptile anatomy clarified by late Paleozoic relatives of Neodiapsida",
+"doi": "10.24072/pcjournal.620"
+},
+{
+"n": 13,
+"who": "Lyson",
+"year": "2013",
+"title": "Evolutionary origin of the turtle shell",
+"doi": "10.1016/j.cub.2013.05.003"
+},
+{
+"n": 14,
+"who": "",
+"year": "",
+"title": "Facts About Turtles: Eunotosaurus And Turtle Evolution",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Serjoscha Evers, Eldon Panigot, Holger Petermann, Bruce Sidn",
+"title": "Labyrinth morphology of Eunotosaurus africanus in the context of semicircular canal shape variation across amniotes",
+"doi": "10.1080/14772019.2026.2634330",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Xavier A. Jenkins, Brandon R. Peecook, Jonah N. Choiniere, V",
+"title": "The phylogenetic origin of turtles",
+"doi": "10.1016/j.cub.2026.04.070",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2023,
+"authors": "Jincao Guo",
+"title": "What Is the True “Papa” Turtle? A Discussion About the Origin of The Clade Testudines from Both Morphological and Molecular Perspectives",
+"doi": "10.54097/cqxfgv88",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2023,
+"authors": "Elizabeth Gomani‐Chindebvu, Louis L. Jacobs, Yusuf M. Juwaye",
+"title": "The Mwesia Beds of northern Malawi in relation to the Tanganyika Problem",
+"doi": "10.1144/sp543-2022-243",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2023,
+"authors": "Asher Jacob Lichtig, Spencer G. Lucas",
+"title": "Turtle Origins: Chinlechelys tenertesta and Convergence in Modern Cladistic Analysis",
+"doi": "10.3390/iecg2022-14068",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2021,
+"authors": "Asher Jacob Lichtig, Spencer G. Lucas",
+"title": "Chinlechelys from the Upper Triassic of New Mexico, USA, and the origin of turtles",
+"doi": "10.26879/886",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2019,
+"authors": "Rainer R. Schoch, Nicole Klein, Torsten M. Scheyer, Hans‐Die",
+"title": "Microanatomy of the stem-turtle Pappochelys rosinae indicates a predominantly fossorial mode of life and clarifies early steps in the evolut",
+"doi": "10.1038/s41598-019-46762-z",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2019,
+"authors": "R Sues",
+"title": "A Middle Triassic stem-turtle and the evolution of the turtle body plan (project)",
+"doi": "10.7934/p2206",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+4,
+"life",
+"Eunotosaurus Illust by Gabriel Ugueto.png"
+],
+[
+5,
+"fossil",
+"Eunotosaurus africanus (BP-1-7852).jpg"
+],
+[
+7,
+"life",
+"Eunotosaurus africanus (life restoration, Andrey Atuchin).jpg"
+],
+[
+8,
+"fossil",
+"Eunotosaurus africanus (skull reconstruction, labeled).png"
+],
+[
+9,
+"life",
+"Eunotosaurus africanus life restoration-Photoroom.png"
+],
+[
+10,
+"life",
+"Eunotosaurus africanus life restoration.jpg"
+],
+[
+12,
+"life",
+"Eunotosaurus africanus90137.webp"
+],
+[
+13,
+"fossil",
+"Eunotosaurus sp. (MK 16-1).jpg"
+],
+[
+14,
+"fossil",
+"Eunotosaurus sp. (MK 16-1, skull).jpg"
+],
+[
+15,
+"fossil",
+"Eunotosaurus.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/sauropsida: Eunotosaurus.jpg"
+},
+"silhouette": {
+"matched": "Millerettidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Fabanychus": {
 "name": "Fabanychus",
 "extant": false,
@@ -9338,7 +9848,6 @@
 "name": "Feeserpeton",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -9377,8 +9886,8 @@
 ],
 "placement": {
 "pbdb_parent": "Acleistorhinidae",
-"family": "Acleistorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. J. MacDougall and R. Reisz. 2012. A new parareptile (Parareptilia, Lanthanosuchoidea) from the Early Permian of Oklahoma. Journal of Vertebrate Paleontology 32(5):1018-1026",
@@ -9820,9 +10329,7 @@
 "name": "Gansurhinus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -9866,8 +10373,8 @@
 ],
 "placement": {
 "pbdb_parent": "Moradisaurinae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. R. Reisz, J. Liu, J.-L.Li, and J. Müller. 2011. A new captorhinid reptile, Gansurhinus qingtoushanensis, gen. et sp. nov., from the Permian of China. Naturwissenschaften 98(5):435-441",
@@ -9937,9 +10444,7 @@
 "name": "Gecatogomphius",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -9983,8 +10488,8 @@
 ],
 "placement": {
 "pbdb_parent": "Moradisaurinae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "B. P. Vjushkov and P. K. Chudinov. 1957. Otkrytie Kaptorinid v verkhnnej Permi SSSR [Discovery of a captorhinid in the Upper Permian of the USSR]. Doklady Akademii Nauk SSSR 112(3):523-526",
@@ -10165,9 +10670,7 @@
 "name": "Glaurung",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -10205,8 +10708,8 @@
 ],
 "placement": {
 "pbdb_parent": "Glaurunginae",
-"family": "Weigeltisauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "V. V. Bulanov and A. G. Sennikov. 2015. Glaurung schneideri gen. et sp. nov., a New Weigeltisaurid (Reptilia) from the Kupfershiefer (Upper Permian) of Germany. Paleontological Journal 49(12):1353-1364",
@@ -10274,7 +10777,6 @@
 "name": "Gomphiosauridion",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -10313,8 +10815,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "H-D. Sues and P. E. Olsen. 1993. A new procolophonid and a new tetrapod of uncertain, possibly procolophonian affinities from the Upper Triassic of Virginia. Journal of Vertebrate Paleontology 13(3):282-286",
@@ -10364,7 +10866,6 @@
 "name": "Halgaitosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -10403,8 +10904,8 @@
 ],
 "placement": {
 "pbdb_parent": "Araeoscelidia",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Araeoscelidia",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "A. C. Henrici, D. S. Berman, S. S. Sumida, and A. K. Huttenlocker. 2023. Halgaitosaurus gregarius, a new Upper Carboniferous Araeoscelidian (Reptilia: Diapsida) from the Halgaito Formation, Bears Ears National Monument, Utah, USA. Annals of Carnegie Museum 88(3)",
@@ -10444,7 +10945,6 @@
 "name": "Haligonia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -10489,8 +10989,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "H.-D. Sues and D. Baird. 1998. Procolophonidae (Reptilia: Parareptilia) from the Upper Triassic Wolfville Formation of Nova Scotia, Canada. Journal of Vertebrate Paleontology 18(3):525-532",
@@ -10567,7 +11067,6 @@
 "name": "Heishanosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -10606,8 +11105,8 @@
 ],
 "placement": {
 "pbdb_parent": "Choristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L.-P. Dong, R. Matsumoto, N. Kusuhashi, Y-Q. Wang, Y. Wang, and S. E. Evans. 2020. A new choristodere (Reptilia: Choristodera) from an Aptian-Albian coal deposit in China. Journal of Systematic Palaeontology",
@@ -11366,7 +11865,6 @@
 "name": "Hwiccewyrm",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -11405,8 +11903,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. J. Butler, L. E. Meade, T. J. Cleary, K. T. McWhirter, E. E. Brown, T. S. Kemp, J. Benito, and N. C. Fraser. 2023. Hwiccewyrm trispiculum gen. et sp. nov., a new leptopleuronine procolophonid from the Late Triassic of southwest England. The Anatomical Record",
@@ -11435,6 +11933,33 @@
 "doi": "10.1002/ar.25316",
 "oa": false,
 "in_title": true
+},
+{
+"n": 2,
+"year": 2023,
+"authors": "Richard J. Butler, Luke E. Meade, Terri J. Cleary, Kai T. Mc",
+"title": "Hwiccewyrm trispiculum gen. et sp. nov., a new leptopleuronine procolophonid from the Late Triassic of southwest England",
+"doi": "10.1002/ar.25316",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2024,
+"authors": "Luke E. Meade, Richard J. Butler, Marc E. H. Jones, Nicholas",
+"title": "A new procolophonid with complex dentition from the Late Triassic of southwest England",
+"doi": "10.1002/spp2.1605",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2024,
+"authors": "Eduardo Silva‐Neves, Átila Augusto Stock Da‐Rosa, Sean Patri",
+"title": "Cornualbus primus gen. et sp. nov.: a new procolophonid (Reptilia: Parareptilia) from Upper Triassic of South America, first tetrapod from t",
+"doi": "10.1080/14772019.2024.2373116",
+"oa": false,
+"in_title": false
 }
 ],
 "images": {
@@ -11747,7 +12272,6 @@
 "name": "Hyphalosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -11798,8 +12322,8 @@
 ],
 "placement": {
 "pbdb_parent": "Choristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "K. -Q. Gao, Z. -L. Tang, and X. -L. Wang. 1999. A long-necked diapsid reptile from the Upper Jurassic/Lower Cretaceous of Liaoning Province, Northeastern China. Vertebrata PalAsiatica 37(1):1-8",
@@ -12004,7 +12528,6 @@
 "name": "Hypsognathus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -12067,8 +12590,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C. W. Gilmore. 1928. New Fossil Reptile from the Triassic of New Jersey. Proceedings of the United States National Museum 73(7):1-8",
@@ -12207,7 +12730,6 @@
 "name": "Hypuronector",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -12246,8 +12768,8 @@
 ],
 "placement": {
 "pbdb_parent": "Drepanosauromorpha",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. H. Colbert and P. E. Olsen. 2001. A new and unusual aquatic reptile from the Lockatong Formation of New Jersey (Late Triassic, Newark Supergroup). American Museum Novitates 3334:1-24",
@@ -12331,9 +12853,7 @@
 "name": "Icarosaurus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -12371,8 +12891,8 @@
 ],
 "placement": {
 "pbdb_parent": "Kuehneosauridae",
-"family": "Kuehneosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. H. Colbert. 1966. A gliding reptile from the Triassic of New Jersey. American Museum Novitates 2246:1-23",
@@ -12542,7 +13062,6 @@
 "name": "Ikechosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -12623,8 +13142,8 @@
 ],
 "placement": {
 "pbdb_parent": "Neochoristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "D. Sigogneau-Russell. 1981. Présence d'un nouveau Champsosauridé dans le Crétacé supérieur de Chine. Comptes Rendus de l'Académie des Sciences de Paris 292(1):1-4",
@@ -12855,7 +13374,7 @@
 "Indosauriscus kuttyi.png"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 5,
 "sheet": "sheets/sauropsida: Indosauriscus.jpg"
 },
 "silhouette": {
@@ -12876,7 +13395,6 @@
 "name": "Irenosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -12915,8 +13433,8 @@
 ],
 "placement": {
 "pbdb_parent": "Choristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "D. T. Ksepka, K-.Q. Gao, and M. A. Norell. 2005. A new choristodere from the Cretaceous of Mongolia. American Museum Novitates 3468:1-22",
@@ -13189,7 +13707,6 @@
 "name": "Kapes",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -13273,8 +13790,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. F. Ivakhnenko. 1975. O Rodovom Sostave Rannetriasovykh Prokolofonid Priuralya [On the Genus Composition of Lower Triassic Procolophnids of the Pre-Urals]. Paleontologicheskii Zhurnal 1975(1):88-93",
@@ -13429,7 +13946,6 @@
 "name": "Karutia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -13468,8 +13984,8 @@
 ],
 "placement": {
 "pbdb_parent": "Acleistorhinidae",
-"family": "Acleistorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. C. Cisneros, C. F. Kammerer, K. D. Angielczyk, J. Fröbisch, C. Marsicano, R. M. H. Smith, and M. Richter. 2020. A new reptile from the lower Permian of Brazil (Karutia fortunata gen. et sp. nov.) and the interrelationships of Parareptilia. Journal of Systematic Palaeontology 18(23):1939-1959",
@@ -13626,7 +14142,6 @@
 "name": "Khurendukhosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -13677,8 +14192,8 @@
 ],
 "placement": {
 "pbdb_parent": "Choristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "D. Sigogneau-Russell and M. Efimov. 1984. Un Choristodera (Eosuchia?) insolite du Crétacé Inférieur de Mongolie. Palaeontologische Zeitschrift 58(3/4):279-294",
@@ -13911,7 +14426,6 @@
 "name": "Kitchingnathus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -13950,8 +14464,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. C. Cisneros. 2008. New basal procolophonid reptile from the Katberg formation (Lower Triassic) of the South African Karoo. Paleoworld 17(2):126-134",
@@ -14149,7 +14663,6 @@
 "name": "Koiloskiosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -14188,8 +14701,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. v. Huene. 1911. Ueber die Procolophoniden, mit einer neuen Form aus dem Buntsandstein. Centralblatt für Mineralogie, Geologie und Paläontologie 1911:78-83",
@@ -14236,7 +14749,6 @@
 "name": "Kosmodraco",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -14287,8 +14799,8 @@
 ],
 "placement": {
 "pbdb_parent": "Simoedosauridae",
-"family": "Simoedosauridae",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C. D. Brownstein. 2022. High morphological disparity in a bizarre Paleocene fauna of predatory freshwater reptiles. ﻿BMC Ecology and Evolution 22:34:1-23",
@@ -14524,9 +15036,7 @@
 "name": "Kuehneosaurus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -14570,8 +15080,8 @@
 ],
 "placement": {
 "pbdb_parent": "Kuehneosauridae",
-"family": "Kuehneosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. L. Robinson. 1962. Gliding lizards from the upper Keuper of Great Britain. Proceedings of the Geological Society of London 1601:137-146",
@@ -14682,9 +15192,7 @@
 "name": "Kuehneosuchus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -14722,8 +15230,8 @@
 ],
 "placement": {
 "pbdb_parent": "Kuehneosauridae",
-"family": "Kuehneosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. L. Robinson. 1967. Triassic vertebrates from lowland and upland. Science and Culture 33(4):169-173",
@@ -14764,7 +15272,35 @@
 "doi": "10.1111/j.1475-4983.2008.00783.x"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Michael Cawthorne, David I. Whiteside, Michael J. Benton",
+"title": "Latest Triassic terrestrial microvertebrate assemblages from caves on the Mendip palaeoisland, S.W. England, at Emborough, Batscombe and Hig",
+"doi": "10.1016/j.pgeola.2023.12.003",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2008,
+"authors": "Koen H. W. Stein, Colin F. Palmer, Pamela G. Gill, Michael J",
+"title": "THE AERODYNAMICS OF THE BRITISH LATE TRIASSIC KUEHNEOSAURIDAE",
+"doi": "10.1111/j.1475-4983.2008.00783.x",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2007,
+"authors": "Nicholas C. Fraser, Paul E. Olsen, Alton C. Dooley, Timothy ",
+"title": "A new gliding tetrapod (Diapsida: ?Archosauromorpha) from the Upper Triassic (Carnian) of Virginia",
+"doi": "10.1671/0272-4634(2007)27[261:angtda]2.0.co;2",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 8,
 "suggested": [],
@@ -14782,7 +15318,6 @@
 "name": "Kyrgyzsaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -14821,8 +15356,8 @@
 ],
 "placement": {
 "pbdb_parent": "Drepanosauridae",
-"family": "Drepanosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "V. R. Alifanov and E. N. Kurochkin. 2011. Kyrgyzsaurus bukhanchenkoi gen. et sp. nov., a new reptile from the Triassic of southwestern Kyrgyzstan. Paleontological Journal 45(6):42-50",
@@ -14872,9 +15407,7 @@
 "name": "Labidosaurikos",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -14927,8 +15460,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. W. Stovall. 1950. A New Cotylosaur from North Central Oklahoma. American Journal of Science 248(1):46-54",
@@ -14962,9 +15495,7 @@
 "name": "Labidosauriscus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -15002,8 +15533,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. P. Modesto, D. Scott, and R. R. Reisz. 2018. A new small captorhinid reptile from the lower Permian of Oklahoma and resource partitioning among small captorhinids in the Richards Spur fauna. Papers in Palaeontology 4(2):293-307",
@@ -15023,7 +15554,17 @@
 "doi": "10.1002/spp2.1109"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Sean Patrick Modesto, Diane M. Scott, Robert Raphael Reisz",
+"title": "A new small captorhinid reptile from the lower Permian of Oklahoma and resource partitioning among small captorhinids in the Richards Spur f",
+"doi": "10.1002/spp2.1109",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 10,
 "suggested": [],
@@ -15327,7 +15868,6 @@
 "name": "Lanthaniscus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -15372,8 +15912,8 @@
 ],
 "placement": {
 "pbdb_parent": "Lanthaniscidae",
-"family": "Lanthaniscidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -15630,7 +16170,6 @@
 "name": "Lasasaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -15669,8 +16208,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Falconnet, M. Andriamihaja, É. Läng, and J. S. Steyer. 2012. First procolophonid (Reptilia, Parareptilia) from the Lower Triassic of Madagascar. Comptes Rendus Palevol 11:357-369",
@@ -15690,7 +16229,17 @@
 "doi": "10.1016/j.crpv.2012.04.001"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2012,
+"authors": "Jocelyn Falconnet, Misalalanirina Andriamihaja, Émilie Läng,",
+"title": "First procolophonid (Reptilia, Parareptilia) from the Lower Triassic of Madagascar",
+"doi": "10.1016/j.crpv.2012.04.001",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [],
@@ -15710,7 +16259,6 @@
 "name": "Lazarussuchus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -15773,8 +16321,8 @@
 ],
 "placement": {
 "pbdb_parent": "Choristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. K. Hecht. 1992. A new choristodere (Reptilia, Diapsida) from the Oligocene of France: an example of the Lazarus effect. Geobios 25(1):115-131",
@@ -15836,7 +16384,62 @@
 "doi": "10.5209/rev_jige.2010.v36.n2.11"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2013,
+"authors": "Ryoko Matsumoto, Éric Buffetaut, François Escuillié, Sophie ",
+"title": "New material of the choristodere Lazarussuchus (Diapsida, Choristodera) from the Paleocene of France",
+"doi": "10.1080/02724634.2012.716274",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2008,
+"authors": "Pavel P. Skutschas",
+"title": "A choristoderan reptile from the Lower Cretaceous of Transbaikalia, Russia",
+"doi": "10.1127/0077-7749/2008/0247-0063",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2008,
+"authors": "Madelaine Böhme",
+"title": "Ectothermic vertebrates (Teleostei, Allocaudata, Urodela, Anura, Testudines, Choristodera, Crocodylia, Squamata) from the Upper Oligocene of",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2006,
+"authors": "Brooks B. Britt, Rodney D. Scheetz, Donald B. Brinkman, Davi",
+"title": "A Barremian neochoristodere from the Cedar Mountain Formation, Utah, U.S.A.",
+"doi": "10.1671/0272-4634(2006)26[1005:abnftc]2.0.co;2",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2005,
+"authors": "Susan E. Evans, Jozef Klembara",
+"title": "A choristoderan reptile (Reptilia: Diapsida) from the Lower Miocene of Northwest Bohemia (Czech Republic)",
+"doi": "10.1671/0272-4634(2005)025[0171:acrrdf]2.0.co;2",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1992,
+"authors": "Max K. Hecht",
+"title": "A new Choristodere (Reptilia, Diapsida) from the Oligocene of France: An example of the Lazarus effect",
+"doi": "10.1016/s0016-6995(09)90041-9",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 11,
 "suggested": [
@@ -15865,7 +16468,6 @@
 "name": "Leptopleuron",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -15904,8 +16506,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. Owen. 1861. Palaeontology, or a Systematic Summary of Extinct Animals and their Geological Relations. Second Edition. Adam and Charles Black, Edinburgh",
@@ -16011,6 +16613,69 @@
 "doi": "10.1002/ar.25316",
 "oa": false,
 "in_title": true
+},
+{
+"n": 2,
+"year": 2023,
+"authors": "Richard J. Butler, Luke E. Meade, Terri J. Cleary, Kai T. Mc",
+"title": "Hwiccewyrm trispiculum gen. et sp. nov., a new leptopleuronine procolophonid from the Late Triassic of southwest England",
+"doi": "10.1002/ar.25316",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2010,
+"authors": "Laura K. Säilä",
+"title": "Osteology of Leptopleuron lacertinum Owen, a procolophonoid parareptile from the Upper Triassic of Scotland, with remarks on ontogeny, ecolo",
+"doi": "10.1017/s1755691010009138",
+"oa": false,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2000,
+"authors": "Patrick S. Spencer",
+"title": "The braincase structure of Leptopleuron lacertinum Owen (Parareptilia: Procolophonidae)",
+"doi": "10.1671/0272-4634(2000)020[0021:tbsoll]2.0.co;2",
+"oa": false,
+"in_title": true
+},
+{
+"n": 5,
+"year": 1982,
+"authors": "Michael J. Benton",
+"title": "Progressionism in the 1850s: Lyell, Owen, Mantell and the Elgin fossil reptile Leptopleuron (Telerpeton)",
+"doi": "10.3366/anh.1982.11.1.123",
+"oa": false,
+"in_title": true
+},
+{
+"n": 6,
+"year": 2024,
+"authors": "Eduardo Silva‐Neves, Átila Augusto Stock Da‐Rosa, Sean Patri",
+"title": "Cornualbus primus gen. et sp. nov.: a new procolophonid (Reptilia: Parareptilia) from Upper Triassic of South America, first tetrapod from t",
+"doi": "10.1080/14772019.2024.2373116",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2020,
+"authors": "Davide Foffa, Richard J. Butler, Sterling J. Nesbitt, Stig A",
+"title": "Revision of Erpetosuchus(Archosauria: Pseudosuchia) and new erpetosuchid material from the Late Triassic ‘Elgin Reptile’ fauna based on μCT ",
+"doi": "10.1017/s1755691020000109",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2000,
+"authors": "Hans‐Dieter Sues, Paul E. Olsen, Diane M. Scott, Patrick S. ",
+"title": "Cranial osteology of Hypsognathus fenneri, a latest Triassic procolophonid reptile from the Newark Supergroup of eastern North America",
+"doi": "10.1671/0272-4634(2000)020[0275:coohfa]2.0.co;2",
+"oa": false,
+"in_title": false
 }
 ],
 "images": {
@@ -16036,7 +16701,6 @@
 "name": "Liaoxisaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -16075,8 +16739,8 @@
 ],
 "placement": {
 "pbdb_parent": "Simoedosauridae",
-"family": "Simoedosauridae",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C. Gao, J. Lu, J. Liu, and Q. Ji. 2005. New choristodera from the Lower Cretaceous Jiufotang Formation in Chaoyang area, Liaoning China. Geological Review 51(6):694-697",
@@ -16120,7 +16784,6 @@
 "name": "Libognathus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -16159,8 +16822,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "B.J. Small. 1997. A new procolophonid from the Upper Triasic of Texas, with a description of tooth replacement and implantation. Journal of Vertebrate Paleontology 17(4):674-678",
@@ -16189,6 +16852,33 @@
 "doi": "10.1002/ar.25364",
 "oa": false,
 "in_title": true
+},
+{
+"n": 2,
+"year": 2023,
+"authors": "Bill Mueller, Bryan J. Small, Xavier A. Jenkins, Adam K. Hut",
+"title": "Cranial anatomy of Libognathus sheddi Small , 1997 ( Parareptilia, Procolophonidae ) from the Upper Triassic Dockum Group of West Texas , US",
+"doi": "10.1002/ar.25364",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2024,
+"authors": "Luke E. Meade, Richard J. Butler, Marc E. H. Jones, Nicholas",
+"title": "A new procolophonid with complex dentition from the Late Triassic of southwest England",
+"doi": "10.1002/spp2.1605",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1997,
+"authors": "Bryan J. Small",
+"title": "A new procolophonid from the Upper Triassic of Texas, with a description of tooth replacement and implantation",
+"doi": "10.1080/02724634.1997.10011016",
+"oa": false,
+"in_title": false
 }
 ],
 "images": {
@@ -16469,7 +17159,6 @@
 "name": "Macroleter",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -16532,8 +17221,8 @@
 ],
 "placement": {
 "pbdb_parent": "Nycteroleteridae",
-"family": "Nycteroleteridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "G. I. Tverdokhlebova and M. F. Ivakhnenko. 1984. Nikteroletery iz Permskikh Otlozheniy Vostochnoy Evropy [Nycteroleters from the Permian of Eastern Europe]. Paleontologicheskii Zhurnal 1984(3):98-111",
@@ -16576,6 +17265,24 @@
 "doi": "10.1002/ar.25546",
 "oa": false,
 "in_title": false
+},
+{
+"n": 2,
+"year": 2022,
+"authors": "Michel Laurin, Robert W. Hook",
+"title": "The age of North America’s youngest Paleozoic continental vertebrates: a review of data from the Middle Permian Pease River (Texas) and El R",
+"doi": "10.1051/bsgf/2022007",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2004,
+"authors": "Sean Patrick Modesto, Jason S. Anderson",
+"title": "The Phylogenetic Definition of Reptilia",
+"doi": "10.1080/10635150490503026",
+"oa": false,
+"in_title": false
 }
 ],
 "images": {
@@ -16606,7 +17313,6 @@
 "name": "Mandaphon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -16645,8 +17351,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. A. Tsuji. 2018. Mandaphon nadra gen. et sp. nov., a new procolophonid from the Manda Beds of Tanzania. Journal of Vertebrate Paleontology 37(6 (Supp.)):80-87",
@@ -16666,7 +17372,44 @@
 "doi": "10.1080/02724634.2017.1413383"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "A Tsuji",
+"title": "Tsuji, LA. Mandaphon nadra, gen. et sp. nov., a new procolophonid from the Manda Beds of Tanzania (project)",
+"doi": "10.7934/p3165",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2018,
+"authors": "Linda Akiko Tsuji",
+"title": "Mandaphon nadra, gen. et sp. nov., a new procolophonid from the Manda Beds of Tanzania",
+"doi": "10.6084/m9.figshare.6044222",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2017,
+"authors": "Linda Akiko Tsuji",
+"title": "Mandaphon nadra, gen. et sp. nov., a new procolophonid from the Manda Beds of Tanzania",
+"doi": "10.1080/02724634.2017.1413383",
+"oa": false,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2024,
+"authors": "Eduardo Silva‐Neves, Átila Augusto Stock Da‐Rosa, Sean Patri",
+"title": "Cornualbus primus gen. et sp. nov.: a new procolophonid (Reptilia: Parareptilia) from Upper Triassic of South America, first tetrapod from t",
+"doi": "10.1080/14772019.2024.2373116",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [],
@@ -16840,7 +17583,6 @@
 "name": "Megalancosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -16888,8 +17630,8 @@
 ],
 "placement": {
 "pbdb_parent": "Megalancosaurinae",
-"family": "Drepanosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. Calzavara, G. Muscio, and R. Wild. 1981. Megalancosaurus preonensis n. g., n. sp., a new reptile from the Norian of Friuli, Italy. Gortania - Atti del Museo Friulano di Storia Naturale 2:49-64",
@@ -16944,7 +17686,80 @@
 "doi": "10.1080/02724634.1994.10011537"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Silvio Renesto, Franco Saller",
+"title": "DIFFERENCES IN THE HINDLIMB ANATOMY IN THE TWO SPECIES OF THE LATE TRIASSIC DREPANOSAUROMORPH DIAPSID MEGALANCOSAURUS INDICATE HABITAT PARTI",
+"doi": "10.54103/2039-4942/19176",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2015,
+"authors": "Marco Castiello, Silvio Renesto, S. Christopher Bennett",
+"title": "The role of the forelimb in prey capture in the Late Triassic reptile Megalancosaurus(Diapsida, Drepanosauromorpha)",
+"doi": "10.1080/08912963.2015.1107552",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2005,
+"authors": "Silvio Renesto, Fabio M. Dalla Vecchia",
+"title": "THE SKULL AND LOWER JAW OF THE HOLOTYPE OF MEGALANCOSAURUS PREONENSIS (DIAPSIDA, DREPANOSAURIDAE) FROM THE UPPER TRIASSIC OF NORTHERN ITALY",
+"doi": "10.13130/2039-4942/6310",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2000,
+"authors": "Silvio Renesto",
+"title": "BIRD-LIKE HEAD ON A CHAMELEON BODY: NEW SPECIMENS OF THE ENIGMATIC DIAPSID REPTILE MEGALANCOSAURUS FROM THE LATE TRIASSIC OF NORTHERN ITALY",
+"doi": "10.13130/2039-4942/5396",
+"oa": true,
+"in_title": true
+},
+{
+"n": 5,
+"year": 2019,
+"authors": "Gabriel Santos Gonçalves, Christian A. Sidor",
+"title": "A new drepanosauromorph, Ancistronychus paradoxus n. gen. et sp., from the Chinle Formation of Petrified Forest National Park, Arizona, USA",
+"doi": "10.5070/p9361046203",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2009,
+"authors": "Annalise Gottmann-Quesada, Paul Martin Sander",
+"title": "A redescription of the early archosauromorph Protorosaurus speneri Meyer, 1832, and its phylogenetic relationships",
+"doi": "10.1127/pala/287/2009/123",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2005,
+"authors": "Andrew B. Heckert, Spielmann, Justin A., Lucas, Spencer G.",
+"title": "The Late Triassic Archosauromporph Trilophosaurus as an Arboreal Climber",
+"doi": "10.71889/5fylantbak.30805016",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2005,
+"authors": "Justin A. Spielmann, Andrew B. Heckert, Spencer G. Lucas",
+"title": "THE LATE TRIASSIC ARCHOSAUROMORPH TRILOPHOSAURUS AS AN ARBOREAL CLIMBER",
+"doi": "10.13130/2039-4942/6328",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 14,
 "suggested": [
@@ -17033,7 +17848,6 @@
 "name": "Mengshanosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -17072,8 +17886,8 @@
 ],
 "placement": {
 "pbdb_parent": "Neochoristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. Yuan, D. Li, D. T. Ksepka, and H. Yi. 2021. A juvenile skull of the longirostrine choristodere (Diapsida: Choristodera), Mengshanosaurus minimus gen. et sp. nov., with comments on neochoristodere ontogeny. Vertebrata PalAsiatica 59:213-218",
@@ -17093,7 +17907,26 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "秦婉莹 秦婉莹, Meng Yuan Meng Yuan, Hongyu Yi Hongyu Yi",
+"title": "High-resolution computed tomography (HRCT) dataset of Mengshanosaurus minimus holotype (IVPG-T002)",
+"doi": "10.11922/sciencedb.j00001.00289",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Wanying Qin",
+"title": "A dataset of the HRCT of Mengshanosaurus minimus (Reptilia: Choristodera) from the Lower Cretaceous of Shandong Province, China",
+"doi": "10.11922/11-6035.csd.2021.0036.zh",
+"oa": true,
+"in_title": true
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -17227,7 +18060,6 @@
 "name": "Microleter",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -17266,8 +18098,8 @@
 ],
 "placement": {
 "pbdb_parent": "Parareptilia",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. A. Tsuji, J. Müller, and R. R. Reisz. 2010. Microleter mckinzieorum gen. et sp. nov. from the Lower Permian of Oklahoma: the basalmost parareptile from Laurasia. Journal of Systematic Palaeontology 8(2):245-255",
@@ -17357,7 +18189,17 @@
 "doi": "10.7717/peerj.7753"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2010,
+"authors": "Linda Akiko Tsuji, Johannes Müller, Robert Raphael Reisz",
+"title": "Microleter mckinzieorum gen. et sp. nov. from the Lower Permian of Oklahoma: the basalmost parareptile from Laurasia",
+"doi": "10.1080/14772010903461099",
+"oa": false,
+"in_title": true
+}
+],
 "images": {
 "candidates": 13,
 "suggested": [
@@ -17540,7 +18382,17 @@
 "doi": "10.24072/pcjournal.620"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Xavier A. Jenkins, Roger Benson, Maya Elliott, G M Jeppson, ",
+"title": "New information on the anatomically derived millerettid Milleretta rubidgei from the latest Permian based on µCT data",
+"doi": "10.1093/zoolinnean/zlaf004",
+"oa": false,
+"in_title": true
+}
+],
 "images": {
 "candidates": 9,
 "suggested": [
@@ -17751,7 +18603,17 @@
 "doi": "10.1093/zoolinnean/zlaf004"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1957,
+"authors": "D. M. S. Watson",
+"title": "On Millerosaurus and the early history of the sauropsid reptiles",
+"doi": "10.1098/rstb.1957.0003",
+"oa": false,
+"in_title": true
+}
+],
 "images": {
 "candidates": 9,
 "suggested": [
@@ -17845,6 +18707,15 @@
 "doi": "10.1038/s41586-025-09167-9",
 "oa": true,
 "in_title": false
+},
+{
+"n": 2,
+"year": 2025,
+"authors": "Stephan N. F. Spiekman, Christian Foth, Valentina Rossi, Cri",
+"title": "Triassic diapsid shows early diversification of skin appendages in reptiles",
+"doi": "10.1038/s41586-025-09167-9",
+"oa": true,
+"in_title": false
 }
 ],
 "images": {
@@ -17887,7 +18758,6 @@
 "name": "Monjurosuchus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -17941,8 +18811,8 @@
 ],
 "placement": {
 "pbdb_parent": "Choristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. Endo. 1940. A new genus of Thecodontia from the Lycoptera Beds in Manchoukuo. Bulletin of the Central National Museum of Manchoukuo 2:1-14",
@@ -18007,6 +18877,60 @@
 "title": "Osteology and taxonomic revision of Hyphalosaurus (Diapsida: Choristodera) from the Lower Cretaceous of Liaoning, China.",
 "doi": "10.1111/j.1469-7580.2008.00907.x",
 "oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2007,
+"authors": "Ryoko Matsumoto, Susan E. Evans, Makoto Manabe",
+"title": "The choristoderan reptile Monjurosuchus from the Early Cretaceous of Japan",
+"doi": "10.5281/zenodo.13741784",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2007,
+"authors": "Ke‐Qin Gao, Quanguo Li",
+"title": "Osteology of Monjurosuchus splendens (Diapsida: Choristodera) based on a new specimen from the Lower Cretaceous of western Liaoning, China",
+"doi": "10.1016/j.cretres.2006.07.001",
+"oa": false,
+"in_title": true
+},
+{
+"n": 5,
+"year": 2022,
+"authors": "Miaoyan Wang, Lida Xing, Kecheng Niu, Qingqing Liang, Susan ",
+"title": "A new specimen of the Early Cretaceous long-necked choristodere Hyphalosaurus from Liaoning, China with exceptionally-preserved integument",
+"doi": "10.1016/j.cretres.2022.105451",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2020,
+"authors": "Yuong‐Nam Lee, Dal-Yong Kong, Seung-Ho Jung",
+"title": "The first possible choristoderan trackway from the Lower Cretaceous Daegu Formation of South Korea and its implications on choristoderan loc",
+"doi": "10.1038/s41598-020-71384-1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2020,
+"authors": "Liping Dong, Ryoko Matsumoto, Nao Kusuhashi, Yuanqing Wang, ",
+"title": "A new choristodere (Reptilia: Choristodera) from an Aptian–Albian coal deposit in China",
+"doi": "10.1080/14772019.2020.1749147",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2020,
+"authors": "Liping Dong, Ryoko Matsumoto, Nao Kusuhashi, Wang, Yuanqing,",
+"title": "A new choristodere (Reptilia: Choristodera) from an Aptian–Albian coal deposit in China",
+"doi": "10.6084/m9.figshare.12202985",
+"oa": true,
 "in_title": false
 }
 ],
@@ -18085,9 +19009,7 @@
 "name": "Moradisaurus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -18125,8 +19047,8 @@
 ],
 "placement": {
 "pbdb_parent": "Moradisaurinae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. Taquet. 1969. Première découverte en Afrique d'un Reptile Captorhinomorphe (Cotylosaurien). Comptes Rendus Hebdomadaires des Séances de l'Academie des Sciences Paris, Série D 268:779-781",
@@ -18173,6 +19095,24 @@
 "year": 2006,
 "authors": "O'Keefe FR, Sidor CA, Larsson HC, Maga A, Ide O.",
 "title": "Evolution and homology of the astragalus in early amniotes: new fossils, new perspectives.",
+"doi": "10.1002/jmor.10413",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2015,
+"authors": "Roger M. H. Smith, Christian A. Sidor, Neil John Tabor, Jean",
+"title": "Sedimentology and vertebrate taphonomy of the Moradi Formation of northern Niger: A Permian wet desert in the tropics of Pangaea",
+"doi": "10.1016/j.palaeo.2015.08.032",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2006,
+"authors": "Frank Robin O'Keefe, Christian A. Sidor, Hans C. E. Larsson,",
+"title": "Evolution and homology of the astragalus in early amniotes: New fossils, new perspectives",
 "doi": "10.1002/jmor.10413",
 "oa": false,
 "in_title": false
@@ -18344,7 +19284,6 @@
 "name": "Nanoparia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -18383,8 +19322,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauria",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -18404,7 +19343,17 @@
 "doi": "10.1038/379812a0"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1991,
+"authors": "William Desmond Maxwell",
+"title": "The pareiasaur Elginia from Elgin, north east Scotland, and the late Permian extinction event",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 7,
 "suggested": [
@@ -18428,7 +19377,6 @@
 "name": "Neoprocolophon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -18467,8 +19415,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C.-C. Young. 1957. Neoprocolophon asiaticus, a new cotylosaurian reptile from China. Vertebrata PalAsiatica 1(1):1-7",
@@ -18488,7 +19436,26 @@
 "doi": "10.1017/S1477201907002350"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2007,
+"authors": "Juan Carlos Cisneros",
+"title": "Phylogenetic relationships of procolophonid parareptiles with remarks on their geological record",
+"doi": "10.1017/s1477201907002350",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1959,
+"authors": "S Kang",
+"title": "THE DISCOVERY OF SINOKANNEMYERIA PEARSONI YOUNG IN THE YENCHANG SERIES AS A MEANS OF ASCERTAINING THE AGE OF THE FAUNA AND THE STRATIGRAPHIC",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [],
@@ -18581,7 +19548,6 @@
 "name": "Nycteroleter",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -18620,8 +19586,8 @@
 ],
 "placement": {
 "pbdb_parent": "Nycteroleteridae",
-"family": "Nycteroleteridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "I. A. Efremov. 1938. Some New Permian Reptiles of the USSR. Comptes Rendus (Doklady) de l'Académie des Sciences de l'URSS 19(9):771-776",
@@ -18655,6 +19621,15 @@
 "authors": "Bazzana-Adams KD, MacDougall MJ, Fröbisch J.",
 "title": "Cranial anatomy of Emeroleter levis and the phylogeny of Nycteroleteridae.",
 "doi": "10.1371/journal.pone.0298216",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2009,
+"authors": "Juan Carlos Cisneros, Linda Akiko Tsuji",
+"title": "Nycteroleter Affinities of a Permian Parareptile from the South African Karoo Basin",
+"doi": "10.4202/app.2009.0118",
 "oa": true,
 "in_title": true
 }
@@ -18753,7 +19728,6 @@
 "name": "Nyctiphruretus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -18801,8 +19775,8 @@
 ],
 "placement": {
 "pbdb_parent": "Nyctiphruretidae",
-"family": "Nyctiphruretidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "I. A. Efremov. 1938. Some New Permian Reptiles of the USSR. Comptes Rendus (Doklady) de l'Académie des Sciences de l'URSS 19(9):771-776",
@@ -18857,7 +19831,26 @@
 "doi": "10.1111/zoj.12180"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2009,
+"authors": "Laura K. Säilä",
+"title": "Alpha Taxonomy of the Russian Permian Procolophonoid Reptiles",
+"doi": "10.4202/app.2009.0017",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1995,
+"authors": "Michael S. Y. Lee",
+"title": "Historical Burden In Systematics And The Interrelationships Of ‘Parareptiles’",
+"doi": "10.1111/j.1469-185x.1995.tb01197.x",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 9,
 "suggested": [
@@ -18891,7 +19884,6 @@
 "name": "Obirkovia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -18936,8 +19928,8 @@
 ],
 "placement": {
 "pbdb_parent": "Elginiidae",
-"family": "Elginiidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "V. V. Bulanov and O. V. Yashina. 2005. Elginiid Pareiasaurs of Eastern Europe. Paleontological Journal 39(4):428-432",
@@ -18982,9 +19974,7 @@
 "name": "Opisthodontosaurus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -19022,8 +20012,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. R. Reisz, A. R. H. LeBlanc, C. A. Sidor, D. Scott, and W. May. 2015. A new captorhinid reptile from the Lower Permian of Oklahoma showing remarkable dental and mandibular convergence with microsaurian tetrapods. The Science of Nature 102(9-10):50",
@@ -19339,7 +20329,6 @@
 "name": "Oryporan",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -19378,8 +20367,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. L. Pinheiro, E. Silva-Neves, and Á.A.S. Da-Rosa. 2021. An early‐diverging procolophonid from the lowermost Triassic of South America and the origins of herbivory in Procolophonoidea. Papers in Palaeontology",
@@ -19399,7 +20388,26 @@
 "doi": "10.1002/spp2.1355"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Caroline D’Ávila Burgardt, Karine Pohlmann Bulsing, Arielli ",
+"title": "A peculiar procolophonid lower jaw from the Sanga do Cabral Formation (Lower Triassic, Brazil)",
+"doi": "10.1080/08912963.2025.2608698",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Felipe Lima Pinheiro, Eduardo Silva‐Neves, Átila Augusto Sto",
+"title": "An early‐diverging procolophonid from the lowermost Triassic of South America and the origins of herbivory in Procolophonoidea",
+"doi": "10.1002/spp2.1355",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 3,
 "suggested": [],
@@ -19419,7 +20427,6 @@
 "name": "Owenetta",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -19476,8 +20483,8 @@
 ],
 "placement": {
 "pbdb_parent": "Owenettidae",
-"family": "Owenettidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. Broom. 1939. A New Type of Cotylosaurian, Owenetta rubidgei. Annals of the Transvaal Museum 19(3):319-321",
@@ -19518,7 +20525,80 @@
 "doi": "10.1093/zoolinnean/zlaa056"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2002,
+"authors": "Robert Raphael Reisz, Diane M. Scott",
+"title": "Owenetta kitchingorum, sp. nov., a small parareptile (Procolophonia: Owenettidae) from the Lower Triassic of South Africa",
+"doi": "10.1671/0272-4634(2002)022[0244:oksnas]2.0.co;2",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 1991,
+"authors": "Robert Raphael Reisz, Michel Laurin",
+"title": "Owenetta and the origin of turtles",
+"doi": "10.1038/349324a0",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2023,
+"authors": "David P. Groenewald, Jennifer Botha, Roger M. H. Smith",
+"title": "Fossil millipedes associated with articulated tetrapod skeletons in the Early Triassic Karoo Basin, South Africa",
+"doi": "10.1016/j.palaeo.2023.111508",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2020,
+"authors": "Tim Hamley, Juan Carlos Cisneros, Ross J. Damiani",
+"title": "A procolophonid reptile from the Lower Triassic of Australia",
+"doi": "10.1093/zoolinnean/zlaa056",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2006,
+"authors": "Fernando Abdala, Juan Carlos Cisneros, Roger M. H. Smith",
+"title": "FAUNAL AGGREGATION IN THE EARLY TRIASSIC KAROO BASIN: EARLIEST EVIDENCE OF SHELTER-SHARING BEHAVIOR AMONG TETRAPODS?",
+"doi": "10.2110/palo.2005.p06-001r",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2005,
+"authors": "Roger M. H. Smith, Jennifer Botha",
+"title": "The recovery of terrestrial vertebrate diversity in the South African Karoo Basin after the end-Permian extinction",
+"doi": "10.1016/j.crpv.2005.07.005",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2003,
+"authors": "Ross J. Damiani, Johann Neveling, Sean Patrick Modesto, Adam",
+"title": "Barendskraal, a diverse amniote locality from the Lystrosaurus Assemblage Zone, Early Triassic of South Africa",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2002,
+"authors": "Sean Patrick Modesto, Ross J. Damiani, Hans‐Dieter Sues",
+"title": "A Reappraisal Of Coletta Seca, A Basal Procolophonoid Reptile From The Lower Triassic Of South Africa",
+"doi": "10.1111/1475-4983.00266",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 4,
 "suggested": [
@@ -19949,9 +21029,7 @@
 "name": "Paleothyris",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -19989,8 +21067,8 @@
 ],
 "placement": {
 "pbdb_parent": "Protorothyrididae",
-"family": "Protorothyrididae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1969. A Middle Pennsylvanian captorhinomorph, and the interrelationships of primitive reptiles. Journal of Paleontology 43(1):151-170",
@@ -20186,9 +21264,7 @@
 "name": "Pamelina",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -20226,8 +21302,8 @@
 ],
 "placement": {
 "pbdb_parent": "Kuehneosauridae",
-"family": "Kuehneosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. E. Evans. 2009. An early kuehneosaurid reptile (Reptilia: Diapsida) from the Early Triassic of Poland. Palaeontologia Polonica 65:145-178",
@@ -20247,7 +21323,17 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2009,
+"authors": "Susan E. Evans",
+"title": "AN EARLY KUEHNEOSAURID REPTILE FROM THE EARLY TRIASSIC OF POLAND",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 8,
 "suggested": [],
@@ -20265,7 +21351,6 @@
 "name": "Parasaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -20304,8 +21389,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauria",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -20387,7 +21472,6 @@
 "name": "Pareiasaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -20480,8 +21564,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauria",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. Broom. 1913. A revision of the reptiles of the Karroo. Annals of the South African Museum 7(6):361-366",
@@ -20522,6 +21606,69 @@
 "authors": "Kriloff A, Germain D, Canoville A, Vincent P, Sache M, Lauri",
 "title": "Evolution of bone microanatomy of the tetrapod tibia and its use in palaeobiological inference.",
 "doi": "10.1111/j.1420-9101.2008.01512.x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2001,
+"authors": "Angela Williams",
+"title": "Pareiasaurus karpinskii Amalitzky, 1922 (currently Scutosaurus karpinskii; Reptilia, Pareiasauria): Proposed conservation of the specific na",
+"doi": null,
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 1894,
+"authors": "Edward Drinker Cope",
+"title": "Seeley on the Fossil Reptiles: II. Pareiasaurus; VI. The Anomodontia and Their Allies; VII. Further Observations on Pariasaurus",
+"doi": "10.1086/276011",
+"oa": false,
+"in_title": true
+},
+{
+"n": 4,
+"year": 1892,
+"authors": "Harry Govier Seeley",
+"title": "VIII. Researches on the structure, organization, and classification of the fossil reptilia.–VII. Further observations on pareiasaurus",
+"doi": "10.1098/rstb.1892.0008",
+"oa": false,
+"in_title": true
+},
+{
+"n": 5,
+"year": 1891,
+"authors": "Harry Govier Seeley",
+"title": "III. Researches on the structure, organisation, and classification of the fossil reptilia. VII. Further observations on Pareiasaurus",
+"doi": "10.1098/rspl.1890.0122",
+"oa": false,
+"in_title": true
+},
+{
+"n": 6,
+"year": 1888,
+"authors": "Harry Govier Seeley",
+"title": "III. Croonian lecture.—Researches on the structure, organization, and classification of the fossil Reptilia.—II. On Pareiasaurus bombidens (",
+"doi": "10.1098/rstb.1888.0003",
+"oa": false,
+"in_title": true
+},
+{
+"n": 7,
+"year": 2005,
+"authors": "Juan Carlos Cisneros",
+"title": "Pareiasaurids from the Rio do Rasto Formation, Southern Brazil: biostratigraphic implications for Permian faunas of the Paraná Basin",
+"doi": "10.4072/rbp.2005.1.02",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1973,
+"authors": "N. N. Forsh, А. Н. Храмов, E. A. Molotovsky",
+"title": "Problems of Upper Permian and Triassic Stratigraphy on the Russian Platform, in the Light of Paleomagnetic, Paleontological and Lithostratig",
+"doi": null,
 "oa": false,
 "in_title": false
 }
@@ -20693,7 +21840,26 @@
 "doi": "10.1002/spp2.1605"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Felipe Lima Pinheiro, Juan C. Cisneros, João Lucas da Silva,",
+"title": "A new procolophonid from the Triassic Katberg Formation (Karoo Basin, South Africa) fills a key gap in post-extinction procolophonid recover",
+"doi": "10.6084/m9.figshare.33965985",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Felipe Lima Pinheiro, Juan Carlos Cisneros, João Lucas da Si",
+"title": "A new procolophonid from the Triassic Katberg Formation (Karoo Basin, South Africa) fills a key gap in post-extinction procolophonid recover",
+"doi": "10.1080/14772019.2026.2716341",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [],
@@ -20714,7 +21880,6 @@
 "name": "Pentaedrusaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -20753,8 +21918,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J.-L. Li. 1989. [A new genus of Procolophonidae from Lower Triassic of Shaanxi, China]. Vertebrata PalAsiatica 27(4):248-267",
@@ -20781,7 +21946,17 @@
 "doi": "10.1017/S1477201907002350"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2007,
+"authors": "Juan Carlos Cisneros",
+"title": "Phylogenetic relationships of procolophonid parareptiles with remarks on their geological record",
+"doi": "10.1017/s1477201907002350",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 4,
 "suggested": [
@@ -20917,7 +22092,6 @@
 "name": "Petrolacosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -20956,8 +22130,8 @@
 ],
 "placement": {
 "pbdb_parent": "Petrolacosauridae",
-"family": "Petrolacosauridae",
-"order": "Araeoscelidia",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "H. H. Lane. 1945. New Mid-Pennsylvanian Reptiles from Kansas. Transactions of the Kansas Academy of Science 47(3):381-390",
@@ -21039,6 +22213,51 @@
 "doi": "10.31233/osf.io/tja8b",
 "oa": false,
 "in_title": false
+},
+{
+"n": 4,
+"year": 1977,
+"authors": "Robert Raphael Reisz",
+"title": "Petrolacosaurus, the Oldest Known Diapsid Reptile",
+"doi": "10.1126/science.196.4294.1091",
+"oa": false,
+"in_title": true
+},
+{
+"n": 5,
+"year": 2025,
+"authors": "Michael W. Maisch",
+"title": "Ichthyosaur ancestors – the case against a diapsid origin of ichthyosaurs revisited",
+"doi": "10.1127/njgpa/2025/1250",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2025,
+"authors": "Frederik Spindler, Diane M. Scott, Robert Raphael Reisz",
+"title": "New information on the cranial and postcranial anatomy of the early synapsid Ianthodon schultzei (Sphenacomorpha: Sphenacodontia), and its e",
+"doi": "10.15468/r38ntc",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2019,
+"authors": "Tom S. Kemp",
+"title": "2. History of reptiles",
+"doi": "10.1093/actrade/9780198806417.003.0002",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2011,
+"authors": "Amy C. Smith",
+"title": "Description of Tanytrachelos ahynis and its implications for the phylogeny of Protorosauria",
+"doi": null,
+"oa": true,
+"in_title": false
 }
 ],
 "images": {
@@ -21074,7 +22293,6 @@
 "name": "Phaanthosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -21128,8 +22346,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. K. Chudinov and B. P. Vjushkov. 1956. Novye Dannye o Melkikh Kotilosavrakh iz Permi i Triasa SSSR [New Data on Small Cotylosaurs from the Permian and Triassic of the USSR]. Doklady Akademii Nauk SSSR 108(3):547-550",
@@ -21219,7 +22437,6 @@
 "name": "Philydrosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -21258,8 +22475,8 @@
 ],
 "placement": {
 "pbdb_parent": "Choristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "K. -Q. Gao and R. C. Fox. 2005. A new choristodere (Reptilia: Diapsida) from the Lower Cretaceous of western Liaoning Province, CHina, and phylognetic relationships of Monjurosuchidae. Zoological Journal of the Linnean Society of London 145:427-444",
@@ -21329,7 +22546,6 @@
 "name": "Phonodus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -21368,8 +22584,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. P. Modesto, D. M. Scott, J. Botha-Brink, and R. R. Reisz. 2010. A new and unusual procolophonid parareptile from the Lower Triassic Katberg Formation of South Africa. Journal of Vertebrate Paleontology 30(3):715-723",
@@ -21409,7 +22625,6 @@
 "name": "Pintosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -21448,8 +22663,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonoidea",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "G. Pineiro, A. Rojas, and M. Ubilla. 2004. A new procolophonoid (Reptilia, Parareptilia) from the Upper Permian of Uruguay. Journal of Vertebrate Paleontology 24(4):814-821",
@@ -21496,7 +22711,6 @@
 "name": "Procolina",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -21535,8 +22749,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophoninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. Borsuk−Białynicka and M. Lubka. 2009. Procolophonids from the Early Triassic of Poland. Palaeontologia Polonica 65:107-144",
@@ -21576,7 +22790,6 @@
 "name": "Procolophon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -21693,8 +22906,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophoninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. Broom. 1913. A revision of the reptiles of the Karroo. Annals of the South African Museum 7(6):361-366",
@@ -21905,9 +23118,7 @@
 "name": "Protocaptorhinus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -21957,8 +23168,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Clark and R. L. Carroll. 1973. Romeriid reptiles from the Lower Permian. Bulletin of the Museum of Comparative Zoology 144(5):353-407",
@@ -22065,9 +23276,7 @@
 "name": "Protorothyris",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -22114,8 +23323,8 @@
 ],
 "placement": {
 "pbdb_parent": "Protorothyrididae",
-"family": "Protorothyrididae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L.I. Price. 1937. Two new cotylosaurs from the Permian of Texas. Proceedings of the New England Zoölogical Club 16:97-102",
@@ -22209,7 +23418,6 @@
 "name": "Provelosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -22248,8 +23456,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauridae",
-"family": "Pareiasauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. C. Cisneros, F. Abdala, and M.C. Malabarba. 2005. Pareiasaurids from the Rio do Rasto Formation, Southern Brazil: biostratigraphic implications for Permian faunas of the Paraná basin. Revista Brasileira de Paleontologia 8(1):13-24",
@@ -22280,7 +23488,6 @@
 "name": "Pumiliopareia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -22319,8 +23526,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauria",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. S. Y. Lee. 1997. A taxonomic revision of pareiasaurian reptiles: implications for Permian terrestrial paleoecology. Modern Geology 21:231-298",
@@ -22367,9 +23574,7 @@
 "name": "Rautiania",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -22413,8 +23618,8 @@
 ],
 "placement": {
 "pbdb_parent": "Weigeltisauridae",
-"family": "Weigeltisauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "V. V. Bulanov and A. G. Sennikov. 2006. The First Gliding Reptiles from the Upper Permian of Russia. Paleontological Journal 40(Suppl. 5):S567-S570",
@@ -22475,9 +23680,7 @@
 "name": "Reiszorhinus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -22515,8 +23718,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. S. Sumida, J. Dodick, A. Metcalf, and G. Albright. 2010. Reiszorhinus olsoni, a New Single-Tooth-Rowed Captorhinid Reptile from the Lower Permian of Texas. Journal of Vertebrate Paleontology 30(3):704-714",
@@ -22655,9 +23858,7 @@
 "name": "Rhiodenticulatus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -22695,8 +23896,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "D. S. Berman and R. R. Reisz. 1986. Captorhinid reptiles from the Early Permian of New Mexico, with description of a new genus and species. Annals of Carnegie Museum 55:1-28",
@@ -22750,7 +23951,6 @@
 "name": "Rhipaeosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -22801,8 +24001,8 @@
 ],
 "placement": {
 "pbdb_parent": "Nycteroleteridae",
-"family": "Nycteroleteridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "I. A. Efremov. 1940. New Discoveries of Permian Terrestrial Vertebrates in Bashkiria and the Tchkalov Province. Comptes Rendus (Doklady) de l'Académie des Sciences de l'URSS 27(4):412-415",
@@ -22851,9 +24051,7 @@
 "sources": [
 "wikipedia"
 ],
-"conflicts": [
-"GBIF: doubtful"
-],
+"conflicts": [],
 "has_entry": false,
 "authority": {
 "value": "Albright et al. 2021",
@@ -22875,7 +24073,7 @@
 "formations": [],
 "placement": {
 "pbdb_parent": "",
-"family": "Captorhinidae",
+"family": "",
 "order": "",
 "wikipedia_parent": ""
 },
@@ -22923,7 +24121,6 @@
 "name": "Romeria",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -22971,8 +24168,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L.I. Price. 1937. Two new cotylosaurs from the Permian of Texas. Proceedings of the New England Zoölogical Club 16:97-102",
@@ -23109,7 +24306,6 @@
 "name": "Ruhuhuaria",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -23148,8 +24344,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonia",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. A. Tsuji, G. Sobral, and J. Müller. 2013. Ruhuhuaria reiszi, a new procolophonoid reptile from the Triassic Ruhuhu Basin of Tanzania. Comptes Rendus Palevol 12:487-494",
@@ -23189,7 +24385,6 @@
 "name": "Sanchuansaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -23228,8 +24423,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauridae",
-"family": "Pareiasauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "K. Gao. 1989. Pareiasaurs from the Upper Permian of north China. Canadian Journal of Earth Sciences 26:1234-1240",
@@ -23348,7 +24543,6 @@
 "name": "Saurodektes",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -23393,8 +24587,8 @@
 ],
 "placement": {
 "pbdb_parent": "Owenettidae",
-"family": "Owenettidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. P. Modesto, R. Damiani, J. Neveling, and A. M. Yates. 2004. Saurodektes gen. nov., A New Generic Name for the Owenettid Parareptile Saurodectes Modesto et al. 2003. Journal of Vertebrate Paleontology 24(4):970",
@@ -23467,7 +24661,6 @@
 "name": "Sauropareion",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -23512,8 +24705,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. P. Modesto, H.-D. Sues, and R. Damiani. 2001. A new Triassic procolophonoid reptile and its implications for procolophonoid survivorship during the Permo-Triassic extinction event. Proceedings of the Royal Society of London, Series B 268:2047-2052",
@@ -23686,9 +24879,7 @@
 "name": "Saurorictus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -23726,8 +24917,8 @@
 ],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. P. Modesto and R. M. H. Smith. 2001. A new Late Permian captorhinid reptile: a first record from the South African Karoo. Journal of Vertebrate Paleontology 21(3):405-409",
@@ -23880,7 +25071,6 @@
 "name": "Sclerosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -23931,8 +25121,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -23998,7 +25188,6 @@
 "name": "Scoloparia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -24043,8 +25232,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "H.-D. Sues and D. Baird. 1998. Procolophonidae (Reptilia: Parareptilia) from the Upper Triassic Wolfville Formation of Nova Scotia, Canada. Journal of Vertebrate Paleontology 18(3):525-532",
@@ -24098,7 +25287,6 @@
 "name": "Scutosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -24164,8 +25352,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauridae",
-"family": "Pareiasauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "A. Hartmann-Weinberg. 1930. Zur Systematik der Nord-Düna-Pareiasauridae. Palaeontologische Zeitschrift 12(1):47-59",
@@ -24395,11 +25583,80 @@
 "silhouette"
 ]
 },
+"Sericodon": {
+"name": "Sericodon",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Meyer 1845",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 157.0,
+"last_ma": 150.0,
+"early": "Oxfordian",
+"late": "Kimmeridgian",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"[[Tithonian]]~{{Fossil range|157|150|earliest=Kimmeridgian}}\", revision 1314960470"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "Aeolodontini",
+"family": "Teleosauridae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "H. v. Meyer. 1845. System der fossilen Saurier [Taxonomy of fossil saurians]. Neues Jahrbuch für Mineralogie, Geognosie, Geologie und Petrefakten-Kunde 1845:278-285",
+"wikipedia": {
+"title": "Sericodon",
+"revid": 1314960470,
+"lead": "Sericodon is an extinct genus of teleosaurid crocodyliform from the Late Jurassic (Tithonian) of Germany and Switzerland. The genus contains a single species, S. jugleri. Sericodon was placed in 'Clade T' (Aeolodontinae) and was found to be the sister taxon to Bathysuchus, another teleosaurid. == Taxonomy == Sericodon was named for teeth from Late Jurassic deposits in Hanover, Germany, and Solothurn, Switzerland (Reuchenette Formation) by Hermann von Meyer in 1845.",
+"facts": "In 2020 the genus was formally revived.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Johnson",
+"year": "2020",
+"title": "The phylogenetics of Teleosauroidea (Crocodylomorpha, Thalattosuchia) and implications for their ecology and e",
+"doi": "10.7717/peerj.9808"
+}
+],
+"papers": [],
+"images": {
+"candidates": 4,
+"suggested": [
+[
+3,
+"fossil",
+"Sericodon.png"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/sauropsida: Sericodon.jpg"
+},
+"silhouette": {
+"matched": "Teleosauridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations"
+]
+},
 "Shihtienfenia": {
 "name": "Shihtienfenia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -24444,8 +25701,8 @@
 ],
 "placement": {
 "pbdb_parent": "Pareiasauridae",
-"family": "Pareiasauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C.-C. Young and H.-K. Yeh. 1963. On a new Pareiasaur from the Upper Permian of Shansi, China. Vertebrata PalAsiatica 7(3):195-214",
@@ -24507,7 +25764,6 @@
 "name": "Shokawa",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -24552,8 +25808,8 @@
 ],
 "placement": {
 "pbdb_parent": "Choristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. E. Evans and M. Manabe. 1999. A choristoderan reptile from the Lower Cretaceous of Japan. Cretaceous Fossil Vertebrates. Special Papers in Palaeontology 60:101-119",
@@ -24600,7 +25856,6 @@
 "name": "Simoedosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -24641,8 +25896,8 @@
 ],
 "placement": {
 "pbdb_parent": "Simoedosauridae",
-"family": "Simoedosauridae",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -24720,7 +25975,6 @@
 "name": "Skybalonyx",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -24759,8 +26013,8 @@
 ],
 "placement": {
 "pbdb_parent": "Drepanosauridae",
-"family": "Drepanosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "X. A. Jenkins, A. C. Pritchard, A. D. Marsh, B. T. Kligman, C. A. Sidor, and K. E. Reed. 2021. Using manual ungual morphology to predict substrate use in the Drepanosauromorpha and the description of a new species. Journal of Vertebrate Paleontology 40(5):e1810058",
@@ -24817,7 +26071,6 @@
 "name": "Smilodonterpeton",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -24856,8 +26109,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. Skinner, D. I. Whiteside, and M. J. Benton. 2020. Late Triassic island dwarfs? Terrestrial tetrapods of the Ruthin fissure (South Wales, UK) including a new genus of procolophonid. Proceedings of the Geologists' Association 131(5):535-561",
@@ -24980,7 +26233,6 @@
 "name": "Soturnia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -25019,8 +26271,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. C. Cisneros and C.L. Schultz. 2003. Soturnia caliodon n. g. n. sp., a procolophonid reptile from the upper Triassic of Southern Brazil. Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen 227(3):365-380",
@@ -25074,7 +26326,6 @@
 "name": "Sphenosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -25096,8 +26347,8 @@
 "formations": [],
 "placement": {
 "pbdb_parent": "Captorhinidae",
-"family": "Captorhinidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. Owen. 1861. Palaeontology, or a Systematic Summary of Extinct Animals and their Geological Relations. Second Edition. Adam and Charles Black, Edinburgh",
@@ -25140,7 +26391,6 @@
 "name": "Spinoaequalis",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -25179,8 +26429,8 @@
 ],
 "placement": {
 "pbdb_parent": "Araeoscelidia",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Araeoscelidia",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. deBraga and R. R. Reisz. 1995. A new diapsid reptile from the uppermost Carboniferous (Stephanian) of Kansas. Palaeontology 38(1):199-212",
@@ -25525,7 +26775,6 @@
 "name": "Suchonosaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -25564,8 +26813,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. F. Ivakhnenko. 2008. Podklass Parareptilia. Iskopaemye pozvonotchnye Rossii i sopredel'nykh stran: Iskopaemye reptilii i ptitsy, Tchast' 1 [Fossil vertebrates of Russia and adjacent countries: Fossil reptiles and birds, Part 1], GEOS, Moscow",
@@ -26151,7 +27400,6 @@
 "name": "Tchoiria",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -26199,8 +27447,8 @@
 ],
 "placement": {
 "pbdb_parent": "Neochoristodera",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Choristodera",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. B. Efimov. 1975. Khampsozavrid iz Nizhnego Mela Mongolii [Champsosaurid from the Lower Cretaceous of Mongolia]. Iskopaemaya Fauna I Flora Mongolii [Fossil Flora and Fauna of Mongolia]. Sovmestnaya Sovetsko-Mongol'skaya Paleontologicheskaya Ekspeditsiya, Trudy [The Joint Soviet-Mongolian Paleontol",
@@ -26351,7 +27599,6 @@
 "name": "Teratophon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -26390,8 +27637,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S.P. Modesto and R. J. Damiani. 2003. Taxonomic status of Thelegnathus browni Broom, a procolophonid reptile from the South African Triassic. Annals of Carnegie Museum 72(1):53-64",
@@ -26582,7 +27829,6 @@
 "name": "Theledectes",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -26621,8 +27867,8 @@
 ],
 "placement": {
 "pbdb_parent": "Leptopleuroninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S.P. Modesto and R. J. Damiani. 2003. Taxonomic status of Thelegnathus browni Broom, a procolophonid reptile from the South African Triassic. Annals of Carnegie Museum 72(1):53-64",
@@ -26676,7 +27922,6 @@
 "name": "Thelephon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -26715,8 +27960,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S.P. Modesto and R. J. Damiani. 2003. Taxonomic status of Thelegnathus browni Broom, a procolophonid reptile from the South African Triassic. Annals of Carnegie Museum 72(1):53-64",
@@ -26770,7 +28015,6 @@
 "name": "Thelerpeton",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -26809,8 +28053,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S.P. Modesto and R. J. Damiani. 2003. Taxonomic status of Thelegnathus browni Broom, a procolophonid reptile from the South African Triassic. Annals of Carnegie Museum 72(1):53-64",
@@ -26864,7 +28108,6 @@
 "name": "Thuringothyris",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -26903,8 +28146,8 @@
 ],
 "placement": {
 "pbdb_parent": "Eureptilia",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. A. Boy and T. Martens. 1991. Ein neues captorhinomorphes Reptil aus dem thüringischen Rotliegend (Unter-Perm; Ost-Deutschland). Palaeontologische Zeitschrift 65(3/4):363-389",
@@ -26982,7 +28225,6 @@
 "name": "Tichvinskia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -27045,8 +28287,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. K. Chudinov and B. P. Vjushkov. 1956. Novye Dannye o Melkikh Kotilosavrakh iz Permi i Triasa SSSR [New Data on Small Cotylosaurs from the Permian and Triassic of the USSR]. Doklady Akademii Nauk SSSR 108(3):547-550",
@@ -27090,7 +28332,6 @@
 "name": "Timanophon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -27135,8 +28376,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophoninae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "I. V. Novikov. 1991. Novye Dannye po Prokolofoninam SSSR [New data on Procolophonines of the USSR]. Paleontologicheskii Zhurnal 1991(2):73-85",
@@ -27276,7 +28517,6 @@
 "name": "Unguinychus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -27315,8 +28555,8 @@
 ],
 "placement": {
 "pbdb_parent": "Drepanosauridae",
-"family": "Drepanosauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "I. Pugh, S. J. Nesbitt, A. B. Heckert, R. Lauer, and B. Lauer. 2024. A new drepanosauromorph (Diapsida) from East–Central New Mexico and diversity of drepanosaur morphology and ecology at the Upper Triassic Homestead Site at Garita Creek (Triassic: mid-Norian). Journal of Vertebrate Paleontology",
@@ -27363,7 +28603,6 @@
 "name": "Vallesaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -27405,8 +28644,8 @@
 ],
 "placement": {
 "pbdb_parent": "Elyurosauria",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. Renesto and G. Binelli. 2006. Vallesaurus cenensis Wild 1991, a drepanosaurid (Retilia, Diapsida) from the Late Triassic of northern Italy. Rivista Italiana di Paleontologia e Stratigrafia 112:77-94",
@@ -27637,9 +28876,7 @@
 "name": "Weigeltisaurus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -27683,8 +28920,8 @@
 ],
 "placement": {
 "pbdb_parent": "Weigeltisauridae",
-"family": "Weigeltisauridae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -27923,7 +29160,6 @@
 "name": "Youngetta",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -27962,8 +29198,8 @@
 ],
 "placement": {
 "pbdb_parent": "Procolophonidae",
-"family": "Procolophonidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "T. Hamley, J. C. Cisneros, and R. Damiani. 2020. A procolophonid reptile from the Lower Triassic of Australia. Zoological Journal of the Linnean Society",
@@ -28236,7 +29472,6 @@
 "name": "Zarcasaurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -28275,8 +29510,8 @@
 ],
 "placement": {
 "pbdb_parent": "Araeoscelidae",
-"family": "Araeoscelidae",
-"order": "Araeoscelidia",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "D. B. Brinkman, D. S. Berman, and D. A. Eberth. 1984. A new araeoscelid reptile, Zarcasaurus tanyderus, from the Cutler Formation (Lower Permian) of north-central New Mexico. New Mexico Geology 6(2):34-39",
