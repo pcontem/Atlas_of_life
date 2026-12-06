@@ -3,18 +3,32 @@ name: Balfour
 rank: formation
 group: Beaufort
 country: South Africa
-regions: [East Cape, Eastern Cape]
+regions: [East Cape, Eastern Cape, Western Cape]
 location:
-  lat: -32.358
-  lng: 22.716
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: -32.001
+  lng: 24.252
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 251.902
+  first_ma: 259.857
   last_ma: 247.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"floodplain"']
-lithology: [mudstone]
-pbdb_collections: ['85948', '188978']
+environment: [terrestrial indet., '"floodplain"', fluvial indet.]
+lithology: [mudstone, '"siliciclastic"', not reported, sandstone]
+pbdb_collections:
+- '80064'
+- '80174'
+- '80176'
+- '80216'
+- '80219'
+- '80225'
+- '80226'
+- '85948'
+- '88342'
+- '89859'
+- '89863'
+- '171147'
+- '176504'
+- '188978'
 includes: []
 summary: ''
 paleoenvironment: ''

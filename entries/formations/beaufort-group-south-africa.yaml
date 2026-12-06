@@ -3,18 +3,53 @@ name: Beaufort Group (beds not assigned to a formation)
 rank: formation
 group: Beaufort
 country: South Africa
-regions: [Eastern Cape, Free State]
+regions:
+- Eastern Cape
+- Free State
+- Graaff-Reinet
+- Northern Cape
+- Prince Albert
+- Western Cape
 location:
-  lat: -30.49
-  lng: 26.241
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: -31.913
+  lng: 24.517
+  basis: median of 29 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 251.902
+  first_ma: 298.9
   last_ma: 247.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
-lithology: ['"siliciclastic"', not reported]
-pbdb_collections: ['105607', '105609', '105610', '181691', '182576', '182577']
+lithology: [not reported, '"siliciclastic"', sandstone, mudstone]
+pbdb_collections:
+- '92419'
+- '94365'
+- '105607'
+- '105609'
+- '105610'
+- '114905'
+- '115685'
+- '115686'
+- '171029'
+- '171146'
+- '171337'
+- '171376'
+- '171377'
+- '171378'
+- '171384'
+- '174623'
+- '174663'
+- '176336'
+- '177563'
+- '177588'
+- '177601'
+- '178115'
+- '178275'
+- '180462'
+- '181072'
+- '181691'
+- '182576'
+- '182577'
+- '197271'
 includes:
 - PBDB places these beds in the Beaufort Group without naming the formation.
 summary: ''

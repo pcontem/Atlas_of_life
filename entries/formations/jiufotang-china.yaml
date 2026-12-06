@@ -7,13 +7,18 @@ regions: [Liaoning, Nei Monggol]
 location:
   lat: 41.4
   lng: 120.033
-  basis: median of 39 PBDB collections that yielded the atlas genera
+  basis: median of 43 PBDB collections that yielded the atlas genera
 age:
   first_ma: 143.1
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine indet., terrestrial indet., lacustrine - large, '"floodplain"']
-lithology: [not reported, mudstone, sandstone, '"shale"']
+environment:
+- lacustrine indet.
+- terrestrial indet.
+- lacustrine - large
+- marine indet.
+- '"floodplain"'
+lithology: [not reported, sandstone, mudstone, '"shale"']
 pbdb_collections:
 - '52458'
 - '52459'
@@ -36,6 +41,7 @@ pbdb_collections:
 - '92652'
 - '92898'
 - '98449'
+- '105248'
 - '105772'
 - '116136'
 - '116361'
@@ -43,12 +49,15 @@ pbdb_collections:
 - '129475'
 - '132487'
 - '135798'
+- '136747'
+- '142343'
 - '150275'
 - '151538'
 - '153809'
 - '160135'
 - '169930'
 - '179126'
+- '199759'
 - '207034'
 - '207051'
 - '220430'

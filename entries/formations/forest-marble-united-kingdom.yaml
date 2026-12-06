@@ -5,16 +5,22 @@ group: Great Oolite
 country: United Kingdom
 regions: [England]
 location:
-  lat: 51.864
-  lng: -1.378
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 51.797
+  lng: -1.944
+  basis: median of 10 PBDB collections that yielded the atlas genera
 age:
   first_ma: 168.2
   last_ma: 165.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marine indet., mire/swamp]
-lithology: [not reported, marl, sandstone, claystone]
-pbdb_collections: ['39075', '52509', '52550', '52551', '53520', '77061']
+environment:
+- terrestrial indet.
+- marine indet.
+- crevasse splay
+- mire/swamp
+- deltaic indet.
+- lagoonal
+lithology: [not reported, marl, '"mixed carbonate-siliciclastic"', sandstone]
+pbdb_collections: ['39075', '52509', '52550', '52551', '53520', '57124', '57125', '57139', '77061', '166423']
 includes: []
 summary: ''
 paleoenvironment: ''

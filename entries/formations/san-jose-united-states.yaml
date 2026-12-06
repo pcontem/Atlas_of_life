@@ -3,39 +3,19 @@ name: San Jose
 rank: formation
 group: ''
 country: United States
-regions:
-- Alabama
-- Alaska
-- Arizona
-- California
-- Florida
-- Georgia
-- Hawaii
-- Maryland
-- Massachusetts
-- Michigan
-- New Mexico
-- Ohio
-- Oregon
-- Pennsylvania
-- South Carolina
-- Texas
-- Virginia
-- Washington
-- Wyoming
+regions: [New Mexico]
 location:
   lat: 35.2
   lng: -106.6
-  basis: median of 36 PBDB collections that yielded the atlas genera
+  basis: median of 35 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
-  last_ma: 0.0117
+  last_ma: 51.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
-lithology: [not reported, conglomerate]
+lithology: [not reported]
 pbdb_collections:
 - '15443'
-- '176037'
 - '176872'
 - '176873'
 - '176875'
@@ -70,8 +50,7 @@ pbdb_collections:
 - '176915'
 - '190919'
 - '197329'
-includes:
-- PBDB collection “Mission San Jose” has no formation but is a locality of the San Jose.
+includes: []
 summary: ''
 paleoenvironment: ''
 sources:

@@ -3,35 +3,22 @@ name: Hornerstown
 rank: formation
 group: Rancocas
 country: United States
-regions:
-- Alabama
-- Florida
-- Georgia
-- Illinois
-- Kansas
-- New Jersey
-- New Mexico
-- Ohio
-- Oregon
-- South Carolina
-- Tennessee
-- Virginia
-- Wyoming
+regions: [New Jersey]
 location:
-  lat: 40.039
-  lng: -74.694
-  basis: median of 16 PBDB collections that yielded the atlas genera
+  lat: 39.976
+  lng: -74.71
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 72.2
-  last_ma: 0.0117
+  last_ma: 61.66
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - marginal marine indet.
 - marine indet.
+- offshore
 - shallow subtidal indet.
 - terrestrial indet.
-- offshore
-lithology: [marl, not reported, sandstone]
+lithology: [marl, sandstone, not reported]
 pbdb_collections:
 - '26819'
 - '26820'
@@ -48,9 +35,7 @@ pbdb_collections:
 - '129264'
 - '167531'
 - '167780'
-- '176038'
-includes:
-- PBDB collection “Hornerstown (Pleistocene)” has no formation but is a locality of the Hornerstown.
+includes: []
 summary: ''
 paleoenvironment: ''
 sources:
