@@ -767,3 +767,20 @@ and earlier Miocene bird sites at Lufeng (China) to the Jurassic Lufeng Formatio
 Formation, and so on. The collection's beds must now overlap the age span of the formation's beds with atlas taxa (±5 Myr);
 otherwise the collection is placed by rules (3)–(4). Formation names read from PBDB occurrences are stripped of spaces (" Sydney
 Mines" had no coordinates). Two unnamed-bed entries left without genera by the change (Carrollton, Irvington) were removed (F3).
+
+## 2026-12-06 — Early reptiles: Sauropsida outside Lepidosauria, Archelosauria and the marine volumes
+Owner (2026-12-05, overnight request, with Synapsida I): the reptiles not yet in any volume except Lepidosauria — the former
+"parareptiles" (millerettids, bolosaurids, acleistorhinids, lanthanosuchids, nycteroleterids, procolophonoids, pareiasaurs), the
+mesosaurs, captorhinids and "protorothyridids", araeoscelidians, the early neodiapsids (younginids, tangasaurids, weigeltisaurids,
+drepanosauromorphs, choristoderes, kuehneosaurids) and the stem lepidosauromorphs — written whole as the volume `sauropsida`.
+Harvest: run 1 (PBDB `Reptilia^…^Lepidosauria^…`) kept the squamates because PBDB ignored `^Lepidosauria`, pulled 1,108 living
+squamate genera from the Catalogue of Life and timed out; run 2 excludes Squamata and Rhynchocephalia by name and asks COL only for
+extinct families (243 valid genera); runs 3–4 add Eunotosaurus and Mesosaurus (PBDB keeps Eunotosaurus with the turtles, and its
+"Mesosauria" is a homonym that returned two teleosaurids). The shared GBIF file changed by run 1 was restored.
+Tree: where the cited revisions report disputes, genera sit in the deepest clade the analyses share (M2): Parareptilia,
+Procolophonomorpha, Ankyramorpha, Lanthanosuchoidea, Pareiasauromorpha, Younginiformes, Protorothyrididae and Neodiapsida are not
+written as clades. The volume attaches to Sauropsida with six roots (Millerettidae, Bolosauridae, Acleistorhinidae, Procolophonoidea,
+Pareiasauria, Eureptilia); the tree entries Eureptilia and Diapsida move into the volume; Lepidosauromorpha is a new volume clade under
+Diapsida that holds the backbone node Lepidosauria; Archelosauria stays in the backbone under the volume clade Diapsida, and the marine
+volumes keep Diapsida as their attachment. 236 genus drafts from the data alone; 35 PBDB synonyms and the nomen inquirendum Actiosaurus
+to excluded.yaml; 10 names to not_written.yaml (squamates, a dinocephalian, a poposaur, two possible sauropterygians, two teleosaurids).

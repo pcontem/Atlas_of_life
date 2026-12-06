@@ -1030,3 +1030,14 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Omphalosauridae) a cymbospondylid; Malawania (PBDB: Thunnosauria) in Ichthyosauridae (Fischer et al. 2013); Leptonectes,
   Eurhinosaurus and Excalibosaurus (PBDB: Neoichthyosauria) in Leptonectidae; Kazakhstanosaurus in Platypterygiinae.
 
+## 2026-12-06 — Early reptiles volume (Sauropsida)
+- Backbone nodes Parareptilia (with its genus node Scutosaurus), Eureptilia and Diapsida are replaced by the volume `sauropsida`
+  (attached to `sauropsida`); the tree entries of Eureptilia and Diapsida move into the volume. Lepidosauria now hangs from the volume
+  clade Lepidosauromorpha; Archelosauria from the volume clade Diapsida.
+- Structure from the cited revisions checked against PBDB: Sauropsida > Millerettidae, Bolosauridae, Acleistorhinidae, Procolophonoidea
+  (Owenettidae, Procolophonidae), Pareiasauria, Eureptilia > Captorhinidae, Diapsida > Araeoscelidia, Tangasauridae, Weigeltisauridae,
+  Drepanosauromorpha, Choristodera (Neochoristodera), Kuehneosauridae, Lepidosauromorpha.
+- Literature over PBDB: Eunotosaurus a millerettid (Jenkins et al. 2026; PBDB: Testudinata), Heleophilus a millerettid (Younginidae
+  revision), Acerosodontosaurus and Thadeosaurus tangasaurids, Coelurosauravus a weigeltisaurid; Kuehneosauridae kept in Diapsida
+  (archosauromorphs in most recent analyses, lepidosauromorphs in older ones); Palaeagama, Saurosternon, Kudnu, Feralisaurus and
+  Lacertulus in Diapsida incertae sedis rather than Lepidosauromorpha.

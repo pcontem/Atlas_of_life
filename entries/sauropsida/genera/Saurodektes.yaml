@@ -1,0 +1,80 @@
+name: Saurodektes
+rank: genus
+parent: owenettidae
+incertae_sedis: false
+placement_note: ''
+authority: Modesto et al. 2004
+type_species: Saurodektes rogersorum
+type_species_note: The only valid species.
+summary: Saurodektes is an extinct genus of Owenettidae from the Induan–Olenekian of South Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 251.902
+  last_ma: 247
+  early_interval: Induan
+  late_interval: Olenekian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Saurodektes rogersorum
+  authority: (Modesto et al. 2003)
+  first_ma: 251.902
+  last_ma: 247
+  interval: Induan–Olenekian
+  reference: original description
+formations:
+- formation: Balfour
+  group: Beaufort
+  members: [Palingkloof]
+  country: South Africa
+  regions: [East Cape, Eastern Cape]
+  interval: Induan–Early Triassic
+  occurrences: 2
+  ma: [247.0, 251.902]
+  id: balfour-south-africa
+- formation: Katberg
+  group: Beaufort
+  members: []
+  country: South Africa
+  regions: [Free State]
+  interval: Induan
+  occurrences: 1
+  ma: [250.8, 251.902]
+  id: katberg-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: S. P. Modesto, R. Damiani, J. Neveling, and A. M. Yates. 2004. Saurodektes gen. nov., A New Generic Name
+    for the Owenettid Parareptile Saurodectes Modesto et al. 2003. Journal of Vertebrate Paleontology 24(4):970
+- kind: literature
+  text: 'Reisz, Robert R.; Scott, Diane July. ''''Owenetta kitchingorum'''', sp. nov., a small parareptile (Procolophonia:
+    Owenettidae) from the Lower Triassic of South Africa. Journal of Vertebrate Paleontology 22(2): 244–256. doi:10.1671/0272-4634(2002)022[0244:OKSNAS]2.0.CO;2'
+- kind: literature
+  text: 'Modesto, S. P.; Damiani, R. J.; Neveling, J.; Yates, A. M. 2003. A new Triassic owenettid parareptile and
+    the Mother of Mass Extinctions. Journal of Vertebrate Paleontology 23(3): 715. doi:10.1671/1962'
+- kind: literature
+  text: 'Hamley, Tim; Cisneros, Juan C; Damiani, Ross 2020. A procolophonid reptile from the Lower Triassic of Australia.
+    Zoological Journal of the Linnean Society 192(2): 554–609. doi:10.1093/zoolinnean/zlaa056'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Saurodektes (downloaded 2026-12-06).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Saurodektes
+- kind: encyclopedia
+  text: Wikipedia contributors. “Saurodektes”. English Wikipedia, revision 1335992706.
+  url: https://en.wikipedia.org/w/index.php?title=Saurodektes&oldid=1335992706
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

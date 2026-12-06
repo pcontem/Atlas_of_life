@@ -1,0 +1,72 @@
+name: Halgaitosaurus
+rank: genus
+parent: araeoscelidia
+incertae_sedis: false
+placement_note: ''
+authority: Henrici et al. 2023
+type_species: Halgaitosaurus gregarius
+type_species_note: The only valid species.
+summary: Halgaitosaurus is an extinct genus from the Kasimovian–Kungurian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 274.4
+  early_interval: Kasimovian
+  late_interval: Kungurian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Halgaitosaurus gregarius
+  authority: Henrici et al. 2023
+  first_ma: 307
+  last_ma: 274.4
+  interval: Kasimovian–Kungurian
+  reference: original description
+formations:
+- formation: Halgaito
+  group: Cutler
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Kasimovian–Kungurian
+  occurrences: 1
+  ma: [274.4, 307.0]
+  id: halgaito-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1c777ee5-48b3-4501-a8f9-0f5e3c535d21/vector.svg
+  png: https://images.phylopic.org/images/1c777ee5-48b3-4501-a8f9-0f5e3c535d21/raster/512x154.png
+  page: https://www.phylopic.org/images/1c777ee5-48b3-4501-a8f9-0f5e3c535d21
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Petrolacosaurus kansensis
+  matched: Araeoscelidia
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. C. Henrici, D. S. Berman, S. S. Sumida, and A. K. Huttenlocker. 2023. Halgaitosaurus gregarius, a new
+    Upper Carboniferous Araeoscelidian (Reptilia: Diapsida) from the Halgaito Formation, Bears Ears National Monument,
+    Utah, USA. Annals of Carnegie Museum 88(3)'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Halgaitosaurus (downloaded 2026-12-06).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Halgaitosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Halgaitosaurus”. English Wikipedia, revision 1293218711.
+  url: https://en.wikipedia.org/w/index.php?title=Halgaitosaurus&oldid=1293218711
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

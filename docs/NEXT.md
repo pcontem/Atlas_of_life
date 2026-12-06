@@ -3,6 +3,24 @@
 > questions for the owner.
 
 
+# Early reptiles (Sauropsida outside Lepidosauria and Archelosauria) (2026-12-06)
+
+Done: atlas.yml runs 1–4 (run 1 discarded, see docs/DECISIONS.md), 18 clade entries (16 new from
+data/raw/tree/clade_sources_2026-12-05_sauropsida.json, Eureptilia and Diapsida moved from the tree), 236 genus drafts from the data
+alone, 36 names to excluded.yaml, 10 to not_written.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft; 47 lack a type species, 14 an age, 35 formations, 124 images; 49 are incertae sedis.
+- Parareptilia is not used as a clade: its monophyly is disputed (Simões et al. 2022; Jenkins et al. 2025, 2026). Nycteroleterids,
+  lanthanosuchids, lanthaniscids, nyctiphruretids and Sclerosaurus sit directly in Sauropsida; revisit when a consensus appears.
+- Captorhinids, "protorothyridids" and araeoscelidians may be stem amniotes or non-diapsid sauropsids (2020s analyses): kept in
+  Eureptilia / Diapsida with curation notes.
+- Old names to check (M1): Menodon, Orthosaurus, Metamosaurus, Embolophorus (left out: Wikipedia redirects it to Dimetrodon),
+  Aporomicrodus (a tooth).
+- Possible sauropterygians left out (Ischyrotherium, Apatomerus) and lizards PBDB keeps under Reptilia (Acrodontosaurus, Protolacerta,
+  Glauconia): see not_written.yaml.
+- The stem lepidosauromorphs are here; Lepidosauria (Rhynchocephalia, Squamata) still needs its volumes.
+
 # Sauropterygia — placodonts, nothosaurs, plesiosaurs, with Saurosphargidae (2026-12-05)
 
 Done: atlas.yml run (census PBDB + Wikipedia, collection), 27 clade entries written from the cited Wikipedia revisions and PBDB

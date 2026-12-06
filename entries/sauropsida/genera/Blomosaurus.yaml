@@ -1,0 +1,67 @@
+name: Blomosaurus
+rank: genus
+parent: lepidosauromorpha
+incertae_sedis: false
+placement_note: ''
+authority: Tatarinov 1978
+type_species: Blomosaurus ivachnenkoi
+type_species_note: The only valid species.
+summary: Blomosaurus is an extinct genus from the Induan of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 251.902
+  last_ma: 250.8
+  early_interval: Induan
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Blomosaurus ivachnenkoi
+  authority: Tatarinov 1978
+  first_ma: 251.902
+  last_ma: 250.8
+  interval: Induan
+  reference: original description
+formations:
+- formation: Vokhma
+  group: ''
+  members: []
+  country: Russia
+  regions: [Nizhnii Novgorod]
+  interval: Induan
+  occurrences: 1
+  ma: [250.8, 251.902]
+  id: vokhma-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/aefc9af2-1f5d-4e16-94c4-da3436b8e92d/vector.svg
+  png: https://images.phylopic.org/images/aefc9af2-1f5d-4e16-94c4-da3436b8e92d/raster/512x223.png
+  page: https://www.phylopic.org/images/aefc9af2-1f5d-4e16-94c4-da3436b8e92d
+  attribution: SeismicShrimp
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Paliguana whitei
+  matched: Lepidosauromorpha
+  genus_level: false
+sources:
+- kind: original
+  text: L. P. Tatarinov. 1978. Triassic prolacertilians of the USSR. Paleontological Journal 12(4):505-514
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Blomosaurus (downloaded 2026-12-06).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Blomosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
