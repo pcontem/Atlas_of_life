@@ -1,0 +1,84 @@
+name: Steppesaurus
+rank: genus
+parent: dinocephalia
+incertae_sedis: true
+placement_note: PBDB family Phthinosuchidae, placed in Dinocephalia with a query in the Dinocephalia revision.
+authority: Olson and Beerbower 1953
+type_species: Steppesaurus gurleyi
+type_species_note: The only valid species.
+summary: Steppesaurus is an extinct genus of Phthinosuchidae from the Kungurian–Roadian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Steppesaurus gurleyi
+  authority: Olson and Beerbower 1953
+  first_ma: 283.3
+  last_ma: 266.9
+  interval: Kungurian–Roadian
+  reference: original description
+formations:
+- formation: San Angelo
+  group: Pease River
+  members: [Flowerpot Shale]
+  country: United States
+  regions: [Texas]
+  interval: Kungurian–Roadian
+  occurrences: 1
+  ma: [266.9, 283.3]
+  id: san-angelo-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Steppesaurus1DB.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Steppesaurus1DB.jpg/960px-Steppesaurus1DB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Steppesaurus1DB.jpg
+  artist: '{{ Creator:Dmitry Bogdanov'
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  date: '2008'
+  caption: Steppesaurus
+  width: 2000
+  height: 1576
+  review: unreviewed
+  local: img/gallery/Steppesaurus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/e82276ab-a19e-48d3-83b1-7b1d8030dbf8/vector.svg
+  png: https://images.phylopic.org/images/e82276ab-a19e-48d3-83b1-7b1d8030dbf8/raster/512x155.png
+  page: https://www.phylopic.org/images/e82276ab-a19e-48d3-83b1-7b1d8030dbf8
+  attribution: CaptGoro
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Phthinosuchus
+  matched: Phthinosuchidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. C. Olson and J. R. Beerbower. 1953. The San Angelo Formation, Permian of Texas, and its Vertebrates.
+    Journal of Geology 61(5):389-423
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Steppesaurus (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Steppesaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Steppesaurus”. English Wikipedia, revision 1278270822.
+  url: https://en.wikipedia.org/w/index.php?title=Steppesaurus&oldid=1278270822
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

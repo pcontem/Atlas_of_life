@@ -758,3 +758,28 @@ cited revision, and Atlantochelys and Neptunochelys sit in Chelonioidea as incer
 whose type genus has an entry outside it; the check matches names by their stem, so it also lists a few unrelated
 look-alikes (Picidae / Pica), which are left as they are.
 
+
+## 2026-12-06 — Formations: a collection named after a formation must also be of its age
+Adding the Permian formations of the Synapsida I volume showed that rule (2) of `scripts/make_formations.py` (a PBDB collection
+without a formation goes to the formation whose name its collection name contains, same country) also needs the ages to agree:
+Pleistocene "Cutler Hammock" (Florida) had gone to the Permian Cutler Formation, "Torrejon Arroyo" to the Permian Arroyo Formation,
+and earlier Miocene bird sites at Lufeng (China) to the Jurassic Lufeng Formation, "Santa Fe River" sites to the Santa Fe
+Formation, and so on. The collection's beds must now overlap the age span of the formation's beds with atlas taxa (±5 Myr);
+otherwise the collection is placed by rules (3)–(4). Formation names read from PBDB occurrences are stripped of spaces (" Sydney
+Mines" had no coordinates). Two unnamed-bed entries left without genera by the change (Carrollton, Irvington) were removed (F3).
+
+## 2026-12-06 — Synapsida I: early synapsids and non-cynodont therapsids as one volume
+Owner (2026-12-05, overnight request): two volumes for the night, the early reptiles and Synapsida I, with the usual routine
+(harvest, clades, genus entries, one pull request per volume), without dividing, ichnogenera and oogenera left out. Synapsida I
+holds the synapsids outside Cynodontia: the "pelycosaur" grades (Caseasauria, Varanopidae, Ophiacodontidae, Edaphosauridae,
+Sphenacodontidae and the basal sphenacodonts) and the non-cynodont therapsids (Biarmosuchia, Dinocephalia, Anomodontia,
+Gorgonopsia, Therocephalia). The census (atlas.yml, PBDB base `Synapsida^Cynodontia`, Wikipedia categories of
+`data/census/sources.yaml`) gave 488 valid genera, more than the usual 300–400, and the volume is written whole like Testudinata.
+The volume attaches to Synapsida with two roots (Caseasauria, Eupelycosauria); its clades replace the backbone nodes of the same
+groups, and the backbone node Cynodontia now hangs from the volume clade Eutheriodontia (a backbone node may have a volume clade
+as parent, T2), waiting for its own volumes. 32 clade entries; families whose harvested revisions give no diagnostic features, or
+that the literature treats as body types rather than groups (Kannemeyeriidae, Stahleckeriidae, Shansiodontidae), are not written
+and their genera sit in the next clade up (M6). Varanopidae stays in Eupelycosauria, its traditional place, with the dispute noted.
+483 genus drafts from the data alone, placed by PBDB family or parent mapped onto the volume clades, Wikipedia-only genera by
+their article; 106 PBDB junior synonyms to excluded.yaml; eight names to not_written.yaml (PBDB misspellings, the beetle
+Dinocephalia from the Catalogue of Life, the tritylodontid Triglyphus).

@@ -121,7 +121,7 @@ def occs_of(R, g, keep=None, genus_level=True):
 def formations(R, g, keep=None, genus_level=True):
     by = collections.OrderedDict()
     for p in occs_of(R, g, keep, genus_level):
-        key = (p[3] or "Unnamed unit", p[6])
+        key = (p[3].strip() or "Unnamed unit", p[6])
         by.setdefault(key, []).append(p)
     out = []
     for (form, cc), rows in sorted(by.items(), key=lambda kv: -len(kv[1])):

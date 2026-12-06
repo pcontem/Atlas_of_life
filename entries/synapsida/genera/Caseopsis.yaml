@@ -1,0 +1,71 @@
+name: Caseopsis
+rank: genus
+parent: caseidae
+incertae_sedis: false
+placement_note: ''
+authority: Olson 1962
+type_species: Caseopsis agilis
+type_species_note: The only valid species.
+summary: Caseopsis is an extinct genus of Caseidae from the Kungurian–Roadian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Caseopsis agilis
+  authority: Olson 1962
+  first_ma: 283.3
+  last_ma: 266.9
+  interval: Kungurian–Roadian
+  reference: original description
+formations:
+- formation: San Angelo
+  group: Pease River
+  members: [Flowerpot Shale]
+  country: United States
+  regions: [Texas]
+  interval: Kungurian–Roadian
+  occurrences: 2
+  ma: [266.9, 283.3]
+  id: san-angelo-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4b009aa4-0c5d-4abb-8d02-6ff1f2b0a2cd/vector.svg
+  png: https://images.phylopic.org/images/4b009aa4-0c5d-4abb-8d02-6ff1f2b0a2cd/raster/512x159.png
+  page: https://www.phylopic.org/images/4b009aa4-0c5d-4abb-8d02-6ff1f2b0a2cd
+  attribution: Original drawing by Nobu Tamura, vectorized by Roberto Díaz Sibaja
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Cotylorhynchus
+  matched: Caseidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. C. Olson. 1962. Late Permian terrestrial vertebrates, U.S.A. and U.S.S.R. Transactions of the American
+    Philosophical Society, New Series 52(2):1-224
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Caseopsis (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Caseopsis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Caseopsis”. English Wikipedia, revision 1249691204.
+  url: https://en.wikipedia.org/w/index.php?title=Caseopsis&oldid=1249691204
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

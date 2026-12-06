@@ -1,0 +1,90 @@
+name: Microurania
+rank: genus
+parent: therapsida
+incertae_sedis: true
+placement_note: PBDB family Microuraniidae; its place within Therapsida is not settled in the cited sources.
+authority: Ivakhnenko 1995
+type_species: ''
+type_species_note: ''
+summary: Microurania is an extinct genus of Microuraniidae from the Wordian–Wuchiapingian of Russia with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 266.9
+  last_ma: 256.8
+  early_interval: Wordian
+  late_interval: Wuchiapingian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Microurania mikia
+  authority: Ivakhnenko 2003
+  first_ma: 259.857
+  last_ma: 256.8
+  interval: Wuchiapingian
+  reference: ''
+- name: Microurania minima
+  authority: Ivakhnenko 1995
+  first_ma: 266.9
+  last_ma: 259.857
+  interval: Wordian–Capitanian
+  reference: ''
+formations:
+- formation: Amanakskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg]
+  interval: Urzhumian–Early Severodvinian
+  occurrences: 1
+  ma: [259.857, 266.9]
+  id: amanakskaya-russia
+- formation: Kutulukskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg]
+  interval: Vyatkian
+  occurrences: 1
+  ma: [256.8, 259.857]
+  id: kutulukskaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/vector.svg
+  png: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/raster/512x258.png
+  page: https://www.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Archeria crassidisca
+  matched: Cotylosauria
+  genus_level: false
+sources:
+- kind: original
+  text: M. F. Ivakhnenko. 2003. Eotherapsids from the East European Placket (Late Permian). Paleontological Journal
+    37(Suppl. 4):S339-S465
+- kind: literature
+  text: 'Kammerer, Christian F. June. Systematics of the Anteosauria (Therapsida: Dinocephalia). Journal of Systematic
+    Palaeontology 9(2): 261–304. doi:10.1080/14772019.2010.492645'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Microurania (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microurania
+- kind: encyclopedia
+  text: Wikipedia contributors. “Microurania”. English Wikipedia, revision 1283170179.
+  url: https://en.wikipedia.org/w/index.php?title=Microurania&oldid=1283170179
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

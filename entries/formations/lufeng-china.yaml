@@ -3,24 +3,18 @@ name: Lufeng
 rank: formation
 group: ''
 country: China
-regions: [Guangxi, Shandong, Yunnan, Zhejiang]
+regions: [Yunnan]
 location:
-  lat: 25.171
-  lng: 102.102
-  basis: median of 36 PBDB collections that yielded the atlas genera
+  lat: 25.173
+  lng: 102.107
+  basis: median of 35 PBDB collections that yielded the atlas genera
 age:
   first_ma: 201.4
-  last_ma: 7.246
+  last_ma: 174.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- lacustrine indet.
-- '"floodplain"'
-- fluvial-lacustrine indet.
-- lacustrine - small
-lithology: [not reported, mudstone, '"shale"', siltstone]
+environment: [terrestrial indet., lacustrine indet., lacustrine - small, '"floodplain"']
+lithology: [not reported, mudstone, '"shale"', sandstone]
 pbdb_collections:
-- '11798'
 - '25125'
 - '46903'
 - '47081'
@@ -56,8 +50,7 @@ pbdb_collections:
 - '237360'
 - '238380'
 - '278620'
-includes:
-- PBDB collection “Lufeng” has no formation but is a locality of the Lufeng.
+includes: []
 summary: ''
 paleoenvironment: ''
 sources:

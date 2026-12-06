@@ -1,0 +1,71 @@
+name: Mastersonia
+rank: genus
+parent: dinocephalia
+incertae_sedis: true
+placement_note: Listed with a query among early tapinocephalians in the Dinocephalia revision (PBDB family Mastersoniidae).
+authority: Olson 1962
+type_species: Mastersonia driverensis
+type_species_note: The only valid species.
+summary: Mastersonia is an extinct genus of Mastersoniidae from the Kungurian–Roadian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Mastersonia driverensis
+  authority: Olson 1962
+  first_ma: 283.3
+  last_ma: 266.9
+  interval: Kungurian–Roadian
+  reference: original description
+formations:
+- formation: San Angelo
+  group: Pease River
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Kungurian–Roadian
+  occurrences: 1
+  ma: [266.9, 283.3]
+  id: san-angelo-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/vector.svg
+  png: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/raster/512x258.png
+  page: https://www.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Archeria crassidisca
+  matched: Cotylosauria
+  genus_level: false
+sources:
+- kind: original
+  text: E. C. Olson. 1962. Late Permian terrestrial vertebrates, U.S.A. and U.S.S.R. Transactions of the American
+    Philosophical Society, New Series 52(2):1-224
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mastersonia (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mastersonia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mastersonia”. English Wikipedia, revision 1318423851.
+  url: https://en.wikipedia.org/w/index.php?title=Mastersonia&oldid=1318423851
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

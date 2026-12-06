@@ -1,0 +1,84 @@
+name: Dimacrodon
+rank: genus
+parent: dinocephalia
+incertae_sedis: true
+placement_note: Listed with a query among early tapinocephalians in the Dinocephalia revision; PBDB places it in
+  Anomodontia.
+authority: Olson and Beerbower 1953
+type_species: Dimacrodon hottoni
+type_species_note: The only valid species.
+summary: Dimacrodon is an extinct genus of Dimacrodontidae from the Kungurian–Roadian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Dimacrodon hottoni
+  authority: Olson and Beerbower 1953
+  first_ma: 283.3
+  last_ma: 266.9
+  interval: Kungurian–Roadian
+  reference: original description
+formations:
+- formation: San Angelo
+  group: Pease River
+  members: [Flowerpot Shale]
+  country: United States
+  regions: [Texas]
+  interval: Kungurian–Roadian
+  occurrences: 2
+  ma: [266.9, 283.3]
+  id: san-angelo-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/af6332a0-e2db-462a-a24e-f472041579f0/vector.svg
+  png: https://images.phylopic.org/images/af6332a0-e2db-462a-a24e-f472041579f0/raster/512x249.png
+  page: https://www.phylopic.org/images/af6332a0-e2db-462a-a24e-f472041579f0
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Venyukovia prima
+  matched: Anomodontia
+  genus_level: false
+sources:
+- kind: original
+  text: E. C. Olson and J. R. Beerbower. 1953. The San Angelo Formation, Permian of Texas, and its Vertebrates.
+    Journal of Geology 61(5):389-423
+- kind: literature
+  text: 'Olson, Everett C. 1962. Late Permian terrestrial vertebrates, USA and USSR. Transactions of the American
+    Philosophical Society 52(2): 1–224. doi:10.2307/1005904'
+- kind: literature
+  text: 'Sidor, C.A. 1995. The taxonomic status of the Upper Permian eotheriodont therapsids of the San Angelo Formation
+    (Guadalupian), Texas. Journal of Vertebrate Paleontology 15(suppl. 3): 53A. doi:10.1080/02724634.1995.10011277'
+- kind: literature
+  text: 'Milner, Andrew R.; Sequeira, Sandra E. K. 2004. Slaugenhopia texensis(Amphibia: Temnospondyli) from the
+    Permian of Texas is a primitive tupilakosaurid. Journal of Vertebrate Paleontology 24(2): 320–325. doi:10.1671/1974'
+- kind: literature
+  text: 'Rubidge, Bruce S.; Sidor, Christian A. 2001. Evolutionary Patterns Among Permo-Triassic Therapsids. Annual
+    Review of Ecology and Systematics 32(1): 449–480. doi:10.1146/annurev.ecolsys.32.081501.114113'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dimacrodon (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dimacrodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dimacrodon”. English Wikipedia, revision 1354655863.
+  url: https://en.wikipedia.org/w/index.php?title=Dimacrodon&oldid=1354655863
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
