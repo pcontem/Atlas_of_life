@@ -1,0 +1,85 @@
+name: Microzemiotes
+rank: genus
+parent: diapsida
+incertae_sedis: true
+placement_note: PBDB places it only in Diapsida; no more exclusive clade in the sources.
+authority: Burch et al. 2024
+type_species: Microzemiotes sonselaensis
+type_species_note: The only valid species.
+summary: Microzemiotes is an extinct genus from the Norian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 227.3
+  last_ma: 205.7
+  early_interval: Norian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Microzemiotes sonselaensis
+  authority: Burch et al. 2024
+  first_ma: 227.3
+  last_ma: 205.7
+  interval: Norian
+  reference: original description
+formations:
+- formation: Chinle
+  group: ''
+  members: [Sonsela]
+  country: United States
+  regions: [Arizona]
+  interval: Norian
+  occurrences: 1
+  ma: [205.7, 227.3]
+  id: chinle-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Microzemiotes sonselaensis holotype.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Microzemiotes_sonselaensis_holotype.jpg/960px-Microzemiotes_sonselaensis_holotype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Microzemiotes_sonselaensis_holotype.jpg
+  artist: Burch, H. E.; Eddins, H.-M. S.; Stocker, M. R.; Kligman, B. T.; Marsh, A. D.; Parker, W. G.; Nesbitt,
+    S. J.
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2024-10-14'
+  caption: Microzemiotes
+  width: 1924
+  height: 819
+  review: unreviewed
+  local: img/gallery/Microzemiotes_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/7dee5849-e764-4694-abf7-d0ae4cc8cabe/vector.svg
+  png: https://images.phylopic.org/images/7dee5849-e764-4694-abf7-d0ae4cc8cabe/raster/512x371.png
+  page: https://www.phylopic.org/images/7dee5849-e764-4694-abf7-d0ae4cc8cabe
+  attribution: Brad McFeeters (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Youngina capensis
+  matched: Diapsida
+  genus_level: false
+sources:
+- kind: original
+  text: H. E. Burch, H. S. Eddins, M. R. Stocker, B. T. Kligman, A. D. Marsh, W. G. Parker, and S. J. Nesbitt. 2024.
+    A small venomous reptile from the Late Triassic (Norian) of the southwestern United States. PeerJ 12(4443):e18279
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Microzemiotes (downloaded 2026-12-06).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microzemiotes
+- kind: encyclopedia
+  text: Wikipedia contributors. “Microzemiotes”. English Wikipedia, revision 1371818195.
+  url: https://en.wikipedia.org/w/index.php?title=Microzemiotes&oldid=1371818195
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

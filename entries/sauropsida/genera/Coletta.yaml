@@ -1,0 +1,74 @@
+name: Coletta
+rank: genus
+parent: procolophonidae
+incertae_sedis: false
+placement_note: ''
+authority: Gow 2000
+type_species: Coletta seca
+type_species_note: The only valid species.
+summary: Coletta is an extinct genus of Procolophonidae from the Olenekian of South Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Coletta seca
+  authority: Gow 2000
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Katberg
+  group: Beaufort
+  members: []
+  country: South Africa
+  regions: [Eastern Cape]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: katberg-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7a7e93a2-00d4-41f2-aded-8483ad38c7f1/vector.svg
+  png: https://images.phylopic.org/images/7a7e93a2-00d4-41f2-aded-8483ad38c7f1/raster/512x186.png
+  page: https://www.phylopic.org/images/7a7e93a2-00d4-41f2-aded-8483ad38c7f1
+  attribution: Nobu Tamura (vectorized by A. Verrière)
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Procolophon
+  matched: Procolophonidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. E. Gow. 2000. A New Procolophonid (Parareptilia) from the Lystrosaurus Assemblage Zone, Beaufort Group,
+    South Africa. Palaeontologia Africana 36:21-23
+- kind: literature
+  text: 'Sean P. Modesto 2002. A reappraisal of ''''Coletta seca'''', a basal procolophonoid reptile from the Lower
+    Triassic of South Africa. Palaeontology 45(5): 883–895. doi:10.1111/1475-4983.00266'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Coletta (downloaded 2026-12-06).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Coletta
+- kind: encyclopedia
+  text: Wikipedia contributors. “Coletta (reptile)”. English Wikipedia, revision 1387459893.
+  url: https://en.wikipedia.org/w/index.php?title=Coletta_(reptile)&oldid=1387459893
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

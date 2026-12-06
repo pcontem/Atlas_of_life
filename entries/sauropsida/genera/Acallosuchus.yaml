@@ -1,0 +1,73 @@
+name: Acallosuchus
+rank: genus
+parent: diapsida
+incertae_sedis: true
+placement_note: A neodiapsid not assigned with confidence to any group (Wikipedia revision).
+authority: Long and Murry 1995
+type_species: Acallosuchus rectori
+type_species_note: The only valid species.
+summary: Acallosuchus is an extinct genus from the Norian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 227.3
+  last_ma: 205.7
+  early_interval: Norian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Acallosuchus rectori
+  authority: Long and Murry 1995
+  first_ma: 227.3
+  last_ma: 205.7
+  interval: Norian
+  reference: original description
+formations:
+- formation: Chinle
+  group: ''
+  members: [Blue Mesa]
+  country: United States
+  regions: [Arizona]
+  interval: Norian
+  occurrences: 1
+  ma: [205.7, 227.3]
+  id: chinle-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7dee5849-e764-4694-abf7-d0ae4cc8cabe/vector.svg
+  png: https://images.phylopic.org/images/7dee5849-e764-4694-abf7-d0ae4cc8cabe/raster/512x371.png
+  page: https://www.phylopic.org/images/7dee5849-e764-4694-abf7-d0ae4cc8cabe
+  attribution: Brad McFeeters (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Youngina capensis
+  matched: Neodiapsida
+  genus_level: false
+  w: 512
+  h: 371
+sources:
+- kind: original
+  text: R. A. Long and P. A. Murry. 1995. Late Triassic (Carnian and Norian) Tetrapods from the Southwestern United
+    States. New Mexico Museum of Natural History and Science Bulletin 4:1-254
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Acallosuchus (downloaded 2026-12-06).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acallosuchus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Acallosuchus”. English Wikipedia, revision 1218561662.
+  url: https://en.wikipedia.org/w/index.php?title=Acallosuchus&oldid=1218561662
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

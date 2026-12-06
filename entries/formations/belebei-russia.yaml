@@ -5,17 +5,23 @@ group: ''
 country: Russia
 regions: [Bashkortostan, Kirov, Orenburg, Tatarstan]
 location:
-  lat: 54.913
-  lng: 52.763
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 54.104
+  lng: 53.823
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 277.3
   last_ma: 264.28
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet., deltaic indet.]
-lithology: [sandstone, not reported, siltstone]
-pbdb_collections: ['27341', '84717', '189415', '189582']
-includes: []
+environment:
+- fluvial indet.
+- terrestrial indet.
+- lacustrine delta plain
+- carbonate indet.
+- deltaic indet.
+lithology: [sandstone, lime mudstone, not reported, siltstone]
+pbdb_collections: ['22644', '27341', '79166', '79969', '80057', '84717', '189415', '189582']
+includes:
+- PBDB collection “Belebei” has no formation but is a locality of the Belebei.
 summary: ''
 paleoenvironment: ''
 sources:

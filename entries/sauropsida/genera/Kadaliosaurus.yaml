@@ -1,0 +1,68 @@
+name: Kadaliosaurus
+rank: genus
+parent: araeoscelidia
+incertae_sedis: false
+placement_note: ''
+authority: Credner 1889
+type_species: Kadaliosaurus priscus
+type_species_note: The only valid species.
+summary: Kadaliosaurus is an extinct genus of Araeoscelidae from the Sakmarian of Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 293.52
+  last_ma: 290.1
+  early_interval: Sakmarian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kadaliosaurus priscus
+  authority: Credner 1889
+  first_ma: 293.52
+  last_ma: 290.1
+  interval: Sakmarian
+  reference: original description
+formations:
+- formation: Niederhäslich-Schweinsdorf
+  group: Rotliegend
+  members: [Niederhäslich limestone]
+  country: Germany
+  regions: [Saxony]
+  interval: Sakmarian
+  occurrences: 1
+  ma: [290.1, 293.52]
+  id: niederhaslich-schweinsdorf-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/49f89510-3749-4c6e-973e-87d3863a4957/vector.svg
+  png: https://images.phylopic.org/images/49f89510-3749-4c6e-973e-87d3863a4957/raster/512x99.png
+  page: https://www.phylopic.org/images/49f89510-3749-4c6e-973e-87d3863a4957
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Araeoscelis gracilis
+  matched: Araeoscelidae
+  genus_level: false
+sources:
+- kind: original
+  text: H. Credner. 1889. Die Stegocephalen und Saurier aus dem Rothliegenden des Plauen'schen Grundes bei Dresden.
+    Zeitschrift der Deutschen Geologischen Gesellschaft 41:319-342
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kadaliosaurus (downloaded 2026-12-06).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kadaliosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

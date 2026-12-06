@@ -1,0 +1,71 @@
+name: Dolerosaurus
+rank: genus
+parent: diapsida
+incertae_sedis: true
+placement_note: PBDB places it only in Diapsida; no more exclusive clade in the sources.
+authority: Butler 2013
+type_species: Dolerosaurus trauthi
+type_species_note: The only valid species.
+summary: Dolerosaurus is an extinct genus from the Carnian of Austria.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 233.6
+  last_ma: 227.3
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dolerosaurus trauthi
+  authority: (Huene 1939)
+  first_ma: 233.6
+  last_ma: 227.3
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Lunz
+  group: ''
+  members: [Opponitzer Limestone]
+  country: Austria
+  regions: [Niederöstereich]
+  interval: Tuvalian
+  occurrences: 1
+  ma: [227.3, 233.6]
+  id: lunz-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7dee5849-e764-4694-abf7-d0ae4cc8cabe/vector.svg
+  png: https://images.phylopic.org/images/7dee5849-e764-4694-abf7-d0ae4cc8cabe/raster/512x371.png
+  page: https://www.phylopic.org/images/7dee5849-e764-4694-abf7-d0ae4cc8cabe
+  attribution: Brad McFeeters (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Youngina capensis
+  matched: Diapsida
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. J. Butler. 2013. ''Francosuchus'' trauthi is not Paleorhinus: implications for Late Triassic vertebrate
+    biostratigraphy. Journal of Vertebrate Paleontology 33(4):858-864'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dolerosaurus (downloaded 2026-12-06).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dolerosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dolerosaurus”. English Wikipedia, revision 1387603008.
+  url: https://en.wikipedia.org/w/index.php?title=Dolerosaurus&oldid=1387603008
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

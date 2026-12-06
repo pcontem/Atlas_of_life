@@ -1,0 +1,68 @@
+name: Santaisaurus
+rank: genus
+parent: lepidosauromorpha
+incertae_sedis: false
+placement_note: ''
+authority: Koh 1940
+type_species: Santaisaurus yuani
+type_species_note: The only valid species.
+summary: Santaisaurus is an extinct genus of Paliguanidae from the Induan of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 251.902
+  last_ma: 250.8
+  early_interval: Induan
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Santaisaurus yuani
+  authority: Koh 1940
+  first_ma: 251.902
+  last_ma: 250.8
+  interval: Induan
+  reference: original description
+formations:
+- formation: Jiucaiyuan
+  group: Cangfanggou
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Induan
+  occurrences: 1
+  ma: [250.8, 251.902]
+  id: jiucaiyuan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/aefc9af2-1f5d-4e16-94c4-da3436b8e92d/vector.svg
+  png: https://images.phylopic.org/images/aefc9af2-1f5d-4e16-94c4-da3436b8e92d/raster/512x223.png
+  page: https://www.phylopic.org/images/aefc9af2-1f5d-4e16-94c4-da3436b8e92d
+  attribution: SeismicShrimp
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Paliguana whitei
+  matched: Paliguanidae
+  genus_level: false
+sources:
+- kind: original
+  text: T.-P. Koh. 1940. Santaisaurus yuani gen. et sp. nov., ein neues Reptil aus der unteren Trias von China.
+    Bulletin of the Geological Society of China 20(1):73-92
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Santaisaurus (downloaded 2026-12-06).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Santaisaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

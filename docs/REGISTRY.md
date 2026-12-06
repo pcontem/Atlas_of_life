@@ -35,9 +35,10 @@ Content level: **full** = holotype, material and biology written from the source
 | Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) | 2026-12-04 | 11 | 0 | 0 | 11 | 0 | 2 | 0 | 19 | 0 |
 | Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria (`ichthyosauromorpha`) | 2026-12-05 | 124 | 0 | 0 | 124 | 0 | 23 | 35 | 101 | 0 |
 | Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae (`sauropterygia`) | 2026-12-05 | 241 | 0 | 0 | 241 | 0 | 27 | 68 | 203 | 0 |
+| Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles (`sauropsida`) | 2026-12-06 | 236 | 0 | 0 | 236 | 0 | 18 | 124 | 142 | 0 |
 | Synapsida I — early synapsids and non-cynodont therapsids (`synapsida`) | 2026-12-06 | 483 | 0 | 0 | 483 | 0 | 32 | 259 | 252 | 0 |
-| Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 37 | 0 | 0 | 0 |
-| **Total** | | **7090** | **1393** | **566** | **5131** | **0** | **720** | **2283** | **2318** | **4** |
+| Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
+| **Total** | | **7326** | **1393** | **566** | **5367** | **0** | **736** | **2407** | **2460** | **4** |
 
 ## NEXT
 
@@ -46,10 +47,10 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 1 | 4 |
-| Thin drafts to rewrite | 202 | 5131 |
+| Thin drafts to rewrite | 212 | 5367 |
 | Partial entries to complete | 30 | 566 |
-| Images | 28 | 2283 |
-| Scope checks | 16 | 162 |
+| Images | 29 | 2407 |
+| Scope checks | 17 | 162 |
 
 ### 1. Genera to write
 
@@ -430,6 +431,26 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Brachauchenius, Discosaurus, Kronosaurus, Luskhan, Megacephalosaurus, Sachicasaurus, Anningasaura, Archaeonectrus, Atychodracon, Avalonnectes, Bishanopliosaurus, Borealonectes, Eurycleidus, Macroplata, Maresaurus, Meyerasaurus, Rhomaleosaurus, Thaumatodracon, Yuzhoupliosaurus, Pararcus, Macroplacus, Priscochelys, Cyamodus, Protenodontosaurus, Sinocyamodus, Chelyoposuchus, Henodus, Parahenodus
 - [ ] **`thin-sauropterygia-10`** — Rewrite thin drafts — Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: Placochelyidae, Placodontoidea, Saurosphargidae (12)
   Glyphoderma, Placochelys, Psephochelys, Psephoderma, Psephosauriscus, Psephosaurus, Paraplacodus, Placodus, Hemilopas, Largocephalosaurus, Prosaurosphargis, Sinosaurosphargis
+- [ ] **`thin-sauropsida-01`** — Rewrite thin drafts — Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: Millerettidae, Bolosauridae, Acleistorhinidae, Procolophonoidea, Owenettidae, Procolophonidae (30)
+  Broomia, Eunotosaurus, Heleophilus, Milleretta, Milleropsis, Millerosaurus, Nanomilleretta, Belebey, Bolosaurus, Erpetonyx, Eudibamus, Permotriturus, Acleistorhinus, Carbonodraco, Colobomycter, Delorhynchus, Feeserpeton, Karutia, Klastomycter, Pentacolophon, Pintosaurus, Sauropia, Barasaurus, Candelaria, Owenetta, Saurodektes, Acadiella, Anomoiodon, Coletta, Contritosaurus
+- [ ] **`thin-sauropsida-02`** — Rewrite thin drafts — Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: Procolophonidae (30)
+  Cornualbus, Eomurruna, Estheriophagus, Eumetabolodon, Gomphiosauridion, Haligonia, Hwiccewyrm, Hypsognathus, Kapes, Kitchingnathus, Koiloskiosaurus, Lasasaurus, Leptopleuron, Libognathus, Mandaphon, Myocephalus, Myognathus, Neoprocolophon, Orenburgia, Oryporan, Pentaedrusaurus, Phaanthosaurus, Phonodus, Procolina, Procolophon, Procolophonoides, Sauropareion, Sclerosaurus, Scoloparia, Smilodonterpeton
+- [ ] **`thin-sauropsida-03`** — Rewrite thin drafts — Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: Procolophonidae (10)
+  Soturnia, Spondylolestes, Suchonosaurus, Teratophon, Theledectes, Thelephon, Thelerpeton, Tichvinskia, Timanophon, Youngetta
+- [ ] **`thin-sauropsida-04`** — Rewrite thin drafts — Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: Pareiasauria, Eureptilia (29)
+  Anthodon, Arganaceras, Bradysaurus, Bunostegos, Deltavjatia, Elginia, Embrithosaurus, Nanoparia, Nochelesaurus, Obirkovia, Parasaurus, Pareiasaurus, Pareiasuchus, Provelosaurus, Pumiliopareia, Sanchuansaurus, Scutosaurus, Senectosaurus, Shihtienfenia, Yinshanosaurus, Zhongjiania, Anthracodromeus, Brouffia, Cephalerpeton, Coelostegus, Hylonomus, Paleothyris, Protorothyris, Thuringothyris
+- [ ] **`thin-sauropsida-05`** — Rewrite thin drafts — Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: Captorhinidae (28)
+  Acrodenta, Amenoyengi, Baeotherates, Balearosaurus, Captorhinikos, Captorhinoides, Captorhinus, Euconcordia, Gansurhinus, Gecatogomphius, Helodectes, Indosauriscus, Kahneria, Labidosaurikos, Labidosauriscus, Labidosaurus, Moradisaurus, Opisthodontosaurus, Protocaptorhinus, Reiszorhinus, Rhiodenticulatus, Rhodotheratus, Romeria, Rothianiscus, Saurorictus, Sphenosaurus, Sumidadectes, Tramuntanasaurus
+- [ ] **`thin-sauropsida-06`** — Rewrite thin drafts — Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: Diapsida, Araeoscelidia (28)
+  Acallosuchus, Adelosaurus, Aenigmasaurus, Claudiosaurus, Dolerosaurus, Feralisaurus, Galesphyrus, Heleosuchus, Horaffia, Kudnu, Lacertulus, Lanthanolania, Longisquama, Menodon, Microzemiotes, Orovenator, Palacrodon, Palaeagama, Saurosternon, Stauromatodon, Youngina, Araeoscelis, Dictybolos, Halgaitosaurus, Kadaliosaurus, Petrolacosaurus, Spinoaequalis, Zarcasaurus
+- [ ] **`thin-sauropsida-07`** — Rewrite thin drafts — Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: Choristodera, Neochoristodera (20)
+  Coeruleodraco, Cteniogenys, Heishanosaurus, Hyphalosaurus, Irenosaurus, Khurendukhosaurus, Lazarussuchus, Meilynodraco, Monjurosuchus, Pachystropheus, Philydrosaurus, Shokawa, Champsosaurus, Eotomistoma, Ikechosaurus, Kosmodraco, Liaoxisaurus, Mengshanosaurus, Simoedosaurus, Tchoiria
+- [ ] **`thin-sauropsida-08`** — Rewrite thin drafts — Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: Drepanosauromorpha, Kuehneosauridae (19)
+  Ancistronychus, Avicranium, Dolabrosaurus, Drepanosaurus, Fabanychus, Hypuronector, Kyrgyzsaurus, Megalancosaurus, Mirasaura, Skybalonyx, Unguinychus, Vallesaurus, Icarosaurus, Idiosaura, Kuehneosaurus, Kuehneosuchus, Pamelina, Perparvus, Rhabdopelix
+- [ ] **`thin-sauropsida-09`** — Rewrite thin drafts — Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: Lepidosauromorpha, Tangasauridae, Weigeltisauridae (23)
+  Airistagiz, Blomosaurus, Coartaredens, Fraxinisaura, Hohlachia, Klainjosaura, Marmoretta, Paliguana, Santaisaurus, Sophineta, Tamaulipasaurus, Taytalura, Vellbergia, Vinitasaura, Acerosodontosaurus, Hovasaurus, Kenyasaurus, Tangasaurus, Thadeosaurus, Coelurosauravus, Glaurung, Rautiania, Weigeltisaurus
+- [ ] **`thin-sauropsida-10`** — Rewrite thin drafts — Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: Sauropsida (19)
+  Abyssomedon, Aporomicrodus, Australothyris, Bashkyroleter, Basileosaurus, Emeroleter, Kinelia, Lanthaniscus, Lanthanosuchus, Macroleter, Mesosaurus, Metamosaurus, Microleter, Nycteroleter, Nyctiboetus, Nyctiphruretus, Orthosaurus, Rhipaeosaurus, Ruhuhuaria
 - [ ] **`thin-synapsida-01`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Caseidae, Eothyrididae, Edaphosauridae (29)
   Alierasaurus, Angelosaurus, Arisierpeton, Callibrachion, Casea, Caseoides, Caseopsis, Cotylorhynchus, Datheosaurus, Ennatosaurus, Eocasea, Euromycter, Lalieudorhynchus, Martensius, Oromycter, Phreatophasma, Ruthenosaurus, Trichasaurus, Eothyris, Oedaleops, Vaughnictis, Bohemiclavulus, Edaphosaurus, Glaucosaurus, Gordodon, Ianthasaurus, Melanedaphodon, Ramodendron, Remigiomontanus
 - [ ] **`thin-synapsida-02`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Ophiacodontidae, Sphenacodontia, Sphenacodontidae (30)
@@ -588,6 +609,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Acuetzpalin, Agkistrognathus, Ammonitritor, Apatodonosaurus, Barracudasaurus, Catutosaurus, Caypullisaurus, Concavispina, Dearcmhara, Eternauta, Fernatator, Gengasaurus, Guanlingichthyosaurus, Gulosaurus, Isfjordosaurus, Kazakhstanosaurus, Macropterygius, Merriamosaurus, Metashastasaurus, Mollesaurus, Muiscasaurus, Myobradypterygius, Palvennia, Paraophthalmosaurus, Pessopteryx, Pessosaurus, Phantomosaurus, Plutoniosaurus, Proteosaurus, Quasianosteosaurus, Simbirskiasaurus, Sveltonectes, Wapitisaurus, Wayaosaurus, Xinminosaurus
 - [ ] **`images-sauropterygia-01`** — Images of Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae: 68 genera without image, 203 life restorations not yet accepted (I4) (68)
   Alexeyisaurus, Alzadasaurus, Anarosaurus, Bobosaurus, Borealonectes, Boyacasaurus, Ceraunosaurus, Charitosaurus, Chelyoposuchus, Chinchenia, Conchiosaurus, Corosaurus, Dactylosaurus, Diandongosaurus, Dianopachysaurus, Doliovertebra, Eurycleidus, Gallardosaurus, Germanosaurus, Goniosaurus, Hanosaurus, Hemilopas, Hexatarsostinus, Hispaniasaurus, Kwangsisaurus, Leivanectes, Lorrainosaurus, Makhaira, Marmornectes, Metanothosaurus, Micronothosaurus, Monquirasaurus, Namuncurania, Nothosaurops, Oligosimus, Orophosaurus, Palatodonta, Paludidraco, Panzhousaurus, Parahenodus, Partanosaurus, Phygosaurus, Piptomerus, Pontopus, Priscochelys, Proneusticosaurus, Protenodontosaurus, Psephosauriscus, Psephosaurus, Psilotrachelosaurus, Qianxisaurus, Rhaeticosaurus, Sanchiaosaurus, Scarrisaurus, Spatulidentatus, Stereosaurus, Strongylokrotaphus, Sulmosaurus, Tanaisosaurus, Taphrosaurus, Thalassiosaurus, Thalassonomosaurus, Thaumatodracon, Uronautes, Wangosaurus, Yunguisaurus, Yuzhoupliosaurus, Zahrisaurus
+- [ ] **`images-sauropsida-01`** — Images of Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: 124 genera without image, 142 life restorations not yet accepted (I4) (124)
+  Abyssomedon, Acadiella, Acallosuchus, Acrodenta, Adelosaurus, Aenigmasaurus, Airistagiz, Amenoyengi, Ancistronychus, Anomoiodon, Aporomicrodus, Australothyris, Baeotherates, Balearosaurus, Barasaurus, Basileosaurus, Blomosaurus, Captorhinikos, Captorhinoides, Coartaredens, Coletta, Contritosaurus, Cornualbus, Cteniogenys, Dictybolos, Dolabrosaurus, Dolerosaurus, Eotomistoma, Estheriophagus, Fabanychus, Feralisaurus, Gecatogomphius, Glaurung, Gomphiosauridion, Halgaitosaurus, Haligonia, Heishanosaurus, Heleophilus, Heleosuchus, Helodectes, Hohlachia, Horaffia, Idiosaura, Irenosaurus, Kadaliosaurus, Kahneria, Karutia, Kenyasaurus, Kitchingnathus, Klainjosaura, Klastomycter, Koiloskiosaurus, Kuehneosaurus, Kuehneosuchus, Kyrgyzsaurus, Labidosaurikos, Labidosauriscus, Lacertulus, Lanthaniscus, Lanthanolania, Lasasaurus, Libognathus, Mandaphon, Mengshanosaurus, Menodon, Metamosaurus, Myocephalus, Myognathus, Nanomilleretta, Neoprocolophon, Nochelesaurus, Nycteroleter, Nyctiboetus, Obirkovia, Opisthodontosaurus, Orenburgia, Orthosaurus, Oryporan, Pachystropheus, Palacrodon, Pamelina, Parasaurus, Pareiasuchus, Pentacolophon, Permotriturus, Perparvus, Phaanthosaurus, Phonodus, Pintosaurus, Procolina, Procolophonoides, Protocaptorhinus, Provelosaurus, Pumiliopareia, Rhabdopelix, Rhiodenticulatus, Rhipaeosaurus, Rothianiscus, Ruhuhuaria, Sanchuansaurus, Santaisaurus, Saurodektes, Saurorictus, Saurosternon, Scoloparia, Senectosaurus, Shokawa, Skybalonyx, Smilodonterpeton, Sphenosaurus, Spondylolestes, Stauromatodon, Tangasaurus, Theledectes, Thelephon, Thelerpeton, Thuringothyris, Timanophon, Tramuntanasaurus, Unguinychus, Yinshanosaurus, Youngetta, Zarcasaurus, Zhongjiania
 - [ ] **`images-synapsida-01`** — Images of Synapsida I — early synapsids and non-cynodont therapsids: 259 genera without image, 252 life restorations not yet accepted (I4) (259)
   Abajudon, Admetophoneus, Akidnognathus, Alepognathus, Alopecideops, Alopecodon, Alopecorhinus, Alrausuchus, Angelosaurus, Angonisaurus, Anningia, Antecosuchus, Arctognathus, Arctops, Arctosuchus, Arribasaurus, Ascendonanus, Avenantia, Bainia, Baldwinonus, Barysoma, Basilodon, Biarmosuchoides, Bondoceras, Bullacephalus, Cabarzia, Calleonasus, Caseoides, Caseopsis, Cerdodon, Cerdorhinus, Cerdosuchoides, Cerdosuchus, Chanaria, Chlynovia, Chthomaloporus, Cistecephaloides, Clepsydrops, Colobodectes, Compsodon, Criocephalosaurus, Cristonasus, Cryptocynodon, Cteniosaurus, Ctenospondylus, Cyniscops, Dalongkoua, Daqingshanodon, Davletkulia, Delectosaurus, Delphinognathus, Dendromaia, Deuterosaurus, Diaelurodon, Dicynodontoides, Diictodontoides, Dimacrodon, Dinartamus, Dinosaurus, Diodontosaurus, Diopeus, Dixeya, Dongusaurus, Driveria, Elatosaurus, Elcabrosaurus, Elephantosaurus, Elph, Emydochampsa, Emydorhinus, Emydorhynchus, Emyduranus, Enobius, Eocyclops, Eohaptodus, Eoraetia, Eosyodon, Eurychororhinus, Fortunodon, Galechirus, Gordonia, Gorgodon, Gorochovetzia, Haughtoniana, Herpetoskylax, Heuneus, Hipposauroides, Hofmeyria, Homodontosaurus, Hyorhynchus, Hypselohaptodus, Ichibengops, Icticephalus, Ictidochampsa, Ictidodon, Ictidodraco, Ictidognathus, Ictidostoma, Ictidosuchops, Ictidosuchus, Idelesaurus, Interpresosaurus, Ivantosaurus, Jachaleria, Jiucaiyuangnathus, Julognathus, Kamagorgon, Katumbia, Keyseria, Kitchinganomodon, Knoxosaurus, Koksharovia, Kombuisia, Kotelcephalon, Koupia, Kunpania, Kwazulusaurus, Lamiasaurus, Lanthanostegus, Leogorgon, Lycideops, Lycosaurus, Lystrosauravus, Macromerion, Malasaurus, Mastersonia, Microhelodon, Microsyodon, Microurania, Microvaranops, Microwhaitsia, Mirotenthes, Mnemeiosaurus, Mobaceras, Molybdopygus, Moschowhaitsia, Muchia, Mupashi, Myosauroides, Myosaurus, Nanictocephalus, Nasoplanites, Neomegacyclops, Neotrirachodon, Nikkasaurus, Nitosaurus, Niuksenitia, Njalila, Notaelurodon, Nothogomphodon, Notictoides, Notosyodon, Oedaleops, Ophidostoma, Ordosiodon, Oromycter, Pachydectes, Palaeohatteria, Palemydops, Paraburnetia, Paragalerhinus, Parasilvia, Parasuminia, Parvobestiola, Pedaeosaurus, Pelanomodon, Pelictosuchus, Pembecephalus, Peramodon, Phocosaurus, Phorcys, Phreatosaurus, Phreatosuchus, Phthinosaurus, Phthinosuchus, Planitorostris, Platycyclops, Polycynodon, Porosteognathus, Pravoslavlevia, Pristerosaurus, Prodicynodon, Promoschorhynchus, Prosictodon, Protoclepsydrops, Pseudohipposaurus, Ptomalestes, Putillosaurus, Pylaecephalus, Pyozia, Rabidosaurus, Ramodendron, Rechnisaurus, Reiszia, Rhadiodromus, Rhigosaurus, Rhinodicynodon, Rhopalodon, Rubidgina, Ruthenosaurus, Ruthiromia, Sagecephalus, Sangusaurus, Sauroscaptor, Scalopocephalus, Scalopodon, Scalopognathus, Scalopolacerta, Scaloporhinus, Scaloposaurus, Scaloposuchus, Scoliomus, Scullya, Scylacoides, Sesamondontoides, Shaanbeikannemeyeria, Shashajaia, Silphictidoides, Silpholestes, Sintocephalus, Stathmodon, Stereophallodon, Striodon, Struthiocephaloides, Struthiocephalus, Struthionops, Sungeodon, Synostocephalus, Syops, Tambacarnifex, Tamboeria, Taognathus, Taoheodon, Tappenosaurus, Taurocephalus, Taurosaurus, Tenuacaptor, Tetracynodon, Thrausmosaurus, Tigrisuchus, Traversodontoides, Trichasaurus, Tricuspes, Trochorhinus, Trochosuchus, Uralokannemeyeria, Ustia, Venyukovia, Viatkosuchus, Vinceria, Wadiasaurus, Wangwusaurus, Wantulignathus, Woznikella, Xyrospondylus, Yikezhaogia, Zambiasaurus, Zinnosaurus, Zorillodontops
 
@@ -595,10 +618,10 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
 
 _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)._
 
-- [ ] **`scope-pseudosuchia-01`** — Check scope: harvested with Pseudosuchia, family outside its clades (8)
-  Batrachopus, Cladeiodon, Crocodilaemus, Lythrosuchus, Pallisteria, Promystriosuchus, Sericodon, Typlothorax
-- [ ] **`scope-sauropodomorpha-01`** — Check scope: harvested with Sauropodomorpha, family outside its clades (22)
-  Actiosaurus, Adamantisaurus, Ammosaurus, Austrosaurus, Balochisaurus, Datousaurus, Gspsaurus, Ikqaumishan, Imrankhanhero, Khanazeem, Khetranisaurus, Marisaurus, Mesetasaurus, Nicksaurus, Pakisaurus, Petrustitan, Phosphatotitan, Qaikshaheen, Qingxiusaurus, Saraikimasoom, Sulaimanisaurus, Wudingloong
+- [ ] **`scope-pseudosuchia-01`** — Check scope: harvested with Pseudosuchia, family outside its clades (6)
+  Batrachopus, Cladeiodon, Lythrosuchus, Pallisteria, Promystriosuchus, Typlothorax
+- [ ] **`scope-sauropodomorpha-01`** — Check scope: harvested with Sauropodomorpha, family outside its clades (21)
+  Adamantisaurus, Ammosaurus, Austrosaurus, Balochisaurus, Datousaurus, Gspsaurus, Ikqaumishan, Imrankhanhero, Khanazeem, Khetranisaurus, Marisaurus, Mesetasaurus, Nicksaurus, Pakisaurus, Petrustitan, Phosphatotitan, Qaikshaheen, Qingxiusaurus, Saraikimasoom, Sulaimanisaurus, Wudingloong
 - [ ] **`scope-marginocephalia-01`** — Check scope: harvested with Marginocephalia, family outside its clades (1)
   Hanssuesia
 - [ ] **`scope-ornithischia-01`** — Check scope: harvested with Basal Ornithischia, family outside its clades (3)
@@ -627,6 +650,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Barwing, Bristlebill, Dipper, Forktail, Kempiella, Oxpecker, Sugarbird, Tailorbird, Trembler, Wheatear
 - [ ] **`scope-aves8-01`** — Check scope: harvested with Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies), family outside its clades (23)
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
+- [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
+  Brasileosaurus, Brazilosaurus, Stereosternum
 
 ## Left out on purpose
 
@@ -711,6 +736,16 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Wudinglong | `sauropodomorpha` | no source | Genus node of the tree outline (Massospondylidae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. Its backbone node was removed on 2026-11-29 (no source, golden rule 1); add it back with an entry when a source is read. |
 | Eosauropoda | `sauropodomorpha` | not a genus | Bonaparte's 1986 name for a grade or clade of early sauropods, filed by PBDB as a genus with no species or occurrence; no Wikipedia page. |
 | Coloradia | `sauropodomorpha` | replaced name | Bonaparte's 1979 name for Coloradia brevis; preoccupied (a moth genus, Blake 1863), so replaced by Coloradisaurus (Lambert 1983), which has an entry. |
+| Acrodontosaurus | `sauropsida` | other volume | Mason 1869, named as an acrodont lizard ("saurian") from the Lower Chalk; belongs with Squamata, which has no volume yet. |
+| Apatomerus | `sauropsida` | other volume | Williston 1903, a femur first taken for a pterosaur, more likely part of a plesiosaur limb (English Wikipedia revision); check and add to the Sauropterygia volume. |
+| Crocodilaemus | `sauropsida` | other volume | A teleosaurid crocodylomorph that reached the early reptiles census through the PBDB homonym Mesosauria; belongs to the Pseudosuchia volume. |
+| Dolichobrachium | `sauropsida` | other volume | A dubious poposaurid pseudosuchian according to its English Wikipedia revision; belongs to the Pseudosuchia volume. |
+| Embolophorus | `sauropsida` | other volume | Cope 1878, kept by PBDB only under Reptilia; English Wikipedia redirects it to Dimetrodon (Synapsida I volume); check whether it is a synonym. |
+| Glauconia | `sauropsida` | other volume | Gray 1845, kept by PBDB only under Reptilia; English Wikipedia redirects it to Leptotyphlops (blind snakes), so it belongs with Squamata, which has no volume yet. |
+| Ischyrotherium | `sauropsida` | other volume | Leidy 1856; reclassified by Cope as a sauropterygian (English Wikipedia revision); check and add to the Sauropterygia volume. |
+| Protolacerta | `sauropsida` | other volume | Casamiquela 1975, described as a lizard (Lacertilia) from the Lower Jurassic of Patagonia; belongs with Squamata, which has no volume yet. |
+| Sericodon | `sauropsida` | other volume | A teleosaurid crocodylomorph that reached the early reptiles census through the PBDB homonym Mesosauria; belongs to the Pseudosuchia volume. |
+| Styracocephalus | `sauropsida` | other volume | A dinocephalian therapsid, written in the Synapsida I volume; PBDB also lists it under Reptilia. |
 | Callowayosaurus | `sauropterygia` | misspelling | PBDB spelling variant of Callawayasaurus Carpenter 1999 (entry), without authority, age or occurrences. |
 | Chelyposuchus | `sauropterygia` | misspelling | PBDB spelling variant (Romer 1966) of Chelyoposuchus Kuhn 1939 (entry), without age or occurrences. |
 | Polyptchodon | `sauropterygia` | misspelling | PBDB spelling variant of Polyptychodon Owen 1841 (entry), without authority, age or occurrences. |
@@ -1485,6 +1520,28 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Placodontoidea**: ○Paraplacodus, ○Placodus
 - **Saurosphargidae**: ○Hemilopas ⌀, ○Largocephalosaurus, ○Prosaurosphargis, ○Sinosaurosphargis
 
+### Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles (`sauropsida`) — 236 genera, 18 clades
+
+- **Millerettidae**: ○Broomia, ○Eunotosaurus, ○Heleophilus ⌀, ○Milleretta, ○Milleropsis, ○Millerosaurus, ○Nanomilleretta ⌀
+- **Bolosauridae**: ○Belebey, ○Bolosaurus, ○Erpetonyx, ○Eudibamus, ○Permotriturus ⌀
+- **Acleistorhinidae**: ○Acleistorhinus, ○Carbonodraco, ○Colobomycter, ○Delorhynchus, ○Feeserpeton, ○Karutia ⌀, ○Klastomycter ⌀
+- **Procolophonoidea**: ○Pentacolophon ⌀, ○Pintosaurus ⌀, ○Sauropia
+- **Owenettidae**: ○Barasaurus ⌀, ○Candelaria, ○Owenetta, ○Saurodektes ⌀
+- **Procolophonidae**: ○Acadiella ⌀, ○Anomoiodon ⌀, ○Coletta ⌀, ○Contritosaurus ⌀, ○Cornualbus ⌀, ○Eomurruna, ○Estheriophagus ⌀, ○Eumetabolodon, ○Gomphiosauridion ⌀, ○Haligonia ⌀, ○Hwiccewyrm, ○Hypsognathus, ○Kapes, ○Kitchingnathus ⌀, ○Koiloskiosaurus ⌀, ○Lasasaurus ⌀, ○Leptopleuron, ○Libognathus ⌀, ○Mandaphon ⌀, ○Myocephalus ⌀, ○Myognathus ⌀, ○Neoprocolophon ⌀, ○Orenburgia ⌀, ○Oryporan ⌀, ○Pentaedrusaurus, ○Phaanthosaurus ⌀, ○Phonodus ⌀, ○Procolina ⌀, ○Procolophon, ○Procolophonoides ⌀, ○Sauropareion, ○Sclerosaurus, ○Scoloparia ⌀, ○Smilodonterpeton ⌀, ○Soturnia, ○Spondylolestes ⌀, ○Suchonosaurus, ○Teratophon, ○Theledectes ⌀, ○Thelephon ⌀, ○Thelerpeton ⌀, ○Tichvinskia, ○Timanophon ⌀, ○Youngetta ⌀
+- **Pareiasauria**: ○Anthodon, ○Arganaceras, ○Bradysaurus, ○Bunostegos, ○Deltavjatia, ○Elginia, ○Embrithosaurus, ○Nanoparia, ○Nochelesaurus ⌀, ○Obirkovia ⌀, ○Parasaurus ⌀, ○Pareiasaurus, ○Pareiasuchus ⌀, ○Provelosaurus ⌀, ○Pumiliopareia ⌀, ○Sanchuansaurus ⌀, ○Scutosaurus, ○Senectosaurus ⌀, ○Shihtienfenia, ○Yinshanosaurus ⌀, ○Zhongjiania ⌀
+- **Eureptilia**: ○Anthracodromeus, ○Brouffia, ○Cephalerpeton, ○Coelostegus, ○Hylonomus, ○Paleothyris, ○Protorothyris, ○Thuringothyris ⌀
+- **Captorhinidae**: ○Acrodenta ⌀, ○Amenoyengi ⌀, ○Baeotherates ⌀, ○Balearosaurus ⌀, ○Captorhinikos ⌀, ○Captorhinoides ⌀, ○Captorhinus, ○Euconcordia, ○Gansurhinus, ○Gecatogomphius ⌀, ○Helodectes ⌀, ○Indosauriscus, ○Kahneria ⌀, ○Labidosaurikos ⌀, ○Labidosauriscus ⌀, ○Labidosaurus, ○Moradisaurus, ○Opisthodontosaurus ⌀, ○Protocaptorhinus ⌀, ○Reiszorhinus, ○Rhiodenticulatus ⌀, ○Rhodotheratus, ○Romeria, ○Rothianiscus ⌀, ○Saurorictus ⌀, ○Sphenosaurus ⌀, ○Sumidadectes, ○Tramuntanasaurus ⌀
+- **Diapsida**: ○Acallosuchus ⌀, ○Adelosaurus ⌀, ○Aenigmasaurus ⌀, ○Claudiosaurus, ○Dolerosaurus ⌀, ○Feralisaurus ⌀, ○Galesphyrus, ○Heleosuchus ⌀, ○Horaffia ⌀, ○Kudnu, ○Lacertulus ⌀, ○Lanthanolania ⌀, ○Longisquama, ○Menodon ⌀, ○Microzemiotes, ○Orovenator, ○Palacrodon ⌀, ○Palaeagama, ○Saurosternon ⌀, ○Stauromatodon ⌀, ○Youngina
+- **Araeoscelidia**: ○Araeoscelis, ○Dictybolos ⌀, ○Halgaitosaurus ⌀, ○Kadaliosaurus ⌀, ○Petrolacosaurus, ○Spinoaequalis, ○Zarcasaurus ⌀
+- **Choristodera**: ○Coeruleodraco, ○Cteniogenys ⌀, ○Heishanosaurus ⌀, ○Hyphalosaurus, ○Irenosaurus ⌀, ○Khurendukhosaurus, ○Lazarussuchus, ○Meilynodraco, ○Monjurosuchus, ○Pachystropheus ⌀, ○Philydrosaurus, ○Shokawa ⌀
+- **Neochoristodera**: ○Champsosaurus, ○Eotomistoma ⌀, ○Ikechosaurus, ○Kosmodraco, ○Liaoxisaurus, ○Mengshanosaurus ⌀, ○Simoedosaurus, ○Tchoiria
+- **Drepanosauromorpha**: ○Ancistronychus ⌀, ○Avicranium, ○Dolabrosaurus ⌀, ○Drepanosaurus, ○Fabanychus ⌀, ○Hypuronector, ○Kyrgyzsaurus ⌀, ○Megalancosaurus, ○Mirasaura, ○Skybalonyx ⌀, ○Unguinychus ⌀, ○Vallesaurus
+- **Kuehneosauridae**: ○Icarosaurus, ○Idiosaura ⌀, ○Kuehneosaurus ⌀, ○Kuehneosuchus ⌀, ○Pamelina ⌀, ○Perparvus ⌀, ○Rhabdopelix ⌀
+- **Lepidosauromorpha**: ○Airistagiz ⌀, ○Blomosaurus ⌀, ○Coartaredens ⌀, ○Fraxinisaura, ○Hohlachia ⌀, ○Klainjosaura ⌀, ○Marmoretta, ○Paliguana, ○Santaisaurus ⌀, ○Sophineta, ○Tamaulipasaurus, ○Taytalura, ○Vellbergia, ○Vinitasaura
+- **Tangasauridae**: ○Acerosodontosaurus, ○Hovasaurus, ○Kenyasaurus ⌀, ○Tangasaurus ⌀, ○Thadeosaurus
+- **Weigeltisauridae**: ○Coelurosauravus, ○Glaurung ⌀, ○Rautiania, ○Weigeltisaurus
+- **Sauropsida**: ○Abyssomedon ⌀, ○Aporomicrodus ⌀, ○Australothyris ⌀, ○Bashkyroleter, ○Basileosaurus ⌀, ○Emeroleter, ○Kinelia, ○Lanthaniscus ⌀, ○Lanthanosuchus, ○Macroleter, ○Mesosaurus, ○Metamosaurus ⌀, ○Microleter, ○Nycteroleter ⌀, ○Nyctiboetus ⌀, ○Nyctiphruretus, ○Orthosaurus ⌀, ○Rhipaeosaurus ⌀, ○Ruhuhuaria ⌀
+
 ### Synapsida I — early synapsids and non-cynodont therapsids (`synapsida`) — 483 genera, 32 clades
 
 - **Caseasauria**
@@ -1521,7 +1578,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Varanopidae**: ○Aerosaurus, ○Anningia ⌀, ○Apsisaurus, ○Archaeovenator, ○Ascendonanus ⌀, ○Cabarzia ⌀, ○Dendromaia ⌀, ○Elliotsmithia, ○Heleosaurus, ○Mesenosaurus, ○Microvaranops ⌀, ○Mycterosaurus, ○Pyozia ⌀, ○Ruthiromia ⌀, ○Tambacarnifex ⌀, ○Thrausmosaurus ⌀, ○Varanodon, ○Varanops, ○Watongia
 - **synapsida**: ○Asaphestera, ○Echinerpeton, ○Lupeosaurus, ○Milosaurus, ○Nitosaurus ⌀, ○Protoclepsydrops ⌀, ○Stereorachis, ○Xyrospondylus ⌀
 
-### Tree of life (backbone clades) (`tree`) — 0 genera, 37 clades
+### Tree of life (backbone clades) (`tree`) — 0 genera, 35 clades
 
 - **Amniota**
 - **Amorphea**
@@ -1539,11 +1596,9 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Chlorophyta**
 - **Chordata**
 - **Deuterostomia**
-- **Diapsida**
 - **Embryophyta**
 - **Eukaryota**
 - **ParaHoxozoa**
-- **Eureptilia**
 - **Gnathostomata**
 - **Holozoa**
 - **Metazoa**

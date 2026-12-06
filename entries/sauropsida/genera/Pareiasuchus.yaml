@@ -1,0 +1,111 @@
+name: Pareiasuchus
+rank: genus
+parent: pareiasauria
+incertae_sedis: false
+placement_note: ''
+authority: Broom and Haughton 1913
+type_species: ''
+type_species_note: ''
+summary: Pareiasuchus is an extinct genus from the Capitanian–Wuchiapingian of South Africa, Zambia with 3 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 264.28
+  last_ma: 254.14
+  early_interval: Capitanian
+  late_interval: Wuchiapingian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Pareiasuchus nasicornis
+  authority: Haughton and Boonstra 1929
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: ''
+- name: Pareiasuchus peringueyi
+  authority: Broom and Haughton 1913
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: ''
+- name: Pareiasuchus vjatkensis
+  authority: (Hartmann-Weinberg 1937)
+  first_ma: 264.28
+  last_ma: 259.857
+  interval: Capitanian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: Beaufort
+  members: []
+  country: South Africa
+  regions: [Northern Cape, Western Cape]
+  interval: Zechstein
+  occurrences: 2
+  ma: [254.14, 259.857]
+  id:
+  - beaufort-group-south-africa
+  - unnamed-leeuwkloof-pareiasaur-locality-south-africa
+- formation: Middleton/Balfour
+  group: Beaufort
+  members: []
+  country: South Africa
+  regions: [Eastern Cape]
+  interval: Wuchiapingian
+  occurrences: 1
+  ma: [254.14, 259.857]
+  id: middleton-south-africa
+- formation: Madumabisa Mudstone
+  group: Beaufort
+  members: []
+  country: Zambia
+  regions: [Eastern]
+  interval: Wuchiapingian
+  occurrences: 1
+  ma: [254.14, 259.857]
+  id: madumabisa-mudstone-zambia
+- formation: Teekloof
+  group: Beaufort
+  members: [Poortjie]
+  country: South Africa
+  regions: [Northern Cape]
+  interval: Capitanian
+  occurrences: 1
+  ma: [259.857, 264.28]
+  id: teekloof-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/993f5179-fff4-4c90-bbd1-deca577e562f/vector.svg
+  png: https://images.phylopic.org/images/993f5179-fff4-4c90-bbd1-deca577e562f/raster/512x214.png
+  page: https://www.phylopic.org/images/993f5179-fff4-4c90-bbd1-deca577e562f
+  attribution: Karkemish (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Bradysaurus seeleyi
+  matched: Pareiasauria
+  genus_level: false
+sources:
+- kind: original
+  text: R. Broom and S. H. Haughton. 1913. On the skeleton of a new pareiasaurian (Pareiasuchus péringueyi gen.
+    et sp. nov.). Annals of the South African Museum 12:17-25
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pareiasuchus (downloaded 2026-12-06).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pareiasuchus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'English Wikipedia redirects this name to “Pareiasaurus” (possible synonym or spelling): check validity (M1).'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
