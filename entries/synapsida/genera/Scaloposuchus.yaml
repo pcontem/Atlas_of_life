@@ -1,0 +1,68 @@
+name: Scaloposuchus
+rank: genus
+parent: eutherocephalia
+incertae_sedis: false
+placement_note: ''
+authority: Broom 1940
+type_species: Scaloposuchus rubidgei
+type_species_note: The only valid species.
+summary: Scaloposuchus is an extinct genus from the Wuchiapingian–Changhsingian of South Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 259.857
+  last_ma: 251.902
+  early_interval: Wuchiapingian
+  late_interval: Changhsingian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Scaloposuchus rubidgei
+  authority: Broom 1940
+  first_ma: 259.857
+  last_ma: 251.902
+  interval: Wuchiapingian–Changhsingian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Beaufort
+  members: []
+  country: South Africa
+  regions: [Eastern Cape]
+  interval: Wuchiapingian–Changhsingian
+  occurrences: 1
+  ma: [251.902, 259.857]
+  id: beaufort-group-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c493bd13-7e44-49ec-8707-f415ce7101fd/vector.svg
+  png: https://images.phylopic.org/images/c493bd13-7e44-49ec-8707-f415ce7101fd/raster/512x204.png
+  page: https://www.phylopic.org/images/c493bd13-7e44-49ec-8707-f415ce7101fd
+  attribution: Dmitry Bogdanov/DiBgd
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Microgomphodon
+  matched: Baurioidea
+  genus_level: false
+sources:
+- kind: original
+  text: R. Broom. 1940. Some new Karroo reptiles from the Graaff-Reinet district. Annals of the Transvaal Museum
+    20:71-87
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Scaloposuchus (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scaloposuchus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

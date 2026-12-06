@@ -1,0 +1,68 @@
+name: Ophidostoma
+rank: genus
+parent: eutherocephalia
+incertae_sedis: false
+placement_note: ''
+authority: Huttenlocker and Smith 2017
+type_species: Ophidostoma tatarinovi
+type_species_note: The only valid species.
+summary: Ophidostoma is an extinct genus from the Wuchiapingian of South Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 259.857
+  last_ma: 254.14
+  early_interval: Wuchiapingian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ophidostoma tatarinovi
+  authority: Huttenlocker and Smith 2017
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: original description
+formations:
+- formation: Teekloof
+  group: Beaufort
+  members: [Oukloof]
+  country: South Africa
+  regions: [Northern Cape]
+  interval: Wuchiapingian
+  occurrences: 1
+  ma: [254.14, 259.857]
+  id: teekloof-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b1e7266c-a628-4e60-8ede-e3355702540c/vector.svg
+  png: https://images.phylopic.org/images/b1e7266c-a628-4e60-8ede-e3355702540c/raster/512x255.png
+  page: https://www.phylopic.org/images/b1e7266c-a628-4e60-8ede-e3355702540c
+  attribution: Dmitry Bogdanov/DiBgd
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Viatkosuchus sumini
+  matched: Whaitsioidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. K. Huttenlocker and R. M. H. Smith. 2017. New whaitsioids (Therapsida: Therocephalia) from the Teekloof
+    Formation of South Africa and therocephalian diversity during the end Guadalupian extinction. PeerJ 5:e3868'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ophidostoma (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ophidostoma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

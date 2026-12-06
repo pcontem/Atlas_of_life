@@ -5,16 +5,40 @@ group: ''
 country: United States
 regions: [New Mexico]
 location:
-  lat: 36.171
-  lng: -106.655
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 36.158
+  lng: -106.683
+  basis: median of 18 PBDB collections that yielded the atlas genera
 age:
   first_ma: 303.7
-  last_ma: 286.0
+  last_ma: 283.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [siltstone, not reported]
-pbdb_collections: ['77412', '80833']
+environment:
+- terrestrial indet.
+- fluvial indet.
+- fluvial-lacustrine indet.
+- coastal indet.
+- '"channel"'
+- '"floodplain"'
+lithology: [not reported, '"siliciclastic"', siltstone, sandstone]
+pbdb_collections:
+- '13257'
+- '28067'
+- '34761'
+- '77412'
+- '80110'
+- '80770'
+- '80833'
+- '80916'
+- '85337'
+- '85433'
+- '85436'
+- '85476'
+- '180940'
+- '180974'
+- '180988'
+- '181037'
+- '181076'
+- '181078'
 includes: []
 summary: ''
 paleoenvironment: ''

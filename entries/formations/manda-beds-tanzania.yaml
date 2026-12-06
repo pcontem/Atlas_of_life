@@ -5,9 +5,9 @@ group: Songea
 country: Tanzania
 regions: [Iringa, Ruvuma]
 location:
-  lat: -10.343
-  lng: 35.225
-  basis: median of 22 PBDB collections that yielded the atlas genera
+  lat: -10.336
+  lng: 35.217
+  basis: median of 27 PBDB collections that yielded the atlas genera
 age:
   first_ma: 247.0
   last_ma: 241.464
@@ -17,6 +17,7 @@ environment:
 - fluvial-lacustrine indet.
 - fluvial-deltaic indet.
 - fluvial indet.
+- wet floodplain
 - '"channel"'
 lithology: [not reported, sandstone, '"siliciclastic"', mudstone]
 pbdb_collections:
@@ -25,12 +26,15 @@ pbdb_collections:
 - '93024'
 - '94651'
 - '105297'
+- '105699'
 - '105767'
 - '136890'
 - '136891'
 - '136941'
+- '143452'
 - '144368'
 - '159740'
+- '177602'
 - '181056'
 - '181057'
 - '181058'
@@ -42,7 +46,10 @@ pbdb_collections:
 - '194381'
 - '194382'
 - '194548'
-includes: []
+- '196736'
+- '196737'
+includes:
+- PBDB collection “U17, 1963 British Manda expedition” has no formation but is a locality of the Manda Beds.
 summary: ''
 paleoenvironment: ''
 sources:

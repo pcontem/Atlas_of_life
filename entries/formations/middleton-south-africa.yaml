@@ -5,16 +5,32 @@ group: Beaufort
 country: South Africa
 regions: [Eastern Cape]
 location:
-  lat: -32.053
-  lng: 24.216
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  lat: -32.001
+  lng: 24.204
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 259.857
   last_ma: 254.14
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: ['"siliciclastic"', not reported, mudstone]
-pbdb_collections: ['80174', '80176', '80216', '80219', '80826', '89859', '89863']
+environment: [terrestrial indet., '"floodplain"']
+lithology: [mudstone, '"siliciclastic"', not reported, sandstone]
+pbdb_collections:
+- '80174'
+- '80176'
+- '80178'
+- '80216'
+- '80219'
+- '80220'
+- '80223'
+- '80826'
+- '86258'
+- '88342'
+- '89859'
+- '89863'
+- '171147'
+- '174717'
+- '176339'
+- '176504'
 includes: []
 summary: ''
 paleoenvironment: ''

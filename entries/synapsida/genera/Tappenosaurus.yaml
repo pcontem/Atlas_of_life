@@ -1,0 +1,71 @@
+name: Tappenosaurus
+rank: genus
+parent: dinocephalia
+incertae_sedis: true
+placement_note: PBDB family Tappenosauridae; not placed within Dinocephalia in the cited sources.
+authority: Olson and Beerbower 1953
+type_species: Tappenosaurus magnus
+type_species_note: Wikipedia taxobox, revision 1327807367.
+summary: Tappenosaurus is an extinct genus of Tappenosauridae from the Kungurian–Roadian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Tappenosaurus magnus
+  authority: Olson and Beerbower 1953
+  first_ma: 283.3
+  last_ma: 266.9
+  interval: Kungurian–Roadian
+  reference: original description
+formations:
+- formation: San Angelo
+  group: Pease River
+  members: [Flowerpot Shale]
+  country: United States
+  regions: [Texas]
+  interval: Kungurian–Roadian
+  occurrences: 3
+  ma: [266.9, 283.3]
+  id: san-angelo-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/vector.svg
+  png: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/raster/512x258.png
+  page: https://www.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Archeria crassidisca
+  matched: Cotylosauria
+  genus_level: false
+sources:
+- kind: original
+  text: E. C. Olson and J. R. Beerbower. 1953. The San Angelo Formation, Permian of Texas, and its Vertebrates.
+    Journal of Geology 61(5):389-423
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tappenosaurus (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tappenosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tappenosaurus”. English Wikipedia, revision 1327807367.
+  url: https://en.wikipedia.org/w/index.php?title=Tappenosaurus&oldid=1327807367
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

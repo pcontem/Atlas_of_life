@@ -5,16 +5,30 @@ group: Pease River
 country: United States
 regions: [Texas]
 location:
-  lat: 33.675
-  lng: -99.93
-  basis: median of 8 PBDB collections that yielded the atlas genera
+  lat: 33.644
+  lng: -99.932
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 283.3
   last_ma: 266.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet., fluvial-deltaic indet., '"floodplain"']
+environment: [fluvial indet., terrestrial indet., '"floodplain"', fluvial-deltaic indet.]
 lithology: ['"shale"', claystone, sandstone]
-pbdb_collections: ['78559', '79600', '79694', '80014', '80669', '80689', '80729', '85171']
+pbdb_collections:
+- '78559'
+- '79600'
+- '79694'
+- '80014'
+- '80668'
+- '80669'
+- '80689'
+- '80692'
+- '80729'
+- '80917'
+- '85170'
+- '85171'
+- '85280'
+- '85281'
 includes: []
 summary: ''
 paleoenvironment: ''

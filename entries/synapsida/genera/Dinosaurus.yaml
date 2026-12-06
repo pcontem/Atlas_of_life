@@ -1,0 +1,83 @@
+name: Dinosaurus
+rank: genus
+parent: dinocephalia
+incertae_sedis: true
+placement_note: PBDB family Phthinosuchidae, placed in Dinocephalia with a query in the Dinocephalia revision.
+authority: Fischer 1847
+type_species: Dinosaurus murchisoni
+type_species_note: The only valid species.
+summary: Dinosaurus is an extinct genus of Phthinosuchidae from the Wordian of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 266.9
+  last_ma: 264.28
+  early_interval: Wordian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Dinosaurus murchisoni
+  authority: (Fischer von Waldheim 1845)
+  first_ma: 266.9
+  last_ma: 264.28
+  interval: Wordian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Bashkortostan]
+  interval: Urzhumian
+  occurrences: 2
+  ma: [264.28, 266.9]
+  id: unnamed-klyuchevskiy-rudnik-2-pin-1954-1955-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e82276ab-a19e-48d3-83b1-7b1d8030dbf8/vector.svg
+  png: https://images.phylopic.org/images/e82276ab-a19e-48d3-83b1-7b1d8030dbf8/raster/512x155.png
+  page: https://www.phylopic.org/images/e82276ab-a19e-48d3-83b1-7b1d8030dbf8
+  attribution: CaptGoro
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Phthinosuchus
+  matched: Phthinosuchidae
+  genus_level: false
+  w: 512
+  h: 155
+sources:
+- kind: original
+  text: M. F. Ivakhnenko. 2003. Eotherapsids from the East European Placket (Late Permian). Paleontological Journal
+    37(Suppl. 4):S339-S465
+- kind: literature
+  text: 'Seeley, Harry G. 1894. Researches on the structure, organisation, and classification of the fossil Reptilia.—Part
+    VIII. Further evidence of ''''Deuterosaurus'''' and ''''Rhopalodon'''' from the Permian rocks of Russia. Philosophical
+    Transactions of the Royal Society B: Biological Sciences 185: 663–717. doi:10.1098/rstb.1894.0015'
+- kind: literature
+  text: 'Baur, Georg; Case, Ermine C. 1899. The history of the Pelycosauria, with a description of the genus ''''Dimetrodon'''',
+    Cope. Transactions of the American Philosophical Society 20(1): 5–62. doi:10.2307/1005488'
+- kind: literature
+  text: 'Kammerer, Christian F. 2011. Systematics of the Anteosauria (Therapsida: Dinocephalia). Journal of Systematic
+    Palaeontology 9(2): 261–304. doi:10.1080/14772019.2010.492645'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dinosaurus (downloaded 2026-12-05).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dinosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dinosaurus”. English Wikipedia, revision 1368640442.
+  url: https://en.wikipedia.org/w/index.php?title=Dinosaurus&oldid=1368640442
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -6,22 +6,43 @@ country: United States
 regions: [Texas]
 location:
   lat: 33.703
-  lng: -99.576
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  lng: -99.586
+  basis: median of 21 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 283.3
-  last_ma: 274.4
+  first_ma: 290.1
+  last_ma: 266.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - coarse channel fill
 - terrestrial indet.
 - dry floodplain
+- wet floodplain
 - '"channel"'
 - delta plain
-- wet floodplain
-lithology: [conglomerate, not reported, claystone, siltstone]
-pbdb_collections: ['12976', '27704', '27705', '67735', '85125', '85551', '85552', '85555', '85556', '177003', '177015',
-  '177019', '178738']
+- '"floodplain"'
+lithology: [conglomerate, not reported, sandstone, siltstone]
+pbdb_collections:
+- '12976'
+- '27704'
+- '27705'
+- '67735'
+- '67737'
+- '68171'
+- '85125'
+- '85551'
+- '85552'
+- '85553'
+- '85554'
+- '85555'
+- '85556'
+- '177000'
+- '177003'
+- '177014'
+- '177015'
+- '177017'
+- '177019'
+- '178738'
+- '180992'
 includes: []
 summary: ''
 paleoenvironment: ''

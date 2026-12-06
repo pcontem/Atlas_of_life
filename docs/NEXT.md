@@ -3,6 +3,34 @@
 > questions for the owner.
 
 
+# Synapsida I — early synapsids and non-cynodont therapsids (2026-12-06)
+
+Done: atlas.yml runs 1–2 (census PBDB + Wikipedia, collection; run 2 adds Arisierpeton, Lalieudorhynchus and Tapinocaninus, which
+PBDB flags as form taxa), 32 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-05_synapsida.json), 483 genus drafts from the data alone with the placement mapped from PBDB
+families onto the volume clades (docs/TREE_REVIEW.md), 106 PBDB synonyms to excluded.yaml, 8 names to not_written.yaml. Images,
+silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft; 134 lack a type species, 44 an age, 93 formations, 259 images; 39 are incertae sedis.
+- 72 genera cite no Wikipedia article: for most the name redirects to another genus on Wikipedia (Arribasaurus and Diopeus to
+  Ophiacodon, Cynariognathus and Crapartinella to Glanosuchus, many dicynodont names to Pristerodon, Rhachiocephalus or
+  Endothiodon…). PBDB keeps them valid; each has a curation note to check validity (M1). Bathygnathus is Dimetrodon borealis on
+  Wikipedia; Taurosaurus, Acratophorus and Aulacocephalus redirect to unrelated pages; Gordonia is a disambiguation page.
+- The harvest missed the Wikipedia articles of some genera whose lead has a long pronunciation bracket (19 restored by hand:
+  Dimetrodon, Endothiodon, Tropidostoma, Jachaleria…); `about_genus` in scripts/fetch/harvest.py could drop brackets first.
+- Spellings to settle (PBDB vs Wikipedia): Pseudohipposaurus/Pseudhipposaurus, Silphictidoides/Silphoictidoides,
+  Stereorachis/Stereorhachis (entries under the Wikipedia spelling; the PBDB occurrences of the last two still to add).
+- Validity to check (M1), kept because Wikipedia or PBDB treats them as valid: Admetophoneus, Arctosuchus, Brithopus, Dinartamus,
+  Dongusaurus, Enobius, Eosyodon, Haughtoniana, Koupia, Lamiasaurus, Pedaeosaurus, Rhigosaurus, Rubidgina, Scullya, Simorhinella,
+  Taognathus (PBDB: nomina dubia or synonyms), Chlynovia, Cynariops, Eotitanosuchus, Hipposauroides, Ictidosuchoides, Ivantosaurus,
+  Moschognathus, Neotrirachodon, Phthinosuchus, Scalopodon (PBDB: synonyms with their own Wikipedia articles).
+- Families not used as clades (M6 or no diagnostic text in the harvested revisions): Emydopoidea, Kingoriidae, Geikiidae,
+  Oudenodontidae, Lystrosauridae, Dicynodontoidea, Pylaecephalidae, Endothiodontia, Kannemeyeriidae, Stahleckeriidae,
+  Shansiodontidae, Tapinocephalia, Estemmenosuchidae, Burnetiidae, Gorgonopsidae, Inostranceviinae, Baurioidea, Ericiolacertidae,
+  Whaitsioidea, Hofmeyriidae and the many PBDB therocephalian families (Scaloposauridae, Ictidosuchidae…), whose genera sit in
+  Eutherocephalia.
+- Varanopidae: synapsids or sauropsids is still disputed (Varanopidae revision).
 # Early reptiles (Sauropsida outside Lepidosauria and Archelosauria) (2026-12-06)
 
 Done: atlas.yml runs 1–4 (run 1 discarded, see docs/DECISIONS.md), 18 clade entries (16 new from
