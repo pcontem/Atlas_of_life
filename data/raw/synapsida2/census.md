@@ -1,6 +1,6 @@
 ## Atlas census: synapsida2 — Cynodontia minus Mammalia (2026-12-09)
 
-**202 valid genera** (201 extinct, 1 living; 0 already have an entry), 1 doubtful, 41 rejected, 1 left to other volumes.
+**204 valid genera** (203 extinct, 1 living; 0 already have an entry), 0 doubtful, 41 rejected, 1 left to other volumes.
 
 - Sources: PBDB 225 valid + 2 invalid names; GBIF 36 names (32 accepted); Catalogue of Life 0 living genera; Wikipedia 161 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 38, Wikipedia 17, COL 0.
@@ -13,10 +13,6 @@
 - *Proexaeretodon* (wikipedia): PBDB: subjective synonym of Exaeretodon
 - *Trithelodon* (pbdb): GBIF: doubtful
 - *Xenocretosuchus* (wikipedia): PBDB: subjective synonym of Stereognathus
-
-### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
-
-- *Kirtlingtonia* Butler & Hooker, 2005 (Cynodontia)
 
 ### Rejected
 

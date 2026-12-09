@@ -9,20 +9,20 @@
 "census_date": "2026-12-09",
 "built": "2026-12-09",
 "counts": {
-"valid": 202,
-"extinct": 201,
+"valid": 204,
+"extinct": 203,
 "living": 1,
 "with_entry": 0,
 "gaps": {
-"authority": 2,
-"type_species": 32,
-"species": 18,
-"age": 7,
-"formations": 26,
-"wikipedia": 48,
+"authority": 3,
+"type_species": 33,
+"species": 20,
+"age": 9,
+"formations": 28,
+"wikipedia": 49,
 "literature": 32,
-"images": 126,
-"silhouette": 25,
+"images": 128,
+"silhouette": 26,
 "distribution": 0
 }
 },
@@ -11943,6 +11943,72 @@
 "distribution": null,
 "gaps": []
 },
+"Kirtlingtonia": {
+"name": "Kirtlingtonia",
+"extant": false,
+"sources": [
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Cynodontia",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Fangyuan Mao, Philippa Brewer, Jerry J. Hooker, Jin Meng",
+"title": "New allotherian specimens from the Middle Jurassic Woodeaton Quarry (Oxfordshire) and implications for haramiyidan diversity and phylogeny",
+"doi": "10.1080/14772019.2022.2097021",
+"oa": false,
+"in_title": false,
+"abstract": "We report new allotherian tooth specimens from the Middle Jurassic White Limestone Formation at Woodeaton Quarry (Oxfordshire), United Kingdom. Two teeth are assigned to Kermackodon (=Eleutherodon) oxfordensis, a taxon whose original generic name (Eleutherodon) was preoccupied and is here assigned to Kermackodon to form a new binomial combination for the species name. Butlerodon quadratus gen. et sp. nov. (family Kermackodontidae), based on 13 cheek teeth and incisors, shows dental features intermediate between K. oxfordensis and the Late Triassic “haramiyidans” (Haramiyavia and Thomasia). Woodeatonia parva gen. et sp. nov. (family indeterminate), based on three teeth, is characterized by it"
+},
+{
+"n": 2,
+"year": 2022,
+"authors": "Fangyuan Mao, Philippa Brewer, Jerry J. Hooker, Jin Meng",
+"title": "New allotherian specimens from the Middle Jurassic Woodeaton Quarry (Oxfordshire) and implications for haramiyidan diversity and phylogeny",
+"doi": "10.6084/m9.figshare.20518458",
+"oa": true,
+"in_title": false,
+"abstract": "We report new allotherian tooth specimens from the Middle Jurassic White Limestone Formation at Woodeaton Quarry (Oxfordshire), United Kingdom. Two teeth are assigned to Kermackodon (=Eleutherodon) oxfordensis, a taxon whose original generic name (Eleutherodon) was preoccupied and is here assigned to Kermackodon to form a new binomial combination for the species name. Butlerodon quadratus gen. et sp. nov. (family Kermackodontidae), based on 13 cheek teeth and incisors, shows dental features intermediate between K. oxfordensis and the Late Triassic “haramiyidans” (Haramiyavia and Thomasia). Woodeatonia parva gen. et sp. nov. (family indeterminate), based on three teeth, is characterized by it"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/synapsida2: Kirtlingtonia.jpg"
+},
+"silhouette": {
+"matched": "Cynodontia",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Kotatherium": {
 "name": "Kotatherium",
 "extant": false,
@@ -22734,6 +22800,96 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Triglyphus": {
+"name": "Triglyphus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Loew<ref name=\"Loew1840\">{{cite journal |last1=Loew |first1=Hermann |title=Bemerkungen uber die in der Posener Gegend einheimischen Arten mehrerer Zweiflugler=Gattungen. |journal=[Zu der] offentlichen Prufung der Schuler des Koniglichen Friedrich-Wilhelms-Gymnasiums zu Posen |date=1840 |volume=1840 |pages=40 pp. 1 pl}}</ref>",
+"source": "Wikipedia taxobox, revision 1343288073"
+},
+"type_species": {
+"value": "Triglyphus primus",
+"source": "Wikipedia taxobox, revision 1343288073"
+},
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Triglyphus",
+"revid": 1343288073,
+"lead": "Triglyphus is a genus of hoverflies from the family Syrphidae in the order Diptera. == Species == Extant species: Triglyphus aureus Violovich, 1980 Triglyphus escalerai Gil Collado, 1929 Triglyphus formosanus Shiraki, 1930 Triglyphus fulvicornis Bigot, 1884 Triglyphus ikezakii Kuznetzov, 1990 Triglyphus primus Loew, 1840 Triglyphus sichuanicus Cheng, 1998 == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Loew",
+"year": "1840",
+"title": "Bemerkungen uber die in der Posener Gegend einheimischen Arten mehrerer Zweiflugler=Gattungen.",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Van Veen",
+"year": "2004",
+"title": "Hoverflies of Northwest Europe, Identification Keys to the Syrphidae",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Stubbs, Alan E.",
+"year": "1983",
+"title": "British Hoverflies: An Illustrated Identification Guide",
+"doi": ""
+},
+{
+"n": 4,
+"who": "",
+"year": "",
+"title": "Triglyphus Loew, 1840",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2003,
+"authors": "Bernhardt P, Sage T, Weston P, Azuma H, Lam M, Thien LB, Bru",
+"title": "The pollination of Trimenia moorei (Trimeniaceae): floral volatiles, insect/wind pollen vectors and stigmatic self-incompatibility in a basa",
+"doi": "10.1093/aob/mcg157",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 4,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/synapsida2: Triglyphus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"age",
+"formations",
+"images",
+"silhouette"
+]
 },
 "Trirachodon": {
 "name": "Trirachodon",

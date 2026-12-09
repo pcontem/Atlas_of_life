@@ -50,7 +50,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 211 | 5347 |
 | Partial entries to complete | 30 | 565 |
 | Images | 29 | 2407 |
-| Scope checks | 17 | 162 |
+| Scope checks | 18 | 163 |
 
 ### 1. Genera to write
 
@@ -650,6 +650,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
+- [ ] **`scope-synapsida-01`** — Check scope: harvested with Synapsida I — early synapsids and non-cynodont therapsids, family outside its clades (1)
+  Triglyphus
 
 ## Left out on purpose
 
@@ -754,7 +756,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Pseudhipposaurus | `synapsida` | misspelling | PBDB spelling of Pseudohipposaurus Boonstra 1952 (entry under the English Wikipedia spelling), without occurrences; check which spelling the original description uses. |
 | Silphoictidoides | `synapsida` | misspelling | PBDB spelling of Silphictidoides Huene 1950 (entry under the English Wikipedia spelling); its single PBDB occurrence (Tanzania) still has to be added to that entry. |
 | Stereorhachis | `synapsida` | misspelling | PBDB spelling of Stereorachis Gaudry 1880 (entry under the English Wikipedia spelling); its single PBDB occurrence (France) still has to be added to that entry. |
-| Triglyphus | `synapsida` | other volume | A tritylodontid cynodont (PBDB parent Tritylodontia); Cynodontia is outside the Synapsida I volume and waits for its own volume. |
 | Amblypus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Ancyropus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Chelonipus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
