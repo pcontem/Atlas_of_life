@@ -6,10 +6,12 @@ placement_note: ''
 authority: Hammer and Hickerson 1994
 type_species: Cryolophosaurus ellioti
 type_species_note: ''
-summary: Large Early Jurassic theropod from Antarctica, one of the largest theropods of its time.
+summary: Crested theropod from the Early Jurassic Hanson Formation of Antarctica, one of the largest theropods of
+  its time.
 size:
-  length_m: null
-  note: ''
+  length_m: [6, 7]
+  mass_kg: [350, 465]
+  note: Estimates for the holotype, probably a subadult; adults may have reached 8 m.
 age:
   first_ma: 199.5
   last_ma: 184.2
@@ -35,11 +37,14 @@ formations:
   ma: [184.2, 199.5]
   id: hanson-antarctica
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: FMNH PR1821, a high, narrow skull with the articulated skeleton, collected in the 1990–91 austral summer
+    on Mount Kirkpatrick, Transantarctic Mountains (Hanson Formation, Pliensbachian).
+  material: The holotype is the only fully described specimen; further material comes from a second site higher
+    in the same section.
   completeness: partial
   exceptional: ''
-biology: Not given in the sources used.
+biology: Bore a transverse crest over the eyes, probably used for display. Neck ribs of a sauropodomorph found in
+  its mouth were first read as its last meal, and some of its bones show signs of scavenging.
 images:
 - kind: fossil
   file: Cryolophosaurus ellioti skull (FMNH PR1821).jpg
@@ -93,6 +98,15 @@ sources:
 - kind: literature
   text: 'Carrano, M. T.; Benson, R. B. J.; Sampson, S. D. 2012. The phylogeny of Tetanurae (Dinosauria: Theropoda).
     Journal of Systematic Palaeontology 10(2): 211–300. doi:10.1080/14772019.2011.630927'
+- kind: literature
+  text: 'Smith, N.D.; Makovicky, P.J.; Hammer, W.R.; Currie, P.J. 2007. Osteology of ''''Cryolophosaurus ellioti''''
+    (Dinosauria: Theropoda) from the Early Jurassic of Antarctica and implications for early theropod evolution.
+    Zoological Journal of the Linnean Society 151(2): 377–421. doi:10.1111/j.1096-3642.2007.00325.x'
+  url: https://doi.org/10.1111/j.1096-3642.2007.00325.x
+- kind: literature
+  text: 'Hammer, W. R.; Hickerson, W. J. 1994. A Crested Theropod Dinosaur from Antarctica. Science 264(5160): 828–830.
+    doi:10.1126/science.264.5160.828'
+  url: https://doi.org/10.1126/science.264.5160.828
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cryolophosaurus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cryolophosaurus
@@ -105,5 +119,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

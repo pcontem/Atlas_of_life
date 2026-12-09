@@ -6,10 +6,13 @@ placement_note: ''
 authority: Stromer 1915
 type_species: Spinosaurus aegyptiacus
 type_species_note: ''
-summary: Large spinosaurid of North Africa from the Cenomanian, one of the most debated aquatic-adapted theropods.
+summary: Giant sail-backed spinosaurid of the Cenomanian of North Africa, with a long, narrow, crocodile-like snout
+  and adaptations to life in water.
 size:
-  length_m: null
-  note: ''
+  length_m: [14, 14]
+  mass_kg: [7400, 7400]
+  note: Upper estimate of a 2022 study for S. aegyptiacus quoted in the cited Wikipedia revision; its neural spines
+    reached at least 1.65 m.
 age:
   first_ma: 125.77
   last_ma: 72.2
@@ -182,11 +185,17 @@ formations:
   ma: [93.9, 100.5]
   id: unnamed-oued-ameregh-algeria
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: BSP 1912 VIII 19, from the Bahariya Formation of Egypt; parts of the lower and upper jaws, neck, back
+    and tail vertebrae with much of the neural spines, ribs, teeth and gastralia. Destroyed in World War II; known
+    today from Stromer's description and photographs.
+  material: Teeth and fragmentary remains from Egypt, Morocco and Algeria, and the partial skeleton FSAC-KK-11888
+    from the Kem Kem beds of Morocco, which includes about 80% of the tail; S. mirabilis comes from the Farak Formation
+    of Niger.
   completeness: multiple
   exceptional: ''
-biology: Not given in the sources used.
+biology: Ate both aquatic and land prey. The long snout with conical teeth and the deep, paddle-like tail suggest
+  a semiaquatic life, though how well it swam is strongly disputed. The tall dorsal sail may have served display
+  or temperature control.
 images:
 - kind: life
   file: Spinosaurus aegyptiacus life reconstruction.png
@@ -234,9 +243,22 @@ sources:
   text: 'Taquet, P.; and Russell, D.A. 1998. New data on spinosaurid dinosaurs from the Early Cretaceous of the
     Sahara. Comptes Rendus de l''Académie des Sciences, Série IIA 327(5): 347–353. doi:10.1016/S1251-8050(98)80054-2'
 - kind: literature
-  text: 'Benyoucef, Madani; Läng, Emilie; Cavin, Lionel; Mebarki, Kaddour; Adaci, Mohammed; Bensalah, Mustapha July.
+  text: 'Benyoucef, Madani; Läng, Emilie; Cavin, Lionel; Mebarki, Kaddour; Adaci, Mohammed; Bensalah, Mustapha 2015.
     Overabundance of piscivorous dinosaurs (Theropoda: Spinosauridae) in the mid-Cretaceous of North Africa: The
     Algerian dilemma. Cretaceous Research 55: 44–55. doi:10.1016/j.cretres.2015.02.002'
+- kind: literature
+  text: 'Smith, J.B.; Lamanna, M.C.; Mayr, H.; and Lacovara, K.J. 2006. New information regarding the holotype of
+    ''''Spinosaurus aegyptiacus'''' Stromer, 1915. Journal of Paleontology 80(2): 400–406. doi:10.1666/0022-3360(2006)080[0400:NIRTHO]2.0.CO;2'
+  url: https://doi.org/10.1666/0022-3360(2006)080[0400:NIRTHO]2.0.CO;2
+- kind: literature
+  text: 'dal Sasso, C. 2005. New information on the skull of the enigmatic theropod ''''Spinosaurus'''', with remarks
+    on its sizes and affinities. Journal of Vertebrate Paleontology 25(4): 888–896. doi:10.1671/0272-4634(2005)025[0888:NIOTSO]2.0.CO;2'
+  url: https://doi.org/10.1671/0272-4634(2005)025[0888:NIOTSO]2.0.CO;2
+- kind: literature
+  text: 'Ibrahim, Nizar; Sereno, Paul C.; Dal Sasso, Cristiano; Maganuco, Simone; Fabbri, Matteo; Martill, David
+    M.; Zouhri, Samir; Myhrvold, Nathan; Iurino, Dawid A. 2014. Semiaquatic adaptations in a giant predatory dinosaur.
+    Science 345(6204): 1613–1616. doi:10.1126/science.1258750'
+  url: https://doi.org/10.1126/science.1258750
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Spinosaurus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spinosaurus
@@ -250,5 +272,6 @@ curation:
   checked_on: ''
   notes:
   - PBDB lists Spinosaurus mirabilis Sereno et al. 2026; verify the species and its age before the entry is checked.
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

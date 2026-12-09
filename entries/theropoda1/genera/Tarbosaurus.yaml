@@ -6,10 +6,11 @@ placement_note: ''
 authority: Maleev 1955
 type_species: Tarbosaurus bataar
 type_species_note: ''
-summary: Large tyrannosaurid of the Maastrichtian of Asia, named for its alarming appearance.
+summary: Large tyrannosaurine of the Maastrichtian of Mongolia and China, a close relative of Tyrannosaurus.
 size:
-  length_m: null
-  note: ''
+  length_m: [10, 12]
+  mass_kg: [4500, 5000]
+  note: Range for the largest specimens in the cited Wikipedia revision.
 age:
   first_ma: 89.8
   last_ma: 66
@@ -95,11 +96,16 @@ formations:
   ma: [83.6, 89.8]
   id: jiangjunding-china
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: PIN 551–1, a large skull and some vertebrae found by a Soviet-Mongolian expedition in 1946 in the Nemegt
+    Formation, named Tyrannosaurus bataar by Maleev in 1955.
+  material: Dozens of specimens from the Nemegt Formation, among them several complete skulls and skeletons of all
+    growth stages, plus fragmentary remains from the Subashi Formation of China and footprints.
   completeness: multiple
-  exceptional: ''
-biology: Not given in the sources used.
+  exceptional: Skin impressions with non-overlapping scales about 2.4 mm across, from a skeleton later destroyed
+    by poachers.
+biology: Apex predator of the Nemegt ecosystem that probably preyed on ankylosaurids such as Tarchia and Saichania,
+  hadrosaurids such as Saurolophus and sauropods such as Nemegtosaurus; its skull mechanics and brain have been
+  studied.
 images:
 - kind: fossil
   file: Tarbosaurus MPC-D 100 60 skull (3).jpg
@@ -150,6 +156,16 @@ sources:
 - kind: literature
   text: 'Maleev, Evgeny A. 1974. Gigantic carnosaurs of the family Tyrannosauridae. The Joint Soviet-Mongolian Paleontological
     Expedition Transactions 1: 132–191.'
+- kind: literature
+  text: 'Tsuihiji, Takanobu; Watabe, Mahito; Tsogtbaatar, Khishigjav; Tsubamoto, Takehisa; Barsbold, Rinchen; Suzuki,
+    Shigeru; Lee, Andrew H.; Ridgely, Ryan C.; Kawahara, Yasuhiro; Witmer, Lawrence M. 2011. Cranial Osteology of
+    a Juvenile Specimen of ''''Tarbosaurus bataar'''' (Theropoda, Tyrannosauridae) from the Nemegt Formation (Upper
+    Cretaceous) of Bugin Tsav, Mongolia. Journal of Vertebrate Paleontology 31(3): 497–517. doi:10.1080/02724634.2011.557116'
+  url: https://doi.org/10.1080/02724634.2011.557116
+- kind: literature
+  text: 'Saveliev, Sergei V.; Alifanov, Vladimir R. 2005. A new study of the brain of the predatory dinosaur ''''Tarbosaurus
+    bataar'''' (Theropoda, Tyrannosauridae). Paleontological Journal 41(3): 281–289. doi:10.1134/S0031030107030070'
+  url: https://doi.org/10.1134/S0031030107030070
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tarbosaurus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tarbosaurus
@@ -162,5 +178,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

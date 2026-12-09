@@ -6,10 +6,12 @@ placement_note: ''
 authority: Wagner 1861
 type_species: Compsognathus longipes
 type_species_note: ''
-summary: Small bipedal carnivorous theropod from the Late Jurassic of Europe, the type genus of Compsognathidae.
+summary: Chicken-sized compsognathid from the Late Jurassic (Tithonian) lagoonal limestones of Germany and France.
 size:
-  length_m: null
-  note: ''
+  length_m: [0.7, 1.4]
+  mass_kg: [0.32, 3.5]
+  note: The German specimen is estimated at 0.7–0.89 m and 0.3–0.6 kg, the larger French one at 1.25–1.4 m and 2.5–3.5
+    kg.
 age:
   first_ma: 154.8
   last_ma: 145.06
@@ -59,11 +61,14 @@ formations:
   ma: [149.2, 152.21]
   id: painten-germany
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: BSP AS I 563, a nearly complete skeleton from the Solnhofen limestone of Bavaria, from the collection
+    of Joseph Oberndorfer; probably found in the 1850s.
+  material: The holotype and a larger nearly complete skeleton from Canjuers, France, once named C. corallestris;
+    teeth from Portugal may also belong to the genus.
   completeness: near-complete
-  exceptional: ''
-biology: Not given in the sources used.
+  exceptional: Remains of small lizards in the belly region of both specimens.
+biology: Small, agile predator; gut contents show it ate small lizards, and its small pointed teeth suit small vertebrates
+  and perhaps insects. No feathers are preserved, though related compsognathids had a coat of simple filaments.
 images:
 - kind: life
   file: Compsognathus BW.jpg
@@ -111,6 +116,12 @@ sources:
   text: 'Göhlich, Ursula B.; Tischlinger, Helmut; Chiappe, Luis M. 2006. ''''Juravenator starki'''' (reptilia, theropoda),
     ein neuer Raubdinosaurier aus dem Oberjura der Südlichen Frankenalb (Süddeutschland). Archaeopteryx: Jahreszeitschrift
     der Freunde des Jura-Museums in Eichstätt 24: 1–26.'
+- kind: literature
+  text: 'Conrad, Jack L. 2017. A new lizard (Squamata) was the last meal of ''''Compsognathus'''' (Theropoda: Dinosauria)
+    and is a holotype in a holotype. Zoological Journal of the Linnean Society 183(3): 584–634. doi:10.1093/zoolinnean/zlx055'
+  url: https://doi.org/10.1093/zoolinnean/zlx055
+- kind: literature
+  text: 'Ostrom, J.H. 1978. The osteology of ''''Compsognathus longipes''''. Zitteliana 4: 73–118.'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Compsognathus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Compsognathus
@@ -123,5 +134,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - C. corallestris is listed by PBDB but treated as a synonym of C. longipes in the cited revision; check the species
+    list (M3).
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

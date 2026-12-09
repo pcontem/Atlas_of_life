@@ -6,11 +6,12 @@ placement_note: ''
 authority: Osborn 1905
 type_species: Albertosaurus sarcophagus
 type_species_note: ''
-summary: Large tyrannosaurid of the latest Campanian to middle Maastrichtian of north-western North America, named
-  for Alberta.
+summary: Tyrannosaurid of the Late Cretaceous of Alberta, known from more than 30 specimens, including a bonebed
+  of over two dozen individuals.
 size:
-  length_m: null
-  note: ''
+  length_m: [8, 9]
+  mass_kg: [1700, 3000]
+  note: Usual adult range; one very old individual from the Dry Island bonebed is estimated at over 10 m.
 age:
   first_ma: 85.7
   last_ma: 66
@@ -135,11 +136,15 @@ formations:
   ma: [72.2, 83.6]
   id: oldman-canada
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: CMN 5600, a partial skull collected on 9 June 1884 from the Horseshoe Canyon Formation along the Red
+    Deer River, Alberta; the paratype CMN 5601 is a smaller skull found nearby in 1889.
+  material: More than 30 specimens of all ages, among them the Dry Island bonebed, found by Barnum Brown in 1910
+    and excavated again from 1997, with remains of 26 individuals, and six more skulls and skeletons from Alberta.
   completeness: multiple
-  exceptional: ''
-biology: Not given in the sources used.
+  exceptional: Two skin impressions, both showing scales.
+biology: Bipedal predator with short two-fingered arms, a strong sense of smell and good binocular vision. The Dry
+  Island bonebed suggests it lived in groups and allowed a life table for the species; young animals were probably
+  fast runners.
 images:
 - kind: life
   file: Albertosaurus 01.JPG
@@ -200,8 +205,13 @@ sources:
     the dinosaur-rich Horseshoe Canyon Formation (Upper Cretaceous, Campanian–Maastrichtian), Red Deer River valley,
     Alberta, Canada. Canadian Journal of Earth Sciences 57(10): 1220–1237. doi:10.1139/cjes-2019-0019'
 - kind: literature
-  text: 'Osborn, H.F. Dece. Tyrannosaurus and other Cretaceous carnivorous dinosaurs. Bulletin of the American Museum
+  text: 'Osborn, H.F. 1905. Tyrannosaurus and other Cretaceous carnivorous dinosaurs. Bulletin of the American Museum
     of Natural History 21: 259–265. doi:10.5281/zenodo.1038222'
+- kind: literature
+  text: 'Erickson, Gregory M.; Currie, Philip J.; Inouye, Brian D.; Winn, Alice A. 2010. A revised life table and
+    survivorship curve for ''''Albertosaurus sarcophagus'''' based on the Dry Island mass death assemblage. Canadian
+    Journal of Earth Sciences 47(9): 1269–1275. doi:10.1139/e10-051'
+  url: https://doi.org/10.1139/e10-051
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Albertosaurus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Albertosaurus
@@ -214,5 +224,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []
