@@ -1,0 +1,88 @@
+name: Microconodon
+rank: genus
+parent: eucynodontia
+incertae_sedis: false
+placement_note: ''
+authority: Osborn 1886
+type_species: Microconodon tenuirostris
+type_species_note: The only valid species.
+summary: Microconodon is an extinct genus from the Carnian–Norian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 205.7
+  early_interval: Carnian
+  late_interval: Norian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Microconodon tenuirostris
+  authority: Osborn 1886
+  first_ma: 237
+  last_ma: 205.7
+  interval: Carnian–Norian
+  reference: original description
+formations:
+- formation: Cumnock
+  group: Chatham
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Norian
+  occurrences: 2
+  ma: [205.7, 227.3]
+  id: cumnock-united-states
+- formation: Vinita
+  group: Chesterfield
+  members: [Tomahawk Creek]
+  country: United States
+  regions: [Virginia]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: vinita-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Cambridge Natural History Mammalia Fig 039.png
+  url: https://upload.wikimedia.org/wikipedia/commons/3/36/Cambridge_Natural_History_Mammalia_Fig_039.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Cambridge_Natural_History_Mammalia_Fig_039.png
+  artist: Frank E. Beddard
+  license: Public domain
+  license_url: ''
+  date: '1902'
+  caption: Microconodon
+  width: 827
+  height: 219
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/6cbe14b2-022a-4982-82c0-53c0e0fb5cb8/vector.svg
+  png: https://images.phylopic.org/images/6cbe14b2-022a-4982-82c0-53c0e0fb5cb8/raster/512x210.png
+  page: https://www.phylopic.org/images/6cbe14b2-022a-4982-82c0-53c0e0fb5cb8
+  attribution: Nobu Tamura (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Cynognathus crateronotus
+  matched: Eucynodontia
+  genus_level: false
+sources:
+- kind: original
+  text: H. F. Osborn. 1886. A new mammal from the American triassic. Science 8(201):540
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Microconodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microconodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
