@@ -6,10 +6,12 @@ placement_note: ''
 authority: Coria and Salgado 1995
 type_species: Giganotosaurus carolinii
 type_species_note: ''
-summary: Giant carcharodontosaurid from the Albian of Argentina, about 111 to 106 million years ago.
+summary: Giant carcharodontosaurid of the Early Cretaceous of Patagonia, Argentina, one of the largest known theropods.
 size:
-  length_m: null
-  note: ''
+  length_m: [12, 13]
+  mass_kg: [4200, 13800]
+  note: Estimates for the holotype range from 12 to 13 m long and from 4.2 to 13.8 t, depending on the method; a
+    larger referred dentary has been used to extrapolate 13.2 m.
 age:
   first_ma: 113.2
   last_ma: 106.3
@@ -44,11 +46,15 @@ formations:
   ma: [106.3, 110.1]
   id: huincul-argentina
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
-  completeness: partial
+  holotype: MUCPv-Ch1, about 70% of a skeleton found by Rubén Carolini in 1993 in the Candeleros Formation near
+    Villa El Chocón, Neuquén; it includes a partial skull, most of the vertebral column, the shoulder and hip girdles,
+    both femora and the left tibia and fibula.
+  material: The holotype, plus a larger dentary, a tooth and tracks found earlier and later assigned to the genus.
+  completeness: near-complete
   exceptional: ''
-biology: Not given in the sources used.
+biology: Apex predator of its ecosystem that may have fed on young sauropods; its jaws closed fast to deliver powerful
+  bites. It is thought to have been warm-blooded to some degree, with a metabolism between that of a mammal and
+  a reptile that allowed fast growth.
 images:
 - kind: fossil
   file: Giganotosaurus at Fernbank.jpg
@@ -97,6 +103,12 @@ sources:
 - kind: literature
   text: 'Coria, R. A.; Currie, P. J. 2002. The braincase of ''''Giganotosaurus carolinii'''' (Dinosauria: Theropoda)
     from the Upper Cretaceous of Argentina. Journal of Vertebrate Paleontology 22(4): 802–811. doi:10.1671/0272-4634(2002)022[0802:TBOGCD]2.0.CO;2'
+- kind: literature
+  text: 'Calvo, J. O.; Coria, R. A. 1998. New specimen of ''''Giganotosaurus carolinii'''' (Coria & Salgado, 1995),
+    supports it as the largest theropod ever found. Gaia 15: 117–122.'
+- kind: literature
+  text: 'Blanco, R. Ernesto 2001. A new approach to evaluate the cursorial ability of the giant theropod ''''Giganotosaurus
+    carolinii''''. Acta Palaeontologica Polonica 46(2): 193–202.'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Giganotosaurus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Giganotosaurus
@@ -109,5 +121,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

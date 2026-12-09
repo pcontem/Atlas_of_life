@@ -6,11 +6,12 @@ placement_note: ''
 authority: Ji and Ji 1996
 type_species: Sinosauropteryx prima
 type_species_note: ''
-summary: Coelurosaur from the Yixian Formation of China, described in 1996 as the first non-avialan dinosaur taxon
-  of its kind.
+summary: Small compsognathid of the Early Cretaceous of Liaoning, China, the first dinosaur outside Avialae found
+  with feathers.
 size:
-  length_m: null
-  note: ''
+  length_m: [1.07, 1.07]
+  mass_kg: [0.55, 0.99]
+  note: Longest known specimen; mass 0.55 kg in one estimate and 0.99 kg in a later one.
 age:
   first_ma: 125.77
   last_ma: 119.57
@@ -42,11 +43,13 @@ formations:
   ma: [119.57, 125.77]
   id: yixian-china
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
-  completeness: multiple
-  exceptional: ''
-biology: Not given in the sources used.
+  holotype: GMV 2123 with its counter-slab NIGP 127586, a skeleton found in August 1996 by Li Yumin.
+  material: Two more specimens of S. prima (NIGP 127587 and D 2141); a third once assigned to it is probably a tyrannosauroid.
+    S. lingyuanensis is based on IVPP V 12415, a near-complete skeleton of a probable juvenile.
+  completeness: near-complete
+  exceptional: Simple filament-like feathers with melanosomes that preserve the colour pattern.
+biology: Covered in a coat of simple filamentous feathers; preserved pigment shows a countershaded body and a banded
+  tail. A minority view reads the filaments as collagen fibres.
 images:
 - kind: life
   file: Sinosauropteryx color (without scale bar).jpg
@@ -84,6 +87,11 @@ sources:
 - kind: literature
   text: 'Zhang, F. 2010. Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds. Nature 463(7284):
     1075–1078. doi:10.1038/nature08740'
+- kind: literature
+  text: 'Lingham-Soliar, T. 2007. A new Chinese specimen indicates that ''protofeathers'' in the Early Cretaceous
+    theropod dinosaur Sinosauropteryx are degraded collagen fibres. Proceedings of the Royal Society B 274(1620):
+    1823–1829. doi:10.1098/rspb.2007.0352'
+  url: https://doi.org/10.1098/rspb.2007.0352
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sinosauropteryx (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sinosauropteryx
@@ -98,5 +106,6 @@ curation:
   notes:
   - The 'first outside Avialae' wording is taken from the lead of Wikipedia rev 1378640797; check the exact claim
     before checking the entry.
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

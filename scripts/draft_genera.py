@@ -289,7 +289,7 @@ def cite_text(c):
             break
         names.append(f"{last}, {first}" if first else last)
     who = "; ".join(names) or c.get("authors") or c.get("vauthors") or c.get("author1") or c.get("author") or ""
-    year = c.get("year") or (c.get("date") or "")[:4]
+    year = c.get("year") or (re.search(r"\b(1[6-9]|20)\d\d\b", c.get("date") or "") or [""])[0]  # "November 1, 2002" -> 2002
     bits = [f"{who} {year}.".strip(), c.get("title", "").rstrip(".") + "."]
     if c.get("journal"):
         bits.append(c["journal"] + (f" {c['volume']}" if c.get("volume") else "") + (f"({c['issue']})" if c.get("issue") else "")

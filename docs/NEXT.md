@@ -3,6 +3,30 @@
 > questions for the owner.
 
 
+
+# Famous genera — rewrites of thin drafts (2026-12-09)
+
+Done (batch 1, branch entry/famous-01): 21 well-known genera rewritten from the full text of their cited Wikipedia
+revisions (Tyrannosaurus, Allosaurus, Spinosaurus, Giganotosaurus, Carnotaurus, Baryonyx, Megalosaurus, Acrocanthosaurus,
+Carcharodontosaurus, Deinocheirus, Gallimimus, Compsognathus, Sinosauropteryx, Yutyrannus, Albertosaurus, Daspletosaurus,
+Tarbosaurus, Cryolophosaurus, Concavenator, Ceratosaurus, Herrerasaurus). Each keeps a curation note to check holotype,
+material and sizes against the primary literature.
+
+Next batches (owner's choice of famous and unusual genera): 2. marine and odd reptiles (Elasmosaurus, Plesiosaurus,
+Liopleurodon, Kronosaurus, Nothosaurus, Placodus, Henodus, Atopodentatus, Ichthyosaurus, Ophthalmosaurus, Shonisaurus,
+Temnodontosaurus, Tanystropheus, Sharovipteryx, Longisquama, Drepanosaurus, Hypuronector, Mesosaurus, Scutosaurus,
+Archelon, Meiolania, Stupendemys); 3. synapsids and archosauriforms (Dimetrodon, Edaphosaurus, Lystrosaurus, Moschops,
+Inostrancevia, Estemmenosuchus, Proterosuchus, Erythrosuchus, Lagerpeton, Scleromochlus, Hylonomus, Petrolacosaurus);
+4. birds (Raphus, Dinornis, Aepyornis, Gastornis, Phorusrhacos, Kelenken, Titanis, Pelagornis, Argentavis, Dromornis,
+Genyornis, Opisthocomus, Balaeniceps, Strigops, Apteryx, Struthio).
+
+Open:
+- Species lists flagged (M3): Tyrannosaurus (imperator, regina, mcraeensis, luanchuanensis), Megalosaurus (non-English
+  species), Compsognathus (corallestris), Ceratosaurus (dentisulcatus, magnicornis).
+- scripts/batch/pipeline.sh drops a backbone genus node whenever any excluded.yaml holds the same name: it removed the
+  sabre-toothed cat Smilodon because the phytosaur homonym Smilodon is excluded in archosauriformes (restored by hand).
+  The check should compare the excluded name's parent/volume, not the bare name.
+
 # Synapsida I — early synapsids and non-cynodont therapsids (2026-12-06)
 
 Done: atlas.yml runs 1–2 (census PBDB + Wikipedia, collection; run 2 adds Arisierpeton, Lalieudorhynchus and Tapinocaninus, which

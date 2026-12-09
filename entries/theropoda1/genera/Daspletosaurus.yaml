@@ -6,10 +6,11 @@ placement_note: ''
 authority: Russell 1970
 type_species: Daspletosaurus torosus
 type_species_note: ''
-summary: Tyrannosaurid of Laramidia between about 77 and 74.4 million years ago, named for its frightful appearance.
+summary: Tyrannosaurine of the late Campanian of Alberta and Montana, with three named species.
 size:
-  length_m: null
-  note: ''
+  length_m: [8.5, 9]
+  mass_kg: [2000, 3000]
+  note: Usual adult range; a preliminary report of 2009 gives about 11 m for a Judith River Formation specimen.
 age:
   first_ma: 83.6
   last_ma: 66
@@ -101,11 +102,16 @@ formations:
   ma: [72.2, 83.6]
   id: judith-river-united-states
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: CMN 8506, a partial skeleton with skull, shoulder, a forelimb, the pelvis, a femur and all neck, back
+    and hip vertebrae plus the first eleven tail vertebrae, from the Oldman Formation of Alberta; described by Dale
+    Russell in 1970.
+  material: The holotype and RTMP 2001.36.1, a fairly complete skeleton found in 2001 in the same formation, the
+    material of D. horneri and D. wilsoni, and several undescribed specimens from Alberta and Montana.
   completeness: multiple
   exceptional: ''
-biology: Not given in the sources used.
+biology: Apex predator that probably hunted ceratopsids such as Centrosaurus and hadrosaurs such as Hypacrosaurus.
+  Bite marks on the face of one adult suggest fights between individuals; D. horneri may have had sensory skin and
+  large flat scales on the snout.
 images:
 - kind: fossil
   file: Daspletosaurus horneri.jpg
@@ -153,13 +159,18 @@ sources:
     the Late Cretaceous of Alberta, Canada with Implications for Tyrannosaurid Ontogeny and Taxonomy. PalArch''s
     Journal of Vertebrate Palaeontology 17: 1–13.'
 - kind: literature
-  text: Fowler, Denver Warwick Nove. Revised geochronology, correlation, and dinosaur stratigraphic ranges of the
+  text: Fowler, Denver Warwick 2017. Revised geochronology, correlation, and dinosaur stratigraphic ranges of the
     Santonian-Maastrichtian (Late Cretaceous) formations of the Western Interior of North America. PLOS ONE 12(11).
     doi:10.1371/journal.pone.0188426
 - kind: literature
   text: 'Mallon, J.C.; Bura, J.R.; Currie, P.J. 2019. A Problematic Tyrannosaurid (Dinosauria: Theropoda) Skeleton
     and Its Implications for Tyrannosaurid Diversity in the Horseshoe Canyon Formation (Upper Cretaceous) of Alberta.
     The Anatomical Record 303(4): 673–690. doi:10.1002/ar.24199'
+- kind: literature
+  text: 'Warner-Cowgill, E.; Storrs, G. W.; Rogers, R. R.; Maltese, A. E. 2025. Cranial anatomy and stratigraphy
+    of a new specimen of the tyrannosaurine dinosaur ''''Daspletosaurus'''' from the Judith River Formation of Central
+    Montana, USA. Acta Palaeontologica Polonica 70(1): 159–174. doi:10.4202/app.01143.2024'
+  url: https://doi.org/10.4202/app.01143.2024
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Daspletosaurus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Daspletosaurus
@@ -172,5 +183,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

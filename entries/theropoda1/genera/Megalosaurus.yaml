@@ -7,10 +7,12 @@ authority: Parkinson 1822
 type_species: Megalosaurus bucklandii
 type_species_note: Filled from general knowledge (first dinosaur genus named, Parkinson 1822 / Mantell 1827 species
   name), not yet checked against the original.
-summary: Large Middle Jurassic theropod of England, the first non-avian dinosaur genus to be formally named.
+summary: Middle Jurassic (Bathonian) theropod from Oxfordshire, England, the first non-avian dinosaur genus to be
+  named.
 size:
-  length_m: null
-  note: ''
+  length_m: [6, 6]
+  mass_kg: [700, 700]
+  note: Modern estimate in the cited Wikipedia revision; nineteenth-century estimates ran from 9 to 20 m.
 age:
   first_ma: 205.7
   last_ma: 66
@@ -307,11 +309,14 @@ formations:
   ma: [132.6, 139.1]
   id: hastings-beds-united-kingdom
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: Lectotype OUM J13505, part of a right lower jaw with one erupted tooth from the Stonesfield Slate, chosen
+    by Ralph Molnar in 1990 among the bones Buckland described in 1824.
+  material: Bones from Oxfordshire (vertebrae, a sacrum, ribs, limb and girdle bones besides the jaw); no complete
+    skeleton is known, and many fossils from elsewhere once referred to it belong to other theropods.
   completeness: multiple
   exceptional: ''
-biology: Not given in the sources used.
+biology: A large carnivore with a long head and dagger-like teeth for slicing flesh. Early naturalists took it for
+  a giant four-legged lizard; its build is still poorly known for lack of a complete skeleton.
 images:
 - kind: fossil
   file: Buckland, Megalosaurus jaw.jpg
@@ -358,6 +363,16 @@ sources:
 - kind: literature
   text: 'Rieppel, Olivier 20 J. The first ever described dinosaur bone fragment in Robinet''s philosophy of nature
     (1768). Historical Biology 34(5): 940–946. doi:10.1080/08912963.2021.1954176'
+- kind: literature
+  text: 'Benson, R. B. J. 2009. An assessment of variability in theropod dinosaur remains from the Bathonian (Middle
+    Jurassic) of Stonesfield and New Park Quarry, UK and taxonomic implications for ''''Megalosaurus bucklandii''''
+    and ''''Iliosuchus incognitus''''. Palaeontology 52(4): 857–877. doi:10.1111/j.1475-4983.2009.00884.x'
+  url: https://doi.org/10.1111/j.1475-4983.2009.00884.x
+- kind: literature
+  text: 'Benson, R. B. J. 2010. A description of ''''Megalosaurus bucklandii'''' (Dinosauria: Theropoda) from the
+    Bathonian of the UK and the relationships of Middle Jurassic theropods. Zoological Journal of the Linnean Society
+    158(4): 882–935. doi:10.1111/j.1096-3642.2009.00569.x'
+  url: https://doi.org/10.1111/j.1096-3642.2009.00569.x
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Megalosaurus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megalosaurus
@@ -372,5 +387,8 @@ curation:
   notes:
   - PBDB range Rhaetian–Maastrichtian includes species assigned from other continents; the atlas lists only valid
     species of the genus (M3).
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - PBDB species from Africa and Asia (africanus, dapukaensis, tibetensis) and poikilopleuron are unlikely to belong
+    to the genus; check the species list (M3).
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

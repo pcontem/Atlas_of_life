@@ -16,7 +16,7 @@ Content level: **full** = holotype, material and biology written from the source
 | Heterodontosauria (`heterodontosauria`) | 2026-11-24 | 8 | 8 | 0 | 0 | 0 | 1 | 0 | 6 | 0 |
 | Basal Ornithischia (`ornithischia`) | 2026-11-24 | 17 | 5 | 12 | 0 | 0 | 1 | 3 | 14 | 0 |
 | Ornithopoda (`ornithopoda`) | 2026-11-24 | 202 | 62 | 140 | 0 | 0 | 16 | 33 | 131 | 0 |
-| Theropoda I (`theropoda1`) | 2026-11-26 | 258 | 6 | 41 | 211 | 0 | 36 | 29 | 164 | 0 |
+| Theropoda I (`theropoda1`) | 2026-11-26 | 258 | 26 | 40 | 192 | 0 | 36 | 29 | 164 | 0 |
 | Avialae (`avialae`) | 2026-11-27 | 206 | 73 | 119 | 14 | 0 | 21 | 103 | 96 | 0 |
 | Theropoda II (`theropoda2`) | 2026-11-27 | 204 | 202 | 2 | 0 | 0 | 15 | 39 | 119 | 0 |
 | Aves I (Palaeognathae and Galloanserae) (`aves1`) | 2026-11-28 | 387 | 0 | 98 | 289 | 0 | 27 | 202 | 56 | 4 |
@@ -32,13 +32,13 @@ Content level: **full** = holotype, material and biology written from the source
 | Archosauriformes (early archosauriforms outside Archosauria) (`archosauriformes`) | 2026-12-04 | 110 | 1 | 1 | 108 | 0 | 8 | 52 | 63 | 0 |
 | Archosauromorpha (early archosauromorphs outside Archosauriformes) (`archosauromorpha`) | 2026-12-04 | 74 | 0 | 0 | 74 | 0 | 12 | 27 | 67 | 0 |
 | Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (`avemetatarsalia`) | 2026-12-04 | 32 | 1 | 1 | 30 | 0 | 3 | 5 | 34 | 0 |
-| Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) | 2026-12-04 | 11 | 0 | 0 | 11 | 0 | 2 | 0 | 19 | 0 |
+| Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) | 2026-12-04 | 11 | 1 | 0 | 10 | 0 | 2 | 0 | 19 | 0 |
 | Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria (`ichthyosauromorpha`) | 2026-12-05 | 124 | 0 | 0 | 124 | 0 | 23 | 35 | 101 | 0 |
 | Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae (`sauropterygia`) | 2026-12-05 | 241 | 0 | 0 | 241 | 0 | 27 | 68 | 203 | 0 |
 | Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles (`sauropsida`) | 2026-12-06 | 236 | 0 | 0 | 236 | 0 | 18 | 124 | 142 | 0 |
 | Synapsida I — early synapsids and non-cynodont therapsids (`synapsida`) | 2026-12-06 | 483 | 0 | 0 | 483 | 0 | 32 | 259 | 252 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **7326** | **1393** | **566** | **5367** | **0** | **736** | **2407** | **2460** | **4** |
+| **Total** | | **7326** | **1414** | **565** | **5347** | **0** | **736** | **2407** | **2460** | **4** |
 
 ## NEXT
 
@@ -47,8 +47,8 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 1 | 4 |
-| Thin drafts to rewrite | 212 | 5367 |
-| Partial entries to complete | 30 | 566 |
+| Thin drafts to rewrite | 211 | 5347 |
+| Partial entries to complete | 30 | 565 |
 | Images | 29 | 2407 |
 | Scope checks | 17 | 162 |
 
@@ -67,24 +67,22 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Dasygnathoides, Archeopelta, Tarjadia, Euscolosuchus, Symptosuchus
 - [ ] **`thin-sauropodomorpha-01`** — Rewrite thin drafts — Sauropodomorpha: Sauropodomorpha (1)
   Qianlong
-- [ ] **`thin-theropoda1-01`** — Rewrite thin drafts — Theropoda I: Theropoda, Neotheropoda, Abelisauridae, Brachyrostra, Furileusauria (30)
-  Afromimus, Erythrovenator, Shuangbaisaurus, Sinosaurus, Notatesseraeraptor, Velocipes, Abelisaurus, Eoabelisaurus, Indosuchus, Kurupi, Lametasaurus, Niebla, Rugops, Spectrovenator, Xenotarsosaurus, Arcovenator, Dahalokely, Ekrixinatosaurus, Genusaurus, Rajasaurus, Skorpiovenator, Thanos, Aucasaurus, Caletodraco, Carnotaurus, Elemgasem, Koleken, Pycnonemosaurus, Quilmesaurus, Viavenator
-- [ ] **`thin-theropoda1-02`** — Rewrite thin drafts — Theropoda I: Ceratosauridae, Noasauridae, Tetanurae, Avetheropoda, Allosauroidea, Allosauridae, Carcharodontosauria (27)
-  Berberosaurus, Austrocheirus, Velocisaurus, Vespersaurus, Becklespinax, Chuandongocoelurus, Cruxicheiros, Cryolophosaurus, Fukuiraptor, Gasosaurus, Kaijiangosaurus, Kayentavenator, Pandoravenator, Vectaerovenator, Yunyangosaurus, Bahariasaurus, Shanyangosaurus, Asfaltovenator, Erectopus, Monolophosaurus, Siamotyrannus, Allosaurus, Saurophaganax, Datanglong, Lusovenator, Siamraptor, Ulughbegsaurus
-- [ ] **`thin-theropoda1-03`** — Rewrite thin drafts — Theropoda I: Carcharodontosauridae, Neovenatoridae, Metriacanthosauridae (22)
-  Acrocanthosaurus, Carcharodontosaurus, Concavenator, Eocarcharia, Giganotosaurus, Kelmayisaurus, Lajasvenator, Mapusaurus, Meraxes, Shaochilong, Tameryraptor, Taurovenator, Tyrannotitan, Unquillosaurus, Veterupristisaurus, Chilantaisaurus, Neovenator, Alpkarakush, Metriacanthosaurus, Sinraptor, Yangchuanosaurus, Yuanmouraptor
-- [ ] **`thin-theropoda1-04`** — Rewrite thin drafts — Theropoda I: Coelurosauria, Compsognathidae (24)
-  Aratasaurus, Aviatyrannis, Bicentenaria, Coelurus, Gualicho, Juravenator, Lourinhanosaurus, Mirischia, Nedcolbertia, Santanaraptor, Tanycolagreus, Timimus, Xinjiangovenator, Zuolong, Aniksosaurus, Aristosuchus, Compsognathus, Huadanosaurus, Huaxiagnathus, Ornitholestes, Scipionyx, Sinocalliopteryx, Sinosauropteryx, Xunmenglong
-- [ ] **`thin-theropoda1-05`** — Rewrite thin drafts — Theropoda I: Ornithomimosauria, Ornithomimidae (23)
-  Arkansaurus, Beishanlong, Deinocheirus, Garudimimus, Harpymimus, Hexing, Kinnareemimus, Nqwebasaurus, Paraxenisaurus, Pelecanimimus, Tyrannomimus, Aepyornithomimus, Anserimimus, Archaeornithomimus, Dzharacursor, Gallimimus, Mexidracon, Ornithomimus, Qiupalong, Rativates, Sinornithomimus, Struthiomimus, Tototlmimus
-- [ ] **`thin-theropoda1-06`** — Rewrite thin drafts — Theropoda I: Tyrannosauroidea, Proceratosauridae, Tyrannosauridae, Albertosaurinae (27)
-  Alectrosaurus, Appalachiosaurus, Dilong, Dryptosaurus, Eotyrannus, Jinbeisaurus, Juratyrant, Khankhuuluu, Moros, Nanotyrannus, Raptorex, Stokesosaurus, Suskityrannus, Timurlengia, Xiongguanlong, Guanlong, Kileskus, Proceratosaurus, Sinotyrannus, Yutyrannus, Alioramus, Bagaraatan, Bistahieversor, Labocania, Qianzhousaurus, Albertosaurus, Gorgosaurus
-- [ ] **`thin-theropoda1-07`** — Rewrite thin drafts — Theropoda I: Tyrannosaurinae, Megalosauroidea, Megalosauridae, Piatnitzkysauridae, Spinosauridae (27)
-  Asiatyrannus, Daspletosaurus, Dynamoterror, Lythronax, Nanuqsaurus, Tarbosaurus, Teratophoneus, Thanatotheristes, Tyrannosaurus, Zhuchengtyrannus, Sciurumimus, Streptospondylus, Afrovenator, Dubreuillosaurus, Duriavenator, Eustreptospondylus, Leshansaurus, Magnosaurus, Megalosaurus, Piveteausaurus, Torvosaurus, Wiehenvenator, Condorraptor, Marshosaurus, Piatnitzkysaurus, Xuanhanosaurus, Iberospinus
-- [ ] **`thin-theropoda1-08`** — Rewrite thin drafts — Theropoda I: Baryonychinae, Spinosaurinae, Megaraptora, Megaraptoridae (27)
-  Baryonyx, Ceratosuchops, Protathlitis, Riojavenatrix, Riparovenator, Suchomimus, Vallibonavenatrix, Camarillasaurus, Ichthyovenator, Irritator, Oxalaia, Sigilmassasaurus, Spinosaurus, Aoniraptor, Invictibellatrix, Phuwiangvenator, Siats, Vayuraptor, Aerosteon, Australovenator, Joaquinraptor, Maip, Megaraptor, Murusraptor, Orkoraptor, Rinconraptor, Tratayenia
-- [ ] **`thin-theropoda1-09`** — Rewrite thin drafts — Theropoda I: Coelophysidae (4)
-  Lepidus, Lucianovenator, Panguraptor, Powellvenator
+- [ ] **`thin-theropoda1-01`** — Rewrite thin drafts — Theropoda I: Theropoda, Neotheropoda, Abelisauridae, Brachyrostra, Furileusauria, Ceratosauridae (30)
+  Afromimus, Erythrovenator, Shuangbaisaurus, Sinosaurus, Notatesseraeraptor, Velocipes, Abelisaurus, Eoabelisaurus, Indosuchus, Kurupi, Lametasaurus, Niebla, Rugops, Spectrovenator, Xenotarsosaurus, Arcovenator, Dahalokely, Ekrixinatosaurus, Genusaurus, Rajasaurus, Skorpiovenator, Thanos, Aucasaurus, Caletodraco, Elemgasem, Koleken, Pycnonemosaurus, Quilmesaurus, Viavenator, Berberosaurus
+- [ ] **`thin-theropoda1-02`** — Rewrite thin drafts — Theropoda I: Noasauridae, Tetanurae, Avetheropoda, Allosauroidea, Allosauridae, Carcharodontosauria (24)
+  Austrocheirus, Velocisaurus, Vespersaurus, Becklespinax, Chuandongocoelurus, Cruxicheiros, Fukuiraptor, Gasosaurus, Kaijiangosaurus, Kayentavenator, Pandoravenator, Vectaerovenator, Yunyangosaurus, Bahariasaurus, Shanyangosaurus, Asfaltovenator, Erectopus, Monolophosaurus, Siamotyrannus, Saurophaganax, Datanglong, Lusovenator, Siamraptor, Ulughbegsaurus
+- [ ] **`thin-theropoda1-03`** — Rewrite thin drafts — Theropoda I: Carcharodontosauridae, Neovenatoridae, Metriacanthosauridae (18)
+  Eocarcharia, Kelmayisaurus, Lajasvenator, Mapusaurus, Meraxes, Shaochilong, Tameryraptor, Taurovenator, Tyrannotitan, Unquillosaurus, Veterupristisaurus, Chilantaisaurus, Neovenator, Alpkarakush, Metriacanthosaurus, Sinraptor, Yangchuanosaurus, Yuanmouraptor
+- [ ] **`thin-theropoda1-04`** — Rewrite thin drafts — Theropoda I: Coelurosauria, Compsognathidae (22)
+  Aratasaurus, Aviatyrannis, Bicentenaria, Coelurus, Gualicho, Juravenator, Lourinhanosaurus, Mirischia, Nedcolbertia, Santanaraptor, Tanycolagreus, Timimus, Xinjiangovenator, Zuolong, Aniksosaurus, Aristosuchus, Huadanosaurus, Huaxiagnathus, Ornitholestes, Scipionyx, Sinocalliopteryx, Xunmenglong
+- [ ] **`thin-theropoda1-05`** — Rewrite thin drafts — Theropoda I: Ornithomimosauria, Ornithomimidae (21)
+  Arkansaurus, Beishanlong, Garudimimus, Harpymimus, Hexing, Kinnareemimus, Nqwebasaurus, Paraxenisaurus, Pelecanimimus, Tyrannomimus, Aepyornithomimus, Anserimimus, Archaeornithomimus, Dzharacursor, Mexidracon, Ornithomimus, Qiupalong, Rativates, Sinornithomimus, Struthiomimus, Tototlmimus
+- [ ] **`thin-theropoda1-06`** — Rewrite thin drafts — Theropoda I: Tyrannosauroidea, Proceratosauridae, Tyrannosauridae, Albertosaurinae (25)
+  Alectrosaurus, Appalachiosaurus, Dilong, Dryptosaurus, Eotyrannus, Jinbeisaurus, Juratyrant, Khankhuuluu, Moros, Nanotyrannus, Raptorex, Stokesosaurus, Suskityrannus, Timurlengia, Xiongguanlong, Guanlong, Kileskus, Proceratosaurus, Sinotyrannus, Alioramus, Bagaraatan, Bistahieversor, Labocania, Qianzhousaurus, Gorgosaurus
+- [ ] **`thin-theropoda1-07`** — Rewrite thin drafts — Theropoda I: Tyrannosaurinae, Megalosauroidea, Megalosauridae, Piatnitzkysauridae, Spinosauridae, Baryonychinae (29)
+  Asiatyrannus, Dynamoterror, Lythronax, Nanuqsaurus, Teratophoneus, Thanatotheristes, Zhuchengtyrannus, Sciurumimus, Streptospondylus, Afrovenator, Dubreuillosaurus, Duriavenator, Eustreptospondylus, Leshansaurus, Magnosaurus, Piveteausaurus, Torvosaurus, Wiehenvenator, Condorraptor, Marshosaurus, Piatnitzkysaurus, Xuanhanosaurus, Iberospinus, Ceratosuchops, Protathlitis, Riojavenatrix, Riparovenator, Suchomimus, Vallibonavenatrix
+- [ ] **`thin-theropoda1-08`** — Rewrite thin drafts — Theropoda I: Spinosaurinae, Megaraptora, Megaraptoridae, Coelophysidae (23)
+  Camarillasaurus, Ichthyovenator, Irritator, Oxalaia, Sigilmassasaurus, Aoniraptor, Invictibellatrix, Phuwiangvenator, Siats, Vayuraptor, Aerosteon, Australovenator, Joaquinraptor, Maip, Megaraptor, Murusraptor, Orkoraptor, Rinconraptor, Tratayenia, Lepidus, Lucianovenator, Panguraptor, Powellvenator
 - [ ] **`thin-avialae-01`** — Rewrite thin drafts — Avialae: Avialae, Enantiornithes, Ornithuromorpha, Ornithurae, Hesperornithes (14)
   Platanavis, Proornis, Alethoalaornis, Microenantiornis, Qiliania, Shangyang, Ambiortus, Bellulia, Vorona, Gallornis, Kuszholia, Asiahesperornis, Chupkaornis, Judinornis
 - [ ] **`thin-aves1-01`** — Rewrite thin drafts — Aves I (Palaeognathae and Galloanserae): Aves (30)
@@ -399,8 +397,8 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Eusaurosphargis, Helveticosaurus, Aenigmastropheus, Aphelosaurus, Arctosaurus, Boreopricea, Czatkowiella, Eorasaurus, Fuyuansaurus, Jesairosaurus, Mecistotrachelos, Microcnemus, Pectodens, Prolacertoides, Protorosaurus, Rhombopholis, Tasmaniosaurus, Tridentinosaurus, Xenodiphyodon
 - [ ] **`thin-avemetatarsalia-01`** — Rewrite thin drafts — Avemetatarsalia I (early bird-line archosaurs outside Dinosauria): Silesauridae, Lagerpetidae, Aphanosauria, Avemetatarsalia (30)
   Amanasaurus, Eucoelophysis, Gamatavus, Gondwanax, Ignotosaurus, Itaguyra, Kwanasaurus, Lewisuchus, Lutungutali, Silesaurus, Technosaurus, Dromomeron, Faxinalipterus, Ixalerpeton, Kongonaphon, Lagerpeton, Scleromochlus, Venetoraptor, Dongusuchus, Mambachiton, Spondylosoma, Teleocrater, Yarasuchus, Alwalkeria, Ancistrodon, Lagosuchus, Marasuchus, Nyasasaurus, Saltopus, Soumyasaurus
-- [ ] **`thin-herrerasauria-01`** — Rewrite thin drafts — Herrerasauria (early carnivorous dinosaurs): Herrerasauria, Herrerasauridae (11)
-  Caseosaurus, Chindesaurus, Daemonosaurus, Maleriraptor, Nhandumirim, Ptychotherates, Tawa, Gnathovorax, Herrerasaurus, Sanjuansaurus, Staurikosaurus
+- [ ] **`thin-herrerasauria-01`** — Rewrite thin drafts — Herrerasauria (early carnivorous dinosaurs): Herrerasauria, Herrerasauridae (10)
+  Caseosaurus, Chindesaurus, Daemonosaurus, Maleriraptor, Nhandumirim, Ptychotherates, Tawa, Gnathovorax, Sanjuansaurus, Staurikosaurus
 - [ ] **`thin-ichthyosauromorpha-01`** — Rewrite thin drafts — Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria: Ichthyosauromorpha, Hupehsuchia, Hupehsuchidae, Ichthyopterygia, Ichthyosauria, Cymbospondylidae (30)
   Baisesaurus, Lentamanusuchus, Eohupehsuchus, Nanchangosaurus, Eretmorhipis, Hupehsuchus, Parahupehsuchus, Chaohusaurus, Grippia, Gulosaurus, Isfjordosaurus, Parvinatator, Quasianosteosaurus, Thaisaurus, Tholodus, Utatsusaurus, Cetarthrosaurus, Guanlingichthyosaurus, Macropterygius, Merriamosaurus, Mikadocephalus, Pachygonosaurus, Pessopteryx, Pessosaurus, Proteosaurus, Wimanius, Blezingeria, Cymbospondylus, Phantomosaurus, Xinminosaurus
 - [ ] **`thin-ichthyosauromorpha-02`** — Rewrite thin drafts — Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria: Merriamosauria, Parvipelvia, Leptonectidae, Thunnosauria, Ichthyosauridae (24)
@@ -522,10 +520,10 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Acristavus, Ahshislesaurus, Anasazisaurus, Augustynolophus, Brachylophosaurus, Coahuilasaurus, Edmontosaurus, Gongshuilong, Gryposaurus, Huallasaurus, Kamuysaurus, Kelumapusaura, Kerberosaurus, Kritosaurus, Laiyangosaurus, Maiasaura, Naashoibitosaurus, Ornatops, Probrachylophosaurus, Prosaurolophus, Rhinorex, Saurolophus, Secernosaurus, Shantungosaurus, Ugrunaaluk, Wulagasaurus, Barilium, Iguanodon
 - [ ] **`partial-ornithopoda-05`** — Complete partial entries — Ornithopoda: Dryosauridae, Elasmaria, Rhabdodontomorpha, Tenontosauridae, Thescelosauridae (25)
   Dryosaurus, Dysalotosaurus, Elrhazosaurus, Valdosaurus, Chakisaurus, Mahuidacursor, Emiliasaura, Foskeia, Rhabdodon, Zalmoxes, Tenontosaurus, Albertadromeus, Changmiania, Doolysaurus, Fona, Haya, Jeholosaurus, Koreanosaurus, Nevadadromeus, Orodromeus, Oryctodromeus, Parksosaurus, Thescelosaurus, Yueosaurus, Zephyrosaurus
-- [ ] **`partial-theropoda1-01`** — Complete partial entries — Theropoda I: Theropoda, Neotheropoda, Ceratosauria, Abelisauridae, Brachyrostra, Furileusauria, Ceratosauridae, Noasauridae (30)
-  Anteavis, Eodromaeus, Liliensternus, Zupaysaurus, Genyodectes, Saltriovenator, Spinostropheus, Chenanisaurus, Kryptops, Tarascosaurus, Tralkasaurus, Vitosaura, Guemesia, Ilokelesia, Indosaurus, Majungasaurus, Rahiolisaurus, Llukalkan, Ceratosaurus, Fosterovenator, Berthasaura, Deltadromeus, Elaphrosaurus, Huinculsaurus, Kiyacursor, Laevisuchus, Ligabueino, Limusaurus, Masiakasaurus, Noasaurus
-- [ ] **`partial-theropoda1-02`** — Complete partial entries — Theropoda I: Metriacanthosauridae, Ornithomimosauria, Tyrannosauroidea, Albertosaurinae, Coelophysoidea, Coelophysidae (11)
-  Shidaisaurus, Shenzhousaurus, Calamosaurus, Tromerosaurus, Dracoraptor, Gojirasaurus, Lophostropheus, Pendraig, Sarcosaurus, Procompsognathus, Segisaurus
+- [ ] **`partial-theropoda1-01`** — Complete partial entries — Theropoda I: Theropoda, Neotheropoda, Ceratosauria, Abelisauridae, Brachyrostra, Furileusauria, Ceratosauridae, Noasauridae, Metriacanthosauridae (30)
+  Anteavis, Eodromaeus, Liliensternus, Zupaysaurus, Genyodectes, Saltriovenator, Spinostropheus, Chenanisaurus, Kryptops, Tarascosaurus, Tralkasaurus, Vitosaura, Guemesia, Ilokelesia, Indosaurus, Majungasaurus, Rahiolisaurus, Llukalkan, Fosterovenator, Berthasaura, Deltadromeus, Elaphrosaurus, Huinculsaurus, Kiyacursor, Laevisuchus, Ligabueino, Limusaurus, Masiakasaurus, Noasaurus, Shidaisaurus
+- [ ] **`partial-theropoda1-02`** — Complete partial entries — Theropoda I: Ornithomimosauria, Tyrannosauroidea, Albertosaurinae, Coelophysoidea, Coelophysidae (10)
+  Shenzhousaurus, Calamosaurus, Tromerosaurus, Dracoraptor, Gojirasaurus, Lophostropheus, Pendraig, Sarcosaurus, Procompsognathus, Segisaurus
 - [ ] **`partial-avialae-01`** — Complete partial entries — Avialae: Avialae, Jeholornithiformes, Pygostylia, Confuciusornithidae, Jinguofortisidae, Ornithothoraces, Enantiornithes (30)
   Alcmonavis, Cretaaviculus, Fukuipteryx, Ilerdopteryx, Mystiornis, Praeornis, Yandangornis, Neimengornis, Evgenavis, Changchengornis, Yangavis, Chongmingia, Cratonavis, Liaoningornis, Zhyraornis, Abavornis, Alexornis, Catenoleimus, Cathayornis, Concornis, Dalingheornis, Dapingfangornis, Dunhuangia, Elbretornis, Enantiornis, Eocathayornis, Eoenantiornis, Explorornis, Flexomornis, Gobipipus
 - [ ] **`partial-avialae-02`** — Complete partial entries — Avialae: Enantiornithes (30)
@@ -951,32 +949,32 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Ceratosauria**: ◐Genyodectes, ◐Saltriovenator, ◐Spinostropheus
 - **Abelisauridae**: ○Abelisaurus, ◐Chenanisaurus, ○Eoabelisaurus, ○Indosuchus, ◐Kryptops, ○Kurupi ⌀, ○Lametasaurus ⌀, ○Niebla ⌀, ○Rugops, ○Spectrovenator, ◐Tarascosaurus, ◐Tralkasaurus ⌀, ◐Vitosaura, ○Xenotarsosaurus ⌀
 - **Brachyrostra**: ○Arcovenator, ○Dahalokely, ○Ekrixinatosaurus, ○Genusaurus ⌀, ◐Guemesia, ◐Ilokelesia, ◐Indosaurus, ◐Majungasaurus, ◐Rahiolisaurus, ○Rajasaurus, ○Skorpiovenator, ○Thanos ⌀
-- **Furileusauria**: ○Aucasaurus, ○Caletodraco, ○Carnotaurus, ○Elemgasem, ○Koleken, ◐Llukalkan ⌀, ○Pycnonemosaurus, ○Quilmesaurus, ○Viavenator
-- **Ceratosauridae**: ○Berberosaurus, ◐Ceratosaurus, ◐Fosterovenator
+- **Furileusauria**: ○Aucasaurus, ○Caletodraco, ●Carnotaurus, ○Elemgasem, ○Koleken, ◐Llukalkan ⌀, ○Pycnonemosaurus, ○Quilmesaurus, ○Viavenator
+- **Ceratosauridae**: ○Berberosaurus, ●Ceratosaurus, ◐Fosterovenator
 - **Noasauridae**: ○Austrocheirus, ◐Berthasaura, ◐Deltadromeus, ◐Elaphrosaurus, ◐Huinculsaurus ⌀, ◐Kiyacursor, ◐Laevisuchus, ◐Ligabueino, ◐Limusaurus, ◐Masiakasaurus, ◐Noasaurus, ○Velocisaurus, ○Vespersaurus
-- **Tetanurae**: ○Becklespinax, ○Chuandongocoelurus, ○Cruxicheiros, ○Cryolophosaurus, ○Fukuiraptor, ○Gasosaurus, ○Kaijiangosaurus, ○Kayentavenator, ○Pandoravenator ⌀, ○Vectaerovenator, ○Yunyangosaurus ⌀
+- **Tetanurae**: ○Becklespinax, ○Chuandongocoelurus, ○Cruxicheiros, ●Cryolophosaurus, ○Fukuiraptor, ○Gasosaurus, ○Kaijiangosaurus, ○Kayentavenator, ○Pandoravenator ⌀, ○Vectaerovenator, ○Yunyangosaurus ⌀
 - **Avetheropoda**: ○Bahariasaurus, ○Shanyangosaurus ⌀
 - **Allosauroidea**: ○Asfaltovenator, ○Erectopus, ○Monolophosaurus, ○Siamotyrannus
-- **Allosauridae**: ○Allosaurus, ○Saurophaganax
+- **Allosauridae**: ●Allosaurus, ○Saurophaganax
 - **Carcharodontosauria**: ○Datanglong, ○Lusovenator ⌀, ○Siamraptor, ○Ulughbegsaurus
-- **Carcharodontosauridae**: ○Acrocanthosaurus, ○Carcharodontosaurus, ○Concavenator, ○Eocarcharia, ○Giganotosaurus, ○Kelmayisaurus, ○Lajasvenator, ○Mapusaurus, ○Meraxes, ○Shaochilong, ○Tameryraptor, ○Taurovenator, ○Tyrannotitan, ○Unquillosaurus ⌀, ○Veterupristisaurus
+- **Carcharodontosauridae**: ●Acrocanthosaurus, ●Carcharodontosaurus, ●Concavenator, ○Eocarcharia, ●Giganotosaurus, ○Kelmayisaurus, ○Lajasvenator, ○Mapusaurus, ○Meraxes, ○Shaochilong, ○Tameryraptor, ○Taurovenator, ○Tyrannotitan, ○Unquillosaurus ⌀, ○Veterupristisaurus
 - **Neovenatoridae**: ○Chilantaisaurus, ○Neovenator
 - **Metriacanthosauridae**: ○Alpkarakush, ○Metriacanthosaurus, ◐Shidaisaurus, ○Sinraptor, ○Yangchuanosaurus, ○Yuanmouraptor
 - **Coelurosauria**: ○Aratasaurus, ○Aviatyrannis, ○Bicentenaria, ○Coelurus, ○Gualicho, ○Juravenator, ○Lourinhanosaurus, ○Mirischia, ○Nedcolbertia, ○Santanaraptor, ○Tanycolagreus, ○Timimus, ○Xinjiangovenator, ○Zuolong
-- **Compsognathidae**: ○Aniksosaurus, ○Aristosuchus, ○Compsognathus, ○Huadanosaurus, ○Huaxiagnathus, ○Ornitholestes, ○Scipionyx, ○Sinocalliopteryx, ○Sinosauropteryx, ○Xunmenglong ⌀
-- **Ornithomimosauria**: ○Arkansaurus, ○Beishanlong, ○Deinocheirus, ○Garudimimus, ○Harpymimus, ○Hexing, ○Kinnareemimus, ○Nqwebasaurus, ○Paraxenisaurus, ○Pelecanimimus, ◐Shenzhousaurus, ○Tyrannomimus
-- **Ornithomimidae**: ○Aepyornithomimus, ○Anserimimus, ○Archaeornithomimus, ○Dzharacursor, ○Gallimimus, ○Mexidracon, ○Ornithomimus, ○Qiupalong, ○Rativates, ○Sinornithomimus, ○Struthiomimus, ○Tototlmimus ⌀
+- **Compsognathidae**: ○Aniksosaurus, ○Aristosuchus, ●Compsognathus, ○Huadanosaurus, ○Huaxiagnathus, ○Ornitholestes, ○Scipionyx, ○Sinocalliopteryx, ●Sinosauropteryx, ○Xunmenglong ⌀
+- **Ornithomimosauria**: ○Arkansaurus, ○Beishanlong, ●Deinocheirus, ○Garudimimus, ○Harpymimus, ○Hexing, ○Kinnareemimus, ○Nqwebasaurus, ○Paraxenisaurus, ○Pelecanimimus, ◐Shenzhousaurus, ○Tyrannomimus
+- **Ornithomimidae**: ○Aepyornithomimus, ○Anserimimus, ○Archaeornithomimus, ○Dzharacursor, ●Gallimimus, ○Mexidracon, ○Ornithomimus, ○Qiupalong, ○Rativates, ○Sinornithomimus, ○Struthiomimus, ○Tototlmimus ⌀
 - **Tyrannosauroidea**: ○Alectrosaurus, ○Appalachiosaurus, ◐Calamosaurus, ○Dilong, ○Dryptosaurus, ○Eotyrannus, ○Jinbeisaurus, ○Juratyrant ⌀, ○Khankhuuluu, ○Moros, ○Nanotyrannus, ○Raptorex, ○Stokesosaurus, ○Suskityrannus, ○Timurlengia, ○Xiongguanlong
-- **Proceratosauridae**: ○Guanlong, ○Kileskus, ○Proceratosaurus, ○Sinotyrannus, ○Yutyrannus
+- **Proceratosauridae**: ○Guanlong, ○Kileskus, ○Proceratosaurus, ○Sinotyrannus, ●Yutyrannus
 - **Tyrannosauridae**: ○Alioramus, ○Bagaraatan, ○Bistahieversor, ○Labocania, ○Qianzhousaurus
-- **Albertosaurinae**: ○Albertosaurus, ○Gorgosaurus, ◐Tromerosaurus ⌀
-- **Tyrannosaurinae**: ○Asiatyrannus, ○Daspletosaurus, ○Dynamoterror, ○Lythronax, ○Nanuqsaurus, ○Tarbosaurus, ○Teratophoneus, ○Thanatotheristes, ○Tyrannosaurus, ○Zhuchengtyrannus ⌀
+- **Albertosaurinae**: ●Albertosaurus, ○Gorgosaurus, ◐Tromerosaurus ⌀
+- **Tyrannosaurinae**: ○Asiatyrannus, ●Daspletosaurus, ○Dynamoterror, ○Lythronax, ○Nanuqsaurus, ●Tarbosaurus, ○Teratophoneus, ○Thanatotheristes, ●Tyrannosaurus, ○Zhuchengtyrannus ⌀
 - **Megalosauroidea**: ○Sciurumimus, ○Streptospondylus
-- **Megalosauridae**: ○Afrovenator, ○Dubreuillosaurus, ○Duriavenator, ○Eustreptospondylus, ○Leshansaurus, ○Magnosaurus, ○Megalosaurus, ○Piveteausaurus, ○Torvosaurus, ○Wiehenvenator
+- **Megalosauridae**: ○Afrovenator, ○Dubreuillosaurus, ○Duriavenator, ○Eustreptospondylus, ○Leshansaurus, ○Magnosaurus, ●Megalosaurus, ○Piveteausaurus, ○Torvosaurus, ○Wiehenvenator
 - **Piatnitzkysauridae**: ○Condorraptor, ○Marshosaurus, ○Piatnitzkysaurus, ○Xuanhanosaurus
 - **Spinosauridae**: ○Iberospinus ⌀
-- **Baryonychinae**: ○Baryonyx, ○Ceratosuchops, ○Protathlitis, ○Riojavenatrix, ○Riparovenator, ○Suchomimus, ○Vallibonavenatrix
-- **Spinosaurinae**: ○Camarillasaurus, ○Ichthyovenator, ○Irritator, ○Oxalaia, ○Sigilmassasaurus, ○Spinosaurus
+- **Baryonychinae**: ●Baryonyx, ○Ceratosuchops, ○Protathlitis, ○Riojavenatrix, ○Riparovenator, ○Suchomimus, ○Vallibonavenatrix
+- **Spinosaurinae**: ○Camarillasaurus, ○Ichthyovenator, ○Irritator, ○Oxalaia, ○Sigilmassasaurus, ●Spinosaurus
 - **Megaraptora**: ○Aoniraptor, ○Invictibellatrix, ○Phuwiangvenator, ○Siats, ○Vayuraptor ⌀
 - **Megaraptoridae**: ○Aerosteon, ○Australovenator, ○Joaquinraptor, ○Maip, ○Megaraptor, ○Murusraptor, ○Orkoraptor, ○Rinconraptor, ○Tratayenia
 - **Coelophysoidea**: ◐Dracoraptor, ◐Gojirasaurus, ◐Lophostropheus ⌀, ◐Pendraig, ◐Sarcosaurus
@@ -1462,7 +1460,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 ### Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) — 11 genera, 2 clades
 
 - **Herrerasauria**: ○Caseosaurus, ○Chindesaurus, ○Daemonosaurus, ○Maleriraptor, ○Nhandumirim, ○Ptychotherates, ○Tawa
-- **Herrerasauridae**: ○Gnathovorax, ○Herrerasaurus, ○Sanjuansaurus, ○Staurikosaurus
+- **Herrerasauridae**: ○Gnathovorax, ●Herrerasaurus, ○Sanjuansaurus, ○Staurikosaurus
 
 ### Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria (`ichthyosauromorpha`) — 124 genera, 23 clades
 
