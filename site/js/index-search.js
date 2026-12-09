@@ -37,12 +37,19 @@ function mkFilter(f){const v=(f.v||"").trim();if(!v)return null;
   return{test:n=>{const a=ageOf(n);return a&&a[0]>t.top&&a[1]<t.base},label:`Lived in <b>${esc(t.label)}</b>`,time:true}}
 /* Genus spotlight: a side column of genera with a photograph or a life reconstruction (thumbnail + name); click opens the entry.
    A photograph is shown before a restoration (owner, 2026-11-28).
-   It follows the active filters of the Index and can be shuffled. */
+   It follows the active filters of the Index and can be shuffled.
+   Weighted draw (owner, 2026-12-09): each genus has a weight `sp` (fame and singularity, damped by the size of its group,
+   scripts/spotlight.py) and is drawn by weighted sampling without replacement (key = u^(1/sp)), with at most
+   D.spot_caps.clade cards per parent clade and D.spot_caps.group per spotlight group; caps are relaxed when too few genera match. */
 let SPOT=[],SPOTKEY=null;const SPOTN=25;
 const spotImg=n=>{const I=n.images||[];return I.find(i=>i.kind==="photo")||I.find(i=>i.kind==="life"&&i.review!=="outdated")};
-function spotPick(tests){const pool=ALL.filter(n=>n.type==="genus"&&n.ficha&&spotImg(n)&&tests.every(F=>F.test(n)));
-  for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
-  SPOT=pool.slice(0,SPOTN);SPOTPOOL=pool.length}
+function spotPick(tests){const pool=ALL.filter(n=>n.type==="genus"&&n.ficha&&spotImg(n)&&n.sp!==0&&tests.every(F=>F.test(n)));
+  const keyed=pool.map(n=>[Math.pow(Math.random(),1/(n.sp||1)),n]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+  const caps=D.spot_caps||{clade:2,group:5},nc={},ng={},out=[],used=new Set();
+  for(const[cc,cg]of[[caps.clade,caps.group],[caps.clade,1e9],[1e9,1e9]])  // caps, then group cap relaxed, then none
+    for(const n of keyed){if(out.length>=SPOTN)break;if(used.has(n))continue;const c=n.parent,g=n.sg??-1;
+      if((nc[c]||0)<cc&&(ng[g]||0)<cg){out.push(n);used.add(n);nc[c]=(nc[c]||0)+1;ng[g]=(ng[g]||0)+1}}
+  SPOT=out;SPOTPOOL=pool.length}
 let SPOTPOOL=0;
 function drawSpot(){const el=$("#spotlist");if(!el)return;
   el.innerHTML=SPOT.length?SPOT.map(n=>`<a class="sc" onclick="go('${n.id}')" title="Open the entry of ${esc(n.name)}"><div class="sci" style="background-image:url('${esc(thumbSrc(n.name,spotImg(n)))}')"></div><div class="sct"><i>${esc(n.name)}</i><small>${esc(parentName(n))}</small></div></a>`).join(""):`<p class="note">No genus with a photograph or a life reconstruction matches the current filters.</p>`}
@@ -57,7 +64,7 @@ function renderIndex(){
     <div id="ixchips" class="ixchips"></div>
     <div class="ixbar" style="margin-top:0"><span class="seg">${[["ficha","Full entries"],["clade","Clades"],["genus","Genera"],["all","All"]].map(([k,l])=>`<button data-f="${k}" class="${IDXF===k?"on":""}">${l}</button>`).join("")}</span><span id="ixn" class="note"></span></div>
     <p id="ixinfo" class="note"></p><div id="ixletters" class="ixletters"></div><div id="ixlist"></div></div>
-    <aside class="spot"><div class="spoth"><h3>Genus spotlight</h3><button id="spotbtn" class="ixbtn" title="Show other genera">↻ Shuffle</button></div><div id="spotlist"></div><p class="note spotn">Photographs and life reconstructions of genera with a full entry. Follows the filters; click to open.</p></aside></div>`;
+    <aside class="spot"><div class="spoth"><h3>Genus spotlight</h3><button id="spotbtn" class="ixbtn" title="Show other genera">↻ Shuffle</button></div><div id="spotlist"></div><p class="note spotn">Photographs and life reconstructions of genera with a full entry; famous and unusual genera come up more often. Follows the filters; click to open.</p></aside></div>`;
   const draw=()=>{const act=IDXFIL.map(f=>({f,F:mkFilter(f)})).filter(x=>x.F);const live=mkFilter({m:IDXM,v:IDXQ});
     $("#ixchips").innerHTML=act.map((x,i)=>`<span class="chip"><span class="cm">${x.f.m}</span>${x.F.label}<a title="Remove" data-rm="${IDXFIL.indexOf(x.f)}">✕</a></span>`).join("")+(act.length>1?`<a class="chipclr" id="ixclr">clear all</a>`:"");
     $("#ixchips").querySelectorAll("[data-rm]").forEach(a=>a.onclick=()=>{IDXFIL.splice(+a.dataset.rm,1);draw()});

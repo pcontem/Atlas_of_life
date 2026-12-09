@@ -1,0 +1,43 @@
+# Genus spotlight of the Index: how often each genus is drawn (owner, 2026-12-09; scripts/spotlight.py, CLAUDE.md §6).
+# interest I = 1 - (1 - fame) * (1 - singularity); weight = (floor + I^2) * (genera of its group in the pool)^-damping
+# fame        = views * percentile(log Wikipedia page views, 60 days) + sitelinks * percentile(language editions)
+#               (data/raw/fame/fame.json, .github/workflows/fame.yml)
+# singularity = distinct * percentile(phylogenetic distinctiveness in the atlas tree)
+#             + size * size_rank/3 + oddity * oddity/3   (spotlight block of the genus entry, AI pass)
+fame: {views: 0.6, sitelinks: 0.4}
+singularity: {distinct: 0.35, size: 0.15, oddity: 0.5}
+floor: 0.05
+damping: 0.5
+ed_levels: 8          # ancestor clades counted for distinctiveness
+caps: {clade: 2, group: 5}   # at most this many cards per parent clade / spotlight group (site/js/index-search.js)
+# volume -> spotlight group (a volume not listed is a group of its own)
+groups:
+  aves5: Passerines
+  aves6: Passerines
+  aves7: Passerines
+  aves8: Passerines
+  aves1: Other birds
+  aves2: Other birds
+  aves3: Other birds
+  aves4: Other birds
+  aves9: Other birds
+  avialae: Mesozoic birds
+  theropoda1: Theropods
+  theropoda2: Theropods
+  herrerasauria: Theropods
+  sauropodomorpha: Sauropodomorphs
+  ornithischia: Ornithischians
+  heterodontosauria: Ornithischians
+  thyreophora: Ornithischians
+  marginocephalia: Ornithischians
+  ornithopoda: Ornithischians
+  pterosauria: Pterosaurs and relatives
+  avemetatarsalia: Pterosaurs and relatives
+  pseudosuchia: Pseudosuchians
+  archosauromorpha: Early archosauromorphs
+  archosauriformes: Early archosauromorphs
+  testudinata: Turtles
+  sauropterygia: Marine reptiles
+  ichthyosauromorpha: Marine reptiles
+  sauropsida: Early reptiles
+  synapsida: Synapsids

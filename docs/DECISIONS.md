@@ -799,3 +799,16 @@ Pareiasauria, Eureptilia); the tree entries Eureptilia and Diapsida move into th
 Diapsida that holds the backbone node Lepidosauria; Archelosauria stays in the backbone under the volume clade Diapsida, and the marine
 volumes keep Diapsida as their attachment. 236 genus drafts from the data alone; 35 PBDB synonyms and the nomen inquirendum Actiosaurus
 to excluded.yaml; 10 names to not_written.yaml (squamates, a dinocephalian, a poposaur, two possible sauropterygians, two teleosaurids).
+
+## 2026-12-09 — Weighted Genus spotlight (owner)
+- Problem: the spotlight drew uniformly from the 3,950 genera with a picture; living birds are 57 % of them and passerines
+  32 %, so the column was mostly random passerines.
+- Each genus now gets a weight from **fame** (English Wikipedia page views and number of language editions, `fame.yml`) and
+  **singularity** (phylogenetic distinctiveness in the atlas tree, an AI-judged size record and an AI-judged oddity, both 0–3
+  in a new optional `spotlight` block of the genus entry, rule P1), damped by the square root of the size of its spotlight
+  group (`data/spotlight.yaml`). Draw: weighted sampling without replacement, ≤2 cards per parent clade, ≤5 per group.
+- Distinctiveness alone is not enough: the most distinct genera are passerines of one-genus families (Notiomystis, Dulus,
+  Hypocolius…), because bird families are finely split; the group damping is what brings passerines from 32 % to ~16 % of the draw.
+- Size records are judged by the AI, not computed, because few entries have sizes (445 lengths, 225 masses); the same pass
+  fills missing sizes from the cited Wikipedia revision. Until it has run, the top/bottom 2 % of sizes in a group count as records.
+- The AI pass runs at night as a scheduled task, so the owner's daytime credits stay for writing entries.

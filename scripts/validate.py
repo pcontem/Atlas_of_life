@@ -134,6 +134,18 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan", attach=N
         strict("G8", w, f"no {measure}: give one, or say in size.note why it is unknown")
     if size.get("mass_kg") is not None and not rng(size["mass_kg"], 150000):
         err("G8", w, f"mass_kg must be [min, max] in kilograms, got {size['mass_kg']}")
+    sp = e.get("spotlight")  # P1: Genus spotlight block (owner, 2026-12-09; scripts/spotlight.py)
+    if sp is not None:
+        if not isinstance(sp, dict) or set(sp) - {"oddity", "oddity_why", "size_rank", "size_rank_why", "override"}:
+            err("P1", w, "spotlight may only hold oddity, oddity_why, size_rank, size_rank_why, override")
+        else:
+            for k in ("oddity", "size_rank"):
+                if sp.get(k) is not None and sp[k] not in (0, 1, 2, 3):
+                    err("P1", w, f"spotlight.{k} must be 0, 1, 2 or 3")
+                if (sp.get(k) or 0) >= 2 and not (sp.get(k + "_why") or "").strip():
+                    err("P1", w, f"spotlight.{k} of 2 or 3 needs {k}_why")
+            if sp.get("override") not in (None, "", "boost", "hide"):
+                err("P1", w, "spotlight.override must be boost or hide")
     if e.get("extant") not in (None, True, False):
         err("G1", w, "extant must be true or false")
     a = e.get("age") or {}

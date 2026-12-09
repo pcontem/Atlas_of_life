@@ -106,6 +106,12 @@ size:
                                   #       is the volume's size_measure: wingspan_m (Pterosauria) or length_m
   mass_kg: null                   # G8 E  optional [min, max] in kg, only when published
   note: Females about 3.8 m; ...  # G8 S  required when the measure is null (say why unknown)
+spotlight:                        # P1 E optional; Genus spotlight (owner, 2026-12-09), filled by the AI pass
+  oddity: 1                       #       0 ordinary · 1 one notable trait · 2 body plan unusual for its clade · 3 iconic strangeness
+  oddity_why: Crest of ...        #       one line; required for 2 and 3
+  size_rank: 2                    #       0 ordinary · 1 large/small for its family · 2 extreme in its group · 3 recognised record
+  size_rank_why: Largest ...      #       one line; required for 2 and 3
+  override: ''                    #       boost (always interesting) | hide (never in the spotlight) — owner only
 age:
   first_ma: 89.8                  # G9 E  first_ma ≥ last_ma > 0 (0 for living or Holocene genera) · S: both null while pending, with age.note
   last_ma: 72.2
@@ -521,6 +527,13 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   count, owner 2026-11-28): 4:3 thumbnail (`thumbSrc`), genus
   name and parent clade; click opens the entry. It follows the stacked filters (re-drawn when a chip changes) and has a
   ↻ Shuffle button. The column is part of the page and scrolls together with the list (owner, 2026-11-21: not fixed on screen); 170 px wide below 1250 px, and narrower than 700 px it becomes a row above the list.
+  **Weighted draw** (owner, 2026-12-09): famous and unusual genera come up more often, and no group fills the column because
+  it is large (passerines). `scripts/spotlight.py` (run by `build.py`, settings in `data/spotlight.yaml`) gives every genus
+  that can be shown a weight `sp` (1–1000) and a spotlight group `sg`: interest = 1 − (1 − fame)(1 − singularity), weight =
+  (0.05 + interest²) × (genera of its group)^−0.5. Fame = percentiles of English Wikipedia page views and language editions
+  (`data/raw/fame/fame.json`, `fame.yml`); singularity = phylogenetic distinctiveness in the atlas tree + `size_rank` +
+  `oddity` of the entry's `spotlight` block. The site draws by weighted sampling with at most 2 cards per parent clade and 5
+  per group (relaxed when the filters leave too few). `python3 scripts/spotlight.py` shows the share of each group.
 - **Biota** (third mode in the top bar, `#biota`, deep link `#biota/<formation id>`): a **search
   box** (genera with formations on the map, and formations; arrows + Enter): a formation jumps to the
   middle of its record and opens its card; a genus becomes the selected entry (its formations get the
@@ -668,6 +681,16 @@ when at least half its records are so flagged. `scripts/fetch/gbif_probe.py` (wo
 listed for a genus; `gbif_probe_dist.py` shows what native-range data GBIF and the Catalogue of Life hold for a species (free text, often truncated or continent-wide: not usable as a filter, 2026-12-02). The raw counts are kept, so the rule can change. Genus pages show the countries by region in a
 "Present-day distribution" card, which starts with a **map** of the listed countries (`distMap` in `entry-genus.js`, `site/world.json`, Equal Earth projection like Biota; introduced countries in orange; countries too small to see get a ring; an approximation of the range, not a range map). A new living volume: run gbif.yml after its genus drafts are written.
 A living genus with no fossil record in PBDB is normal: no formation, no curation note (owner, 2026-11-29).
+
+**Spotlight data** (owner, 2026-12-09): `.github/workflows/fame.yml` (on demand and monthly) runs `scripts/fetch/fame.py`:
+page views of the last 60 days of the English Wikipedia article each genus entry cites (else the genus name; redirects
+followed) and the number of language editions of its Wikidata item → `data/raw/fame/fame.json`. The **AI pass**
+(`scripts/spotlight_pass.py`) gives every genus entry its `spotlight` block — `oddity` and `size_rank` (0–3, one-line reasons)
+— and fills `size` when it is still null and the cited Wikipedia revision states the genus's own adult size (never a relative's
+size, never a juvenile; `size.note` says where it comes from): `todo` writes compact cards (summary, biology, current size, the
+size and oddity sentences of the harvested Wikipedia text), `apply results.json` writes the entries, `check` lists size ranks
+the numbers contradict, `stats` the progress. It runs at night as a scheduled task (owner: AI credits are for daytime
+writing); new genus entries get the block when they are drafted, or from the next pass (`todo` lists every entry without it).
 
 **Census** (owner, 2026-11-21: no genus list is complete, every clade must be checked for new discoveries):
 before writing or extending a volume, run the census (`.github/workflows/census.yml`: Actions → census → Run workflow with the
