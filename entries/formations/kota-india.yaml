@@ -5,16 +5,20 @@ group: Gondwana
 country: India
 regions: [Andhra Pradesh, Maharashtra, Maharastra, Telangana, Telengana]
 location:
-  lat: 19.165
-  lng: 79.69
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 19.108
+  lng: 79.846
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 199.5
   last_ma: 170.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., coarse channel fill, marine indet.]
-lithology: ['"limestone"', claystone, not reported, sandstone]
-pbdb_collections: ['22665', '35268', '39673', '97447', '105522', '207789']
+environment:
+- terrestrial indet.
+- coarse channel fill
+- marine indet.
+- fluvial-lacustrine indet.
+lithology: ['"limestone"', sandstone, not reported, claystone]
+pbdb_collections: ['22665', '35268', '39673', '97447', '105522', '131074', '207789']
 includes: []
 summary: ''
 paleoenvironment: ''

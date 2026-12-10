@@ -1,0 +1,65 @@
+name: Dinnetherium
+rank: genus
+parent: morganucodonta
+incertae_sedis: false
+placement_note: ''
+authority: Jenkins et al. 1983
+type_species: Dinnetherium nezorum
+type_species_note: The only valid species.
+summary: Dinnetherium is an extinct genus of Megazostrodontidae from the Sinemurian–Pliensbachian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 199.5
+  last_ma: 184.2
+  early_interval: Sinemurian
+  late_interval: Pliensbachian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dinnetherium nezorum
+  authority: Jenkins et al. 1983
+  first_ma: 199.5
+  last_ma: 184.2
+  interval: Sinemurian–Pliensbachian
+  reference: original description
+formations:
+- formation: Kayenta
+  group: Glen Canyon
+  members: [Silty Facies]
+  country: United States
+  regions: [Arizona]
+  interval: Sinemurian–Pliensbachian
+  occurrences: 1
+  ma: [184.2, 199.5]
+  id: kayenta-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'F. A. Jenkins, Jr., A. W. Crompton, and W. R. Downs. 1983. Mesozoic mammals from Arizona: new evidence
+    on mammalian evolution. Science 222:1233-1235'
+- kind: literature
+  text: 'Montellano, M.; Hopson, J. A.; Clark, J. M. 2008. Late Early Jurassic mammaliaforms from Huizachal Canyon,
+    Tamaulipas, México. Journal of Vertebrate Paleontology 28(4): 1130–1143. doi:10.1671/0272-4634-28.4.1130'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dinnetherium (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dinnetherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dinnetherium”. English Wikipedia, revision 1247012655.
+  url: https://en.wikipedia.org/w/index.php?title=Dinnetherium&oldid=1247012655
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

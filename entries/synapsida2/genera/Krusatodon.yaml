@@ -1,0 +1,83 @@
+name: Krusatodon
+rank: genus
+parent: docodonta
+incertae_sedis: false
+placement_note: ''
+authority: Sigogneau-Russell 2003
+type_species: Krusatodon kirtlingtonensis
+type_species_note: The only valid species.
+summary: Krusatodon is an extinct genus of Tegotheriidae from the Bathonian of United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 168.2
+  last_ma: 165.3
+  early_interval: Bathonian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Krusatodon kirtlingtonensis
+  authority: Sigogneau-Russell 2003
+  first_ma: 168.2
+  last_ma: 165.3
+  interval: Bathonian
+  reference: original description
+formations:
+- formation: Forest Marble
+  group: Great Oolite
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: forest-marble-united-kingdom
+- formation: Kilmaluag
+  group: Great Estuarine
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: kilmaluag-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/62a8a623-e0bd-4165-a275-a54537f160c3/vector.svg
+  png: https://images.phylopic.org/images/62a8a623-e0bd-4165-a275-a54537f160c3/raster/512x178.png
+  page: https://www.phylopic.org/images/62a8a623-e0bd-4165-a275-a54537f160c3
+  attribution: Zoe Kulik
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Borealestes serendipitus
+  matched: Docodonta
+  genus_level: false
+sources:
+- kind: original
+  text: D. Sigogneau-Russell. 2003. Docodonts from the British Mesozoic. Acta Palaeontologica Polonica 48(3):357-374
+- kind: literature
+  text: Panciroli, Elsa; Benson, Roger B. J.; Fernandez, Vincent; Fraser, Nicholas C.; Humpage, Matt; Luo, Zhe-Xi;
+    Newham, Elis; Walsh, Stig 2024. Jurassic fossil juvenile reveals prolonged life history in early mammals. Nature.
+    doi:10.1038/s41586-024-07733-1
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Krusatodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Krusatodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Krusatodon”. English Wikipedia, revision 1311456985.
+  url: https://en.wikipedia.org/w/index.php?title=Krusatodon&oldid=1311456985
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

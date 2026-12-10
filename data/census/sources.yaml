@@ -110,6 +110,15 @@ synapsida:
   pbdb: Synapsida^Cynodontia
   wikipedia: { categories: [Pelycosaurs, Caseasauria, Caseids, Caseidae, Eothyrididae, Varanopids, Varanopidae, Ophiacodontids, Ophiacodontidae, Edaphosaurids, Edaphosauridae, Sphenacodontids, Sphenacodontidae, Biarmosuchians, Biarmosuchia, Dinocephalians, Dinocephalia, Anomodonts, Anomodontia, Dicynodonts, Dicynodontia, Gorgonopsians, Gorgonopsia, Therocephalians, Therocephalia], depth: 2, probe: [Dimetrodon, Edaphosaurus, Cotylorhynchus, Varanops, Ophiacodon, Biarmosuchus, Moschops, Estemmenosuchus, Lystrosaurus, Dicynodon, Inostrancevia, Lycosuchus, Euchambersia] }
   literature: [pelycosaur, synapsid, caseid, varanopid, sphenacodontid, therapsid, dinocephalian, anomodont, dicynodont, gorgonopsian, therocephalian, biarmosuchian]
+synapsida2:
+  # Synapsida II (owner, 2026-12-09, overnight request): Cynodontia outside crown Mammalia — procynosuchids, galesaurids,
+  # thrinaxodontids, cynognathians (cynognathids, diademodontids, trirachodontids, traversodontids, tritylodontids) and
+  # probainognathians (chiniquodontids, ecteniniids, tritheledontids, brasilodontids) with the mammaliaforms outside Mammalia
+  # (morganucodonts, docodonts, haramiyids where outside Mammalia). Broad categories (Cynodonts, Prehistoric mammals) are left
+  # out where they would bring in crown mammals, which go to the Mammalia volumes.
+  pbdb: Cynodontia^Mammalia
+  wikipedia: { categories: [Cynodonts, Cynodontia, Procynosuchidae, Galesauridae, Thrinaxodontidae, Cynognathia, Cynognathidae, Diademodontidae, Trirachodontidae, Traversodontidae, Tritylodontidae, Probainognathia, Chiniquodontidae, Ecteniniidae, Tritheledontidae, Brasilodontidae, Mammaliaformes, Morganucodonta, Morganucodontidae, Docodonta, Docodonts], depth: 2, probe: [Thrinaxodon, Cynognathus, Procynosuchus, Diademodon, Exaeretodon, Massetognathus, Oligokyphus, Kayentatherium, Probainognathus, Chiniquodon, Brasilodon, Morganucodon, Castorocauda, Sinoconodon] }
+  literature: [cynodont, traversodontid, tritylodontid, probainognathian, mammaliaform, morganucodontan, docodont, tritheledontid]
 mammalia1:
   # Mammalia I (owner, 2026-12-09, overnight request): crown mammals outside Theria — monotremes and their fossil relatives,
   # eutriconodonts, allotherians (multituberculates, gondwanatheres, euharamiyidans), "symmetrodonts", dryolestoids and the

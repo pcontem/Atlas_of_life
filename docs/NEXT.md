@@ -27,6 +27,28 @@ Open:
   sabre-toothed cat Smilodon because the phytosaur homonym Smilodon is excluded in archosauriformes (restored by hand).
   The check should compare the excluded name's parent/volume, not the bare name.
 
+# Synapsida II — cynodonts outside Mammalia (2026-12-10)
+
+Done: atlas.yml runs 1–2 (census PBDB + Wikipedia, collection), 29 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-09_synapsida2.json), genus drafts from the data alone, 33 PBDB synonyms to excluded.yaml,
+2 names to not_written.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Haramiyida: Late Triassic haramiyidans (Haramiyavia, Thomasia, Theroteinus…) are here, in Mammaliaformes; the Jurassic–Cretaceous
+  Euharamiyida and the hahnodontids go with the multituberculates (Allotheria) in Mammalia I. Some analyses join both groups; check
+  when the two volumes are reviewed together.
+- Incertae sedis to check: Chronoperates (Paleocene, disputed cynodont), Cistecynodon, Madysaurus, Gornogomphodon (placed with the
+  traversodontids on its teeth), Woutersia, Condorodon, Shuotherium and Pseudotribos (Mammaliaformes; shuotheriids may be crown
+  mammals near the monotremes).
+- Validity to check (M1): Probelesodon and Belesodon (synonyms of Chiniquodon in the Chiniquodontidae revision; PBDB keeps
+  Probelesodon valid and makes Belesodon a synonym of Scalenodontoides), Proexaeretodon (PBDB: synonym of Exaeretodon) and
+  Xenocretosuchus (PBDB: synonym of Stereognathus), both kept because English Wikipedia treats them as valid.
+- Families not used as clades (M6): Dviniidae, Cistecynodontidae, Madysauridae, Lumkuiidae, Probainognathidae, Therioherpetidae,
+  Chronoperatidae, Morganucodontidae, Megazostrodontidae, Docodontidae, Tegotheriidae, Simpsonodontidae, Haramiyidae,
+  Haramiyaviidae, Theroteinidae; Abdalodontinae, Aleodontinae, Chalimininae, Traversodontinae.
+- Mitredon: PBDB marks it as extant; written as extinct.
+
 # Mammalia I — crown mammals outside Theria (2026-12-10)
 
 Done: atlas.yml runs 1–2 (run 1 lacked the census group; run 2 is the one used), 49 clade entries from the cited Wikipedia
