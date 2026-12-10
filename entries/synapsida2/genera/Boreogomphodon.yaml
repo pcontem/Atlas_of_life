@@ -1,0 +1,101 @@
+name: Boreogomphodon
+rank: genus
+parent: traversodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Sues and Olsen 1990
+type_species: Boreogomphodon jeffersoni
+type_species_note: The only valid species.
+summary: Boreogomphodon is an extinct genus from the Carnian–Norian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 205.7
+  early_interval: Carnian
+  late_interval: Norian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Boreogomphodon jeffersoni
+  authority: Sues and Olsen 1990
+  first_ma: 237
+  last_ma: 227.3
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Vinita
+  group: Chesterfield
+  members: [Tomahawk Creek]
+  country: United States
+  regions: [Virginia]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: vinita-united-states
+- formation: Cumnock
+  group: Chatham
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Norian
+  occurrences: 1
+  ma: [205.7, 227.3]
+  id: cumnock-united-states
+- formation: Pekin
+  group: Chatham
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: pekin-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f405ce1a-5f78-4735-af2f-97fa0a2fa712/vector.svg
+  png: https://images.phylopic.org/images/f405ce1a-5f78-4735-af2f-97fa0a2fa712/raster/512x198.png
+  page: https://www.phylopic.org/images/f405ce1a-5f78-4735-af2f-97fa0a2fa712
+  attribution: Jacob Schick
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Diademodon tetragonus
+  matched: Gomphodontia
+  genus_level: false
+  w: 512
+  h: 198
+sources:
+- kind: original
+  text: H.-D. Sues and P. E. Olsen. 1990. Triassic vertebrates of Gondwanan aspect from the Richmond Basin of Virginia.
+    Science 249:1020-1023
+- kind: literature
+  text: 'Liu, Jun; Schneider, Vincent P.; Olsen, Paul E. 2017. The postcranial skeleton of Boreogomphodon (Cynodontia:
+    Traversodontidae) from the Upper Triassic of North Carolina, USA and the comparison with other traversodontids.
+    PeerJ 5. doi:10.7717/peerj.3521'
+- kind: literature
+  text: 'Sues, H.-D. 1992. Affinities of ''''?Scalenodontoides plemmyridon'''' Hopson, 1984 (Synapsida: Cynodontia)
+    from the Upper Triassic of Nova Scotia. Journal of Vertebrate Paleontology 12(2): 168–17. doi:10.1080/02724634.1992.10011447'
+- kind: literature
+  text: 'Sues, H.-D. 2010. Anatomy and phylogenetic relationships of ''''Boreogomphodon jeffersoni'''' (Cynodontia:
+    Gomphodontia) from the Upper Triassic of Virginia. Journal of Vertebrate Paleontology 30(4): 1202–1220. doi:10.1080/02724634.2010.483545'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Boreogomphodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Boreogomphodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Boreogomphodon”. English Wikipedia, revision 1385097400.
+  url: https://en.wikipedia.org/w/index.php?title=Boreogomphodon&oldid=1385097400
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

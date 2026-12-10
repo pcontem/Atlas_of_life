@@ -1058,3 +1058,21 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   revision), Acerosodontosaurus and Thadeosaurus tangasaurids, Coelurosauravus a weigeltisaurid; Kuehneosauridae kept in Diapsida
   (archosauromorphs in most recent analyses, lepidosauromorphs in older ones); Palaeagama, Saurosternon, Kudnu, Feralisaurus and
   Lacertulus in Diapsida incertae sedis rather than Lepidosauromorpha.
+## 2026-12-10 — Synapsida II volume (cynodonts outside Mammalia)
+- Backbone clades Cynodontia, Charassognathidae, Cynognathia, Traversodontidae, Probainognathia, Mammaliamorpha, Tritylodontidae,
+  Mammaliaformes, Morganucodonta and Docodonta, with their 50 genus nodes, are replaced by the volume `synapsida2` (attached to the
+  volume clade Eutheriodontia of Synapsida I, root Cynodontia). The backbone node Mammalia now hangs from the volume clade
+  Mammaliaformes, waiting for the Mammalia volumes.
+- Structure from the cited revisions checked against PBDB: Cynodontia > Procynosuchidae, Charassognathidae, Epicynodontia >
+  Galesauridae, Thrinaxodontidae, Eucynodontia > Cynognathia (Cynognathidae, Gomphodontia > Diademodontidae, Trirachodontidae,
+  Traversodontidae > Gomphodontosuchinae, Massetognathinae) and Probainognathia (Chiniquodontidae, Ecteniniidae, Prozostrodontia >
+  Dromatheriidae, Tritheledontidae, Brasilodontidae, Mammaliamorpha > Tritylodontidae, Mammaliaformes > Morganucodonta, Docodonta,
+  Haramiyida, Kuehneotheriidae).
+- Literature over PBDB: Sinognathinae (Sinognathus, Beishanodon) in Trirachodontidae (Trirachodontidae revision; PBDB: Traversodontidae);
+  Impidens a trirachodontid (Diademodontidae revision); Sinoconodon and Adelobasileus in Mammaliamorpha outside Mammaliaformes
+  (Mammaliaformes and Sinoconodon revisions; PBDB: Mammaliaformes); Tritheledontidae and Brasilodontidae in Prozostrodontia (their
+  position inside or outside Mammaliamorpha differs between analyses); docodont families Tegotheriidae and Simpsonodontidae and the
+  morganucodont families Morganucodontidae and Megazostrodontidae not used as clades (genera in Docodonta and Morganucodonta);
+  Tricuspes, a dromatheriid, moves from Synapsida I (Therapsida) to Dromatheriidae. The shuotheriids (Shuotherium, Pseudotribos),
+  Woutersia and Condorodon sit in Mammaliaformes incertae sedis: the cited revisions place them either near the docodontans or
+  among the crown mammals.

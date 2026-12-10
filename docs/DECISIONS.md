@@ -799,3 +799,16 @@ Pareiasauria, Eureptilia); the tree entries Eureptilia and Diapsida move into th
 Diapsida that holds the backbone node Lepidosauria; Archelosauria stays in the backbone under the volume clade Diapsida, and the marine
 volumes keep Diapsida as their attachment. 236 genus drafts from the data alone; 35 PBDB synonyms and the nomen inquirendum Actiosaurus
 to excluded.yaml; 10 names to not_written.yaml (squamates, a dinocephalian, a poposaur, two possible sauropterygians, two teleosaurids).
+
+## 2026-12-10 — Synapsida II: cynodonts outside the crown mammals as one volume
+Owner (2026-12-09, overnight request): two more volumes built during the night with the usual routine (harvest, clades, genus
+entries, one pull request per volume). Claude chose the next two lineages of the synapsid line, left open by Synapsida I:
+Synapsida II, the cynodonts outside crown Mammalia (procynosuchids to the mammaliaforms: morganucodonts, docodonts, haramiyidans),
+and Mammalia I, the crown mammals outside Theria. The census (atlas.yml, PBDB base `Cynodontia^Mammalia`, Wikipedia categories of
+`data/census/sources.yaml`) gave 202 valid genera; run 2 added Triglyphus (set aside in not_written.yaml while Cynodontia had no
+volume); Kirtlingtonia, also harvested in run 2, is a PBDB synonym of the euharamiyidan Kermackodon and goes to the excluded
+names of Mammalia I. The volume attaches to the Synapsida I clade Eutheriodontia with the root
+Cynodontia; the backbone node Mammalia hangs from its clade Mammaliaformes. 29 clade entries; genus drafts from the data alone,
+placed by PBDB family or parent mapped onto the volume clades and by the cited revisions where they differ (docs/TREE_REVIEW.md);
+33 PBDB junior synonyms to excluded.yaml; Sanshuilophus (a placental) and Akidolestes (a spalacotheriid, Mammalia I) to
+not_written.yaml. PBDB marks the Rhaetian cynodont Mitredon as extant: written as extinct with a curation note.

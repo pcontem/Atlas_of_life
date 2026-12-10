@@ -1,0 +1,80 @@
+name: Paritatodon
+rank: genus
+parent: docodonta
+incertae_sedis: false
+placement_note: ''
+authority: Martin and Averianov 2010
+type_species: Paritatodon kermacki
+type_species_note: The only valid species.
+summary: Paritatodon is an extinct genus of Tegotheriidae from the Bathonian–Callovian of Kyrgyzstan, United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 168.2
+  last_ma: 161.5
+  early_interval: Bathonian
+  late_interval: Callovian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Paritatodon kermacki
+  authority: (Sigogneau-Russell 1998)
+  first_ma: 168.2
+  last_ma: 165.3
+  interval: Bathonian
+  reference: original description
+formations:
+- formation: Balabansai
+  group: ''
+  members: []
+  country: Kyrgyzstan
+  regions: [Jalal-Abad]
+  interval: Callovian
+  occurrences: 1
+  ma: [161.5, 165.3]
+  id: balabansai-kyrgyzstan
+- formation: Forest Marble
+  group: Great Oolite
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: forest-marble-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/62a8a623-e0bd-4165-a275-a54537f160c3/vector.svg
+  png: https://images.phylopic.org/images/62a8a623-e0bd-4165-a275-a54537f160c3/raster/512x178.png
+  page: https://www.phylopic.org/images/62a8a623-e0bd-4165-a275-a54537f160c3
+  attribution: Zoe Kulik
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Borealestes serendipitus
+  matched: Docodonta
+  genus_level: false
+sources:
+- kind: original
+  text: T. Martin and A. O. Averianov. 2010. Mammals from the Middle Jurassic Balabansai Formation of the Fergana
+    Depression, Kyrgyzstan. Journal of Vertebrate Paleontology 30(3):855-871
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paritatodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paritatodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Paritatodon”. English Wikipedia, revision 1283140959.
+  url: https://en.wikipedia.org/w/index.php?title=Paritatodon&oldid=1283140959
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

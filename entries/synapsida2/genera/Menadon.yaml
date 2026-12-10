@@ -1,0 +1,95 @@
+name: Menadon
+rank: genus
+parent: gomphodontosuchinae
+incertae_sedis: false
+placement_note: ''
+authority: Flynn et al. 2000
+type_species: Menadon besairiei
+type_species_note: The only valid species.
+summary: Menadon is an extinct genus of Traversodontidae from the Ladinian–Carnian of Brazil, Madagascar.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 241.464
+  last_ma: 227.3
+  early_interval: Ladinian
+  late_interval: Carnian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Menadon besairiei
+  authority: Flynn et al. 2000
+  first_ma: 241.464
+  last_ma: 227.3
+  interval: Ladinian–Carnian
+  reference: original description
+formations:
+- formation: Isalo II
+  group: Isalo
+  members: [Lower]
+  country: Madagascar
+  regions: [Toliara]
+  interval: Ladinian–Carnian
+  occurrences: 3
+  ma: [227.3, 241.464]
+  id: isalo-ii-madagascar
+- formation: Santa Maria
+  group: Rosário do Sul
+  members: []
+  country: Brazil
+  regions: [Rio Grande do Sul]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: santa-maria-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d37a1d05-9615-4ddf-92f6-8eb1f8d0fbb9/vector.svg
+  png: https://images.phylopic.org/images/d37a1d05-9615-4ddf-92f6-8eb1f8d0fbb9/raster/512x154.png
+  page: https://www.phylopic.org/images/d37a1d05-9615-4ddf-92f6-8eb1f8d0fbb9
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Massetognathus pascuali
+  matched: Traversodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Flynn, J. M. Parrish, B. Rakotosamimanana, L. Ranivoharimanana, W. F. Simpson, and A. R. Wyss. 2000.
+    New traversodontids (Synapsida, Eucynodontia) from the Triassic of Madagascar. Journal of Vertebrate Paleontology
+    20(3):422-427
+- kind: literature
+  text: 'Flynn, J.J. 2000. New traversodontids (Synapsida: Eucynodontia) from the Triassic of Madagascar. Journal
+    of Vertebrate Paleontology 20(3): 422–427. doi:10.1671/0272-4634(2000)020[0422:NTSEFT]2.0.CO;2'
+- kind: literature
+  text: 'Kammerer, Christian F.; Flynn, John J.; Ranivoharimanana, Lovasoa; Wyss, André R. 2008. New material of
+    Menadon besairiei (Cynodontia: Traversodontidae) from the Triassic of Madagascar. Journal of Vertebrate Paleontology
+    28(2): 445–462. doi:10.1671/0272-4634(2008)28[445:NMOMBC]2.0.CO;2'
+- kind: literature
+  text: Melo, Tomaz Panceri; Abdala, Fernando; Soares, Marina Bento 2015. The Malagasy cynodont Menadon besairiei
+    (Cynodontia; Traversodontidae) in the Middle–Upper Triassic of Brazil. Journal of Vertebrate Paleontology 35(6).
+    doi:10.1080/02724634.2014.1002562
+- kind: literature
+  text: Melo, Tomaz P.; Ribeiro, Ana M.; Martinelli, Agustín G.; Soares, Marina B. 2019. Early evidence of molariform
+    hypsodonty in a Triassic stem-mammal. Nature Communications 10. doi:10.1038/s41467-019-10719-7
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Menadon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Menadon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Menadon”. English Wikipedia, revision 1313862336.
+  url: https://en.wikipedia.org/w/index.php?title=Menadon&oldid=1313862336
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

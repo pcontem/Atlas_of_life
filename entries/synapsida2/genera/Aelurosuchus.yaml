@@ -1,0 +1,70 @@
+name: Aelurosuchus
+rank: genus
+parent: cynodontia
+incertae_sedis: false
+placement_note: ''
+authority: Broom 1906
+type_species: Aelurosuchus browni
+type_species_note: The only valid species.
+summary: Aelurosuchus is an extinct genus from the Anisian of South Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 247
+  last_ma: 241.464
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aelurosuchus browni
+  authority: Broom 1906
+  first_ma: 247
+  last_ma: 241.464
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Burgersdorp
+  group: Beaufort
+  members: []
+  country: South Africa
+  regions: [Eastern Cape]
+  interval: Anisian
+  occurrences: 1
+  ma: [241.464, 247.0]
+  id: burgersdorp-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c466a71f-90b9-4ea7-b6ba-56cb37d47f22/vector.svg
+  png: https://images.phylopic.org/images/c466a71f-90b9-4ea7-b6ba-56cb37d47f22/raster/512x188.png
+  page: https://www.phylopic.org/images/c466a71f-90b9-4ea7-b6ba-56cb37d47f22
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Procynosuchus delaharpeae
+  matched: Cynodontia
+  genus_level: false
+  w: 512
+  h: 188
+sources:
+- kind: original
+  text: R. Broom. 1906. On a new cynodont reptile (Aelurosuchus browni). Transactions of the South African Philosophical
+    Society 16(1):376-378
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aelurosuchus (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aelurosuchus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

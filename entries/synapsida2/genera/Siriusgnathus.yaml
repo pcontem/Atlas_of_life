@@ -1,0 +1,81 @@
+name: Siriusgnathus
+rank: genus
+parent: gomphodontosuchinae
+incertae_sedis: false
+placement_note: ''
+authority: Pavanatto et al. 2018
+type_species: Siriusgnathus niemeyerorum
+type_species_note: The only valid species.
+summary: Siriusgnathus is an extinct genus of Traversodontidae from the Carnian–Norian of Brazil.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 205.7
+  early_interval: Carnian
+  late_interval: Norian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Siriusgnathus niemeyerorum
+  authority: Pavanatto et al. 2018
+  first_ma: 237
+  last_ma: 205.7
+  interval: Carnian–Norian
+  reference: original description
+formations:
+- formation: Santa Maria
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Rio Grande do Sul]
+  interval: Norian
+  occurrences: 2
+  ma: [205.7, 227.3]
+  id: santa-maria-brazil
+- formation: Candelária
+  group: Santa Maria
+  members: []
+  country: Brazil
+  regions: [Rio Grande do Sul]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: candelaria-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d37a1d05-9615-4ddf-92f6-8eb1f8d0fbb9/vector.svg
+  png: https://images.phylopic.org/images/d37a1d05-9615-4ddf-92f6-8eb1f8d0fbb9/raster/512x154.png
+  page: https://www.phylopic.org/images/d37a1d05-9615-4ddf-92f6-8eb1f8d0fbb9
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Massetognathus pascuali
+  matched: Traversodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. E. B. Pavanatto, F. A. Pretto, L. Kerber, R. T. Müller, Á. A. S. Da-Rosa, and S. Dias-da-Silva. 2018.
+    A new Upper Triassic cynodont-bearing fossiliferous site from southern Brazil, with taphonomic remarks and description
+    of a new traversodontid taxon. Journal of South American Earth Sciences 88:179-196
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Siriusgnathus (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Siriusgnathus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Siriusgnathus”. English Wikipedia, revision 1283169251.
+  url: https://en.wikipedia.org/w/index.php?title=Siriusgnathus&oldid=1283169251
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
