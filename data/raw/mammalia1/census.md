@@ -1,63 +1,40 @@
 ## Atlas census: mammalia1 — Mammalia minus Theria (2026-12-09)
 
-**502 valid genera** (498 extinct, 4 living; 0 already have an entry), 6099 doubtful, 6764 rejected, 18 left to other volumes.
+**394 valid genera** (389 extinct, 5 living; 0 already have an entry), 6198 doubtful, 6787 rejected, 18 left to other volumes.
 
-- Sources: PBDB 450 valid + 11 invalid names; GBIF 13355 names (6550 accepted); Catalogue of Life 3 living genera; Wikipedia 130 genus articles (categories: clades and families (automatic)).
-- Valid through one source only: PBDB 42, Wikipedia 30, COL 0.
+- Sources: PBDB 450 valid + 11 invalid names; GBIF 13355 names (6550 accepted); Catalogue of Life 3 living genera; Wikipedia 233 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 27, Wikipedia 20, COL 0.
 - PBDB base: `Mammalia^Theria`; COL bases: Monotremata.
-- Wikipedia categories not found: Category:Abderitesidae, Category:Abderitidae, Category:Abrocomidae, Category:Acaremyidae, Category:Acrobatidae, Category:Acrodelphinidae, Category:Adalatheriidae, Category:Adapisoricidae, Category:Adelphomyidae, Category:Adianthidae, Category:Aegialodontidae, Category:Aegyptonycteridae, Category:Afrohypselodontidae, Category:Afrotarsiidae, Category:Aglaocetidae, Category:Agorophiidae, Category:Agriochoeridae, Category:Alagomyidae, Category:Albionbaataridae, Category:Albireonidae, Category:Allodontidae, Category:Allomyidae, Category:Alphadontidae, Category:Ameghinichnidae, Category:Amilnedwardsiidae, Category:Amphidontidae, Category:Amphilestidae, Category:Amphimerycidae, Category:Amphipithecidae, Category:Amphitheriidae.
+- Wikipedia categories not found: Category:Triconodonts, Category:Multituberculates, Category:Dryolestidae, Category:Amphitheriidae, Category:Prehistoric mammals of Mesozoic.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
 - *Allacodon* (pbdb): GBIF: synonym of Cimolomys Marsh, 1889
-- *Amphicyanis* (wikipedia): GBIF: doubtful
-- *Angelarctocyon* (wikipedia): GBIF: doubtful
-- *Archaeobelodon* (wikipedia): GBIF: doubtful
-- *Ashorocetus* (wikipedia): GBIF: doubtful
-- *Asiapator* (wikipedia): GBIF: doubtful
-- *Askazansoria* (wikipedia): GBIF: doubtful
-- *Brachycyon* (wikipedia): GBIF: doubtful
 - *Butlerodon* (pbdb): GBIF: doubtful
-- *Cryptadapis* (wikipedia): GBIF: doubtful
 - *Dakshina* (pbdb): GBIF: synonym of Bharattherium Prasad, Verma, Sahni, Krause, Khosla & Parmar, 2007
 - *Dilgaringa* (pbdb): GBIF: doubtful
+- *Echidna* (wikipedia): PBDB: replaced by Tachyglossus; GBIF: synonym of Tachyglossus Illiger, 1811
 - *Erythrobaatar* (pbdb): GBIF: doubtful
-- *Gustafsonia* (wikipedia): GBIF: doubtful
-- *Haplocyon* (wikipedia): GBIF: doubtful
-- *Haplocyonopsis* (wikipedia): GBIF: doubtful
+- *Hercynodon* (wikipedia): GBIF: doubtful
 - *Herpetairus* (pbdb): GBIF: doubtful
 - *Herpetarius* (pbdb): GBIF: doubtful
-- *Huananodon* (wikipedia): GBIF: doubtful
-- *Hypsamynodon* (wikipedia): GBIF: doubtful
 - *Hypudaeus* (pbdb): GBIF: synonym of Lemmus Link, 1795
-- *Ictiocyon* (wikipedia): GBIF: doubtful
 - *Kepolestes* (pbdb): GBIF: doubtful
 - *Kryoparvus* (pbdb): GBIF: doubtful
 - *Liaotherium* (pbdb): GBIF: doubtful
 - *Likhoeletherium* (pbdb): GBIF: doubtful
 - *Lufengoconodon* (pbdb): GBIF: doubtful
-- *Lushiamynodon* (wikipedia): GBIF: doubtful
 - *Macropristis* (pbdb): GBIF: doubtful
 - *Malthacolestes* (pbdb): GBIF: doubtful
-- *Megaconus* (pbdb): GBIF: doubtful
+- *Megaconus* (pbdb, wikipedia): GBIF: doubtful
 - *Melanodon* (pbdb): GBIF: doubtful
 - *Miccylotyrans* (pbdb): GBIF: doubtful
-- *Morawanocetus* (wikipedia): GBIF: doubtful
-- *Murrayglossus* (pbdb): GBIF: doubtful
-- *Namibiocyon* (wikipedia): GBIF: doubtful
-- *Oligopetes* (wikipedia): GBIF: doubtful
-- *Paludocyon* (wikipedia): GBIF: doubtful
-- *Paracadurcodon* (wikipedia): GBIF: synonym of Cadurcodon Kretzoi, 1942
-- *Paramynodon* (wikipedia): GBIF: doubtful
-- *Parendotherium* (pbdb): GBIF: synonym of Loxaulax Simpson, 1928
+- *Millsodon* (wikipedia, gbif): PBDB: subjective synonym of Kermackodon
+- *Murrayglossus* (pbdb, wikipedia): GBIF: doubtful
+- *Parendotherium* (pbdb, wikipedia): GBIF: synonym of Loxaulax Simpson, 1928
 - *Peralestes* (pbdb): GBIF: doubtful
 - *Pleurodon* (pbdb): GBIF: synonym of Mylodon Owen, 1839
-- *Protursus* (wikipedia): GBIF: synonym of Simocyon Wagner, 1858
-- *Sianodon* (wikipedia): GBIF: doubtful
-- *Sundrius* (pbdb): GBIF: doubtful
-- *Teilhardia* (wikipedia): GBIF: synonym of Caenolophus Matthew & Granger, 1928
-- *Torynobelodon* (wikipedia): GBIF: doubtful
-- *Willungacetus* (wikipedia): GBIF: doubtful
+- *Sundrius* (pbdb, wikipedia): GBIF: doubtful
 - *Woodeatonia* (pbdb): GBIF: doubtful
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
@@ -112,9 +89,12 @@
 - *Acrophyseter* Lambert, Bianucci & de Muizon, 2008 ()
 - *Acrotitan* Ye, 1983 (Brontotheriidae)
 - *Actenomys* Burmeister, 1888 (Octodontidae)
+- *Actiocyon* Stock, 1947 (Ailuridae)
 - *Adapidium* Young, 1937 (Tillotheriidae)
+- *Adapis* Cuvier, 1822 (Adapidae)
 - *Adapisorex* Lemoine, 1883 (Adapisoricidae)
 - *Adapisoriculus* Lemoine, 1885 (Adapisoriculidae)
+- *Adapoides* Beard, Qi, Dawson, Wang & Li, 1994 (Adapidae)
 - *Adcrocuta* Kretzoi, 1938 (Hyaenidae)
 - *Addax* Laurillard, 1841 (Bovidae)
 - *Adeloblarina* Repenning, 1967 (Soricidae)
@@ -128,6 +108,7 @@
 - *Adianthus* Ameghino, 1891 (Adianthidae)
 - *Adiantoides* Simpson & Minoprio, 1949 (Adianthidae)
 - *Adiastaltus* Ameghino, 1893 (Myrmecophagidae)
+- *Adilophontes* Hunt, 2002 (Amphicyonidae)
 - *Adinodon* Hershkovitz, 1995 (Didelphidae)
 - *Adinotherium* Ameghino, 1887 (Toxodontidae)
 - *Adolomys* Shevyreva, 1989 (Chapattimyidae)
@@ -155,6 +136,9 @@
 - *Aethalops* Thomas, 1923 (Pteropodidae)
 - *Aethomylos* Novacek, 1976 (Apatemyidae)
 - *Aethomys* Thomas, 1915 (Muridae)
+- *Aetiocetus* Emlong, 1966 (Aetiocetidae)
+- *Afradapis* Seiffert, Perry, Simons & Boyer, 2009 (Adapidae)
+- *Aframonius* Simons, Rasmussen & Gingerich, 1995 (Adapidae)
 - *Afrasia* Chaimanee, Chavasseau, Beard, Aung Kyaw, Soe, Sein, Lazzari, Marivaux, Marandat, Swe, Rugbumrung, Lwin, Valentin, Zin-Maung-Maung-Thein & Jaeger, 2012 (Afrotarsiidae)
 - *Africanacetus* Bianucci, Lambert & Post, 2007 (Hyperoodontidae)
 - *Africanictis* Morales, Pickford, Soria & Fraile, 1998 (Stenoplesictidae)
@@ -162,6 +146,8 @@
 - *Africtis* Mattingly, Beard, Coster, Salem, Chaimanee & Jaeger, 2020 ()
 - *Afrikanokeryx* Harris, Solounias & Geraads, 2010 (Giraffidae)
 - *Afrochoerodon* Pickford, 2001 (Gomphotheriidae)
+- *Afrocyon* Arambourg, 1961 (Amphicyonidae)
+- *Afrodon* Gheerbrant, 1988 (Adapisoriculidae)
 - *Afrohypselodontus* Senut & Pickford, 2021 (Afrohypselodontidae)
 - *Afrohyrax* Pickford, 2004 (Pliohyracidae)
 - *Afromastodon* Pickford, 2003 (Amebelodontidae)
@@ -178,6 +164,7 @@
 - *Ageitonomys* Wang, 2010 ()
 - *Agerinia* Crusafont-Pairó, 1973 (Adapidae)
 - *Aglaocetus* Kellogg, 1934 (Aglaocetidae)
+- *Agnotherium* Kaup, 1833 (Amphicyonidae)
 - *Agnotocastor* Stirton, 1935 (Castoridae)
 - *Agorophius* Cope, 1895 (Agorophiidae)
 - *Agriarctos* Kretzoi, 1942 (Ursidae)
@@ -233,6 +220,8 @@
 - *Allocebus* Petter-Rousseaux & Petter, 1967 (Cheirogaleidae)
 - *Allochrocebus* Elliot, 1913 (Cercopithecidae)
 - *Allocricetulus* Argyropulo, 1933 (Cricetidae)
+- *Allocyon* Merriam, 1930 (Amphicynodontidae)
+- *Allodelphis* Wilson, 1935 (Allodelphinidae)
 - *Allodesmus* Kellogg, 1922 (Desmatophocidae)
 - *Allohyaena* Krtzoi, 1938 (Hyaenidae)
 - *Alloiomys* Vucetich, 1979 (Dasyproctidae)
@@ -246,22 +235,10 @@
 - *Allostylops* Zheng, 1979 (Arctostylopidae)
 - *Allqokirus* Marshall & de Muizon, 1988 (Hathliacynidae)
 - *Alluvisorex* Hutchison, 1966 (Soricidae)
+- *Alopecocyon* Camp & Vanderhoof, 1940 (Ailuridae)
 - *Alostera* Fox, 1989 (Zhelestidae)
 - *Alouatta* Lacépède, 1799 (Atelidae)
 - *Alphadon* Simpson, 1927 (Didelphidae)
-- *Alphagaulus* Korth, 2000 (Mylagaulidae)
-- *Alpiscaptulus* Chen, He, Hu, Song, Onditi, Li & Jiang, 2021 (Talpidae)
-- *Altacreodus* Fox, 2015 ()
-- *Altanius* Dashzeveg & McKenna, 1977 (Omomyidae)
-- *Altiatlasius* Sigé, 1990 (Omomyidae)
-- *Alticola* Blanford, 1881 (Cricetidae)
-- *Alticonus* Eberle & Lillegraven, 1998 (Periptychidae)
-- *Altilambda* Chow & Wang, 1978 (Pastoralodontidae)
-- *Altitypotherium* Croft et al., 2004 (Mesotheriidae)
-- *Altomeryx*  (Camelidae)
-- *Altomiramys* Díaz Molina & López-Martínez, 1979 (Gliridae)
-- *Aluralagus* Downey, 1968 (Leporidae)
-- *Alveojunctus* Bown, 1982 (Picromomyidae)
 
 ### Rejected
 
@@ -535,6 +512,7 @@
 | *Amphichiromys* | GBIF: synonym of Heterohyus Gervais, 1848-1852 |
 | *Amphichneumon* | GBIF: doubtful |
 | *Amphichoerus* | GBIF: doubtful |
+| *Amphicyanis* | GBIF: doubtful |
 | *Amphicynops* | GBIF: doubtful |
 | *Amphicyonopsis* | GBIF: doubtful |
 | *Amphidyromys* | GBIF: synonym of Glirulus Thomas, 1906 |
@@ -597,6 +575,7 @@
 | *Andropithecus* | GBIF: synonym of Pan Oken, 1816 |
 | *Androsorex* | GBIF: doubtful |
 | *Anepsirhizomys* | GBIF: doubtful |
+| *Angelarctocyon* | GBIF: doubtful |
 | *Angelocetus* | GBIF: doubtful |
 | *Anglocetus* | excluded.yaml: junior synonym |
 | *Anguistodontus* | GBIF: synonym of Salpingotus Vinogradov, 1922 |
@@ -665,14 +644,8 @@
 | *Antillogale* | GBIF: synonym of Solenodon Brandt, 1833 |
 | *Antilopa* | GBIF: synonym of Pelea Gray, 1851 |
 | *Antilopecapra* | GBIF: synonym of Antilocapra Ord, 1818 |
-| *Antilopus* | GBIF: synonym of Antilope Pallas, 1766 |
-| *Antilospira* | GBIF: doubtful |
 
 ### Left to the volume that already has them
 
 *Alopecodon* (synapsida), *Barnesia* (testudinata), *Brachyprosopus* (synapsida), *Cardiodon* (sauropodomorpha), *Cutia* (aves7), *Eoraetia* (synapsida), *Euryceros* (aves6), *Eurystomus* (aves4), *Icterus* (aves8), *Leptodon* (aves4), *Morenia* (testudinata), *Nasica* (aves5), *Palaeolestes* (aves1), *Pica* (aves6), *Scolecophagus* (aves8), *Sturnia* (aves7), *Troglodytes* (aves8), *Venyukovia* (synapsida)
-
-### Literature leads (new names in titles; check each, then add with `extra`)
-
-- *Scythicorhinus* — Scythicorhinus vekuai gen. nov. et comb. nov. (Mammalia, Rhinocerotidae) from the Pliocene of Georgia and its implications for the early evolution of Coelodonta and Stephanorhinus (Sci Rep, 2026) https://doi.org/10.1038/s41598-026-57113-0
 

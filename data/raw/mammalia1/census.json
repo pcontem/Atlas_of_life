@@ -10,119 +10,67 @@
  "date": "2026-12-09",
  "since": 2023,
  "wikipedia_config": {
+  "pbdb": "Mammalia^Theria",
   "wikipedia": {
    "categories": [
-    "Mammalia",
-    "Abderitesidae",
-    "Abderitidae",
-    "Abrocomidae",
-    "Acaremyidae",
-    "Acrobatidae",
-    "Acrodelphinidae",
-    "Adalatheriidae",
-    "Adapidae",
-    "Adapisoricidae",
-    "Adapisoriculidae",
-    "Adelphomyidae",
-    "Adianthidae",
-    "Aegialodontidae",
-    "Aegyptonycteridae",
-    "Aetiocetidae",
-    "Afrohypselodontidae",
-    "Afrotarsiidae",
-    "Aglaocetidae",
-    "Agorophiidae",
-    "Agriochoeridae",
-    "Ailuridae",
-    "Alagomyidae",
-    "Albionbaataridae",
-    "Albireonidae",
-    "Allodelphinidae",
-    "Allodontidae",
-    "Allomyidae",
-    "Alphadontidae",
-    "Ambulocetidae",
-    "Amebelodontidae",
-    "Ameghinichnidae",
-    "Amilnedwardsiidae",
-    "Amphicynodontidae",
-    "Amphicyonidae",
-    "Amphidontidae",
-    "Amphilemuridae",
-    "Amphilestidae",
-    "Amphimerycidae",
-    "Amphipithecidae",
+    "Monotremes",
+    "Prehistoric monotremes",
+    "Australosphenida",
+    "Eutriconodonta",
+    "Triconodonts",
+    "Gobiconodontidae",
+    "Multituberculates",
+    "Multituberculata",
+    "Gondwanatheria",
+    "Haramiyida",
+    "Euharamiyida",
+    "Symmetrodonta",
+    "Spalacotheriidae",
+    "Dryolestida",
+    "Dryolestidae",
+    "Meridiolestida",
     "Amphitheriidae",
-    "Amynodontidae",
-    "Anagalidae",
-    "Anatoliadelphyidae",
-    "Anomalomyidae",
-    "Anomaluridae",
-    "Anoplotheriidae",
-    "Anthracobunidae",
-    "Anthracotheriidae",
-    "Antiacodontidae",
-    "Antilocapridae",
-    "Aotidae",
-    "Apatemyidae",
-    "Apheliscidae",
-    "Aplodontiidae",
-    "Apternodontidae",
-    "Arboroharamiyidae",
-    "Archaeohyracidae",
-    "Archaeolambdidae",
-    "Archaeolemuridae"
+    "Prehistoric mammals of Mesozoic"
    ],
-   "depth": 2
+   "depth": 2,
+   "probe": [
+    "Ornithorhynchus",
+    "Tachyglossus",
+    "Zaglossus",
+    "Steropodon",
+    "Ausktribosphenos",
+    "Gobiconodon",
+    "Repenomamus",
+    "Triconodon",
+    "Ptilodus",
+    "Taeniolabis",
+    "Vintana",
+    "Arboroharamiya",
+    "Zhangheotherium",
+    "Dryolestes",
+    "Necrolestes"
+   ]
   },
   "literature": [
-   "Mammalia"
+   "monotreme",
+   "australosphenidan",
+   "eutriconodont",
+   "multituberculate",
+   "gondwanathere",
+   "haramiyidan",
+   "symmetrodont",
+   "dryolestoid",
+   "meridiolestidan",
+   "Mesozoic mammal"
   ],
-  "source": "clades and families (automatic)"
+  "source": "data/census/sources.yaml"
  },
  "wikipedia_missing_categories": [
-  "Category:Abderitesidae",
-  "Category:Abderitidae",
-  "Category:Abrocomidae",
-  "Category:Acaremyidae",
-  "Category:Acrobatidae",
-  "Category:Acrodelphinidae",
-  "Category:Adalatheriidae",
-  "Category:Adapisoricidae",
-  "Category:Adelphomyidae",
-  "Category:Adianthidae",
-  "Category:Aegialodontidae",
-  "Category:Aegyptonycteridae",
-  "Category:Afrohypselodontidae",
-  "Category:Afrotarsiidae",
-  "Category:Aglaocetidae",
-  "Category:Agorophiidae",
-  "Category:Agriochoeridae",
-  "Category:Alagomyidae",
-  "Category:Albionbaataridae",
-  "Category:Albireonidae",
-  "Category:Allodontidae",
-  "Category:Allomyidae",
-  "Category:Alphadontidae",
-  "Category:Ameghinichnidae",
-  "Category:Amilnedwardsiidae",
-  "Category:Amphidontidae",
-  "Category:Amphilestidae",
-  "Category:Amphimerycidae",
-  "Category:Amphipithecidae",
+  "Category:Triconodonts",
+  "Category:Multituberculates",
+  "Category:Dryolestidae",
   "Category:Amphitheriidae",
-  "Category:Anagalidae",
-  "Category:Anatoliadelphyidae",
-  "Category:Anomalomyidae",
-  "Category:Anthracotheriidae",
-  "Category:Antiacodontidae",
-  "Category:Antilocapridae",
-  "Category:Apheliscidae",
-  "Category:Apternodontidae",
-  "Category:Arboroharamiyidae",
-  "Category:Archaeohyracidae",
-  "Category:Archaeolambdidae",
-  "Category:Archaeolemuridae"
+  "Category:Prehistoric mammals of Mesozoic"
  ],
  "gbif_missing": [],
  "col_bases": [
@@ -144,6 +92,7 @@
   "Acheronodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -151,11 +100,12 @@
    "has_entry": false,
    "family": "Microcosmodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Acheronodon"
   },
   "Acinacodus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -163,23 +113,12 @@
    "has_entry": false,
    "family": "Amphidontidae",
    "order": "Symmetrodonta",
-   "wikipedia": null
-  },
-  "Actiocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Ailuridae",
-   "order": "Carnivora",
-   "wikipedia": "Actiocyon"
+   "wikipedia": "Acinacodus"
   },
   "Adalatherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -187,43 +126,7 @@
    "has_entry": false,
    "family": "Adalatheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Adapis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapidae",
-   "order": "Primates",
-   "wikipedia": "Adapis"
-  },
-  "Adapoides": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapidae",
-   "order": "Primates",
-   "wikipedia": "Adapoides"
-  },
-  "Adilophontes": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Adilophontes"
+   "wikipedia": "Adalatherium"
   },
   "Aegialodon": {
    "sources": [
@@ -240,6 +143,7 @@
   "Aenigmamys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -247,43 +151,7 @@
    "has_entry": false,
    "family": "Ptilodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Aetiocetus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Aetiocetidae",
-   "order": "Cetacea",
-   "wikipedia": "Aetiocetus"
-  },
-  "Afradapis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapidae",
-   "order": "Primates",
-   "wikipedia": "Afradapis"
-  },
-  "Aframonius": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapidae",
-   "order": "Primates",
-   "wikipedia": "Aframonius"
+   "wikipedia": "Aenigmamys"
   },
   "Afriquiamus": {
    "sources": [
@@ -297,45 +165,10 @@
    "order": "Peramura",
    "wikipedia": null
   },
-  "Afrocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Afrocyon"
-  },
-  "Afrodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapisoriculidae",
-   "order": "Carnivora",
-   "wikipedia": "Afrodon"
-  },
-  "Agnotherium": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Agnotherium"
-  },
   "Akidolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -343,7 +176,7 @@
    "has_entry": false,
    "family": "Spalacotheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Akidolestes"
   },
   "Alamitherium": {
    "sources": [
@@ -360,6 +193,7 @@
   "Albionbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -367,7 +201,7 @@
    "has_entry": false,
    "family": "Albionbaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Albionbaatar"
   },
   "Aliaga": {
    "sources": [
@@ -406,42 +240,6 @@
    "order": "Multituberculata",
    "wikipedia": null
   },
-  "Allocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicynodontidae",
-   "order": "Carnivora",
-   "wikipedia": "Allocyon"
-  },
-  "Allodelphis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Allodelphinidae",
-   "order": "Cetacea",
-   "wikipedia": "Allodelphis"
-  },
-  "Alopecocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Ailuridae",
-   "order": "Carnivora",
-   "wikipedia": "Alopecocyon"
-  },
   "Alopocosmodon": {
    "sources": [
     "pbdb",
@@ -457,6 +255,7 @@
   "Alticonodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -464,11 +263,12 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Alticonodon"
   },
   "Amblotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -476,7 +276,7 @@
    "has_entry": false,
    "family": "Dryolestidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Amblotherium"
   },
   "Ambondro": {
    "sources": [
@@ -490,21 +290,10 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Amebelodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Gomphotheriidae",
-   "order": "Proboscidea",
-   "wikipedia": "Amebelodon"
-  },
   "Ameribaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -512,19 +301,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Ammitocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Ammitocyon"
+   "wikipedia": "Ameribaatar"
   },
   "Amphibetulimus": {
    "sources": [
@@ -538,70 +315,10 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Amphicticeps": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Mustelidae",
-   "order": "Carnivora",
-   "wikipedia": "Amphicticeps"
-  },
-  "Amphictis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Procyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Amphictis"
-  },
-  "Amphicyanis": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Amphicyanis"
-  },
-  "Amphicynodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicynodontidae",
-   "order": "Carnivora",
-   "wikipedia": "Amphicynodon"
-  },
-  "Amphicyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Amphicyon"
-  },
   "Amphidon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -609,11 +326,12 @@
    "has_entry": false,
    "family": "Amphidontidae",
    "order": "Symmetrodonta",
-   "wikipedia": null
+   "wikipedia": "Amphidon"
   },
   "Amphilestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -621,7 +339,7 @@
    "has_entry": false,
    "family": "Amphilestidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Amphilestes"
   },
   "Amphitherium": {
    "sources": [
@@ -635,33 +353,10 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Amynodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Amynodon"
-  },
-  "Amynodontopsis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Amynodontopsis"
-  },
   "Anconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -669,11 +364,12 @@
    "has_entry": false,
    "family": "Cimolodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Anconodon"
   },
   "Anebodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -681,48 +377,23 @@
    "has_entry": false,
    "family": "Zhangheotheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Anebodon"
   },
-  "Angelarctocyon": {
+  "Angrivarodon": {
    "sources": [
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Angelarctocyon"
-  },
-  "Anoplotherium": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Anoplotheriidae",
-   "order": "Artiodactyla",
-   "wikipedia": "Anoplotherium"
-  },
-  "Anthracobune": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anthracobunidae",
-   "order": "Proboscidea",
-   "wikipedia": "Anthracobune"
+   "family": "",
+   "order": "",
+   "wikipedia": "Angrivarodon"
   },
   "Anthracolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -730,19 +401,7 @@
    "has_entry": false,
    "family": "Dryolestidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Aphanobelodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Gomphotheriidae",
-   "order": "Proboscidea",
-   "wikipedia": "Aphanobelodon"
+   "wikipedia": "Anthracolestes"
   },
   "Aploconodon": {
    "sources": [
@@ -770,6 +429,7 @@
   "Arboroharamiya": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -777,20 +437,7 @@
    "has_entry": false,
    "family": "Arboroharamiyidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Archaeobelodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Gomphotheriidae",
-   "order": "Proboscidea",
-   "wikipedia": "Archaeobelodon"
+   "wikipedia": "Arboroharamiya"
   },
   "Archaeotrigon": {
    "sources": [
@@ -818,6 +465,7 @@
   "Argentoconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -825,11 +473,12 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Argentoconodon"
   },
   "Argentodites": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -837,11 +486,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Argentodites"
   },
   "Argillomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -849,11 +499,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Argillomys"
   },
   "Arginbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -861,7 +512,7 @@
    "has_entry": false,
    "family": "Arginbaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Arginbaatar"
   },
   "Arguimus": {
    "sources": [
@@ -874,18 +525,6 @@
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
-  },
-  "Arktocara": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Allodelphinidae",
-   "order": "Cetacea",
-   "wikipedia": "Arktocara"
   },
   "Arrhinolemur": {
    "sources": [
@@ -902,6 +541,7 @@
   "Arundelconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -909,11 +549,12 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Arundelconodon"
   },
   "Asfaltomylos": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -921,50 +562,12 @@
    "has_entry": false,
    "family": "Henosferidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Ashorocetus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Aetiocetidae",
-   "order": "Cetacea",
-   "wikipedia": "Ashorocetus"
-  },
-  "Asiapator": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Apatemyidae",
-   "order": "",
-   "wikipedia": "Asiapator"
-  },
-  "Askazansoria": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Askazansoria"
+   "wikipedia": "Asfaltomylos"
   },
   "Astroconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -972,7 +575,7 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Astroconodon"
   },
   "Atlasodon": {
    "sources": [
@@ -989,6 +592,7 @@
   "Ausktribosphenos": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -996,11 +600,12 @@
    "has_entry": false,
    "family": "Ausktribosphenidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Ausktribosphenos"
   },
   "Austrotriconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1008,22 +613,24 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Meridiolestida",
-   "wikipedia": null
+   "wikipedia": "Austrotriconodon"
   },
   "Avashishta": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Haramyidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Avashishta"
   },
   "Baidabatyr": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1031,11 +638,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Baidabatyr"
   },
   "Baiotomeus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1043,11 +651,12 @@
    "has_entry": false,
    "family": "Ptilodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Baiotomeus"
   },
   "Barbatodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1055,7 +664,7 @@
    "has_entry": false,
    "family": "Kogaionidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Barbatodon"
   },
   "Barberenia": {
    "sources": [
@@ -1072,6 +681,7 @@
   "Bathmochoffatia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1079,7 +689,7 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Bathmochoffatia"
   },
   "Bathyopsis": {
    "sources": [
@@ -1108,6 +718,7 @@
   "Bernardodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1115,11 +726,12 @@
    "has_entry": false,
    "family": "Pinheirodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Bernardodon"
   },
   "Bharattherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1127,7 +739,7 @@
    "has_entry": false,
    "family": "Sudamericidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Bharattherium"
   },
   "Bishops": {
    "sources": [
@@ -1144,6 +756,7 @@
   "Boffius": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1151,11 +764,12 @@
    "has_entry": false,
    "family": "Boffiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Boffius"
   },
   "Bolodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1163,7 +777,7 @@
    "has_entry": false,
    "family": "Plagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Bolodon"
   },
   "Bondesius": {
    "sources": [
@@ -1177,30 +791,6 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Bonisicyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Bonisicyon"
-  },
-  "Borealodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "Cetacea",
-   "wikipedia": "Borealodon"
-  },
   "Boreodon": {
    "sources": [
     "pbdb",
@@ -1212,31 +802,6 @@
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
-  },
-  "Brachycyon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Brachycyon"
-  },
-  "Brachyrhynchocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Brachyrhynchocyon"
   },
   "Brandonia": {
    "sources": [
@@ -1277,6 +842,7 @@
   "Bryceomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1284,11 +850,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Bryceomys"
   },
   "Bubodens": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1296,11 +863,12 @@
    "has_entry": false,
    "family": "Taeniolabididae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Bubodens"
   },
   "Buginbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1308,11 +876,12 @@
    "has_entry": false,
    "family": "Cimolomyidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Buginbaatar"
   },
   "Bulganbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1320,19 +889,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Bustylus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapisoriculidae",
-   "order": "Carnivora",
-   "wikipedia": "Bustylus"
+   "wikipedia": "Bulganbaatar"
   },
   "Butlerodon": {
    "sources": [
@@ -1347,53 +904,16 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Cadurcodon": {
+  "Cambelodon": {
    "sources": [
-    "wikipedia",
-    "gbif"
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Cadurcodon"
-  },
-  "Cadurcotherium": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Cadurcotherium"
-  },
-  "Caenolophus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Rhinocerotidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Caenolophus"
-  },
-  "Caenopithecus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapidae",
-   "order": "Primates",
-   "wikipedia": "Caenopithecus"
+   "family": "",
+   "order": "",
+   "wikipedia": "Cambelodon"
   },
   "Camptomus": {
    "sources": [
@@ -1406,6 +926,17 @@
    "family": "Ptilodontidae",
    "order": "Multituberculata",
    "wikipedia": null
+  },
+  "Camurodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Camurodon"
   },
   "Cantalera": {
    "sources": [
@@ -1443,21 +974,10 @@
    "order": "Dryolestida",
    "wikipedia": null
   },
-  "Catodontherium": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anoplotheriidae",
-   "order": "Artiodactyla",
-   "wikipedia": "Catodontherium"
-  },
   "Catopsalis": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1465,11 +985,12 @@
    "has_entry": false,
    "family": "Taeniolabididae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Catopsalis"
   },
   "Catopsbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1477,11 +998,12 @@
    "has_entry": false,
    "family": "Djadochtatheriidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Catopsbaatar"
   },
   "Cedaromys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1489,11 +1011,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Cedaromys"
   },
   "Cernaysia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1501,11 +1024,12 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Cernaysia"
   },
   "Chaoyangodens": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1513,7 +1037,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Chaoyangodens"
   },
   "Cheruscodon": {
    "sources": [
@@ -1527,7 +1051,7 @@
    "order": "Multituberculata",
    "wikipedia": null
   },
-  "Chonecetus": {
+  "Chronoperates": {
    "sources": [
     "wikipedia",
     "gbif"
@@ -1535,13 +1059,14 @@
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Aetiocetidae",
-   "order": "Cetacea",
-   "wikipedia": "Chonecetus"
+   "family": "Chronoperatidae",
+   "order": "",
+   "wikipedia": "Chronoperates"
   },
   "Chulsanbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1549,7 +1074,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Chulsanbaatar"
   },
   "Chunnelodon": {
    "sources": [
@@ -1566,6 +1091,7 @@
   "Cifelliodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1573,7 +1099,7 @@
    "has_entry": false,
    "family": "Hahnodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Cifelliodon"
   },
   "Cifellitherium": {
    "sources": [
@@ -1590,6 +1116,7 @@
   "Cimbriodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1597,11 +1124,12 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Cimbriodon"
   },
   "Cimexomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1609,11 +1137,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Cimexomys"
   },
   "Cimolodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1621,11 +1150,12 @@
    "has_entry": false,
    "family": "Cimolodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Cimolodon"
   },
   "Cimolomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1633,11 +1163,12 @@
    "has_entry": false,
    "family": "Cimolomyidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Cimolomys"
   },
   "Clemensodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1645,7 +1176,7 @@
    "has_entry": false,
    "family": "Eucosmodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Clemensodon"
   },
   "Cleopatrodon": {
    "sources": [
@@ -1662,6 +1193,7 @@
   "Coloniatherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1669,7 +1201,7 @@
    "has_entry": false,
    "family": "Mesungulatidae",
    "order": "Meridiolestida",
-   "wikipedia": null
+   "wikipedia": "Coloniatherium"
   },
   "Comodon": {
    "sources": [
@@ -1698,6 +1230,7 @@
   "Corriebaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1705,7 +1238,7 @@
    "has_entry": false,
    "family": "Corriebaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Corriebaatar"
   },
   "Corviconodon": {
    "sources": [
@@ -1734,6 +1267,7 @@
   "Crusafontia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1741,11 +1275,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Dryolestida",
-   "wikipedia": null
+   "wikipedia": "Crusafontia"
   },
   "Cryoharamiya": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1753,24 +1288,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Cryptadapis": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Adapidae",
-   "order": "Primates",
-   "wikipedia": "Cryptadapis"
+   "wikipedia": "Cryoharamiya"
   },
   "Ctenacodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1778,7 +1301,7 @@
    "has_entry": false,
    "family": "Allodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Ctenacodon"
   },
   "Culicolestes": {
    "sources": [
@@ -1792,33 +1315,10 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Cynelos": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Cynelos"
-  },
-  "Dacrytherium": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anoplotheriidae",
-   "order": "Artiodactyla",
-   "wikipedia": "Dacrytherium"
-  },
   "Dakotamys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1826,7 +1326,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Dakotamys"
   },
   "Dakshina": {
    "sources": [
@@ -1841,78 +1341,6 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Daphoenictis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Daphoenictis"
-  },
-  "Daphoenodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Daphoenodon"
-  },
-  "Daphoenus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Daphoenus"
-  },
-  "Darwinius": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Notharctidae",
-   "order": "Primates",
-   "wikipedia": "Darwinius"
-  },
-  "Deccanolestes": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapisoriculidae",
-   "order": "Carnivora",
-   "wikipedia": "Deccanolestes"
-  },
-  "Delotrochanter": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Delotrochanter"
-  },
   "Denisodon": {
    "sources": [
     "pbdb",
@@ -1924,6 +1352,17 @@
    "family": "Hahnodontidae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
+  },
+  "Dharragarra": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dharragarra"
   },
   "Dilgaringa": {
    "sources": [
@@ -1938,21 +1377,10 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Diplobune": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anoplotheriidae",
-   "order": "Artiodactyla",
-   "wikipedia": "Diplobune"
-  },
   "Djadochtatherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1960,7 +1388,7 @@
    "has_entry": false,
    "family": "Djadochtatheriidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Djadochtatherium"
   },
   "Djilgaringa": {
    "sources": [
@@ -1973,6 +1401,28 @@
    "family": "Pilkipildridae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
+  },
+  "Dolichoprion": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dolichoprion"
+  },
+  "Dongoconodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dongoconodon"
   },
   "Donodon": {
    "sources": [
@@ -1988,42 +1438,33 @@
   },
   "Dorsetodon": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Paurodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Dorsetodon"
   },
-  "Drassonax": {
+  "Drescheratherium": {
    "sources": [
+    "pbdb",
     "wikipedia",
     "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Amphicynodontidae",
-   "order": "Carnivora",
-   "wikipedia": "Drassonax"
-  },
-  "Drescheratherium": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
    "family": "Paurodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Drescheratherium"
   },
   "Dryolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2031,23 +1472,12 @@
    "has_entry": false,
    "family": "Dryolestidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Duerotherium": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anoplotheriidae",
-   "order": "Artiodactyla",
-   "wikipedia": "Duerotherium"
+   "wikipedia": "Dryolestes"
   },
   "Dyskritodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2055,11 +1485,26 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Dyskritodon"
+  },
+  "Echidna": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: replaced by Tachyglossus",
+    "GBIF: synonym of Tachyglossus Illiger, 1811"
+   ],
+   "has_entry": false,
+   "family": "Tachyglossidae",
+   "order": "Monotremata",
+   "wikipedia": "Echidna"
   },
   "Ecprepaulax": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2067,11 +1512,12 @@
    "has_entry": false,
    "family": "Pinheirodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Ecprepaulax"
   },
   "Ectypodus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2079,7 +1525,7 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Ectypodus"
   },
   "Eleutherodon": {
    "sources": [
@@ -2108,6 +1554,7 @@
   "Eobaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2115,7 +1562,7 @@
    "has_entry": false,
    "family": "Eobaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Eobaatar"
   },
   "Eobasileus": {
    "sources": [
@@ -2132,6 +1579,7 @@
   "Eotriconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2139,19 +1587,7 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
-  },
-  "Ephelcomenus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anoplotheriidae",
-   "order": "Artiodactyla",
-   "wikipedia": "Ephelcomenus"
+   "wikipedia": "Eotriconodon"
   },
   "Erythrobaatar": {
    "sources": [
@@ -2180,6 +1616,7 @@
   "Essonodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2187,11 +1624,12 @@
    "has_entry": false,
    "family": "Cimolomyidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Essonodon"
   },
   "Eucosmodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2199,42 +1637,19 @@
    "has_entry": false,
    "family": "Eucosmodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Europolemur": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Notharctidae",
-   "order": "Primates",
-   "wikipedia": "Europolemur"
-  },
-  "Eurybelodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Gomphotheriidae",
-   "order": "Proboscidea",
-   "wikipedia": "Eurybelodon"
+   "wikipedia": "Eucosmodon"
   },
   "Euthlastus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Dryolestidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Euthlastus"
   },
   "Eutrochodon": {
    "sources": [
@@ -2275,6 +1690,7 @@
   "Ferugliotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2282,11 +1698,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Ferugliotherium"
   },
   "Filikomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2294,7 +1711,7 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Filikomys"
   },
   "Florentinoameghinia": {
    "sources": [
@@ -2343,17 +1760,16 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Fucaia": {
+  "Fuxinoconodon": {
    "sources": [
-    "wikipedia",
-    "gbif"
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Aetiocetidae",
-   "order": "Cetacea",
-   "wikipedia": "Fucaia"
+   "family": "",
+   "order": "",
+   "wikipedia": "Fuxinoconodon"
   },
   "Galulatherium": {
    "sources": [
@@ -2370,6 +1786,7 @@
   "Galveodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2377,23 +1794,12 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Gandakasia": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Ambulocetidae",
-   "order": "Cetacea",
-   "wikipedia": "Gandakasia"
+   "wikipedia": "Galveodon"
   },
   "Gerhardodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2401,23 +1807,12 @@
    "has_entry": false,
    "family": "Pinheirodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Gigantamynodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Rhinocerotidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Gigantamynodon"
+   "wikipedia": "Gerhardodon"
   },
   "Glirodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2425,7 +1820,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Glirodon"
   },
   "Gobiatherium": {
    "sources": [
@@ -2442,6 +1837,7 @@
   "Gobiconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2449,19 +1845,7 @@
    "has_entry": false,
    "family": "Gobiconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
-  },
-  "Gobicyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Gobicyon"
+   "wikipedia": "Gobiconodon"
   },
   "Gobiotheriodon": {
    "sources": [
@@ -2475,33 +1859,23 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Goedertius": {
+  "Gondwanatherium": {
    "sources": [
+    "pbdb",
     "wikipedia",
     "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Allodelphinidae",
-   "order": "Cetacea",
-   "wikipedia": "Goedertius"
-  },
-  "Gondwanatherium": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
    "family": "Sudamericidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Gondwanatherium"
   },
   "Greniodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2509,7 +1883,7 @@
    "has_entry": false,
    "family": "Sudamericidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Greniodon"
   },
   "Groeberia": {
    "sources": [
@@ -2526,6 +1900,7 @@
   "Groebertherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2533,23 +1908,12 @@
    "has_entry": false,
    "family": "Dryolestidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Guangxicyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Guangxicyon"
+   "wikipedia": "Groebertherium"
   },
   "Guibaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2557,11 +1921,12 @@
    "has_entry": false,
    "family": "Djadochtatheriidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Guibaatar"
   },
   "Guimarotodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2569,7 +1934,7 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Guimarotodon"
   },
   "Guimarotodus": {
    "sources": [
@@ -2583,22 +1948,10 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Gustafsonia": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Gustafsonia"
-  },
   "Hahnodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2606,7 +1959,7 @@
    "has_entry": false,
    "family": "Hahnodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Hahnodon"
   },
   "Hahnotherium": {
    "sources": [
@@ -2623,6 +1976,7 @@
   "Hainina": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2630,11 +1984,12 @@
    "has_entry": false,
    "family": "Kogaionidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Hainina"
   },
   "Hakusanobaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2642,7 +1997,7 @@
    "has_entry": false,
    "family": "Eobaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Hakusanobaatar"
   },
   "Hakusanodon": {
    "sources": [
@@ -2659,6 +2014,7 @@
   "Hangjinia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2666,57 +2022,18 @@
    "has_entry": false,
    "family": "Gobiconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Hangjinia"
   },
-  "Haplocyon": {
+  "Haramiyavia": {
    "sources": [
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Haplocyon"
-  },
-  "Haplocyonoides": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Haplocyonoides"
-  },
-  "Haplocyonopsis": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Haplocyonopsis"
-  },
-  "Harpagophagus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Harpagophagus"
+   "family": "",
+   "order": "",
+   "wikipedia": "Haramiyavia"
   },
   "Heishanlestes": {
    "sources": [
@@ -2733,6 +2050,7 @@
   "Heishanobaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2740,7 +2058,7 @@
    "has_entry": false,
    "family": "Eobaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Heishanobaatar"
   },
   "Helioseus": {
    "sources": [
@@ -2757,6 +2075,7 @@
   "Henkelodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2764,11 +2083,12 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Henkelodon"
   },
   "Henkelotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2776,11 +2096,12 @@
    "has_entry": false,
    "family": "Dryolestidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Henkelotherium"
   },
   "Henosferus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2788,7 +2109,20 @@
    "has_entry": false,
    "family": "Henosferidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Henosferus"
+  },
+  "Hercynodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Dryolestidae",
+   "order": "",
+   "wikipedia": "Hercynodon"
   },
   "Herpetairus": {
    "sources": [
@@ -2816,43 +2150,6 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Heterohyus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Apatemyidae",
-   "order": "",
-   "wikipedia": "Heterohyus"
-  },
-  "Himalayacetus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Pakicetidae",
-   "order": "Artiodactyla",
-   "wikipedia": "Himalayacetus"
-  },
-  "Huananodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Rhinocerotidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Huananodon"
-  },
   "Huasteconodon": {
    "sources": [
     "pbdb",
@@ -2877,19 +2174,6 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Hypsamynodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Rhinocerotidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Hypsamynodon"
-  },
   "Hypudaeus": {
    "sources": [
     "pbdb"
@@ -2906,6 +2190,7 @@
   "Iberica": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2913,11 +2198,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Iberica (mammal)"
   },
   "Iberodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2925,11 +2211,12 @@
    "has_entry": false,
    "family": "Pinheirodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Iberodon"
   },
   "Ichthyoconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2937,20 +2224,7 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
-  },
-  "Ictiocyon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Ictiocyon"
+   "wikipedia": "Ichthyoconodon"
   },
   "Idiogenomys": {
    "sources": [
@@ -2978,18 +2252,20 @@
   },
   "Indotriconodon": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Indotriconodon"
   },
   "Infernolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2997,23 +2273,12 @@
    "has_entry": false,
    "family": "Spalacotheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Ischyrocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Ischyrocyon"
+   "wikipedia": "Infernolestes"
   },
   "Janumys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3021,7 +2286,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Janumys"
   },
   "Jeholbaatar": {
    "sources": [
@@ -3038,30 +2303,20 @@
   "Jeholodens": {
    "sources": [
     "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "NO_FAMILY_SPECIFIED",
-   "order": "Eutriconodonta",
-   "wikipedia": null
-  },
-  "Jozaria": {
-   "sources": [
     "wikipedia",
     "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Anthracobunidae",
-   "order": "Proboscidea",
-   "wikipedia": "Jozaria"
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Eutriconodonta",
+   "wikipedia": "Jeholodens"
   },
   "Juchilestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3069,7 +2324,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Juchilestes"
   },
   "Jugulator": {
    "sources": [
@@ -3083,21 +2338,21 @@
    "order": "Eutriconodonta",
    "wikipedia": null
   },
-  "Kaaucetus": {
+  "Kalaallitkigun": {
    "sources": [
-    "wikipedia",
-    "gbif"
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Aetiocetidae",
-   "order": "Cetacea",
-   "wikipedia": "Kaaucetus"
+   "family": "",
+   "order": "",
+   "wikipedia": "Kalaallitkigun"
   },
   "Kamptobaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3105,7 +2360,18 @@
    "has_entry": false,
    "family": "Sloanbaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Kamptobaatar"
+  },
+  "Kaniqsiqcosmodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Kaniqsiqcosmodon"
   },
   "Kelba": {
    "sources": [
@@ -3159,6 +2425,7 @@
   "Kermackodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3166,11 +2433,12 @@
    "has_entry": false,
    "family": "Kermackodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Kermackodon"
   },
   "Kielanobaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3178,11 +2446,12 @@
    "has_entry": false,
    "family": "Albionbaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Kielanobaatar"
   },
   "Kielanodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3190,7 +2459,7 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Kielanodon"
   },
   "Kielantherium": {
    "sources": [
@@ -3207,6 +2476,7 @@
   "Kimbetohia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3214,11 +2484,12 @@
    "has_entry": false,
    "family": "Ptilodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Kimbetohia"
   },
   "Kimbetopsalis": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3226,7 +2497,7 @@
    "has_entry": false,
    "family": "Taeniolabididae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Kimbetopsalis"
   },
   "Kiyatherium": {
    "sources": [
@@ -3243,6 +2514,7 @@
   "Klamelia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3250,11 +2522,12 @@
    "has_entry": false,
    "family": "Klameliidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Klamelia"
   },
   "Kogaionon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3262,11 +2535,12 @@
    "has_entry": false,
    "family": "Kogaionidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Kogaionon (mammal)"
   },
   "Kollikodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3274,31 +2548,18 @@
    "has_entry": false,
    "family": "Kollikodontidae",
    "order": "Monotremata",
-   "wikipedia": null
+   "wikipedia": "Kollikodon"
   },
-  "Kolponomos": {
+  "Koshikibaatar": {
    "sources": [
-    "wikipedia",
-    "gbif"
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Amphicynodontidae",
-   "order": "Carnivora",
-   "wikipedia": "Kolponomos"
-  },
-  "Konobelodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Gomphotheriidae",
-   "order": "Proboscidea",
-   "wikipedia": "Konobelodon"
+   "family": "",
+   "order": "",
+   "wikipedia": "Koshikibaatar"
   },
   "Kouriogenys": {
    "sources": [
@@ -3315,6 +2576,7 @@
   "Krauseia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3322,7 +2584,7 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Krauseia"
   },
   "Krebsotherium": {
    "sources": [
@@ -3352,6 +2614,7 @@
   "Kryoryctes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3359,11 +2622,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Monotremata",
-   "wikipedia": null
+   "wikipedia": "Kryoryctes"
   },
   "Kryptobaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3371,11 +2635,12 @@
    "has_entry": false,
    "family": "Djadochtatheriidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Kryptobaatar"
   },
   "Kuehneodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3383,7 +2648,7 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Kuehneodon"
   },
   "Kuehneon": {
    "sources": [
@@ -3424,6 +2689,7 @@
   "Lambdopsalis": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3431,11 +2697,12 @@
    "has_entry": false,
    "family": "Lambdopsalidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Lambdopsalis"
   },
   "Laolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3443,11 +2710,12 @@
    "has_entry": false,
    "family": "Dryolestidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Laolestes"
   },
   "Lavanify": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3455,11 +2723,12 @@
    "has_entry": false,
    "family": "Sudamericidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Lavanify"
   },
   "Lavocatia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3467,11 +2736,12 @@
    "has_entry": false,
    "family": "Pinheirodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Lavocatia"
   },
   "Leonardus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3479,23 +2749,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Meridiolestida",
-   "wikipedia": null
-  },
-  "Leptadapis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapidae",
-   "order": "Primates",
-   "wikipedia": "Leptadapis"
+   "wikipedia": "Leonardus"
   },
   "Liaobaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3503,7 +2762,7 @@
    "has_entry": false,
    "family": "Eobaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Liaobaatar"
   },
   "Liaoconodon": {
    "sources": [
@@ -3546,6 +2805,7 @@
   "Liotomus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3553,11 +2813,12 @@
    "has_entry": false,
    "family": "Cimolodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Liotomus"
   },
   "Litovoi": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3565,11 +2826,12 @@
    "has_entry": false,
    "family": "Kogaionidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Litovoi (mammal)"
   },
   "Loxaulax": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3577,7 +2839,7 @@
    "has_entry": false,
    "family": "Eobaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Loxaulax"
   },
   "Lufengoconodon": {
    "sources": [
@@ -3591,31 +2853,6 @@
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
-  },
-  "Lushiamynodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Lushiamynodon"
-  },
-  "Macrocranion": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphilemuridae",
-   "order": "Erinaceomorpha",
-   "wikipedia": "Macrocranion"
   },
   "Macropristis": {
    "sources": [
@@ -3633,6 +2870,7 @@
   "Magallanodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3640,43 +2878,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Magerictis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Ailuridae",
-   "order": "Carnivora",
-   "wikipedia": "Magerictis"
-  },
-  "Magericyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Magericyon"
-  },
-  "Magnadapis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapidae",
-   "order": "Primates",
-   "wikipedia": "Magnadapis"
+   "wikipedia": "Magallanodon"
   },
   "Magnimus": {
    "sources": [
@@ -3693,6 +2895,7 @@
   "Maiopatagium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3700,7 +2903,7 @@
    "has_entry": false,
    "family": "Kermackodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Maiopatagium"
   },
   "Malthacolestes": {
    "sources": [
@@ -3714,18 +2917,6 @@
    "family": "Dryolestidae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
-  },
-  "Mammacyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Mammacyon"
   },
   "Manchurodon": {
    "sources": [
@@ -3754,6 +2945,7 @@
   "Maotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3761,19 +2953,7 @@
    "has_entry": false,
    "family": "Zhangheotheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Masradapis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "Primates",
-   "wikipedia": "Masradapis"
+   "wikipedia": "Maotherium"
   },
   "Meemannodon": {
    "sources": [
@@ -3789,7 +2969,8 @@
   },
   "Megaconus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -3798,23 +2979,12 @@
    "has_entry": false,
    "family": "Kermackodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Megalamynodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Megalamynodon"
+   "wikipedia": "Megaconus"
   },
   "Megalibgwilia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3822,11 +2992,12 @@
    "has_entry": false,
    "family": "Tachyglossidae",
    "order": "Monotremata",
-   "wikipedia": null
+   "wikipedia": "Megalibgwilia"
   },
   "Meiconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3834,11 +3005,12 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Meiconodon"
   },
   "Meketibolodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3846,11 +3018,12 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Meketibolodon"
   },
   "Meketichoffatia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3858,7 +3031,7 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Meketichoffatia"
   },
   "Melanodon": {
    "sources": [
@@ -3876,6 +3049,7 @@
   "Meniscoessus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3883,35 +3057,25 @@
    "has_entry": false,
    "family": "Cimolomyidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Meniscoessus"
   },
-  "Mescalerolemur": {
+  "Mesodma": {
    "sources": [
+    "pbdb",
     "wikipedia",
     "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "Primates",
-   "wikipedia": "Mescalerolemur"
-  },
-  "Mesodma": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Mesodma"
   },
   "Mesodmops": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3919,7 +3083,7 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Mesodmops"
   },
   "Mesungulatum": {
    "sources": [
@@ -3932,18 +3096,6 @@
    "family": "Mesungulatidae",
    "order": "Meridiolestida",
    "wikipedia": null
-  },
-  "Metamynodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Metamynodon"
   },
   "Miccylotyrans": {
    "sources": [
@@ -3958,21 +3110,10 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Microadapis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Adapidae",
-   "order": "Primates",
-   "wikipedia": "Microadapis"
-  },
   "Microcosmodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -3980,7 +3121,7 @@
    "has_entry": false,
    "family": "Microcosmodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Microcosmodon"
   },
   "Microderson": {
    "sources": [
@@ -3994,9 +3135,24 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
+  "Millsodon": {
+   "sources": [
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Kermackodon"
+   ],
+   "has_entry": false,
+   "family": "Kermackodontidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Millsodon"
+  },
   "Mimetodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4004,7 +3160,7 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Mimetodon"
   },
   "Minimus": {
    "sources": [
@@ -4032,18 +3188,20 @@
   },
   "Mirusodens": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Arboroharamiyidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Mirusodens"
   },
   "Monobaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4051,11 +3209,12 @@
    "has_entry": false,
    "family": "Eobaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Monobaatar"
   },
   "Monotrematum": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4063,20 +3222,7 @@
    "has_entry": false,
    "family": "Ornithorhynchidae",
    "order": "Monotremata",
-   "wikipedia": null
-  },
-  "Morawanocetus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Aetiocetidae",
-   "order": "Cetacea",
-   "wikipedia": "Morawanocetus"
+   "wikipedia": "Monotrematum"
   },
   "Mozomus": {
    "sources": [
@@ -4092,7 +3238,8 @@
   },
   "Murrayglossus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -4101,19 +3248,7 @@
    "has_entry": false,
    "family": "Tachyglossidae",
    "order": "Monotremata",
-   "wikipedia": null
-  },
-  "Myacyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Myacyon"
+   "wikipedia": "Murrayglossus"
   },
   "Nakunodon": {
    "sources": [
@@ -4126,19 +3261,6 @@
    "family": "Amphidontidae",
    "order": "Symmetrodonta",
    "wikipedia": null
-  },
-  "Namibiocyon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Namibiocyon"
   },
   "Nanolestes": {
    "sources": [
@@ -4155,6 +3277,7 @@
   "Necrolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4162,11 +3285,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Meridiolestida",
-   "wikipedia": null
+   "wikipedia": "Necrolestes"
   },
   "Nemegtbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4174,11 +3298,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Nemegtbaatar"
   },
   "Neoliotomus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4186,11 +3311,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Neoliotomus"
   },
   "Neoplagiaulax": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4198,11 +3324,12 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Neoplagiaulax"
   },
   "Nessovbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4210,11 +3337,12 @@
    "has_entry": false,
    "family": "Sloanbaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Nessovbaatar"
   },
   "Nidimys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4222,57 +3350,36 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Ninamys": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Aplodontiidae",
-   "order": "Rodentia",
-   "wikipedia": "Ninamys"
+   "wikipedia": "Nidimys"
   },
   "Ningchengodon": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Zhangheotheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Ninjadelphis": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Allodelphinidae",
-   "order": "Cetacea",
-   "wikipedia": "Ninjadelphis"
+   "wikipedia": "Ningchengodon"
   },
   "Notopolytheles": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Notopolytheles"
   },
   "Obdurodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4280,36 +3387,23 @@
    "has_entry": false,
    "family": "Ornithorhynchidae",
    "order": "Monotremata",
-   "wikipedia": null
+   "wikipedia": "Obdurodon"
   },
-  "Obergfellia": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anthracobunidae",
-   "order": "Proboscidea",
-   "wikipedia": "Obergfellia"
-  },
-  "Oligopetes": {
+  "Opalios": {
    "sources": [
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
+   "conflicts": [],
    "has_entry": false,
-   "family": "Sciuridae",
-   "order": "Rodentia",
-   "wikipedia": "Oligopetes"
+   "family": "",
+   "order": "",
+   "wikipedia": "Opalios"
   },
   "Origolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4317,7 +3411,7 @@
    "has_entry": false,
    "family": "Zhangheotheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Origolestes"
   },
   "Ornithorhynchus": {
    "sources": [
@@ -4335,6 +3429,7 @@
   "Orretherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4342,30 +3437,7 @@
    "has_entry": false,
    "family": "Mesungulatidae",
    "order": "Meridiolestida",
-   "wikipedia": null
-  },
-  "Pachycynodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicynodontidae",
-   "order": "Carnivora",
-   "wikipedia": "Pachycynodon"
-  },
-  "Palaeolemur": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Palaeolemur"
+   "wikipedia": "Orretherium"
   },
   "Palaeoxonodon": {
    "sources": [
@@ -4391,35 +3463,10 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Paludocyon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Paludocyon"
-  },
-  "Paracadurcodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: synonym of Cadurcodon Kretzoi, 1942"
-   ],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Paracadurcodon"
-  },
   "Paracimexomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4427,32 +3474,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Parailurus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Ailuridae",
-   "order": "Carnivora",
-   "wikipedia": "Parailurus"
-  },
-  "Paramynodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Paramynodon"
+   "wikipedia": "Paracimexomys"
   },
   "Paraungulatum": {
    "sources": [
@@ -4469,6 +3491,7 @@
   "Parectypodus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4476,11 +3499,12 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Parectypodus"
   },
   "Parendotherium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -4489,11 +3513,12 @@
    "has_entry": false,
    "family": "Eobaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Parendotherium"
   },
   "Paressonodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4501,11 +3526,12 @@
    "has_entry": false,
    "family": "Cimolomyidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Paressonodon"
   },
   "Parikimys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4513,7 +3539,18 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Parikimys"
+  },
+  "Parvopalus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Parvopalus"
   },
   "Passumys": {
    "sources": [
@@ -4541,6 +3578,7 @@
   "Patagonia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4548,11 +3586,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Patagonia (mammal)"
   },
   "Patagorhynchus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4560,11 +3599,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Monotremata",
-   "wikipedia": null
+   "wikipedia": "Patagorhynchus"
   },
   "Paulchoffatia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4572,29 +3612,19 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Paulchoffatia"
   },
   "Paurodon": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Paurodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Peignecyon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Peignecyon"
+   "wikipedia": "Paurodon"
   },
   "Pelicopsis": {
    "sources": [
@@ -4610,6 +3640,7 @@
   "Peligrotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4617,11 +3648,12 @@
    "has_entry": false,
    "family": "Mesungulatidae",
    "order": "Meridiolestida",
-   "wikipedia": null
+   "wikipedia": "Peligrotherium"
   },
   "Pentacosmodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4629,7 +3661,7 @@
    "has_entry": false,
    "family": "Microcosmodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Pentacosmodon"
   },
   "Peralestes": {
    "sources": [
@@ -4683,6 +3715,7 @@
   "Phascolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4690,11 +3723,12 @@
    "has_entry": false,
    "family": "Dryolestidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Phascolestes"
   },
   "Phascolotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4702,19 +3736,7 @@
    "has_entry": false,
    "family": "Amphilestidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Pholidocercus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphilemuridae",
-   "order": "Erinaceomorpha",
-   "wikipedia": "Pholidocercus"
+   "wikipedia": "Phascolotherium"
   },
   "Picopsis": {
    "sources": [
@@ -4743,6 +3765,7 @@
   "Pinheirodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4750,11 +3773,12 @@
    "has_entry": false,
    "family": "Pinheirodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Pinheirodon"
   },
   "Plagiaulax": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4762,7 +3786,7 @@
    "has_entry": false,
    "family": "Plagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Plagiaulax"
   },
   "Plagiocoelus": {
    "sources": [
@@ -4776,21 +3800,10 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Platybelodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Gomphotheriidae",
-   "order": "Proboscidea",
-   "wikipedia": "Platybelodon"
-  },
   "Plesiochoffatia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4798,7 +3811,7 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Plesiochoffatia"
   },
   "Pleurodon": {
    "sources": [
@@ -4812,18 +3825,6 @@
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
-  },
-  "Pliocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Pliocyon"
   },
   "Portopinheirodon": {
    "sources": [
@@ -4852,6 +3853,7 @@
   "Priacodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4859,11 +3861,12 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Priacodon"
   },
   "Prionessus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4871,11 +3874,12 @@
    "has_entry": false,
    "family": "Lambdopsalidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Prionessus"
   },
   "Proalbionbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4883,7 +3887,7 @@
    "has_entry": false,
    "family": "Albionbaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Proalbionbaatar"
   },
   "Probathyopsis": {
    "sources": [
@@ -4900,6 +3904,7 @@
   "Prochetodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4907,7 +3912,7 @@
    "has_entry": false,
    "family": "Ptilodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Prochetodon"
   },
   "Prodinoceras": {
    "sources": [
@@ -4921,58 +3926,10 @@
    "order": "Dinocerata",
    "wikipedia": null
   },
-  "Progomphotherium": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amebelodontidae",
-   "order": "Proboscidea",
-   "wikipedia": "Progomphotherium"
-  },
-  "Prosciurus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Allomyidae",
-   "order": "Rodentia",
-   "wikipedia": "Prosciurus"
-  },
-  "Protanancus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Gomphotheriidae",
-   "order": "Proboscidea",
-   "wikipedia": "Protanancus"
-  },
-  "Protursus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: synonym of Simocyon Wagner, 1858"
-   ],
-   "has_entry": false,
-   "family": "Ailuridae",
-   "order": "Carnivora",
-   "wikipedia": "Protursus"
-  },
   "Psalodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4980,11 +3937,12 @@
    "has_entry": false,
    "family": "Allodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Psalodon"
   },
   "Pseudobolodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -4992,19 +3950,7 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Pseudocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Pseudocyon"
+   "wikipedia": "Pseudobolodon"
   },
   "Pseudotribos": {
    "sources": [
@@ -5021,6 +3967,7 @@
   "Ptilodus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5028,7 +3975,18 @@
    "has_entry": false,
    "family": "Ptilodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Ptilodus"
+  },
+  "Qayaqgruk": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Qayaqgruk"
   },
   "Qishou": {
    "sources": [
@@ -5045,6 +4003,7 @@
   "Reigitherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5052,7 +4011,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Meridiolestida",
-   "wikipedia": null
+   "wikipedia": "Reigitherium"
   },
   "Renatodon": {
    "sources": [
@@ -5069,6 +4028,7 @@
   "Repenomamus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5076,31 +4036,7 @@
    "has_entry": false,
    "family": "Gobiconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
-  },
-  "Robiatherium": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anoplotheriidae",
-   "order": "Artiodactyla",
-   "wikipedia": "Robiatherium"
-  },
-  "Rostriamynodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Rhinocerotidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Rostriamynodon"
+   "wikipedia": "Repenomamus"
   },
   "Rougietherium": {
    "sources": [
@@ -5117,6 +4053,7 @@
   "Rugosodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5124,34 +4061,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Saegusaia": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Saegusaia"
-  },
-  "Salishicetus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Aetiocetidae",
-   "order": "Cetacea",
-   "wikipedia": "Salishicetus"
+   "wikipedia": "Rugosodon"
   },
   "Sangarotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5159,31 +4074,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Eutriconodonta",
-   "wikipedia": null
-  },
-  "Sellamynodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Sellamynodon"
-  },
-  "Serbelodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Gomphotheriidae",
-   "order": "Proboscidea",
-   "wikipedia": "Serbelodon"
+   "wikipedia": "Sangarotherium"
   },
   "Shalbaatar": {
    "sources": [
@@ -5197,21 +4088,10 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Sharamynodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Sharamynodon"
-  },
   "Shenshou": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5219,7 +4099,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Shenshou"
   },
   "Shuotherium": {
    "sources": [
@@ -5233,34 +4113,10 @@
    "order": "Shuotheridia",
    "wikipedia": null
   },
-  "Sianodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Sianodon"
-  },
-  "Simocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Ailuridae",
-   "order": "Carnivora",
-   "wikipedia": "Simocyon"
-  },
   "Sineleutherus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5268,11 +4124,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Sineleutherus"
   },
   "Sinobaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5280,11 +4137,12 @@
    "has_entry": false,
    "family": "Eobaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Sinobaatar"
   },
   "Sloanbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5292,18 +4150,19 @@
    "has_entry": false,
    "family": "Sloanbaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Sloanbaatar"
   },
   "Solanutherium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Meridiolestida",
-   "wikipedia": null
+   "wikipedia": "Solanutherium"
   },
   "Sororyctes": {
    "sources": [
@@ -5344,6 +4203,7 @@
   "Spalacotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5351,7 +4211,7 @@
    "has_entry": false,
    "family": "Spalacotheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Spalacotherium"
   },
   "Spalacotheroides": {
    "sources": [
@@ -5368,6 +4228,7 @@
   "Sphenopsalis": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5375,11 +4236,12 @@
    "has_entry": false,
    "family": "Lambdopsalidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Sphenopsalis"
   },
   "Spinolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5387,7 +4249,7 @@
    "has_entry": false,
    "family": "Gobiconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Spinolestes"
   },
   "Staffia": {
    "sources": [
@@ -5400,20 +4262,10 @@
    "order": "Multituberculata",
    "wikipedia": null
   },
-  "Stenobelodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Stenobelodon"
-  },
   "Steropodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5421,11 +4273,12 @@
    "has_entry": false,
    "family": "Ornithorhynchidae",
    "order": "Monotremata",
-   "wikipedia": null
+   "wikipedia": "Steropodon"
   },
   "Stirtodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5433,11 +4286,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Monotremata",
-   "wikipedia": null
+   "wikipedia": "Stirtodon"
   },
   "Stygimys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5445,11 +4299,12 @@
    "has_entry": false,
    "family": "Eucosmodontidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Stygimys"
   },
   "Sudamerica": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5457,11 +4312,12 @@
    "has_entry": false,
    "family": "Sudamericidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Sudamerica"
   },
   "Sundrius": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -5470,11 +4326,12 @@
    "has_entry": false,
    "family": "Kollikodontidae",
    "order": "Monotremata",
-   "wikipedia": null
+   "wikipedia": "Sundrius"
   },
   "Sunnyodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5482,7 +4339,7 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Sunnyodon"
   },
   "Symmetrodontoides": {
    "sources": [
@@ -5499,6 +4356,7 @@
   "Symmetrolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5506,7 +4364,7 @@
    "has_entry": false,
    "family": "Spalacotheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Symmetrolestes"
   },
   "Tachyglossus": {
    "sources": [
@@ -5524,6 +4382,7 @@
   "Taeniolabis": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5531,7 +4390,7 @@
    "has_entry": false,
    "family": "Taeniolabididae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Taeniolabis"
   },
   "Tagaria": {
    "sources": [
@@ -5544,18 +4403,6 @@
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
    "wikipedia": null
-  },
-  "Tartarocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Tartarocyon"
   },
   "Tashtykia": {
    "sources": [
@@ -5571,14 +4418,15 @@
   },
   "Tathiodon": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Paurodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Tathiodon"
   },
   "Tedoribaatar": {
    "sources": [
@@ -5592,22 +4440,10 @@
    "order": "Multituberculata",
    "wikipedia": null
   },
-  "Teilhardia": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: synonym of Caenolophus Matthew & Granger, 1928"
-   ],
-   "has_entry": false,
-   "family": "Rhinocerotidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Teilhardia"
-  },
   "Teinolophos": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5615,19 +4451,7 @@
    "has_entry": false,
    "family": "Teinolophidae",
    "order": "Monotremata",
-   "wikipedia": null
-  },
-  "Temnocyon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Temnocyon"
+   "wikipedia": "Teinolophos"
   },
   "Tendagurodon": {
    "sources": [
@@ -5680,6 +4504,7 @@
   "Thereuodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5687,7 +4512,29 @@
    "has_entry": false,
    "family": "Thereuodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Thereuodon"
+  },
+  "Theroteinus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Theroteinus"
+  },
+  "Thomasia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Thomasia (animal)"
   },
   "Tikitherium": {
    "sources": [
@@ -5716,6 +4563,7 @@
   "Tombaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5723,24 +4571,12 @@
    "has_entry": false,
    "family": "Djadochtatheriidae",
    "order": "Multituberculata",
-   "wikipedia": null
-  },
-  "Torynobelodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Gomphotheriidae",
-   "order": "Proboscidea",
-   "wikipedia": "Torynobelodon"
+   "wikipedia": "Tombaatar"
   },
   "Trapalcotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5748,7 +4584,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Trapalcotherium"
   },
   "Tribotherium": {
    "sources": [
@@ -5765,6 +4601,7 @@
   "Triconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5772,11 +4609,12 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Triconodon"
   },
   "Triconolestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5784,7 +4622,7 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Triconolestes"
   },
   "Trilobodon": {
    "sources": [
@@ -5801,6 +4639,7 @@
   "Trioracodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5808,7 +4647,7 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Trioracodon"
   },
   "Trishulotherium": {
    "sources": [
@@ -5837,6 +4676,7 @@
   "Uzbekbaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5844,11 +4684,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Uzbekbaatar"
   },
   "Valenopsalis": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5856,7 +4697,7 @@
    "has_entry": false,
    "family": "Taeniolabididae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Valenopsalis"
   },
   "Victoriaconodon": {
    "sources": [
@@ -5873,6 +4714,7 @@
   "Vilevolodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5880,7 +4722,7 @@
    "has_entry": false,
    "family": "Kermackodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Vilevolodon"
   },
   "Vincelestes": {
    "sources": [
@@ -5909,6 +4751,7 @@
   "Viridomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5916,11 +4759,23 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Viridomys"
+  },
+  "Volaticotherini": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Volaticotherini"
   },
   "Volaticotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -5928,7 +4783,7 @@
    "has_entry": false,
    "family": "Triconodontidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Volaticotherium"
   },
   "Wanotherium": {
    "sources": [
@@ -5942,18 +4797,16 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Willungacetus": {
+  "Westphalodon": {
    "sources": [
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
+   "conflicts": [],
    "has_entry": false,
-   "family": "Aetiocetidae",
-   "order": "Cetacea",
-   "wikipedia": "Willungacetus"
+   "family": "",
+   "order": "",
+   "wikipedia": "Westphalodon"
   },
   "Wirunodon": {
    "sources": [
@@ -5995,6 +4848,7 @@
   "Xanclomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -6002,11 +4856,12 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Xanclomys"
   },
   "Xenachoffatia": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -6014,11 +4869,12 @@
    "has_entry": false,
    "family": "Paulchoffatiidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Xenachoffatia"
   },
   "Xianshou": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -6026,11 +4882,12 @@
    "has_entry": false,
    "family": "Kermackodontidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Xianshou"
   },
   "Xyronomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -6038,11 +4895,12 @@
    "has_entry": false,
    "family": "Neoplagiaulacidae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Xyronomys"
   },
   "Yanoconodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -6050,11 +4908,12 @@
    "has_entry": false,
    "family": "Jeholodentidae",
    "order": "Eutriconodonta",
-   "wikipedia": null
+   "wikipedia": "Yanoconodon"
   },
   "Yaverlestes": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -6062,7 +4921,7 @@
    "has_entry": false,
    "family": "Spalacotheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Yaverlestes"
   },
   "Yermakia": {
    "sources": [
@@ -6078,30 +4937,20 @@
   },
   "Yeutherium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Reigitheriidae",
    "order": "Meridiolestida",
-   "wikipedia": null
-  },
-  "Ysengrinia": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amphicyonidae",
-   "order": "Carnivora",
-   "wikipedia": "Ysengrinia"
+   "wikipedia": "Yeutherium"
   },
   "Yubaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -6109,7 +4958,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Yubaatar"
   },
   "Zaglossus": {
    "sources": [
@@ -6124,33 +4973,10 @@
    "order": "Monotremata",
    "wikipedia": null
   },
-  "Zaisanamynodon": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Amynodontidae",
-   "order": "Perissodactyla",
-   "wikipedia": "Zaisanamynodon"
-  },
-  "Zarhinocetus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Allodelphinidae",
-   "order": "Cetacea",
-   "wikipedia": "Zarhinocetus"
-  },
   "Zhangheotherium": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -6158,11 +4984,12 @@
    "has_entry": false,
    "family": "Zhangheotheriidae",
    "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
+   "wikipedia": "Zhangheotherium"
   },
   "Zofiabaatar": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -6170,7 +4997,7 @@
    "has_entry": false,
    "family": "Zofiabaataridae",
    "order": "Multituberculata",
-   "wikipedia": null
+   "wikipedia": "Zofiabaatar"
   },
   "Zygiocuspis": {
    "sources": [
@@ -6486,11 +5313,23 @@
    "authority": "Burmeister, 1888",
    "gbif_key": 4827830
   },
+  "Actiocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Ailuridae",
+   "authority": "Stock, 1947",
+   "gbif_key": 4833059
+  },
   "Adapidium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Tillotheriidae",
    "authority": "Young, 1937",
    "gbif_key": 4831624
+  },
+  "Adapis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapidae",
+   "authority": "Cuvier, 1822",
+   "gbif_key": 4827756
   },
   "Adapisorex": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -6503,6 +5342,12 @@
    "family": "Adapisoriculidae",
    "authority": "Lemoine, 1885",
    "gbif_key": 4833632
+  },
+  "Adapoides": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapidae",
+   "authority": "Beard, Qi, Dawson, Wang & Li, 1994",
+   "gbif_key": 4827748
   },
   "Adcrocuta": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -6581,6 +5426,12 @@
    "family": "Myrmecophagidae",
    "authority": "Ameghino, 1893",
    "gbif_key": 4832753
+  },
+  "Adilophontes": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Hunt, 2002",
+   "gbif_key": 4833387
   },
   "Adinodon": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -6744,6 +5595,24 @@
    "authority": "Thomas, 1915",
    "gbif_key": 2438166
   },
+  "Aetiocetus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Aetiocetidae",
+   "authority": "Emlong, 1966",
+   "gbif_key": 4832335
+  },
+  "Afradapis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapidae",
+   "authority": "Seiffert, Perry, Simons & Boyer, 2009",
+   "gbif_key": 8626133
+  },
+  "Aframonius": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapidae",
+   "authority": "Simons, Rasmussen & Gingerich, 1995",
+   "gbif_key": 4577575
+  },
   "Afrasia": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Afrotarsiidae",
@@ -6785,6 +5654,18 @@
    "family": "Gomphotheriidae",
    "authority": "Pickford, 2001",
    "gbif_key": 4575957
+  },
+  "Afrocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Arambourg, 1961",
+   "gbif_key": 4575597
+  },
+  "Afrodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapisoriculidae",
+   "authority": "Gheerbrant, 1988",
+   "gbif_key": 4575381
   },
   "Afrohypselodontus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -6881,6 +5762,12 @@
    "family": "Aglaocetidae",
    "authority": "Kellogg, 1934",
    "gbif_key": 4835708
+  },
+  "Agnotherium": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Kaup, 1833",
+   "gbif_key": 4833391
   },
   "Agnotocastor": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -7212,6 +6099,18 @@
    "authority": "Argyropulo, 1933",
    "gbif_key": 2439188
   },
+  "Allocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicynodontidae",
+   "authority": "Merriam, 1930",
+   "gbif_key": 4833163
+  },
+  "Allodelphis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Allodelphinidae",
+   "authority": "Wilson, 1935",
+   "gbif_key": 4832608
+  },
   "Allodesmus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Desmatophocidae",
@@ -7289,6 +6188,12 @@
    "family": "Soricidae",
    "authority": "Hutchison, 1966",
    "gbif_key": 4830912
+  },
+  "Alopecocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Ailuridae",
+   "authority": "Camp & Vanderhoof, 1940",
+   "gbif_key": 8694380
   },
   "Alostera": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -7488,6 +6393,12 @@
    "authority": "Thewissen, Hussain & Arif, 1994",
    "gbif_key": 4832333
   },
+  "Amebelodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Gomphotheriidae",
+   "authority": "Barbour, 1927",
+   "gbif_key": 4825859
+  },
   "Ameghinomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Abrocomidae",
@@ -7517,6 +6428,12 @@
    "family": "Bovidae",
    "authority": "Heller, 1912",
    "gbif_key": 4834851
+  },
+  "Ammitocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Morales, Abella, Sanisidro & Valenciano, 2021",
+   "gbif_key": 11960327
   },
   "Ammodillus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -7571,6 +6488,30 @@
    "family": "Diorocetidae",
    "authority": "Beneden, 1880",
    "gbif_key": 4835704
+  },
+  "Amphicticeps": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Mustelidae",
+   "authority": "Matthew & Granger, 1924",
+   "gbif_key": 4833825
+  },
+  "Amphictis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Procyonidae",
+   "authority": "Pomel, 1853",
+   "gbif_key": 4833082
+  },
+  "Amphicynodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicynodontidae",
+   "authority": "Filhol, 1882",
+   "gbif_key": 3240118
+  },
+  "Amphicyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Lartet, 1836",
+   "gbif_key": 4833388
   },
   "Amphidolops": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -7667,6 +6608,18 @@
    "family": "Periptychidae",
    "authority": "Eberle & Lillegraven, 1998",
    "gbif_key": 4974956
+  },
+  "Amynodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amynodontidae",
+   "authority": "Marsh, 1877",
+   "gbif_key": 4830438
+  },
+  "Amynodontopsis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amynodontidae",
+   "authority": "Stock, 1933",
+   "gbif_key": 4830442
   },
   "Anacharsis": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -8100,6 +7053,12 @@
    "authority": "Musser, 1981",
    "gbif_key": 2437875
   },
+  "Anoplotherium": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anoplotheriidae",
+   "authority": "Cuvier, 1804",
+   "gbif_key": 4835364
+  },
   "Anotomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Cricetidae",
@@ -8183,6 +7142,12 @@
    "family": "Hipposideridae",
    "authority": "Thomas, 1888",
    "gbif_key": 2432609
+  },
+  "Anthracobune": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anthracobunidae",
+   "authority": "Pilgrim, 1940",
+   "gbif_key": 4825618
   },
   "Anthracoglis": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -8345,6 +7310,12 @@
    "family": "Eomyidae",
    "authority": "Fahlbusch, 1968",
    "gbif_key": 4829378
+  },
+  "Aphanobelodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Gomphotheriidae",
+   "authority": "Wang, Deng, Ye, He & Chen, 2016",
+   "gbif_key": 8736871
   },
   "Aphanocyon": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -9005,6 +7976,12 @@
    "family": "Phyllostomidae",
    "authority": "Gray, 1838",
    "gbif_key": 2433306
+  },
+  "Arktocara": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Allodelphinidae",
+   "authority": "Boersma & Pyenson, 2016",
+   "gbif_key": 9021545
   },
   "Armantomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -10416,11 +9393,23 @@
    "authority": "Jentink, 1879",
    "gbif_key": 2432842
   },
+  "Bonisicyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Werdelin & Simpson, 2009",
+   "gbif_key": 9294825
+  },
   "Bootherium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Bovidae",
    "authority": "Leidy, 1852",
    "gbif_key": 3240336
+  },
+  "Borealodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "",
+   "authority": "Shipps et al., 2019",
+   "gbif_key": 11136448
   },
   "Boreameryx": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -10691,6 +9680,12 @@
    "family": "Mustelidae",
    "authority": "Cope, 1890",
    "gbif_key": 4833721
+  },
+  "Brachyrhynchocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Scott & Jepsen, 1936",
+   "gbif_key": 4833401
   },
   "Brachyscirtetes": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -11034,6 +10029,12 @@
    "authority": "de Bruijn, Marković, Wessels & van de Weerd, 2018",
    "gbif_key": 10531608
   },
+  "Bustylus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapisoriculidae",
+   "authority": "Gheerbrandt & Russell, 1991",
+   "gbif_key": 4830859
+  },
   "Butomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "",
@@ -11100,6 +10101,18 @@
    "authority": "Antoine, Marivaux, Croft, Billet, Ganerod, Jaramillo, Martin, Orliac, Tejada, Altamirano, Duranthon, Fanjat, Rousse & Salas Gismondi, 2012",
    "gbif_key": 8698201
   },
+  "Cadurcodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amynodontidae",
+   "authority": "Kretzoi, 1942",
+   "gbif_key": 4830440
+  },
+  "Cadurcotherium": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amynodontidae",
+   "authority": "Gervais, 1873",
+   "gbif_key": 4830441
+  },
   "Cadutherium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Dichobunidae",
@@ -11142,6 +10155,12 @@
    "authority": "Abello, Martin & Cardoso, 2021",
    "gbif_key": 11178748
   },
+  "Caenolophus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Rhinocerotidae",
+   "authority": "Matthew & Granger, 1928",
+   "gbif_key": 4830593
+  },
   "Caenomeryx": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Cainotheriidae",
@@ -11153,6 +10172,12 @@
    "family": "Interatheriidae",
    "authority": "Ameghino, 1903",
    "gbif_key": 4829988
+  },
+  "Caenopithecus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapidae",
+   "authority": "Rütimeyer, 1862",
+   "gbif_key": 4827751
   },
   "Cainotherium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -11747,6 +10772,12 @@
    "family": "Tayassuidae",
    "authority": "Ameghino, 1904",
    "gbif_key": 2440997
+  },
+  "Catodontherium": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anoplotheriidae",
+   "authority": "Depéret, 1908",
+   "gbif_key": 4835355
   },
   "Catonyx": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -12582,6 +11613,12 @@
    "authority": "Reig, 1980",
    "gbif_key": 4828266
   },
+  "Chonecetus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Aetiocetidae",
+   "authority": "Russell, 1968",
+   "gbif_key": 4832525
+  },
   "Choneziphius": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Hyperoodontidae",
@@ -12629,12 +11666,6 @@
    "family": "Carpolestidae",
    "authority": "Beard & Wang, 1995",
    "gbif_key": 4827086
-  },
-  "Chronoperates": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Chronoperatidae",
-   "authority": "Fox, Youzwyshyn & Krause, 1992",
-   "gbif_key": 4831461
   },
   "Chrotogale": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -13680,6 +12711,12 @@
    "authority": "Matthew, 1902",
    "gbif_key": 4833489
   },
+  "Cynelos": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Jourdan, 1862",
+   "gbif_key": 4833377
+  },
   "Cynictis": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Herpestidae",
@@ -13799,6 +12836,12 @@
    "family": "Muridae",
    "authority": "Thomas, 1916",
    "gbif_key": 2438328
+  },
+  "Dacrytherium": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anoplotheriidae",
+   "authority": "Filhol, 1876",
+   "gbif_key": 4835363
   },
   "Dactylomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -13932,6 +12975,24 @@
    "authority": "Gheerbrant & Sudre, 2002",
    "gbif_key": 4825610
   },
+  "Daphoenictis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Hunt, 1974",
+   "gbif_key": 4833361
+  },
+  "Daphoenodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Peterson, 1909",
+   "gbif_key": 4833369
+  },
+  "Daphoenus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Leidy, 1853",
+   "gbif_key": 4833395
+  },
   "Darbonetus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Nyctitheriidae",
@@ -13949,6 +13010,12 @@
    "family": "Erinaceidae",
    "authority": "Novacek, Bown & Schankler, 1985",
    "gbif_key": 4826483
+  },
+  "Darwinius": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Notharctidae",
+   "authority": "Franzen, Gingerich, Habersetzer, Hurum, von Koenigswald & Smith, 2009",
+   "gbif_key": 4827731
   },
   "Dasycercus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -14040,6 +13107,12 @@
    "authority": "Ameghino, 1891",
    "gbif_key": 4832905
   },
+  "Deccanolestes": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapisoriculidae",
+   "authority": "Prasad & Sahni, 1988",
+   "gbif_key": 4830085
+  },
   "Decennatherium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Giraffidae",
@@ -14087,6 +13160,12 @@
    "family": "Cricetidae",
    "authority": "Thomas, 1917",
    "gbif_key": 2438530
+  },
+  "Delotrochanter": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Hunt, 2011",
+   "gbif_key": 8473744
   },
   "Delphinapterus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -14808,6 +13887,12 @@
    "authority": "Rovereto, 1914",
    "gbif_key": 4834270
   },
+  "Diplobune": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anoplotheriidae",
+   "authority": "Rütimeyer, 1862",
+   "gbif_key": 4834060
+  },
   "Diplobunops": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Agriochoeridae",
@@ -15186,6 +14271,12 @@
    "authority": "Ravel, 2016",
    "gbif_key": 8897634
   },
+  "Drassonax": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicynodontidae",
+   "authority": "Galbreath, 1953",
+   "gbif_key": 4833110
+  },
   "Dremomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Sciuridae",
@@ -15305,6 +14396,12 @@
    "family": "",
    "authority": "Arnal, Kramarz, Vucetich & Vieytes, 2014",
    "gbif_key": 8440019
+  },
+  "Duerotherium": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anoplotheriidae",
+   "authority": "Cuesta & Badiola, 2009",
+   "gbif_key": 4835362
   },
   "Dugong": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -16464,6 +15561,12 @@
    "authority": "Korth, 1989",
    "gbif_key": 4828713
   },
+  "Ephelcomenus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anoplotheriidae",
+   "authority": "Hürzeler, 1938",
+   "gbif_key": 4834017
+  },
   "Ephemerolagus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "",
@@ -17154,6 +16257,12 @@
    "authority": "Sige, 1997",
    "gbif_key": 4831200
   },
+  "Europolemur": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Notharctidae",
+   "authority": "Weigelt, 1933",
+   "gbif_key": 3239594
+  },
   "Euroscaptor": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Talpidae",
@@ -17177,6 +16286,12 @@
    "family": "Castoridae",
    "authority": "Samson & Radulesco, 1973",
    "gbif_key": 4973737
+  },
+  "Eurybelodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Gomphotheriidae",
+   "authority": "Lambert, 2016",
+   "gbif_key": 9503442
   },
   "Eurygenium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -17550,6 +16665,12 @@
    "authority": "Bajpai, Kapur, Das, Tiwari, Saravanan & Sharma, 2005",
    "gbif_key": 4972168
   },
+  "Fucaia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Aetiocetidae",
+   "authority": "Marx, Tsai & Fordyce, 2015",
+   "gbif_key": 8572801
+  },
   "Fuchoreutes": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Dipodidae",
@@ -17747,6 +16868,12 @@
    "family": "",
    "authority": "Wroe, 1998",
    "gbif_key": 4825460
+  },
+  "Gandakasia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Ambulocetidae",
+   "authority": "Dehm & Oettingen-Spielberg, 1958",
+   "gbif_key": 4832332
   },
   "Gandheralophus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -18012,6 +17139,12 @@
    "authority": "Missiaen & Gingerich, 2014",
    "gbif_key": 9212291
   },
+  "Gigantamynodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Rhinocerotidae",
+   "authority": "Gromova, 1954",
+   "gbif_key": 4830617
+  },
   "Gigantocamelus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Camelidae",
@@ -18246,6 +17379,12 @@
    "authority": "Bai, Meng, Zhang, Gong & Wang, 2020",
    "gbif_key": 11122806
   },
+  "Gobicyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Colbert, 1939",
+   "gbif_key": 4576466
+  },
   "Gobigeolabis": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Geolabididae",
@@ -18293,6 +17432,12 @@
    "family": "Heterosoricidae",
    "authority": "Sulimski, 1970",
    "gbif_key": 4576054
+  },
+  "Goedertius": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Allodelphinidae",
+   "authority": "Barnes & Kimura, 2016",
+   "gbif_key": 8604741
   },
   "Golerdelphys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -18521,6 +17666,12 @@
    "family": "Sciuravidae",
    "authority": "Black & Stephens, 1973",
    "gbif_key": 4828809
+  },
+  "Guangxicyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Zhai, Ciochon, Tong, Savage, Morlo, Holroyd & Gunnell, 2003",
+   "gbif_key": 4833360
   },
   "Guangxilemur": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -18870,6 +18021,12 @@
    "authority": "Cope, 1882",
    "gbif_key": 3239515
   },
+  "Haplocyonoides": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Hürzeler, 1940",
+   "gbif_key": 4826374
+  },
   "Haplodontherium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Haplodontheriidae",
@@ -18941,6 +18098,12 @@
    "family": "Mesonychidae",
    "authority": "Wortman, 1901",
    "gbif_key": 4832492
+  },
+  "Harpagophagus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "de Bonis, 1971",
+   "gbif_key": 4833394
   },
   "Harpiocephalus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -19404,6 +18567,12 @@
    "authority": "Gray, 1868",
    "gbif_key": 2437072
   },
+  "Heterohyus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Apatemyidae",
+   "authority": "Gervais, 1848-1852",
+   "gbif_key": 4831709
+  },
   "Heterolophodon": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "",
@@ -19517,6 +18686,12 @@
    "family": "Astrapotheriidae",
    "authority": "Vallejo-Pareja, Carrillo, Moreno-Bernal, Pardo-Jaramillo, Rodriguez-Gonzalez & Muñoz-Duran, 2015",
    "gbif_key": 8472711
+  },
+  "Himalayacetus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Pakicetidae",
+   "authority": "Bajpai & Gingerich, 1998",
+   "gbif_key": 4832331
   },
   "Hipparion": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -20886,6 +20061,12 @@
    "authority": "Stovall, 1948",
    "gbif_key": 3240754
   },
+  "Ischyrocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Matthew, 1904",
+   "gbif_key": 4833376
+  },
   "Ischyromys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Ischyromyidae",
@@ -21186,6 +20367,12 @@
    "authority": "Kimura & Hasegawa, 2010",
    "gbif_key": 8583322
   },
+  "Jozaria": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anthracobunidae",
+   "authority": "Wells & Gingerich, 1983",
+   "gbif_key": 4825617
+  },
   "Juchuysillu": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Interatheriidae",
@@ -21227,6 +20414,12 @@
    "family": "",
    "authority": "Chow & Chiu, 1964",
    "gbif_key": 4830357
+  },
+  "Kaaucetus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Aetiocetidae",
+   "authority": "Hernández-Cisneros, 2022",
+   "gbif_key": 11753045
   },
   "Kabirmys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -21714,6 +20907,12 @@
    "authority": "van Hoepen, 1932",
    "gbif_key": 4835210
   },
+  "Kolponomos": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicynodontidae",
+   "authority": "Stirton, 1960",
+   "gbif_key": 4833124
+  },
   "Komba": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Galagidae",
@@ -21731,6 +20930,12 @@
    "family": "Parapternodontidae",
    "authority": "Robinson & Kron, 1998",
    "gbif_key": 4827021
+  },
+  "Konobelodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Gomphotheriidae",
+   "authority": "Lambert, 1990",
+   "gbif_key": 4825599
   },
   "Koobor": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -22427,6 +21632,12 @@
    "family": "Adapisoricidae",
    "authority": "Matthew & Granger, 1921",
    "gbif_key": 7965983
+  },
+  "Leptadapis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapidae",
+   "authority": "Gervais, 1876",
+   "gbif_key": 4827765
   },
   "Leptailurus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -23472,6 +22683,12 @@
    "authority": "Scillato-Yané, 1980",
    "gbif_key": 4830189
   },
+  "Macrocranion": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphilemuridae",
+   "authority": "Weitzel, 1949",
+   "gbif_key": 4826479
+  },
   "Macrodelphinus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Rhabdosteidae",
@@ -23628,6 +22845,24 @@
    "authority": "Rincón & McDonald, 2020",
    "gbif_key": 11176215
   },
+  "Magerictis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Ailuridae",
+   "authority": "Ginsburg, Morales, Soria & Herraez, 1997",
+   "gbif_key": 4833068
+  },
+  "Magericyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Peigné, Salesa, Antón & Morales, 2008",
+   "gbif_key": 9366353
+  },
+  "Magnadapis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapidae",
+   "authority": "Godinot & Couette, 2008",
+   "gbif_key": 4974610
+  },
   "Magnotherium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Phocidae",
@@ -23723,6 +22958,12 @@
    "family": "Gliridae",
    "authority": "Zammit Maempel & de Bruijn, 1982",
    "gbif_key": 4828061
+  },
+  "Mammacyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Loomis, 1936",
+   "gbif_key": 4833366
   },
   "Mammalodon": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -23927,6 +23168,12 @@
    "family": "Basilosauridae",
    "authority": "Gingerich, 2007",
    "gbif_key": 4970855
+  },
+  "Masradapis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "",
+   "authority": "Seiffert et al., 2017",
+   "gbif_key": 9269220
   },
   "Masrasector": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -24191,6 +23438,12 @@
    "family": "Leporidae",
    "authority": "Walker, 1931",
    "gbif_key": 4825729
+  },
+  "Megalamynodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amynodontidae",
+   "authority": "Wood, 1945",
+   "gbif_key": 4830439
   },
   "Megalenhydris": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -24630,6 +23883,12 @@
    "authority": "Osborn, 1908",
    "gbif_key": 4830417
   },
+  "Mescalerolemur": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "",
+   "authority": "Kirk & Williams, 2011",
+   "gbif_key": 8602854
+  },
   "Meschotherium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "",
@@ -24852,6 +24111,12 @@
    "authority": "Tedford & Wang, 2008",
    "gbif_key": 4833544
   },
+  "Metamynodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amynodontidae",
+   "authority": "Scott & Osborn, 1887",
+   "gbif_key": 4830443
+  },
   "Metanchilophus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Palaeotheriidae",
@@ -25025,6 +24290,12 @@
    "family": "Didelphidae",
    "authority": "Lesson, 1842",
    "gbif_key": 2439888
+  },
+  "Microadapis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapidae",
+   "authority": "Szalay, 1974",
+   "gbif_key": 4827747
   },
   "Microakodontomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -26321,6 +25592,12 @@
    "family": "Thylacinidae",
    "authority": "Murray & Megirian, 2000",
    "gbif_key": 4826822
+  },
+  "Myacyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Sudre & Hartenberger, 1992",
+   "gbif_key": 4833362
   },
   "Myaingtherium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -27648,11 +26925,23 @@
    "authority": "Cope, 1879",
    "gbif_key": 4833353
   },
+  "Ninamys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Aplodontiidae",
+   "authority": "Vianey-Liaud, Gomes Rodrigues & Marivaux, 2013",
+   "gbif_key": 8525985
+  },
   "Ningaui": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Dasyuridae",
    "authority": "Archer, 1975",
    "gbif_key": 2435425
+  },
+  "Ninjadelphis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Allodelphinidae",
+   "authority": "Kimura, 2016",
+   "gbif_key": 8479204
   },
   "Ninxiatherium": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -28229,6 +27518,12 @@
    "family": "Quettacyonidae",
    "authority": "Gingerich, Arif, Hussain & Abbas, 1998",
    "gbif_key": 8634542
+  },
+  "Obergfellia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anthracobunidae",
+   "authority": "Cooper, Seiffert, Clementz, Madar, Bajpai & Thewissen, 2014",
+   "gbif_key": 8666981
   },
   "Oboia": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -29273,6 +28568,12 @@
    "family": "Hyaenidae",
    "authority": "Kretzoi, 1938",
    "gbif_key": 4575828
+  },
+  "Pachycynodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicynodontidae",
+   "authority": "Schlosser, 1887",
+   "gbif_key": 4575757
   },
   "Pachyhyrax": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -30377,6 +29678,12 @@
    "family": "Helohyidae",
    "authority": "Marsh, 1876",
    "gbif_key": 4835220
+  },
+  "Parailurus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Ailuridae",
+   "authority": "Schlosser, 1899",
+   "gbif_key": 4833076
   },
   "Paraleptomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -32064,6 +31371,12 @@
    "authority": "Ameghino, 1904",
    "gbif_key": 4834237
   },
+  "Pholidocercus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphilemuridae",
+   "authority": "von Königswald & Storch, 1983",
+   "gbif_key": 4826489
+  },
   "Phoniscus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Vespertilionidae",
@@ -32484,6 +31797,12 @@
    "authority": "Gu & Lin, 1983",
    "gbif_key": 4827538
   },
+  "Platybelodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Gomphotheriidae",
+   "authority": "Borissiak, 1928",
+   "gbif_key": 4825852
+  },
   "Platycerabos": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Bovidae",
@@ -32837,6 +32156,12 @@
    "family": "Cricetidae",
    "authority": "Repenning & Grady, 1988",
    "gbif_key": 8562876
+  },
+  "Pliocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Matthew, 1918",
+   "gbif_key": 8690287
   },
   "Pliodasypus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -33972,6 +33297,12 @@
    "authority": "Ducrocq, Chaimanee, Suteethorn & Jaeger, 1997",
    "gbif_key": 4834721
   },
+  "Progomphotherium": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amebelodontidae",
+   "authority": "Pickford, 2003",
+   "gbif_key": 4825601
+  },
   "Progonomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Muridae",
@@ -34464,6 +33795,12 @@
    "authority": "Ellerman, 1947",
    "gbif_key": 2437460
   },
+  "Prosciurus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Allomyidae",
+   "authority": "Matthew, 1903",
+   "gbif_key": 4829334
+  },
   "Prosigmodon": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Muridae",
@@ -34589,6 +33926,12 @@
    "family": "Myrmecophagidae",
    "authority": "Ameghino, 1904",
    "gbif_key": 4830110
+  },
+  "Protanancus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Gomphotheriidae",
+   "authority": "Arambourg, 1945",
+   "gbif_key": 4825862
   },
   "Protapirus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -35255,6 +34598,12 @@
    "family": "Cylindrodontidae",
    "authority": "Burke, 1935",
    "gbif_key": 4829081
+  },
+  "Pseudocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Lartet, 1851",
+   "gbif_key": 3240055
   },
   "Pseudodama": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -36474,6 +35823,12 @@
    "authority": "Sudre, 1969",
    "gbif_key": 4835360
   },
+  "Robiatherium": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anoplotheriidae",
+   "authority": "Sudre, 1988",
+   "gbif_key": 4835783
+  },
   "Rodcania": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Carodniidae",
@@ -36533,6 +35888,12 @@
    "family": "Rosendolopidae",
    "authority": "Goin & Candela, 1996",
    "gbif_key": 4826395
+  },
+  "Rostriamynodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Rhinocerotidae",
+   "authority": "Wall & Manning, 1986",
+   "gbif_key": 4830583
   },
   "Rotundomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -36815,6 +36176,12 @@
    "family": "Cricetidae",
    "authority": "Braun & Mares, 1995",
    "gbif_key": 4265030
+  },
+  "Salishicetus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Aetiocetidae",
+   "authority": "Peredo & Pyenson, 2018",
+   "gbif_key": 9744426
   },
   "Sallacyon": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -37542,6 +36909,12 @@
    "authority": "Belosludov & Bazhanov, 1939",
    "gbif_key": 2439655
   },
+  "Sellamynodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amynodontidae",
+   "authority": "Tissier, Becker, Codrea, Costeur, Fărcaș, Solomon, Venczel & Maridet, 2018",
+   "gbif_key": 9283858
+  },
   "Selvamys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "",
@@ -37601,6 +36974,12 @@
    "family": "Proteopithecidae",
    "authority": "Simons, 1992",
    "gbif_key": 4827082
+  },
+  "Serbelodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Gomphotheriidae",
+   "authority": "Frick, 1933",
+   "gbif_key": 4825856
   },
   "Serengetilagus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -37685,6 +37064,12 @@
    "family": "",
    "authority": "Boivin et al., 2018",
    "gbif_key": 11212790
+  },
+  "Sharamynodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amynodontidae",
+   "authority": "Kretzoi, 1942",
+   "gbif_key": 4830436
   },
   "Shargainosorex": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -37931,6 +37316,12 @@
    "family": "Mioclaenidae",
    "authority": "de Muizon & Cifelli, 2000",
    "gbif_key": 4576255
+  },
+  "Simocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Ailuridae",
+   "authority": "Wagner, 1858",
+   "gbif_key": 3240042
   },
   "Simojovelhyus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -39552,6 +38943,12 @@
    "authority": "Mearns, 1905",
    "gbif_key": 2438754
   },
+  "Tartarocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Solé, Lesport, Heitz & Mennecart, 2022",
+   "gbif_key": 11644650
+  },
   "Tasmacetus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Hyperoodontidae",
@@ -39707,6 +39104,12 @@
    "family": "Dinomyidae",
    "authority": "Kraglievich, 1931",
    "gbif_key": 4827811
+  },
+  "Temnocyon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Cope, 1878",
+   "gbif_key": 4833384
   },
   "Temperocastor": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -42384,6 +41787,12 @@
    "authority": "Wang, 2001",
    "gbif_key": 4829519
   },
+  "Ysengrinia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amphicyonidae",
+   "authority": "Ginsburg, 1966",
+   "gbif_key": 4833373
+  },
   "Yuanmoupithecus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Hylobatidae",
@@ -42486,6 +41895,12 @@
    "authority": "Dashzeveg, Russell & Flynn, 1987",
    "gbif_key": 4577976
   },
+  "Zaisanamynodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Amynodontidae",
+   "authority": "Belajeva, 1971",
+   "gbif_key": 4577684
+  },
   "Zalambdalestes": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Zalambdalestidae",
@@ -42545,6 +41960,12 @@
    "family": "Platanistidae",
    "authority": "Cope, 1868",
    "gbif_key": 4574626
+  },
+  "Zarhinocetus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Allodelphinidae",
+   "authority": "Barnes & Reynolds, 2009",
+   "gbif_key": 8624165
   },
   "Zazamys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -43050,6 +42471,7 @@
   "Amphichiromys": "GBIF: synonym of Heterohyus Gervais, 1848-1852",
   "Amphichneumon": "GBIF: doubtful",
   "Amphichoerus": "GBIF: doubtful",
+  "Amphicyanis": "GBIF: doubtful",
   "Amphicynops": "GBIF: doubtful",
   "Amphicyonopsis": "GBIF: doubtful",
   "Amphidyromys": "GBIF: synonym of Glirulus Thomas, 1906",
@@ -43112,6 +42534,7 @@
   "Andropithecus": "GBIF: synonym of Pan Oken, 1816",
   "Androsorex": "GBIF: doubtful",
   "Anepsirhizomys": "GBIF: doubtful",
+  "Angelarctocyon": "GBIF: doubtful",
   "Angelocetus": "GBIF: doubtful",
   "Anglocetus": "excluded.yaml: junior synonym",
   "Anguistodontus": "GBIF: synonym of Salpingotus Vinogradov, 1922",
@@ -43228,6 +42651,7 @@
   "Arbusticola": "GBIF: synonym of Microtus Schrank, 1798",
   "Arceus": "GBIF: synonym of Melursus Meyer, 1793",
   "Archaeanthropus": "GBIF: doubtful",
+  "Archaeobelodon": "GBIF: doubtful",
   "Archaeocardia": "GBIF: doubtful",
   "Archaeocetus": "GBIF: doubtful",
   "Archaeodolops": "GBIF: doubtful",
@@ -43310,8 +42734,10 @@
   "Ascogale": "GBIF: synonym of Phascogale Temminck, 1824",
   "Ascomys": "GBIF: synonym of Geomys Rafinesque, 1817",
   "Ascopharynx": "GBIF: synonym of Notomys Lesson, 1842",
+  "Ashorocetus": "GBIF: doubtful",
   "Asiacastor": "GBIF: doubtful",
   "Asiagenes": "GBIF: doubtful",
+  "Asiapator": "GBIF: doubtful",
   "Asiazapus": "GBIF: doubtful",
   "Asilifelis": "GBIF: doubtful",
   "Asinohippus": "GBIF: synonym of Equus Linnaeus, 1758",
@@ -43319,6 +42745,7 @@
   "Asiocricetus": "GBIF: synonym of Tscherskia Ognev, 1914",
   "Asioscalops": "GBIF: synonym of Talpa Linnaeus, 1758",
   "Asioscaptor": "GBIF: synonym of Talpa Linnaeus, 1758",
+  "Askazansoria": "GBIF: doubtful",
   "Asmodus": "GBIF: doubtful",
   "Asoletragus": "GBIF: doubtful",
   "Asorex": "GBIF: synonym of Sorex Linnaeus, 1758",
@@ -43539,6 +42966,7 @@
   "Brachurus": "GBIF: synonym of Cacajao Lesson, 1840",
   "Brachyallodesmus": "GBIF: synonym of Allodesmus Kellogg, 1922",
   "Brachycapromys": "GBIF: synonym of Mysateles Lesson, 1842",
+  "Brachycyon": "GBIF: doubtful",
   "Brachydiceratherium": "GBIF: doubtful",
   "Brachygale": "GBIF: synonym of Sthenictis Peterson, 1910",
   "Brachygnathopithecus": "GBIF: doubtful",
@@ -44128,6 +43556,7 @@
   "Crossogale": "GBIF: synonym of Chimarrogale Anderson, 1877",
   "Crouzelia": "GBIF: synonym of Pliopithecus Gervais, 1849",
   "Crucidura": "GBIF: synonym of Crocidura Wagler, 1832",
+  "Cryptadapis": "GBIF: doubtful",
   "Cryptailurus": "GBIF: doubtful",
   "Cryptobune": "GBIF: doubtful",
   "Cryptogale": "GBIF: synonym of Geogale Milne-Edwards & A.Grandidier, 1872",
@@ -44524,7 +43953,6 @@
   "Ebusia": "GBIF: doubtful",
   "Echemys": "GBIF: doubtful",
   "Echidea": "GBIF: synonym of Tachyglossus Illiger, 1811",
-  "Echidna": "PBDB: replaced by Tachyglossus; GBIF: synonym of Tachyglossus Illiger, 1811",
   "Echinodes": "GBIF: synonym of Hemicentetes Mivart, 1871",
   "Echinogale": "GBIF: synonym of Echinops Martin, 1838",
   "Echinolestes": "GBIF: doubtful",
@@ -45095,6 +44523,7 @@
   "Guixia": "GBIF: doubtful",
   "Gujaratia": "GBIF: synonym of Diacodexis Cope, 1882",
   "Gunomys": "GBIF: synonym of Bandicota Gray, 1873",
+  "Gustafsonia": "GBIF: doubtful",
   "Guyia": "GBIF: synonym of Millardia Thomas, 1911",
   "Gygogeomys": "GBIF: synonym of Zygogeomys Merriam, 1895",
   "Gymnatis": "GBIF: synonym of Odocoileus Rafinesque, 1832",
@@ -45168,6 +44597,8 @@
   "Haploceros": "GBIF: synonym of Oreamnos Rafinesque, 1817",
   "Haplocerus": "GBIF: synonym of Oreamnos Rafinesque, 1817",
   "Haplocetus": "GBIF: doubtful",
+  "Haplocyon": "GBIF: doubtful",
+  "Haplocyonopsis": "GBIF: doubtful",
   "Haplodon": "GBIF: synonym of Aplodontia Richardson, 1829",
   "Haplodontia": "GBIF: synonym of Aplodontia Richardson, 1829",
   "Haplodus": "GBIF: synonym of Aplodontia Richardson, 1829",
@@ -45273,7 +44704,6 @@
   "Heptalxodon": "GBIF: synonym of Elasmodontomys Anthony, 1916",
   "Heptaxodon": "GBIF: synonym of Elasmodontomys Anthony, 1916",
   "Herbertlutzius": "GBIF: doubtful",
-  "Hercynodon": "GBIF: doubtful",
   "Hericulus": "GBIF: synonym of Setifer Duméril, 1806",
   "Herinaceus": "GBIF: synonym of Erinaceus Linnaeus, 1758",
   "Hermoseodon": "GBIF: doubtful",
@@ -45390,6 +44820,7 @@
   "Hsianogolestes": "GBIF: synonym of Hsiangolestes Zheng & Huang, 1984",
   "Huabeitragus": "GBIF: doubtful",
   "Huamela": "GBIF: synonym of Hippocamelus Leuckart, 1816",
+  "Huananodon": "GBIF: doubtful",
   "Huananomys": "GBIF: doubtful",
   "Huanghotherium": "GBIF: doubtful",
   "Huangotherium": "GBIF: doubtful",
@@ -45514,6 +44945,7 @@
   "Hypparion": "GBIF: synonym of Hipparion Christol, 1832",
   "Hyppopotamus": "GBIF: synonym of Hippopotamus Linnaeus, 1758",
   "Hyprodon": "GBIF: synonym of Hyperoodon Lacépède, 1804",
+  "Hypsamynodon": "GBIF: doubtful",
   "Hypselephas": "GBIF: doubtful",
   "Hypselochoerus": "GBIF: doubtful",
   "Hypsicebus": "GBIF: synonym of Tarsius Storr, 1780",
@@ -45562,6 +44994,7 @@
   "Ictidonyx": "GBIF: synonym of Ictonyx Kaup, 1835",
   "Ictidops": "GBIF: synonym of Leptictis Leidy, 1869",
   "Ictioborus": "GBIF: doubtful",
+  "Ictiocyon": "GBIF: doubtful",
   "Ictis": "GBIF: synonym of Arctictis Temminck, 1824",
   "Ictomys": "GBIF: synonym of Ictonyx Kaup, 1835",
   "Ictops": "GBIF: doubtful",
@@ -46018,6 +45451,7 @@
   "Lupulus": "GBIF: synonym of Lycalopex Burmeister, 1854",
   "Luribayomys": "GBIF: doubtful",
   "Luscus": "GBIF: synonym of Phalanger Storr, 1780",
+  "Lushiamynodon": "GBIF: doubtful",
   "Lutreola": "GBIF: synonym of Mustela Linnaeus, 1758",
   "Lutris": "GBIF: synonym of Lutra Brisson, 1762",
   "Lutrix": "GBIF: synonym of Lutra Brisson, 1762",
@@ -46424,7 +45858,6 @@
   "Milithronycteris": "GBIF: synonym of Hesperoptenus Peters, 1868",
   "Millardomys": "GBIF: synonym of Millardia Thomas, 1911",
   "Milliyowi": "GBIF: doubtful",
-  "Millsodon": "PBDB: subjective synonym of Kermackodon",
   "Mimeles": "GBIF: synonym of Pan Oken, 1816",
   "Mimetes": "GBIF: synonym of Pan Oken, 1816",
   "Mimetops": "GBIF: synonym of Chiroderma Peters, 1860",
@@ -46524,6 +45957,7 @@
   "Montifelis": "GBIF: synonym of Leopardus Gray, 1842",
   "Montisciurus": "GBIF: synonym of Paraxerus Forsyth Major, 1893",
   "Moralesictis": "GBIF: doubtful",
+  "Morawanocetus": "GBIF: doubtful",
   "Morenella": "GBIF: doubtful",
   "Mormon": "GBIF: synonym of Mandrillus Ritgen, 1824",
   "Mormops": "GBIF: synonym of Mormoops Leach, 1821",
@@ -46657,6 +46091,7 @@
   "Namafelis": "GBIF: doubtful",
   "Namaia": "GBIF: doubtful",
   "Namibimys": "GBIF: doubtful",
+  "Namibiocyon": "GBIF: doubtful",
   "Namibiodon": "GBIF: doubtful",
   "Nanelaphus": "GBIF: doubtful",
   "Nanguer": "GBIF: synonym of Nanger Lataste, 1885",
@@ -46947,6 +46382,7 @@
   "Oligodens": "GBIF: doubtful",
   "Oligodyromys": "GBIF: doubtful",
   "Oligomyotis": "GBIF: doubtful",
+  "Oligopetes": "GBIF: doubtful",
   "Oligosorex": "GBIF: synonym of Crocidosorex Lavocat, 1951",
   "Oligotherium": "GBIF: doubtful",
   "Oligotomus": "GBIF: synonym of Scoteanax Troughton, 1943",
@@ -47270,6 +46706,7 @@
   "Palonia": "GBIF: synonym of Rucervus Hodgson, 1838",
   "Paludicola": "GBIF: synonym of Arvicola Lacépède, 1799",
   "Paludilagus": "GBIF: synonym of Sylvilagus Gray, 1867",
+  "Paludocyon": "GBIF: doubtful",
   "Paludotona": "GBIF: doubtful",
   "Palurotrichus": "GBIF: doubtful",
   "Palustrimus": "GBIF: doubtful",
@@ -47303,6 +46740,7 @@
   "Paraboselaphus": "GBIF: doubtful",
   "Parabreviodon": "GBIF: doubtful",
   "Parabubalis": "GBIF: doubtful",
+  "Paracadurcodon": "GBIF: synonym of Cadurcodon Kretzoi, 1942",
   "Paracaenopus": "GBIF: doubtful",
   "Paracamelus": "GBIF: synonym of Camelus Linnaeus, 1758",
   "Paracapromys": "GBIF: synonym of Mesocapromys Varona, 1970",
@@ -47371,6 +46809,7 @@
   "Paraminiochoerus": "GBIF: doubtful",
   "Paramiocnus": "GBIF: synonym of Acratocnus Anthony, 1916",
   "Paramoceros": "GBIF: doubtful",
+  "Paramynodon": "GBIF: doubtful",
   "Paramyotis": "GBIF: synonym of Myotis Kaup, 1829",
   "Paranchitherium": "GBIF: doubtful",
   "Paraneotoma": "GBIF: doubtful",
@@ -48113,6 +47552,7 @@
   "Protragoceros": "GBIF: synonym of Protragocerus Depéret, 1887",
   "Protragoceus": "GBIF: synonym of Protragocerus Depéret, 1887",
   "Protroglodytes": "GBIF: doubtful",
+  "Protursus": "GBIF: synonym of Simocyon Wagner, 1858",
   "Protypotheroides": "GBIF: doubtful",
   "Prouintatherium": "PBDB: subjective synonym of Probathyopsis; GBIF: doubtful",
   "Provampyrus": "GBIF: synonym of Vampyravus Schlosser, 1910",
@@ -48603,6 +48043,7 @@
   "Siaga": "GBIF: synonym of Saiga Gray, 1843",
   "Siamanga": "GBIF: synonym of Symphalangus Gloger, 1841",
   "Siamangus": "GBIF: synonym of Symphalangus Gloger, 1841",
+  "Sianodon": "GBIF: doubtful",
   "Sibbaldius": "GBIF: synonym of Balaenoptera Lacépède, 1804",
   "Sibbaldus": "GBIF: synonym of Balaenoptera Lacépède, 1804",
   "Sibirosminthus": "GBIF: doubtful",
@@ -49051,6 +48492,7 @@
   "Tectonomys": "GBIF: doubtful",
   "Tehuelia": "GBIF: doubtful",
   "Teilhardella": "GBIF: doubtful",
+  "Teilhardia": "GBIF: synonym of Caenolophus Matthew & Granger, 1928",
   "Teisseiria": "GBIF: doubtful",
   "Telanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
   "Teleobunomastodon": "GBIF: doubtful",
@@ -49204,6 +48646,7 @@
   "Torquatus": "GBIF: synonym of Callicebus Thomas, 1903",
   "Torrejonia": "GBIF: doubtful",
   "Torticornis": "GBIF: doubtful",
+  "Torynobelodon": "GBIF: doubtful",
   "Toscanius": "GBIF: synonym of Megantereon Croizet & Jobert, 1828",
   "Toscanosmilus": "GBIF: synonym of Megantereon Croizet & Jobert, 1828",
   "Tossunnoria": "GBIF: doubtful",
@@ -49451,6 +48894,7 @@
   "Waslamys": "GBIF: synonym of Protophiomys Jaeger, Denys & Coiffait, 1985",
   "Werdelinus": "GBIF: doubtful",
   "Weyenberghia": "GBIF: doubtful",
+  "Willungacetus": "GBIF: doubtful",
   "Wilsonius": "GBIF: synonym of Mioscalops Ostrander, Mebrate & Wilson, 1986",
   "Wonbatus": "GBIF: synonym of Vombatus É.Geoffroy Saint-Hilaire, 1803",
   "Woodomys": "GBIF: doubtful",
@@ -49567,15 +49011,5 @@
   "Troglodytes": "aves8",
   "Venyukovia": "synapsida"
  },
- "leads": [
-  {
-   "name": "Scythicorhinus",
-   "title": "Scythicorhinus vekuai gen. nov. et comb. nov. (Mammalia, Rhinocerotidae) from the Pliocene of Georgia and its implications for the early evolution of Coelodonta and Stephanorhinus",
-   "doi": "10.1038/s41598-026-57113-0",
-   "year": 2026,
-   "journal": "Sci Rep",
-   "via": "europepmc",
-   "term": "Mammalia"
-  }
- ]
+ "leads": []
 }
