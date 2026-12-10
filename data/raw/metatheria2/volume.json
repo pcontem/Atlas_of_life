@@ -12,15 +12,15 @@
 "living": 80,
 "with_entry": 0,
 "gaps": {
-"authority": 12,
-"type_species": 122,
-"species": 56,
-"age": 29,
-"formations": 57,
+"authority": 7,
+"type_species": 120,
+"species": 52,
+"age": 26,
+"formations": 54,
 "wikipedia": 132,
 "literature": 69,
 "images": 146,
-"silhouette": 35,
+"silhouette": 34,
 "distribution": 10
 }
 },
@@ -6861,22 +6861,26 @@
 "name": "Dilgaringa",
 "extant": false,
 "sources": [
+"pbdb",
 "owner"
 ],
 "conflicts": [],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Archer et al. 1987",
+"source": "PBDB"
+},
 "type_species": null,
 "species": [],
 "age": null,
 "formations": [],
 "placement": {
-"pbdb_parent": "",
-"family": "",
-"order": "",
+"pbdb_parent": "Pilkipildridae",
+"family": "Pilkipildridae",
+"order": "NO_ORDER_SPECIFIED",
 "wikipedia_parent": ""
 },
-"pbdb_reference": "",
+"pbdb_reference": "M. Archer, R. H. Tedford, and T. H. Rich. 1987. The Pilkipildridae, a new family and four new species of petauroid possums (Marsupialia: Phalangeridae) from the Australian Miocene.  In M. Archer (ed.), Possums and Opossums: Estudies in Evolution 2:607-627",
 "wikipedia": null,
 "citations": [],
 "papers": [],
@@ -6889,7 +6893,6 @@
 "silhouette": null,
 "distribution": null,
 "gaps": [
-"authority",
 "species",
 "type_species",
 "age",
@@ -7523,22 +7526,59 @@
 "name": "Djilgaringa",
 "extant": false,
 "sources": [
+"pbdb",
 "owner"
 ],
 "conflicts": [],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Archer et al. 1987",
+"source": "PBDB"
+},
 "type_species": null,
-"species": [],
-"age": null,
-"formations": [],
+"species": [
+{
+"name": "Djilgaringa gillespiei",
+"authority": "Archer et al. 1987",
+"first_ma": 15.98,
+"last_ma": 11.63
+},
+{
+"name": "Djilgaringa thompsoni",
+"authority": "Archer et al. 1987",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 27.3,
+"last_ma": 11.63,
+"early": "Chattian",
+"late": "Serravallian",
+"source": "PBDB",
+"occurrences": 4
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Australia",
+"interval": "Aquitanian–Serravallian",
+"n": 3
+},
+{
+"formation": "Namba",
+"country": "Australia",
+"interval": "Late Oligocene",
+"n": 1
+}
+],
 "placement": {
-"pbdb_parent": "",
-"family": "",
-"order": "",
+"pbdb_parent": "Pilkipildridae",
+"family": "Pilkipildridae",
+"order": "NO_ORDER_SPECIFIED",
 "wikipedia_parent": ""
 },
-"pbdb_reference": "",
+"pbdb_reference": "M. Archer, R. H. Tedford, and T. H. Rich. 1987. The Pilkipildridae, a new family and four new species of petauroid possums (Marsupialia: Phalangeridae) from the Australian Miocene.  In M. Archer (ed.), Possums and Opossums: Estudies in Evolution 2:607-627",
 "wikipedia": null,
 "citations": [],
 "papers": [],
@@ -7551,11 +7591,7 @@
 "silhouette": null,
 "distribution": null,
 "gaps": [
-"authority",
-"species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
 "literature",
 "images",
@@ -24346,22 +24382,65 @@
 "name": "Pilkipildra",
 "extant": false,
 "sources": [
+"pbdb",
 "owner"
 ],
 "conflicts": [],
 "has_entry": false,
-"authority": null,
+"authority": {
+"value": "Archer et al. 1987",
+"source": "PBDB"
+},
 "type_species": null,
-"species": [],
-"age": null,
-"formations": [],
+"species": [
+{
+"name": "Pilkipildra handi",
+"authority": "Archer et al. 1987",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Pilkipildra taylori",
+"authority": "Archer et al. 1987",
+"first_ma": 33.9,
+"last_ma": 23.04
+}
+],
+"age": {
+"first_ma": 33.9,
+"last_ma": 23.04,
+"early": "Rupelian",
+"late": "Chattian",
+"source": "PBDB",
+"occurrences": 4
+},
+"formations": [
+{
+"formation": "Namba",
+"country": "Australia",
+"interval": "Late Oligocene",
+"n": 2
+},
+{
+"formation": "Etadunna",
+"country": "Australia",
+"interval": "Late Oligocene",
+"n": 1
+},
+{
+"formation": "Ettadunna",
+"country": "Australia",
+"interval": "Oligocene",
+"n": 1
+}
+],
 "placement": {
-"pbdb_parent": "",
-"family": "",
-"order": "",
+"pbdb_parent": "Pilkipildridae",
+"family": "Pilkipildridae",
+"order": "NO_ORDER_SPECIFIED",
 "wikipedia_parent": ""
 },
-"pbdb_reference": "",
+"pbdb_reference": "M. Archer, R. H. Tedford, and T. H. Rich. 1987. The Pilkipildridae, a new family and four new species of petauroid possums (Marsupialia: Phalangeridae) from the Australian Miocene.  In M. Archer (ed.), Possums and Opossums: Estudies in Evolution 2:607-627",
 "wikipedia": null,
 "citations": [],
 "papers": [],
@@ -24374,11 +24453,7 @@
 "silhouette": null,
 "distribution": null,
 "gaps": [
-"authority",
-"species",
 "type_species",
-"age",
-"formations",
 "wikipedia",
 "literature",
 "images",
@@ -29450,22 +29525,36 @@
 "name": "Sororyctes",
 "extant": false,
 "sources": [
+"pbdb",
 "owner"
 ],
 "conflicts": [],
 "has_entry": false,
-"authority": null,
-"type_species": null,
-"species": [],
+"authority": {
+"value": "Gingerich et al. 1998",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Sororyctes ghaznavii",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Sororyctes ghaznavii",
+"authority": "Gingerich et al. 1998",
+"first_ma": null,
+"last_ma": null
+}
+],
 "age": null,
 "formations": [],
 "placement": {
-"pbdb_parent": "",
-"family": "",
-"order": "",
+"pbdb_parent": "Sororyctidae",
+"family": "Sororyctidae",
+"order": "NO_ORDER_SPECIFIED",
 "wikipedia_parent": ""
 },
-"pbdb_reference": "",
+"pbdb_reference": "P. D. Gingerich, M. Arif, I. Hussain, and S. G. Abbas. 1998. First early Eocene land mammals from the Upper Ghazij Formation of the Sor Range, Balochistan.  In M. I. Ghaznavi, S. M. Raza, M. T. Hasan (eds.), Siwaliks of South Asia",
 "wikipedia": null,
 "citations": [],
 "papers": [],
@@ -29478,9 +29567,6 @@
 "silhouette": null,
 "distribution": null,
 "gaps": [
-"authority",
-"species",
-"type_species",
 "age",
 "formations",
 "wikipedia",
@@ -33548,22 +33634,50 @@
 "name": "Wirunodon",
 "extant": false,
 "sources": [
+"pbdb",
 "owner"
 ],
 "conflicts": [],
 "has_entry": false,
-"authority": null,
-"type_species": null,
-"species": [],
-"age": null,
-"formations": [],
+"authority": {
+"value": "Goin and Candela 2004",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Wirunodon chanku",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Wirunodon chanku",
+"authority": "Goin and Candela 2004",
+"first_ma": 33.9,
+"last_ma": 27.3
+}
+],
+"age": {
+"first_ma": 33.9,
+"last_ma": 27.3,
+"early": "Rupelian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Yahuarango",
+"country": "Peru",
+"interval": "Rupelian",
+"n": 1
+}
+],
 "placement": {
-"pbdb_parent": "",
-"family": "",
-"order": "",
+"pbdb_parent": "Marsupialia",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
 "wikipedia_parent": ""
 },
-"pbdb_reference": "",
+"pbdb_reference": "F. J. Goin and A. M. Candela. 2004. New Paleogene Marsupials from the Amazon Basin of Eastern Peru. Natural History Museum of Los Angeles County, Science Series 40:15-60",
 "wikipedia": null,
 "citations": [],
 "papers": [],
@@ -33573,18 +33687,15 @@
 "oa_figures": 0,
 "sheet": "sheets/metatheria2: Wirunodon.jpg"
 },
-"silhouette": null,
+"silhouette": {
+"matched": "Marsupialia",
+"genus_level": false
+},
 "distribution": null,
 "gaps": [
-"authority",
-"species",
-"type_species",
-"age",
-"formations",
 "wikipedia",
 "literature",
-"images",
-"silhouette"
+"images"
 ]
 },
 "Woodburnodon": {

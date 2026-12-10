@@ -52,7 +52,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 233 | 5904 |
 | Partial entries to complete | 30 | 565 |
 | Images | 31 | 2790 |
-| Scope checks | 18 | 167 |
+| Scope checks | 17 | 162 |
 
 ### 1. Genera to write
 
@@ -700,8 +700,6 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
-- [ ] **`scope-mammalia1-01`** — Check scope: harvested with Mammalia I — crown mammals outside Theria, family outside its clades (5)
-  Dilgaringa, Djilgaringa, Pilkipildra, Sororyctes, Wirunodon
 
 ## Left out on purpose
 
