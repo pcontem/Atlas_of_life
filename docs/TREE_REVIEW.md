@@ -1098,3 +1098,23 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   triconodontids (Jeholodentidae paraphyletic); stem tribosphenidans and zatherians (Aegialodon, Kielantherium, Vincelestes,
   Palaeoxonodon…) in Cladotheria; Thereuodon, Kuehneon and Trishulotherium (PBDB "Symmetrodonta", not a natural group) in Trechnotheria
   incertae sedis.
+
+## 2026-12-10 — Metatheria II volume (Australidelphia)
+- Backbone node Australidelphia with Microbiotheria, Yalkaparidontia, Dasyuromorphia, Peramelemorphia, Notoryctemorphia,
+  Diprotodontia and their families and genus nodes is replaced by the volume `metatheria2` (root Australidelphia, attached to
+  Marsupialia: the backbone node until Metatheria I is merged, then that volume's clade). Hulitherium, a backbone genus the census
+  did not list, is written from its Wikipedia revision; Woodburnodon (backbone node in Paucituberculata) is a microbiothere.
+- Structure from the cited revisions checked against PBDB: Australidelphia > Microbiotheria (Microbiotheriidae), Dasyuromorphia
+  (Dasyuridae, Thylacinidae, Myrmecobiidae), Peramelemorphia (Peramelidae), Notoryctidae, Diprotodontia > Vombatiformes
+  (Vombatidae, Phascolarctidae, Diprotodontidae, Palorchestidae, Thylacoleonidae, Wynyardiidae, Ilariidae), Phalangeridae,
+  Burramyidae, Petauridae, Pseudocheiridae, Acrobatidae, Macropodiformes (Macropodidae > Macropodinae, Sthenurinae; Potoroidae,
+  Hypsiprymnodontidae, Balbaridae).
+- Not used as clades: Phalangeriformes (paraphyletic, Phalangeriformes revision); Phalangeroidea and Petauroidea (their revisions
+  give no defining features); Notoryctemorphia and Yalkaparidontia (one family or one genus: Notoryctidae holds both marsupial-mole
+  genera, Yalkaparidon sits in Australidelphia); families whose Wikipedia title redirects to a single genus or species
+  (Thylacomyidae, Chaeropodidae, Yaralidae, Maradidae, Mukupirnidae, Tarsipedidae, Ektopodontidae, Lagostrophinae) or that have
+  no article (Malleodectidae has no features in its revision; Miralinidae, Pilkipildridae): their genera sit in the next clade up.
+- Literature over PBDB: Acrobates in Acrobatidae (PBDB: Macropodidae); Barinya in Dasyuromorphia with Malleodectidae (Malleodectidae
+  revision; PBDB: Dasyuridae Barinyainae); Lagostrophus and Tjukuru in Macropodidae incertae sedis (PBDB: Sthenurinae; the
+  banded hare-wallaby and Sthenurinae revisions disagree); Gaylordia (PBDB Malleodectidae, but Brazilian) in Australidelphia
+  incertae sedis.

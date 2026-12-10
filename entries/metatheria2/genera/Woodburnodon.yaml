@@ -1,0 +1,81 @@
+name: Woodburnodon
+rank: genus
+parent: microbiotheria
+incertae_sedis: false
+placement_note: ''
+authority: Goin et al. 2007
+type_species: Woodburnodon casei
+type_species_note: The only valid species.
+summary: Woodburnodon is an extinct genus of Woodburnodontidae from the Ypresian–Bartonian of Antarctica, Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 37.71
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Woodburnodon casei
+  authority: Goin et al. 2007
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: original description
+formations:
+- formation: La Meseta
+  group: ''
+  members: [Telm 5]
+  country: Antarctica
+  regions: [Seymour Island]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: la-meseta-antarctica
+- formation: Las Flores
+  group: Río Chico
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: las-flores-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dde4f926-c04c-47ef-a337-927ceb36e7ef/vector.svg
+  png: https://images.phylopic.org/images/dde4f926-c04c-47ef-a337-927ceb36e7ef/raster/512x389.png
+  page: https://www.phylopic.org/images/dde4f926-c04c-47ef-a337-927ceb36e7ef
+  attribution: Sarah Werning
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Dromiciops gliroides
+  matched: Microbiotheria
+  genus_level: false
+sources:
+- kind: original
+  text: F. J. Goin, N. Zimicz, M. A. Reguero, S. N. Santillana, S. A. Marenssi, and J. J. Moly. 2007. New marsupial
+    (Mammalia) from the Eocene of Antarctica, and the origins and affinities of the Microbiotheria. Revista de la
+    Asociación Geológica Argentina 62(4):597-603
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Woodburnodon (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Woodburnodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Woodburnodon”. English Wikipedia, revision 1339441307.
+  url: https://en.wikipedia.org/w/index.php?title=Woodburnodon&oldid=1339441307
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

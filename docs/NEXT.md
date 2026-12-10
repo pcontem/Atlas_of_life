@@ -4,6 +4,30 @@
 
 
 
+# Metatheria II — Australidelphia (2026-12-10)
+
+Done: atlas.yml runs 1–5 (census PBDB `Australidelphia`, COL Microbiotheria, Dasyuromorphia, Peramelemorphia, Notoryctemorphia
+and Diprotodontia, Wikipedia; merges added Djarthia, Naraboryctes and Yalkaparidon, which PBDB flags as form taxa, the
+pilkipildrids, and Hulitherium), 31 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-10_metatheria2.json), 236 genus drafts from the data alone (Tous, Dactylonax, Hulitherium
+and Galanarla corrected by hand from their revisions), 16 PBDB synonyms to excluded.yaml, 28 names to not_written.yaml.
+Image candidates: maps, charts, skins, old plates and figures of several taxa removed by name; the rest are unreviewed.
+
+Open:
+- Living genera PBDB lists but the Catalogue of Life does not accept (Paracyon, Cercaertus, Phascolaretus, Thylacis, Schoinobates,
+  Peradorcas): in not_written.yaml as "no source"; probably old names of Thylacinus, Cercartetus, Phascolarctos, Isoodon,
+  Petauroides and Petrogale. Check and move them to excluded.yaml with a reference.
+- Recent splits accepted by PBDB but not by COL (Murexechinus, Micromurexia, Paramurexia, Phascomurexia, Notamacropus, Osphranter,
+  Dactylonax, Tous): written; check against the current mammal checklist.
+- Position to check: Lagostrophus and Tjukuru (Sthenurinae or Lagostrophinae); Gaylordia and Monodelphopsis (Brazilian genera
+  that PBDB puts in Australidelphia); Keeuna, Phantasmodon and the other keeunamorphians (a group not yet in the atlas); Archerus
+  and Weirdodectes; Sceparnodon (PBDB Phascolomyidae).
+- Families without clade entries (TREE_REVIEW.md): harvest their sources and add the ones with consensus (Thylacomyidae, Miralinidae,
+  Pilkipildridae, Ektopodontidae, Malleodectidae, Phalangeroidea / Petauroidea).
+- Archerium (PBDB flags it as a form taxon) was not checked; Galanarla tessellata spelling.
+- The vernacular Wikipedia pages (Bettong, Dunnart, Mulgara, Pademelon, Potoroo, Quoll) came from the category "Prehistoric
+  marsupials"; their text may help rewrite the drafts of Bettongia, Sminthopsis, Dasycercus, Thylogale, Potorous and Dasyurus.
+
 # Famous genera — rewrites of thin drafts (2026-12-09)
 
 Done (batch 1, branch entry/famous-01): 21 well-known genera rewritten from the full text of their cited Wikipedia
