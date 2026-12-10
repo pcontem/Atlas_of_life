@@ -5,17 +5,32 @@ group: ''
 country: United States
 regions: [Utah, Wyoming]
 location:
-  lat: 44.101
-  lng: -107.754
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: 44.103
+  lng: -107.757
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"channel"', estuary/bay, terrestrial indet., lacustrine - large]
-lithology: [sandstone, conglomerate, not reported, siltstone]
-pbdb_collections: ['14431', '14433', '14458', '14465', '14473', '14480', '14487', '70269', '70453', '70454', '128462',
-  '236220']
+environment: ['"channel"', estuary/bay, lacustrine - large, terrestrial indet.]
+lithology: [sandstone, conglomerate, siltstone, not reported]
+pbdb_collections:
+- '14431'
+- '14433'
+- '14439'
+- '14440'
+- '14458'
+- '14465'
+- '14473'
+- '14479'
+- '14480'
+- '14486'
+- '14487'
+- '70269'
+- '70453'
+- '70454'
+- '128462'
+- '236220'
 includes: []
 summary: ''
 paleoenvironment: ''
