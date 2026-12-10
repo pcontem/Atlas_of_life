@@ -38,10 +38,10 @@ Content level: **full** = holotype, material and biology written from the source
 | Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles (`sauropsida`) | 2026-12-06 | 236 | 0 | 0 | 236 | 0 | 18 | 124 | 142 | 0 |
 | Synapsida I — early synapsids and non-cynodont therapsids (`synapsida`) | 2026-12-06 | 482 | 0 | 0 | 482 | 0 | 32 | 258 | 252 | 0 |
 | Mammalia I — crown mammals outside Theria (`mammalia1`) | 2026-12-10 | 356 | 0 | 0 | 356 | 0 | 49 | 257 | 64 | 0 |
-| Metatheria I — metatherians outside Australidelphia (`metatheria1`) | 2026-12-10 | 277 | 0 | 0 | 277 | 0 | 16 | 235 | 8 | 1 |
+| Metatheria I — metatherians outside Australidelphia (`metatheria1`) | 2026-12-10 | 277 | 0 | 0 | 277 | 0 | 16 | 235 | 8 | 2 |
 | Synapsida II — cynodonts outside the crown mammals (`synapsida2`) | 2026-12-10 | 202 | 0 | 0 | 202 | 0 | 29 | 127 | 76 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **8160** | **1414** | **565** | **6181** | **0** | **830** | **3025** | **2608** | **5** |
+| **Total** | | **8160** | **1414** | **565** | **6181** | **0** | **830** | **3025** | **2608** | **6** |
 
 ## NEXT
 
@@ -49,11 +49,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 2 | 5 |
+| Genera to write | 2 | 6 |
 | Thin drafts to rewrite | 244 | 6181 |
 | Partial entries to complete | 30 | 565 |
 | Images | 32 | 3025 |
-| Scope checks | 17 | 162 |
+| Scope checks | 18 | 163 |
 
 ### 1. Genera to write
 
@@ -61,8 +61,8 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
 
 - [ ] **`write-aves1-01`** — Write missing genera of Aves I (Palaeognathae and Galloanserae) (4)
   Caccabis, Eortyx, Pediocaetes, Percolinus
-- [ ] **`write-metatheria1-01`** — Write missing genera of Metatheria I — metatherians outside Australidelphia (1)
-  Sinodelphys
+- [ ] **`write-metatheria1-01`** — Write missing genera of Metatheria I — metatherians outside Australidelphia (2)
+  Sinodelphys, Wirunodon
 
 ### 2. Thin drafts to rewrite
 
@@ -727,6 +727,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
+- [ ] **`scope-metatheria1-01`** — Check scope: harvested with Metatheria I — metatherians outside Australidelphia, family outside its clades (1)
+  Sororyctes
 
 ## Left out on purpose
 
@@ -821,7 +823,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Prodinoceras | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Pseudotribos | `mammalia1` | other volume | A shuotheriid, written in Synapsida II (Mammaliaformes incertae sedis). |
 | Shuotherium | `mammalia1` | other volume | A shuotheriid, written in Synapsida II (Mammaliaformes incertae sedis). |
-| Sororyctes | `mammalia1` | other volume | PBDB Sororyctidae, Australian Cenozoic marsupials; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Tetheopsis | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Theroteinus | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
 | Thomasia | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
@@ -829,7 +830,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Trilobodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Uintatherium | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Wanotherium | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Wirunodon | `mammalia1` | other volume | PBDB parent Marsupialia; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Woutersia | `mammalia1` | other volume | A Triassic 'symmetrodont' possibly related to Docodonta, written in Synapsida II. |
 | Eutemodus | `metatheria1` | misspelling | PBDB variant spelling of Eutemnodus (Borhyaenidae), which has the entry. |
 | Pithiculites | `metatheria1` | misspelling | PBDB variant spelling of Pitheculites Ameghino 1901 (Abderitidae), which has the entry. |

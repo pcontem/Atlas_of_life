@@ -9,20 +9,20 @@
 "census_date": "2026-12-10",
 "built": "2026-12-10",
 "counts": {
-"valid": 368,
-"extinct": 345,
+"valid": 370,
+"extinct": 347,
 "living": 23,
 "with_entry": 0,
 "gaps": {
 "authority": 19,
 "type_species": 149,
 "species": 96,
-"age": 43,
-"formations": 114,
-"wikipedia": 191,
-"literature": 147,
-"images": 278,
-"silhouette": 148,
+"age": 44,
+"formations": 115,
+"wikipedia": 193,
+"literature": 149,
+"images": 280,
+"silhouette": 149,
 "distribution": 3
 }
 },
@@ -35252,6 +35252,60 @@
 "images"
 ]
 },
+"Sororyctes": {
+"name": "Sororyctes",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gingerich et al. 1998",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Sororyctes ghaznavii",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Sororyctes ghaznavii",
+"authority": "Gingerich et al. 1998",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Sororyctidae",
+"family": "Sororyctidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "P. D. Gingerich, M. Arif, I. Hussain, and S. G. Abbas. 1998. First early Eocene land mammals from the Upper Ghazij Formation of the Sor Range, Balochistan.  In M. I. Ghaznavi, S. M. Raza, M. T. Hasan (eds.), Siwaliks of South Asia",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/metatheria1: Sororyctes.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Sparassocynus": {
 "name": "Sparassocynus",
 "extant": false,
@@ -39360,6 +39414,74 @@
 "formations",
 "images",
 "silhouette"
+]
+},
+"Wirunodon": {
+"name": "Wirunodon",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Goin and Candela 2004",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Wirunodon chanku",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Wirunodon chanku",
+"authority": "Goin and Candela 2004",
+"first_ma": 33.9,
+"last_ma": 27.3
+}
+],
+"age": {
+"first_ma": 33.9,
+"last_ma": 27.3,
+"early": "Rupelian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Yahuarango",
+"country": "Peru",
+"interval": "Rupelian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Marsupialia",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "F. J. Goin and A. M. Candela. 2004. New Paleogene Marsupials from the Amazon Basin of Eastern Peru. Natural History Museum of Los Angeles County, Science Series 40:15-60",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/metatheria1: Wirunodon.jpg"
+},
+"silhouette": {
+"matched": "Marsupialia",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images"
 ]
 },
 "Woodburnodon": {
