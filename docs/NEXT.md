@@ -49,6 +49,28 @@ Open:
   Haramiyaviidae, Theroteinidae; Abdalodontinae, Aleodontinae, Chalimininae, Traversodontinae.
 - Mitredon: PBDB marks it as extant; written as extinct.
 
+# Mammalia I — crown mammals outside Theria (2026-12-10)
+
+Done: atlas.yml runs 1–2 (run 1 lacked the census group; run 2 is the one used), 49 clade entries from the cited Wikipedia
+revisions and PBDB (data/raw/tree/clade_sources_2026-12-09_mammalia1.json), 356 genus drafts from the data alone, 37 PBDB synonyms
+to excluded.yaml, 38 names to not_written.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- To add to Synapsida II (not harvested there): Tikitherium and Kalaallitkigun (atlas.yml merge run with `extra`).
+- Haramiyidans: Late Triassic ones are in Synapsida II; Euharamiyida (with Hahnodontidae and the PBDB Kermackodontidae) here in
+  Allotheria. Avashishta and Staffia (PBDB Haramyidae) sit in Hahnodontidae incertae sedis until checked.
+- Placement to check: Adalatherium (PBDB Adalatheriidae; with the sudamericids), Groeberia (gondwanathere or metatherian),
+  Magallanodon, Patagonia and Patagomaia (gondwanatheres without a family), Parvopalus (steropodontid?), Stirtodon (teinolophid?),
+  Fruitafossor, Atlasodon, Gobiotheriodon, Microderson, Likhoeletherium and Mozomus (Mammalia incertae sedis).
+- Validity to check (M1): Lufengoconodon (PBDB valid; English Wikipedia redirects it to Sinoconodon).
+- Families not used as clades (M6): Arboroharamiyidae, Eleutherodontidae, Shenshouidae, Kermackodontidae, Lambdopsalidae,
+  Sloanbaataridae, Cimolomyidae, Boffiidae, Plagiaulacidae, Arginbaataridae, Corriebaataridae, Hahnotheriidae, Zofiabaataridae,
+  Jeholodentidae, Klameliidae, Amphidontidae, Thereuodontidae, Kermackiidae, Picopsidae, Vincelestidae, Bishopidae, Bondesiidae,
+  Reigitheriidae, Casamiquelidae, Donodontidae, Mozomuridae, Adalatheriidae; Plagiaulacida (paraphyletic), Symmetrodonta, Zatheria,
+  Tribosphenida (would hold only Theria and a few stem genera).
+- PBDB therians outside its Theria (dinoceratans, ptolemaiidans, Pilkipildridae…) are listed in not_written.yaml for the Theria volumes.
+
 # Synapsida I — early synapsids and non-cynodont therapsids (2026-12-06)
 
 Done: atlas.yml runs 1–2 (census PBDB + Wikipedia, collection; run 2 adds Arisierpeton, Lalieudorhynchus and Tapinocaninus, which

@@ -1076,3 +1076,25 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Tricuspes, a dromatheriid, moves from Synapsida I (Therapsida) to Dromatheriidae. The shuotheriids (Shuotherium, Pseudotribos),
   Woutersia and Condorodon sit in Mammaliaformes incertae sedis: the cited revisions place them either near the docodontans or
   among the crown mammals.
+
+## 2026-12-10 — Mammalia I volume (crown mammals outside Theria)
+- Backbone nodes Monotremata (with Tachyglossidae and Ornithorhynchidae) and Theriimorpha (with Haramiyida, Allotheria,
+  Gondwanatheria, Multituberculata, Eutriconodonta, Trechnotheria, Spalacotheroidea, Dryolestoida) and their genus nodes are replaced
+  by the volume `mammalia1` (attached to the backbone node Mammalia; roots Australosphenida, Monotremata, Eutriconodonta, Allotheria,
+  Trechnotheria). The backbone node Theria now hangs from the volume clade Cladotheria. Misspelled backbone genus nodes removed:
+  Voalticotherium (Volaticotherium), Sioconodon (Sinoconodon), Fossomanus (Fossiomanus), Yeotherium; Brasilodon and Adelobasileus
+  go to Synapsida II. Theriimorpha is not used: the cited revisions treat the volume's lineages as successive branches of Mammalia.
+- Structure from the cited revisions checked against PBDB: Australosphenida > Henosferidae, Ausktribosphenidae; Monotremata >
+  Teinolophidae, Steropodontidae, Kollikodontidae, Ornithorhynchidae, Tachyglossidae; Eutriconodonta > Triconodontidae,
+  Gobiconodontidae, Amphilestidae; Allotheria > Multituberculata (Paulchoffatiidae, Pinheirodontidae, Allodontidae, Albionbaataridae,
+  Eobaataridae, Cimolodonta > Ptilodontoidea (Ptilodontidae, Neoplagiaulacidae, Cimolodontidae), Taeniolabidoidea (Taeniolabididae),
+  Djadochtatherioidea (Djadochtatheriidae), Kogaionidae, Microcosmodontidae, Eucosmodontidae), Gondwanatheria (Sudamericidae,
+  Ferugliotheriidae), Euharamiyida (Hahnodontidae); Trechnotheria > Spalacotheriidae, Zhangheotheriidae, Tinodontidae, Cladotheria >
+  Dryolestida (Dryolestidae, Paurodontidae), Meridiolestida (Mesungulatidae), Amphitheriidae, Peramuridae.
+- Monotremata is kept beside Australosphenida, not inside it: the Monotreme and Australosphenida revisions call the grouping disputed.
+- Literature over PBDB: Amphidontidae genera (PBDB Symmetrodonta) in Amphilestidae, as eutriconodonts (Amphidontidae revision);
+  Kermackodontidae genera (Megaconus, Vilevolodon, Maiopatagium, Xianshou…) in Euharamiyida (their revisions); Lambdopsalidae in
+  Taeniolabidoidea and Sloanbaataridae in Djadochtatherioidea (superfamily revisions), not used as clades; Yanoconodon with the
+  triconodontids (Jeholodentidae paraphyletic); stem tribosphenidans and zatherians (Aegialodon, Kielantherium, Vincelestes,
+  Palaeoxonodon…) in Cladotheria; Thereuodon, Kuehneon and Trishulotherium (PBDB "Symmetrodonta", not a natural group) in Trechnotheria
+  incertae sedis.

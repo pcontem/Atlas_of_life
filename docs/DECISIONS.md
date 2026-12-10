@@ -812,3 +812,15 @@ Cynodontia; the backbone node Mammalia hangs from its clade Mammaliaformes. 29 c
 placed by PBDB family or parent mapped onto the volume clades and by the cited revisions where they differ (docs/TREE_REVIEW.md);
 33 PBDB junior synonyms to excluded.yaml; Sanshuilophus (a placental) and Akidolestes (a spalacotheriid, Mammalia I) to
 not_written.yaml. PBDB marks the Rhaetian cynodont Mitredon as extant: written as extinct with a curation note.
+
+## 2026-12-10 — Mammalia I: crown mammals outside Theria as one volume
+Owner (2026-12-09, overnight request, with Synapsida II). The census (atlas.yml, PBDB base `Mammalia^Theria`, COL Monotremata for the
+living genera) first ran without its `sources.yaml` group and read the Wikipedia categories of every mammal family; run 2 with the
+group gave 394 valid genera. PBDB keeps some therians outside its Theria (dinoceratans, ptolemaiidans, Australian Oligocene
+marsupials, Cenozoic genera left in Mammalia without a family): 26 of them, and the Wikipedia matches Echidna (the monotremes; the
+genus is a moray eel) and Volaticotherini (a clade name), go to not_written.yaml, waiting for the Theria volumes; ten mammaliaforms
+outside Mammalia (Late Triassic haramiyidans, shuotheriids, Erythrotherium, Tikitherium, Kalaallitkigun…) are left to Synapsida II.
+The volume attaches to the backbone node Mammalia with five roots; Theria hangs from its clade Cladotheria. 49 clade entries; 356
+genus drafts from the data alone, placed by PBDB family and by the cited revisions (docs/TREE_REVIEW.md); the three living genera
+(Ornithorhynchus, Tachyglossus, Zaglossus) carry their GBIF distribution; 37 PBDB junior synonyms to excluded.yaml (Kirtlingtonia,
+a synonym of Kermackodon, is therefore removed from Synapsida II).

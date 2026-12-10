@@ -1,0 +1,119 @@
+name: Essonodon
+rank: genus
+parent: cimolodonta
+incertae_sedis: false
+placement_note: ''
+authority: Simpson 1927
+type_species: Essonodon browni
+type_species_note: The only valid species.
+summary: Essonodon is an extinct genus of Cimolomyidae from the Campanian–Maastrichtian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 23
+  note: ''
+species:
+- name: Essonodon browni
+  authority: Simpson 1927
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Hell Creek
+  group: Montana
+  members: [Upper]
+  country: United States
+  regions: [Montana, North Dakota]
+  interval: Lancian
+  occurrences: 15
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
+- formation: Fruitland
+  group: ''
+  members: [Fossil Forest]
+  country: United States
+  regions: [New Mexico]
+  interval: Late Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: fruitland-united-states
+- formation: Kirtland
+  group: ''
+  members: [Hunter Wash, Naashoibito]
+  country: United States
+  regions: [New Mexico]
+  interval: Late Campanian–Lancian
+  occurrences: 2
+  ma: [66.0, 83.6]
+  id: kirtland-united-states
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Lancian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: lance-united-states
+- formation: Frenchman
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Lancian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: frenchman-canada
+- formation: Ojo Alamo
+  group: ''
+  members: [Naashoibito]
+  country: United States
+  regions: [New Mexico]
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: ojo-alamo-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507/vector.svg
+  png: https://images.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507/raster/512x230.png
+  page: https://www.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Meniscoessus robustus
+  matched: Cimolomyidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. G. Simpson. 1927. Mammalian Fauna of the Hell Creek Formation of Montana. American Museum Novitates 267:1-8
+- kind: literature
+  text: 'Williamson, Thomas E.; Brusatte, Stephen L.; Secord, Ross; Shelley, Sarah 2016. A new taeniolabidoid multituberculate
+    (Mammalia) from the middle Puercan of the Nacimiento Formation, New Mexico, and a revision of taeniolabidoid
+    systematics and phylogeny. Zoological Journal of the Linnean Society 177(1): 183–208. doi:10.1111/zoj.12336'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Essonodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Essonodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Essonodon”. English Wikipedia, revision 1384660480.
+  url: https://en.wikipedia.org/w/index.php?title=Essonodon&oldid=1384660480
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

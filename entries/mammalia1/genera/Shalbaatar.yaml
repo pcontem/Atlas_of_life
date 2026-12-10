@@ -1,0 +1,77 @@
+name: Shalbaatar
+rank: genus
+parent: spalacotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Nessov 1997
+type_species: Shalbaatar bakht
+type_species_note: The only valid species.
+summary: Shalbaatar is an extinct genus of Spalacotheriidae from the Turonian–Coniacian of Uzbekistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 93.9
+  last_ma: 85.7
+  early_interval: Turonian
+  late_interval: Coniacian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Shalbaatar bakht
+  authority: Nessov 1997
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: original description
+formations:
+- formation: Bissekty
+  group: ''
+  members: []
+  country: Uzbekistan
+  regions: [Navoi]
+  interval: Middle Turonian–Late Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: bissekty-uzbekistan
+- formation: Aitym
+  group: ''
+  members: []
+  country: Uzbekistan
+  regions: [Navoi]
+  interval: Late Turonian–Coniacian
+  occurrences: 1
+  ma: [85.7, 93.9]
+  id: aitym-uzbekistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/234cfcef-a1f2-41d8-9bc4-88bc95f5999b/vector.svg
+  png: https://images.phylopic.org/images/234cfcef-a1f2-41d8-9bc4-88bc95f5999b/raster/512x326.png
+  page: https://www.phylopic.org/images/234cfcef-a1f2-41d8-9bc4-88bc95f5999b
+  attribution: DaCaTaraptor
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Yaverlestes gassoni
+  matched: Spalacotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. A. Nessov. 1997.  In L. B. Goloneva & A. O. Averianov (ed.), Nemorskiye Pozvonochnyye Melovogo Perioda
+    Severnoy Yevrazii [Cretaceous Non-Marine Vertebrates of Northern Eurasia]
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Shalbaatar (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Shalbaatar
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

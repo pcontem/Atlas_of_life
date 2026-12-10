@@ -1,0 +1,80 @@
+name: Krauseia
+rank: genus
+parent: neoplagiaulacidae
+incertae_sedis: false
+placement_note: ''
+authority: Vianey-Liaud 1986
+type_species: Krauseia clemensi
+type_species_note: The only valid species.
+summary: Krauseia is an extinct genus of Neoplagiaulacidae from the Danian–Selandian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 63.4
+  last_ma: 60.9
+  early_interval: Danian
+  late_interval: Selandian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Krauseia clemensi
+  authority: (Sloan 1981)
+  first_ma: 63.4
+  last_ma: 60.9
+  interval: Danian–Selandian
+  reference: original description
+formations:
+- formation: Nacimiento
+  group: ''
+  members: [Deltatherium Zone]
+  country: United States
+  regions: [New Mexico]
+  interval: Torrejonian
+  occurrences: 2
+  ma: [60.9, 63.4]
+  id: nacimiento-united-states
+- formation: Fort Union
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Torrejonian
+  occurrences: 1
+  ma: [60.9, 63.4]
+  id: fort-union-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d6d532c3-b156-4b15-afa8-7966b0915800/vector.svg
+  png: https://images.phylopic.org/images/d6d532c3-b156-4b15-afa8-7966b0915800/raster/512x157.png
+  page: https://www.phylopic.org/images/d6d532c3-b156-4b15-afa8-7966b0915800
+  attribution: jack liddle
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Mesodma formosa
+  matched: Neoplagiaulacidae
+  genus_level: false
+sources:
+- kind: original
+  text: Z. Kielan-Jaworowska and J. H. Hurum. 2001. Phylogeny and systematics of multituberculate mammals. Palaeontology
+    44(3):389-429
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Krauseia (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Krauseia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Krauseia”. English Wikipedia, revision 1368551086.
+  url: https://en.wikipedia.org/w/index.php?title=Krauseia&oldid=1368551086
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

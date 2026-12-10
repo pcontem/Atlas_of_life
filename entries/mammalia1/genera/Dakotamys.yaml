@@ -1,0 +1,80 @@
+name: Dakotamys
+rank: genus
+parent: cimolodonta
+incertae_sedis: false
+placement_note: ''
+authority: Eaton 1995
+type_species: Dakotamys malcolmi
+type_species_note: The only valid species.
+summary: Dakotamys is an extinct genus from the Cenomanian–Campanian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 72.2
+  early_interval: Cenomanian
+  late_interval: Campanian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Dakotamys malcolmi
+  authority: Eaton 1995
+  first_ma: 100.5
+  last_ma: 72.2
+  interval: Cenomanian–Campanian
+  reference: original description
+formations:
+- formation: Naturita
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Middle Cenomanian–Late Cenomanian
+  occurrences: 6
+  ma: [93.9, 100.5]
+  id: naturita-united-states
+- formation: Iron Springs
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Santonian–Early Campanian
+  occurrences: 1
+  ma: [72.2, 85.7]
+  id: iron-springs-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507/vector.svg
+  png: https://images.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507/raster/512x230.png
+  page: https://www.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Meniscoessus robustus
+  matched: Cimolodonta
+  genus_level: false
+sources:
+- kind: original
+  text: J. G. Eaton. 1995. Cenomanian and Turonian (Early Late Cretaceous) multituberculate mammals from southwestern
+    Utah. Journal of Vertebrate Paleontology 15(4):761-784
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dakotamys (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dakotamys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dakotamys”. English Wikipedia, revision 1283168018.
+  url: https://en.wikipedia.org/w/index.php?title=Dakotamys&oldid=1283168018
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

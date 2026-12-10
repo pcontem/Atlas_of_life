@@ -1,0 +1,72 @@
+name: Teutonodon
+rank: genus
+parent: pinheirodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Martin et al. 2016
+type_species: Teutonodon langenbergensis
+type_species_note: The only valid species.
+summary: Teutonodon is an extinct genus of Pinheirodontidae from the Kimmeridgian of Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 152.21
+  last_ma: 149.2
+  early_interval: Kimmeridgian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Teutonodon langenbergensis
+  authority: Martin et al. 2019
+  first_ma: 152.21
+  last_ma: 149.2
+  interval: Kimmeridgian
+  reference: original description
+formations:
+- formation: Süntel
+  group: ''
+  members: []
+  country: Germany
+  regions: [Niedersachsen]
+  interval: Late Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 152.21]
+  id: suntel-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b/vector.svg
+  png: https://images.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b/raster/512x152.png
+  page: https://www.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rugosodon eurasiaticus
+  matched: Multituberculata
+  genus_level: false
+sources:
+- kind: original
+  text: T. Martin, A. O. Averianov, J. A. Schultz, A. H. Schwemann, and O. Wings. 2019. Late Jurassic multituberculate
+    mammals from Langenberg Quarry (Lower Saxony, Germany) and palaeobiogeography of European Jurassic multituberculates.
+    Historical Biology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Teutonodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Teutonodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pinheirodontidae”. English Wikipedia, revision 1376600982.
+  url: https://en.wikipedia.org/w/index.php?title=Pinheirodontidae&oldid=1376600982
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
