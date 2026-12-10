@@ -1,0 +1,80 @@
+name: Anachlysictis
+rank: genus
+parent: thylacosmilidae
+incertae_sedis: false
+placement_note: ''
+authority: Goin 1997
+type_species: Anachlysictis gracilis
+type_species_note: The only valid species.
+summary: Anachlysictis is an extinct genus of Thylacosmilidae from the Serravallian–Tortonian of Colombia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.8
+  last_ma: 10
+  early_interval: Serravallian
+  late_interval: Tortonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Anachlysictis gracilis
+  authority: Goin 1997
+  first_ma: 13.8
+  last_ma: 10
+  interval: Serravallian–Tortonian
+  reference: original description
+formations:
+- formation: La Victoria
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 2
+  ma: [11.0, 13.8]
+  id: la-victoria-colombia
+- formation: Villavieja
+  group: Honda
+  members: [Cerro Colorado]
+  country: Colombia
+  regions: []
+  interval: Laventan–Mayoan
+  occurrences: 1
+  ma: [10.0, 13.8]
+  id: villavieja-colombia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/10b153e9-4666-40fb-99cb-8c3a631e6aa2/vector.svg
+  png: https://images.phylopic.org/images/10b153e9-4666-40fb-99cb-8c3a631e6aa2/raster/512x171.png
+  page: https://www.phylopic.org/images/10b153e9-4666-40fb-99cb-8c3a631e6aa2
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anachlysictis gracilis
+  matched: Thylacosmilidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. J. Goin. 1997. New clues for understanding Neogene marsupial radiation.  In R. F. Kay, R. H. Madden,
+    J. J. Flynn. (eds.), Vertebrate Paleontology in the Neotropics. The Miocene fauna of La Venta, Colombia
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anachlysictis (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anachlysictis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Anachlysictis”. English Wikipedia, revision 1388134332.
+  url: https://en.wikipedia.org/w/index.php?title=Anachlysictis&oldid=1388134332
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

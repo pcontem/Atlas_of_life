@@ -1,0 +1,88 @@
+name: Palangania
+rank: genus
+parent: marsupialia
+incertae_sedis: true
+placement_note: 'Family not established: PBDB places it directly in Marsupialia (downloaded 2026-12-10); its position
+  within marsupialia is unresolved.'
+authority: Goin et al. 1998
+type_species: Palangania brandmayri
+type_species_note: The only valid species.
+summary: Palangania is an extinct genus from the Thanetian–Lutetian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 57
+  last_ma: 41.03
+  early_interval: Thanetian
+  late_interval: Lutetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Palangania brandmayri
+  authority: Goin et al. 1998
+  first_ma: 57
+  last_ma: 41.03
+  interval: Thanetian–Lutetian
+  reference: original description
+formations:
+- formation: Andesitas Huancache
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Lutetian
+  occurrences: 2
+  ma: [41.03, 48.07]
+  id: andesitas-huancache-argentina
+- formation: Las Flores
+  group: Río Chico
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Riochican
+  occurrences: 1
+  ma: [56.0, 57.0]
+  id: las-flores-argentina
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: unnamed-laguna-fria-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443/vector.svg
+  png: https://images.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443/raster/512x417.png
+  page: https://www.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443
+  attribution: Sarah Werning
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Caenolestes fuliginosus
+  matched: Marsupialia
+  genus_level: false
+sources:
+- kind: original
+  text: F. J. Goin, A. M. Candela, M. Bond, R. Pascual, and V. Escribano. 1998. Una nueva "comadreja" (Mammalia,
+    Marsupialia, ?Polydolopimorphia) del Paleoceno de Patagonia, Argentina. in S. Casadía, ed., Paleógeno de América
+    del Sur y de la Península Antártica
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palangania (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palangania
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

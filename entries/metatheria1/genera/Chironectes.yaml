@@ -1,0 +1,111 @@
+name: Chironectes
+rank: genus
+parent: didelphidae
+incertae_sedis: false
+placement_note: ''
+authority: Illiger 1811
+type_species: Chironectes minimus
+type_species_note: The only valid species.
+summary: Chironectes is a living genus of Didelphidae known from the species Chironectes minimus.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 0
+  early_interval: Tortonian
+  late_interval: Holocene
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Chironectes minimus
+  authority: Zimmermann 1780
+  first_ma: 2.58
+  last_ma: 0
+  interval: Gelasian–Holocene
+  reference: original description
+formations:
+- formation: Entre Rios
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: entre-rios-argentina
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Panama
+  regions: []
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-barro-colorado-island-panama
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Sao Paulo]
+  interval: Pleistocene–Holocene
+  occurrences: 1
+  ma: [0.0, 2.58]
+  id: unnamed-grutas-calcareas-iporanga-brazil
+- formation: Ituzaingo
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Huayquerian
+  occurrences: 1
+  ma: [5.0, 8.0]
+  id: ituzaingo-argentina
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-10
+  note: 'Not mapped: no exact genus match (HIGHERRANK).'
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cb66c697-7431-4368-b134-eb9019e2ae10/vector.svg
+  png: https://images.phylopic.org/images/cb66c697-7431-4368-b134-eb9019e2ae10/raster/512x337.png
+  page: https://www.phylopic.org/images/cb66c697-7431-4368-b134-eb9019e2ae10
+  attribution: Maija Karala
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Antennarius striatus
+  matched: Chironectes
+  genus_level: true
+sources:
+- kind: original
+  text: C. Illiger. 1811. Prodromus Systematis Mammalium et Avium
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chironectes (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chironectes
+- kind: database
+  text: Catalogue of Life, latest release — Chironectes Illiger, 1811 and its accepted living species (downloaded
+    2026-12-10).
+  url: https://www.catalogueoflife.org/data/taxon/3NCC
+- kind: encyclopedia
+  text: Wikipedia contributors. “Water opossum”. English Wikipedia, revision 1382865911.
+  url: https://en.wikipedia.org/w/index.php?title=Water_opossum&oldid=1382865911
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - 'PENDING: no acceptable image among the harvested candidates (maps, charts and diagrams removed).'
+  reviews: []

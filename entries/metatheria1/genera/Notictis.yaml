@@ -1,0 +1,78 @@
+name: Notictis
+rank: genus
+parent: sparassodonta
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1889
+type_species: Notictis ortizii
+type_species_note: The only valid species.
+summary: Notictis is an extinct genus from the Tortonian–Zanclean of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Notictis ortizii
+  authority: Ameghino 1889
+  first_ma: 11.63
+  last_ma: 5
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Ituzaingo
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Huayquerian
+  occurrences: 1
+  ma: [5.0, 8.0]
+  id: ituzaingo-argentina
+- formation: Entre Rios
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: entre-rios-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/327edeee-e34c-4573-be88-66ad6b14ffc4/vector.svg
+  png: https://images.phylopic.org/images/327edeee-e34c-4573-be88-66ad6b14ffc4/raster/512x171.png
+  page: https://www.phylopic.org/images/327edeee-e34c-4573-be88-66ad6b14ffc4
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Cladosictis patagonica
+  matched: Sparassodonta
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1889. Contribución al conocimiento de los mamíferos fósiles de la República Argentina [Contribution
+    to the knowledge of the fossil mammals of the Argentine Republic]. Actas de la Academia Nacional de Ciencias
+    de la República Argentina en Córdoba 6:xxxii-1027
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Notictis (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Notictis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,67 @@
+name: Notocynus
+rank: genus
+parent: sparassodonta
+incertae_sedis: false
+placement_note: ''
+authority: Mercerat 1891
+type_species: Notocynus hermosicus
+type_species_note: The only valid species.
+summary: Notocynus is an extinct genus from the Zanclean of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5
+  last_ma: 3.8
+  early_interval: Zanclean
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Notocynus hermosicus
+  authority: Mercerat 1891
+  first_ma: 5
+  last_ma: 3.8
+  interval: Zanclean
+  reference: original description
+formations:
+- formation: Monte Hermoso
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Montehermosan
+  occurrences: 3
+  ma: [3.8, 5.0]
+  id: monte-hermoso-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/327edeee-e34c-4573-be88-66ad6b14ffc4/vector.svg
+  png: https://images.phylopic.org/images/327edeee-e34c-4573-be88-66ad6b14ffc4/raster/512x171.png
+  page: https://www.phylopic.org/images/327edeee-e34c-4573-be88-66ad6b14ffc4
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Cladosictis patagonica
+  matched: Sparassodonta
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Notocynus (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Notocynus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

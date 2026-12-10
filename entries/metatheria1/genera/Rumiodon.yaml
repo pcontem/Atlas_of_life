@@ -1,0 +1,77 @@
+name: Rumiodon
+rank: genus
+parent: herpetotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Goin and Candela 2004
+type_species: Rumiodon inti
+type_species_note: The only valid species.
+summary: Rumiodon is an extinct genus of Herpetotheriidae from the Priabonian–Rupelian of Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 27.3
+  early_interval: Priabonian
+  late_interval: Rupelian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Rumiodon inti
+  authority: Goin and Candela 2004
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Yahuarango
+  group: ''
+  members: []
+  country: Peru
+  regions: [Departamento de Ucayali]
+  interval: Rupelian
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: yahuarango-peru
+- formation: Pozo
+  group: ''
+  members: [Gran Barranca]
+  country: Peru
+  regions: [Loreto]
+  interval: Priabonian–Rupelian
+  occurrences: 1
+  ma: [27.3, 37.71]
+  id: pozo-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8eccbfa6-ad11-4154-8e74-2993fe853c6c/vector.svg
+  png: https://images.phylopic.org/images/8eccbfa6-ad11-4154-8e74-2993fe853c6c/raster/512x143.png
+  page: https://www.phylopic.org/images/8eccbfa6-ad11-4154-8e74-2993fe853c6c
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Herpetotherium fugax
+  matched: Herpetotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. J. Goin and A. M. Candela. 2004. New Paleogene Marsupials from the Amazon Basin of Eastern Peru. Natural
+    History Museum of Los Angeles County, Science Series 40:15-60
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rumiodon (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rumiodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
