@@ -1,6 +1,6 @@
 ## Atlas census: metatheria2 — Australidelphia (2026-12-10)
 
-**260 valid genera** (180 extinct, 80 living; 0 already have an entry), 0 doubtful, 26 rejected, 0 left to other volumes.
+**258 valid genera** (178 extinct, 80 living; 0 already have an entry), 0 doubtful, 23 rejected, 0 left to other volumes.
 
 - Sources: PBDB 240 valid + 6 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 70 living genera; Wikipedia 180 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 59, Wikipedia 30, COL 1.
@@ -18,7 +18,6 @@
 | *Chronozoon* | PBDB: nomen dubium Diprotodontidae |
 | *Clenialites* | PBDB: objective synonym of Clenia |
 | *Dendrodorcopsis* | PBDB: invalid subgroup of Macropus (Osphranter) |
-| *Djarthia* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Dromicia* | PBDB: subjective synonym of Cercartetus |
 | *Eodidelphys* | PBDB: subjective synonym of Microbiotherium |
 | *Hadrorhynchus* | PBDB: subjective synonym of Microbiotherium |
@@ -26,7 +25,6 @@
 | *Leptosaigon* | PBDB: invalid subgroup of Macropus (Macropus) |
 | *Megaleia* | PBDB: invalid subgroup of Macropus (Osphranter) |
 | *Microbiotheridion* | PBDB: subjective synonym of Oligobiotherium |
-| *Naraboryctes* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Opossum* | PBDB: subjective synonym of Vombatus |
 | *Phalangista* | PBDB: subjective synonym of Phalanger |
 | *Phascolagus* | PBDB: invalid subgroup of Macropus (Osphranter) |
@@ -37,5 +35,4 @@
 | *Thylacomys* | PBDB: nomen nudum Macrotis |
 | *Xenochirus* | PBDB: subjective synonym of Petaurus |
 | *Xenodelphis* | PBDB: subjective synonym of Gaylordia |
-| *Yalkaparidon* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 

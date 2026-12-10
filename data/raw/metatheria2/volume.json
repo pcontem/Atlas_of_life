@@ -7,20 +7,20 @@
 "census_date": "2026-12-10",
 "built": "2026-12-10",
 "counts": {
-"valid": 260,
-"extinct": 180,
+"valid": 263,
+"extinct": 183,
 "living": 80,
 "with_entry": 0,
 "gaps": {
 "authority": 12,
-"type_species": 121,
+"type_species": 122,
 "species": 56,
 "age": 29,
 "formations": 57,
-"wikipedia": 130,
+"wikipedia": 132,
 "literature": 69,
-"images": 144,
-"silhouette": 34,
+"images": 146,
+"silhouette": 35,
 "distribution": 10
 }
 },
@@ -7366,6 +7366,155 @@
 ],
 "introduced": []
 },
+"gaps": [
+"wikipedia"
+]
+},
+"Djarthia": {
+"name": "Djarthia",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Godthelp et al. 1999",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Djarthia murgonensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Djarthia murgonensis",
+"authority": "Godthelp et al. 1999",
+"first_ma": 56,
+"last_ma": 48.07
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 48.07,
+"early": "Ypresian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Australia",
+"interval": "Ypresian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Australidelphia",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Marsupialia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "H. Godthelp, S. Wroe, and M. Archer. 1999. A new marsupial from the Early Eocene Tingamarra Local Fauna of Murgon, Southeastern Queensland: A prototypical Australian marsupial?. Journal of Mammalian Evoultion 6(3):289-313",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Timothy J. Churchill, Michael Archer, Suzanne J. Hand, Robin",
+"title": "A new metatherian order from Australia (Keeunamorphia, Metatheria), and new Early Miocene species from the Riversleigh World Heritage Area, ",
+"doi": "10.1017/jpa.2026.10238",
+"oa": true,
+"in_title": false,
+"abstract": "Three new species of small (~25–200 g) tribosphenic marsupials, including a new genus, are described from the Early Miocene deposits of the Riversleigh World Heritage Area. Phantasmodon travouilloni, Phantasmodon minuferox, and Keeunidae gen. and sp. indet. share dental apomorphies with the late Oligocene marsupials Keeuna woodburnei and Ankotarinja tirarensis (currently Australidelphia incertae sedis), and with Australia’s oldest and most plesiomorphic marsupial, the early Eocene Djarthia murgonensis. Parsimony analyses recover these taxa as a distinct clade, warranting recognition of a new marsupial order, Keeunamorphia. In contrast, Bayesian analyses do not support the inclusion of D. mur"
+},
+{
+"n": 2,
+"year": 2014,
+"authors": "M Beck",
+"title": "An ‘ameridelphian’ marsupial from the early Eocene of Australia supports a complex model of Southern Hemisphere marsupial biogeography (proj",
+"doi": "10.7934/p739",
+"oa": true,
+"in_title": false,
+"abstract": "Recent molecular data strongly support the monophyly of all extant Australian and New Guinean marsupials (Eomarsupialia) to the exclusion of extant South American marsupials. This, together with available geological and fossil evidence, has been used to argue that the presence of marsupials in Australia is simply the result of a single dispersal event from South America during the latest Cretaceous or Palaeocene, without subsequent dispersals between the two continents. Here, I describe an isolated ankle bone (calcaneus) of a metatherian from the early Eocene Tingamarra Local Fauna in northeastern Australia. Strikingly, this specimen, QM F30060, lacks the ‘continuous lower ankle joint patter"
+},
+{
+"n": 3,
+"year": 2012,
+"authors": "Robin M. D. Beck",
+"title": "An ‘ameridelphian’ marsupial from the early Eocene of Australia supports a complex model of Southern Hemisphere marsupial biogeography",
+"doi": "10.1007/s00114-012-0953-x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2008,
+"authors": "Robin M. D. Beck, Henk Godthelp, Vera Weisbecker, Michael Ar",
+"title": "Australia's Oldest Marsupial Fossils and their Biogeographical Implications",
+"doi": "10.1371/journal.pone.0001858",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2003,
+"authors": "Stephen Wroe",
+"title": "AUSTRALIAN MARSUPIAL CARNIVORES: RECENT ADVANCES IN PALAEONTOLOGY",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2001,
+"authors": "Stephen Wroe, Anne M. Musser",
+"title": "The skull of Nimbacinus dicksoni (Thylacinidae : Marsupialia)",
+"doi": "10.1071/zo00032",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1999,
+"authors": "Henk Godthelp, Stephen Wroe, Michael Archer",
+"title": "A New Marsupial from the Early Eocene Tingamarra Local Fauna of Murgon, Southeastern Queensland: A Prototypical Australian Marsupial?",
+"doi": "10.1023/a:1020517808869",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 4,
+"suggested": [
+[
+1,
+"fossil",
+"Djarthia murgonensis.jpg"
+],
+[
+2,
+"fossil",
+"Keeunamorphia (lower dentition).png"
+],
+[
+3,
+"fossil",
+"Keeunamorphia (upper dentition).png"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/metatheria2: Djarthia.jpg"
+},
+"silhouette": {
+"matched": "Australidelphia",
+"genus_level": false
+},
+"distribution": null,
 "gaps": [
 "wikipedia"
 ]
@@ -17972,6 +18121,91 @@
 },
 "distribution": null,
 "gaps": [
+"images"
+]
+},
+"Naraboryctes": {
+"name": "Naraboryctes",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Archer et al. 2010",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Naraboryctes philcreaseri",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Naraboryctes philcreaseri",
+"authority": "Archer et al. 2010",
+"first_ma": 23.04,
+"last_ma": 15.98
+}
+],
+"age": {
+"first_ma": 23.04,
+"last_ma": 15.98,
+"early": "Aquitanian",
+"late": "Burdigalian",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "System B",
+"country": "Australia",
+"interval": "Aquitanian–Burdigalian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Australia",
+"interval": "Aquitanian–Burdigalian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Notoryctidae",
+"family": "Notoryctidae",
+"order": "Notoryctemorphia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. Archer, R. Beck, M. Gott, S. Hand, H. Godthelp, and K. Black. 2010. Australia’s first fossil marsupial mole(Notoryctemorphia) resolves controversies about their evolution and palaeoenvironmental origins. Proceeding of Royal Sosiety. Serie B 3",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2016,
+"authors": "Robin M. D. Beck, Natalie Marina Warburton, Michael Archer, ",
+"title": "Going underground: postcranial morphology of the early Miocene marsupial mole Naraboryctes philcreaseri and the evolution of fossoriality in",
+"doi": "10.24199/j.mmv.2016.74.14",
+"oa": true,
+"in_title": true,
+"abstract": "We present the first detailed descriptions of postcranial elements of the fossil marsupial mole Naraboryctes philcreaseri (Marsupialia: Notoryctemorphia), from early Miocene freshwater limestone deposits in the Riversleigh World Heritage Area, northwestern Queensland. Qualitative functional analysis of these elements suggest that Na. philcreaseri was very well-adapted for burrowing, albeit somewhat less so than the living marsupial moles Notoryctes typhlops and N. caurinus . Quadratic discriminant analysis of limb measurements suggests that Na. philcreaseri was subterranean, and its Index of Fossorial Ability is almost identical to that of Notoryctes species, being among the highest known fo"
+}
+],
+"images": {
+"candidates": 3,
+"suggested": [],
+"oa_figures": 3,
+"sheet": "sheets/metatheria2: Naraboryctes.jpg"
+},
+"silhouette": {
+"matched": "Notoryctidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
 "images"
 ]
 },
@@ -33803,6 +34037,169 @@
 },
 "gaps": [
 "images"
+]
+},
+"Yalkaparidon": {
+"name": "Yalkaparidon",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Archer et al. 1988",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Yalkaparidon coheni",
+"authority": "Archer et al. 1988",
+"first_ma": 23.04,
+"last_ma": 15.98
+},
+{
+"name": "Yalkaparidon jonesi",
+"authority": "Archer et al. 1988",
+"first_ma": 13.82,
+"last_ma": 11.63
+}
+],
+"age": {
+"first_ma": 23.04,
+"last_ma": 11.63,
+"early": "Aquitanian",
+"late": "Serravallian",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Australia",
+"interval": "Aquitanian–Serravallian",
+"n": 3
+}
+],
+"placement": {
+"pbdb_parent": "Yalkaparidontidae",
+"family": "Yalkaparidontidae",
+"order": "Yalkaparidontia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. Archer, S. Hand, and H. Godthelp. 1988. A new order of Tertiary zalambdodont marsupials. Science 239(4847):1528-1531",
+"wikipedia": {
+"title": "Yalkaparidon",
+"revid": 1385446430,
+"lead": "Yalkaparidon is an extinct genus of Australian marsupials, first described in 1988 and known only from the Oligo-Miocene deposits of Riversleigh, northwestern Queensland, Australia. == Species == Two species, Y. coheni and Y. jonesi, have so far been described. Numerous isolated teeth and jaw bones of Yalkaparidon are known, but only a single skull (of Y.",
+"facts": "== Characteristics and classification == These specimens of Yalkaparidon exhibit a melange of characters: the molars are zalambdodont (a distinctive tooth type also found in the marsupial mole Notoryctes, the living placental 'insectivores' Solenodon, tenrecs and golden moles, as well as a number of fossil groups); the incisors are very large and hypselodont (open-rooted and hence ever-growing, similar to those of rodents); the basicranial region of the only known skull is very primitive, somewhat similar to those of plesiomorphic bandicoots. The zalambdodont molars appear to link it to notoryctid marsupial moles, but detailed study of the teeth of these two groups suggests that they have evolved independently, and Yalkaparidon is anatomically otherwise very different from the marsupial moles. However, Frederick Szalay suggested in his 1994 book 'Evolutionary History of the Marsupials and an Analysis of Osteological Characters' that Yalkaparidon is indeed a diprotodontian (as evinced by its incisors), albeit one that retains a highly primitive basicranium. The exact function of its unusual dentition remains obscure, and suggestions that it may have fed on worms (based on the similarities of its molars to those of worm-eating tenrecs), caterpillars or eggs are tenuous. == Morphology == A detailed study on its morphology, including newly referred tarsal material published in 2014",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Beck",
+"year": "2009",
+"title": "Was the Oligo-Miocene Australian metatherian ''Yalkaparidon'' a 'mammalian woodpecker'?",
+"doi": "10.1111/j.1095-8312.2009.01171.x"
+},
+{
+"n": 2,
+"who": "Beck",
+"year": "June",
+"title": "The Osteology and Systematics of the Enigmatic Australian Oligo-Miocene Metatherian Yalkaparidon (Yalkaparidon",
+"doi": "10.1007/s10914-013-9236-3"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2014,
+"authors": "Manfred Beck, J Travouillon, P Aplin, G Godthelp, A Archer",
+"title": "The osteology and systematics of the enigmatic Australian Oligo-Miocene metatherian Yalkaparidon (Yalkaparidontidae; Yalkaparidontia; ?Austr",
+"doi": "10.7934/x2051",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2014,
+"authors": "M Beck, J Travouillon, P Aplin, G Godthelp, A Archer",
+"title": "The osteology and systematics of the enigmatic Australian Oligo-Miocene metatherian Yalkaparidon (Yalkaparidontidae; Yalkaparidontia; ?Austr",
+"doi": "10.7934/x2052",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2014,
+"authors": "M Beck, J Travouillon, P Aplin, G Godthelp, A Archer",
+"title": "The osteology and systematics of the enigmatic Australian Oligo-Miocene metatherian Yalkaparidon (Yalkaparidontidae; Yalkaparidontia; ?Austr",
+"doi": "10.7934/p929",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2013,
+"authors": "Robin M. D. Beck, Kenny J. Travouillon, Ken P. Aplin, Henk G",
+"title": "The Osteology and Systematics of the Enigmatic Australian Oligo-Miocene Metatherian Yalkaparidon (Yalkaparidontidae; Yalkaparidontia; ?Austr",
+"doi": "10.1007/s10914-013-9236-3",
+"oa": false,
+"in_title": true
+},
+{
+"n": 5,
+"year": 2009,
+"authors": "Robin M. D. Beck",
+"title": "Was the Oligo-Miocene Australian metatherian Yalkaparidon a ‘mammalian woodpecker’?",
+"doi": "10.1111/j.1095-8312.2009.01171.x",
+"oa": false,
+"in_title": true
+},
+{
+"n": 6,
+"year": 1988,
+"authors": "Keith S. Lester, Michael Archer, Coral F. Gilkeson, T Rich",
+"title": "Enamel of Yalkaparidon coheni: representative of a distinctive order of tertiary zalambdodont marsupials.",
+"doi": null,
+"oa": true,
+"in_title": true
+},
+{
+"n": 7,
+"year": 1988,
+"authors": "Lester KS, Archer M, Gilkeson CF, Rich T.",
+"title": "Enamel of Yalkaparidon coheni: representative of a distinctive order of tertiary zalambdodont marsupials.",
+"doi": null,
+"oa": false,
+"in_title": true
+},
+{
+"n": 8,
+"year": 2022,
+"authors": "Robin M. D. Beck, Robert S. Voss, Sharon A. Jansa",
+"title": "Craniodental Morphology and Phylogeny of Marsupials",
+"doi": "10.1206/0003-0090.457.1.1",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/metatheria2: Yalkaparidon.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"images",
+"silhouette"
 ]
 },
 "Yarala": {
