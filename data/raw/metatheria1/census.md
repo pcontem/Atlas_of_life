@@ -1,9 +1,9 @@
 ## Atlas census: metatheria1 — Metatheria minus Australidelphia (2026-12-10)
 
-**364 valid genera** (341 extinct, 23 living; 0 already have an entry), 0 doubtful, 62 rejected, 0 left to other volumes.
+**368 valid genera** (345 extinct, 23 living; 0 already have an entry), 0 doubtful, 58 rejected, 0 left to other volumes.
 
-- Sources: PBDB 334 valid + 4 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 21 living genera; Wikipedia 192 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 172, Wikipedia 89, COL 0.
+- Sources: PBDB 334 valid + 4 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 21 living genera; Wikipedia 191 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 173, Wikipedia 89, COL 0.
 - PBDB base: `Metatheria^Australidelphia`; COL bases: Didelphimorphia, Paucituberculata.
 - **GBIF has no backbone taxon named** Metatheria (give its families or orders as clades).
 - Wikipedia categories not found: Category:Metatherians, Category:Deltatheroida, Category:Stagodontidae, Category:Pediomyidae, Category:Herpetotheriidae, Category:Peradectidae, Category:Sparassodonts, Category:Borhyaenidae, Category:Thylacosmilidae, Category:Polydolopimorphia, Category:Argyrolagidae, Category:Didelphimorphs, Category:Prehistoric didelphimorphs, Category:Paucituberculata.
@@ -24,7 +24,6 @@
 | *Anadolops* | PBDB: subjective synonym of Amphidolops |
 | *Anatherium* | PBDB: subjective synonym of Cladosictis |
 | *Anissodolops* | PBDB: subjective synonym of Polydolops |
-| *Antawallathentes* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Apera* | PBDB: subjective synonym of Eutemnodus |
 | *Archaeodolops* | PBDB: subjective synonym of Polydolops |
 | *Centracodon* | PBDB: subjective synonym of Peratherium |
@@ -44,13 +43,11 @@
 | *Halmarhiphus* | PBDB: subjective synonym of Stilotherium |
 | *Hathliacynus* | PBDB: subjective synonym of Cladosictis |
 | *Homunculites* | PBDB: subjective synonym of Abderites |
-| *Hondadelphys* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Hyaenodontops* | PBDB: subjective synonym of Thylacosmilus |
 | *Hyracodon* | PBDB: subjective synonym of Caenolestes |
 | *Ictioborus* | PBDB: subjective synonym of Cladosictis |
 | *Ideodelphys* | PBDB: nomen vanum Marsupialia |
 | *Ischyrodidelphis* | PBDB: subjective synonym of Patene |
-| *Kasserinotherium* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Micrabderites* | PBDB: subjective synonym of Pitheculites |
 | *Napodonictis* | PBDB: subjective synonym of Prothylacynus |
 | *Notosmilus* | PBDB: subjective synonym of Thylacosmilus |
@@ -67,7 +64,6 @@
 | *Protoproviverra* | PBDB: subjective synonym of Sipalocyon |
 | *Pseudoborhyaena* | PBDB: subjective synonym of Borhyaena |
 | *Pseudocladosictis* | PBDB: nomen vanum Hathlyacininae |
-| *Rumiodon* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Scalaria* | PBDB: replaced by Scalaridelphys |
 | *Schaefferia* | PBDB: replaced by Bobbschaefferia |
 | *Seumadia* | PBDB: subjective synonym of Amphidolops |

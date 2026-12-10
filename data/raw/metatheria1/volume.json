@@ -9,19 +9,19 @@
 "census_date": "2026-12-10",
 "built": "2026-12-10",
 "counts": {
-"valid": 364,
-"extinct": 341,
+"valid": 368,
+"extinct": 345,
 "living": 23,
 "with_entry": 0,
 "gaps": {
 "authority": 19,
-"type_species": 148,
+"type_species": 149,
 "species": 96,
 "age": 43,
 "formations": 114,
-"wikipedia": 188,
+"wikipedia": 191,
 "literature": 147,
-"images": 274,
+"images": 278,
 "silhouette": 148,
 "distribution": 3
 }
@@ -3206,6 +3206,88 @@
 "gaps": [
 "images",
 "silhouette"
+]
+},
+"Antawallathentes": {
+"name": "Antawallathentes",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Rincón et al. 2015",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Antawallathentes illimani",
+"authority": "Rincón et al. 2015",
+"first_ma": 29,
+"last_ma": 21
+},
+{
+"name": "Antawallathentes quinzacruza",
+"authority": "Rincón et al. 2015",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 29,
+"last_ma": 21,
+"early": "Rupelian",
+"late": "Aquitanian",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Salla Beds",
+"country": "Bolivia",
+"interval": "Deseadan",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Palaeothentidae",
+"family": "Palaeothentidae",
+"order": "Paucituberculata",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "A. D. Rincón, B. J. Shockey, F. Anaya, and A. Solórzano. 2015. Palaeothentid Marsupials of the Salla Beds of Bolivia (Late Oligocene): Two New Species and Insights into the Post-Eocene Radiation of Palaeothentoids. Journal of Mammalian Evolution 22(4):455-471",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2015,
+"authors": "Ascanio Daniel Rincón, Bruce J. Shockey, Federico Anaya, And",
+"title": "Palaeothentid Marsupials of the Salla Beds of Bolivia (Late Oligocene): Two New Species and Insights into the Post-Eocene Radiation of Palae",
+"doi": "10.1007/s10914-015-9295-8",
+"oa": false,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/metatheria1: Antawallathentes.jpg"
+},
+"silhouette": {
+"matched": "Paucituberculata",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"images"
 ]
 },
 "Apeirodon": {
@@ -16732,6 +16814,141 @@
 "silhouette"
 ]
 },
+"Hondadelphys": {
+"name": "Hondadelphys",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Marshall 1976",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Hondadelphys fieldsi",
+"source": "Wikipedia taxobox, revision 1378091771"
+},
+"species": [
+{
+"name": "Hondadelphys fieldsi",
+"authority": "Marshall 1976",
+"first_ma": 13.8,
+"last_ma": 11
+}
+],
+"age": {
+"first_ma": 13.8,
+"last_ma": 11,
+"early": "Serravallian",
+"late": "Tortonian",
+"source": "PBDB",
+"occurrences": 7
+},
+"formations": [
+{
+"formation": "Villavieja",
+"country": "Colombia",
+"interval": "Laventan",
+"n": 5
+},
+{
+"formation": "La Victoria",
+"country": "Colombia",
+"interval": "Laventan",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Colombia",
+"interval": "Laventan",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Hondadelphidae",
+"family": "Hondadelphidae",
+"order": "Sparassodonta",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "L. G. Marshall. 1976. New Didelphine Marsupials from the La Venta Fauna (Miocene) of Colombia, South America. Journal of Paleontology 50(3):402-418",
+"wikipedia": {
+"title": "Hondadelphys",
+"revid": 1378091771,
+"lead": "Hondadelphys is an extinct monotypic genus of carnivorous sparassodonts, known from the Middle Miocene of Colombia. The type species, H. fieldsi, was described in 1976 from the fossil locality of La Venta, which hosts fossils from the Villavieja Formation. == Taxonomy == Hondadelphys was originally interpreted as belonging to the opossum family Didelphidae, but subsequently assigned to its own family, Hondadelphidae and interpreted as a basal sparassodont. == Etymology == The genus name refers to the Honda Group, the stratigraphic group in which the fossils of this animal were first found, combined with delphys (Greek for \"womb\", a common suffix used for opossum-like metatherians).",
+"facts": "== Palaeobiology == === Diet === Unlike other sparassodonts, Hondadelphys occupied a morphospace close to some hypercarnivorous canids and omnivorous feliforms.",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Marshall",
+"year": "1976",
+"title": "New Didelphine Marsupials from the La Venta Fauna (Miocene) of Colombia, South America",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Goin",
+"year": "2003",
+"title": "Predators with Pouches : The Biology of Carnivorous Marsupials",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Croft",
+"year": "10 J",
+"title": "Diversity and disparity of sparassodonts (Metatheria) reveal non-analogue nature of ancient South American mam",
+"doi": "10.1098/rspb.2017.2012"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Caio César Rangel, Leonardo M. Carneiro, B.M.G. Guimarães, H",
+"title": "Off the script and crypt: the systematic affinities and evolutionary significance of an unexpected Sparassodonta (Mammalia, Metatheria) from",
+"doi": "10.21203/rs.3.rs-3716834/v1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2023,
+"authors": "Caio César Rangel, Leonardo M. Carneiro, Marcelo Fabián Teje",
+"title": "A reassessment of Nemolestes (Mammalia, Metatheria): Systematics and evolutionary implications for Sparassodonta",
+"doi": "10.1007/s10914-023-09663-7",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 1976,
+"authors": "Larry G. Marshall",
+"title": "New didelphine marsupials from the La Venta fauna (Miocene) of Colombia, South America",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 9,
+"suggested": [],
+"oa_figures": 1,
+"sheet": "sheets/metatheria1: Hondadelphys.jpg"
+},
+"silhouette": {
+"matched": "Sparassodonta",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
+]
+},
 "Hondalagus": {
 "name": "Hondalagus",
 "extant": false,
@@ -18151,6 +18368,84 @@
 },
 "distribution": null,
 "gaps": [
+"images"
+]
+},
+"Kasserinotherium": {
+"name": "Kasserinotherium",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Crochet 1986",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Kasserinotherium tunisiense",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Kasserinotherium tunisiense",
+"authority": "Crochet 1986",
+"first_ma": 56,
+"last_ma": 41.03
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 41.03,
+"early": "Ypresian",
+"late": "Lutetian",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Chambi",
+"country": "Tunisia",
+"interval": "Ypresian–Lutetian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Marsupialia",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Marsupialia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J.-L. Hartenberger, J.-Y. Crochet, C. Martinez, B. Marandat, and B. Sige. 2001. The Eocene mammalian fauna of Chambi (Tunisia) in its geological context.  In G. F. Gunnell (ed.), Eocene Biodiversity: Unusual Occurrences and Rarely Sampled Habitats",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Vicente Daniel Crespo, Francisco J. Goin",
+"title": "TAXONOMY AND AFFINITIES OF AFRICAN CENOZOIC METATHERIANS",
+"doi": "10.7203/sjp.36.2.20974",
+"oa": true,
+"in_title": false,
+"abstract": "The record of extinct African metatherians (Mammalia, Theria) is scanty, restricted in time (Eocene–Miocene), and its taxonomy is still subject of debate. A review of all African metatherians, or alleged metatherians, known up to now, led us to the recognition of only three taxa referable to this group: (1) Kasserinotherium tunisiense (Peradectoidea?), from the early Eocene of Tunisia; (2) Peratherium africanum (Herpetotheriidae), from the early Oligocene of Egypt and Oman, and (3) an indeterminate Herpetotheriidae? from the early Miocene of Uganda. Herpetotheriids probably reached Afro-Arabia from Europe in one or more dispersal waves since the early Oligocene. Kasserinotherium, on the cont"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/metatheria1: Kasserinotherium.jpg"
+},
+"silhouette": {
+"matched": "Marsupialia",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
 "images"
 ]
 },
@@ -33397,6 +33692,90 @@
 "literature",
 "images",
 "silhouette"
+]
+},
+"Rumiodon": {
+"name": "Rumiodon",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Goin and Candela 2004",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Rumiodon inti",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Rumiodon inti",
+"authority": "Goin and Candela 2004",
+"first_ma": 33.9,
+"last_ma": 27.3
+}
+],
+"age": {
+"first_ma": 37.71,
+"last_ma": 27.3,
+"early": "Priabonian",
+"late": "Rupelian",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Yahuarango",
+"country": "Peru",
+"interval": "Rupelian",
+"n": 2
+},
+{
+"formation": "Pozo",
+"country": "Peru",
+"interval": "Priabonian–Rupelian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Herpetotheriidae",
+"family": "Herpetotheriidae",
+"order": "Marsupialia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "F. J. Goin and A. M. Candela. 2004. New Paleogene Marsupials from the Amazon Basin of Eastern Peru. Natural History Museum of Los Angeles County, Science Series 40:15-60",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Leonardo M. Carneiro, Francisco J. Goin, Hugo Bampi, R.C. Si",
+"title": "A tiny-sized Herpetotheriidae (Mammalia, Metatheria) from the Itaboraí basin (early Eocene), Brazil: Paleobiogeographic and systematic impli",
+"doi": "10.1016/j.jsames.2024.105016",
+"oa": false,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/metatheria1: Rumiodon.jpg"
+},
+"silhouette": {
+"matched": "Herpetotheriidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
 ]
 },
 "Sairadelphys": {
