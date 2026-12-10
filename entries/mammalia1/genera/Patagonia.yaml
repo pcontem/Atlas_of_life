@@ -1,0 +1,79 @@
+name: Patagonia
+rank: genus
+parent: sudamericidae
+incertae_sedis: true
+placement_note: Gondwanathere without a family in PBDB; family not confirmed in the harvested sources.
+authority: Pascual and Carlini 1987
+type_species: Patagonia peregrina
+type_species_note: The only valid species.
+summary: Patagonia is an extinct genus from the Aquitanian–Burdigalian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 21
+  last_ma: 17.5
+  early_interval: Aquitanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Patagonia peregrina
+  authority: Pascual and Carlini 1987
+  first_ma: 21
+  last_ma: 17.5
+  interval: Aquitanian–Burdigalian
+  reference: original description
+formations:
+- formation: Sarmiento
+  group: ''
+  members: [Trelew]
+  country: Argentina
+  regions: [Chubut]
+  interval: Colhuehuapian
+  occurrences: 1
+  ma: [17.5, 21.0]
+  id: sarmiento-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e4f62d56-8861-4b33-9edc-eef5f06ac746/vector.svg
+  png: https://images.phylopic.org/images/e4f62d56-8861-4b33-9edc-eef5f06ac746/raster/512x206.png
+  page: https://www.phylopic.org/images/e4f62d56-8861-4b33-9edc-eef5f06ac746
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Adalatherium hui
+  matched: Gondwanatheria
+  genus_level: false
+sources:
+- kind: original
+  text: N. R. Chimento, F. L. Agnolin, and F. E. Novas. 2015. The bizarre ‘metatherians’ Groeberia and Patagonia,
+    late surviving members of gondwanatherian mammals. Historical Biology 27(5):603-623
+- kind: literature
+  text: 'Nicolás R. Chimento 2015. The bizarre ''metatherians'' ''''Groeberia'''' and ''''Patagonia'''', late surviving
+    members of gondwanatherian mammals. Historical Biology: An International Journal of Paleobiology 27(5): 603–623.
+    doi:10.1080/08912963.2014.903945'
+- kind: literature
+  text: 'Hoffmann, Simone; Beck, Robin M. D.; Wible, John R.; Rougier, Guillermo W.; Krause, David W. 2020. Phylogenetic
+    placement of Adalatherium hui (Mammalia, Gondwanatheria) from the Late Cretaceous of Madagascar: implications
+    for allotherian relationships. Journal of Vertebrate Paleontology 40(sup1): 213–234. doi:10.1080/02724634.2020.1801706'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Patagonia (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Patagonia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Patagonia peregrina”. English Wikipedia, revision 1380882985.
+  url: https://en.wikipedia.org/w/index.php?title=Patagonia_peregrina&oldid=1380882985
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,71 @@
+name: Trapalcotherium
+rank: genus
+parent: ferugliotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Rougier et al. 2009
+type_species: Trapalcotherium matuastensis
+type_species_note: The only valid species.
+summary: Trapalcotherium is an extinct genus from the Maastrichtian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Trapalcotherium matuastensis
+  authority: Rougier et al. 2009
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Allen
+  group: Malargüe
+  members: [Lower]
+  country: Argentina
+  regions: [Río Negro]
+  interval: Maastrichtian–Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: allen-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e4f62d56-8861-4b33-9edc-eef5f06ac746/vector.svg
+  png: https://images.phylopic.org/images/e4f62d56-8861-4b33-9edc-eef5f06ac746/raster/512x206.png
+  page: https://www.phylopic.org/images/e4f62d56-8861-4b33-9edc-eef5f06ac746
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Adalatherium hui
+  matched: Gondwanatheria
+  genus_level: false
+sources:
+- kind: original
+  text: G. W. Rougier, L. Chornogubsky, S. Casadio, N. P. Arango, and A. Giallombardo. 2009. Mammals from the Allen
+    Formation, Late Cretaceous, Argentina. Cretaceous Research 30:223-238
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trapalcotherium (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trapalcotherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Trapalcotherium”. English Wikipedia, revision 1340694825.
+  url: https://en.wikipedia.org/w/index.php?title=Trapalcotherium&oldid=1340694825
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

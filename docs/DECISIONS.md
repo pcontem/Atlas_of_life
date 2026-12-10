@@ -799,3 +799,15 @@ Pareiasauria, Eureptilia); the tree entries Eureptilia and Diapsida move into th
 Diapsida that holds the backbone node Lepidosauria; Archelosauria stays in the backbone under the volume clade Diapsida, and the marine
 volumes keep Diapsida as their attachment. 236 genus drafts from the data alone; 35 PBDB synonyms and the nomen inquirendum Actiosaurus
 to excluded.yaml; 10 names to not_written.yaml (squamates, a dinocephalian, a poposaur, two possible sauropterygians, two teleosaurids).
+
+## 2026-12-10 — Mammalia I: crown mammals outside Theria as one volume
+Owner (2026-12-09, overnight request, with Synapsida II). The census (atlas.yml, PBDB base `Mammalia^Theria`, COL Monotremata for the
+living genera) first ran without its `sources.yaml` group and read the Wikipedia categories of every mammal family; run 2 with the
+group gave 394 valid genera. PBDB keeps some therians outside its Theria (dinoceratans, ptolemaiidans, Australian Oligocene
+marsupials, Cenozoic genera left in Mammalia without a family): 26 of them, and the Wikipedia matches Echidna (the monotremes; the
+genus is a moray eel) and Volaticotherini (a clade name), go to not_written.yaml, waiting for the Theria volumes; ten mammaliaforms
+outside Mammalia (Late Triassic haramiyidans, shuotheriids, Erythrotherium, Tikitherium, Kalaallitkigun…) are left to Synapsida II.
+The volume attaches to the backbone node Mammalia with five roots; Theria hangs from its clade Cladotheria. 49 clade entries; 356
+genus drafts from the data alone, placed by PBDB family and by the cited revisions (docs/TREE_REVIEW.md); the three living genera
+(Ornithorhynchus, Tachyglossus, Zaglossus) carry their GBIF distribution; 37 PBDB junior synonyms to excluded.yaml (Kirtlingtonia,
+a synonym of Kermackodon, is therefore removed from Synapsida II).

@@ -1,0 +1,70 @@
+name: Butlerodon
+rank: genus
+parent: euharamiyida
+incertae_sedis: false
+placement_note: ''
+authority: Mao et al. 2022
+type_species: Butlerodon quadratus
+type_species_note: The only valid species.
+summary: Butlerodon is an extinct genus of Kermackodontidae from the Bathonian of United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 168.2
+  last_ma: 165.3
+  early_interval: Bathonian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Butlerodon quadratus
+  authority: Mao et al. 2022
+  first_ma: 168.2
+  last_ma: 165.3
+  interval: Bathonian
+  reference: original description
+formations:
+- formation: White Limestone
+  group: Great Oolite
+  members: [Bladon]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Bathonian
+  occurrences: 2
+  ma: [165.3, 168.2]
+  id: white-limestone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/314cbfd5-f93e-4304-8799-169c66ea66eb/vector.svg
+  png: https://images.phylopic.org/images/314cbfd5-f93e-4304-8799-169c66ea66eb/raster/512x152.png
+  page: https://www.phylopic.org/images/314cbfd5-f93e-4304-8799-169c66ea66eb
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Megaconus mammaliaformis
+  matched: Kermackodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Mao, P. Brewer, J. J. Hooker, and J. Meng. 2022. New allotherian specimens from the Middle Jurassic Woodeaton
+    Quarry (Oxfordshire) and implications for haramiyidan diversity and phylogeny. Journal of Systematic Palaeontology
+    20(1):1-37
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Butlerodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Butlerodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

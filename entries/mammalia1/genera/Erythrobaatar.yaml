@@ -1,0 +1,70 @@
+name: Erythrobaatar
+rank: genus
+parent: taeniolabidoidea
+incertae_sedis: false
+placement_note: ''
+authority: Jin et al. 2022
+type_species: Erythrobaatar ganensis
+type_species_note: The only valid species.
+summary: Erythrobaatar is an extinct genus from the Maastrichtian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Erythrobaatar ganensis
+  authority: Jin et al. 2022
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Hekou
+  group: ''
+  members: []
+  country: China
+  regions: [Jiangxi]
+  interval: Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: hekou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4a4e046b-e474-41c9-b927-d9dea5f65575/vector.svg
+  png: https://images.phylopic.org/images/4a4e046b-e474-41c9-b927-d9dea5f65575/raster/512x203.png
+  page: https://www.phylopic.org/images/4a4e046b-e474-41c9-b927-d9dea5f65575
+  attribution: Frantisek2112
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Yubaatar zhongyuanensis
+  matched: Taeniolabidoidea
+  genus_level: false
+sources:
+- kind: original
+  text: X. Jin, F. Mao, T. Du, Y. Yang, and J. Meng. 2022. A new multituberculate from the latest Cretaceous of
+    central China and its implications for multituberculate tooth homologies and occlusion. Journal of Mammalian
+    Evolution 30:1-20
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Erythrobaatar (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Erythrobaatar
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

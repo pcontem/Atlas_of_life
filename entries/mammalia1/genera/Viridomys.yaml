@@ -1,0 +1,80 @@
+name: Viridomys
+rank: genus
+parent: cimolodonta
+incertae_sedis: false
+placement_note: ''
+authority: Fox 1971
+type_species: Viridomys orbatus
+type_species_note: The only valid species.
+summary: Viridomys is an extinct genus from the Santonian–Selandian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 60.9
+  early_interval: Santonian
+  late_interval: Selandian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Viridomys orbatus
+  authority: Fox 1971
+  first_ma: 85.7
+  last_ma: 83.6
+  interval: Santonian
+  reference: original description
+formations:
+- formation: Milk River
+  group: ''
+  members: [Deadhorse Coulee]
+  country: Canada
+  regions: [Alberta]
+  interval: Late Santonian
+  occurrences: 2
+  ma: [83.6, 85.7]
+  id: milk-river-canada
+- formation: Black Peaks
+  group: Tornillo
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Torrejonian
+  occurrences: 1
+  ma: [60.9, 63.4]
+  id: black-peaks-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507/vector.svg
+  png: https://images.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507/raster/512x230.png
+  page: https://www.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Meniscoessus robustus
+  matched: Cimolodonta
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. C. Fox. 1971. Early Campanian multituberculates (Mammalia: Allotheria) from the upper Milk River Formation,
+    Alberta. Canadian Journal of Earth Sciences 8:916-938'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Viridomys (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Viridomys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Viridomys”. English Wikipedia, revision 1318338334.
+  url: https://en.wikipedia.org/w/index.php?title=Viridomys&oldid=1318338334
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

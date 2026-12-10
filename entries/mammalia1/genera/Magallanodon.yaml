@@ -1,0 +1,96 @@
+name: Magallanodon
+rank: genus
+parent: sudamericidae
+incertae_sedis: true
+placement_note: Gondwanathere without a family in PBDB; family not confirmed in the harvested sources.
+authority: Goin et al. 2020
+type_species: ''
+type_species_note: ''
+summary: Magallanodon is an extinct genus from the Campanian–Maastrichtian of Argentina, Chile with 2 species in
+  the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Magallanodon baikashkenke
+  authority: Goin et al. 2020
+  first_ma: 83.6
+  last_ma: 66
+  interval: Campanian–Maastrichtian
+  reference: ''
+- name: Magallanodon terrwerr
+  authority: Chimento et al. 2025
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: ''
+formations:
+- formation: Chorrillo
+  group: ''
+  members: [Middle, Upper]
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Early Maastrichtian
+  occurrences: 3
+  ma: [66.0, 72.2]
+  id: chorrillo-argentina
+- formation: Dorotea
+  group: ''
+  members: []
+  country: Chile
+  regions: [Última Esperanza]
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: dorotea-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e4f62d56-8861-4b33-9edc-eef5f06ac746/vector.svg
+  png: https://images.phylopic.org/images/e4f62d56-8861-4b33-9edc-eef5f06ac746/raster/512x206.png
+  page: https://www.phylopic.org/images/e4f62d56-8861-4b33-9edc-eef5f06ac746
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Adalatherium hui
+  matched: Gondwanatheria
+  genus_level: false
+sources:
+- kind: original
+  text: 'F. J. Goin, A. G. Martinelli, S. Soto-Acuña, E. C. Vieytes, L. M. E. Manríquez, R. A. Fernández, J. P.
+    Pino, C. Trevisan, J. Kaluza, M. A. Reguero, M. Leppe, H. Ortiz, D. Rubilar-Rogers, and A. O. Vargas. 2020.
+    First Mesozoic mammal from Chile: the southernmost record of a late Cretaceous Gondwanatherian. Boletín del
+    Museo Nacional de Historia Natural, Chile 69(1):5-31'
+- kind: literature
+  text: Chimento, Nicolás R.; Agnolín, Federico L.; Moyano-Paz, Damián; Manabe, Makoto; Tsuihiji, Takanobu; Novas,
+    Fernando E. . New fossil mammal remains from the Chorrillo Formation (Maastrichtian, Upper Cretaceous), Santa
+    Cruz Province, Argentina. Journal of Vertebrate Paleontology 0(0). doi:10.1080/02724634.2025.2531263
+- kind: literature
+  text: Chimento, N.; Agnolin, F.; Tsuihiji, T.; Manabe, M.; Novas, F. 2020. New record of a Mesozoic gondwanatherian
+    mammaliaform from Southern Patagonia. The Science of Nature 107(6). doi:10.1007/s00114-020-01705-x
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Magallanodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Magallanodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Magallanodon”. English Wikipedia, revision 1374809952.
+  url: https://en.wikipedia.org/w/index.php?title=Magallanodon&oldid=1374809952
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

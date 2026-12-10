@@ -1,0 +1,69 @@
+name: Kepolestes
+rank: genus
+parent: dryolestidae
+incertae_sedis: false
+placement_note: ''
+authority: Simpson 1927
+type_species: Kepolestes coloradensis
+type_species_note: The only valid species.
+summary: Kepolestes is an extinct genus of Dryolestidae from the Kimmeridgian–Tithonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 152.21
+  last_ma: 145.06
+  early_interval: Kimmeridgian
+  late_interval: Tithonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kepolestes coloradensis
+  authority: Simpson 1927
+  first_ma: 152.21
+  last_ma: 145.06
+  interval: Kimmeridgian–Tithonian
+  reference: original description
+formations:
+- formation: Morrison
+  group: ''
+  members: [Brushy Basin]
+  country: United States
+  regions: [Colorado]
+  interval: Late Kimmeridgian–Early Tithonian
+  occurrences: 1
+  ma: [145.06, 152.21]
+  id: morrison-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3c45bee9-7ad6-4813-ba0c-7bbe94dc479c/vector.svg
+  png: https://images.phylopic.org/images/3c45bee9-7ad6-4813-ba0c-7bbe94dc479c/raster/512x121.png
+  page: https://www.phylopic.org/images/3c45bee9-7ad6-4813-ba0c-7bbe94dc479c
+  attribution: Elis Newham
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dryolestes
+  matched: Dryolestidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. G. Simpson. 1927. Mesozoic Mammalia. VI. Genera of Morrison pantotheres. American Journal of Science
+    13:409-416
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kepolestes (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kepolestes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

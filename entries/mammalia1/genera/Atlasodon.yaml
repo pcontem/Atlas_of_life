@@ -1,0 +1,69 @@
+name: Atlasodon
+rank: genus
+parent: mammalia
+incertae_sedis: true
+placement_note: PBDB places it in Mammalia without an order or family; position not established in the harvested
+  sources.
+authority: Sigogneau-Russell 1991
+type_species: Atlasodon monbaroni
+type_species_note: The only valid species.
+summary: Atlasodon is an extinct genus from the Tithonian–Berriasian of Morocco.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 145.06
+  last_ma: 141
+  early_interval: Tithonian
+  late_interval: Berriasian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Atlasodon monbaroni
+  authority: Sigogneau-Russell 1991
+  first_ma: 145.06
+  last_ma: 141
+  interval: Tithonian–Berriasian
+  reference: original description
+formations:
+- formation: Ksar Metlili
+  group: ''
+  members: []
+  country: Morocco
+  regions: [Oriental]
+  interval: Late Tithonian–Early Berriasian
+  occurrences: 1
+  ma: [141.0, 145.06]
+  id: ksar-metlili-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/vector.svg
+  png: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/raster/512x126.png
+  page: https://www.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Mammalia
+  matched: Mammalia
+  genus_level: false
+sources:
+- kind: original
+  text: D. Sigogneau-Russell. 1991. Nouveaux Mammiferes theriens du Cretace inferieur du Maroc. Comptes-Rendus de
+    l'Academis des Sciences du Paris, series II 313:279-285
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Atlasodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Atlasodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

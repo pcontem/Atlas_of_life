@@ -1,0 +1,80 @@
+name: Sudamerica
+rank: genus
+parent: sudamericidae
+incertae_sedis: false
+placement_note: ''
+authority: Scillato-Yane and Pascual 1984
+type_species: Sudamerica ameghinoi
+type_species_note: The only valid species.
+summary: Sudamerica is an extinct genus of Sudamericidae from the Danian–Bartonian of Antarctica, Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 37.71
+  early_interval: Danian
+  late_interval: Bartonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Sudamerica ameghinoi
+  authority: Scillato-Yane and Pascual 1984
+  first_ma: 66
+  last_ma: 37.71
+  interval: Danian–Bartonian
+  reference: original description
+formations:
+- formation: Salamanca
+  group: ''
+  members: [Hansen]
+  country: Argentina
+  regions: [Chubut]
+  interval: Danian
+  occurrences: 2
+  ma: [61.66, 66.0]
+  id: salamanca-argentina
+- formation: La Meseta
+  group: ''
+  members: [Telm 5]
+  country: Antarctica
+  regions: []
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: la-meseta-antarctica
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bcf11657-6693-4d00-bc3e-f84a0fdb23d3/vector.svg
+  png: https://images.phylopic.org/images/bcf11657-6693-4d00-bc3e-f84a0fdb23d3/raster/512x274.png
+  page: https://www.phylopic.org/images/bcf11657-6693-4d00-bc3e-f84a0fdb23d3
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Vintana sertichi
+  matched: Sudamericidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'D. W. Krause and J. F. Bonaparte. 1993. Superfamily Gondwanatherioidea: a previously unrecognized radiation
+    of multituberculate mammals in South America. Proceedings of the National Academy of Sciences 90:9379-9383'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sudamerica (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sudamerica
+- kind: encyclopedia
+  text: Wikipedia contributors. “Sudamerica”. English Wikipedia, revision 1368552182.
+  url: https://en.wikipedia.org/w/index.php?title=Sudamerica&oldid=1368552182
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

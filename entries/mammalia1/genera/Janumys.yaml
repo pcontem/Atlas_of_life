@@ -1,0 +1,80 @@
+name: Janumys
+rank: genus
+parent: multituberculata
+incertae_sedis: false
+placement_note: ''
+authority: Eaton and Cifelli 2001
+type_species: Janumys erebos
+type_species_note: The only valid species.
+summary: Janumys is an extinct genus from the Aptian–Cenomanian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 121.4
+  last_ma: 93.9
+  early_interval: Aptian
+  late_interval: Cenomanian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Janumys erebos
+  authority: Eaton and Cifelli 2001
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Cedar Mountain
+  group: Dakota
+  members: [Mussentuchit]
+  country: United States
+  regions: [Utah]
+  interval: Early Cenomanian
+  occurrences: 6
+  ma: [93.9, 100.5]
+  id: cedar-mountain-united-states
+- formation: Cloverly
+  group: ''
+  members: [Little Sheep Mudstone]
+  country: United States
+  regions: [Wyoming]
+  interval: Aptian–Albian
+  occurrences: 1
+  ma: [100.5, 121.4]
+  id: cloverly-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b/vector.svg
+  png: https://images.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b/raster/512x152.png
+  page: https://www.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rugosodon eurasiaticus
+  matched: Plagiaulacida
+  genus_level: false
+sources:
+- kind: original
+  text: J. G. Eaton and R. L. Cifelli. 2001. Multituberculate mammals from near the Early-Late Cretaceous boundary,
+    Cedar Mountain Formation, Utah. Acta Palaeontologica Polonica 46(4):453-518
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Janumys (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Janumys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Janumys”. English Wikipedia, revision 1289355237.
+  url: https://en.wikipedia.org/w/index.php?title=Janumys&oldid=1289355237
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,79 @@
+name: Woodeatonia
+rank: genus
+parent: euharamiyida
+incertae_sedis: false
+placement_note: ''
+authority: Mao et al. 2022
+type_species: Woodeatonia parva
+type_species_note: The only valid species.
+summary: Woodeatonia is an extinct genus from the Bathonian of United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 168.2
+  last_ma: 165.3
+  early_interval: Bathonian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Woodeatonia parva
+  authority: Mao et al. 2022
+  first_ma: 168.2
+  last_ma: 165.3
+  interval: Bathonian
+  reference: original description
+formations:
+- formation: Forest Marble
+  group: Great Oolite
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Bathonian
+  occurrences: 2
+  ma: [165.3, 168.2]
+  id: forest-marble-united-kingdom
+- formation: White Limestone
+  group: Great Oolite
+  members: [Bladon]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: white-limestone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e191c6d0-184c-4bb5-9e49-8b354f4e0014/vector.svg
+  png: https://images.phylopic.org/images/e191c6d0-184c-4bb5-9e49-8b354f4e0014/raster/512x247.png
+  page: https://www.phylopic.org/images/e191c6d0-184c-4bb5-9e49-8b354f4e0014
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Arboroharamiya jenkinsi
+  matched: Euharamiyida
+  genus_level: false
+sources:
+- kind: original
+  text: F. Mao, P. Brewer, J. J. Hooker, and J. Meng. 2022. New allotherian specimens from the Middle Jurassic Woodeaton
+    Quarry (Oxfordshire) and implications for haramiyidan diversity and phylogeny. Journal of Systematic Palaeontology
+    20(1):1-37
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Woodeatonia (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Woodeatonia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

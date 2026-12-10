@@ -1,0 +1,69 @@
+name: Gobiotheriodon
+rank: genus
+parent: mammalia
+incertae_sedis: true
+placement_note: PBDB places it in Mammalia without an order or family; position not established in the harvested
+  sources.
+authority: Trofimov 1997
+type_species: Gobiotheriodon infinitus
+type_species_note: The only valid species.
+summary: Gobiotheriodon is an extinct genus from the Aptian–Messinian of Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 119.57
+  last_ma: 5.333
+  early_interval: Aptian
+  late_interval: Messinian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Gobiotheriodon infinitus
+  authority: (Trofimov 1980)
+  first_ma: 119.57
+  last_ma: 110.1
+  interval: Aptian–Albian
+  reference: original description
+formations:
+- formation: Dzunbain
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Övörkhangai]
+  interval: Late Aptian–Early Albian
+  occurrences: 1
+  ma: [110.1, 119.57]
+  id: dzunbain-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/vector.svg
+  png: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/raster/512x126.png
+  page: https://www.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Mammalia
+  matched: Mammalia
+  genus_level: false
+sources:
+- kind: original
+  text: B. A. Trofimov. 1997. A new generic name Gobiotheriodon for a symmetrodont mammal Gobiodon Trofimov, 1980.
+    Acta Palaeontologica Polonica 42(4):496
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gobiotheriodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gobiotheriodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
