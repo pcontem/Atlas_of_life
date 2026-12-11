@@ -1,9 +1,9 @@
 ## Atlas census: afrotheria — Proboscidea, Sirenia, Hyracoidea, Tubulidentata, Afrosoricida, Macroscelidea, Embrithopoda (2026-12-11)
 
-**563 valid genera** (523 extinct, 40 living; 0 already have an entry), 2 doubtful, 256 rejected, 2 left to other volumes.
+**561 valid genera** (521 extinct, 40 living; 0 already have an entry), 4 doubtful, 255 rejected, 2 left to other volumes.
 
 - Sources: PBDB 729 valid + 32 invalid names; GBIF 173 names (92 accepted); Catalogue of Life 32 living genera; Wikipedia 176 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 340, Wikipedia 23, COL 2.
+- Valid through one source only: PBDB 340, Wikipedia 24, COL 2.
 - PBDB base: `Afrotheria`; COL bases: Proboscidea, Sirenia, Hyracoidea, Tubulidentata, Afrosoricida, Macroscelidea.
 - **GBIF has no backbone taxon named** Proboscidea, Sirenia, Embrithopoda (give its families or orders as clades).
 - Wikipedia categories not found: Category:Prehistoric afrotherians, Category:Gomphotheriidae, Category:Deinotheriidae, Category:Palaeomastodontidae, Category:Embrithopoda, Category:Aardvarks, Category:Tenrecs, Category:Golden moles, Category:Macroscelidea, Category:Prehistoric afrosoricids.
@@ -14,6 +14,7 @@
 - *Brevirhynchocyon* (pbdb): GBIF: doubtful
 - *Calcochloris* (wikipedia, col, gbif): PBDB: subjective synonym of Amblysomus
 - *Dasogale* (pbdb): GBIF: synonym of Setifer Duméril, 1806
+- *Galegeeska* (owner): GBIF: doubtful
 - *Halitherium* (wikipedia): PBDB: nomen dubium Dugongidae
 - *Hengduanshanhyrax* (pbdb): GBIF: doubtful
 - *Huetia* (col): PBDB: subjective synonym of Amblysomus; GBIF: doubtful
@@ -40,7 +41,9 @@
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
 - *Archaeorycteropus* Ameghino, 1905 (Orycteropodidae)
+- *Oligorhynchocyon* Stevens, O'Connor, Mtelela & Roberts, 2021 (Rhynchocyonidae)
 - *Palaeorycteropus* Filhol, 1893 (Orycteropodidae)
+- *Rukwasengi* Stevens, O'Connor, Mtelela & Roberts, 2021 (Myohyracidae)
 
 ### Rejected
 
@@ -134,7 +137,6 @@
 | *Eutrachytherus* | PBDB: objective synonym of Trachytherus |
 | *Felsinotherium* | PBDB: subjective synonym of Metaxytherium |
 | *Fucotherium* | PBDB: subjective synonym of Metaxytherium |
-| *Galegeeska* | GBIF: doubtful |
 | *Genomastodon* | PBDB: subjective synonym of Gomphotherium |
 | *Gonopithecus* | PBDB: subjective synonym of Notopithecus |
 | *Grypolophodon* | PBDB: nomen vanum Astrapotheria |
