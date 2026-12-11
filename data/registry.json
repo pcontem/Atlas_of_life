@@ -373,7 +373,8 @@
 {"id": "scope-aves6-01", "kind": "scope", "volume": "aves6", "title": "Check scope: harvested with Aves VI (songbirds outside Passerida), family outside its clades", "items": ["Analisoma", "Ceblepyris", "Chough", "Crateroscelis", "Currawong", "Edolisoma", "Fantail", "Figbird", "Friarbird", "Grasswren", "Helmetshrike", "Lyrebird", "Manucode", "Minivet", "Pachysylvia", "Pardalote", "Peppershrike", "Pinarostola", "Shrikebill", "Shrikethrush", "Silktail", "Spinebill", "Todopsis", "Tunchiornis", "Woodswallow"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"},
 {"id": "scope-aves7-01", "kind": "scope", "volume": "aves7", "title": "Check scope: harvested with Aves VII (core songbirds: Sylvioidea, Muscicapoidea, Paroidea and allies), family outside its clades", "items": ["Barwing", "Bristlebill", "Dipper", "Forktail", "Kempiella", "Oxpecker", "Sugarbird", "Tailorbird", "Trembler", "Wheatear"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"},
 {"id": "scope-aves8-01", "kind": "scope", "volume": "aves8", "title": "Check scope: harvested with Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies), family outside its clades", "items": ["Accentor", "Antpecker", "Baywing", "Bluebill", "Crimsonwing", "Crossbill", "Firefinch", "Flowerpiercer", "Fody", "Greenfinch", "Honeycreeper", "Longclaw", "Longspur", "Nuthatch", "Parrotfinch", "Pipit", "Rosefinch", "Seedcracker", "Spiderhunter", "Wagtail", "Waterthrush", "Whitestart", "Yellowthroat"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"},
-{"id": "scope-sauropsida-01", "kind": "scope", "volume": "sauropsida", "title": "Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades", "items": ["Brasileosaurus", "Brazilosaurus", "Stereosternum"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"}
+{"id": "scope-sauropsida-01", "kind": "scope", "volume": "sauropsida", "title": "Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades", "items": ["Brasileosaurus", "Brazilosaurus", "Stereosternum"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"},
+{"id": "scope-mammalia1-01", "kind": "scope", "volume": "mammalia1", "title": "Check scope: harvested with Mammalia I — crown mammals outside Theria, family outside its clades", "items": ["Cleopatrodon", "Kelba"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"}
 ],
 "pending": [
 {"name": "Abdahyrax", "volume": "afrotheria", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
@@ -492,6 +493,7 @@
 {"name": "Chough", "volume": "aves6", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
 {"name": "Cingulodon", "volume": "afrotheria", "source": "pbdb", "in_scope": false, "pbdb_family": "Louisinidae"},
 {"name": "Cladeiodon", "volume": "pseudosuchia", "source": "pbdb", "in_scope": false, "pbdb_family": "Teratosauridae"},
+{"name": "Cleopatrodon", "volume": "mammalia1", "source": "pbdb", "in_scope": false, "pbdb_family": "Ptolemaiidae"},
 {"name": "Cochilius", "volume": "afrotheria", "source": "pbdb", "in_scope": false, "pbdb_family": "Interatheriidae"},
 {"name": "Coelostylodon", "volume": "afrotheria", "source": "pbdb", "in_scope": false, "pbdb_family": "Isotemnidae"},
 {"name": "Colbertia", "volume": "afrotheria", "source": "pbdb", "in_scope": false, "pbdb_family": "Oldfieldthomasiidae"},
@@ -634,6 +636,7 @@
 {"name": "Italosiren", "volume": "afrotheria", "source": "pbdb", "in_scope": false, "pbdb_family": "Dugongidae"},
 {"name": "Jawharia", "volume": "afrotheria", "source": "pbdb", "in_scope": false, "pbdb_family": "NO_FAMILY_SPECIFIED"},
 {"name": "Johnbell", "volume": "afrotheria", "source": "pbdb", "in_scope": false, "pbdb_family": "Interatheriidae"},
+{"name": "Kelba", "volume": "mammalia1", "source": "pbdb", "in_scope": false, "pbdb_family": "Kelbidae"},
 {"name": "Kempiella", "volume": "aves7", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
 {"name": "Khamsaconus", "volume": "afrotheria", "source": "pbdb", "in_scope": false, "pbdb_family": "Apheliscidae"},
 {"name": "Khanazeem", "volume": "sauropodomorpha", "source": "pbdb", "in_scope": false, "pbdb_family": "Pakisauridae"},
@@ -1121,8 +1124,6 @@
 {"name": "Arrhinolemur", "volume": "mammalia1", "reason": "other volume", "note": "PBDB superfamily Arrhinolemuroidea, a Cenozoic therian grouping; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes."},
 {"name": "Hypudaeus", "volume": "mammalia1", "reason": "other volume", "note": "PBDB order Prensiculantia (rodents); GBIF synonym of Lemmus; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes."},
 {"name": "Macropristis", "volume": "mammalia1", "reason": "other volume", "note": "PBDB order Prensiculantia (an old grouping of therians); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes."},
-{"name": "Kelba", "volume": "mammalia1", "reason": "other volume", "note": "A ptolemaiidan (afrotherian placental); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes."},
-{"name": "Cleopatrodon", "volume": "mammalia1", "reason": "other volume", "note": "A ptolemaiidan (afrotherian placental); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes."},
 {"name": "Idiogenomys", "volume": "mammalia1", "reason": "other volume", "note": "A Priabonian (Eocene) tribosphenic mammal of unresolved position, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes."},
 {"name": "Eutrochodon", "volume": "mammalia1", "reason": "other volume", "note": "A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes."},
 {"name": "Florentinoameghinia", "volume": "mammalia1", "reason": "other volume", "note": "A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes."},

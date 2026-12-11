@@ -1,6 +1,6 @@
 ## Atlas census: afrotheria — Proboscidea, Sirenia, Hyracoidea, Tubulidentata, Afrosoricida, Macroscelidea, Embrithopoda (2026-12-11)
 
-**559 valid genera** (519 extinct, 40 living; 0 already have an entry), 4 doubtful, 257 rejected, 2 left to other volumes.
+**563 valid genera** (523 extinct, 40 living; 0 already have an entry), 2 doubtful, 256 rejected, 2 left to other volumes.
 
 - Sources: PBDB 729 valid + 32 invalid names; GBIF 173 names (92 accepted); Catalogue of Life 32 living genera; Wikipedia 176 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 340, Wikipedia 23, COL 2.
@@ -40,9 +40,7 @@
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
 - *Archaeorycteropus* Ameghino, 1905 (Orycteropodidae)
-- *Oligorhynchocyon* Stevens, O'Connor, Mtelela & Roberts, 2021 (Rhynchocyonidae)
 - *Palaeorycteropus* Filhol, 1893 (Orycteropodidae)
-- *Rukwasengi* Stevens, O'Connor, Mtelela & Roberts, 2021 (Myohyracidae)
 
 ### Rejected
 
@@ -91,7 +89,6 @@
 | *Chrysoris* | PBDB: subjective synonym of Chrysochloris; GBIF: synonym of Chrysochloris Lacépède, 1799 |
 | *Chrysotrica* | PBDB: subjective synonym of Amblysomus; GBIF: synonym of Amblysomus Pomel, 1848 |
 | *Chrysotricha* | GBIF: synonym of Calcochloris Mivart, 1867 |
-| *Cleopatrodon* | not_written.yaml: other volume |
 | *Coelodontotherium* | PBDB: subjective synonym of Periphragnis |
 | *Coelostylops* | PBDB: subjective synonym of Pleurostylodon |
 | *Colhuapia* | PBDB: nomen dubium Isotemnidae |

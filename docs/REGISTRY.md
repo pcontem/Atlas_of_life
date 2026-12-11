@@ -54,7 +54,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 254 | 6417 |
 | Partial entries to complete | 31 | 567 |
 | Images | 33 | 3167 |
-| Scope checks | 17 | 162 |
+| Scope checks | 18 | 164 |
 
 ### 1. Genera to write
 
@@ -752,6 +752,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
+- [ ] **`scope-mammalia1-01`** — Check scope: harvested with Mammalia I — crown mammals outside Theria, family outside its clades (2)
+  Cleopatrodon, Kelba
 
 ## Left out on purpose
 
@@ -823,7 +825,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Arrhinolemur | `mammalia1` | other volume | PBDB superfamily Arrhinolemuroidea, a Cenozoic therian grouping; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Bathyopsis | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Chronoperates | `mammalia1` | other volume | A disputed late-surviving cynodont (PBDB Chronoperatidae), written in Synapsida II. |
-| Cleopatrodon | `mammalia1` | other volume | A ptolemaiidan (afrotherian placental); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Entelops | `mammalia1` | other volume | PBDB order Bruta (an old grouping of xenarthrans and pangolins); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Eobasileus | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Erythrotherium | `mammalia1` | other volume | A morganucodont mammaliaform, written in Synapsida II. |
@@ -835,7 +836,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Hypudaeus | `mammalia1` | other volume | PBDB order Prensiculantia (rodents); GBIF synonym of Lemmus; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Idiogenomys | `mammalia1` | other volume | A Priabonian (Eocene) tribosphenic mammal of unresolved position, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Kalaallitkigun | `mammalia1` | other volume | A Late Triassic haramiyidan mammaliaform (cited Wikipedia revision); to be added to Synapsida II (Haramiyida). |
-| Kelba | `mammalia1` | other volume | A ptolemaiidan (afrotherian placental); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Macropristis | `mammalia1` | other volume | PBDB order Prensiculantia (an old grouping of therians); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Plagiocoelus | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Pleurodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
