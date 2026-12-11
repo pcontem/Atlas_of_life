@@ -194,6 +194,7 @@ def main():
         for g in gn:
             genera.append(genus_to_site(g))
             genera[-1]["vol"] = d.name
+            genera[-1]["_spot"] = g.get("spotlight")
             tree.append([g["name"], g["name"], g["parent"], "v" if g.get("extant") else "e", "", "g", 1])
         vol_clades |= {c["id"] for c in cl}
         excluded += load(d / "excluded.yaml") or []
@@ -224,6 +225,13 @@ def main():
                           method=m["method"]),
                 clades=clades, genera=genera, excluded=excluded, formations=formations, paleo=paleo, home=home,
                 timescale=timescale, timescale_source=ts["reference"] + " Via " + ts["source"] + ".")
+    # Genus spotlight weights (scripts/spotlight.py, data/spotlight.yaml): sp = how often a genus is drawn, sg = its group
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import spotlight
+    spot, data["spot_groups"] = spotlight.scores(genera, tree)
+    data["spot_caps"] = spotlight.yaml.safe_load(spotlight.CFG.read_text())["caps"]
+    for g in genera:
+        g.pop("_spot", None)
     # full genus entries, one file each, loaded when an entry page is opened
     gdir = ROOT / "site/g"
     gdir.mkdir(exist_ok=True)
@@ -232,6 +240,9 @@ def main():
     for g in genera:
         (gdir / f"{g['name']}.json").write_text(json.dumps(g, ensure_ascii=False))
     data["genera"] = [genus_index(g, g["vol"]) for g in genera]
+    for r in data["genera"]:
+        if r["name"] in spot:
+            r["sp"], r["sg"] = spot[r["name"]]["sp"], spot[r["name"]]["sg"]
     (ROOT / "site/data.json").write_text(json.dumps(data, ensure_ascii=False))
     (ROOT / "site/life.json").write_text(json.dumps(tree, ensure_ascii=False))
     # the image triage page reads its own snapshot of entries, images and candidates: keep it in step

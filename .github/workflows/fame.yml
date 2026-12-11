@@ -1,0 +1,41 @@
+name: fame
+# Fame of every genus for the Genus spotlight (scripts/fetch/fame.py): English Wikipedia page views of the last 60 days
+# and number of language editions → data/raw/fame/fame.json, then build (spotlight weights in site/data.json).
+# Run from Actions → fame → Run workflow (commits to the branch it ran on), or monthly on main (opens a pull request).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 12 * *"   # monthly
+permissions: { contents: write, pull-requests: write }
+jobs:
+  fame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pyyaml
+      - name: Offline tests
+        run: python3 tests/test_fame.py
+      - name: Page views and language editions
+        run: python3 -u scripts/fetch/fame.py
+      - name: Build
+        run: |
+          python3 scripts/build.py
+          python3 scripts/spotlight.py 30 >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit to the branch
+        if: github.event_name != 'schedule'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/fame site/data.json site/life.json site/g data/triage docs/REGISTRY.md docs/QUEUE.md docs/QUEUE_GENERA.md data/registry.json
+          git diff --cached --quiet || git commit -m "Wikipedia fame of the genera for the spotlight" -m "Automated by .github/workflows/fame.yml."
+          git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push
+      - uses: peter-evans/create-pull-request@v6
+        if: github.event_name == 'schedule'
+        with:
+          branch: data/fame-refresh
+          title: "Refresh the Wikipedia fame of the genera"
+          commit-message: "Refresh the Wikipedia fame of the genera (spotlight weights)"
+          body: "Monthly refresh by .github/workflows/fame.yml (data/raw/fame, spotlight weights in site/data.json)."
