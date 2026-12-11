@@ -1,0 +1,93 @@
+name: Didelphopsis
+rank: genus
+parent: marsupialia
+incertae_sedis: false
+placement_note: ''
+authority: Paula Couto 1952
+type_species: ''
+type_species_note: ''
+summary: Didelphopsis is an extinct genus of Sternbergiidae from the Danian–Ypresian of Argentina, Brazil with 2
+  species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 48.07
+  early_interval: Danian
+  late_interval: Ypresian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Didelphopsis cabrerai
+  authority: Paula Couto 1952
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Didelphopsis primavera
+  authority: Goin et al. 2022
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: ''
+formations:
+- formation: Itaboraí
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Rio de Janeiro]
+  interval: Early Eocene
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: itaborai-brazil
+- formation: Las Flores
+  group: Río Chico
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: las-flores-argentina
+- formation: Salamanca
+  group: ''
+  members: [Hansen]
+  country: Argentina
+  regions: [Chubut]
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: salamanca-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443/vector.svg
+  png: https://images.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443/raster/512x417.png
+  page: https://www.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443
+  attribution: Sarah Werning
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Caenolestes fuliginosus
+  matched: Sternbergiidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'C. d. Paula Couto. 1952. Fossil mammals from the beginning of the Cenozoic in Brazil. Marsupialia: Didelphidae.
+    American Museum Novitates 1567:1-26'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Didelphopsis (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Didelphopsis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

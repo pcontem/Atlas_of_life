@@ -1,0 +1,89 @@
+name: Coona
+rank: genus
+parent: marsupialia
+incertae_sedis: false
+placement_note: ''
+authority: Simpson 1938
+type_species: ''
+type_species_note: ''
+summary: Coona is an extinct genus of Derorhynchidae from the Ypresian–Bartonian of Argentina with 3 species in
+  the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 37.71
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Coona gaudryi
+  authority: (Simpson 1964)
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: ''
+- name: Coona gutierrezi
+  authority: (Del Corro 1977)
+  first_ma: 56
+  last_ma: 48
+  interval: Ypresian–Lutetian
+  reference: ''
+- name: Coona pattersoni
+  authority: Simpson 1948
+  first_ma: 56
+  last_ma: 48
+  interval: Ypresian–Lutetian
+  reference: ''
+formations:
+- formation: Sarmiento
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Casamayoran–Bartonian
+  occurrences: 3
+  ma: [37.71, 56.0]
+  id: sarmiento-argentina
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: unnamed-cerro-negro-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443/vector.svg
+  png: https://images.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443/raster/512x417.png
+  page: https://www.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443
+  attribution: Sarah Werning
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Caenolestes fuliginosus
+  matched: Marsupialia
+  genus_level: false
+sources:
+- kind: original
+  text: G. G. Simpson. 1938. A new marsupial from the Eocene of Patagonia. American Museum Novitates 989:1-5
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Coona (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Coona
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

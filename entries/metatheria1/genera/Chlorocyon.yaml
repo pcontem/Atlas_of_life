@@ -1,0 +1,75 @@
+name: Chlorocyon
+rank: genus
+parent: sparassodonta
+incertae_sedis: true
+placement_note: 'Family not established: PBDB places it directly in Borhyaenoidea (downloaded 2026-12-10); its position
+  within sparassodonta is unresolved.'
+authority: Engelman et al. 2018
+type_species: Chlorocyon phantasma
+type_species_note: The only valid species.
+summary: Chlorocyon is an extinct genus from the Priabonian of Chile.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Chlorocyon phantasma
+  authority: Engelman et al. 2018
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Abanico
+  group: ''
+  members: []
+  country: Chile
+  regions: [Maule]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: abanico-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/946a0129-ef3f-4211-af06-f5f6413c3470/vector.svg
+  png: https://images.phylopic.org/images/946a0129-ef3f-4211-af06-f5f6413c3470/raster/512x171.png
+  page: https://www.phylopic.org/images/946a0129-ef3f-4211-af06-f5f6413c3470
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Lycopsis longirostrus
+  matched: Borhyaenoidea
+  genus_level: false
+  w: 512
+  h: 171
+sources:
+- kind: original
+  text: 'R. K. Engelman, J. J. Flynn, P. B. Gans, A. R. Wyss, and D. A. Croft. 2018. Chlorocyon phantasma, a Late
+    Eocene Borhyaenoid (Mammalia: Metatheria: Sparassodonta) from the Los Helados Locality, Andean Main Range, Central
+    Chile. American Museum Novitates 3918:1-22'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chlorocyon (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chlorocyon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Chlorocyon”. English Wikipedia, revision 1365538076.
+  url: https://en.wikipedia.org/w/index.php?title=Chlorocyon&oldid=1365538076
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

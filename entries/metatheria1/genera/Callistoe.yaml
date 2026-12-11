@@ -1,0 +1,100 @@
+name: Callistoe
+rank: genus
+parent: proborhyaenidae
+incertae_sedis: false
+placement_note: ''
+authority: Babot et al. 2002
+type_species: Callistoe vincei
+type_species_note: The only valid species.
+summary: Callistoe is an extinct genus of Proborhyaenidae from the Lutetian–Priabonian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 33.9
+  early_interval: Lutetian
+  late_interval: Priabonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Callistoe vincei
+  authority: Babot et al. 2002
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Geste
+  group: Pastos Grande
+  members: [middle]
+  country: Argentina
+  regions: [Catamarca]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: geste-argentina
+- formation: Lumbrera
+  group: Salta
+  members: []
+  country: Argentina
+  regions: [Salta]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: lumbrera-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Mandible of Callistoe vincei. AIBIGEO-P 110.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/0c/Mandible_of_Callistoe_vincei._AIBIGEO-P_110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Mandible_of_Callistoe_vincei._AIBIGEO-P_110.jpg
+  artist: Judith Babot, Guillermo W. Rougier, Daniel A. García-López, Norberto P. Giannini
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2022'
+  caption: Callistoe
+  width: 850
+  height: 903
+  review: unreviewed
+  local: img/gallery/Callistoe_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/89046a68-044c-4f23-9de9-95ab941b001a/vector.svg
+  png: https://images.phylopic.org/images/89046a68-044c-4f23-9de9-95ab941b001a/raster/512x227.png
+  page: https://www.phylopic.org/images/89046a68-044c-4f23-9de9-95ab941b001a
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Callistoe vincei
+  matched: Callistoe
+  genus_level: true
+  w: 512
+  h: 227
+sources:
+- kind: original
+  text: M. J. Babot, J. E. Powell, and C. de Muizon. 2002. Callistoe vincei, a new Proborhyaenidae (Borhyaenoidea,
+    Metatheria, Mammalia) from the Early Eocene of Argentina. Geobios 35:615-629
+- kind: literature
+  text: 'Babot, M. Judith; Rougier, Guillermo W.; García-López, Daniel A.; Bertelli, Sara B.; Herrera, Claudia M.;
+    Deraco, M. Virginia; Giannini, Norberto P. 2022. New mandibular remains of Callistoe (Metatheria, Sparassodonta)
+    reveal unexpected anatomical, functional, and evolutionary aspects of this carnivorous genus. Vertebrate Zoology
+    72: 469–485. doi:10.3897/vz.72.e82709'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Callistoe (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Callistoe
+- kind: encyclopedia
+  text: Wikipedia contributors. “Callistoe”. English Wikipedia, revision 1377934437.
+  url: https://en.wikipedia.org/w/index.php?title=Callistoe&oldid=1377934437
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

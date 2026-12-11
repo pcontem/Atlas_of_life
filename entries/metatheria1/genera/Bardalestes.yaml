@@ -1,0 +1,82 @@
+name: Bardalestes
+rank: genus
+parent: paucituberculata
+incertae_sedis: true
+placement_note: 'Family not established: PBDB places it directly in Paucituberculata (downloaded 2026-12-10); its
+  position within paucituberculata is unresolved.'
+authority: Goin et al. 2009
+type_species: Bardalestes hunco
+type_species_note: The only valid species.
+summary: Bardalestes is an extinct genus from the Ypresian–Lutetian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Bardalestes hunco
+  authority: Goin et al. 2009
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Andesitas Huancache
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: andesitas-huancache-argentina
+- formation: Las Flores
+  group: Río Chico
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: las-flores-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443/vector.svg
+  png: https://images.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443/raster/512x417.png
+  page: https://www.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443
+  attribution: Sarah Werning
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Caenolestes fuliginosus
+  matched: Paucituberculata
+  genus_level: false
+sources:
+- kind: original
+  text: F. J. Goin, A. M. Candela, M. A. Abello, and E. V. Oliveira. 2009. Earliest South American paucituberculatans
+    and their significance in the understanding of ‘pseudodiprotodont’ marsupial radiations. Zoological Journal
+    of the Linnean Society 155:867-884
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bardalestes (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bardalestes
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bardalestes”. English Wikipedia, revision 1376069666.
+  url: https://en.wikipedia.org/w/index.php?title=Bardalestes&oldid=1376069666
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

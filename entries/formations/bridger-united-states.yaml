@@ -19,28 +19,48 @@ regions:
 - Utah
 - Wyoming
 location:
-  lat: 41.2
+  lat: 41.283
   lng: -110.1
-  basis: median of 85 PBDB collections that yielded the atlas genera
+  basis: median of 115 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., mire/swamp, lacustrine - large, crevasse splay, pond]
-lithology: [not reported, sandstone, mudstone, siltstone]
+environment:
+- terrestrial indet.
+- fluvial indet.
+- lacustrine - large
+- crevasse splay
+- pond
+- mire/swamp
+lithology: [not reported, tuff, mudstone, sandstone]
 pbdb_collections:
+- '16090'
+- '16097'
+- '16098'
+- '16100'
+- '16103'
+- '16105'
+- '16108'
+- '16109'
+- '16113'
+- '16114'
+- '16126'
 - '16136'
 - '16200'
 - '16201'
 - '16209'
 - '16210'
 - '16211'
+- '16219'
 - '16226'
 - '16228'
 - '16229'
+- '16232'
 - '16235'
 - '16236'
 - '16243'
+- '16244'
 - '16253'
 - '16255'
 - '16272'
@@ -48,9 +68,20 @@ pbdb_collections:
 - '16279'
 - '16284'
 - '16296'
+- '16305'
+- '16306'
+- '16315'
+- '16323'
+- '16345'
+- '16357'
+- '16365'
+- '16370'
 - '16405'
 - '16406'
 - '16410'
+- '16432'
+- '16449'
+- '16500'
 - '27269'
 - '27382'
 - '55207'
@@ -61,6 +92,7 @@ pbdb_collections:
 - '81456'
 - '81457'
 - '81458'
+- '93087'
 - '97759'
 - '99835'
 - '106325'
@@ -112,8 +144,12 @@ pbdb_collections:
 - '176732'
 - '176733'
 - '176735'
+- '186964'
+- '186966'
+- '186968'
 - '191004'
 - '193357'
+- '198266'
 includes:
 - PBDB collection “3 miles above the mouth of Cottonwood Creek (middle third of Bridger beds)” has no formation
   but is a locality of the Bridger.

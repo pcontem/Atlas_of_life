@@ -1098,3 +1098,23 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   triconodontids (Jeholodentidae paraphyletic); stem tribosphenidans and zatherians (Aegialodon, Kielantherium, Vincelestes,
   Palaeoxonodon…) in Cladotheria; Thereuodon, Kuehneon and Trishulotherium (PBDB "Symmetrodonta", not a natural group) in Trechnotheria
   incertae sedis.
+
+## 2026-12-10 — Metatheria I volume (metatherians outside Australidelphia)
+- Backbone nodes Metatheria, Marsupialia, Didelphimorphia, Didelphidae, Paucituberculata, Caenolestidae, Sparassodonta,
+  Polydolopimorphia and Deltatheridiidae and their genus nodes are replaced by the volume `metatheria1` (root Metatheria, attached to
+  the backbone node Theria). The backbone node Australidelphia now hangs from the volume clade Marsupialia (Metatheria II replaces
+  it); Woodburnodon moves there (a microbiothere, Microbiotheria revision; PBDB and the old tree had it in Paucituberculata).
+  Probohyaena, a misspelled duplicate of Proborhyaena, is removed. Sinodelphys stays a backbone genus in Metatheria (kept against
+  PBDB, which places it in Eutheria; see above).
+- Structure from the cited revisions checked against PBDB: Metatheria > Deltatheroida (Deltatheridiidae), Stagodontidae,
+  Herpetotheriidae, Peradectidae, Sparassodonta (Borhyaenidae, Proborhyaenidae, Thylacosmilidae), Polydolopimorphia, Marsupialia >
+  Didelphidae (Caluromyinae), Paucituberculata (Caenolestidae). Didelphimorphia is not used (it holds only Didelphidae, M6);
+  Ameridelphia is not used (paraphyletic per the cited revisions); Marsupialiformes is not used
+  (its Wikipedia title redirects to Metatheria, no separate source).
+- Literature over PBDB: Herpetotheriidae and Peradectidae as metatherians outside Marsupialia (their revisions; PBDB: Marsupialia);
+  Pappotherium in Deltatheroida (Deltatheroida revision); Eomakhaira and Pampaluctor in Thylacosmilidae (PBDB: Proborhyaenidae
+  Thylacosmilinae; Wikipedia); Glironia in Didelphidae outside Caluromyinae (Caluromyinae revision). Families without an article in
+  the harvest (Alphadontidae, Pediomyidae, Glasbiidae, Pucadelphyidae, Jaskhadelphyidae, Aquiladelphidae, Anatoliadelphyidae,
+  Hathliacynidae, Mayulestidae, Argyrolagidae, Polydolopidae, Prepidolopidae, Bonapartheriidae, Rosendolopidae, Palaeothentidae,
+  Abderitidae, Pichipilidae, Derorhynchidae, Protodidelphidae, Sternbergiidae) are not used as clades: their genera sit in the
+  next clade up.

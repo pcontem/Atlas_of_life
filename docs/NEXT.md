@@ -4,6 +4,27 @@
 
 
 
+# Metatheria I — metatherians outside Australidelphia (2026-12-10)
+
+Done: atlas.yml runs 1–2 (census PBDB `Metatheria^Australidelphia`, COL Didelphimorphia and Paucituberculata, Wikipedia; run 2
+added four genera PBDB flags as form taxa: Antawallathentes, Hondadelphys, Kasserinotherium, Rumiodon), 16 clade entries from the
+cited Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-10_metatheria1.json), 279 genus drafts (run 3 added Wirunodon and Sororyctes, which Mammalia I had parked) from the data
+alone, 48 PBDB synonyms to excluded.yaml, 91 names to not_written.yaml (85 Australidelphian genera that the broad Wikipedia
+category brought in, written in Metatheria II; Holoclemensia and Paranyctoides for the Theria volumes; two misspellings; Micoureus
+and Peracyon). Image candidates: maps, charts, diagrams and museum models removed by name; the rest are unreviewed (triage page).
+
+Open:
+- Families without a Wikipedia article in the harvest are not clades yet (TREE_REVIEW.md); harvest their sources and add the
+  ones with consensus (Hathliacynidae, Argyrolagidae, Palaeothentidae, Abderitidae, Pediomyidae, Alphadontidae…).
+- Position to check: Deltatheroida (stem metatherians or crown marsupials, 2022 study); Glasbiidae and Asiatherium (PBDB
+  Marsupialiformes); Cocatherium and Dimartinia incertae sedis; Kasserinotherium (PBDB Marsupialia, Tunisia).
+- Validity to check (M1): Marsasia (PBDB valid Asiatheriidae; the Deltatheroida revision lists it as a synonym of Sulestes);
+  Hydotherium (PBDB spelling; the Deltatheroida revision spells the species Hyotheridium dobsoni); Micoureus and Peracyon (PBDB
+  living genera that the Catalogue of Life does not accept).
+- Groeberia and Patagonia stay in Mammalia I (gondwanathere or metatherian); Klohnia, Epiklohnia and Praedens, which the
+  Groeberiidae revision links to Groeberia, are here in Polydolopimorphia (Polydolopimorphia revision): check together.
+- Eutemnodus acutidens left out of the species list (PBDB authority without a year).
+
 # Famous genera — rewrites of thin drafts (2026-12-09)
 
 Done (batch 1, branch entry/famous-01): 21 well-known genera rewritten from the full text of their cited Wikipedia
