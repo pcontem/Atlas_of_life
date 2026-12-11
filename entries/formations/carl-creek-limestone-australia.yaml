@@ -7,15 +7,16 @@ regions: [Queensland]
 location:
   lat: -19.083
   lng: 138.717
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 27.3
-  last_ma: 23.04
+  last_ma: 11.63
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet., fluvial-lacustrine indet., fluvial indet.]
-lithology: ['"carbonate"', not reported, '"limestone"']
-pbdb_collections: ['134945', '135706', '143358', '143470', '181309', '186359']
-includes: []
+lithology: [not reported, '"limestone"', '"carbonate"']
+pbdb_collections: ['134945', '135706', '143358', '143470', '181309', '181323', '182955', '186359']
+includes:
+- PBDB collection “Carl Creek” has no formation but is a locality of the Carl Creek Limestone.
 summary: ''
 paleoenvironment: ''
 sources:

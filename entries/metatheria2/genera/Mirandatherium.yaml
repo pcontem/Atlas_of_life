@@ -1,0 +1,76 @@
+name: Mirandatherium
+rank: genus
+parent: microbiotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Paula Couto 1952
+type_species: Mirandatherium alipioi
+type_species_note: The only valid species.
+summary: Mirandatherium is an extinct genus of Microbiotheriidae from the Ypresian of Argentina, Brazil.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Mirandatherium alipioi
+  authority: Paula Couto 1952
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Itaboraí
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Rio de Janeiro]
+  interval: Early Eocene
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: itaborai-brazil
+- formation: Las Flores
+  group: Río Chico
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: las-flores-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dde4f926-c04c-47ef-a337-927ceb36e7ef/vector.svg
+  png: https://images.phylopic.org/images/dde4f926-c04c-47ef-a337-927ceb36e7ef/raster/512x389.png
+  page: https://www.phylopic.org/images/dde4f926-c04c-47ef-a337-927ceb36e7ef
+  attribution: Sarah Werning
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Dromiciops gliroides
+  matched: Microbiotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. Paula Couto. 1952. A new name for Mirandaia ribeiroi Paula Couto, 1952. Journal of Mammalogy 33(4):503
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mirandatherium (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mirandatherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

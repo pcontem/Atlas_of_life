@@ -3,18 +3,46 @@ name: Etadunna
 rank: formation
 group: ''
 country: Australia
-regions: [South Australia]
+regions: [Queensland, South Australia]
 location:
-  lat: -28.783
-  lng: 138.417
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lat: -28.781
+  lng: 138.41
+  basis: median of 22 PBDB collections that yielded the atlas genera
 age:
   first_ma: 27.3
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine indet., terrestrial indet., fluvial-lacustrine indet.]
-lithology: [not reported, sandstone, claystone, siltstone]
-pbdb_collections: ['28194', '28306', '95828', '137260', '137265', '180775', '181055', '192433', '216700', '216846']
+environment:
+- lacustrine indet.
+- terrestrial indet.
+- fluvial-lacustrine indet.
+- fluvial indet.
+- shoreface
+- lacustrine - large
+lithology: [not reported, claystone, sandstone, dolomite]
+pbdb_collections:
+- '28194'
+- '28306'
+- '28418'
+- '95828'
+- '135689'
+- '136799'
+- '137257'
+- '137259'
+- '137260'
+- '137261'
+- '137262'
+- '137265'
+- '137792'
+- '180775'
+- '181055'
+- '182156'
+- '182913'
+- '192433'
+- '216700'
+- '216846'
+- '220445'
+- '220446'
 includes: []
 summary: ''
 paleoenvironment: ''

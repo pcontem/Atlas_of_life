@@ -1,0 +1,129 @@
+name: Burramys
+rank: genus
+parent: burramyidae
+incertae_sedis: false
+placement_note: ''
+authority: Broom 1896
+type_species: Burramys parvus
+type_species_note: Wikipedia taxobox, revision 1345003556.
+summary: Burramys is a living genus of Burramyidae with 4 living species in the sources.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 0
+  early_interval: Chattian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Burramys brutyi
+  authority: Brammall and Archer 1997
+  first_ma: 27.3
+  last_ma: 7.246
+  interval: Chattian–Tortonian
+  reference: ''
+- name: Burramys parvus
+  authority: Broom 1896
+  first_ma: 27.3
+  last_ma: 0.0117
+  interval: Chattian–Late Pleistocene
+  reference: original description
+- name: Burramys triradiatus
+  authority: Turnbull et al. 1987
+  first_ma: 5.333
+  last_ma: 3.6
+  interval: Zanclean
+  reference: ''
+- name: Burramys wakefieldi
+  authority: Pledge 1987
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales, Queensland, Victoria]
+  interval: Late Oligocene–Late Pleistocene
+  occurrences: 5
+  ma: [0.0117, 27.3]
+  id:
+  - grange-burn-australia
+  - system-b-australia
+  - unnamed-golden-steph-australia
+  - unnamed-nettle-cave-australia
+  - unnamed-riversleigh-upper-site-australia
+- formation: Grange Burn
+  group: ''
+  members: []
+  country: Australia
+  regions: [Victoria]
+  interval: Early Pliocene
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: grange-burn-australia
+- formation: Wipajiri
+  group: ''
+  members: []
+  country: Australia
+  regions: [South Australia]
+  interval: Late Oligocene–Early Miocene
+  occurrences: 1
+  ma: [15.98, 27.3]
+  id: wipajiri-australia
+distribution:
+  summary: ''
+  countries: [AU]
+  introduced: []
+  records: 863
+  gbif_key: 2440236
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-10: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f5592cab-cc61-4aab-b1dd-fba7cd2df7c9/vector.svg
+  png: https://images.phylopic.org/images/f5592cab-cc61-4aab-b1dd-fba7cd2df7c9/raster/512x249.png
+  page: https://www.phylopic.org/images/f5592cab-cc61-4aab-b1dd-fba7cd2df7c9
+  attribution: Michael Scroggie
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Pseudocheirus peregrinus
+  matched: Diprotodontia
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Burramys (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Burramys
+- kind: database
+  text: Catalogue of Life, latest release — Burramys Broom, 1896 and its accepted living species (downloaded 2026-12-10).
+  url: https://www.catalogueoflife.org/data/taxon/62HS7
+- kind: encyclopedia
+  text: Wikipedia contributors. “Burramys”. English Wikipedia, revision 1345003556.
+  url: https://en.wikipedia.org/w/index.php?title=Burramys&oldid=1345003556
+- kind: database
+  text: GBIF.org — occurrence records of Burramys per country (GBIF occurrence search, downloaded 2026-12-10).
+  url: https://www.gbif.org/species/2440236
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - 'PENDING: no acceptable image among the harvested candidates (maps, charts and diagrams removed).'
+  reviews: []

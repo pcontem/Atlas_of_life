@@ -3,18 +3,26 @@ name: Unnamed beds, Lancefield Bone Bed
 rank: formation
 group: ''
 country: Australia
-regions: [New South Wales, Queensland, South Australia, Victoria]
+regions:
+- ' New South Wales'
+- New South Wales
+- Queensland
+- South Australia
+- Tasmania
+- Victoria
+- Western Australia
+- new south wales
 location:
   lat: -37.267
   lng: 144.733
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.129
+  first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [mire/swamp]
-lithology: [claystone]
-pbdb_collections: ['92836']
+environment: [mire/swamp, '"channel"', terrestrial indet.]
+lithology: [claystone, sandstone, not reported]
+pbdb_collections: ['92836', '92837', '135919', '137626']
 includes: []
 summary: ''
 paleoenvironment: ''
