@@ -1,0 +1,76 @@
+name: Condorodon
+rank: genus
+parent: mammaliaformes
+incertae_sedis: true
+placement_note: Described as a mammal of Amphilestheria (Gaetano and Rougier 2012); PBDB keeps it outside Mammalia.
+  Placed in the deepest shared clade until checked.
+authority: Gaetano and Rougier 2012
+type_species: Condorodon spanios
+type_species_note: The only valid species.
+summary: Condorodon is an extinct genus from the Toarcian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 182.9
+  last_ma: 174.7
+  early_interval: Toarcian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Condorodon spanios
+  authority: Gaetano and Rougier 2012
+  first_ma: 182.9
+  last_ma: 174.7
+  interval: Toarcian
+  reference: original description
+formations:
+- formation: Cañadón Asfalto
+  group: Sierra de Olte
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Middle Toarcian–Late Toarcian
+  occurrences: 1
+  ma: [174.7, 182.9]
+  id: canadon-asfalto-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/vector.svg
+  png: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/raster/512x258.png
+  page: https://www.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Archeria crassidisca
+  matched: Cotylosauria
+  genus_level: false
+sources:
+- kind: original
+  text: 'L. C. Gaetano and G. W. Rougier. 2012. First amphilestid from South America: a molariform from the Jurassic
+    Cañadón Asfalto Formation, Patagonia, Argentina. Journal of Mammalian Evolution'
+- kind: literature
+  text: 'Fantasia, A.; Föllmi, K. B.; Adatte, T.; Spangenberg, J. E.; Schoene, B.; Barker, R. T.; Scasso, R. A.
+    2021. Late Toarcian continental palaeoenvironmental conditions: An example from the Canadon Asfalto Formation
+    in southern Argentina. Gondwana Research 89(1): 47–65. doi:10.1016/j.gr.2020.10.001'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Condorodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Condorodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Condorodon”. English Wikipedia, revision 1350106642.
+  url: https://en.wikipedia.org/w/index.php?title=Condorodon&oldid=1350106642
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

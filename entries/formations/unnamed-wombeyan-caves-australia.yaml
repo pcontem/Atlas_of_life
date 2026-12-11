@@ -3,18 +3,24 @@ name: Unnamed beds, Wombeyan Caves
 rank: formation
 group: ''
 country: Australia
-regions: [New South Wales, Queensland, South Australia, Western Australia]
+regions:
+- ' New South Wales'
+- New South Wales
+- Queensland
+- South Australia
+- Victoria
+- Western Australia
 location:
-  lat: -34.978
-  lng: 149.496
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -34.317
+  lng: 149.968
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['137621']
+environment: [terrestrial indet., cave]
+lithology: [breccia, not reported, '"carbonate"']
+pbdb_collections: ['137621', '182447', '182967']
 includes: []
 summary: ''
 paleoenvironment: ''

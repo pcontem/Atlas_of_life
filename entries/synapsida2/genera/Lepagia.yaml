@@ -1,0 +1,90 @@
+name: Lepagia
+rank: genus
+parent: chiniquodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Hahn et al. 1987
+type_species: Lepagia gaumensis
+type_species_note: The only valid species.
+summary: Lepagia is an extinct genus of Chiniquodontidae from the Rhaetian of Belgium, France, Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 205.7
+  last_ma: 201.4
+  early_interval: Rhaetian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Lepagia gaumensis
+  authority: Hahn et al. 1987
+  first_ma: 205.7
+  last_ma: 201.4
+  interval: Rhaetian
+  reference: original description
+formations:
+- formation: Sables de Mortinsart
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Gaume]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: sables-de-mortinsart-belgium
+- formation: Grès à Avicula contorta
+  group: ''
+  members: []
+  country: France
+  regions: [Lorraine]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: gres-a-avicula-contorta-france
+- formation: Exter
+  group: ''
+  members: []
+  country: Germany
+  regions: [Westphalia]
+  interval: Rhaetian
+  occurrences: 1
+  ma: [201.4, 205.7]
+  id: exter-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4f8e4fa7-bba6-414c-a4cb-57d875aed91a/vector.svg
+  png: https://images.phylopic.org/images/4f8e4fa7-bba6-414c-a4cb-57d875aed91a/raster/512x139.png
+  page: https://www.phylopic.org/images/4f8e4fa7-bba6-414c-a4cb-57d875aed91a
+  attribution: Smokeybjb
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Probelesodon lewisi
+  matched: Chiniquodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. Hahn, R. Wild, and G. Wouters. 1987. Cynodontier-Zähne aus der Ober-Trias von Gaume (S - Belgien) -Cynodont
+    teeth from the Upper Triassic of Gaume (S. Belgium)]. Mémoires pour servir à Explication des Cartes Géologique
+    et Minières de la Belgique 24:1-33
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lepagia (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lepagia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lepagia”. English Wikipedia, revision 1283222078.
+  url: https://en.wikipedia.org/w/index.php?title=Lepagia&oldid=1283222078
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

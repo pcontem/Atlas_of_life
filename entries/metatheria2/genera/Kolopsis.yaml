@@ -1,0 +1,103 @@
+name: Kolopsis
+rank: genus
+parent: diprotodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Woodburne 1967
+type_species: Kolopsis torus
+type_species_note: Wikipedia taxobox, revision 1370259042.
+summary: Kolopsis is an extinct genus of Diprotodontidae from the Tortonian–Piacenzian of Australia, Papua New Guinea
+  with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 2.58
+  early_interval: Tortonian
+  late_interval: Piacenzian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Kolopsis rotundus
+  authority: Plane 1967
+  first_ma: 3.6
+  last_ma: 2.58
+  interval: Piacenzian
+  reference: ''
+- name: Kolopsis torus
+  authority: Woodburne 1967
+  first_ma: 7.246
+  last_ma: 5.333
+  interval: Messinian
+  reference: original description
+- name: Kolopsis yperus
+  authority: Murray et al. 1993
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: ''
+formations:
+- formation: Black Rock Sandstone
+  group: ''
+  members: [Sandringham Sandstone]
+  country: Australia
+  regions: [Victoria]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: black-rock-sandstone-australia
+- formation: Otibanda
+  group: ''
+  members: []
+  country: Papua New Guinea
+  regions: [Morobe]
+  interval: Late Pliocene
+  occurrences: 1
+  ma: [2.58, 3.6]
+  id: otibanda-papua-new-guinea
+- formation: Waite
+  group: ''
+  members: []
+  country: Australia
+  regions: [Northern Territory]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: waite-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e6cba5c4-3064-48a2-83a8-de2db11a1d98/vector.svg
+  png: https://images.phylopic.org/images/e6cba5c4-3064-48a2-83a8-de2db11a1d98/raster/512x247.png
+  page: https://www.phylopic.org/images/e6cba5c4-3064-48a2-83a8-de2db11a1d98
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Kolopsis torus
+  matched: Kolopsis
+  genus_level: true
+  w: 512
+  h: 247
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kolopsis (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kolopsis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kolopsis”. English Wikipedia, revision 1370259042.
+  url: https://en.wikipedia.org/w/index.php?title=Kolopsis&oldid=1370259042
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

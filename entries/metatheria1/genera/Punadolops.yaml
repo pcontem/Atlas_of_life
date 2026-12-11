@@ -1,0 +1,68 @@
+name: Punadolops
+rank: genus
+parent: polydolopimorphia
+incertae_sedis: false
+placement_note: ''
+authority: Goin et al. 1998
+type_species: Punadolops alonsoi
+type_species_note: The only valid species.
+summary: Punadolops is an extinct genus of Prepidolopidae from the Lutetian–Priabonian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 33.9
+  early_interval: Lutetian
+  late_interval: Priabonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Punadolops alonsoi
+  authority: (Pascual 1983)
+  first_ma: 48.07
+  last_ma: 33.9
+  interval: Lutetian–Priabonian
+  reference: original description
+formations:
+- formation: Geste
+  group: Pastos Grande
+  members: [middle]
+  country: Argentina
+  regions: [Catamarca, Salta]
+  interval: Priabonian
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: geste-argentina
+- formation: Quebrada de los Colorados
+  group: Payogastilla
+  members: []
+  country: Argentina
+  regions: [Salta]
+  interval: Lutetian–Bartonian
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: quebrada-de-los-colorados-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: F. J. Goin, A. Candela, and G. Lopez. 1998. Middle Eocene marsupials from Antofagasta de la Sierra, northwestern
+    Argentina. Geobios 31(1):75-85
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Punadolops (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Punadolops
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,86 @@
+name: Pauladelphys
+rank: genus
+parent: marsupialia
+incertae_sedis: false
+placement_note: ''
+authority: Goin et al. 1999
+type_species: Pauladelphys juanjoi
+type_species_note: The only valid species.
+summary: Pauladelphys is an extinct genus of Derorhynchidae from the Lutetian–Priabonian of Antarctica, Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 33.9
+  early_interval: Lutetian
+  late_interval: Priabonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Pauladelphys juanjoi
+  authority: Goin et al. 1999
+  first_ma: 41.03
+  last_ma: 33.9
+  interval: Bartonian–Priabonian
+  reference: original description
+formations:
+- formation: La Meseta
+  group: ''
+  members: [Cucullaea I, Telm 5]
+  country: Antarctica
+  regions: [Seymour Island]
+  interval: Bartonian–Priabonian
+  occurrences: 3
+  ma: [33.9, 41.03]
+  id: la-meseta-antarctica
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: unnamed-laguna-fria-argentina
+- formation: Andesitas Huancache
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: andesitas-huancache-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443/vector.svg
+  png: https://images.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443/raster/512x417.png
+  page: https://www.phylopic.org/images/f34ca418-a0d9-4ed7-bc3c-a74bcdeae443
+  attribution: Sarah Werning
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Caenolestes fuliginosus
+  matched: Marsupialia
+  genus_level: false
+sources:
+- kind: original
+  text: F. J. Goin, J. A. Case, M. O. Woodburne, S. F. Vizcaino, and M. A. Reguero. 1999. New Discoveries of "Opposum-like"
+    Marsupials from Antarctica (Seymour Island, Medial Eocene). Journal of Mammalian Evolution 6(4):335-365
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pauladelphys (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pauladelphys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

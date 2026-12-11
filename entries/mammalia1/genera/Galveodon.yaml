@@ -1,0 +1,80 @@
+name: Galveodon
+rank: genus
+parent: paulchoffatiidae
+incertae_sedis: false
+placement_note: ''
+authority: Hahn and Hahn 1992
+type_species: Galveodon nannothus
+type_species_note: The only valid species.
+summary: Galveodon is an extinct genus of Paulchoffatiidae from the Barremian of Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 121.4
+  early_interval: Barremian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Galveodon nannothus
+  authority: Hahn and Hahn 1992
+  first_ma: 125.77
+  last_ma: 121.4
+  interval: Barremian
+  reference: original description
+formations:
+- formation: Camarillas
+  group: ''
+  members: []
+  country: Spain
+  regions: [Aragón]
+  interval: Early Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: camarillas-spain
+- formation: La Huérguina
+  group: ''
+  members: []
+  country: Spain
+  regions: [Cuenca]
+  interval: Late Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: la-huerguina-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/63b5a09a-e39c-43d2-9d92-0e3c800ea5b6/vector.svg
+  png: https://images.phylopic.org/images/63b5a09a-e39c-43d2-9d92-0e3c800ea5b6/raster/512x267.png
+  page: https://www.phylopic.org/images/63b5a09a-e39c-43d2-9d92-0e3c800ea5b6
+  attribution: FunkMonk (Michael B. H.)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Sunnyodon notleyi
+  matched: Paulchoffatiidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. Hahn and R. Hahn. 1992. Neue Multituberculaten-Zähne aus der Unter-Kreide (Barremium) von Spanien (Galve
+    un Uña). Geologica et Palaeontologica 26:143-162
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Galveodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Galveodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Galveodon”. English Wikipedia, revision 1290818455.
+  url: https://en.wikipedia.org/w/index.php?title=Galveodon&oldid=1290818455
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -6,11 +6,11 @@ placement_note: ''
 authority: Osmólska et al. 1972
 type_species: Gallimimus bullatus
 type_species_note: ''
-summary: Late Cretaceous theropod of Mongolia, known from fossils in several growth stages.
+summary: The largest known ornithomimid, a long-legged, beaked runner from the Late Cretaceous of Mongolia.
 size:
-  length_m: [6.0, 6.0]
-  note: Adults about 6 m and 400-490 kg, according to the cited Wikipedia revision.
-  mass_kg: [400.0, 490.0]
+  length_m: [6, 6]
+  mass_kg: [400, 490]
+  note: Adult holotype IGM 100/11, about 6 m long and 1.9 m tall at the hip.
 spotlight:
   oddity: 0
   oddity_why: ''
@@ -59,11 +59,16 @@ formations:
   ma: [89.8, 93.9]
   id: bissekty-uzbekistan
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: IGM 100/11, the largest skeleton found, discovered by Zofia Kielan-Jaworowska at Tsaagan Khushuu in
+    1964, lying on its back with the skull under the pelvis.
+  material: Skeletons of several growth stages collected by Polish-Mongolian expeditions in the 1960s (three partial
+    skeletons, two with skulls, and many fragments) from the Nemegt Basin and nearby, and a bonebed with several
+    individuals.
   completeness: multiple
   exceptional: ''
-biology: Not given in the sources used.
+biology: A fast runner, with speed estimated at 42–56 km/h; probably feathered, like its relative Ornithomimus.
+  Its diet is debated (small prey, omnivory, filter-feeding or tough plants), and a bonebed hints that it lived
+  in groups.
 images:
 - kind: life
   file: Gallimimus Restoration.png
@@ -139,5 +144,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

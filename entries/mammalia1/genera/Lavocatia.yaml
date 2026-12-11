@@ -1,0 +1,80 @@
+name: Lavocatia
+rank: genus
+parent: pinheirodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Canudo and Cuenca-Bescós 1996
+type_species: Lavocatia alfambrensis
+type_species_note: The only valid species.
+summary: Lavocatia is an extinct genus of Pinheirodontidae from the Barremian of Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 121.4
+  early_interval: Barremian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lavocatia alfambrensis
+  authority: Canudo and Cuenca-Bescós 1996
+  first_ma: 125.77
+  last_ma: 121.4
+  interval: Barremian
+  reference: original description
+formations:
+- formation: Artoles
+  group: ''
+  members: []
+  country: Spain
+  regions: [Aragón]
+  interval: Early Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: artoles-spain
+- formation: Camarillas
+  group: ''
+  members: []
+  country: Spain
+  regions: [Aragón]
+  interval: Early Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: camarillas-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b/vector.svg
+  png: https://images.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b/raster/512x152.png
+  page: https://www.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rugosodon eurasiaticus
+  matched: Multituberculata
+  genus_level: false
+sources:
+- kind: original
+  text: J. I. Canudo and G. Cuenca-Bescós. 1996. Two new mammalian teeth (Multituberculata and Peramura) from the
+    Lower Cretaceous (Barremian) of Spain. Cretaceous Research 17:215-228
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lavocatia (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lavocatia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lavocatia”. English Wikipedia, revision 1373635941.
+  url: https://en.wikipedia.org/w/index.php?title=Lavocatia&oldid=1373635941
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

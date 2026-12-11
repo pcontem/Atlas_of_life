@@ -6,11 +6,12 @@ placement_note: ''
 authority: Marsh 1877
 type_species: Allosaurus fragilis
 type_species_note: ''
-summary: Large Late Jurassic theropod, the type genus of Allosauridae, known from more than a hundred PBDB occurrences.
+summary: Large Late Jurassic theropod, the most common big predator of the Morrison Formation of the western United
+  States, also found in Portugal.
 size:
   length_m: [7.5, 9.0]
-  note: A. fragilis averaged 7.5-8 m, with the largest specimens estimated at 9 m, according to the cited Wikipedia
-    revision.
+  note: Adults of A. fragilis averaged 7.5–8 m and the largest reached about 9 m; Cleveland-Lloyd Quarry bones range
+    from under 1 m to about 12 m in body length.
 spotlight:
   oddity: 1
   oddity_why: ''
@@ -119,11 +120,17 @@ formations:
   ma: [149.2, 152.21]
   id: lepidotus-beds-germany
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: YPM 1930, a few fragmentary bones (parts of three vertebrae, a rib fragment, a tooth, a toe bone and
+    the shaft of a humerus) named by Marsh in 1877; the mostly complete skeleton USNM 4734 from Felch Quarry, Colorado,
+    was later chosen as neotype of A. fragilis.
+  material: Very abundant in the Morrison Formation, including bones of individuals of almost every age from the
+    Cleveland-Lloyd Dinosaur Quarry of Utah and nearly complete skeletons such as AMNH 5753 and "Big Al"; also known
+    from the Alcobaça, Bombarral and Lourinhã formations of Portugal.
   completeness: multiple
-  exceptional: ''
-biology: Not given in the sources used.
+  exceptional: Skin impressions have been described.
+biology: Apex predator of the Morrison ecosystem that probably hunted ornithopods, stegosaurs and sauropods. Its
+  skull was light but strong, with dozens of serrated teeth; the hands bore three fingers. Some specimens show injuries
+  made during life, such as damaged gastralia.
 images:
 - kind: skeletal
   file: AMNH Allosaurus.jpg
@@ -188,6 +195,19 @@ sources:
 - kind: literature
   text: 'Currie, Philip J.; Eberth, David A. 2010. On gregarious behavior in ''''Albertosaurus''''. Canadian Journal
     of Earth Sciences 47(9): 1277–1289. doi:10.1139/e10-072'
+- kind: literature
+  text: 'Bybee, Paul J.; Lee, AH; Lamm, ET 2006. Sizing the Jurassic theropod dinosaur ''''Allosaurus'''': Assessing
+    growth strategy and evolution of ontogenetic scaling of limbs. Journal of Morphology 267(3): 347–359. doi:10.1002/jmor.10406'
+  url: https://doi.org/10.1002/jmor.10406
+- kind: literature
+  text: 'Hanna, Rebecca R. 2002. Multiple injury and infection in a sub-adult theropod dinosaur (''''Allosaurus
+    fragilis'''') with comparisons to allosaur pathology in the Cleveland-Lloyd Dinosaur Quarry Collection. Journal
+    of Vertebrate Paleontology 22(1): 76–90. doi:10.1671/0272-4634(2002)022[0076:MIAIIA]2.0.CO;2'
+  url: https://doi.org/10.1671/0272-4634(2002)022[0076:MIAIIA]2.0.CO;2
+- kind: literature
+  text: Chure, D.J.; Loewen, M.A. 2020. Cranial anatomy of ''Allosaurus jimmadseni'', a new species from the lower
+    part of the Morrison Formation (Upper Jurassic) of Western North America. PeerJ 8. doi:10.7717/peerj.7803
+  url: https://doi.org/10.7717/peerj.7803
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Allosaurus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Allosaurus
@@ -200,5 +220,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

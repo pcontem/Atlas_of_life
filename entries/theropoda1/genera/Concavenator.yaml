@@ -6,11 +6,12 @@ placement_note: ''
 authority: Ortega et al. 2010
 type_species: Concavenator corcovatus
 type_species_note: ''
-summary: Humped carcharodontosaurid from the Early Cretaceous of Cuenca, Spain.
+summary: Humpbacked carcharodontosaurid from the Early Cretaceous Las Hoyas site of Spain, with possible quill knobs
+  on its forearm.
 size:
-  length_m: [5.0, 6.0]
-  note: 5-6 m and 320-400 kg, according to the cited Wikipedia revision.
-  mass_kg: [320.0, 400.0]
+  length_m: [5, 6]
+  mass_kg: [320, 400]
+  note: Estimates for the holotype; skull 63 cm long.
 spotlight:
   oddity: 2
   oddity_why: Carcharodontosaurid with a hump-like sail over the hips and possible quill knobs on the arm.
@@ -41,11 +42,13 @@ formations:
   ma: [121.4, 125.77]
   id: la-huerguina-spain
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: MCCM-LH 6666, an articulated, nearly complete skeleton in limestone from Las Hoyas (La Huérguina Formation),
+    Cuenca Province, named in 2010.
+  material: Only the holotype, redescribed in a series of studies in 2015 and 2018.
   completeness: near-complete
-  exceptional: ''
-biology: Not given in the sources used.
+  exceptional: Scale impressions on the feet and tail.
+biology: Medium-sized predator in which two elongated vertebrae in front of the hips formed a tall hump. Bumps on
+  the ulna resemble the quill knobs of birds, which would mean simple feathers on the arm.
 images:
 - kind: life
   file: Concavenator corcovatus by Daniel Vidal 2012.png
@@ -94,6 +97,14 @@ sources:
 - kind: literature
   text: 'Cuesta, E.; Ortega, F.; Sanz, J. L. 2018. Appendicular osteology of Concavenator corcovatus (Theropoda;
     Carcharodontosauridae; Early Cretaceous; Spain). Journal of Vertebrate Paleontology 38(4): 1−24. doi:10.1080/02724634.2018.1485153'
+- kind: literature
+  text: 'Cuesta, E.; Vidal, D.; Ortega, F.; Sanz, J. L. 2018. The cranial osteology of Concavenator corcovatus (Theropoda;
+    Carcharodontosauria) from the Lower Cretaceous of Spain. Cretaceous Research 91: 176−194. doi:10.1016/j.cretres.2018.06.007'
+  url: https://doi.org/10.1016/j.cretres.2018.06.007
+- kind: literature
+  text: 'Cuesta, E.; Ortega, F.; Sanz, J. L. 2018. Axial osteology of Concavenator corcovatus (Theropoda; Carcharodontosauria)
+    from the Lower Cretaceous of Spain. Cretaceous Research 95: 106−120. doi:10.1016/j.cretres.2018.10.026'
+  url: https://doi.org/10.1016/j.cretres.2018.10.026
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Concavenator (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Concavenator
@@ -106,5 +117,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

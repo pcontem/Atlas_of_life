@@ -1,0 +1,70 @@
+name: Bistius
+rank: genus
+parent: metatheria
+incertae_sedis: true
+placement_note: 'Family not established: PBDB places it directly in Marsupialiformes (downloaded 2026-12-10); its
+  position within metatheria is unresolved.'
+authority: Clemens and Lillegraven 1986
+type_species: Bistius bondi
+type_species_note: The only valid species.
+summary: Bistius is an extinct genus from the Campanian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Bistius bondi
+  authority: Clemens and Lillegraven 1986
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Kirtland
+  group: ''
+  members: [Hunter Wash]
+  country: United States
+  regions: [New Mexico]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: kirtland-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8eccbfa6-ad11-4154-8e74-2993fe853c6c/vector.svg
+  png: https://images.phylopic.org/images/8eccbfa6-ad11-4154-8e74-2993fe853c6c/raster/512x143.png
+  page: https://www.phylopic.org/images/8eccbfa6-ad11-4154-8e74-2993fe853c6c
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Herpetotherium fugax
+  matched: Marsupialiformes
+  genus_level: false
+sources:
+- kind: original
+  text: W. A. Clemens and J. A. Lillegraven. 1986. New Late Cretaceous, North American advanced therian mammals
+    that fit neither the marsupial nor eutherian molds.  In K. M. Flanagan and J. A. Lillegraven (eds.), Contributions
+    to Geology, University of Wyoming Special Paper 3:55-85
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bistius (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bistius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

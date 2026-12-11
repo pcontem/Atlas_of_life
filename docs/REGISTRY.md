@@ -16,7 +16,7 @@ Content level: **full** = holotype, material and biology written from the source
 | Heterodontosauria (`heterodontosauria`) | 2026-11-24 | 8 | 8 | 0 | 0 | 0 | 1 | 0 | 6 | 0 |
 | Basal Ornithischia (`ornithischia`) | 2026-11-24 | 17 | 5 | 12 | 0 | 0 | 1 | 3 | 14 | 0 |
 | Ornithopoda (`ornithopoda`) | 2026-11-24 | 202 | 62 | 140 | 0 | 0 | 16 | 33 | 131 | 0 |
-| Theropoda I (`theropoda1`) | 2026-11-26 | 258 | 6 | 41 | 211 | 0 | 36 | 29 | 164 | 0 |
+| Theropoda I (`theropoda1`) | 2026-11-26 | 258 | 26 | 40 | 192 | 0 | 36 | 29 | 164 | 0 |
 | Avialae (`avialae`) | 2026-11-27 | 206 | 73 | 119 | 14 | 0 | 21 | 103 | 96 | 0 |
 | Theropoda II (`theropoda2`) | 2026-11-27 | 204 | 202 | 2 | 0 | 0 | 15 | 39 | 119 | 0 |
 | Aves I (Palaeognathae and Galloanserae) (`aves1`) | 2026-11-28 | 387 | 0 | 98 | 289 | 0 | 27 | 202 | 56 | 4 |
@@ -32,13 +32,17 @@ Content level: **full** = holotype, material and biology written from the source
 | Archosauriformes (early archosauriforms outside Archosauria) (`archosauriformes`) | 2026-12-04 | 110 | 1 | 1 | 108 | 0 | 8 | 52 | 63 | 0 |
 | Archosauromorpha (early archosauromorphs outside Archosauriformes) (`archosauromorpha`) | 2026-12-04 | 74 | 0 | 0 | 74 | 0 | 12 | 27 | 67 | 0 |
 | Avemetatarsalia I (early bird-line archosaurs outside Dinosauria) (`avemetatarsalia`) | 2026-12-04 | 32 | 1 | 1 | 30 | 0 | 3 | 5 | 34 | 0 |
-| Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) | 2026-12-04 | 11 | 0 | 0 | 11 | 0 | 2 | 0 | 19 | 0 |
+| Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) | 2026-12-04 | 11 | 1 | 0 | 10 | 0 | 2 | 0 | 19 | 0 |
 | Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria (`ichthyosauromorpha`) | 2026-12-05 | 124 | 0 | 0 | 124 | 0 | 23 | 35 | 101 | 0 |
 | Sauropterygia (placodonts, nothosaurs, plesiosaurs) and Saurosphargidae (`sauropterygia`) | 2026-12-05 | 241 | 0 | 0 | 241 | 0 | 27 | 68 | 203 | 0 |
 | Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles (`sauropsida`) | 2026-12-06 | 236 | 0 | 0 | 236 | 0 | 18 | 124 | 142 | 0 |
-| Synapsida I — early synapsids and non-cynodont therapsids (`synapsida`) | 2026-12-06 | 483 | 0 | 0 | 483 | 0 | 32 | 259 | 252 | 0 |
+| Synapsida I — early synapsids and non-cynodont therapsids (`synapsida`) | 2026-12-06 | 482 | 0 | 0 | 482 | 0 | 32 | 258 | 252 | 0 |
+| Mammalia I — crown mammals outside Theria (`mammalia1`) | 2026-12-10 | 356 | 0 | 0 | 356 | 0 | 49 | 257 | 64 | 0 |
+| Metatheria I — metatherians outside Australidelphia (`metatheria1`) | 2026-12-10 | 279 | 0 | 0 | 279 | 0 | 16 | 237 | 8 | 1 |
+| Metatheria II — Australidelphia (`metatheria2`) | 2026-12-10 | 236 | 0 | 2 | 234 | 0 | 31 | 140 | 30 | 0 |
+| Synapsida II — cynodonts outside the crown mammals (`synapsida2`) | 2026-12-10 | 202 | 0 | 0 | 202 | 0 | 29 | 127 | 76 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **7326** | **1393** | **566** | **5367** | **0** | **736** | **2407** | **2460** | **4** |
+| **Total** | | **8398** | **1414** | **567** | **6417** | **0** | **861** | **3167** | **2638** | **5** |
 
 ## NEXT
 
@@ -46,10 +50,10 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 1 | 4 |
-| Thin drafts to rewrite | 212 | 5367 |
-| Partial entries to complete | 30 | 566 |
-| Images | 29 | 2407 |
+| Genera to write | 2 | 5 |
+| Thin drafts to rewrite | 254 | 6417 |
+| Partial entries to complete | 31 | 567 |
+| Images | 33 | 3167 |
 | Scope checks | 17 | 162 |
 
 ### 1. Genera to write
@@ -58,6 +62,8 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
 
 - [ ] **`write-aves1-01`** — Write missing genera of Aves I (Palaeognathae and Galloanserae) (4)
   Caccabis, Eortyx, Pediocaetes, Percolinus
+- [ ] **`write-metatheria1-01`** — Write missing genera of Metatheria I — metatherians outside Australidelphia (1)
+  Sinodelphys
 
 ### 2. Thin drafts to rewrite
 
@@ -67,24 +73,22 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Dasygnathoides, Archeopelta, Tarjadia, Euscolosuchus, Symptosuchus
 - [ ] **`thin-sauropodomorpha-01`** — Rewrite thin drafts — Sauropodomorpha: Sauropodomorpha (1)
   Qianlong
-- [ ] **`thin-theropoda1-01`** — Rewrite thin drafts — Theropoda I: Theropoda, Neotheropoda, Abelisauridae, Brachyrostra, Furileusauria (30)
-  Afromimus, Erythrovenator, Shuangbaisaurus, Sinosaurus, Notatesseraeraptor, Velocipes, Abelisaurus, Eoabelisaurus, Indosuchus, Kurupi, Lametasaurus, Niebla, Rugops, Spectrovenator, Xenotarsosaurus, Arcovenator, Dahalokely, Ekrixinatosaurus, Genusaurus, Rajasaurus, Skorpiovenator, Thanos, Aucasaurus, Caletodraco, Carnotaurus, Elemgasem, Koleken, Pycnonemosaurus, Quilmesaurus, Viavenator
-- [ ] **`thin-theropoda1-02`** — Rewrite thin drafts — Theropoda I: Ceratosauridae, Noasauridae, Tetanurae, Avetheropoda, Allosauroidea, Allosauridae, Carcharodontosauria (27)
-  Berberosaurus, Austrocheirus, Velocisaurus, Vespersaurus, Becklespinax, Chuandongocoelurus, Cruxicheiros, Cryolophosaurus, Fukuiraptor, Gasosaurus, Kaijiangosaurus, Kayentavenator, Pandoravenator, Vectaerovenator, Yunyangosaurus, Bahariasaurus, Shanyangosaurus, Asfaltovenator, Erectopus, Monolophosaurus, Siamotyrannus, Allosaurus, Saurophaganax, Datanglong, Lusovenator, Siamraptor, Ulughbegsaurus
-- [ ] **`thin-theropoda1-03`** — Rewrite thin drafts — Theropoda I: Carcharodontosauridae, Neovenatoridae, Metriacanthosauridae (22)
-  Acrocanthosaurus, Carcharodontosaurus, Concavenator, Eocarcharia, Giganotosaurus, Kelmayisaurus, Lajasvenator, Mapusaurus, Meraxes, Shaochilong, Tameryraptor, Taurovenator, Tyrannotitan, Unquillosaurus, Veterupristisaurus, Chilantaisaurus, Neovenator, Alpkarakush, Metriacanthosaurus, Sinraptor, Yangchuanosaurus, Yuanmouraptor
-- [ ] **`thin-theropoda1-04`** — Rewrite thin drafts — Theropoda I: Coelurosauria, Compsognathidae (24)
-  Aratasaurus, Aviatyrannis, Bicentenaria, Coelurus, Gualicho, Juravenator, Lourinhanosaurus, Mirischia, Nedcolbertia, Santanaraptor, Tanycolagreus, Timimus, Xinjiangovenator, Zuolong, Aniksosaurus, Aristosuchus, Compsognathus, Huadanosaurus, Huaxiagnathus, Ornitholestes, Scipionyx, Sinocalliopteryx, Sinosauropteryx, Xunmenglong
-- [ ] **`thin-theropoda1-05`** — Rewrite thin drafts — Theropoda I: Ornithomimosauria, Ornithomimidae (23)
-  Arkansaurus, Beishanlong, Deinocheirus, Garudimimus, Harpymimus, Hexing, Kinnareemimus, Nqwebasaurus, Paraxenisaurus, Pelecanimimus, Tyrannomimus, Aepyornithomimus, Anserimimus, Archaeornithomimus, Dzharacursor, Gallimimus, Mexidracon, Ornithomimus, Qiupalong, Rativates, Sinornithomimus, Struthiomimus, Tototlmimus
-- [ ] **`thin-theropoda1-06`** — Rewrite thin drafts — Theropoda I: Tyrannosauroidea, Proceratosauridae, Tyrannosauridae, Albertosaurinae (27)
-  Alectrosaurus, Appalachiosaurus, Dilong, Dryptosaurus, Eotyrannus, Jinbeisaurus, Juratyrant, Khankhuuluu, Moros, Nanotyrannus, Raptorex, Stokesosaurus, Suskityrannus, Timurlengia, Xiongguanlong, Guanlong, Kileskus, Proceratosaurus, Sinotyrannus, Yutyrannus, Alioramus, Bagaraatan, Bistahieversor, Labocania, Qianzhousaurus, Albertosaurus, Gorgosaurus
-- [ ] **`thin-theropoda1-07`** — Rewrite thin drafts — Theropoda I: Tyrannosaurinae, Megalosauroidea, Megalosauridae, Piatnitzkysauridae, Spinosauridae (27)
-  Asiatyrannus, Daspletosaurus, Dynamoterror, Lythronax, Nanuqsaurus, Tarbosaurus, Teratophoneus, Thanatotheristes, Tyrannosaurus, Zhuchengtyrannus, Sciurumimus, Streptospondylus, Afrovenator, Dubreuillosaurus, Duriavenator, Eustreptospondylus, Leshansaurus, Magnosaurus, Megalosaurus, Piveteausaurus, Torvosaurus, Wiehenvenator, Condorraptor, Marshosaurus, Piatnitzkysaurus, Xuanhanosaurus, Iberospinus
-- [ ] **`thin-theropoda1-08`** — Rewrite thin drafts — Theropoda I: Baryonychinae, Spinosaurinae, Megaraptora, Megaraptoridae (27)
-  Baryonyx, Ceratosuchops, Protathlitis, Riojavenatrix, Riparovenator, Suchomimus, Vallibonavenatrix, Camarillasaurus, Ichthyovenator, Irritator, Oxalaia, Sigilmassasaurus, Spinosaurus, Aoniraptor, Invictibellatrix, Phuwiangvenator, Siats, Vayuraptor, Aerosteon, Australovenator, Joaquinraptor, Maip, Megaraptor, Murusraptor, Orkoraptor, Rinconraptor, Tratayenia
-- [ ] **`thin-theropoda1-09`** — Rewrite thin drafts — Theropoda I: Coelophysidae (4)
-  Lepidus, Lucianovenator, Panguraptor, Powellvenator
+- [ ] **`thin-theropoda1-01`** — Rewrite thin drafts — Theropoda I: Theropoda, Neotheropoda, Abelisauridae, Brachyrostra, Furileusauria, Ceratosauridae (30)
+  Afromimus, Erythrovenator, Shuangbaisaurus, Sinosaurus, Notatesseraeraptor, Velocipes, Abelisaurus, Eoabelisaurus, Indosuchus, Kurupi, Lametasaurus, Niebla, Rugops, Spectrovenator, Xenotarsosaurus, Arcovenator, Dahalokely, Ekrixinatosaurus, Genusaurus, Rajasaurus, Skorpiovenator, Thanos, Aucasaurus, Caletodraco, Elemgasem, Koleken, Pycnonemosaurus, Quilmesaurus, Viavenator, Berberosaurus
+- [ ] **`thin-theropoda1-02`** — Rewrite thin drafts — Theropoda I: Noasauridae, Tetanurae, Avetheropoda, Allosauroidea, Allosauridae, Carcharodontosauria (24)
+  Austrocheirus, Velocisaurus, Vespersaurus, Becklespinax, Chuandongocoelurus, Cruxicheiros, Fukuiraptor, Gasosaurus, Kaijiangosaurus, Kayentavenator, Pandoravenator, Vectaerovenator, Yunyangosaurus, Bahariasaurus, Shanyangosaurus, Asfaltovenator, Erectopus, Monolophosaurus, Siamotyrannus, Saurophaganax, Datanglong, Lusovenator, Siamraptor, Ulughbegsaurus
+- [ ] **`thin-theropoda1-03`** — Rewrite thin drafts — Theropoda I: Carcharodontosauridae, Neovenatoridae, Metriacanthosauridae (18)
+  Eocarcharia, Kelmayisaurus, Lajasvenator, Mapusaurus, Meraxes, Shaochilong, Tameryraptor, Taurovenator, Tyrannotitan, Unquillosaurus, Veterupristisaurus, Chilantaisaurus, Neovenator, Alpkarakush, Metriacanthosaurus, Sinraptor, Yangchuanosaurus, Yuanmouraptor
+- [ ] **`thin-theropoda1-04`** — Rewrite thin drafts — Theropoda I: Coelurosauria, Compsognathidae (22)
+  Aratasaurus, Aviatyrannis, Bicentenaria, Coelurus, Gualicho, Juravenator, Lourinhanosaurus, Mirischia, Nedcolbertia, Santanaraptor, Tanycolagreus, Timimus, Xinjiangovenator, Zuolong, Aniksosaurus, Aristosuchus, Huadanosaurus, Huaxiagnathus, Ornitholestes, Scipionyx, Sinocalliopteryx, Xunmenglong
+- [ ] **`thin-theropoda1-05`** — Rewrite thin drafts — Theropoda I: Ornithomimosauria, Ornithomimidae (21)
+  Arkansaurus, Beishanlong, Garudimimus, Harpymimus, Hexing, Kinnareemimus, Nqwebasaurus, Paraxenisaurus, Pelecanimimus, Tyrannomimus, Aepyornithomimus, Anserimimus, Archaeornithomimus, Dzharacursor, Mexidracon, Ornithomimus, Qiupalong, Rativates, Sinornithomimus, Struthiomimus, Tototlmimus
+- [ ] **`thin-theropoda1-06`** — Rewrite thin drafts — Theropoda I: Tyrannosauroidea, Proceratosauridae, Tyrannosauridae, Albertosaurinae (25)
+  Alectrosaurus, Appalachiosaurus, Dilong, Dryptosaurus, Eotyrannus, Jinbeisaurus, Juratyrant, Khankhuuluu, Moros, Nanotyrannus, Raptorex, Stokesosaurus, Suskityrannus, Timurlengia, Xiongguanlong, Guanlong, Kileskus, Proceratosaurus, Sinotyrannus, Alioramus, Bagaraatan, Bistahieversor, Labocania, Qianzhousaurus, Gorgosaurus
+- [ ] **`thin-theropoda1-07`** — Rewrite thin drafts — Theropoda I: Tyrannosaurinae, Megalosauroidea, Megalosauridae, Piatnitzkysauridae, Spinosauridae, Baryonychinae (29)
+  Asiatyrannus, Dynamoterror, Lythronax, Nanuqsaurus, Teratophoneus, Thanatotheristes, Zhuchengtyrannus, Sciurumimus, Streptospondylus, Afrovenator, Dubreuillosaurus, Duriavenator, Eustreptospondylus, Leshansaurus, Magnosaurus, Piveteausaurus, Torvosaurus, Wiehenvenator, Condorraptor, Marshosaurus, Piatnitzkysaurus, Xuanhanosaurus, Iberospinus, Ceratosuchops, Protathlitis, Riojavenatrix, Riparovenator, Suchomimus, Vallibonavenatrix
+- [ ] **`thin-theropoda1-08`** — Rewrite thin drafts — Theropoda I: Spinosaurinae, Megaraptora, Megaraptoridae, Coelophysidae (23)
+  Camarillasaurus, Ichthyovenator, Irritator, Oxalaia, Sigilmassasaurus, Aoniraptor, Invictibellatrix, Phuwiangvenator, Siats, Vayuraptor, Aerosteon, Australovenator, Joaquinraptor, Maip, Megaraptor, Murusraptor, Orkoraptor, Rinconraptor, Tratayenia, Lepidus, Lucianovenator, Panguraptor, Powellvenator
 - [ ] **`thin-avialae-01`** — Rewrite thin drafts — Avialae: Avialae, Enantiornithes, Ornithuromorpha, Ornithurae, Hesperornithes (14)
   Platanavis, Proornis, Alethoalaornis, Microenantiornis, Qiliania, Shangyang, Ambiortus, Bellulia, Vorona, Gallornis, Kuszholia, Asiahesperornis, Chupkaornis, Judinornis
 - [ ] **`thin-aves1-01`** — Rewrite thin drafts — Aves I (Palaeognathae and Galloanserae): Aves (30)
@@ -399,8 +403,8 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Eusaurosphargis, Helveticosaurus, Aenigmastropheus, Aphelosaurus, Arctosaurus, Boreopricea, Czatkowiella, Eorasaurus, Fuyuansaurus, Jesairosaurus, Mecistotrachelos, Microcnemus, Pectodens, Prolacertoides, Protorosaurus, Rhombopholis, Tasmaniosaurus, Tridentinosaurus, Xenodiphyodon
 - [ ] **`thin-avemetatarsalia-01`** — Rewrite thin drafts — Avemetatarsalia I (early bird-line archosaurs outside Dinosauria): Silesauridae, Lagerpetidae, Aphanosauria, Avemetatarsalia (30)
   Amanasaurus, Eucoelophysis, Gamatavus, Gondwanax, Ignotosaurus, Itaguyra, Kwanasaurus, Lewisuchus, Lutungutali, Silesaurus, Technosaurus, Dromomeron, Faxinalipterus, Ixalerpeton, Kongonaphon, Lagerpeton, Scleromochlus, Venetoraptor, Dongusuchus, Mambachiton, Spondylosoma, Teleocrater, Yarasuchus, Alwalkeria, Ancistrodon, Lagosuchus, Marasuchus, Nyasasaurus, Saltopus, Soumyasaurus
-- [ ] **`thin-herrerasauria-01`** — Rewrite thin drafts — Herrerasauria (early carnivorous dinosaurs): Herrerasauria, Herrerasauridae (11)
-  Caseosaurus, Chindesaurus, Daemonosaurus, Maleriraptor, Nhandumirim, Ptychotherates, Tawa, Gnathovorax, Herrerasaurus, Sanjuansaurus, Staurikosaurus
+- [ ] **`thin-herrerasauria-01`** — Rewrite thin drafts — Herrerasauria (early carnivorous dinosaurs): Herrerasauria, Herrerasauridae (10)
+  Caseosaurus, Chindesaurus, Daemonosaurus, Maleriraptor, Nhandumirim, Ptychotherates, Tawa, Gnathovorax, Sanjuansaurus, Staurikosaurus
 - [ ] **`thin-ichthyosauromorpha-01`** — Rewrite thin drafts — Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria: Ichthyosauromorpha, Hupehsuchia, Hupehsuchidae, Ichthyopterygia, Ichthyosauria, Cymbospondylidae (30)
   Baisesaurus, Lentamanusuchus, Eohupehsuchus, Nanchangosaurus, Eretmorhipis, Hupehsuchus, Parahupehsuchus, Chaohusaurus, Grippia, Gulosaurus, Isfjordosaurus, Parvinatator, Quasianosteosaurus, Thaisaurus, Tholodus, Utatsusaurus, Cetarthrosaurus, Guanlingichthyosaurus, Macropterygius, Merriamosaurus, Mikadocephalus, Pachygonosaurus, Pessopteryx, Pessosaurus, Proteosaurus, Wimanius, Blezingeria, Cymbospondylus, Phantomosaurus, Xinminosaurus
 - [ ] **`thin-ichthyosauromorpha-02`** — Rewrite thin drafts — Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria: Merriamosauria, Parvipelvia, Leptonectidae, Thunnosauria, Ichthyosauridae (24)
@@ -456,17 +460,17 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
 - [ ] **`thin-synapsida-02`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Ophiacodontidae, Sphenacodontia, Sphenacodontidae (30)
   Archaeothyris, Arribasaurus, Baldwinonus, Clepsydrops, Diopeus, Elcabrosaurus, Ophiacodon, Scoliomus, Stereophallodon, Varanosaurus, Cutleria, Eohaptodus, Haptodus, Hypselohaptodus, Ianthodon, Kenomagnathus, Palaeohatteria, Pantelosaurus, Shashajaia, Tenuacaptor, Bathygnathus, Cryptovenator, Ctenorhachis, Ctenospondylus, Dimetrodon, Eosyodon, Macromerion, Neosaurus, Secodontosaurus, Sphenacodon
 - [ ] **`thin-synapsida-03`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Therapsida, Anomodontia, Dicynodontia (30)
-  Alrausuchus, Eoraetia, Microurania, Niaftasuchus, Nikkasaurus, Raranimus, Reiszia, Stathmodon, Tetraceratops, Tricuspes, Anomocephalus, Bainia, Biseridens, Diaelurodon, Emydochampsa, Galechirus, Galeops, Galepus, Neomegacyclops, Parasilvia, Parasuminia, Patranomodon, Prodicynodon, Tiarajudens, Abajudon, Aulacephalodon, Aulacocephalus, Australobarbarus, Basilodon, Brachyprosopus
+  Alrausuchus, Eoraetia, Microurania, Niaftasuchus, Nikkasaurus, Raranimus, Reiszia, Stathmodon, Tetraceratops, Anomocephalus, Bainia, Biseridens, Diaelurodon, Emydochampsa, Galechirus, Galeops, Galepus, Neomegacyclops, Parasilvia, Parasuminia, Patranomodon, Prodicynodon, Tiarajudens, Abajudon, Aulacephalodon, Aulacocephalus, Australobarbarus, Basilodon, Brachyprosopus, Bulbasaurus
 - [ ] **`thin-synapsida-04`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Dicynodontia (30)
-  Bulbasaurus, Calleonasus, Colobodectes, Compsodon, Counillonia, Cryptocynodon, Cteniosaurus, Daptocephalus, Daqingshanodon, Delectosaurus, Dicynodon, Dicynodontoides, Digalodon, Diictodon, Diictodontoides, Dinanomodon, Elph, Emydops, Emydorhinus, Emydorhynchus, Emyduranus, Endothiodon, Eocyclops, Eodicynodon, Eosimops, Euptychognathus, Eurychororhinus, Fortunodon, Geikia, Gordonia
+  Calleonasus, Colobodectes, Compsodon, Counillonia, Cryptocynodon, Cteniosaurus, Daptocephalus, Daqingshanodon, Delectosaurus, Dicynodon, Dicynodontoides, Digalodon, Diictodon, Diictodontoides, Dinanomodon, Elph, Emydops, Emydorhinus, Emydorhynchus, Emyduranus, Endothiodon, Eocyclops, Eodicynodon, Eosimops, Euptychognathus, Eurychororhinus, Fortunodon, Geikia, Gordonia, Haughtoniana
 - [ ] **`thin-synapsida-05`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Dicynodontia (30)
-  Haughtoniana, Heuneus, Hyorhynchus, Idelesaurus, Interpresosaurus, Jimusaria, Katumbia, Keyseria, Kitchinganomodon, Kombuisia, Koupia, Kunpania, Kwazulusaurus, Lanthanostegus, Lystrosauravus, Lystrosaurus, Madumabisa, Mdomowabata, Myosauroides, Myosaurus, Niassodon, Nyaphulia, Odontocyclops, Oudenodon, Palemydops, Pelanomodon, Peramodon, Platycyclops, Pristerodon, Prosictodon
+  Heuneus, Hyorhynchus, Idelesaurus, Interpresosaurus, Jimusaria, Katumbia, Keyseria, Kitchinganomodon, Kombuisia, Koupia, Kunpania, Kwazulusaurus, Lanthanostegus, Lystrosauravus, Lystrosaurus, Madumabisa, Mdomowabata, Myosauroides, Myosaurus, Niassodon, Nyaphulia, Odontocyclops, Oudenodon, Palemydops, Pelanomodon, Peramodon, Platycyclops, Pristerodon, Prosictodon, Ptychognathus
 - [ ] **`thin-synapsida-06`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Dicynodontia, Cistecephalidae, Kannemeyeriiformes (30)
-  Ptychognathus, Pylaecephalus, Rastodon, Rhachiocephalus, Robertia, Sagecephalus, Sintocephalus, Striodon, Synostocephalus, Syops, Taognathus, Taoheodon, Thliptosaurus, Tropidostoma, Turfanodon, Vivaxosaurus, Cistecephaloides, Cistecephalus, Kawingasaurus, Kembawacela, Sauroscaptor, Acratophorus, Angonisaurus, Argodicynodon, Barysoma, Chanaria, Cristonasus, Dinodontosaurus, Diodontosaurus, Dolichuranus
+  Pylaecephalus, Rastodon, Rhachiocephalus, Robertia, Sagecephalus, Sintocephalus, Striodon, Synostocephalus, Syops, Taognathus, Taoheodon, Thliptosaurus, Tropidostoma, Turfanodon, Vivaxosaurus, Cistecephaloides, Cistecephalus, Kawingasaurus, Kembawacela, Sauroscaptor, Acratophorus, Angonisaurus, Argodicynodon, Barysoma, Chanaria, Cristonasus, Dinodontosaurus, Diodontosaurus, Dolichuranus, Elatosaurus
 - [ ] **`thin-synapsida-07`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Kannemeyeriiformes (30)
-  Elatosaurus, Elephantosaurus, Eubrachiosaurus, Ischigualastia, Jachaleria, Kannemeyeria, Lisowicia, Moghreberia, Nasoplanites, Parakannemeyeria, Parvobestiola, Pentasaurus, Placerias, Planitorostris, Putillosaurus, Rabidosaurus, Rechnisaurus, Repelinosaurus, Rhadiodromus, Rhinodicynodon, Sangusaurus, Shaanbeikannemeyeria, Shansiodon, Sinokannemeyeria, Stahleckeria, Sungeodon, Tetragonias, Ufudocyclops, Uralokannemeyeria, Vinceria
-- [ ] **`thin-synapsida-08`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Kannemeyeriiformes, Venyukovioidea, Biarmosuchia (22)
-  Wadiasaurus, Woznikella, Xiyukannemeyeria, Zambiasaurus, Otsheria, Suminia, Ulemica, Venyukovia, Biarmosuchoides, Biarmosuchus, Eotitanosuchus, Herpetoskylax, Hipposauroides, Hipposaurus, Ictidorhinus, Impumlophantsi, Ivantosaurus, Lycaenodon, Pseudohipposaurus, Rubidgina, Ustia, Wantulignathus
+  Elephantosaurus, Eubrachiosaurus, Ischigualastia, Jachaleria, Kannemeyeria, Lisowicia, Moghreberia, Nasoplanites, Parakannemeyeria, Parvobestiola, Pentasaurus, Placerias, Planitorostris, Putillosaurus, Rabidosaurus, Rechnisaurus, Repelinosaurus, Rhadiodromus, Rhinodicynodon, Sangusaurus, Shaanbeikannemeyeria, Shansiodon, Sinokannemeyeria, Stahleckeria, Sungeodon, Tetragonias, Ufudocyclops, Uralokannemeyeria, Vinceria, Wadiasaurus
+- [ ] **`thin-synapsida-08`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Kannemeyeriiformes, Venyukovioidea, Biarmosuchia (21)
+  Woznikella, Xiyukannemeyeria, Zambiasaurus, Otsheria, Suminia, Ulemica, Venyukovia, Biarmosuchoides, Biarmosuchus, Eotitanosuchus, Herpetoskylax, Hipposauroides, Hipposaurus, Ictidorhinus, Impumlophantsi, Ivantosaurus, Lycaenodon, Pseudohipposaurus, Rubidgina, Ustia, Wantulignathus
 - [ ] **`thin-synapsida-09`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Burnetiamorpha (15)
   Bondoceras, Bullacephalus, Burnetia, Isengops, Lemurosaurus, Lende, Leucocephalus, Lobalopex, Lophorhinus, Mobaceras, Niuksenitia, Pachydectes, Paraburnetia, Pembecephalus, Proburnetia
 - [ ] **`thin-synapsida-10`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: Dinocephalia (28)
@@ -487,6 +491,92 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Aelurognathus, Clelandina, Dinogorgon, Leogorgon, Leontosaurus, Rubidgea, Ruhuhucerberus, Smilesaurus, Sycosaurus, Aerosaurus, Anningia, Apsisaurus, Archaeovenator, Ascendonanus, Cabarzia, Dendromaia, Elliotsmithia, Heleosaurus, Mesenosaurus, Microvaranops, Mycterosaurus, Pyozia, Ruthiromia, Tambacarnifex, Thrausmosaurus, Varanodon, Varanops, Watongia
 - [ ] **`thin-synapsida-18`** — Rewrite thin drafts — Synapsida I — early synapsids and non-cynodont therapsids: synapsida (8)
   Asaphestera, Echinerpeton, Lupeosaurus, Milosaurus, Nitosaurus, Protoclepsydrops, Stereorachis, Xyrospondylus
+- [ ] **`thin-mammalia1-01`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Australosphenida, Ausktribosphenidae, Henosferidae, Monotremata, Kollikodontidae, Ornithorhynchidae, Steropodontidae, Tachyglossidae, Teinolophidae (23)
+  Ambondro, Ausktribosphenos, Bishops, Kryoparvus, Asfaltomylos, Henosferus, Dharragarra, Kryoryctes, Opalios, Patagorhynchus, Kollikodon, Sundrius, Monotrematum, Obdurodon, Ornithorhynchus, Steropodon, Parvopalus, Megalibgwilia, Murrayglossus, Tachyglossus, Zaglossus, Stirtodon, Teinolophos
+- [ ] **`thin-mammalia1-02`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Eutriconodonta, Amphilestidae, Gobiconodontidae (30)
+  Chaoyangodens, Dongoconodon, Dyskritodon, Ferganodon, Hakusanodon, Indotriconodon, Jeholodens, Juchilestes, Klamelia, Liaoconodon, Sangarotherium, Acinacodus, Amphidon, Amphilestes, Aploconodon, Comodon, Kemchugia, Liaotherium, Manchurodon, Nakunodon, Phascolotherium, Tendagurodon, Fuxinoconodon, Gobiconodon, Hangjinia, Huasteconodon, Meemannodon, Repenomamus, Spinolestes, Westphalodon
+- [ ] **`thin-mammalia1-03`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Triconodontidae, Allotheria (18)
+  Alticonodon, Argentoconodon, Arundelconodon, Astroconodon, Corviconodon, Eotriconodon, Ichthyoconodon, Jugulator, Meiconodon, Priacodon, Triconodon, Triconolestes, Trioracodon, Victoriaconodon, Volaticotherium, Yanoconodon, Boreodon, Fractinus
+- [ ] **`thin-mammalia1-04`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Euharamiyida, Hahnodontidae, Gondwanatheria, Ferugliotheriidae (24)
+  Arboroharamiya, Butlerodon, Cryoharamiya, Eleutherodon, Kermackodon, Maiopatagium, Megaconus, Millsodon, Mirusodens, Qishou, Shenshou, Sineleutherus, Vilevolodon, Woodeatonia, Xianshou, Avashishta, Cifelliodon, Denisodon, Hahnodon, Staffia, Groeberia, Argentodites, Ferugliotherium, Trapalcotherium
+- [ ] **`thin-mammalia1-05`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Sudamericidae, Multituberculata (29)
+  Adalatherium, Bharattherium, Dakshina, Galulatherium, Gondwanatherium, Greniodon, Lavanify, Magallanodon, Patagomaia, Patagonia, Sudamerica, Vintana, Ameribaatar, Angrivarodon, Argillomys, Arginbaatar, Baidabatyr, Bolodon, Corriebaatar, Glirodon, Hahnotherium, Iberica, Janumys, Passumys, Plagiaulax, Rugosodon, Tagaria, Tashtykia, Zofiabaatar
+- [ ] **`thin-mammalia1-06`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Albionbaataridae, Allodontidae, Cimolodonta, Djadochtatherioidea (29)
+  Albionbaatar, Kielanobaatar, Proalbionbaatar, Ctenacodon, Psalodon, Boffius, Bryceomys, Buginbaatar, Camurodon, Cedaromys, Cimexomys, Cimolomys, Dakotamys, Essonodon, Kaniqsiqcosmodon, Koshikibaatar, Meniscoessus, Paracimexomys, Paressonodon, Qayaqgruk, Uzbekbaatar, Viridomys, Yubaatar, Bulganbaatar, Chulsanbaatar, Kamptobaatar, Nemegtbaatar, Nessovbaatar, Sloanbaatar
+- [ ] **`thin-mammalia1-07`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Djadochtatheriidae, Eucosmodontidae, Kogaionidae, Microcosmodontidae, Ptilodontoidea, Cimolodontidae (22)
+  Catopsbaatar, Djadochtatherium, Guibaatar, Kryptobaatar, Mangasbaatar, Tombaatar, Clemensodon, Eucosmodon, Stygimys, Barbatodon, Hainina, Kogaionon, Litovoi, Acheronodon, Allocosmodon, Alopocosmodon, Microcosmodon, Pentacosmodon, Neoliotomus, Anconodon, Cimolodon, Liotomus
+- [ ] **`thin-mammalia1-08`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Neoplagiaulacidae, Ptilodontidae, Taeniolabidoidea, Taeniolabididae (30)
+  Cernaysia, Ectypodus, Filikomys, Krauseia, Mesodma, Mesodmops, Mimetodon, Neoplagiaulax, Nidimys, Notopolytheles, Parectypodus, Parikimys, Xanclomys, Xyronomys, Aenigmamys, Allacodon, Baiotomeus, Camptomus, Kimbetohia, Prochetodon, Ptilodus, Erythrobaatar, Lambdopsalis, Prionessus, Sphenopsalis, Bubodens, Catopsalis, Kimbetopsalis, Taeniolabis, Valenopsalis
+- [ ] **`thin-mammalia1-09`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Eobaataridae, Paulchoffatiidae (28)
+  Cheruscodon, Dolichoprion, Eobaatar, Hakusanobaatar, Heishanobaatar, Indobaatar, Jeholbaatar, Liaobaatar, Loxaulax, Monobaatar, Parendotherium, Sinobaatar, Tedoribaatar, Bathmochoffatia, Cimbriodon, Galveodon, Guimarotodon, Henkelodon, Kielanodon, Kuehneodon, Meketibolodon, Meketichoffatia, Paulchoffatia, Plesiochoffatia, Pseudobolodon, Renatodon, Sunnyodon, Xenachoffatia
+- [ ] **`thin-mammalia1-10`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Pinheirodontidae, Trechnotheria (13)
+  Bernardodon, Bructerodon, Cambelodon, Cantalera, Ecprepaulax, Gerhardodon, Iberodon, Lavocatia, Pinheirodon, Teutonodon, Kuehneon, Thereuodon, Trishulotherium
+- [ ] **`thin-mammalia1-11`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Cladotheria, Amphitheriidae, Dryolestida (30)
+  Abelodon, Aegialodon, Argaliatherium, Arguimus, Brasilestes, Carinalestes, Chunnelodon, Culicolestes, Falepetrus, Hypomylos, Kermackia, Kielantherium, Magnimus, Minimus, Nanolestes, Palaeoxonodon, Paleomolops, Picopsis, Potamotelses, Tribotherium, Vincelestes, Zygiocuspis, Amphibetulimus, Amphitherium, Alamitherium, Casamiquelia, Crusafontia, Donodon, Paraungulatum, Rougietherium
+- [ ] **`thin-mammalia1-12`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Dryolestidae (24)
+  Amblotherium, Anthracolestes, Beckumia, Comotherium, Dryolestes, Euthlastus, Groebertherium, Guimarotodus, Henkelotherium, Hercynodon, Herpetairus, Herpetarius, Kepolestes, Krebsotherium, Lakotalestes, Laolestes, Malthacolestes, Melanodon, Miccylotyrans, Minutolestes, Pelicopsis, Peraspalax, Phascolestes, Portopinheirodon
+- [ ] **`thin-mammalia1-13`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Paurodontidae, Meridiolestida, Mesungulatidae, Peramuridae (26)
+  Araeodon, Archaeotrigon, Dorsetodon, Drescheratherium, Foxraptor, Paurodon, Tathiodon, Austrotriconodon, Barberenia, Bondesius, Brandonia, Cronopio, Leonardus, Necrolestes, Reigitherium, Solanutherium, Yeutherium, Coloniatherium, Mesungulatum, Orretherium, Peligrotherium, Afriquiamus, Kouriogenys, Peramuroides, Peramus, Tendagurutherium
+- [ ] **`thin-mammalia1-14`** — Rewrite thin drafts — Mammalia I — crown mammals outside Theria: Spalacotheriidae, Tinodontidae, Zhangheotheriidae, mammalia (30)
+  Akidolestes, Aliaga, Cifellitherium, Heishanlestes, Infernolestes, Lactodens, Peralestes, Shalbaatar, Spalacolestes, Spalacotheridium, Spalacotherium, Spalacotheroides, Symmetrodontoides, Symmetrolestes, Yaverlestes, Tinodon, Yermakia, Anebodon, Kiyatherium, Maotherium, Ningchengodon, Origolestes, Zhangheotherium, Atlasodon, Fruitafossor, Gobiotheriodon, Likhoeletherium, Lufengoconodon, Microderson, Mozomus
+- [ ] **`thin-metatheria1-01`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Metatheria (30)
+  Adelodelphys, Aenigmadelphys, Albertatherium, Alphadon, Anatoliadelphys, Anchistodelphys, Andinodelphys, Apistodon, Aquiladelphis, Arcantiodelphys, Archaeonothos, Asiatherium, Austropediomys, Bistius, Dakotadens, Ectocentrocristus, Eoalphadon, Esteslestes, Fieratherium, Glasbius, Hatcheritherium, Incadelphys, Iqualadelphis, Itaboraidelphys, Iugomortiferum, Jaskhadelphys, Kiruwamaq, Kokopellia, Leptalestes, Marmosopsis
+- [ ] **`thin-metatheria1-02`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Metatheria, Deltatheroida (22)
+  Marsasia, Minusculodelphis, Mizquedelphys, Orhaniyeia, Pediomys, Periakros, Protalphadon, Protolambda, Pucadelphys, Reigia, Scalaridelphys, Sinbadelphys, Solatherium, Szalinia, Turgidodon, Unnuakomys, Varalphadon, Xenocynus, Zeusdelphys, Deltatheroides, Khuduklestes, Pappotherium
+- [ ] **`thin-metatheria1-03`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Deltatheridiidae, Herpetotheriidae (21)
+  Atokatheridium, Deltatheridium, Gurbanodelta, Hydotherium, Lotheridium, Nanocuris, Oklatheridium, Sulestes, Tsagandelta, Amphiperatherium, Asiadidelphis, Copedelphys, Galatiadelphys, Golerdelphys, Herpetotherium, Nortedelphys, Peratherium, Rumiodon, Swaindelphys, Thylacodon, Thylacopygmaeus
+- [ ] **`thin-metatheria1-04`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Marsupialia (22)
+  Adinodon, Bergqvistherium, Carolocoutoia, Carolopaulacoutoia, Coona, Derorhynchus, Didelphopsis, Diogenesia, Gashternia, Guggenheimia, Kasserinotherium, Marambiotherium, Numbigilga, Oryctodelphys, Palangania, Pauladelphys, Periprotodidelphis, Protodidelphis, Robertbutleria, Sororyctes, Wirunodon, Xenostylos
+- [ ] **`thin-metatheria1-05`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Didelphidae (30)
+  Caroloameghiana, Chacodelphys, Chironectes, Cladodidelphys, Cryptonanus, Didelphis, Dimerodon, Glironia, Gracilinanus, Hesperocynus, Hyladelphys, Hyperdidelphys, Lestodelphys, Lutreolina, Marmosa, Marmosops, Metachirus, Mirandaia, Monodelphis, Peratotherium, Philander, Sairadelphys, Sparassocynus, Thlaeodon, Thylamys, Thylatheridium, Thylophorops, Tiulordia, Tlacuatzin, Zygolestes
+- [ ] **`thin-metatheria1-06`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Caluromyinae, Paucituberculata (29)
+  Caluromys, Caluromysiops, Abderites, Acdestis, Acdestodon, Acdestoides, Antawallathentes, Bardalestes, Carlothentes, Chimeralestes, Decastis, Dipilus, Evolestes, Lemmythentes, Metriodromus, Minusculothentes, Palaeothentes, Panchothentes, Parabderites, Phonocdromus, Pichipilus, Pitheculites, Propalaeothentes, Quirogalestes, Riolestes, Sasawatsu, Titanothentes, Trelewthentes, Zeballothentes
+- [ ] **`thin-metatheria1-07`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Caenolestidae (22)
+  Caenolestes, Caenolestoides, Callomenus, Cladoclinus, Eomannodon, Epanorthus, Essoprion, Gaimanlestes, Halmadromus, Halmaselus, Lestoros, Metaepanorthus, Palaepanorthus, Paraepanorthus, Perulestes, Pilchenia, Pliolestes, Prepanorthus, Progarzonia, Pseudhalmarhiphus, Rhyncholestes, Stilotherium
+- [ ] **`thin-metatheria1-08`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Peradectidae, Polydolopimorphia (30)
+  Armintodelphys, Canchadelphys, Caroloameghinia, Didelphidectes, Indodelphis, Junggaroperadectes, Kollpania, Maastrichtidelphys, Mimoperadectes, Nanodelphys, Peradectes, Procaroloameghinia, Siamoperadectes, Alfredocarlinia, Amphidolops, Anargyrolagus, Antarctodolops, Apeirodon, Argyrolagus, Bobbschaefferia, Bonapartherium, Chulpasia, Cocatherium, Coloradolops, Epidolops, Epiklohnia, Eudolops, Hondalagus, Hondonadia, Hypodolops
+- [ ] **`thin-metatheria1-09`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Polydolopimorphia (19)
+  Incadolops, Klohnia, Kramadolops, Microtragulus, Perrodelphys, Polydolops, Praedens, Prepidolops, Proargyrolagus, Pseudolops, Pujatodon, Punadolops, Roberthoffstetteria, Rosendolops, Salamancatherium, Sillustania, Thylacotinga, Wamradolops, Zeballolagus
+- [ ] **`thin-metatheria1-10`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Sparassodonta (24)
+  Acyon, Allqokirus, Andinogale, Australogale, Borhyaenidium, Chasicostylus, Chlorocyon, Cladosictis, Contrerascynus, Dimartinia, Hondadelphys, Lycopsis, Mayulestes, Notictis, Notocynus, Notogale, Patene, Perathereutes, Procladosictis, Pseudonotictis, Sallacyon, Silvenator, Sipalocyon, Stylocynus
+- [ ] **`thin-metatheria1-11`** — Rewrite thin drafts — Metatheria I — metatherians outside Australidelphia: Borhyaenidae, Proborhyaenidae, Thylacosmilidae, Stagodontidae (30)
+  Acrocyon, Angelocabrerus, Arctodictis, Argyrolestes, Australohyaena, Borhyaena, Dukecynus, Eutemnodus, Fredszalaya, Nemolestes, Pharsophorus, Plesiofelis, Prothylacynus, Pseudolycopsis, Pseudothylacynus, Arminiheringia, Callistoe, Paraborhyaena, Proborhyaena, Anachlysictis, Eomakhaira, Pampaluctor, Patagosmilus, Thylacosmilus, Didelphodon, Eobrasilia, Eodelphis, Fumodelphodon, Hoodootherium, Pariadens
+- [ ] **`thin-metatheria2-01`** — Rewrite thin drafts — Metatheria II — Australidelphia: Australidelphia, Dasyuromorphia (18)
+  Archerus, Bulungu, Djarthia, Gaylordia, Monodelphopsis, Weirdodectes, Yalkaparidon, Ankotarinja, Barinya, Dasylurinja, Ganbulanyi, Joculusium, Keeuna, Malleodectes, Mayigriphus, Phantasmodon, Urrayira, Wakamatha
+- [ ] **`thin-metatheria2-02`** — Rewrite thin drafts — Metatheria II — Australidelphia: Dasyuridae, Myrmecobiidae (24)
+  Antechinomys, Antechinus, Dasycercus, Dasykaluta, Dasyuroides, Dasyurus, Glaucodon, Micromurexia, Miyumba, Murexechinus, Murexia, Myoictis, Neophascogale, Ningaui, Paramurexia, Parantechinus, Phascogale, Phascolosorex, Phascomurexia, Planigale, Pseudantechinus, Sarcophilus, Sminthopsis, Myrmecobius
+- [ ] **`thin-metatheria2-03`** — Rewrite thin drafts — Metatheria II — Australidelphia: Thylacinidae, Diprotodontia, Acrobatidae, Burramyidae, Macropodiformes (30)
+  Badjcinus, Maximucinus, Muribacinus, Mutpuracinus, Ngamalacinus, Nimbacinus, Thylacinus, Tyarrpecinus, Wabulacinus, Alkwertatherium, Barguru, Chunia, Darcius, Djilgaringa, Durudawiri, Ektopodon, Miralina, Pilkipildra, Silvabestius, Tarsipes, Acrobates, Distoechurus, Burramys, Cercartetus, Bulungamaya, Ngamaroo, Nowidgee, Purtia, Wabularoo, Wanburoo
+- [ ] **`thin-metatheria2-04`** — Rewrite thin drafts — Metatheria II — Australidelphia: Balbaridae, Hypsiprymnodontidae, Macropodidae (22)
+  Balbaroo, Galanarla, Ganawamaya, Nambaroo, Wururoo, Ekaltadeta, Hypsiprymnodon, Jackmahoneya, Propleopus, Cookeroo, Dorcopsoides, Ganguroo, Lagostrophus, Nombe, Notamacropus, Osphranter, Pachysiagon, Petrogale, Rhizosthenurus, Synaptodon, Tjukuru, Triclis
+- [ ] **`thin-metatheria2-05`** — Rewrite thin drafts — Metatheria II — Australidelphia: Macropodinae, Sthenurinae (24)
+  Baringa, Bohra, Congruus, Dendrolagus, Dorcopsis, Dorcopsulus, Kurrabi, Lagorchestes, Macropus, Onychogalea, Prionotemnus, Protemnodon, Setonix, Silvaroo, Thylogale, Wallabia, Watutia, Archaeosimos, Hadronomas, Metasthenurus, Procoptodon, Simosthenurus, Sthenurus, Troposodon
+- [ ] **`thin-metatheria2-06`** — Rewrite thin drafts — Metatheria II — Australidelphia: Potoroidae, Petauridae, Phalangeridae (20)
+  Aepyprymnus, Bettongia, Borungaboodie, Caloprymnus, Gumardee, Milliyowi, Palaeopotorous, Potorous, Wakiewakie, Dactylopsila, Gymnobelideus, Petaurus, Pseudokoala, Ailurops, Palaeopetaurus, Phalanger, Spilocuscus, Strigocuscus, Trichosurus, Wyulda
+- [ ] **`thin-metatheria2-07`** — Rewrite thin drafts — Metatheria II — Australidelphia: Pseudocheiridae, Vombatiformes (14)
+  Corracheirus, Gawinga, Hemibelideus, Marlu, Paljara, Petauroides, Petropseudes, Pildra, Pseudocheirus, Pseudochirops, Pseudochirulus, Marada, Mukupirna, Sceparnodon
+- [ ] **`thin-metatheria2-08`** — Rewrite thin drafts — Metatheria II — Australidelphia: Diprotodontidae, Ilariidae, Palorchestidae (27)
+  Ambulator, Bematherium, Brachalletes, Diprotodon, Euowenia, Euryzygoma, Hulitherium, Koalemus, Kolopsis, Kolopsoides, Kukaodonta, Maokopia, Meniscolophus, Neohelos, Nimbadon, Nototherium, Plaisiodon, Pyramios, Raemeotherium, Sthenomerus, Zygomaturus, Ilaria, Kuterintja, Ngapakaldia, Palorchestes, Pitikantia, Propalorchestes
+- [ ] **`thin-metatheria2-09`** — Rewrite thin drafts — Metatheria II — Australidelphia: Phascolarctidae, Thylacoleonidae, Vombatidae, Wynyardiidae, Microbiotheria (28)
+  Invictokoala, Koobor, Litokoala, Lumakoala, Madakoala, Nimiokoala, Perikoala, Phascolarctos, Priscakoala, Enigmaleo, Lekaneleo, Microleo, Priscileo, Thylacoleo, Wakaleo, Lasiorhinus, Nimbavombatus, Phascolomys, Phascolonus, Ramsayia, Rhizophascolonus, Sedophascolomys, Vombatus, Warendja, Muramura, Namilamadeta, Wynyardia, Woodburnodon
+- [ ] **`thin-metatheria2-10`** — Rewrite thin drafts — Metatheria II — Australidelphia: Microbiotheriidae, Notoryctidae, Peramelemorphia, Peramelidae (27)
+  Clenia, Dromiciops, Eomicrobiotherium, Khasia, Kirutherium, Microbiotherium, Mirandatherium, Oligobiotherium, Pachybiotherium, Naraboryctes, Notoryctes, Chaeropus, Galadi, Ischnodon, Kutjamarcoot, Liyamayi, Macrotis, Madju, Silvicultor, Yarala, Crash, Echymipera, Isoodon, Microperoryctes, Perameles, Peroryctes, Rhynchomeles
+- [ ] **`thin-synapsida2-01`** — Rewrite thin drafts — Synapsida II — cynodonts outside the crown mammals: Cynodontia, Charassognathidae, Epicynodontia, Eucynodontia, Cynognathidae, Diademodontidae (22)
+  Aelurosuchus, Chronoperates, Cistecynodon, Dvinia, Gaumia, Hahnia, Hwanghocynodon, Kunminia, Madysaurus, Mitredon, Nythosaurus, Abdalodon, Charassognathus, Nshimbodon, Platycraniellus, Vetusodon, Kataigidodon, Microconodon, Cynognathus, Diademodon, Gomphognathus, Titanogomphodon
+- [ ] **`thin-synapsida2-02`** — Rewrite thin drafts — Synapsida II — cynodonts outside the crown mammals: Traversodontidae, Gomphodontosuchinae (29)
+  Andescynodon, Arctotraversodon, Boreogomphodon, Colbertosaurus, Etjoia, Gornogomphodon, Habayia, Luangwa, Mandagomphodon, Maubeugia, Microscalenodon, Nanogomphodon, Paratraversodon, Pascualgnathus, Plinthogomphodon, Rosieria, Scalenodon, Theropsodon, Traversodon, Exaeretodon, Gomphodontosuchus, Megagomphodon, Menadon, Proexaeretodon, Protuberum, Ruberodon, Santagnathus, Scalenodontoides, Siriusgnathus
+- [ ] **`thin-synapsida2-03`** — Rewrite thin drafts — Synapsida II — cynodonts outside the crown mammals: Massetognathinae, Trirachodontidae, Probainognathia, Chiniquodontidae, Ecteniniidae (27)
+  Dadadon, Massetognathus, Santacruzodon, Beishanodon, Cricodon, Guttigomphus, Impidens, Langbergia, Redondagnathus, Sinognathus, Trirachodon, Bonacynodon, Candelariodon, Lumkuia, Probainognathus, Santacruzgnathus, Tessellatia, Aleodon, Chiniquodon, Cromptodon, Deccanodon, Lepagia, Probelesodon, Riojanodon, Diegocanis, Ecteninion, Trucidocynodon
+- [ ] **`thin-synapsida2-04`** — Rewrite thin drafts — Synapsida II — cynodonts outside the crown mammals: Prozostrodontia, Brasilodontidae, Dromatheriidae, Mammaliamorpha, Mammaliaformes (28)
+  Agudotherium, Alemoatherium, Botucaraitherium, Charruodon, Meurthodon, Prozostrodon, Pseudotherium, Therioherpeton, Brasilitherium, Brasilodon, Minicynodon, Panchetocynodon, Protheriodon, Dromatherium, Inditherium, Polonodon, Pseudotriconodon, Rewaconodon, Tricuspes, Adelobasileus, Sinoconodon, Tikiodon, Bocaconodon, Condorodon, Hadrocodium, Pseudotribos, Shuotherium, Woutersia
+- [ ] **`thin-synapsida2-05`** — Rewrite thin drafts — Synapsida II — cynodonts outside the crown mammals: Docodonta, Haramiyida (28)
+  Agilodocodon, Borealestes, Castorocauda, Cyrtlatherium, Delsatia, Docodon, Docofossor, Dsungarodon, Feredocodon, Gondtherium, Haldanodon, Hutegotherium, Itatodon, Khorotherium, Krusatodon, Microdocodon, Nujalikodon, Paritatodon, Peraiocynodon, Sibirotherium, Simpsonodon, Tashkumyrodon, Tegotherium, Haramiyavia, Hypsiprymnopsis, Mojo, Theroteinus, Thomasia
+- [ ] **`thin-synapsida2-06`** — Rewrite thin drafts — Synapsida II — cynodonts outside the crown mammals: Kuehneotheriidae, Morganucodonta (23)
+  Fluctuodon, Kotatherium, Kuehneotherium, Brachyzostrodon, Bridetherium, Cherwellia, Cifellilestes, Dinnetherium, Eozostrodon, Erythrotherium, Gondwanadon, Hallautherium, Helvetiodon, Indotherium, Megazostrodon, Morganucodon, Paceyodon, Paikasigudodon, Purbeckodon, Rosierodon, Storchodon, Stylidens, Wareolestes
+- [ ] **`thin-synapsida2-07`** — Rewrite thin drafts — Synapsida II — cynodonts outside the crown mammals: Tritylodontidae (24)
+  Archaeodon, Bienotherium, Bienotheroides, Bocatherium, Chalepotherium, Dianzhongia, Dinnebitodon, Fossiomanus, Kayentatherium, Likhoelia, Lufengia, Montirictus, Nuurtherium, Oligokyphus, Polistodon, Saurodesmus, Shartegodon, Stereognathus, Triglyphus, Tritylodon, Tritylodontoides, Xenocretosuchus, Yuanotherium, Yunnanodon
+- [ ] **`thin-synapsida2-08`** — Rewrite thin drafts — Synapsida II — cynodonts outside the crown mammals: Tritheledontidae, Galesauridae, Thrinaxodontidae, Procynosuchidae (21)
+  Chaliminia, Diarthrognathus, Elliotherium, Irajatherium, Pachygenelus, Pattsia, Riograndia, Tritheledon, Trithelodon, Bolotridon, Cynosaurus, Galesaurus, Nanictosaurus, Progalesaurus, Sysphinctostoma, Nanocynodon, Novocynodon, Thrinaxodon, Procynosuchus, Sludica, Uralocynodon
 
 ### 3. Partial entries to complete
 
@@ -522,10 +612,10 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Acristavus, Ahshislesaurus, Anasazisaurus, Augustynolophus, Brachylophosaurus, Coahuilasaurus, Edmontosaurus, Gongshuilong, Gryposaurus, Huallasaurus, Kamuysaurus, Kelumapusaura, Kerberosaurus, Kritosaurus, Laiyangosaurus, Maiasaura, Naashoibitosaurus, Ornatops, Probrachylophosaurus, Prosaurolophus, Rhinorex, Saurolophus, Secernosaurus, Shantungosaurus, Ugrunaaluk, Wulagasaurus, Barilium, Iguanodon
 - [ ] **`partial-ornithopoda-05`** — Complete partial entries — Ornithopoda: Dryosauridae, Elasmaria, Rhabdodontomorpha, Tenontosauridae, Thescelosauridae (25)
   Dryosaurus, Dysalotosaurus, Elrhazosaurus, Valdosaurus, Chakisaurus, Mahuidacursor, Emiliasaura, Foskeia, Rhabdodon, Zalmoxes, Tenontosaurus, Albertadromeus, Changmiania, Doolysaurus, Fona, Haya, Jeholosaurus, Koreanosaurus, Nevadadromeus, Orodromeus, Oryctodromeus, Parksosaurus, Thescelosaurus, Yueosaurus, Zephyrosaurus
-- [ ] **`partial-theropoda1-01`** — Complete partial entries — Theropoda I: Theropoda, Neotheropoda, Ceratosauria, Abelisauridae, Brachyrostra, Furileusauria, Ceratosauridae, Noasauridae (30)
-  Anteavis, Eodromaeus, Liliensternus, Zupaysaurus, Genyodectes, Saltriovenator, Spinostropheus, Chenanisaurus, Kryptops, Tarascosaurus, Tralkasaurus, Vitosaura, Guemesia, Ilokelesia, Indosaurus, Majungasaurus, Rahiolisaurus, Llukalkan, Ceratosaurus, Fosterovenator, Berthasaura, Deltadromeus, Elaphrosaurus, Huinculsaurus, Kiyacursor, Laevisuchus, Ligabueino, Limusaurus, Masiakasaurus, Noasaurus
-- [ ] **`partial-theropoda1-02`** — Complete partial entries — Theropoda I: Metriacanthosauridae, Ornithomimosauria, Tyrannosauroidea, Albertosaurinae, Coelophysoidea, Coelophysidae (11)
-  Shidaisaurus, Shenzhousaurus, Calamosaurus, Tromerosaurus, Dracoraptor, Gojirasaurus, Lophostropheus, Pendraig, Sarcosaurus, Procompsognathus, Segisaurus
+- [ ] **`partial-theropoda1-01`** — Complete partial entries — Theropoda I: Theropoda, Neotheropoda, Ceratosauria, Abelisauridae, Brachyrostra, Furileusauria, Ceratosauridae, Noasauridae, Metriacanthosauridae (30)
+  Anteavis, Eodromaeus, Liliensternus, Zupaysaurus, Genyodectes, Saltriovenator, Spinostropheus, Chenanisaurus, Kryptops, Tarascosaurus, Tralkasaurus, Vitosaura, Guemesia, Ilokelesia, Indosaurus, Majungasaurus, Rahiolisaurus, Llukalkan, Fosterovenator, Berthasaura, Deltadromeus, Elaphrosaurus, Huinculsaurus, Kiyacursor, Laevisuchus, Ligabueino, Limusaurus, Masiakasaurus, Noasaurus, Shidaisaurus
+- [ ] **`partial-theropoda1-02`** — Complete partial entries — Theropoda I: Ornithomimosauria, Tyrannosauroidea, Albertosaurinae, Coelophysoidea, Coelophysidae (10)
+  Shenzhousaurus, Calamosaurus, Tromerosaurus, Dracoraptor, Gojirasaurus, Lophostropheus, Pendraig, Sarcosaurus, Procompsognathus, Segisaurus
 - [ ] **`partial-avialae-01`** — Complete partial entries — Avialae: Avialae, Jeholornithiformes, Pygostylia, Confuciusornithidae, Jinguofortisidae, Ornithothoraces, Enantiornithes (30)
   Alcmonavis, Cretaaviculus, Fukuipteryx, Ilerdopteryx, Mystiornis, Praeornis, Yandangornis, Neimengornis, Evgenavis, Changchengornis, Yangavis, Chongmingia, Cratonavis, Liaoningornis, Zhyraornis, Abavornis, Alexornis, Catenoleimus, Cathayornis, Concornis, Dalingheornis, Dapingfangornis, Dunhuangia, Elbretornis, Enantiornis, Eocathayornis, Eoenantiornis, Explorornis, Flexomornis, Gobipipus
 - [ ] **`partial-avialae-02`** — Complete partial entries — Avialae: Enantiornithes (30)
@@ -552,6 +642,8 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Mystriosuchus
 - [ ] **`partial-avemetatarsalia-01`** — Complete partial entries — Avemetatarsalia I (early bird-line archosaurs outside Dinosauria): Silesauridae (1)
   Sacisaurus
+- [ ] **`partial-metatheria2-01`** — Complete partial entries — Metatheria II — Australidelphia: Petauridae, Pseudocheiridae (2)
+  Dactylonax, Tous
 
 ### 4. Images
 
@@ -611,8 +703,16 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Alexeyisaurus, Alzadasaurus, Anarosaurus, Bobosaurus, Borealonectes, Boyacasaurus, Ceraunosaurus, Charitosaurus, Chelyoposuchus, Chinchenia, Conchiosaurus, Corosaurus, Dactylosaurus, Diandongosaurus, Dianopachysaurus, Doliovertebra, Eurycleidus, Gallardosaurus, Germanosaurus, Goniosaurus, Hanosaurus, Hemilopas, Hexatarsostinus, Hispaniasaurus, Kwangsisaurus, Leivanectes, Lorrainosaurus, Makhaira, Marmornectes, Metanothosaurus, Micronothosaurus, Monquirasaurus, Namuncurania, Nothosaurops, Oligosimus, Orophosaurus, Palatodonta, Paludidraco, Panzhousaurus, Parahenodus, Partanosaurus, Phygosaurus, Piptomerus, Pontopus, Priscochelys, Proneusticosaurus, Protenodontosaurus, Psephosauriscus, Psephosaurus, Psilotrachelosaurus, Qianxisaurus, Rhaeticosaurus, Sanchiaosaurus, Scarrisaurus, Spatulidentatus, Stereosaurus, Strongylokrotaphus, Sulmosaurus, Tanaisosaurus, Taphrosaurus, Thalassiosaurus, Thalassonomosaurus, Thaumatodracon, Uronautes, Wangosaurus, Yunguisaurus, Yuzhoupliosaurus, Zahrisaurus
 - [ ] **`images-sauropsida-01`** — Images of Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles: 124 genera without image, 142 life restorations not yet accepted (I4) (124)
   Abyssomedon, Acadiella, Acallosuchus, Acrodenta, Adelosaurus, Aenigmasaurus, Airistagiz, Amenoyengi, Ancistronychus, Anomoiodon, Aporomicrodus, Australothyris, Baeotherates, Balearosaurus, Barasaurus, Basileosaurus, Blomosaurus, Captorhinikos, Captorhinoides, Coartaredens, Coletta, Contritosaurus, Cornualbus, Cteniogenys, Dictybolos, Dolabrosaurus, Dolerosaurus, Eotomistoma, Estheriophagus, Fabanychus, Feralisaurus, Gecatogomphius, Glaurung, Gomphiosauridion, Halgaitosaurus, Haligonia, Heishanosaurus, Heleophilus, Heleosuchus, Helodectes, Hohlachia, Horaffia, Idiosaura, Irenosaurus, Kadaliosaurus, Kahneria, Karutia, Kenyasaurus, Kitchingnathus, Klainjosaura, Klastomycter, Koiloskiosaurus, Kuehneosaurus, Kuehneosuchus, Kyrgyzsaurus, Labidosaurikos, Labidosauriscus, Lacertulus, Lanthaniscus, Lanthanolania, Lasasaurus, Libognathus, Mandaphon, Mengshanosaurus, Menodon, Metamosaurus, Myocephalus, Myognathus, Nanomilleretta, Neoprocolophon, Nochelesaurus, Nycteroleter, Nyctiboetus, Obirkovia, Opisthodontosaurus, Orenburgia, Orthosaurus, Oryporan, Pachystropheus, Palacrodon, Pamelina, Parasaurus, Pareiasuchus, Pentacolophon, Permotriturus, Perparvus, Phaanthosaurus, Phonodus, Pintosaurus, Procolina, Procolophonoides, Protocaptorhinus, Provelosaurus, Pumiliopareia, Rhabdopelix, Rhiodenticulatus, Rhipaeosaurus, Rothianiscus, Ruhuhuaria, Sanchuansaurus, Santaisaurus, Saurodektes, Saurorictus, Saurosternon, Scoloparia, Senectosaurus, Shokawa, Skybalonyx, Smilodonterpeton, Sphenosaurus, Spondylolestes, Stauromatodon, Tangasaurus, Theledectes, Thelephon, Thelerpeton, Thuringothyris, Timanophon, Tramuntanasaurus, Unguinychus, Yinshanosaurus, Youngetta, Zarcasaurus, Zhongjiania
-- [ ] **`images-synapsida-01`** — Images of Synapsida I — early synapsids and non-cynodont therapsids: 259 genera without image, 252 life restorations not yet accepted (I4) (259)
-  Abajudon, Admetophoneus, Akidnognathus, Alepognathus, Alopecideops, Alopecodon, Alopecorhinus, Alrausuchus, Angelosaurus, Angonisaurus, Anningia, Antecosuchus, Arctognathus, Arctops, Arctosuchus, Arribasaurus, Ascendonanus, Avenantia, Bainia, Baldwinonus, Barysoma, Basilodon, Biarmosuchoides, Bondoceras, Bullacephalus, Cabarzia, Calleonasus, Caseoides, Caseopsis, Cerdodon, Cerdorhinus, Cerdosuchoides, Cerdosuchus, Chanaria, Chlynovia, Chthomaloporus, Cistecephaloides, Clepsydrops, Colobodectes, Compsodon, Criocephalosaurus, Cristonasus, Cryptocynodon, Cteniosaurus, Ctenospondylus, Cyniscops, Dalongkoua, Daqingshanodon, Davletkulia, Delectosaurus, Delphinognathus, Dendromaia, Deuterosaurus, Diaelurodon, Dicynodontoides, Diictodontoides, Dimacrodon, Dinartamus, Dinosaurus, Diodontosaurus, Diopeus, Dixeya, Dongusaurus, Driveria, Elatosaurus, Elcabrosaurus, Elephantosaurus, Elph, Emydochampsa, Emydorhinus, Emydorhynchus, Emyduranus, Enobius, Eocyclops, Eohaptodus, Eoraetia, Eosyodon, Eurychororhinus, Fortunodon, Galechirus, Gordonia, Gorgodon, Gorochovetzia, Haughtoniana, Herpetoskylax, Heuneus, Hipposauroides, Hofmeyria, Homodontosaurus, Hyorhynchus, Hypselohaptodus, Ichibengops, Icticephalus, Ictidochampsa, Ictidodon, Ictidodraco, Ictidognathus, Ictidostoma, Ictidosuchops, Ictidosuchus, Idelesaurus, Interpresosaurus, Ivantosaurus, Jachaleria, Jiucaiyuangnathus, Julognathus, Kamagorgon, Katumbia, Keyseria, Kitchinganomodon, Knoxosaurus, Koksharovia, Kombuisia, Kotelcephalon, Koupia, Kunpania, Kwazulusaurus, Lamiasaurus, Lanthanostegus, Leogorgon, Lycideops, Lycosaurus, Lystrosauravus, Macromerion, Malasaurus, Mastersonia, Microhelodon, Microsyodon, Microurania, Microvaranops, Microwhaitsia, Mirotenthes, Mnemeiosaurus, Mobaceras, Molybdopygus, Moschowhaitsia, Muchia, Mupashi, Myosauroides, Myosaurus, Nanictocephalus, Nasoplanites, Neomegacyclops, Neotrirachodon, Nikkasaurus, Nitosaurus, Niuksenitia, Njalila, Notaelurodon, Nothogomphodon, Notictoides, Notosyodon, Oedaleops, Ophidostoma, Ordosiodon, Oromycter, Pachydectes, Palaeohatteria, Palemydops, Paraburnetia, Paragalerhinus, Parasilvia, Parasuminia, Parvobestiola, Pedaeosaurus, Pelanomodon, Pelictosuchus, Pembecephalus, Peramodon, Phocosaurus, Phorcys, Phreatosaurus, Phreatosuchus, Phthinosaurus, Phthinosuchus, Planitorostris, Platycyclops, Polycynodon, Porosteognathus, Pravoslavlevia, Pristerosaurus, Prodicynodon, Promoschorhynchus, Prosictodon, Protoclepsydrops, Pseudohipposaurus, Ptomalestes, Putillosaurus, Pylaecephalus, Pyozia, Rabidosaurus, Ramodendron, Rechnisaurus, Reiszia, Rhadiodromus, Rhigosaurus, Rhinodicynodon, Rhopalodon, Rubidgina, Ruthenosaurus, Ruthiromia, Sagecephalus, Sangusaurus, Sauroscaptor, Scalopocephalus, Scalopodon, Scalopognathus, Scalopolacerta, Scaloporhinus, Scaloposaurus, Scaloposuchus, Scoliomus, Scullya, Scylacoides, Sesamondontoides, Shaanbeikannemeyeria, Shashajaia, Silphictidoides, Silpholestes, Sintocephalus, Stathmodon, Stereophallodon, Striodon, Struthiocephaloides, Struthiocephalus, Struthionops, Sungeodon, Synostocephalus, Syops, Tambacarnifex, Tamboeria, Taognathus, Taoheodon, Tappenosaurus, Taurocephalus, Taurosaurus, Tenuacaptor, Tetracynodon, Thrausmosaurus, Tigrisuchus, Traversodontoides, Trichasaurus, Tricuspes, Trochorhinus, Trochosuchus, Uralokannemeyeria, Ustia, Venyukovia, Viatkosuchus, Vinceria, Wadiasaurus, Wangwusaurus, Wantulignathus, Woznikella, Xyrospondylus, Yikezhaogia, Zambiasaurus, Zinnosaurus, Zorillodontops
+- [ ] **`images-synapsida-01`** — Images of Synapsida I — early synapsids and non-cynodont therapsids: 258 genera without image, 252 life restorations not yet accepted (I4) (258)
+  Abajudon, Admetophoneus, Akidnognathus, Alepognathus, Alopecideops, Alopecodon, Alopecorhinus, Alrausuchus, Angelosaurus, Angonisaurus, Anningia, Antecosuchus, Arctognathus, Arctops, Arctosuchus, Arribasaurus, Ascendonanus, Avenantia, Bainia, Baldwinonus, Barysoma, Basilodon, Biarmosuchoides, Bondoceras, Bullacephalus, Cabarzia, Calleonasus, Caseoides, Caseopsis, Cerdodon, Cerdorhinus, Cerdosuchoides, Cerdosuchus, Chanaria, Chlynovia, Chthomaloporus, Cistecephaloides, Clepsydrops, Colobodectes, Compsodon, Criocephalosaurus, Cristonasus, Cryptocynodon, Cteniosaurus, Ctenospondylus, Cyniscops, Dalongkoua, Daqingshanodon, Davletkulia, Delectosaurus, Delphinognathus, Dendromaia, Deuterosaurus, Diaelurodon, Dicynodontoides, Diictodontoides, Dimacrodon, Dinartamus, Dinosaurus, Diodontosaurus, Diopeus, Dixeya, Dongusaurus, Driveria, Elatosaurus, Elcabrosaurus, Elephantosaurus, Elph, Emydochampsa, Emydorhinus, Emydorhynchus, Emyduranus, Enobius, Eocyclops, Eohaptodus, Eoraetia, Eosyodon, Eurychororhinus, Fortunodon, Galechirus, Gordonia, Gorgodon, Gorochovetzia, Haughtoniana, Herpetoskylax, Heuneus, Hipposauroides, Hofmeyria, Homodontosaurus, Hyorhynchus, Hypselohaptodus, Ichibengops, Icticephalus, Ictidochampsa, Ictidodon, Ictidodraco, Ictidognathus, Ictidostoma, Ictidosuchops, Ictidosuchus, Idelesaurus, Interpresosaurus, Ivantosaurus, Jachaleria, Jiucaiyuangnathus, Julognathus, Kamagorgon, Katumbia, Keyseria, Kitchinganomodon, Knoxosaurus, Koksharovia, Kombuisia, Kotelcephalon, Koupia, Kunpania, Kwazulusaurus, Lamiasaurus, Lanthanostegus, Leogorgon, Lycideops, Lycosaurus, Lystrosauravus, Macromerion, Malasaurus, Mastersonia, Microhelodon, Microsyodon, Microurania, Microvaranops, Microwhaitsia, Mirotenthes, Mnemeiosaurus, Mobaceras, Molybdopygus, Moschowhaitsia, Muchia, Mupashi, Myosauroides, Myosaurus, Nanictocephalus, Nasoplanites, Neomegacyclops, Neotrirachodon, Nikkasaurus, Nitosaurus, Niuksenitia, Njalila, Notaelurodon, Nothogomphodon, Notictoides, Notosyodon, Oedaleops, Ophidostoma, Ordosiodon, Oromycter, Pachydectes, Palaeohatteria, Palemydops, Paraburnetia, Paragalerhinus, Parasilvia, Parasuminia, Parvobestiola, Pedaeosaurus, Pelanomodon, Pelictosuchus, Pembecephalus, Peramodon, Phocosaurus, Phorcys, Phreatosaurus, Phreatosuchus, Phthinosaurus, Phthinosuchus, Planitorostris, Platycyclops, Polycynodon, Porosteognathus, Pravoslavlevia, Pristerosaurus, Prodicynodon, Promoschorhynchus, Prosictodon, Protoclepsydrops, Pseudohipposaurus, Ptomalestes, Putillosaurus, Pylaecephalus, Pyozia, Rabidosaurus, Ramodendron, Rechnisaurus, Reiszia, Rhadiodromus, Rhigosaurus, Rhinodicynodon, Rhopalodon, Rubidgina, Ruthenosaurus, Ruthiromia, Sagecephalus, Sangusaurus, Sauroscaptor, Scalopocephalus, Scalopodon, Scalopognathus, Scalopolacerta, Scaloporhinus, Scaloposaurus, Scaloposuchus, Scoliomus, Scullya, Scylacoides, Sesamondontoides, Shaanbeikannemeyeria, Shashajaia, Silphictidoides, Silpholestes, Sintocephalus, Stathmodon, Stereophallodon, Striodon, Struthiocephaloides, Struthiocephalus, Struthionops, Sungeodon, Synostocephalus, Syops, Tambacarnifex, Tamboeria, Taognathus, Taoheodon, Tappenosaurus, Taurocephalus, Taurosaurus, Tenuacaptor, Tetracynodon, Thrausmosaurus, Tigrisuchus, Traversodontoides, Trichasaurus, Trochorhinus, Trochosuchus, Uralokannemeyeria, Ustia, Venyukovia, Viatkosuchus, Vinceria, Wadiasaurus, Wangwusaurus, Wantulignathus, Woznikella, Xyrospondylus, Yikezhaogia, Zambiasaurus, Zinnosaurus, Zorillodontops
+- [ ] **`images-mammalia1-01`** — Images of Mammalia I — crown mammals outside Theria: 257 genera without image, 64 life restorations not yet accepted (I4) (257)
+  Abelodon, Acheronodon, Acinacodus, Adalatherium, Aegialodon, Afriquiamus, Alamitherium, Albionbaatar, Aliaga, Allacodon, Allocosmodon, Alopocosmodon, Amblotherium, Ameribaatar, Amphibetulimus, Amphidon, Anconodon, Anebodon, Angrivarodon, Anthracolestes, Aploconodon, Araeodon, Archaeotrigon, Argaliatherium, Argentoconodon, Argillomys, Arginbaatar, Arguimus, Arundelconodon, Asfaltomylos, Atlasodon, Austrotriconodon, Avashishta, Baidabatyr, Baiotomeus, Barberenia, Bathmochoffatia, Bernardodon, Bharattherium, Boffius, Bolodon, Bondesius, Boreodon, Brandonia, Brasilestes, Bructerodon, Bryceomys, Bubodens, Buginbaatar, Bulganbaatar, Butlerodon, Cambelodon, Camptomus, Camurodon, Cantalera, Carinalestes, Casamiquelia, Cedaromys, Cernaysia, Chaoyangodens, Cheruscodon, Chunnelodon, Cimbriodon, Clemensodon, Coloniatherium, Comodon, Comotherium, Corviconodon, Cryoharamiya, Culicolestes, Dakotamys, Dakshina, Denisodon, Dharragarra, Djadochtatherium, Dolichoprion, Dongoconodon, Donodon, Dorsetodon, Drescheratherium, Ecprepaulax, Eleutherodon, Eotriconodon, Erythrobaatar, Essonodon, Eucosmodon, Euthlastus, Falepetrus, Ferganodon, Ferugliotherium, Filikomys, Foxraptor, Fractinus, Fuxinoconodon, Galveodon, Gerhardodon, Glirodon, Gobiotheriodon, Gondwanatherium, Greniodon, Groeberia, Groebertherium, Guibaatar, Guimarotodus, Hahnodon, Hahnotherium, Hakusanodon, Hangjinia, Heishanlestes, Heishanobaatar, Henkelodon, Henkelotherium, Henosferus, Hercynodon, Herpetairus, Herpetarius, Huasteconodon, Hypomylos, Iberica, Iberodon, Indobaatar, Indotriconodon, Infernolestes, Janumys, Jeholbaatar, Juchilestes, Jugulator, Kaniqsiqcosmodon, Kemchugia, Kepolestes, Kielanobaatar, Kielanodon, Kimbetohia, Kimbetopsalis, Kiyatherium, Kogaionon, Kollikodon, Kouriogenys, Krauseia, Kryoparvus, Kuehneodon, Kuehneon, Lakotalestes, Lambdopsalis, Lavanify, Lavocatia, Leonardus, Liaobaatar, Liaotherium, Likhoeletherium, Liotomus, Litovoi, Loxaulax, Lufengoconodon, Magallanodon, Magnimus, Malthacolestes, Manchurodon, Mangasbaatar, Meemannodon, Meketibolodon, Meketichoffatia, Melanodon, Mesodmops, Mesungulatum, Miccylotyrans, Microcosmodon, Microderson, Millsodon, Mimetodon, Minimus, Minutolestes, Mirusodens, Monobaatar, Mozomus, Nakunodon, Nanolestes, Neoliotomus, Neoplagiaulax, Nessovbaatar, Nidimys, Notopolytheles, Opalios, Paleomolops, Paracimexomys, Paraungulatum, Parectypodus, Parendotherium, Paressonodon, Parikimys, Parvopalus, Passumys, Patagonia, Pelicopsis, Pentacosmodon, Peralestes, Peramuroides, Peramus, Peraspalax, Phascolestes, Phascolotherium, Picopsis, Pinheirodon, Plesiochoffatia, Potamotelses, Prionessus, Proalbionbaatar, Prochetodon, Psalodon, Pseudobolodon, Qayaqgruk, Qishou, Reigitherium, Renatodon, Rougietherium, Shalbaatar, Sineleutherus, Sloanbaatar, Solanutherium, Spalacolestes, Spalacotheridium, Spalacotheroides, Sphenopsalis, Spinolestes, Staffia, Stirtodon, Stygimys, Sudamerica, Sundrius, Symmetrodontoides, Tagaria, Tashtykia, Tathiodon, Tedoribaatar, Teinolophos, Tendagurodon, Tendagurutherium, Teutonodon, Thereuodon, Trapalcotherium, Tribotherium, Triconolestes, Trioracodon, Trishulotherium, Uzbekbaatar, Valenopsalis, Victoriaconodon, Viridomys, Woodeatonia, Xanclomys, Xenachoffatia, Xianshou, Xyronomys, Yaverlestes, Yermakia, Zofiabaatar, Zygiocuspis
+- [ ] **`images-metatheria1-01`** — Images of Metatheria I — metatherians outside Australidelphia: 237 genera without image, 8 life restorations not yet accepted (I4) (237)
+  Abderites, Acdestis, Acdestodon, Acdestoides, Acrocyon, Acyon, Adelodelphys, Adinodon, Aenigmadelphys, Albertatherium, Alfredocarlinia, Allqokirus, Amphidolops, Anachlysictis, Anargyrolagus, Anchistodelphys, Andinodelphys, Andinogale, Angelocabrerus, Antarctodolops, Antawallathentes, Apeirodon, Apistodon, Aquiladelphis, Arcantiodelphys, Archaeonothos, Argyrolagus, Argyrolestes, Arminiheringia, Armintodelphys, Asiadidelphis, Australogale, Australohyaena, Austropediomys, Bardalestes, Bergqvistherium, Bistius, Bobbschaefferia, Bonapartherium, Borhyaenidium, Caenolestoides, Callomenus, Canchadelphys, Carlothentes, Caroloameghiana, Caroloameghinia, Carolocoutoia, Carolopaulacoutoia, Chasicostylus, Chimeralestes, Chironectes, Chlorocyon, Chulpasia, Cladoclinus, Cladodidelphys, Cladosictis, Cocatherium, Coloradolops, Contrerascynus, Coona, Copedelphys, Dakotadens, Decastis, Deltatheroides, Derorhynchus, Didelphidectes, Didelphopsis, Dimerodon, Diogenesia, Dipilus, Dukecynus, Ectocentrocristus, Eoalphadon, Eobrasilia, Eodelphis, Eomakhaira, Eomannodon, Epanorthus, Epidolops, Epiklohnia, Essoprion, Esteslestes, Eudolops, Eutemnodus, Evolestes, Fieratherium, Fredszalaya, Fumodelphodon, Gaimanlestes, Galatiadelphys, Gashternia, Glasbius, Golerdelphys, Guggenheimia, Gurbanodelta, Halmadromus, Halmaselus, Hatcheritherium, Hesperocynus, Hondadelphys, Hondalagus, Hondonadia, Hoodootherium, Hydotherium, Hyladelphys, Hyperdidelphys, Hypodolops, Incadelphys, Incadolops, Indodelphis, Iqualadelphis, Itaboraidelphys, Iugomortiferum, Jaskhadelphys, Junggaroperadectes, Kasserinotherium, Khuduklestes, Kiruwamaq, Klohnia, Kollpania, Kramadolops, Lemmythentes, Leptalestes, Lestodelphys, Lestoros, Lutreolina, Maastrichtidelphys, Marambiotherium, Marmosopsis, Marsasia, Mayulestes, Metaepanorthus, Metriodromus, Microtragulus, Minusculodelphis, Minusculothentes, Mirandaia, Mizquedelphys, Nanocuris, Nanodelphys, Nemolestes, Nortedelphys, Notictis, Notocynus, Notogale, Numbigilga, Orhaniyeia, Oryctodelphys, Palaeothentes, Palaepanorthus, Palangania, Pampaluctor, Panchothentes, Parabderites, Paraborhyaena, Paraepanorthus, Pariadens, Patene, Pauladelphys, Pediomys, Perathereutes, Peratotherium, Periakros, Periprotodidelphis, Perrodelphys, Perulestes, Phonocdromus, Pichipilus, Pilchenia, Pitheculites, Plesiofelis, Pliolestes, Polydolops, Praedens, Prepanorthus, Prepidolops, Proargyrolagus, Procaroloameghinia, Procladosictis, Progarzonia, Propalaeothentes, Protalphadon, Prothylacynus, Protodidelphis, Pseudhalmarhiphus, Pseudolops, Pseudolycopsis, Pseudonotictis, Pseudothylacynus, Pujatodon, Punadolops, Quirogalestes, Reigia, Rhyncholestes, Riolestes, Robertbutleria, Roberthoffstetteria, Rosendolops, Rumiodon, Sairadelphys, Salamancatherium, Sallacyon, Sasawatsu, Scalaridelphys, Siamoperadectes, Sillustania, Silvenator, Sinbadelphys, Sipalocyon, Solatherium, Sororyctes, Sparassocynus, Stilotherium, Stylocynus, Swaindelphys, Szalinia, Thlaeodon, Thylacodon, Thylacopygmaeus, Thylacotinga, Thylatheridium, Thylophorops, Titanothentes, Tiulordia, Trelewthentes, Tsagandelta, Turgidodon, Unnuakomys, Varalphadon, Wamradolops, Wirunodon, Xenocynus, Xenostylos, Zeballolagus, Zeballothentes, Zeusdelphys, Zygolestes
+- [ ] **`images-metatheria2-01`** — Images of Metatheria II — Australidelphia: 140 genera without image, 30 life restorations not yet accepted (I4) (140)
+  Alkwertatherium, Ankotarinja, Archaeosimos, Archerus, Barguru, Baringa, Barinya, Bematherium, Borungaboodie, Brachalletes, Bulungamaya, Bulungu, Burramys, Caloprymnus, Chaeropus, Chunia, Clenia, Cookeroo, Corracheirus, Dactylonax, Darcius, Dasylurinja, Distoechurus, Djilgaringa, Dorcopsoides, Durudawiri, Enigmaleo, Eomicrobiotherium, Galadi, Galanarla, Ganawamaya, Ganbulanyi, Ganguroo, Gawinga, Gaylordia, Gumardee, Hadronomas, Ilaria, Invictokoala, Ischnodon, Jackmahoneya, Joculusium, Keeuna, Khasia, Kirutherium, Koalemus, Kolopsis, Kolopsoides, Kukaodonta, Kurrabi, Kuterintja, Kutjamarcoot, Lekaneleo, Liyamayi, Macrotis, Madakoala, Madju, Maokopia, Marada, Marlu, Maximucinus, Mayigriphus, Meniscolophus, Metasthenurus, Microbiotherium, Micromurexia, Milliyowi, Miralina, Mirandatherium, Miyumba, Monodelphopsis, Mukupirna, Muramura, Murexechinus, Muribacinus, Mutpuracinus, Nambaroo, Namilamadeta, Naraboryctes, Ngamalacinus, Ngamaroo, Ngapakaldia, Nimbavombatus, Nombe, Nowidgee, Oligobiotherium, Pachybiotherium, Pachysiagon, Palaeopetaurus, Palaeopotorous, Paljara, Paramurexia, Parantechinus, Perikoala, Phascolarctos, Phascolomys, Pildra, Pilkipildra, Pitikantia, Plaisiodon, Prionotemnus, Priscakoala, Priscileo, Propalorchestes, Propleopus, Pseudocheirus, Pseudokoala, Purtia, Pyramios, Raemeotherium, Ramsayia, Rhizophascolonus, Rhizosthenurus, Sceparnodon, Sedophascolomys, Silvabestius, Silvaroo, Silvicultor, Sthenomerus, Synaptodon, Tjukuru, Tous, Trichosurus, Triclis, Troposodon, Tyarrpecinus, Urrayira, Wabulacinus, Wabularoo, Wakamatha, Wakiewakie, Wanburoo, Warendja, Watutia, Woodburnodon, Wururoo, Wynyardia, Wyulda, Yalkaparidon, Yarala
+- [ ] **`images-synapsida2-01`** — Images of Synapsida II — cynodonts outside the crown mammals: 127 genera without image, 76 life restorations not yet accepted (I4) (127)
+  Adelobasileus, Aelurosuchus, Agudotherium, Alemoatherium, Archaeodon, Arctotraversodon, Beishanodon, Bocaconodon, Bocatherium, Boreogomphodon, Brachyzostrodon, Bridetherium, Chalepotherium, Chaliminia, Charruodon, Cherwellia, Chronoperates, Cistecynodon, Colbertosaurus, Condorodon, Cromptodon, Cynosaurus, Deccanodon, Delsatia, Dianzhongia, Diarthrognathus, Diegocanis, Dinnebitodon, Dinnetherium, Dsungarodon, Elliotherium, Eozostrodon, Erythrotherium, Feredocodon, Fluctuodon, Fossiomanus, Gaumia, Gomphodontosuchus, Gomphognathus, Gondtherium, Gondwanadon, Habayia, Hallautherium, Hutegotherium, Hwanghocynodon, Hypsiprymnopsis, Impidens, Inditherium, Indotherium, Irajatherium, Itatodon, Kataigidodon, Kotatherium, Krusatodon, Kunminia, Lepagia, Likhoelia, Lufengia, Mandagomphodon, Maubeugia, Megagomphodon, Menadon, Meurthodon, Microdocodon, Microscalenodon, Mitredon, Mojo, Montirictus, Nanictosaurus, Nanocynodon, Nanogomphodon, Novocynodon, Nujalikodon, Nuurtherium, Nythosaurus, Paceyodon, Paikasigudodon, Panchetocynodon, Paratraversodon, Paritatodon, Pattsia, Peraiocynodon, Platycraniellus, Plinthogomphodon, Polistodon, Polonodon, Proexaeretodon, Progalesaurus, Protuberum, Pseudotriconodon, Purbeckodon, Redondagnathus, Rewaconodon, Riojanodon, Rosieria, Rosierodon, Ruberodon, Santacruzodon, Santagnathus, Saurodesmus, Scalenodon, Scalenodontoides, Shartegodon, Sibirotherium, Sinognathus, Siriusgnathus, Sludica, Storchodon, Stylidens, Sysphinctostoma, Tashkumyrodon, Tegotherium, Therioherpeton, Theropsodon, Theroteinus, Thomasia, Tikiodon, Titanogomphodon, Tricuspes, Triglyphus, Tritheledon, Trithelodon, Tritylodontoides, Uralocynodon, Wareolestes, Xenocretosuchus, Yunnanodon
 
 ### 5. Scope checks
 
@@ -718,6 +818,158 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Naanchangasaurus | `ichthyosauromorpha` | misspelling | PBDB spelling variant of Nanchangosaurus Wang 1959 (entry), without age or occurrences. |
 | Nanchangasaurus | `ichthyosauromorpha` | misspelling | PBDB spelling variant of Nanchangosaurus Wang 1959 (entry), without age or occurrences. |
 | Svalbardosaurus | `ichthyosauromorpha` | other volume | Its Wikipedia article (harvested 2026-12-04) says it was first identified as an ichthyosaur but later reinterpreted as an amphibian. |
+| Echidna | `mammalia1` | homonym | The census matched the English Wikipedia page Echidna (the monotremes, family Tachyglossidae); the genus Echidna is a moray eel. |
+| Volaticotherini | `mammalia1` | misspelling | A clade name (eutriconodont gliders), not a genus; it entered the census through a Wikipedia category. |
+| Arrhinolemur | `mammalia1` | other volume | PBDB superfamily Arrhinolemuroidea, a Cenozoic therian grouping; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Bathyopsis | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Chronoperates | `mammalia1` | other volume | A disputed late-surviving cynodont (PBDB Chronoperatidae), written in Synapsida II. |
+| Cleopatrodon | `mammalia1` | other volume | A ptolemaiidan (afrotherian placental); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Entelops | `mammalia1` | other volume | PBDB order Bruta (an old grouping of xenarthrans and pangolins); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Eobasileus | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Erythrotherium | `mammalia1` | other volume | A morganucodont mammaliaform, written in Synapsida II. |
+| Eutrochodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Florentinoameghinia | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Gobiatherium | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Haramiyavia | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
+| Helioseus | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Hypudaeus | `mammalia1` | other volume | PBDB order Prensiculantia (rodents); GBIF synonym of Lemmus; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Idiogenomys | `mammalia1` | other volume | A Priabonian (Eocene) tribosphenic mammal of unresolved position, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Kalaallitkigun | `mammalia1` | other volume | A Late Triassic haramiyidan mammaliaform (cited Wikipedia revision); to be added to Synapsida II (Haramiyida). |
+| Kelba | `mammalia1` | other volume | A ptolemaiidan (afrotherian placental); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Macropristis | `mammalia1` | other volume | PBDB order Prensiculantia (an old grouping of therians); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Plagiocoelus | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Pleurodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Probathyopsis | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Prodinoceras | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Pseudotribos | `mammalia1` | other volume | A shuotheriid, written in Synapsida II (Mammaliaformes incertae sedis). |
+| Shuotherium | `mammalia1` | other volume | A shuotheriid, written in Synapsida II (Mammaliaformes incertae sedis). |
+| Tetheopsis | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Theroteinus | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
+| Thomasia | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
+| Tikitherium | `mammalia1` | other volume | A Late Triassic mammaliaform (cited Wikipedia revision), outside Mammalia; to be added to Synapsida II. |
+| Trilobodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Uintatherium | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Wanotherium | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
+| Woutersia | `mammalia1` | other volume | A Triassic 'symmetrodont' possibly related to Docodonta, written in Synapsida II. |
+| Eutemodus | `metatheria1` | misspelling | PBDB variant spelling of Eutemnodus (Borhyaenidae), which has the entry. |
+| Pithiculites | `metatheria1` | misspelling | PBDB variant spelling of Pitheculites Ameghino 1901 (Abderitidae), which has the entry. |
+| Micoureus | `metatheria1` | no source | PBDB lists it as a valid living genus, but the Catalogue of Life does not accept it as a genus (its species are in Marmosa); check the current taxonomy before writing it. |
+| Peracyon | `metatheria1` | no source | PBDB lists it as a valid living didelphid genus (authority Gray 1825 in PBDB), but the Catalogue of Life has no such genus and no other harvested source describes it; probably an old synonym. |
+| Alkwertatherium | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Ambulator | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Archerus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Badjcinus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Barinya | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Bohra | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Bulungu | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Clenia | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Congruus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Cookeroo | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Diprotodon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Djarthia | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Dorcopsoides | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Ekaltadeta | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Ektopodon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Euowenia | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Euryzygoma | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Galadi | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Ganawamaya | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Ganbulanyi | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Ganguroo | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Glaucodon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Hadronomas | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Holoclemensia | `metatheria1` | other volume | Early Cretaceous therian of uncertain placement (cited Wikipedia revision); it waits for the Theria volumes rather than being forced into Metatheria. |
+| Ilaria | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Invictokoala | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Joculusium | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Keeuna | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Kolopsis | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Kolopsoides | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Koobor | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Kuterintja | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Lekaneleo | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Litokoala | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Lumakoala | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Madakoala | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Madju | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Malleodectes | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Maokopia | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Marlu | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Maximucinus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Mayigriphus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Meniscolophus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Milliyowi | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Miyumba | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Mukupirna | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Muribacinus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Namilamadeta | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Neohelos | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Ngamalacinus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Ngapakaldia | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Nimbacinus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Nimbadon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Nototherium | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Palaeopotorous | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Palorchestes | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Paranyctoides | `metatheria1` | other volume | An early eutherian (cited Wikipedia revision), not a metatherian; it waits for the Eutheria volumes. |
+| Phantasmodon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Phascolonus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Pildra | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Plaisiodon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Priscakoala | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Procoptodon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Propalorchestes | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Propleopus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Protemnodon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Pyramios | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Raemeotherium | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Ramsayia | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Rhizophascolonus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Sedophascolomys | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Silvabestius | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Silvaroo | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Simosthenurus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Sthenomerus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Sthenurus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Thylacoleo | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Tyarrpecinus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Urrayira | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Wabulacinus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Wakaleo | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Wakiewakie | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Warendja | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Woodburnodon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Wururoo | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Yalkaparidon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Yarala | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
+| Dilgaringa | `metatheria2` | misspelling | PBDB variant spelling of Djilgaringa Archer et al. 1987 (Pilkipildridae), which has the entry. |
+| Sthenmerus | `metatheria2` | misspelling | PBDB spelling of Sthenomerus de Vis 1883 (Diprotodontidae), which has the entry. |
+| Cercaertus | `metatheria2` | no source | PBDB lists it as a valid living phalangerid genus (Burmeister 1837), but the Catalogue of Life does not accept it as a genus; probably an old name of a living genus that has an entry. Check before writing it. |
+| Paracyon | `metatheria2` | no source | PBDB lists it as a valid living dasyurid genus (Gray 1827), but the Catalogue of Life does not accept it as a genus; probably an old name of a living genus that has an entry. Check before writing it. |
+| Peradorcas | `metatheria2` | no source | PBDB lists it as a valid living genus (Thomas 1904); its Wikipedia title redirects to Nabarlek (Petrogale concinna), but the Catalogue of Life does not accept it as a genus; probably an old name of a living genus that has an entry. Check before writing it. |
+| Phascolaretus | `metatheria2` | no source | PBDB lists it as a valid living phalangerid genus (Gray 1825), but the Catalogue of Life does not accept it as a genus; probably an old name of a living genus that has an entry. Check before writing it. |
+| Schoinobates | `metatheria2` | no source | PBDB lists it as a valid living genus (Lesson 1842); its Wikipedia title redirects to Greater glider (Petauroides), but the Catalogue of Life does not accept it as a genus; probably an old name of a living genus that has an entry. Check before writing it. |
+| Thylacis | `metatheria2` | no source | PBDB lists it as a valid living peramelid genus (Illiger 1811), but the Catalogue of Life does not accept it as a genus; probably an old name of a living genus that has an entry. Check before writing it. |
+| Bettong | `metatheria2` | not a genus | English common name; the Wikipedia article is about the genus Bettongia, which has the entry. |
+| Dunnart | `metatheria2` | not a genus | English common name; the Wikipedia article is about the genus Sminthopsis, which has the entry. |
+| Leptosiagon | `metatheria2` | not a genus | PBDB variant of Leptosaigon Owen 1874, which PBDB itself treats as a subgroup of Macropus. |
+| Mulgara | `metatheria2` | not a genus | English common name; the Wikipedia article is about the genus Dasycercus, which has the entry. |
+| Pademelon | `metatheria2` | not a genus | English common name; the Wikipedia article is about the genus Thylogale, which has the entry. |
+| Potoroo | `metatheria2` | not a genus | English common name; the Wikipedia article is about the genus Potorous, which has the entry. |
+| Quoll | `metatheria2` | not a genus | English common name; the Wikipedia article is about the genus Dasyurus, which has the entry. |
+| Antarctodolops | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Argyrolagus | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Bardalestes | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Chulpasia | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Cocatherium | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Epidolops | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Hondonadia | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Pitheculites | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Sairadelphys | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Sororyctes | `metatheria2` | other volume | PBDB places it in Marsupialia outside Australidelphia; written in Metatheria I. |
+| Thylophorops | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Wirunodon | `metatheria2` | other volume | PBDB places it in Marsupialia outside Australidelphia; written in Metatheria I. |
+| Zeballothentes | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
 | Krzyzanowskisaurus | `ornithischia` | other volume | A tooth taxon from the Chinle Formation first called a probable ornithischian; Irmis et al. (2006) challenged the ornithischian feature it rests on, so it is an archosaur of uncertain position, outside the Ornithischia volumes. |
 | Nectosaurus | `ornithopoda` | no source | PBDB lists a hadrosaurid Nectosaurus Versluys 1910 with no species or occurrence; the English Wikipedia page of that name is about a Triassic thalattosaur (Merriam), so nothing about the hadrosaurid can be sourced. |
 | Mehliella | `pseudosuchia` | ichnotaxon | Named for the first crocodylian trace reported from the Cretaceous Dakota Group of Colorado (Lockley 2010, PBDB reference); PBDB does not flag it as an ichnogenus. |
@@ -756,7 +1008,8 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Pseudhipposaurus | `synapsida` | misspelling | PBDB spelling of Pseudohipposaurus Boonstra 1952 (entry under the English Wikipedia spelling), without occurrences; check which spelling the original description uses. |
 | Silphoictidoides | `synapsida` | misspelling | PBDB spelling of Silphictidoides Huene 1950 (entry under the English Wikipedia spelling); its single PBDB occurrence (Tanzania) still has to be added to that entry. |
 | Stereorhachis | `synapsida` | misspelling | PBDB spelling of Stereorachis Gaudry 1880 (entry under the English Wikipedia spelling); its single PBDB occurrence (France) still has to be added to that entry. |
-| Triglyphus | `synapsida` | other volume | A tritylodontid cynodont (PBDB parent Tritylodontia); Cynodontia is outside the Synapsida I volume and waits for its own volume. |
+| Akidolestes | `synapsida2` | other volume | A spalacotheriid mammal (cited Wikipedia revision), outside Synapsida II; written in the Mammalia I volume (non-therian mammals). |
+| Sanshuilophus | `synapsida2` | other volume | A phenacolophid placental mammal from the Eocene of China (cited Wikipedia revision); it entered the Synapsida II census through a Wikipedia category and belongs to a future Mammalia (Theria) volume. |
 | Amblypus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Ancyropus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Chelonipus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
@@ -951,32 +1204,32 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Ceratosauria**: ◐Genyodectes, ◐Saltriovenator, ◐Spinostropheus
 - **Abelisauridae**: ○Abelisaurus, ◐Chenanisaurus, ○Eoabelisaurus, ○Indosuchus, ◐Kryptops, ○Kurupi ⌀, ○Lametasaurus ⌀, ○Niebla ⌀, ○Rugops, ○Spectrovenator, ◐Tarascosaurus, ◐Tralkasaurus ⌀, ◐Vitosaura, ○Xenotarsosaurus ⌀
 - **Brachyrostra**: ○Arcovenator, ○Dahalokely, ○Ekrixinatosaurus, ○Genusaurus ⌀, ◐Guemesia, ◐Ilokelesia, ◐Indosaurus, ◐Majungasaurus, ◐Rahiolisaurus, ○Rajasaurus, ○Skorpiovenator, ○Thanos ⌀
-- **Furileusauria**: ○Aucasaurus, ○Caletodraco, ○Carnotaurus, ○Elemgasem, ○Koleken, ◐Llukalkan ⌀, ○Pycnonemosaurus, ○Quilmesaurus, ○Viavenator
-- **Ceratosauridae**: ○Berberosaurus, ◐Ceratosaurus, ◐Fosterovenator
+- **Furileusauria**: ○Aucasaurus, ○Caletodraco, ●Carnotaurus, ○Elemgasem, ○Koleken, ◐Llukalkan ⌀, ○Pycnonemosaurus, ○Quilmesaurus, ○Viavenator
+- **Ceratosauridae**: ○Berberosaurus, ●Ceratosaurus, ◐Fosterovenator
 - **Noasauridae**: ○Austrocheirus, ◐Berthasaura, ◐Deltadromeus, ◐Elaphrosaurus, ◐Huinculsaurus ⌀, ◐Kiyacursor, ◐Laevisuchus, ◐Ligabueino, ◐Limusaurus, ◐Masiakasaurus, ◐Noasaurus, ○Velocisaurus, ○Vespersaurus
-- **Tetanurae**: ○Becklespinax, ○Chuandongocoelurus, ○Cruxicheiros, ○Cryolophosaurus, ○Fukuiraptor, ○Gasosaurus, ○Kaijiangosaurus, ○Kayentavenator, ○Pandoravenator ⌀, ○Vectaerovenator, ○Yunyangosaurus ⌀
+- **Tetanurae**: ○Becklespinax, ○Chuandongocoelurus, ○Cruxicheiros, ●Cryolophosaurus, ○Fukuiraptor, ○Gasosaurus, ○Kaijiangosaurus, ○Kayentavenator, ○Pandoravenator ⌀, ○Vectaerovenator, ○Yunyangosaurus ⌀
 - **Avetheropoda**: ○Bahariasaurus, ○Shanyangosaurus ⌀
 - **Allosauroidea**: ○Asfaltovenator, ○Erectopus, ○Monolophosaurus, ○Siamotyrannus
-- **Allosauridae**: ○Allosaurus, ○Saurophaganax
+- **Allosauridae**: ●Allosaurus, ○Saurophaganax
 - **Carcharodontosauria**: ○Datanglong, ○Lusovenator ⌀, ○Siamraptor, ○Ulughbegsaurus
-- **Carcharodontosauridae**: ○Acrocanthosaurus, ○Carcharodontosaurus, ○Concavenator, ○Eocarcharia, ○Giganotosaurus, ○Kelmayisaurus, ○Lajasvenator, ○Mapusaurus, ○Meraxes, ○Shaochilong, ○Tameryraptor, ○Taurovenator, ○Tyrannotitan, ○Unquillosaurus ⌀, ○Veterupristisaurus
+- **Carcharodontosauridae**: ●Acrocanthosaurus, ●Carcharodontosaurus, ●Concavenator, ○Eocarcharia, ●Giganotosaurus, ○Kelmayisaurus, ○Lajasvenator, ○Mapusaurus, ○Meraxes, ○Shaochilong, ○Tameryraptor, ○Taurovenator, ○Tyrannotitan, ○Unquillosaurus ⌀, ○Veterupristisaurus
 - **Neovenatoridae**: ○Chilantaisaurus, ○Neovenator
 - **Metriacanthosauridae**: ○Alpkarakush, ○Metriacanthosaurus, ◐Shidaisaurus, ○Sinraptor, ○Yangchuanosaurus, ○Yuanmouraptor
 - **Coelurosauria**: ○Aratasaurus, ○Aviatyrannis, ○Bicentenaria, ○Coelurus, ○Gualicho, ○Juravenator, ○Lourinhanosaurus, ○Mirischia, ○Nedcolbertia, ○Santanaraptor, ○Tanycolagreus, ○Timimus, ○Xinjiangovenator, ○Zuolong
-- **Compsognathidae**: ○Aniksosaurus, ○Aristosuchus, ○Compsognathus, ○Huadanosaurus, ○Huaxiagnathus, ○Ornitholestes, ○Scipionyx, ○Sinocalliopteryx, ○Sinosauropteryx, ○Xunmenglong ⌀
-- **Ornithomimosauria**: ○Arkansaurus, ○Beishanlong, ○Deinocheirus, ○Garudimimus, ○Harpymimus, ○Hexing, ○Kinnareemimus, ○Nqwebasaurus, ○Paraxenisaurus, ○Pelecanimimus, ◐Shenzhousaurus, ○Tyrannomimus
-- **Ornithomimidae**: ○Aepyornithomimus, ○Anserimimus, ○Archaeornithomimus, ○Dzharacursor, ○Gallimimus, ○Mexidracon, ○Ornithomimus, ○Qiupalong, ○Rativates, ○Sinornithomimus, ○Struthiomimus, ○Tototlmimus ⌀
+- **Compsognathidae**: ○Aniksosaurus, ○Aristosuchus, ●Compsognathus, ○Huadanosaurus, ○Huaxiagnathus, ○Ornitholestes, ○Scipionyx, ○Sinocalliopteryx, ●Sinosauropteryx, ○Xunmenglong ⌀
+- **Ornithomimosauria**: ○Arkansaurus, ○Beishanlong, ●Deinocheirus, ○Garudimimus, ○Harpymimus, ○Hexing, ○Kinnareemimus, ○Nqwebasaurus, ○Paraxenisaurus, ○Pelecanimimus, ◐Shenzhousaurus, ○Tyrannomimus
+- **Ornithomimidae**: ○Aepyornithomimus, ○Anserimimus, ○Archaeornithomimus, ○Dzharacursor, ●Gallimimus, ○Mexidracon, ○Ornithomimus, ○Qiupalong, ○Rativates, ○Sinornithomimus, ○Struthiomimus, ○Tototlmimus ⌀
 - **Tyrannosauroidea**: ○Alectrosaurus, ○Appalachiosaurus, ◐Calamosaurus, ○Dilong, ○Dryptosaurus, ○Eotyrannus, ○Jinbeisaurus, ○Juratyrant ⌀, ○Khankhuuluu, ○Moros, ○Nanotyrannus, ○Raptorex, ○Stokesosaurus, ○Suskityrannus, ○Timurlengia, ○Xiongguanlong
-- **Proceratosauridae**: ○Guanlong, ○Kileskus, ○Proceratosaurus, ○Sinotyrannus, ○Yutyrannus
+- **Proceratosauridae**: ○Guanlong, ○Kileskus, ○Proceratosaurus, ○Sinotyrannus, ●Yutyrannus
 - **Tyrannosauridae**: ○Alioramus, ○Bagaraatan, ○Bistahieversor, ○Labocania, ○Qianzhousaurus
-- **Albertosaurinae**: ○Albertosaurus, ○Gorgosaurus, ◐Tromerosaurus ⌀
-- **Tyrannosaurinae**: ○Asiatyrannus, ○Daspletosaurus, ○Dynamoterror, ○Lythronax, ○Nanuqsaurus, ○Tarbosaurus, ○Teratophoneus, ○Thanatotheristes, ○Tyrannosaurus, ○Zhuchengtyrannus ⌀
+- **Albertosaurinae**: ●Albertosaurus, ○Gorgosaurus, ◐Tromerosaurus ⌀
+- **Tyrannosaurinae**: ○Asiatyrannus, ●Daspletosaurus, ○Dynamoterror, ○Lythronax, ○Nanuqsaurus, ●Tarbosaurus, ○Teratophoneus, ○Thanatotheristes, ●Tyrannosaurus, ○Zhuchengtyrannus ⌀
 - **Megalosauroidea**: ○Sciurumimus, ○Streptospondylus
-- **Megalosauridae**: ○Afrovenator, ○Dubreuillosaurus, ○Duriavenator, ○Eustreptospondylus, ○Leshansaurus, ○Magnosaurus, ○Megalosaurus, ○Piveteausaurus, ○Torvosaurus, ○Wiehenvenator
+- **Megalosauridae**: ○Afrovenator, ○Dubreuillosaurus, ○Duriavenator, ○Eustreptospondylus, ○Leshansaurus, ○Magnosaurus, ●Megalosaurus, ○Piveteausaurus, ○Torvosaurus, ○Wiehenvenator
 - **Piatnitzkysauridae**: ○Condorraptor, ○Marshosaurus, ○Piatnitzkysaurus, ○Xuanhanosaurus
 - **Spinosauridae**: ○Iberospinus ⌀
-- **Baryonychinae**: ○Baryonyx, ○Ceratosuchops, ○Protathlitis, ○Riojavenatrix, ○Riparovenator, ○Suchomimus, ○Vallibonavenatrix
-- **Spinosaurinae**: ○Camarillasaurus, ○Ichthyovenator, ○Irritator, ○Oxalaia, ○Sigilmassasaurus, ○Spinosaurus
+- **Baryonychinae**: ●Baryonyx, ○Ceratosuchops, ○Protathlitis, ○Riojavenatrix, ○Riparovenator, ○Suchomimus, ○Vallibonavenatrix
+- **Spinosaurinae**: ○Camarillasaurus, ○Ichthyovenator, ○Irritator, ○Oxalaia, ○Sigilmassasaurus, ●Spinosaurus
 - **Megaraptora**: ○Aoniraptor, ○Invictibellatrix, ○Phuwiangvenator, ○Siats, ○Vayuraptor ⌀
 - **Megaraptoridae**: ○Aerosteon, ○Australovenator, ○Joaquinraptor, ○Maip, ○Megaraptor, ○Murusraptor, ○Orkoraptor, ○Rinconraptor, ○Tratayenia
 - **Coelophysoidea**: ◐Dracoraptor, ◐Gojirasaurus, ◐Lophostropheus ⌀, ◐Pendraig, ◐Sarcosaurus
@@ -1462,7 +1715,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 ### Herrerasauria (early carnivorous dinosaurs) (`herrerasauria`) — 11 genera, 2 clades
 
 - **Herrerasauria**: ○Caseosaurus, ○Chindesaurus, ○Daemonosaurus, ○Maleriraptor, ○Nhandumirim, ○Ptychotherates, ○Tawa
-- **Herrerasauridae**: ○Gnathovorax, ○Herrerasaurus, ○Sanjuansaurus, ○Staurikosaurus
+- **Herrerasauridae**: ○Gnathovorax, ●Herrerasaurus, ○Sanjuansaurus, ○Staurikosaurus
 
 ### Ichthyosauromorpha (ichthyosaurs and hupehsuchians) and Thalattosauria (`ichthyosauromorpha`) — 124 genera, 23 clades
 
@@ -1542,7 +1795,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Weigeltisauridae**: ○Coelurosauravus, ○Glaurung ⌀, ○Rautiania, ○Weigeltisaurus
 - **Sauropsida**: ○Abyssomedon ⌀, ○Aporomicrodus ⌀, ○Australothyris ⌀, ○Bashkyroleter, ○Basileosaurus ⌀, ○Emeroleter, ○Kinelia, ○Lanthaniscus ⌀, ○Lanthanosuchus, ○Macroleter, ○Mesosaurus, ○Metamosaurus ⌀, ○Microleter, ○Nycteroleter ⌀, ○Nyctiboetus ⌀, ○Nyctiphruretus, ○Orthosaurus ⌀, ○Rhipaeosaurus ⌀, ○Ruhuhuaria ⌀
 
-### Synapsida I — early synapsids and non-cynodont therapsids (`synapsida`) — 483 genera, 32 clades
+### Synapsida I — early synapsids and non-cynodont therapsids (`synapsida`) — 482 genera, 32 clades
 
 - **Caseasauria**
 - **Caseidae**: ○Alierasaurus, ○Angelosaurus ⌀, ○Arisierpeton, ○Callibrachion, ○Casea, ○Caseoides ⌀, ○Caseopsis ⌀, ○Cotylorhynchus, ○Datheosaurus, ○Ennatosaurus, ○Eocasea, ○Euromycter, ○Lalieudorhynchus, ○Martensius, ○Oromycter ⌀, ○Phreatophasma, ○Ruthenosaurus ⌀, ○Trichasaurus ⌀
@@ -1552,7 +1805,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Ophiacodontidae**: ○Archaeothyris, ○Arribasaurus ⌀, ○Baldwinonus ⌀, ○Clepsydrops ⌀, ○Diopeus ⌀, ○Elcabrosaurus ⌀, ○Ophiacodon, ○Scoliomus ⌀, ○Stereophallodon ⌀, ○Varanosaurus
 - **Sphenacodontia**: ○Cutleria, ○Eohaptodus ⌀, ○Haptodus, ○Hypselohaptodus ⌀, ○Ianthodon, ○Kenomagnathus, ○Palaeohatteria ⌀, ○Pantelosaurus, ○Shashajaia ⌀, ○Tenuacaptor ⌀
 - **Sphenacodontidae**: ○Bathygnathus, ○Cryptovenator, ○Ctenorhachis, ○Ctenospondylus ⌀, ○Dimetrodon, ○Eosyodon ⌀, ○Macromerion ⌀, ○Neosaurus, ○Secodontosaurus, ○Sphenacodon
-- **Therapsida**: ○Alrausuchus ⌀, ○Eoraetia ⌀, ○Microurania ⌀, ○Niaftasuchus, ○Nikkasaurus ⌀, ○Raranimus, ○Reiszia ⌀, ○Stathmodon ⌀, ○Tetraceratops, ○Tricuspes ⌀
+- **Therapsida**: ○Alrausuchus ⌀, ○Eoraetia ⌀, ○Microurania ⌀, ○Niaftasuchus, ○Nikkasaurus ⌀, ○Raranimus, ○Reiszia ⌀, ○Stathmodon ⌀, ○Tetraceratops
 - **Anomodontia**: ○Anomocephalus, ○Bainia ⌀, ○Biseridens, ○Diaelurodon ⌀, ○Emydochampsa ⌀, ○Galechirus ⌀, ○Galeops, ○Galepus, ○Neomegacyclops ⌀, ○Parasilvia ⌀, ○Parasuminia ⌀, ○Patranomodon, ○Prodicynodon ⌀, ○Tiarajudens
 - **Dicynodontia**: ○Abajudon ⌀, ○Aulacephalodon, ○Aulacocephalus, ○Australobarbarus, ○Basilodon ⌀, ○Brachyprosopus, ○Bulbasaurus, ○Calleonasus ⌀, ○Colobodectes ⌀, ○Compsodon ⌀, ○Counillonia, ○Cryptocynodon ⌀, ○Cteniosaurus ⌀, ○Daptocephalus, ○Daqingshanodon ⌀, ○Delectosaurus ⌀, ○Dicynodon, ○Dicynodontoides ⌀, ○Digalodon, ○Diictodon, ○Diictodontoides ⌀, ○Dinanomodon, ○Elph ⌀, ○Emydops, ○Emydorhinus ⌀, ○Emydorhynchus ⌀, ○Emyduranus ⌀, ○Endothiodon, ○Eocyclops ⌀, ○Eodicynodon, ○Eosimops, ○Euptychognathus, ○Eurychororhinus ⌀, ○Fortunodon ⌀, ○Geikia, ○Gordonia ⌀, ○Haughtoniana ⌀, ○Heuneus ⌀, ○Hyorhynchus ⌀, ○Idelesaurus ⌀, ○Interpresosaurus ⌀, ○Jimusaria, ○Katumbia ⌀, ○Keyseria ⌀, ○Kitchinganomodon ⌀, ○Kombuisia ⌀, ○Koupia ⌀, ○Kunpania ⌀, ○Kwazulusaurus ⌀, ○Lanthanostegus ⌀, ○Lystrosauravus ⌀, ○Lystrosaurus, ○Madumabisa, ○Mdomowabata, ○Myosauroides ⌀, ○Myosaurus ⌀, ○Niassodon, ○Nyaphulia, ○Odontocyclops, ○Oudenodon, ○Palemydops ⌀, ○Pelanomodon ⌀, ○Peramodon ⌀, ○Platycyclops ⌀, ○Pristerodon, ○Prosictodon ⌀, ○Ptychognathus, ○Pylaecephalus ⌀, ○Rastodon, ○Rhachiocephalus, ○Robertia, ○Sagecephalus ⌀, ○Sintocephalus ⌀, ○Striodon ⌀, ○Synostocephalus ⌀, ○Syops ⌀, ○Taognathus ⌀, ○Taoheodon ⌀, ○Thliptosaurus, ○Tropidostoma, ○Turfanodon, ○Vivaxosaurus
 - **Cistecephalidae**: ○Cistecephaloides ⌀, ○Cistecephalus, ○Kawingasaurus, ○Kembawacela, ○Sauroscaptor ⌀
@@ -1577,6 +1830,144 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Rubidgeinae**: ○Aelurognathus, ○Clelandina, ○Dinogorgon, ○Leogorgon ⌀, ○Leontosaurus, ○Rubidgea, ○Ruhuhucerberus, ○Smilesaurus, ○Sycosaurus
 - **Varanopidae**: ○Aerosaurus, ○Anningia ⌀, ○Apsisaurus, ○Archaeovenator, ○Ascendonanus ⌀, ○Cabarzia ⌀, ○Dendromaia ⌀, ○Elliotsmithia, ○Heleosaurus, ○Mesenosaurus, ○Microvaranops ⌀, ○Mycterosaurus, ○Pyozia ⌀, ○Ruthiromia ⌀, ○Tambacarnifex ⌀, ○Thrausmosaurus ⌀, ○Varanodon, ○Varanops, ○Watongia
 - **synapsida**: ○Asaphestera, ○Echinerpeton, ○Lupeosaurus, ○Milosaurus, ○Nitosaurus ⌀, ○Protoclepsydrops ⌀, ○Stereorachis, ○Xyrospondylus ⌀
+
+### Mammalia I — crown mammals outside Theria (`mammalia1`) — 356 genera, 49 clades
+
+- **Australosphenida**: ○Ambondro
+- **Ausktribosphenidae**: ○Ausktribosphenos, ○Bishops, ○Kryoparvus ⌀
+- **Henosferidae**: ○Asfaltomylos ⌀, ○Henosferus ⌀
+- **Monotremata**: ○Dharragarra ⌀, ○Kryoryctes, ○Opalios ⌀, ○Patagorhynchus
+- **Kollikodontidae**: ○Kollikodon ⌀, ○Sundrius ⌀
+- **Ornithorhynchidae**: ○Monotrematum, ○Obdurodon, ○Ornithorhynchus, ○Steropodon
+- **Steropodontidae**: ○Parvopalus ⌀
+- **Tachyglossidae**: ○Megalibgwilia, ○Murrayglossus, ○Tachyglossus, ○Zaglossus
+- **Teinolophidae**: ○Stirtodon ⌀, ○Teinolophos ⌀
+- **Eutriconodonta**: ○Chaoyangodens ⌀, ○Dongoconodon ⌀, ○Dyskritodon, ○Ferganodon ⌀, ○Hakusanodon ⌀, ○Indotriconodon ⌀, ○Jeholodens, ○Juchilestes ⌀, ○Klamelia, ○Liaoconodon, ○Sangarotherium
+- **Amphilestidae**: ○Acinacodus ⌀, ○Amphidon ⌀, ○Amphilestes, ○Aploconodon ⌀, ○Comodon ⌀, ○Kemchugia ⌀, ○Liaotherium ⌀, ○Manchurodon ⌀, ○Nakunodon ⌀, ○Phascolotherium ⌀, ○Tendagurodon ⌀
+- **Gobiconodontidae**: ○Fuxinoconodon ⌀, ○Gobiconodon, ○Hangjinia ⌀, ○Huasteconodon ⌀, ○Meemannodon ⌀, ○Repenomamus, ○Spinolestes ⌀, ○Westphalodon
+- **Triconodontidae**: ○Alticonodon, ○Argentoconodon ⌀, ○Arundelconodon ⌀, ○Astroconodon, ○Corviconodon ⌀, ○Eotriconodon ⌀, ○Ichthyoconodon, ○Jugulator ⌀, ○Meiconodon, ○Priacodon, ○Triconodon, ○Triconolestes ⌀, ○Trioracodon ⌀, ○Victoriaconodon ⌀, ○Volaticotherium, ○Yanoconodon
+- **Allotheria**: ○Boreodon ⌀, ○Fractinus ⌀
+- **Euharamiyida**: ○Arboroharamiya, ○Butlerodon ⌀, ○Cryoharamiya ⌀, ○Eleutherodon ⌀, ○Kermackodon, ○Maiopatagium, ○Megaconus, ○Millsodon ⌀, ○Mirusodens ⌀, ○Qishou ⌀, ○Shenshou, ○Sineleutherus ⌀, ○Vilevolodon, ○Woodeatonia ⌀, ○Xianshou ⌀
+- **Hahnodontidae**: ○Avashishta ⌀, ○Cifelliodon, ○Denisodon ⌀, ○Hahnodon ⌀, ○Staffia ⌀
+- **Gondwanatheria**: ○Groeberia ⌀
+- **Ferugliotheriidae**: ○Argentodites, ○Ferugliotherium ⌀, ○Trapalcotherium ⌀
+- **Sudamericidae**: ○Adalatherium ⌀, ○Bharattherium ⌀, ○Dakshina ⌀, ○Galulatherium, ○Gondwanatherium ⌀, ○Greniodon ⌀, ○Lavanify ⌀, ○Magallanodon ⌀, ○Patagomaia, ○Patagonia ⌀, ○Sudamerica ⌀, ○Vintana
+- **Multituberculata**: ○Ameribaatar ⌀, ○Angrivarodon ⌀, ○Argillomys ⌀, ○Arginbaatar ⌀, ○Baidabatyr ⌀, ○Bolodon ⌀, ○Corriebaatar, ○Glirodon ⌀, ○Hahnotherium ⌀, ○Iberica ⌀, ○Janumys ⌀, ○Passumys ⌀, ○Plagiaulax, ○Rugosodon, ○Tagaria ⌀, ○Tashtykia ⌀, ○Zofiabaatar ⌀
+- **Albionbaataridae**: ○Albionbaatar ⌀, ○Kielanobaatar ⌀, ○Proalbionbaatar ⌀
+- **Allodontidae**: ○Ctenacodon, ○Psalodon ⌀
+- **Cimolodonta**: ○Boffius ⌀, ○Bryceomys ⌀, ○Buginbaatar ⌀, ○Camurodon ⌀, ○Cedaromys ⌀, ○Cimexomys, ○Cimolomys, ○Dakotamys ⌀, ○Essonodon ⌀, ○Kaniqsiqcosmodon ⌀, ○Koshikibaatar, ○Meniscoessus, ○Paracimexomys ⌀, ○Paressonodon ⌀, ○Qayaqgruk ⌀, ○Uzbekbaatar ⌀, ○Viridomys ⌀, ○Yubaatar
+- **Djadochtatherioidea**: ○Bulganbaatar ⌀, ○Chulsanbaatar, ○Kamptobaatar, ○Nemegtbaatar, ○Nessovbaatar ⌀, ○Sloanbaatar ⌀
+- **Djadochtatheriidae**: ○Catopsbaatar, ○Djadochtatherium ⌀, ○Guibaatar ⌀, ○Kryptobaatar, ○Mangasbaatar ⌀, ○Tombaatar
+- **Eucosmodontidae**: ○Clemensodon ⌀, ○Eucosmodon ⌀, ○Stygimys ⌀
+- **Kogaionidae**: ○Barbatodon, ○Hainina, ○Kogaionon ⌀, ○Litovoi ⌀
+- **Microcosmodontidae**: ○Acheronodon ⌀, ○Allocosmodon ⌀, ○Alopocosmodon ⌀, ○Microcosmodon ⌀, ○Pentacosmodon ⌀
+- **Ptilodontoidea**: ○Neoliotomus ⌀
+- **Cimolodontidae**: ○Anconodon ⌀, ○Cimolodon, ○Liotomus ⌀
+- **Neoplagiaulacidae**: ○Cernaysia ⌀, ○Ectypodus, ○Filikomys ⌀, ○Krauseia ⌀, ○Mesodma, ○Mesodmops ⌀, ○Mimetodon ⌀, ○Neoplagiaulax ⌀, ○Nidimys ⌀, ○Notopolytheles ⌀, ○Parectypodus ⌀, ○Parikimys ⌀, ○Xanclomys ⌀, ○Xyronomys ⌀
+- **Ptilodontidae**: ○Aenigmamys, ○Allacodon ⌀, ○Baiotomeus ⌀, ○Camptomus ⌀, ○Kimbetohia ⌀, ○Prochetodon ⌀, ○Ptilodus
+- **Taeniolabidoidea**: ○Erythrobaatar ⌀, ○Lambdopsalis ⌀, ○Prionessus ⌀, ○Sphenopsalis ⌀
+- **Taeniolabididae**: ○Bubodens ⌀, ○Catopsalis, ○Kimbetopsalis ⌀, ○Taeniolabis, ○Valenopsalis ⌀
+- **Eobaataridae**: ○Cheruscodon ⌀, ○Dolichoprion ⌀, ○Eobaatar, ○Hakusanobaatar, ○Heishanobaatar ⌀, ○Indobaatar ⌀, ○Jeholbaatar ⌀, ○Liaobaatar ⌀, ○Loxaulax ⌀, ○Monobaatar ⌀, ○Parendotherium ⌀, ○Sinobaatar, ○Tedoribaatar ⌀
+- **Paulchoffatiidae**: ○Bathmochoffatia ⌀, ○Cimbriodon ⌀, ○Galveodon ⌀, ○Guimarotodon, ○Henkelodon ⌀, ○Kielanodon ⌀, ○Kuehneodon ⌀, ○Meketibolodon ⌀, ○Meketichoffatia ⌀, ○Paulchoffatia, ○Plesiochoffatia ⌀, ○Pseudobolodon ⌀, ○Renatodon ⌀, ○Sunnyodon, ○Xenachoffatia ⌀
+- **Pinheirodontidae**: ○Bernardodon ⌀, ○Bructerodon ⌀, ○Cambelodon ⌀, ○Cantalera ⌀, ○Ecprepaulax ⌀, ○Gerhardodon ⌀, ○Iberodon ⌀, ○Lavocatia ⌀, ○Pinheirodon ⌀, ○Teutonodon ⌀
+- **Trechnotheria**: ○Kuehneon ⌀, ○Thereuodon ⌀, ○Trishulotherium ⌀
+- **Cladotheria**: ○Abelodon ⌀, ○Aegialodon ⌀, ○Argaliatherium ⌀, ○Arguimus ⌀, ○Brasilestes ⌀, ○Carinalestes ⌀, ○Chunnelodon ⌀, ○Culicolestes ⌀, ○Falepetrus ⌀, ○Hypomylos ⌀, ○Kermackia, ○Kielantherium, ○Magnimus ⌀, ○Minimus ⌀, ○Nanolestes ⌀, ○Palaeoxonodon, ○Paleomolops ⌀, ○Picopsis ⌀, ○Potamotelses ⌀, ○Tribotherium ⌀, ○Vincelestes, ○Zygiocuspis ⌀
+- **Amphitheriidae**: ○Amphibetulimus ⌀, ○Amphitherium
+- **Dryolestida**: ○Alamitherium ⌀, ○Casamiquelia ⌀, ○Crusafontia, ○Donodon ⌀, ○Paraungulatum ⌀, ○Rougietherium ⌀
+- **Dryolestidae**: ○Amblotherium ⌀, ○Anthracolestes ⌀, ○Beckumia, ○Comotherium ⌀, ○Dryolestes, ○Euthlastus ⌀, ○Groebertherium ⌀, ○Guimarotodus ⌀, ○Henkelotherium ⌀, ○Hercynodon ⌀, ○Herpetairus ⌀, ○Herpetarius ⌀, ○Kepolestes ⌀, ○Krebsotherium, ○Lakotalestes ⌀, ○Laolestes, ○Malthacolestes ⌀, ○Melanodon ⌀, ○Miccylotyrans ⌀, ○Minutolestes ⌀, ○Pelicopsis ⌀, ○Peraspalax ⌀, ○Phascolestes ⌀, ○Portopinheirodon
+- **Paurodontidae**: ○Araeodon ⌀, ○Archaeotrigon ⌀, ○Dorsetodon ⌀, ○Drescheratherium ⌀, ○Foxraptor ⌀, ○Paurodon, ○Tathiodon ⌀
+- **Meridiolestida**: ○Austrotriconodon ⌀, ○Barberenia ⌀, ○Bondesius ⌀, ○Brandonia ⌀, ○Cronopio, ○Leonardus ⌀, ○Necrolestes, ○Reigitherium ⌀, ○Solanutherium ⌀, ○Yeutherium
+- **Mesungulatidae**: ○Coloniatherium ⌀, ○Mesungulatum ⌀, ○Orretherium, ○Peligrotherium
+- **Peramuridae**: ○Afriquiamus ⌀, ○Kouriogenys ⌀, ○Peramuroides ⌀, ○Peramus ⌀, ○Tendagurutherium ⌀
+- **Spalacotheriidae**: ○Akidolestes, ○Aliaga ⌀, ○Cifellitherium, ○Heishanlestes ⌀, ○Infernolestes ⌀, ○Lactodens, ○Peralestes ⌀, ○Shalbaatar ⌀, ○Spalacolestes ⌀, ○Spalacotheridium ⌀, ○Spalacotherium, ○Spalacotheroides ⌀, ○Symmetrodontoides ⌀, ○Symmetrolestes, ○Yaverlestes ⌀
+- **Tinodontidae**: ○Tinodon, ○Yermakia ⌀
+- **Zhangheotheriidae**: ○Anebodon ⌀, ○Kiyatherium ⌀, ○Maotherium, ○Ningchengodon, ○Origolestes, ○Zhangheotherium
+- **mammalia**: ○Atlasodon ⌀, ○Fruitafossor, ○Gobiotheriodon ⌀, ○Likhoeletherium ⌀, ○Lufengoconodon ⌀, ○Microderson ⌀, ○Mozomus ⌀
+
+### Metatheria I — metatherians outside Australidelphia (`metatheria1`) — 279 genera, 16 clades
+
+- **Metatheria**: ○Adelodelphys ⌀, ○Aenigmadelphys ⌀, ○Albertatherium ⌀, ○Alphadon, ○Anatoliadelphys, ○Anchistodelphys ⌀, ○Andinodelphys ⌀, ○Apistodon ⌀, ○Aquiladelphis ⌀, ○Arcantiodelphys ⌀, ○Archaeonothos ⌀, ○Asiatherium, ○Austropediomys ⌀, ○Bistius ⌀, ○Dakotadens ⌀, ○Ectocentrocristus ⌀, ○Eoalphadon ⌀, ○Esteslestes ⌀, ○Fieratherium ⌀, ○Glasbius ⌀, ○Hatcheritherium ⌀, ○Incadelphys ⌀, ○Iqualadelphis ⌀, ○Itaboraidelphys ⌀, ○Iugomortiferum ⌀, ○Jaskhadelphys ⌀, ○Kiruwamaq ⌀, ○Kokopellia, ○Leptalestes ⌀, ○Marmosopsis ⌀, ○Marsasia ⌀, ○Minusculodelphis ⌀, ○Mizquedelphys ⌀, ○Orhaniyeia ⌀, ○Pediomys ⌀, ○Periakros ⌀, ○Protalphadon ⌀, ○Protolambda, ○Pucadelphys, ○Reigia ⌀, ○Scalaridelphys ⌀, ○Sinbadelphys ⌀, ○Solatherium ⌀, ○Szalinia ⌀, ○Turgidodon ⌀, ○Unnuakomys ⌀, ○Varalphadon ⌀, ○Xenocynus ⌀, ○Zeusdelphys ⌀
+- **Deltatheroida**: ○Deltatheroides ⌀, ○Khuduklestes ⌀, ○Pappotherium
+- **Deltatheridiidae**: ○Atokatheridium, ○Deltatheridium, ○Gurbanodelta ⌀, ○Hydotherium ⌀, ○Lotheridium, ○Nanocuris ⌀, ○Oklatheridium, ○Sulestes, ○Tsagandelta ⌀
+- **Herpetotheriidae**: ○Amphiperatherium, ○Asiadidelphis ⌀, ○Copedelphys ⌀, ○Galatiadelphys ⌀, ○Golerdelphys ⌀, ○Herpetotherium, ○Nortedelphys ⌀, ○Peratherium, ○Rumiodon ⌀, ○Swaindelphys ⌀, ○Thylacodon ⌀, ○Thylacopygmaeus ⌀
+- **Marsupialia**: ○Adinodon ⌀, ○Bergqvistherium ⌀, ○Carolocoutoia ⌀, ○Carolopaulacoutoia ⌀, ○Coona ⌀, ○Derorhynchus ⌀, ○Didelphopsis ⌀, ○Diogenesia ⌀, ○Gashternia ⌀, ○Guggenheimia ⌀, ○Kasserinotherium ⌀, ○Marambiotherium ⌀, ○Numbigilga ⌀, ○Oryctodelphys ⌀, ○Palangania ⌀, ○Pauladelphys ⌀, ○Periprotodidelphis ⌀, ○Protodidelphis ⌀, ○Robertbutleria ⌀, ○Sororyctes ⌀, ○Wirunodon ⌀, ○Xenostylos ⌀
+- **Didelphidae**: ○Caroloameghiana ⌀, ○Chacodelphys, ○Chironectes ⌀, ○Cladodidelphys ⌀, ○Cryptonanus, ○Didelphis, ○Dimerodon ⌀, ○Glironia, ○Gracilinanus, ○Hesperocynus ⌀, ○Hyladelphys ⌀, ○Hyperdidelphys ⌀, ○Lestodelphys ⌀, ○Lutreolina ⌀, ○Marmosa, ○Marmosops, ○Metachirus, ○Mirandaia ⌀, ○Monodelphis, ○Peratotherium ⌀, ○Philander, ○Sairadelphys ⌀, ○Sparassocynus ⌀, ○Thlaeodon ⌀, ○Thylamys, ○Thylatheridium ⌀, ○Thylophorops ⌀, ○Tiulordia ⌀, ○Tlacuatzin, ○Zygolestes ⌀
+- **Caluromyinae**: ○Caluromys, ○Caluromysiops
+- **Paucituberculata**: ○Abderites ⌀, ○Acdestis ⌀, ○Acdestodon ⌀, ○Acdestoides ⌀, ○Antawallathentes ⌀, ○Bardalestes ⌀, ○Carlothentes ⌀, ○Chimeralestes ⌀, ○Decastis ⌀, ○Dipilus ⌀, ○Evolestes ⌀, ○Lemmythentes ⌀, ○Metriodromus ⌀, ○Minusculothentes ⌀, ○Palaeothentes ⌀, ○Panchothentes ⌀, ○Parabderites ⌀, ○Phonocdromus ⌀, ○Pichipilus ⌀, ○Pitheculites ⌀, ○Propalaeothentes ⌀, ○Quirogalestes ⌀, ○Riolestes ⌀, ○Sasawatsu ⌀, ○Titanothentes ⌀, ○Trelewthentes ⌀, ○Zeballothentes ⌀
+- **Caenolestidae**: ○Caenolestes, ○Caenolestoides ⌀, ○Callomenus ⌀, ○Cladoclinus ⌀, ○Eomannodon ⌀, ○Epanorthus ⌀, ○Essoprion ⌀, ○Gaimanlestes ⌀, ○Halmadromus ⌀, ○Halmaselus ⌀, ○Lestoros ⌀, ○Metaepanorthus ⌀, ○Palaepanorthus ⌀, ○Paraepanorthus ⌀, ○Perulestes ⌀, ○Pilchenia ⌀, ○Pliolestes ⌀, ○Prepanorthus ⌀, ○Progarzonia ⌀, ○Pseudhalmarhiphus ⌀, ○Rhyncholestes ⌀, ○Stilotherium ⌀
+- **Peradectidae**: ○Armintodelphys ⌀, ○Canchadelphys ⌀, ○Caroloameghinia ⌀, ○Didelphidectes ⌀, ○Indodelphis ⌀, ○Junggaroperadectes ⌀, ○Kollpania ⌀, ○Maastrichtidelphys ⌀, ○Mimoperadectes, ○Nanodelphys ⌀, ○Peradectes, ○Procaroloameghinia ⌀, ○Siamoperadectes ⌀
+- **Polydolopimorphia**: ○Alfredocarlinia ⌀, ○Amphidolops ⌀, ○Anargyrolagus ⌀, ○Antarctodolops ⌀, ○Apeirodon ⌀, ○Argyrolagus ⌀, ○Bobbschaefferia ⌀, ○Bonapartherium ⌀, ○Chulpasia ⌀, ○Cocatherium ⌀, ○Coloradolops ⌀, ○Epidolops ⌀, ○Epiklohnia ⌀, ○Eudolops ⌀, ○Hondalagus ⌀, ○Hondonadia ⌀, ○Hypodolops ⌀, ○Incadolops ⌀, ○Klohnia ⌀, ○Kramadolops ⌀, ○Microtragulus ⌀, ○Perrodelphys ⌀, ○Polydolops ⌀, ○Praedens ⌀, ○Prepidolops ⌀, ○Proargyrolagus ⌀, ○Pseudolops ⌀, ○Pujatodon ⌀, ○Punadolops ⌀, ○Roberthoffstetteria ⌀, ○Rosendolops ⌀, ○Salamancatherium ⌀, ○Sillustania ⌀, ○Thylacotinga ⌀, ○Wamradolops ⌀, ○Zeballolagus ⌀
+- **Sparassodonta**: ○Acyon ⌀, ○Allqokirus ⌀, ○Andinogale ⌀, ○Australogale ⌀, ○Borhyaenidium ⌀, ○Chasicostylus ⌀, ○Chlorocyon ⌀, ○Cladosictis ⌀, ○Contrerascynus ⌀, ○Dimartinia, ○Hondadelphys ⌀, ○Lycopsis, ○Mayulestes ⌀, ○Notictis ⌀, ○Notocynus ⌀, ○Notogale ⌀, ○Patene ⌀, ○Perathereutes ⌀, ○Procladosictis ⌀, ○Pseudonotictis ⌀, ○Sallacyon ⌀, ○Silvenator ⌀, ○Sipalocyon ⌀, ○Stylocynus ⌀
+- **Borhyaenidae**: ○Acrocyon ⌀, ○Angelocabrerus ⌀, ○Arctodictis, ○Argyrolestes ⌀, ○Australohyaena ⌀, ○Borhyaena, ○Dukecynus ⌀, ○Eutemnodus ⌀, ○Fredszalaya ⌀, ○Nemolestes ⌀, ○Pharsophorus, ○Plesiofelis ⌀, ○Prothylacynus ⌀, ○Pseudolycopsis ⌀, ○Pseudothylacynus ⌀
+- **Proborhyaenidae**: ○Arminiheringia ⌀, ○Callistoe, ○Paraborhyaena ⌀, ○Proborhyaena
+- **Thylacosmilidae**: ○Anachlysictis ⌀, ○Eomakhaira ⌀, ○Pampaluctor ⌀, ○Patagosmilus, ○Thylacosmilus
+- **Stagodontidae**: ○Didelphodon, ○Eobrasilia ⌀, ○Eodelphis ⌀, ○Fumodelphodon ⌀, ○Hoodootherium ⌀, ○Pariadens ⌀
+
+### Metatheria II — Australidelphia (`metatheria2`) — 236 genera, 31 clades
+
+- **Australidelphia**: ○Archerus ⌀, ○Bulungu ⌀, ○Djarthia, ○Gaylordia ⌀, ○Monodelphopsis ⌀, ○Weirdodectes, ○Yalkaparidon ⌀
+- **Dasyuromorphia**: ○Ankotarinja ⌀, ○Barinya ⌀, ○Dasylurinja ⌀, ○Ganbulanyi ⌀, ○Joculusium ⌀, ○Keeuna ⌀, ○Malleodectes, ○Mayigriphus ⌀, ○Phantasmodon, ○Urrayira ⌀, ○Wakamatha ⌀
+- **Dasyuridae**: ○Antechinomys, ○Antechinus, ○Dasycercus, ○Dasykaluta, ○Dasyuroides, ○Dasyurus, ○Glaucodon, ○Micromurexia ⌀, ○Miyumba ⌀, ○Murexechinus ⌀, ○Murexia, ○Myoictis, ○Neophascogale, ○Ningaui, ○Paramurexia ⌀, ○Parantechinus ⌀, ○Phascogale, ○Phascolosorex, ○Phascomurexia, ○Planigale, ○Pseudantechinus, ○Sarcophilus, ○Sminthopsis
+- **Myrmecobiidae**: ○Myrmecobius
+- **Thylacinidae**: ○Badjcinus, ○Maximucinus ⌀, ○Muribacinus ⌀, ○Mutpuracinus ⌀, ○Ngamalacinus ⌀, ○Nimbacinus, ○Thylacinus, ○Tyarrpecinus ⌀, ○Wabulacinus ⌀
+- **Diprotodontia**: ○Alkwertatherium ⌀, ○Barguru ⌀, ○Chunia ⌀, ○Darcius ⌀, ○Djilgaringa ⌀, ○Durudawiri ⌀, ○Ektopodon, ○Miralina ⌀, ○Pilkipildra ⌀, ○Silvabestius ⌀, ○Tarsipes
+- **Acrobatidae**: ○Acrobates, ○Distoechurus ⌀
+- **Burramyidae**: ○Burramys ⌀, ○Cercartetus
+- **Macropodiformes**: ○Bulungamaya ⌀, ○Ngamaroo ⌀, ○Nowidgee ⌀, ○Purtia ⌀, ○Wabularoo ⌀, ○Wanburoo ⌀
+- **Balbaridae**: ○Balbaroo, ○Galanarla ⌀, ○Ganawamaya ⌀, ○Nambaroo ⌀, ○Wururoo ⌀
+- **Hypsiprymnodontidae**: ○Ekaltadeta, ○Hypsiprymnodon, ○Jackmahoneya ⌀, ○Propleopus ⌀
+- **Macropodidae**: ○Cookeroo ⌀, ○Dorcopsoides ⌀, ○Ganguroo ⌀, ○Lagostrophus, ○Nombe ⌀, ○Notamacropus, ○Osphranter, ○Pachysiagon ⌀, ○Petrogale, ○Rhizosthenurus ⌀, ○Synaptodon ⌀, ○Tjukuru ⌀, ○Triclis ⌀
+- **Macropodinae**: ○Baringa ⌀, ○Bohra, ○Congruus, ○Dendrolagus, ○Dorcopsis, ○Dorcopsulus, ○Kurrabi ⌀, ○Lagorchestes, ○Macropus, ○Onychogalea, ○Prionotemnus ⌀, ○Protemnodon, ○Setonix, ○Silvaroo ⌀, ○Thylogale, ○Wallabia, ○Watutia ⌀
+- **Sthenurinae**: ○Archaeosimos ⌀, ○Hadronomas ⌀, ○Metasthenurus ⌀, ○Procoptodon, ○Simosthenurus, ○Sthenurus, ○Troposodon ⌀
+- **Potoroidae**: ○Aepyprymnus, ○Bettongia, ○Borungaboodie ⌀, ○Caloprymnus ⌀, ○Gumardee ⌀, ○Milliyowi ⌀, ○Palaeopotorous ⌀, ○Potorous, ○Wakiewakie ⌀
+- **Petauridae**: ◐Dactylonax ⌀, ○Dactylopsila, ○Gymnobelideus, ○Petaurus, ○Pseudokoala ⌀
+- **Phalangeridae**: ○Ailurops, ○Palaeopetaurus ⌀, ○Phalanger, ○Spilocuscus, ○Strigocuscus, ○Trichosurus ⌀, ○Wyulda ⌀
+- **Pseudocheiridae**: ○Corracheirus ⌀, ○Gawinga ⌀, ○Hemibelideus, ○Marlu ⌀, ○Paljara ⌀, ○Petauroides, ○Petropseudes, ○Pildra ⌀, ○Pseudocheirus ⌀, ○Pseudochirops, ○Pseudochirulus, ◐Tous ⌀
+- **Vombatiformes**: ○Marada ⌀, ○Mukupirna ⌀, ○Sceparnodon ⌀
+- **Diprotodontidae**: ○Ambulator, ○Bematherium ⌀, ○Brachalletes ⌀, ○Diprotodon, ○Euowenia, ○Euryzygoma, ○Hulitherium, ○Koalemus ⌀, ○Kolopsis ⌀, ○Kolopsoides ⌀, ○Kukaodonta ⌀, ○Maokopia ⌀, ○Meniscolophus ⌀, ○Neohelos, ○Nimbadon, ○Nototherium, ○Plaisiodon ⌀, ○Pyramios ⌀, ○Raemeotherium ⌀, ○Sthenomerus ⌀, ○Zygomaturus
+- **Ilariidae**: ○Ilaria ⌀, ○Kuterintja ⌀
+- **Palorchestidae**: ○Ngapakaldia ⌀, ○Palorchestes, ○Pitikantia ⌀, ○Propalorchestes ⌀
+- **Phascolarctidae**: ○Invictokoala ⌀, ○Koobor, ○Litokoala, ○Lumakoala, ○Madakoala ⌀, ○Nimiokoala, ○Perikoala ⌀, ○Phascolarctos ⌀, ○Priscakoala ⌀
+- **Thylacoleonidae**: ○Enigmaleo ⌀, ○Lekaneleo ⌀, ○Microleo, ○Priscileo ⌀, ○Thylacoleo, ○Wakaleo
+- **Vombatidae**: ○Lasiorhinus, ○Nimbavombatus ⌀, ○Phascolomys ⌀, ○Phascolonus, ○Ramsayia ⌀, ○Rhizophascolonus ⌀, ○Sedophascolomys ⌀, ○Vombatus, ○Warendja ⌀
+- **Wynyardiidae**: ○Muramura ⌀, ○Namilamadeta ⌀, ○Wynyardia ⌀
+- **Microbiotheria**: ○Woodburnodon ⌀
+- **Microbiotheriidae**: ○Clenia ⌀, ○Dromiciops, ○Eomicrobiotherium ⌀, ○Khasia ⌀, ○Kirutherium ⌀, ○Microbiotherium ⌀, ○Mirandatherium ⌀, ○Oligobiotherium ⌀, ○Pachybiotherium ⌀
+- **Notoryctidae**: ○Naraboryctes ⌀, ○Notoryctes
+- **Peramelemorphia**: ○Chaeropus ⌀, ○Galadi ⌀, ○Ischnodon ⌀, ○Kutjamarcoot ⌀, ○Liyamayi ⌀, ○Macrotis ⌀, ○Madju ⌀, ○Silvicultor ⌀, ○Yarala ⌀
+- **Peramelidae**: ○Crash, ○Echymipera, ○Isoodon, ○Microperoryctes, ○Perameles, ○Peroryctes, ○Rhynchomeles
+
+### Synapsida II — cynodonts outside the crown mammals (`synapsida2`) — 202 genera, 29 clades
+
+- **Cynodontia**: ○Aelurosuchus ⌀, ○Chronoperates ⌀, ○Cistecynodon ⌀, ○Dvinia, ○Gaumia ⌀, ○Hahnia, ○Hwanghocynodon ⌀, ○Kunminia ⌀, ○Madysaurus, ○Mitredon ⌀, ○Nythosaurus ⌀
+- **Charassognathidae**: ○Abdalodon, ○Charassognathus, ○Nshimbodon
+- **Epicynodontia**: ○Platycraniellus ⌀, ○Vetusodon
+- **Eucynodontia**: ○Kataigidodon ⌀, ○Microconodon
+- **Cynognathia**
+- **Cynognathidae**: ○Cynognathus
+- **Gomphodontia**
+- **Diademodontidae**: ○Diademodon, ○Gomphognathus ⌀, ○Titanogomphodon ⌀
+- **Traversodontidae**: ○Andescynodon, ○Arctotraversodon ⌀, ○Boreogomphodon ⌀, ○Colbertosaurus ⌀, ○Etjoia, ○Gornogomphodon, ○Habayia ⌀, ○Luangwa, ○Mandagomphodon ⌀, ○Maubeugia ⌀, ○Microscalenodon ⌀, ○Nanogomphodon ⌀, ○Paratraversodon ⌀, ○Pascualgnathus, ○Plinthogomphodon ⌀, ○Rosieria ⌀, ○Scalenodon ⌀, ○Theropsodon ⌀, ○Traversodon
+- **Gomphodontosuchinae**: ○Exaeretodon, ○Gomphodontosuchus ⌀, ○Megagomphodon ⌀, ○Menadon ⌀, ○Proexaeretodon ⌀, ○Protuberum ⌀, ○Ruberodon ⌀, ○Santagnathus ⌀, ○Scalenodontoides ⌀, ○Siriusgnathus ⌀
+- **Massetognathinae**: ○Dadadon, ○Massetognathus, ○Santacruzodon ⌀
+- **Trirachodontidae**: ○Beishanodon ⌀, ○Cricodon, ○Guttigomphus, ○Impidens ⌀, ○Langbergia, ○Redondagnathus ⌀, ○Sinognathus ⌀, ○Trirachodon
+- **Probainognathia**: ○Bonacynodon, ○Candelariodon, ○Lumkuia, ○Probainognathus, ○Santacruzgnathus, ○Tessellatia
+- **Chiniquodontidae**: ○Aleodon, ○Chiniquodon, ○Cromptodon ⌀, ○Deccanodon ⌀, ○Lepagia ⌀, ○Probelesodon, ○Riojanodon ⌀
+- **Ecteniniidae**: ○Diegocanis ⌀, ○Ecteninion, ○Trucidocynodon
+- **Prozostrodontia**: ○Agudotherium ⌀, ○Alemoatherium ⌀, ○Botucaraitherium, ○Charruodon ⌀, ○Meurthodon ⌀, ○Prozostrodon, ○Pseudotherium, ○Therioherpeton ⌀
+- **Brasilodontidae**: ○Brasilitherium, ○Brasilodon, ○Minicynodon, ○Panchetocynodon ⌀, ○Protheriodon
+- **Dromatheriidae**: ○Dromatherium, ○Inditherium ⌀, ○Polonodon ⌀, ○Pseudotriconodon ⌀, ○Rewaconodon ⌀, ○Tricuspes ⌀
+- **Mammaliamorpha**: ○Adelobasileus ⌀, ○Sinoconodon, ○Tikiodon ⌀
+- **Mammaliaformes**: ○Bocaconodon ⌀, ○Condorodon ⌀, ○Hadrocodium, ○Pseudotribos, ○Shuotherium, ○Woutersia
+- **Docodonta**: ○Agilodocodon, ○Borealestes, ○Castorocauda, ○Cyrtlatherium, ○Delsatia ⌀, ○Docodon, ○Docofossor, ○Dsungarodon ⌀, ○Feredocodon ⌀, ○Gondtherium ⌀, ○Haldanodon, ○Hutegotherium ⌀, ○Itatodon ⌀, ○Khorotherium, ○Krusatodon ⌀, ○Microdocodon ⌀, ○Nujalikodon ⌀, ○Paritatodon ⌀, ○Peraiocynodon ⌀, ○Sibirotherium ⌀, ○Simpsonodon, ○Tashkumyrodon ⌀, ○Tegotherium ⌀
+- **Haramiyida**: ○Haramiyavia, ○Hypsiprymnopsis ⌀, ○Mojo ⌀, ○Theroteinus ⌀, ○Thomasia ⌀
+- **Kuehneotheriidae**: ○Fluctuodon ⌀, ○Kotatherium ⌀, ○Kuehneotherium
+- **Morganucodonta**: ○Brachyzostrodon ⌀, ○Bridetherium ⌀, ○Cherwellia ⌀, ○Cifellilestes, ○Dinnetherium ⌀, ○Eozostrodon ⌀, ○Erythrotherium ⌀, ○Gondwanadon ⌀, ○Hallautherium ⌀, ○Helvetiodon, ○Indotherium ⌀, ○Megazostrodon, ○Morganucodon, ○Paceyodon ⌀, ○Paikasigudodon ⌀, ○Purbeckodon ⌀, ○Rosierodon ⌀, ○Storchodon ⌀, ○Stylidens ⌀, ○Wareolestes ⌀
+- **Tritylodontidae**: ○Archaeodon ⌀, ○Bienotherium, ○Bienotheroides, ○Bocatherium ⌀, ○Chalepotherium ⌀, ○Dianzhongia ⌀, ○Dinnebitodon ⌀, ○Fossiomanus ⌀, ○Kayentatherium, ○Likhoelia ⌀, ○Lufengia ⌀, ○Montirictus ⌀, ○Nuurtherium ⌀, ○Oligokyphus, ○Polistodon ⌀, ○Saurodesmus ⌀, ○Shartegodon ⌀, ○Stereognathus, ○Triglyphus ⌀, ○Tritylodon, ○Tritylodontoides ⌀, ○Xenocretosuchus ⌀, ○Yuanotherium, ○Yunnanodon ⌀
+- **Tritheledontidae**: ○Chaliminia ⌀, ○Diarthrognathus ⌀, ○Elliotherium ⌀, ○Irajatherium ⌀, ○Pachygenelus, ○Pattsia ⌀, ○Riograndia, ○Tritheledon ⌀, ○Trithelodon ⌀
+- **Galesauridae**: ○Bolotridon, ○Cynosaurus ⌀, ○Galesaurus, ○Nanictosaurus ⌀, ○Progalesaurus ⌀, ○Sysphinctostoma ⌀
+- **Thrinaxodontidae**: ○Nanocynodon ⌀, ○Novocynodon ⌀, ○Thrinaxodon
+- **Procynosuchidae**: ○Procynosuchus, ○Sludica ⌀, ○Uralocynodon ⌀
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 35 clades
 

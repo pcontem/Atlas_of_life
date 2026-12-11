@@ -1,0 +1,79 @@
+name: Stirtodon
+rank: genus
+parent: teinolophidae
+incertae_sedis: true
+placement_note: Tentatively assigned to Teinolophidae by Flannery et al. (2022) (Teinolophidae revision).
+authority: Rich et al. 2020
+type_species: Stirtodon elizabethae
+type_species_note: The only valid species.
+summary: Stirtodon is an extinct genus from the Cenomanian of Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Stirtodon elizabethae
+  authority: Rich et al. 2020
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Griman Creek
+  group: Rolling Downs
+  members: [Wallangulla Sandstone]
+  country: Australia
+  regions: [New South Wales]
+  interval: Early Cenomanian–Middle Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: griman-creek-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6885c062-5deb-4ebf-a481-752186819108/vector.svg
+  png: https://images.phylopic.org/images/6885c062-5deb-4ebf-a481-752186819108/raster/512x353.png
+  page: https://www.phylopic.org/images/6885c062-5deb-4ebf-a481-752186819108
+  attribution: Becky Barnes
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Tachyglossus aculeatus
+  matched: Monotremata
+  genus_level: false
+sources:
+- kind: original
+  text: "T. H. Rich, T. F. Flannery, and P. Vickers-Rich. 2020. Evidence for a remarkably large toothed-monotreme\r\
+    \nfrom the Early Cretaceous of Lightning Ridge, NSW, Australia. Biological Consequences of Plate Tectonics:\
+    \ New Perspectives on Post-Gondwana Break-up—A Tribute to Ashok Sahni"
+- kind: literature
+  text: 'Flannery, Timothy F.; Rich, Thomas H.; Vickers-Rich, Patricia; Ziegler, Tim; Veatch, E. Grace; Helgen,
+    Kristofer M. 2022. A review of monotreme (Monotremata) evolution. [[Alcheringa (journal) 46(1): 3–20. doi:10.1080/03115518.2022.2025900'
+- kind: literature
+  text: 'Flannery, Timothy F.; McCurry, Matthew R.; Rich, Thomas H.; Vickers-Rich, Patricia; Smith, Elizabeth T.;
+    Helgen, Kristofer M. 2024. A diverse assemblage of monotremes (Monotremata) from the Cenomanian Lightning Ridge
+    fauna of New South Wales, Australia. [[Alcheringa (journal) 48(2): 319–337. doi:10.1080/03115518.2024.2348753'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stirtodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stirtodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Stirtodon”. English Wikipedia, revision 1381150411.
+  url: https://en.wikipedia.org/w/index.php?title=Stirtodon&oldid=1381150411
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

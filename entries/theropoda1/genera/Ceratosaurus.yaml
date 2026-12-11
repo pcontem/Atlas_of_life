@@ -6,12 +6,12 @@ placement_note: ''
 authority: Marsh 1884
 type_species: Ceratosaurus nasicornis
 type_species_note: Taxobox of Wikipedia revision 1384389294.
-summary: Horned Late Jurassic predator from North America and Europe, named by Marsh in 1884 from a nearly complete
-  skeleton.
+summary: Horn-nosed ceratosaur of the Late Jurassic of North America and Portugal.
 size:
-  length_m: [5.3, 7.0]
-  note: Original specimen 5.3-5.69 m, larger C. dentisulcatus specimen about 7 m, according to the cited Wikipedia
-    revision.
+  length_m: [5.3, 7]
+  mass_kg: [418, 670]
+  note: The holotype is estimated at 5.3 or 5.69 m and 418–670 kg in different studies; the larger UMNH VP 5278
+    at about 7 m.
 spotlight:
   oddity: 1
   oddity_why: ''
@@ -100,12 +100,16 @@ formations:
   ma: [149.2, 152.21]
   id: lourinha-portugal
 fossil_material:
-  holotype: Not given in the sources used (a nearly complete skeleton described by Marsh in 1884).
-  material: Several skeletons and a juvenile specimen are cited in the Wikipedia article.
-  completeness: near-complete
+  holotype: USNM 4735, a nearly complete articulated skeleton with skull, excavated by Marshall Felch in 1883–1884
+    at Garden Park, Colorado (Morrison Formation).
+  material: A handful of other specimens, including two fragmentary skeletons from the Cleveland-Lloyd Quarry of
+    Utah and near Fruita, Colorado (named C. dentisulcatus and C. magnicornis in 2000), a juvenile reported in 1999,
+    a partial skeleton from the Lourinhã Formation of Portugal and fragmentary remains from elsewhere.
+  completeness: multiple
   exceptional: ''
-biology: A carnivorous theropod of the Late Jurassic; its horn, jaw and juvenile growth are discussed in the cited
-  literature.
+biology: Predator of plant-eating dinosaurs that subdued prey with its jaws rather than its small hands; the idea
+  that it hunted fish has been rejected. The nasal horn was probably for display. A row of small osteoderms ran
+  along the neck, back and tail.
 images:
 - kind: life
   file: Ceratosaurus NT.jpg
@@ -170,6 +174,14 @@ sources:
   text: Britt, B.B.; Miles, C.A.; Cloward, K.C.; Madsen, J.H. 1999. A juvenile ''Ceratosaurus'' (Theropoda, Dinosauria)
     from Bone Cabin Quarry west (Upper Jurassic, Morrison Formation), Wyoming. Journal of Vertebrate Paleontology
     19(Supplement to No 3). doi:10.1080/02724634.1999.10011202
+- kind: literature
+  text: 'Madsen, J.H.; Welles, S.P. 2000. ''''Ceratosaurus'''' (Dinosauria, Theropoda): A revised osteology. Utah
+    Geological Survey.'
+- kind: literature
+  text: Carrano, M.T.; Choiniere, J. 2016. New information on the forearm and manus of ''Ceratosaurus nasicornis''
+    Marsh, 1884 (Dinosauria, Theropoda), with implications for theropod forelimb evolution. Journal of Vertebrate
+    Paleontology 36(2). doi:10.1080/02724634.2015.1054497
+  url: https://doi.org/10.1080/02724634.2015.1054497
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ceratosaurus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ceratosaurus
@@ -182,6 +194,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - Holotype number, size and species list (Madsen and Welles 2000 species, Marsh holotype) to be completed from
-    the naming paper and Madsen and Welles 2000.
+  - C. dentisulcatus and C. magnicornis are not accepted by most authors (possible growth stages of C. nasicornis);
+    check the species list (M3).
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

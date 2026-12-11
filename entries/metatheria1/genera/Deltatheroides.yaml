@@ -1,0 +1,83 @@
+name: Deltatheroides
+rank: genus
+parent: deltatheroida
+incertae_sedis: true
+placement_note: 'Family not established: PBDB places it directly in Deltatheroida (downloaded 2026-12-10); its position
+  within deltatheroida is unresolved.'
+authority: Gregory and Simpson 1926
+type_species: Deltatheroides cretacicus
+type_species_note: The only valid species.
+summary: Deltatheroides is an extinct genus from the Campanian–Maastrichtian of Mongolia, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Deltatheroides cretacicus
+  authority: Gregory and Simpson 1926
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: lance-united-states
+- formation: Djadokhta
+  group: ''
+  members: [Bayn Dzak]
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: djadokhta-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1b5cd189-bf82-41b5-a5d5-670f45d670fd/vector.svg
+  png: https://images.phylopic.org/images/1b5cd189-bf82-41b5-a5d5-670f45d670fd/raster/512x251.png
+  page: https://www.phylopic.org/images/1b5cd189-bf82-41b5-a5d5-670f45d670fd
+  attribution: ДиБгд (original artwork)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Deltatheridium pretrituberculare
+  matched: Deltatheroida
+  genus_level: false
+sources:
+- kind: original
+  text: W. K. Gregory and G. G. Simpson. 1926. Cretaceous mammal skulls from Mongolia. American Museum Novitates
+    225:1-20
+- kind: literature
+  text: Fox, Richard C. 1974. Deltatheroides—like mammals from the Upper Cretaceous of North America. Nature. doi:10.1038/249392a0
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Deltatheroides (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Deltatheroides
+- kind: encyclopedia
+  text: Wikipedia contributors. “Deltatheroides”. English Wikipedia, revision 1387293117.
+  url: https://en.wikipedia.org/w/index.php?title=Deltatheroides&oldid=1387293117
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

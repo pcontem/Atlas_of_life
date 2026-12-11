@@ -6,10 +6,12 @@ placement_note: ''
 authority: Reig 1963
 type_species: Herrerasaurus ischigualastensis
 type_species_note: The only valid species.
-summary: Herrerasaurus is an extinct genus of Herrerasauridae from the Carnian of Argentina.
+summary: Early carnivorous saurischian from the Carnian Ischigualasto Formation of Argentina, one of the oldest
+  well-known dinosaurs.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [6, 6]
+  mass_kg: [350, 350]
+  note: Largest adults; smaller specimens were about 4.5 m and 200 kg.
 spotlight:
   oddity: 0
   oddity_why: ''
@@ -40,11 +42,15 @@ formations:
   ma: [227.3, 237.0]
   id: ischigualasto-argentina
 fossil_material:
-  holotype: ''
-  material: ''
-  completeness: unknown
-  exceptional: ''
-biology: ''
+  holotype: PVL 2566, from the Cancha de Bochas Member of the Ischigualasto Formation, San Juan Province, Argentina.
+  material: Several specimens, among them PVL 2558, MCZ 7063, MACN 18.060 (holotype of Ischisaurus cattoi), PVSJ
+    53 (holotype of Frenguellisaurus ischigualastensis) and PVSJ 407, the almost complete skeleton with skull found
+    by Paul Sereno's team in 1988.
+  completeness: multiple
+  exceptional: Coprolites referred to it suggest it could digest bone.
+biology: Bipedal carnivore with clawed grasping fingers, a sliding joint in the lower jaw for a gripping bite and
+  a tail partly stiffened by vertebral projections for balance and speed. A pit in the skull of PVSJ 407 was attributed
+  to a bite.
 images:
 - kind: life
   file: Herrerasaurus NT small.jpg
@@ -154,8 +160,13 @@ sources:
 - kind: literature
   text: 'Cabreira, Sergio Furtado; Kellner, Alexander Wilhelm Armin; Dias-da-Silva, Sérgio; Roberto da Silva, Lúcio;
     Bronzati, Mario; Marsola, Júlio Cesar de Almeida; Müller, Rodrigo Temp; Bittencourt, Jonathas de Souza; Batista,
-    Brunna Jul''Armando; Raugust, Tiago; Carrilho, Rodrigo Nove. A Unique Late Triassic Dinosauromorph Assemblage
+    Brunna Jul''Armando; Raugust, Tiago; Carrilho, Rodrigo 2016. A Unique Late Triassic Dinosauromorph Assemblage
     Reveals Dinosaur Ancestral Anatomy and Diet. Current Biology 26(22): 3090–3095. doi:10.1016/j.cub.2016.09.040'
+- kind: literature
+  text: 'Novas, F. E. 1994. New information on the systematics and postcranial skeleton of ''''Herrerasaurus ischigualastensis''''
+    (Theropoda: Herrerasauridae) from the Ischigualasto Formation (Upper Triassic) of Argentina. Journal of Vertebrate
+    Paleontology 13(4): 400–423. doi:10.1080/02724634.1994.10011523'
+  url: https://doi.org/10.1080/02724634.1994.10011523
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Herrerasaurus (downloaded 2026-12-03).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Herrerasaurus
@@ -168,6 +179,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
-    sources; holotype; material; biology; completeness.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

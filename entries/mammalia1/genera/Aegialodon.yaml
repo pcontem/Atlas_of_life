@@ -1,0 +1,80 @@
+name: Aegialodon
+rank: genus
+parent: cladotheria
+incertae_sedis: false
+placement_note: ''
+authority: Kermack et al. 1965
+type_species: Aegialodon dawsoni
+type_species_note: The only valid species.
+summary: Aegialodon is an extinct genus from the Valanginian of United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 137.05
+  last_ma: 132.6
+  early_interval: Valanginian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Aegialodon dawsoni
+  authority: Kermack et al. 1965
+  first_ma: 137.05
+  last_ma: 132.6
+  interval: Valanginian
+  reference: original description
+formations:
+- formation: Wadhurst Clay
+  group: Wealden
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Early Valanginian
+  occurrences: 1
+  ma: [132.6, 137.05]
+  id: wadhurst-clay-united-kingdom
+- formation: Tunbridge Wells Sand
+  group: Wealden
+  members: [Grinstead Clay]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Valanginian
+  occurrences: 1
+  ma: [132.6, 137.05]
+  id: tunbridge-wells-sand-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ec161f6b-f156-4a60-a321-b056c17a88b2/vector.svg
+  png: https://images.phylopic.org/images/ec161f6b-f156-4a60-a321-b056c17a88b2/raster/512x142.png
+  page: https://www.phylopic.org/images/ec161f6b-f156-4a60-a321-b056c17a88b2
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Eomaia scansoria
+  matched: Tribosphenida
+  genus_level: false
+sources:
+- kind: original
+  text: K. A. Kermack, P. M. Lees, and F. Mussett. 1965. Aegialodon dawsoni, a new trituberculosectorial tooth from
+    the Lower Wealden. Proceedings of the Royal Society of London. Series B (Biological Sciences) 162(989):535-554
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aegialodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aegialodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Aegialodon”. English Wikipedia, revision 1255466812.
+  url: https://en.wikipedia.org/w/index.php?title=Aegialodon&oldid=1255466812
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

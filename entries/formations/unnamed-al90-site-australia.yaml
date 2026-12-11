@@ -3,18 +3,41 @@ name: Unnamed beds, AL90 Site
 rank: formation
 group: ''
 country: Australia
-regions: [Northern Territory, Queensland, South Australia]
+regions:
+- ' New South Wales'
+- New South Wales
+- Northern Territory
+- Queensland
+- South Australia
+- Victoria
+- Western Australia
 location:
-  lat: -19.055
-  lng: 138.701
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: -19.08
+  lng: 138.703
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 15.98
-  last_ma: 11.63
+  first_ma: 23.04
+  last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., cave, fluvial indet.]
-lithology: [not reported]
-pbdb_collections: ['53951', '92641', '175729', '229278']
+environment: [terrestrial indet., fluvial indet., lacustrine indet., cave, fissure fill]
+lithology: [not reported, '"limestone"', '"carbonate"']
+pbdb_collections:
+- '28420'
+- '53951'
+- '92641'
+- '135647'
+- '137790'
+- '151091'
+- '154250'
+- '175729'
+- '175731'
+- '175732'
+- '175737'
+- '182164'
+- '182167'
+- '182168'
+- '201946'
+- '229278'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1058,3 +1058,82 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   revision), Acerosodontosaurus and Thadeosaurus tangasaurids, Coelurosauravus a weigeltisaurid; Kuehneosauridae kept in Diapsida
   (archosauromorphs in most recent analyses, lepidosauromorphs in older ones); Palaeagama, Saurosternon, Kudnu, Feralisaurus and
   Lacertulus in Diapsida incertae sedis rather than Lepidosauromorpha.
+## 2026-12-10 — Synapsida II volume (cynodonts outside Mammalia)
+- Backbone clades Cynodontia, Charassognathidae, Cynognathia, Traversodontidae, Probainognathia, Mammaliamorpha, Tritylodontidae,
+  Mammaliaformes, Morganucodonta and Docodonta, with their 50 genus nodes, are replaced by the volume `synapsida2` (attached to the
+  volume clade Eutheriodontia of Synapsida I, root Cynodontia). The backbone node Mammalia now hangs from the volume clade
+  Mammaliaformes, waiting for the Mammalia volumes.
+- Structure from the cited revisions checked against PBDB: Cynodontia > Procynosuchidae, Charassognathidae, Epicynodontia >
+  Galesauridae, Thrinaxodontidae, Eucynodontia > Cynognathia (Cynognathidae, Gomphodontia > Diademodontidae, Trirachodontidae,
+  Traversodontidae > Gomphodontosuchinae, Massetognathinae) and Probainognathia (Chiniquodontidae, Ecteniniidae, Prozostrodontia >
+  Dromatheriidae, Tritheledontidae, Brasilodontidae, Mammaliamorpha > Tritylodontidae, Mammaliaformes > Morganucodonta, Docodonta,
+  Haramiyida, Kuehneotheriidae).
+- Literature over PBDB: Sinognathinae (Sinognathus, Beishanodon) in Trirachodontidae (Trirachodontidae revision; PBDB: Traversodontidae);
+  Impidens a trirachodontid (Diademodontidae revision); Sinoconodon and Adelobasileus in Mammaliamorpha outside Mammaliaformes
+  (Mammaliaformes and Sinoconodon revisions; PBDB: Mammaliaformes); Tritheledontidae and Brasilodontidae in Prozostrodontia (their
+  position inside or outside Mammaliamorpha differs between analyses); docodont families Tegotheriidae and Simpsonodontidae and the
+  morganucodont families Morganucodontidae and Megazostrodontidae not used as clades (genera in Docodonta and Morganucodonta);
+  Tricuspes, a dromatheriid, moves from Synapsida I (Therapsida) to Dromatheriidae. The shuotheriids (Shuotherium, Pseudotribos),
+  Woutersia and Condorodon sit in Mammaliaformes incertae sedis: the cited revisions place them either near the docodontans or
+  among the crown mammals.
+
+## 2026-12-10 — Mammalia I volume (crown mammals outside Theria)
+- Backbone nodes Monotremata (with Tachyglossidae and Ornithorhynchidae) and Theriimorpha (with Haramiyida, Allotheria,
+  Gondwanatheria, Multituberculata, Eutriconodonta, Trechnotheria, Spalacotheroidea, Dryolestoida) and their genus nodes are replaced
+  by the volume `mammalia1` (attached to the backbone node Mammalia; roots Australosphenida, Monotremata, Eutriconodonta, Allotheria,
+  Trechnotheria). The backbone node Theria now hangs from the volume clade Cladotheria. Misspelled backbone genus nodes removed:
+  Voalticotherium (Volaticotherium), Sioconodon (Sinoconodon), Fossomanus (Fossiomanus), Yeotherium; Brasilodon and Adelobasileus
+  go to Synapsida II. Theriimorpha is not used: the cited revisions treat the volume's lineages as successive branches of Mammalia.
+- Structure from the cited revisions checked against PBDB: Australosphenida > Henosferidae, Ausktribosphenidae; Monotremata >
+  Teinolophidae, Steropodontidae, Kollikodontidae, Ornithorhynchidae, Tachyglossidae; Eutriconodonta > Triconodontidae,
+  Gobiconodontidae, Amphilestidae; Allotheria > Multituberculata (Paulchoffatiidae, Pinheirodontidae, Allodontidae, Albionbaataridae,
+  Eobaataridae, Cimolodonta > Ptilodontoidea (Ptilodontidae, Neoplagiaulacidae, Cimolodontidae), Taeniolabidoidea (Taeniolabididae),
+  Djadochtatherioidea (Djadochtatheriidae), Kogaionidae, Microcosmodontidae, Eucosmodontidae), Gondwanatheria (Sudamericidae,
+  Ferugliotheriidae), Euharamiyida (Hahnodontidae); Trechnotheria > Spalacotheriidae, Zhangheotheriidae, Tinodontidae, Cladotheria >
+  Dryolestida (Dryolestidae, Paurodontidae), Meridiolestida (Mesungulatidae), Amphitheriidae, Peramuridae.
+- Monotremata is kept beside Australosphenida, not inside it: the Monotreme and Australosphenida revisions call the grouping disputed.
+- Literature over PBDB: Amphidontidae genera (PBDB Symmetrodonta) in Amphilestidae, as eutriconodonts (Amphidontidae revision);
+  Kermackodontidae genera (Megaconus, Vilevolodon, Maiopatagium, Xianshou…) in Euharamiyida (their revisions); Lambdopsalidae in
+  Taeniolabidoidea and Sloanbaataridae in Djadochtatherioidea (superfamily revisions), not used as clades; Yanoconodon with the
+  triconodontids (Jeholodentidae paraphyletic); stem tribosphenidans and zatherians (Aegialodon, Kielantherium, Vincelestes,
+  Palaeoxonodon…) in Cladotheria; Thereuodon, Kuehneon and Trishulotherium (PBDB "Symmetrodonta", not a natural group) in Trechnotheria
+  incertae sedis.
+
+## 2026-12-10 — Metatheria I volume (metatherians outside Australidelphia)
+- Backbone nodes Metatheria, Marsupialia, Didelphimorphia, Didelphidae, Paucituberculata, Caenolestidae, Sparassodonta,
+  Polydolopimorphia and Deltatheridiidae and their genus nodes are replaced by the volume `metatheria1` (root Metatheria, attached to
+  the backbone node Theria). The backbone node Australidelphia now hangs from the volume clade Marsupialia (Metatheria II replaces
+  it); Woodburnodon moves there (a microbiothere, Microbiotheria revision; PBDB and the old tree had it in Paucituberculata).
+  Probohyaena, a misspelled duplicate of Proborhyaena, is removed. Sinodelphys stays a backbone genus in Metatheria (kept against
+  PBDB, which places it in Eutheria; see above).
+- Structure from the cited revisions checked against PBDB: Metatheria > Deltatheroida (Deltatheridiidae), Stagodontidae,
+  Herpetotheriidae, Peradectidae, Sparassodonta (Borhyaenidae, Proborhyaenidae, Thylacosmilidae), Polydolopimorphia, Marsupialia >
+  Didelphidae (Caluromyinae), Paucituberculata (Caenolestidae). Didelphimorphia is not used (it holds only Didelphidae, M6);
+  Ameridelphia is not used (paraphyletic per the cited revisions); Marsupialiformes is not used
+  (its Wikipedia title redirects to Metatheria, no separate source).
+- Literature over PBDB: Herpetotheriidae and Peradectidae as metatherians outside Marsupialia (their revisions; PBDB: Marsupialia);
+  Pappotherium in Deltatheroida (Deltatheroida revision); Eomakhaira and Pampaluctor in Thylacosmilidae (PBDB: Proborhyaenidae
+  Thylacosmilinae; Wikipedia); Glironia in Didelphidae outside Caluromyinae (Caluromyinae revision). Families without an article in
+  the harvest (Alphadontidae, Pediomyidae, Glasbiidae, Pucadelphyidae, Jaskhadelphyidae, Aquiladelphidae, Anatoliadelphyidae,
+  Hathliacynidae, Mayulestidae, Argyrolagidae, Polydolopidae, Prepidolopidae, Bonapartheriidae, Rosendolopidae, Palaeothentidae,
+  Abderitidae, Pichipilidae, Derorhynchidae, Protodidelphidae, Sternbergiidae) are not used as clades: their genera sit in the
+  next clade up.
+## 2026-12-10 — Metatheria II volume (Australidelphia)
+- Backbone node Australidelphia with Microbiotheria, Yalkaparidontia, Dasyuromorphia, Peramelemorphia, Notoryctemorphia,
+  Diprotodontia and their families and genus nodes is replaced by the volume `metatheria2` (root Australidelphia, attached to
+  Marsupialia: the backbone node until Metatheria I is merged, then that volume's clade). Hulitherium, a backbone genus the census
+  did not list, is written from its Wikipedia revision; Woodburnodon (backbone node in Paucituberculata) is a microbiothere.
+- Structure from the cited revisions checked against PBDB: Australidelphia > Microbiotheria (Microbiotheriidae), Dasyuromorphia
+  (Dasyuridae, Thylacinidae, Myrmecobiidae), Peramelemorphia (Peramelidae), Notoryctidae, Diprotodontia > Vombatiformes
+  (Vombatidae, Phascolarctidae, Diprotodontidae, Palorchestidae, Thylacoleonidae, Wynyardiidae, Ilariidae), Phalangeridae,
+  Burramyidae, Petauridae, Pseudocheiridae, Acrobatidae, Macropodiformes (Macropodidae > Macropodinae, Sthenurinae; Potoroidae,
+  Hypsiprymnodontidae, Balbaridae).
+- Not used as clades: Phalangeriformes (paraphyletic, Phalangeriformes revision); Phalangeroidea and Petauroidea (their revisions
+  give no defining features); Notoryctemorphia and Yalkaparidontia (one family or one genus: Notoryctidae holds both marsupial-mole
+  genera, Yalkaparidon sits in Australidelphia); families whose Wikipedia title redirects to a single genus or species
+  (Thylacomyidae, Chaeropodidae, Yaralidae, Maradidae, Mukupirnidae, Tarsipedidae, Ektopodontidae, Lagostrophinae) or that have
+  no article (Malleodectidae has no features in its revision; Miralinidae, Pilkipildridae): their genera sit in the next clade up.
+- Literature over PBDB: Acrobates in Acrobatidae (PBDB: Macropodidae); Barinya in Dasyuromorphia with Malleodectidae (Malleodectidae
+  revision; PBDB: Dasyuridae Barinyainae); Lagostrophus and Tjukuru in Macropodidae incertae sedis (PBDB: Sthenurinae; the
+  banded hare-wallaby and Sthenurinae revisions disagree); Gaylordia (PBDB Malleodectidae, but Brazilian) in Australidelphia
+  incertae sedis.

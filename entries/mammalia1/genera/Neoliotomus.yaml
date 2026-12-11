@@ -1,0 +1,109 @@
+name: Neoliotomus
+rank: genus
+parent: ptilodontoidea
+incertae_sedis: false
+placement_note: ''
+authority: Jepsen 1930
+type_species: Neoliotomus conventus
+type_species_note: The only valid species.
+summary: Neoliotomus is an extinct genus from the Selandian–Thanetian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 60.9
+  last_ma: 56
+  early_interval: Selandian
+  late_interval: Thanetian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Neoliotomus conventus
+  authority: Jepsen 1930
+  first_ma: 60.9
+  last_ma: 56
+  interval: Selandian–Thanetian
+  reference: original description
+formations:
+- formation: Fort Union
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Tiffanian–Clarkforkian
+  occurrences: 7
+  ma: [56.0, 60.9]
+  id: fort-union-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Clarkforkian
+  occurrences: 3
+  ma: [56.0, 57.5]
+  id: unnamed-holly-s-microsite-united-states
+- formation: DeBeque
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Clarkforkian
+  occurrences: 2
+  ma: [56.0, 57.5]
+  id: debeque-united-states
+- formation: Goler
+  group: ''
+  members: [4a]
+  country: United States
+  regions: [California]
+  interval: Tiffanian
+  occurrences: 1
+  ma: [57.5, 60.9]
+  id: goler-united-states
+- formation: Wasatch
+  group: ''
+  members: [Chappo]
+  country: United States
+  regions: [Wyoming]
+  interval: Clarkforkian
+  occurrences: 1
+  ma: [56.0, 57.5]
+  id: wasatch-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db563a30-c676-4364-b80c-fb44509b8de8/vector.svg
+  png: https://images.phylopic.org/images/db563a30-c676-4364-b80c-fb44509b8de8/raster/512x464.png
+  page: https://www.phylopic.org/images/db563a30-c676-4364-b80c-fb44509b8de8
+  attribution: Lucas N. Weaver (modified after artwork by Misaki Ouchida)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Filikomys primaevus
+  matched: Ptilodontoidea
+  genus_level: false
+  w: 512
+  h: 464
+sources:
+- kind: original
+  text: G. L. Jepsen. 1930. New Vertebrate Fossils from the Lower Eocene of the Bighorn Basin, Wyoming. Proceedings
+    of the American Philosophical Society 69(1):117-131
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neoliotomus (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neoliotomus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Neoliotomus”. English Wikipedia, revision 1368551522.
+  url: https://en.wikipedia.org/w/index.php?title=Neoliotomus&oldid=1368551522
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

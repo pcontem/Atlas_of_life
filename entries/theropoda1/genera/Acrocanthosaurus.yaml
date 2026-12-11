@@ -6,11 +6,12 @@ placement_note: ''
 authority: Stovall and Langston 1950
 type_species: Acrocanthosaurus atokensis
 type_species_note: ''
-summary: Large carcharodontosaurid of Early Cretaceous North America, named for its high spines.
+summary: High-spined carcharodontosaurid from the late Early Cretaceous of North America, the largest predator of
+  its ecosystems.
 size:
-  length_m: [11.0, 11.5]
-  note: Largest known specimen, 11-11.5 m and 4.4-8.4 t, according to the cited Wikipedia revision.
-  mass_kg: [4400.0, 8400.0]
+  length_m: [11, 12]
+  mass_kg: [4400, 8400]
+  note: Estimates for the largest specimen, NCSM 14345, whose skull is about 1.23–1.29 m long.
 spotlight:
   oddity: 1
   oddity_why: ''
@@ -95,11 +96,17 @@ formations:
   ma: [100.5, 113.2]
   id: holly-creek-united-states
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
-  completeness: partial
+  holotype: OMNH 10146, a partial skeleton found in the early 1940s in the Antlers Formation of Atoka County, Oklahoma,
+    described together with the paratype OMNH 10147 (partial skeleton and skull pieces) in 1950.
+  material: Besides the type specimens, SMU 74646, a partial skeleton from the Twin Mountains Formation of Texas,
+    and NCSM 14345 ("Fran") from the Antlers Formation, the largest specimen and the only one with a complete skull
+    and forelimb; teeth and bones from Arizona, Utah, Wyoming and Maryland are also referred, some perhaps to other
+    taxa.
+  completeness: multiple
   exceptional: ''
-biology: Not given in the sources used.
+biology: Apex predator that likely took sauropods, ornithopods and ankylosaurs, leading with its mouth rather than
+  its hands. Its bite force has been estimated at about 8,300 N at the front and 16,900 N at the back of the jaws.
+  Tall neural spines ran along its back.
 images:
 - kind: life
   file: Acrocanthosaurus atokensis by durbed.jpg
@@ -160,8 +167,20 @@ sources:
     large-bodied Cretaceous theropod dinosaur ''''Acrocanthosaurus atokensis''''. Palaeogeography, Palaeoclimatology,
     Palaeoecology 333–334: 13–23. doi:10.1016/j.palaeo.2012.03.003'
 - kind: literature
-  text: 'Carrano, Matthew T. May . First definitive record of Acrocanthosaurus (Theropoda: Carcharodontosauridae)
+  text: 'Carrano, Matthew T. 2024. First definitive record of Acrocanthosaurus (Theropoda: Carcharodontosauridae)
     in the Lower Cretaceous of eastern North America. Cretaceous Research 157. doi:10.1016/j.cretres.2023.105814'
+- kind: literature
+  text: 'Currie, Philip J.; Carpenter, Kenneth 2000. A new specimen of ''''Acrocanthosaurus atokensis'''' (Theropoda,
+    Dinosauria) from the Lower Cretaceous Antlers Formation (Lower Cretaceous, Aptian) of Oklahoma, USA. Geodiversitas
+    22(2): 207–246.'
+- kind: literature
+  text: 'Harris, Jerald D. 1998. A reanalysis of ''''Acrocanthosaurus atokensis'''', its phylogenetic status, and
+    paleobiological implications, based on a new specimen from Texas. New Mexico Museum of Natural History and Science
+    Bulletin 13: 1–75.'
+- kind: literature
+  text: 'Eddy, Drew R.; Clarke, Julia A. 2011. New Information on the Cranial Anatomy of Acrocanthosaurus atokensis
+    and Its Implications for the Phylogeny of Allosauroidea (Dinosauria: Theropoda). PLoS ONE 6(3). doi:10.1371/journal.pone.0017932'
+  url: https://doi.org/10.1371/journal.pone.0017932
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Acrocanthosaurus (downloaded 2026-11-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acrocanthosaurus
@@ -174,5 +193,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes
+    against the primary literature before review.
   reviews: []

@@ -1,0 +1,84 @@
+name: Paressonodon
+rank: genus
+parent: cimolodonta
+incertae_sedis: false
+placement_note: ''
+authority: Wilson et al. 2010
+type_species: Paressonodon nelsoni
+type_species_note: The only valid species.
+summary: Paressonodon is an extinct genus of Cimolomyidae from the Maastrichtian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Paressonodon nelsoni
+  authority: Wilson et al. 2010
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Lancian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: lance-united-states
+- formation: Laramie
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Lancian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: laramie-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507/vector.svg
+  png: https://images.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507/raster/512x230.png
+  page: https://www.phylopic.org/images/c579200d-9773-4fe7-a4e1-274fdd5f4507
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Meniscoessus robustus
+  matched: Cimolomyidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. P. Wilson, M. Dechesne, and I. R. Anderson. 2010. New latest Cretaceous mammals from northeastern Colorado
+    with biochronologic and biogeographic implications. Journal of Vertebrate Paleontology 30(2):499-520
+- kind: literature
+  text: 'Gregory P. Wilson, Marieke Dechesne & Ingrid R. Anderson 2010. New Late Cretaceous mammals from northeastern
+    Colorado with biochronologic and biogeographic implications. Journal of Vertebrate Paleontology 30(2): 499–520.
+    doi:10.1080/02724631003620955'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paressonodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paressonodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Paressonodon”. English Wikipedia, revision 1283167873.
+  url: https://en.wikipedia.org/w/index.php?title=Paressonodon&oldid=1283167873
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

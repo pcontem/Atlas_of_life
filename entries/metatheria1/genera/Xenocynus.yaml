@@ -1,0 +1,77 @@
+name: Xenocynus
+rank: genus
+parent: metatheria
+incertae_sedis: true
+placement_note: 'Family not established: PBDB places it directly in Marsupialiformes (downloaded 2026-12-10); its
+  position within metatheria is unresolved.'
+authority: Carneiro et al. 2024
+type_species: Xenocynus crypticus
+type_species_note: The only valid species.
+summary: Xenocynus is an extinct genus from the Ypresian of Brazil.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Xenocynus crypticus
+  authority: Carneiro et al. 2024
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Itaboraí
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Rio de Janeiro]
+  interval: Early Eocene
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: itaborai-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8eccbfa6-ad11-4154-8e74-2993fe853c6c/vector.svg
+  png: https://images.phylopic.org/images/8eccbfa6-ad11-4154-8e74-2993fe853c6c/raster/512x143.png
+  page: https://www.phylopic.org/images/8eccbfa6-ad11-4154-8e74-2993fe853c6c
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Herpetotherium fugax
+  matched: Marsupialiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'L. M. Carneiro, H. Bampi, C. C. Rangel, B. M. G. Guimarães, R. C. Silva, and E. V. Oliveira. 2024. A new
+    metatherian (Mammalia) from the Itaboraí basin (Early Eocene), Brazil: Implications to trophic niche partitioning
+    between large-sized “didelphoid-like” metatherians. Journal of South American Earth Sciences 139(78):104895'
+- kind: literature
+  text: 'Carneiro, L. M.; Bampi, H.; Silva, R. C.; Loyola-Bartra, O. 2025. The diversification of carnivorous trophic
+    niches among Pucadelphyda (Mammalia, Metatheria) during the Palaeocene and early Eocene in South America. Historical
+    Biology: 1–27. doi:10.1080/08912963.2025.2537163'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Xenocynus (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Xenocynus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Xenocynus”. English Wikipedia, revision 1371823167.
+  url: https://en.wikipedia.org/w/index.php?title=Xenocynus&oldid=1371823167
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

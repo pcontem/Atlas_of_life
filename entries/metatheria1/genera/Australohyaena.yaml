@@ -1,0 +1,80 @@
+name: Australohyaena
+rank: genus
+parent: borhyaenidae
+incertae_sedis: false
+placement_note: ''
+authority: Forasiepi et al. 2015
+type_species: Australohyaena antiqua
+type_species_note: The only valid species.
+summary: Australohyaena is an extinct genus of Borhyaenidae from the Rupelian–Aquitanian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29
+  last_ma: 21
+  early_interval: Rupelian
+  late_interval: Aquitanian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Australohyaena antiqua
+  authority: (Ameghino 1894)
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: original description
+formations:
+- formation: Sarmiento
+  group: ''
+  members: [Upper Puesto Almendra]
+  country: Argentina
+  regions: [Chubut, Santa Cruz]
+  interval: Deseadan
+  occurrences: 4
+  ma: [21.0, 29.0]
+  id: sarmiento-argentina
+- formation: Deseado
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: deseado-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2b03d31a-14cb-4312-a550-1b02bba432c5/vector.svg
+  png: https://images.phylopic.org/images/2b03d31a-14cb-4312-a550-1b02bba432c5/raster/512x172.png
+  page: https://www.phylopic.org/images/2b03d31a-14cb-4312-a550-1b02bba432c5
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Arctodictis sinclairi
+  matched: Borhyaenidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. M. Forasiepi, M. J. Babot, and N. Zimicz. 2015. Australohyaena antiqua (Mammalia, Metatheria, Sparassodonta),
+    a large predator from the Late Oligocene of Patagonia. Journal of Systematic Palaeontology 13(6):503-525
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Australohyaena (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Australohyaena
+- kind: encyclopedia
+  text: Wikipedia contributors. “Australohyaena”. English Wikipedia, revision 1384556716.
+  url: https://en.wikipedia.org/w/index.php?title=Australohyaena&oldid=1384556716
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

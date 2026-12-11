@@ -3,6 +3,118 @@
 > questions for the owner.
 
 
+
+# Metatheria I — metatherians outside Australidelphia (2026-12-10)
+
+Done: atlas.yml runs 1–2 (census PBDB `Metatheria^Australidelphia`, COL Didelphimorphia and Paucituberculata, Wikipedia; run 2
+added four genera PBDB flags as form taxa: Antawallathentes, Hondadelphys, Kasserinotherium, Rumiodon), 16 clade entries from the
+cited Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-10_metatheria1.json), 279 genus drafts (run 3 added Wirunodon and Sororyctes, which Mammalia I had parked) from the data
+alone, 48 PBDB synonyms to excluded.yaml, 91 names to not_written.yaml (85 Australidelphian genera that the broad Wikipedia
+category brought in, written in Metatheria II; Holoclemensia and Paranyctoides for the Theria volumes; two misspellings; Micoureus
+and Peracyon). Image candidates: maps, charts, diagrams and museum models removed by name; the rest are unreviewed (triage page).
+
+Open:
+- Families without a Wikipedia article in the harvest are not clades yet (TREE_REVIEW.md); harvest their sources and add the
+  ones with consensus (Hathliacynidae, Argyrolagidae, Palaeothentidae, Abderitidae, Pediomyidae, Alphadontidae…).
+- Position to check: Deltatheroida (stem metatherians or crown marsupials, 2022 study); Glasbiidae and Asiatherium (PBDB
+  Marsupialiformes); Cocatherium and Dimartinia incertae sedis; Kasserinotherium (PBDB Marsupialia, Tunisia).
+- Validity to check (M1): Marsasia (PBDB valid Asiatheriidae; the Deltatheroida revision lists it as a synonym of Sulestes);
+  Hydotherium (PBDB spelling; the Deltatheroida revision spells the species Hyotheridium dobsoni); Micoureus and Peracyon (PBDB
+  living genera that the Catalogue of Life does not accept).
+- Groeberia and Patagonia stay in Mammalia I (gondwanathere or metatherian); Klohnia, Epiklohnia and Praedens, which the
+  Groeberiidae revision links to Groeberia, are here in Polydolopimorphia (Polydolopimorphia revision): check together.
+- Eutemnodus acutidens left out of the species list (PBDB authority without a year).
+# Metatheria II — Australidelphia (2026-12-10)
+
+Done: atlas.yml runs 1–5 (census PBDB `Australidelphia`, COL Microbiotheria, Dasyuromorphia, Peramelemorphia, Notoryctemorphia
+and Diprotodontia, Wikipedia; merges added Djarthia, Naraboryctes and Yalkaparidon, which PBDB flags as form taxa, the
+pilkipildrids, and Hulitherium), 31 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-10_metatheria2.json), 236 genus drafts from the data alone (Tous, Dactylonax, Hulitherium
+and Galanarla corrected by hand from their revisions), 16 PBDB synonyms to excluded.yaml, 28 names to not_written.yaml.
+Image candidates: maps, charts, skins, old plates and figures of several taxa removed by name; the rest are unreviewed.
+
+Open:
+- Living genera PBDB lists but the Catalogue of Life does not accept (Paracyon, Cercaertus, Phascolaretus, Thylacis, Schoinobates,
+  Peradorcas): in not_written.yaml as "no source"; probably old names of Thylacinus, Cercartetus, Phascolarctos, Isoodon,
+  Petauroides and Petrogale. Check and move them to excluded.yaml with a reference.
+- Recent splits accepted by PBDB but not by COL (Murexechinus, Micromurexia, Paramurexia, Phascomurexia, Notamacropus, Osphranter,
+  Dactylonax, Tous): written; check against the current mammal checklist.
+- Position to check: Lagostrophus and Tjukuru (Sthenurinae or Lagostrophinae); Gaylordia and Monodelphopsis (Brazilian genera
+  that PBDB puts in Australidelphia); Keeuna, Phantasmodon and the other keeunamorphians (a group not yet in the atlas); Archerus
+  and Weirdodectes; Sceparnodon (PBDB Phascolomyidae).
+- Families without clade entries (TREE_REVIEW.md): harvest their sources and add the ones with consensus (Thylacomyidae, Miralinidae,
+  Pilkipildridae, Ektopodontidae, Malleodectidae, Phalangeroidea / Petauroidea).
+- Archerium (PBDB flags it as a form taxon) was not checked; Galanarla tessellata spelling.
+- The vernacular Wikipedia pages (Bettong, Dunnart, Mulgara, Pademelon, Potoroo, Quoll) came from the category "Prehistoric
+  marsupials"; their text may help rewrite the drafts of Bettongia, Sminthopsis, Dasycercus, Thylogale, Potorous and Dasyurus.
+
+# Famous genera — rewrites of thin drafts (2026-12-09)
+
+Done (batch 1, branch entry/famous-01): 21 well-known genera rewritten from the full text of their cited Wikipedia
+revisions (Tyrannosaurus, Allosaurus, Spinosaurus, Giganotosaurus, Carnotaurus, Baryonyx, Megalosaurus, Acrocanthosaurus,
+Carcharodontosaurus, Deinocheirus, Gallimimus, Compsognathus, Sinosauropteryx, Yutyrannus, Albertosaurus, Daspletosaurus,
+Tarbosaurus, Cryolophosaurus, Concavenator, Ceratosaurus, Herrerasaurus). Each keeps a curation note to check holotype,
+material and sizes against the primary literature.
+
+Next batches (owner's choice of famous and unusual genera): 2. marine and odd reptiles (Elasmosaurus, Plesiosaurus,
+Liopleurodon, Kronosaurus, Nothosaurus, Placodus, Henodus, Atopodentatus, Ichthyosaurus, Ophthalmosaurus, Shonisaurus,
+Temnodontosaurus, Tanystropheus, Sharovipteryx, Longisquama, Drepanosaurus, Hypuronector, Mesosaurus, Scutosaurus,
+Archelon, Meiolania, Stupendemys); 3. synapsids and archosauriforms (Dimetrodon, Edaphosaurus, Lystrosaurus, Moschops,
+Inostrancevia, Estemmenosuchus, Proterosuchus, Erythrosuchus, Lagerpeton, Scleromochlus, Hylonomus, Petrolacosaurus);
+4. birds (Raphus, Dinornis, Aepyornis, Gastornis, Phorusrhacos, Kelenken, Titanis, Pelagornis, Argentavis, Dromornis,
+Genyornis, Opisthocomus, Balaeniceps, Strigops, Apteryx, Struthio).
+
+Open:
+- Species lists flagged (M3): Tyrannosaurus (imperator, regina, mcraeensis, luanchuanensis), Megalosaurus (non-English
+  species), Compsognathus (corallestris), Ceratosaurus (dentisulcatus, magnicornis).
+- scripts/batch/pipeline.sh drops a backbone genus node whenever any excluded.yaml holds the same name: it removed the
+  sabre-toothed cat Smilodon because the phytosaur homonym Smilodon is excluded in archosauriformes (restored by hand).
+  The check should compare the excluded name's parent/volume, not the bare name.
+
+# Synapsida II — cynodonts outside Mammalia (2026-12-10)
+
+Done: atlas.yml runs 1–2 (census PBDB + Wikipedia, collection), 29 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-09_synapsida2.json), genus drafts from the data alone, 33 PBDB synonyms to excluded.yaml,
+2 names to not_written.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Haramiyida: Late Triassic haramiyidans (Haramiyavia, Thomasia, Theroteinus…) are here, in Mammaliaformes; the Jurassic–Cretaceous
+  Euharamiyida and the hahnodontids go with the multituberculates (Allotheria) in Mammalia I. Some analyses join both groups; check
+  when the two volumes are reviewed together.
+- Incertae sedis to check: Chronoperates (Paleocene, disputed cynodont), Cistecynodon, Madysaurus, Gornogomphodon (placed with the
+  traversodontids on its teeth), Woutersia, Condorodon, Shuotherium and Pseudotribos (Mammaliaformes; shuotheriids may be crown
+  mammals near the monotremes).
+- Validity to check (M1): Probelesodon and Belesodon (synonyms of Chiniquodon in the Chiniquodontidae revision; PBDB keeps
+  Probelesodon valid and makes Belesodon a synonym of Scalenodontoides), Proexaeretodon (PBDB: synonym of Exaeretodon) and
+  Xenocretosuchus (PBDB: synonym of Stereognathus), both kept because English Wikipedia treats them as valid.
+- Families not used as clades (M6): Dviniidae, Cistecynodontidae, Madysauridae, Lumkuiidae, Probainognathidae, Therioherpetidae,
+  Chronoperatidae, Morganucodontidae, Megazostrodontidae, Docodontidae, Tegotheriidae, Simpsonodontidae, Haramiyidae,
+  Haramiyaviidae, Theroteinidae; Abdalodontinae, Aleodontinae, Chalimininae, Traversodontinae.
+- Mitredon: PBDB marks it as extant; written as extinct.
+
+# Mammalia I — crown mammals outside Theria (2026-12-10)
+
+Done: atlas.yml runs 1–2 (run 1 lacked the census group; run 2 is the one used), 49 clade entries from the cited Wikipedia
+revisions and PBDB (data/raw/tree/clade_sources_2026-12-09_mammalia1.json), 356 genus drafts from the data alone, 37 PBDB synonyms
+to excluded.yaml, 38 names to not_written.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- To add to Synapsida II (not harvested there): Tikitherium and Kalaallitkigun (atlas.yml merge run with `extra`).
+- Haramiyidans: Late Triassic ones are in Synapsida II; Euharamiyida (with Hahnodontidae and the PBDB Kermackodontidae) here in
+  Allotheria. Avashishta and Staffia (PBDB Haramyidae) sit in Hahnodontidae incertae sedis until checked.
+- Placement to check: Adalatherium (PBDB Adalatheriidae; with the sudamericids), Groeberia (gondwanathere or metatherian),
+  Magallanodon, Patagonia and Patagomaia (gondwanatheres without a family), Parvopalus (steropodontid?), Stirtodon (teinolophid?),
+  Fruitafossor, Atlasodon, Gobiotheriodon, Microderson, Likhoeletherium and Mozomus (Mammalia incertae sedis).
+- Validity to check (M1): Lufengoconodon (PBDB valid; English Wikipedia redirects it to Sinoconodon).
+- Families not used as clades (M6): Arboroharamiyidae, Eleutherodontidae, Shenshouidae, Kermackodontidae, Lambdopsalidae,
+  Sloanbaataridae, Cimolomyidae, Boffiidae, Plagiaulacidae, Arginbaataridae, Corriebaataridae, Hahnotheriidae, Zofiabaataridae,
+  Jeholodentidae, Klameliidae, Amphidontidae, Thereuodontidae, Kermackiidae, Picopsidae, Vincelestidae, Bishopidae, Bondesiidae,
+  Reigitheriidae, Casamiquelidae, Donodontidae, Mozomuridae, Adalatheriidae; Plagiaulacida (paraphyletic), Symmetrodonta, Zatheria,
+  Tribosphenida (would hold only Theria and a few stem genera).
+- PBDB therians outside its Theria (dinoceratans, ptolemaiidans, Pilkipildridae…) are listed in not_written.yaml for the Theria volumes.
+
 # Synapsida I — early synapsids and non-cynodont therapsids (2026-12-06)
 
 Done: atlas.yml runs 1–2 (census PBDB + Wikipedia, collection; run 2 adds Arisierpeton, Lalieudorhynchus and Tapinocaninus, which

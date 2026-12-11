@@ -7,15 +7,17 @@ regions: [Queensland]
 location:
   lat: -19.717
   lng: 145.6
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 5.333
   last_ma: 3.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet.]
-lithology: ['"siliciclastic"', '"limestone"']
-pbdb_collections: ['51266', '143209', '182159']
-includes: []
+environment: [fluvial-lacustrine indet., terrestrial indet.]
+lithology: ['"siliciclastic"', '"limestone"', not reported]
+pbdb_collections: ['51266', '143209', '181315', '182159']
+includes:
+- PBDB collection “Main Quarry, Allingham Formation, BluffDowns Station” has no formation but is a locality of the
+  Allingham.
 summary: ''
 paleoenvironment: ''
 sources:

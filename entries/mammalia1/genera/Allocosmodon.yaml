@@ -1,0 +1,77 @@
+name: Allocosmodon
+rank: genus
+parent: microcosmodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Fox 2005
+type_species: Allocosmodon woodi
+type_species_note: The only valid species.
+summary: Allocosmodon is an extinct genus of Microcosmodontidae from the Selandian–Thanetian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 60.9
+  last_ma: 57.5
+  early_interval: Selandian
+  late_interval: Thanetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Allocosmodon woodi
+  authority: (Holtzman and Wolberg 1977)
+  first_ma: 60.9
+  last_ma: 57.5
+  interval: Selandian–Thanetian
+  reference: original description
+formations:
+- formation: Fort Union
+  group: ''
+  members: [Tongue River]
+  country: United States
+  regions: [Montana]
+  interval: Tiffanian
+  occurrences: 1
+  ma: [57.5, 60.9]
+  id: fort-union-united-states
+- formation: Paskapoo
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Ti3
+  occurrences: 1
+  ma: [57.5, 60.9]
+  id: paskapoo-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b/vector.svg
+  png: https://images.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b/raster/512x152.png
+  page: https://www.phylopic.org/images/9dffb3c7-447e-4397-9d8e-8564ef40ed3b
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rugosodon eurasiaticus
+  matched: Multituberculata
+  genus_level: false
+sources:
+- kind: original
+  text: C. S. Scott, M. W. Webb, and R. C. Fox. 2006. Horolodectes sunae, an enigmatic mammal from the late Paleocene
+    of Alberta, Canada. Journal of Paleontology 80(5):1009-1025
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Allocosmodon (downloaded 2026-12-09).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Allocosmodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

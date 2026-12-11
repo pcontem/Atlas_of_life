@@ -1,0 +1,82 @@
+name: Distoechurus
+rank: genus
+parent: acrobatidae
+incertae_sedis: false
+placement_note: ''
+authority: Peters 1874
+type_species: Distoechurus pennatus
+type_species_note: The only valid species.
+summary: Distoechurus is a living genus of Acrobatidae known from the species Distoechurus pennatus.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Distoechurus pennatus
+  authority: Peters 1874
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [ID]
+  introduced: []
+  records: 20
+  gbif_key: 2440107
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-10: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0c64fca6-468a-4188-af7a-18f2aa192029/vector.svg
+  png: https://images.phylopic.org/images/0c64fca6-468a-4188-af7a-18f2aa192029/raster/512x293.png
+  page: https://www.phylopic.org/images/0c64fca6-468a-4188-af7a-18f2aa192029
+  attribution: Sarah Werning
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Acrobates pygmaeus
+  matched: Acrobatidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. S. Y. Springer, M. Westerman, and J. A. W. Kirsch. 1994. Relationships among orders and families of marsupials
+    based on 12S ribosomal DNA sequences and the timing of the marsupial radiation. Journal of Mammalian Evolution
+    2(2):85-115
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Distoechurus (downloaded 2026-12-10).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Distoechurus
+- kind: database
+  text: Catalogue of Life, latest release — Distoechurus Peters, 1874 and its accepted living species (downloaded
+    2026-12-10).
+  url: https://www.catalogueoflife.org/data/taxon/472M
+- kind: encyclopedia
+  text: Wikipedia contributors. “Feather-tailed possum”. English Wikipedia, revision 1381899909.
+  url: https://en.wikipedia.org/w/index.php?title=Feather-tailed_possum&oldid=1381899909
+- kind: database
+  text: GBIF.org — occurrence records of Distoechurus per country (GBIF occurrence search, downloaded 2026-12-10).
+  url: https://www.gbif.org/species/2440107
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - 'PENDING: no acceptable image among the harvested candidates (maps, charts and diagrams removed).'
+  reviews: []

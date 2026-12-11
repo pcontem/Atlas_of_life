@@ -6,15 +6,20 @@ country: India
 regions: [Madhya Pradesh]
 location:
   lat: 23.917
-  lng: 81.35
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lng: 81.367
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 237.0
   last_ma: 205.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet., dry floodplain, wet floodplain]
-lithology: [mudstone, '"limestone"']
-pbdb_collections: ['94787', '105292', '174029', '207798', '218155']
+environment:
+- fluvial indet.
+- wet floodplain
+- fluvial-lacustrine indet.
+- terrestrial indet.
+- dry floodplain
+lithology: [mudstone, '"limestone"', claystone]
+pbdb_collections: ['68170', '94787', '105292', '173722', '174029', '207798', '218155']
 includes: []
 summary: ''
 paleoenvironment: ''
