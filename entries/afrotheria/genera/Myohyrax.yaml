@@ -1,0 +1,94 @@
+name: Myohyrax
+rank: genus
+parent: macroscelidea
+incertae_sedis: false
+placement_note: ''
+authority: Andrews 1914
+type_species: Myohyrax oswaldi
+type_species_note: The only valid species.
+summary: Myohyrax is an extinct genus of Myohyracidae from the Bartonian–Serravallian of Kenya, Namibia, Uganda.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 11.63
+  early_interval: Bartonian
+  late_interval: Serravallian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Myohyrax oswaldi
+  authority: Andrews 1914
+  first_ma: 23.04
+  last_ma: 11.63
+  interval: Aquitanian–Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Namibia
+  regions: [Sperrgebiet]
+  interval: Bartonian–Middle Miocene
+  occurrences: 3
+  ma: [11.63, 41.03]
+  id: unnamed-eocliff-namibia
+- formation: Upper Koru Series
+  group: Kericho Phonolites
+  members: [Fort Ternan "B" Beds]
+  country: Kenya
+  regions: [Central Nyanza]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: upper-koru-series-kenya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Early Miocene
+  occurrences: 1
+  ma: [15.98, 23.04]
+  id: unnamed-karungu-kenya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Uganda
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: unnamed-bukwa-ii-uganda
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409/vector.svg
+  png: https://images.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409/raster/512x311.png
+  page: https://www.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409
+  attribution: Kai Caspar
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhynchocyon petersi
+  matched: Macroscelidea
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Myohyrax (downloaded 2026-12-11).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Myohyrax
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

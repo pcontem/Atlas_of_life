@@ -4,6 +4,29 @@
 
 
 
+# Afrotheria — elephants, sea cows, hyraxes, aardvarks, sengis, tenrecs and golden moles (2026-12-11)
+
+Done: atlas.yml runs 1–3 (census PBDB `Afrotheria`, COL living orders, Wikipedia; merges added Kelba, Cleopatrodon, Rukwasengi,
+Oligorhynchocyon and Galegeeska), 27 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-11_afrotheria.json), 245 genus drafts from the data alone (Galegeeska corrected by hand from its
+revision), 109 PBDB junior synonyms and dubious names (Halitherium among them) to excluded.yaml, 319 names to not_written.yaml (273 South American native
+ungulates, 32 Paleogene "macroscelideans" of disputed placement, 7 desmostylians, Phenacolophus, the plant genus Proboscidea, the
+vernacular pages Mammoth and Manatee, the misspellings Soqdohyrax, Eritreaum and Palaeomasia). Images, silhouettes and
+palaeo-positions come from media-fetch.yml; GBIF distribution of the 39 living genera from gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Validity to check (M1): Hyrax, Mastodon and Stegoloxodon (Wikipedia genus articles; PBDB synonyms of Procavia, Mammut and Elephas);
+  Calcochloris, Huetia and Nesogale (living genera COL accepts; PBDB synonyms of Amblysomus and Microgale); Neodesmostylus,
+  Cryptomastodon, Masthodon and Mastotherium (old PBDB names with few or no occurrences); Dasogale and Parageogale (GBIF synonyms).
+- Doubtful names to check and add with an `extra` run: Archaeorycteropus and Palaeorycteropus (orycteropodids only GBIF accepts).
+- Placement to check: Embrithopoda (Paenungulatomorpha or Tethytheria); Phosphatherium, Daouitherium, Arcanotherium (numidotheres in the
+  cited revisions; Numidotheriidae is not a clade yet); the gomphotheres, amebelodonts and choerolophodonts in Elephantida; Khamsaconus
+  (Afrotheria incertae sedis); Afrohypselodontus (Macroscelidea incertae sedis).
+- Families not used as clades (M6 or no defining features in the harvested revisions): Gomphotheriidae, Amebelodontidae,
+  Choerolophodontidae, Palaeomastodontidae, Numidotheriidae, Barytheriidae, Moeritheriidae, Phosphatheriidae, Protosirenidae,
+  Geniohyidae, Titanohyracidae, Pliohyracidae, Saghatheriidae, Rhynchocyonidae, Myohyracidae, Palaeoamasiidae, Ptolemaiida.
+- Galegeeska rufescens left out of its species list until its authority is sourced.
 # Metatheria I — metatherians outside Australidelphia (2026-12-10)
 
 Done: atlas.yml runs 1–2 (census PBDB `Metatheria^Australidelphia`, COL Didelphimorphia and Paucituberculata, Wikipedia; run 2

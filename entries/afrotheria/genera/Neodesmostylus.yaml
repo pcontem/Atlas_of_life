@@ -1,0 +1,68 @@
+name: Neodesmostylus
+rank: genus
+parent: proboscidea
+incertae_sedis: true
+placement_note: PBDB lists it in Proboscidea without a family; an old name to check for validity and placement (M1).
+authority: Khomenko 1928
+type_species: Neodesmostylus primigenius
+type_species_note: The only valid species.
+summary: Neodesmostylus is an extinct genus from the Gelasian–Late Pleistocene of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 2.58
+  last_ma: 0.0117
+  early_interval: Gelasian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Neodesmostylus primigenius
+  authority: Khomenko 1928
+  first_ma: 2.58
+  last_ma: 0.0117
+  interval: Gelasian–Late Pleistocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Pleistocene
+  occurrences: 1
+  ma: [0.0117, 2.58]
+  id: unnamed-balyktach-river-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b4f83396-7f82-44fd-ae45-0ee8aa45f40a/vector.svg
+  png: https://images.phylopic.org/images/b4f83396-7f82-44fd-ae45-0ee8aa45f40a/raster/951x1024.png
+  page: https://www.phylopic.org/images/b4f83396-7f82-44fd-ae45-0ee8aa45f40a
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Myzostomatidae
+  matched: Proboscidea
+  genus_level: false
+sources:
+- kind: original
+  text: J. P. Khomenko. 1928. Bemekungen zu E. Pfizenmayer, Ein Desmostyliden Zahn der Neusibirischen Insel Kotelnyi.
+    Zentralblatt für Mineralogie, Geologie und Paläontologie, abt. B
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neodesmostylus (downloaded 2026-12-11).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neodesmostylus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

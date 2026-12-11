@@ -1,0 +1,107 @@
+name: Potamosiren
+rank: genus
+parent: trichechidae
+incertae_sedis: false
+placement_note: ''
+authority: Reinhart 1951
+type_species: Potamosiren magdalenensis
+type_species_note: The only valid species.
+summary: Potamosiren is an extinct genus of Trichechinae from the Burdigalian–Tortonian of Colombia, Venezuela.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 11
+  early_interval: Burdigalian
+  late_interval: Tortonian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Potamosiren magdalenensis
+  authority: (Savage 1951)
+  first_ma: 20.45
+  last_ma: 11
+  interval: Burdigalian–Tortonian
+  reference: original description
+formations:
+- formation: Villavieja
+  group: Honda
+  members: [Baraya]
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 3
+  ma: [11.0, 13.8]
+  id: villavieja-colombia
+- formation: La Victoria
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 3
+  ma: [11.0, 13.8]
+  id: la-victoria-colombia
+- formation: Unnamed unit
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Tolima]
+  interval: Laventan
+  occurrences: 1
+  ma: [11.0, 13.8]
+  id: honda-group-colombia
+- formation: Socorro
+  group: ''
+  members: [Superior]
+  country: Venezuela
+  regions: [Falcon]
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: socorro-venezuela
+- formation: Barzaloza
+  group: ''
+  members: []
+  country: Colombia
+  regions: [Cundinamarca]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: barzaloza-colombia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3f69e1ee-08bc-40d1-b4fd-75246024e2c6/vector.svg
+  png: https://images.phylopic.org/images/3f69e1ee-08bc-40d1-b4fd-75246024e2c6/raster/512x267.png
+  page: https://www.phylopic.org/images/3f69e1ee-08bc-40d1-b4fd-75246024e2c6
+  attribution: Flurin Leugger
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Trichechus
+  matched: Trichechinae
+  genus_level: false
+sources:
+- kind: original
+  text: R. H. Reinhart. 1951. A new genus of sea cow from the Miocene of Colombia. University of California Publications
+    Bulletin of the Department of Geological Sciences 28(9):203-214
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Potamosiren (downloaded 2026-12-11).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Potamosiren
+- kind: encyclopedia
+  text: Wikipedia contributors. “Potamosiren”. English Wikipedia, revision 1390304525.
+  url: https://en.wikipedia.org/w/index.php?title=Potamosiren&oldid=1390304525
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,76 @@
+name: Myorycteropus
+rank: genus
+parent: orycteropodidae
+incertae_sedis: false
+placement_note: ''
+authority: MacInnes 1955
+type_species: Myorycteropus africanus
+type_species_note: The only valid species.
+summary: Myorycteropus is an extinct genus of Orycteropodidae from the Aquitanian–Serravallian of Kenya.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 11.63
+  early_interval: Aquitanian
+  late_interval: Serravallian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Myorycteropus africanus
+  authority: (MacInnes 1955)
+  first_ma: 23.04
+  last_ma: 15.98
+  interval: Aquitanian–Burdigalian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Early Miocene–Burdigalian
+  occurrences: 2
+  ma: [15.98, 23.04]
+  id: unnamed-rusinga-island-kenya
+- formation: Upper Koru Series
+  group: Kericho Phonolites
+  members: [Fort Ternan "B" Beds]
+  country: Kenya
+  regions: [Central Nyanza]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: upper-koru-series-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c5f724f4-8556-4e82-b89f-c3942f83c7ac/vector.svg
+  png: https://images.phylopic.org/images/c5f724f4-8556-4e82-b89f-c3942f83c7ac/raster/512x295.png
+  page: https://www.phylopic.org/images/c5f724f4-8556-4e82-b89f-c3942f83c7ac
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Leptorycteropus guilielmi
+  matched: Orycteropodidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. G. MacInnes. 1955. Fossil Tubulidentata from East Africa. Fossil Mammals of Africa 10:1-38
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Myorycteropus (downloaded 2026-12-11).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Myorycteropus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

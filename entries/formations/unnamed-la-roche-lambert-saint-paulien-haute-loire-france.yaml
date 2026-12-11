@@ -10,6 +10,8 @@ regions:
 - Alsac
 - Ardeche
 - Auvergne
+- Auvergne Region
+- Auvergne-Rhône-Alps
 - Bouches du Rhone
 - Bouches-du-Rhone
 - Centre-Val de Loire
@@ -22,7 +24,10 @@ regions:
 - Languedoc-Roussillon Region
 - Limousin Region
 - Loir-et-Cher
+- Lot
 - Midi-Pyrenees
+- Occitania
+- Pas de Calais
 - Provence
 - Provence-Alpes-Cote d'Azur Region
 - Puy-de-Dôme
@@ -35,16 +40,16 @@ regions:
 - Tarn-et-Garonne
 - Vaucluse
 location:
-  lat: 45.373
-  lng: 3.593
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 45.15
+  lng: 3.45
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 2.245
-  last_ma: 1.8
+  first_ma: 2.58
+  last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet.]
-lithology: []
-pbdb_collections: ['47133']
+environment: [terrestrial indet., fluvial-lacustrine indet., lacustrine indet.]
+lithology: [tuff]
+pbdb_collections: ['32105', '42241', '47133', '47188', '47624']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,18 +3,35 @@ name: Unnamed beds, Toca dos Ossos
 rank: formation
 group: ''
 country: Brazil
-regions: [Bahia, Rio Grande do Sul, Rio de Janeiro, Sergipe]
+regions:
+- Acre
+- Alagoas
+- Bahia
+- Ceara
+- Espirito Santo
+- Mato Grosso do Sul
+- Minas Geraes
+- Minas Gerais
+- Paraiba
+- Pernambuco
+- Piaui
+- Rio Grand do Sul
+- Rio Grande do Norte
+- Rio Grande do Sul
+- Rio de Janeiro
+- Sao Paulo
+- Sergipe
 location:
-  lat: -10.931
-  lng: -41.057
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -10.943
+  lng: -41.069
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [not reported]
-pbdb_collections: ['136498']
+pbdb_collections: ['136498', '213202']
 includes: []
 summary: ''
 paleoenvironment: ''

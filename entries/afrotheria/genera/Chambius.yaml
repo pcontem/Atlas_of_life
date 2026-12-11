@@ -1,0 +1,92 @@
+name: Chambius
+rank: genus
+parent: macroscelidea
+incertae_sedis: false
+placement_note: ''
+authority: Hartenberger 1986
+type_species: Chambius kasserinensis
+type_species_note: The only valid species.
+summary: Chambius is an extinct genus of Macroscelididae from the Ypresian–Lutetian of Algeria, Tunisia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Chambius kasserinensis
+  authority: Hartenberger 1986
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Glib Zegdou
+  group: ''
+  members: [middle]
+  country: Algeria
+  regions: [Bechar region]
+  interval: Ypresian–Lutetian
+  occurrences: 1
+  ma: [41.03, 56.0]
+  id: glib-zegdou-algeria
+- formation: Chambi
+  group: ''
+  members: []
+  country: Tunisia
+  regions: []
+  interval: Ypresian–Lutetian
+  occurrences: 1
+  ma: [41.03, 56.0]
+  id: chambi-tunisia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Tunisia
+  regions: []
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: chambi-tunisia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409/vector.svg
+  png: https://images.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409/raster/512x311.png
+  page: https://www.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409
+  attribution: Kai Caspar
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhynchocyon petersi
+  matched: Macroscelididae
+  genus_level: false
+sources:
+- kind: original
+  text: E. R. Seiffert. 2007. A new estimate of afrotherian phylogeny based on simultaneous analysis of genomic,
+    morphological, and fossil evidence. BMC Evolutionary Biology 7:224
+- kind: literature
+  text: 'Tabuce, Rodolphe 2018. New remains of Chambius kasserinensis from the Eocene of Tunisia and evaluation
+    of proposed affinities for Macroscelidea (Mammalia, Afrotheria). Historical Biology 30(1-2): 251–266. doi:10.1080/08912963.2017.1297433'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chambius (downloaded 2026-12-11).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chambius
+- kind: encyclopedia
+  text: Wikipedia contributors. “Chambius”. English Wikipedia, revision 1362589574.
+  url: https://en.wikipedia.org/w/index.php?title=Chambius&oldid=1362589574
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

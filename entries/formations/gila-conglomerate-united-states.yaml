@@ -3,18 +3,22 @@ name: Gila Conglomerate
 rank: formation
 group: ''
 country: United States
-regions: [Arizona]
+regions: [Arizona, New Mexico]
 location:
-  lat: 32.697
-  lng: -109.275
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 32.7
+  lng: -109.1
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 4.7
   last_ma: 1.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet., lacustrine indet.]
-lithology: [marl]
-pbdb_collections: ['19654', '19659']
+environment:
+- fluvial indet.
+- terrestrial indet.
+- fluvial-lacustrine indet.
+- lacustrine indet.
+lithology: [siltstone, sandstone, marl]
+pbdb_collections: ['19619', '19651', '19654', '19655', '19659']
 includes: []
 summary: ''
 paleoenvironment: ''

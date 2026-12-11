@@ -1,0 +1,89 @@
+name: Morrillia
+rank: genus
+parent: elephantida
+incertae_sedis: false
+placement_note: ''
+authority: Osborn 1924
+type_species: Morrillia barbouri
+type_species_note: The only valid species.
+summary: Morrillia is an extinct genus of Gomphotheriidae from the Calabrian–Chibanian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 1.4
+  last_ma: 0.21
+  early_interval: Calabrian
+  late_interval: Chibanian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Morrillia barbouri
+  authority: (Osborn 1921)
+  first_ma: 1.4
+  last_ma: 0.21
+  interval: Calabrian–Chibanian
+  reference: original description
+formations:
+- formation: Tule
+  group: ''
+  members: [lower]
+  country: United States
+  regions: [Texas]
+  interval: Irvingtonian
+  occurrences: 2
+  ma: [0.21, 1.4]
+  id: tule-united-states
+- formation: Seymour
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Irvingtonian
+  occurrences: 1
+  ma: [0.21, 1.4]
+  id: seymour-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Arizona]
+  interval: Irvingtonian
+  occurrences: 1
+  ma: [0.21, 1.4]
+  id: unnamed-taylor-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5d4a8a6f-7564-45b0-ac31-ce2eab6f5b24/vector.svg
+  png: https://images.phylopic.org/images/5d4a8a6f-7564-45b0-ac31-ce2eab6f5b24/raster/512x270.png
+  page: https://www.phylopic.org/images/5d4a8a6f-7564-45b0-ac31-ce2eab6f5b24
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gomphotherium angustidens
+  matched: Gomphotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: H. F. Osborn. 1924. Additional generic and specific stages in the evolution of the Proboscidea. American
+    Museum Novitates 154:1-5
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Morrillia (downloaded 2026-12-11).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Morrillia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Stegomastodon”. English Wikipedia, revision 1388712424.
+  url: https://en.wikipedia.org/w/index.php?title=Stegomastodon&oldid=1388712424
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

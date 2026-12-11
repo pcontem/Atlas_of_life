@@ -1,0 +1,86 @@
+name: Omanitherium
+rank: genus
+parent: proboscidea
+incertae_sedis: false
+placement_note: ''
+authority: Seiffert et al. 2012
+type_species: Omanitherium dhofarensis
+type_species_note: The only valid species.
+summary: Omanitherium is an extinct genus of Barytheriidae from the Rupelian of Oman.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Omanitherium dhofarensis
+  authority: Seiffert et al. 2012
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Ashawq
+  group: ''
+  members: [Shizar]
+  country: Oman
+  regions: [Dhofar]
+  interval: Early Oligocene
+  occurrences: 3
+  ma: [27.3, 33.9]
+  id: ashawq-oman
+- formation: Ashawaq
+  group: ''
+  members: [Shizar]
+  country: Oman
+  regions: [Dhofar]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: ashawaq-oman
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ea1906a8-0759-40e0-9be3-45b09d22dfc8/vector.svg
+  png: https://images.phylopic.org/images/ea1906a8-0759-40e0-9be3-45b09d22dfc8/raster/512x279.png
+  page: https://www.phylopic.org/images/ea1906a8-0759-40e0-9be3-45b09d22dfc8
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Barytherium grave
+  matched: Barytheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'E. R. Seiffert, S. Nasir, A. Al-Harthy, J. R. Groenke, B. P. Kraatz, N. J. Stevens, and A. R. Al-Sayigh.
+    2012. Diversity in the later Paleogene proboscidean radiation: a small barytheriid from the Oligocene of Dhofar
+    Governorate, Sultanate of Oman. Naturwissenschaften 99:133-141'
+- kind: literature
+  text: 'Hautier, Lionel; Tabuce, Rodolphe; Mourlam, Mickaël J.; Kassegne, Koffi Evenyon; Amoudji, Yawovi Zikpi;
+    Orliac, Maëva; Quillévéré, Frédéric; Charruault, Anne-Lise; Johnson, Ampah Kodjo Christophe; Guinot, Guillaume
+    2021. New Middle Eocene proboscidean from Togo illuminates the early evolution of the elephantiform-like dental
+    pattern. Proceedings of the Royal Society B: Biological Sciences 288(1960). doi:10.1098/rspb.2021.1439'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Omanitherium (downloaded 2026-12-11).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Omanitherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Omanitherium”. English Wikipedia, revision 1357955770.
+  url: https://en.wikipedia.org/w/index.php?title=Omanitherium&oldid=1357955770
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
