@@ -16,6 +16,7 @@ VIEWS = {
     "entry-genus": "#Pteranodon",
     "entry-clade": "#pterosauria",
     "index": "#index",
+    "explore": "#explore",
     "timeline": "#time",
     "tree-of-life": "#tree-of-life",
     "excluded": "#excluded",

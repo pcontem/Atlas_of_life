@@ -862,3 +862,11 @@ outline for the placental volumes. 14 clade entries from the cited Wikipedia rev
 (data/raw/tree/clade_sources_2026-12-12_eutheria1.json); 235 genus drafts from the data alone; 39 PBDB synonyms and dubious names to
 excluded.yaml; seven Jurassic–Early Cretaceous cladotheres (PBDB Eupantotheria and relatives) to not_written.yaml for Mammalia I. PBDB
 marks Zhelestes as extant: written as extinct with its last appearance at the end of the Coniacian.
+
+## 2026-12-12 — Explore mode, opened from the Index
+Owner (2026-12-12): an "explore" mode showing many creatures in a grid, each with a short description taken from the entry, the
+group it belongs to, the period in which it lived and its picture, entered through a button on the Index page. `#explore`
+(`site/js/explore.js`) uses only the light index (`data.json`): the entry's `summary` is the description, the spotlight group and
+parent clade are the group, the ICS intervals and ages are the period. Genera without an image are left out, and the cards are dealt
+with the spotlight weights (`sp`) so that famous and unusual genera come first without one family filling the page.
+

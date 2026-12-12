@@ -64,7 +64,7 @@ The word for a page about a taxon is **entry** (never "ficha").
 | `docs/TREE_REVIEW.md` | every change made to the tree backbone in a taxonomy review, and the cases kept against PBDB | yes |
 
 Site code, one file per view: `js/core.js` (state, routing), `sidebar.js`, `entry-genus.js`
-(incl. size diagram), `entry-clade.js`, `timeline.js`, `index-search.js`, `pages.js`
+(incl. size diagram), `entry-clade.js`, `timeline.js`, `index-search.js`, `explore.js` (Explore mode), `pages.js`
 (excluded, about), `tree-of-life.js`, `biota.js` (Biota mode), `entry-formation.js` (formation entries), `home.js` (start page), `main.js` (start-up, must load last). Plain scripts sharing
 global scope, no bundler.
 
@@ -534,6 +534,14 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   (`data/raw/fame/fame.json`, `fame.yml`); singularity = phylogenetic distinctiveness in the atlas tree + `size_rank` +
   `oddity` of the entry's `spotlight` block. The site draws by weighted sampling with at most 2 cards per parent clade and 5
   per group (relaxed when the filters leave too few). `python3 scripts/spotlight.py` shows the share of each group.
+- **Explore mode** (owner, 2026-12-12; `#explore`, `explore.js`): opened by the "✦ Explore mode" button at the top of
+  the Index (the Index tab stays highlighted; crumbs lead back). A grid of cards, one per genus with a full entry and at least
+  one image: the picture (`spotImg`, else `repImg`; thumbnail, with its kind when it is not a photograph), the genus name,
+  the broad group (spotlight group of `data/spotlight.yaml`; raw volume ids shown as the clade name) and the parent clade, the
+  time it lived (ICS intervals and Ma, a dot in the colour of its period; "Living" for living genera), and the entry's
+  `summary`. Order: weighted draw by `sp` like the spotlight, at most 3 cards of one parent clade per batch of 24. Filters:
+  group, period, All / Extinct / Living; ↻ Shuffle deals a new hand; more cards on scrolling or "Show more". Returning from
+  an entry keeps the same cards.
 - **Biota** (third mode in the top bar, `#biota`, deep link `#biota/<formation id>`): a **search
   box** (genera with formations on the map, and formations; arrows + Enter): a formation jumps to the
   middle of its record and opens its card; a genus becomes the selected entry (its formations get the
