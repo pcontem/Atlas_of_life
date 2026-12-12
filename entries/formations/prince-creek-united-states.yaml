@@ -3,8 +3,7 @@ name: Prince Creek
 rank: formation
 group: Colville
 country: United States
-regions:
-- Alaska
+regions: [Alaska]
 location:
   lat: 70.019
   lng: -151.537
@@ -20,23 +19,8 @@ environment:
 - '"channel"'
 - crevasse splay
 - delta plain
-lithology:
-- sandstone
-- siltstone
-- not reported
-- mudstone
-pbdb_collections:
-- '14495'
-- '47787'
-- '51889'
-- '51890'
-- '51891'
-- '51892'
-- '51893'
-- '53494'
-- '88975'
-- '231243'
-- '231244'
+lithology: [sandstone, siltstone, not reported, mudstone]
+pbdb_collections: ['14495', '47787', '51889', '51890', '51891', '51892', '51893', '53494', '88975', '231243', '231244']
 includes: []
 summary: ''
 paleoenvironment: ''

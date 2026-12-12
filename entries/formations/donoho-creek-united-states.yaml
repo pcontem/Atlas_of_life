@@ -3,8 +3,7 @@ name: Donoho Creek
 rank: formation
 group: Black Creek
 country: United States
-regions:
-- South Carolina
+regions: [South Carolina]
 location:
   lat: 33.866
   lng: -79.68
@@ -13,14 +12,9 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-lithology:
-- sandstone
-- claystone
-pbdb_collections:
-- '79363'
-- '201615'
+environment: [marine indet.]
+lithology: [sandstone, claystone]
+pbdb_collections: ['79363', '201615']
 includes: []
 summary: ''
 paleoenvironment: ''

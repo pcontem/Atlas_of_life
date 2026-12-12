@@ -3,8 +3,7 @@ name: Lockatong
 rank: formation
 group: Chatham
 country: United States
-regions:
-- New Jersey
+regions: [New Jersey]
 location:
   lat: 40.778
   lng: -74.019
@@ -18,16 +17,8 @@ environment:
 - terrestrial indet.
 - lacustrine - small
 - lacustrine indet.
-lithology:
-- siltstone
-- not reported
-- claystone
-pbdb_collections:
-- '12856'
-- '91743'
-- '187289'
-- '187318'
-- '227832'
+lithology: [siltstone, not reported, claystone]
+pbdb_collections: ['12856', '91743', '187289', '187318', '227832']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,9 +3,7 @@ name: Conway
 rank: formation
 group: ''
 country: New Zealand
-regions:
-- Canterbury
-- South Island
+regions: [Canterbury, South Island]
 location:
   lat: -42.851
   lng: 173.266
@@ -14,18 +12,9 @@ age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- carbonate indet.
-- basinal (carbonate)
-lithology:
-- not reported
-- '"carbonate"'
-- siltstone
-pbdb_collections:
-- '101408'
-- '155319'
-- '231246'
+environment: [marine indet., carbonate indet., basinal (carbonate)]
+lithology: [not reported, '"carbonate"', siltstone]
+pbdb_collections: ['101408', '155319', '231246']
 includes: []
 summary: ''
 paleoenvironment: ''

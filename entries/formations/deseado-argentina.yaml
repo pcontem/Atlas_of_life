@@ -3,8 +3,7 @@ name: Deseado
 rank: formation
 group: ''
 country: Argentina
-regions:
-- Santa Cruz
+regions: [Santa Cruz]
 location:
   lat: -47.833
   lng: -66.25
@@ -13,16 +12,9 @@ age:
   first_ma: 33.9
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- marine indet.
-lithology:
-- mudstone
-- not reported
-pbdb_collections:
-- '50074'
-- '54123'
-- '74644'
+environment: [terrestrial indet., marine indet.]
+lithology: [mudstone, not reported]
+pbdb_collections: ['50074', '54123', '74644']
 includes:
 - PBDB collection “Puerto Deseado, south” has no formation but is a locality of the Deseado.
 summary: ''

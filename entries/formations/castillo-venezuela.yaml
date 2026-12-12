@@ -3,9 +3,7 @@ name: Castillo
 rank: formation
 group: ''
 country: Venezuela
-regions:
-- Falcon
-- Lara
+regions: [Falcon, Lara]
 location:
   lat: 10.368
   lng: -70.071
@@ -20,21 +18,8 @@ environment:
 - fluvial indet.
 - lagoonal
 - marginal marine indet.
-lithology:
-- mudstone
-- marl
-- not reported
-pbdb_collections:
-- '43063'
-- '143603'
-- '145379'
-- '175185'
-- '189440'
-- '193998'
-- '193999'
-- '194000'
-- '194001'
-- '194002'
+lithology: [mudstone, marl, not reported]
+pbdb_collections: ['43063', '143603', '145379', '175185', '189440', '193998', '193999', '194000', '194001', '194002']
 includes: []
 summary: ''
 paleoenvironment: ''

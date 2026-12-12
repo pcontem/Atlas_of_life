@@ -3,12 +3,7 @@ name: Phu Kradung
 rank: formation
 group: Khorat
 country: Thailand
-regions:
-- Changwat
-- Kalasin
-- Mukdahan
-- Nong Bua Lamphu
-- Nong Bua Lum Phu
+regions: [Changwat, Kalasin, Mukdahan, Nong Bua Lamphu, Nong Bua Lum Phu]
 location:
   lat: 16.693
   lng: 103.874
@@ -17,25 +12,9 @@ age:
   first_ma: 149.2
   last_ma: 137.05
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-- terrestrial indet.
-- '"channel"'
-- fluvial-lacustrine indet.
-lithology:
-- conglomerate
-- claystone
-- siltstone
-- not reported
-pbdb_collections:
-- '36159'
-- '78978'
-- '78979'
-- '92150'
-- '97764'
-- '141557'
-- '157421'
-- '223808'
+environment: [fluvial indet., terrestrial indet., '"channel"', fluvial-lacustrine indet.]
+lithology: [conglomerate, claystone, siltstone, not reported]
+pbdb_collections: ['36159', '78978', '78979', '92150', '97764', '141557', '157421', '223808']
 includes: []
 summary: ''
 paleoenvironment: ''

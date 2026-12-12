@@ -3,8 +3,7 @@ name: Coral Rag
 rank: formation
 group: Corallian
 country: United Kingdom
-regions:
-- England
+regions: [England]
 location:
   lat: 52.94
   lng: -0.963
@@ -13,15 +12,9 @@ age:
   first_ma: 161.5
   last_ma: 154.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- carbonate indet.
-lithology:
-- not reported
-- '"limestone"'
-pbdb_collections:
-- '91991'
-- '141850'
+environment: [marine indet., carbonate indet.]
+lithology: [not reported, '"limestone"']
+pbdb_collections: ['91991', '141850']
 includes: []
 summary: ''
 paleoenvironment: ''

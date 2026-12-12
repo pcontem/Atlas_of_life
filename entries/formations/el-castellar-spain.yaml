@@ -3,10 +3,7 @@ name: El Castellar
 rank: formation
 group: ''
 country: Spain
-regions:
-- Aragon
-- Aragón
-- Teruel
+regions: [Aragon, Aragón, Teruel]
 location:
   lat: 40.664
   lng: -0.73
@@ -22,23 +19,8 @@ environment:
 - lagoonal
 - deltaic indet.
 - fluvial-deltaic indet.
-lithology:
-- marl
-- lime mudstone
-- claystone
-- '"siliciclastic"'
-pbdb_collections:
-- '36365'
-- '36367'
-- '36378'
-- '59076'
-- '61409'
-- '67985'
-- '84213'
-- '89871'
-- '229036'
-- '232344'
-- '232352'
+lithology: [marl, lime mudstone, claystone, '"siliciclastic"']
+pbdb_collections: ['36365', '36367', '36378', '59076', '61409', '67985', '84213', '89871', '229036', '232344', '232352']
 includes: []
 summary: ''
 paleoenvironment: ''

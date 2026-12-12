@@ -3,9 +3,7 @@ name: Unnamed beds, Windsor Hill
 rank: formation
 group: ''
 country: United Kingdom
-regions:
-- England
-- Wales
+regions: [England, Wales]
 location:
   lat: 51.205
   lng: -2.552
@@ -14,12 +12,9 @@ age:
   first_ma: 192.9
   last_ma: 184.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fissure fill
-lithology:
-- '"limestone"'
-pbdb_collections:
-- '105605'
+environment: [fissure fill]
+lithology: ['"limestone"']
+pbdb_collections: ['105605']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,11 +3,7 @@ name: Unnamed beds, Las Junitas
 rank: formation
 group: ''
 country: Argentina
-regions:
-- Buenos Aires
-- Catamarca
-- La Pampa
-- Mendoza
+regions: [Buenos Aires, Catamarca, La Pampa, Mendoza]
 location:
   lat: -28.11
   lng: -65.898
@@ -16,12 +12,9 @@ age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-lithology:
-- not reported
-pbdb_collections:
-- '216692'
+environment: [terrestrial indet.]
+lithology: [not reported]
+pbdb_collections: ['216692']
 includes: []
 summary: ''
 paleoenvironment: ''

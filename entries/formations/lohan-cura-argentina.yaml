@@ -3,8 +3,7 @@ name: Lohan Cura
 rank: formation
 group: Bajada del Agrio
 country: Argentina
-regions:
-- Neuquén
+regions: [Neuquén]
 location:
   lat: -39.592
   lng: -69.397
@@ -13,16 +12,9 @@ age:
   first_ma: 119.57
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- '"floodplain"'
-- wet floodplain
-lithology:
-- mudstone
-- siltstone
-pbdb_collections:
-- '46076'
-- '51939'
-- '92233'
+environment: ['"floodplain"', wet floodplain]
+lithology: [mudstone, siltstone]
+pbdb_collections: ['46076', '51939', '92233']
 includes: []
 summary: ''
 paleoenvironment: ''

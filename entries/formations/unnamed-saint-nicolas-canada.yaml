@@ -3,12 +3,7 @@ name: Unnamed beds, Saint-Nicolas
 rank: formation
 group: ''
 country: Canada
-regions:
-- Newfoundland
-- Northwest Territories
-- Nunavut
-- Quebec
-- Yukon
+regions: [Newfoundland, Northwest Territories, Nunavut, Quebec, Yukon]
 location:
   lat: 46.7
   lng: -71.383
@@ -17,12 +12,9 @@ age:
   first_ma: 0.0117
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- coastal indet.
-lithology:
-- claystone
-pbdb_collections:
-- '51005'
+environment: [coastal indet.]
+lithology: [claystone]
+pbdb_collections: ['51005']
 includes: []
 summary: ''
 paleoenvironment: ''

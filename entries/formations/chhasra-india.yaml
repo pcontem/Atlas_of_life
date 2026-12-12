@@ -3,8 +3,7 @@ name: Chhasra
 rank: formation
 group: ''
 country: India
-regions:
-- Gujarat
+regions: [Gujarat]
 location:
   lat: 23.438
   lng: 70.99
@@ -13,15 +12,9 @@ age:
   first_ma: 15.98
   last_ma: 11.63
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- fluvial-deltaic indet.
-lithology:
-- claystone
-- siltstone
-pbdb_collections:
-- '203629'
-- '230661'
+environment: [marine indet., fluvial-deltaic indet.]
+lithology: [claystone, siltstone]
+pbdb_collections: ['203629', '230661']
 includes: []
 summary: ''
 paleoenvironment: ''

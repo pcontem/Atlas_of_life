@@ -3,8 +3,7 @@ name: El Cobre Canyon
 rank: formation
 group: Cutler
 country: United States
-regions:
-- New Mexico
+regions: [New Mexico]
 location:
   lat: 36.14
   lng: -106.621
@@ -13,18 +12,9 @@ age:
   first_ma: 298.9
   last_ma: 286.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- lacustrine indet.
-lithology:
-- claystone
-- not reported
-- siltstone
-pbdb_collections:
-- '179932'
-- '180106'
-- '180383'
-- '180384'
+environment: [terrestrial indet., lacustrine indet.]
+lithology: [claystone, not reported, siltstone]
+pbdb_collections: ['179932', '180106', '180383', '180384']
 includes: []
 summary: ''
 paleoenvironment: ''

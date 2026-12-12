@@ -3,8 +3,7 @@ name: Escucha
 rank: formation
 group: ''
 country: Spain
-regions:
-- Aragón
+regions: [Aragón]
 location:
   lat: 40.724
   lng: -0.723
@@ -13,16 +12,9 @@ age:
   first_ma: 113.2
   last_ma: 106.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- mire/swamp
-- deltaic indet.
-lithology:
-- coal
-pbdb_collections:
-- '61328'
-- '136754'
-- '167723'
+environment: [terrestrial indet., mire/swamp, deltaic indet.]
+lithology: [coal]
+pbdb_collections: ['61328', '136754', '167723']
 includes: []
 summary: ''
 paleoenvironment: ''

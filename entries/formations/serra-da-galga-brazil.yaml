@@ -3,8 +3,7 @@ name: Serra da Galga
 rank: formation
 group: Bauru
 country: Brazil
-regions:
-- Minas Gerais
+regions: [Minas Gerais]
 location:
   lat: -19.72
   lng: -47.75
@@ -20,16 +19,8 @@ environment:
 - terrestrial indet.
 - alluvial fan
 - '"channel"'
-lithology:
-- sandstone
-- not reported
-pbdb_collections:
-- '32346'
-- '51628'
-- '51629'
-- '51960'
-- '64133'
-- '82786'
+lithology: [sandstone, not reported]
+pbdb_collections: ['32346', '51628', '51629', '51960', '64133', '82786']
 includes: []
 summary: ''
 paleoenvironment: ''

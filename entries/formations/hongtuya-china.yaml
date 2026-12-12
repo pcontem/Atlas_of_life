@@ -3,8 +3,7 @@ name: Hongtuya
 rank: formation
 group: Wangshi
 country: China
-regions:
-- Shandong
+regions: [Shandong]
 location:
   lat: 35.976
   lng: 119.369
@@ -13,18 +12,9 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-- terrestrial indet.
-lithology:
-- sandstone
-- conglomerate
-- siltstone
-pbdb_collections:
-- '57178'
-- '91473'
-- '96815'
-- '179125'
+environment: [fluvial indet., terrestrial indet.]
+lithology: [sandstone, conglomerate, siltstone]
+pbdb_collections: ['57178', '91473', '96815', '179125']
 includes: []
 summary: ''
 paleoenvironment: ''

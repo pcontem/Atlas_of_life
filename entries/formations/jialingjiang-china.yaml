@@ -3,9 +3,7 @@ name: Jialingjiang
 rank: formation
 group: ''
 country: China
-regions:
-- Hubei
-- Jiangxi
+regions: [Hubei, Jiangxi]
 location:
   lat: 31.061
   lng: 111.633
@@ -14,20 +12,9 @@ age:
   first_ma: 250.8
   last_ma: 247.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- lagoonal/restricted shallow subtidal
-- carbonate indet.
-lithology:
-- '"limestone"'
-- not reported
-- mudstone
-pbdb_collections:
-- '98007'
-- '100271'
-- '194734'
-- '195201'
-- '231320'
+environment: [marine indet., lagoonal/restricted shallow subtidal, carbonate indet.]
+lithology: ['"limestone"', not reported, mudstone]
+pbdb_collections: ['98007', '100271', '194734', '195201', '231320']
 includes: []
 summary: ''
 paleoenvironment: ''

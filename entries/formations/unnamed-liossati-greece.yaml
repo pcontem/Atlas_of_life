@@ -3,13 +3,7 @@ name: Unnamed beds, Liossati
 rank: formation
 group: ''
 country: Greece
-regions:
-- Aegean
-- Attica
-- Chalkidona
-- Grevena
-- Kassandra
-- Lesvos
+regions: [Aegean, Attica, Chalkidona, Grevena, Kassandra, Lesvos]
 location:
   lat: 38.167
   lng: 23.846
@@ -18,12 +12,9 @@ age:
   first_ma: 11.63
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '183121'
+environment: [terrestrial indet.]
+lithology: [sandstone]
+pbdb_collections: ['183121']
 includes: []
 summary: ''
 paleoenvironment: ''

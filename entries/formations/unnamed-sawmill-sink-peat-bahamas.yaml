@@ -3,10 +3,7 @@ name: Unnamed beds, Sawmill Sink peat
 rank: formation
 group: ''
 country: Bahamas
-regions:
-- Great Abaco Island
-- New Providence Island
-- San Salvador
+regions: [Great Abaco Island, New Providence Island, San Salvador]
 location:
   lat: 26.217
   lng: -77.2
@@ -15,14 +12,9 @@ age:
   first_ma: 0.129
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- sinkhole
-lithology:
-- peat
-- '"limestone"'
-pbdb_collections:
-- '144662'
-- '144663'
+environment: [sinkhole]
+lithology: [peat, '"limestone"']
+pbdb_collections: ['144662', '144663']
 includes: []
 summary: ''
 paleoenvironment: ''

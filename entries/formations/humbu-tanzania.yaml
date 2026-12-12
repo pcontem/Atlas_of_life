@@ -3,8 +3,7 @@ name: Humbu
 rank: formation
 group: Peninj
 country: Tanzania
-regions:
-- Lake Natron Basin
+regions: [Lake Natron Basin]
 location:
   lat: -2.333
   lng: 35.967
@@ -18,18 +17,8 @@ environment:
 - fluvial indet.
 - fluvial-deltaic indet.
 - lacustrine indet.
-lithology:
-- sandstone
-- tuff
-pbdb_collections:
-- '22552'
-- '22553'
-- '22554'
-- '22558'
-- '22577'
-- '22578'
-- '22579'
-- '22583'
+lithology: [sandstone, tuff]
+pbdb_collections: ['22552', '22553', '22554', '22558', '22577', '22578', '22579', '22583']
 includes: []
 summary: ''
 paleoenvironment: ''

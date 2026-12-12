@@ -3,8 +3,7 @@ name: Durlston
 rank: formation
 group: Purbeck
 country: United Kingdom
-regions:
-- England
+regions: [England]
 location:
   lat: 50.603
   lng: -1.96
@@ -17,20 +16,8 @@ environment:
 - marginal marine indet.
 - terrestrial indet.
 - lagoonal/restricted shallow subtidal
-lithology:
-- '"limestone"'
-- not reported
-pbdb_collections:
-- '80842'
-- '92915'
-- '123271'
-- '123313'
-- '123314'
-- '123319'
-- '127478'
-- '129260'
-- '129261'
-- '224727'
+lithology: ['"limestone"', not reported]
+pbdb_collections: ['80842', '92915', '123271', '123313', '123314', '123319', '127478', '129260', '129261', '224727']
 includes:
 - PBDB collection “Durlston Bay (general) [Beckles Collection]” has no formation but is a locality of the Durlston.
 - PBDB collection “Durlston Bay, beach near Zigzag path” has no formation but is a locality of the Durlston.

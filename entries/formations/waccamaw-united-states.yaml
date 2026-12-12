@@ -3,9 +3,7 @@ name: Waccamaw
 rank: formation
 group: ''
 country: United States
-regions:
-- North Carolina
-- South Carolina
+regions: [North Carolina, South Carolina]
 location:
   lat: 33.539
   lng: -79.348
@@ -14,15 +12,9 @@ age:
   first_ma: 2.58
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- terrestrial indet.
-lithology:
-- sandstone
-- not reported
-pbdb_collections:
-- '80235'
-- '188304'
+environment: [marine indet., terrestrial indet.]
+lithology: [sandstone, not reported]
+pbdb_collections: ['80235', '188304']
 includes: []
 summary: ''
 paleoenvironment: ''

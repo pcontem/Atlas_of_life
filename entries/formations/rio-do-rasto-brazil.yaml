@@ -3,9 +3,7 @@ name: Rio do Rasto
 rank: formation
 group: Passa Dois
 country: Brazil
-regions:
-- Paraná
-- Rio Grande do Sul
+regions: [Paraná, Rio Grande do Sul]
 location:
   lat: -30.133
   lng: -54.158
@@ -14,22 +12,9 @@ age:
   first_ma: 274.4
   last_ma: 254.14
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- fluvial indet.
-- fluvial-lacustrine indet.
-lithology:
-- not reported
-- siltstone
-- conglomerate
-- claystone
-pbdb_collections:
-- '78657'
-- '106558'
-- '171380'
-- '171381'
-- '185751'
-- '185753'
+environment: [terrestrial indet., fluvial indet., fluvial-lacustrine indet.]
+lithology: [not reported, siltstone, conglomerate, claystone]
+pbdb_collections: ['78657', '106558', '171380', '171381', '185751', '185753']
 includes: []
 summary: ''
 paleoenvironment: ''

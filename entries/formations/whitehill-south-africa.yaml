@@ -3,8 +3,7 @@ name: Whitehill
 rank: formation
 group: Ecca
 country: South Africa
-regions:
-- Northern Cape
+regions: [Northern Cape]
 location:
   lat: -29.646
   lng: 19.767
@@ -13,20 +12,9 @@ age:
   first_ma: 290.1
   last_ma: 283.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- offshore
-lithology:
-- '"shale"'
-- not reported
-pbdb_collections:
-- '89799'
-- '90257'
-- '90311'
-- '90312'
-- '90345'
-- '90755'
-- '90780'
+environment: [marine indet., offshore]
+lithology: ['"shale"', not reported]
+pbdb_collections: ['89799', '90257', '90311', '90312', '90345', '90755', '90780']
 includes: []
 summary: ''
 paleoenvironment: ''

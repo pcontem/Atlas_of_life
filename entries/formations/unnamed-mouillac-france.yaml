@@ -3,9 +3,7 @@ name: Unnamed beds, Mouillac
 rank: formation
 group: ''
 country: France
-regions:
-- Occitanie
-- Quercy, Midi-Pyrenees Region
+regions: [Occitanie, 'Quercy, Midi-Pyrenees Region']
 location:
   lat: 44.265
   lng: 1.665
@@ -14,16 +12,9 @@ age:
   first_ma: 27.3
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- karst indet.
-- fissure fill
-lithology:
-- phosphorite
-pbdb_collections:
-- '160864'
-- '184214'
-- '184215'
+environment: [terrestrial indet., karst indet., fissure fill]
+lithology: [phosphorite]
+pbdb_collections: ['160864', '184214', '184215']
 includes: []
 summary: ''
 paleoenvironment: ''

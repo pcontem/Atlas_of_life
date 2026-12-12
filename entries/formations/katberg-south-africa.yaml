@@ -3,10 +3,7 @@ name: Katberg
 rank: formation
 group: Beaufort
 country: South Africa
-regions:
-- Eastern Cape
-- Free State
-- Northern Cape
+regions: [Eastern Cape, Free State, Northern Cape]
 location:
   lat: -31.599
   lng: 25.998
@@ -15,15 +12,8 @@ age:
   first_ma: 251.902
   last_ma: 247.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- fluvial indet.
-- dry floodplain
-lithology:
-- not reported
-- '"siliciclastic"'
-- sandstone
-- siltstone
+environment: [terrestrial indet., fluvial indet., dry floodplain]
+lithology: [not reported, '"siliciclastic"', sandstone, siltstone]
 pbdb_collections:
 - '13043'
 - '78686'

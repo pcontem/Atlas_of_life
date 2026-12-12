@@ -3,8 +3,7 @@ name: Meride
 rank: formation
 group: ''
 country: Switzerland
-regions:
-- Ticino
+regions: [Ticino]
 location:
   lat: 45.892
   lng: 8.939
@@ -17,15 +16,8 @@ environment:
 - lagoonal/restricted shallow subtidal
 - carbonate indet.
 - open shallow subtidal
-lithology:
-- '"limestone"'
-- dolomite
-pbdb_collections:
-- '86841'
-- '106697'
-- '110929'
-- '110930'
-- '116568'
+lithology: ['"limestone"', dolomite]
+pbdb_collections: ['86841', '106697', '110929', '110930', '116568']
 includes: []
 summary: ''
 paleoenvironment: ''

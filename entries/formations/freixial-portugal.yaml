@@ -3,8 +3,7 @@ name: Freixial
 rank: formation
 group: ''
 country: Portugal
-regions:
-- Centro
+regions: [Centro]
 location:
   lat: 39.09
   lng: -9.367
@@ -20,17 +19,8 @@ environment:
 - delta plain
 - shallow subtidal indet.
 - '"floodplain"'
-lithology:
-- sandstone
-- not reported
-- '"carbonate"'
-pbdb_collections:
-- '47364'
-- '49248'
-- '49253'
-- '74502'
-- '153564'
-- '184944'
+lithology: [sandstone, not reported, '"carbonate"']
+pbdb_collections: ['47364', '49248', '49253', '74502', '153564', '184944']
 includes: []
 summary: ''
 paleoenvironment: ''

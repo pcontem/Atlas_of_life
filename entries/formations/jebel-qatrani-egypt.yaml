@@ -3,8 +3,7 @@ name: Jebel Qatrani
 rank: formation
 group: ''
 country: Egypt
-regions:
-- Fayum
+regions: [Fayum]
 location:
   lat: 29.45
   lng: 30.583
@@ -13,15 +12,8 @@ age:
   first_ma: 37.71
   last_ma: 27.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-- coarse channel fill
-- lacustrine indet.
-- terrestrial indet.
-lithology:
-- sandstone
-- not reported
-- mudstone
+environment: [fluvial indet., coarse channel fill, lacustrine indet., terrestrial indet.]
+lithology: [sandstone, not reported, mudstone]
 pbdb_collections:
 - '12950'
 - '12954'

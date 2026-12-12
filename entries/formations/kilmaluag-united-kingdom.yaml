@@ -3,8 +3,7 @@ name: Kilmaluag
 rank: formation
 group: Great Estuarine
 country: United Kingdom
-regions:
-- Scotland
+regions: [Scotland]
 location:
   lat: 57.172
   lng: -6.106
@@ -13,12 +12,9 @@ age:
   first_ma: 168.2
   last_ma: 165.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- lagoonal/restricted shallow subtidal
-lithology:
-- marl
-pbdb_collections:
-- '139746'
+environment: [lagoonal/restricted shallow subtidal]
+lithology: [marl]
+pbdb_collections: ['139746']
 includes: []
 summary: ''
 paleoenvironment: ''

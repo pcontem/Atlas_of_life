@@ -3,9 +3,7 @@ name: Fleming Fjord
 rank: formation
 group: Scoresby Land
 country: Greenland
-regions:
-- East Greenland
-- Jameson Land
+regions: [East Greenland, Jameson Land]
 location:
   lat: 71.479
   lng: -22.679
@@ -20,21 +18,8 @@ environment:
 - lacustrine - large
 - alluvial fan
 - lacustrine - small
-lithology:
-- not reported
-- mudstone
-- '"siliciclastic"'
-- dolomite
-pbdb_collections:
-- '26995'
-- '26996'
-- '26997'
-- '26998'
-- '27007'
-- '105702'
-- '106556'
-- '106559'
-- '278649'
+lithology: [not reported, mudstone, '"siliciclastic"', dolomite]
+pbdb_collections: ['26995', '26996', '26997', '26998', '27007', '105702', '106556', '106559', '278649']
 includes:
 - PBDB records the Malmros Klint as a member of the Fleming Fjord Formation.
 - PBDB records the Ørsted Dal as a member of the Fleming Fjord Formation.

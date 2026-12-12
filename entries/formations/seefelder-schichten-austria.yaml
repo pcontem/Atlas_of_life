@@ -3,9 +3,7 @@ name: Seefelder Schichten
 rank: formation
 group: ''
 country: Austria
-regions:
-- Tirol
-- Tyrol
+regions: [Tirol, Tyrol]
 location:
   lat: 47.325
   lng: 11.202
@@ -14,14 +12,9 @@ age:
   first_ma: 211.18
   last_ma: 205.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- lagoonal/restricted shallow subtidal
-- carbonate indet.
-lithology:
-- '"limestone"'
-pbdb_collections:
-- '68334'
-- '83351'
+environment: [lagoonal/restricted shallow subtidal, carbonate indet.]
+lithology: ['"limestone"']
+pbdb_collections: ['68334', '83351']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,9 +3,7 @@ name: Unnamed beds, Andreas Schorr GmbH & Co. KG
 rank: formation
 group: ''
 country: Germany
-regions:
-- Bavaria
-- Lower Saxony
+regions: [Bavaria, Lower Saxony]
 location:
   lat: 50.038
   lng: 11.116
@@ -14,15 +12,9 @@ age:
   first_ma: 152.21
   last_ma: 149.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- reef, buildup or bioherm
-- marine indet.
-lithology:
-- '"limestone"'
-- bindstone
-pbdb_collections:
-- '132944'
-- '231928'
+environment: ['reef, buildup or bioherm', marine indet.]
+lithology: ['"limestone"', bindstone]
+pbdb_collections: ['132944', '231928']
 includes: []
 summary: ''
 paleoenvironment: ''

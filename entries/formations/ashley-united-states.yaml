@@ -3,8 +3,7 @@ name: Ashley
 rank: formation
 group: Cooper
 country: United States
-regions:
-- South Carolina
+regions: [South Carolina]
 location:
   lat: 32.921
   lng: -80.065
@@ -13,16 +12,8 @@ age:
   first_ma: 33.9
   last_ma: 27.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- coastal indet.
-- terrestrial indet.
-- offshore shelf
-lithology:
-- not reported
-- marl
-- '"limestone"'
-- sandstone
+environment: [marine indet., coastal indet., terrestrial indet., offshore shelf]
+lithology: [not reported, marl, '"limestone"', sandstone]
 pbdb_collections:
 - '45500'
 - '60444'

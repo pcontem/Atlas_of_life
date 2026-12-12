@@ -3,10 +3,7 @@ name: Unnamed beds, Creag nan Uamh cave
 rank: formation
 group: ''
 country: United Kingdom
-regions:
-- England
-- Scotland
-- Wales
+regions: [England, Scotland, Wales]
 location:
   lat: 58.112
   lng: -4.913
@@ -15,12 +12,9 @@ age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- cave
-lithology:
-- not reported
-pbdb_collections:
-- '125322'
+environment: [cave]
+lithology: [not reported]
+pbdb_collections: ['125322']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,11 +3,7 @@ name: Unnamed beds, Stoilo Quarry, Staryi Oskol
 rank: formation
 group: ''
 country: Russia
-regions:
-- Belgorod
-- Ul'yanovsk
-- Volgograd
-- Voronezh
+regions: [Belgorod, Ul'yanovsk, Volgograd, Voronezh]
 location:
   lat: 51.289
   lng: 37.752
@@ -16,12 +12,9 @@ age:
   first_ma: 106.3
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '32314'
+environment: [marine indet.]
+lithology: [sandstone]
+pbdb_collections: ['32314']
 includes: []
 summary: ''
 paleoenvironment: ''

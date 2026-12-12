@@ -3,8 +3,7 @@ name: Moradi
 rank: formation
 group: Izégouandane
 country: Niger
-regions:
-- Agadez
+regions: [Agadez]
 location:
   lat: 18.511
   lng: 7.533
@@ -13,16 +12,9 @@ age:
   first_ma: 259.857
   last_ma: 251.902
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- '"floodplain"'
-- terrestrial indet.
-lithology:
-- mudstone
-- claystone
-pbdb_collections:
-- '68054'
-- '84824'
-- '227010'
+environment: ['"floodplain"', terrestrial indet.]
+lithology: [mudstone, claystone]
+pbdb_collections: ['68054', '84824', '227010']
 includes: []
 summary: ''
 paleoenvironment: ''

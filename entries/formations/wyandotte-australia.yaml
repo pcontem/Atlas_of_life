@@ -3,8 +3,7 @@ name: Wyandotte
 rank: formation
 group: ''
 country: Australia
-regions:
-- Queensland
+regions: [Queensland]
 location:
   lat: -18.77
   lng: 144.855
@@ -13,14 +12,9 @@ age:
   first_ma: 0.774
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- '"channel"'
-lithology:
-- '"siliciclastic"'
-pbdb_collections:
-- '183080'
-- '194845'
-- '194846'
+environment: ['"channel"']
+lithology: ['"siliciclastic"']
+pbdb_collections: ['183080', '194845', '194846']
 includes: []
 summary: ''
 paleoenvironment: ''

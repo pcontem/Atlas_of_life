@@ -3,9 +3,7 @@ name: Namba
 rank: formation
 group: ''
 country: Australia
-regions:
-- South Australia
-- Victoria
+regions: [South Australia, Victoria]
 location:
   lat: -31.131
   lng: 140.214
@@ -14,15 +12,8 @@ age:
   first_ma: 27.3
   last_ma: 11.63
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- lacustrine indet.
-- '"channel"'
-- marine indet.
-lithology:
-- not reported
-- claystone
-- sandstone
+environment: [terrestrial indet., lacustrine indet., '"channel"', marine indet.]
+lithology: [not reported, claystone, sandstone]
 pbdb_collections:
 - '28308'
 - '45652'

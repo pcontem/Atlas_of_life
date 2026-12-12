@@ -3,9 +3,7 @@ name: Judith River
 rank: formation
 group: Montana
 country: Canada
-regions:
-- Alberta
-- Saskatchewan
+regions: [Alberta, Saskatchewan]
 location:
   lat: 48.567
   lng: -109.663
@@ -24,11 +22,7 @@ environment:
 - mire/swamp
 - coastal indet.
 - channel lag
-lithology:
-- not reported
-- sandstone
-- mudstone
-- claystone
+lithology: [not reported, sandstone, mudstone, claystone]
 pbdb_collections:
 - '14434'
 - '14437'

@@ -3,9 +3,7 @@ name: Whitby Mudstone
 rank: formation
 group: Lias
 country: United Kingdom
-regions:
-- England
-- Scotland
+regions: [England, Scotland]
 location:
   lat: 54.49
   lng: -0.615
@@ -14,14 +12,8 @@ age:
   first_ma: 184.2
   last_ma: 174.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- offshore
-lithology:
-- '"shale"'
-- mudstone
-- not reported
-- '"siliciclastic"'
+environment: [marine indet., offshore]
+lithology: ['"shale"', mudstone, not reported, '"siliciclastic"']
 pbdb_collections:
 - '90448'
 - '90458'

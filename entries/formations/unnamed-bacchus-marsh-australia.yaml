@@ -3,12 +3,7 @@ name: Unnamed beds, Bacchus Marsh
 rank: formation
 group: ''
 country: Australia
-regions:
-- ' New South Wales'
-- New South Wales
-- Queensland
-- South Australia
-- Victoria
+regions: [' New South Wales', New South Wales, Queensland, South Australia, Victoria]
 location:
   lat: -37.667
   lng: 144.433
@@ -17,12 +12,9 @@ age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '137624'
+environment: [fluvial indet.]
+lithology: [sandstone]
+pbdb_collections: ['137624']
 includes: []
 summary: ''
 paleoenvironment: ''

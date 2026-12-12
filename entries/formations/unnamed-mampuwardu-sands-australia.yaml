@@ -3,9 +3,7 @@ name: Unnamed beds, Mampuwardu Sands
 rank: formation
 group: ''
 country: Australia
-regions:
-- South Australia
-- Victoria
+regions: [South Australia, Victoria]
 location:
   lat: -28.374
   lng: 138.125
@@ -14,12 +12,9 @@ age:
   first_ma: 5.333
   last_ma: 3.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- '"channel"'
-lithology:
-- sandstone
-pbdb_collections:
-- '182915'
+environment: ['"channel"']
+lithology: [sandstone]
+pbdb_collections: ['182915']
 includes: []
 summary: ''
 paleoenvironment: ''

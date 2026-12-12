@@ -3,8 +3,7 @@ name: Speeton Clay
 rank: formation
 group: Cromer Knoll
 country: United Kingdom
-regions:
-- England
+regions: [England]
 location:
   lat: 54.21
   lng: -0.289
@@ -13,16 +12,9 @@ age:
   first_ma: 139.1
   last_ma: 125.77
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- transition zone/lower shoreface
-- offshore
-- terrestrial indet.
-lithology:
-- claystone
-pbdb_collections:
-- '52310'
-- '66422'
-- '122652'
+environment: [transition zone/lower shoreface, offshore, terrestrial indet.]
+lithology: [claystone]
+pbdb_collections: ['52310', '66422', '122652']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,8 +3,7 @@ name: San Pedro Sand
 rank: formation
 group: ''
 country: United States
-regions:
-- California
+regions: [California]
 location:
   lat: 33.767
   lng: -118.302
@@ -13,15 +12,9 @@ age:
   first_ma: 0.774
   last_ma: 0.129
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- marine indet.
-lithology:
-- sandstone
-- not reported
-pbdb_collections:
-- '20639'
-- '195940'
+environment: [terrestrial indet., marine indet.]
+lithology: [sandstone, not reported]
+pbdb_collections: ['20639', '195940']
 includes: []
 summary: ''
 paleoenvironment: ''

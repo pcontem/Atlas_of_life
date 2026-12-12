@@ -3,8 +3,7 @@ name: Katipiri
 rank: formation
 group: ''
 country: Australia
-regions:
-- South Australia
+regions: [South Australia]
 location:
   lat: -28.15
   lng: 138.151
@@ -13,18 +12,9 @@ age:
   first_ma: 0.774
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- fluvial indet.
-- lacustrine indet.
-lithology:
-- not reported
-- sandstone
-pbdb_collections:
-- '13319'
-- '135977'
-- '136143'
-- '182002'
+environment: [terrestrial indet., fluvial indet., lacustrine indet.]
+lithology: [not reported, sandstone]
+pbdb_collections: ['13319', '135977', '136143', '182002']
 includes: []
 summary: ''
 paleoenvironment: ''

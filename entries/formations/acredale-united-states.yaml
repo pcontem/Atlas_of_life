@@ -3,8 +3,7 @@ name: Acredale
 rank: formation
 group: ''
 country: United States
-regions:
-- Virginia
+regions: [Virginia]
 location:
   lat: 36.792
   lng: -76.17
@@ -13,12 +12,9 @@ age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- shoreface
-lithology:
-- sandstone
-pbdb_collections:
-- '57706'
+environment: [shoreface]
+lithology: [sandstone]
+pbdb_collections: ['57706']
 includes: []
 summary: ''
 paleoenvironment: ''

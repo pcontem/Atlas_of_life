@@ -3,8 +3,7 @@ name: Stanton
 rank: formation
 group: Lansing
 country: United States
-regions:
-- Kansas
+regions: [Kansas]
 location:
   lat: 38.379
   lng: -95.259
@@ -13,12 +12,9 @@ age:
   first_ma: 306.0
   last_ma: 303.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fine channel fill
-lithology:
-- mudstone
-pbdb_collections:
-- '80784'
+environment: [fine channel fill]
+lithology: [mudstone]
+pbdb_collections: ['80784']
 includes: []
 summary: ''
 paleoenvironment: ''

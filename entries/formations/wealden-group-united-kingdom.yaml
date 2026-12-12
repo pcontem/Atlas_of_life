@@ -3,8 +3,7 @@ name: Wealden Group (beds not assigned to a formation)
 rank: formation
 group: Wealden
 country: United Kingdom
-regions:
-- England
+regions: [England]
 location:
   lat: 50.656
   lng: -1.383
@@ -13,15 +12,8 @@ age:
   first_ma: 143.1
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- lagoonal
-- marine indet.
-lithology:
-- not reported
-- claystone
-- sandstone
-- conglomerate
+environment: [terrestrial indet., lagoonal, marine indet.]
+lithology: [not reported, claystone, sandstone, conglomerate]
 pbdb_collections:
 - '13269'
 - '22687'

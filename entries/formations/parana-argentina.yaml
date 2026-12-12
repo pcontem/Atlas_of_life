@@ -3,8 +3,7 @@ name: Parana
 rank: formation
 group: ''
 country: Argentina
-regions:
-- Entre Rios
+regions: [Entre Rios]
 location:
   lat: -31.765
   lng: -60.3
@@ -13,19 +12,9 @@ age:
   first_ma: 13.82
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- shallow subtidal indet.
-- estuary/bay
-- marine indet.
-lithology:
-- sandstone
-- mudstone
-- not reported
-pbdb_collections:
-- '55599'
-- '141508'
-- '141513'
-- '199484'
+environment: [shallow subtidal indet., estuary/bay, marine indet.]
+lithology: [sandstone, mudstone, not reported]
+pbdb_collections: ['55599', '141508', '141513', '199484']
 includes: []
 summary: ''
 paleoenvironment: ''

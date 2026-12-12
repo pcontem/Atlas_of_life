@@ -3,10 +3,7 @@ name: Khari Nadi
 rank: formation
 group: ''
 country: India
-regions:
-- Gujarat
-- Kachchh
-- Kutch
+regions: [Gujarat, Kachchh, Kutch]
 location:
   lat: 23.443
   lng: 68.913
@@ -15,18 +12,9 @@ age:
   first_ma: 23.04
   last_ma: 15.98
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- coastal indet.
-lithology:
-- claystone
-- marl
-- sandstone
-pbdb_collections:
-- '51585'
-- '58979'
-- '95769'
-- '97632'
+environment: [marine indet., coastal indet.]
+lithology: [claystone, marl, sandstone]
+pbdb_collections: ['51585', '58979', '95769', '97632']
 includes: []
 summary: ''
 paleoenvironment: ''

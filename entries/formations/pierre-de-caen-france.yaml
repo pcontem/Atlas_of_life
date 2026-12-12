@@ -3,9 +3,7 @@ name: Pierre de Caen
 rank: formation
 group: Calcaires de Caen
 country: France
-regions:
-- Basse-Normandie
-- Normandy
+regions: [Basse-Normandie, Normandy]
 location:
   lat: 49.101
   lng: -0.341
@@ -14,13 +12,9 @@ age:
   first_ma: 168.2
   last_ma: 165.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-lithology:
-- not reported
-pbdb_collections:
-- '138308'
-- '141169'
+environment: [marine indet.]
+lithology: [not reported]
+pbdb_collections: ['138308', '141169']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,10 +3,7 @@ name: Shanwang
 rank: formation
 group: ''
 country: China
-regions:
-- Jiangsu
-- Shaanxi
-- Shandong
+regions: [Jiangsu, Shaanxi, Shandong]
 location:
   lat: 35.389
   lng: 118.54
@@ -15,19 +12,9 @@ age:
   first_ma: 20.45
   last_ma: 15.98
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- lacustrine indet.
-lithology:
-- conglomerate
-- gravel
-- marl
-- sandstone
-pbdb_collections:
-- '41810'
-- '41811'
-- '41812'
-- '43398'
+environment: [terrestrial indet., lacustrine indet.]
+lithology: [conglomerate, gravel, marl, sandstone]
+pbdb_collections: ['41810', '41811', '41812', '43398']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,9 +3,7 @@ name: Mooreville Chalk
 rank: formation
 group: Selma
 country: United States
-regions:
-- Alabama
-- Arkansas
+regions: [Alabama, Arkansas]
 location:
   lat: 32.81
   lng: -87.98
@@ -20,11 +18,7 @@ environment:
 - offshore shelf
 - terrestrial indet.
 - deep subtidal shelf
-lithology:
-- chalk
-- not reported
-- '"limestone"'
-- claystone
+lithology: [chalk, not reported, '"limestone"', claystone]
 pbdb_collections:
 - '52053'
 - '80890'

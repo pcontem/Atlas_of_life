@@ -3,11 +3,7 @@ name: Belebei
 rank: formation
 group: ''
 country: Russia
-regions:
-- Bashkortostan
-- Kirov
-- Orenburg
-- Tatarstan
+regions: [Bashkortostan, Kirov, Orenburg, Tatarstan]
 location:
   lat: 54.104
   lng: 53.823
@@ -22,20 +18,8 @@ environment:
 - lacustrine delta plain
 - deltaic indet.
 - carbonate indet.
-lithology:
-- sandstone
-- lime mudstone
-- not reported
-- siltstone
-pbdb_collections:
-- '22644'
-- '27341'
-- '79166'
-- '79969'
-- '80057'
-- '84717'
-- '189415'
-- '189582'
+lithology: [sandstone, lime mudstone, not reported, siltstone]
+pbdb_collections: ['22644', '27341', '79166', '79969', '80057', '84717', '189415', '189582']
 includes:
 - PBDB collection “Belebei” has no formation but is a locality of the Belebei.
 summary: ''

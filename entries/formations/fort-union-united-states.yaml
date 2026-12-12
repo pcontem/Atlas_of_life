@@ -3,11 +3,7 @@ name: Fort Union
 rank: formation
 group: ''
 country: United States
-regions:
-- Colorado
-- Montana
-- North Dakota
-- Wyoming
+regions: [Colorado, Montana, North Dakota, Wyoming]
 location:
   lat: 44.893
   lng: -108.35
@@ -24,11 +20,7 @@ environment:
 - fluvial indet.
 - coarse channel fill
 - fine channel fill
-lithology:
-- not reported
-- sandstone
-- '"siliciclastic"'
-- siltstone
+lithology: [not reported, sandstone, '"siliciclastic"', siltstone]
 pbdb_collections:
 - '14666'
 - '14738'

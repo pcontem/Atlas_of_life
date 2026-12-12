@@ -3,9 +3,7 @@ name: Pebas
 rank: formation
 group: ''
 country: Peru
-regions:
-- Loreto
-- Maynas
+regions: [Loreto, Maynas]
 location:
   lat: -4.012
   lng: -73.367
@@ -21,11 +19,7 @@ environment:
 - fluvial indet.
 - lacustrine indet.
 - wet floodplain
-lithology:
-- lignite
-- not reported
-- mudstone
-- sandstone
+lithology: [lignite, not reported, mudstone, sandstone]
 pbdb_collections:
 - '166767'
 - '166768'

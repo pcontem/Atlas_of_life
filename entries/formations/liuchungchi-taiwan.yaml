@@ -3,9 +3,7 @@ name: Liuchungchi
 rank: formation
 group: ''
 country: Taiwan
-regions:
-- Chiayi
-- N/A
+regions: [Chiayi, N/A]
 location:
   lat: 23.44
   lng: 120.591
@@ -14,18 +12,9 @@ age:
   first_ma: 2.58
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- shoreface
-- coastal indet.
-- marine indet.
-lithology:
-- siltstone
-- sandstone
-- mudstone
-pbdb_collections:
-- '208820'
-- '232679'
-- '275913'
+environment: [shoreface, coastal indet., marine indet.]
+lithology: [siltstone, sandstone, mudstone]
+pbdb_collections: ['208820', '232679', '275913']
 includes: []
 summary: ''
 paleoenvironment: ''

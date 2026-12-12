@@ -3,8 +3,7 @@ name: Pysht
 rank: formation
 group: Twin River
 country: United States
-regions:
-- Washington
+regions: [Washington]
 location:
   lat: 48.16
   lng: -123.874
@@ -13,16 +12,9 @@ age:
   first_ma: 33.9
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- basinal (siliceous)
-- deep-water indet.
-lithology:
-- mudstone
-- siltstone
-pbdb_collections:
-- '45784'
-- '58964'
-- '205207'
+environment: [basinal (siliceous), deep-water indet.]
+lithology: [mudstone, siltstone]
+pbdb_collections: ['45784', '58964', '205207']
 includes: []
 summary: ''
 paleoenvironment: ''

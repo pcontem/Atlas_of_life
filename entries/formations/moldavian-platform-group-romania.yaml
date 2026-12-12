@@ -3,8 +3,7 @@ name: Moldavian Platform Group (beds not assigned to a formation)
 rank: formation
 group: Moldavian Platform
 country: Romania
-regions:
-- Ilfov
+regions: [Ilfov]
 location:
   lat: 46.643
   lng: 27.965
@@ -13,12 +12,9 @@ age:
   first_ma: 11.63
   last_ma: 7.246
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- '"floodplain"'
-lithology:
-- mudstone
-pbdb_collections:
-- '199755'
+environment: ['"floodplain"']
+lithology: [mudstone]
+pbdb_collections: ['199755']
 includes:
 - PBDB places these beds in the Moldavian Platform Group without naming the formation.
 summary: ''

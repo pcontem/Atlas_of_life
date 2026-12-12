@@ -3,8 +3,7 @@ name: Irene
 rank: formation
 group: ''
 country: Argentina
-regions:
-- Buenos Aires
+regions: [Buenos Aires]
 location:
   lat: -38.627
   lng: -60.607
@@ -13,24 +12,9 @@ age:
   first_ma: 8.0
   last_ma: 3.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- fluvial indet.
-lithology:
-- sandstone
-- siltstone
-- not reported
-- claystone
-pbdb_collections:
-- '191766'
-- '191768'
-- '191769'
-- '191776'
-- '191777'
-- '196694'
-- '198687'
-- '198689'
-- '198824'
+environment: [terrestrial indet., fluvial indet.]
+lithology: [sandstone, siltstone, not reported, claystone]
+pbdb_collections: ['191766', '191768', '191769', '191776', '191777', '196694', '198687', '198689', '198824']
 includes: []
 summary: ''
 paleoenvironment: ''

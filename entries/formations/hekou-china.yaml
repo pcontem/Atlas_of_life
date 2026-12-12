@@ -3,9 +3,7 @@ name: Hekou
 rank: formation
 group: Guifeng
 country: China
-regions:
-- Gansu
-- Jiangxi
+regions: [Gansu, Jiangxi]
 location:
   lat: 25.841
   lng: 114.967
@@ -14,19 +12,9 @@ age:
   first_ma: 125.77
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- lacustrine indet.
-lithology:
-- not reported
-- sandstone
-- siltstone
-pbdb_collections:
-- '155994'
-- '171312'
-- '182609'
-- '226995'
-- '228656'
+environment: [terrestrial indet., lacustrine indet.]
+lithology: [not reported, sandstone, siltstone]
+pbdb_collections: ['155994', '171312', '182609', '226995', '228656']
 includes:
 - PBDB records the unit of this collection only as '5'; the beds belong to the Lower Cretaceous Hekou Group of the
   Lanzhou-Minhe Basin, Gansu (English Wikipedia revision of Taohelong).

@@ -3,8 +3,7 @@ name: Laa
 rank: formation
 group: ''
 country: Austria
-regions:
-- Niederösterreich
+regions: [Niederösterreich]
 location:
   lat: 48.371
   lng: 16.352
@@ -13,15 +12,9 @@ age:
   first_ma: 15.98
   last_ma: 13.82
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- '"floodplain"'
-lithology:
-- sandstone
-pbdb_collections:
-- '45836'
-- '174065'
-- '174066'
+environment: [marine indet., '"floodplain"']
+lithology: [sandstone]
+pbdb_collections: ['45836', '174065', '174066']
 includes: []
 summary: ''
 paleoenvironment: ''

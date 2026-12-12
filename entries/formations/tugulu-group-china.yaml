@@ -3,10 +3,7 @@ name: Tugulu Group (beds not assigned to a formation)
 rank: formation
 group: Tugulu
 country: China
-regions:
-- Nei Mongol
-- Ningxia
-- Xinjiang
+regions: [Nei Mongol, Ningxia, Xinjiang]
 location:
   lat: 46.01
   lng: 86.317
@@ -15,19 +12,9 @@ age:
   first_ma: 137.05
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- fluvial-lacustrine indet.
-lithology:
-- mudstone
-- not reported
-- sandstone
-pbdb_collections:
-- '28919'
-- '52158'
-- '61095'
-- '68401'
-- '116313'
+environment: [terrestrial indet., fluvial-lacustrine indet.]
+lithology: [mudstone, not reported, sandstone]
+pbdb_collections: ['28919', '52158', '61095', '68401', '116313']
 includes:
 - PBDB places these beds in the Tugulu Group without naming the formation.
 summary: ''

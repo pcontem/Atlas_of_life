@@ -3,8 +3,7 @@ name: Middleton
 rank: formation
 group: Beaufort
 country: South Africa
-regions:
-- Eastern Cape
+regions: [Eastern Cape]
 location:
   lat: -32.001
   lng: 24.204
@@ -13,14 +12,8 @@ age:
   first_ma: 259.857
   last_ma: 254.14
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- '"floodplain"'
-lithology:
-- mudstone
-- '"siliciclastic"'
-- not reported
-- sandstone
+environment: [terrestrial indet., '"floodplain"']
+lithology: [mudstone, '"siliciclastic"', not reported, sandstone]
 pbdb_collections:
 - '80174'
 - '80176'

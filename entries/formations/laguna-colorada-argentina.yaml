@@ -3,8 +3,7 @@ name: Laguna Colorada
 rank: formation
 group: El Tranquilo
 country: Argentina
-regions:
-- Santa Cruz
+regions: [Santa Cruz]
 location:
   lat: -48.083
   lng: -68.307
@@ -13,15 +12,9 @@ age:
   first_ma: 227.3
   last_ma: 192.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- pond
-- terrestrial indet.
-lithology:
-- siltstone
-pbdb_collections:
-- '52015'
-- '145209'
-- '179278'
+environment: [pond, terrestrial indet.]
+lithology: [siltstone]
+pbdb_collections: ['52015', '145209', '179278']
 includes: []
 summary: ''
 paleoenvironment: ''

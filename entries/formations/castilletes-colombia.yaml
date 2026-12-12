@@ -3,9 +3,7 @@ name: Castilletes
 rank: formation
 group: ''
 country: Colombia
-regions:
-- Guajira
-- La Guajira
+regions: [Guajira, La Guajira]
 location:
   lat: 11.927
   lng: -71.328
@@ -19,17 +17,8 @@ environment:
 - terrestrial indet.
 - fluvial-deltaic indet.
 - marginal marine indet.
-lithology:
-- siltstone
-- sandstone
-- mudstone
-pbdb_collections:
-- '157344'
-- '162005'
-- '176826'
-- '176828'
-- '190376'
-- '190377'
+lithology: [siltstone, sandstone, mudstone]
+pbdb_collections: ['157344', '162005', '176826', '176828', '190376', '190377']
 includes: []
 summary: ''
 paleoenvironment: ''

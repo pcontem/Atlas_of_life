@@ -3,12 +3,7 @@ name: Nusplingen Limestone
 rank: formation
 group: ''
 country: Germany
-regions:
-- Baden-Württemberg
-- Bavaria
-- Eastern Bavaria
-- Franconia
-- Lower Saxony
+regions: [Baden-Württemberg, Bavaria, Eastern Bavaria, Franconia, Lower Saxony]
 location:
   lat: 48.125
   lng: 8.875
@@ -17,15 +12,9 @@ age:
   first_ma: 152.21
   last_ma: 149.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- open shallow subtidal
-- lagoonal/restricted shallow subtidal
-lithology:
-- lime mudstone
-- '"limestone"'
-pbdb_collections:
-- '41817'
-- '229120'
+environment: [open shallow subtidal, lagoonal/restricted shallow subtidal]
+lithology: [lime mudstone, '"limestone"']
+pbdb_collections: ['41817', '229120']
 includes:
 - PBDB collection “Nusplingen quarry (SMNS collection)” has no formation but is a locality of the Nusplingen Limestone.
 summary: ''

@@ -3,8 +3,7 @@ name: Shengjinkou
 rank: formation
 group: Tugulu
 country: China
-regions:
-- Xinjiang
+regions: [Xinjiang]
 location:
   lat: 42.75
   lng: 92.5
@@ -13,19 +12,9 @@ age:
   first_ma: 137.05
   last_ma: 132.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- lacustrine indet.
-- terrestrial indet.
-lithology:
-- sandstone
-- not reported
-- mudstone
-pbdb_collections:
-- '58103'
-- '203178'
-- '221560'
-- '221561'
-- '221562'
+environment: [lacustrine indet., terrestrial indet.]
+lithology: [sandstone, not reported, mudstone]
+pbdb_collections: ['58103', '203178', '221560', '221561', '221562']
 includes: []
 summary: ''
 paleoenvironment: ''

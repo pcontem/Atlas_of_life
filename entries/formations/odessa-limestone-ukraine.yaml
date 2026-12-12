@@ -3,9 +3,7 @@ name: Odessa limestone
 rank: formation
 group: ''
 country: Ukraine
-regions:
-- Cherson
-- Odessa
+regions: [Cherson, Odessa]
 location:
   lat: 46.481
   lng: 30.674
@@ -14,16 +12,9 @@ age:
   first_ma: 11.63
   last_ma: 2.245
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- karst indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '39816'
-- '50943'
-- '75796'
-- '76293'
+environment: [terrestrial indet., karst indet.]
+lithology: [sandstone]
+pbdb_collections: ['39816', '50943', '75796', '76293']
 includes:
 - PBDB collection “Catacombs of Odessa, Ukraine” has no formation but is a locality of the Odessa limestone.
 - PBDB collection “Odessa Region” has no formation but is a locality of the Odessa limestone.

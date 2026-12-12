@@ -3,9 +3,7 @@ name: Deep River
 rank: formation
 group: ''
 country: United States
-regions:
-- Montana
-- Wyoming
+regions: [Montana, Wyoming]
 location:
   lat: 46.0
   lng: -110.978
@@ -14,14 +12,9 @@ age:
   first_ma: 16.3
   last_ma: 12.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-lithology:
-- not reported
-pbdb_collections:
-- '191916'
-- '191921'
-- '231898'
+environment: [terrestrial indet.]
+lithology: [not reported]
+pbdb_collections: ['191916', '191921', '231898']
 includes: []
 summary: ''
 paleoenvironment: ''

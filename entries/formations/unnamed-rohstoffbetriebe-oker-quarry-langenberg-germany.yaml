@@ -3,11 +3,7 @@ name: Unnamed beds, Rohstoffbetriebe Oker Quarry, Langenberg
 rank: formation
 group: ''
 country: Germany
-regions:
-- Eastern Bavaria
-- Lower Saxony
-- Neuffen
-- Niedersachsen
+regions: [Eastern Bavaria, Lower Saxony, Neuffen, Niedersachsen]
 location:
   lat: 52.0
   lng: 10.0
@@ -16,12 +12,9 @@ age:
   first_ma: 154.8
   last_ma: 149.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- lagoonal/restricted shallow subtidal
-lithology:
-- '"limestone"'
-pbdb_collections:
-- '136167'
+environment: [lagoonal/restricted shallow subtidal]
+lithology: ['"limestone"']
+pbdb_collections: ['136167']
 includes: []
 summary: ''
 paleoenvironment: ''

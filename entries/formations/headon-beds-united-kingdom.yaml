@@ -3,8 +3,7 @@ name: Headon Beds
 rank: formation
 group: ''
 country: United Kingdom
-regions:
-- England
+regions: [England]
 location:
   lat: 50.725
   lng: -1.593
@@ -13,21 +12,9 @@ age:
   first_ma: 37.71
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- terrestrial indet.
-lithology:
-- sandstone
-- packstone
-- claystone
-- not reported
-pbdb_collections:
-- '39643'
-- '39662'
-- '39665'
-- '39667'
-- '39838'
-- '181272'
+environment: [marine indet., terrestrial indet.]
+lithology: [sandstone, packstone, claystone, not reported]
+pbdb_collections: ['39643', '39662', '39665', '39667', '39838', '181272']
 includes: []
 summary: ''
 paleoenvironment: ''

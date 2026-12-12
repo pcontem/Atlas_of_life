@@ -3,10 +3,7 @@ name: Dorotea
 rank: formation
 group: ''
 country: Chile
-regions:
-- Magallanes y Antártica Chilena
-- Puerto Natales
-- Última Esperanza
+regions: [Magallanes y Antártica Chilena, Puerto Natales, Última Esperanza]
 location:
   lat: -50.712
   lng: -72.537
@@ -21,16 +18,8 @@ environment:
 - fluvial indet.
 - marginal marine indet.
 - marine indet.
-lithology:
-- mudstone
-- sandstone
-pbdb_collections:
-- '208356'
-- '210129'
-- '210130'
-- '210648'
-- '230991'
-- '275363'
+lithology: [mudstone, sandstone]
+pbdb_collections: ['208356', '210129', '210130', '210648', '230991', '275363']
 includes: []
 summary: ''
 paleoenvironment: ''

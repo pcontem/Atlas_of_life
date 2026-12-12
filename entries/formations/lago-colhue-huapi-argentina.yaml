@@ -3,8 +3,7 @@ name: Lago Colhué Huapi
 rank: formation
 group: Chubut
 country: Argentina
-regions:
-- Chubut
+regions: [Chubut]
 location:
   lat: -45.62
   lng: -68.605
@@ -13,20 +12,9 @@ age:
   first_ma: 89.8
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- '"channel"'
-- '"floodplain"'
-lithology:
-- not reported
-- sandstone
-pbdb_collections:
-- '46148'
-- '51618'
-- '51620'
-- '52909'
-- '58574'
-- '275222'
+environment: [terrestrial indet., '"channel"', '"floodplain"']
+lithology: [not reported, sandstone]
+pbdb_collections: ['46148', '51618', '51620', '52909', '58574', '275222']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,9 +3,7 @@ name: Unnamed beds, Konso - Interval 1
 rank: formation
 group: ''
 country: Ethiopia
-regions:
-- Afar
-- Ethiopian Rift
+regions: [Afar, Ethiopian Rift]
 location:
   lat: 5.25
   lng: 37.5
@@ -14,19 +12,9 @@ age:
   first_ma: 2.58
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- alluvial fan
-lithology:
-- claystone
-pbdb_collections:
-- '22491'
-- '22492'
-- '22493'
-- '22494'
-- '22496'
-- '22497'
-- '22498'
-- '22499'
+environment: [alluvial fan]
+lithology: [claystone]
+pbdb_collections: ['22491', '22492', '22493', '22494', '22496', '22497', '22498', '22499']
 includes: []
 summary: ''
 paleoenvironment: ''

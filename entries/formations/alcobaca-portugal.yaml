@@ -3,8 +3,7 @@ name: Alcobaça
 rank: formation
 group: ''
 country: Portugal
-regions:
-- Centro
+regions: [Centro]
 location:
   lat: 39.663
   lng: -8.8
@@ -19,19 +18,8 @@ environment:
 - reef, buildup or bioherm
 - marine indet.
 - coarse channel fill
-lithology:
-- not reported
-- coal
-- '"limestone"'
-- claystone
-pbdb_collections:
-- '24563'
-- '49229'
-- '49244'
-- '73610'
-- '75968'
-- '138023'
-- '163136'
+lithology: [not reported, coal, '"limestone"', claystone]
+pbdb_collections: ['24563', '49229', '49244', '73610', '75968', '138023', '163136']
 includes: []
 summary: ''
 paleoenvironment: ''

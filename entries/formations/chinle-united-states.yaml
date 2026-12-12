@@ -3,12 +3,7 @@ name: Chinle
 rank: formation
 group: ''
 country: United States
-regions:
-- Arizona
-- 'Arizona '
-- Colorado
-- New Mexico
-- Utah
+regions: [Arizona, 'Arizona ', Colorado, New Mexico, Utah]
 location:
   lat: 35.033
   lng: -109.786
@@ -29,11 +24,7 @@ environment:
 - lacustrine indet.
 - wet floodplain
 - pond
-lithology:
-- not reported
-- mudstone
-- siltstone
-- conglomerate
+lithology: [not reported, mudstone, siltstone, conglomerate]
 pbdb_collections:
 - '22705'
 - '39160'

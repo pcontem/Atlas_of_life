@@ -3,9 +3,7 @@ name: Rybushka
 rank: formation
 group: ''
 country: Russia
-regions:
-- Penza
-- Saratov
+regions: [Penza, Saratov]
 location:
   lat: 51.243
   lng: 44.954
@@ -14,16 +12,9 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-lithology:
-- sandstone
-- not reported
-pbdb_collections:
-- '65036'
-- '141001'
-- '157353'
-- '240983'
+environment: [marine indet.]
+lithology: [sandstone, not reported]
+pbdb_collections: ['65036', '141001', '157353', '240983']
 includes: []
 summary: ''
 paleoenvironment: ''
