@@ -3,7 +3,8 @@ name: Maastricht
 rank: formation
 group: ''
 country: Netherlands
-regions: [Limburg]
+regions:
+- Limburg
 location:
   lat: 50.828
   lng: 5.726
@@ -14,11 +15,21 @@ age:
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - carbonate indet.
-- marine indet.
 - deep subtidal indet.
+- marine indet.
 - shallow subtidal indet.
-lithology: [chalk, '"limestone"', not reported, packstone]
-pbdb_collections: ['3915', '62496', '123181', '138726', '142084', '170081']
+lithology:
+- chalk
+- packstone
+- '"limestone"'
+- not reported
+pbdb_collections:
+- '3915'
+- '62496'
+- '123181'
+- '138726'
+- '142084'
+- '170081'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Sopas
 rank: formation
 group: ''
 country: Uruguay
-regions: [Salto]
+regions:
+- Salto
 location:
   lat: -31.25
   lng: -57.524
@@ -12,9 +13,17 @@ age:
   first_ma: 0.4
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet.]
-lithology: [conglomerate, sandstone, not reported]
-pbdb_collections: ['140159', '211641', '212323']
+environment:
+- fluvial indet.
+- terrestrial indet.
+lithology:
+- conglomerate
+- sandstone
+- not reported
+pbdb_collections:
+- '140159'
+- '211641'
+- '212323'
 includes: []
 summary: ''
 paleoenvironment: ''

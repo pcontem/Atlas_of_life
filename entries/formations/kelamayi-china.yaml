@@ -3,7 +3,8 @@ name: Kelamayi
 rank: formation
 group: ''
 country: China
-regions: [Xinjiang]
+regions:
+- Xinjiang
 location:
   lat: 43.987
   lng: 88.869
@@ -12,9 +13,15 @@ age:
   first_ma: 247.0
   last_ma: 237.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: ['"siliciclastic"', not reported]
-pbdb_collections: ['68023', '88066', '143379']
+environment:
+- terrestrial indet.
+lithology:
+- '"siliciclastic"'
+- not reported
+pbdb_collections:
+- '68023'
+- '88066'
+- '143379'
 includes: []
 summary: ''
 paleoenvironment: ''

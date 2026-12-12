@@ -3,7 +3,10 @@ name: Unnamed beds, Cerin
 rank: formation
 group: ''
 country: France
-regions: [Auvergne-Rhône-Alpes, Lorraine, Provence-Alpes-Côte d'Azur]
+regions:
+- Auvergne-Rhône-Alpes
+- Lorraine
+- Provence-Alpes-Côte d'Azur
 location:
   lat: 45.78
   lng: 5.549
@@ -12,9 +15,16 @@ age:
   first_ma: 154.8
   last_ma: 149.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, terrestrial indet.]
-lithology: [lime mudstone, '"limestone"']
-pbdb_collections: ['24426', '92110', '191086']
+environment:
+- lagoonal/restricted shallow subtidal
+- terrestrial indet.
+lithology:
+- '"limestone"'
+- lime mudstone
+pbdb_collections:
+- '24426'
+- '92110'
+- '191086'
 includes: []
 summary: ''
 paleoenvironment: ''

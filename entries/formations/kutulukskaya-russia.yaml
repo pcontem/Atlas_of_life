@@ -3,7 +3,8 @@ name: Kutulukskaya
 rank: formation
 group: ''
 country: Russia
-regions: [Orenburg]
+regions:
+- Orenburg
 location:
   lat: 52.352
   lng: 53.689
@@ -13,12 +14,19 @@ age:
   last_ma: 256.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- deltaic indet.
-- terrestrial indet.
 - fine channel fill
+- terrestrial indet.
 - fluvial-deltaic indet.
-lithology: [sandstone, conglomerate, claystone]
-pbdb_collections: ['86484', '189400', '189495', '196152']
+- deltaic indet.
+lithology:
+- sandstone
+- claystone
+- conglomerate
+pbdb_collections:
+- '86484'
+- '189400'
+- '189495'
+- '196152'
 includes: []
 summary: ''
 paleoenvironment: ''

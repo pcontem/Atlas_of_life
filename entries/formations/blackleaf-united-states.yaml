@@ -3,7 +3,8 @@ name: Blackleaf
 rank: formation
 group: Colorado
 country: United States
-regions: [Montana]
+regions:
+- Montana
 location:
   lat: 44.537
   lng: -112.599
@@ -12,9 +13,15 @@ age:
   first_ma: 106.3
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"floodplain"', fluvial-deltaic indet.]
-lithology: [mudstone, siltstone]
-pbdb_collections: ['73373', '137590']
+environment:
+- '"floodplain"'
+- fluvial-deltaic indet.
+lithology:
+- mudstone
+- siltstone
+pbdb_collections:
+- '73373'
+- '137590'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,10 @@ name: Khodzhakul
 rank: formation
 group: ''
 country: Uzbekistan
-regions: [Karakalpakistan, Karakalpakstan, Navoi]
+regions:
+- Karakalpakistan
+- Karakalpakstan
+- Navoi
 location:
   lat: 40.1
   lng: 65.8
@@ -12,8 +15,14 @@ age:
   first_ma: 100.5
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., coastal indet., fluvial indet., estuary/bay]
-lithology: [not reported, sandstone]
+environment:
+- terrestrial indet.
+- estuary/bay
+- fluvial indet.
+- coastal indet.
+lithology:
+- not reported
+- sandstone
 pbdb_collections:
 - '58208'
 - '58466'

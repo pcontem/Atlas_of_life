@@ -3,7 +3,8 @@ name: Karchowice
 rank: formation
 group: Muschelkalk
 country: Poland
-regions: [Opole]
+regions:
+- Opole
 location:
   lat: 50.542
   lng: 18.233
@@ -12,9 +13,15 @@ age:
   first_ma: 247.0
   last_ma: 241.464
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['reef, buildup or bioherm', perireef or subreef]
-lithology: ['"reef rocks"', '"limestone"']
-pbdb_collections: ['34729', '116890']
+environment:
+- perireef or subreef
+- reef, buildup or bioherm
+lithology:
+- '"limestone"'
+- '"reef rocks"'
+pbdb_collections:
+- '34729'
+- '116890'
 includes: []
 summary: ''
 paleoenvironment: ''

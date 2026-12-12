@@ -3,7 +3,9 @@ name: Graneros Shale
 rank: formation
 group: Colorado
 country: United States
-regions: [Colorado, Wyoming]
+regions:
+- Colorado
+- Wyoming
 location:
   lat: 39.678
   lng: -104.422
@@ -12,9 +14,13 @@ age:
   first_ma: 100.5
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: ['"shale"']
-pbdb_collections: ['77350', '123469']
+environment:
+- marine indet.
+lithology:
+- '"shale"'
+pbdb_collections:
+- '77350'
+- '123469'
 includes: []
 summary: ''
 paleoenvironment: ''

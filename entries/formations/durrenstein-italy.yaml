@@ -3,7 +3,8 @@ name: Durrenstein
 rank: formation
 group: ''
 country: Italy
-regions: [Belluno]
+regions:
+- Belluno
 location:
   lat: 46.533
   lng: 12.133
@@ -12,9 +13,12 @@ age:
   first_ma: 233.6
   last_ma: 227.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [open shallow subtidal]
-lithology: [sandstone]
-pbdb_collections: ['99311']
+environment:
+- open shallow subtidal
+lithology:
+- sandstone
+pbdb_collections:
+- '99311'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Unnamed beds, Mulheim am Main
 rank: formation
 group: ''
 country: Germany
-regions: [Bavaria]
+regions:
+- Bavaria
 location:
   lat: 50.116
   lng: 8.837
@@ -12,9 +13,12 @@ age:
   first_ma: 149.2
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal]
-lithology: ['"limestone"']
-pbdb_collections: ['154723']
+environment:
+- lagoonal/restricted shallow subtidal
+lithology:
+- '"limestone"'
+pbdb_collections:
+- '154723'
 includes: []
 summary: ''
 paleoenvironment: ''

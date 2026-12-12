@@ -3,7 +3,10 @@ name: Ituzaingo
 rank: formation
 group: ''
 country: Argentina
-regions: [Entre Rios, Entre Ríos, Paraná]
+regions:
+- Entre Rios
+- Entre Ríos
+- Paraná
 location:
   lat: -31.601
   lng: -60.308
@@ -12,9 +15,21 @@ age:
   first_ma: 11.63
   last_ma: 5.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet., marine indet.]
-lithology: [conglomerate, gravel, sandstone]
-pbdb_collections: ['55600', '140471', '140472', '204596', '212306', '235747']
+environment:
+- terrestrial indet.
+- fluvial indet.
+- marine indet.
+lithology:
+- conglomerate
+- gravel
+- sandstone
+pbdb_collections:
+- '55600'
+- '140471'
+- '140472'
+- '204596'
+- '212306'
+- '235747'
 includes: []
 summary: ''
 paleoenvironment: ''

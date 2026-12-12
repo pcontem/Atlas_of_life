@@ -3,7 +3,9 @@ name: Normandien
 rank: formation
 group: Beaufort
 country: South Africa
-regions: [Free State, KwaZulu-Natal]
+regions:
+- Free State
+- KwaZulu-Natal
 location:
   lat: -28.417
   lng: 29.101
@@ -12,9 +14,16 @@ age:
   first_ma: 259.857
   last_ma: 247.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported, '"siliciclastic"']
-pbdb_collections: ['34815', '88282', '144328', '179328']
+environment:
+- terrestrial indet.
+lithology:
+- '"siliciclastic"'
+- not reported
+pbdb_collections:
+- '34815'
+- '88282'
+- '144328'
+- '179328'
 includes: []
 summary: ''
 paleoenvironment: ''

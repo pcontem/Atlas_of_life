@@ -3,7 +3,9 @@ name: Ksar Metlili
 rank: formation
 group: ''
 country: Morocco
-regions: [Figuig, Oriental]
+regions:
+- Figuig
+- Oriental
 location:
   lat: 32.701
   lng: -3.217
@@ -12,9 +14,15 @@ age:
   first_ma: 145.06
   last_ma: 141.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deltaic indet.]
-lithology: [sandstone]
-pbdb_collections: ['45726', '204918', '204936', '204990']
+environment:
+- deltaic indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '45726'
+- '204918'
+- '204936'
+- '204990'
 includes: []
 summary: ''
 paleoenvironment: ''

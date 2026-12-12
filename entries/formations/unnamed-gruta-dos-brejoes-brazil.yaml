@@ -3,18 +3,41 @@ name: Unnamed beds, Gruta dos Brejões
 rank: formation
 group: ''
 country: Brazil
-regions: [Bahia, Minas Gerais]
+regions:
+- Acre
+- Alagoas
+- Bahia
+- Ceara
+- Espirito Santo
+- Mato Grosso do Sul
+- Minas Geraes
+- Minas Gerais
+- Paraiba
+- Pernambuco
+- Piaui
+- Rio Grand do Sul
+- Rio Grande do Norte
+- Rio Grande do Sul
+- Rio de Janeiro
+- Sao Paulo
+- Sergipe
 location:
-  lat: -11.0
-  lng: -41.435
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -10.988
+  lng: -41.478
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
-  last_ma: 0.0117
+  last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave]
-lithology: ['"siliciclastic"']
-pbdb_collections: ['194571']
+environment:
+- terrestrial indet.
+- cave
+lithology:
+- not reported
+- '"siliciclastic"'
+pbdb_collections:
+- '136420'
+- '194571'
 includes: []
 summary: ''
 paleoenvironment: ''

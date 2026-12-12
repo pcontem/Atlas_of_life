@@ -3,7 +3,8 @@ name: Fruitland
 rank: formation
 group: ''
 country: United States
-regions: [New Mexico]
+regions:
+- New Mexico
 location:
   lat: 36.271
   lng: -108.088
@@ -15,11 +16,15 @@ age:
 environment:
 - terrestrial indet.
 - marine indet.
-- crevasse splay
 - pond
-- coarse channel fill
 - channel lag
-lithology: [not reported, '"shale"', sandstone, mudstone]
+- crevasse splay
+- coarse channel fill
+lithology:
+- not reported
+- '"shale"'
+- sandstone
+- mudstone
 pbdb_collections:
 - '12584'
 - '14436'

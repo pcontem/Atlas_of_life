@@ -5,16 +5,21 @@ group: ''
 country: Egypt
 regions: []
 location:
-  lat: 29.306
-  lng: 30.059
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 29.301
+  lng: 30.052
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 41.03
-  last_ma: 37.71
+  last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet.]
-lithology: ['"shale"']
-pbdb_collections: ['124905']
+environment:
+- marginal marine indet.
+- coastal indet.
+lithology:
+- '"shale"'
+pbdb_collections:
+- '47934'
+- '124905'
 includes: []
 summary: ''
 paleoenvironment: ''

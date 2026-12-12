@@ -3,7 +3,8 @@ name: Falling Creek
 rank: formation
 group: Doswell
 country: United States
-regions: [Virginia]
+regions:
+- Virginia
 location:
   lat: 37.826
   lng: -77.433
@@ -17,8 +18,18 @@ environment:
 - terrestrial indet.
 - lacustrine - small
 - fluvial-lacustrine indet.
-lithology: [sandstone, not reported, siltstone, '"shale"']
-pbdb_collections: ['68950', '68954', '68957', '68958', '68962', '88045']
+lithology:
+- sandstone
+- not reported
+- siltstone
+- '"shale"'
+pbdb_collections:
+- '68950'
+- '68954'
+- '68957'
+- '68958'
+- '68962'
+- '88045'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Toolebuc
 rank: formation
 group: Rolling Downs
 country: Australia
-regions: [Queensland]
+regions:
+- Queensland
 location:
   lat: -20.867
   lng: 142.851
@@ -16,9 +17,13 @@ environment:
 - marine indet.
 - carbonate indet.
 - offshore
-- basinal (carbonate)
 - shallow subtidal indet.
-lithology: [not reported, '"limestone"', lime mudstone, mudstone]
+- basinal (carbonate)
+lithology:
+- not reported
+- '"limestone"'
+- lime mudstone
+- mudstone
 pbdb_collections:
 - '47057'
 - '56885'

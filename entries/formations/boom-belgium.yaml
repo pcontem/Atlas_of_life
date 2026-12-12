@@ -3,7 +3,8 @@ name: Boom
 rank: formation
 group: ''
 country: Belgium
-regions: [Antwerpen]
+regions:
+- Antwerpen
 location:
   lat: 51.086
   lng: 4.364
@@ -12,9 +13,18 @@ age:
   first_ma: 33.9
   last_ma: 27.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., coastal indet.]
-lithology: [claystone, not reported]
-pbdb_collections: ['52047', '89429', '277884', '277888', '277889']
+environment:
+- marine indet.
+- coastal indet.
+lithology:
+- claystone
+- not reported
+pbdb_collections:
+- '52047'
+- '89429'
+- '277884'
+- '277888'
+- '277889'
 includes: []
 summary: ''
 paleoenvironment: ''

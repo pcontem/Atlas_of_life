@@ -3,7 +3,11 @@ name: Unnamed beds, Montrouge 2
 rank: formation
 group: ''
 country: France
-regions: [Aquitaine, Jura, Nord-Pas-de-Calais, Poitou-Charentes]
+regions:
+- Aquitaine
+- Jura
+- Nord-Pas-de-Calais
+- Poitou-Charentes
 location:
   lat: 50.75
   lng: 1.633
@@ -12,9 +16,12 @@ age:
   first_ma: 145.06
   last_ma: 141.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [estuary/bay]
-lithology: [sandstone]
-pbdb_collections: ['92144']
+environment:
+- estuary/bay
+lithology:
+- sandstone
+pbdb_collections:
+- '92144'
 includes: []
 summary: ''
 paleoenvironment: ''

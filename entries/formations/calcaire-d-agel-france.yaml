@@ -3,7 +3,8 @@ name: Calcaire d'Agel
 rank: formation
 group: ''
 country: France
-regions: [Languedoc-Roussillon-Midi-Pyrénées]
+regions:
+- Languedoc-Roussillon-Midi-Pyrénées
 location:
   lat: 43.325
   lng: 2.738
@@ -12,9 +13,12 @@ age:
   first_ma: 56.0
   last_ma: 48.07
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['179574']
+environment:
+- marine indet.
+lithology:
+- '"limestone"'
+pbdb_collections:
+- '179574'
 includes: []
 summary: ''
 paleoenvironment: ''

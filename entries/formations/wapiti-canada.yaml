@@ -3,7 +3,8 @@ name: Wapiti
 rank: formation
 group: ''
 country: Canada
-regions: [Alberta]
+regions:
+- Alberta
 location:
   lat: 55.067
   lng: -119.477
@@ -14,12 +15,24 @@ age:
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- crevasse splay
 - fluvial indet.
-- channel lag
 - wet floodplain
-lithology: [sandstone, not reported, siltstone, coal]
-pbdb_collections: ['22699', '87125', '89605', '138447', '161248', '163050', '220129', '227125']
+- crevasse splay
+- channel lag
+lithology:
+- sandstone
+- not reported
+- siltstone
+- coal
+pbdb_collections:
+- '22699'
+- '87125'
+- '89605'
+- '138447'
+- '161248'
+- '163050'
+- '220129'
+- '227125'
 includes: []
 summary: ''
 paleoenvironment: ''

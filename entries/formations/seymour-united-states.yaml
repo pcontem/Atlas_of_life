@@ -3,18 +3,22 @@ name: Seymour
 rank: formation
 group: ''
 country: United States
-regions: [Texas]
+regions:
+- Texas
 location:
-  lat: 33.75
-  lng: -99.5
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 33.775
+  lng: -99.6
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 1.4
   last_ma: 0.21
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
+environment:
+- terrestrial indet.
 lithology: []
-pbdb_collections: ['20342']
+pbdb_collections:
+- '20164'
+- '20342'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,18 +3,26 @@ name: Beglia
 rank: formation
 group: ''
 country: Tunisia
-regions: [Gafsa]
+regions:
+- Gafsa
 location:
   lat: 34.0
   lng: 8.0
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 13.82
-  last_ma: 7.246
+  last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., lacustrine indet.]
-lithology: [sandstone]
-pbdb_collections: ['35277', '35279', '35281']
+environment:
+- fluvial indet.
+- lacustrine indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '34805'
+- '35277'
+- '35279'
+- '35281'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Jbel Guersif
 rank: formation
 group: Subatlas
 country: Morocco
-regions: [Meknès-Tafilalet]
+regions:
+- Meknès-Tafilalet
 location:
   lat: 31.61
   lng: -5.66
@@ -12,9 +13,14 @@ age:
   first_ma: 59.24
   last_ma: 56.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [peritidal]
-lithology: ['"limestone"']
-pbdb_collections: ['88301', '133243', '137197']
+environment:
+- peritidal
+lithology:
+- '"limestone"'
+pbdb_collections:
+- '88301'
+- '133243'
+- '137197'
 includes: []
 summary: ''
 paleoenvironment: ''

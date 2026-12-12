@@ -3,18 +3,27 @@ name: Purisima
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions:
+- California
 location:
-  lat: 37.302
-  lng: -122.405
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 37.131
+  lng: -122.224
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 5.333
+  first_ma: 7.246
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., marine indet.]
-lithology: [sandstone, conglomerate]
-pbdb_collections: ['66819', '184951', '203404']
+environment:
+- coastal indet.
+- marine indet.
+lithology:
+- sandstone
+- conglomerate
+pbdb_collections:
+- '52217'
+- '66819'
+- '184951'
+- '203404'
 includes: []
 summary: ''
 paleoenvironment: ''

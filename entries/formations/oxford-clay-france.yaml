@@ -3,7 +3,8 @@ name: Oxford Clay
 rank: formation
 group: Ancholme
 country: France
-regions: [Nord-Pas-de-Calais]
+regions:
+- Nord-Pas-de-Calais
 location:
   lat: 52.55
   lng: -0.244
@@ -12,10 +13,26 @@ age:
   first_ma: 165.3
   last_ma: 161.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore indet., marine indet., offshore]
-lithology: [mudstone, not reported, claystone]
-pbdb_collections: ['109800', '119668', '119669', '130656', '133067', '133586', '133587', '140700', '141861', '141874',
-  '142299']
+environment:
+- offshore indet.
+- marine indet.
+- offshore
+lithology:
+- mudstone
+- not reported
+- claystone
+pbdb_collections:
+- '109800'
+- '119668'
+- '119669'
+- '130656'
+- '133067'
+- '133586'
+- '133587'
+- '140700'
+- '141861'
+- '141874'
+- '142299'
 includes: []
 summary: ''
 paleoenvironment: ''

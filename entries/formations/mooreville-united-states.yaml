@@ -3,7 +3,8 @@ name: Mooreville
 rank: formation
 group: Selma
 country: United States
-regions: [Alabama]
+regions:
+- Alabama
 location:
   lat: 32.537
   lng: -87.367
@@ -12,9 +13,13 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['211848', '211849']
+environment:
+- terrestrial indet.
+lithology:
+- not reported
+pbdb_collections:
+- '211848'
+- '211849'
 includes: []
 summary: ''
 paleoenvironment: ''

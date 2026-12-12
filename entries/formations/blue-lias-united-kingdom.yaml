@@ -3,7 +3,9 @@ name: Blue Lias
 rank: formation
 group: Lias
 country: United Kingdom
-regions: [England, Wales]
+regions:
+- England
+- Wales
 location:
   lat: 51.144
   lng: -2.772
@@ -16,9 +18,13 @@ environment:
 - marine indet.
 - marginal marine indet.
 - shallow subtidal indet.
-- offshore
 - carbonate indet.
-lithology: [not reported, '"limestone"', '"shale"', mudstone]
+- offshore
+lithology:
+- not reported
+- '"limestone"'
+- '"shale"'
+- mudstone
 pbdb_collections:
 - '37812'
 - '87878'

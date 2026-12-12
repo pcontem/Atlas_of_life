@@ -1137,6 +1137,32 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   revision; PBDB: Dasyuridae Barinyainae); Lagostrophus and Tjukuru in Macropodidae incertae sedis (PBDB: Sthenurinae; the
   banded hare-wallaby and Sthenurinae revisions disagree); Gaylordia (PBDB Malleodectidae, but Brazilian) in Australidelphia
   incertae sedis.
+## 2026-12-11 — Afrotheria volume
+- Backbone node Afrotheria with Proboscidea, Afroinsectiphilia, Paenungulata and their families and genus nodes is replaced by the
+  volume `afrotheria` (root Afrotheria, attached to the backbone node Eutheria). Galegeeska (backbone genus, a sengi) is written from
+  its Wikipedia revision; Palaeomasia was a misspelling of Palaeoamasia.
+- Structure from the cited revisions checked against PBDB: Afrotheria > Afroinsectiphilia (Orycteropodidae, Macroscelidea,
+  Afrosoricida > Tenrecidae, Potamogalidae, Chrysochloridae) and Paenungulatomorpha > Embrithopoda (Arsinoitheriidae) and Paenungulata
+  > Hyracoidea (Procaviidae), Tethytheria > Proboscidea (Deinotheriidae, Elephantiformes > Elephantimorpha > Mammutidae, Elephantida >
+  Stegodontidae, Elephantidae) and Sirenia (Prorastomidae, Dugongidae, Trichechidae).
+- Not used as clades: Tubulidentata (one family); Afroinsectivora (its title redirects to Afroinsectiphilia); Gomphotheriidae
+  (paraphyletic, Gomphothere revision), Amebelodontidae (possibly polyphyletic) and Choerolophodontidae (no defining features in its
+  revision): their genera sit in Elephantida; Palaeomastodontidae (its title redirects to Palaeomastodon): Phiomia and Palaeomastodon
+  sit in Elephantiformes; Numidotheriidae, Barytheriidae, Moeritheriidae and Phosphatheriidae (early proboscideans with thin or
+  single-genus articles) sit in Proboscidea; Protosirenidae (no features in its revision) sits in Sirenia; the fossil hyracoid
+  families (Geniohyidae, Titanohyracidae, Pliohyracidae; "Saghatheriidae" is polyphyletic per the Hyracoidea revision) and the
+  sengi families Rhynchocyonidae and Myohyracidae sit in Hyracoidea and Macroscelidea; Palaeoamasiidae (PBDB: a subfamily of
+  Arsinoitheriidae) sits in Arsinoitheriidae.
+- Literature over PBDB: Embrithopoda in Paenungulatomorpha, not Tethytheria (the Embrithopoda revision reports a study that puts
+  them outside paenungulates and recent finds that make them early paenungulates; M2); Ptolemaiida (Ptolemaia, Qarunavus, Kelba,
+  Cleopatrodon) in Afroinsectiphilia incertae sedis (Afroinsectiphilia revision); Phosphatherium with the early proboscideans (PBDB:
+  Phosphatheriidae); Plesiorycteropus and the Paleogene "tenrecoids" in Afrosoricida incertae sedis; Khamsaconus in Afrotheria
+  incertae sedis (PBDB: Louisininae).
+- Kept out of the volume (not_written.yaml, other volume): the South American native ungulates PBDB puts in Afrotheria
+  (Notoungulata, Astrapotheria, Xenungulata, Pyrotheria: 273 genera; the tree has them in Panperissodactyla); the desmostylians
+  (Tethytheria revision: tentatively near the perissodactyls); Phenacolophus (a stem perissodactyl in a 2016 analysis); the
+  apheliscids, louisinids, amphilemurids and adapisoricids PBDB puts in Macroscelidea (the cited revisions put apheliscids in
+  Hyopsodontidae and the others with the erinaceomorphs).
 ## 2026-12-12 — Eutheria I volume (eutherians outside Placentalia)
 - The backbone node Eutheria is replaced by the volume clade `eutheria` (root of `eutheria1`, attached to the backbone node Theria);
   the placental groups of the backbone (Afrotheria, Xenarthra, Boreoeutheria, and the Paleogene groups not yet placed: Dinocerata,

@@ -3,7 +3,8 @@ name: Xiagou
 rank: formation
 group: Xinminbao
 country: China
-regions: [Gansu]
+regions:
+- Gansu
 location:
   lat: 40.369
   lng: 98.128
@@ -12,9 +13,21 @@ age:
   first_ma: 124.0
   last_ma: 113.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lacustrine indet., lacustrine - small]
-lithology: [mudstone, '"shale"', '"siliciclastic"']
-pbdb_collections: ['62293', '76900', '88840', '91167', '97754', '103990']
+environment:
+- terrestrial indet.
+- lacustrine - small
+- lacustrine indet.
+lithology:
+- mudstone
+- '"shale"'
+- '"siliciclastic"'
+pbdb_collections:
+- '62293'
+- '76900'
+- '88840'
+- '91167'
+- '97754'
+- '103990'
 includes: []
 summary: ''
 paleoenvironment: ''

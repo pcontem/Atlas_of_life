@@ -3,7 +3,11 @@ name: Niobrara
 rank: formation
 group: Colorado
 country: United States
-regions: [Alabama, Kansas, Nebraska, South Dakota]
+regions:
+- Alabama
+- Kansas
+- Nebraska
+- South Dakota
 location:
   lat: 38.908
   lng: -100.765
@@ -12,8 +16,16 @@ age:
   first_ma: 100.5
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore indet., carbonate indet., terrestrial indet.]
-lithology: [not reported, chalk, '"shale"', '"limestone"']
+environment:
+- marine indet.
+- offshore indet.
+- carbonate indet.
+- terrestrial indet.
+lithology:
+- not reported
+- chalk
+- '"shale"'
+- '"limestone"'
 pbdb_collections:
 - '13301'
 - '25071'

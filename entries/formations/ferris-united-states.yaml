@@ -3,7 +3,8 @@ name: Ferris
 rank: formation
 group: ''
 country: United States
-regions: [Wyoming]
+regions:
+- Wyoming
 location:
   lat: 41.939
   lng: -106.876
@@ -12,8 +13,15 @@ age:
   first_ma: 72.2
   last_ma: 63.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial-lacustrine indet., '"channel"']
-lithology: [not reported, conglomerate, mudstone, sandstone]
+environment:
+- terrestrial indet.
+- fluvial-lacustrine indet.
+- '"channel"'
+lithology:
+- not reported
+- conglomerate
+- mudstone
+- sandstone
 pbdb_collections:
 - '14540'
 - '14541'

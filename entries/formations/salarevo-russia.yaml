@@ -3,7 +3,9 @@ name: Salarevo
 rank: formation
 group: ''
 country: Russia
-regions: [Arkhangelsk, Vologda]
+regions:
+- Arkhangelsk
+- Vologda
 location:
   lat: 61.191
   lng: 46.635
@@ -12,9 +14,15 @@ age:
   first_ma: 264.28
   last_ma: 256.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported, conglomerate]
-pbdb_collections: ['27952', '28065', '93016']
+environment:
+- terrestrial indet.
+lithology:
+- not reported
+- conglomerate
+pbdb_collections:
+- '27952'
+- '28065'
+- '93016'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,9 @@ name: Unnamed beds, Bournemouth Freshwater Beds
 rank: formation
 group: ''
 country: United Kingdom
-regions: [England, Scotland]
+regions:
+- England
+- Scotland
 location:
   lat: 50.7
   lng: -2.0
@@ -12,9 +14,12 @@ age:
   first_ma: 48.07
   last_ma: 41.03
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet.]
-lithology: [claystone]
-pbdb_collections: ['24106']
+environment:
+- fluvial-lacustrine indet.
+lithology:
+- claystone
+pbdb_collections:
+- '24106'
 includes: []
 summary: ''
 paleoenvironment: ''

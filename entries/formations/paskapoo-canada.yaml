@@ -3,11 +3,12 @@ name: Paskapoo
 rank: formation
 group: ''
 country: Canada
-regions: [Alberta]
+regions:
+- Alberta
 location:
-  lat: 52.1
-  lng: -113.841
-  basis: median of 22 PBDB collections that yielded the atlas genera
+  lat: 52.2
+  lng: -113.853
+  basis: median of 25 PBDB collections that yielded the atlas genera
 age:
   first_ma: 66.0
   last_ma: 56.0
@@ -17,7 +18,11 @@ environment:
 - fluvial indet.
 - fluvial-lacustrine indet.
 - lacustrine indet.
-lithology: [sandstone, siltstone, not reported, '"shale"']
+lithology:
+- sandstone
+- not reported
+- siltstone
+- '"shale"'
 pbdb_collections:
 - '14894'
 - '14925'
@@ -33,6 +38,8 @@ pbdb_collections:
 - '14954'
 - '14957'
 - '14959'
+- '14960'
+- '14991'
 - '14992'
 - '14995'
 - '99007'
@@ -41,6 +48,7 @@ pbdb_collections:
 - '176518'
 - '176519'
 - '178484'
+- '195856'
 includes: []
 summary: ''
 paleoenvironment: ''

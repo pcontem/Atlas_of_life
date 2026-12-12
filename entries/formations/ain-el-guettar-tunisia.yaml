@@ -3,7 +3,9 @@ name: Aïn el Guettar
 rank: formation
 group: ''
 country: Tunisia
-regions: [Médenine, Tataouine]
+regions:
+- Médenine
+- Tataouine
 location:
   lat: 32.813
   lng: 10.258
@@ -15,11 +17,22 @@ age:
 environment:
 - terrestrial indet.
 - coastal indet.
-- carbonate indet.
 - estuary/bay
 - marginal marine indet.
-lithology: [sandstone, '"carbonate"', not reported]
-pbdb_collections: ['25200', '25363', '67203', '116297', '116298', '116299', '125935', '147575']
+- carbonate indet.
+lithology:
+- sandstone
+- not reported
+- '"carbonate"'
+pbdb_collections:
+- '25200'
+- '25363'
+- '67203'
+- '116297'
+- '116298'
+- '116299'
+- '125935'
+- '147575'
 includes: []
 summary: ''
 paleoenvironment: ''

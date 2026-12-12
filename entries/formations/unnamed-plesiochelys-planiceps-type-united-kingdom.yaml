@@ -3,7 +3,8 @@ name: Unnamed beds, Plesiochelys planiceps type
 rank: formation
 group: Purbeck
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 50.56
   lng: -2.449
@@ -12,9 +13,15 @@ age:
   first_ma: 149.2
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: ['"limestone"', sandstone]
-pbdb_collections: ['127647', '137747', '137748']
+environment:
+- marine indet.
+lithology:
+- '"limestone"'
+- sandstone
+pbdb_collections:
+- '127647'
+- '137747'
+- '137748'
 includes: []
 summary: ''
 paleoenvironment: ''

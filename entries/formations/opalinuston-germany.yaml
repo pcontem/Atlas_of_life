@@ -3,7 +3,9 @@ name: Opalinuston
 rank: formation
 group: ''
 country: Germany
-regions: [Baden-Wuürttemberg, Baden-Württemberg]
+regions:
+- Baden-Wuürttemberg
+- Baden-Württemberg
 location:
   lat: 48.656
   lng: 9.612
@@ -12,9 +14,13 @@ age:
   first_ma: 174.7
   last_ma: 170.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [claystone]
-pbdb_collections: ['132114', '132115']
+environment:
+- marine indet.
+lithology:
+- claystone
+pbdb_collections:
+- '132114'
+- '132115'
 includes: []
 summary: ''
 paleoenvironment: ''

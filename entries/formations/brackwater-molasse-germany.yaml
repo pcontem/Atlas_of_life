@@ -3,7 +3,8 @@ name: Brackwater Molasse
 rank: formation
 group: Molasse
 country: Germany
-regions: [Baden-Württemberg]
+regions:
+- Baden-Württemberg
 location:
   lat: 48.478
   lng: 10.098
@@ -12,9 +13,16 @@ age:
   first_ma: 20.45
   last_ma: 15.98
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [paralic indet., estuary/bay]
-lithology: [marl, gravel]
-pbdb_collections: ['49102', '69098', '70359']
+environment:
+- paralic indet.
+- estuary/bay
+lithology:
+- marl
+- gravel
+pbdb_collections:
+- '49102'
+- '69098'
+- '70359'
 includes: []
 summary: ''
 paleoenvironment: ''

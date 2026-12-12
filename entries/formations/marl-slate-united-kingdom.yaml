@@ -3,7 +3,8 @@ name: Marl Slate
 rank: formation
 group: Zechstein
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 54.728
   lng: -1.464
@@ -12,9 +13,14 @@ age:
   first_ma: 259.857
   last_ma: 254.14
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet.]
-lithology: [claystone]
-pbdb_collections: ['77197', '87004', '149620']
+environment:
+- coastal indet.
+lithology:
+- claystone
+pbdb_collections:
+- '77197'
+- '87004'
+- '149620'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Cerro del Pueblo
 rank: formation
 group: Difunta
 country: Mexico
-regions: [Coahuila]
+regions:
+- Coahuila
 location:
   lat: 25.5
   lng: -101.4
@@ -14,13 +15,17 @@ age:
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- coastal indet.
 - fluvial-deltaic indet.
-- estuary/bay
 - marginal marine indet.
+- estuary/bay
+- coastal indet.
 - '"channel"'
 - delta plain
-lithology: [not reported, mudstone, sandstone, '"shale"']
+lithology:
+- not reported
+- mudstone
+- breccia
+- '"shale"'
 pbdb_collections:
 - '24257'
 - '24258'

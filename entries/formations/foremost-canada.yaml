@@ -3,7 +3,8 @@ name: Foremost
 rank: formation
 group: Belly River
 country: Canada
-regions: [Alberta]
+regions:
+- Alberta
 location:
   lat: 49.826
   lng: -111.357
@@ -15,12 +16,26 @@ age:
 environment:
 - terrestrial indet.
 - shoreface
+- fluvial indet.
 - fine channel fill
 - marginal marine indet.
-- fluvial indet.
-lithology: [sandstone, not reported, '"shale"', siltstone]
-pbdb_collections: ['36379', '45560', '45561', '45564', '59378', '59379', '64654', '135811', '181024', '212647',
-  '212648']
+lithology:
+- sandstone
+- not reported
+- siltstone
+- '"shale"'
+pbdb_collections:
+- '36379'
+- '45560'
+- '45561'
+- '45564'
+- '59378'
+- '59379'
+- '64654'
+- '135811'
+- '181024'
+- '212647'
+- '212648'
 includes: []
 summary: ''
 paleoenvironment: ''

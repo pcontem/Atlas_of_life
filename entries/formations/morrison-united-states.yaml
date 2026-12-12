@@ -3,7 +3,16 @@ name: Morrison
 rank: formation
 group: ''
 country: United States
-regions: [Arizona, Colorado, Montana, New Mexico, Oklahoma, South Dakota, Texas, Utah, Wyoming]
+regions:
+- Arizona
+- Colorado
+- Montana
+- New Mexico
+- Oklahoma
+- South Dakota
+- Texas
+- Utah
+- Wyoming
 location:
   lat: 41.879
   lng: -106.146
@@ -25,14 +34,18 @@ environment:
 - fluvial-lacustrine indet.
 - levee
 - fine channel fill
-- '"floodplain"'
 - mire/swamp
+- '"floodplain"'
 - deltaic indet.
+- alluvial fan
 - channel lag
 - lacustrine - small
 - delta plain
-- alluvial fan
-lithology: [not reported, sandstone, mudstone, claystone]
+lithology:
+- not reported
+- sandstone
+- mudstone
+- claystone
 pbdb_collections:
 - '11611'
 - '11924'

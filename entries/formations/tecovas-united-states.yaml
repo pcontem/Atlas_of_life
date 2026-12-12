@@ -3,7 +3,8 @@ name: Tecovas
 rank: formation
 group: Chinle, Dockum
 country: United States
-regions: [Texas]
+regions:
+- Texas
 location:
   lat: 33.585
   lng: -101.169
@@ -16,11 +17,15 @@ environment:
 - terrestrial indet.
 - fluvial indet.
 - channel lag
-- fine channel fill
-- delta plain
-- lacustrine delta plain
 - crevasse splay
-lithology: [not reported, claystone, siltstone, conglomerate]
+- delta plain
+- fine channel fill
+- lacustrine delta plain
+lithology:
+- not reported
+- claystone
+- siltstone
+- sandstone
 pbdb_collections:
 - '13266'
 - '48424'

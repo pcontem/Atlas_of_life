@@ -3,7 +3,10 @@ name: Unnamed beds, Gramatneusiedl
 rank: formation
 group: ''
 country: Austria
-regions: [Lower, Lower Austria, Vienna]
+regions:
+- Lower
+- Lower Austria
+- Vienna
 location:
   lat: 47.975
   lng: 16.52
@@ -12,9 +15,15 @@ age:
   first_ma: 11.63
   last_ma: 7.246
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., pond]
-lithology: [not reported, '"limestone"']
-pbdb_collections: ['190941', '217032']
+environment:
+- pond
+- terrestrial indet.
+lithology:
+- '"limestone"'
+- not reported
+pbdb_collections:
+- '190941'
+- '217032'
 includes: []
 summary: ''
 paleoenvironment: ''

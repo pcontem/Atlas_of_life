@@ -3,7 +3,13 @@ name: Unnamed beds, Split Lip Flats
 rank: formation
 group: ''
 country: United States
-regions: [California, Colorado, Montana, New Mexico, Utah, Wyoming]
+regions:
+- California
+- Colorado
+- Montana
+- New Mexico
+- Utah
+- Wyoming
 location:
   lat: 36.269
   lng: -108.167
@@ -12,9 +18,12 @@ age:
   first_ma: 66.0
   last_ma: 63.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['26575']
+environment:
+- terrestrial indet.
+lithology:
+- not reported
+pbdb_collections:
+- '26575'
 includes: []
 summary: ''
 paleoenvironment: ''

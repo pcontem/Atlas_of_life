@@ -3,7 +3,8 @@ name: Carlile Shale
 rank: formation
 group: Colorado
 country: United States
-regions: [Kansas]
+regions:
+- Kansas
 location:
   lat: 38.978
   lng: -98.965
@@ -12,9 +13,22 @@ age:
   first_ma: 93.9
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore indet.]
-lithology: [not reported, chalk, '"limestone"']
-pbdb_collections: ['102879', '113774', '117804', '117805', '117808', '117810', '117813', '117815']
+environment:
+- marine indet.
+- offshore indet.
+lithology:
+- not reported
+- chalk
+- '"limestone"'
+pbdb_collections:
+- '102879'
+- '113774'
+- '117804'
+- '117805'
+- '117808'
+- '117810'
+- '117813'
+- '117815'
 includes: []
 summary: ''
 paleoenvironment: ''

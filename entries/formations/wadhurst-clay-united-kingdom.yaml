@@ -3,7 +3,8 @@ name: Wadhurst Clay
 rank: formation
 group: Wealden
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 50.879
   lng: 0.557
@@ -18,7 +19,11 @@ environment:
 - wet floodplain
 - estuary/bay
 - lagoonal/restricted shallow subtidal
-lithology: [not reported, claystone, conglomerate, sandstone]
+lithology:
+- not reported
+- claystone
+- conglomerate
+- sandstone
 pbdb_collections:
 - '52255'
 - '52577'

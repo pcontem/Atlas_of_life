@@ -3,18 +3,28 @@ name: Unnamed beds, La Carolina
 rank: formation
 group: ''
 country: Ecuador
-regions: []
+regions:
+- Carchi
+- Chimborazo
+- Pichincha
+- Santa Elena
 location:
-  lat: -0.185
-  lng: -78.484
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -1.205
+  lng: -79.704
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['152599']
+environment:
+- terrestrial indet.
+- estuary/bay
+lithology:
+- not reported
+- sandstone
+pbdb_collections:
+- '133630'
+- '152599'
 includes: []
 summary: ''
 paleoenvironment: ''

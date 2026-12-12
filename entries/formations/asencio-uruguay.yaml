@@ -3,7 +3,9 @@ name: Asencio
 rank: formation
 group: ''
 country: Uruguay
-regions: [Río Negro, Soriano]
+regions:
+- Río Negro
+- Soriano
 location:
   lat: -33.255
   lng: -57.623
@@ -12,9 +14,14 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported, sandstone]
-pbdb_collections: ['59147', '223925']
+environment:
+- terrestrial indet.
+lithology:
+- sandstone
+- not reported
+pbdb_collections:
+- '59147'
+- '223925'
 includes: []
 summary: ''
 paleoenvironment: ''

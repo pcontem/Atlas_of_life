@@ -3,7 +3,8 @@ name: Camfield Beds
 rank: formation
 group: ''
 country: Australia
-regions: [Northern Territory]
+regions:
+- Northern Territory
 location:
   lat: -17.117
   lng: 131.522
@@ -12,9 +13,22 @@ age:
   first_ma: 15.98
   last_ma: 11.63
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial-lacustrine indet.]
-lithology: [not reported, '"limestone"', conglomerate]
-pbdb_collections: ['13314', '92839', '106503', '137618', '137791', '143359', '153738', '153763']
+environment:
+- terrestrial indet.
+- fluvial-lacustrine indet.
+lithology:
+- not reported
+- '"limestone"'
+- conglomerate
+pbdb_collections:
+- '13314'
+- '92839'
+- '106503'
+- '137618'
+- '137791'
+- '143359'
+- '153738'
+- '153763'
 includes: []
 summary: ''
 paleoenvironment: ''

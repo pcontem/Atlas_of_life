@@ -7,13 +7,21 @@ regions: []
 location:
   lat: -2.986
   lng: 35.344
-  basis: median of 24 PBDB collections that yielded the atlas genera
+  basis: median of 27 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine indet., fluvial-lacustrine indet., fluvial indet., '"channel"']
-lithology: [claystone, not reported, tuff, gravel]
+environment:
+- lacustrine indet.
+- fluvial-lacustrine indet.
+- fluvial indet.
+- '"channel"'
+lithology:
+- claystone
+- not reported
+- sandstone
+- tuff
 pbdb_collections:
 - '21969'
 - '21970'
@@ -23,8 +31,11 @@ pbdb_collections:
 - '22041'
 - '22064'
 - '22336'
+- '22337'
 - '22464'
+- '22468'
 - '22593'
+- '22594'
 - '22595'
 - '22596'
 - '22614'

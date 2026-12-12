@@ -3,7 +3,8 @@ name: Rolling Downs Group (beds not assigned to a formation)
 rank: formation
 group: Rolling Downs
 country: Australia
-regions: [Queensland]
+regions:
+- Queensland
 location:
   lat: -20.083
   lng: 143.583
@@ -12,9 +13,18 @@ age:
   first_ma: 113.2
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet., basinal (carbonate)]
-lithology: [not reported]
-pbdb_collections: ['198220', '222683', '222684', '222685', '222686']
+environment:
+- marine indet.
+- carbonate indet.
+- basinal (carbonate)
+lithology:
+- not reported
+pbdb_collections:
+- '198220'
+- '222683'
+- '222684'
+- '222685'
+- '222686'
 includes:
 - PBDB places these beds in the Rolling Downs Group without naming the formation.
 summary: ''

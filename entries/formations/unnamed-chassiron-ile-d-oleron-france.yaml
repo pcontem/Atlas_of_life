@@ -3,7 +3,9 @@ name: Unnamed beds, Chassiron, Île d'Oléron
 rank: formation
 group: ''
 country: France
-regions: [Nord-Pas-de-Calais, Poitou-Charentes]
+regions:
+- Nord-Pas-de-Calais
+- Poitou-Charentes
 location:
   lat: 46.047
   lng: -1.41
@@ -12,9 +14,12 @@ age:
   first_ma: 149.2
   last_ma: 145.06
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [estuary/bay]
-lithology: [claystone]
-pbdb_collections: ['164377']
+environment:
+- estuary/bay
+lithology:
+- claystone
+pbdb_collections:
+- '164377'
 includes: []
 summary: ''
 paleoenvironment: ''

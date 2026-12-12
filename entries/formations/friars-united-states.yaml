@@ -3,17 +3,22 @@ name: Friars
 rank: formation
 group: La Jolla
 country: United States
-regions: [California]
+regions:
+- California
 location:
   lat: 32.9
   lng: -117.1
-  basis: median of 32 PBDB collections that yielded the atlas genera
+  basis: median of 33 PBDB collections that yielded the atlas genera
 age:
   first_ma: 45.9
   last_ma: 39.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported, '"siliciclastic"', conglomerate]
+environment:
+- terrestrial indet.
+lithology:
+- not reported
+- '"siliciclastic"'
+- conglomerate
 pbdb_collections:
 - '16665'
 - '16669'
@@ -37,6 +42,7 @@ pbdb_collections:
 - '16716'
 - '16718'
 - '16719'
+- '16733'
 - '16734'
 - '16737'
 - '16738'

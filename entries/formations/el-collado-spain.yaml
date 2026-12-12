@@ -3,7 +3,8 @@ name: El Collado
 rank: formation
 group: ''
 country: Spain
-regions: [Castilla-La Mancha]
+regions:
+- Castilla-La Mancha
 location:
   lat: 40.569
   lng: -2.046
@@ -12,9 +13,15 @@ age:
   first_ma: 125.77
   last_ma: 121.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lacustrine indet.]
-lithology: [not reported, '"limestone"']
-pbdb_collections: ['61320', '89265']
+environment:
+- lacustrine indet.
+- terrestrial indet.
+lithology:
+- '"limestone"'
+- not reported
+pbdb_collections:
+- '61320'
+- '89265'
 includes: []
 summary: ''
 paleoenvironment: ''

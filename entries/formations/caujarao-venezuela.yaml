@@ -3,18 +3,26 @@ name: Caujarao
 rank: formation
 group: ''
 country: Venezuela
-regions: []
+regions:
+- Falcon
 location:
-  lat: 11.5
-  lng: -69.514
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 11.496
+  lng: -69.519
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 11.63
-  last_ma: 7.246
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [estuary/bay]
-lithology: [mudstone]
-pbdb_collections: ['200110', '200111']
+environment:
+- estuary/bay
+- terrestrial indet.
+lithology:
+- mudstone
+- sandstone
+pbdb_collections:
+- '146402'
+- '200110'
+- '200111'
 includes: []
 summary: ''
 paleoenvironment: ''

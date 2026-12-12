@@ -3,7 +3,8 @@ name: Kanapoi
 rank: formation
 group: ''
 country: Kenya
-regions: [Turkana District]
+regions:
+- Turkana District
 location:
   lat: 2.367
   lng: 36.083
@@ -12,9 +13,17 @@ age:
   first_ma: 5.333
   last_ma: 3.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet., terrestrial indet.]
-lithology: [sandstone, claystone, not reported]
-pbdb_collections: ['21336', '22234', '185321']
+environment:
+- fluvial-lacustrine indet.
+- terrestrial indet.
+lithology:
+- sandstone
+- claystone
+- not reported
+pbdb_collections:
+- '21336'
+- '22234'
+- '185321'
 includes: []
 summary: ''
 paleoenvironment: ''

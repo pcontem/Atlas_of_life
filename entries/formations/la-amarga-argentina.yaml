@@ -3,7 +3,8 @@ name: La Amarga
 rank: formation
 group: Bajada del Agrio
 country: Argentina
-regions: [Neuquén]
+regions:
+- Neuquén
 location:
   lat: -39.485
   lng: -70.186
@@ -12,9 +13,22 @@ age:
   first_ma: 125.77
   last_ma: 119.57
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet., terrestrial indet., '"channel"', alluvial fan]
-lithology: [sandstone, not reported, mudstone]
-pbdb_collections: ['13333', '37210', '58570', '67218', '195197', '213290']
+environment:
+- terrestrial indet.
+- fluvial-lacustrine indet.
+- alluvial fan
+- '"channel"'
+lithology:
+- sandstone
+- not reported
+- mudstone
+pbdb_collections:
+- '13333'
+- '37210'
+- '58570'
+- '67218'
+- '195197'
+- '213290'
 includes: []
 summary: ''
 paleoenvironment: ''

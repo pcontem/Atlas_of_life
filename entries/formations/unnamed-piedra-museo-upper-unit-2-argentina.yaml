@@ -3,7 +3,11 @@ name: Unnamed beds, Piedra Museo Upper Unit 2
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires, Chubut, Santa Cruz, Santiago del Estero]
+regions:
+- Buenos Aires
+- Chubut
+- Santa Cruz
+- Santiago del Estero
 location:
   lat: -47.895
   lng: -67.868
@@ -12,9 +16,12 @@ age:
   first_ma: 0.0117
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave]
-lithology: [claystone]
-pbdb_collections: ['73843']
+environment:
+- cave
+lithology:
+- claystone
+pbdb_collections:
+- '73843'
 includes: []
 summary: ''
 paleoenvironment: ''

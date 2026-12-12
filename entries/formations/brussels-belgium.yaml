@@ -3,7 +3,9 @@ name: Brussels
 rank: formation
 group: ''
 country: Belgium
-regions: [Brabant, Brussels]
+regions:
+- Brabant
+- Brussels
 location:
   lat: 50.832
   lng: 4.441
@@ -12,9 +14,18 @@ age:
   first_ma: 48.07
   last_ma: 41.03
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., terrestrial indet.]
-lithology: [not reported, sandstone]
-pbdb_collections: ['124457', '124459', '124685', '124686', '188451']
+environment:
+- coastal indet.
+- terrestrial indet.
+lithology:
+- not reported
+- sandstone
+pbdb_collections:
+- '124457'
+- '124459'
+- '124685'
+- '124686'
+- '188451'
 includes:
 - PBDB collection “Saint-Josse-ten-Noode, Brussels” has no formation but is a locality of the Brussels.
 summary: ''

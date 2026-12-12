@@ -3,7 +3,10 @@ name: Los Molles
 rank: formation
 group: Cuyo
 country: Argentina
-regions: [Mendoza, Neuquen, Neuquén]
+regions:
+- Mendoza
+- Neuquen
+- Neuquén
 location:
   lat: -37.13
   lng: -70.22
@@ -12,9 +15,21 @@ age:
   first_ma: 170.9
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore, basinal (siliciclastic), deltaic indet.]
-lithology: ['"shale"', '"limestone"', mudstone]
-pbdb_collections: ['102280', '136383', '137144', '137145', '184943']
+environment:
+- marine indet.
+- deltaic indet.
+- offshore
+- basinal (siliciclastic)
+lithology:
+- '"limestone"'
+- '"shale"'
+- mudstone
+pbdb_collections:
+- '102280'
+- '136383'
+- '137144'
+- '137145'
+- '184943'
 includes:
 - PBDB collection “Bajada de las Vacas, Los Molles” has no formation but is a locality of the Los Molles.
 - PBDB collection “Puente del Ictiosaurio, Los Molles” has no formation but is a locality of the Los Molles.

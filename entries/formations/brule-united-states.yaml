@@ -3,18 +3,30 @@ name: Brule
 rank: formation
 group: White River
 country: United States
-regions: [Colorado, Nebraska, North Dakota, South Dakota, Wyoming]
+regions:
+- Colorado
+- Nebraska
+- North Dakota
+- South Dakota
+- Wyoming
 location:
-  lat: 43.25
-  lng: -103.076
-  basis: median of 36 PBDB collections that yielded the atlas genera
+  lat: 43.2
+  lng: -103.1
+  basis: median of 43 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 33.9
+  first_ma: 37.0
   last_ma: 18.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet., '"channel"']
-lithology: [not reported, sandstone, '"siliciclastic"']
+environment:
+- terrestrial indet.
+- fluvial indet.
+- '"channel"'
+lithology:
+- not reported
+- '"siliciclastic"'
+- sandstone
 pbdb_collections:
+- '16943'
 - '17081'
 - '17082'
 - '17084'
@@ -24,17 +36,23 @@ pbdb_collections:
 - '17100'
 - '17102'
 - '17103'
+- '17104'
+- '17105'
+- '17106'
 - '17108'
 - '17133'
 - '17150'
 - '17173'
 - '17174'
+- '17221'
+- '17295'
 - '17317'
 - '17329'
 - '17336'
 - '17337'
 - '17338'
 - '17344'
+- '17357'
 - '17567'
 - '17568'
 - '74637'

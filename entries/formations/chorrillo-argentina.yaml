@@ -3,7 +3,8 @@ name: Chorrillo
 rank: formation
 group: ''
 country: Argentina
-regions: [Santa Cruz]
+regions:
+- Santa Cruz
 location:
   lat: -50.511
   lng: -72.559
@@ -12,9 +13,23 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"floodplain"']
-lithology: [claystone, mudstone, not reported]
-pbdb_collections: ['51623', '206967', '206968', '206969', '206970', '221115', '227006', '230107', '234712']
+environment:
+- terrestrial indet.
+- '"floodplain"'
+lithology:
+- claystone
+- mudstone
+- not reported
+pbdb_collections:
+- '51623'
+- '206967'
+- '206968'
+- '206969'
+- '206970'
+- '221115'
+- '227006'
+- '230107'
+- '234712'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,13 @@ name: Unnamed beds, I-75
 rank: formation
 group: Arikaree
 country: United States
-regions: [Florida, Montana, Nebraska, Oregon, South Dakota, Wyoming]
+regions:
+- Florida
+- Montana
+- Nebraska
+- Oregon
+- South Dakota
+- Wyoming
 location:
   lat: 29.633
   lng: -82.367
@@ -12,9 +18,12 @@ age:
   first_ma: 31.8
   last_ma: 29.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [sinkhole]
-lithology: [claystone]
-pbdb_collections: ['17341']
+environment:
+- sinkhole
+lithology:
+- claystone
+pbdb_collections:
+- '17341'
 includes: []
 summary: ''
 paleoenvironment: ''

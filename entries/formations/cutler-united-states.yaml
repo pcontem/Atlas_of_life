@@ -3,7 +3,10 @@ name: Cutler
 rank: formation
 group: ''
 country: United States
-regions: [Colorado, New Mexico, Utah]
+regions:
+- Colorado
+- New Mexico
+- Utah
 location:
   lat: 37.174
   lng: -108.042
@@ -14,13 +17,25 @@ age:
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - fluvial-lacustrine indet.
-- fine channel fill
-- '"floodplain"'
 - fluvial indet.
-- '"channel"'
+- fine channel fill
 - terrestrial indet.
-lithology: ['"siliciclastic"', conglomerate, sandstone]
-pbdb_collections: ['13257', '34761', '80110', '85475', '85476', '85478', '85480', '171346', '180940']
+- '"floodplain"'
+- '"channel"'
+lithology:
+- '"siliciclastic"'
+- conglomerate
+- sandstone
+pbdb_collections:
+- '13257'
+- '34761'
+- '80110'
+- '85475'
+- '85476'
+- '85478'
+- '85480'
+- '171346'
+- '180940'
 includes: []
 summary: ''
 paleoenvironment: ''

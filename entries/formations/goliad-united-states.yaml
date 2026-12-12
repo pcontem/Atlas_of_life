@@ -3,7 +3,8 @@ name: Goliad
 rank: formation
 group: ''
 country: United States
-regions: [Texas]
+regions:
+- Texas
 location:
   lat: 28.565
   lng: -97.7
@@ -12,9 +13,19 @@ age:
   first_ma: 12.5
   last_ma: 9.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fine channel fill]
-lithology: [not reported, sandstone]
-pbdb_collections: ['18610', '18611', '18623', '18640', '18645', '207452']
+environment:
+- terrestrial indet.
+- fine channel fill
+lithology:
+- not reported
+- sandstone
+pbdb_collections:
+- '18610'
+- '18611'
+- '18623'
+- '18640'
+- '18645'
+- '207452'
 includes: []
 summary: ''
 paleoenvironment: ''

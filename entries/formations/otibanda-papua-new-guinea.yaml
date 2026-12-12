@@ -3,7 +3,9 @@ name: Otibanda
 rank: formation
 group: ''
 country: Papua New Guinea
-regions: [Irian Jaya, Morobe]
+regions:
+- Irian Jaya
+- Morobe
 location:
   lat: -2.749
   lng: 146.75
@@ -12,9 +14,18 @@ age:
   first_ma: 3.6
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet.]
-lithology: [claystone, sandstone, '"siliciclastic"']
-pbdb_collections: ['36266', '137787', '239806', '239807', '239810']
+environment:
+- fluvial-lacustrine indet.
+lithology:
+- claystone
+- '"siliciclastic"'
+- sandstone
+pbdb_collections:
+- '36266'
+- '137787'
+- '239806'
+- '239807'
+- '239810'
 includes: []
 summary: ''
 paleoenvironment: ''

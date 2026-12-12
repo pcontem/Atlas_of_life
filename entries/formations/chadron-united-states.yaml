@@ -3,11 +3,17 @@ name: Chadron
 rank: formation
 group: White River
 country: United States
-regions: [Colorado, Montana, Nebraska, North Dakota, South Dakota, Wyoming]
+regions:
+- Colorado
+- Montana
+- Nebraska
+- North Dakota
+- South Dakota
+- Wyoming
 location:
-  lat: 42.858
-  lng: -103.502
-  basis: median of 36 PBDB collections that yielded the atlas genera
+  lat: 42.866
+  lng: -103.507
+  basis: median of 42 PBDB collections that yielded the atlas genera
 age:
   first_ma: 37.0
   last_ma: 31.8
@@ -16,10 +22,14 @@ environment:
 - terrestrial indet.
 - fluvial-lacustrine indet.
 - fluvial indet.
-- '"channel"'
-- wet floodplain
 - lacustrine indet.
-lithology: [not reported, '"siliciclastic"', siltstone, '"volcaniclastic"']
+- wet floodplain
+- '"channel"'
+lithology:
+- not reported
+- '"siliciclastic"'
+- siltstone
+- '"limestone"'
 pbdb_collections:
 - '16885'
 - '16900'
@@ -27,9 +37,12 @@ pbdb_collections:
 - '16930'
 - '16938'
 - '16941'
+- '16942'
 - '16978'
 - '16990'
 - '16991'
+- '17006'
+- '17007'
 - '17012'
 - '17013'
 - '17014'
@@ -48,6 +61,9 @@ pbdb_collections:
 - '99855'
 - '179707'
 - '179708'
+- '186970'
+- '186971'
+- '186972'
 - '191398'
 - '197281'
 - '223995'

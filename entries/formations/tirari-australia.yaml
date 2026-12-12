@@ -3,7 +3,8 @@ name: Tirari
 rank: formation
 group: ''
 country: Australia
-regions: [South Australia]
+regions:
+- South Australia
 location:
   lat: -28.572
   lng: 138.406
@@ -12,9 +13,20 @@ age:
   first_ma: 5.333
   last_ma: 3.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"channel"', fine channel fill]
-lithology: [not reported, sandstone]
-pbdb_collections: ['13317', '135761', '136148', '136514', '144588', '182671']
+environment:
+- terrestrial indet.
+- '"channel"'
+- fine channel fill
+lithology:
+- not reported
+- sandstone
+pbdb_collections:
+- '13317'
+- '135761'
+- '136148'
+- '136514'
+- '144588'
+- '182671'
 includes: []
 summary: ''
 paleoenvironment: ''

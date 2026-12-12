@@ -3,7 +3,9 @@ name: Kaskapau
 rank: formation
 group: Smoky
 country: Canada
-regions: [Alberta, British Columbia]
+regions:
+- Alberta
+- British Columbia
 location:
   lat: 55.433
   lng: -119.265
@@ -12,9 +14,14 @@ age:
   first_ma: 93.9
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [interdistributary bay, transition zone/lower shoreface]
-lithology: [sandstone]
-pbdb_collections: ['63084', '136242']
+environment:
+- transition zone/lower shoreface
+- interdistributary bay
+lithology:
+- sandstone
+pbdb_collections:
+- '63084'
+- '136242'
 includes: []
 summary: ''
 paleoenvironment: ''

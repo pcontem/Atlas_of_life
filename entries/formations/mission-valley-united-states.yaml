@@ -3,7 +3,8 @@ name: Mission Valley
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions:
+- California
 location:
   lat: 32.9
   lng: -117.1
@@ -12,9 +13,17 @@ age:
   first_ma: 45.9
   last_ma: 39.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [siltstone, mudstone]
-pbdb_collections: ['16692', '16699', '16764', '16765', '16766']
+environment:
+- terrestrial indet.
+lithology:
+- mudstone
+- siltstone
+pbdb_collections:
+- '16692'
+- '16699'
+- '16764'
+- '16765'
+- '16766'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -837,6 +837,19 @@ genus drafts from the data alone, placed by PBDB family and by the cited revisio
 (Ornithorhynchus, Tachyglossus, Zaglossus) carry their GBIF distribution; 37 PBDB junior synonyms to excluded.yaml (Kirtlingtonia,
 a synonym of Kermackodon, is therefore removed from Synapsida II).
 
+## 2026-12-11 — Afrotheria as one volume, without the South American native ungulates
+Owner (2026-12-11, overnight request): two more volumes built during the night with the usual routine. Claude chose the next
+lineages of the mammal line after Metatheria I and II: Eutheria I (therians outside Metatheria and Placentalia) and Afrotheria, the
+first placental volume. The census (atlas.yml, PBDB base `Afrotheria`, COL Proboscidea, Sirenia, Hyracoidea, Tubulidentata,
+Afrosoricida and Macroscelidea) gave 559 valid genera, but PBDB's Afrotheria holds the South American native ungulates (273 genera of
+Notoungulata, Astrapotheria, Xenungulata and Pyrotheria), which the atlas tree places in Panperissodactyla, and Paleogene apheliscids,
+louisinids, amphilemurids and adapisoricids that it puts in Macroscelidea (32 genera; their own revisions place them elsewhere).
+Both sets, the desmostylians and Phenacolophus go to not_written.yaml for later placental volumes; the volume keeps 245 genera
+(merge runs added the ptolemaiidans Kelba and Cleopatrodon, which Mammalia I had parked, the 2021 sengis Rukwasengi and
+Oligorhynchocyon, and the backbone sengi Galegeeska). 27 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-11_afrotheria.json); genus drafts from the data alone, placed by PBDB family and by the cited
+revisions (docs/TREE_REVIEW.md); 109 PBDB junior synonyms and dubious names (Halitherium, Pachyspondylus, Hypsamasia…)
+to excluded.yaml.
 ## 2026-12-12 — Eutheria I: the eutherians PBDB keeps outside Placentalia
 Owner (2026-12-11, overnight request, with Afrotheria). Run 1 of atlas.yml (clade Eutheria minus Placentalia) ran out of time: COL has
 no Placentalia, so "Eutheria" brought the 1,219 living placental genera, and the Wikipedia category "Prehistoric eutherians" holds 691

@@ -3,7 +3,9 @@ name: Epecuén
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires, La Pampa]
+regions:
+- Buenos Aires
+- La Pampa
 location:
   lat: -37.183
   lng: -62.733
@@ -12,9 +14,16 @@ age:
   first_ma: 8.0
   last_ma: 5.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet.]
-lithology: [not reported, siltstone]
-pbdb_collections: ['87198', '87200', '211640']
+environment:
+- terrestrial indet.
+- fluvial indet.
+lithology:
+- not reported
+- siltstone
+pbdb_collections:
+- '87198'
+- '87200'
+- '211640'
 includes: []
 summary: ''
 paleoenvironment: ''

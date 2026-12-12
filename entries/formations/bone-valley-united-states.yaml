@@ -3,18 +3,29 @@ name: Bone Valley
 rank: formation
 group: Hawthorn
 country: United States
-regions: [Florida]
+regions:
+- Florida
 location:
-  lat: 27.749
-  lng: -81.956
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 27.714
+  lng: -81.973
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 9.4
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., marginal marine indet.]
-lithology: [sandstone, not reported]
-pbdb_collections: ['18577', '45478', '95374', '176044']
+environment:
+- marine indet.
+- terrestrial indet.
+- marginal marine indet.
+lithology:
+- sandstone
+- not reported
+pbdb_collections:
+- '18577'
+- '18581'
+- '45478'
+- '95374'
+- '176044'
 includes: []
 summary: ''
 paleoenvironment: ''

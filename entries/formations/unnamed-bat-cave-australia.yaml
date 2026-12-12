@@ -3,7 +3,11 @@ name: Unnamed beds, Bat Cave
 rank: formation
 group: ''
 country: Australia
-regions: [New South Wales, Queensland, South Australia, Western Australia]
+regions:
+- New South Wales
+- Queensland
+- South Australia
+- Western Australia
 location:
   lat: -37.033
   lng: 140.783
@@ -12,9 +16,12 @@ age:
   first_ma: 33.9
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave]
-lithology: ['"limestone"']
-pbdb_collections: ['182157']
+environment:
+- cave
+lithology:
+- '"limestone"'
+pbdb_collections:
+- '182157'
 includes: []
 summary: ''
 paleoenvironment: ''

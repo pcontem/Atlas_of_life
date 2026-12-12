@@ -3,7 +3,9 @@ name: Unnamed beds, Ignaberga new quarry
 rank: formation
 group: ''
 country: Sweden
-regions: [Skane, Skåne]
+regions:
+- Skane
+- Skåne
 location:
   lat: 56.112
   lng: 13.86
@@ -12,9 +14,12 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet.]
-lithology: [packstone]
-pbdb_collections: ['106411']
+environment:
+- carbonate indet.
+lithology:
+- packstone
+pbdb_collections:
+- '106411'
 includes: []
 summary: ''
 paleoenvironment: ''

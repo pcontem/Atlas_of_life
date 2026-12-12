@@ -3,7 +3,8 @@ name: Greene
 rank: formation
 group: Dunkard
 country: United States
-regions: [Ohio]
+regions:
+- Ohio
 location:
   lat: 39.719
   lng: -80.95
@@ -12,9 +13,14 @@ age:
   first_ma: 293.52
   last_ma: 290.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported, sandstone]
-pbdb_collections: ['80877', '94802']
+environment:
+- terrestrial indet.
+lithology:
+- not reported
+- sandstone
+pbdb_collections:
+- '80877'
+- '94802'
 includes: []
 summary: ''
 paleoenvironment: ''

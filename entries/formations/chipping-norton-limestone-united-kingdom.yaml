@@ -3,7 +3,8 @@ name: Chipping Norton Limestone
 rank: formation
 group: Great Oolite
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 51.966
   lng: -1.696
@@ -12,9 +13,19 @@ age:
   first_ma: 168.2
   last_ma: 165.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet., peritidal, karst indet.]
-lithology: ['"limestone"', claystone]
-pbdb_collections: ['31054', '45932', '74835', '94670']
+environment:
+- peritidal
+- marine indet.
+- carbonate indet.
+- karst indet.
+lithology:
+- '"limestone"'
+- claystone
+pbdb_collections:
+- '31054'
+- '45932'
+- '74835'
+- '94670'
 includes: []
 summary: ''
 paleoenvironment: ''

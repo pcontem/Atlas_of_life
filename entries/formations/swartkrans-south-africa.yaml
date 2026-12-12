@@ -7,14 +7,25 @@ regions: []
 location:
   lat: -26.017
   lng: 27.721
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave, terrestrial indet.]
-lithology: [siltstone, breccia]
-pbdb_collections: ['21825', '21826', '21829']
+environment:
+- terrestrial indet.
+- wet floodplain
+- cave
+lithology:
+- breccia
+- siltstone
+pbdb_collections:
+- '21824'
+- '21825'
+- '21826'
+- '21827'
+- '21828'
+- '21829'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,12 @@ name: Mörnsheim
 rank: formation
 group: Weißjura
 country: Germany
-regions: [Baden-Württemberg, Bavaria, Bayern, Franconia, Lower Saxony]
+regions:
+- Baden-Württemberg
+- Bavaria
+- Bayern
+- Franconia
+- Lower Saxony
 location:
   lat: 48.824
   lng: 10.939
@@ -16,8 +21,17 @@ environment:
 - lagoonal/restricted shallow subtidal
 - carbonate indet.
 - open shallow subtidal
-lithology: [lime mudstone, marl, wackestone]
-pbdb_collections: ['81855', '132062', '203450', '212951', '212952', '224058']
+lithology:
+- lime mudstone
+- marl
+- wackestone
+pbdb_collections:
+- '81855'
+- '132062'
+- '203450'
+- '212951'
+- '212952'
+- '224058'
 includes:
 - PBDB collection “Mörnsheim” has no formation but is a locality of the Mörnsheim.
 summary: ''

@@ -215,15 +215,15 @@ formations:
   ma: [0.0117, 16.3]
   id:
   - ogallala-group-united-states
-  - unnamed-carnivore-quarry-united-states
+  - unnamed-aucilla-river-united-states
   - unnamed-catalpa-creek-united-states
   - unnamed-dry-cave-united-states
   - unnamed-eichelberger-cave-united-states
   - unnamed-friesenhahn-cave-united-states
   - unnamed-fyllan-cave-united-states
   - unnamed-glad-tidings-united-states
+  - unnamed-immense-journey-quarry-united-states
   - unnamed-kinsey-ranch-united-states
-  - unnamed-page-ladson-site-test-f-combined-levels-23-and-26b-united-states
   - unnamed-quinlan-united-states
   - unnamed-santee-united-states
   - unnamed-schulze-cave-layer-c3-united-states
@@ -313,7 +313,7 @@ formations:
   interval: Piacenzian
   occurrences: 3
   ma: [2.58, 3.6]
-  id: [unnamed-koro-toro-kt-12-chad, unnamed-koro-toro-kt-13-chad]
+  id: [unnamed-bahr-el-ghazal-chad, unnamed-koro-toro-kt-12-chad]
 - formation: Dam
   group: ''
   members: []
@@ -899,6 +899,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.774]
   id: miliolite-india
+distribution:
+  summary: ''
+  countries: [BJ, BR, IN, LK, MM]
+  introduced: []
+  records: 477
+  gbif_key: 2441849
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -1008,6 +1018,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Geochelone”. English Wikipedia, revision 1319561269.
   url: https://en.wikipedia.org/w/index.php?title=Geochelone&oldid=1319561269
+- kind: database
+  text: GBIF.org — occurrence records of Geochelone per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2441849
 curation:
   status: draft
   origin: ai-draft

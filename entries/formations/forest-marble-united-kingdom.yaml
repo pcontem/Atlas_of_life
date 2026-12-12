@@ -3,7 +3,8 @@ name: Forest Marble
 rank: formation
 group: Great Oolite
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 51.86
   lng: -1.904
@@ -14,13 +15,28 @@ age:
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- mire/swamp
 - crevasse splay
+- mire/swamp
 - marine indet.
-- lagoonal
 - deltaic indet.
-lithology: [not reported, marl, sandstone, '"mixed carbonate-siliciclastic"']
-pbdb_collections: ['39075', '52509', '52550', '52551', '53520', '57124', '57125', '57139', '77061', '131073', '166423']
+- lagoonal
+lithology:
+- not reported
+- marl
+- '"mixed carbonate-siliciclastic"'
+- '"limestone"'
+pbdb_collections:
+- '39075'
+- '52509'
+- '52550'
+- '52551'
+- '53520'
+- '57124'
+- '57125'
+- '57139'
+- '77061'
+- '131073'
+- '166423'
 includes: []
 summary: ''
 paleoenvironment: ''

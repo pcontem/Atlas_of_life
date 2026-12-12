@@ -3,7 +3,9 @@ name: Painten
 rank: formation
 group: Weißjura
 country: Germany
-regions: [Bavaria, Bayern]
+regions:
+- Bavaria
+- Bayern
 location:
   lat: 48.924
   lng: 11.59
@@ -12,9 +14,15 @@ age:
   first_ma: 152.21
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal]
-lithology: ['"limestone"', lime mudstone]
-pbdb_collections: ['49875', '57682', '59175']
+environment:
+- lagoonal/restricted shallow subtidal
+lithology:
+- '"limestone"'
+- lime mudstone
+pbdb_collections:
+- '49875'
+- '57682'
+- '59175'
 includes: []
 summary: ''
 paleoenvironment: ''

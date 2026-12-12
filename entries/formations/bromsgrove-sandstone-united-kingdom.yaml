@@ -3,7 +3,8 @@ name: Bromsgrove Sandstone
 rank: formation
 group: Sherwood Sandstone
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 52.297
   lng: -1.576
@@ -12,9 +13,17 @@ age:
   first_ma: 247.0
   last_ma: 237.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"channel"', fluvial-lacustrine indet., terrestrial indet.]
-lithology: [sandstone, conglomerate]
-pbdb_collections: ['34402', '57944', '97695']
+environment:
+- '"channel"'
+- fluvial-lacustrine indet.
+- terrestrial indet.
+lithology:
+- sandstone
+- conglomerate
+pbdb_collections:
+- '34402'
+- '57944'
+- '97695'
 includes: []
 summary: ''
 paleoenvironment: ''

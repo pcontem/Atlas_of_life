@@ -3,7 +3,8 @@ name: Gara Sbaa
 rank: formation
 group: Kem Kem
 country: Morocco
-regions: [Drâa-Tafilalet]
+regions:
+- Drâa-Tafilalet
 location:
   lat: 30.506
   lng: -4.837
@@ -12,9 +13,16 @@ age:
   first_ma: 100.5
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., deltaic indet.]
-lithology: [sandstone, claystone]
-pbdb_collections: ['25325', '59771', '123828']
+environment:
+- terrestrial indet.
+- deltaic indet.
+lithology:
+- sandstone
+- claystone
+pbdb_collections:
+- '25325'
+- '59771'
+- '123828'
 includes: []
 summary: ''
 paleoenvironment: ''

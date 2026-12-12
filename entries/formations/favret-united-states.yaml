@@ -3,7 +3,8 @@ name: Favret
 rank: formation
 group: Star Peak
 country: United States
-regions: [Nevada]
+regions:
+- Nevada
 location:
   lat: 40.055
   lng: -117.559
@@ -17,8 +18,19 @@ environment:
 - open shallow subtidal
 - marginal marine indet.
 - coastal indet.
-lithology: [not reported, '"limestone"', mudstone]
-pbdb_collections: ['98011', '102378', '102379', '102473', '138264', '196200', '209724', '235460']
+lithology:
+- not reported
+- '"limestone"'
+- mudstone
+pbdb_collections:
+- '98011'
+- '102378'
+- '102379'
+- '102473'
+- '138264'
+- '196200'
+- '209724'
+- '235460'
 includes: []
 summary: ''
 paleoenvironment: ''

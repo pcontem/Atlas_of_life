@@ -3,7 +3,8 @@ name: Barton Beds
 rank: formation
 group: ''
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 50.739
   lng: -1.692
@@ -12,9 +13,18 @@ age:
   first_ma: 41.03
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [sandstone, claystone, marl]
-pbdb_collections: ['39892', '42634', '42640', '42658', '140451']
+environment:
+- marine indet.
+lithology:
+- claystone
+- sandstone
+- marl
+pbdb_collections:
+- '39892'
+- '42634'
+- '42640'
+- '42658'
+- '140451'
 includes: []
 summary: ''
 paleoenvironment: ''

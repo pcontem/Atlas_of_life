@@ -3,7 +3,8 @@ name: Golmayo
 rank: formation
 group: Enciso
 country: Spain
-regions: [Castilla y Leon]
+regions:
+- Castilla y Leon
 location:
   lat: 41.767
   lng: -2.533
@@ -12,9 +13,15 @@ age:
   first_ma: 132.6
   last_ma: 121.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet., terrestrial indet.]
-lithology: [sandstone, not reported]
-pbdb_collections: ['59069', '68469']
+environment:
+- fluvial-lacustrine indet.
+- terrestrial indet.
+lithology:
+- sandstone
+- not reported
+pbdb_collections:
+- '59069'
+- '68469'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,9 @@ name: Irdin Manha
 rank: formation
 group: ''
 country: China
-regions: [Inner Mongolia, Nei Mongol]
+regions:
+- Inner Mongolia
+- Nei Mongol
 location:
   lat: 43.65
   lng: 111.983
@@ -12,9 +14,16 @@ age:
   first_ma: 56.0
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet.]
-lithology: [not reported, conglomerate]
-pbdb_collections: ['72183', '178831', '182111']
+environment:
+- terrestrial indet.
+- fluvial indet.
+lithology:
+- not reported
+- conglomerate
+pbdb_collections:
+- '72183'
+- '178831'
+- '182111'
 includes:
 - PBDB collection “Irdin Manha Beds (1930 AMNH Eudinoceras site)” has no formation but is a locality of the Irdin
   Manha.

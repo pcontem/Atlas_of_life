@@ -100,20 +100,20 @@ formations:
   ma: [0.0117, 9.4]
   id:
   - unnamed-along-ramanessin-brook-united-states
-  - unnamed-clark-quarry-united-states
-  - unnamed-farmington-united-states
+  - unnamed-aucilla-river-united-states
+  - unnamed-brunswick-canal-united-states
+  - unnamed-devil-s-den-united-states
+  - unnamed-fossilossa-united-states
   - unnamed-glendale-united-states
   - unnamed-gray-fossil-site-united-states
+  - unnamed-groleau-white-lake-site-united-states
   - unnamed-haile-xva-united-states
-  - unnamed-isle-of-hope-united-states
   - unnamed-kanopolis-united-states
   - unnamed-lisco-locality-b-united-states
-  - unnamed-mcleod-limerock-mine-united-states
   - unnamed-millington-township-united-states
   - unnamed-mixon-s-hammock-united-states
   - unnamed-natural-chimneys-united-states
   - unnamed-oxford-neck-united-states
-  - unnamed-page-ladson-site-test-f-combined-levels-23-and-26b-united-states
   - unnamed-pipe-creek-sinkhole-united-states
   - unnamed-saltville-united-states
   - unnamed-us-19-bridge-site-united-states
@@ -208,6 +208,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-hector-trudel-site-pointe-du-buisson-canada
+distribution:
+  summary: ''
+  countries: [CA, CO, CR, EC, FR, US]
+  introduced: []
+  records: 89629
+  gbif_key: 2441904
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -310,6 +320,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Chelydra”. English Wikipedia, revision 1337511126.
   url: https://en.wikipedia.org/w/index.php?title=Chelydra&oldid=1337511126
+- kind: database
+  text: GBIF.org — occurrence records of Chelydra per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2441904
 curation:
   status: draft
   origin: ai-draft

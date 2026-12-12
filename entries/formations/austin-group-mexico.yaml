@@ -3,7 +3,8 @@ name: Austin Group (beds not assigned to a formation)
 rank: formation
 group: Austin
 country: Mexico
-regions: [Coahuila]
+regions:
+- Coahuila
 location:
   lat: 28.577
   lng: -102.561
@@ -12,9 +13,15 @@ age:
   first_ma: 93.9
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., offshore shelf]
-lithology: ['"limestone"', lime mudstone]
-pbdb_collections: ['92293', '160666']
+environment:
+- carbonate indet.
+- offshore shelf
+lithology:
+- '"limestone"'
+- lime mudstone
+pbdb_collections:
+- '92293'
+- '160666'
 includes:
 - PBDB places these beds in the Austin Group without naming the formation.
 summary: ''

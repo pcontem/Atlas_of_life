@@ -3,7 +3,8 @@ name: Ringnes
 rank: formation
 group: ''
 country: Canada
-regions: [Northwest Territories]
+regions:
+- Northwest Territories
 location:
   lat: 76.151
   lng: -113.5
@@ -12,9 +13,14 @@ age:
   first_ma: 161.5
   last_ma: 149.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [sandstone, not reported]
-pbdb_collections: ['96680', '131231']
+environment:
+- marine indet.
+lithology:
+- not reported
+- sandstone
+pbdb_collections:
+- '96680'
+- '131231'
 includes: []
 summary: ''
 paleoenvironment: ''

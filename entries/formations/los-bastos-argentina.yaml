@@ -3,7 +3,8 @@ name: Los Bastos
 rank: formation
 group: Neuquén
 country: Argentina
-regions: [Mendoza]
+regions:
+- Mendoza
 location:
   lat: -37.008
   lng: -69.563
@@ -12,9 +13,15 @@ age:
   first_ma: 89.8
   last_ma: 85.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., crevasse splay]
-lithology: [not reported, mudstone]
-pbdb_collections: ['86485', '86489']
+environment:
+- crevasse splay
+- terrestrial indet.
+lithology:
+- mudstone
+- not reported
+pbdb_collections:
+- '86485'
+- '86489'
 includes: []
 summary: ''
 paleoenvironment: ''

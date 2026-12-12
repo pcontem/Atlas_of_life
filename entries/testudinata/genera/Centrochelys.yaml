@@ -85,6 +85,16 @@ formations:
   occurrences: 1
   ma: [5.333, 11.63]
   id: ait-kandoula-morocco
+distribution:
+  summary: ''
+  countries: [BJ, NE, NG, SN, TD, TH, US]
+  introduced: []
+  records: 305
+  gbif_key: 2441663
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -205,6 +215,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Centrochelys”. English Wikipedia, revision 1383332257.
   url: https://en.wikipedia.org/w/index.php?title=Centrochelys&oldid=1383332257
+- kind: database
+  text: GBIF.org — occurrence records of Centrochelys per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2441663
 curation:
   status: draft
   origin: ai-draft

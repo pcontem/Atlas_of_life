@@ -3,7 +3,9 @@ name: Guanling
 rank: formation
 group: ''
 country: China
-regions: [Guizhou, Yunnan]
+regions:
+- Guizhou
+- Yunnan
 location:
   lat: 24.885
   lng: 104.328
@@ -15,9 +17,13 @@ age:
 environment:
 - marine indet.
 - shallow subtidal indet.
-- carbonate indet.
 - lagoonal/restricted shallow subtidal
-lithology: [lime mudstone, not reported, '"limestone"', '"mixed carbonate-siliciclastic"']
+- carbonate indet.
+lithology:
+- lime mudstone
+- not reported
+- '"limestone"'
+- '"mixed carbonate-siliciclastic"'
 pbdb_collections:
 - '88049'
 - '97946'

@@ -1,0 +1,83 @@
+name: Losodokodon
+rank: genus
+parent: mammutidae
+incertae_sedis: false
+placement_note: ''
+authority: Rasmussen and Gutierrez 2009
+type_species: Losodokodon losodokius
+type_species_note: The only valid species.
+summary: Losodokodon is an extinct genus of Mammutidae from the Chattian–Aquitanian of Kenya.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 20.45
+  early_interval: Chattian
+  late_interval: Aquitanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Losodokodon losodokius
+  authority: Rasmussen and Gutierrez 2009
+  first_ma: 27.3
+  last_ma: 20.45
+  interval: Chattian–Aquitanian
+  reference: original description
+formations:
+- formation: Erageleit
+  group: ''
+  members: []
+  country: Kenya
+  regions: [Turkana]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: erageleit-kenya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kenya
+  regions: [Rift Valley]
+  interval: Aquitanian
+  occurrences: 1
+  ma: [20.45, 23.04]
+  id: unnamed-benson-s-site-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/447b96ce-9df1-44bc-9076-357bb01b7db9/vector.svg
+  png: https://images.phylopic.org/images/447b96ce-9df1-44bc-9076-357bb01b7db9/raster/512x264.png
+  page: https://www.phylopic.org/images/447b96ce-9df1-44bc-9076-357bb01b7db9
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Mammut
+  matched: Mammutidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. T. Rasmussen and M. Gutierrez. 2009. A Mammalian Fauna from the Late Oligocene of Northwestern Kenya.
+    Palaeontographica Abteilung A 288(1-3):1-52
+- kind: literature
+  text: 'Saarinen, Juha; Lister, Adrian M. 2023. Fluctuating climate and dietary innovation drove ratcheted evolution
+    of proboscidean dental traits. Nature Ecology & Evolution 7(9): 1490–1502. doi:10.1038/s41559-023-02151-4'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Losodokodon (downloaded 2026-12-11).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Losodokodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Losodokodon”. English Wikipedia, revision 1344962622.
+  url: https://en.wikipedia.org/w/index.php?title=Losodokodon&oldid=1344962622
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

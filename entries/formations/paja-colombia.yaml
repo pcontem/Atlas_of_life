@@ -3,7 +3,9 @@ name: Paja
 rank: formation
 group: ''
 country: Colombia
-regions: [Boyaca, Boyacá]
+regions:
+- Boyaca
+- Boyacá
 location:
   lat: 5.633
   lng: -73.566
@@ -12,8 +14,16 @@ age:
   first_ma: 125.77
   last_ma: 113.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., marginal marine indet., offshore, coastal indet.]
-lithology: [claystone, not reported, '"shale"', '"carbonate"']
+environment:
+- marine indet.
+- marginal marine indet.
+- offshore
+- coastal indet.
+lithology:
+- claystone
+- not reported
+- siltstone
+- mudstone
 pbdb_collections:
 - '55502'
 - '72029'

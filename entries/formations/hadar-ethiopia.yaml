@@ -6,15 +6,38 @@ country: Ethiopia
 regions: []
 location:
   lat: 11.131
-  lng: 40.574
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lng: 40.586
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 3.6
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine - small, lacustrine indet., fluvial-lacustrine indet.]
-lithology: [claystone]
-pbdb_collections: ['21765', '21766', '21768']
+environment:
+- lacustrine indet.
+- wet floodplain
+- fluvial-lacustrine indet.
+- lacustrine - small
+- fluvial-deltaic indet.
+lithology:
+- claystone
+- siltstone
+- sandstone
+pbdb_collections:
+- '21756'
+- '21757'
+- '21758'
+- '21759'
+- '21762'
+- '21765'
+- '21766'
+- '21767'
+- '21768'
+- '21769'
+- '21770'
+- '21781'
+- '21783'
+- '21784'
+- '21785'
 includes: []
 summary: ''
 paleoenvironment: ''

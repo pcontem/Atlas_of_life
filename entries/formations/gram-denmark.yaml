@@ -3,7 +3,8 @@ name: Gram
 rank: formation
 group: ''
 country: Denmark
-regions: [Jutland]
+regions:
+- Jutland
 location:
   lat: 54.415
   lng: 9.811
@@ -12,9 +13,14 @@ age:
   first_ma: 11.63
   last_ma: 7.246
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore shelf]
-lithology: [claystone]
-pbdb_collections: ['34521', '53894']
+environment:
+- offshore shelf
+- marine indet.
+lithology:
+- claystone
+pbdb_collections:
+- '34521'
+- '53894'
 includes: []
 summary: ''
 paleoenvironment: ''

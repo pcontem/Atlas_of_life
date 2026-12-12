@@ -3,7 +3,10 @@ name: Reuchenette
 rank: formation
 group: ''
 country: Switzerland
-regions: [Bern, Jura, Solothurn]
+regions:
+- Bern
+- Jura
+- Solothurn
 location:
   lat: 47.412
   lng: 7.07
@@ -16,11 +19,15 @@ environment:
 - carbonate indet.
 - marine indet.
 - shallow subtidal indet.
-- peritidal
-- lacustrine - small
 - coastal indet.
+- lacustrine - small
 - platform/shelf-margin reef
-lithology: ['"limestone"', marl, '"mixed carbonate-siliciclastic"', not reported]
+- peritidal
+lithology:
+- '"limestone"'
+- marl
+- grainstone
+- '"mixed carbonate-siliciclastic"'
 pbdb_collections:
 - '49653'
 - '90875'

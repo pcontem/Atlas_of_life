@@ -3,7 +3,8 @@ name: Dukamaje
 rank: formation
 group: ''
 country: Niger
-regions: [Tahoua]
+regions:
+- Tahoua
 location:
   lat: 15.44
   lng: 5.997
@@ -12,9 +13,14 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet.]
-lithology: ['"siliciclastic"', marl]
-pbdb_collections: ['48868', '178660']
+environment:
+- marginal marine indet.
+lithology:
+- marl
+- '"siliciclastic"'
+pbdb_collections:
+- '48868'
+- '178660'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Pawpaw
 rank: formation
 group: Washita
 country: United States
-regions: [Texas]
+regions:
+- Texas
 location:
   lat: 32.829
   lng: -97.327
@@ -12,9 +13,15 @@ age:
   first_ma: 106.3
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., marginal marine indet.]
-lithology: [mudstone, not reported]
-pbdb_collections: ['52126', '52355']
+environment:
+- marginal marine indet.
+- marine indet.
+lithology:
+- not reported
+- mudstone
+pbdb_collections:
+- '52126'
+- '52355'
 includes: []
 summary: ''
 paleoenvironment: ''

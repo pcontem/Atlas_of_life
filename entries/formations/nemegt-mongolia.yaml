@@ -3,7 +3,12 @@ name: Nemegt
 rank: formation
 group: ''
 country: Mongolia
-regions: [Bayankhongor, Gobi Desert, Omnogov, Ovorhangai, Tuva]
+regions:
+- Bayankhongor
+- Gobi Desert
+- Omnogov
+- Ovorhangai
+- Tuva
 location:
   lat: 43.534
   lng: 100.467
@@ -17,11 +22,15 @@ environment:
 - fluvial indet.
 - eolian indet.
 - fluvial-lacustrine indet.
-- crevasse splay
 - coarse channel fill
 - dry floodplain
+- crevasse splay
 - fine channel fill
-lithology: [sandstone, not reported, conglomerate, mudstone]
+lithology:
+- sandstone
+- not reported
+- conglomerate
+- mudstone
 pbdb_collections:
 - '13108'
 - '13347'

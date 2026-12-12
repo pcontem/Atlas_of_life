@@ -3,7 +3,13 @@ name: Pierre Shale
 rank: formation
 group: Montana, Pierre Shale
 country: United States
-regions: [Kansas, Montana, Nebraska, North Dakota, South Dakota, Wyoming]
+regions:
+- Kansas
+- Montana
+- Nebraska
+- North Dakota
+- South Dakota
+- Wyoming
 location:
   lat: 43.667
   lng: -101.374
@@ -16,9 +22,12 @@ environment:
 - marine indet.
 - deep-water indet.
 - basinal (siliciclastic)
-- offshore
 - terrestrial indet.
-lithology: ['"shale"', not reported, claystone]
+- offshore
+lithology:
+- '"shale"'
+- not reported
+- claystone
 pbdb_collections:
 - '23307'
 - '23321'

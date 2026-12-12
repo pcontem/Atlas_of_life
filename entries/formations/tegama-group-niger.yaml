@@ -3,7 +3,8 @@ name: Tegama Group (beds not assigned to a formation)
 rank: formation
 group: Tegama
 country: Niger
-regions: [Tahoua]
+regions:
+- Tahoua
 location:
   lat: 16.791
   lng: 5.853
@@ -12,9 +13,12 @@ age:
   first_ma: 113.2
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [sandstone]
-pbdb_collections: ['25219']
+environment:
+- terrestrial indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '25219'
 includes:
 - PBDB places these beds in the Tegama Group without naming the formation.
 summary: ''

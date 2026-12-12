@@ -3,11 +3,12 @@ name: Denver
 rank: formation
 group: ''
 country: United States
-regions: [Colorado]
+regions:
+- Colorado
 location:
   lat: 38.914
   lng: -104.531
-  basis: median of 111 PBDB collections that yielded the atlas genera
+  basis: median of 112 PBDB collections that yielded the atlas genera
 age:
   first_ma: 72.2
   last_ma: 63.4
@@ -17,9 +18,13 @@ environment:
 - '"channel"'
 - '"floodplain"'
 - pond
-- fine channel fill
 - fluvial indet.
-lithology: [sandstone, not reported, mudstone, '"shale"']
+- fine channel fill
+lithology:
+- sandstone
+- not reported
+- mudstone
+- '"shale"'
 pbdb_collections:
 - '14658'
 - '14678'
@@ -116,6 +121,7 @@ pbdb_collections:
 - '209992'
 - '209996'
 - '210000'
+- '210018'
 - '210027'
 - '210028'
 - '210031'

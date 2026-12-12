@@ -3,7 +3,8 @@ name: Arroyo
 rank: formation
 group: Clear Fork
 country: United States
-regions: [Texas]
+regions:
+- Texas
 location:
   lat: 33.753
   lng: -99.26
@@ -12,8 +13,14 @@ age:
   first_ma: 283.3
   last_ma: 274.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., crevasse splay, lacustrine indet.]
-lithology: [claystone, '"shale"', mudstone]
+environment:
+- terrestrial indet.
+- lacustrine indet.
+- crevasse splay
+lithology:
+- claystone
+- '"shale"'
+- mudstone
 pbdb_collections:
 - '22715'
 - '28256'

@@ -3,7 +3,9 @@ name: Tamayama
 rank: formation
 group: Futaba
 country: Japan
-regions: [Fukushima, Futaba]
+regions:
+- Fukushima
+- Futaba
 location:
   lat: 37.168
   lng: 140.968
@@ -12,9 +14,17 @@ age:
   first_ma: 89.8
   last_ma: 83.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., marginal marine indet., transition zone/lower shoreface]
-lithology: [sandstone, mudstone]
-pbdb_collections: ['98850', '119091', '150930']
+environment:
+- marginal marine indet.
+- marine indet.
+- transition zone/lower shoreface
+lithology:
+- sandstone
+- mudstone
+pbdb_collections:
+- '98850'
+- '119091'
+- '150930'
 includes: []
 summary: ''
 paleoenvironment: ''

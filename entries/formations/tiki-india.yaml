@@ -3,7 +3,8 @@ name: Tiki
 rank: formation
 group: Gondwana
 country: India
-regions: [Madhya Pradesh]
+regions:
+- Madhya Pradesh
 location:
   lat: 23.917
   lng: 81.367
@@ -14,12 +15,22 @@ age:
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - fluvial indet.
+- terrestrial indet.
 - wet floodplain
 - fluvial-lacustrine indet.
-- terrestrial indet.
 - dry floodplain
-lithology: [mudstone, '"limestone"', claystone]
-pbdb_collections: ['68170', '94787', '105292', '173722', '174029', '207798', '218155']
+lithology:
+- mudstone
+- claystone
+- '"limestone"'
+pbdb_collections:
+- '68170'
+- '94787'
+- '105292'
+- '173722'
+- '174029'
+- '207798'
+- '218155'
 includes: []
 summary: ''
 paleoenvironment: ''

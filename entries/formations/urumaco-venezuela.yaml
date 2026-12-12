@@ -3,11 +3,13 @@ name: Urumaco
 rank: formation
 group: ''
 country: Venezuela
-regions: [Falcon, Falcón]
+regions:
+- Falcon
+- Falcón
 location:
   lat: 11.217
-  lng: -70.259
-  basis: median of 28 PBDB collections that yielded the atlas genera
+  lng: -70.249
+  basis: median of 32 PBDB collections that yielded the atlas genera
 age:
   first_ma: 15.98
   last_ma: 5.0
@@ -15,12 +17,19 @@ age:
 environment:
 - terrestrial indet.
 - fluvial-deltaic indet.
+- '"floodplain"'
 - coastal indet.
 - delta plain
 - '"channel"'
-lithology: [mudstone, claystone, sandstone, '"siliciclastic"']
+- estuary/bay
+lithology:
+- mudstone
+- sandstone
+- '"siliciclastic"'
+- claystone
 pbdb_collections:
 - '63520'
+- '81491'
 - '92751'
 - '99401'
 - '99402'
@@ -34,6 +43,9 @@ pbdb_collections:
 - '143517'
 - '143518'
 - '144595'
+- '146429'
+- '146431'
+- '146447'
 - '147462'
 - '147463'
 - '147464'

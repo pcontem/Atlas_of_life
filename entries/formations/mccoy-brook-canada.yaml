@@ -3,7 +3,8 @@ name: McCoy Brook
 rank: formation
 group: Meriden
 country: Canada
-regions: [Nova Scotia]
+regions:
+- Nova Scotia
 location:
   lat: 45.398
   lng: -64.219
@@ -12,9 +13,19 @@ age:
   first_ma: 201.4
   last_ma: 199.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet., alluvial fan, lacustrine indet.]
-lithology: [sandstone]
-pbdb_collections: ['74206', '74207', '74208', '74209', '74211', '74214']
+environment:
+- fluvial-lacustrine indet.
+- alluvial fan
+- lacustrine indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '74206'
+- '74207'
+- '74208'
+- '74209'
+- '74211'
+- '74214'
 includes: []
 summary: ''
 paleoenvironment: ''

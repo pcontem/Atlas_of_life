@@ -3,7 +3,9 @@ name: Unnamed beds, Angeac-Charente
 rank: formation
 group: ''
 country: France
-regions: [Nord-Pas-de-Calais, Poitou-Charentes]
+regions:
+- Nord-Pas-de-Calais
+- Poitou-Charentes
 location:
   lat: 45.636
   lng: 0.082
@@ -12,9 +14,12 @@ age:
   first_ma: 143.1
   last_ma: 137.05
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [mire/swamp]
-lithology: [claystone]
-pbdb_collections: ['142093']
+environment:
+- mire/swamp
+lithology:
+- claystone
+pbdb_collections:
+- '142093'
 includes: []
 summary: ''
 paleoenvironment: ''

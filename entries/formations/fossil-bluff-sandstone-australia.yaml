@@ -3,7 +3,8 @@ name: Fossil Bluff Sandstone
 rank: formation
 group: Table Cape
 country: Australia
-regions: [Tasmania]
+regions:
+- Tasmania
 location:
   lat: -40.984
   lng: 145.733
@@ -12,9 +13,15 @@ age:
   first_ma: 33.9
   last_ma: 20.45
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shoreface, marine indet.]
-lithology: [sandstone, '"limestone"']
-pbdb_collections: ['28307', '182908']
+environment:
+- marine indet.
+- shoreface
+lithology:
+- '"limestone"'
+- sandstone
+pbdb_collections:
+- '28307'
+- '182908'
 includes:
 - PBDB collection “Fossil Bluff” has no formation but is a locality of the Fossil Bluff Sandstone.
 summary: ''

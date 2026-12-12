@@ -3,7 +3,9 @@ name: Tuchengzi
 rank: formation
 group: ''
 country: China
-regions: [Hebei, Liaoning]
+regions:
+- Hebei
+- Liaoning
 location:
   lat: 41.219
   lng: 120.098
@@ -12,9 +14,17 @@ age:
   first_ma: 152.21
   last_ma: 132.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet.]
-lithology: [sandstone, mudstone, '"shale"']
-pbdb_collections: ['10755', '91320', '165439']
+environment:
+- terrestrial indet.
+- fluvial indet.
+lithology:
+- mudstone
+- '"shale"'
+- sandstone
+pbdb_collections:
+- '10755'
+- '91320'
+- '165439'
 includes: []
 summary: ''
 paleoenvironment: ''

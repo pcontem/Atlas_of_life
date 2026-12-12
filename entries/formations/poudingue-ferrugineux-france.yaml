@@ -3,7 +3,8 @@ name: Poudingue ferrugineux
 rank: formation
 group: ''
 country: France
-regions: [Seine-Maritime]
+regions:
+- Seine-Maritime
 location:
   lat: 49.517
   lng: 0.1
@@ -12,9 +13,15 @@ age:
   first_ma: 110.1
   last_ma: 106.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., marginal marine indet.]
-lithology: [conglomerate, sandstone]
-pbdb_collections: ['140711', '151677']
+environment:
+- marginal marine indet.
+- coastal indet.
+lithology:
+- sandstone
+- conglomerate
+pbdb_collections:
+- '140711'
+- '151677'
 includes: []
 summary: ''
 paleoenvironment: ''

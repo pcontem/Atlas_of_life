@@ -3,7 +3,8 @@ name: Modelo
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions:
+- California
 location:
   lat: 34.157
   lng: -118.585
@@ -12,9 +13,14 @@ age:
   first_ma: 11.63
   last_ma: 3.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [basinal (siliceous), offshore]
-lithology: ['"shale"']
-pbdb_collections: ['82517', '85203']
+environment:
+- offshore
+- basinal (siliceous)
+lithology:
+- '"shale"'
+pbdb_collections:
+- '82517'
+- '85203'
 includes: []
 summary: ''
 paleoenvironment: ''

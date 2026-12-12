@@ -3,7 +3,8 @@ name: Nanlinghu
 rank: formation
 group: ''
 country: China
-regions: [Anhui]
+regions:
+- Anhui
 location:
   lat: 31.621
   lng: 117.82
@@ -12,9 +13,17 @@ age:
   first_ma: 250.8
   last_ma: 247.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., basinal (siliciclastic)]
-lithology: ['"limestone"', marl, not reported]
-pbdb_collections: ['155584', '188665', '194788']
+environment:
+- marine indet.
+- basinal (siliciclastic)
+lithology:
+- '"limestone"'
+- not reported
+- marl
+pbdb_collections:
+- '155584'
+- '188665'
+- '194788'
 includes: []
 summary: ''
 paleoenvironment: ''

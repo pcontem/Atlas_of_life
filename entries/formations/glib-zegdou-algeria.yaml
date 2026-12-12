@@ -3,19 +3,37 @@ name: Glib Zegdou
 rank: formation
 group: ''
 country: Algeria
-regions: [Bechar region]
+regions:
+- Bechar
+- Bechar region
 location:
   lat: 30.0
   lng: -4.0
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
-  last_ma: 41.03
+  last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [sandstone]
-pbdb_collections: ['77015']
-includes: []
+environment:
+- terrestrial indet.
+- fluvial-lacustrine indet.
+- lacustrine indet.
+lithology:
+- sandstone
+- not reported
+- marl
+pbdb_collections:
+- '36612'
+- '36613'
+- '36615'
+- '77013'
+- '77014'
+- '77015'
+- '77016'
+- '77017'
+- '77019'
+includes:
+- PBDB collection “Glib Zegdou Locus 4” has no formation but is a locality of the Glib Zegdou.
 summary: ''
 paleoenvironment: ''
 sources:

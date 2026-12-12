@@ -3,7 +3,8 @@ name: Los Alamitos
 rank: formation
 group: ''
 country: Argentina
-regions: [Río Negro]
+regions:
+- Río Negro
 location:
   lat: -41.955
   lng: -66.327
@@ -12,9 +13,21 @@ age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine - large, marine indet., terrestrial indet.]
-lithology: [siltstone, lime mudstone, not reported, mudstone]
-pbdb_collections: ['45087', '45088', '142118', '231686', '275655']
+environment:
+- lacustrine - large
+- marine indet.
+- terrestrial indet.
+lithology:
+- siltstone
+- not reported
+- mudstone
+- lime mudstone
+pbdb_collections:
+- '45087'
+- '45088'
+- '142118'
+- '231686'
+- '275655'
 includes: []
 summary: ''
 paleoenvironment: ''

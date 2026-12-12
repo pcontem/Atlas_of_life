@@ -3,7 +3,9 @@ name: Sînpetru
 rank: formation
 group: ''
 country: Romania
-regions: [Alba, Hunedoara]
+regions:
+- Alba
+- Hunedoara
 location:
   lat: 45.546
   lng: 22.914
@@ -17,9 +19,13 @@ environment:
 - '"channel"'
 - wet floodplain
 - fluvial indet.
-- '"floodplain"'
 - fluvial-lacustrine indet.
-lithology: [sandstone, not reported, mudstone, siltstone]
+- '"floodplain"'
+lithology:
+- sandstone
+- mudstone
+- not reported
+- siltstone
 pbdb_collections:
 - '10760'
 - '14454'

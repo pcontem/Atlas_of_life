@@ -3,7 +3,9 @@ name: Candeleros
 rank: formation
 group: Neuquén
 country: Argentina
-regions: [Neuquén, Río Negro]
+regions:
+- Neuquén
+- Río Negro
 location:
   lat: -39.341
   lng: -68.75
@@ -17,9 +19,12 @@ environment:
 - fluvial indet.
 - crevasse splay
 - fluvial-lacustrine indet.
-- eolian indet.
 - '"floodplain"'
-lithology: [sandstone, not reported, siltstone]
+- eolian indet.
+lithology:
+- sandstone
+- not reported
+- siltstone
 pbdb_collections:
 - '28460'
 - '45409'

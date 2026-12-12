@@ -3,7 +3,8 @@ name: Gault
 rank: formation
 group: Selborne
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 51.408
   lng: -0.592
@@ -12,9 +13,15 @@ age:
   first_ma: 113.2
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., marine indet.]
-lithology: [chalk, '"carbonate"']
-pbdb_collections: ['85289', '86975']
+environment:
+- marine indet.
+- carbonate indet.
+lithology:
+- '"carbonate"'
+- chalk
+pbdb_collections:
+- '85289'
+- '86975'
 includes: []
 summary: ''
 paleoenvironment: ''

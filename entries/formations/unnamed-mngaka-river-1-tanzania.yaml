@@ -3,7 +3,8 @@ name: Unnamed beds, Mngaka River 1
 rank: formation
 group: ''
 country: Tanzania
-regions: [Ruvuma]
+regions:
+- Ruvuma
 location:
   lat: -10.624
   lng: 35.051
@@ -12,9 +13,13 @@ age:
   first_ma: 298.9
   last_ma: 251.902
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [alluvial fan]
-lithology: [conglomerate]
-pbdb_collections: ['188881', '188882']
+environment:
+- alluvial fan
+lithology:
+- conglomerate
+pbdb_collections:
+- '188881'
+- '188882'
 includes: []
 summary: ''
 paleoenvironment: ''

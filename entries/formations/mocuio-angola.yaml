@@ -3,7 +3,8 @@ name: Mocuio
 rank: formation
 group: São Nicolau
 country: Angola
-regions: [Namibe]
+regions:
+- Namibe
 location:
   lat: -14.267
   lng: 12.383
@@ -12,9 +13,16 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., marginal marine indet.]
-lithology: [sandstone, siltstone]
-pbdb_collections: ['106705', '194128', '221639']
+environment:
+- marine indet.
+- marginal marine indet.
+lithology:
+- sandstone
+- siltstone
+pbdb_collections:
+- '106705'
+- '194128'
+- '221639'
 includes: []
 summary: ''
 paleoenvironment: ''

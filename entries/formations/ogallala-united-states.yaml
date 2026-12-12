@@ -3,18 +3,37 @@ name: Ogallala
 rank: formation
 group: ''
 country: United States
-regions: [Kansas, Oklahoma]
+regions:
+- Kansas
+- Oklahoma
 location:
-  lat: 39.082
-  lng: -99.606
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  lat: 36.7
+  lng: -99.652
+  basis: median of 11 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 12.5
+  first_ma: 16.3
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"floodplain"', '"channel"']
-lithology: [sandstone, not reported, siltstone]
-pbdb_collections: ['18449', '18450', '18451', '70119', '170191', '170193', '191555']
+environment:
+- terrestrial indet.
+- '"floodplain"'
+- '"channel"'
+lithology:
+- not reported
+- sandstone
+- siltstone
+pbdb_collections:
+- '18237'
+- '18304'
+- '18449'
+- '18450'
+- '18451'
+- '70119'
+- '170185'
+- '170191'
+- '170193'
+- '170197'
+- '191555'
 includes: []
 summary: ''
 paleoenvironment: ''

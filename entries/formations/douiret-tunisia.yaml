@@ -3,7 +3,8 @@ name: Douiret
 rank: formation
 group: Merbah el Asfer
 country: Tunisia
-regions: [Tataouine]
+regions:
+- Tataouine
 location:
   lat: 32.691
   lng: 10.334
@@ -12,9 +13,22 @@ age:
   first_ma: 154.8
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet., terrestrial indet.]
-lithology: [sandstone, not reported, '"limestone"', '"carbonate"']
-pbdb_collections: ['25362', '116296', '175797', '175798', '175799', '224052', '227053']
+environment:
+- marginal marine indet.
+- terrestrial indet.
+lithology:
+- sandstone
+- not reported
+- '"carbonate"'
+- '"limestone"'
+pbdb_collections:
+- '25362'
+- '116296'
+- '175797'
+- '175798'
+- '175799'
+- '224052'
+- '227053'
 includes: []
 summary: ''
 paleoenvironment: ''

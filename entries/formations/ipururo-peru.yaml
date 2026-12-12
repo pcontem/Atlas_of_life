@@ -1,20 +1,34 @@
 id: ipururo-peru
 name: Ipururo
 rank: formation
-group: ''
+group: Contamana
 country: Peru
-regions: [San Martin, Ucayali]
+regions:
+- Madre de Dios
+- San Martin
+- Ucayali
 location:
-  lat: -7.369
-  lng: -74.966
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: -8.966
+  lng: -74.049
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 13.82
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lacustrine - large, fluvial indet.]
-lithology: [not reported, conglomerate]
-pbdb_collections: ['107993', '176145', '230802']
+environment:
+- wet floodplain
+- terrestrial indet.
+- lacustrine - large
+- fluvial indet.
+lithology:
+- not reported
+- siltstone
+- conglomerate
+pbdb_collections:
+- '107993'
+- '144515'
+- '176145'
+- '230802'
 includes: []
 summary: ''
 paleoenvironment: ''

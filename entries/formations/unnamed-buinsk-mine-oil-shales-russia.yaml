@@ -3,7 +3,9 @@ name: Unnamed beds, Buinsk Mine oil shales
 rank: formation
 group: ''
 country: Russia
-regions: [Chuvash, Saratov]
+regions:
+- Chuvash
+- Saratov
 location:
   lat: 54.967
   lng: 48.283
@@ -12,9 +14,12 @@ age:
   first_ma: 149.2
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: ['"shale"']
-pbdb_collections: ['127453']
+environment:
+- marine indet.
+lithology:
+- '"shale"'
+pbdb_collections:
+- '127453'
 includes: []
 summary: ''
 paleoenvironment: ''

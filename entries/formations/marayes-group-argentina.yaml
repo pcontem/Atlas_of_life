@@ -3,7 +3,8 @@ name: Marayes Group (beds not assigned to a formation)
 rank: formation
 group: Marayes
 country: Argentina
-regions: [San Juan]
+regions:
+- San Juan
 location:
   lat: -31.6
   lng: -67.4
@@ -12,9 +13,12 @@ age:
   first_ma: 201.4
   last_ma: 174.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [alluvial fan]
-lithology: [mudstone]
-pbdb_collections: ['131450']
+environment:
+- alluvial fan
+lithology:
+- mudstone
+pbdb_collections:
+- '131450'
 includes:
 - PBDB places these beds in the Marayes Group without naming the formation.
 summary: ''

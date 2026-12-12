@@ -3,7 +3,11 @@ name: Unnamed beds, Gruta del Indio
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires, Catamarca, La Pampa, Mendoza]
+regions:
+- Buenos Aires
+- Catamarca
+- La Pampa
+- Mendoza
 location:
   lat: -34.583
   lng: -68.367
@@ -12,9 +16,14 @@ age:
   first_ma: 0.129
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave]
-lithology: [not reported]
-pbdb_collections: ['71311', '212466', '212467']
+environment:
+- cave
+lithology:
+- not reported
+pbdb_collections:
+- '71311'
+- '212466'
+- '212467'
 includes: []
 summary: ''
 paleoenvironment: ''

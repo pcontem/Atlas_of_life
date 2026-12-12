@@ -3,7 +3,9 @@ name: Maleri
 rank: formation
 group: Gondwana
 country: India
-regions: [Andhra Pradesh, Telangana]
+regions:
+- Andhra Pradesh
+- Telangana
 location:
   lat: 19.217
   lng: 79.583
@@ -12,8 +14,14 @@ age:
   first_ma: 237.0
   last_ma: 205.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet.]
-lithology: [claystone, not reported, '"siliciclastic"', mudstone]
+environment:
+- terrestrial indet.
+- fluvial indet.
+lithology:
+- claystone
+- not reported
+- mudstone
+- '"siliciclastic"'
 pbdb_collections:
 - '57059'
 - '98628'

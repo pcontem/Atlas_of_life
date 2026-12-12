@@ -3,7 +3,9 @@ name: Kayenta
 rank: formation
 group: Glen Canyon
 country: United States
-regions: [Arizona, Utah]
+regions:
+- Arizona
+- Utah
 location:
   lat: 35.753
   lng: -111.074
@@ -19,7 +21,11 @@ environment:
 - wet floodplain
 - fluvial indet.
 - fluvial-lacustrine indet.
-lithology: [not reported, sandstone, siltstone, '"shale"']
+lithology:
+- not reported
+- sandstone
+- siltstone
+- '"shale"'
 pbdb_collections:
 - '13279'
 - '13280'

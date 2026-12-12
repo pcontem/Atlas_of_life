@@ -3,19 +3,63 @@ name: McKay
 rank: formation
 group: ''
 country: United States
-regions: [Oregon]
+regions:
+- Alabama
+- Alaska
+- Arizona
+- Arkansas
+- California
+- Florida
+- Georgia
+- Idaho
+- Illinois
+- Indiana
+- Iowa
+- Kansas
+- Louisiana
+- Maryland
+- Massachusetts
+- Michigan
+- Minnesota
+- Mississippi
+- Missouri
+- Montana
+- Nebraska
+- Nevada
+- New Jersey
+- New Mexico
+- New York
+- North Carolina
+- Ohio
+- Oklahoma
+- Oregon
+- Pennsylvania
+- South Carolina
+- Tennessee
+- Texas
+- Utah
+- Virginia
+- Washington
+- West Virginia
 location:
-  lat: 45.5
-  lng: -118.8
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 44.379
+  lng: -102.389
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 9.4
-  last_ma: 4.7
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [pond]
-lithology: [sandstone]
-pbdb_collections: ['18970']
-includes: []
+environment:
+- glacial
+- pond
+lithology:
+- gravel
+- sandstone
+pbdb_collections:
+- '18970'
+- '63617'
+includes:
+- PBDB collection “McKay Site” has no formation but is a locality of the McKay.
 summary: ''
 paleoenvironment: ''
 sources:

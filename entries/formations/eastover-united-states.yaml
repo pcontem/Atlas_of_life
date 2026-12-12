@@ -3,7 +3,8 @@ name: Eastover
 rank: formation
 group: Chesapeake
 country: United States
-regions: [Virginia]
+regions:
+- Virginia
 location:
   lat: 37.965
   lng: -76.921
@@ -12,9 +13,18 @@ age:
   first_ma: 11.63
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., marine indet., offshore]
-lithology: [sandstone, not reported]
-pbdb_collections: ['60643', '71626', '89551', '179732']
+environment:
+- coastal indet.
+- offshore
+- marine indet.
+lithology:
+- sandstone
+- not reported
+pbdb_collections:
+- '60643'
+- '71626'
+- '89551'
+- '179732'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Gevanim
 rank: formation
 group: ''
 country: Israel
-regions: [Negev]
+regions:
+- Negev
 location:
   lat: 30.6
   lng: 34.817
@@ -12,9 +13,17 @@ age:
   first_ma: 244.4
   last_ma: 241.464
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., open shallow subtidal]
-lithology: [sandstone, not reported, '"limestone"']
-pbdb_collections: ['149344', '182566', '214648']
+environment:
+- marine indet.
+- open shallow subtidal
+lithology:
+- not reported
+- '"limestone"'
+- sandstone
+pbdb_collections:
+- '149344'
+- '182566'
+- '214648'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,10 @@ name: Unnamed beds, Haystack Mountain
 rank: formation
 group: ''
 country: United States
-regions: [Nebraska, Oregon, Wyoming]
+regions:
+- Nebraska
+- Oregon
+- Wyoming
 location:
   lat: 42.732
   lng: -109.166
@@ -12,9 +15,12 @@ age:
   first_ma: 51.1
   last_ma: 39.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [claystone]
-pbdb_collections: ['224184']
+environment:
+- terrestrial indet.
+lithology:
+- claystone
+pbdb_collections:
+- '224184'
 includes: []
 summary: ''
 paleoenvironment: ''

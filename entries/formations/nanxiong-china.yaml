@@ -3,7 +3,9 @@ name: Nanxiong
 rank: formation
 group: Luofozhai, Nanxiong
 country: China
-regions: [Guangdong, Jiangxi]
+regions:
+- Guangdong
+- Jiangxi
 location:
   lat: 25.272
   lng: 114.598
@@ -12,9 +14,16 @@ age:
   first_ma: 83.6
   last_ma: 59.24
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported, sandstone, conglomerate]
-pbdb_collections: ['71846', '235730', '241752']
+environment:
+- terrestrial indet.
+lithology:
+- sandstone
+- conglomerate
+- not reported
+pbdb_collections:
+- '71846'
+- '235730'
+- '241752'
 includes:
 - PBDB collection “South of the town of Nanxiong” has no formation but is a locality of the Nanxiong.
 - PBDB collection “Wuchinyü, Nanxiong” has no formation but is a locality of the Nanxiong.

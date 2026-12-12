@@ -3,7 +3,9 @@ name: Muschelkalk
 rank: formation
 group: ''
 country: Spain
-regions: [Aragon, Tarragona]
+regions:
+- Aragon
+- Tarragona
 location:
   lat: 41.267
   lng: 1.117
@@ -13,11 +15,17 @@ age:
   last_ma: 237.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- shallow subtidal indet.
 - lagoonal/restricted shallow subtidal
+- shallow subtidal indet.
 - marine indet.
-lithology: [marl, lime mudstone, not reported]
-pbdb_collections: ['109252', '109710', '110826']
+lithology:
+- lime mudstone
+- marl
+- not reported
+pbdb_collections:
+- '109252'
+- '109710'
+- '110826'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -7,14 +7,31 @@ regions: []
 location:
   lat: -32.976
   lng: 18.15
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"floodplain"', wet floodplain, fluvial indet.]
-lithology: [sandstone]
-pbdb_collections: ['22221', '22224', '22227']
+environment:
+- fluvial indet.
+- coastal indet.
+- cave
+- wet floodplain
+- '"channel"'
+- estuary/bay
+- '"floodplain"'
+lithology:
+- sandstone
+pbdb_collections:
+- '21713'
+- '22221'
+- '22222'
+- '22224'
+- '22227'
+- '22228'
+- '22232'
+- '59167'
+- '115166'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Shahai
 rank: formation
 group: ''
 country: China
-regions: [Liaoning]
+regions:
+- Liaoning
 location:
   lat: 41.814
   lng: 121.99
@@ -12,9 +13,15 @@ age:
   first_ma: 121.4
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet.]
-lithology: [mudstone, not reported]
-pbdb_collections: ['36971', '36972', '91471']
+environment:
+- fluvial-lacustrine indet.
+lithology:
+- mudstone
+- not reported
+pbdb_collections:
+- '36971'
+- '36972'
+- '91471'
 includes: []
 summary: ''
 paleoenvironment: ''

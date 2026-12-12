@@ -3,7 +3,8 @@ name: Bluewater Creek
 rank: formation
 group: Chinle
 country: United States
-regions: [New Mexico]
+regions:
+- New Mexico
 location:
   lat: 35.424
   lng: -108.487
@@ -12,9 +13,18 @@ age:
   first_ma: 227.3
   last_ma: 205.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., pond]
-lithology: [mudstone, conglomerate]
-pbdb_collections: ['55248', '75651', '75653', '75663', '93576']
+environment:
+- terrestrial indet.
+- pond
+lithology:
+- mudstone
+- conglomerate
+pbdb_collections:
+- '55248'
+- '75651'
+- '75653'
+- '75663'
+- '93576'
 includes: []
 summary: ''
 paleoenvironment: ''

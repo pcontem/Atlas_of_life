@@ -3,7 +3,9 @@ name: Coja
 rank: formation
 group: ''
 country: Portugal
-regions: [Coímbra, Tondela]
+regions:
+- Coímbra
+- Tondela
 location:
   lat: 40.402
   lng: -8.019
@@ -12,9 +14,13 @@ age:
   first_ma: 37.71
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [claystone]
-pbdb_collections: ['182272', '184491']
+environment:
+- terrestrial indet.
+lithology:
+- claystone
+pbdb_collections:
+- '182272'
+- '184491'
 includes: []
 summary: ''
 paleoenvironment: ''

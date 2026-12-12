@@ -3,7 +3,10 @@ name: Unnamed beds, Fa village
 rank: formation
 group: ''
 country: France
-regions: [Languedoc-Roussillon, Occitanie, Provence-Alpes-Côte d'Azur]
+regions:
+- Languedoc-Roussillon
+- Occitanie
+- Provence-Alpes-Côte d'Azur
 location:
   lat: 42.938
   lng: 2.191
@@ -12,9 +15,12 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['68048']
+environment:
+- terrestrial indet.
+lithology:
+- not reported
+pbdb_collections:
+- '68048'
 includes: []
 summary: ''
 paleoenvironment: ''

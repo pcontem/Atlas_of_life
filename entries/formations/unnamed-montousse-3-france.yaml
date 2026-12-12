@@ -3,7 +3,10 @@ name: Unnamed beds, Montousse 3
 rank: formation
 group: ''
 country: France
-regions: [Corse, Haute-Loire, Midi-Pyrenees]
+regions:
+- Corse
+- Haute-Loire
+- Midi-Pyrenees
 location:
   lat: 43.278
   lng: 0.79
@@ -12,9 +15,12 @@ age:
   first_ma: 0.774
   last_ma: 0.129
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
-lithology: [not reported]
-pbdb_collections: ['195222']
+environment:
+- fissure fill
+lithology:
+- not reported
+pbdb_collections:
+- '195222'
 includes: []
 summary: ''
 paleoenvironment: ''

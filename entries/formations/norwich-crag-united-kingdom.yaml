@@ -3,18 +3,29 @@ name: Norwich Crag
 rank: formation
 group: ''
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
-  lat: 52.355
-  lng: 1.322
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 52.47
+  lng: 1.399
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 1.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., coastal indet.]
-lithology: [not reported]
-pbdb_collections: ['77632', '77747']
+environment:
+- marine indet.
+- terrestrial indet.
+- coastal indet.
+lithology:
+- not reported
+- sandstone
+pbdb_collections:
+- '69541'
+- '77632'
+- '77747'
+- '77767'
+- '78016'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,9 @@ name: Wessex
 rank: formation
 group: Wealden
 country: United Kingdom
-regions: [England, Isle of Wight]
+regions:
+- England
+- Isle of Wight
 location:
   lat: 50.649
   lng: -1.434
@@ -14,14 +16,18 @@ age:
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- crevasse splay
 - fluvial indet.
+- crevasse splay
 - marine indet.
-- '"floodplain"'
-- pond
 - wet floodplain
 - alluvial fan
-lithology: [not reported, claystone, sandstone, marl]
+- '"floodplain"'
+- pond
+lithology:
+- not reported
+- claystone
+- marl
+- sandstone
 pbdb_collections:
 - '26791'
 - '26799'

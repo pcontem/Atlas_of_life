@@ -3,7 +3,8 @@ name: Two Medicine
 rank: formation
 group: Montana
 country: United States
-regions: [Montana]
+regions:
+- Montana
 location:
   lat: 48.622
   lng: -112.642
@@ -15,15 +16,19 @@ age:
 environment:
 - terrestrial indet.
 - '"floodplain"'
-- crevasse splay
-- fine channel fill
 - lacustrine - small
+- fine channel fill
+- crevasse splay
 - fluvial indet.
-- '"channel"'
+- coarse channel fill
 - pond
 - lacustrine indet.
-- coarse channel fill
-lithology: [not reported, mudstone, siltstone, sandstone]
+- '"channel"'
+lithology:
+- not reported
+- mudstone
+- siltstone
+- sandstone
 pbdb_collections:
 - '13281'
 - '13282'

@@ -3,7 +3,9 @@ name: Unnamed beds, Yudu
 rank: formation
 group: ''
 country: China
-regions: [Guangdong, Jiangxi]
+regions:
+- Guangdong
+- Jiangxi
 location:
   lat: 26.0
   lng: 115.4
@@ -12,9 +14,12 @@ age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
-lithology: [siltstone]
-pbdb_collections: ['35923']
+environment:
+- fissure fill
+lithology:
+- siltstone
+pbdb_collections:
+- '35923'
 includes: []
 summary: ''
 paleoenvironment: ''

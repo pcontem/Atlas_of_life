@@ -3,7 +3,8 @@ name: Jibou
 rank: formation
 group: ''
 country: Romania
-regions: [Salaj]
+regions:
+- Salaj
 location:
   lat: 47.265
   lng: 23.261
@@ -12,9 +13,25 @@ age:
   first_ma: 72.2
   last_ma: 41.03
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet., terrestrial indet., fluvial indet.]
-lithology: ['"limestone"', claystone, marl]
-pbdb_collections: ['83307', '115075', '138239', '138240', '138241', '138242', '138243', '138244', '138245', '178481']
+environment:
+- fluvial-lacustrine indet.
+- fluvial indet.
+- terrestrial indet.
+lithology:
+- '"limestone"'
+- claystone
+- marl
+pbdb_collections:
+- '83307'
+- '115075'
+- '138239'
+- '138240'
+- '138241'
+- '138242'
+- '138243'
+- '138244'
+- '138245'
+- '178481'
 includes: []
 summary: ''
 paleoenvironment: ''

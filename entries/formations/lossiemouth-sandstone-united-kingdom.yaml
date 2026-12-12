@@ -3,7 +3,8 @@ name: Lossiemouth Sandstone
 rank: formation
 group: ''
 country: United Kingdom
-regions: [Scotland]
+regions:
+- Scotland
 location:
   lat: 57.673
   lng: -3.308
@@ -12,9 +13,16 @@ age:
   first_ma: 237.0
   last_ma: 205.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [dune]
-lithology: [sandstone]
-pbdb_collections: ['57948', '89005', '89008', '89011', '89012']
+environment:
+- dune
+lithology:
+- sandstone
+pbdb_collections:
+- '57948'
+- '89005'
+- '89008'
+- '89011'
+- '89012'
 includes: []
 summary: ''
 paleoenvironment: ''

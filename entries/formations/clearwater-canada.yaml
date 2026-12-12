@@ -3,7 +3,8 @@ name: Clearwater
 rank: formation
 group: Mannville
 country: Canada
-regions: [Alberta]
+regions:
+- Alberta
 location:
   lat: 57.001
   lng: -111.662
@@ -14,10 +15,16 @@ age:
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - transition zone/lower shoreface
-- marginal marine indet.
 - terrestrial indet.
-lithology: [sandstone, not reported]
-pbdb_collections: ['87105', '117448', '119020', '194481']
+- marginal marine indet.
+lithology:
+- sandstone
+- not reported
+pbdb_collections:
+- '87105'
+- '117448'
+- '119020'
+- '194481'
 includes: []
 summary: ''
 paleoenvironment: ''

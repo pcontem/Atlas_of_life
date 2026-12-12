@@ -3,18 +3,36 @@ name: Unnamed beds, Ehringsdorf, basis of Unteren Travertin
 rank: formation
 group: ''
 country: Germany
-regions: [Brandenburg, Thüringen]
+regions:
+- Baden-Wurttemberg
+- Bayern
+- Brandenburg
+- Niedersachsen
+- North Rhine
+- Rheinland-Pfalz
+- Sachsen-Anhalt
+- Thuringia
+- Thüringen
+- Weisbaden
 location:
   lat: 50.967
   lng: 11.35
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet.]
-lithology: [conglomerate]
-pbdb_collections: ['45063']
+environment:
+- fluvial indet.
+- terrestrial indet.
+- loess
+lithology:
+- conglomerate
+- marl
+pbdb_collections:
+- '45063'
+- '45067'
+- '45072'
 includes: []
 summary: ''
 paleoenvironment: ''

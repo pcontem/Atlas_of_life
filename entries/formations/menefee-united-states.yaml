@@ -3,7 +3,8 @@ name: Menefee
 rank: formation
 group: Mesaverde
 country: United States
-regions: [New Mexico]
+regions:
+- New Mexico
 location:
   lat: 36.086
   lng: -108.158
@@ -12,9 +13,20 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet.]
-lithology: [mudstone, not reported]
-pbdb_collections: ['13000', '24924', '195787', '219262', '219263', '219763', '240794']
+environment:
+- terrestrial indet.
+- fluvial indet.
+lithology:
+- mudstone
+- not reported
+pbdb_collections:
+- '13000'
+- '24924'
+- '195787'
+- '219262'
+- '219263'
+- '219763'
+- '240794'
 includes: []
 summary: ''
 paleoenvironment: ''

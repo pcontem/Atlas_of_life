@@ -3,7 +3,8 @@ name: Calcare di Sogno
 rank: formation
 group: ''
 country: Italy
-regions: [Lombardy]
+regions:
+- Lombardy
 location:
   lat: 45.833
   lng: 9.3
@@ -12,9 +13,12 @@ age:
   first_ma: 184.2
   last_ma: 182.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore]
-lithology: ['"shale"']
-pbdb_collections: ['90436']
+environment:
+- offshore
+lithology:
+- '"shale"'
+pbdb_collections:
+- '90436'
 includes: []
 summary: ''
 paleoenvironment: ''

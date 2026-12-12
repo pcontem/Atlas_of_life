@@ -3,7 +3,10 @@ name: Kem Kem Group (beds not assigned to a formation)
 rank: formation
 group: Kem Kem
 country: Morocco
-regions: [Béni Mellal-Khénifra, Drâa-Tafilalet, Errachidia]
+regions:
+- Béni Mellal-Khénifra
+- Drâa-Tafilalet
+- Errachidia
 location:
   lat: 30.9
   lng: -4.367
@@ -12,8 +15,16 @@ age:
   first_ma: 106.3
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet., fluvial-lacustrine indet., '"channel"']
-lithology: [sandstone, not reported, '"siliciclastic"', '"limestone"']
+environment:
+- terrestrial indet.
+- fluvial indet.
+- '"channel"'
+- fluvial-lacustrine indet.
+lithology:
+- sandstone
+- not reported
+- '"limestone"'
+- '"siliciclastic"'
 pbdb_collections:
 - '13274'
 - '45943'

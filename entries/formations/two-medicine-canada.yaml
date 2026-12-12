@@ -3,7 +3,8 @@ name: Two Medicine
 rank: formation
 group: Montana
 country: Canada
-regions: [Alberta]
+regions:
+- Alberta
 location:
   lat: 48.911
   lng: -112.642
@@ -12,8 +13,14 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fine channel fill, lacustrine indet., fluvial indet.]
-lithology: [mudstone, not reported]
+environment:
+- terrestrial indet.
+- lacustrine indet.
+- fine channel fill
+- fluvial indet.
+lithology:
+- mudstone
+- not reported
 pbdb_collections:
 - '22689'
 - '22690'

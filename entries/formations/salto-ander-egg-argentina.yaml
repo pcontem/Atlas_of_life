@@ -3,18 +3,26 @@ name: Salto Ander Egg
 rank: formation
 group: ''
 country: Argentina
-regions: [Entre Ríos]
+regions:
+- Entre Ríos
 location:
   lat: -32.076
-  lng: -60.542
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lng: -60.517
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.4
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet.]
-lithology: [gravel]
-pbdb_collections: ['203955', '203957']
+environment:
+- terrestrial indet.
+- fluvial indet.
+lithology:
+- gravel
+pbdb_collections:
+- '203952'
+- '203955'
+- '203956'
+- '203957'
 includes: []
 summary: ''
 paleoenvironment: ''

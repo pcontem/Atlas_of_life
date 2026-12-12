@@ -3,7 +3,8 @@ name: Redonda
 rank: formation
 group: Chinle
 country: United States
-regions: [New Mexico]
+regions:
+- New Mexico
 location:
   lat: 34.989
   lng: -103.546
@@ -14,13 +15,22 @@ age:
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - lacustrine - large
-- '"floodplain"'
-- lacustrine - small
 - channel lag
 - terrestrial indet.
+- lacustrine - small
+- '"floodplain"'
 - crevasse splay
-lithology: [conglomerate, not reported, siltstone]
-pbdb_collections: ['83737', '83738', '84272', '89969', '93641', '93672']
+lithology:
+- conglomerate
+- not reported
+- siltstone
+pbdb_collections:
+- '83737'
+- '83738'
+- '84272'
+- '89969'
+- '93641'
+- '93672'
 includes: []
 summary: ''
 paleoenvironment: ''

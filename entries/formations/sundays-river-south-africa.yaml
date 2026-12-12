@@ -3,7 +3,9 @@ name: Sundays River
 rank: formation
 group: Uitenhage
 country: South Africa
-regions: [Eastern Cape, Western Cape]
+regions:
+- Eastern Cape
+- Western Cape
 location:
   lat: -33.659
   lng: 23.583
@@ -12,9 +14,15 @@ age:
   first_ma: 137.05
   last_ma: 132.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., lagoonal/restricted shallow subtidal]
-lithology: ['"limestone"', lime mudstone]
-pbdb_collections: ['106439', '117446']
+environment:
+- marine indet.
+- lagoonal/restricted shallow subtidal
+lithology:
+- '"limestone"'
+- lime mudstone
+pbdb_collections:
+- '106439'
+- '117446'
 includes: []
 summary: ''
 paleoenvironment: ''

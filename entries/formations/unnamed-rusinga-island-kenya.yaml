@@ -3,18 +3,27 @@ name: Unnamed beds, Rusinga Island
 rank: formation
 group: ''
 country: Kenya
-regions: [Nyanza, Turkana District]
+regions:
+- Nyanza
+- Turkana District
 location:
-  lat: -0.408
+  lat: -0.417
   lng: 34.117
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 20.45
+  first_ma: 23.04
   last_ma: 15.98
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"floodplain"', terrestrial indet.]
-lithology: ['"siliciclastic"', not reported]
-pbdb_collections: ['21725', '92703']
+environment:
+- terrestrial indet.
+- '"floodplain"'
+lithology:
+- not reported
+- '"siliciclastic"'
+pbdb_collections:
+- '21725'
+- '92703'
+- '96089'
 includes: []
 summary: ''
 paleoenvironment: ''

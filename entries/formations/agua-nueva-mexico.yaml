@@ -3,7 +3,8 @@ name: Agua Nueva
 rank: formation
 group: ''
 country: Mexico
-regions: [Nuevo León]
+regions:
+- Nuevo León
 location:
   lat: 26.703
   lng: -100.047
@@ -12,9 +13,13 @@ age:
   first_ma: 93.9
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore]
-lithology: ['"limestone"']
-pbdb_collections: ['115406', '186284']
+environment:
+- offshore
+lithology:
+- '"limestone"'
+pbdb_collections:
+- '115406'
+- '186284'
 includes: []
 summary: ''
 paleoenvironment: ''

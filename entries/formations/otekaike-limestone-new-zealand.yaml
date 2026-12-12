@@ -3,7 +3,9 @@ name: Otekaike Limestone
 rank: formation
 group: ''
 country: New Zealand
-regions: [North Otago, South Island]
+regions:
+- North Otago
+- South Island
 location:
   lat: -44.759
   lng: 170.635
@@ -12,9 +14,14 @@ age:
   first_ma: 27.3
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['45450', '173285']
+environment:
+- marine indet.
+- carbonate indet.
+lithology:
+- '"limestone"'
+pbdb_collections:
+- '45450'
+- '173285'
 includes: []
 summary: ''
 paleoenvironment: ''

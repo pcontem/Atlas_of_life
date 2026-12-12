@@ -11,6 +11,11 @@ extant: true
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
+spotlight:
+  oddity: 0
+  oddity_why: ''
+  size_rank: 0
+  size_rank_why: ''
 age:
   first_ma: 13.8
   last_ma: 0
@@ -113,8 +118,8 @@ formations:
   occurrences: 6
   ma: [0.0117, 2.58]
   id:
+  - unnamed-bonito-brazil
   - unnamed-manaus-brazil
-  - unnamed-nossa-senhora-aparecida-cave-brazil
   - unnamed-toca-da-janela-da-barra-do-antoniao-brazil
 - formation: Unnamed unit
   group: ''
@@ -124,7 +129,7 @@ formations:
   interval: Lujanian–Late Pleistocene
   occurrences: 6
   ma: [0.0117, 0.4]
-  id: [unnamed-la-brea-talara-peru, unnamed-la-playa-peru]
+  id: [unnamed-la-brea-peru, unnamed-la-playa-peru]
 - formation: Unnamed unit
   group: ''
   members: []
@@ -214,7 +219,7 @@ distribution:
   introduced: []
   records: 3539
   gbif_key: 2439860
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-10: human and machine observations; not counted:
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
     records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
     specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
@@ -275,7 +280,7 @@ sources:
   text: Wikipedia contributors. “Marmosa”. English Wikipedia, revision 1387318717.
   url: https://en.wikipedia.org/w/index.php?title=Marmosa&oldid=1387318717
 - kind: database
-  text: GBIF.org — occurrence records of Marmosa per country (GBIF occurrence search, downloaded 2026-12-10).
+  text: GBIF.org — occurrence records of Marmosa per country (GBIF occurrence search, downloaded 2026-12-12).
   url: https://www.gbif.org/species/2439860
 curation:
   status: draft

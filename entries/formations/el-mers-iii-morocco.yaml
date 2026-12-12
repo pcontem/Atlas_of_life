@@ -3,7 +3,8 @@ name: El Mers III
 rank: formation
 group: El Mers
 country: Morocco
-regions: [Fès-Meknes]
+regions:
+- Fès-Meknes
 location:
   lat: 33.235
   lng: -4.914
@@ -12,9 +13,14 @@ age:
   first_ma: 168.2
   last_ma: 161.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: ['"mixed carbonate-siliciclastic"', marl]
-pbdb_collections: ['98356', '234450']
+environment:
+- terrestrial indet.
+lithology:
+- marl
+- '"mixed carbonate-siliciclastic"'
+pbdb_collections:
+- '98356'
+- '234450'
 includes: []
 summary: ''
 paleoenvironment: ''

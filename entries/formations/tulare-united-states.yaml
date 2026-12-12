@@ -3,18 +3,26 @@ name: Tulare
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions:
+- California
 location:
-  lat: 36.812
-  lng: -120.735
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 35.892
+  lng: -119.921
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 3.6
+  first_ma: 4.7
   last_ma: 0.014
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine - small, terrestrial indet.]
-lithology: [sandstone]
-pbdb_collections: ['67490', '166974']
+environment:
+- terrestrial indet.
+- lacustrine - small
+lithology:
+- sandstone
+- not reported
+pbdb_collections:
+- '19663'
+- '67490'
+- '166974'
 includes: []
 summary: ''
 paleoenvironment: ''

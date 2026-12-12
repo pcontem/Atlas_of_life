@@ -3,7 +3,9 @@ name: Tetori Group (beds not assigned to a formation)
 rank: formation
 group: Tetori
 country: Japan
-regions: [Fukui, Gifu]
+regions:
+- Fukui
+- Gifu
 location:
   lat: 36.053
   lng: 136.785
@@ -12,9 +14,14 @@ age:
   first_ma: 143.1
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marine indet.]
-lithology: [not reported]
-pbdb_collections: ['202247', '207795']
+environment:
+- marine indet.
+- terrestrial indet.
+lithology:
+- not reported
+pbdb_collections:
+- '202247'
+- '207795'
 includes:
 - PBDB places these beds in the Tetori Group without naming the formation.
 summary: ''

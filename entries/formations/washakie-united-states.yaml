@@ -3,7 +3,9 @@ name: Washakie
 rank: formation
 group: ''
 country: United States
-regions: [Colorado, Wyoming]
+regions:
+- Colorado
+- Wyoming
 location:
   lat: 41.7
   lng: -109.0
@@ -12,9 +14,23 @@ age:
   first_ma: 51.1
   last_ma: 39.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet.]
-lithology: [not reported, sandstone]
-pbdb_collections: ['13323', '16502', '16623', '16647', '128443', '144195', '144196', '177037', '184227', '198273']
+environment:
+- terrestrial indet.
+- fluvial indet.
+lithology:
+- not reported
+- sandstone
+pbdb_collections:
+- '13323'
+- '16502'
+- '16623'
+- '16647'
+- '128443'
+- '144195'
+- '144196'
+- '177037'
+- '184227'
+- '198273'
 includes: []
 summary: ''
 paleoenvironment: ''

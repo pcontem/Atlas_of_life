@@ -3,7 +3,9 @@ name: Unnamed beds, Volga region near Ul'yanovsk C. subdites zone
 rank: formation
 group: ''
 country: Russia
-regions: [Moskva, Ul'yanovsk]
+regions:
+- Moskva
+- Ul'yanovsk
 location:
   lat: 54.617
   lng: 48.367
@@ -12,9 +14,13 @@ age:
   first_ma: 161.5
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported]
-pbdb_collections: ['28009', '28011']
+environment:
+- marine indet.
+lithology:
+- not reported
+pbdb_collections:
+- '28009'
+- '28011'
 includes: []
 summary: ''
 paleoenvironment: ''

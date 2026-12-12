@@ -3,7 +3,8 @@ name: Fengjiahe
 rank: formation
 group: ''
 country: China
-regions: [Yunnan]
+regions:
+- Yunnan
 location:
   lat: 25.008
   lng: 101.774
@@ -12,9 +13,20 @@ age:
   first_ma: 201.4
   last_ma: 174.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial-lacustrine indet.]
-lithology: [mudstone, siltstone, sandstone]
-pbdb_collections: ['49779', '56155', '193500', '211303', '222638', '278626']
+environment:
+- terrestrial indet.
+- fluvial-lacustrine indet.
+lithology:
+- mudstone
+- siltstone
+- sandstone
+pbdb_collections:
+- '49779'
+- '56155'
+- '193500'
+- '211303'
+- '222638'
+- '278626'
 includes: []
 summary: ''
 paleoenvironment: ''

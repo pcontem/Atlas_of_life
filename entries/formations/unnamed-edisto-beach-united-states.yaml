@@ -3,7 +3,10 @@ name: Unnamed beds, Edisto Beach
 rank: formation
 group: ''
 country: United States
-regions: [Florida, Georgia, South Carolina]
+regions:
+- Florida
+- Georgia
+- South Carolina
 location:
   lat: 32.479
   lng: -80.335
@@ -12,9 +15,13 @@ age:
   first_ma: 0.21
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported]
-pbdb_collections: ['79757', '150288']
+environment:
+- marine indet.
+lithology:
+- not reported
+pbdb_collections:
+- '79757'
+- '150288'
 includes: []
 summary: ''
 paleoenvironment: ''

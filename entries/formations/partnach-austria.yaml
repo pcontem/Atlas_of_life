@@ -3,7 +3,9 @@ name: Partnach
 rank: formation
 group: ''
 country: Austria
-regions: [Karnten, Vorarlberg]
+regions:
+- Karnten
+- Vorarlberg
 location:
   lat: 46.903
   lng: 11.829
@@ -12,9 +14,14 @@ age:
   first_ma: 241.464
   last_ma: 237.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported, '"limestone"']
-pbdb_collections: ['195572', '199760']
+environment:
+- marine indet.
+lithology:
+- '"limestone"'
+- not reported
+pbdb_collections:
+- '195572'
+- '199760'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -64,6 +64,16 @@ formations:
   occurrences: 1
   ma: [5.333, 7.246]
   id: curre-costa-rica
+distribution:
+  summary: ''
+  countries: [BZ, GT, MX]
+  introduced: []
+  records: 49
+  gbif_key: 2442494
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -143,6 +153,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Hickatee”. English Wikipedia, revision 1369647030.
   url: https://en.wikipedia.org/w/index.php?title=Hickatee&oldid=1369647030
+- kind: database
+  text: GBIF.org — occurrence records of Dermatemys per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2442494
 curation:
   status: draft
   origin: ai-draft

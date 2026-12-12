@@ -4,34 +4,52 @@ rank: formation
 group: Makri-Yialo
 country: Greece
 regions:
+- Achaia
 - Aegean
 - Argolida
+- Askion
 - Attica
 - Chalkidiki
+- Chalkidona
+- Corinthus
 - Crete
+- Cyclades
 - Dodecanese
 - Dodecannese
 - Drama
+- Elis
 - Euboea
+- Florina
 - Grevena
 - Ioannina
+- Kalymnos island
 - Kassandra
+- Kastoria
 - Kavala
 - Kozani
+- Kythera
+- Larissa
 - Lesvos
+- Naxos
 - Peloponnesus
+- Ptolemais
 - Samos Island
+- Thessalia
 - Thessaloniki
 location:
   lat: 35.366
   lng: 24.423
-  basis: median of 14 PBDB collections that yielded the atlas genera
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave]
-lithology: [not reported, claystone, sandstone]
+environment:
+- cave
+lithology:
+- not reported
+- sandstone
+- claystone
 pbdb_collections:
 - '182810'
 - '182811'
@@ -47,6 +65,9 @@ pbdb_collections:
 - '192965'
 - '192966'
 - '202327'
+- '204040'
+- '204188'
+- '204305'
 includes: []
 summary: ''
 paleoenvironment: ''

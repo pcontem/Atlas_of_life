@@ -3,7 +3,8 @@ name: Vitakri
 rank: formation
 group: Fort Munro
 country: Pakistan
-regions: [Balochistan]
+regions:
+- Balochistan
 location:
   lat: 29.688
   lng: 69.4
@@ -12,9 +13,23 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet.]
-lithology: [claystone, mudstone, not reported, '"shale"']
-pbdb_collections: ['53153', '78055', '79427', '79429', '79664', '79665', '79666', '220154']
+environment:
+- fluvial indet.
+- terrestrial indet.
+lithology:
+- claystone
+- not reported
+- mudstone
+- '"shale"'
+pbdb_collections:
+- '53153'
+- '78055'
+- '79427'
+- '79429'
+- '79664'
+- '79665'
+- '79666'
+- '220154'
 includes: []
 summary: ''
 paleoenvironment: ''

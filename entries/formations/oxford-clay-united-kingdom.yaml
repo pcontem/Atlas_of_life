@@ -3,7 +3,10 @@ name: Oxford Clay
 rank: formation
 group: Ancholme
 country: United Kingdom
-regions: [Dorset, England, Wiltshire]
+regions:
+- Dorset
+- England
+- Wiltshire
 location:
   lat: 52.369
   lng: -0.293
@@ -16,10 +19,14 @@ environment:
 - marine indet.
 - offshore indet.
 - marginal marine indet.
-- offshore
 - shallow subtidal indet.
+- offshore
 - open shallow subtidal
-lithology: [not reported, mudstone, claystone, sandstone]
+lithology:
+- not reported
+- mudstone
+- claystone
+- sandstone
 pbdb_collections:
 - '47362'
 - '47625'

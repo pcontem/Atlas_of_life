@@ -3,7 +3,8 @@ name: Marnes bleues
 rank: formation
 group: ''
 country: France
-regions: [Provence-Alpes-Côte-d'Azur]
+regions:
+- Provence-Alpes-Côte-d'Azur
 location:
   lat: 44.209
   lng: 5.9
@@ -12,9 +13,17 @@ age:
   first_ma: 113.2
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet.]
-lithology: ['"carbonate"', marl, sandstone]
-pbdb_collections: ['13499', '70458', '169253']
+environment:
+- marine indet.
+- carbonate indet.
+lithology:
+- sandstone
+- '"carbonate"'
+- marl
+pbdb_collections:
+- '13499'
+- '70458'
+- '169253'
 includes: []
 summary: ''
 paleoenvironment: ''

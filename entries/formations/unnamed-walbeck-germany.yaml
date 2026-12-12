@@ -3,7 +3,13 @@ name: Unnamed beds, Walbeck
 rank: formation
 group: ''
 country: Germany
-regions: [Alzey, Bavaria, Bayern, North Rhine-Westfalia, Sachsen-Anhalt, Saxony-Anhalt]
+regions:
+- Alzey
+- Bavaria
+- Bayern
+- North Rhine-Westfalia
+- Sachsen-Anhalt
+- Saxony-Anhalt
 location:
   lat: 52.281
   lng: 11.066
@@ -12,9 +18,12 @@ age:
   first_ma: 61.66
   last_ma: 59.24
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
-lithology: [sandstone]
-pbdb_collections: ['74643']
+environment:
+- fissure fill
+lithology:
+- sandstone
+pbdb_collections:
+- '74643'
 includes: []
 summary: ''
 paleoenvironment: ''

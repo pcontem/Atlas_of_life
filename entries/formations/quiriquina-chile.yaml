@@ -3,7 +3,10 @@ name: Quiriquina
 rank: formation
 group: Arauco
 country: Chile
-regions: [Biobio, Concepción, Concepcíon]
+regions:
+- Biobio
+- Concepción
+- Concepcíon
 location:
   lat: -36.633
   lng: -73.05
@@ -12,9 +15,21 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., transition zone/lower shoreface]
-lithology: [not reported, sandstone, '"mixed carbonate-siliciclastic"']
-pbdb_collections: ['13309', '36948', '91416', '118945', '132360', '150921', '157301']
+environment:
+- marine indet.
+- transition zone/lower shoreface
+lithology:
+- sandstone
+- not reported
+- '"mixed carbonate-siliciclastic"'
+pbdb_collections:
+- '13309'
+- '36948'
+- '91416'
+- '118945'
+- '132360'
+- '150921'
+- '157301'
 includes: []
 summary: ''
 paleoenvironment: ''

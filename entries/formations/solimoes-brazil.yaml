@@ -3,11 +3,13 @@ name: Solimões
 rank: formation
 group: ''
 country: Brazil
-regions: [Acre, Amazonas]
+regions:
+- Acre
+- Amazonas
 location:
-  lat: -9.074
-  lng: -69.52
-  basis: median of 42 PBDB collections that yielded the atlas genera
+  lat: -9.045
+  lng: -69.667
+  basis: median of 51 PBDB collections that yielded the atlas genera
 age:
   first_ma: 66.0
   last_ma: 0.0117
@@ -19,7 +21,11 @@ environment:
 - '"floodplain"'
 - alluvial fan
 - fluvial indet.
-lithology: [not reported, claystone, conglomerate, sandstone]
+lithology:
+- not reported
+- claystone
+- conglomerate
+- siltstone
 pbdb_collections:
 - '55602'
 - '57989'
@@ -39,7 +45,10 @@ pbdb_collections:
 - '209089'
 - '217618'
 - '217621'
+- '217634'
+- '217635'
 - '217659'
+- '217666'
 - '217771'
 - '217775'
 - '217776'
@@ -50,11 +59,16 @@ pbdb_collections:
 - '217817'
 - '217818'
 - '217824'
+- '217829'
+- '217834'
+- '217837'
+- '217838'
 - '217842'
 - '217847'
 - '217854'
 - '217862'
 - '217863'
+- '217867'
 - '217872'
 - '217873'
 - '217874'
@@ -63,6 +77,7 @@ pbdb_collections:
 - '217877'
 - '217878'
 - '217881'
+- '217882'
 includes: []
 summary: ''
 paleoenvironment: ''

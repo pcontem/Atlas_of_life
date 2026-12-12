@@ -3,7 +3,12 @@ name: Hagerman
 rank: formation
 group: ''
 country: United States
-regions: [California, Florida, Idaho, New Mexico, Wyoming]
+regions:
+- California
+- Florida
+- Idaho
+- New Mexico
+- Wyoming
 location:
   lat: 42.8
   lng: -114.946
@@ -12,9 +17,15 @@ age:
   first_ma: 4.7
   last_ma: 1.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine - large, terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['19906', '176409', '176410']
+environment:
+- lacustrine - large
+- terrestrial indet.
+lithology:
+- not reported
+pbdb_collections:
+- '19906'
+- '176409'
+- '176410'
 includes:
 - PBDB collection “Hagerman (USGS 20765)” has no formation but is a locality of the Hagerman.
 summary: ''

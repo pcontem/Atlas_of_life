@@ -3,18 +3,24 @@ name: Tecopa Lake Beds
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions:
+- California
 location:
-  lat: 36.0
-  lng: -116.25
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 35.938
+  lng: -116.277
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 4.7
-  last_ma: 1.4
+  last_ma: 0.21
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine indet.]
-lithology: [mudstone]
-pbdb_collections: ['20540']
+environment:
+- terrestrial indet.
+- lacustrine indet.
+lithology:
+- mudstone
+pbdb_collections:
+- '20527'
+- '20540'
 includes: []
 summary: ''
 paleoenvironment: ''

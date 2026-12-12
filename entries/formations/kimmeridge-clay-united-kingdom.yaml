@@ -3,7 +3,11 @@ name: Kimmeridge Clay
 rank: formation
 group: Ancholme, Dorset Succession
 country: United Kingdom
-regions: [England, Oxfordshire, Wiltshire, england]
+regions:
+- England
+- Oxfordshire
+- Wiltshire
+- england
 location:
   lat: 51.301
   lng: -2.032
@@ -14,13 +18,17 @@ age:
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - marine indet.
-- shallow subtidal indet.
 - deep-water indet.
-- marginal marine indet.
-- terrestrial indet.
-- offshore
+- shallow subtidal indet.
 - open shallow subtidal
-lithology: [not reported, claystone, mudstone, '"shale"']
+- terrestrial indet.
+- marginal marine indet.
+- offshore
+lithology:
+- not reported
+- claystone
+- mudstone
+- '"shale"'
 pbdb_collections:
 - '26790'
 - '26795'

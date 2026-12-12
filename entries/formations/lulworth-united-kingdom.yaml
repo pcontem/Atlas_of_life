@@ -3,7 +3,8 @@ name: Lulworth
 rank: formation
 group: Purbeck
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 50.6
   lng: -1.967
@@ -15,11 +16,15 @@ age:
 environment:
 - terrestrial indet.
 - marine indet.
-- fluvial-lacustrine indet.
-- lagoonal/restricted shallow subtidal
 - wet floodplain
 - lacustrine - small
-lithology: ['"limestone"', not reported, '"shale"', claystone]
+- fluvial-lacustrine indet.
+- lagoonal/restricted shallow subtidal
+lithology:
+- '"limestone"'
+- not reported
+- '"shale"'
+- claystone
 pbdb_collections:
 - '28401'
 - '28995'

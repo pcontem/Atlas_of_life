@@ -3,7 +3,9 @@ name: Santa Cruz
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires, Santa Cruz]
+regions:
+- Buenos Aires
+- Santa Cruz
 location:
   lat: -50.75
   lng: -69.133
@@ -16,10 +18,14 @@ environment:
 - terrestrial indet.
 - '"floodplain"'
 - fluvial-deltaic indet.
-- marine indet.
 - marginal marine indet.
 - fluvial indet.
-lithology: [not reported, sandstone, claystone, tuff]
+- marine indet.
+lithology:
+- not reported
+- sandstone
+- claystone
+- tuff
 pbdb_collections:
 - '27313'
 - '43003'

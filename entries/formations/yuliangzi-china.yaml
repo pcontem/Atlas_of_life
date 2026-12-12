@@ -3,7 +3,8 @@ name: Yuliangzi
 rank: formation
 group: Jiayin
 country: China
-regions: [Heilongjiang]
+regions:
+- Heilongjiang
 location:
   lat: 48.626
   lng: 130.195
@@ -12,9 +13,15 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"floodplain"', coarse channel fill]
-lithology: [sandstone, mudstone]
-pbdb_collections: ['37811', '79034']
+environment:
+- '"floodplain"'
+- coarse channel fill
+lithology:
+- sandstone
+- mudstone
+pbdb_collections:
+- '37811'
+- '79034'
 includes: []
 summary: ''
 paleoenvironment: ''
