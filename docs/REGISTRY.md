@@ -11,7 +11,7 @@ Content level: **full** = holotype, material and biology written from the source
 | Pterosauria (`pterosauria`) | 2026-11-15 | 126 | 126 | 0 | 0 | 0 | 21 | 17 | 130 | 0 |
 | Pseudosuchia (`pseudosuchia`) | 2026-11-17 | 514 | 506 | 3 | 5 | 0 | 59 | 196 | 204 | 0 |
 | Sauropodomorpha (`sauropodomorpha`) | 2026-11-21 | 347 | 203 | 143 | 1 | 0 | 21 | 75 | 242 | 0 |
-| Marginocephalia (`marginocephalia`) | 2026-11-22 | 103 | 102 | 1 | 0 | 0 | 9 | 9 | 75 | 0 |
+| Marginocephalia (`marginocephalia`) | 2026-11-22 | 103 | 103 | 0 | 0 | 0 | 9 | 9 | 75 | 0 |
 | Thyreophora (`thyreophora`) | 2026-11-22 | 101 | 98 | 3 | 0 | 0 | 7 | 18 | 81 | 0 |
 | Heterodontosauria (`heterodontosauria`) | 2026-11-24 | 8 | 8 | 0 | 0 | 0 | 1 | 0 | 6 | 0 |
 | Basal Ornithischia (`ornithischia`) | 2026-11-24 | 17 | 5 | 12 | 0 | 0 | 1 | 3 | 14 | 0 |
@@ -42,7 +42,7 @@ Content level: **full** = holotype, material and biology written from the source
 | Metatheria II — Australidelphia (`metatheria2`) | 2026-12-10 | 236 | 0 | 2 | 234 | 0 | 31 | 140 | 30 | 0 |
 | Synapsida II — cynodonts outside the crown mammals (`synapsida2`) | 2026-12-10 | 202 | 0 | 0 | 202 | 0 | 29 | 127 | 76 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **8398** | **1414** | **567** | **6417** | **0** | **861** | **3167** | **2638** | **5** |
+| **Total** | | **8398** | **1415** | **566** | **6417** | **0** | **861** | **3167** | **2638** | **5** |
 
 ## NEXT
 
@@ -52,7 +52,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 |---|--:|--:|
 | Genera to write | 2 | 5 |
 | Thin drafts to rewrite | 254 | 6417 |
-| Partial entries to complete | 31 | 567 |
+| Partial entries to complete | 30 | 566 |
 | Images | 33 | 3167 |
 | Scope checks | 17 | 162 |
 
@@ -596,8 +596,6 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Bonitasaura, Brasilotitan, Bravasaurus, Diamantinasaurus, Dreadnoughtus, Epachthosaurus, Garrigatitan, Gondwanatitan, Jainosaurus, Kaijutitan, Lirainosaurus, Magyarosaurus, Malarguesaurus, Muyelensaurus, Normanniasaurus, Paralititan, Pitekunsaurus, Puertasaurus, Punatitan, Rinconsaurus, Rukwatitan, Sarmientosaurus, Shingopana, Sonidosaurus, Tengrisaurus, Tiamat, Triunfosaurus, Uberabatitan, Vahiny
 - [ ] **`partial-sauropodomorpha-06`** — Complete partial entries — Sauropodomorpha: Lognkosauria, Saltasauroidea, Mamenchisauridae, Turiasauria, Unaysauridae (21)
   Futalognkosaurus, Mendozasaurus, Quetecsaurus, Traukutitan, Abditosaurus, Rapetosaurus, Rocasaurus, Tapuiasaurus, Udelartitan, Yamanasaurus, Chuanjiesaurus, Jingiella, Mamenchisaurus, Omeisaurus, Uragasaurus, Wamweracaudia, Yuanmousaurus, Losillasaurus, Moabosaurus, Jaklapallisaurus, Unaysaurus
-- [ ] **`partial-marginocephalia-01`** — Complete partial entries — Marginocephalia: Chasmosaurinae (1)
-  Cryptarcus
 - [ ] **`partial-thyreophora-01`** — Complete partial entries — Thyreophora: Ankylosauridae, Nodosauridae, Stegosauridae (3)
   Zhongyuansaurus, Denversaurus, Miragaia
 - [ ] **`partial-ornithischia-01`** — Complete partial entries — Basal Ornithischia: Ornithischia (12)
@@ -1153,7 +1151,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Ceratopsia**: ●Ajkaceratops, ●Aquilops, ●Archaeoceratops, ●Asiaceratops, ●Auroraceratops, ●Beg ⌀, ●Chaoyangsaurus, ●Ferenceratops, ●Graciliceratops, ●Hualianceratops, ●Liaoceratops, ●Mosaiceratops, ●Notoceratops, ●Sasayamagnomus, ●Serendipaceratops ⌀, ●Stenopelix, ●Turanoceratops, ●Xuanhuaceratops, ●Yamaceratops, ●Yinlong, ●Zuniceratops
 - **Ceratopsidae**
 - **Centrosaurinae**: ●Achelousaurus, ●Albertaceratops, ●Avaceratops, ●Centrosaurus, ●Coronosaurus ⌀, ●Crittendenceratops, ●Diabloceratops, ●Einiosaurus, ●Furcatoceratops, ●Lokiceratops, ●Machairoceratops, ●Medusaceratops, ●Menefeeceratops, ●Monoclonius, ●Nasutoceratops, ●Pachyrhinosaurus, ●Rubeosaurus, ●Sinoceratops, ●Spinops, ●Stellasaurus, ●Styracosaurus, ●Wendiceratops, ●Xenoceratops, ●Yehuecauhceratops
-- **Chasmosaurinae**: ●Agujaceratops, ●Anchiceratops, ●Arrhinoceratops, ●Bisticeratops, ●Bravoceratops, ●Chasmosaurus, ●Coahuilaceratops, ◐Cryptarcus ⌀, ●Eotriceratops, ●Judiceratops, ●Kosmoceratops, ●Navajoceratops ⌀, ●Pentaceratops, ●Regaliceratops, ●Sierraceratops, ●Spiclypeus, ●Terminocavus, ●Titanoceratops, ●Torosaurus, ●Triceratops, ●Utahceratops, ●Vagaceratops
+- **Chasmosaurinae**: ●Agujaceratops, ●Anchiceratops, ●Arrhinoceratops, ●Bisticeratops, ●Bravoceratops, ●Chasmosaurus, ●Coahuilaceratops, ●Cryptarcus ⌀, ●Eotriceratops, ●Judiceratops, ●Kosmoceratops, ●Navajoceratops ⌀, ●Pentaceratops, ●Regaliceratops, ●Sierraceratops, ●Spiclypeus, ●Terminocavus, ●Titanoceratops, ●Torosaurus, ●Triceratops, ●Utahceratops, ●Vagaceratops
 - **Leptoceratopsidae**: ●Cerasinops, ●Ferrisaurus, ●Gremlin ⌀, ●Gryphoceratops ⌀, ●Helioceratops, ●Ischioceratops, ●Koreaceratops, ●Leptoceratops, ●Montanoceratops, ●Prenoceratops, ●Udanoceratops, ●Unescoceratops ⌀, ●Zhuchengceratops
 - **Protoceratopsidae**: ●Bagaceratops, ●Breviceratops, ●Protoceratops
 - **Psittacosauridae**: ●Psittacosaurus
