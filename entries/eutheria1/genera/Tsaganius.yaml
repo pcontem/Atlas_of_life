@@ -1,0 +1,77 @@
+name: Tsaganius
+rank: genus
+parent: palaeoryctidae
+incertae_sedis: false
+placement_note: ''
+authority: Russell and Dashzeveg 1986
+type_species: Tsaganius ambiguus
+type_species_note: The only valid species.
+summary: Tsaganius is an extinct genus of Palaeoryctidae from the Thanetian–Ypresian of China, Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 48.07
+  early_interval: Thanetian
+  late_interval: Ypresian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Tsaganius ambiguus
+  authority: Russell and Dashzeveg 1986
+  first_ma: 59.24
+  last_ma: 48.07
+  interval: Thanetian–Ypresian
+  reference: original description
+formations:
+- formation: Naran Bulak
+  group: ''
+  members: [Bumban]
+  country: Mongolia
+  regions: [Omnogov, Southern Mongolia]
+  interval: Bumbanian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: naran-bulak-mongolia
+- formation: Nomogen
+  group: ''
+  members: [Bayan Ulan Beds]
+  country: China
+  regions: [Nei Mongol]
+  interval: Gashatan
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: nomogen-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cc74da06-2e2c-4aab-af4c-868926a7ecd6/vector.svg
+  png: https://images.phylopic.org/images/cc74da06-2e2c-4aab-af4c-868926a7ecd6/raster/512x178.png
+  page: https://www.phylopic.org/images/cc74da06-2e2c-4aab-af4c-868926a7ecd6
+  attribution: Will Toosey
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeoryctes puercensis
+  matched: Palaeoryctidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. E. Russell and D. Dashzeveg. 1986. Early Eocene insectivores (Mammalia) from the People's Republic of
+    Mongolia. Palaeontology 29:269-291
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tsaganius (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tsaganius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

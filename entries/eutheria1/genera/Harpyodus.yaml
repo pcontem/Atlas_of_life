@@ -1,0 +1,107 @@
+name: Harpyodus
+rank: genus
+parent: pantodonta
+incertae_sedis: false
+placement_note: ''
+authority: Qiu and Li 1977
+type_species: ''
+type_species_note: ''
+summary: Harpyodus is an extinct genus of Harpyodidae from the Danian–Thanetian of China with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 56
+  early_interval: Danian
+  late_interval: Thanetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Harpyodus decorus
+  authority: (Wang 1979)
+  first_ma: 61.66
+  last_ma: 59.24
+  interval: Selandian
+  reference: ''
+- name: Harpyodus euros
+  authority: Qiu and Li 1977
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: ''
+- name: Harpyodus progressus
+  authority: Huang and Zheng 1997
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: ''
+formations:
+- formation: Wanghudun
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Anhui]
+  interval: Early Paleocene
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: wanghudun-china
+- formation: Tujinshan
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: tujinshan-china
+- formation: Chijiang
+  group: ''
+  members: [Wangwu]
+  country: China
+  regions: [Jiangxi]
+  interval: Middle Paleocene
+  occurrences: 1
+  ma: [59.24, 61.66]
+  id: chijiang-china
+- formation: Shuangtasi
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui (Anhui)]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: shuangtasi-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: Z.-X. Qiu and C.-K. Li. 1977. Miscellaneous mammalian fossils from the Paleocene of Qianshan Basin, Anhui.
+    Vertebrata PalAsiatica 15:94-103
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Harpyodus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Harpyodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

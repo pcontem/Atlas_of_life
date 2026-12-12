@@ -3,29 +3,39 @@ name: Wasatch
 rank: formation
 group: ''
 country: United States
-regions: [Colorado, Wyoming]
+regions: [Colorado, Montana, Utah, Wyoming]
 location:
   lat: 41.8
   lng: -109.0
-  basis: median of 49 PBDB collections that yielded the atlas genera
+  basis: median of 111 PBDB collections that yielded the atlas genera
 age:
   first_ma: 60.9
   last_ma: 45.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- fluvial-lacustrine indet.
 - fluvial indet.
+- fluvial-lacustrine indet.
 - lacustrine - large
 - lacustrine indet.
-lithology: [not reported, claystone, mudstone, '"shale"']
+lithology: [not reported, mudstone, claystone, '"shale"']
 pbdb_collections:
 - '14936'
 - '15075'
+- '15076'
+- '15450'
 - '15451'
+- '15454'
 - '15455'
+- '15456'
+- '15462'
+- '15479'
 - '15480'
 - '15485'
+- '15486'
+- '15596'
+- '15597'
+- '15659'
 - '15660'
 - '15661'
 - '15662'
@@ -33,15 +43,58 @@ pbdb_collections:
 - '15668'
 - '15669'
 - '15673'
+- '15710'
+- '15714'
+- '15716'
+- '15717'
+- '15724'
 - '15725'
+- '15836'
 - '15837'
+- '15839'
+- '15841'
+- '15844'
 - '15845'
+- '15846'
+- '15856'
+- '15857'
+- '15859'
+- '15861'
+- '15864'
+- '15865'
+- '15866'
+- '15867'
+- '15869'
+- '15870'
+- '15871'
+- '15872'
+- '15874'
+- '15875'
+- '15876'
+- '15877'
 - '15887'
+- '15889'
+- '15890'
+- '15891'
+- '15892'
+- '15893'
 - '15912'
+- '15931'
 - '15932'
+- '15994'
+- '16016'
+- '16017'
+- '16018'
+- '16020'
+- '16021'
+- '16025'
+- '16028'
+- '16030'
+- '16032'
 - '16055'
 - '16134'
 - '16198'
+- '16220'
 - '16227'
 - '16261'
 - '16262'
@@ -68,8 +121,18 @@ pbdb_collections:
 - '168328'
 - '168329'
 - '168331'
+- '186934'
+- '186935'
+- '186936'
+- '186937'
+- '186938'
+- '186939'
+- '186940'
+- '186944'
+- '186945'
 - '186946'
-includes: []
+includes:
+- PBDB collection “Powder Wash (Wasatch Formation)” has no formation but is a locality of the Wasatch.
 summary: ''
 paleoenvironment: ''
 sources:

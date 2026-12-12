@@ -1,0 +1,78 @@
+name: Alveugena
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB family Cimolestidae (Cimolesta has no defining features in the cited revision); the family
+  is not used as a clade, so its position among eutherians is left open (M2).
+authority: Eberle 1999
+type_species: Alveugena carbonensis
+type_species_note: The only valid species.
+summary: Alveugena is an extinct genus of Cimolestidae from the Danian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 63.4
+  early_interval: Danian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Alveugena carbonensis
+  authority: Eberle 1999
+  first_ma: 66
+  last_ma: 63.4
+  interval: Danian
+  reference: original description
+formations:
+- formation: Ferris
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Puercan
+  occurrences: 1
+  ma: [63.4, 66.0]
+  id: ferris-united-states
+- formation: Fort Union
+  group: ''
+  members: [Ludlow]
+  country: United States
+  regions: [North Dakota]
+  interval: Pu1
+  occurrences: 1
+  ma: [63.4, 66.0]
+  id: fort-union-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Eberle. 1999. Bridging the transition between didelphodonts and taeniodonts. Journal of Paleontology
+    73(5):936-944
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Alveugena (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Alveugena
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

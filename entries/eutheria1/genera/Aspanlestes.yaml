@@ -1,0 +1,77 @@
+name: Aspanlestes
+rank: genus
+parent: zhelestidae
+incertae_sedis: false
+placement_note: ''
+authority: Nessov 1985
+type_species: Aspanlestes aptap
+type_species_note: The only valid species.
+summary: Aspanlestes is an extinct genus of Zhelestidae from the Turonian–Campanian of Kazakhstan, Uzbekistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 93.9
+  last_ma: 72.2
+  early_interval: Turonian
+  late_interval: Campanian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Aspanlestes aptap
+  authority: Nessov 1985
+  first_ma: 93.9
+  last_ma: 85.7
+  interval: Turonian–Coniacian
+  reference: original description
+formations:
+- formation: Bissekty
+  group: ''
+  members: []
+  country: Uzbekistan
+  regions: [Navoi]
+  interval: Middle Turonian–Late Turonian
+  occurrences: 6
+  ma: [89.8, 93.9]
+  id: bissekty-uzbekistan
+- formation: Dabrazhin
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: [Ongtüstik Qazaqstan]
+  interval: Early Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: dabrazhin-kazakhstan
+- formation: Aitym
+  group: ''
+  members: []
+  country: Uzbekistan
+  regions: [Navoi]
+  interval: Late Turonian–Coniacian
+  occurrences: 1
+  ma: [85.7, 93.9]
+  id: aitym-uzbekistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: L. A. Nessov. 1985. Novye mlekopitayushchie Mela Kyzylkumov [New mammals from the Cretaceous of Kyzyl-Kum].
+    Vestnik Leningradskogo Universiteta, Geologiia, Geografiia, series 7 17:8-18
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aspanlestes (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aspanlestes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,78 @@
+name: Dilambda
+rank: genus
+parent: pantodonta
+incertae_sedis: false
+placement_note: ''
+authority: Tong 1978
+type_species: Dilambda zhuguikengensis
+type_species_note: The only valid species.
+summary: Dilambda is an extinct genus of Pantolambdodontidae from the Selandian–Thanetian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 61.66
+  last_ma: 56
+  early_interval: Selandian
+  late_interval: Thanetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Dilambda zhuguikengensis
+  authority: Tong 1982
+  first_ma: 61.66
+  last_ma: 59.24
+  interval: Selandian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Xin-jiang (Sinkiang)]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: unnamed-turpan-basin-china
+- formation: Nongshan
+  group: ''
+  members: [Zhuguikou]
+  country: China
+  regions: [Guangdong]
+  interval: Middle Paleocene
+  occurrences: 1
+  ma: [59.24, 61.66]
+  id: nongshan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ceaf4a56-5ef1-40a2-82f8-61380bd0201d/vector.svg
+  png: https://images.phylopic.org/images/ceaf4a56-5ef1-40a2-82f8-61380bd0201d/raster/512x225.png
+  page: https://www.phylopic.org/images/ceaf4a56-5ef1-40a2-82f8-61380bd0201d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Pantolambdodon inermis
+  matched: Pantolambdodontidae
+  genus_level: false
+  w: 512
+  h: 225
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dilambda (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dilambda
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

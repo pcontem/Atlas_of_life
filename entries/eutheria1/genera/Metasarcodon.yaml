@@ -1,0 +1,86 @@
+name: Metasarcodon
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: 'PBDB family Sarcodontidae (PBDB: Cimolesta); the family is not used as a clade, so its position
+  among eutherians is left open (M2).'
+authority: Lopatin and Kondrashov 2004
+type_species: ''
+type_species_note: ''
+summary: Metasarcodon is an extinct genus of Sarcodontidae from the Ypresian–Bartonian of Kyrgyzstan, Mongolia with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 37.71
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Metasarcodon reshetovi
+  authority: Lopatin and Kondrashov 2004
+  first_ma: 48.07
+  last_ma: 37.71
+  interval: Lutetian–Bartonian
+  reference: ''
+- name: Metasarcodon udovichenkoi
+  authority: (Averianov 1994)
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Alai Beds
+  group: ''
+  members: []
+  country: Kyrgyzstan
+  regions: [Osh]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: alai-beds-kyrgyzstan
+- formation: Khaychin
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Ovorhangai]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: khaychin-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: A. V. Lopatin and P. E. Kondrashov. 2004. Sarcodontinae, a new subfamily of micropternodontid insectivores
+    from the early Paleocene-middle Eocene of Asia. in Paleogene Mammals, S. G. Lucas, K. E. Zeigler, and P.E. Kondrashov
+    (eds.), New Mexico Museum of Natural History and Science Bulletin (26):177-184
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Metasarcodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Metasarcodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

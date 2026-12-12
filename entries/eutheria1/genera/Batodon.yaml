@@ -1,0 +1,108 @@
+name: Batodon
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB family Cimolestidae (Cimolesta has no defining features in the cited revision); the family
+  is not used as a clade, so its position among eutherians is left open (M2).
+authority: Marsh 1892
+type_species: Batodon tenuis
+type_species_note: The only valid species.
+summary: Batodon is an extinct genus of Cimolestidae from the Campanian–Maastrichtian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Batodon tenuis
+  authority: Marsh 1892
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Hell Creek
+  group: Montana
+  members: [Upper]
+  country: United States
+  regions: [Montana]
+  interval: Lancian
+  occurrences: 7
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Lancian
+  occurrences: 3
+  ma: [66.0, 72.2]
+  id: lance-united-states
+- formation: Scollard
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Lancian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: scollard-canada
+- formation: Judith River
+  group: Montana
+  members: []
+  country: United States
+  regions: [Montana]
+  interval: Middle Campanian–Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: judith-river-united-states
+- formation: Frenchman
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Lancian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: frenchman-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: O. C. Marsh. 1892. Discovery of Cretaceous Mammalia. Part III. American Journal of Science and Arts, series
+    3 43(255):249-262
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Batodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Batodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Batodon”. English Wikipedia, revision 1374689881.
+  url: https://en.wikipedia.org/w/index.php?title=Batodon&oldid=1374689881
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
