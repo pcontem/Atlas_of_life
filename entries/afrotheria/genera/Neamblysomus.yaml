@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [ZA]
+  introduced: []
+  records: 40
+  gbif_key: 2432172
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -141,6 +151,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Neamblysomus”. English Wikipedia, revision 1263443678.
   url: https://en.wikipedia.org/w/index.php?title=Neamblysomus&oldid=1263443678
+- kind: database
+  text: GBIF.org — occurrence records of Neamblysomus per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2432172
 curation:
   status: draft
   origin: ai-draft

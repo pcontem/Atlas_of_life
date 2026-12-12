@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MG]
+  introduced: []
+  records: 24
+  gbif_key: 2432110
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -116,6 +126,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Rice tenrec”. English Wikipedia, revision 1291783153.
   url: https://en.wikipedia.org/w/index.php?title=Rice_tenrec&oldid=1291783153
+- kind: database
+  text: GBIF.org — occurrence records of Oryzorictes per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2432110
 curation:
   status: draft
   origin: ai-draft

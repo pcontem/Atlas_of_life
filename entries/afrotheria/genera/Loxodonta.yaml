@@ -415,6 +415,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-yaunde-region-cameroon
+distribution:
+  summary: ''
+  countries: [BF, BJ, BW, CD, CF, CG, CI, GA, GH, KE, LR, MW, MZ, NA, NE, RW, SZ, TD, TZ, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 29686
+  gbif_key: 2435348
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -532,6 +542,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “African elephant”. English Wikipedia, revision 1389941384.
   url: https://en.wikipedia.org/w/index.php?title=African_elephant&oldid=1389941384
+- kind: database
+  text: GBIF.org — occurrence records of Loxodonta per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2435348
 curation:
   status: draft
   origin: ai-draft

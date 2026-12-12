@@ -94,6 +94,16 @@ formations:
   occurrences: 1
   ma: [5.333, 11.63]
   id: nagri-pakistan
+distribution:
+  summary: ''
+  countries: [IN, LK, NP]
+  introduced: []
+  records: 1730
+  gbif_key: 2443551
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -198,6 +208,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Melanochelys”. English Wikipedia, revision 1093261088.
   url: https://en.wikipedia.org/w/index.php?title=Melanochelys&oldid=1093261088
+- kind: database
+  text: GBIF.org — occurrence records of Melanochelys per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2443551
 curation:
   status: draft
   origin: ai-draft

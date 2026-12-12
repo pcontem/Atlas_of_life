@@ -40,6 +40,16 @@ formations:
   occurrences: 1
   ma: [72.2, 83.6]
   id: marlbrook-marl-united-states
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 8559460
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -63,6 +73,9 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Zangerlchelys (downloaded 2026-12-03).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zangerlchelys
+- kind: database
+  text: GBIF.org — occurrence records of Zangerlchelys per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/8559460
 curation:
   status: draft
   origin: ai-draft

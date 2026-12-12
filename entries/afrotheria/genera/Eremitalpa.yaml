@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [NA]
+  introduced: []
+  records: 25
+  gbif_key: 2432154
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -135,6 +145,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Grant's golden mole”. English Wikipedia, revision 1313890691.
   url: https://en.wikipedia.org/w/index.php?title=Grant's_golden_mole&oldid=1313890691
+- kind: database
+  text: GBIF.org — occurrence records of Eremitalpa per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2432154
 curation:
   status: draft
   origin: ai-draft
