@@ -139,3 +139,18 @@ metatheria2:
   pbdb: Australidelphia
   wikipedia: { categories: [Australidelphians, Prehistoric marsupials, Microbiotheria, Dasyuromorphs, Dasyuromorphia, Dasyuridae, Thylacinidae, Peramelemorphs, Peramelemorphia, Bandicoots, Marsupial moles, Diprotodonts, Diprotodontia, Prehistoric diprotodonts, Vombatiformes, Wombats, Koalas, Diprotodontidae, Thylacoleonidae, Phalangeriformes, Possums, Macropodiformes, Macropods, Prehistoric macropods], depth: 2, probe: [Dromiciops, Dasyurus, Thylacinus, Myrmecobius, Perameles, Notoryctes, Yalkaparidon, Diprotodon, Thylacoleo, Phascolarctos, Vombatus, Macropus, Petaurus, Trichosurus, Procoptodon] }
   literature: [australidelphian, dasyurid, thylacinid, bandicoot, peramelemorphian, diprotodontian, macropodid, kangaroo, wombat, possum, phalangeriform, microbiotherian]
+eutheria1:
+  # Eutheria I (owner, 2026-12-11, overnight request): therians outside Metatheria and Placentalia — stem therians
+  # (Holoclemensia…), Cretaceous and early Cenozoic stem eutherians (Juramaia, Eomaia, Acristatherium, zhelestids,
+  # zalambdalestids, asioryctitheres, gypsonictopids, cimolestids…) and the "archaic" lineages PBDB keeps outside Placentalia.
+  # Placentals get their own volumes (Afrotheria first).
+  pbdb: Theria^Metatheria^Placentalia
+  wikipedia: { categories: [Prehistoric eutherians, Eutheria, Zhelestidae, Zalambdalestidae, Asioryctitheria, Leptictida, Leptictidae, Cimolesta, Cimolestidae, Pantolesta, Pantodonta, Taeniodonta, Tillodontia, Dinocerata, Didymoconidae, Apatotheria, Adapisoriculidae, Prehistoric mammals of Mesozoic], depth: 2, probe: [Juramaia, Eomaia, Acristatherium, Ambolestes, Zalambdalestes, Kennalestes, Asioryctes, Zhelestes, Gypsonictops, Cimolestes, Leptictis, Holoclemensia, Paranyctoides, Maelestes, Ukhaatherium] }
+  literature: [eutherian, stem eutherian, zhelestid, zalambdalestid, asioryctithere, leptictid, cimolestid, Cretaceous mammal, therian]
+afrotheria:
+  # Afrotheria (owner, 2026-12-11, overnight request): the first placental volume — proboscideans, sirenians, hyraxes,
+  # embrithopods, aardvarks (Tubulidentata), tenrecs and golden moles (Afrosoricida) and elephant shrews (Macroscelidea),
+  # living and fossil. Desmostylia stays out (now placed near the perissodactyls or as a separate tethythere lineage: census).
+  pbdb: Afrotheria
+  wikipedia: { categories: [Afrotheria, Prehistoric afrotherians, Proboscideans, Prehistoric proboscideans, Elephantidae, Elephants, Mammoths, Mammutidae, Gomphotheriidae, Gomphotheres, Deinotheriidae, Stegodontidae, Amebelodontidae, Palaeomastodontidae, Sirenians, Prehistoric sirenians, Dugongidae, Manatees, Hyraxes, Prehistoric hyraxes, Hyracoidea, Embrithopoda, Tubulidentata, Aardvarks, Afrosoricida, Tenrecs, Golden moles, Elephant shrews, Macroscelidea, Prehistoric afrosoricids], depth: 2, probe: [Loxodonta, Elephas, Mammuthus, Mammut, Gomphotherium, Deinotherium, Moeritherium, Phosphatherium, Dugong, Trichechus, Hydrodamalis, Procavia, Titanohyrax, Arsinoitherium, Orycteropus, Tenrec, Chrysochloris, Macroscelides, Elephantulus] }
+  literature: [proboscidean, gomphothere, mammoth, sirenian, dugongid, hyracoid, hyrax, embrithopod, afrotherian, tenrec, golden mole, elephant shrew, sengi, aardvark]

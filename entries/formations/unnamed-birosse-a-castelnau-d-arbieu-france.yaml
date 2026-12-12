@@ -5,6 +5,7 @@ group: ''
 country: France
 regions:
 - Alsac
+- Aquitaine Region
 - Bouches-du-Rhone
 - Centre
 - Centre-Val de Loire
@@ -12,21 +13,22 @@ regions:
 - Languedoc-Roussillon Region
 - Loir-et-Cher
 - Maine-et-Loire
+- Midi-Pyrenees
 - Midi-Pyrenees Region
 - Midi-Pyrénées
 - Provence-Alpes-Côte d'Azur
 - Pyrénées-Orientales
 location:
-  lat: 43.868
+  lat: 43.867
   lng: 0.7
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 15.98
+  first_ma: 20.45
   last_ma: 13.82
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [sandstone]
-pbdb_collections: ['32071']
+pbdb_collections: ['32071', '32072', '32074']
 includes: []
 summary: ''
 paleoenvironment: ''

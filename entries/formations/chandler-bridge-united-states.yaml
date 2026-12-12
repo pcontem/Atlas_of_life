@@ -5,25 +5,39 @@ group: Cooper
 country: United States
 regions: [South Carolina]
 location:
-  lat: 32.954
+  lat: 32.947
   lng: -80.106
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 27.3
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- terrestrial indet.
-- coastal indet.
 - marine indet.
-- offshore shelf
-- lagoonal/restricted shallow subtidal
-- marginal marine indet.
-- offshore
+- coastal indet.
+- terrestrial indet.
 - shoreface
+- marginal marine indet.
+- offshore shelf
+- offshore
+- lagoonal/restricted shallow subtidal
 lithology: [not reported, sandstone, claystone]
-pbdb_collections: ['60443', '97550', '144260', '144262', '152597', '154578', '157876', '188993', '196878', '211540',
-  '279928']
+pbdb_collections:
+- '60304'
+- '60306'
+- '60442'
+- '60443'
+- '97550'
+- '144260'
+- '144262'
+- '152597'
+- '154578'
+- '157876'
+- '188993'
+- '196878'
+- '211356'
+- '211540'
+- '279928'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,76 @@
+name: Prochrysochloris
+rank: genus
+parent: chrysochloridae
+incertae_sedis: false
+placement_note: ''
+authority: Butler and Hopwood 1957
+type_species: Prochrysochloris miocaenicus
+type_species_note: The only valid species.
+summary: Prochrysochloris is an extinct genus of Chrysochloridae from the Burdigalian–Serravallian of Kenya, Namibia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 11.63
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Prochrysochloris miocaenicus
+  authority: Butler and Hopwood 1957
+  first_ma: 15.98
+  last_ma: 11.63
+  interval: Langhian–Serravallian
+  reference: original description
+formations:
+- formation: Legetet
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: legetet-kenya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Namibia
+  regions: []
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: unnamed-arrisdrift-namibia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f266f85c-9c03-4620-8921-2bec8099353a/vector.svg
+  png: https://images.phylopic.org/images/f266f85c-9c03-4620-8921-2bec8099353a/raster/512x298.png
+  page: https://www.phylopic.org/images/f266f85c-9c03-4620-8921-2bec8099353a
+  attribution: Mo Hassan
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Chrysospalax trevelyani
+  matched: Chrysochloridae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prochrysochloris (downloaded 2026-12-11).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prochrysochloris
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

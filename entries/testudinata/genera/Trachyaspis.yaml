@@ -111,7 +111,7 @@ formations:
   interval: Burdigalian
   occurrences: 1
   ma: [15.98, 20.45]
-  id: unnamed-leognan-france
+  id: unnamed-saint-morillon-france
 - formation: Pietra Leccese
   group: ''
   members: []
@@ -166,6 +166,16 @@ formations:
   occurrences: 1
   ma: [23.04, 27.3]
   id: old-church-united-states
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 4819134
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -188,6 +198,9 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Trachyaspis (downloaded 2026-12-03).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trachyaspis
+- kind: database
+  text: GBIF.org — occurrence records of Trachyaspis per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/4819134
 curation:
   status: draft
   origin: ai-draft

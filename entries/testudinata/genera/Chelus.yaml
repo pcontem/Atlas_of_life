@@ -166,6 +166,16 @@ formations:
   occurrences: 1
   ma: [11.0, 13.8]
   id: ipururo-peru
+distribution:
+  summary: ''
+  countries: [BR, CO, EC, GF, GY, PE, VE]
+  introduced: []
+  records: 137
+  gbif_key: 2441926
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -286,6 +296,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Chelus”. English Wikipedia, revision 1387297120.
   url: https://en.wikipedia.org/w/index.php?title=Chelus&oldid=1387297120
+- kind: database
+  text: GBIF.org — occurrence records of Chelus per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2441926
 curation:
   status: draft
   origin: ai-draft

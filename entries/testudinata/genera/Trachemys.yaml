@@ -155,12 +155,12 @@ formations:
   ma: [0.0117, 9.4]
   id:
   - peace-river-united-states
-  - unnamed-clark-quarry-united-states
+  - unnamed-brunswick-canal-united-states
+  - unnamed-devil-s-den-united-states
+  - unnamed-fossilossa-united-states
   - unnamed-gray-fossil-site-united-states
   - unnamed-hardin-county-united-states
-  - unnamed-isle-of-hope-united-states
   - unnamed-kanopolis-united-states
-  - unnamed-mcleod-limerock-mine-united-states
   - unnamed-nueces-river-united-states
   - unnamed-pipe-creek-sinkhole-united-states
   - unnamed-santa-fe-river-1b-united-states
@@ -315,6 +315,53 @@ formations:
   occurrences: 1
   ma: [7.246, 11.63]
   id: st-marys-united-states
+distribution:
+  summary: ''
+  countries:
+  - AR
+  - AT
+  - BE
+  - BR
+  - CA
+  - CH
+  - CN
+  - CO
+  - CR
+  - DE
+  - DK
+  - DO
+  - ES
+  - FR
+  - GB
+  - GR
+  - HK
+  - HR
+  - IN
+  - IT
+  - JP
+  - KR
+  - LU
+  - MX
+  - MY
+  - NL
+  - PA
+  - PR
+  - PT
+  - RO
+  - RU
+  - SG
+  - TH
+  - TR
+  - TW
+  - UA
+  - US
+  introduced: []
+  records: 251240
+  gbif_key: 2442941
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-12: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -431,6 +478,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Trachemys”. English Wikipedia, revision 1384096111.
   url: https://en.wikipedia.org/w/index.php?title=Trachemys&oldid=1384096111
+- kind: database
+  text: GBIF.org — occurrence records of Trachemys per country (GBIF occurrence search, downloaded 2026-12-12).
+  url: https://www.gbif.org/species/2442941
 curation:
   status: draft
   origin: ai-draft

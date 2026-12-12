@@ -1,0 +1,107 @@
+name: Mastotherium
+rank: genus
+parent: elephantida
+incertae_sedis: false
+placement_note: ''
+authority: Fischer 1814
+type_species: Mastotherium hyodon
+type_species_note: The only valid species.
+summary: Mastotherium is an extinct genus of Gomphotheriidae from the Gelasian–Late Pleistocene of Bolivia, Chile,
+  Ecuador.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 2.58
+  last_ma: 0.0117
+  early_interval: Gelasian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Mastotherium hyodon
+  authority: Fischer 1814
+  first_ma: 2.58
+  last_ma: 0.0117
+  interval: Gelasian–Late Pleistocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Ecuador
+  regions: []
+  interval: Pleistocene
+  occurrences: 1
+  ma: [0.0117, 2.58]
+  id: unnamed-quebrada-chalan-ecuador
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Bolivia
+  regions: [Chuquisaca]
+  interval: Pleistocene
+  occurrences: 1
+  ma: [0.0117, 2.58]
+  id: unnamed-betanzos-basin-chuquisaca-bolivia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Nicaragua
+  regions: []
+  interval: Pleistocene
+  occurrences: 1
+  ma: [0.0117, 2.58]
+  id: unnamed-jalapa-nicaragua
+- formation: Tarija
+  group: ''
+  members: []
+  country: Bolivia
+  regions: []
+  interval: Early Pleistocene
+  occurrences: 1
+  ma: [0.774, 2.58]
+  id: tarija-bolivia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Chile
+  regions: [Cautin]
+  interval: Pleistocene
+  occurrences: 1
+  ma: [0.0117, 2.58]
+  id: unnamed-mina-carahue-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4d717991-21c4-436b-93a5-ea5d86071487/vector.svg
+  png: https://images.phylopic.org/images/4d717991-21c4-436b-93a5-ea5d86071487/raster/512x220.png
+  page: https://www.phylopic.org/images/4d717991-21c4-436b-93a5-ea5d86071487
+  attribution: Henry Fairfield Osborn, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Cuvieronius hyodon
+  matched: Mastotherium
+  genus_level: true
+sources:
+- kind: original
+  text: G. Fischer. 1814. Zoognosia Tabulis Synopticis Illustrata.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mastotherium (downloaded 2026-12-11).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mastotherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mastodon”. English Wikipedia, revision 1387935967.
+  url: https://en.wikipedia.org/w/index.php?title=Mastodon&oldid=1387935967
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
