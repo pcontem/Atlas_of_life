@@ -3,8 +3,7 @@ name: Eifel
 rank: formation
 group: ''
 country: Germany
-regions:
-- Eifel
+regions: [Eifel]
 location:
   lat: 50.1
   lng: 6.84
@@ -13,12 +12,9 @@ age:
   first_ma: 48.07
   last_ma: 41.03
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- crater lake
-lithology:
-- siltstone
-pbdb_collections:
-- '24201'
+environment: [crater lake]
+lithology: [siltstone]
+pbdb_collections: ['24201']
 includes: []
 summary: ''
 paleoenvironment: ''

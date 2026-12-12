@@ -3,9 +3,7 @@ name: Bajo de la Carpa
 rank: formation
 group: Neuquén
 country: Argentina
-regions:
-- Neuquén
-- Río Negro
+regions: [Neuquén, Río Negro]
 location:
   lat: -38.94
   lng: -68.292
@@ -21,11 +19,7 @@ environment:
 - fluvial-deltaic indet.
 - interdune
 - fluvial-lacustrine indet.
-lithology:
-- sandstone
-- not reported
-- siltstone
-- '"siliciclastic"'
+lithology: [sandstone, not reported, siltstone, '"siliciclastic"']
 pbdb_collections:
 - '13305'
 - '32368'

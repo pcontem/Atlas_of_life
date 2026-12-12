@@ -3,9 +3,7 @@ name: Urumaco
 rank: formation
 group: ''
 country: Venezuela
-regions:
-- Falcon
-- Falcón
+regions: [Falcon, Falcón]
 location:
   lat: 11.217
   lng: -70.249
@@ -22,11 +20,7 @@ environment:
 - delta plain
 - '"channel"'
 - estuary/bay
-lithology:
-- mudstone
-- sandstone
-- '"siliciclastic"'
-- claystone
+lithology: [mudstone, sandstone, '"siliciclastic"', claystone]
 pbdb_collections:
 - '63520'
 - '81491'

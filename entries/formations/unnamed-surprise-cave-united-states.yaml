@@ -3,15 +3,7 @@ name: Unnamed beds, Surprise Cave
 rank: formation
 group: ''
 country: United States
-regions:
-- California
-- Florida
-- Georgia
-- Mississippi
-- Nebraska
-- Nevada
-- New Mexico
-- Texas
+regions: [California, Florida, Georgia, Mississippi, Nebraska, Nevada, New Mexico, Texas]
 location:
   lat: 29.683
   lng: -82.367
@@ -20,12 +12,9 @@ age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- sinkhole
-lithology:
-- not reported
-pbdb_collections:
-- '195110'
+environment: [sinkhole]
+lithology: [not reported]
+pbdb_collections: ['195110']
 includes: []
 summary: ''
 paleoenvironment: ''

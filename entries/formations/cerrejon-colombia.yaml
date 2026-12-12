@@ -3,8 +3,7 @@ name: Cerrejón
 rank: formation
 group: ''
 country: Colombia
-regions:
-- Guajira
+regions: [Guajira]
 location:
   lat: 11.144
   lng: -72.553
@@ -13,20 +12,9 @@ age:
   first_ma: 61.66
   last_ma: 56.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- delta plain
-- '"floodplain"'
-lithology:
-- claystone
-- siltstone
-pbdb_collections:
-- '106271'
-- '117175'
-- '132012'
-- '132013'
-- '132014'
-- '156612'
+environment: [terrestrial indet., delta plain, '"floodplain"']
+lithology: [claystone, siltstone]
+pbdb_collections: ['106271', '117175', '132012', '132013', '132014', '156612']
 includes: []
 summary: ''
 paleoenvironment: ''

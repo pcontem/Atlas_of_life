@@ -3,9 +3,7 @@ name: Unnamed beds, Centinela del Mar - Nivel D
 rank: formation
 group: ''
 country: Argentina
-regions:
-- Buenos Aires
-- Córdoba
+regions: [Buenos Aires, Córdoba]
 location:
   lat: -38.532
   lng: -58.508
@@ -14,12 +12,9 @@ age:
   first_ma: 1.75
   last_ma: 0.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '151503'
+environment: [terrestrial indet.]
+lithology: [sandstone]
+pbdb_collections: ['151503']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,8 +3,7 @@ name: Cerro del Pueblo
 rank: formation
 group: Difunta
 country: Mexico
-regions:
-- Coahuila
+regions: [Coahuila]
 location:
   lat: 25.5
   lng: -101.4
@@ -21,11 +20,7 @@ environment:
 - coastal indet.
 - '"channel"'
 - delta plain
-lithology:
-- not reported
-- mudstone
-- breccia
-- '"shale"'
+lithology: [not reported, mudstone, breccia, '"shale"']
 pbdb_collections:
 - '24257'
 - '24258'

@@ -3,8 +3,7 @@ name: Glen Massey
 rank: formation
 group: Te Kuiti
 country: New Zealand
-regions:
-- North Island
+regions: [North Island]
 location:
   lat: -37.812
   lng: 174.891
@@ -13,15 +12,9 @@ age:
   first_ma: 34.6
   last_ma: 27.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- coastal indet.
-lithology:
-- sandstone
-- siltstone
-pbdb_collections:
-- '74759'
-- '222346'
+environment: [marine indet., coastal indet.]
+lithology: [sandstone, siltstone]
+pbdb_collections: ['74759', '222346']
 includes: []
 summary: ''
 paleoenvironment: ''

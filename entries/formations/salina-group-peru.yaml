@@ -3,8 +3,7 @@ name: Salina Group (beds not assigned to a formation)
 rank: formation
 group: Salina
 country: Peru
-regions:
-- Piura
+regions: [Piura]
 location:
   lat: -4.583
   lng: -80.95
@@ -13,12 +12,9 @@ age:
   first_ma: 56.0
   last_ma: 48.07
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-lithology:
-- not reported
-pbdb_collections:
-- '128430'
+environment: [terrestrial indet.]
+lithology: [not reported]
+pbdb_collections: ['128430']
 includes:
 - PBDB places these beds in the Salina Group without naming the formation.
 summary: ''

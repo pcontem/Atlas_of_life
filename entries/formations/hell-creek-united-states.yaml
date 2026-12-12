@@ -3,11 +3,7 @@ name: Hell Creek
 rank: formation
 group: Montana
 country: United States
-regions:
-- Montana
-- North Dakota
-- South Dakota
-- Wyoming
+regions: [Montana, North Dakota, South Dakota, Wyoming]
 location:
   lat: 47.517
   lng: -106.1
@@ -28,11 +24,7 @@ environment:
 - pond
 - lacustrine - small
 - coastal indet.
-lithology:
-- sandstone
-- not reported
-- mudstone
-- siltstone
+lithology: [sandstone, not reported, mudstone, siltstone]
 pbdb_collections:
 - '11931'
 - '12977'

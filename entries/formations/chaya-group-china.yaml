@@ -3,9 +3,7 @@ name: Chaya Group (beds not assigned to a formation)
 rank: formation
 group: Chaya
 country: China
-regions:
-- Xizang
-- Xizang Zizhiqu
+regions: [Xizang, Xizang Zizhiqu]
 location:
   lat: 31.068
   lng: 97.327
@@ -14,12 +12,9 @@ age:
   first_ma: 174.7
   last_ma: 161.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-lithology:
-- not reported
-pbdb_collections:
-- '53673'
+environment: [terrestrial indet.]
+lithology: [not reported]
+pbdb_collections: ['53673']
 includes:
 - PBDB places these beds in the Chaya Group without naming the formation.
 summary: ''

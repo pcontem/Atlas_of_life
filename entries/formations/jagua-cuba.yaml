@@ -3,10 +3,7 @@ name: Jagua
 rank: formation
 group: ''
 country: Cuba
-regions:
-- Pinar del Rio
-- Pinar del Río
-- Vinales
+regions: [Pinar del Rio, Pinar del Río, Vinales]
 location:
   lat: 22.498
   lng: -83.5
@@ -20,19 +17,8 @@ environment:
 - marine indet.
 - carbonate indet.
 - transition zone/lower shoreface
-lithology:
-- '"shale"'
-- '"limestone"'
-- not reported
-pbdb_collections:
-- '45797'
-- '90435'
-- '90872'
-- '137759'
-- '138289'
-- '138290'
-- '138291'
-- '237355'
+lithology: ['"shale"', '"limestone"', not reported]
+pbdb_collections: ['45797', '90435', '90872', '137759', '138289', '138290', '138291', '237355']
 includes:
 - Beds recorded without a formation in PBDB (Jagua Vieja) belong to the Jagua Vieja, a member of the Jagua Formation.
 summary: ''

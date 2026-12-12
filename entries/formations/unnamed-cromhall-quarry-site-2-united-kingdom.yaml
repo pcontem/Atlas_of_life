@@ -3,9 +3,7 @@ name: Unnamed beds, Cromhall Quarry Site 2
 rank: formation
 group: Mercia Mudstone
 country: United Kingdom
-regions:
-- England
-- Wales
+regions: [England, Wales]
 location:
   lat: 51.623
   lng: -2.428
@@ -14,27 +12,10 @@ age:
   first_ma: 237.0
   last_ma: 227.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fissure fill
-- karst indet.
-lithology:
-- '"limestone"'
-- not reported
-- conglomerate
-- '"carbonate"'
-pbdb_collections:
-- '13173'
-- '13174'
-- '13175'
-- '13176'
-- '13178'
-- '13179'
-- '13180'
-- '13182'
-- '13183'
-- '25298'
-- '46889'
-- '57975'
+environment: [fissure fill, karst indet.]
+lithology: ['"limestone"', not reported, conglomerate, '"carbonate"']
+pbdb_collections: ['13173', '13174', '13175', '13176', '13178', '13179', '13180', '13182', '13183', '25298', '46889',
+  '57975']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,8 +3,7 @@ name: San Diego
 rank: formation
 group: ''
 country: Mexico
-regions:
-- Baja California
+regions: [Baja California]
 location:
   lat: 32.692
   lng: -117.05
@@ -13,15 +12,9 @@ age:
   first_ma: 3.6
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- foreshore
-- marine indet.
-lithology:
-- not reported
-- sandstone
-pbdb_collections:
-- '19703'
-- '52230'
+environment: [foreshore, marine indet.]
+lithology: [not reported, sandstone]
+pbdb_collections: ['19703', '52230']
 includes: []
 summary: ''
 paleoenvironment: ''

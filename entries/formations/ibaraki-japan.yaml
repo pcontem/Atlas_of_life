@@ -3,8 +3,7 @@ name: Ibaraki
 rank: formation
 group: Osaka
 country: Japan
-regions:
-- Osaka
+regions: [Osaka]
 location:
   lat: 34.819
   lng: 135.527
@@ -13,12 +12,9 @@ age:
   first_ma: 0.774
   last_ma: 0.129
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- mire/swamp
-lithology:
-- claystone
-pbdb_collections:
-- '143552'
+environment: [mire/swamp]
+lithology: [claystone]
+pbdb_collections: ['143552']
 includes: []
 summary: ''
 paleoenvironment: ''

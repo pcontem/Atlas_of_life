@@ -3,9 +3,7 @@ name: Calcaires de Vacheres?
 rank: formation
 group: ''
 country: France
-regions:
-- Alpes-de-Haute-Provence
-- Region Provence-Alpes-Cote d'Azur
+regions: [Alpes-de-Haute-Provence, Region Provence-Alpes-Cote d'Azur]
 location:
   lat: 43.867
   lng: 5.517
@@ -14,17 +12,9 @@ age:
   first_ma: 33.9
   last_ma: 27.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- lacustrine - large
-- lacustrine indet.
-- terrestrial indet.
-lithology:
-- '"limestone"'
-- marl
-pbdb_collections:
-- '37518'
-- '37567'
-- '178149'
+environment: [lacustrine - large, lacustrine indet., terrestrial indet.]
+lithology: ['"limestone"', marl]
+pbdb_collections: ['37518', '37567', '178149']
 includes: []
 summary: ''
 paleoenvironment: ''

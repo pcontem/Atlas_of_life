@@ -3,8 +3,7 @@ name: Kallamedu
 rank: formation
 group: Ariyalur
 country: India
-regions:
-- Tamil Nadu
+regions: [Tamil Nadu]
 location:
   lat: 11.137
   lng: 79.03
@@ -13,15 +12,9 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- pond
-- lacustrine - small
-lithology:
-- claystone
-- sandstone
-pbdb_collections:
-- '59877'
-- '153666'
+environment: [pond, lacustrine - small]
+lithology: [claystone, sandstone]
+pbdb_collections: ['59877', '153666']
 includes: []
 summary: ''
 paleoenvironment: ''

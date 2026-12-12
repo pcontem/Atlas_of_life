@@ -3,8 +3,7 @@ name: Cambay Shale
 rank: formation
 group: ''
 country: India
-regions:
-- Gujarat
+regions: [Gujarat]
 location:
   lat: 21.349
   lng: 73.068
@@ -13,20 +12,9 @@ age:
   first_ma: 56.0
   last_ma: 48.07
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- lagoonal
-- fluvial indet.
-- marine indet.
-- '"channel"'
-lithology:
-- sandstone
-- siltstone
-- '"siliciclastic"'
-pbdb_collections:
-- '55494'
-- '71438'
-- '180565'
-- '180566'
+environment: [lagoonal, fluvial indet., marine indet., '"channel"']
+lithology: [sandstone, siltstone, '"siliciclastic"']
+pbdb_collections: ['55494', '71438', '180565', '180566']
 includes: []
 summary: ''
 paleoenvironment: ''

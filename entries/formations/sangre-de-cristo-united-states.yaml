@@ -3,9 +3,7 @@ name: Sangre de Cristo
 rank: formation
 group: ''
 country: United States
-regions:
-- Colorado
-- New Mexico
+regions: [Colorado, New Mexico]
 location:
   lat: 36.556
   lng: -106.521
@@ -14,15 +12,9 @@ age:
   first_ma: 306.0
   last_ma: 290.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial-lacustrine indet.
-- terrestrial indet.
-lithology:
-- '"shale"'
-- not reported
-pbdb_collections:
-- '180938'
-- '180989'
+environment: [fluvial-lacustrine indet., terrestrial indet.]
+lithology: ['"shale"', not reported]
+pbdb_collections: ['180938', '180989']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,9 +3,7 @@ name: Unnamed beds, Punta Hermengo - Sector D
 rank: formation
 group: ''
 country: Argentina
-regions:
-- Buenos Aires
-- La Pampa
+regions: [Buenos Aires, La Pampa]
 location:
   lat: -38.284
   lng: -57.835
@@ -14,15 +12,9 @@ age:
   first_ma: 1.75
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-lithology:
-- siltstone
-- sandstone
-pbdb_collections:
-- '140803'
-- '140805'
-- '140807'
+environment: [terrestrial indet.]
+lithology: [siltstone, sandstone]
+pbdb_collections: ['140803', '140805', '140807']
 includes: []
 summary: ''
 paleoenvironment: ''

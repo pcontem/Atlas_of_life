@@ -3,12 +3,7 @@ name: Kota
 rank: formation
 group: Gondwana
 country: India
-regions:
-- Andhra Pradesh
-- Maharashtra
-- Maharastra
-- Telangana
-- Telengana
+regions: [Andhra Pradesh, Maharashtra, Maharastra, Telangana, Telengana]
 location:
   lat: 19.108
   lng: 79.846
@@ -22,19 +17,8 @@ environment:
 - fluvial-lacustrine indet.
 - marine indet.
 - coarse channel fill
-lithology:
-- '"limestone"'
-- not reported
-- mudstone
-- sandstone
-pbdb_collections:
-- '22665'
-- '35268'
-- '39673'
-- '97447'
-- '105522'
-- '131074'
-- '207789'
+lithology: ['"limestone"', not reported, mudstone, sandstone]
+pbdb_collections: ['22665', '35268', '39673', '97447', '105522', '131074', '207789']
 includes: []
 summary: ''
 paleoenvironment: ''

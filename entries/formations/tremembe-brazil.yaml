@@ -3,9 +3,7 @@ name: Tremembé
 rank: formation
 group: ''
 country: Brazil
-regions:
-- Sao Paolo
-- São Paulo
+regions: [Sao Paolo, São Paulo]
 location:
   lat: -22.936
   lng: -45.533
@@ -14,16 +12,9 @@ age:
   first_ma: 29.0
   last_ma: 21.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- lacustrine indet.
-lithology:
-- not reported
-- claystone
-pbdb_collections:
-- '85172'
-- '148390'
-- '206869'
+environment: [terrestrial indet., lacustrine indet.]
+lithology: [not reported, claystone]
+pbdb_collections: ['85172', '148390', '206869']
 includes: []
 summary: ''
 paleoenvironment: ''

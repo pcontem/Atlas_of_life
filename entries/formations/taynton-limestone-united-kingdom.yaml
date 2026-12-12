@@ -3,8 +3,7 @@ name: Taynton Limestone
 rank: formation
 group: Great Oolite
 country: United Kingdom
-regions:
-- England
+regions: [England]
 location:
   lat: 51.858
   lng: -1.431
@@ -13,15 +12,9 @@ age:
   first_ma: 168.2
   last_ma: 165.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- marginal marine indet.
-lithology:
-- '"shale"'
-- sandstone
-pbdb_collections:
-- '59357'
-- '59716'
+environment: [marine indet., marginal marine indet.]
+lithology: ['"shale"', sandstone]
+pbdb_collections: ['59357', '59716']
 includes: []
 summary: ''
 paleoenvironment: ''

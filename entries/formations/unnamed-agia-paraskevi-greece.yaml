@@ -3,16 +3,7 @@ name: Unnamed beds, Agia Paraskevi
 rank: formation
 group: ''
 country: Greece
-regions:
-- Aegean
-- Attica
-- Chalkidona
-- Euboea
-- Grevena
-- Kassandra
-- Kozani
-- Lesvos
-- Macedonia
+regions: [Aegean, Attica, Chalkidona, Euboea, Grevena, Kassandra, Kozani, Lesvos, Macedonia]
 location:
   lat: 40.004
   lng: 23.497
@@ -21,14 +12,9 @@ age:
   first_ma: 11.63
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- fluvial indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '202330'
-- '202726'
+environment: [terrestrial indet., fluvial indet.]
+lithology: [sandstone]
+pbdb_collections: ['202330', '202726']
 includes: []
 summary: ''
 paleoenvironment: ''

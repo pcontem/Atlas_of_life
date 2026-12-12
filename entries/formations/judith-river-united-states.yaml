@@ -3,8 +3,7 @@ name: Judith River
 rank: formation
 group: Montana
 country: United States
-regions:
-- Montana
+regions: [Montana]
 location:
   lat: 48.207
   lng: -109.619
@@ -26,11 +25,7 @@ environment:
 - deltaic indet.
 - coastal indet.
 - mire/swamp
-lithology:
-- not reported
-- sandstone
-- mudstone
-- claystone
+lithology: [not reported, sandstone, mudstone, claystone]
 pbdb_collections:
 - '14432'
 - '14434'

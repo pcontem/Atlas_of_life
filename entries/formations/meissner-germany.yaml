@@ -3,9 +3,7 @@ name: Meissner
 rank: formation
 group: Muschelkalk
 country: Germany
-regions:
-- Bavaria
-- Hohenlohe
+regions: [Bavaria, Hohenlohe]
 location:
   lat: 49.654
   lng: 10.564
@@ -14,13 +12,9 @@ age:
   first_ma: 243.43
   last_ma: 237.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-lithology:
-- not reported
-pbdb_collections:
-- '194779'
-- '196168'
+environment: [marine indet.]
+lithology: [not reported]
+pbdb_collections: ['194779', '196168']
 includes: []
 summary: ''
 paleoenvironment: ''

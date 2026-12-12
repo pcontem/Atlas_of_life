@@ -3,8 +3,7 @@ name: Capistrano
 rank: formation
 group: ''
 country: United States
-regions:
-- California
+regions: [California]
 location:
   lat: 33.517
   lng: -117.706
@@ -13,18 +12,9 @@ age:
   first_ma: 7.246
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- basinal (siliceous)
-- offshore
-lithology:
-- siltstone
-- sandstone
-pbdb_collections:
-- '52223'
-- '52227'
-- '55448'
-- '59067'
+environment: [marine indet., basinal (siliceous), offshore]
+lithology: [siltstone, sandstone]
+pbdb_collections: ['52223', '52227', '55448', '59067']
 includes: []
 summary: ''
 paleoenvironment: ''

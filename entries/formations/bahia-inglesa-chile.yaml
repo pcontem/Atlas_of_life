@@ -3,9 +3,7 @@ name: Bahía Inglesa
 rank: formation
 group: ''
 country: Chile
-regions:
-- Atacama
-- Copiapó
+regions: [Atacama, Copiapó]
 location:
   lat: -27.157
   lng: -70.878
@@ -19,21 +17,8 @@ environment:
 - marine indet.
 - transition zone/lower shoreface
 - lagoonal/restricted shallow subtidal
-lithology:
-- sandstone
-- conglomerate
-- phosphorite
-pbdb_collections:
-- '55535'
-- '69730'
-- '69731'
-- '99451'
-- '100137'
-- '100171'
-- '100172'
-- '100173'
-- '114474'
-- '224050'
+lithology: [sandstone, conglomerate, phosphorite]
+pbdb_collections: ['55535', '69730', '69731', '99451', '100137', '100171', '100172', '100173', '114474', '224050']
 includes: []
 summary: ''
 paleoenvironment: ''

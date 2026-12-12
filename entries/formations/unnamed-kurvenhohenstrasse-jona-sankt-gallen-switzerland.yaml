@@ -3,11 +3,7 @@ name: Unnamed beds, Kurvenhöhenstrasse, Jona, Sankt Gallen
 rank: formation
 group: ''
 country: Switzerland
-regions:
-- Sankt Gallen
-- Schaffhausen
-- Thurgau
-- Zürich
+regions: [Sankt Gallen, Schaffhausen, Thurgau, Zürich]
 location:
   lat: 47.25
   lng: 8.85
@@ -16,15 +12,9 @@ age:
   first_ma: 23.04
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial-lacustrine indet.
-- terrestrial indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '46219'
-- '46225'
-- '46236'
+environment: [fluvial-lacustrine indet., terrestrial indet.]
+lithology: [sandstone]
+pbdb_collections: ['46219', '46225', '46236']
 includes: []
 summary: ''
 paleoenvironment: ''

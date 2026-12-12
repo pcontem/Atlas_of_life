@@ -3,8 +3,7 @@ name: Lewisville
 rank: formation
 group: Woodbine
 country: United States
-regions:
-- Texas
+regions: [Texas]
 location:
   lat: 32.981
   lng: -97.079
@@ -22,21 +21,8 @@ environment:
 - marginal marine indet.
 - estuary/bay
 - deltaic indet.
-lithology:
-- sandstone
-- siltstone
-- not reported
-- '"shale"'
-pbdb_collections:
-- '24888'
-- '94333'
-- '102191'
-- '102192'
-- '113772'
-- '113773'
-- '172152'
-- '172153'
-- '224234'
+lithology: [sandstone, siltstone, not reported, '"shale"']
+pbdb_collections: ['24888', '94333', '102191', '102192', '113772', '113773', '172152', '172153', '224234']
 includes: []
 summary: ''
 paleoenvironment: ''

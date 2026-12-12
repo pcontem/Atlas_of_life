@@ -3,10 +3,7 @@ name: Romualdo
 rank: formation
 group: Santana
 country: Brazil
-regions:
-- Ceará
-- Pernambuco
-- Piauí
+regions: [Ceará, Pernambuco, Piauí]
 location:
   lat: -7.183
   lng: -39.718
@@ -20,20 +17,8 @@ environment:
 - terrestrial indet.
 - lagoonal
 - fluvial-lacustrine indet.
-lithology:
-- '"shale"'
-- not reported
-- mudstone
-pbdb_collections:
-- '28050'
-- '28052'
-- '67712'
-- '92290'
-- '94694'
-- '123478'
-- '128565'
-- '194497'
-- '224474'
+lithology: ['"shale"', not reported, mudstone]
+pbdb_collections: ['28050', '28052', '67712', '92290', '94694', '123478', '128565', '194497', '224474']
 includes: []
 summary: ''
 paleoenvironment: ''

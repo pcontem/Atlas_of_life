@@ -3,8 +3,7 @@ name: Winton
 rank: formation
 group: Rolling Downs
 country: Australia
-regions:
-- Queensland
+regions: [Queensland]
 location:
   lat: -22.291
   lng: 142.594
@@ -20,11 +19,7 @@ environment:
 - fluvial indet.
 - channel lag
 - terrestrial indet.
-lithology:
-- siltstone
-- sandstone
-- claystone
-- mudstone
+lithology: [siltstone, sandstone, claystone, mudstone]
 pbdb_collections:
 - '60792'
 - '60799'

@@ -3,9 +3,7 @@ name: Hillgrove
 rank: formation
 group: ''
 country: New Zealand
-regions:
-- North Otago
-- South Island
+regions: [North Otago, South Island]
 location:
   lat: -45.126
   lng: 170.967
@@ -14,15 +12,9 @@ age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- coastal indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '87789'
-- '87810'
-- '87814'
+environment: [terrestrial indet., coastal indet.]
+lithology: [sandstone]
+pbdb_collections: ['87789', '87810', '87814']
 includes: []
 summary: ''
 paleoenvironment: ''

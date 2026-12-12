@@ -3,8 +3,7 @@ name: Bajada Colorada
 rank: formation
 group: Mendoza
 country: Argentina
-regions:
-- Neuquén
+regions: [Neuquén]
 location:
   lat: -39.818
   lng: -69.674
@@ -13,13 +12,9 @@ age:
   first_ma: 139.1
   last_ma: 132.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '156241'
-- '219496'
+environment: [fluvial indet.]
+lithology: [sandstone]
+pbdb_collections: ['156241', '219496']
 includes: []
 summary: ''
 paleoenvironment: ''

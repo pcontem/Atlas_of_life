@@ -3,9 +3,7 @@ name: Chongqing Group (beds not assigned to a formation)
 rank: formation
 group: Chongqing
 country: China
-regions:
-- Gansu
-- Sichuan
+regions: [Gansu, Sichuan]
 location:
   lat: 32.403
   lng: 105.806
@@ -14,17 +12,9 @@ age:
   first_ma: 161.5
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- fluvial-lacustrine indet.
-lithology:
-- not reported
-pbdb_collections:
-- '47076'
-- '47077'
-- '57772'
-- '159590'
-- '178717'
+environment: [terrestrial indet., fluvial-lacustrine indet.]
+lithology: [not reported]
+pbdb_collections: ['47076', '47077', '57772', '159590', '178717']
 includes:
 - PBDB places these beds in the Chongqing Group without naming the formation.
 summary: ''

@@ -3,9 +3,7 @@ name: Demopolis Chalk
 rank: formation
 group: Selma
 country: United States
-regions:
-- Alabama
-- Mississippi
+regions: [Alabama, Mississippi]
 location:
   lat: 32.667
   lng: -88.106
@@ -14,20 +12,9 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-lithology:
-- marl
-- chalk
-- not reported
-pbdb_collections:
-- '48682'
-- '192768'
-- '192769'
-- '192775'
-- '207057'
-- '207338'
-- '207339'
+environment: [marine indet.]
+lithology: [marl, chalk, not reported]
+pbdb_collections: ['48682', '192768', '192769', '192775', '207057', '207338', '207339']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,8 +3,7 @@ name: Zhonggou
 rank: formation
 group: Xinminbao
 country: China
-regions:
-- Gansu
+regions: [Gansu]
 location:
   lat: 41.542
   lng: 97.642
@@ -18,20 +17,8 @@ environment:
 - terrestrial indet.
 - lacustrine - small
 - crevasse splay
-lithology:
-- sandstone
-- '"siliciclastic"'
-- not reported
-- '"shale"'
-pbdb_collections:
-- '45166'
-- '45167'
-- '45169'
-- '45413'
-- '64019'
-- '84007'
-- '93191'
-- '204659'
+lithology: [sandstone, '"siliciclastic"', not reported, '"shale"']
+pbdb_collections: ['45166', '45167', '45169', '45413', '64019', '84007', '93191', '204659']
 includes: []
 summary: ''
 paleoenvironment: ''

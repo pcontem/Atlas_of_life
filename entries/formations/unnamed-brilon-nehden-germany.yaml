@@ -3,10 +3,7 @@ name: Unnamed beds, Brilon-Nehden
 rank: formation
 group: Wealden
 country: Germany
-regions:
-- Lower Saxony
-- Niedersachsen
-- Nordrhein-Westphalen
+regions: [Lower Saxony, Niedersachsen, Nordrhein-Westphalen]
 location:
   lat: 51.434
   lng: 8.632
@@ -15,12 +12,9 @@ age:
   first_ma: 125.77
   last_ma: 119.57
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- sinkhole
-lithology:
-- claystone
-pbdb_collections:
-- '22727'
+environment: [sinkhole]
+lithology: [claystone]
+pbdb_collections: ['22727']
 includes: []
 summary: ''
 paleoenvironment: ''

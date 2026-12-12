@@ -3,9 +3,7 @@ name: Crato
 rank: formation
 group: Santana
 country: Brazil
-regions:
-- Ceara
-- Ceará
+regions: [Ceara, Ceará]
 location:
   lat: -7.125
   lng: -39.696
@@ -20,18 +18,8 @@ environment:
 - lacustrine indet.
 - marine indet.
 - lagoonal/restricted shallow subtidal
-lithology:
-- not reported
-- '"limestone"'
-- lime mudstone
-pbdb_collections:
-- '77891'
-- '83306'
-- '102227'
-- '114920'
-- '116148'
-- '169901'
-- '190135'
+lithology: [not reported, '"limestone"', lime mudstone]
+pbdb_collections: ['77891', '83306', '102227', '114920', '116148', '169901', '190135']
 includes:
 - PBDB collection “Crato” has no formation but is a locality of the Crato.
 summary: ''

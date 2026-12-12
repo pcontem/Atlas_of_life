@@ -3,9 +3,7 @@ name: Minhe
 rank: formation
 group: ''
 country: China
-regions:
-- Gansu
-- Nei Mongol
+regions: [Gansu, Nei Mongol]
 location:
   lat: 41.071
   lng: 98.3
@@ -14,17 +12,9 @@ age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- lacustrine indet.
-lithology:
-- conglomerate
-- claystone
-- sandstone
-pbdb_collections:
-- '50727'
-- '50729'
-- '50730'
+environment: [terrestrial indet., lacustrine indet.]
+lithology: [conglomerate, claystone, sandstone]
+pbdb_collections: ['50727', '50729', '50730']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,9 +3,7 @@ name: Calcare di Zu
 rank: formation
 group: ''
 country: Italy
-regions:
-- Lombardia
-- Lombardy
+regions: [Lombardia, Lombardy]
 location:
   lat: 45.817
   lng: 9.6
@@ -14,16 +12,9 @@ age:
   first_ma: 205.7
   last_ma: 201.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- reef, buildup or bioherm
-lithology:
-- '"limestone"'
-- '"reef rocks"'
-pbdb_collections:
-- '37321'
-- '37322'
-- '38121'
+environment: [marine indet., 'reef, buildup or bioherm']
+lithology: ['"limestone"', '"reef rocks"']
+pbdb_collections: ['37321', '37322', '38121']
 includes: []
 summary: ''
 paleoenvironment: ''

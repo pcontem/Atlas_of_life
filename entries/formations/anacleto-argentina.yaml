@@ -3,10 +3,7 @@ name: Anacleto
 rank: formation
 group: Neuquén
 country: Argentina
-regions:
-- Mendoza
-- Neuquén
-- Río Negro
+regions: [Mendoza, Neuquén, Río Negro]
 location:
   lat: -38.81
   lng: -68.082
@@ -24,11 +21,7 @@ environment:
 - lacustrine - small
 - crevasse splay
 - pond
-lithology:
-- sandstone
-- mudstone
-- not reported
-- claystone
+lithology: [sandstone, mudstone, not reported, claystone]
 pbdb_collections:
 - '28461'
 - '51573'

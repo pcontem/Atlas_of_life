@@ -3,14 +3,7 @@ name: Unnamed beds, Vraona Cave
 rank: formation
 group: ''
 country: Greece
-regions:
-- Argolida
-- Attica
-- Crete
-- Florina
-- Grevena
-- Peloponnesus
-- Thessaloniki
+regions: [Argolida, Attica, Crete, Florina, Grevena, Peloponnesus, Thessaloniki]
 location:
   lat: 37.923
   lng: 24.003
@@ -19,12 +12,9 @@ age:
   first_ma: 0.0117
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- cave
-lithology:
-- not reported
-pbdb_collections:
-- '183130'
+environment: [cave]
+lithology: [not reported]
+pbdb_collections: ['183130']
 includes: []
 summary: ''
 paleoenvironment: ''

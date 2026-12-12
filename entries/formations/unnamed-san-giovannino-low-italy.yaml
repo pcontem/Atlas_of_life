@@ -3,14 +3,7 @@ name: Unnamed beds, San Giovannino Low
 rank: formation
 group: ''
 country: Italy
-regions:
-- Capri Island
-- Foggia
-- Lazio
-- Sardinia
-- Sicily
-- Tuscany
-- Verona
+regions: [Capri Island, Foggia, Lazio, Sardinia, Sicily, Tuscany, Verona]
 location:
   lat: 41.783
   lng: 15.45
@@ -19,10 +12,8 @@ age:
   first_ma: 11.63
   last_ma: 5.09
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fissure fill
-lithology:
-- '"limestone"'
+environment: [fissure fill]
+lithology: ['"limestone"']
 pbdb_collections:
 - '32931'
 - '32942'

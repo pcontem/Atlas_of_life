@@ -3,8 +3,7 @@ name: New Haven
 rank: formation
 group: Chatham
 country: United States
-regions:
-- Connecticut
+regions: [Connecticut]
 location:
   lat: 41.548
   lng: -72.855
@@ -13,15 +12,9 @@ age:
   first_ma: 227.3
   last_ma: 201.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-- terrestrial indet.
-lithology:
-- mudstone
-- sandstone
-pbdb_collections:
-- '62843'
-- '89140'
+environment: [fluvial indet., terrestrial indet.]
+lithology: [mudstone, sandstone]
+pbdb_collections: ['62843', '89140']
 includes: []
 summary: ''
 paleoenvironment: ''

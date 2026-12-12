@@ -3,9 +3,7 @@ name: Unnamed beds, Canjuers-Les Bessons quarry
 rank: formation
 group: ''
 country: France
-regions:
-- Auvergne-Rhône-Alpes
-- Provence-Alpes-Côte d'Azur
+regions: [Auvergne-Rhône-Alpes, Provence-Alpes-Côte d'Azur]
 location:
   lat: 43.705
   lng: 6.373
@@ -14,12 +12,9 @@ age:
   first_ma: 149.2
   last_ma: 145.06
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- lagoonal
-lithology:
-- lime mudstone
-pbdb_collections:
-- '35262'
+environment: [lagoonal]
+lithology: [lime mudstone]
+pbdb_collections: ['35262']
 includes: []
 summary: ''
 paleoenvironment: ''

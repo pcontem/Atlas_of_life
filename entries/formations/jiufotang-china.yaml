@@ -3,9 +3,7 @@ name: Jiufotang
 rank: formation
 group: Jehol
 country: China
-regions:
-- Liaoning
-- Nei Monggol
+regions: [Liaoning, Nei Monggol]
 location:
   lat: 41.4
   lng: 120.033
@@ -20,11 +18,7 @@ environment:
 - lacustrine - large
 - marine indet.
 - '"floodplain"'
-lithology:
-- not reported
-- mudstone
-- sandstone
-- '"shale"'
+lithology: [not reported, mudstone, sandstone, '"shale"']
 pbdb_collections:
 - '52458'
 - '52459'

@@ -3,8 +3,7 @@ name: '"Topanga"'
 rank: formation
 group: ''
 country: United States
-regions:
-- California
+regions: [California]
 location:
   lat: 33.659
   lng: -117.629
@@ -13,16 +12,9 @@ age:
   first_ma: 20.45
   last_ma: 13.82
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- carbonate indet.
-lithology:
-- sandstone
-- '"limestone"'
-pbdb_collections:
-- '19595'
-- '52180'
-- '58488'
+environment: [marine indet., carbonate indet.]
+lithology: [sandstone, '"limestone"']
+pbdb_collections: ['19595', '52180', '58488']
 includes: []
 summary: ''
 paleoenvironment: ''

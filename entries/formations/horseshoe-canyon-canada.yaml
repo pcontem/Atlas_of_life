@@ -3,8 +3,7 @@ name: Horseshoe Canyon
 rank: formation
 group: Edmonton
 country: Canada
-regions:
-- Alberta
+regions: [Alberta]
 location:
   lat: 51.652
   lng: -112.888
@@ -23,11 +22,7 @@ environment:
 - '"floodplain"'
 - coastal indet.
 - crevasse splay
-lithology:
-- not reported
-- sandstone
-- '"siliciclastic"'
-- mudstone
+lithology: [not reported, sandstone, '"siliciclastic"', mudstone]
 pbdb_collections:
 - '11899'
 - '11900'

@@ -3,9 +3,7 @@ name: Green River
 rank: formation
 group: ''
 country: United States
-regions:
-- Utah
-- Wyoming
+regions: [Utah, Wyoming]
 location:
   lat: 41.792
   lng: -110.7
@@ -20,11 +18,7 @@ environment:
 - lacustrine indet.
 - channel lag
 - lacustrine deltaic indet.
-lithology:
-- not reported
-- '"limestone"'
-- '"shale"'
-- diatomite
+lithology: [not reported, '"limestone"', '"shale"', diatomite]
 pbdb_collections:
 - '15664'
 - '15853'

@@ -3,9 +3,7 @@ name: Gila Conglomerate
 rank: formation
 group: ''
 country: United States
-regions:
-- Arizona
-- New Mexico
+regions: [Arizona, New Mexico]
 location:
   lat: 32.7
   lng: -109.1
@@ -19,16 +17,8 @@ environment:
 - lacustrine indet.
 - fluvial-lacustrine indet.
 - terrestrial indet.
-lithology:
-- marl
-- sandstone
-- siltstone
-pbdb_collections:
-- '19619'
-- '19651'
-- '19654'
-- '19655'
-- '19659'
+lithology: [marl, sandstone, siltstone]
+pbdb_collections: ['19619', '19651', '19654', '19655', '19659']
 includes: []
 summary: ''
 paleoenvironment: ''

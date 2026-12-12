@@ -3,8 +3,7 @@ name: Crow Mountain
 rank: formation
 group: Chugwater
 country: United States
-regions:
-- Wyoming
+regions: [Wyoming]
 location:
   lat: 42.681
   lng: -106.325
@@ -13,16 +12,9 @@ age:
   first_ma: 248.6
   last_ma: 247.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- shallow subtidal indet.
-- carbonate indet.
-lithology:
-- '"limestone"'
-pbdb_collections:
-- '85941'
-- '138080'
-- '138081'
-- '138082'
+environment: [shallow subtidal indet., carbonate indet.]
+lithology: ['"limestone"']
+pbdb_collections: ['85941', '138080', '138081', '138082']
 includes: []
 summary: ''
 paleoenvironment: ''

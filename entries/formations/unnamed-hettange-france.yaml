@@ -3,11 +3,7 @@ name: Unnamed beds, Hettange
 rank: formation
 group: ''
 country: France
-regions:
-- Aquitaine
-- Auvergne-Rhône-Alpes
-- Burgundy
-- Lorraine
+regions: [Aquitaine, Auvergne-Rhône-Alpes, Burgundy, Lorraine]
 location:
   lat: 49.408
   lng: 6.151
@@ -16,12 +12,9 @@ age:
   first_ma: 201.4
   last_ma: 199.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marginal marine indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '53947'
+environment: [marginal marine indet.]
+lithology: [sandstone]
+pbdb_collections: ['53947']
 includes: []
 summary: ''
 paleoenvironment: ''

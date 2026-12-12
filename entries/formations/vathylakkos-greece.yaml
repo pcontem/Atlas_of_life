@@ -3,16 +3,7 @@ name: Vathylakkos
 rank: formation
 group: ''
 country: Greece
-regions:
-- Aegean
-- Attica
-- Chalkidona
-- Euboea
-- Evros
-- Grevena
-- Kassandra
-- Kozani
-- Lesvos
+regions: [Aegean, Attica, Chalkidona, Euboea, Evros, Grevena, Kassandra, Kozani, Lesvos]
 location:
   lat: 40.777
   lng: 22.702
@@ -21,16 +12,9 @@ age:
   first_ma: 11.63
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-lithology:
-- sandstone
-- claystone
-pbdb_collections:
-- '182748'
-- '182750'
-- '202222'
-- '202703'
+environment: [fluvial indet.]
+lithology: [sandstone, claystone]
+pbdb_collections: ['182748', '182750', '202222', '202703']
 includes:
 - PBDB collection “Vathylakkos-3 (=VAT)” has no formation but is a locality of the Vathylakkos.
 summary: ''

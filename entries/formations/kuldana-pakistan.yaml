@@ -3,9 +3,7 @@ name: Kuldana
 rank: formation
 group: ''
 country: Pakistan
-regions:
-- North-West Frontier
-- Punjab
+regions: [North-West Frontier, Punjab]
 location:
   lat: 33.703
   lng: 72.302
@@ -14,15 +12,9 @@ age:
   first_ma: 48.07
   last_ma: 41.03
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-- marine indet.
-lithology:
-- conglomerate
-- mudstone
-pbdb_collections:
-- '28978'
-- '45529'
+environment: [fluvial indet., marine indet.]
+lithology: [conglomerate, mudstone]
+pbdb_collections: ['28978', '45529']
 includes: []
 summary: ''
 paleoenvironment: ''

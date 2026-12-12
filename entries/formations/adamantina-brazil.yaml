@@ -3,9 +3,7 @@ name: Adamantina
 rank: formation
 group: Bauru
 country: Brazil
-regions:
-- Minas Gerais
-- São Paulo
+regions: [Minas Gerais, São Paulo]
 location:
   lat: -21.292
   lng: -49.988
@@ -23,11 +21,7 @@ environment:
 - fine channel fill
 - '"floodplain"'
 - loess
-lithology:
-- sandstone
-- not reported
-- mudstone
-- siltstone
+lithology: [sandstone, not reported, mudstone, siltstone]
 pbdb_collections:
 - '32345'
 - '51627'

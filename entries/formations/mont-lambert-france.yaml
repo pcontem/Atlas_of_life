@@ -3,8 +3,7 @@ name: Mont-Lambert
 rank: formation
 group: ''
 country: France
-regions:
-- Nord-Pas-de-Calais
+regions: [Nord-Pas-de-Calais]
 location:
   lat: 50.767
   lng: 1.633
@@ -13,14 +12,9 @@ age:
   first_ma: 149.2
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-lithology:
-- not reported
-- sandstone
-pbdb_collections:
-- '53967'
-- '65030'
+environment: [marine indet.]
+lithology: [not reported, sandstone]
+pbdb_collections: ['53967', '65030']
 includes: []
 summary: ''
 paleoenvironment: ''

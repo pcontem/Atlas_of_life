@@ -3,8 +3,7 @@ name: White Limestone
 rank: formation
 group: Great Oolite
 country: United Kingdom
-regions:
-- England
+regions: [England]
 location:
   lat: 51.75
   lng: -1.417
@@ -17,13 +16,8 @@ environment:
 - lagoonal/restricted shallow subtidal
 - marine indet.
 - shallow subtidal indet.
-lithology:
-- '"limestone"'
-- claystone
-pbdb_collections:
-- '42332'
-- '45883'
-- '224639'
+lithology: ['"limestone"', claystone]
+pbdb_collections: ['42332', '45883', '224639']
 includes: []
 summary: ''
 paleoenvironment: ''

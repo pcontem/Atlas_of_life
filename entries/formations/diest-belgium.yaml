@@ -3,8 +3,7 @@ name: Diest
 rank: formation
 group: ''
 country: Belgium
-regions:
-- Flanders
+regions: [Flanders]
 location:
   lat: 51.176
   lng: 4.835
@@ -13,12 +12,9 @@ age:
   first_ma: 11.63
   last_ma: 7.246
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- lagoonal
-lithology:
-- sandstone
-pbdb_collections:
-- '67026'
+environment: [lagoonal]
+lithology: [sandstone]
+pbdb_collections: ['67026']
 includes: []
 summary: ''
 paleoenvironment: ''

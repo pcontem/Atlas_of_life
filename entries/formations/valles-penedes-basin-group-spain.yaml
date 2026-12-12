@@ -3,13 +3,7 @@ name: Vallès Penedès basin Group (beds not assigned to a formation)
 rank: formation
 group: Vallès Penedès basin
 country: Spain
-regions:
-- Alicante
-- Barcelona
-- Catalonia
-- Cataluña
-- Segovia
-- Zaragoza
+regions: [Alicante, Barcelona, Catalonia, Cataluña, Segovia, Zaragoza]
 location:
   lat: 41.525
   lng: 1.808
@@ -18,18 +12,9 @@ age:
   first_ma: 15.98
   last_ma: 8.725
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- alluvial fan
-- terrestrial indet.
-lithology:
-- mudstone
-- not reported
-pbdb_collections:
-- '176268'
-- '204221'
-- '204222'
-- '204223'
-- '204224'
+environment: [alluvial fan, terrestrial indet.]
+lithology: [mudstone, not reported]
+pbdb_collections: ['176268', '204221', '204222', '204223', '204224']
 includes:
 - PBDB places these beds in the Valles-Penedes basin Group without naming the formation.
 - PBDB places these beds in the Vallès Penedès basin Group without naming the formation.

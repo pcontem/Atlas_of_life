@@ -3,9 +3,7 @@ name: Choptank
 rank: formation
 group: Chesapeake
 country: United States
-regions:
-- Maryland
-- Virginia
+regions: [Maryland, Virginia]
 location:
   lat: 38.422
   lng: -76.488
@@ -14,25 +12,9 @@ age:
   first_ma: 16.3
   last_ma: 11.63
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- coastal indet.
-- terrestrial indet.
-- offshore shelf
-lithology:
-- not reported
-- sandstone
-pbdb_collections:
-- '13408'
-- '18519'
-- '71815'
-- '71819'
-- '89455'
-- '97475'
-- '126605'
-- '278679'
-- '278681'
-- '278686'
+environment: [marine indet., coastal indet., terrestrial indet., offshore shelf]
+lithology: [not reported, sandstone]
+pbdb_collections: ['13408', '18519', '71815', '71819', '89455', '97475', '126605', '278679', '278681', '278686']
 includes: []
 summary: ''
 paleoenvironment: ''

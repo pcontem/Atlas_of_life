@@ -3,8 +3,7 @@ name: Harudi
 rank: formation
 group: ''
 country: India
-regions:
-- Gujarat
+regions: [Gujarat]
 location:
   lat: 23.493
   lng: 68.719
@@ -13,15 +12,9 @@ age:
   first_ma: 41.03
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- coastal indet.
-- shallow subtidal indet.
-lithology:
-- claystone
-- mudstone
-pbdb_collections:
-- '45590'
-- '88643'
+environment: [coastal indet., shallow subtidal indet.]
+lithology: [claystone, mudstone]
+pbdb_collections: ['45590', '88643']
 includes: []
 summary: ''
 paleoenvironment: ''

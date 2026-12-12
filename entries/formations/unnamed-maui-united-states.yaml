@@ -3,8 +3,7 @@ name: Unnamed beds, Maui
 rank: formation
 group: ''
 country: United States
-regions:
-- Hawaii
+regions: [Hawaii]
 location:
   lat: 20.715
   lng: -156.046
@@ -13,14 +12,9 @@ age:
   first_ma: 0.0117
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- cave
-lithology:
-- not reported
-pbdb_collections:
-- '110078'
-- '176480'
+environment: [terrestrial indet., cave]
+lithology: [not reported]
+pbdb_collections: ['110078', '176480']
 includes: []
 summary: ''
 paleoenvironment: ''

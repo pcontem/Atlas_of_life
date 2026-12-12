@@ -3,9 +3,7 @@ name: Torleite
 rank: formation
 group: Weißjura
 country: Germany
-regions:
-- Bavaria
-- Bayern
+regions: [Bavaria, Bayern]
 location:
   lat: 49.519
   lng: 11.474
@@ -14,15 +12,9 @@ age:
   first_ma: 154.8
   last_ma: 149.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- shallow subtidal indet.
-- lagoonal/restricted shallow subtidal
-lithology:
-- lime mudstone
-- '"carbonate"'
-pbdb_collections:
-- '130048'
-- '207479'
+environment: [shallow subtidal indet., lagoonal/restricted shallow subtidal]
+lithology: [lime mudstone, '"carbonate"']
+pbdb_collections: ['130048', '207479']
 includes: []
 summary: ''
 paleoenvironment: ''

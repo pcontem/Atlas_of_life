@@ -3,9 +3,7 @@ name: Unnamed beds, Les Alleveys
 rank: formation
 group: ''
 country: Switzerland
-regions:
-- Canton Solothurn
-- Canton de Vaud
+regions: [Canton Solothurn, Canton de Vaud]
 location:
   lat: 46.664
   lng: 6.503
@@ -14,12 +12,9 @@ age:
   first_ma: 41.03
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fissure fill
-lithology:
-- '"limestone"'
-pbdb_collections:
-- '182607'
+environment: [fissure fill]
+lithology: ['"limestone"']
+pbdb_collections: ['182607']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,8 +3,7 @@ name: Astoria
 rank: formation
 group: ''
 country: United States
-regions:
-- Oregon
+regions: [Oregon]
 location:
   lat: 44.729
   lng: -124.052
@@ -13,16 +12,9 @@ age:
   first_ma: 20.45
   last_ma: 11.63
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- open shallow subtidal
-lithology:
-- not reported
-- mudstone
-pbdb_collections:
-- '60339'
-- '216962'
-- '278705'
+environment: [marine indet., open shallow subtidal]
+lithology: [not reported, mudstone]
+pbdb_collections: ['60339', '216962', '278705']
 includes: []
 summary: ''
 paleoenvironment: ''

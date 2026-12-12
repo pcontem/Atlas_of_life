@@ -3,11 +3,7 @@ name: Villar del Arzobispo
 rank: formation
 group: ''
 country: Spain
-regions:
-- Aragon
-- Aragón
-- Teruel
-- Valencia
+regions: [Aragon, Aragón, Teruel, Valencia]
 location:
   lat: 40.117
   lng: -1.133
@@ -24,11 +20,7 @@ environment:
 - channel lag
 - fine channel fill
 - coastal indet.
-lithology:
-- not reported
-- sandstone
-- claystone
-- '"limestone"'
+lithology: [not reported, sandstone, claystone, '"limestone"']
 pbdb_collections:
 - '36366'
 - '39423'

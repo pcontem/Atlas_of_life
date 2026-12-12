@@ -3,9 +3,7 @@ name: Hasandong
 rank: formation
 group: Shindong
 country: South Korea
-regions:
-- Gyeongsangnam-do
-- Yeosu
+regions: [Gyeongsangnam-do, Yeosu]
 location:
   lat: 34.918
   lng: 127.765
@@ -14,15 +12,9 @@ age:
   first_ma: 119.57
   last_ma: 110.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- alluvial fan
-lithology:
-- not reported
-- mudstone
-pbdb_collections:
-- '220105'
-- '276131'
+environment: [terrestrial indet., alluvial fan]
+lithology: [not reported, mudstone]
+pbdb_collections: ['220105', '276131']
 includes: []
 summary: ''
 paleoenvironment: ''

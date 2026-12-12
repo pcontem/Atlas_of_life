@@ -3,8 +3,7 @@ name: Miramar
 rank: formation
 group: ''
 country: Argentina
-regions:
-- Buenos Aires
+regions: [Buenos Aires]
 location:
   lat: -38.125
   lng: -57.72
@@ -13,17 +12,9 @@ age:
   first_ma: 1.75
   last_ma: 0.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- loess
-lithology:
-- not reported
-- siltstone
-pbdb_collections:
-- '36611'
-- '147999'
-- '199927'
-- '212780'
+environment: [terrestrial indet., loess]
+lithology: [not reported, siltstone]
+pbdb_collections: ['36611', '147999', '199927', '212780']
 includes: []
 summary: ''
 paleoenvironment: ''

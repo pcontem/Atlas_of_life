@@ -3,8 +3,7 @@ name: Doushan
 rank: formation
 group: Qingshan
 country: China
-regions:
-- Shandong
+regions: [Shandong]
 location:
   lat: 36.976
   lng: 120.714
@@ -13,15 +12,9 @@ age:
   first_ma: 121.4
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-lithology:
-- claystone
-- not reported
-pbdb_collections:
-- '55473'
-- '55475'
-- '230001'
+environment: [terrestrial indet.]
+lithology: [claystone, not reported]
+pbdb_collections: ['55473', '55475', '230001']
 includes: []
 summary: ''
 paleoenvironment: ''

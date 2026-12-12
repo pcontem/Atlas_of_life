@@ -3,8 +3,7 @@ name: Vaqueros
 rank: formation
 group: ''
 country: United States
-regions:
-- California
+regions: [California]
 location:
   lat: 33.78
   lng: -117.734
@@ -13,15 +12,9 @@ age:
   first_ma: 29.5
   last_ma: 16.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- fluvial-deltaic indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '167836'
-- '167840'
-- '167841'
+environment: [terrestrial indet., fluvial-deltaic indet.]
+lithology: [sandstone]
+pbdb_collections: ['167836', '167840', '167841']
 includes: []
 summary: ''
 paleoenvironment: ''

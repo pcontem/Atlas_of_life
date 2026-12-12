@@ -3,8 +3,7 @@ name: San Angelo
 rank: formation
 group: Pease River
 country: United States
-regions:
-- Texas
+regions: [Texas]
 location:
   lat: 33.644
   lng: -99.932
@@ -13,15 +12,8 @@ age:
   first_ma: 283.3
   last_ma: 266.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-- terrestrial indet.
-- '"floodplain"'
-- fluvial-deltaic indet.
-lithology:
-- '"shale"'
-- claystone
-- sandstone
+environment: [fluvial indet., terrestrial indet., '"floodplain"', fluvial-deltaic indet.]
+lithology: ['"shale"', claystone, sandstone]
 pbdb_collections:
 - '78559'
 - '79600'

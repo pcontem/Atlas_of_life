@@ -3,9 +3,7 @@ name: Sengoku
 rank: formation
 group: Kanmon
 country: Japan
-regions:
-- Fukuoka
-- Kyushu
+regions: [Fukuoka, Kyushu]
 location:
   lat: 33.686
   lng: 130.634
@@ -14,13 +12,9 @@ age:
   first_ma: 125.77
   last_ma: 121.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- lacustrine indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '39660'
-- '165693'
+environment: [lacustrine indet.]
+lithology: [sandstone]
+pbdb_collections: ['39660', '165693']
 includes: []
 summary: ''
 paleoenvironment: ''

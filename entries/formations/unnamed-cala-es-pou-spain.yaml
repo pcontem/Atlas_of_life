@@ -3,9 +3,7 @@ name: Unnamed beds, Cala Es Pou
 rank: formation
 group: ''
 country: Spain
-regions:
-- Islas Baleares
-- Menorca
+regions: [Islas Baleares, Menorca]
 location:
   lat: 39.979
   lng: 3.851
@@ -14,14 +12,9 @@ age:
   first_ma: 3.6
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- cave
-lithology:
-- siltstone
-pbdb_collections:
-- '36974'
-- '200360'
+environment: [terrestrial indet., cave]
+lithology: [siltstone]
+pbdb_collections: ['36974', '200360']
 includes: []
 summary: ''
 paleoenvironment: ''

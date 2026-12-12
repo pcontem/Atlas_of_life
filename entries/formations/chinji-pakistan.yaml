@@ -3,10 +3,7 @@ name: Chinji
 rank: formation
 group: Siwalik
 country: Pakistan
-regions:
-- Chakwal
-- Minanwali
-- Punjab
+regions: [Chakwal, Minanwali, Punjab]
 location:
   lat: 32.791
   lng: 72.367
@@ -15,19 +12,9 @@ age:
   first_ma: 15.98
   last_ma: 7.246
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-- '"floodplain"'
-lithology:
-- sandstone
-- '"shale"'
-- mudstone
-pbdb_collections:
-- '11797'
-- '13472'
-- '13489'
-- '225195'
-- '236036'
+environment: [fluvial indet., '"floodplain"']
+lithology: [sandstone, '"shale"', mudstone]
+pbdb_collections: ['11797', '13472', '13489', '225195', '236036']
 includes: []
 summary: ''
 paleoenvironment: ''

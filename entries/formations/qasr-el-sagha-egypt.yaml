@@ -3,8 +3,7 @@ name: Qasr el-Sagha
 rank: formation
 group: ''
 country: Egypt
-regions:
-- Fayum
+regions: [Fayum]
 location:
   lat: 29.531
   lng: 30.529
@@ -13,16 +12,8 @@ age:
   first_ma: 37.71
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marginal marine indet.
-- marine indet.
-- lagoonal
-- coastal indet.
-lithology:
-- not reported
-- sandstone
-- '"shale"'
-- claystone
+environment: [marginal marine indet., marine indet., lagoonal, coastal indet.]
+lithology: [not reported, sandstone, '"shale"', claystone]
 pbdb_collections:
 - '47947'
 - '49919'

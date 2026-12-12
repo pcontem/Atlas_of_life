@@ -3,11 +3,7 @@ name: Unnamed beds, Vevi
 rank: formation
 group: ''
 country: Greece
-regions:
-- Argolida
-- Attica
-- Florina
-- Peloponnesus
+regions: [Argolida, Attica, Florina, Peloponnesus]
 location:
   lat: 40.775
   lng: 21.633
@@ -16,12 +12,9 @@ age:
   first_ma: 5.09
   last_ma: 3.55
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-lithology:
-- claystone
-pbdb_collections:
-- '214354'
+environment: [terrestrial indet.]
+lithology: [claystone]
+pbdb_collections: ['214354']
 includes: []
 summary: ''
 paleoenvironment: ''

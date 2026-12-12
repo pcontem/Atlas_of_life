@@ -3,9 +3,7 @@ name: Frontier
 rank: formation
 group: ''
 country: United States
-regions:
-- Montana
-- Wyoming
+regions: [Montana, Wyoming]
 location:
   lat: 43.743
   lng: -109.592
@@ -14,21 +12,9 @@ age:
   first_ma: 100.5
   last_ma: 85.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- estuary/bay
-- marginal marine indet.
-- dry floodplain
-lithology:
-- mudstone
-- '"shale"'
-- not reported
-- sandstone
-pbdb_collections:
-- '27889'
-- '28437'
-- '206447'
-- '280487'
+environment: [terrestrial indet., estuary/bay, marginal marine indet., dry floodplain]
+lithology: [mudstone, '"shale"', not reported, sandstone]
+pbdb_collections: ['27889', '28437', '206447', '280487']
 includes: []
 summary: ''
 paleoenvironment: ''

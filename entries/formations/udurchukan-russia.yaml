@@ -3,8 +3,7 @@ name: Udurchukan
 rank: formation
 group: Tsagayan
 country: Russia
-regions:
-- Amur
+regions: [Amur]
 location:
   lat: 49.676
   lng: 129.168
@@ -13,14 +12,9 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- fluvial indet.
-- crevasse splay
-lithology:
-- claystone
-pbdb_collections:
-- '38134'
-- '47029'
+environment: [fluvial indet., crevasse splay]
+lithology: [claystone]
+pbdb_collections: ['38134', '47029']
 includes: []
 summary: ''
 paleoenvironment: ''

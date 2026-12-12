@@ -3,8 +3,7 @@ name: Chalk Hills
 rank: formation
 group: Idaho
 country: United States
-regions:
-- Idaho
+regions: [Idaho]
 location:
   lat: 42.752
   lng: -115.895
@@ -13,14 +12,9 @@ age:
   first_ma: 9.4
   last_ma: 4.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- lacustrine indet.
-lithology:
-- siltstone
-pbdb_collections:
-- '218109'
-- '218111'
+environment: [terrestrial indet., lacustrine indet.]
+lithology: [siltstone]
+pbdb_collections: ['218109', '218111']
 includes: []
 summary: ''
 paleoenvironment: ''

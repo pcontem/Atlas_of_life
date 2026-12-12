@@ -3,8 +3,7 @@ name: Isalo II
 rank: formation
 group: Isalo
 country: Madagascar
-regions:
-- Toliara
+regions: [Toliara]
 location:
   lat: -22.167
   lng: 45.0
@@ -13,21 +12,9 @@ age:
   first_ma: 241.464
   last_ma: 227.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- '"floodplain"'
-lithology:
-- not reported
-- claystone
-- '"siliciclastic"'
-pbdb_collections:
-- '96206'
-- '96207'
-- '96221'
-- '96281'
-- '96282'
-- '96283'
-- '100373'
+environment: [terrestrial indet., '"floodplain"']
+lithology: [not reported, claystone, '"siliciclastic"']
+pbdb_collections: ['96206', '96207', '96221', '96281', '96282', '96283', '100373']
 includes: []
 summary: ''
 paleoenvironment: ''

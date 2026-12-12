@@ -3,9 +3,7 @@ name: Cerro Lisandro
 rank: formation
 group: Neuquén
 country: Argentina
-regions:
-- Mendoza
-- Neuquén
+regions: [Mendoza, Neuquén]
 location:
   lat: -39.07
   lng: -69.151
@@ -14,17 +12,9 @@ age:
   first_ma: 93.9
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- '"floodplain"'
-- '"channel"'
-- wet floodplain
-lithology:
-- mudstone
-- siltstone
-pbdb_collections:
-- '49097'
-- '49098'
-- '153997'
+environment: ['"floodplain"', '"channel"', wet floodplain]
+lithology: [mudstone, siltstone]
+pbdb_collections: ['49097', '49098', '153997']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,8 +3,7 @@ name: Quebrada del Barro
 rank: formation
 group: Marayes
 country: Argentina
-regions:
-- San Juan
+regions: [San Juan]
 location:
   lat: -31.617
   lng: -67.333
@@ -13,14 +12,9 @@ age:
   first_ma: 227.3
   last_ma: 205.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- alluvial fan
-- fluvial indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '176414'
-- '182613'
+environment: [alluvial fan, fluvial indet.]
+lithology: [sandstone]
+pbdb_collections: ['176414', '182613']
 includes: []
 summary: ''
 paleoenvironment: ''

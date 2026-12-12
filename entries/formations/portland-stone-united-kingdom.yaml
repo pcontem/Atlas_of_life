@@ -3,8 +3,7 @@ name: Portland Stone
 rank: formation
 group: Portland
 country: United Kingdom
-regions:
-- England
+regions: [England]
 location:
   lat: 51.059
   lng: -2.117
@@ -13,14 +12,9 @@ age:
   first_ma: 149.2
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- terrestrial indet.
-lithology:
-- not reported
-pbdb_collections:
-- '93105'
-- '119505'
+environment: [marine indet., terrestrial indet.]
+lithology: [not reported]
+pbdb_collections: ['93105', '119505']
 includes: []
 summary: ''
 paleoenvironment: ''

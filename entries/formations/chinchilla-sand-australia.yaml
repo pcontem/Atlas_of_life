@@ -3,8 +3,7 @@ name: Chinchilla Sand
 rank: formation
 group: ''
 country: Australia
-regions:
-- Queensland
+regions: [Queensland]
 location:
   lat: -26.75
   lng: 150.633
@@ -13,15 +12,9 @@ age:
   first_ma: 5.333
   last_ma: 3.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- alluvial fan
-- fluvial indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '13318'
-- '136787'
-- '144177'
+environment: [alluvial fan, fluvial indet.]
+lithology: [sandstone]
+pbdb_collections: ['13318', '136787', '144177']
 includes: []
 summary: ''
 paleoenvironment: ''

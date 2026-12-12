@@ -3,8 +3,7 @@ name: Marnes d'Auzas
 rank: formation
 group: Ausseing
 country: France
-regions:
-- Haute-Garonne
+regions: [Haute-Garonne]
 location:
   lat: 43.204
   lng: 0.956
@@ -13,17 +12,9 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- marine indet.
-- paralic indet.
-- terrestrial indet.
-lithology:
-- sandstone
-- marl
-pbdb_collections:
-- '67196'
-- '118194'
-- '172587'
+environment: [marine indet., paralic indet., terrestrial indet.]
+lithology: [sandstone, marl]
+pbdb_collections: ['67196', '118194', '172587']
 includes: []
 summary: ''
 paleoenvironment: ''

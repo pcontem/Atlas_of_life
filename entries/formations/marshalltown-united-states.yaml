@@ -3,8 +3,7 @@ name: Marshalltown
 rank: formation
 group: Matawan
 country: United States
-regions:
-- New Jersey
+regions: [New Jersey]
 location:
   lat: 40.135
   lng: -74.601
@@ -13,14 +12,9 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- estuary/bay
-- terrestrial indet.
-lithology:
-- sandstone
-pbdb_collections:
-- '14455'
-- '167663'
+environment: [estuary/bay, terrestrial indet.]
+lithology: [sandstone]
+pbdb_collections: ['14455', '167663']
 includes: []
 summary: ''
 paleoenvironment: ''

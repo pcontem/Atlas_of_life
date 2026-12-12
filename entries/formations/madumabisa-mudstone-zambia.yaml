@@ -3,11 +3,7 @@ name: Madumabisa Mudstone
 rank: formation
 group: Beaufort
 country: Zambia
-regions:
-- Eastern
-- Muchinga
-- Northern
-- Southern
+regions: [Eastern, Muchinga, Northern, Southern]
 location:
   lat: -10.633
   lng: 33.0
@@ -16,15 +12,8 @@ age:
   first_ma: 274.4
   last_ma: 251.902
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment:
-- terrestrial indet.
-- '"floodplain"'
-- lacustrine indet.
-lithology:
-- mudstone
-- not reported
-- '"siliciclastic"'
-- siltstone
+environment: [terrestrial indet., '"floodplain"', lacustrine indet.]
+lithology: [mudstone, not reported, '"siliciclastic"', siltstone]
 pbdb_collections:
 - '84914'
 - '86257'

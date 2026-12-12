@@ -3,10 +3,7 @@ name: Upper Freshwater Molasse
 rank: formation
 group: Molasse
 country: Germany
-regions:
-- Baden-Wurttemberg
-- Baden-Württemberg
-- Bavaria
+regions: [Baden-Wurttemberg, Baden-Württemberg, Bavaria]
 location:
   lat: 48.301
   lng: 10.409
@@ -23,24 +20,9 @@ environment:
 - lacustrine - small
 - '"channel"'
 - lacustrine indet.
-lithology:
-- sandstone
-- '"limestone"'
-- marl
-- claystone
-pbdb_collections:
-- '34256'
-- '34534'
-- '34615'
-- '48325'
-- '73996'
-- '106003'
-- '122872'
-- '134954'
-- '135038'
-- '174097'
-- '175727'
-- '205187'
+lithology: [sandstone, '"limestone"', marl, claystone]
+pbdb_collections: ['34256', '34534', '34615', '48325', '73996', '106003', '122872', '134954', '135038', '174097',
+  '175727', '205187']
 includes: []
 summary: ''
 paleoenvironment: ''
