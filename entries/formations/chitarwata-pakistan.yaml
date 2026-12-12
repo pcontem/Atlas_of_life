@@ -3,7 +3,10 @@ name: Chitarwata
 rank: formation
 group: ''
 country: Pakistan
-regions: [Balochistan, Baluchistan, Gujarat]
+regions:
+- Balochistan
+- Baluchistan
+- Gujarat
 location:
   lat: 30.083
   lng: 70.333
@@ -12,9 +15,20 @@ age:
   first_ma: 33.9
   last_ma: 15.98
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marginal marine indet., fluvial indet.]
-lithology: [sandstone, not reported, conglomerate]
-pbdb_collections: ['78520', '180591', '180599', '180609', '220175']
+environment:
+- terrestrial indet.
+- marginal marine indet.
+- fluvial indet.
+lithology:
+- sandstone
+- not reported
+- conglomerate
+pbdb_collections:
+- '78520'
+- '180591'
+- '180599'
+- '180609'
+- '220175'
 includes: []
 summary: ''
 paleoenvironment: ''

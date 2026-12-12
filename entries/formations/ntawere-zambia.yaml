@@ -3,7 +3,8 @@ name: Ntawere
 rank: formation
 group: ''
 country: Zambia
-regions: [Eastern]
+regions:
+- Eastern
 location:
   lat: -10.792
   lng: 33.083
@@ -12,9 +13,17 @@ age:
   first_ma: 247.0
   last_ma: 227.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., pond]
-lithology: [mudstone, sandstone]
-pbdb_collections: ['99436', '99437', '151894', '192617']
+environment:
+- terrestrial indet.
+- pond
+lithology:
+- mudstone
+- sandstone
+pbdb_collections:
+- '99436'
+- '99437'
+- '151894'
+- '192617'
 includes: []
 summary: ''
 paleoenvironment: ''

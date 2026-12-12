@@ -3,7 +3,8 @@ name: Renova
 rank: formation
 group: ''
 country: United States
-regions: [Montana]
+regions:
+- Montana
 location:
   lat: 46.0
   lng: -112.127
@@ -12,9 +13,22 @@ age:
   first_ma: 39.7
   last_ma: 18.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., pond]
-lithology: [claystone]
-pbdb_collections: ['16840', '16959', '16988', '17010', '17041', '17109', '17154', '17540', '17543', '17700']
+environment:
+- terrestrial indet.
+- pond
+lithology:
+- claystone
+pbdb_collections:
+- '16840'
+- '16959'
+- '16988'
+- '17010'
+- '17041'
+- '17109'
+- '17154'
+- '17540'
+- '17543'
+- '17700'
 includes: []
 summary: ''
 paleoenvironment: ''

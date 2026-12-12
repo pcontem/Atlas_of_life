@@ -3,7 +3,8 @@ name: Edmonton Group (beds not assigned to a formation)
 rank: formation
 group: Edmonton
 country: Canada
-regions: [Alberta]
+regions:
+- Alberta
 location:
   lat: 51.797
   lng: -112.954
@@ -12,8 +13,12 @@ age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported, sandstone, claystone]
+environment:
+- terrestrial indet.
+lithology:
+- not reported
+- sandstone
+- claystone
 pbdb_collections:
 - '45676'
 - '45677'

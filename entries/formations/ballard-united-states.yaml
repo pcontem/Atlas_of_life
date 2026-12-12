@@ -3,7 +3,8 @@ name: Ballard
 rank: formation
 group: ''
 country: United States
-regions: [Kansas]
+regions:
+- Kansas
 location:
   lat: 37.2
   lng: -100.3
@@ -12,9 +13,12 @@ age:
   first_ma: 4.7
   last_ma: 1.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
+environment:
+- terrestrial indet.
 lithology: []
-pbdb_collections: ['19924', '19929']
+pbdb_collections:
+- '19924'
+- '19929'
 includes: []
 summary: ''
 paleoenvironment: ''

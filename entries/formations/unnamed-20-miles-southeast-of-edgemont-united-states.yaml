@@ -3,7 +3,11 @@ name: Unnamed beds, 20 miles southeast of Edgemont
 rank: formation
 group: Selma
 country: United States
-regions: [Alabama, Kansas, Nebraska, South Dakota]
+regions:
+- Alabama
+- Kansas
+- Nebraska
+- South Dakota
 location:
   lat: 43.259
   lng: -103.836
@@ -12,9 +16,12 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: ['"shale"']
-pbdb_collections: ['203739']
+environment:
+- marine indet.
+lithology:
+- '"shale"'
+pbdb_collections:
+- '203739'
 includes: []
 summary: ''
 paleoenvironment: ''

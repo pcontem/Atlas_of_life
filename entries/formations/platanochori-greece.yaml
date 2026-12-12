@@ -3,7 +3,9 @@ name: Platanochori
 rank: formation
 group: ''
 country: Greece
-regions: [Macedonia, Mygdonia]
+regions:
+- Macedonia
+- Mygdonia
 location:
   lat: 40.53
   lng: 23.372
@@ -12,9 +14,17 @@ age:
   first_ma: 2.58
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine - small, terrestrial indet.]
-lithology: [not reported, siltstone, sandstone]
-pbdb_collections: ['34784', '200083', '200084']
+environment:
+- lacustrine - small
+- terrestrial indet.
+lithology:
+- not reported
+- siltstone
+- sandstone
+pbdb_collections:
+- '34784'
+- '200083'
+- '200084'
 includes: []
 summary: ''
 paleoenvironment: ''

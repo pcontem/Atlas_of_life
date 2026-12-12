@@ -3,7 +3,9 @@ name: La Posa
 rank: formation
 group: Tremp
 country: Spain
-regions: [Aragón, Cataluña]
+regions:
+- Aragón
+- Cataluña
 location:
   lat: 42.167
   lng: 0.9
@@ -17,8 +19,20 @@ environment:
 - '"channel"'
 - lagoonal
 - lagoonal/restricted shallow subtidal
-lithology: [marl, sandstone, '"limestone"']
-pbdb_collections: ['36381', '36727', '36728', '36731', '45437', '45438', '60474', '141185', '183157']
+lithology:
+- marl
+- sandstone
+- '"limestone"'
+pbdb_collections:
+- '36381'
+- '36727'
+- '36728'
+- '36731'
+- '45437'
+- '45438'
+- '60474'
+- '141185'
+- '183157'
 includes: []
 summary: ''
 paleoenvironment: ''

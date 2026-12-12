@@ -3,7 +3,8 @@ name: Cedar Mountain
 rank: formation
 group: Dakota
 country: United States
-regions: [Utah]
+regions:
+- Utah
 location:
   lat: 38.831
   lng: -111.0
@@ -26,7 +27,11 @@ environment:
 - mire/swamp
 - pond
 - delta plain
-lithology: [mudstone, not reported, sandstone, claystone]
+lithology:
+- mudstone
+- not reported
+- sandstone
+- claystone
 pbdb_collections:
 - '14394'
 - '14395'

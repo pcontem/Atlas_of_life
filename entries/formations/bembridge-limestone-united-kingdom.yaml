@@ -3,7 +3,8 @@ name: Bembridge Limestone
 rank: formation
 group: ''
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 50.667
   lng: -1.55
@@ -12,9 +13,19 @@ age:
   first_ma: 37.71
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marine indet.]
-lithology: [mudstone, marl, '"limestone"']
-pbdb_collections: ['9071', '9074', '39264', '41653', '41665']
+environment:
+- terrestrial indet.
+- marine indet.
+lithology:
+- mudstone
+- marl
+- '"limestone"'
+pbdb_collections:
+- '9071'
+- '9074'
+- '39264'
+- '41653'
+- '41665'
 includes: []
 summary: ''
 paleoenvironment: ''

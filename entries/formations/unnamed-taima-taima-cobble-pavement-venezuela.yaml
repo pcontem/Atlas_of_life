@@ -3,7 +3,9 @@ name: Unnamed beds, Taima-taima Cobble Pavement
 rank: formation
 group: ''
 country: Venezuela
-regions: [Falcon, Falcón]
+regions:
+- Falcon
+- Falcón
 location:
   lat: 11.5
   lng: -69.5
@@ -12,9 +14,15 @@ age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['71282', '71283', '145376']
+environment:
+- fluvial indet.
+- terrestrial indet.
+lithology:
+- not reported
+pbdb_collections:
+- '71282'
+- '71283'
+- '145376'
 includes: []
 summary: ''
 paleoenvironment: ''

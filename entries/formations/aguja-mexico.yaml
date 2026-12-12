@@ -3,7 +3,9 @@ name: Aguja
 rank: formation
 group: ''
 country: Mexico
-regions: [Chihuahua, Coahuila]
+regions:
+- Chihuahua
+- Coahuila
 location:
   lat: 29.225
   lng: -103.55
@@ -23,7 +25,11 @@ environment:
 - fine channel fill
 - crevasse splay
 - channel lag
-lithology: [not reported, mudstone, claystone, sandstone]
+lithology:
+- not reported
+- mudstone
+- claystone
+- sandstone
 pbdb_collections:
 - '14489'
 - '22709'

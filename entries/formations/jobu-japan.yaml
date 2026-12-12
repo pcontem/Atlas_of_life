@@ -3,7 +3,8 @@ name: Jobu
 rank: formation
 group: Mifune
 country: Japan
-regions: [Kumamoto]
+regions:
+- Kumamoto
 location:
   lat: 32.743
   lng: 130.844
@@ -12,9 +13,14 @@ age:
   first_ma: 100.5
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [mudstone]
-pbdb_collections: ['51963', '182216', '182217']
+environment:
+- terrestrial indet.
+lithology:
+- mudstone
+pbdb_collections:
+- '51963'
+- '182216'
+- '182217'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,13 @@ name: Chadron
 rank: formation
 group: White River
 country: United States
-regions: [Colorado, Montana, Nebraska, North Dakota, South Dakota, Wyoming]
+regions:
+- Colorado
+- Montana
+- Nebraska
+- North Dakota
+- South Dakota
+- Wyoming
 location:
   lat: 42.866
   lng: -103.507
@@ -19,7 +25,11 @@ environment:
 - lacustrine indet.
 - wet floodplain
 - '"channel"'
-lithology: [not reported, '"siliciclastic"', siltstone, '"limestone"']
+lithology:
+- not reported
+- '"siliciclastic"'
+- siltstone
+- '"limestone"'
 pbdb_collections:
 - '16885'
 - '16900'

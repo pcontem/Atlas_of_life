@@ -3,7 +3,8 @@ name: New Egypt
 rank: formation
 group: Monmouth
 country: United States
-regions: [New Jersey]
+regions:
+- New Jersey
 location:
   lat: 39.733
   lng: -75.16
@@ -12,9 +13,16 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marine indet.]
-lithology: [sandstone, marl]
-pbdb_collections: ['48570', '127082', '167650']
+environment:
+- terrestrial indet.
+- marine indet.
+lithology:
+- sandstone
+- marl
+pbdb_collections:
+- '48570'
+- '127082'
+- '167650'
 includes: []
 summary: ''
 paleoenvironment: ''

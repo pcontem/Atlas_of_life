@@ -3,7 +3,8 @@ name: Tendaguru
 rank: formation
 group: ''
 country: Tanzania
-regions: [Lindi]
+regions:
+- Lindi
 location:
   lat: -9.705
   lng: 39.228
@@ -18,7 +19,11 @@ environment:
 - terrestrial indet.
 - channel lag
 - '"channel"'
-lithology: [marl, not reported, sandstone, siltstone]
+lithology:
+- marl
+- not reported
+- sandstone
+- siltstone
 pbdb_collections:
 - '47123'
 - '47137'

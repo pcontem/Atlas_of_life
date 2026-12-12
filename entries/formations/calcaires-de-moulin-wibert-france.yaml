@@ -3,7 +3,8 @@ name: Calcaires de Moulin-Wibert
 rank: formation
 group: ''
 country: France
-regions: [Nord-Pas-de-Calais]
+regions:
+- Nord-Pas-de-Calais
 location:
   lat: 50.745
   lng: 1.598
@@ -12,9 +13,12 @@ age:
   first_ma: 154.8
   last_ma: 152.21
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: ['"limestone"']
-pbdb_collections: ['137236']
+environment:
+- marine indet.
+lithology:
+- '"limestone"'
+pbdb_collections:
+- '137236'
 includes: []
 summary: ''
 paleoenvironment: ''

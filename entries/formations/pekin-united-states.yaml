@@ -3,7 +3,8 @@ name: Pekin
 rank: formation
 group: Chatham
 country: United States
-regions: [North Carolina]
+regions:
+- North Carolina
 location:
   lat: 35.388
   lng: -79.555
@@ -12,9 +13,21 @@ age:
   first_ma: 237.0
   last_ma: 227.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet.]
-lithology: [not reported, conglomerate, claystone, sandstone]
-pbdb_collections: ['46567', '74205', '93563', '93614', '107418', '169982']
+environment:
+- terrestrial indet.
+- fluvial indet.
+lithology:
+- not reported
+- conglomerate
+- claystone
+- sandstone
+pbdb_collections:
+- '46567'
+- '74205'
+- '93563'
+- '93614'
+- '107418'
+- '169982'
 includes: []
 summary: ''
 paleoenvironment: ''

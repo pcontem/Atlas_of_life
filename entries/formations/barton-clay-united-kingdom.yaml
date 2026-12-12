@@ -3,7 +3,8 @@ name: Barton Clay
 rank: formation
 group: ''
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 50.739
   lng: -1.692
@@ -12,9 +13,15 @@ age:
   first_ma: 41.03
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., transition zone/lower shoreface]
-lithology: [claystone]
-pbdb_collections: ['32915', '42639', '42641']
+environment:
+- marine indet.
+- transition zone/lower shoreface
+lithology:
+- claystone
+pbdb_collections:
+- '32915'
+- '42639'
+- '42641'
 includes: []
 summary: ''
 paleoenvironment: ''

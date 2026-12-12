@@ -3,7 +3,9 @@ name: Marnes de Dives
 rank: formation
 group: ''
 country: France
-regions: [Basse-Normandie, Calvados]
+regions:
+- Basse-Normandie
+- Calvados
 location:
   lat: 49.317
   lng: -0.033
@@ -12,9 +14,21 @@ age:
   first_ma: 165.3
   last_ma: 154.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore indet.]
-lithology: [claystone, not reported, marl]
-pbdb_collections: ['35909', '51708', '52633', '55357', '97871', '141177', '172677']
+environment:
+- marine indet.
+- offshore indet.
+lithology:
+- claystone
+- not reported
+- marl
+pbdb_collections:
+- '35909'
+- '51708'
+- '52633'
+- '55357'
+- '97871'
+- '141177'
+- '172677'
 includes: []
 summary: ''
 paleoenvironment: ''

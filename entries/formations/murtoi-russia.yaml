@@ -3,7 +3,8 @@ name: Murtoi
 rank: formation
 group: ''
 country: Russia
-regions: [Buryat]
+regions:
+- Buryat
 location:
   lat: 51.201
   lng: 106.285
@@ -12,9 +13,15 @@ age:
   first_ma: 137.05
   last_ma: 132.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [sandstone, not reported]
-pbdb_collections: ['58196', '127734', '229031']
+environment:
+- terrestrial indet.
+lithology:
+- sandstone
+- not reported
+pbdb_collections:
+- '58196'
+- '127734'
+- '229031'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,9 @@ name: Varswater
 rank: formation
 group: ''
 country: South Africa
-regions: [Cape, Langebaanweg]
+regions:
+- Cape
+- Langebaanweg
 location:
   lat: -32.976
   lng: 18.15
@@ -22,9 +24,23 @@ environment:
 - foreshore
 - paralic indet.
 - '"floodplain"'
-lithology: [sandstone, conglomerate]
-pbdb_collections: ['21713', '22219', '22221', '22222', '22224', '22227', '22228', '22229', '22232', '59167', '100313',
-  '115166', '176419']
+lithology:
+- sandstone
+- conglomerate
+pbdb_collections:
+- '21713'
+- '22219'
+- '22221'
+- '22222'
+- '22224'
+- '22227'
+- '22228'
+- '22229'
+- '22232'
+- '59167'
+- '100313'
+- '115166'
+- '176419'
 includes: []
 summary: ''
 paleoenvironment: ''

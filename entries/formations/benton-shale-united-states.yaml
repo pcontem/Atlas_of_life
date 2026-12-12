@@ -3,7 +3,9 @@ name: Benton Shale
 rank: formation
 group: ''
 country: United States
-regions: [Montana, Nebraska]
+regions:
+- Montana
+- Nebraska
 location:
   lat: 42.787
   lng: -102.855
@@ -12,9 +14,14 @@ age:
   first_ma: 143.1
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported, '"shale"']
-pbdb_collections: ['100091', '191693']
+environment:
+- marine indet.
+lithology:
+- not reported
+- '"shale"'
+pbdb_collections:
+- '100091'
+- '191693'
 includes: []
 summary: ''
 paleoenvironment: ''

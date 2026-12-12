@@ -3,7 +3,8 @@ name: Grünbach
 rank: formation
 group: Gosau
 country: Austria
-regions: [Niederosterreich]
+regions:
+- Niederosterreich
 location:
   lat: 47.82
   lng: 16.24
@@ -12,9 +13,12 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [estuary/bay]
-lithology: [coal]
-pbdb_collections: ['48720']
+environment:
+- estuary/bay
+lithology:
+- coal
+pbdb_collections:
+- '48720'
 includes: []
 summary: ''
 paleoenvironment: ''

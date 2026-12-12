@@ -3,7 +3,8 @@ name: Floral
 rank: formation
 group: ''
 country: Canada
-regions: [Saskatchewan]
+regions:
+- Saskatchewan
 location:
   lat: 52.1
   lng: -106.577
@@ -12,9 +13,15 @@ age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet.]
-lithology: [sandstone]
-pbdb_collections: ['20317', '20590', '20640']
+environment:
+- terrestrial indet.
+- fluvial indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '20317'
+- '20590'
+- '20640'
 includes: []
 summary: ''
 paleoenvironment: ''

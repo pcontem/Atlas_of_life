@@ -3,7 +3,11 @@ name: Unnamed beds, Haudainville
 rank: formation
 group: ''
 country: France
-regions: [Aquitaine, Lorraine, Nord-Pas-de-Calais, Normandy]
+regions:
+- Aquitaine
+- Lorraine
+- Nord-Pas-de-Calais
+- Normandy
 location:
   lat: 49.09
   lng: 5.388
@@ -12,9 +16,12 @@ age:
   first_ma: 157.9
   last_ma: 154.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported]
-pbdb_collections: ['163132']
+environment:
+- marine indet.
+lithology:
+- not reported
+pbdb_collections:
+- '163132'
 includes: []
 summary: ''
 paleoenvironment: ''

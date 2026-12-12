@@ -3,7 +3,9 @@ name: Pinjor
 rank: formation
 group: Siwalik
 country: India
-regions: [Himchal Pradesh, Punjab]
+regions:
+- Himchal Pradesh
+- Punjab
 location:
   lat: 30.751
   lng: 76.872
@@ -12,10 +14,27 @@ age:
   first_ma: 3.6
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet.]
-lithology: [not reported, claystone, sandstone, '"shale"']
-pbdb_collections: ['13448', '13453', '92070', '92072', '195860', '198812', '224298', '224301', '224312', '236041',
-  '236043', '236047']
+environment:
+- terrestrial indet.
+- fluvial indet.
+lithology:
+- not reported
+- claystone
+- sandstone
+- '"shale"'
+pbdb_collections:
+- '13448'
+- '13453'
+- '92070'
+- '92072'
+- '195860'
+- '198812'
+- '224298'
+- '224301'
+- '224312'
+- '236041'
+- '236043'
+- '236047'
 includes: []
 summary: ''
 paleoenvironment: ''

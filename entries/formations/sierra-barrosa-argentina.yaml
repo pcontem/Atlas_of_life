@@ -3,7 +3,9 @@ name: Sierra Barrosa
 rank: formation
 group: Neuquén
 country: Argentina
-regions: [Mendoza, Neuquén]
+regions:
+- Mendoza
+- Neuquén
 location:
   lat: -37.994
   lng: -68.945
@@ -12,9 +14,19 @@ age:
   first_ma: 89.8
   last_ma: 85.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., crevasse splay, '"floodplain"']
-lithology: [not reported, sandstone, mudstone]
-pbdb_collections: ['35285', '55444', '200297', '216699']
+environment:
+- terrestrial indet.
+- crevasse splay
+- '"floodplain"'
+lithology:
+- not reported
+- sandstone
+- mudstone
+pbdb_collections:
+- '35285'
+- '55444'
+- '200297'
+- '216699'
 includes: []
 summary: ''
 paleoenvironment: ''

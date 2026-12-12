@@ -3,7 +3,8 @@ name: Schönleiten
 rank: formation
 group: Gosau
 country: Austria
-regions: [Styria]
+regions:
+- Styria
 location:
   lat: 47.669
   lng: 14.796
@@ -12,9 +13,12 @@ age:
   first_ma: 93.9
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [estuary/bay]
-lithology: ['"shale"']
-pbdb_collections: ['224480']
+environment:
+- estuary/bay
+lithology:
+- '"shale"'
+pbdb_collections:
+- '224480'
 includes: []
 summary: ''
 paleoenvironment: ''

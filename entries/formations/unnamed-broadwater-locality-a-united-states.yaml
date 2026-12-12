@@ -3,7 +3,15 @@ name: Unnamed beds, Broadwater Locality A
 rank: formation
 group: ''
 country: United States
-regions: [California, Idaho, Iowa, Kansas, Nebraska, New Mexico, South Dakota, Texas]
+regions:
+- California
+- Idaho
+- Iowa
+- Kansas
+- Nebraska
+- New Mexico
+- South Dakota
+- Texas
 location:
   lat: 41.7
   lng: -103.1
@@ -12,9 +20,11 @@ age:
   first_ma: 4.7
   last_ma: 1.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
+environment:
+- terrestrial indet.
 lithology: []
-pbdb_collections: ['19955']
+pbdb_collections:
+- '19955'
 includes: []
 summary: ''
 paleoenvironment: ''

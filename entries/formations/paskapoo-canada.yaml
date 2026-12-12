@@ -3,7 +3,8 @@ name: Paskapoo
 rank: formation
 group: ''
 country: Canada
-regions: [Alberta]
+regions:
+- Alberta
 location:
   lat: 52.2
   lng: -113.853
@@ -17,7 +18,11 @@ environment:
 - fluvial indet.
 - fluvial-lacustrine indet.
 - lacustrine indet.
-lithology: [sandstone, not reported, siltstone, '"shale"']
+lithology:
+- sandstone
+- not reported
+- siltstone
+- '"shale"'
 pbdb_collections:
 - '14894'
 - '14925'

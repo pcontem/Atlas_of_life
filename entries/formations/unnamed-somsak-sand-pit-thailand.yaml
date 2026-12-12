@@ -3,7 +3,10 @@ name: Unnamed beds, Somsak Sand Pit
 rank: formation
 group: ''
 country: Thailand
-regions: [Chaiyaphum, Nakhon Ratchasima, Nakorn Ratchasima]
+regions:
+- Chaiyaphum
+- Nakhon Ratchasima
+- Nakorn Ratchasima
 location:
   lat: 15.018
   lng: 102.262
@@ -12,9 +15,14 @@ age:
   first_ma: 11.63
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., alluvial fan]
-lithology: [sandstone]
-pbdb_collections: ['67172', '144187']
+environment:
+- fluvial indet.
+- alluvial fan
+lithology:
+- sandstone
+pbdb_collections:
+- '67172'
+- '144187'
 includes: []
 summary: ''
 paleoenvironment: ''

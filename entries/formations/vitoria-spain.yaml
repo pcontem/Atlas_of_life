@@ -3,7 +3,8 @@ name: Vitoria
 rank: formation
 group: ''
 country: Spain
-regions: [Castilla y Leon]
+regions:
+- Castilla y Leon
 location:
   lat: 42.665
   lng: -2.635
@@ -12,9 +13,15 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., shallow subtidal indet.]
-lithology: [sandstone, '"limestone"']
-pbdb_collections: ['28406', '28765']
+environment:
+- coastal indet.
+- shallow subtidal indet.
+lithology:
+- sandstone
+- '"limestone"'
+pbdb_collections:
+- '28406'
+- '28765'
 includes: []
 summary: ''
 paleoenvironment: ''

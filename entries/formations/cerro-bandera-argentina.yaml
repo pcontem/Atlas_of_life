@@ -3,7 +3,8 @@ name: Cerro Bandera
 rank: formation
 group: ''
 country: Argentina
-regions: [Neuquén]
+regions:
+- Neuquén
 location:
   lat: -38.899
   lng: -69.524
@@ -12,9 +13,14 @@ age:
   first_ma: 21.0
   last_ma: 17.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet.]
-lithology: ['"volcaniclastic"']
-pbdb_collections: ['89027', '89029']
+environment:
+- fluvial indet.
+- terrestrial indet.
+lithology:
+- '"volcaniclastic"'
+pbdb_collections:
+- '89027'
+- '89029'
 includes: []
 summary: ''
 paleoenvironment: ''

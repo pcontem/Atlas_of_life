@@ -3,7 +3,8 @@ name: Wahweap
 rank: formation
 group: ''
 country: United States
-regions: [Utah]
+regions:
+- Utah
 location:
   lat: 37.593
   lng: -111.532
@@ -12,8 +13,15 @@ age:
   first_ma: 83.6
   last_ma: 72.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., channel lag, fluvial indet., '"floodplain"']
-lithology: [not reported, mudstone, sandstone]
+environment:
+- terrestrial indet.
+- channel lag
+- fluvial indet.
+- '"floodplain"'
+lithology:
+- not reported
+- mudstone
+- sandstone
 pbdb_collections:
 - '14421'
 - '14429'

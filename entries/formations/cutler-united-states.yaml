@@ -3,7 +3,10 @@ name: Cutler
 rank: formation
 group: ''
 country: United States
-regions: [Colorado, New Mexico, Utah]
+regions:
+- Colorado
+- New Mexico
+- Utah
 location:
   lat: 37.174
   lng: -108.042
@@ -19,8 +22,20 @@ environment:
 - terrestrial indet.
 - '"floodplain"'
 - '"channel"'
-lithology: ['"siliciclastic"', conglomerate, sandstone]
-pbdb_collections: ['13257', '34761', '80110', '85475', '85476', '85478', '85480', '171346', '180940']
+lithology:
+- '"siliciclastic"'
+- conglomerate
+- sandstone
+pbdb_collections:
+- '13257'
+- '34761'
+- '80110'
+- '85475'
+- '85476'
+- '85478'
+- '85480'
+- '171346'
+- '180940'
 includes: []
 summary: ''
 paleoenvironment: ''

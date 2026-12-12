@@ -3,7 +3,8 @@ name: Kutulukskaya
 rank: formation
 group: ''
 country: Russia
-regions: [Orenburg]
+regions:
+- Orenburg
 location:
   lat: 52.352
   lng: 53.689
@@ -17,8 +18,15 @@ environment:
 - terrestrial indet.
 - fluvial-deltaic indet.
 - deltaic indet.
-lithology: [sandstone, claystone, conglomerate]
-pbdb_collections: ['86484', '189400', '189495', '196152']
+lithology:
+- sandstone
+- claystone
+- conglomerate
+pbdb_collections:
+- '86484'
+- '189400'
+- '189495'
+- '196152'
 includes: []
 summary: ''
 paleoenvironment: ''

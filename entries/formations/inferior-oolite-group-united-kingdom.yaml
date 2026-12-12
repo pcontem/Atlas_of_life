@@ -3,7 +3,8 @@ name: Inferior Oolite Group (beds not assigned to a formation)
 rank: formation
 group: Great Oolite
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 51.84
   lng: -1.902
@@ -12,9 +13,15 @@ age:
   first_ma: 174.7
   last_ma: 168.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported]
-pbdb_collections: ['52539', '52541', '52573', '77059']
+environment:
+- marine indet.
+lithology:
+- not reported
+pbdb_collections:
+- '52539'
+- '52541'
+- '52573'
+- '77059'
 includes:
 - PBDB places these beds in the Inferior Oolite Group without naming the formation.
 summary: ''

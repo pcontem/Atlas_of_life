@@ -3,7 +3,9 @@ name: Cloverly
 rank: formation
 group: ''
 country: United States
-regions: [Montana, Wyoming]
+regions:
+- Montana
+- Wyoming
 location:
   lat: 45.361
   lng: -108.275
@@ -20,7 +22,11 @@ environment:
 - fluvial indet.
 - fluvial-lacustrine indet.
 - channel lag
-lithology: [claystone, not reported, sandstone, mudstone]
+lithology:
+- claystone
+- not reported
+- sandstone
+- mudstone
 pbdb_collections:
 - '14377'
 - '14378'

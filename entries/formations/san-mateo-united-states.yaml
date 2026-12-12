@@ -3,7 +3,8 @@ name: San Mateo
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions:
+- California
 location:
   lat: 33.2
   lng: -117.367
@@ -12,9 +13,21 @@ age:
   first_ma: 11.63
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [estuary/bay, marine indet.]
-lithology: [siltstone, sandstone]
-pbdb_collections: ['19421', '50068', '50069', '52218', '52219', '52220', '52221', '57909']
+environment:
+- estuary/bay
+- marine indet.
+lithology:
+- siltstone
+- sandstone
+pbdb_collections:
+- '19421'
+- '50068'
+- '50069'
+- '52218'
+- '52219'
+- '52220'
+- '52221'
+- '57909'
 includes: []
 summary: ''
 paleoenvironment: ''

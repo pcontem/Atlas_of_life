@@ -3,7 +3,8 @@ name: Vale
 rank: formation
 group: Clear Fork
 country: United States
-regions: [Texas]
+regions:
+- Texas
 location:
   lat: 33.703
   lng: -99.586
@@ -20,7 +21,11 @@ environment:
 - delta plain
 - '"channel"'
 - '"floodplain"'
-lithology: [conglomerate, not reported, sandstone, claystone]
+lithology:
+- conglomerate
+- not reported
+- sandstone
+- claystone
 pbdb_collections:
 - '12976'
 - '27704'

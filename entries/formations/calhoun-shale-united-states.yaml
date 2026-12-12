@@ -3,7 +3,8 @@ name: Calhoun Shale
 rank: formation
 group: Shawnee
 country: United States
-regions: [Kansas]
+regions:
+- Kansas
 location:
   lat: 37.986
   lng: -96.114
@@ -12,9 +13,12 @@ age:
   first_ma: 303.7
   last_ma: 298.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [estuary/bay]
-lithology: ['"shale"']
-pbdb_collections: ['68427']
+environment:
+- estuary/bay
+lithology:
+- '"shale"'
+pbdb_collections:
+- '68427'
 includes: []
 summary: ''
 paleoenvironment: ''

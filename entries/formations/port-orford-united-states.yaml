@@ -3,7 +3,8 @@ name: Port Orford
 rank: formation
 group: ''
 country: United States
-regions: [Oregon]
+regions:
+- Oregon
 location:
   lat: 42.83
   lng: -124.553
@@ -12,9 +13,14 @@ age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet., coastal indet.]
-lithology: [sandstone]
-pbdb_collections: ['59062', '194882']
+environment:
+- marginal marine indet.
+- coastal indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '59062'
+- '194882'
 includes: []
 summary: ''
 paleoenvironment: ''

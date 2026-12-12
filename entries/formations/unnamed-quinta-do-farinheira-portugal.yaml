@@ -3,7 +3,9 @@ name: Unnamed beds, Quinta do Farinheira
 rank: formation
 group: ''
 country: Portugal
-regions: [Azambuja Municipality, Lisbon]
+regions:
+- Azambuja Municipality
+- Lisbon
 location:
   lat: 38.735
   lng: -9.117
@@ -12,9 +14,15 @@ age:
   first_ma: 15.98
   last_ma: 12.75
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., terrestrial indet.]
-lithology: [sandstone, claystone]
-pbdb_collections: ['35986', '65912']
+environment:
+- marine indet.
+- terrestrial indet.
+lithology:
+- sandstone
+- claystone
+pbdb_collections:
+- '35986'
+- '65912'
 includes: []
 summary: ''
 paleoenvironment: ''

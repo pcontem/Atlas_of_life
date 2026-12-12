@@ -3,7 +3,9 @@ name: Khlong Min
 rank: formation
 group: Thung Yai
 country: Thailand
-regions: [Krabi, Nakhon Si Thammarat]
+regions:
+- Krabi
+- Nakhon Si Thammarat
 location:
   lat: 7.946
   lng: 99.283
@@ -12,9 +14,15 @@ age:
   first_ma: 174.7
   last_ma: 143.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lagoonal/restricted shallow subtidal]
-lithology: [conglomerate, mudstone]
-pbdb_collections: ['52916', '278731']
+environment:
+- terrestrial indet.
+- lagoonal/restricted shallow subtidal
+lithology:
+- conglomerate
+- mudstone
+pbdb_collections:
+- '52916'
+- '278731'
 includes: []
 summary: ''
 paleoenvironment: ''

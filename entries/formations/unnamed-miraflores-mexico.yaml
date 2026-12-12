@@ -3,7 +3,12 @@ name: Unnamed beds, Miraflores
 rank: formation
 group: ''
 country: Mexico
-regions: [Baja California Sur, Guanajuato, Guerrero, Jalisco, Nayarit]
+regions:
+- Baja California Sur
+- Guanajuato
+- Guerrero
+- Jalisco
+- Nayarit
 location:
   lat: 23.4
   lng: -109.8
@@ -12,9 +17,11 @@ age:
   first_ma: 4.7
   last_ma: 1.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet.]
+environment:
+- marginal marine indet.
 lithology: []
-pbdb_collections: ['20075']
+pbdb_collections:
+- '20075'
 includes: []
 summary: ''
 paleoenvironment: ''

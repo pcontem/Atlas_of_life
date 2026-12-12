@@ -3,7 +3,10 @@ name: Tiaojishan
 rank: formation
 group: ''
 country: China
-regions: [Hebei, Liaoning, Nei Mongol]
+regions:
+- Hebei
+- Liaoning
+- Nei Mongol
 location:
   lat: 40.703
   lng: 119.472
@@ -12,9 +15,26 @@ age:
   first_ma: 168.2
   last_ma: 152.21
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine indet., terrestrial indet., lacustrine - large]
-lithology: ['"shale"', '"siliciclastic"', sandstone, not reported]
-pbdb_collections: ['27891', '91265', '91487', '92421', '106306', '114842', '156015', '167300', '168798', '194581']
+environment:
+- lacustrine indet.
+- terrestrial indet.
+- lacustrine - large
+lithology:
+- '"shale"'
+- '"siliciclastic"'
+- sandstone
+- not reported
+pbdb_collections:
+- '27891'
+- '91265'
+- '91487'
+- '92421'
+- '106306'
+- '114842'
+- '156015'
+- '167300'
+- '168798'
+- '194581'
 includes: []
 summary: ''
 paleoenvironment: ''

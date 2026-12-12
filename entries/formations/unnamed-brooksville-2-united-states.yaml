@@ -3,7 +3,14 @@ name: Unnamed beds, Brooksville 2
 rank: formation
 group: Jackson
 country: United States
-regions: [Arkansas, Florida, Montana, Nebraska, Oregon, South Dakota, Wyoming]
+regions:
+- Arkansas
+- Florida
+- Montana
+- Nebraska
+- Oregon
+- South Dakota
+- Wyoming
 location:
   lat: 28.5
   lng: -82.2
@@ -12,9 +19,12 @@ age:
   first_ma: 29.5
   last_ma: 18.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
-lithology: [claystone]
-pbdb_collections: ['17476']
+environment:
+- fissure fill
+lithology:
+- claystone
+pbdb_collections:
+- '17476'
 includes: []
 summary: ''
 paleoenvironment: ''

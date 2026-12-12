@@ -3,7 +3,8 @@ name: Landana
 rank: formation
 group: ''
 country: Angola
-regions: [Cabinda]
+regions:
+- Cabinda
 location:
   lat: -5.223
   lng: 12.139
@@ -12,8 +13,15 @@ age:
   first_ma: 66.0
   last_ma: 56.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal indet., deep subtidal ramp, marginal marine indet.]
-lithology: ['"limestone"', packstone, wackestone, grainstone]
+environment:
+- deep subtidal indet.
+- deep subtidal ramp
+- marginal marine indet.
+lithology:
+- '"limestone"'
+- packstone
+- wackestone
+- grainstone
 pbdb_collections:
 - '82060'
 - '113759'

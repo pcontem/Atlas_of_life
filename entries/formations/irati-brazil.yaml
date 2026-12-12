@@ -3,7 +3,11 @@ name: Irati
 rank: formation
 group: Passa Dois
 country: Brazil
-regions: [Goiás, Paraná, Rio Grande do Sul, São Paulo]
+regions:
+- Goiás
+- Paraná
+- Rio Grande do Sul
+- São Paulo
 location:
   lat: -25.475
   lng: -50.422
@@ -12,9 +16,27 @@ age:
   first_ma: 290.1
   last_ma: 283.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [offshore, carbonate indet., marine indet.]
-lithology: ['"shale"', '"limestone"', mudstone, lime mudstone]
-pbdb_collections: ['89839', '90190', '90191', '90193', '90215', '90323', '90339', '90341', '90344', '90423', '90573']
+environment:
+- offshore
+- carbonate indet.
+- marine indet.
+lithology:
+- '"shale"'
+- '"limestone"'
+- mudstone
+- lime mudstone
+pbdb_collections:
+- '89839'
+- '90190'
+- '90191'
+- '90193'
+- '90215'
+- '90323'
+- '90339'
+- '90341'
+- '90344'
+- '90423'
+- '90573'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Alcântara
 rank: formation
 group: Itapecuru
 country: Brazil
-regions: [Maranhão]
+regions:
+- Maranhão
 location:
   lat: -2.682
   lng: -44.564
@@ -12,9 +13,15 @@ age:
   first_ma: 100.5
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [estuary/bay, terrestrial indet.]
-lithology: [sandstone, siltstone]
-pbdb_collections: ['56365', '203122']
+environment:
+- estuary/bay
+- terrestrial indet.
+lithology:
+- sandstone
+- siltstone
+pbdb_collections:
+- '56365'
+- '203122'
 includes: []
 summary: ''
 paleoenvironment: ''

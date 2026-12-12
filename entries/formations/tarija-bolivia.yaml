@@ -3,7 +3,8 @@ name: Tarija
 rank: formation
 group: ''
 country: Bolivia
-regions: ['Tarija ']
+regions:
+- 'Tarija '
 location:
   lat: -21.517
   lng: -64.742
@@ -12,9 +13,15 @@ age:
   first_ma: 2.58
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fine channel fill, fluvial indet.]
-lithology: [siltstone, not reported]
-pbdb_collections: ['70673', '142016']
+environment:
+- fine channel fill
+- fluvial indet.
+lithology:
+- siltstone
+- not reported
+pbdb_collections:
+- '70673'
+- '142016'
 includes: []
 summary: ''
 paleoenvironment: ''

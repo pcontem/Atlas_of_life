@@ -3,7 +3,9 @@ name: Unnamed beds, Enghausen
 rank: formation
 group: ''
 country: Germany
-regions: [Baden-Wurttemberg, Bayern]
+regions:
+- Baden-Wurttemberg
+- Bayern
 location:
   lat: 48.533
   lng: 11.9
@@ -12,9 +14,12 @@ age:
   first_ma: 15.98
   last_ma: 13.82
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet.]
-lithology: [conglomerate]
-pbdb_collections: ['45599']
+environment:
+- fluvial-lacustrine indet.
+lithology:
+- conglomerate
+pbdb_collections:
+- '45599'
 includes: []
 summary: ''
 paleoenvironment: ''

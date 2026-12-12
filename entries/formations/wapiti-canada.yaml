@@ -3,7 +3,8 @@ name: Wapiti
 rank: formation
 group: ''
 country: Canada
-regions: [Alberta]
+regions:
+- Alberta
 location:
   lat: 55.067
   lng: -119.477
@@ -18,8 +19,20 @@ environment:
 - wet floodplain
 - crevasse splay
 - channel lag
-lithology: [sandstone, not reported, siltstone, coal]
-pbdb_collections: ['22699', '87125', '89605', '138447', '161248', '163050', '220129', '227125']
+lithology:
+- sandstone
+- not reported
+- siltstone
+- coal
+pbdb_collections:
+- '22699'
+- '87125'
+- '89605'
+- '138447'
+- '161248'
+- '163050'
+- '220129'
+- '227125'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,11 @@ name: Trossingen
 rank: formation
 group: Keuper
 country: Germany
-regions: [Baden-Württemberg, Bayern, Sachsen-Anhalt, Thuringia]
+regions:
+- Baden-Württemberg
+- Bayern
+- Sachsen-Anhalt
+- Thuringia
 location:
   lat: 49.51
   lng: 11.026
@@ -18,9 +22,24 @@ environment:
 - marginal marine indet.
 - lacustrine - small
 - delta plain
-lithology: [marl, claystone, conglomerate, sandstone]
-pbdb_collections: ['22682', '22684', '48683', '48687', '48689', '48690', '48694', '75758', '139478', '139483', '139485',
-  '139489']
+lithology:
+- marl
+- claystone
+- conglomerate
+- sandstone
+pbdb_collections:
+- '22682'
+- '22684'
+- '48683'
+- '48687'
+- '48689'
+- '48690'
+- '48694'
+- '75758'
+- '139478'
+- '139483'
+- '139485'
+- '139489'
 includes: []
 summary: ''
 paleoenvironment: ''

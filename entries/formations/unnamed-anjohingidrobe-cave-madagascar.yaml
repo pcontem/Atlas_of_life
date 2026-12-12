@@ -3,7 +3,9 @@ name: Unnamed beds, Anjohingidrobe Cave
 rank: formation
 group: ''
 country: Madagascar
-regions: [Beanka, Toliara]
+regions:
+- Beanka
+- Toliara
 location:
   lat: -17.9
   lng: 44.483
@@ -12,9 +14,15 @@ age:
   first_ma: 0.0117
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill, cave]
-lithology: [breccia, claystone]
-pbdb_collections: ['205190', '205193']
+environment:
+- fissure fill
+- cave
+lithology:
+- breccia
+- claystone
+pbdb_collections:
+- '205190'
+- '205193'
 includes: []
 summary: ''
 paleoenvironment: ''

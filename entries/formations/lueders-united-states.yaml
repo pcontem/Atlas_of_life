@@ -3,7 +3,8 @@ name: Lueders
 rank: formation
 group: Wichita
 country: United States
-regions: [Texas]
+regions:
+- Texas
 location:
   lat: 33.751
   lng: -99.139
@@ -16,8 +17,14 @@ environment:
 - lagoonal/restricted shallow subtidal
 - lacustrine indet.
 - shallow subtidal indet.
-lithology: [grainstone, mudstone, conglomerate]
-pbdb_collections: ['85299', '85300', '85301']
+lithology:
+- grainstone
+- mudstone
+- conglomerate
+pbdb_collections:
+- '85299'
+- '85300'
+- '85301'
 includes: []
 summary: ''
 paleoenvironment: ''

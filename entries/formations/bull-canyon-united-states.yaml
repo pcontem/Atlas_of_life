@@ -3,7 +3,8 @@ name: Bull Canyon
 rank: formation
 group: Dockum
 country: United States
-regions: [New Mexico]
+regions:
+- New Mexico
 location:
   lat: 35.104
   lng: -103.4
@@ -12,9 +13,21 @@ age:
   first_ma: 227.3
   last_ma: 205.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fine channel fill, crevasse splay]
-lithology: [sandstone, mudstone, not reported, siltstone]
-pbdb_collections: ['48516', '49499', '57071', '92090', '223082']
+environment:
+- terrestrial indet.
+- fine channel fill
+- crevasse splay
+lithology:
+- sandstone
+- mudstone
+- not reported
+- siltstone
+pbdb_collections:
+- '48516'
+- '49499'
+- '57071'
+- '92090'
+- '223082'
 includes: []
 summary: ''
 paleoenvironment: ''

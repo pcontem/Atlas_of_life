@@ -3,7 +3,8 @@ name: Studienka
 rank: formation
 group: Baden
 country: Slovakia
-regions: [Bratislava]
+regions:
+- Bratislava
 location:
   lat: 48.2
   lng: 17.0
@@ -12,9 +13,14 @@ age:
   first_ma: 13.82
   last_ma: 11.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [sandstone]
-pbdb_collections: ['58983', '69712', '69713']
+environment:
+- marine indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '58983'
+- '69712'
+- '69713'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Maboko
 rank: formation
 group: ''
 country: Kenya
-regions: [Nyanza]
+regions:
+- Nyanza
 location:
   lat: 0.158
   lng: 34.617
@@ -12,9 +13,23 @@ age:
   first_ma: 15.98
   last_ma: 13.82
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [wet floodplain, fluvial indet.]
-lithology: [tuff, not reported, siltstone, claystone]
-pbdb_collections: ['21338', '21339', '22069', '22070', '22071', '22077', '22078', '22082']
+environment:
+- wet floodplain
+- fluvial indet.
+lithology:
+- tuff
+- not reported
+- siltstone
+- claystone
+pbdb_collections:
+- '21338'
+- '21339'
+- '22069'
+- '22070'
+- '22071'
+- '22077'
+- '22078'
+- '22082'
 includes: []
 summary: ''
 paleoenvironment: ''

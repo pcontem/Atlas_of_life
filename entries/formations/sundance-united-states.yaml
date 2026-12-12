@@ -3,7 +3,8 @@ name: Sundance
 rank: formation
 group: ''
 country: United States
-regions: [Wyoming]
+regions:
+- Wyoming
 location:
   lat: 43.478
   lng: -107.62
@@ -12,10 +13,27 @@ age:
   first_ma: 168.2
   last_ma: 154.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., marginal marine indet., terrestrial indet.]
-lithology: [not reported, '"shale"', sandstone]
-pbdb_collections: ['32321', '96679', '96690', '97635', '100139', '101200', '103921', '119139', '119281', '119282',
-  '119283', '140543']
+environment:
+- marine indet.
+- marginal marine indet.
+- terrestrial indet.
+lithology:
+- not reported
+- '"shale"'
+- sandstone
+pbdb_collections:
+- '32321'
+- '96679'
+- '96690'
+- '97635'
+- '100139'
+- '101200'
+- '103921'
+- '119139'
+- '119281'
+- '119282'
+- '119283'
+- '140543'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Liangtoutang
 rank: formation
 group: Qujiang
 country: China
-regions: [Zhejiang]
+regions:
+- Zhejiang
 location:
   lat: 28.909
   lng: 120.601
@@ -12,9 +13,14 @@ age:
   first_ma: 113.2
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine - small, lacustrine indet.]
-lithology: [sandstone]
-pbdb_collections: ['144535', '180708']
+environment:
+- lacustrine - small
+- lacustrine indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '144535'
+- '180708'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,11 @@ name: Khok Kruat
 rank: formation
 group: Khorat
 country: Thailand
-regions: [Chaiyaphum, Khon Kaen, Nakhon Ratchasima, Ubon Ratchathani]
+regions:
+- Chaiyaphum
+- Khon Kaen
+- Nakhon Ratchasima
+- Ubon Ratchathani
 location:
   lat: 15.762
   lng: 102.417
@@ -12,9 +16,23 @@ age:
   first_ma: 121.4
   last_ma: 100.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet., crevasse splay]
-lithology: [siltstone, claystone, conglomerate, not reported]
-pbdb_collections: ['48875', '52346', '93886', '93887', '99337', '131864', '224600']
+environment:
+- terrestrial indet.
+- fluvial indet.
+- crevasse splay
+lithology:
+- siltstone
+- claystone
+- conglomerate
+- not reported
+pbdb_collections:
+- '48875'
+- '52346'
+- '93886'
+- '93887'
+- '99337'
+- '131864'
+- '224600'
 includes: []
 summary: ''
 paleoenvironment: ''

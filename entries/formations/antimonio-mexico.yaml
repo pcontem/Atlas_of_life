@@ -3,7 +3,8 @@ name: Antimonio
 rank: formation
 group: El Antimonio
 country: Mexico
-regions: [Sonora]
+regions:
+- Sonora
 location:
   lat: 30.741
   lng: -112.602
@@ -12,9 +13,14 @@ age:
   first_ma: 237.0
   last_ma: 227.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [mudstone, '"shale"']
-pbdb_collections: ['102472', '214415']
+environment:
+- marine indet.
+lithology:
+- mudstone
+- '"shale"'
+pbdb_collections:
+- '102472'
+- '214415'
 includes: []
 summary: ''
 paleoenvironment: ''

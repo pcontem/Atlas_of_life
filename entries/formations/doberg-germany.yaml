@@ -3,7 +3,8 @@ name: Doberg
 rank: formation
 group: ''
 country: Germany
-regions: [Nordrhein-Westfalen]
+regions:
+- Nordrhein-Westfalen
 location:
   lat: 52.184
   lng: 8.614
@@ -12,9 +13,17 @@ age:
   first_ma: 33.9
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., marine indet.]
-lithology: ['"mixed carbonate-siliciclastic"', not reported, marl]
-pbdb_collections: ['37598', '98853', '280319']
+environment:
+- shallow subtidal indet.
+- marine indet.
+lithology:
+- '"mixed carbonate-siliciclastic"'
+- not reported
+- marl
+pbdb_collections:
+- '37598'
+- '98853'
+- '280319'
 includes: []
 summary: ''
 paleoenvironment: ''

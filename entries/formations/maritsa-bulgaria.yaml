@@ -3,7 +3,8 @@ name: Maritsa
 rank: formation
 group: ''
 country: Bulgaria
-regions: [Haskovo]
+regions:
+- Haskovo
 location:
   lat: 42.052
   lng: 25.657
@@ -12,9 +13,13 @@ age:
   first_ma: 27.3
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine indet.]
-lithology: [claystone]
-pbdb_collections: ['227934', '227935']
+environment:
+- lacustrine indet.
+lithology:
+- claystone
+pbdb_collections:
+- '227934'
+- '227935'
 includes: []
 summary: ''
 paleoenvironment: ''

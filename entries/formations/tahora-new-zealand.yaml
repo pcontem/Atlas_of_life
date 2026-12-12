@@ -3,7 +3,8 @@ name: Tahora
 rank: formation
 group: Mata
 country: New Zealand
-regions: [Hawke's Bay]
+regions:
+- Hawke's Bay
 location:
   lat: -38.917
   lng: 176.817
@@ -12,9 +13,16 @@ age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., marginal marine indet., shoreface]
-lithology: [sandstone]
-pbdb_collections: ['27887', '208367', '232250']
+environment:
+- coastal indet.
+- marginal marine indet.
+- shoreface
+lithology:
+- sandstone
+pbdb_collections:
+- '27887'
+- '208367'
+- '232250'
 includes: []
 summary: ''
 paleoenvironment: ''

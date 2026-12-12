@@ -3,7 +3,8 @@ name: Joggins
 rank: formation
 group: Cumberland
 country: Canada
-regions: [Nova Scotia]
+regions:
+- Nova Scotia
 location:
   lat: 45.699
   lng: -64.451
@@ -12,9 +13,13 @@ age:
   first_ma: 318.7
   last_ma: 316.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [mire/swamp]
-lithology: [sandstone]
-pbdb_collections: ['28069', '86946']
+environment:
+- mire/swamp
+lithology:
+- sandstone
+pbdb_collections:
+- '28069'
+- '86946'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,9 @@ name: Wozniki Limestone
 rank: formation
 group: ''
 country: Poland
-regions: [Slaskie, Śląskie]
+regions:
+- Slaskie
+- Śląskie
 location:
   lat: 50.536
   lng: 19.191
@@ -12,9 +14,15 @@ age:
   first_ma: 237.0
   last_ma: 201.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., fluvial-lacustrine indet.]
-lithology: [conglomerate, mudstone]
-pbdb_collections: ['110467', '132933']
+environment:
+- fluvial indet.
+- fluvial-lacustrine indet.
+lithology:
+- conglomerate
+- mudstone
+pbdb_collections:
+- '110467'
+- '132933'
 includes:
 - PBDB collection “Wozniki clay pit (upper layer)” has no formation but is a locality of the Wozniki Limestone.
 summary: ''

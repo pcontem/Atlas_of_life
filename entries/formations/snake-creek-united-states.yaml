@@ -3,7 +3,10 @@ name: Snake Creek
 rank: formation
 group: ''
 country: United States
-regions: [California, Florida, Nebraska]
+regions:
+- California
+- Florida
+- Nebraska
 location:
   lat: 42.4
   lng: -103.8
@@ -12,9 +15,17 @@ age:
   first_ma: 16.3
   last_ma: 4.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"channel"']
-lithology: [sandstone]
-pbdb_collections: ['18033', '18197', '18222', '18323', '230906']
+environment:
+- terrestrial indet.
+- '"channel"'
+lithology:
+- sandstone
+pbdb_collections:
+- '18033'
+- '18197'
+- '18222'
+- '18323'
+- '230906'
 includes:
 - PBDB collection “Snake Creek Fauna” has no formation but is a locality of the Snake Creek.
 summary: ''

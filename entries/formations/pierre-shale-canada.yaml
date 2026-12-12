@@ -3,7 +3,9 @@ name: Pierre Shale
 rank: formation
 group: Montana
 country: Canada
-regions: [Manitoba, Saskatchewan]
+regions:
+- Manitoba
+- Saskatchewan
 location:
   lat: 49.183
   lng: -98.1
@@ -12,8 +14,13 @@ age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., basinal (siliciclastic)]
-lithology: ['"shale"', not reported, claystone]
+environment:
+- marine indet.
+- basinal (siliciclastic)
+lithology:
+- '"shale"'
+- not reported
+- claystone
 pbdb_collections:
 - '23307'
 - '23321'

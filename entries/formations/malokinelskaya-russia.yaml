@@ -3,7 +3,8 @@ name: Malokinelskaya
 rank: formation
 group: ''
 country: Russia
-regions: [Orenburg]
+regions:
+- Orenburg
 location:
   lat: 53.474
   lng: 52.136
@@ -12,9 +13,15 @@ age:
   first_ma: 264.28
   last_ma: 259.857
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"channel"', delta plain]
-lithology: ['"siliciclastic"', marl]
-pbdb_collections: ['189503', '189505']
+environment:
+- '"channel"'
+- delta plain
+lithology:
+- '"siliciclastic"'
+- marl
+pbdb_collections:
+- '189503'
+- '189505'
 includes: []
 summary: ''
 paleoenvironment: ''

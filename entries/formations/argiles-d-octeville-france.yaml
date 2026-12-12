@@ -3,7 +3,8 @@ name: Argiles d'Octeville
 rank: formation
 group: ''
 country: France
-regions: [Haute-Normandie]
+regions:
+- Haute-Normandie
 location:
   lat: 49.566
   lng: 0.096
@@ -12,9 +13,15 @@ age:
   first_ma: 152.21
   last_ma: 149.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [claystone, lime mudstone]
-pbdb_collections: ['47420', '47423', '89972']
+environment:
+- marine indet.
+lithology:
+- claystone
+- lime mudstone
+pbdb_collections:
+- '47420'
+- '47423'
+- '89972'
 includes: []
 summary: ''
 paleoenvironment: ''

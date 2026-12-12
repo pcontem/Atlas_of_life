@@ -3,7 +3,9 @@ name: Mercia Mudstone Group (beds not assigned to a formation)
 rank: formation
 group: Mercia Mudstone
 country: United Kingdom
-regions: [England, Wales]
+regions:
+- England
+- Wales
 location:
   lat: 51.018
   lng: -3.051
@@ -12,9 +14,12 @@ age:
   first_ma: 237.0
   last_ma: 201.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [conglomerate]
-pbdb_collections: ['276935']
+environment:
+- terrestrial indet.
+lithology:
+- conglomerate
+pbdb_collections:
+- '276935'
 includes:
 - PBDB places these beds in the Mercia Mudstone Group without naming the formation.
 summary: ''

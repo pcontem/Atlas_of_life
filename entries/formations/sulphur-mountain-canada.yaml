@@ -3,7 +3,8 @@ name: Sulphur Mountain
 rank: formation
 group: ''
 country: Canada
-regions: [British Columbia]
+regions:
+- British Columbia
 location:
   lat: 54.519
   lng: -120.722
@@ -12,9 +13,21 @@ age:
   first_ma: 251.902
   last_ma: 237.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., transition zone/lower shoreface]
-lithology: [siltstone, '"shale"', not reported]
-pbdb_collections: ['85452', '105082', '105083', '127262', '152277', '152278', '196982']
+environment:
+- marine indet.
+- transition zone/lower shoreface
+lithology:
+- siltstone
+- '"shale"'
+- not reported
+pbdb_collections:
+- '85452'
+- '105082'
+- '105083'
+- '127262'
+- '152277'
+- '152278'
+- '196982'
 includes: []
 summary: ''
 paleoenvironment: ''

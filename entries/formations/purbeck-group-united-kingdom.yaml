@@ -3,7 +3,8 @@ name: Purbeck Group (beds not assigned to a formation)
 rank: formation
 group: Purbeck
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 50.61
   lng: -1.96
@@ -17,9 +18,23 @@ environment:
 - fluvial-lacustrine indet.
 - marginal marine indet.
 - lagoonal/restricted shallow subtidal
-lithology: [not reported, '"limestone"', lime mudstone, sandstone]
-pbdb_collections: ['52298', '52309', '52674', '77058', '92914', '92916', '123316', '123317', '127480', '127481',
-  '127482']
+lithology:
+- not reported
+- '"limestone"'
+- lime mudstone
+- sandstone
+pbdb_collections:
+- '52298'
+- '52309'
+- '52674'
+- '77058'
+- '92914'
+- '92916'
+- '123316'
+- '123317'
+- '127480'
+- '127481'
+- '127482'
 includes:
 - PBDB places these beds in the Purbeck Group without naming the formation.
 summary: ''

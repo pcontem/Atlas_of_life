@@ -3,7 +3,8 @@ name: Nocona
 rank: formation
 group: Wichita
 country: United States
-regions: [Texas]
+regions:
+- Texas
 location:
   lat: 33.708
   lng: -98.521
@@ -12,9 +13,21 @@ age:
   first_ma: 298.9
   last_ma: 274.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"floodplain"']
-lithology: [claystone, not reported, conglomerate, '"siliciclastic"']
-pbdb_collections: ['11165', '13044', '113555', '173721', '207494', '227428']
+environment:
+- terrestrial indet.
+- '"floodplain"'
+lithology:
+- claystone
+- not reported
+- conglomerate
+- '"siliciclastic"'
+pbdb_collections:
+- '11165'
+- '13044'
+- '113555'
+- '173721'
+- '207494'
+- '227428'
 includes: []
 summary: ''
 paleoenvironment: ''

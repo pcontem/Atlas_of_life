@@ -3,7 +3,8 @@ name: Leitha
 rank: formation
 group: Baden
 country: Austria
-regions: [Burgenland]
+regions:
+- Burgenland
 location:
   lat: 47.901
   lng: 16.654
@@ -17,8 +18,16 @@ environment:
 - carbonate indet.
 - platform/shelf-margin reef
 - perireef or subreef
-lithology: ['"limestone"', '"mixed carbonate-siliciclastic"']
-pbdb_collections: ['56694', '73276', '124259', '148217', '148221', '148223']
+lithology:
+- '"limestone"'
+- '"mixed carbonate-siliciclastic"'
+pbdb_collections:
+- '56694'
+- '73276'
+- '124259'
+- '148217'
+- '148221'
+- '148223'
 includes: []
 summary: ''
 paleoenvironment: ''

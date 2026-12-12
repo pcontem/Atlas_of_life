@@ -3,7 +3,8 @@ name: Moreno Hill
 rank: formation
 group: ''
 country: United States
-regions: [New Mexico]
+regions:
+- New Mexico
 location:
   lat: 35.067
   lng: -108.85
@@ -18,8 +19,18 @@ environment:
 - crevasse splay
 - delta plain
 - fluvial indet.
-lithology: [mudstone, claystone, not reported, siltstone]
-pbdb_collections: ['52033', '52358', '52359', '52360', '52361', '228441']
+lithology:
+- mudstone
+- claystone
+- not reported
+- siltstone
+pbdb_collections:
+- '52033'
+- '52358'
+- '52359'
+- '52360'
+- '52361'
+- '228441'
 includes: []
 summary: ''
 paleoenvironment: ''

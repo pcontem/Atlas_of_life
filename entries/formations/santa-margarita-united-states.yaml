@@ -3,7 +3,8 @@ name: Santa Margarita
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions:
+- California
 location:
   lat: 37.032
   lng: -122.023
@@ -12,9 +13,24 @@ age:
   first_ma: 12.5
   last_ma: 7.246
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shoreface, marine indet., coastal indet., terrestrial indet.]
-lithology: [sandstone, siltstone, not reported]
-pbdb_collections: ['19553', '40514', '46070', '52184', '52185', '52201', '52210', '168017']
+environment:
+- shoreface
+- marine indet.
+- coastal indet.
+- terrestrial indet.
+lithology:
+- sandstone
+- siltstone
+- not reported
+pbdb_collections:
+- '19553'
+- '40514'
+- '46070'
+- '52184'
+- '52185'
+- '52201'
+- '52210'
+- '168017'
 includes: []
 summary: ''
 paleoenvironment: ''

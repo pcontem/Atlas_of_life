@@ -3,7 +3,8 @@ name: Tamagawa
 rank: formation
 group: Kuji
 country: Japan
-regions: [Iwate]
+regions:
+- Iwate
 location:
   lat: 40.137
   lng: 141.788
@@ -12,9 +13,14 @@ age:
   first_ma: 93.9
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., fluvial indet.]
-lithology: [siltstone]
-pbdb_collections: ['32478', '165694']
+environment:
+- marine indet.
+- fluvial indet.
+lithology:
+- siltstone
+pbdb_collections:
+- '32478'
+- '165694'
 includes: []
 summary: ''
 paleoenvironment: ''

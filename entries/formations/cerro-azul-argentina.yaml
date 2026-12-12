@@ -3,7 +3,8 @@ name: Cerro Azul
 rank: formation
 group: ''
 country: Argentina
-regions: [La Pampa]
+regions:
+- La Pampa
 location:
   lat: -36.717
   lng: -64.3
@@ -18,7 +19,11 @@ environment:
 - fluvial indet.
 - '"floodplain"'
 - fluvial-lacustrine indet.
-lithology: [siltstone, gravel, not reported, sandstone]
+lithology:
+- siltstone
+- gravel
+- not reported
+- sandstone
 pbdb_collections:
 - '140925'
 - '140932'

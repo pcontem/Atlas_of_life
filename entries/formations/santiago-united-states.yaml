@@ -3,7 +3,8 @@ name: Santiago
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions:
+- California
 location:
   lat: 33.22
   lng: -117.3
@@ -12,9 +13,17 @@ age:
   first_ma: 45.9
   last_ma: 37.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: ['"siliciclastic"', not reported]
-pbdb_collections: ['16533', '16585', '16603', '16615', '16616']
+environment:
+- terrestrial indet.
+lithology:
+- '"siliciclastic"'
+- not reported
+pbdb_collections:
+- '16533'
+- '16585'
+- '16603'
+- '16615'
+- '16616'
 includes: []
 summary: ''
 paleoenvironment: ''

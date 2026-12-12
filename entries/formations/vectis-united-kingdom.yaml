@@ -3,7 +3,8 @@ name: Vectis
 rank: formation
 group: Wealden
 country: United Kingdom
-regions: [England]
+regions:
+- England
 location:
   lat: 50.623
   lng: -1.377
@@ -19,7 +20,11 @@ environment:
 - coastal indet.
 - lagoonal
 - estuary/bay
-lithology: [not reported, '"shale"', claystone, mudstone]
+lithology:
+- not reported
+- '"shale"'
+- claystone
+- mudstone
 pbdb_collections:
 - '13267'
 - '13268'

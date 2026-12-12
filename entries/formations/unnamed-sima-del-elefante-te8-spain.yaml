@@ -3,7 +3,15 @@ name: Unnamed beds, Sima del Elefante TE8
 rank: formation
 group: ''
 country: Spain
-regions: [Burgos, Castilla-Leon, Granada, Guadelejara, Mallorca, Murcia, Palencia, Valencia]
+regions:
+- Burgos
+- Castilla-Leon
+- Granada
+- Guadelejara
+- Mallorca
+- Murcia
+- Palencia
+- Valencia
 location:
   lat: 42.0
   lng: 3.0
@@ -12,9 +20,12 @@ age:
   first_ma: 2.58
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave]
-lithology: ['"siliciclastic"']
-pbdb_collections: ['241995']
+environment:
+- cave
+lithology:
+- '"siliciclastic"'
+pbdb_collections:
+- '241995'
 includes: []
 summary: ''
 paleoenvironment: ''

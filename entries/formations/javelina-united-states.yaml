@@ -3,7 +3,8 @@ name: Javelina
 rank: formation
 group: Tornillo
 country: United States
-regions: [Texas]
+regions:
+- Texas
 location:
   lat: 29.396
   lng: -103.204
@@ -20,7 +21,11 @@ environment:
 - '"floodplain"'
 - lacustrine indet.
 - fine channel fill
-lithology: [sandstone, not reported, mudstone, siltstone]
+lithology:
+- sandstone
+- not reported
+- mudstone
+- siltstone
 pbdb_collections:
 - '52090'
 - '52091'

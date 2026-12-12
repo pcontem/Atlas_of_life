@@ -3,7 +3,8 @@ name: Loxton
 rank: formation
 group: ''
 country: Australia
-regions: [South Australia]
+regions:
+- South Australia
 location:
   lat: -34.15
   lng: 139.914
@@ -12,9 +13,14 @@ age:
   first_ma: 7.246
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., marine indet.]
-lithology: [sandstone]
-pbdb_collections: ['50343', '65160']
+environment:
+- fluvial indet.
+- marine indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '50343'
+- '65160'
 includes: []
 summary: ''
 paleoenvironment: ''

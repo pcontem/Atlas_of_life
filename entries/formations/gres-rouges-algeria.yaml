@@ -3,7 +3,8 @@ name: Grès rouges
 rank: formation
 group: ''
 country: Algeria
-regions: [Béchar]
+regions:
+- Béchar
 location:
   lat: 31.798
   lng: -2.504
@@ -12,9 +13,14 @@ age:
   first_ma: 100.5
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., shoreface]
-lithology: [sandstone]
-pbdb_collections: ['224512', '224513']
+environment:
+- fluvial indet.
+- shoreface
+lithology:
+- sandstone
+pbdb_collections:
+- '224512'
+- '224513'
 includes: []
 summary: ''
 paleoenvironment: ''

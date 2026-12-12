@@ -3,7 +3,9 @@ name: Margaret
 rank: formation
 group: Eureka Sound
 country: Canada
-regions: [Northwest Territories, Nunavut]
+regions:
+- Northwest Territories
+- Nunavut
 location:
   lat: 78.674
   lng: -81.901
@@ -12,9 +14,15 @@ age:
   first_ma: 56.0
   last_ma: 51.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., deltaic indet.]
-lithology: [not reported]
-pbdb_collections: ['15583', '163833', '185212']
+environment:
+- terrestrial indet.
+- deltaic indet.
+lithology:
+- not reported
+pbdb_collections:
+- '15583'
+- '163833'
+- '185212'
 includes: []
 summary: ''
 paleoenvironment: ''

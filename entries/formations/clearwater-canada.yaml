@@ -3,7 +3,8 @@ name: Clearwater
 rank: formation
 group: Mannville
 country: Canada
-regions: [Alberta]
+regions:
+- Alberta
 location:
   lat: 57.001
   lng: -111.662
@@ -16,8 +17,14 @@ environment:
 - transition zone/lower shoreface
 - terrestrial indet.
 - marginal marine indet.
-lithology: [sandstone, not reported]
-pbdb_collections: ['87105', '117448', '119020', '194481']
+lithology:
+- sandstone
+- not reported
+pbdb_collections:
+- '87105'
+- '117448'
+- '119020'
+- '194481'
 includes: []
 summary: ''
 paleoenvironment: ''

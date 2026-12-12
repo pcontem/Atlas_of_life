@@ -3,7 +3,9 @@ name: Manda Beds
 rank: formation
 group: Songea
 country: Tanzania
-regions: [Iringa, Ruvuma]
+regions:
+- Iringa
+- Ruvuma
 location:
   lat: -10.346
   lng: 35.217
@@ -19,7 +21,11 @@ environment:
 - fluvial indet.
 - '"channel"'
 - wet floodplain
-lithology: [not reported, sandstone, '"siliciclastic"', mudstone]
+lithology:
+- not reported
+- sandstone
+- '"siliciclastic"'
+- mudstone
 pbdb_collections:
 - '55756'
 - '64085'

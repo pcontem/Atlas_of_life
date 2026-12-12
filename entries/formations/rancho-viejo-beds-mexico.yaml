@@ -3,7 +3,8 @@ name: Rancho Viejo Beds
 rank: formation
 group: ''
 country: Mexico
-regions: [Guanajuato]
+regions:
+- Guanajuato
 location:
   lat: 21.1
   lng: -100.75
@@ -12,9 +13,19 @@ age:
   first_ma: 9.4
   last_ma: 1.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., '"channel"']
-lithology: [claystone, not reported]
-pbdb_collections: ['18713', '18737', '18738', '18740', '70113', '70116']
+environment:
+- fluvial indet.
+- '"channel"'
+lithology:
+- claystone
+- not reported
+pbdb_collections:
+- '18713'
+- '18737'
+- '18738'
+- '18740'
+- '70113'
+- '70116'
 includes: []
 summary: ''
 paleoenvironment: ''

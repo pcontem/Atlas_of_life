@@ -3,7 +3,8 @@ name: Sables du Castrais
 rank: formation
 group: ''
 country: France
-regions: [Aude]
+regions:
+- Aude
 location:
   lat: 43.572
   lng: 2.09
@@ -12,9 +13,15 @@ age:
   first_ma: 56.0
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"channel"', terrestrial indet.]
-lithology: [sandstone, siltstone]
-pbdb_collections: ['78233', '229999']
+environment:
+- '"channel"'
+- terrestrial indet.
+lithology:
+- sandstone
+- siltstone
+pbdb_collections:
+- '78233'
+- '229999'
 includes: []
 summary: ''
 paleoenvironment: ''

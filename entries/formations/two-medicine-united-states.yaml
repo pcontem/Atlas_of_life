@@ -3,7 +3,8 @@ name: Two Medicine
 rank: formation
 group: Montana
 country: United States
-regions: [Montana]
+regions:
+- Montana
 location:
   lat: 48.622
   lng: -112.642
@@ -23,7 +24,11 @@ environment:
 - pond
 - lacustrine indet.
 - '"channel"'
-lithology: [not reported, mudstone, siltstone, sandstone]
+lithology:
+- not reported
+- mudstone
+- siltstone
+- sandstone
 pbdb_collections:
 - '13281'
 - '13282'

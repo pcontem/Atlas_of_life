@@ -3,7 +3,9 @@ name: Altmühltal
 rank: formation
 group: Weißjura
 country: Germany
-regions: [Bavaria, Bayern]
+regions:
+- Bavaria
+- Bayern
 location:
   lat: 48.91
   lng: 11.145
@@ -12,8 +14,13 @@ age:
   first_ma: 149.2
   last_ma: 145.06
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, lagoonal]
-lithology: [lime mudstone, '"limestone"', not reported]
+environment:
+- lagoonal/restricted shallow subtidal
+- lagoonal
+lithology:
+- lime mudstone
+- '"limestone"'
+- not reported
 pbdb_collections:
 - '29012'
 - '53034'

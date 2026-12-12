@@ -3,7 +3,11 @@ name: Unnamed beds, Knoffelfontein
 rank: formation
 group: Beaufort
 country: South Africa
-regions: [Eastern Cape, Northern Cape, Prince Albert, Western Cape]
+regions:
+- Eastern Cape
+- Northern Cape
+- Prince Albert
+- Western Cape
 location:
   lat: -33.076
   lng: 21.0
@@ -12,9 +16,12 @@ age:
   first_ma: 264.28
   last_ma: 259.857
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['198676']
+environment:
+- terrestrial indet.
+lithology:
+- not reported
+pbdb_collections:
+- '198676'
 includes: []
 summary: ''
 paleoenvironment: ''

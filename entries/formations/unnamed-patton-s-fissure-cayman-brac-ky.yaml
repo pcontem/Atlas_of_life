@@ -3,7 +3,9 @@ name: Unnamed beds, Patton's Fissure, Cayman Brac
 rank: formation
 group: ''
 country: KY
-regions: [Cayman Brac, Grand Cayman]
+regions:
+- Cayman Brac
+- Grand Cayman
 location:
   lat: 19.75
   lng: -79.745
@@ -12,8 +14,13 @@ age:
   first_ma: 0.129
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill, cave]
-lithology: ['"carbonate"', not reported, '"siliciclastic"']
+environment:
+- fissure fill
+- cave
+lithology:
+- '"carbonate"'
+- not reported
+- '"siliciclastic"'
 pbdb_collections:
 - '194598'
 - '194599'

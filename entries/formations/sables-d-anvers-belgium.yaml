@@ -3,7 +3,8 @@ name: Sables d'Anvers
 rank: formation
 group: ''
 country: Belgium
-regions: [Kruibeke]
+regions:
+- Kruibeke
 location:
   lat: 51.153
   lng: 4.353
@@ -12,9 +13,13 @@ age:
   first_ma: 15.98
   last_ma: 11.63
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [sandstone]
-pbdb_collections: ['67016', '215622']
+environment:
+- marine indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '67016'
+- '215622'
 includes: []
 summary: ''
 paleoenvironment: ''

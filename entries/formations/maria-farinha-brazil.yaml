@@ -3,7 +3,8 @@ name: Maria Farinha
 rank: formation
 group: ''
 country: Brazil
-regions: [Pernambuco]
+regions:
+- Pernambuco
 location:
   lat: -7.913
   lng: -34.85
@@ -12,9 +13,16 @@ age:
   first_ma: 66.0
   last_ma: 61.66
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., marine indet.]
-lithology: ['"limestone"', not reported]
-pbdb_collections: ['114100', '123332', '198637']
+environment:
+- shallow subtidal indet.
+- marine indet.
+lithology:
+- '"limestone"'
+- not reported
+pbdb_collections:
+- '114100'
+- '123332'
+- '198637'
 includes: []
 summary: ''
 paleoenvironment: ''

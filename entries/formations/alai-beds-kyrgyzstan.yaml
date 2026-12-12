@@ -3,7 +3,8 @@ name: Alai Beds
 rank: formation
 group: ''
 country: Kyrgyzstan
-regions: [Osh]
+regions:
+- Osh
 location:
   lat: 42.0
   lng: 76.0
@@ -12,9 +13,15 @@ age:
   first_ma: 56.0
   last_ma: 48.07
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, marine indet.]
-lithology: ['"limestone"', not reported]
-pbdb_collections: ['28490', '174761']
+environment:
+- lagoonal/restricted shallow subtidal
+- marine indet.
+lithology:
+- '"limestone"'
+- not reported
+pbdb_collections:
+- '28490'
+- '174761'
 includes: []
 summary: ''
 paleoenvironment: ''

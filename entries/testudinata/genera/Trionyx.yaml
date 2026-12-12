@@ -494,7 +494,9 @@ formations:
   - Tarn-et-Garonne
   interval: Thanetian–Piacenzian
   occurrences: 57
-  ma: [2.58, 59.24]
+  ma:
+  - 2.58
+  - 59.24
   id:
   - castrais-france
   - menat-france
@@ -555,7 +557,9 @@ formations:
   - Rhineland-Palatinate
   interval: Early Oligocene–Miocene
   occurrences: 29
-  ma: [5.333, 33.9]
+  ma:
+  - 5.333
+  - 33.9
   id:
   - unnamed-appertshofen-germany
   - unnamed-biberach-an-der-riss-germany
@@ -574,21 +578,33 @@ formations:
   - unnamed-ziemetshausen-1b-germany
 - formation: Kirtland
   group: ''
-  members: [De-na-zin, Hunter Wash, 'Hunter Wash?']
+  members:
+  - De-na-zin
+  - Hunter Wash
+  - Hunter Wash?
   country: United States
-  regions: [New Mexico]
+  regions:
+  - New Mexico
   interval: Late Campanian
   occurrences: 26
-  ma: [72.2, 83.6]
+  ma:
+  - 72.2
+  - 83.6
   id: kirtland-united-states
 - formation: Koobi Fora
   group: Omo
-  members: [Burgi, Indet., Okote, indet.]
+  members:
+  - Burgi
+  - Indet.
+  - Okote
+  - indet.
   country: Kenya
   regions: []
   interval: Zanclean–Calabrian
   occurrences: 23
-  ma: [0.774, 5.333]
+  ma:
+  - 0.774
+  - 5.333
   id: koobi-fora-kenya
 - formation: Unnamed unit
   group: Black Creek
@@ -605,7 +621,9 @@ formations:
   - Wyoming
   interval: Late Santonian–Pleistocene
   occurrences: 12
-  ma: [0.0117, 85.7]
+  ma:
+  - 0.0117
+  - 85.7
   id:
   - black-creek-group-united-states
   - bridger-united-states
@@ -622,10 +640,22 @@ formations:
   group: ''
   members: []
   country: Turkey
-  regions: [Afyon, Ankara, Ayas, Aydin, Cankiri, Eskisehir, Kayseri, Kütahya, Mugla, Tekirdag]
+  regions:
+  - Afyon
+  - Ankara
+  - Ayas
+  - Aydin
+  - Cankiri
+  - Eskisehir
+  - Kayseri
+  - Kütahya
+  - Mugla
+  - Tekirdag
   interval: Early Oligocene–Pliocene
   occurrences: 12
-  ma: [2.58, 33.9]
+  ma:
+  - 2.58
+  - 33.9
   id:
   - unnamed-amasya-turkey
   - unnamed-babadat-turkey
@@ -639,123 +669,175 @@ formations:
   - unnamed-sofca-turkey
 - formation: Bridger
   group: ''
-  members: [lower, upper]
+  members:
+  - lower
+  - upper
   country: United States
-  regions: [Wyoming]
+  regions:
+  - Wyoming
   interval: Bridgerian
   occurrences: 11
-  ma: [45.9, 51.1]
+  ma:
+  - 45.9
+  - 51.1
   id: bridger-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions: [Ravenna, Verona, Vicenza]
+  regions:
+  - Ravenna
+  - Verona
+  - Vicenza
   interval: Early Eocene–Pliocene
   occurrences: 11
-  ma: [2.58, 56.0]
+  ma:
+  - 2.58
+  - 56.0
   id:
   - unnamed-brs2-italy
   - unnamed-ligniti-di-monteviale-italy
   - unnamed-monte-purga-vestenanova-di-bolca-italy
 - formation: Headon Beds
   group: ''
-  members: [Mammal Bed, Rolled-bone]
+  members:
+  - Mammal Bed
+  - Rolled-bone
   country: United Kingdom
-  regions: [England]
+  regions:
+  - England
   interval: Late Eocene
   occurrences: 10
-  ma: [33.9, 37.71]
+  ma:
+  - 33.9
+  - 37.71
   id: headon-beds-united-kingdom
 - formation: Baynunah
   group: ''
   members: []
   country: United Arab Emirates
-  regions: [Abu Dhabi]
+  regions:
+  - Abu Dhabi
   interval: Late Miocene
   occurrences: 8
-  ma: [5.333, 11.63]
+  ma:
+  - 5.333
+  - 11.63
   id: baynunah-united-arab-emirates
 - formation: Nemegt
   group: ''
   members: []
   country: Mongolia
-  regions: [Omnogov]
+  regions:
+  - Omnogov
   interval: Maastrichtian
   occurrences: 8
-  ma: [66.0, 72.2]
+  ma:
+  - 66.0
+  - 72.2
   id: nemegt-mongolia
 - formation: Bostobe
   group: ''
   members: []
   country: Kazakhstan
-  regions: [Qyzylorda]
+  regions:
+  - Qyzylorda
   interval: Santonian–Early Campanian
   occurrences: 7
-  ma: [72.2, 85.7]
+  ma:
+  - 72.2
+  - 85.7
   id: bostobe-kazakhstan
 - formation: Upper Freshwater Molasse
   group: Molasse
-  members: [Fluviatile Untere Serie, Untere Fluviatile Serie]
+  members:
+  - Fluviatile Untere Serie
+  - Untere Fluviatile Serie
   country: Germany
-  regions: [Baden-Wurttemberg, Baden-Württemberg, Bavaria]
+  regions:
+  - Baden-Wurttemberg
+  - Baden-Württemberg
+  - Bavaria
   interval: Burdigalian–Tortonian
   occurrences: 7
-  ma: [7.246, 20.45]
+  ma:
+  - 7.246
+  - 20.45
   id: upper-freshwater-molasse-germany
 - formation: Fruitland
   group: ''
-  members: [Fossil Forest]
+  members:
+  - Fossil Forest
   country: United States
-  regions: [New Mexico]
+  regions:
+  - New Mexico
   interval: Late Campanian
   occurrences: 6
-  ma: [72.2, 83.6]
+  ma:
+  - 72.2
+  - 83.6
   id: fruitland-united-states
 - formation: Unnamed unit
   group: Belly River
   members: []
   country: Canada
-  regions: [Alberta]
+  regions:
+  - Alberta
   interval: Campanian
   occurrences: 6
-  ma: [72.2, 83.6]
+  ma:
+  - 72.2
+  - 83.6
   id: belly-river-group-canada
 - formation: Maboko
   group: ''
   members: []
   country: Kenya
-  regions: [Nyanza]
+  regions:
+  - Nyanza
   interval: Langhian
   occurrences: 5
-  ma: [13.82, 15.98]
+  ma:
+  - 13.82
+  - 15.98
   id: maboko-kenya
 - formation: Khodzhakul
   group: ''
   members: []
   country: Uzbekistan
-  regions: [Karakalpakstan, Navoi]
+  regions:
+  - Karakalpakstan
+  - Navoi
   interval: Early Cenomanian
   occurrences: 5
-  ma: [93.9, 100.5]
+  ma:
+  - 93.9
+  - 100.5
   id: khodzhakul-uzbekistan
 - formation: Denver
   group: ''
   members: []
   country: United States
-  regions: [Colorado]
+  regions:
+  - Colorado
   interval: Puercan
   occurrences: 5
-  ma: [63.4, 66.0]
+  ma:
+  - 63.4
+  - 66.0
   id: denver-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions: [Catalonia, Salamanca]
+  regions:
+  - Catalonia
+  - Salamanca
   interval: Eocene
   occurrences: 4
-  ma: [33.9, 56.0]
+  ma:
+  - 33.9
+  - 56.0
   id:
   - unnamed-can-magrans-spain
   - unnamed-la-higuera-spain
@@ -765,37 +847,52 @@ formations:
   group: ''
   members: []
   country: China
-  regions: [Jiangsu]
+  regions:
+  - Jiangsu
   interval: Burdigalian
   occurrences: 4
-  ma: [15.98, 20.45]
+  ma:
+  - 15.98
+  - 20.45
   id: xiacaowan-china
 - formation: Nacimiento
   group: ''
   members: []
   country: United States
-  regions: [New Mexico]
+  regions:
+  - New Mexico
   interval: Puercan–Torrejonian
   occurrences: 4
-  ma: [60.9, 66.0]
+  ma:
+  - 60.9
+  - 66.0
   id: nacimiento-united-states
 - formation: Eibiswald
   group: ''
-  members: [Middle]
+  members:
+  - Middle
   country: Austria
-  regions: [Styria]
+  regions:
+  - Styria
   interval: Langhian
   occurrences: 4
-  ma: [13.82, 15.98]
+  ma:
+  - 13.82
+  - 15.98
   id: eibiswald-austria
 - formation: Nachukui
   group: Omo
-  members: [Kaitio, Natoo]
+  members:
+  - Kaitio
+  - Natoo
   country: Kenya
-  regions: [Rift Valley]
+  regions:
+  - Rift Valley
   interval: Late Pliocene–Early Pleistocene
   occurrences: 3
-  ma: [0.774, 3.6]
+  ma:
+  - 0.774
+  - 3.6
   id: nachukui-kenya
 - formation: Gabal Silsila
   group: ''
@@ -804,43 +901,60 @@ formations:
   regions: []
   interval: Pleistocene
   occurrences: 3
-  ma: [0.0117, 2.58]
+  ma:
+  - 0.0117
+  - 2.58
   id: gabal-silsila-egypt
 - formation: Unnamed unit
   group: ''
-  members: [Darau]
+  members:
+  - Darau
   country: Egypt
-  regions: [Kom Ombo Plain]
+  regions:
+  - Kom Ombo Plain
   interval: Pleistocene
   occurrences: 3
-  ma: [0.0117, 2.58]
+  ma:
+  - 0.0117
+  - 2.58
   id: unnamed-sebil-area-iii-egypt
 - formation: Unnamed unit
   group: ''
   members: []
   country: Israel
-  regions: [Mount Carmel]
+  regions:
+  - Mount Carmel
   interval: Pleistocene
   occurrences: 3
-  ma: [0.0117, 2.58]
+  ma:
+  - 0.0117
+  - 2.58
   id: unnamed-tabun-cave-level-e-israel
 - formation: Brackwater Molasse
   group: Molasse
-  members: [Grimmelfinger Schichten, Kirchberg beds]
+  members:
+  - Grimmelfinger Schichten
+  - Kirchberg beds
   country: Germany
-  regions: [Baden-Württemberg]
+  regions:
+  - Baden-Württemberg
   interval: Burdigalian
   occurrences: 3
-  ma: [15.98, 20.45]
+  ma:
+  - 15.98
+  - 20.45
   id: brackwater-molasse-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Pakistan
-  regions: [Balochistan]
+  regions:
+  - Balochistan
   interval: MN 2–MN 4
   occurrences: 3
-  ma: [15.98, 22.4]
+  ma:
+  - 15.98
+  - 22.4
   id:
   - unnamed-dera-bugti-level-5-pakistan
   - unnamed-dera-bugti-level-6-pakistan
@@ -848,48 +962,65 @@ formations:
   group: ''
   members: []
   country: Tajikistan
-  regions: [Sogd]
+  regions:
+  - Sogd
   interval: Early Santonian
   occurrences: 3
-  ma: [83.6, 85.7]
+  ma:
+  - 83.6
+  - 85.7
   id: yalovach-tajikistan
 - formation: Bissekty
   group: ''
   members: []
   country: Uzbekistan
-  regions: [Navoi]
+  regions:
+  - Navoi
   interval: Middle Turonian–Late Turonian
   occurrences: 3
-  ma: [89.8, 93.9]
+  ma:
+  - 89.8
+  - 93.9
   id: bissekty-uzbekistan
 - formation: Unnamed unit
   group: ''
   members: []
   country: China
-  regions: [Fujian, Nei Mongol]
+  regions:
+  - Fujian
+  - Nei Mongol
   interval: Early Cretaceous–Houldjinian
   occurrences: 3
-  ma: [33.9, 143.1]
+  ma:
+  - 33.9
+  - 143.1
   id:
   - unnamed-houldjin-gravels-china
   - unnamed-trionyx-fuchienensis-type-site-fuchien-province-china
 - formation: Kirtland?
   group: ''
-  members: ['Hunter Wash?']
+  members:
+  - Hunter Wash?
   country: United States
-  regions: [New Mexico]
+  regions:
+  - New Mexico
   interval: Late Campanian
   occurrences: 3
-  ma: [72.2, 83.6]
+  ma:
+  - 72.2
+  - 83.6
   id: kirtland-united-states
 - formation: Chmielnik
   group: ''
   members: []
   country: Poland
-  regions: [Holy Cross Voivodeship]
+  regions:
+  - Holy Cross Voivodeship
   interval: Sarmatian
   occurrences: 3
-  ma: [11.63, 12.8]
+  ma:
+  - 11.63
+  - 12.8
   id: chmielnik-poland
 - formation: Unnamed unit
   group: ''
@@ -898,106 +1029,147 @@ formations:
   regions: []
   interval: Piacenzian
   occurrences: 2
-  ma: [2.58, 3.6]
+  ma:
+  - 2.58
+  - 3.6
   id: unnamed-bahr-el-ghazal-chad
 - formation: Unnamed unit
   group: ''
   members: []
   country: Portugal
-  regions: [Santarém]
+  regions:
+  - Santarém
   interval: MN 5–MN 6
   occurrences: 2
-  ma: [12.75, 15.98]
+  ma:
+  - 12.75
+  - 15.98
   id: unnamed-povoa-de-santarem-portugal
 - formation: Elmore
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions: [England]
+  regions:
+  - England
   interval: Lutetian
   occurrences: 2
-  ma: [41.03, 48.07]
+  ma:
+  - 41.03
+  - 48.07
   id: elmore-united-kingdom
 - formation: Shanwang
   group: ''
   members: []
   country: China
-  regions: [Jiangsu]
+  regions:
+  - Jiangsu
   interval: Burdigalian
   occurrences: 2
-  ma: [15.98, 20.45]
+  ma:
+  - 15.98
+  - 20.45
   id: shanwang-china
 - formation: Cypress Hills
   group: ''
   members: []
   country: Canada
-  regions: [Saskatchewan]
+  regions:
+  - Saskatchewan
   interval: Chadronian
   occurrences: 2
-  ma: [33.9, 37.0]
+  ma:
+  - 33.9
+  - 37.0
   id: cypress-hills-canada
 - formation: Unnamed unit
   group: ''
   members: []
   country: Switzerland
-  regions: [Thurgau]
+  regions:
+  - Thurgau
   interval: Burdigalian–MN 7 + 8
   occurrences: 2
-  ma: [11.1, 20.45]
+  ma:
+  - 11.1
+  - 20.45
   id: unnamed-fischbach-600m-helsighausen-thurgau-switzerland
 - formation: Baruungoyot
   group: ''
   members: []
   country: Mongolia
-  regions: [Omnogov]
+  regions:
+  - Omnogov
   interval: Middle Campanian–Late Campanian
   occurrences: 2
-  ma: [72.2, 83.6]
+  ma:
+  - 72.2
+  - 83.6
   id: baruungoyot-mongolia
 - formation: Uinta
   group: ''
-  members: [Myton, Wagonhound]
+  members:
+  - Myton
+  - Wagonhound
   country: United States
-  regions: [Utah]
+  regions:
+  - Utah
   interval: Uintan
   occurrences: 2
-  ma: [39.7, 45.9]
+  ma:
+  - 39.7
+  - 45.9
   id: uinta-united-states
 - formation: Unnamed unit
   group: ''
-  members: [Kulbikin]
+  members:
+  - Kulbikin
   country: Uzbekistan
-  regions: [Karakalpakistan, Navoi]
+  regions:
+  - Karakalpakistan
+  - Navoi
   interval: Late Albian–Cenomanian
   occurrences: 2
-  ma: [93.9, 106.3]
-  id: [khodzhakul-uzbekistan, unnamed-itemir-i-uzbekistan]
+  ma:
+  - 93.9
+  - 106.3
+  id:
+  - khodzhakul-uzbekistan
+  - unnamed-itemir-i-uzbekistan
 - formation: Syuksyuk
   group: ''
   members: []
   country: Kazakhstan
-  regions: [Turkistan]
+  regions:
+  - Turkistan
   interval: Santonian
   occurrences: 2
-  ma: [83.6, 85.7]
+  ma:
+  - 83.6
+  - 85.7
   id: syuksyuk-kazakhstan
 - formation: Lignites de Soissonais
   group: ''
   members: []
   country: France
-  regions: [Marne]
+  regions:
+  - Marne
   interval: Ypresian
   occurrences: 2
-  ma: [48.07, 56.0]
+  ma:
+  - 48.07
+  - 56.0
   id: lignites-de-soissonais-france
 - formation: Sables a Unios et Teredines
   group: ''
   members: []
   country: France
-  regions: [Marne]
+  regions:
+  - Marne
   interval: Ypresian
   occurrences: 2
-  ma: [48.07, 56.0]
+  ma:
+  - 48.07
+  - 56.0
   id: sables-a-unios-et-teredines-france
 - formation: Unnamed unit
   group: ''
@@ -1006,17 +1178,27 @@ formations:
   regions: []
   interval: Late Eocene–Early Oligocene
   occurrences: 2
-  ma: [27.3, 37.71]
-  id: [kusto-kazakhstan, unnamed-konur-kura-kazakhstan]
+  ma:
+  - 27.3
+  - 37.71
+  id:
+  - kusto-kazakhstan
+  - unnamed-konur-kura-kazakhstan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Austria
-  regions: [Lower, Vienna]
+  regions:
+  - Lower
+  - Vienna
   interval: Serravallian–Tortonian
   occurrences: 2
-  ma: [7.246, 13.82]
-  id: [unnamed-gramatneusiedl-austria, unnamed-tegel-von-hernals-austria]
+  ma:
+  - 7.246
+  - 13.82
+  id:
+  - unnamed-gramatneusiedl-austria
+  - unnamed-tegel-von-hernals-austria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -1024,16 +1206,23 @@ formations:
   regions: []
   interval: Early Miocene
   occurrences: 2
-  ma: [15.98, 23.04]
-  id: [unnamed-drtije-slovenia, unnamed-soteski-slovenia]
+  ma:
+  - 15.98
+  - 23.04
+  id:
+  - unnamed-drtije-slovenia
+  - unnamed-soteski-slovenia
 - formation: Goliad
   group: ''
   members: []
   country: United States
-  regions: [Texas]
+  regions:
+  - Texas
   interval: Clarendonian
   occurrences: 2
-  ma: [9.4, 12.5]
+  ma:
+  - 9.4
+  - 12.5
   id: goliad-united-states
 - formation: Unnamed unit
   group: ''
@@ -1042,52 +1231,71 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 2
-  ma: [0.0, 0.0117]
-  id: [unnamed-esh-shaheinab-sudan, unnamed-khartoum-hospital-sudan]
+  ma:
+  - 0.0
+  - 0.0117
+  id:
+  - unnamed-esh-shaheinab-sudan
+  - unnamed-khartoum-hospital-sudan
 - formation: Stone City
   group: Claiborne
   members: []
   country: United States
-  regions: [Texas]
+  regions:
+  - Texas
   interval: Lutetian
   occurrences: 2
-  ma: [41.03, 48.07]
+  ma:
+  - 41.03
+  - 48.07
   id: stone-city-united-states
 - formation: Menefee
   group: Mesaverde
   members: []
   country: United States
-  regions: [New Mexico]
+  regions:
+  - New Mexico
   interval: Campanian
   occurrences: 2
-  ma: [72.2, 83.6]
+  ma:
+  - 72.2
+  - 83.6
   id: menefee-united-states
 - formation: Babladanga
   group: ''
   members: []
   country: India
-  regions: [West Bengal]
+  regions:
+  - West Bengal
   interval: Late Pleistocene–Holocene
   occurrences: 1
-  ma: [0.0, 0.129]
+  ma:
+  - 0.0
+  - 0.129
   id: babladanga-india
 - formation: Unnamed unit
   group: ''
   members: []
   country: Indonesia
-  regions: [Java]
+  regions:
+  - Java
   interval: Holocene
   occurrences: 1
-  ma: [0.0, 0.0117]
+  ma:
+  - 0.0
+  - 0.0117
   id: unnamed-wajak-cave-mammal-fauna-indonesia
 - formation: Wasatch
   group: ''
   members: []
   country: United States
-  regions: [Wyoming]
+  regions:
+  - Wyoming
   interval: Bridgerian
   occurrences: 1
-  ma: [45.9, 51.1]
+  ma:
+  - 45.9
+  - 51.1
   id: wasatch-united-states
 - formation: Kaiso Village
   group: Albertine
@@ -1096,7 +1304,9 @@ formations:
   regions: []
   interval: Late Pliocene–Late Pleistocene
   occurrences: 1
-  ma: [0.0117, 3.6]
+  ma:
+  - 0.0117
+  - 3.6
   id: kaiso-village-uganda
 - formation: Chiwondo
   group: ''
@@ -1105,106 +1315,145 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma: [2.58, 5.333]
+  ma:
+  - 2.58
+  - 5.333
   id: chiwondo-malawi
 - formation: Gebel Silsila-YCS
   group: ''
-  members: [Darau]
+  members:
+  - Darau
   country: Egypt
-  regions: [Kom Ombo Plain]
+  regions:
+  - Kom Ombo Plain
   interval: Pleistocene
   occurrences: 1
-  ma: [0.0117, 2.58]
+  ma:
+  - 0.0117
+  - 2.58
   id: gebel-silsila-ycs-egypt
 - formation: Muluk
   group: ''
-  members: [Profile C]
+  members:
+  - Profile C
   country: Egypt
   regions: []
   interval: Late Pliocene
   occurrences: 1
-  ma: [2.58, 3.6]
+  ma:
+  - 2.58
+  - 3.6
   id: muluk-egypt
 - formation: Olcott
   group: ''
-  members: [subcycle 1]
+  members:
+  - subcycle 1
   country: United States
-  regions: [Nebraska]
+  regions:
+  - Nebraska
   interval: Early Barstovian
   occurrences: 1
-  ma: [12.5, 16.3]
+  ma:
+  - 12.5
+  - 16.3
   id: olcott-united-states
 - formation: Bynunah
   group: ''
   members: []
   country: United Arab Emirates
-  regions: [Abu Dhabi]
+  regions:
+  - Abu Dhabi
   interval: Late Miocene
   occurrences: 1
-  ma: [5.333, 11.63]
+  ma:
+  - 5.333
+  - 11.63
   id: bynunah-united-arab-emirates
 - formation: Kameyama
   group: Agé
   members: []
   country: Japan
-  regions: [Mie]
+  regions:
+  - Mie
   interval: Late Pliocene
   occurrences: 1
-  ma: [2.58, 3.6]
+  ma:
+  - 2.58
+  - 3.6
   id: kameyama-japan
 - formation: Beglia
   group: ''
   members: []
   country: Tunisia
-  regions: [Gafsa]
+  regions:
+  - Gafsa
   interval: Serravallian–Tortonian
   occurrences: 1
-  ma: [7.246, 13.82]
+  ma:
+  - 7.246
+  - 13.82
   id: beglia-tunisia
 - formation: Creechbarrow Limestone
   group: ''
   members: []
   country: United Kingdom
-  regions: [England]
+  regions:
+  - England
   interval: Bartonian
   occurrences: 1
-  ma: [37.71, 41.03]
+  ma:
+  - 37.71
+  - 41.03
   id: creechbarrow-limestone-united-kingdom
 - formation: Chinji
   group: Siwalik
   members: []
   country: Pakistan
-  regions: [Minanwali]
+  regions:
+  - Minanwali
   interval: Middle Miocene–Tortonian
   occurrences: 1
-  ma: [7.246, 15.98]
+  ma:
+  - 7.246
+  - 15.98
   id: chinji-pakistan
 - formation: Blackheath Beds
   group: ''
-  members: [Abbey Wood]
+  members:
+  - Abbey Wood
   country: United Kingdom
-  regions: [England]
+  regions:
+  - England
   interval: Ypresian
   occurrences: 1
-  ma: [48.07, 56.0]
+  ma:
+  - 48.07
+  - 56.0
   id: blackheath-beds-united-kingdom
 - formation: Headon Hill
   group: ''
-  members: [Totland Bay]
+  members:
+  - Totland Bay
   country: United Kingdom
-  regions: [England]
+  regions:
+  - England
   interval: MP 17A–MP 17B
   occurrences: 1
-  ma: [33.9, 37.71]
+  ma:
+  - 33.9
+  - 37.71
   id: headon-hill-united-kingdom
 - formation: Barton Beds
   group: ''
   members: []
   country: United Kingdom
-  regions: [England]
+  regions:
+  - England
   interval: Bartonian
   occurrences: 1
-  ma: [37.71, 41.03]
+  ma:
+  - 37.71
+  - 41.03
   id: barton-beds-united-kingdom
 - formation: Marada
   group: ''
@@ -1213,34 +1462,46 @@ formations:
   regions: []
   interval: Aquitanian–Burdigalian
   occurrences: 1
-  ma: [15.98, 23.04]
+  ma:
+  - 15.98
+  - 23.04
   id: marada-libya
 - formation: Ainoshima
   group: Ashiya
   members: []
   country: Japan
-  regions: [Fukuoka]
+  regions:
+  - Fukuoka
   interval: Chattian
   occurrences: 1
-  ma: [23.04, 27.3]
+  ma:
+  - 23.04
+  - 27.3
   id: ainoshima-japan
 - formation: Ville
   group: ''
-  members: [Frimmersdorf]
+  members:
+  - Frimmersdorf
   country: Germany
   regions: []
   interval: MN 5
   occurrences: 1
-  ma: [13.82, 15.98]
+  ma:
+  - 13.82
+  - 15.98
   id: ville-germany
 - formation: Orizzonte di Roncà
   group: ''
-  members: [Nummulitic limestone]
+  members:
+  - Nummulitic limestone
   country: Italy
-  regions: [Verona]
+  regions:
+  - Verona
   interval: Bartonian
   occurrences: 1
-  ma: [37.71, 41.03]
+  ma:
+  - 37.71
+  - 41.03
   id: orizzonte-di-ronca-italy
 - formation: Grund
   group: ''
@@ -1249,25 +1510,33 @@ formations:
   regions: []
   interval: MN 5
   occurrences: 1
-  ma: [13.82, 15.98]
+  ma:
+  - 13.82
+  - 15.98
   id: grund-austria
 - formation: Santa Maria di Ciciliano
   group: ''
   members: []
   country: Italy
-  regions: [Umbria]
+  regions:
+  - Umbria
   interval: Pliocene–Pleistocene
   occurrences: 1
-  ma: [0.0117, 5.333]
+  ma:
+  - 0.0117
+  - 5.333
   id: santa-maria-di-ciciliano-italy
 - formation: Wessex
   group: Wealden
   members: []
   country: United Kingdom
-  regions: [England]
+  regions:
+  - England
   interval: Late Barremian
   occurrences: 1
-  ma: [121.4, 125.77]
+  ma:
+  - 121.4
+  - 125.77
   id: wessex-united-kingdom
 - formation: Libano Sandstone
   group: ''
@@ -1276,7 +1545,9 @@ formations:
   regions: []
   interval: Aquitanian
   occurrences: 1
-  ma: [20.45, 23.04]
+  ma:
+  - 20.45
+  - 23.04
   id: libano-sandstone-italy
 - formation: Burgeschleinitz
   group: ''
@@ -1285,34 +1556,45 @@ formations:
   regions: []
   interval: Burdigalian
   occurrences: 1
-  ma: [15.98, 20.45]
+  ma:
+  - 15.98
+  - 20.45
   id: burgeschleinitz-austria
 - formation: Judith River
   group: Montana
   members: []
   country: United States
-  regions: [Montana]
+  regions:
+  - Montana
   interval: Middle Campanian–Late Campanian
   occurrences: 1
-  ma: [72.2, 83.6]
+  ma:
+  - 72.2
+  - 83.6
   id: judith-river-united-states
 - formation: Studienka
   group: ''
-  members: [Sandberg]
+  members:
+  - Sandberg
   country: Slovakia
   regions: []
   interval: MN 6–MN 7 + 8
   occurrences: 1
-  ma: [11.1, 13.82]
+  ma:
+  - 11.1
+  - 13.82
   id: studienka-slovakia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Ukraine
-  regions: [Crimea]
+  regions:
+  - Crimea
   interval: Sarmatian
   occurrences: 1
-  ma: [11.63, 12.8]
+  ma:
+  - 11.63
+  - 12.8
   id: unnamed-sevastopol-ukraine
 - formation: Melker Sand
   group: ''
@@ -1321,151 +1603,206 @@ formations:
   regions: []
   interval: Aquitanian
   occurrences: 1
-  ma: [20.45, 23.04]
+  ma:
+  - 20.45
+  - 23.04
   id: melker-sand-austria
 - formation: Citronelle
   group: ''
-  members: [lower]
+  members:
+  - lower
   country: United States
-  regions: [Alabama]
+  regions:
+  - Alabama
   interval: Hemphillian
   occurrences: 1
-  ma: [4.7, 9.4]
+  ma:
+  - 4.7
+  - 9.4
   id: citronelle-united-states
 - formation: Chadron
   group: ''
-  members: [Ahearn]
+  members:
+  - Ahearn
   country: United States
-  regions: [South Dakota]
+  regions:
+  - South Dakota
   interval: Chadronian
   occurrences: 1
-  ma: [33.9, 37.0]
+  ma:
+  - 33.9
+  - 37.0
   id: chadron-united-states
 - formation: Cloverly
   group: ''
-  members: [Himes]
+  members:
+  - Himes
   country: United States
-  regions: [Montana]
+  regions:
+  - Montana
   interval: Albian
   occurrences: 1
-  ma: [100.5, 113.2]
+  ma:
+  - 100.5
+  - 113.2
   id: cloverly-united-states
 - formation: Buchak
   group: ''
   members: []
   country: Ukraine
-  regions: [Luhansk]
+  regions:
+  - Luhansk
   interval: Lutetian
   occurrences: 1
-  ma: [41.03, 48.07]
+  ma:
+  - 41.03
+  - 48.07
   id: buchak-ukraine
 - formation: Hell Creek
   group: Montana
   members: []
   country: United States
-  regions: [North Dakota]
+  regions:
+  - North Dakota
   interval: Late Maastrichtian
   occurrences: 1
-  ma: [66.0, 72.2]
+  ma:
+  - 66.0
+  - 72.2
   id: hell-creek-united-states
 - formation: Agua Nueva
   group: ''
-  members: [Vallecillo Platy Limestone]
+  members:
+  - Vallecillo Platy Limestone
   country: Mexico
-  regions: [Nuevo León]
+  regions:
+  - Nuevo León
   interval: Early Turonian
   occurrences: 1
-  ma: [89.8, 93.9]
+  ma:
+  - 89.8
+  - 93.9
   id: agua-nueva-mexico
 - formation: Frenchman
   group: ''
   members: []
   country: Canada
-  regions: [Saskatchewan]
+  regions:
+  - Saskatchewan
   interval: Lancian
   occurrences: 1
-  ma: [66.0, 72.2]
+  ma:
+  - 66.0
+  - 72.2
   id: frenchman-canada
 - formation: Baynshire
   group: ''
   members: []
   country: Mongolia
-  regions: [Dornogov]
+  regions:
+  - Dornogov
   interval: Cenomanian–Santonian
   occurrences: 1
-  ma: [83.6, 100.5]
+  ma:
+  - 83.6
+  - 100.5
   id: baynshire-mongolia
 - formation: Ojo Alamo
   group: ''
-  members: [Naashoibito]
+  members:
+  - Naashoibito
   country: United States
-  regions: [New Mexico]
+  regions:
+  - New Mexico
   interval: Late Maastrichtian
   occurrences: 1
-  ma: [66.0, 72.2]
+  ma:
+  - 66.0
+  - 72.2
   id: ojo-alamo-united-states
 - formation: Goler
   group: ''
   members: []
   country: United States
-  regions: [California]
+  regions:
+  - California
   interval: Tiffanian
   occurrences: 1
-  ma: [57.5, 60.9]
+  ma:
+  - 57.5
+  - 60.9
   id: goler-united-states
 - formation: Chengzihe
   group: Jixi
   members: []
   country: China
-  regions: [Heilongjiang]
+  regions:
+  - Heilongjiang
   interval: Aptian–Albian
   occurrences: 1
-  ma: [100.5, 121.4]
+  ma:
+  - 100.5
+  - 121.4
   id: chengzihe-china
 - formation: Cypress HIlls
   group: ''
   members: []
   country: Canada
-  regions: [Saskatchewan]
+  regions:
+  - Saskatchewan
   interval: Chadronian
   occurrences: 1
-  ma: [33.9, 37.0]
+  ma:
+  - 33.9
+  - 37.0
   id: cypress-hills-canada
 - formation: Saint-Papoul
   group: ''
   members: []
   country: France
-  regions: [Aude]
+  regions:
+  - Aude
   interval: Ypresian
   occurrences: 1
-  ma: [48.07, 56.0]
+  ma:
+  - 48.07
+  - 56.0
   id: saint-papoul-france
 - formation: Shara Murum
   group: ''
   members: []
   country: China
-  regions: [Nei Mongol]
+  regions:
+  - Nei Mongol
   interval: Middle Eocene
   occurrences: 1
-  ma: [37.71, 48.07]
+  ma:
+  - 37.71
+  - 48.07
   id: shara-murum-china
 - formation: Irdin Manha
   group: ''
   members: []
   country: China
-  regions: [Inner Mongolia]
+  regions:
+  - Inner Mongolia
   interval: Middle Eocene
   occurrences: 1
-  ma: [37.71, 48.07]
+  ma:
+  - 37.71
+  - 48.07
   id: irdin-manha-china
 - formation: Niushan
   group: ''
   members: []
   country: China
-  regions: [Shandong]
+  regions:
+  - Shandong
   interval: Early Eocene
   occurrences: 1
-  ma: [48.07, 56.0]
+  ma:
+  - 48.07
+  - 56.0
   id: niushan-china
 - formation: Betpakdala
   group: ''
@@ -1474,106 +1811,142 @@ formations:
   regions: []
   interval: Early Oligocene
   occurrences: 1
-  ma: [27.3, 33.9]
+  ma:
+  - 27.3
+  - 33.9
   id: betpakdala-kazakhstan
 - formation: Sobrarbe
   group: ''
   members: []
   country: Spain
-  regions: [Huesca]
+  regions:
+  - Huesca
   interval: Lutetian
   occurrences: 1
-  ma: [41.03, 48.07]
+  ma:
+  - 41.03
+  - 48.07
   id: sobrarbe-spain
 - formation: Grès et Marnes de Bois d'Asson
   group: ''
   members: []
   country: France
-  regions: [Alpes-de-Haute-Provence]
+  regions:
+  - Alpes-de-Haute-Provence
   interval: Chattian
   occurrences: 1
-  ma: [23.04, 27.3]
+  ma:
+  - 23.04
+  - 27.3
   id: gres-et-marnes-de-bois-d-asson-france
 - formation: Sables de Bracheux
   group: ''
   members: []
   country: France
-  regions: [Champagne-Ardenne]
+  regions:
+  - Champagne-Ardenne
   interval: Thanetian
   occurrences: 1
-  ma: [56.0, 59.24]
+  ma:
+  - 56.0
+  - 59.24
   id: sables-de-bracheux-france
 - formation: Sables du Castrais
   group: ''
   members: []
   country: France
-  regions: [Aude]
+  regions:
+  - Aude
   interval: Ypresian–Bartonian
   occurrences: 1
-  ma: [37.71, 56.0]
+  ma:
+  - 37.71
+  - 56.0
   id: sables-du-castrais-france
 - formation: Châlons-sur-Vesle
   group: ''
   members: []
   country: France
-  regions: [Champagne-Ardenne]
+  regions:
+  - Champagne-Ardenne
   interval: Thanetian
   occurrences: 1
-  ma: [56.0, 59.24]
+  ma:
+  - 56.0
+  - 59.24
   id: chalons-sur-vesle-france
 - formation: Conglomérat de Cernay
   group: ''
   members: []
   country: France
-  regions: [Champagne-Ardenne]
+  regions:
+  - Champagne-Ardenne
   interval: Thanetian
   occurrences: 1
-  ma: [56.0, 59.24]
+  ma:
+  - 56.0
+  - 59.24
   id: conglomerat-de-cernay-france
 - formation: Sables de l'Orleanais
   group: ''
   members: []
   country: France
-  regions: [Loiret]
+  regions:
+  - Loiret
   interval: Burdigalian
   occurrences: 1
-  ma: [15.98, 20.45]
+  ma:
+  - 15.98
+  - 20.45
   id: sables-de-l-orleanais-france
 - formation: Xinyu
   group: ''
-  members: [Ningjiashan]
+  members:
+  - Ningjiashan
   country: China
-  regions: [Jiangxi]
+  regions:
+  - Jiangxi
   interval: Early Eocene
   occurrences: 1
-  ma: [48.07, 56.0]
+  ma:
+  - 48.07
+  - 56.0
   id: xinyu-china
 - formation: Kuyal'nikian
   group: ''
   members: []
   country: Ukraine
-  regions: [Odessa]
+  regions:
+  - Odessa
   interval: Pliocene
   occurrences: 1
-  ma: [2.58, 5.333]
+  ma:
+  - 2.58
+  - 5.333
   id: kuyal-nikian-ukraine
 - formation: Tuglu
   group: ''
   members: []
   country: Turkey
-  regions: [Cankiri]
+  regions:
+  - Cankiri
   interval: Late Miocene
   occurrences: 1
-  ma: [5.333, 11.63]
+  ma:
+  - 5.333
+  - 11.63
   id: tuglu-turkey
 - formation: Yalakdere
   group: ''
   members: []
   country: Turkey
-  regions: [Yalova]
+  regions:
+  - Yalova
   interval: Tortonian
   occurrences: 1
-  ma: [7.246, 11.63]
+  ma:
+  - 7.246
+  - 11.63
   id: yalakdere-turkey
 - formation: Bohlen
   group: ''
@@ -1582,7 +1955,9 @@ formations:
   regions: []
   interval: MP 22
   occurrences: 1
-  ma: [27.3, 33.9]
+  ma:
+  - 27.3
+  - 33.9
   id: bohlen-germany
 - formation: Cluj Limestone
   group: ''
@@ -1591,16 +1966,21 @@ formations:
   regions: []
   interval: Priabonian
   occurrences: 1
-  ma: [33.9, 37.71]
+  ma:
+  - 33.9
+  - 37.71
   id: cluj-limestone-romania
 - formation: Brule
   group: ''
   members: []
   country: United States
-  regions: [North Dakota]
+  regions:
+  - North Dakota
   interval: Orellan
   occurrences: 1
-  ma: [31.8, 33.9]
+  ma:
+  - 31.8
+  - 33.9
   id: brule-united-states
 - formation: Chilikty
   group: ''
@@ -1609,52 +1989,70 @@ formations:
   regions: []
   interval: Early Oligocene
   occurrences: 1
-  ma: [27.3, 33.9]
+  ma:
+  - 27.3
+  - 33.9
   id: chilikty-kazakhstan
 - formation: Bayraktepe
   group: ''
-  members: [Dutludere]
+  members:
+  - Dutludere
   country: Turkey
   regions: []
   interval: Late Miocene
   occurrences: 1
-  ma: [5.333, 11.63]
+  ma:
+  - 5.333
+  - 11.63
   id: bayraktepe-turkey
 - formation: Laa
   group: ''
   members: []
   country: Austria
-  regions: [Niederösterreich]
+  regions:
+  - Niederösterreich
   interval: MN 5
   occurrences: 1
-  ma: [13.82, 15.98]
+  ma:
+  - 13.82
+  - 15.98
   id: laa-austria
 - formation: Coosawatchie
   group: Hawthorne
   members: []
   country: United States
-  regions: [South Carolina]
+  regions:
+  - South Carolina
   interval: Serravallian
   occurrences: 1
-  ma: [11.63, 13.82]
+  ma:
+  - 11.63
+  - 13.82
   id: coosawatchie-united-states
 - formation: Gar El Muluk
   group: ''
   members: []
   country: Egypt
-  regions: [Al Buhayrah]
+  regions:
+  - Al Buhayrah
   interval: Late Pliocene
   occurrences: 1
-  ma: [2.58, 3.6]
+  ma:
+  - 2.58
+  - 3.6
   id: gar-el-muluk-egypt
 - formation: Tienen
   group: ''
-  members: [Erquelinnes Sand]
+  members:
+  - Erquelinnes Sand
   country: Belgium
-  regions: [Hainaut]
+  regions:
+  - Hainaut
   interval: Ypresian
   occurrences: 1
-  ma: [48.07, 56.0]
+  ma:
+  - 48.07
+  - 56.0
   id: tienen-belgium
 - formation: Unnamed unit
   group: ''
@@ -1663,16 +2061,21 @@ formations:
   regions: []
   interval: Badenian
   occurrences: 1
-  ma: [12.8, 13.82]
+  ma:
+  - 12.8
+  - 13.82
   id: unnamed-devinska-nova-ves-sandberg-slovakia
 - formation: Hainin
   group: ''
   members: []
   country: Belgium
-  regions: [Hainaut]
+  regions:
+  - Hainaut
   interval: Danian
   occurrences: 1
-  ma: [61.66, 66.0]
+  ma:
+  - 61.66
+  - 66.0
   id: hainin-belgium
 - formation: Unnamed unit
   group: ''
@@ -1681,70 +2084,95 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma: [0.0, 0.0117]
+  ma:
+  - 0.0
+  - 0.0117
   id: unnamed-hassi-el-abiod-mali
 - formation: Sahabi
   group: ''
-  members: [U-2]
+  members:
+  - U-2
   country: Libya
   regions: []
   interval: Messinian
   occurrences: 1
-  ma: [5.333, 7.246]
+  ma:
+  - 5.333
+  - 7.246
   id: sahabi-libya
 - formation: Molasse de Carcassonne
   group: ''
   members: []
   country: France
-  regions: [Occitanie]
+  regions:
+  - Occitanie
   interval: Ypresian–Lutetian
   occurrences: 1
-  ma: [41.03, 56.0]
+  ma:
+  - 41.03
+  - 56.0
   id: molasse-de-carcassonne-france
 - formation: Vic–Manlleu marls
   group: ''
-  members: [La Guixa–Gurb]
+  members:
+  - La Guixa–Gurb
   country: Spain
-  regions: [Catalonia]
+  regions:
+  - Catalonia
   interval: Priabonian
   occurrences: 1
-  ma: [33.9, 37.71]
+  ma:
+  - 33.9
+  - 37.71
   id: vicmanlleu-marls-spain
 - formation: Unnamed unit
   group: ''
-  members: [Bermoti]
+  members:
+  - Bermoti
   country: India
-  regions: [Gujarat]
+  regions:
+  - Gujarat
   interval: Early Miocene
   occurrences: 1
-  ma: [15.98, 23.04]
+  ma:
+  - 15.98
+  - 23.04
   id: unnamed-matanomadh-miocene-india
 - formation: Harudi
   group: ''
   members: []
   country: India
-  regions: [Gujarat]
+  regions:
+  - Gujarat
   interval: Bartonian
   occurrences: 1
-  ma: [37.71, 41.03]
+  ma:
+  - 37.71
+  - 41.03
   id: harudi-india
 - formation: Khari Nadi
   group: ''
   members: []
   country: India
-  regions: [Kachchh]
+  regions:
+  - Kachchh
   interval: Aquitanian
   occurrences: 1
-  ma: [20.45, 23.04]
+  ma:
+  - 20.45
+  - 23.04
   id: khari-nadi-india
 - formation: Unnamed unit
   group: ''
   members: []
   country: Moldova
-  regions: [Chișinău]
+  regions:
+  - Chișinău
   interval: Serravallian
   occurrences: 1
-  ma: [11.63, 13.82]
+  ma:
+  - 11.63
+  - 13.82
   id: unnamed-otovasca-lower-sarmatian-moldova
 - formation: Unnamed unit
   group: ''
@@ -1753,61 +2181,81 @@ formations:
   regions: []
   interval: Neogene
   occurrences: 1
-  ma: [2.58, 23.04]
+  ma:
+  - 2.58
+  - 23.04
   id: unnamed-left-bank-of-irawadi-river-myanmar
 - formation: Navesink
   group: Monmouth
   members: []
   country: United States
-  regions: [New Jersey]
+  regions:
+  - New Jersey
   interval: Late Campanian
   occurrences: 1
-  ma: [72.2, 83.6]
+  ma:
+  - 72.2
+  - 83.6
   id: navesink-united-states
 - formation: Viștea Limestone
   group: ''
   members: []
   country: Romania
-  regions: [Cluj-Napoca]
+  regions:
+  - Cluj-Napoca
   interval: Priabonian
   occurrences: 1
-  ma: [33.9, 37.71]
+  ma:
+  - 33.9
+  - 37.71
   id: vistea-limestone-romania
 - formation: Valea Nadăşului
   group: ''
   members: []
   country: Romania
-  regions: [Cluj]
+  regions:
+  - Cluj
   interval: Priabonian
   occurrences: 1
-  ma: [33.9, 37.71]
+  ma:
+  - 33.9
+  - 37.71
   id: valea-nadasului-romania
 - formation: Tar Heel
   group: Black Creek
   members: []
   country: United States
-  regions: [North Carolina]
+  regions:
+  - North Carolina
   interval: Middle Campanian
   occurrences: 1
-  ma: [72.2, 83.6]
+  ma:
+  - 72.2
+  - 83.6
   id: tar-heel-united-states
 - formation: Alagteeg
   group: ''
   members: []
   country: Mongolia
-  regions: [Omngov]
+  regions:
+  - Omngov
   interval: Santonian–Campanian
   occurrences: 1
-  ma: [72.2, 85.7]
+  ma:
+  - 72.2
+  - 85.7
   id: alagteeg-mongolia
 - formation: Alzey
   group: ''
   members: []
   country: Germany
-  regions: [Rhineland-Palatinate]
+  regions:
+  - Rhineland-Palatinate
   interval: Rupelian
   occurrences: 1
-  ma: [27.3, 33.9]
+  ma:
+  - 27.3
+  - 33.9
   id: alzey-germany
 - formation: Hollabrunn­-Mistelbach
   group: ''
@@ -1816,16 +2264,22 @@ formations:
   regions: []
   interval: Vallesian
   occurrences: 1
-  ma: [8.725, 11.63]
+  ma:
+  - 8.725
+  - 11.63
   id: hollabrunn-mistelbach-austria
 - formation: Straight Cliffs
   group: ''
-  members: [Drip Tank]
+  members:
+  - Drip Tank
   country: United States
-  regions: [Utah]
+  regions:
+  - Utah
   interval: Early Campanian
   occurrences: 1
-  ma: [72.2, 83.6]
+  ma:
+  - 72.2
+  - 83.6
   id: straight-cliffs-united-states
 - formation: Unnamed unit
   group: ''
@@ -1834,7 +2288,9 @@ formations:
   regions: []
   interval: Pannonian
   occurrences: 1
-  ma: [7.246, 11.63]
+  ma:
+  - 7.246
+  - 11.63
   id: unnamed-pecsvarad-hungary
 - formation: Moghara
   group: ''
@@ -1843,29 +2299,42 @@ formations:
   regions: []
   interval: Burdigalian
   occurrences: 1
-  ma: [15.98, 20.45]
+  ma:
+  - 15.98
+  - 20.45
   id: moghara-egypt
 - formation: Unnamed unit
   group: ''
   members: []
   country: Kenya
-  regions: [Karungu]
+  regions:
+  - Karungu
   interval: Neogene
   occurrences: 1
-  ma: [2.58, 23.04]
+  ma:
+  - 2.58
+  - 23.04
   id: unnamed-karungu-kenya
 - formation: Green River
   group: ''
-  members: [Fossil Butte]
+  members:
+  - Fossil Butte
   country: United States
-  regions: [Wyoming]
+  regions:
+  - Wyoming
   interval: Wasatchian
   occurrences: 1
-  ma: [51.1, 56.0]
+  ma:
+  - 51.1
+  - 56.0
   id: green-river-united-states
 distribution:
   summary: ''
-  countries: [GA, IL, TR, UG]
+  countries:
+  - GA
+  - IL
+  - TR
+  - UG
   introduced: []
   records: 1590
   gbif_key: 2442547

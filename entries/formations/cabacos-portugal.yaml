@@ -3,7 +3,9 @@ name: Cabaços
 rank: formation
 group: ''
 country: Portugal
-regions: [Leiria, Porto de Mos]
+regions:
+- Leiria
+- Porto de Mos
 location:
   lat: 39.755
   lng: -8.869
@@ -12,9 +14,15 @@ age:
   first_ma: 161.5
   last_ma: 154.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, marine indet.]
-lithology: [mudstone, marl]
-pbdb_collections: ['69698', '196750']
+environment:
+- lagoonal/restricted shallow subtidal
+- marine indet.
+lithology:
+- mudstone
+- marl
+pbdb_collections:
+- '69698'
+- '196750'
 includes: []
 summary: ''
 paleoenvironment: ''

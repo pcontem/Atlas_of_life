@@ -3,7 +3,8 @@ name: Arroyo del Agua
 rank: formation
 group: Cutler
 country: United States
-regions: [New Mexico]
+regions:
+- New Mexico
 location:
   lat: 33.724
   lng: -99.263
@@ -12,9 +13,25 @@ age:
   first_ma: 298.9
   last_ma: 286.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., crevasse splay, lacustrine indet.]
-lithology: [claystone, mudstone, '"shale"']
-pbdb_collections: ['28261', '28264', '28267', '28270', '28272', '28273', '28276', '28277', '180382', '181075']
+environment:
+- terrestrial indet.
+- crevasse splay
+- lacustrine indet.
+lithology:
+- claystone
+- mudstone
+- '"shale"'
+pbdb_collections:
+- '28261'
+- '28264'
+- '28267'
+- '28270'
+- '28272'
+- '28273'
+- '28276'
+- '28277'
+- '180382'
+- '181075'
 includes: []
 summary: ''
 paleoenvironment: ''

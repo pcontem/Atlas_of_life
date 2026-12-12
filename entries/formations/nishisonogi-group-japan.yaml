@@ -3,7 +3,8 @@ name: Nishisonogi Group (beds not assigned to a formation)
 rank: formation
 group: Nishisonogi
 country: Japan
-regions: [Nagasaki]
+regions:
+- Nagasaki
 location:
   lat: 33.044
   lng: 129.608
@@ -12,9 +13,12 @@ age:
   first_ma: 27.3
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported]
-pbdb_collections: ['87150']
+environment:
+- marine indet.
+lithology:
+- not reported
+pbdb_collections:
+- '87150'
 includes:
 - PBDB places these beds in the Nishisonogi Group without naming the formation.
 summary: ''

@@ -3,7 +3,9 @@ name: Dinosaur Park
 rank: formation
 group: Belly River
 country: Canada
-regions: [Alberta, Saskatchewan]
+regions:
+- Alberta
+- Saskatchewan
 location:
   lat: 50.747
   lng: -111.5
@@ -25,7 +27,11 @@ environment:
 - '"floodplain"'
 - fluvial indet.
 - shoreface
-lithology: [not reported, sandstone, mudstone, claystone]
+lithology:
+- not reported
+- sandstone
+- mudstone
+- claystone
 pbdb_collections:
 - '11890'
 - '11893'

@@ -3,7 +3,8 @@ name: Hennessey
 rank: formation
 group: ''
 country: United States
-regions: [Oklahoma]
+regions:
+- Oklahoma
 location:
   lat: 35.484
   lng: -97.53
@@ -12,9 +13,19 @@ age:
   first_ma: 283.3
   last_ma: 274.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial-lacustrine indet., fluvial indet.]
-lithology: ['"shale"', not reported, '"siliciclastic"']
-pbdb_collections: ['67945', '79531', '79602', '80578']
+environment:
+- terrestrial indet.
+- fluvial-lacustrine indet.
+- fluvial indet.
+lithology:
+- '"shale"'
+- not reported
+- '"siliciclastic"'
+pbdb_collections:
+- '67945'
+- '79531'
+- '79602'
+- '80578'
 includes: []
 summary: ''
 paleoenvironment: ''

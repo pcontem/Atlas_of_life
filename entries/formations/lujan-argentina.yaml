@@ -3,7 +3,8 @@ name: Lujan
 rank: formation
 group: Upper Green Lujan
 country: Argentina
-regions: [Buenos Aires]
+regions:
+- Buenos Aires
 location:
   lat: -34.643
   lng: -59.301
@@ -12,9 +13,22 @@ age:
   first_ma: 0.4
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., pond]
-lithology: [not reported, siltstone, claystone, sandstone]
-pbdb_collections: ['71279', '71303', '125395', '142142', '232191', '232192', '242337']
+environment:
+- terrestrial indet.
+- pond
+lithology:
+- not reported
+- siltstone
+- claystone
+- sandstone
+pbdb_collections:
+- '71279'
+- '71303'
+- '125395'
+- '142142'
+- '232191'
+- '232192'
+- '242337'
 includes: []
 summary: ''
 paleoenvironment: ''

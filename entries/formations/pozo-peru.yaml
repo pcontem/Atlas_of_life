@@ -3,7 +3,9 @@ name: Pozo
 rank: formation
 group: ''
 country: Peru
-regions: [Loreto, San Martín]
+regions:
+- Loreto
+- San Martín
 location:
   lat: -7.329
   lng: -74.954
@@ -12,9 +14,26 @@ age:
   first_ma: 48.07
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet., '"floodplain"', fluvial-deltaic indet.]
-lithology: [not reported, conglomerate, claystone, sandstone]
-pbdb_collections: ['144474', '176129', '176136', '176140', '176151', '199559', '199560', '199562', '225589']
+environment:
+- fluvial indet.
+- terrestrial indet.
+- '"floodplain"'
+- fluvial-deltaic indet.
+lithology:
+- not reported
+- conglomerate
+- claystone
+- sandstone
+pbdb_collections:
+- '144474'
+- '176129'
+- '176136'
+- '176140'
+- '176151'
+- '199559'
+- '199560'
+- '199562'
+- '225589'
 includes: []
 summary: ''
 paleoenvironment: ''

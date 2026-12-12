@@ -3,7 +3,9 @@ name: Huincul
 rank: formation
 group: Neuquén
 country: Argentina
-regions: [Neuquén, Río Negro]
+regions:
+- Neuquén
+- Río Negro
 location:
   lat: -39.246
   lng: -68.948
@@ -18,7 +20,9 @@ environment:
 - '"floodplain"'
 - coarse channel fill
 - '"channel"'
-lithology: [sandstone, not reported]
+lithology:
+- sandstone
+- not reported
 pbdb_collections:
 - '28458'
 - '51946'

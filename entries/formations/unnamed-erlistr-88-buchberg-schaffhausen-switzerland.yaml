@@ -3,7 +3,11 @@ name: Unnamed beds, Erlistr. 88, Buchberg, Schaffhausen
 rank: formation
 group: ''
 country: Switzerland
-regions: [Sankt Gallen, Schaffhausen, Thurgau, Zürich]
+regions:
+- Sankt Gallen
+- Schaffhausen
+- Thurgau
+- Zürich
 location:
   lat: 47.583
   lng: 8.567
@@ -12,9 +16,12 @@ age:
   first_ma: 15.98
   last_ma: 13.82
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coarse channel fill]
-lithology: [sandstone]
-pbdb_collections: ['46267']
+environment:
+- coarse channel fill
+lithology:
+- sandstone
+pbdb_collections:
+- '46267'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,8 @@ name: Oldman
 rank: formation
 group: Belly River
 country: Canada
-regions: [Alberta]
+regions:
+- Alberta
 location:
   lat: 50.698
   lng: -111.5
@@ -20,7 +21,11 @@ environment:
 - fine channel fill
 - estuary/bay
 - coarse channel fill
-lithology: [not reported, sandstone, mudstone, siltstone]
+lithology:
+- not reported
+- sandstone
+- mudstone
+- siltstone
 pbdb_collections:
 - '11903'
 - '11915'

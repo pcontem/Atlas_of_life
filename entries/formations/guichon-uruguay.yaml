@@ -3,7 +3,8 @@ name: Guichón
 rank: formation
 group: Paysandú
 country: Uruguay
-regions: [Paysandú]
+regions:
+- Paysandú
 location:
   lat: -32.162
   lng: -57.467
@@ -12,9 +13,14 @@ age:
   first_ma: 100.5
   last_ma: 83.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet.]
-lithology: [conglomerate, sandstone]
-pbdb_collections: ['65322', '133236']
+environment:
+- fluvial indet.
+lithology:
+- conglomerate
+- sandstone
+pbdb_collections:
+- '65322'
+- '133236'
 includes: []
 summary: ''
 paleoenvironment: ''

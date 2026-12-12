@@ -3,7 +3,8 @@ name: Javelina
 rank: formation
 group: ''
 country: Mexico
-regions: [Chihuahua]
+regions:
+- Chihuahua
 location:
   lat: 29.424
   lng: -103.183
@@ -18,8 +19,22 @@ environment:
 - fluvial indet.
 - '"floodplain"'
 - lacustrine indet.
-lithology: [mudstone, sandstone, siltstone, claystone]
-pbdb_collections: ['52090', '52091', '61847', '85189', '85191', '165562', '226999', '231098', '231099', '231100']
+lithology:
+- mudstone
+- sandstone
+- siltstone
+- claystone
+pbdb_collections:
+- '52090'
+- '52091'
+- '61847'
+- '85189'
+- '85191'
+- '165562'
+- '226999'
+- '231098'
+- '231099'
+- '231100'
 includes: []
 summary: ''
 paleoenvironment: ''

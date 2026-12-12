@@ -3,7 +3,8 @@ name: Przysucha
 rank: formation
 group: ''
 country: Poland
-regions: [Swietokrzyskie]
+regions:
+- Swietokrzyskie
 location:
   lat: 50.933
   lng: 21.633
@@ -12,9 +13,12 @@ age:
   first_ma: 201.4
   last_ma: 199.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal]
-lithology: [sandstone]
-pbdb_collections: ['28334']
+environment:
+- lagoonal
+lithology:
+- sandstone
+pbdb_collections:
+- '28334'
 includes: []
 summary: ''
 paleoenvironment: ''

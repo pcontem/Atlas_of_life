@@ -3,7 +3,8 @@ name: Sarumaru
 rank: formation
 group: Minochi
 country: Japan
-regions: [Nagano]
+regions:
+- Nagano
 location:
   lat: 36.672
   lng: 138.075
@@ -12,9 +13,14 @@ age:
   first_ma: 3.6
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, coastal indet.]
-lithology: [sandstone]
-pbdb_collections: ['52231', '110133']
+environment:
+- lagoonal/restricted shallow subtidal
+- coastal indet.
+lithology:
+- sandstone
+pbdb_collections:
+- '52231'
+- '110133'
 includes: []
 summary: ''
 paleoenvironment: ''

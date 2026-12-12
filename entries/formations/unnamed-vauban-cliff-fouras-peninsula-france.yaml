@@ -3,7 +3,9 @@ name: Unnamed beds, Vauban cliff, Fouras Peninsula
 rank: formation
 group: ''
 country: France
-regions: [Nord-Pas-de-Calais, Poitou-Charentes]
+regions:
+- Nord-Pas-de-Calais
+- Poitou-Charentes
 location:
   lat: 45.989
   lng: -1.099
@@ -12,9 +14,14 @@ age:
   first_ma: 100.5
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [paralic indet., estuary/bay]
-lithology: [claystone]
-pbdb_collections: ['65421', '77232']
+environment:
+- paralic indet.
+- estuary/bay
+lithology:
+- claystone
+pbdb_collections:
+- '65421'
+- '77232'
 includes: []
 summary: ''
 paleoenvironment: ''

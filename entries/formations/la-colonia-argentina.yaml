@@ -3,7 +3,8 @@ name: La Colonia
 rank: formation
 group: ''
 country: Argentina
-regions: [Chubut]
+regions:
+- Chubut
 location:
   lat: -42.962
   lng: -67.54
@@ -12,8 +13,16 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., estuary/bay, marginal marine indet., marine indet.]
-lithology: [mudstone, siltstone, not reported, sandstone]
+environment:
+- terrestrial indet.
+- estuary/bay
+- marginal marine indet.
+- marine indet.
+lithology:
+- mudstone
+- siltstone
+- not reported
+- sandstone
 pbdb_collections:
 - '25534'
 - '36447'

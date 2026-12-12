@@ -3,7 +3,9 @@ name: Etadunna
 rank: formation
 group: ''
 country: Australia
-regions: [Queensland, South Australia]
+regions:
+- Queensland
+- South Australia
 location:
   lat: -28.781
   lng: 138.41
@@ -19,7 +21,11 @@ environment:
 - lacustrine - large
 - fluvial indet.
 - shoreface
-lithology: [not reported, claystone, sandstone, siltstone]
+lithology:
+- not reported
+- claystone
+- sandstone
+- siltstone
 pbdb_collections:
 - '28194'
 - '28306'

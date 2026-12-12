@@ -3,7 +3,11 @@ name: Unnamed beds, HQ Quarry
 rank: formation
 group: ''
 country: United States
-regions: [Colorado, Florida, Nebraska, Nevada]
+regions:
+- Colorado
+- Florida
+- Nebraska
+- Nevada
 location:
   lat: 40.5
   lng: -103.3
@@ -12,9 +16,12 @@ age:
   first_ma: 16.3
   last_ma: 12.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['231902']
+environment:
+- terrestrial indet.
+lithology:
+- not reported
+pbdb_collections:
+- '231902'
 includes: []
 summary: ''
 paleoenvironment: ''

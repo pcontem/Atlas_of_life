@@ -3,7 +3,9 @@ name: Unnamed beds, Belmont d’Azergues, Middle Toarcian
 rank: formation
 group: ''
 country: France
-regions: [Burgundy, Rhone]
+regions:
+- Burgundy
+- Rhone
 location:
   lat: 45.88
   lng: 4.669
@@ -12,9 +14,13 @@ age:
   first_ma: 182.9
   last_ma: 174.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [marl]
-pbdb_collections: ['133652', '140483']
+environment:
+- marine indet.
+lithology:
+- marl
+pbdb_collections:
+- '133652'
+- '140483'
 includes: []
 summary: ''
 paleoenvironment: ''

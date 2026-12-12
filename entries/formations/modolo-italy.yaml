@@ -3,7 +3,9 @@ name: Modolo
 rank: formation
 group: ''
 country: Italy
-regions: [Oristano, Sardinia]
+regions:
+- Oristano
+- Sardinia
 location:
   lat: 40.273
   lng: 8.508
@@ -12,9 +14,14 @@ age:
   first_ma: 20.45
   last_ma: 13.82
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported, '"limestone"']
-pbdb_collections: ['212252', '212254']
+environment:
+- marine indet.
+lithology:
+- not reported
+- '"limestone"'
+pbdb_collections:
+- '212252'
+- '212254'
 includes: []
 summary: ''
 paleoenvironment: ''

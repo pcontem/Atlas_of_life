@@ -3,7 +3,8 @@ name: Tepetate
 rank: formation
 group: ''
 country: Mexico
-regions: [Baja California Sur]
+regions:
+- Baja California Sur
 location:
   lat: 24.342
   lng: -111.028
@@ -12,9 +13,12 @@ age:
   first_ma: 48.07
   last_ma: 41.03
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [transition zone/lower shoreface]
-lithology: [siltstone]
-pbdb_collections: ['87017']
+environment:
+- transition zone/lower shoreface
+lithology:
+- siltstone
+pbdb_collections:
+- '87017'
 includes: []
 summary: ''
 paleoenvironment: ''

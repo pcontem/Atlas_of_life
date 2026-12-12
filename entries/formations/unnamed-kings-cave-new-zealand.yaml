@@ -3,7 +3,10 @@ name: Unnamed beds, Kings Cave
 rank: formation
 group: ''
 country: New Zealand
-regions: [North Island, North Otago, South Island]
+regions:
+- North Island
+- North Otago
+- South Island
 location:
   lat: -44.185
   lng: 170.79
@@ -12,9 +15,18 @@ age:
   first_ma: 0.0117
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave, terrestrial indet., mire/swamp]
-lithology: [not reported]
-pbdb_collections: ['215380', '215392', '215612', '215615', '215616']
+environment:
+- cave
+- terrestrial indet.
+- mire/swamp
+lithology:
+- not reported
+pbdb_collections:
+- '215380'
+- '215392'
+- '215612'
+- '215615'
+- '215616'
 includes: []
 summary: ''
 paleoenvironment: ''

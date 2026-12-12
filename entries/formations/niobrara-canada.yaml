@@ -3,7 +3,8 @@ name: Niobrara
 rank: formation
 group: Colorado
 country: Canada
-regions: [Manitoba]
+regions:
+- Manitoba
 location:
   lat: 38.932
   lng: -101.171
@@ -12,9 +13,18 @@ age:
   first_ma: 85.7
   last_ma: 83.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet.]
-lithology: [chalk, mudstone, not reported]
-pbdb_collections: ['31690', '107803', '117851', '117856']
+environment:
+- marine indet.
+- carbonate indet.
+lithology:
+- chalk
+- mudstone
+- not reported
+pbdb_collections:
+- '31690'
+- '107803'
+- '117851'
+- '117856'
 includes: []
 summary: ''
 paleoenvironment: ''

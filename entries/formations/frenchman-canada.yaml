@@ -3,7 +3,9 @@ name: Frenchman
 rank: formation
 group: ''
 country: Canada
-regions: [Alberta, Saskatchewan]
+regions:
+- Alberta
+- Saskatchewan
 location:
   lat: 49.38
   lng: -108.43
@@ -19,7 +21,11 @@ environment:
 - fluvial indet.
 - coarse channel fill
 - '"floodplain"'
-lithology: [not reported, sandstone, claystone, '"siliciclastic"']
+lithology:
+- not reported
+- sandstone
+- claystone
+- '"siliciclastic"'
 pbdb_collections:
 - '14551'
 - '14555'

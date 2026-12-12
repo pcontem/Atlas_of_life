@@ -3,7 +3,9 @@ name: Lias Group (beds not assigned to a formation)
 rank: formation
 group: Lias
 country: United Kingdom
-regions: [England, Scotland]
+regions:
+- England
+- Scotland
 location:
   lat: 50.825
   lng: -2.795
@@ -12,8 +14,13 @@ age:
   first_ma: 201.4
   last_ma: 174.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., carbonate indet.]
-lithology: [not reported, '"limestone"', '"shale"']
+environment:
+- marine indet.
+- carbonate indet.
+lithology:
+- not reported
+- '"limestone"'
+- '"shale"'
 pbdb_collections:
 - '71400'
 - '71401'

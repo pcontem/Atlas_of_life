@@ -3,7 +3,9 @@ name: Charkabozh
 rank: formation
 group: ''
 country: Russia
-regions: [Arkhangelsk, Komi]
+regions:
+- Arkhangelsk
+- Komi
 location:
   lat: 69.283
   lng: 49.933
@@ -12,9 +14,16 @@ age:
   first_ma: 250.8
   last_ma: 247.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [mudstone, claystone]
-pbdb_collections: ['39811', '94236', '94243', '94246']
+environment:
+- terrestrial indet.
+lithology:
+- mudstone
+- claystone
+pbdb_collections:
+- '39811'
+- '94236'
+- '94243'
+- '94246'
 includes: []
 summary: ''
 paleoenvironment: ''

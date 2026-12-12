@@ -3,7 +3,8 @@ name: Lakota
 rank: formation
 group: Inyan Kara
 country: United States
-regions: [South Dakota]
+regions:
+- South Dakota
 location:
   lat: 43.442
   lng: -103.527
@@ -12,9 +13,22 @@ age:
   first_ma: 143.1
   last_ma: 121.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lacustrine - large, fluvial indet.]
-lithology: [sandstone, not reported, mudstone]
-pbdb_collections: ['47344', '47345', '49375', '135449', '135450', '207800', '207801']
+environment:
+- terrestrial indet.
+- lacustrine - large
+- fluvial indet.
+lithology:
+- sandstone
+- not reported
+- mudstone
+pbdb_collections:
+- '47344'
+- '47345'
+- '49375'
+- '135449'
+- '135450'
+- '207800'
+- '207801'
 includes: []
 summary: ''
 paleoenvironment: ''

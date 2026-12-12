@@ -3,7 +3,10 @@ name: Unnamed beds, Haritalyangar
 rank: formation
 group: Siwalik
 country: India
-regions: [Himachal Pradesh, Madhya Pradesh, Uttar Pradesh]
+regions:
+- Himachal Pradesh
+- Madhya Pradesh
+- Uttar Pradesh
 location:
   lat: 31.533
   lng: 76.65
@@ -12,9 +15,14 @@ age:
   first_ma: 11.63
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet.]
-lithology: ['"shale"', claystone]
-pbdb_collections: ['13060', '214398']
+environment:
+- fluvial indet.
+lithology:
+- '"shale"'
+- claystone
+pbdb_collections:
+- '13060'
+- '214398'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,7 +3,10 @@ name: Unnamed beds, Dodgey's Cave
 rank: formation
 group: ''
 country: Australia
-regions: [New South Wales, Queensland, Western Australia]
+regions:
+- New South Wales
+- Queensland
+- Western Australia
 location:
   lat: -19.232
   lng: 145.418
@@ -12,9 +15,12 @@ age:
   first_ma: 0.129
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave]
-lithology: [not reported]
-pbdb_collections: ['181306']
+environment:
+- cave
+lithology:
+- not reported
+pbdb_collections:
+- '181306'
 includes: []
 summary: ''
 paleoenvironment: ''

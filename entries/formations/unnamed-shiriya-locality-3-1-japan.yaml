@@ -3,7 +3,9 @@ name: Unnamed beds, Shiriya, Locality 3-1
 rank: formation
 group: ''
 country: Japan
-regions: [Aomori, Okinawa]
+regions:
+- Aomori
+- Okinawa
 location:
   lat: 41.4
   lng: 141.429
@@ -12,9 +14,17 @@ age:
   first_ma: 0.774
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
-lithology: [not reported]
-pbdb_collections: ['101897', '101898', '101899', '195045', '195046', '210642']
+environment:
+- fissure fill
+lithology:
+- not reported
+pbdb_collections:
+- '101897'
+- '101898'
+- '101899'
+- '195045'
+- '195046'
+- '210642'
 includes: []
 summary: ''
 paleoenvironment: ''

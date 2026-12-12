@@ -3,7 +3,10 @@ name: Calvert
 rank: formation
 group: Chesapeake
 country: United States
-regions: [Delaware, Maryland, Virginia]
+regions:
+- Delaware
+- Maryland
+- Virginia
 location:
   lat: 38.518
   lng: -76.531
@@ -22,7 +25,11 @@ environment:
 - transition zone/lower shoreface
 - offshore shelf
 - marginal marine indet.
-lithology: [claystone, not reported, sandstone, marl]
+lithology:
+- claystone
+- not reported
+- sandstone
+- marl
 pbdb_collections:
 - '18516'
 - '18518'

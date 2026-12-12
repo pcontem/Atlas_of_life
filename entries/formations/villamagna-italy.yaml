@@ -3,7 +3,8 @@ name: Villamagna
 rank: formation
 group: ''
 country: Italy
-regions: [Florence]
+regions:
+- Florence
 location:
   lat: 43.607
   lng: 10.754
@@ -12,9 +13,21 @@ age:
   first_ma: 5.333
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marine indet.]
-lithology: [sandstone, not reported, claystone]
-pbdb_collections: ['45480', '96731', '96732', '96733', '96737', '96738', '96770']
+environment:
+- terrestrial indet.
+- marine indet.
+lithology:
+- sandstone
+- not reported
+- claystone
+pbdb_collections:
+- '45480'
+- '96731'
+- '96732'
+- '96733'
+- '96737'
+- '96738'
+- '96770'
 includes: []
 summary: ''
 paleoenvironment: ''

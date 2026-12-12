@@ -3,7 +3,8 @@ name: Choza
 rank: formation
 group: Clear Fork
 country: United States
-regions: [Texas]
+regions:
+- Texas
 location:
   lat: 33.817
   lng: -99.558
@@ -12,9 +13,17 @@ age:
   first_ma: 286.0
   last_ma: 274.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [pond, terrestrial indet., '"channel"']
-lithology: ['"shale"', siltstone]
-pbdb_collections: ['79601', '80574', '85362']
+environment:
+- pond
+- terrestrial indet.
+- '"channel"'
+lithology:
+- '"shale"'
+- siltstone
+pbdb_collections:
+- '79601'
+- '80574'
+- '85362'
 includes: []
 summary: ''
 paleoenvironment: ''

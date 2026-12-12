@@ -3,7 +3,8 @@ name: Argiles d'lignite du Soissonnais
 rank: formation
 group: ''
 country: France
-regions: [Oise]
+regions:
+- Oise
 location:
   lat: 49.333
   lng: 2.66
@@ -12,9 +13,12 @@ age:
   first_ma: 56.0
   last_ma: 48.07
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fine channel fill]
-lithology: [sandstone]
-pbdb_collections: ['68174']
+environment:
+- fine channel fill
+lithology:
+- sandstone
+pbdb_collections:
+- '68174'
 includes: []
 summary: ''
 paleoenvironment: ''

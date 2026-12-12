@@ -3,7 +3,8 @@ name: Palos Verdes Sand
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions:
+- California
 location:
   lat: 33.878
   lng: -118.2
@@ -12,9 +13,24 @@ age:
   first_ma: 0.21
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marine indet., foreshore, shoreface, estuary/bay]
-lithology: [sandstone, not reported]
-pbdb_collections: ['20585', '20624', '20628', '20646', '59063', '85314', '190889', '240612']
+environment:
+- terrestrial indet.
+- marine indet.
+- foreshore
+- shoreface
+- estuary/bay
+lithology:
+- sandstone
+- not reported
+pbdb_collections:
+- '20585'
+- '20624'
+- '20628'
+- '20646'
+- '59063'
+- '85314'
+- '190889'
+- '240612'
 includes: []
 summary: ''
 paleoenvironment: ''

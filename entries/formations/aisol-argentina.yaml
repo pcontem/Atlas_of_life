@@ -3,7 +3,8 @@ name: Aisol
 rank: formation
 group: ''
 country: Argentina
-regions: [Mendoza]
+regions:
+- Mendoza
 location:
   lat: -34.904
   lng: -68.524
@@ -12,9 +13,16 @@ age:
   first_ma: 21.0
   last_ma: 5.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [sandstone, not reported]
-pbdb_collections: ['189510', '189519', '189522', '211373']
+environment:
+- terrestrial indet.
+lithology:
+- sandstone
+- not reported
+pbdb_collections:
+- '189510'
+- '189519'
+- '189522'
+- '211373'
 includes: []
 summary: ''
 paleoenvironment: ''

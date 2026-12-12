@@ -3,7 +3,8 @@ name: Pongo
 rank: formation
 group: ''
 country: Peru
-regions: [Ica]
+regions:
+- Ica
 location:
   lat: -15.49
   lng: -74.752
@@ -12,9 +13,12 @@ age:
   first_ma: 1.8
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shoreface]
-lithology: [not reported]
-pbdb_collections: ['219059']
+environment:
+- shoreface
+lithology:
+- not reported
+pbdb_collections:
+- '219059'
 includes: []
 summary: ''
 paleoenvironment: ''

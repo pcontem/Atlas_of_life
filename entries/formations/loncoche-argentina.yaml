@@ -3,7 +3,8 @@ name: Loncoche
 rank: formation
 group: Malargüe
 country: Argentina
-regions: [Mendoza]
+regions:
+- Mendoza
 location:
   lat: -36.35
   lng: -69.667
@@ -12,9 +13,15 @@ age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet., terrestrial indet.]
-lithology: [siltstone, grainstone]
-pbdb_collections: ['182521', '200126']
+environment:
+- marginal marine indet.
+- terrestrial indet.
+lithology:
+- siltstone
+- grainstone
+pbdb_collections:
+- '182521'
+- '200126'
 includes: []
 summary: ''
 paleoenvironment: ''

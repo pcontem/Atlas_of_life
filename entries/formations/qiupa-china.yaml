@@ -3,7 +3,8 @@ name: Qiupa
 rank: formation
 group: Tantou
 country: China
-regions: [Henan]
+regions:
+- Henan
 location:
   lat: 34.017
   lng: 111.65
@@ -12,9 +13,19 @@ age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet., terrestrial indet.]
-lithology: [mudstone, siltstone, not reported]
-pbdb_collections: ['49800', '84996', '167889', '174234', '203216']
+environment:
+- fluvial-lacustrine indet.
+- terrestrial indet.
+lithology:
+- mudstone
+- siltstone
+- not reported
+pbdb_collections:
+- '49800'
+- '84996'
+- '167889'
+- '174234'
+- '203216'
 includes: []
 summary: ''
 paleoenvironment: ''

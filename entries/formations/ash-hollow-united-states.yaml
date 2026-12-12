@@ -3,7 +3,9 @@ name: Ash Hollow
 rank: formation
 group: Ogallala
 country: United States
-regions: [Nebraska, South Dakota]
+regions:
+- Nebraska
+- South Dakota
 location:
   lat: 42.7
   lng: -100.8
@@ -12,8 +14,15 @@ age:
   first_ma: 12.5
   last_ma: 4.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"channel"', fluvial indet.]
-lithology: [sandstone, not reported, ash, '"siliciclastic"']
+environment:
+- terrestrial indet.
+- '"channel"'
+- fluvial indet.
+lithology:
+- sandstone
+- not reported
+- ash
+- '"siliciclastic"'
 pbdb_collections:
 - '18028'
 - '18054'

@@ -3,7 +3,8 @@ name: Parachucla
 rank: formation
 group: Hawthorne
 country: United States
-regions: [Florida]
+regions:
+- Florida
 location:
   lat: 30.2
   lng: -82.781
@@ -12,9 +13,20 @@ age:
   first_ma: 29.5
   last_ma: 18.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., terrestrial indet., marginal marine indet.]
-lithology: [sandstone, not reported, dolomite]
-pbdb_collections: ['13074', '13076', '17726', '17859', '17860']
+environment:
+- marine indet.
+- terrestrial indet.
+- marginal marine indet.
+lithology:
+- sandstone
+- not reported
+- dolomite
+pbdb_collections:
+- '13074'
+- '13076'
+- '17726'
+- '17859'
+- '17860'
 includes: []
 summary: ''
 paleoenvironment: ''

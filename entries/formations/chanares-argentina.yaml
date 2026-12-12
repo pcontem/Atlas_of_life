@@ -3,7 +3,9 @@ name: Chañares
 rank: formation
 group: Agua de la Peña
 country: Argentina
-regions: [La Rioja, Rioja]
+regions:
+- La Rioja
+- Rioja
 location:
   lat: -29.833
   lng: -67.789
@@ -17,7 +19,11 @@ environment:
 - coarse channel fill
 - '"floodplain"'
 - terrestrial indet.
-lithology: [not reported, sandstone, mudstone, claystone]
+lithology:
+- not reported
+- sandstone
+- mudstone
+- claystone
 pbdb_collections:
 - '13003'
 - '13271'

@@ -3,7 +3,9 @@ name: Unnamed beds, Dikbosch 2
 rank: formation
 group: ''
 country: South Africa
-regions: [Gauteng, Orange Free]
+regions:
+- Gauteng
+- Orange Free
 location:
   lat: -28.652
   lng: 23.902
@@ -12,9 +14,13 @@ age:
   first_ma: 2.58
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave]
-lithology: [sandstone]
-pbdb_collections: ['21867', '21868']
+environment:
+- cave
+lithology:
+- sandstone
+pbdb_collections:
+- '21867'
+- '21868'
 includes: []
 summary: ''
 paleoenvironment: ''

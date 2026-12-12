@@ -3,7 +3,10 @@ name: Unnamed beds, Ries
 rank: formation
 group: ''
 country: United States
-regions: [Montana, Utah, Wyoming]
+regions:
+- Montana
+- Utah
+- Wyoming
 location:
   lat: 44.731
   lng: -108.683
@@ -12,9 +15,11 @@ age:
   first_ma: 57.5
   last_ma: 56.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
+environment:
+- terrestrial indet.
 lithology: []
-pbdb_collections: ['15093']
+pbdb_collections:
+- '15093'
 includes: []
 summary: ''
 paleoenvironment: ''

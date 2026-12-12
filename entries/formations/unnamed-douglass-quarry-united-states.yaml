@@ -3,7 +3,13 @@ name: Unnamed beds, Douglass Quarry
 rank: formation
 group: ''
 country: United States
-regions: [California, Colorado, Montana, New Mexico, Utah, Wyoming]
+regions:
+- California
+- Colorado
+- Montana
+- New Mexico
+- Utah
+- Wyoming
 location:
   lat: 45.8
   lng: -109.8
@@ -12,9 +18,11 @@ age:
   first_ma: 60.9
   last_ma: 57.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
+environment:
+- terrestrial indet.
 lithology: []
-pbdb_collections: ['15025']
+pbdb_collections:
+- '15025'
 includes: []
 summary: ''
 paleoenvironment: ''

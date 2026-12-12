@@ -3,7 +3,10 @@ name: Conques
 rank: formation
 group: Tremp
 country: Spain
-regions: [Aragón, Cataluña, Lleida]
+regions:
+- Aragón
+- Cataluña
+- Lleida
 location:
   lat: 42.16
   lng: 0.973
@@ -20,9 +23,23 @@ environment:
 - '"floodplain"'
 - fluvial indet.
 - '"channel"'
-lithology: [sandstone, '"shale"', mudstone, not reported]
-pbdb_collections: ['36380', '45439', '45440', '67138', '111895', '139461', '148949', '148953', '171037', '171099',
-  '207033']
+lithology:
+- sandstone
+- '"shale"'
+- mudstone
+- not reported
+pbdb_collections:
+- '36380'
+- '45439'
+- '45440'
+- '67138'
+- '111895'
+- '139461'
+- '148949'
+- '148953'
+- '171037'
+- '171099'
+- '207033'
 includes: []
 summary: ''
 paleoenvironment: ''

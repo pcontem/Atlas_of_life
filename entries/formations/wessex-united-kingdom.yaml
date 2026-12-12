@@ -3,7 +3,9 @@ name: Wessex
 rank: formation
 group: Wealden
 country: United Kingdom
-regions: [England, Isle of Wight]
+regions:
+- England
+- Isle of Wight
 location:
   lat: 50.649
   lng: -1.434
@@ -21,7 +23,11 @@ environment:
 - alluvial fan
 - '"floodplain"'
 - pond
-lithology: [not reported, claystone, marl, sandstone]
+lithology:
+- not reported
+- claystone
+- marl
+- sandstone
 pbdb_collections:
 - '26791'
 - '26799'

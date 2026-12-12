@@ -3,7 +3,9 @@ name: Unnamed beds, Camel Sputum Site
 rank: formation
 group: ''
 country: Australia
-regions: [Queensland, South Australia]
+regions:
+- Queensland
+- South Australia
 location:
   lat: -19.083
   lng: 138.717
@@ -12,8 +14,13 @@ age:
   first_ma: 33.9
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., cave]
-lithology: ['"carbonate"', not reported, '"limestone"']
+environment:
+- terrestrial indet.
+- cave
+lithology:
+- '"carbonate"'
+- not reported
+- '"limestone"'
 pbdb_collections:
 - '106496'
 - '106498'
