@@ -1,0 +1,91 @@
+name: Prosarcodon
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: 'PBDB family Sarcodontidae (PBDB: Cimolesta); the family is not used as a clade, so its position
+  among eutherians is left open (M2).'
+authority: McKenna et al. 1984
+type_species: ''
+type_species_note: ''
+summary: Prosarcodon is an extinct genus of Sarcodontidae from the Danian–Ypresian of China, Mongolia with 3 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 48.07
+  early_interval: Danian
+  late_interval: Ypresian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Prosarcodon lonanensis
+  authority: McKenna et al. 1984
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: ''
+- name: Prosarcodon maturus
+  authority: Lopatin and Kondrashov 2004
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Prosarcodon minutus
+  authority: Lopatin and Kondrashov 2004
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Naran Bulak
+  group: ''
+  members: [Bumban]
+  country: Mongolia
+  regions: [Southern Mongolia]
+  interval: Bumbanian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: naran-bulak-mongolia
+- formation: Fangou
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Early Paleocene
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: fangou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna, X. Xiangxu, and Z. Mingzhen. 1984. Prosarcodon lonanensis, a new Paleocene micropternodontid
+    palaeoryctoid insectivore from Asia. American Museum Novitates 2780:1-17
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prosarcodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prosarcodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

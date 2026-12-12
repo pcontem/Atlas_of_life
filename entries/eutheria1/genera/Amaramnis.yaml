@@ -1,0 +1,90 @@
+name: Amaramnis
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB family Pentacodontidae (Pantolesta; Pantolestidae is paraphyletic); the family is not used
+  as a clade, so its position among eutherians is left open (M2).
+authority: Gazin 1962
+type_species: Amaramnis gregoryi
+type_species_note: The only valid species.
+summary: Amaramnis is an extinct genus of Pentacodontidae from the Ypresian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 51.1
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Amaramnis gregoryi
+  authority: Gazin 1962
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Wasatch
+  group: ''
+  members: [Main Body]
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 3
+  ma: [51.1, 56.0]
+  id: wasatch-united-states
+- formation: Wind River
+  group: ''
+  members: [Lost Cabin]
+  country: United States
+  regions: [Wyoming]
+  interval: Lostcabinian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: wind-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Amaramnis gregoryi.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/3/37/Amaramnis_gregoryi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Amaramnis_gregoryi.jpg
+  artist: Charles Lewis Gazin
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '1962'
+  caption: Amaramnis
+  width: 761
+  height: 663
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: C. L. Gazin. 1962. A Further Study Of The Lower Eocene Mammalian Faunas Of Southwestern Wyoming. Smithsonian
+    Miscellaneous Collections 144(1):1-98
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Amaramnis (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amaramnis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,117 @@
+name: Pantolambdodon
+rank: genus
+parent: pantodonta
+incertae_sedis: false
+placement_note: ''
+authority: Granger and Gregory 1934
+type_species: ''
+type_species_note: ''
+summary: Pantolambdodon is an extinct genus of Pantolambdodontidae from the Thanetian–Bartonian of China, Mongolia
+  with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 37.71
+  early_interval: Thanetian
+  late_interval: Bartonian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Pantolambdodon fortis
+  authority: Granger and Gregory 1934
+  first_ma: 56
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: ''
+- name: Pantolambdodon inermis
+  authority: Granger and Gregory 1934
+  first_ma: 48.07
+  last_ma: 37.71
+  interval: Lutetian–Bartonian
+  reference: ''
+- name: Pantolambdodon minor
+  authority: Qi 1987
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Ulan Shireh
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Irdinmanhan
+  occurrences: 3
+  ma: [37.71, 56.0]
+  id: ulan-shireh-mongolia
+- formation: Arshanto
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Early Eocene
+  occurrences: 3
+  ma: [48.07, 56.0]
+  id: arshanto-china
+- formation: Shara Murum
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Middle Eocene
+  occurrences: 2
+  ma: [37.71, 48.07]
+  id: shara-murum-china
+- formation: Uqbulak
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: uqbulak-china
+- formation: Naran Bulak
+  group: ''
+  members: [Naran]
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: naran-bulak-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ceaf4a56-5ef1-40a2-82f8-61380bd0201d/vector.svg
+  png: https://images.phylopic.org/images/ceaf4a56-5ef1-40a2-82f8-61380bd0201d/raster/512x225.png
+  page: https://www.phylopic.org/images/ceaf4a56-5ef1-40a2-82f8-61380bd0201d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Pantolambdodon inermis
+  matched: Pantolambdodon
+  genus_level: true
+sources:
+- kind: original
+  text: W. Granger and W. K. Gregory. 1934. An apparently new family of amblypod mammals from Mongolia. American
+    Museum Novitates 720:1-8
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pantolambdodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pantolambdodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

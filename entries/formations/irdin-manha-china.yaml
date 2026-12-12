@@ -5,17 +5,19 @@ group: ''
 country: China
 regions: [Inner Mongolia, Nei Mongol]
 location:
-  lat: 43.55
-  lng: 111.928
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 43.65
+  lng: 111.983
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet.]
-lithology: [conglomerate, not reported]
-pbdb_collections: ['178831', '182111']
-includes: []
+environment: [terrestrial indet., fluvial indet.]
+lithology: [not reported, conglomerate]
+pbdb_collections: ['72183', '178831', '182111']
+includes:
+- PBDB collection “Irdin Manha Beds (1930 AMNH Eudinoceras site)” has no formation but is a locality of the Irdin
+  Manha.
 summary: ''
 paleoenvironment: ''
 sources:

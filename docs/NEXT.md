@@ -4,6 +4,25 @@
 
 
 
+# Eutheria I — eutherians outside Placentalia (2026-12-12)
+
+Done: atlas.yml runs 1–2 (run 1 timed out on the living placentals; run 2 collected the 235 PBDB genera outside Metatheria and
+Placentalia and seven Wikipedia-only stem eutherians), 14 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-12_eutheria1.json), 235 genus drafts from the data alone, 39 PBDB synonyms and dubious names to
+excluded.yaml, 8 names to not_written.yaml (seven cladotheres for Mammalia I; Protoungulatum, a misspelling). Images, silhouettes and
+palaeo-positions come from media-fetch.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending); 85 sit in Eutheria, most incertae sedis.
+- To add with a merge run: Paranyctoides (listed in Eutheria by the Eutheria revision; parked in not_written.yaml by Metatheria I),
+  Durlstodon, Durlstotherium, Montanalestes, Indoclemensia, Acristatherium, Hovurlestes (listed in the Eutheria revision; check whether
+  the census found them); Holoclemensia stays parked (often a basal metatherian).
+- Placement to check: Juramaia (eutherian or stem therian); Apatemyidae (placental per its revision); Horolodectidae (perhaps within
+  Placentalia); Protungulatum (possibly one of the earliest placentals); the leptictids, cimolestids, pentacodontids, sarcodontids and
+  todralestids in Eutheria incertae sedis; Didymoconidae (linked to mesonychids).
+- The placental groups still in the tree outline under Eutheria (Dinocerata, Arctocyonidae, Mesonychia, Periptychidae, Triisodontidae,
+  Pantolesta, Anagaloidea) wait for the placental volumes; Cimolesta may be revisited when a phylogeny defines it.
+
 # Metatheria I — metatherians outside Australidelphia (2026-12-10)
 
 Done: atlas.yml runs 1–2 (census PBDB `Metatheria^Australidelphia`, COL Didelphimorphia and Paucituberculata, Wikipedia; run 2

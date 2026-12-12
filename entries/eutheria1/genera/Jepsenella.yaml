@@ -1,0 +1,95 @@
+name: Jepsenella
+rank: genus
+parent: apatemyidae
+incertae_sedis: false
+placement_note: ''
+authority: Simpson 1940
+type_species: Jepsenella praepropera
+type_species_note: The only valid species.
+summary: Jepsenella is an extinct genus of Apatemyidae from the Danian–Thanetian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 63.4
+  last_ma: 57.5
+  early_interval: Danian
+  late_interval: Thanetian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Jepsenella praepropera
+  authority: Simpson 1940
+  first_ma: 63.4
+  last_ma: 57.5
+  interval: Danian–Thanetian
+  reference: original description
+formations:
+- formation: Fort Union
+  group: ''
+  members: []
+  country: United States
+  regions: [Montana, Wyoming]
+  interval: Torrejonian
+  occurrences: 3
+  ma: [60.9, 63.4]
+  id: fort-union-united-states
+- formation: Paskapoo
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: To2–Ti1
+  occurrences: 2
+  ma: [57.5, 63.4]
+  id: paskapoo-canada
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Torrejonian
+  occurrences: 1
+  ma: [60.9, 63.4]
+  id: unnamed-sc-243-united-states
+- formation: Black Peaks
+  group: Tornillo
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Torrejonian
+  occurrences: 1
+  ma: [60.9, 63.4]
+  id: black-peaks-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: G. G. Simpson. 1940. Studies on the earliest primates. Bulletin of the American Museum of Natural History
+    77(4):185-212
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jepsenella (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jepsenella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

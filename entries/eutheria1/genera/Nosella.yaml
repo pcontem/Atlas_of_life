@@ -1,0 +1,81 @@
+name: Nosella
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB places it in Proteutheria, which is not used as a clade; position among eutherians not settled.
+authority: López-Martínez and Peláez-Campomanes 1999
+type_species: Nosella europaea
+type_species_note: The only valid species.
+summary: Nosella is an extinct genus from the Thanetian of France, Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 56
+  early_interval: Thanetian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Nosella europaea
+  authority: López-Martínez and Peláez-Campomanes 1999
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Tremp
+  members: []
+  country: Spain
+  regions: [Cataluña]
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: tremp-group-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Champagne-Ardenne]
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: unnamed-louvois-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5906d52b-446c-4e87-b7ab-27feaa832aaa/vector.svg
+  png: https://images.phylopic.org/images/5906d52b-446c-4e87-b7ab-27feaa832aaa/raster/512x116.png
+  page: https://www.phylopic.org/images/5906d52b-446c-4e87-b7ab-27feaa832aaa
+  attribution: Smokeybjb (modified by Mike Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Zalambdalestes lechi
+  matched: Proteutheria
+  genus_level: false
+sources:
+- kind: original
+  text: N. López-Martínez and P. Peláez-Campomanes. 1999. New mammals from south-central Pyrenees (Tremp Formation,
+    Spain) and their bearing on late Paleocene marine-continental correlations. Bulletin de la Societé Géologique
+    de France 170(5):681-696
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nosella (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nosella
+- kind: encyclopedia
+  text: Wikipedia contributors. “Nosiola”. English Wikipedia, revision 1385649541.
+  url: https://en.wikipedia.org/w/index.php?title=Nosiola&oldid=1385649541
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

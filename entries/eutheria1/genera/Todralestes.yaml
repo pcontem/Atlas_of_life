@@ -1,0 +1,100 @@
+name: Todralestes
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: 'PBDB family Todralestidae (PBDB: Cimolesta); the family is not used as a clade, so its position
+  among eutherians is left open (M2).'
+authority: Gheerbrant 1991
+type_species: ''
+type_species_note: ''
+summary: Todralestes is an extinct genus of Todralestidae from the Thanetian–Ypresian of Morocco with 3 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 48.07
+  early_interval: Thanetian
+  late_interval: Ypresian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Todralestes butleri
+  authority: Gheerbrant 1993
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Todralestes variabilis
+  authority: Gheerbrant 1991
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: ''
+- name: Todralestes variabilis
+  authority: Gheerbrant 1991
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: ''
+formations:
+- formation: Jbel Guersif
+  group: Subatlas
+  members: []
+  country: Morocco
+  regions: [Meknès-Tafilalet]
+  interval: Thanetian
+  occurrences: 4
+  ma: [56.0, 59.24]
+  id: jbel-guersif-morocco
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: [Meknès-Tafilalet]
+  interval: Thanetian
+  occurrences: 2
+  ma: [56.0, 59.24]
+  id: [unnamed-ihadjamene-morocco, unnamed-timadriouine-morocco]
+- formation: Ait Ouarhitane
+  group: Subatlas
+  members: []
+  country: Morocco
+  regions: []
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: ait-ouarhitane-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: E. Gheerbrant. 1991. Todralestes variablis n. g., n. sp., nouveau Proteuthérien (Eutheria, Todralestidae
+    fam. nov.) du Paléocène du Maroc. Comptes Rendus de l'Académie des Sciences Paris, Série II 312:1249-1255
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Todralestes (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Todralestes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

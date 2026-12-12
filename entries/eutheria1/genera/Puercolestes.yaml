@@ -1,0 +1,96 @@
+name: Puercolestes
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB family Cimolestidae (Cimolesta has no defining features in the cited revision); the family
+  is not used as a clade, so its position among eutherians is left open (M2).
+authority: Reynolds 1936
+type_species: Puercolestes simpsoni
+type_species_note: The only valid species.
+summary: Puercolestes is an extinct genus of Cimolestidae from the Danian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 63.4
+  early_interval: Danian
+  late_interval: ''
+  pbdb_occurrences: 15
+  note: ''
+species:
+- name: Puercolestes simpsoni
+  authority: (Reynolds 1936)
+  first_ma: 66
+  last_ma: 63.4
+  interval: Danian
+  reference: original description
+formations:
+- formation: Fort Union
+  group: ''
+  members: [Tullock]
+  country: United States
+  regions: [Montana]
+  interval: Puercan
+  occurrences: 8
+  ma: [63.4, 66.0]
+  id: fort-union-united-states
+- formation: Nacimiento
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Puercan
+  occurrences: 4
+  ma: [63.4, 66.0]
+  id: nacimiento-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Pu3
+  occurrences: 2
+  ma: [63.4, 66.0]
+  id: unnamed-split-lip-flats-united-states
+- formation: Ravenscrag
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Puercan
+  occurrences: 1
+  ma: [63.4, 66.0]
+  id: ravenscrag-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: T. E. Reynolds. 1936. Two New Insectivores from the Lower Paleocene of New Mexico. Journal of Paleontology
+    10(3):202-209
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Puercolestes (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Puercolestes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,71 @@
+name: Plethorodon
+rank: genus
+parent: tillodontia
+incertae_sedis: false
+placement_note: ''
+authority: Huang and Zheng 1987
+type_species: Plethorodon chienshanensis
+type_species_note: The only valid species.
+summary: Plethorodon is an extinct genus from the Danian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 61.66
+  early_interval: Danian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Plethorodon chienshanensis
+  authority: Huang and Zheng 1987
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: original description
+formations:
+- formation: Wanghudun
+  group: ''
+  members: [Lower]
+  country: China
+  regions: [Anhui]
+  interval: Early Paleocene
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: wanghudun-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: X. Huang and J. Zheng. 1987. A new pantodont-like mammal from the Paleocene of Chienshan Basin, Anhui. Vertebrata
+    PalAsiatica 25(1):20-31
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plethorodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plethorodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Plethorodon”. English Wikipedia, revision 1368551815.
+  url: https://en.wikipedia.org/w/index.php?title=Plethorodon&oldid=1368551815
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

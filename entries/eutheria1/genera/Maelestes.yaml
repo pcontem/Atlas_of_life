@@ -1,0 +1,72 @@
+name: Maelestes
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB family Cimolestidae (Cimolesta has no defining features in the cited revision); the family
+  is not used as a clade, so its position among eutherians is left open (M2).
+authority: Wible et al. 2007
+type_species: Maelestes gobiensis
+type_species_note: The only valid species.
+summary: Maelestes is an extinct genus of Cimolestidae from the Campanian of Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Maelestes gobiensis
+  authority: Wible et al. 2007
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Djadokhta
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: djadokhta-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: J. R. Wible, G. W. Rougier, M. J. Novacek, and R. J. Asher. 2007. Cretaceous eutherians and Laurasian origin
+    for placental mammals near the K/T boundary. Nature 447:1003-1006
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Maelestes (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Maelestes
+- kind: encyclopedia
+  text: Wikipedia contributors. “Maelestes”. English Wikipedia, revision 1292876288.
+  url: https://en.wikipedia.org/w/index.php?title=Maelestes&oldid=1292876288
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

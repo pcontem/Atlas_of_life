@@ -1137,3 +1137,20 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   revision; PBDB: Dasyuridae Barinyainae); Lagostrophus and Tjukuru in Macropodidae incertae sedis (PBDB: Sthenurinae; the
   banded hare-wallaby and Sthenurinae revisions disagree); Gaylordia (PBDB Malleodectidae, but Brazilian) in Australidelphia
   incertae sedis.
+## 2026-12-12 — Eutheria I volume (eutherians outside Placentalia)
+- The backbone node Eutheria is replaced by the volume clade `eutheria` (root of `eutheria1`, attached to the backbone node Theria);
+  the placental groups of the backbone (Afrotheria, Xenarthra, Boreoeutheria, and the Paleogene groups not yet placed: Dinocerata,
+  Arctocyonidae, Mesonychia, Periptychidae, Triisodontidae, Pantolesta, Anagaloidea) now hang from it. The backbone nodes Pantodonta,
+  Tillodontia, Taeniodonta, Apatotheria, Leptictida and Didymoconidae and the genus nodes with entries are replaced; Protoungulatum was a
+  misspelling of Protungulatum.
+- Structure from the cited revisions checked against PBDB: Eutheria > Zhelestidae, Zalambdalestidae, Asioryctitheria, Adapisoriculidae,
+  Pantodonta (Bemalambdidae, Coryphodontidae), Taeniodonta (Stylinodontidae), Tillodontia, Apatemyidae, Palaeoryctidae, Didymoconidae.
+- Not used as clades: Cimolesta (no defining features in its revision; a catch-all of early eutherians), Cimolestidae (its title
+  redirects to Cimolesta), Leptictida (possibly paraphyletic; leptictids may be a grade leading to Placentalia), Pantolesta and
+  Pantolestidae (paraphyletic), Conoryctidae (paraphyletic; genera in Taeniodonta), the small pantodont families (Pantolambdidae,
+  Barylambdidae, Pastoralodontidae, Cyriacotheriidae… with stub articles; genera in Pantodonta), Esthonychidae (no article; genera in
+  Tillodontia). Their genera sit in the next clade up, or in Eutheria incertae sedis.
+- Literature over PBDB: Yuesthonyx in Tillodontia (its revision; PBDB family Yuesthonychidae in Cimolesta). Apatemyidae kept in
+  Eutheria although its revision calls the family placental (a 2010 study: basal Euarchontoglires; M2).
+- Not eutherians, left out (not_written.yaml, for Mammalia I): Guimarota, Brancatherulum, Butlerigale, Dicrocynodon, Ennacodon,
+  Tribactonodon and Kumlestes, Jurassic–Early Cretaceous cladotheres PBDB places inside Theria.

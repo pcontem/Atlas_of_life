@@ -1,0 +1,71 @@
+name: Acristatherium
+rank: genus
+parent: eutheria
+incertae_sedis: false
+placement_note: ''
+authority: Hu et al. 2010
+type_species: Acristatherium yanensis
+type_species_note: The only valid species.
+summary: Acristatherium is an extinct genus from the Barremian–Aptian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 119.57
+  early_interval: Barremian
+  late_interval: Aptian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Acristatherium yanensis
+  authority: Hu et al. 2010
+  first_ma: 125.77
+  last_ma: 119.57
+  interval: Barremian–Aptian
+  reference: original description
+formations:
+- formation: Yixian
+  group: Jehol
+  members: [Lujiatun]
+  country: China
+  regions: [Liaoning]
+  interval: Late Barremian–Early Aptian
+  occurrences: 1
+  ma: [119.57, 125.77]
+  id: yixian-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5906d52b-446c-4e87-b7ab-27feaa832aaa/vector.svg
+  png: https://images.phylopic.org/images/5906d52b-446c-4e87-b7ab-27feaa832aaa/raster/512x116.png
+  page: https://www.phylopic.org/images/5906d52b-446c-4e87-b7ab-27feaa832aaa
+  attribution: Smokeybjb (modified by Mike Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Zalambdalestes lechi
+  matched: Eutheria
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Hu, J. Meng, C. Li, and Y. Wang. 2010. New basal eutherian mammal from the Early Cretaceous Jehol biota,
+    Liaoning, China. Proceedings of the Royal Society of London B 277:229-236
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Acristatherium (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acristatherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Acristatherium”. English Wikipedia, revision 1356101634.
+  url: https://en.wikipedia.org/w/index.php?title=Acristatherium&oldid=1356101634
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

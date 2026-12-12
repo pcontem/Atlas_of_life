@@ -1,0 +1,84 @@
+name: Wutucoryphodon
+rank: genus
+parent: coryphodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Tong and Wang 2006
+type_species: ''
+type_species_note: ''
+summary: Wutucoryphodon is an extinct genus of Coryphodontidae from the Thanetian–Ypresian of China with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 48.07
+  early_interval: Thanetian
+  late_interval: Ypresian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Wutucoryphodon dabuensis
+  authority: (Zhai 1978)
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: ''
+- name: Wutucoryphodon xianwui
+  authority: Tong and Wang 2006
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Dabu
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: dabu-china
+- formation: Wutu
+  group: ''
+  members: []
+  country: China
+  regions: [Shandong]
+  interval: Early Eocene
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: wutu-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/25ab31b6-8835-404a-945a-9693f7e7eca3/vector.svg
+  png: https://images.phylopic.org/images/25ab31b6-8835-404a-945a-9693f7e7eca3/raster/512x279.png
+  page: https://www.phylopic.org/images/25ab31b6-8835-404a-945a-9693f7e7eca3
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Coryphodon radians
+  matched: Coryphodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Tong and J. Wang. 2006. Fossil Mammals from the Early Eocene Wutu Formation of Shandong Province. Palaeontologica
+    Sinica, New Series C 192(28):1-195
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Wutucoryphodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wutucoryphodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

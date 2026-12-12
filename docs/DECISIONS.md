@@ -836,3 +836,16 @@ The volume attaches to the backbone node Mammalia with five roots; Theria hangs 
 genus drafts from the data alone, placed by PBDB family and by the cited revisions (docs/TREE_REVIEW.md); the three living genera
 (Ornithorhynchus, Tachyglossus, Zaglossus) carry their GBIF distribution; 37 PBDB junior synonyms to excluded.yaml (Kirtlingtonia,
 a synonym of Kermackodon, is therefore removed from Synapsida II).
+
+## 2026-12-12 — Eutheria I: the eutherians PBDB keeps outside Placentalia
+Owner (2026-12-11, overnight request, with Afrotheria). Run 1 of atlas.yml (clade Eutheria minus Placentalia) ran out of time: COL has
+no Placentalia, so "Eutheria" brought the 1,219 living placental genera, and the Wikipedia category "Prehistoric eutherians" holds 691
+fossil placentals. Run 2 collected only the 235 genera PBDB keeps outside Metatheria and Placentalia (PBDB base
+`Theria^Metatheria^Placentalia`) and seven Wikipedia-only stem eutherians (Altacreodus, Bayshinoryctes, Cokotherium, Microtherulum,
+Protungulatum, Prozalambdalestes, Quadratodon), with a COL base that has no living genera. The volume therefore holds the Cretaceous stem
+eutherians and the Paleogene "archaic" groups PBDB puts outside the crown (pantodonts, taeniodonts, tillodonts, apatemyids,
+palaeoryctids, didymoconids, leptictids, cimolestids); dinoceratans, mesonychians, arctocyonids and other condylarths stay in the tree
+outline for the placental volumes. 14 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-12_eutheria1.json); 235 genus drafts from the data alone; 39 PBDB synonyms and dubious names to
+excluded.yaml; seven Jurassic–Early Cretaceous cladotheres (PBDB Eupantotheria and relatives) to not_written.yaml for Mammalia I. PBDB
+marks Zhelestes as extant: written as extinct with its last appearance at the end of the Coniacian.

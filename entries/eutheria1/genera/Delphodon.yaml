@@ -1,0 +1,85 @@
+name: Delphodon
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB family Cimolestidae (Cimolesta has no defining features in the cited revision); the family
+  is not used as a clade, so its position among eutherians is left open (M2).
+authority: Simpson 1927
+type_species: ''
+type_species_note: ''
+summary: Delphodon is an extinct genus of Cimolestidae from the Maastrichtian of United States with 2 species in
+  the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Delphodon comptus
+  authority: (Marsh 1889)
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: ''
+- name: Delphodon praenuntius
+  authority: Russell 1928
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Lancian
+  occurrences: 4
+  ma: [66.0, 72.2]
+  id: lance-united-states
+- formation: Fox Hills
+  group: Montana
+  members: [Iron Lightning]
+  country: United States
+  regions: [South Dakota]
+  interval: Lancian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: fox-hills-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/vector.svg
+  png: https://images.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09/raster/512x392.png
+  page: https://www.phylopic.org/images/76a350f5-d00c-4766-b931-d120b01c0f09
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Palaeosinopa didelphoides
+  matched: Cimolesta
+  genus_level: false
+sources:
+- kind: original
+  text: G. G. Simpson. 1927. Mesozoic Mammalia. VIII. Genera of Lance mammals other than multituberculates. American
+    Journal of Science 14(80):121-130
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Delphodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Delphodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
