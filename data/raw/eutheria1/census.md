@@ -1,10 +1,10 @@
-## Atlas census: eutheria1 — Eutheria minus Placentalia (2026-12-11)
+## Atlas census: eutheria1 — Eutheria minus Placentalia (2026-12-12)
 
-**2145 valid genera** (925 extinct, 1220 living; 0 already have an entry), 0 doubtful, 52 rejected, 4 left to other volumes.
+**926 valid genera** (925 extinct, 1 living; 0 already have an entry), 0 doubtful, 52 rejected, 4 left to other volumes.
 
-- Sources: PBDB 280 valid + 7 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 1219 living genera; Wikipedia 764 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 168, Wikipedia 691, COL 1219.
-- PBDB base: `Theria^Metatheria^Placentalia`; COL bases: Eutheria.
+- Sources: PBDB 280 valid + 7 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 0 living genera; Wikipedia 764 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 168, Wikipedia 691, COL 0.
+- PBDB base: `Theria^Metatheria^Placentalia`; COL bases: Adapisoriculidae, Alcidedorbignyidae, Apatemyidae, Archaeolambdidae, Asioryctidae, Barylambdidae, Bemalambdidae, Bobolestidae, Cimolestidae, Conoryctidae, Coryphodontidae, Cyriacotheriidae, Dicrocynodontidae, Esthonychidae, Gypsonictopidae, Harpyodidae, Holoclemensiidae, Horolodectidae, Leptictidae, Mingotheriidae, Palaeoryctidae, Pantolambdidae, Pantolambdodontidae, Pastoralodontidae, Pentacodontidae, Pseudorhyncocyonidae, Sarcodontidae, Stylinodontidae, Titanoideidae, Todralestidae, Wangliidae, Yuesthonychidae, Zalambdalestidae, Zhelestidae.
 - Wikipedia categories not found: Category:Zalambdalestidae, Category:Asioryctitheria, Category:Leptictidae, Category:Cimolesta, Category:Cimolestidae, Category:Pantolesta, Category:Dinocerata, Category:Didymoconidae, Category:Apatotheria, Category:Prehistoric mammals of Mesozoic.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
