@@ -6,8 +6,8 @@ country: Argentina
 regions: [Buenos Aires, La Pampa]
 location:
   lat: -36.983
-  lng: -64.406
-  basis: median of 30 PBDB collections that yielded the atlas genera
+  lng: -64.3
+  basis: median of 34 PBDB collections that yielded the atlas genera
 age:
   first_ma: 13.82
   last_ma: 5.0
@@ -16,12 +16,13 @@ environment:
 - terrestrial indet.
 - fluvial indet.
 - loess
-- fluvial-lacustrine indet.
 - '"floodplain"'
-lithology: [siltstone, not reported, sandstone, gravel]
+- fluvial-lacustrine indet.
+lithology: [not reported, siltstone, sandstone, '"carbonate"']
 pbdb_collections:
 - '61292'
 - '61299'
+- '61300'
 - '140925'
 - '140932'
 - '141939'
@@ -40,6 +41,7 @@ pbdb_collections:
 - '204360'
 - '204361'
 - '204363'
+- '204494'
 - '204598'
 - '206031'
 - '206032'
@@ -49,6 +51,8 @@ pbdb_collections:
 - '206264'
 - '210572'
 - '210573'
+- '211562'
+- '211563'
 - '231228'
 includes: []
 summary: ''

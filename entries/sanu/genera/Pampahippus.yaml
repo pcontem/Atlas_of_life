@@ -1,0 +1,99 @@
+name: Pampahippus
+rank: genus
+parent: notoungulata
+incertae_sedis: true
+placement_note: PBDB places it in Notoungulata without a family; its suborder is not settled in the sources harvested.
+authority: Bond and López 1993
+type_species: ''
+type_species_note: ''
+summary: Pampahippus is an extinct genus from the Ypresian–Priabonian of Argentina with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Pampahippus arenalesi
+  authority: Bond and López 1993
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: ''
+- name: Pampahippus powelli
+  authority: García-López et al. 2017
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: ''
+- name: Pampahippus secundus
+  authority: Deraco and GarcÍa-López 2016
+  first_ma: 56
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: ''
+formations:
+- formation: Lumbrera
+  group: Salta
+  members: [Lower, Upper]
+  country: Argentina
+  regions: [Jujuy, Salta]
+  interval: Ypresian–Middle Eocene
+  occurrences: 7
+  ma: [37.71, 56.0]
+  id: lumbrera-argentina
+- formation: Quebrada de los Colorados
+  group: Payogastilla
+  members: []
+  country: Argentina
+  regions: [Salta]
+  interval: Lutetian–Bartonian
+  occurrences: 2
+  ma: [37.71, 48.07]
+  id: quebrada-de-los-colorados-argentina
+- formation: Geste
+  group: Pastos Grande
+  members: [middle]
+  country: Argentina
+  regions: [Catamarca]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: geste-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/081fd701-0ce7-486c-9664-c74ebfe8feb5/vector.svg
+  png: https://images.phylopic.org/images/081fd701-0ce7-486c-9664-c74ebfe8feb5/raster/512x259.png
+  page: https://www.phylopic.org/images/081fd701-0ce7-486c-9664-c74ebfe8feb5
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Thomashuxleya
+  matched: Toxodontia
+  genus_level: false
+sources:
+- kind: original
+  text: M. Bond and G. M. López. 1993. El primer Notohippidae (Mammalia, Notoungulata) de la Formación Lumbrera
+    (Grupo Salta) del noroeste Argentino. Consideraciones sobre la sistematica de la familia Notohippidae. Ameghiniana
+    30(1):59-68
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pampahippus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pampahippus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

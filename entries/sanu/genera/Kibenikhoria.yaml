@@ -1,0 +1,77 @@
+name: Kibenikhoria
+rank: genus
+parent: typotheria
+incertae_sedis: false
+placement_note: ''
+authority: Simpson 1935
+type_species: Kibenikhoria get
+type_species_note: The only valid species.
+summary: Kibenikhoria is an extinct genus of Oldfieldthomasiidae from the Thanetian–Bartonian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 57
+  last_ma: 37.71
+  early_interval: Thanetian
+  late_interval: Bartonian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Kibenikhoria get
+  authority: Simpson 1935
+  first_ma: 57
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Las Flores
+  group: Río Chico
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Riochican–Ypresian
+  occurrences: 4
+  ma: [48.07, 57.0]
+  id: las-flores-argentina
+- formation: Puesto Fortunata
+  group: Malargüe
+  members: []
+  country: Argentina
+  regions: [Mendoza]
+  interval: Early Eocene–Middle Eocene
+  occurrences: 2
+  ma: [37.71, 56.0]
+  id: puesto-fortunata-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e317ca06-3089-46df-8995-37e51b5e9e3d/vector.svg
+  png: https://images.phylopic.org/images/e317ca06-3089-46df-8995-37e51b5e9e3d/raster/512x264.png
+  page: https://www.phylopic.org/images/e317ca06-3089-46df-8995-37e51b5e9e3d
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Interatherium
+  matched: Notoungulata
+  genus_level: false
+sources:
+- kind: original
+  text: G. G. Simpson. 1935. Descriptions of the oldest known South American mammals, from the Rio Chico Formation.
+    American Museum Novitates 793:1-25
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kibenikhoria (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kibenikhoria
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

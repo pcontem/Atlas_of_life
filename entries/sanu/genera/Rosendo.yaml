@@ -1,0 +1,90 @@
+name: Rosendo
+rank: genus
+parent: notoungulata
+incertae_sedis: true
+placement_note: PBDB places it in Notoungulata without a family; its suborder is not settled in the sources harvested.
+authority: Wyss et al. 2018
+type_species: Rosendo pascuali
+type_species_note: The only valid species.
+summary: Rosendo is an extinct genus from the Priabonian–Rupelian of Argentina, Chile.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 36
+  last_ma: 27.3
+  early_interval: Priabonian
+  late_interval: Rupelian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Rosendo pascuali
+  authority: (Simpson 1967)
+  first_ma: 36
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: original description
+formations:
+- formation: Sarmiento
+  group: ''
+  members: [Vera]
+  country: Argentina
+  regions: [Chubut]
+  interval: Tinguirirican
+  occurrences: 3
+  ma: [29.0, 36.0]
+  id: sarmiento-argentina
+- formation: Abanico
+  group: ''
+  members: [La Gloria]
+  country: Chile
+  regions: []
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: abanico-chile
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-puesto-almendra-gran-barranca-chubut-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8de29d57-656b-45a6-8f8a-7ccbced3f728/vector.svg
+  png: https://images.phylopic.org/images/8de29d57-656b-45a6-8f8a-7ccbced3f728/raster/512x287.png
+  page: https://www.phylopic.org/images/8de29d57-656b-45a6-8f8a-7ccbced3f728
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Homalodotherium
+  matched: Eutoxodontia
+  genus_level: false
+sources:
+- kind: original
+  text: A. R. Wyss, J. J. Flynn, and D. A. Croft. 2018. New Paleogene Notohippids and Leontiniids (Toxodontia; Notoungulata;
+    Mammalia) from the Early Oligocene Tinguiririca Fauna of the Andean Main Range, Central Chile. American Museum
+    Novitates 3903:1-42
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rosendo (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rosendo
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rosendo”. English Wikipedia, revision 1289594803.
+  url: https://en.wikipedia.org/w/index.php?title=Rosendo&oldid=1289594803
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

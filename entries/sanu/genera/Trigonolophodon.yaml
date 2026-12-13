@@ -1,0 +1,83 @@
+name: Trigonolophodon
+rank: genus
+parent: toxodontia
+incertae_sedis: false
+placement_note: ''
+authority: Roth 1903
+type_species: ''
+type_species_note: ''
+summary: Trigonolophodon is an extinct genus of Homalodotheriidae from the Lutetian–Rupelian of Argentina, Chile
+  with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48
+  last_ma: 27.3
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Trigonolophodon elegans
+  authority: Roth 1904
+  first_ma: 48
+  last_ma: 27.3
+  interval: Lutetian–Rupelian
+  reference: ''
+- name: Trigonolophodon inflatus
+  authority: Roth 1904
+  first_ma: 48
+  last_ma: 42
+  interval: Lutetian
+  reference: ''
+formations:
+- formation: Sarmiento
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Mustersan
+  occurrences: 2
+  ma: [42.0, 48.0]
+  id: sarmiento-argentina
+- formation: Abanico
+  group: ''
+  members: [La Gloria]
+  country: Chile
+  regions: []
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: abanico-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8de29d57-656b-45a6-8f8a-7ccbced3f728/vector.svg
+  png: https://images.phylopic.org/images/8de29d57-656b-45a6-8f8a-7ccbced3f728/raster/512x287.png
+  page: https://www.phylopic.org/images/8de29d57-656b-45a6-8f8a-7ccbced3f728
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Homalodotherium
+  matched: Homalodotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trigonolophodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trigonolophodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,73 @@
+name: Archaeogaia
+rank: genus
+parent: notoungulata
+incertae_sedis: true
+placement_note: PBDB places it in Notoungulata without a family; its suborder is not settled in the sources harvested.
+authority: Zimicz et al. 2020
+type_species: Archaeogaia macachaae
+type_species_note: Wikipedia taxobox, revision 1313390943.
+summary: Archaeogaia is an extinct genus from the Selandian–Thanetian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 61.66
+  last_ma: 56
+  early_interval: Selandian
+  late_interval: Thanetian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Archaeogaia macachaae
+  authority: Zimicz et al. 2020
+  first_ma: 61.66
+  last_ma: 56
+  interval: Selandian–Thanetian
+  reference: original description
+formations:
+- formation: Mealla
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Salta]
+  interval: Selandian–Thanetian
+  occurrences: 1
+  ma: [56.0, 61.66]
+  id: mealla-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e317ca06-3089-46df-8995-37e51b5e9e3d/vector.svg
+  png: https://images.phylopic.org/images/e317ca06-3089-46df-8995-37e51b5e9e3d/raster/512x264.png
+  page: https://www.phylopic.org/images/e317ca06-3089-46df-8995-37e51b5e9e3d
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Interatherium
+  matched: Notoungulata
+  genus_level: false
+sources:
+- kind: original
+  text: A. N. Zimicz, M. Fernández, M. Bond, L. Chornogubsky, M. Arnal, M. Cárdenas, and J. C. Fernicola. 2020.
+    Archaeogaia macachaae gen. et sp. nov., one of the oldest Notoungulata Roth, 1903 from the early-middle Paleocene
+    Mealla Formation (Central Andes, Argentina) with insights into the Paleocene-Eocene south American biochronology.
+    Journal of South American Earth Sciences
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Archaeogaia (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Archaeogaia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Archaeogaia”. English Wikipedia, revision 1313390943.
+  url: https://en.wikipedia.org/w/index.php?title=Archaeogaia&oldid=1313390943
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

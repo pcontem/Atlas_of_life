@@ -1,0 +1,83 @@
+name: Coresodon
+rank: genus
+parent: notoungulata
+incertae_sedis: true
+placement_note: PBDB places it in Notoungulata without a family; its suborder is not settled in the sources harvested.
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: Coresodon is an extinct genus from the Rupelian–Aquitanian of Argentina with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29
+  last_ma: 21
+  early_interval: Rupelian
+  late_interval: Aquitanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Coresodon cancellatus
+  authority: Ameghino 1901
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: ''
+- name: Coresodon scalpridens
+  authority: Ameghino 1894
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: ''
+formations:
+- formation: Deseado
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: deseado-argentina
+- formation: Sarmiento
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: sarmiento-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/081fd701-0ce7-486c-9664-c74ebfe8feb5/vector.svg
+  png: https://images.phylopic.org/images/081fd701-0ce7-486c-9664-c74ebfe8feb5/raster/512x259.png
+  page: https://www.phylopic.org/images/081fd701-0ce7-486c-9664-c74ebfe8feb5
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Thomashuxleya
+  matched: Toxodontia
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1894. Sur les oiseaux fossiles de Patagonie; et la faune mammalogique des couches à Pyrotherium.
+    Boletin del Instituto Geographico Argentino 15:501-660
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Coresodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Coresodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): authority; type species; summary written from the data alone;
+    to be rewritten from the sources; holotype; material; biology; completeness.'
+  reviews: []
