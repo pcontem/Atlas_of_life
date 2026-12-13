@@ -870,3 +870,18 @@ group it belongs to, the period in which it lived and its picture, entered throu
 parent clade are the group, the ICS intervals and ages are the period. Genera without an image are left out, and the cards are dealt
 with the spotlight weights (`sp`) so that famous and unusual genera come first without one family filling the page.
 
+
+## 2026-12-13 — Xenarthra and the South American native ungulates as overnight volumes
+Owner (2026-12-12, overnight request): two volumes built during the night with the usual routine (harvest, clades, genus drafts,
+one PR per volume) and kept compatible with each other and with the nightly improvement PR. Claude chose the placental groups
+after Afrotheria that are each one volume: Xenarthra (311 genera, 15 living) and the South American native ungulates, whose
+273 genera Afrotheria had parked in not_written.yaml. The South American ungulates PR is stacked on the Xenarthra branch
+(its base is `data/xenarthra`), because both touch the same South American formations, the backbone, the media manifest and the
+generated site files: merged in that order, neither needs a rebuild after the other.
+Xenarthra follows the molecular classification where PBDB keeps the older one (glyptodonts inside Chlamyphoridae; Megalocnidae,
+Choloepodidae and Scelidotheriidae as families; docs/TREE_REVIEW.md).
+South American native ungulates (volume `sanu`): the five orders conventionally grouped as South American native ungulates
+(Notoungulata, Litopterna, Astrapotheria, Pyrotheria, Xenungulata) as one fossil-only volume of 360 genera, five roots attached to
+Panperissodactyla; "Meridiungulata" is not used as a clade (doubtful monophyly). Diadiaphorus is written although PBDB sinks it
+into Proterotherium (its revisions treat it as valid; M1 note), and pre-1950 restorations suggested from Commons (Knight, Harder,
+Abel) are removed from both volumes.

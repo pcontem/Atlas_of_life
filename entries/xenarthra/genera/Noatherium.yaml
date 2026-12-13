@@ -1,0 +1,71 @@
+name: Noatherium
+rank: genus
+parent: cingulata
+incertae_sedis: true
+placement_note: PBDB places it in Cingulata, which is not used as a clade here; its relationships to the armadillo
+  families, pampatheres and glyptodonts are not settled in the cited revisions.
+authority: Fernicola et al. 2021
+type_species: Noatherium emilioi
+type_species_note: The only valid species.
+summary: Noatherium is an extinct genus from the Ypresian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Noatherium emilioi
+  authority: Fernicola et al. 2021
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Lumbrera
+  group: Salta
+  members: [Lower]
+  country: Argentina
+  regions: [Salta]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: lumbrera-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Cingulata
+  genus_level: false
+sources:
+- kind: original
+  text: 'J. C. Fernicola, A. N. Zimicz, L. Chornogubsky, M. Ducea, L. E. Cruz, M. Bond, M. Arnal, M. Cárdenas, and
+    M. Fernández. 2021. The Early Eocene Climatic Optimum at the Lower Section of the Lumbrera Formation (Ypresian,
+    Salta Province, Northwestern Argentina): Origin and Early Diversification of the Cingulata. Journal of Mammalian
+    Evolution 28:621-633'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Noatherium (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Noatherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

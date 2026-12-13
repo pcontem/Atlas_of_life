@@ -3,18 +3,26 @@ name: Unnamed beds, Gruta do Ioiô
 rank: formation
 group: ''
 country: Brazil
-regions: [Bahia, Piaui, Rio Grande do Sul, Sergipe]
+regions:
+- Bahia
+- Ceara
+- Mato Grosso do Sul
+- Minas Gerais
+- Piaui
+- Rio Grande do Sul
+- Sao Paulo
+- Sergipe
 location:
-  lat: -12.393
-  lng: -41.553
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -12.39
+  lng: -41.551
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [karst indet.]
 lithology: ['"carbonate"']
-pbdb_collections: ['212251']
+pbdb_collections: ['212250', '212251']
 includes: []
 summary: ''
 paleoenvironment: ''

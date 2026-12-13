@@ -1,0 +1,80 @@
+name: Kuntinaru
+rank: genus
+parent: tolypeutinae
+incertae_sedis: false
+placement_note: ''
+authority: Billet et al. 2011
+type_species: Kuntinaru boliviensis
+type_species_note: The only valid species.
+summary: Kuntinaru is an extinct genus of Dasypodidae from the Rupelian–Aquitanian of Bolivia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29
+  last_ma: 21
+  early_interval: Rupelian
+  late_interval: Aquitanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Kuntinaru boliviensis
+  authority: Billet et al. 2011
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Bolivia
+  regions: [Salla]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: salla-beds-bolivia
+- formation: Salla
+  group: ''
+  members: []
+  country: Bolivia
+  regions: []
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: salla-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Dasypodidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. Billet, L. Hautier, C. Muizon, and X. Valentin. 2011. Oldest cingulate skulls provide congruence between
+    morphological and molecular scenarios of armadillo evolution. Proceedings of the Royal Society B 278:2791-2797
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kuntinaru (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kuntinaru
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kuntinaru”. English Wikipedia, revision 1289386197.
+  url: https://en.wikipedia.org/w/index.php?title=Kuntinaru&oldid=1289386197
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

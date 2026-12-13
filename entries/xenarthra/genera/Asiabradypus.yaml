@@ -1,0 +1,81 @@
+name: Asiabradypus
+rank: genus
+parent: xenarthra
+incertae_sedis: true
+placement_note: PBDB places it in Ernanodontidae within Xenarthra; Ernanodon and its relatives have also been linked
+  to pangolins and palaeanodonts, so its place is disputed.
+authority: Nessov 1987
+type_species: Asiabradypus incompositus
+type_species_note: The only valid species.
+summary: Asiabradypus is an extinct genus of Ernanodontidae from the Thanetian–Ypresian of Kazakhstan, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 51.1
+  early_interval: Thanetian
+  late_interval: Ypresian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Asiabradypus incompositus
+  authority: Nessov 1987
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: [Chimkent]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: unnamed-zhylga-1a-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5437de35-2081-4e85-b03d-8edcec3fa23d/vector.svg
+  png: https://images.phylopic.org/images/5437de35-2081-4e85-b03d-8edcec3fa23d/raster/512x273.png
+  page: https://www.phylopic.org/images/5437de35-2081-4e85-b03d-8edcec3fa23d
+  attribution: Roberto Díaz Sibaja
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Pseudoglyptodon chilensis
+  matched: Xenarthra
+  genus_level: false
+sources:
+- kind: original
+  text: L. A. Nessov. 1987. Rezultaty poiskov i issledovaniya Melovykh i Rannepaleogenovykh mlekopitayushikh na
+    territorii SSSR [Results of searches and investigations of Cretaceous and early Paleogene mammals in the territory
+    of the USSR]. Ezhegodnik Vzezoyuznaya Paleontologicheskiy Obshchevstvo 30:199-218
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Asiabradypus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Asiabradypus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - 'Check placement: Ernanodontidae linked to pangolins (Pholidotamorpha) in some studies; may belong to a Laurasiatheria
+    volume.'
+  reviews: []

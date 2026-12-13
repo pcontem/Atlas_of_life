@@ -3,18 +3,31 @@ name: Unnamed beds, Balneário Hermenegildo
 rank: formation
 group: ''
 country: Brazil
-regions: [Bahia, Piaui, Rio Grande do Sul, Sergipe]
+regions:
+- Bahia
+- Mato Grosso
+- Mato Grosso do Sul
+- Paraiba
+- Pernambuco
+- Piaui
+- Piauí
+- Rio Grand do Sul
+- Rio Grande Do Sul
+- Rio Grande do Sul
+- Sao Paulo
+- Sergipe
+- Tocantins
 location:
-  lat: -33.5
-  lng: -53.15
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -33.51
+  lng: -53.339
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.129
-  last_ma: 0.0117
+  first_ma: 2.58
+  last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet.]
-lithology: [not reported]
-pbdb_collections: ['124717']
+environment: [fluvial indet., lagoonal]
+lithology: [sandstone, not reported, claystone]
+pbdb_collections: ['124717', '151515', '189982']
 includes: []
 summary: ''
 paleoenvironment: ''

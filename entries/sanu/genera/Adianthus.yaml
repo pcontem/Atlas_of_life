@@ -1,0 +1,88 @@
+name: Adianthus
+rank: genus
+parent: adianthidae
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1891
+type_species: Adianthus bucatus
+type_species_note: Wikipedia taxobox, revision 1289934561.
+summary: Adianthus is an extinct genus of Adianthidae from the Burdigalian–Langhian of Argentina, Chile with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 17.5
+  last_ma: 15.5
+  early_interval: Burdigalian
+  late_interval: Langhian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Adianthus bucatus
+  authority: Ameghino 1891
+  first_ma: 17.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: original description
+- name: Adianthus godoyi
+  authority: Cifelli 1991
+  first_ma: 16.3
+  last_ma: 15.5
+  interval: Burdigalian–Langhian
+  reference: ''
+formations:
+- formation: Santa Cruz
+  group: ''
+  members: [Estancia La Costa]
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Santacrucian
+  occurrences: 1
+  ma: [16.3, 17.5]
+  id: santa-cruz-argentina
+- formation: Río Frías
+  group: ''
+  members: []
+  country: Chile
+  regions: []
+  interval: Friasian
+  occurrences: 1
+  ma: [15.5, 16.3]
+  id: rio-frias-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d20c2e02-fea4-4480-9cda-5d461b3bd606/vector.svg
+  png: https://images.phylopic.org/images/d20c2e02-fea4-4480-9cda-5d461b3bd606/raster/512x187.png
+  page: https://www.phylopic.org/images/d20c2e02-fea4-4480-9cda-5d461b3bd606
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Hyopsodus
+  matched: Panameriungulata
+  genus_level: false
+  w: 512
+  h: 187
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Adianthus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Adianthus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Adianthus”. English Wikipedia, revision 1289934561.
+  url: https://en.wikipedia.org/w/index.php?title=Adianthus&oldid=1289934561
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

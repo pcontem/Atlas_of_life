@@ -6,15 +6,28 @@ country: Uruguay
 regions: [Cerro Largo, Colonia, Montevideo, Soriano]
 location:
   lat: -34.383
-  lng: -57.197
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lng: -57.557
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.774
-  last_ma: 0.0117
+  last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet., fluvial indet., wet floodplain]
-lithology: [siltstone, sandstone, mudstone, not reported]
-pbdb_collections: ['120884', '139660', '211282', '211646', '226120']
+lithology: [not reported, siltstone, sandstone, mudstone]
+pbdb_collections:
+- '120884'
+- '139660'
+- '211282'
+- '211642'
+- '211644'
+- '211646'
+- '211855'
+- '211916'
+- '211917'
+- '211918'
+- '212684'
+- '226120'
+- '226121'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,23 +3,26 @@ name: Cerro Azul
 rank: formation
 group: ''
 country: Argentina
-regions: [La Pampa]
+regions: [Buenos Aires, La Pampa]
 location:
-  lat: -36.717
+  lat: -36.983
   lng: -64.3
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  basis: median of 34 PBDB collections that yielded the atlas genera
 age:
   first_ma: 13.82
   last_ma: 5.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- loess
 - fluvial indet.
+- loess
 - '"floodplain"'
 - fluvial-lacustrine indet.
-lithology: [siltstone, gravel, not reported, sandstone]
+lithology: [not reported, siltstone, sandstone, '"carbonate"']
 pbdb_collections:
+- '61292'
+- '61299'
+- '61300'
 - '140925'
 - '140932'
 - '141939'
@@ -27,11 +30,29 @@ pbdb_collections:
 - '151499'
 - '151500'
 - '152061'
+- '152063'
 - '152065'
 - '152066'
 - '152067'
+- '192135'
+- '192166'
+- '198862'
+- '204359'
+- '204360'
+- '204361'
+- '204363'
+- '204494'
 - '204598'
 - '206031'
+- '206032'
+- '206260'
+- '206262'
+- '206263'
+- '206264'
+- '210572'
+- '210573'
+- '211562'
+- '211563'
 - '231228'
 includes: []
 summary: ''

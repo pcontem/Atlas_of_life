@@ -1,0 +1,82 @@
+name: Guilielmoscottia
+rank: genus
+parent: notoungulata
+incertae_sedis: true
+placement_note: PBDB places it in Notopithecidae, a family not described in the cited revisions; its suborder is
+  not settled in the sources harvested.
+authority: Ameghino 1901
+type_species: Guilielmoscottia plicifera
+type_species_note: The only valid species.
+summary: Guilielmoscottia is an extinct genus of Notopithecidae from the Lutetian–Rupelian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48
+  last_ma: 29
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Guilielmoscottia plicifera
+  authority: Ameghino 1901
+  first_ma: 48
+  last_ma: 42
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Mustersan
+  occurrences: 5
+  ma: [42.0, 48.0]
+  id:
+  - unnamed-cerro-talquino-argentina
+  - unnamed-lago-musters-argentina
+  - unnamed-mustersan-of-patagonia-argentina
+- formation: Sarmiento
+  group: ''
+  members: [Rosado, Vera]
+  country: Argentina
+  regions: [Chubut]
+  interval: Mustersan–Tinguirirican
+  occurrences: 4
+  ma: [29.0, 48.0]
+  id: sarmiento-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e317ca06-3089-46df-8995-37e51b5e9e3d/vector.svg
+  png: https://images.phylopic.org/images/e317ca06-3089-46df-8995-37e51b5e9e3d/raster/512x264.png
+  page: https://www.phylopic.org/images/e317ca06-3089-46df-8995-37e51b5e9e3d
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Interatherium
+  matched: Notopithecidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1901. Notices préliminaires sur des ongulés nouveaux des terrains crétacés de Patagonie [Preliminary
+    notes on new ungulates from the Cretaceous terrains of Patagonia]. Boletin de la Academia Nacional de Ciencias
+    de Córdoba 16:349-429
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Guilielmoscottia (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Guilielmoscottia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

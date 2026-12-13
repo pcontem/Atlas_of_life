@@ -1,0 +1,94 @@
+name: Ocnerotherium
+rank: genus
+parent: toxodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Pascual 1954
+type_species: Ocnerotherium intermedium
+type_species_note: The only valid species.
+summary: Ocnerotherium is an extinct genus of Toxodontidae from the Tortonian–Zanclean of Argentina, Venezuela.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 3.6
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Ocnerotherium intermedium
+  authority: Pascual 1954
+  first_ma: 11.63
+  last_ma: 3.6
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Urumaco
+  group: ''
+  members: [Superior]
+  country: Venezuela
+  regions: [Falcon]
+  interval: Late Miocene
+  occurrences: 2
+  ma: [5.333, 11.63]
+  id: urumaco-venezuela
+- formation: Arroyo Chasico
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Chasicoan
+  occurrences: 1
+  ma: [8.0, 10.0]
+  id: arroyo-chasico-argentina
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [San Luis]
+  interval: Early Pliocene
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: unnamed-estratos-de-los-llanos-barrancas-del-retamo-estancia-lagunitas-argentina
+- formation: Paso de las Carretas
+  group: ''
+  members: []
+  country: Argentina
+  regions: [San Luis]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: paso-de-las-carretas-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/28e0a139-de00-4a8a-ad69-47e74d8d22ea/vector.svg
+  png: https://images.phylopic.org/images/28e0a139-de00-4a8a-ad69-47e74d8d22ea/raster/512x410.png
+  page: https://www.phylopic.org/images/28e0a139-de00-4a8a-ad69-47e74d8d22ea
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Adinotherium
+  matched: Toxodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ocnerotherium (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ocnerotherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

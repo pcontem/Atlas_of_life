@@ -1,0 +1,80 @@
+name: Distylophorus
+rank: genus
+parent: toxodontia
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1902
+type_species: Distylophorus alouatinus
+type_species_note: The only valid species.
+summary: Distylophorus is an extinct genus of Isotemnidae from the Lutetian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48
+  last_ma: 42
+  early_interval: Lutetian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Distylophorus alouatinus
+  authority: (Roth 1902)
+  first_ma: 48
+  last_ma: 42
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Mustersan
+  occurrences: 2
+  ma: [42.0, 48.0]
+  id:
+  - unnamed-lago-musters-argentina
+  - unnamed-mustersan-of-patagonia-argentina
+- formation: Sarmiento
+  group: ''
+  members: [Lower Puesto Almendra]
+  country: Argentina
+  regions: [Chubut]
+  interval: Mustersan
+  occurrences: 1
+  ma: [42.0, 48.0]
+  id: sarmiento-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/081fd701-0ce7-486c-9664-c74ebfe8feb5/vector.svg
+  png: https://images.phylopic.org/images/081fd701-0ce7-486c-9664-c74ebfe8feb5/raster/512x259.png
+  page: https://www.phylopic.org/images/081fd701-0ce7-486c-9664-c74ebfe8feb5
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Thomashuxleya
+  matched: Isotemnidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1902. Notices préliminaires sur des mammifères nouveaux des terrains Crétacé de Patagonie {preliminary
+    notes on new mammals from the Cretaceous terrains of Patagonia]. Boletin de la Academia Nacional de Ciencias
+    de Córdoba 17:5-70
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Distylophorus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Distylophorus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

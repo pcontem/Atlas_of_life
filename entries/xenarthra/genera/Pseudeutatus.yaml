@@ -1,0 +1,110 @@
+name: Pseudeutatus
+rank: genus
+parent: cingulata
+incertae_sedis: true
+placement_note: PBDB places it in Dasypodidae in its older, wide sense (all armadillos); since molecular studies
+  split the armadillos between Dasypodidae and Chlamyphoridae (Chlamyphoridae and Armadillo revisions), its family
+  is unresolved.
+authority: Ameghino 1902
+type_species: ''
+type_species_note: ''
+summary: Pseudeutatus is an extinct genus of Dasypodidae from the Lutetian–Rupelian of Argentina with 4 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48
+  last_ma: 27.3
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Pseudeutatus circundatus
+  authority: (Ameghino 1902)
+  first_ma: 48
+  last_ma: 42
+  interval: Lutetian
+  reference: ''
+- name: Pseudeutatus clypeus
+  authority: Ameghino 1902
+  first_ma: 48
+  last_ma: 42
+  interval: Lutetian
+  reference: ''
+- name: Pseudeutatus cuneiformis
+  authority: (Ameghino 1902)
+  first_ma: 48
+  last_ma: 42
+  interval: Lutetian
+  reference: ''
+- name: Pseudeutatus depictus
+  authority: (Ameghino 1902)
+  first_ma: 48
+  last_ma: 33.9
+  interval: Lutetian–Priabonian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Mustersan
+  occurrences: 5
+  ma: [42.0, 48.0]
+  id:
+  - unnamed-lago-musters-argentina
+  - unnamed-mustersan-of-patagonia-argentina
+- formation: Las Chacras
+  group: ''
+  members: [Lower]
+  country: Argentina
+  regions: [Río Negro]
+  interval: Bartonian–Priabonian
+  occurrences: 3
+  ma: [33.9, 41.03]
+  id: las-chacras-argentina
+- formation: Sarmiento
+  group: ''
+  members: [Upper Puesto Almendra]
+  country: Argentina
+  regions: [Chubut]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: sarmiento-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Dasypodidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1902. Notices préliminaires sur des mammifères nouveaux des terrains Crétacé de Patagonie {preliminary
+    notes on new mammals from the Cretaceous terrains of Patagonia]. Boletin de la Academia Nacional de Ciencias
+    de Córdoba 17:5-70
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudeutatus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudeutatus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

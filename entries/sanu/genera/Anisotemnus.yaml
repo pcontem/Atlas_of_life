@@ -1,0 +1,84 @@
+name: Anisotemnus
+rank: genus
+parent: toxodontia
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1902
+type_species: Anisotemnus distentus
+type_species_note: The only valid species.
+summary: Anisotemnus is an extinct genus of Isotemnidae from the Lutetian–Rupelian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 29
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Anisotemnus distentus
+  authority: (Ameghino 1901)
+  first_ma: 48.07
+  last_ma: 29
+  interval: Lutetian–Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Lutetian–Bartonian
+  occurrences: 5
+  ma: [37.71, 48.07]
+  id:
+  - unnamed-canadon-lobo-argentina
+  - unnamed-cerro-negro-argentina
+  - unnamed-rio-chico-este-argentina
+  - unnamed-rio-chico-oeste-argentina
+- formation: Sarmiento
+  group: ''
+  members: [Gran Barranca, Vera]
+  country: Argentina
+  regions: [Chubut]
+  interval: Bartonian–Tinguirirican
+  occurrences: 3
+  ma: [29.0, 41.03]
+  id: sarmiento-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3c1d7d2a-c497-4e53-a157-8e034a392e5e/vector.svg
+  png: https://images.phylopic.org/images/3c1d7d2a-c497-4e53-a157-8e034a392e5e/raster/512x223.png
+  page: https://www.phylopic.org/images/3c1d7d2a-c497-4e53-a157-8e034a392e5e
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anisotemnus distentus
+  matched: Anisotemnus
+  genus_level: true
+  w: 512
+  h: 223
+sources:
+- kind: original
+  text: F. Ameghino. 1902. Notices préliminaires sur des mammifères nouveaux des terrains Crétacé de Patagonie {preliminary
+    notes on new mammals from the Cretaceous terrains of Patagonia]. Boletin de la Academia Nacional de Ciencias
+    de Córdoba 17:5-70
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anisotemnus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anisotemnus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

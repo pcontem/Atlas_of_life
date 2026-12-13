@@ -1,0 +1,69 @@
+name: Promylodon
+rank: genus
+parent: mylodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1883
+type_species: Promylodon paranensis
+type_species_note: The only valid species.
+summary: Promylodon is an extinct genus of Mylodontidae from the Tortonian–Zanclean of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 8
+  last_ma: 5
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Promylodon paranensis
+  authority: (Ameghino 1883)
+  first_ma: 8
+  last_ma: 5
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Ituzaingo
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Huayquerian
+  occurrences: 1
+  ma: [5.0, 8.0]
+  id: ituzaingo-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/73e9b860-471b-4703-9622-be2772305c43/vector.svg
+  png: https://images.phylopic.org/images/73e9b860-471b-4703-9622-be2772305c43/raster/512x472.png
+  page: https://www.phylopic.org/images/73e9b860-471b-4703-9622-be2772305c43
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Mylodon darwini
+  matched: Mylodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1883. Sobre una nueva colección de mamíferos fósiles recogidos por el Profesor Scalabrini en
+    Las Barrancas del Paraña [On a collection of fossil mammals collected by Professor Scalabrini in Las Barrancas
+    of Paraña]. Boletin de la Academia Nacional de Ciencias 5(3):55-104
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Promylodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Promylodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1180,3 +1180,33 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Eutheria although its revision calls the family placental (a 2010 study: basal Euarchontoglires; M2).
 - Not eutherians, left out (not_written.yaml, for Mammalia I): Guimarota, Brancatherulum, Butlerigale, Dicrocynodon, Ennacodon,
   Tribactonodon and Kumlestes, Jurassic–Early Cretaceous cladotheres PBDB places inside Theria.
+
+## 2026-12-13 — Xenarthra volume
+- Backbone node Xenarthra with Cingulata, Vermilingua, Folivora, their families and 47 genus nodes is replaced by the volume
+  `xenarthra` (root Xenarthra, attached to Eutheria).
+- Structure from the cited revisions checked against PBDB: Xenarthra > Cingulata (Peltephilidae, Pampatheriidae, Dasypodidae,
+  Chlamyphoridae > Euphractinae, Chlamyphorinae, Tolypeutinae, Glyptodontinae) and Pilosa (Vermilingua > Myrmecophagidae,
+  Cyclopedidae; Folivora > Megalocnidae, Megatherioidea > Bradypodidae, Megalonychidae, Nothrotheriidae, Megatheriidae;
+  Mylodontoidea > Choloepodidae, Mylodontidae, Scelidotheriidae).
+- Literature over PBDB: glyptodonts as the subfamily Glyptodontinae of Chlamyphoridae (2016 mitochondrial genome of Doedicurus;
+  PBDB keeps Glyptodontidae, Panochthidae, Propalaehoplophoridae and Glyptatelidae, whose genera sit in Glyptodontinae);
+  PBDB Dasypodidae in its wide sense split by tribe (euphractines, eutatines → Euphractinae; tolypeutines, priodontines →
+  Tolypeutinae; dasypodines, astegotheriines → Dasypodidae; the rest Cingulata incertae sedis); Choloepus in Choloepodidae
+  within Mylodontoidea and the Antillean sloths in Megalocnidae (molecular and collagen studies; PBDB: Megalonychidae);
+  Scelidotheriidae as a family (Presslee et al. 2019; PBDB: subfamily of Mylodontidae); Ocnotherium in Mylodontidae and
+  Proplatyarthrus in Megalonychidae (their revisions).
+- Not used as clades: Pachyarmatheriidae, Palaeopeltidae, Ortotheridae, Rathymotheriidae, Ernanodontidae (one or two genera, no
+  defining features in the harvested revisions); Orophodontidae (its title redirects to Mylodontidae).
+
+## 2026-12-13 — South American native ungulates volume
+- Backbone node Meridiungulata (under Panperissodactyla) with Litopterna, Notoungulata, Xenungulata, Pyrotheria, Astrapotheria and
+  their genus nodes is replaced by the volume `sanu`, five roots attached to Panperissodactyla. "Meridiungulata" is not used as a
+  clade (its monophyly is doubtful; South American native ungulates revision). Didolodus stays under Panperissodactyla.
+- Literature over PBDB: the five orders in Panperissodactyla, not Afrotheria (collagen and mitochondrial DNA put notoungulates and
+  litopterns as the sister group of perissodactyls; Notoungulata, Litopterna and Panperissodactyla revisions); astrapotheres,
+  pyrotheres and xenungulates attached there provisionally, as the Panperissodactyla revision lists them with a query (M2).
+- Structure from the cited revisions checked against PBDB: Notoungulata > Toxodontia (Toxodontidae) and Typotheria
+  (Mesotheriidae, Hegetotheriidae); Litopterna > Macraucheniidae, Proterotheriidae, Adianthidae. PBDB Typotheriidae is placed in
+  Mesotheriidae (Typotherium is a synonym of Mesotherium, Typotheria revision); Haplodontheriidae, Notopithecidae and other PBDB
+  families without a description follow the genus revisions when they name the group (Trigodon in Toxodontidae; Notopithecus and
+  Transpithecus in Typotheria; Thoatheriopsis in Proterotheriidae), else the order incertae sedis.

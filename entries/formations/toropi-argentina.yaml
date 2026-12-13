@@ -3,19 +3,31 @@ name: Toropí
 rank: formation
 group: ''
 country: Argentina
-regions: [Corrientes]
+regions:
+- Buenos Aires
+- Catamarca
+- Chaco
+- Cordoba
+- Corrientes
+- Córdoba
+- Entre Rios
+- Salta
+- Santa Fe
+- Santa Fé
+- Santiago del Estero
 location:
   lat: -28.793
-  lng: -59.067
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lng: -58.889
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.4
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
-lithology: [sandstone, '"siliciclastic"']
-pbdb_collections: ['106304', '187628']
-includes: []
+lithology: [sandstone, '"siliciclastic"', not reported]
+pbdb_collections: ['106304', '187628', '211638', '212773']
+includes:
+- PBDB collection “Arroyo Toropí, near Bella Vista locality” has no formation but is a locality of the Toropí.
 summary: ''
 paleoenvironment: ''
 sources:

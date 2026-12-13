@@ -4,6 +4,49 @@
 
 
 
+# South American native ungulates — notoungulates, litopterns, astrapotheres, pyrotheres, xenungulates (2026-12-13)
+
+Done: atlas.yml runs 1–2 (census PBDB `Notoungulata,Litopterna,Astrapotheria,Pyrotheria,Xenungulata`, Wikipedia; the 273 names
+Afrotheria had parked in not_written.yaml released; run 2 added Diadiaphorus and Miocochilius), 13 clade entries from the cited
+Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-13_sanu.json), 360 genus drafts from the data alone, placed by
+PBDB family and by the cited revisions (docs/TREE_REVIEW.md), 99 PBDB junior synonyms to excluded.yaml. Images, silhouettes and
+palaeo-positions come from media-fetch.yml. All genera are extinct.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Families without clade entries (no defining features in the cited revisions, or paraphyletic): Leontiniidae, Homalodotheriidae,
+  Isotemnidae, Notohippidae (in Toxodontia); Interatheriidae, Archaeohyracidae, Archaeopithecidae, Campanorcidae,
+  Oldfieldthomasiidae (in Typotheria); Henricosborniidae, Notostylopidae (in Notoungulata); Protolipternidae, Notonychopidae,
+  Sparnotheriodontidae (in Litopterna); Astrapotheriidae, Trigonostylopidae, Eoastrapostylopidae (in Astrapotheria);
+  Pyrotheriidae, Carodniidae. Leontiniidae, Homalodotheriidae and Interatheriidae are monophyletic (Billet 2011): add them with
+  diagnoses from the literature.
+- Placement to check: genera in PBDB families the cited revisions do not describe (Haplodontheriidae, Notopithecidae,
+  Protypotheriidae, Xotodontidae, Mesorhinidae, Perutheriidae) and genera without a family, in Notoungulata or Litopterna
+  incertae sedis unless their own revision names the group.
+- Validity (M1): Diadiaphorus (PBDB synonym of Proterotherium; valid per its revisions); Miocochilius (PBDB flags it as a form
+  taxon). Hulatherium, an outline genus with no source found, parked in not_written.yaml.
+- Didolodus (Didolodontidae, a South American "condylarth") stays in the tree outline under Panperissodactyla.
+
+# Xenarthra — armadillos, glyptodonts, pampatheres, anteaters and sloths (2026-12-13)
+
+Done: atlas.yml runs 1–3 (census PBDB `Xenarthra`, COL Cingulata and Pilosa, Wikipedia; 311 valid genera, 15 living), 25 clade
+entries from the cited Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-13_xenarthra.json), 311 genus drafts from
+the data alone, placed by PBDB family and by the cited revisions (docs/TREE_REVIEW.md), 54 PBDB junior synonyms to excluded.yaml.
+Images, silhouettes and palaeo-positions come from media-fetch.yml; GBIF distribution of the living genera from gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Entelops (PBDB order Bruta, an old grouping of xenarthrans and pangolins) was released for a merge run (run 3), but the run found
+  no PBDB record under the xenarthran bases: it stays parked in not_written.yaml. Stenotephanos is a notoungulate (South American
+  ungulates volume), not a xenarthran.
+- Placement to check: the 25 genera PBDB lists only as Dasypodidae in its old wide sense, Pachyarmatheriidae and Palaeopeltidae
+  (Cingulata incertae sedis); Ortotheridae, Rathymotheriidae and PBDB "Phyllophaga" (Folivora incertae sedis); Megatherioidea
+  without family; Asiabradypus (Ernanodontidae, linked to pangolins by some studies); Adiastaltus, Anathitus, Argyromanis,
+  Orthoarthrus and Nabondasypus (Xenarthra incertae sedis); the Miocene South American genera PBDB keeps in Megalonychidae.
+- Caribbean sloths placed in Megalocnidae from their Antillean occurrences or revisions (PBDB keeps them in Megalonychidae): check
+  Imagocnus and Mesocnus.
+- Pampatheriidae kept in Cingulata (ear anatomy links pampatheres to glyptodonts inside Chlamyphoridae).
+
 # Afrotheria — elephants, sea cows, hyraxes, aardvarks, sengis, tenrecs and golden moles (2026-12-11)
 
 Done: atlas.yml runs 1–3 (census PBDB `Afrotheria`, COL living orders, Wikipedia; merges added Kelba, Cleopatrodon, Rukwasengi,

@@ -1,0 +1,77 @@
+name: Dinotoxodon
+rank: genus
+parent: toxodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Mecerat 1895
+type_species: Dinotoxodon paranensis
+type_species_note: The only valid species.
+summary: Dinotoxodon is an extinct genus of Toxodontidae from the Tortonian–Zanclean of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 8
+  last_ma: 5
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Dinotoxodon paranensis
+  authority: Burmeister 1885
+  first_ma: 8
+  last_ma: 5
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Ituzaingo
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Huayquerian
+  occurrences: 2
+  ma: [5.0, 8.0]
+  id: ituzaingo-argentina
+- formation: Río de los Pozos
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Mendoza]
+  interval: Huayquerian
+  occurrences: 1
+  ma: [5.0, 8.0]
+  id: rio-de-los-pozos-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/28e0a139-de00-4a8a-ad69-47e74d8d22ea/vector.svg
+  png: https://images.phylopic.org/images/28e0a139-de00-4a8a-ad69-47e74d8d22ea/raster/512x410.png
+  page: https://www.phylopic.org/images/28e0a139-de00-4a8a-ad69-47e74d8d22ea
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Adinotherium
+  matched: Toxodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. H. Madden. 1997. A new Toxodontid Notoungulate.  In R. F. Kay, R. H. Madden, J. J. Flynn. (eds.), Vertebrate
+    Paleontology in the Neotropics. The Miocene fauna of La Venta, Colombia
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dinotoxodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dinotoxodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

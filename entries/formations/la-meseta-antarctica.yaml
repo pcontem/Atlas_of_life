@@ -5,17 +5,39 @@ group: ''
 country: Antarctica
 regions: [Seymour Island]
 location:
-  lat: -64.239
-  lng: -56.648
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: -64.237
+  lng: -56.651
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 41.03
+  first_ma: 56.0
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [estuary/bay, coastal indet., paralic indet., lagoonal, marine indet.]
-lithology: [sandstone, not reported, conglomerate]
-pbdb_collections: ['31173', '53666', '77358', '100187', '100290', '100413', '100414', '100475', '173115', '176084',
-  '176085', '191917']
+environment:
+- estuary/bay
+- coastal indet.
+- paralic indet.
+- marine indet.
+- terrestrial indet.
+- lagoonal
+lithology: [sandstone, not reported, conglomerate, siltstone]
+pbdb_collections:
+- '31173'
+- '53666'
+- '53668'
+- '77358'
+- '100187'
+- '100290'
+- '100413'
+- '100414'
+- '100475'
+- '173115'
+- '175618'
+- '176084'
+- '176085'
+- '176087'
+- '182804'
+- '187082'
+- '191917'
 includes: []
 summary: ''
 paleoenvironment: ''

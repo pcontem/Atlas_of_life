@@ -1,0 +1,89 @@
+name: Anisodontherium
+rank: genus
+parent: megatheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Brandoni and De Iuliis 2007
+type_species: Anisodontherium halmyronomum
+type_species_note: The only valid species.
+summary: Anisodontherium is an extinct genus of Megatheriidae from the Tortonian–Zanclean of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 10
+  last_ma: 5
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Anisodontherium halmyronomum
+  authority: (Cabrera 1928)
+  first_ma: 10
+  last_ma: 8
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Cerro Azul
+  group: ''
+  members: []
+  country: Argentina
+  regions: [La Pampa]
+  interval: Huayquerian
+  occurrences: 2
+  ma: [5.0, 8.0]
+  id: cerro-azul-argentina
+- formation: Saladillo
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Tucumán]
+  interval: Chasicoan
+  occurrences: 1
+  ma: [8.0, 10.0]
+  id: saladillo-argentina
+- formation: Arroyo Chasicó
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Chasicoan
+  occurrences: 1
+  ma: [8.0, 10.0]
+  id: arroyo-chasico-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/499feceb-82c6-4218-98c0-a2057f922159/vector.svg
+  png: https://images.phylopic.org/images/499feceb-82c6-4218-98c0-a2057f922159/raster/512x403.png
+  page: https://www.phylopic.org/images/499feceb-82c6-4218-98c0-a2057f922159
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Eremotherium laurillardi
+  matched: Megatheriidae
+  genus_level: false
+  w: 512
+  h: 403
+sources:
+- kind: original
+  text: D. Brandoni, A. A. Carlini, F. Anaya, P. Gans, and D. A. Croft. 2018. New Remains of Megathericulus patagonicus
+    Ameghino, 1904 (Xenarthra, Tardigrada) from the Serravallian (Middle Miocene) of Bolivia; Chronological and
+    Biogeographical Implications. Journal of Mammalian Evolution 25:327-337
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anisodontherium (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anisodontherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

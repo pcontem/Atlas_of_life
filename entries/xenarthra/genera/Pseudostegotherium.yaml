@@ -1,0 +1,87 @@
+name: Pseudostegotherium
+rank: genus
+parent: cingulata
+incertae_sedis: true
+placement_note: PBDB places it in Dasypodidae in its older, wide sense (all armadillos); since molecular studies
+  split the armadillos between Dasypodidae and Chlamyphoridae (Chlamyphoridae and Armadillo revisions), its family
+  is unresolved.
+authority: Ameghino 1902
+type_species: ''
+type_species_note: ''
+summary: Pseudostegotherium is an extinct genus of Dasypodidae from the Bartonian–Burdigalian of Argentina, Peru
+  with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 17.5
+  early_interval: Bartonian
+  late_interval: Burdigalian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Pseudostegotherium chubutanum
+  authority: (Ameghino 1902)
+  first_ma: 41.03
+  last_ma: 27.3
+  interval: Bartonian–Rupelian
+  reference: ''
+- name: Pseudostegotherium glangeaudi
+  authority: Ameghino 1902
+  first_ma: 21
+  last_ma: 17.5
+  interval: Aquitanian–Burdigalian
+  reference: ''
+formations:
+- formation: Sarmiento
+  group: ''
+  members: [Colhué Huapí]
+  country: Argentina
+  regions: [Chubut]
+  interval: Bartonian–Colhuehuapian
+  occurrences: 2
+  ma: [17.5, 41.03]
+  id: sarmiento-argentina
+- formation: Pozo
+  group: ''
+  members: [Gran Barranca]
+  country: Peru
+  regions: [Loreto]
+  interval: Priabonian–Rupelian
+  occurrences: 1
+  ma: [27.3, 37.71]
+  id: pozo-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Dasypodidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1902. Première contribution à la connaissance de la fauna mammalogique des couches à Colpodon
+    [First contribution to the knowledge of the mammalian fauna of the Colopdon Beds]. Boletin de la Academia Nacional
+    de Ciencias de Córdoba 17:71-141
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudostegotherium (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudostegotherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

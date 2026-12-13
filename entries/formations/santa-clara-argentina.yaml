@@ -3,19 +3,20 @@ name: Santa Clara
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires]
+regions: [Buenos Aires, Mendoza, Santa Cruz]
 location:
-  lat: -37.75
-  lng: -57.417
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -37.792
+  lng: -57.465
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.129
+  first_ma: 0.4
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [not reported]
-pbdb_collections: ['71330']
-includes: []
+pbdb_collections: ['71330', '212465']
+includes:
+- PBDB collection “Santa Clara” has no formation but is a locality of the Santa Clara.
 summary: ''
 paleoenvironment: ''
 sources:

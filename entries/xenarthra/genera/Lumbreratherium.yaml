@@ -1,0 +1,70 @@
+name: Lumbreratherium
+rank: genus
+parent: cingulata
+incertae_sedis: true
+placement_note: PBDB places it in Dasypodidae in its older, wide sense (all armadillos); since molecular studies
+  split the armadillos between Dasypodidae and Chlamyphoridae (Chlamyphoridae and Armadillo revisions), its family
+  is unresolved.
+authority: Herrera et al. 2017
+type_species: Lumbreratherium oblitum
+type_species_note: The only valid species.
+summary: Lumbreratherium is an extinct genus of Dasypodidae from the Lutetian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 41.03
+  early_interval: Lutetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Lumbreratherium oblitum
+  authority: Herrera et al. 2017
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Lumbrera
+  group: Salta
+  members: []
+  country: Argentina
+  regions: [Salta]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: lumbrera-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Dasypodidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. M. R. Herrera, J. E. Powell, G. I. Esteban, and C. del Papa. 2017. A New Eocene Dasypodid with Caniniforms
+    (Mammalia, Xenarthra, Cingulata) from Northwest Argentina. Journal of Mammalian Evolution 24:275-288
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lumbreratherium (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lumbreratherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

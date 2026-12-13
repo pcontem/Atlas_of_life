@@ -3,18 +3,29 @@ name: Unnamed beds, Estancia La Eufemia
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires, Córdoba]
+regions:
+- Buenos Aires
+- Catamarca
+- Chaco
+- Cordoba
+- Córdoba
+- Entre Rios
+- General Pueyrredon
+- Jujuy
+- Mendoza
+- Santa Fe
+- Santiago del Estero
 location:
-  lat: -38.333
+  lat: -38.342
   lng: -57.983
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 1.75
-  last_ma: 0.4
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [not reported]
-pbdb_collections: ['151504']
+pbdb_collections: ['151504', '212844']
 includes: []
 summary: ''
 paleoenvironment: ''

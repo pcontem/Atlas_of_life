@@ -1,0 +1,92 @@
+name: Paratrigodon
+rank: genus
+parent: toxodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Cabrera and Kraglievich 1931
+type_species: Paratrigodon euguii
+type_species_note: The only valid species.
+summary: Paratrigodon is an extinct genus of Toxodontidae from the Serravallian–Tortonian of Argentina, Bolivia,
+  Brazil.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.8
+  last_ma: 7.246
+  early_interval: Serravallian
+  late_interval: Tortonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Paratrigodon euguii
+  authority: Cabrera and Kraglievich 1931
+  first_ma: 10
+  last_ma: 8
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Arroyo Chasico
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Chasicoan
+  occurrences: 2
+  ma: [8.0, 10.0]
+  id: arroyo-chasico-argentina
+- formation: Unnamed unit
+  group: Honda
+  members: []
+  country: Bolivia
+  regions: [Tarija]
+  interval: Laventan
+  occurrences: 1
+  ma: [11.0, 13.8]
+  id: honda-group-bolivia
+- formation: Solimoes
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Acre]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: solimoes-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/28e0a139-de00-4a8a-ad69-47e74d8d22ea/vector.svg
+  png: https://images.phylopic.org/images/28e0a139-de00-4a8a-ad69-47e74d8d22ea/raster/512x410.png
+  page: https://www.phylopic.org/images/28e0a139-de00-4a8a-ad69-47e74d8d22ea
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Adinotherium
+  matched: Toxodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Croft, D. A. 2007. The Middle Miocene (Laventan) Quebrada Honda Fauna, Southern Bolivia and A Description
+    of its Notoungulates. Palaeontology 50(1): 107–113. doi:10.1111/j.1475-4983.2006.00610.x'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paratrigodon (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paratrigodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Paratrigodon”. English Wikipedia, revision 1384915112.
+  url: https://en.wikipedia.org/w/index.php?title=Paratrigodon&oldid=1384915112
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
