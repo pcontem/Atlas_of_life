@@ -7,30 +7,101 @@
 "census_date": "2026-12-13",
 "built": "2026-12-13",
 "counts": {
-"valid": 450,
-"extinct": 407,
+"valid": 456,
+"extinct": 413,
 "living": 43,
 "with_entry": 0,
 "gaps": {
 "authority": 1,
-"type_species": 138,
-"species": 13,
-"age": 6,
-"formations": 10,
+"type_species": 143,
+"species": 17,
+"age": 8,
+"formations": 14,
 "wikipedia": 156,
 "literature": 137,
-"images": 268,
-"silhouette": 0,
+"images": 272,
+"silhouette": 2,
 "distribution": 7
 }
 },
 "rule": "Every genus here is written, whatever its gaps: a gap becomes a pending item of the entry (owner, 2026-12-02).",
 "genera": {
+"Acrodelphis": {
+"name": "Acrodelphis",
+"extant": false,
+"sources": [
+"wikipedia"
+],
+"conflicts": [
+"PBDB: nomen dubium Odontoceti",
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Abel 1900",
+"source": "Wikipedia taxobox, revision 1387393560"
+},
+"type_species": {
+"value": "Acrodelphis letochae",
+"source": "Wikipedia taxobox, revision 1387393560"
+},
+"species": [],
+"age": {
+"first_ma": 20.0,
+"last_ma": 16.0,
+"early": "Burdigalian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{fossil range|20|16|20-16 Ma ([[Burdigalian]])}}\", revision 1387393560"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Acrodelphinidae",
+"order": "Cetacea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Acrodelphis",
+"revid": 1387393560,
+"lead": "Acrodelphis is a genus of extinct toothed whale from the Early Miocene (Burdigalian) of Austria. The type and only species is A. letochae. == Taxonomy == The genus Acrodelphis was erected by Othenio Abel  for a variety of long-snouted odontocetes, including the type species of Champsodelphis. However, no type species was designated for Acrodelphis.",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "Acrodelphis Abel, 1900",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 2,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/cetacea: Acrodelphis.jpg"
+},
+"silhouette": {
+"matched": "Cetacea",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"formations",
+"images"
+]
+},
 "Acrophyseter": {
 "name": "Acrophyseter",
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -187,6 +258,42 @@
 "doi": "10.1007/s00114-014-1182-2",
 "oa": false,
 "in_title": false
+},
+{
+"n": 5,
+"year": 2015,
+"authors": "Olivier Lambert, Christian de MUIZON, Mario Urbina, L. Brian",
+"title": "Physeteroids from the Miocene of Peru: new data on Acrophyseter and Livyatan supports macroraptorial feeding in several extinct sperm whales",
+"doi": null,
+"oa": false,
+"in_title": true
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "Junseo Lee",
+"title": "Reevaluating Body Size in Fossil Physeteroids Using Cranial Proportions",
+"doi": "10.20944/preprints202610.0952.v4",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2023,
+"authors": "Aldo Benites‐Palomino, Jorge Vélez‐Juarbe, Carlos De Gracia,",
+"title": "Bridging two oceans: small toothed cetaceans (Odontoceti) from the Late Miocene Chagres Formation, eastern Caribbean (Colon, Panama)",
+"doi": "10.1098/rsbl.2023.0124",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2021,
+"authors": "Emanuele Peri, Peter Lewis Falkingham, Alberto Collareta, Gi",
+"title": "Biting in the Miocene seas: estimation of the bite force of the macroraptorial sperm whale Zygophyseter varolai using finite element analysi",
+"doi": "10.1080/08912963.2021.1986814",
+"oa": true,
+"in_title": false
 }
 ],
 "images": {
@@ -223,7 +330,7 @@
 "Acrophyseter robustus holotype skull.png"
 ]
 ],
-"oa_figures": 1,
+"oa_figures": 2,
 "sheet": "sheets/cetacea: Acrophyseter.jpg"
 },
 "silhouette": {
@@ -445,6 +552,24 @@
 "doi": "10.1371/journal.pone.0225391",
 "oa": true,
 "in_title": true
+},
+{
+"n": 3,
+"year": 2020,
+"authors": "The PLOS ONE Staff",
+"title": "Correction: Aegicetus gehennae, a new late Eocene protocetid (Cetacea, Archaeoceti) from Wadi Al Hitan, Egypt, and the transition to tail-po",
+"doi": "10.1371/journal.pone.0230596",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2019,
+"authors": "Philip D. Gingerich, Mohammed Sameh M. Antar, Iyad S. Zalmou",
+"title": "Aegicetus gehennae, a new late Eocene protocetid (Cetacea, Archaeoceti) from Wadi Al Hitan, Egypt, and the transition to tail-powered swimmi",
+"doi": "10.1371/journal.pone.0225391",
+"oa": true,
+"in_title": true
 }
 ],
 "images": {
@@ -640,6 +765,70 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Aethalodelphis": {
+"name": "Aethalodelphis",
+"extant": false,
+"sources": [
+"wikipedia"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Galatius et al. 2025",
+"source": "Wikipedia taxobox, revision 1372333046"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Aethalodelphis",
+"revid": 1372333046,
+"lead": "Aethalodelphis is a genus of dolphins that was erected in 2025. The Pacific white-sided dolphin (Aethalodelphis obliquidens) and dusky dolphin (Aethalodelphis obscurus) are the only members of the genus. These species were formerly included in the genus Lagenorhynchus, but several studies demonstrated that Lagenorhynchus as previously constituted was polyphyletic. As a result, in 2025 the Pacific white-sided dolphin and dusky dolphin were reclassified into the new genus Aethalodelphis. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Galatius, Anders",
+"year": "Apri",
+"title": "Phylogenomic, morphological and acoustic data support a revised taxonomy of the lissodelphinine dolphin subfam",
+"doi": "10.1016/j.ympev.2025.108299"
+},
+{
+"n": 2,
+"who": "",
+"year": "",
+"title": "List of Marine Mammal Species and Subspecies",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/cetacea: Aethalodelphis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"images",
+"silhouette"
+]
 },
 "Aetiocetus": {
 "name": "Aetiocetus",
@@ -860,6 +1049,60 @@
 "doi": "10.7717/peerj.13392",
 "oa": true,
 "in_title": false
+},
+{
+"n": 3,
+"year": 2024,
+"authors": "Rachel A. Racicot, Mickaël J. Mourlam, Eric G. Ekdale, Abiga",
+"title": "Variation in whale (Cetacea) inner ear anatomy reveals the early evolution of “specialized” high‐frequency hearing sensitivity",
+"doi": "10.1111/joa.14176",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2021,
+"authors": "Eric G. Ekdale, Thomas A. Deméré",
+"title": "Neurovascular evidence for a co-occurrence of teeth and baleen in an Oligocene mysticete and the transition to filter-feeding in baleen whal",
+"doi": "10.1093/zoolinnean/zlab017",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1994,
+"authors": "Lawrence G. Barnes, Masaichi Kimura, Hitoshi Furusawa, Hiros",
+"title": "Classification and distribution of Oligocene Aetiocetidae (Mammalia; Cetacea; Mysticeti) from western North America and Japan",
+"doi": "10.1111/j.1440-1738.1994.tb00122.x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1983,
+"authors": "Oregon Western Cascades, William N. Orr, Paul R. Miller",
+"title": "Fossil Cetacea (whales) in the",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1976,
+"authors": "Clayton E. Ray",
+"title": "Fossil Marine Mammals of Oregon",
+"doi": "10.2307/2412515",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1968,
+"authors": "Leigh M. Van Valen",
+"title": "MONOPHYLY OR DIPHYLY IN THE ORIGIN OF WHALES",
+"doi": "10.1111/j.1558-5646.1968.tb03446.x",
+"oa": false,
+"in_title": false
 }
 ],
 "images": {
@@ -893,6 +1136,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -1023,7 +1267,8 @@
 "name": "Aglaocetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -1236,6 +1481,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -1585,7 +1831,7 @@
 "Albertocetus reconstruction outline.jpg"
 ]
 ],
-"oa_figures": 1,
+"oa_figures": 16,
 "sheet": "sheets/cetacea: Albertocetus.jpg"
 },
 "silhouette": {
@@ -1600,6 +1846,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -2289,7 +2536,7 @@
 "Hans Thewissen and Ambulocetus.jpg"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Ambulocetus.jpg"
 },
 "silhouette": {
@@ -2410,7 +2657,8 @@
 "name": "Amphidelphis",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -2634,7 +2882,7 @@
 "Ancalecetus simonsi.png"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Ancalecetus.jpg"
 },
 "silhouette": {
@@ -2875,6 +3123,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -3402,6 +3651,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -3606,6 +3856,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -3792,7 +4043,7 @@
 "images": {
 "candidates": 1,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Araeodelphis.jpg"
 },
 "silhouette": {
@@ -3809,6 +4060,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -4213,6 +4465,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -4612,6 +4865,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -4867,6 +5121,15 @@
 "doi": "10.7287/peerj.2321v0.1/reviews/2",
 "oa": true,
 "in_title": true
+},
+{
+"n": 7,
+"year": 2016,
+"authors": "Boersma AT, Pyenson ND.",
+"title": "Arktocara yakataga, a new fossil odontocete (Mammalia, Cetacea) from the Oligocene of Alaska and the antiquity of Platanistoidea.",
+"doi": "10.7717/peerj.2321",
+"oa": true,
+"in_title": true
 }
 ],
 "images": {
@@ -5043,6 +5306,15 @@
 "title": "Origin of Whales from Early Artiodactyls: Hands and Feet of Eocene Protocetidae from Pakistan",
 "doi": "10.1126/science.1063902",
 "oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2001,
+"authors": "Gingerich PD, Haq Mu, Zalmout IS, Khan IH, Malkani MS.",
+"title": "Origin of whales from early artiodactyls: hands and feet of Eocene Protocetidae from Pakistan.",
+"doi": "10.1126/science.1063902",
+"oa": false,
 "in_title": false
 }
 ],
@@ -5309,6 +5581,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -5443,6 +5716,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -5879,6 +6153,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -6067,7 +6342,8 @@
 "name": "Aureia",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -6132,6 +6408,15 @@
 "year": 2024,
 "authors": "Shane Meekin, R. Ewan Fordyce, Amber Coste",
 "title": "Aureia rerehua, a new platanistoid dolphin from the Oligocene of New Zealand with a unique feeding method",
+"doi": "10.1080/03036758.2024.2314505",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2024,
+"authors": "Meekin S, Fordyce RE, Coste A.",
+"title": "&lt;i&gt;Aureia rerehua,&lt;/i&gt; a new platanistoid dolphin from the Oligocene of New Zealand with a unique feeding method.",
 "doi": "10.1080/03036758.2024.2314505",
 "oa": true,
 "in_title": true
@@ -6310,6 +6595,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -6471,6 +6757,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -6549,6 +6836,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -7549,6 +7837,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -9753,7 +10042,7 @@
 "Eocetus wardii.jpg"
 ]
 ],
-"oa_figures": 1,
+"oa_figures": 3,
 "sheet": "sheets/cetacea: Basilotritus.jpg"
 },
 "silhouette": {
@@ -9953,6 +10242,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -10036,6 +10326,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -10283,7 +10574,7 @@
 "Berardius minimus illustration.png"
 ]
 ],
-"oa_figures": 15,
+"oa_figures": 21,
 "sheet": "sheets/cetacea: Berardius.jpg"
 },
 "silhouette": {
@@ -10392,6 +10683,15 @@
 "title": "Biology and Cultural Importance of the Narwhal",
 "doi": "10.1146/annurev-animal-021122-112307",
 "oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2024,
+"authors": "Nweeia MT.",
+"title": "Biology and Cultural Importance of the Narwhal.",
+"doi": "10.1146/annurev-animal-021122-112307",
+"oa": false,
 "in_title": false
 }
 ],
@@ -10512,6 +10812,15 @@
 "authors": "B. K. Shipps, Carlos Mauricio Peredo, Nicholas D. Pyenson",
 "title": "Phylogenetic Analysis Matrix from Borealodon osedax, a new stem mysticete (Mammalia, Cetacea) from the Oligocene of Washington State and imp",
 "doi": "10.6084/m9.figshare.8852114",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2019,
+"authors": "Shipps BK, Peredo CM, Pyenson ND.",
+"title": "<i>Borealodon osedax</i>, a new stem mysticete (Mammalia, Cetacea) from the Oligocene of Washington State and its implications for fossil wh",
+"doi": "10.1098/rsos.182168",
 "oa": true,
 "in_title": true
 }
@@ -10895,6 +11204,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -10968,6 +11278,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -11206,7 +11517,8 @@
 "name": "Calafiacetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -11420,6 +11732,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -11814,7 +12127,8 @@
 "name": "Caviziphius",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: doubtful"
@@ -11929,6 +12243,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -12488,7 +12803,8 @@
 "name": "Cetotheriophanes",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: doubtful"
@@ -12569,6 +12885,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -13011,7 +13328,7 @@
 "Cetotherium.jpg"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Cetotherium.jpg"
 },
 "silhouette": {
@@ -13115,6 +13432,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -13228,6 +13546,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -13310,6 +13629,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -13556,7 +13876,7 @@
 "images": {
 "candidates": 5,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Chonecetus.jpg"
 },
 "silhouette": {
@@ -13573,6 +13893,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -13980,7 +14301,8 @@
 "name": "Cochimicetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -14060,6 +14382,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -14139,6 +14462,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -14809,7 +15133,8 @@
 "name": "Dagonodum",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: doubtful"
@@ -15592,6 +15917,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -16935,7 +17261,7 @@
 "Unidentified Delphinus.004 - MPM San Cibrao.jpg"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 10,
 "sheet": "sheets/cetacea: Delphinus.jpg"
 },
 "silhouette": {
@@ -17156,6 +17482,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -17239,6 +17566,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -17325,6 +17653,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -17458,6 +17787,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -17931,7 +18261,7 @@
 "Mouth of what I think is a Dorudon (20563149150).jpg"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 2,
 "sheet": "sheets/cetacea: Dorudon.jpg"
 },
 "silhouette": {
@@ -17945,7 +18275,8 @@
 "name": "Echericetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -18151,6 +18482,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -18358,7 +18690,7 @@
 "images": {
 "candidates": 0,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 9,
 "sheet": "sheets/cetacea: Ensidelphis.jpg"
 },
 "silhouette": {
@@ -18376,6 +18708,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -18525,7 +18858,7 @@
 "images": {
 "candidates": 1,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 3,
 "sheet": "sheets/cetacea: Eocetus.jpg"
 },
 "silhouette": {
@@ -18545,6 +18878,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -18600,7 +18934,7 @@
 "images": {
 "candidates": 0,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Eodelphinus.jpg"
 },
 "silhouette": {
@@ -18703,7 +19037,8 @@
 "name": "Eomysticetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -18831,7 +19166,8 @@
 "name": "Eophyseter",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -19755,6 +20091,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -20361,6 +20698,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -20440,6 +20778,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -20738,6 +21077,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -20999,6 +21339,74 @@
 "wikipedia"
 ]
 },
+"Flandriacetus": {
+"name": "Flandriacetus",
+"extant": false,
+"sources": [
+"wikipedia"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Post et al. 2025",
+"source": "Wikipedia taxobox, revision 1378134695"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 8.1,
+"last_ma": 7.5,
+"early": "Tortonian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"[[Late Miocene]]([[Tortonian|Late Tortonian]]), {{fossil range|8.1|7.5|PS=}}{{Pe\", revision 1378134695"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Flandriacetus",
+"revid": 1378134695,
+"lead": "Flandriacetus is an extinct genus of beaked whale from the Late Miocene epoch (Tortonian age) Diessen Formation of the North Sea Basin of the Netherlands. The genus contains a single species, Flandriacetus gijseni. == Discovery and naming == Flandriacetus is known from thirteen skeletons discovered between 2014 and 2019 in the Western Scheldt estuary of the Netherlands. The specimens were all enclosed in large blocks of glauconitic sandstone. The holotype specimen, NMR999100012016, comprises a well-preserved, almost complete skull, rostrum, and partial mandibles, and six vertebrae (cervical vertebrae 1–5 and one anterior thoracic vertebra).",
+"facts": "The apex of the rostrum, the apex of the mandibles, the ear bones, and the teeth are missing. The remaining referred specimens comprise various skulls, rostra, and postcranial bones. In 2025, Post and colleagues described Flandriacetus gijseni as a new genus and species of ziphiid beaked whale based on these specimens. == Description == There are nine autapomorphies (unique derived traits) identified in Flandriacetus: The bizygomatic width of the cranium (331–370 mm (13.0–14.6 in)), premaxillae dorsally fused until separating at least 200mm anterior to the base of the rostrums, a significant posterior portion of the mesorostral groove, the maxilla being separated from the nuchal crest by a wide strip of the frontal bone, the rostral base dominated by a long and wide prenarial basin, the top of the presphenoid above the surface of the premaxilla, a large dorsal antorbital foramen usually combined with a significantly smaller second foramen, a moderately elevated and slightly asymmetric, leftwards-oriented vertex not overhanging the external bony nares, and an anteriormost tip of the nasal located around 50 mm (2.0 in) below the surface of the vertex. Based on the bizygomatic width of the skulls of the specimens, the total body length of Flandriacetus is estimated to be 3.95 metres (13.0 ft). == Classification == The results of a phylogenetic analysis done by Post et al., 2025 ar",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Post",
+"year": "2025",
+"title": "A new longirostrine beaked whale ''Flandriacetus gijseni'' gen. et sp. nov. (Ziphiidae, Cetacea, Mammalia) fro",
+"doi": "10.5281/ZENODO.17880020"
+}
+],
+"papers": [],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+1,
+"fossil",
+"Flandriacetus gijseni (holotype, NMR999100012016).png"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/cetacea: Flandriacetus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"silhouette"
+]
+},
 "Fordycetus": {
 "name": "Fordycetus",
 "extant": false,
@@ -21088,6 +21496,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -21823,6 +22232,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -22221,6 +22631,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -22531,6 +22942,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -23150,6 +23562,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -23403,7 +23816,8 @@
 "name": "Hemisyntrachelus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: doubtful"
@@ -23960,6 +24374,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -24373,6 +24788,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -24562,6 +24978,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -24735,6 +25152,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -25257,6 +25675,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -25350,6 +25769,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -25444,6 +25864,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -25792,6 +26213,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -25933,6 +26355,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -26222,6 +26645,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -26834,7 +27258,8 @@
 "name": "Inticetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: doubtful"
@@ -27124,6 +27549,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -27446,6 +27872,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -27562,6 +27989,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -27731,7 +28159,8 @@
 "name": "Jobancetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: doubtful"
@@ -27974,7 +28403,8 @@
 "name": "Kalakocetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -28132,6 +28562,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -28237,6 +28668,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -28684,7 +29116,7 @@
 "Kentriodon pernix skull.jpg"
 ]
 ],
-"oa_figures": 13,
+"oa_figures": 15,
 "sheet": "sheets/cetacea: Kentriodon.jpg"
 },
 "silhouette": {
@@ -28894,6 +29326,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -28977,6 +29410,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -29357,6 +29791,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -29450,6 +29885,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -29778,6 +30214,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -29868,6 +30305,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -30118,6 +30556,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -30546,7 +30985,7 @@
 "Lagenorhynchus acutus 3d scan Natural History Museum University o"
 ]
 ],
-"oa_figures": 5,
+"oa_figures": 6,
 "sheet": "sheets/cetacea: Lagenorhynchus.jpg"
 },
 "silhouette": {
@@ -30990,6 +31429,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -31219,6 +31659,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -31493,7 +31934,8 @@
 "name": "Llanocetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -31673,6 +32115,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -31982,6 +32425,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -32238,6 +32682,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -32552,7 +32997,8 @@
 "name": "Mamaziphius",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -32632,6 +33078,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -32980,7 +33427,8 @@
 "name": "Matapanui",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -33062,6 +33510,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -33157,7 +33606,7 @@
 "images": {
 "candidates": 5,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 2,
 "sheet": "sheets/cetacea: Mauicetus.jpg"
 },
 "silhouette": {
@@ -33326,6 +33775,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -33864,6 +34314,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -33956,6 +34407,193 @@
 "images"
 ]
 },
+"Mesocetus": {
+"name": "Mesocetus",
+"extant": false,
+"sources": [
+"wikipedia",
+"gbif"
+],
+"conflicts": [
+"PBDB: subjective synonym of Diaphorocetus"
+],
+"has_entry": false,
+"authority": {
+"value": "Moreno 1892",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Mesocetus agrami",
+"authority": "Van Beneden 1884",
+"first_ma": 11.63,
+"last_ma": 7.246
+},
+{
+"name": "Mesocetus aquitanicus",
+"authority": "Flot 1896",
+"first_ma": 23.04,
+"last_ma": 2.58
+},
+{
+"name": "Mesocetus hungaricus",
+"authority": "Kadic 1904",
+"first_ma": 13.82,
+"last_ma": 7.246
+},
+{
+"name": "Mesocetus longirostris",
+"authority": "(Van Beneden 1880)",
+"first_ma": 15.98,
+"last_ma": 0.774
+},
+{
+"name": "Mesocetus siphunculus",
+"authority": "(Cope 1895)",
+"first_ma": 20.45,
+"last_ma": 11.63
+}
+],
+"age": {
+"first_ma": 20.45,
+"last_ma": 15.98,
+"early": "Burdigalian",
+"late": "",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Calvert",
+"country": "United States",
+"interval": "Burdigalian–Serravallian",
+"n": 8
+},
+{
+"formation": "Unnamed unit",
+"country": "Bosnia and Herzegovina",
+"interval": "Tortonian",
+"n": 4
+},
+{
+"formation": "Sables d'Anvers",
+"country": "Belgium",
+"interval": "Tortonian–Messinian",
+"n": 3
+},
+{
+"formation": "Groote Heide",
+"country": "Netherlands",
+"interval": "Serravallian",
+"n": 3
+},
+{
+"formation": "Unnamed unit",
+"country": "Austria",
+"interval": "Badenian–Tortonian",
+"n": 2
+},
+{
+"formation": "Studienka",
+"country": "Slovakia",
+"interval": "MN 6–MN 7 + 8",
+"n": 2
+},
+{
+"formation": "Choptank",
+"country": "United States",
+"interval": "Serravallian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Neogene",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Netherlands",
+"interval": "Middle Miocene–Early Pleistocene",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Italy",
+"interval": "Piacenzian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Croatia",
+"interval": "Tortonian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Hungary",
+"interval": "Pannonian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Physeteridae",
+"family": "Physeteridae",
+"order": "Cetacea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "F. P. Moreno. 1892. Lijeros apuntes sobre dos generos de cetaceos fosiles de la Republica Argentina. Revista del Museo de La Plata 3:393-400",
+"wikipedia": {
+"title": "Mesocetus",
+"revid": 1363293605,
+"lead": "Mesocetus is an extinct genus of baleen whale from the Miocene of Europe and North America. == Description == Mesocetus is similar to other tranatocetids in having rostral bones that override the frontals and contact the parietals, nasals dividing the maxillae on the vertex, a dorsoventrally bent occipital shield with a more horizontal anterior portion and more vertical posterior portion, and a tympanic bulla with short, narrow anterior portion with rounded or squared anterior end and wider and higher posterior portion that is particularly swollen in the posteroventral area. Shared characters with Tranatocetus include posterior ends of premaxillae fused with the maxillae and divided on the vertex by long, narrow and high (vertical plate-like) nasals and cervical vertebrae with wide transverse foramina, almost as wide as the centra. == Species == Mesocetus agrami Van Beneden, 1886; late M",
+"facts": "latifrons Mesocetus schweinfurthi Fraas 1904a; now referred to Eocetus as E.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Steeman",
+"year": "2010",
+"title": "The extinct baleen whale fauna from the Miocene-Pliocene of Belgium and the diagnostic cetacean ear bones",
+"doi": "10.1080/14772011003594961"
+},
+{
+"n": 2,
+"who": "Fraas",
+"year": "1904",
+"title": "Neue Zeuglodonten aus dem unteren Mitteleocän vom Mokattam bei Cairo",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2015,
+"authors": "Gol'din P, Steeman ME.",
+"title": "From Problem Taxa to Problem Solver: A New Miocene Family, Tranatocetidae, Brings Perspective on Baleen Whale Evolution.",
+"doi": "10.1371/journal.pone.0135500",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 6,
+"suggested": [],
+"oa_figures": 1,
+"sheet": "sheets/cetacea: Mesocetus.jpg"
+},
+"silhouette": {
+"matched": "Physeteridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"images"
+]
+},
 "Mesokentriodon": {
 "name": "Mesokentriodon",
 "extant": false,
@@ -34045,6 +34683,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -34656,6 +35295,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -34823,7 +35463,7 @@
 "Pisco Formation fossil concretions.png"
 ]
 ],
-"oa_figures": 3,
+"oa_figures": 7,
 "sheet": "sheets/cetacea: Messapicetus.jpg"
 },
 "silhouette": {
@@ -35032,6 +35672,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -35417,7 +36058,8 @@
 "name": "Miminiacetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -35541,6 +36183,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -35867,6 +36510,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -35935,6 +36579,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -36249,6 +36894,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -36542,7 +37188,7 @@
 "iNaturalist photo 66927345"
 ]
 ],
-"oa_figures": 12,
+"oa_figures": 16,
 "sheet": "sheets/cetacea: Monodon.jpg"
 },
 "silhouette": {
@@ -36822,7 +37468,7 @@
 "Morenocetus restoration.png"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 13,
 "sheet": "sheets/cetacea: Morenocetus.jpg"
 },
 "silhouette": {
@@ -36837,6 +37483,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -36910,6 +37557,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -37338,6 +37986,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -37418,7 +38067,7 @@
 "Dorsal-view-of-holotype-skull-of-Nanokogia-isthmia-gen-et-sp-nov-"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 12,
 "sheet": "sheets/cetacea: Nanokogia.jpg"
 },
 "silhouette": {
@@ -37561,7 +38210,7 @@
 "images": {
 "candidates": 0,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Nazcacetus.jpg"
 },
 "silhouette": {
@@ -37580,6 +38229,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -37653,7 +38303,7 @@
 "images": {
 "candidates": 7,
 "suggested": [],
-"oa_figures": 15,
+"oa_figures": 16,
 "sheet": "sheets/cetacea: Nehalaennia.jpg"
 },
 "silhouette": {
@@ -37999,7 +38649,7 @@
 "iNaturalist photo 334233557"
 ]
 ],
-"oa_figures": 4,
+"oa_figures": 5,
 "sheet": "sheets/cetacea: Neophocaena.jpg"
 },
 "silhouette": {
@@ -38414,7 +39064,7 @@
 "images": {
 "candidates": 1,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Ninjadelphis.jpg"
 },
 "silhouette": {
@@ -38431,7 +39081,8 @@
 "name": "Ninoziphius",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: doubtful"
@@ -38550,6 +39201,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -38684,6 +39336,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -38901,7 +39554,7 @@
 "images": {
 "candidates": 4,
 "suggested": [],
-"oa_figures": 3,
+"oa_figures": 4,
 "sheet": "sheets/cetacea: Notocetus.jpg"
 },
 "silhouette": {
@@ -38917,7 +39570,8 @@
 "name": "Notoziphius",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: doubtful"
@@ -39179,6 +39833,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -39547,6 +40202,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -39746,6 +40402,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -39988,6 +40645,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -40420,7 +41078,7 @@
 "Orcinus paleorca teeth.jpg"
 ]
 ],
-"oa_figures": 9,
+"oa_figures": 10,
 "sheet": "sheets/cetacea: Orcinus.jpg"
 },
 "silhouette": {
@@ -40475,6 +41133,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -40723,7 +41382,7 @@
 "Reconstructed skull of Otekaikea.png"
 ]
 ],
-"oa_figures": 1,
+"oa_figures": 16,
 "sheet": "sheets/cetacea: Otekaikea.jpg"
 },
 "silhouette": {
@@ -40740,6 +41399,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -41576,7 +42236,7 @@
 "Pakicetus inachus.jpg"
 ]
 ],
-"oa_figures": 1,
+"oa_figures": 2,
 "sheet": "sheets/cetacea: Pakicetus.jpg"
 },
 "silhouette": {
@@ -41733,6 +42393,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -41932,6 +42593,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -42167,11 +42829,81 @@
 "distribution": null,
 "gaps": []
 },
+"Parasqualodon": {
+"name": "Parasqualodon",
+"extant": false,
+"sources": [
+"wikipedia"
+],
+"conflicts": [
+"PBDB: nomen dubium Odontoceti",
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "McCoy 1867",
+"source": "Wikipedia taxobox, revision 1088235506"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Squalodontidae",
+"order": "Cetacea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Parasqualodon",
+"revid": 1088235506,
+"lead": "Parasqualodon is an extinct genus of toothed whale from the Oligocene. It contains a single species, Parasqualodon wilkinsoni. It has been suggested that the taxon constitutes a nomen dubium. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "Parasqualodon wilkinsoni (McCoy, 1867)",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Fordyce",
+"year": "2001",
+"title": "Secondary adaptation of tetrapods to life in water. Proceedings of the international meeting, Poitiers, 1996",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/cetacea: Parasqualodon.jpg"
+},
+"silhouette": {
+"matched": "Squalodontidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"images"
+]
+},
 "Parietobalaena": {
 "name": "Parietobalaena",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -42492,6 +43224,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -42727,7 +43460,8 @@
 "name": "Pelocetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -42832,6 +43566,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -43305,7 +44040,7 @@
 "Peregocetus on cliff.png"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Peregocetus.jpg"
 },
 "silhouette": {
@@ -43320,6 +44055,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -43402,6 +44138,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -43628,7 +44365,7 @@
 "Reconstrução anatômica de um Perucetus.jpg"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 4,
 "sheet": "sheets/cetacea: Perucetus.jpg"
 },
 "silhouette": {
@@ -43828,7 +44565,7 @@
 "Phoberodon holotype skull.png"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 2,
 "sheet": "sheets/cetacea: Phoberodon.jpg"
 },
 "silhouette": {
@@ -44082,6 +44819,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -44397,7 +45135,7 @@
 "Teeth of Phocoena.JPG"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 4,
 "sheet": "sheets/cetacea: Phocoena.jpg"
 },
 "silhouette": {
@@ -44434,6 +45172,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -44616,6 +45355,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -45072,7 +45812,7 @@
 "Physeter macrocephalus - skeleton.jpg"
 ]
 ],
-"oa_figures": 1,
+"oa_figures": 5,
 "sheet": "sheets/cetacea: Physeter.jpg"
 },
 "silhouette": {
@@ -45141,6 +45881,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -45295,7 +46036,8 @@
 "name": "Pictodelphis",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -45374,7 +46116,8 @@
 "name": "Pinocetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -45568,7 +46311,7 @@
 "Piscobalaena nana plio inf.JPG"
 ]
 ],
-"oa_figures": 1,
+"oa_figures": 4,
 "sheet": "sheets/cetacea: Piscobalaena.jpg"
 },
 "silhouette": {
@@ -45905,6 +46648,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -46069,6 +46813,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -46462,7 +47207,8 @@
 "name": "Platysvercus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -46552,6 +47298,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -46773,7 +47520,7 @@
 "images": {
 "candidates": 0,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 2,
 "sheet": "sheets/cetacea: Plesiocetopsis.jpg"
 },
 "silhouette": {
@@ -46788,11 +47535,127 @@
 "images"
 ]
 },
+"Plesiocetus": {
+"name": "Plesiocetus",
+"extant": false,
+"sources": [
+"wikipedia",
+"gbif"
+],
+"conflicts": [
+"PBDB: nomen dubium Mysticeti"
+],
+"has_entry": false,
+"authority": {
+"value": "Van Beneden 1859",
+"source": "Wikipedia taxobox, revision 1258135646"
+},
+"type_species": null,
+"species": [
+{
+"name": "Plesiocetus becanii",
+"authority": "Gervais 1871",
+"first_ma": 23.04,
+"last_ma": 5.333
+},
+{
+"name": "Plesiocetus giganteus",
+"authority": "Vanden Broeck 1874",
+"first_ma": 11.63,
+"last_ma": 7.246
+},
+{
+"name": "Plesiocetus intermedius",
+"authority": "Vanden Broeck 1874",
+"first_ma": 11.63,
+"last_ma": 7.246
+},
+{
+"name": "Plesiocetus minor",
+"authority": "Vanden Broeck 1874",
+"first_ma": 11.63,
+"last_ma": 7.246
+},
+{
+"name": "Plesiocetus rostratus",
+"authority": "Vanden Broeck 1874",
+"first_ma": 11.63,
+"last_ma": 7.246
+},
+{
+"name": "Plesiocetus tertius",
+"authority": "Vanden Broeck 1874",
+"first_ma": 11.63,
+"last_ma": 7.246
+}
+],
+"age": {
+"first_ma": 7.0,
+"last_ma": 1.806,
+"early": "Messinian",
+"late": "Gelasian",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"[[Miocene|Mid Miocene]]-[[Pleistocene]]~{{fossil range|7|1.806}}\", revision 1258135646"
+},
+"formations": [
+{
+"formation": "Diest",
+"country": "Belgium",
+"interval": "Tortonian",
+"n": 5
+}
+],
+"placement": {
+"pbdb_parent": "",
+"family": "Balaenopteridae",
+"order": "Cetacea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Plesiocetus",
+"revid": 1258135646,
+"lead": "Plesiocetus is a genus of extinct rorquals found worldwide. It has had a chequered taxonomic history, having served as a wastebasket genus for a handful of mysticete species. == Taxonomy == The genus Plesiocetus was originally coined for three mysticete species from Neogene marine deposits in the vicinity of Antwerp, Belgium: P. garopii, P. hupschii, and P.",
+"facts": "In 2021, a thorough review of Plesiocetus by Bisconti and Bosselaers led its authors to the conclusion that \"Plesiocetus is a nomen dubium and must be abandoned by mysticete taxonomists\".",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Bisconti",
+"year": "2021",
+"title": "On ''Plesiocetus'' Van Beneden, 1859 (Mammalia, Cetacea, Mysticeti)",
+"doi": "10.13130/2039-4942/15745"
+}
+],
+"papers": [],
+"images": {
+"candidates": 8,
+"suggested": [
+[
+2,
+"fossil",
+"Balaenopteridae - Plesiocetus species.JPG"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/cetacea: Plesiocetus.jpg"
+},
+"silhouette": {
+"matched": "Balaenopteridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species"
+]
+},
 "Pliodelphis": {
 "name": "Pliodelphis",
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -46892,6 +47755,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -46972,6 +47836,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -47358,7 +48223,7 @@
 "images": {
 "candidates": 1,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Pontistes.jpg"
 },
 "silhouette": {
@@ -47377,6 +48242,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -47433,6 +48299,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -47728,6 +48595,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -48040,6 +48908,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -48541,6 +49410,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -48761,6 +49631,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -49140,6 +50011,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -49239,6 +50111,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -49366,7 +50239,7 @@
 "Qaisracetus silhouette size.png"
 ]
 ],
-"oa_figures": 2,
+"oa_figures": 3,
 "sheet": "sheets/cetacea: Qaisracetus.jpg"
 },
 "silhouette": {
@@ -49779,6 +50652,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -50089,6 +50963,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -50178,7 +51053,8 @@
 "name": "Romaleodelphis",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -50603,7 +51479,7 @@
 "Saghacetus osiris.png"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 2,
 "sheet": "sheets/cetacea: Saghacetus.jpg"
 },
 "silhouette": {
@@ -50617,7 +51493,8 @@
 "name": "Sagmatias",
 "extant": true,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: synonym of Lagenorhynchus Gray, 1846"
@@ -51242,6 +52119,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -51734,7 +52612,7 @@
 "images": {
 "candidates": 0,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 7,
 "sheet": "sheets/cetacea: Scaldiporia.jpg"
 },
 "silhouette": {
@@ -51752,6 +52630,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -51881,6 +52760,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -52186,6 +53066,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -52285,6 +53166,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -52379,6 +53261,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -52467,7 +53350,8 @@
 "name": "Simocetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -52641,6 +53525,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -52798,6 +53683,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -53086,6 +53972,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -53436,7 +54323,8 @@
 "name": "Squalodelphis",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: doubtful"
@@ -53535,7 +54423,7 @@
 "images": {
 "candidates": 1,
 "suggested": [],
-"oa_figures": 3,
+"oa_figures": 4,
 "sheet": "sheets/cetacea: Squalodelphis.jpg"
 },
 "silhouette": {
@@ -53993,7 +54881,8 @@
 "name": "Squaloziphius",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [
 "GBIF: doubtful"
@@ -54132,7 +55021,7 @@
 "images": {
 "candidates": 1,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Stenasodelphis.jpg"
 },
 "silhouette": {
@@ -54149,6 +55038,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -54516,7 +55406,7 @@
 "Stenella miramare 2008.jpg"
 ]
 ],
-"oa_figures": 8,
+"oa_figures": 9,
 "sheet": "sheets/cetacea: Stenella.jpg"
 },
 "silhouette": {
@@ -54534,6 +55424,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -54887,7 +55778,7 @@
 "Steno bredanensis 469175020.jpg"
 ]
 ],
-"oa_figures": 4,
+"oa_figures": 5,
 "sheet": "sheets/cetacea: Steno.jpg"
 },
 "silhouette": {
@@ -55056,6 +55947,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -55354,6 +56246,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -55419,7 +56312,7 @@
 "images": {
 "candidates": 4,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 11,
 "sheet": "sheets/cetacea: Taikicetus.jpg"
 },
 "silhouette": {
@@ -55617,6 +56510,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -56116,6 +57010,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -56205,6 +57100,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -56336,6 +57232,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -56517,6 +57414,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -56617,7 +57515,8 @@
 "name": "Tohoraonepu",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -56707,6 +57606,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -56781,7 +57681,7 @@
 "images": {
 "candidates": 0,
 "suggested": [],
-"oa_figures": 11,
+"oa_figures": 14,
 "sheet": "sheets/cetacea: Toipahautea.jpg"
 },
 "silhouette": {
@@ -56797,7 +57697,8 @@
 "name": "Tokarahia",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -56880,7 +57781,7 @@
 "images": {
 "candidates": 4,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Tokarahia.jpg"
 },
 "silhouette": {
@@ -57186,6 +58087,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -57648,7 +58550,7 @@
 "Tursiops-osennaeBologna.JPG"
 ]
 ],
-"oa_figures": 2,
+"oa_figures": 9,
 "sheet": "sheets/cetacea: Tursiops.jpg"
 },
 "silhouette": {
@@ -57709,6 +58611,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -57810,7 +58713,8 @@
 "name": "Tutcetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -58030,6 +58934,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -58194,6 +59099,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -58364,7 +59270,7 @@
 "images": {
 "candidates": 0,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/cetacea: Waharoa.jpg"
 },
 "silhouette": {
@@ -58576,6 +59482,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -58966,6 +59873,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -59066,6 +59974,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -59234,7 +60143,8 @@
 "name": "Yamatocetus",
 "extant": false,
 "sources": [
-"pbdb"
+"pbdb",
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -59337,6 +60247,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -59852,6 +60763,7 @@
 "extant": true,
 "sources": [
 "pbdb",
+"wikipedia",
 "col",
 "gbif"
 ],
@@ -60170,7 +61082,7 @@
 "A book of whales (Plate XIII) (6002009937).jpg"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 5,
 "sheet": "sheets/cetacea: Ziphius.jpg"
 },
 "silhouette": {
@@ -60320,6 +61232,7 @@
 "extant": false,
 "sources": [
 "pbdb",
+"wikipedia",
 "gbif"
 ],
 "conflicts": [],
@@ -60476,7 +61389,44 @@
 "doi": "10.1285/i15910725v38p27"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Lee J.",
+"title": "Reevaluating Body Size in Fossil Physeteroids Using Cranial Proportions",
+"doi": "10.20944/preprints202610.0952.v4",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Lee J.",
+"title": "Reevaluating Body Size in Fossil Physeteroids Using Cranial Proportions",
+"doi": "10.20944/preprints202610.0952.v1",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2023,
+"authors": "Watmore KI, Prothero DR.",
+"title": "Gigantic Macroraptorial Sperm Whale Tooth (cf.  <i>Livyatan</i>  ) from the Miocene of Orange County, California",
+"doi": "10.1101/2023.01.25.525567",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2014,
+"authors": "Lambert O, Bianucci G, Beatty BL.",
+"title": "Bony outgrowths on the jaws of an extinct sperm whale support macroraptorial feeding in several stem physeteroids.",
+"doi": "10.1007/s00114-014-1182-2",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 10,
 "suggested": [

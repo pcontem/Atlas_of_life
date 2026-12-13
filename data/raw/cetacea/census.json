@@ -64,14 +64,64 @@
     "Triisodontidae",
     "Waipatiidae",
     "Xenorophidae",
-    "Ziphiidae"
+    "Ziphiidae",
+    "Cetaceans",
+    "Prehistoric cetaceans",
+    "Prehistoric cetacean genera",
+    "Archaeocetes",
+    "Archaeoceti",
+    "Baleen whales",
+    "Prehistoric baleen whales",
+    "Mysticeti",
+    "Toothed whales",
+    "Prehistoric toothed whales",
+    "Odontoceti",
+    "Oceanic dolphins",
+    "Porpoises",
+    "Beaked whales",
+    "Sperm whales",
+    "River dolphins"
    ],
-   "depth": 2
+   "depth": 2,
+   "probe": [
+    "Basilosaurus",
+    "Pakicetus",
+    "Ambulocetus",
+    "Rodhocetus",
+    "Dorudon",
+    "Aetiocetus",
+    "Cetotherium",
+    "Balaenoptera",
+    "Balaena",
+    "Squalodon",
+    "Livyatan",
+    "Physeter",
+    "Ziphius",
+    "Kentriodon",
+    "Delphinus",
+    "Orcinus",
+    "Phocoena",
+    "Monodon",
+    "Inia",
+    "Platanista",
+    "Odobenocetops"
+   ]
   },
   "literature": [
-   "Cetacea"
+   "Cetacea",
+   "cetacean",
+   "whale",
+   "dolphin",
+   "porpoise",
+   "mysticete",
+   "odontocete",
+   "archaeocete",
+   "protocetid",
+   "basilosaurid",
+   "ziphiid"
   ],
-  "source": "clades and families (automatic)"
+  "source": "data/census/sources.yaml",
+  "pbdb": "Cetacea"
  },
  "wikipedia_missing_categories": [
   "Category:Acrodelphinidae",
@@ -107,7 +157,11 @@
   "Category:Squaloziphiidae",
   "Category:Tranatocetidae",
   "Category:Triisodontidae",
-  "Category:Ziphiidae"
+  "Category:Ziphiidae",
+  "Category:Archaeocetes",
+  "Category:Prehistoric baleen whales",
+  "Category:Odontoceti",
+  "Category:Beaked whales"
  ],
  "gbif_missing": [],
  "col_bases": [
@@ -117,14 +171,15 @@
   "Acrophyseter": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Acrophyseter"
   },
   "Adicetus": {
    "sources": [
@@ -180,37 +235,40 @@
   "Africanacetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Africanacetus"
   },
   "Aglaocetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Aglaocetus"
   },
   "Agorophius": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Agorophiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Agorophius"
   },
   "Albacetus": {
    "sources": [
@@ -240,14 +298,15 @@
   "Albicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Albicetus"
   },
   "Albireo": {
    "sources": [
@@ -300,14 +359,15 @@
   },
   "Amphidelphis": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Amphidelphis"
   },
   "Anacharsis": {
    "sources": [
@@ -363,14 +423,15 @@
   "Ankylorhiza": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Agorophiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Ankylorhiza"
   },
   "Anoplonassa": {
    "sources": [
@@ -415,14 +476,15 @@
   "Aondelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Aondelphis"
   },
   "Aporotus": {
    "sources": [
@@ -440,14 +502,15 @@
   "Aprixokogia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Kogiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Aprixokogia"
   },
   "Araeodelphis": {
    "sources": [
@@ -465,14 +528,15 @@
   "Archaebalaenoptera": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Archaebalaenoptera"
   },
   "Archaeobalaena": {
    "sources": [
@@ -516,14 +580,15 @@
   "Archaeophocaena": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Phocoenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Archaeophocaena"
   },
   "Archaeoziphius": {
    "sources": [
@@ -564,14 +629,15 @@
   "Arimidelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Arimidelphis"
   },
   "Arktocara": {
    "sources": [
@@ -628,26 +694,28 @@
   "Astadelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Astadelphis"
   },
   "Atlanticetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Atlanticetus"
   },
   "Atocetus": {
    "sources": [
@@ -690,25 +758,27 @@
   "Aulophyseter": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Physeteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Aulophyseter"
   },
   "Aureia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Aureia"
   },
   "Auroracetus": {
    "sources": [
@@ -738,14 +808,15 @@
   "Australodelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Australodelphis"
   },
   "Austrosqualodon": {
    "sources": [
@@ -762,26 +833,28 @@
   "Awadelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Awadelphis"
   },
   "Awamokoa": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Awamokoa"
   },
   "Babiacetus": {
    "sources": [
@@ -827,14 +900,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Balaenoptera"
   },
   "Balaenotus": {
    "sources": [
@@ -942,27 +1016,29 @@
   "Beneziphius": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Beneziphius"
   },
   "Berardius": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Berardius"
   },
   "Bohaskaia": {
    "sources": [
@@ -1042,37 +1118,40 @@
   "Brujadelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Brujadelphis"
   },
   "Brygmophyseter": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Brygmophyseter"
   },
   "Calafiacetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Calafiacetus"
   },
   "Cammackacetus": {
    "sources": [
@@ -1100,14 +1179,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Cetotheriidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Caperea"
   },
   "Carolinacetus": {
    "sources": [
@@ -1137,7 +1217,8 @@
   },
   "Caviziphius": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -1146,20 +1227,21 @@
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Caviziphius"
   },
   "Cephalorhynchus": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Cephalorhynchus"
   },
   "Cephalotropis": {
    "sources": [
@@ -1201,7 +1283,8 @@
   },
   "Cetotheriophanes": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -1210,19 +1293,20 @@
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Cetotheriophanes"
   },
   "Cetotheriopsis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Cetotheriopsis"
   },
   "Cetotherium": {
    "sources": [
@@ -1252,38 +1336,41 @@
   "Chavinziphius": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Chavinziphius"
   },
   "Chilcacetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Chilcacetus"
   },
   "Chimuziphius": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Chimuziphius"
   },
   "Chonecetus": {
    "sources": [
@@ -1301,14 +1388,15 @@
   "Choneziphius": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Choneziphius"
   },
   "Chrysocetus": {
    "sources": [
@@ -1337,38 +1425,41 @@
   },
   "Cochimicetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eomysticetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Cochimicetus"
   },
   "Cophocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Cetotheriidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Cophocetus"
   },
   "Coronodon": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Coronodonidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Coronodon"
   },
   "Cotylocara": {
    "sources": [
@@ -1434,7 +1525,8 @@
   },
   "Dagonodum": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -1443,7 +1535,7 @@
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Dagonodum"
   },
   "Dalanistes": {
    "sources": [
@@ -1512,14 +1604,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Delphinus (genus)"
   },
   "Denebola": {
    "sources": [
@@ -1550,50 +1643,54 @@
   "Diaphorocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Physeteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Diaphorocetus"
   },
   "Dilophodelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Platanistidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Dilophodelphis"
   },
   "Diorocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Diorocetus"
   },
   "Diunatans": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Diunatans"
   },
   "Dolgopolis": {
    "sources": [
@@ -1622,14 +1719,15 @@
   },
   "Echericetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eomysticetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Echericetus"
   },
   "Echovenator": {
    "sources": [
@@ -1647,14 +1745,15 @@
   "Ediscetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Ediscetus"
   },
   "Enigmatocetus": {
    "sources": [
@@ -1682,14 +1781,15 @@
   "Eobalaenoptera": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Eobalaenoptera"
   },
   "Eocetus": {
    "sources": [
@@ -1707,14 +1807,15 @@
   "Eodelphinus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Eodelphinus"
   },
   "Eolipotes": {
    "sources": [
@@ -1730,25 +1831,27 @@
   },
   "Eomysticetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eomysticetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Eomysticetus"
   },
   "Eophyseter": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Physeteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Eophyseter"
   },
   "Eoplatanista": {
    "sources": [
@@ -1818,14 +1921,15 @@
   "Etruridelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Etruridelphis"
   },
   "Eubalaena": {
    "sources": [
@@ -1858,26 +1962,28 @@
   "Eudelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Eudelphis"
   },
   "Eurhinodelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eurhinodelphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Eurhinodelphis"
   },
   "Ferecetotherium": {
    "sources": [
@@ -1895,14 +2001,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Feresa"
   },
   "Fordycetus": {
    "sources": [
@@ -1919,14 +2026,15 @@
   "Fragilicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Fragilicetus"
   },
   "Fucaia": {
    "sources": [
@@ -2009,26 +2117,28 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Globicephala"
   },
   "Globicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Globicetus"
   },
   "Goedertius": {
    "sources": [
@@ -2072,14 +2182,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Grampus (genus)"
   },
   "Gricetoides": {
    "sources": [
@@ -2120,14 +2231,15 @@
   "Haborophocoena": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Phocoenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Haborophocoena"
   },
   "Hadrodelphis": {
    "sources": [
@@ -2156,7 +2268,8 @@
   },
   "Hemisyntrachelus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -2165,7 +2278,7 @@
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Hemisyntrachelus"
   },
   "Herbeinodelphis": {
    "sources": [
@@ -2207,14 +2320,15 @@
   "Heterocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Cetotheriidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Heterocetus"
   },
   "Heterodelphis": {
    "sources": [
@@ -2255,26 +2369,28 @@
   "Hoplocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Hoplocetus"
   },
   "Horopeta": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Horopeta"
   },
   "Huaridelphis": {
    "sources": [
@@ -2293,14 +2409,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Hyperoodon"
   },
   "Ichthyolestes": {
    "sources": [
@@ -2317,38 +2434,41 @@
   "Idiocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Idiocetus"
   },
   "Idiophyseter": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Physeteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Idiophyseter"
   },
   "Idiorophus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Physeteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Idiorophus"
   },
   "Ihlengesi": {
    "sources": [
@@ -2389,14 +2509,15 @@
   "Imocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Imocetus"
   },
   "Incacetus": {
    "sources": [
@@ -2413,14 +2534,15 @@
   "Incakujira": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Incakujira"
   },
   "Indocetus": {
    "sources": [
@@ -2439,14 +2561,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Indopacetus"
   },
   "Inermorostrum": {
    "sources": [
@@ -2489,7 +2612,8 @@
   },
   "Inticetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -2498,7 +2622,7 @@
    "has_entry": false,
    "family": "Inticetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Inticetus"
   },
   "Isanacetus": {
    "sources": [
@@ -2528,14 +2652,15 @@
   "Isocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Isocetus"
   },
   "Isoninia": {
    "sources": [
@@ -2565,30 +2690,33 @@
   "Izikoziphius": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Izikoziphius"
   },
   "Janjucetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Mammalodontidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Janjucetus"
   },
   "Jobancetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -2597,7 +2725,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Jobancetus"
   },
   "Joumocetus": {
    "sources": [
@@ -2627,14 +2755,15 @@
   },
   "Kalakocetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Kalakocetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Kalakocetus"
   },
   "Kampholophos": {
    "sources": [
@@ -2651,26 +2780,28 @@
   "Kekenodon": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Kekenodontidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Kekenodon"
   },
   "Kennedycetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Kennedycetus"
   },
   "Kentriodon": {
    "sources": [
@@ -2714,51 +2845,55 @@
   "Khoikhoicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Khoikhoicetus"
   },
   "Kogia": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Kogiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Kogia"
   },
   "Kogiopsis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Physeteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Kogiopsis"
   },
   "Koristocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Kogiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Koristocetus"
   },
   "Kurdalagonus": {
    "sources": [
@@ -2789,40 +2924,43 @@
   "Kwanzacetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Iniidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Kwanzacetus"
   },
   "Lagenodelphis": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Lagenodelphis"
   },
   "Lagenorhynchus": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Lagenorhynchus"
   },
   "Lamprolithax": {
    "sources": [
@@ -2879,49 +3017,53 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Lissodelphis"
   },
   "Livyatan": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Livyatan"
   },
   "Llanocetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Llanocetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Llanocetus"
   },
   "Lomacetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Phocoenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Lomacetus"
   },
   "Loncodelphis": {
    "sources": [
@@ -2964,14 +3106,15 @@
   "Macrodelphinus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Macrodelphinus"
   },
   "Macrokentriodon": {
    "sources": [
@@ -3002,14 +3145,15 @@
   "Maiabalaena": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Maiabalaena"
   },
   "Maiacetus": {
    "sources": [
@@ -3040,26 +3184,28 @@
   },
   "Mamaziphius": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Mamaziphius"
   },
   "Mammalodon": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Mammalodontidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Mammalodon"
   },
   "Marzanoptera": {
    "sources": [
@@ -3088,26 +3234,28 @@
   },
   "Matapanui": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eomysticetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Matapanui"
   },
   "Mauicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Mauicetus"
   },
   "Medocinia": {
    "sources": [
@@ -3138,26 +3286,28 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Megaptera"
   },
   "Meherrinia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Iniidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Meherrinia"
   },
   "Mesokentriodon": {
    "sources": [
@@ -3175,26 +3325,28 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Mesoplodon"
   },
   "Messapicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Messapicetus"
   },
   "Metasqualodon": {
    "sources": [
@@ -3224,14 +3376,15 @@
   "Microberardius": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Microberardius"
   },
   "Microcetus": {
    "sources": [
@@ -3283,26 +3436,28 @@
   },
   "Miminiacetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Miminiacetus"
   },
   "Miobalaenoptera": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Miobalaenoptera"
   },
   "Miocaperea": {
    "sources": [
@@ -3344,26 +3499,28 @@
   "Miophocaena": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Phocoenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Miophocaena"
   },
   "Miophyseter": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Miophyseter"
   },
   "Mirocetus": {
    "sources": [
@@ -3394,14 +3551,15 @@
   "Mixocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Tranatocetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Mixocetus"
   },
   "Monodon": {
    "sources": [
@@ -3447,26 +3605,28 @@
   "Mycteriacetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eurhinodelphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Mycteriacetus"
   },
   "Mystacodon": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Mystacodontidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Mystacodon"
   },
   "Nalacetus": {
    "sources": [
@@ -3521,14 +3681,15 @@
   "Nanokogia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Kogiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Nanokogia"
   },
   "Natchitochia": {
    "sources": [
@@ -3558,14 +3719,15 @@
   "Nehalaennia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Nehalaennia"
   },
   "Nenga": {
    "sources": [
@@ -3644,7 +3806,8 @@
   },
   "Ninoziphius": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -3653,19 +3816,20 @@
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Ninoziphius"
   },
   "Niparajacetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Niparajacetus"
   },
   "Norisdelphis": {
    "sources": [
@@ -3682,14 +3846,15 @@
   "Norrisanima": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Norrisanima"
   },
   "Notocetus": {
    "sources": [
@@ -3707,7 +3872,8 @@
   },
   "Notoziphius": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -3716,7 +3882,7 @@
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Notoziphius"
   },
   "Numataphocoena": {
    "sources": [
@@ -3746,14 +3912,15 @@
   "Odobenocetops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Odobenocetopsidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Odobenocetops"
   },
   "Oedolithax": {
    "sources": [
@@ -3782,52 +3949,56 @@
   "Olympicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Simocetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Olympicetus"
   },
   "Orcaella": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Orcaella"
   },
   "Orcinus": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Orcinus"
   },
   "Orycterocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Physeteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Orycterocetus"
   },
   "Otekaikea": {
    "sources": [
@@ -3845,14 +4016,15 @@
   "Otradnocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Otradnocetus"
   },
   "Pachyacanthus": {
    "sources": [
@@ -3920,14 +4092,15 @@
   "Papahu": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Waipatiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Papahu"
   },
   "Pappocetus": {
    "sources": [
@@ -3945,14 +4118,15 @@
   "Parabalaenoptera": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Parabalaenoptera"
   },
   "Parapontoporia": {
    "sources": [
@@ -3969,26 +4143,28 @@
   },
   "Parietobalaena": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Parietobalaena"
   },
   "Patriocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Patriocetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Patriocetus"
   },
   "Pebanista": {
    "sources": [
@@ -4004,27 +4180,29 @@
   },
   "Pelocetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pelocetus"
   },
   "Peponocephala": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Peponocephala"
   },
   "Perditicetus": {
    "sources": [
@@ -4054,26 +4232,28 @@
   "Peripolocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Peripolocetus"
   },
   "Persufflatius": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Persufflatius"
   },
   "Perucetus": {
    "sources": [
@@ -4155,74 +4335,80 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Phocoenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Phocoena"
   },
   "Phocoenoides": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Phocoenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Phocoenoides"
   },
   "Physeter": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Physeteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Physeter"
   },
   "Physeterula": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Physeteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Physeterula"
   },
   "Pictodelphis": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pictodelphis"
   },
   "Pinocetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pinocetus"
   },
   "Piscobalaena": {
    "sources": [
@@ -4288,14 +4474,15 @@
   "Placoziphius": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Physeteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Placoziphius"
   },
   "Platalearostrum": {
    "sources": [
@@ -4313,14 +4500,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Platanistidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Platanista"
   },
   "Platylithax": {
    "sources": [
@@ -4362,26 +4550,28 @@
   },
   "Platysvercus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Lophocetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Platysvercus"
   },
   "Plesiobalaenoptera": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Plesiobalaenoptera"
   },
   "Plesiocetopsis": {
    "sources": [
@@ -4399,38 +4589,41 @@
   "Pliodelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pliodelphis"
   },
   "Pliokogia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Kogiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pliokogia"
   },
   "Pliopontos": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Pontoporiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pliopontos"
   },
   "Pomatodelphis": {
    "sources": [
@@ -4460,39 +4653,42 @@
   "Pontobasileus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Protocetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pontobasileus"
   },
   "Pontoporia": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Pontoporiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pontoporia (genus)"
   },
   "Praekogia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Kogiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Praekogia"
   },
   "Praemegaptera": {
    "sources": [
@@ -4535,14 +4731,15 @@
   "Prosqualodon": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Prosqualodon"
   },
   "Protocetus": {
    "sources": [
@@ -4596,51 +4793,55 @@
   "Protororqualus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Balaenopteridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Protororqualus"
   },
   "Pseudorca": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pseudorca"
   },
   "Pterocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pterocetus"
   },
   "Pterophocaena": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Phocoenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Pterophocaena"
   },
   "Qaisracetus": {
    "sources": [
@@ -4708,14 +4909,15 @@
   "Rhaphicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Rhaphicetus"
   },
   "Rodhocetus": {
    "sources": [
@@ -4733,25 +4935,27 @@
   "Rododelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Rododelphis"
   },
   "Romaleodelphis": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Romaleodelphis"
   },
   "Rudicetus": {
    "sources": [
@@ -4793,7 +4997,8 @@
   },
   "Sagmatias": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [
@@ -4802,7 +5007,7 @@
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Sagmatias"
   },
   "Salishicetus": {
    "sources": [
@@ -4869,14 +5074,15 @@
   "Scaldicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Scaldicetus"
   },
   "Scaldiporia": {
    "sources": [
@@ -4893,73 +5099,79 @@
   "Scaphokogia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Kogiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Scaphokogia"
   },
   "Schizodelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eurhinodelphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Schizodelphis"
   },
   "Semirostrum": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Phocoenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Semirostrum"
   },
   "Septemtriocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Phocoenidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Septemtriocetus"
   },
   "Septidelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Septidelphis"
   },
   "Simocetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Simocetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Simocetus"
   },
   "Sinanodelphis": {
    "sources": [
@@ -4976,14 +5188,15 @@
   "Sitsqwayk": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Sitsqwayk"
   },
   "Sophianacetus": {
    "sources": [
@@ -5001,31 +5214,34 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Sotalia"
   },
   "Sousa": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Sousa (genus)"
   },
   "Squalodelphis": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -5034,7 +5250,7 @@
    "has_entry": false,
    "family": "Squalodelphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Squalodelphis"
   },
   "Squalodon": {
    "sources": [
@@ -5051,7 +5267,8 @@
   },
   "Squaloziphius": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -5060,7 +5277,7 @@
    "has_entry": false,
    "family": "Squaloziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Squaloziphius"
   },
   "Stenasodelphis": {
    "sources": [
@@ -5079,27 +5296,29 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Stenella"
   },
   "Steno": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Steno (genus)"
   },
   "Stromerius": {
    "sources": [
@@ -5117,14 +5336,15 @@
   "Sulakocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Sulakocetus"
   },
   "Supayacetus": {
    "sources": [
@@ -5155,14 +5375,15 @@
   "Taikicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Cetotheriidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Taikicetus"
   },
   "Takracetus": {
    "sources": [
@@ -5194,14 +5415,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Tasmacetus"
   },
   "Thalassocetus": {
    "sources": [
@@ -5241,38 +5463,41 @@
   "Titanocetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Cetotheriidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Titanocetus"
   },
   "Tiucetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Cetotheriidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Tiucetus"
   },
   "Tlaxcallicetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Tlaxcallicetus"
   },
   "Togocetus": {
    "sources": [
@@ -5290,48 +5515,52 @@
   "Tohoraata": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Aetiocetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Tohoraata"
   },
   "Tohoraonepu": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Kekenodontidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Tohoraonepu"
   },
   "Toipahautea": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Toipahautea"
   },
   "Tokarahia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eomysticetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Tokarahia"
   },
   "Tranatocetus": {
    "sources": [
@@ -5376,37 +5605,40 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Delphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Tursiops"
   },
   "Tusciziphius": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Tusciziphius"
   },
   "Tutcetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Basilosauridae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Tutcetus"
   },
   "Uranocetus": {
    "sources": [
@@ -5422,14 +5654,15 @@
   "Urkudelphis": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Urkudelphis"
   },
   "Vampalus": {
    "sources": [
@@ -5447,14 +5680,15 @@
   "Vanbreenia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eurhinodelphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Vanbreenia"
   },
   "Waharoa": {
    "sources": [
@@ -5494,14 +5728,15 @@
   "Whakakai": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Whakakai"
   },
   "Willungacetus": {
    "sources": [
@@ -5546,49 +5781,53 @@
   "Xhosacetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Xhosacetus"
   },
   "Xiphiacetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eurhinodelphinidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Xiphiacetus"
   },
   "Yamatocetus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eomysticetidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Yamatocetus"
   },
   "Yaquinacetus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Squaloziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Yaquinacetus"
   },
   "Zarhachis": {
    "sources": [
@@ -5644,14 +5883,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Ziphiidae",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Ziphius"
   },
   "Zygiocetus": {
    "sources": [
@@ -5669,14 +5909,15 @@
   "Zygophyseter": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Cetacea",
-   "wikipedia": null
+   "wikipedia": "Zygophyseter"
   },
   "Zygorhiza": {
    "sources": [
@@ -5690,6 +5931,84 @@
    "family": "Basilosauridae",
    "order": "Cetacea",
    "wikipedia": "Zygorhiza"
+  },
+  "Acrodelphis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: nomen dubium Odontoceti",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Acrodelphinidae",
+   "order": "Cetacea",
+   "wikipedia": "Acrodelphis"
+  },
+  "Aethalodelphis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Aethalodelphis"
+  },
+  "Flandriacetus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Flandriacetus"
+  },
+  "Mesocetus": {
+   "sources": [
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Diaphorocetus"
+   ],
+   "has_entry": false,
+   "family": "Physeteridae",
+   "order": "Cetacea",
+   "wikipedia": "Mesocetus"
+  },
+  "Parasqualodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: nomen dubium Odontoceti",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Squalodontidae",
+   "order": "Cetacea",
+   "wikipedia": "Parasqualodon"
+  },
+  "Plesiocetus": {
+   "sources": [
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: nomen dubium Mysticeti"
+   ],
+   "has_entry": false,
+   "family": "Balaenopteridae",
+   "order": "Cetacea",
+   "wikipedia": "Plesiocetus"
   }
  },
  "doubtful": {

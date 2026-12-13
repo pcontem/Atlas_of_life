@@ -1,14 +1,15 @@
 ## Atlas census: cetacea — Cetacea (2026-12-13)
 
-**450 valid genera** (407 extinct, 43 living; 0 already have an entry), 5 doubtful, 400 rejected, 2 left to other volumes.
+**456 valid genera** (413 extinct, 43 living; 0 already have an entry), 5 doubtful, 396 rejected, 2 left to other volumes.
 
-- Sources: PBDB 605 valid + 82 invalid names; GBIF 768 names (371 accepted); Catalogue of Life 40 living genera; Wikipedia 154 genus articles (categories: clades and families (automatic)).
-- Valid through one source only: PBDB 66, Wikipedia 2, COL 0.
+- Sources: PBDB 605 valid + 82 invalid names; GBIF 768 names (371 accepted); Catalogue of Life 40 living genera; Wikipedia 347 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 31, Wikipedia 6, COL 0.
 - PBDB base: `Cetacea`; COL bases: Cetacea.
-- Wikipedia categories not found: Category:Acrodelphinidae, Category:Agorophiidae, Category:Albireonidae, Category:Ashleycetidae, Category:Balaenopteridae, Category:Cetotheriopsidae, Category:Coronodonidae, Category:Dalpiazinidae, Category:Delphinidae, Category:Eomysticetidae, Category:Eoplatanistidae, Category:Epiodontidae, Category:Eurhinodelphidae, Category:Eurhinodelphinidae, Category:Hyperoodontidae, Category:Inticetidae, Category:Kalakocetidae, Category:Kekenodontidae, Category:Kogiidae, Category:Llanocetidae, Category:Lophocetidae, Category:Mammalodontidae, Category:Mystacodontidae, Category:Neobalaenidae, Category:Odobenocetopsidae, Category:Patriocetidae, Category:Phocoenidae, Category:Physeteridae, Category:Rhabdosteidae, Category:Simocetidae.
+- Wikipedia categories not found: Category:Archaeocetes, Category:Prehistoric baleen whales, Category:Odontoceti, Category:Beaked whales.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
+- *Acrodelphis* (wikipedia): PBDB: nomen dubium Odontoceti; GBIF: doubtful
 - *Angelocetus* (pbdb): GBIF: doubtful
 - *Anoplonassa* (pbdb): GBIF: doubtful
 - *Antaecetus* (pbdb, wikipedia): GBIF: doubtful
@@ -17,32 +18,35 @@
 - *Ashorocetus* (pbdb, wikipedia): GBIF: doubtful
 - *Basilotritus* (wikipedia): PBDB: subjective synonym of Pachycetus; GBIF: doubtful
 - *Belemnoziphius* (pbdb): GBIF: doubtful
-- *Caviziphius* (pbdb): GBIF: doubtful
+- *Caviziphius* (pbdb, wikipedia): GBIF: doubtful
 - *Cetorhynchus* (pbdb): GBIF: doubtful
-- *Cetotheriophanes* (pbdb): GBIF: doubtful
-- *Dagonodum* (pbdb): GBIF: doubtful
+- *Cetotheriophanes* (pbdb, wikipedia): GBIF: doubtful
+- *Dagonodum* (pbdb, wikipedia): GBIF: doubtful
 - *Epiodon* (pbdb): GBIF: synonym of Ziphius G.Cuvier, 1823
 - *Eucetotherium* (pbdb, wikipedia): GBIF: synonym of Cetotherium Brandt, 1843
 - *Furcacetus* (pbdb): GBIF: doubtful
-- *Hemisyntrachelus* (pbdb): GBIF: doubtful
-- *Inticetus* (pbdb): GBIF: doubtful
-- *Jobancetus* (pbdb): GBIF: doubtful
+- *Hemisyntrachelus* (pbdb, wikipedia): GBIF: doubtful
+- *Inticetus* (pbdb, wikipedia): GBIF: doubtful
+- *Jobancetus* (pbdb, wikipedia): GBIF: doubtful
 - *Kharthlidelphis* (pbdb): GBIF: doubtful
 - *Loncodelphis* (pbdb): GBIF: doubtful
 - *Maiacetus* (pbdb, wikipedia): GBIF: doubtful
 - *Medocinia* (pbdb): GBIF: doubtful
+- *Mesocetus* (wikipedia, gbif): PBDB: subjective synonym of Diaphorocetus
 - *Morawanocetus* (pbdb, wikipedia): GBIF: doubtful
 - *Nanisocetus* (pbdb): GBIF: doubtful
-- *Ninoziphius* (pbdb): GBIF: doubtful
+- *Ninoziphius* (pbdb, wikipedia): GBIF: doubtful
 - *Notocetus* (pbdb, wikipedia): GBIF: doubtful
-- *Notoziphius* (pbdb): GBIF: doubtful
+- *Notoziphius* (pbdb, wikipedia): GBIF: doubtful
+- *Parasqualodon* (wikipedia): PBDB: nomen dubium Odontoceti; GBIF: doubtful
 - *Platyosphys* (wikipedia): PBDB: subjective synonym of Pachycetus; GBIF: doubtful
 - *Plesiocetopsis* (pbdb): GBIF: synonym of Cetotherium Brandt, 1843
+- *Plesiocetus* (wikipedia, gbif): PBDB: nomen dubium Mysticeti
 - *Proinia* (pbdb): GBIF: doubtful
 - *Rhabodosteus* (pbdb): GBIF: doubtful
-- *Sagmatias* (pbdb): GBIF: synonym of Lagenorhynchus Gray, 1846
-- *Squalodelphis* (pbdb): GBIF: doubtful
-- *Squaloziphius* (pbdb): GBIF: doubtful
+- *Sagmatias* (pbdb, wikipedia): GBIF: synonym of Lagenorhynchus Gray, 1846
+- *Squalodelphis* (pbdb, wikipedia): GBIF: doubtful
+- *Squaloziphius* (pbdb, wikipedia): GBIF: doubtful
 - *Tretosphrys* (pbdb): GBIF: doubtful
 - *Willungacetus* (pbdb, wikipedia): GBIF: doubtful
 - *Ziphirostrum* (pbdb): GBIF: synonym of Ziphirostrum Du Bus, 1868
@@ -60,7 +64,6 @@
 | Genus | Why |
 |---|---|
 | *Acanthodelphis* | PBDB: subjective synonym of Phocoena; GBIF: synonym of Phocoena G.Cuvier, 1816 |
-| *Acrodelphis* | PBDB: nomen dubium Odontoceti; GBIF: doubtful |
 | *Agaphelus* | PBDB: subjective synonym of Eschrichtius; GBIF: synonym of Balaenoptera Lacépède, 1804 |
 | *Agriocetus* | PBDB: nomen dubium Odontoceti; GBIF: doubtful |
 | *Agrocetus* | PBDB: subjective synonym of Delphinapterus; GBIF: synonym of Delphinapterus Lacépède, 1804 |
@@ -269,7 +272,6 @@
 | *Megistosaurus* | PBDB: subjective synonym of Physeter; GBIF: synonym of Physeter Linnaeus, 1758 |
 | *Meomeris* | PBDB: subjective synonym of Neophocaena; GBIF: synonym of Neophocaena Palmer, 1899 |
 | *Mesiodon* | PBDB: subjective synonym of Mesoplodon; GBIF: synonym of Mesoplodon Gervais, 1850 |
-| *Mesocetus* | PBDB: subjective synonym of Diaphorocetus |
 | *Mesodiodon* | PBDB: subjective synonym of Mesoplodon; GBIF: synonym of Mesoplodon Gervais, 1850 |
 | *Mesodon* | GBIF: synonym of Mesoplodon Gervais, 1850 |
 | *Mesoodon* | GBIF: synonym of Mesoplodon Gervais, 1850 |
@@ -330,7 +332,6 @@
 | *Paleophoca* | PBDB: nomen nudum Physeteridae |
 | *Paracetus* | PBDB: objective synonym of Diaphorocetus; GBIF: synonym of Diaphorocetus Ameghino, 1894 |
 | *Parapontoparia* | GBIF: doubtful |
-| *Parasqualodon* | PBDB: nomen dubium Odontoceti; GBIF: doubtful |
 | *Pelodelphis* | PBDB: nomen dubium Odontoceti; GBIF: doubtful |
 | *Pelycorhamphus* | PBDB: nomen dubium Ziphiidae; GBIF: doubtful |
 | *Periplocetus* | GBIF: doubtful |
@@ -359,7 +360,6 @@
 | *Platanistina* | GBIF: synonym of Platanista Wagler, 1830 |
 | *Platydelphis* | PBDB: nomen dubium Odontoceti |
 | *Platyrhynchus* | PBDB: subjective synonym of Schizodelphis; GBIF: doubtful |
-| *Plesiocetus* | PBDB: nomen dubium Mysticeti |
 | *Plicodontinia* | PBDB: nomen dubium Iniinae; GBIF: doubtful |
 | *Poescopia* | PBDB: subjective synonym of Megaptera; GBIF: synonym of Megaptera Gray, 1846 |
 | *Poeskopia* | GBIF: synonym of Megaptera Gray, 1846 |
