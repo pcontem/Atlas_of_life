@@ -1,12 +1,16 @@
-## Atlas census: sanu — Notoungulata, Litopterna, Astrapotheria, Pyrotheria, Xenungulata (2026-12-12)
+## Atlas census: sanu — Notoungulata, Litopterna, Astrapotheria, Pyrotheria, Xenungulata (2026-12-13)
 
-**358 valid genera** (358 extinct, 0 living; 0 already have an entry), 0 doubtful, 131 rejected, 1 left to other volumes.
+**361 valid genera** (361 extinct, 0 living; 0 already have an entry), 0 doubtful, 129 rejected, 1 left to other volumes.
 
 - Sources: PBDB 468 valid + 22 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 0 living genera; Wikipedia 27 genus articles (categories: clades and families (automatic)).
 - Valid through one source only: PBDB 331, Wikipedia 0, COL 0.
 - PBDB base: `Notoungulata,Litopterna,Astrapotheria,Pyrotheria,Xenungulata`; COL bases: Adianthidae, Archaeohyracidae, Archaeopithecidae, Astrapotheriidae, Campanorcidae, Carodniidae, Eoastrapostylopidae, Haplodontheriidae, Hegetotheriidae, Hemihegetotheriidae, Henricosborniidae, Homalodontotheridae, Homalodotheriidae, Interatheriidae, Isotemnidae, Leontiniidae, Macraucheniidae, Mesorhinidae, Mesotheriidae, Notonychopidae, Notopithecidae, Notostylopidae, Oldfieldthomasiidae, Perutheriidae, Proterotheriidae, Protolipternidae, Protypotheriidae, Pyrotheridae, Pyrotheriidae, Sparnotheriodontidae, Toxodontidae, Trigonostylopidae, Typotheriidae, Xotodontidae.
 - **GBIF has no backbone taxon named** Notoungulata, Litopterna, Astrapotheria, Pyrotheria, Xenungulata (give its families or orders as clades).
 - Wikipedia categories not found: Category:Notoungulata, Category:Litopterna, Category:Adianthidae, Category:Archaeohyracidae, Category:Archaeopithecidae, Category:Campanorcidae, Category:Carodniidae, Category:Eoastrapostylopidae, Category:Haplodontheriidae, Category:Hegetotheriidae, Category:Hemihegetotheriidae, Category:Henricosborniidae, Category:Homalodontotheridae, Category:Homalodotheriidae, Category:Interatheriidae, Category:Isotemnidae, Category:Leontiniidae, Category:Macraucheniidae, Category:Mesorhinidae, Category:Mesotheriidae, Category:Notonychopidae, Category:Notopithecidae, Category:Notostylopidae, Category:Oldfieldthomasiidae, Category:Perutheriidae, Category:Proterotheriidae, Category:Protolipternidae, Category:Protypotheriidae, Category:Pyrotheridae, Category:Pyrotheriidae.
+
+### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
+
+- *Diadiaphorus* (owner): PBDB: subjective synonym of Proterotherium
 
 ### Rejected
 
@@ -35,7 +39,6 @@
 | *Ctalecarodnia* | PBDB: subjective synonym of Carodnia |
 | *Decaconus* | PBDB: subjective synonym of Polyacrodon |
 | *Degonia* | PBDB: subjective synonym of Pseudhyrax |
-| *Diadiaphorus* | PBDB: subjective synonym of Proterotherium |
 | *Dialophus* | PBDB: subjective synonym of Pleurostylodon |
 | *Diaphragmodon* | PBDB: subjective synonym of Proterotherium |
 | *Dimerostephanos* | PBDB: subjective synonym of Isotemnus |
@@ -82,7 +85,6 @@
 | *Merycodon* | PBDB: subjective synonym of Thoatherium |
 | *Mesembriotherium* | PBDB: subjective synonym of Astrapotherium |
 | *Microstylops* | PBDB: subjective synonym of Henricosbornia |
-| *Miocochilius* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Monolophodon* | PBDB: subjective synonym of Henricosbornia |
 | *Notamynus* | PBDB: subjective synonym of Astraponotus |
 | *Notohyrax* | PBDB: subjective synonym of Argyrohyrax |
