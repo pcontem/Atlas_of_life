@@ -1,4 +1,4 @@
-## Atlas census: xenarthra — Xenarthra (2026-12-12)
+## Atlas census: xenarthra — Xenarthra (2026-12-13)
 
 **312 valid genera** (297 extinct, 15 living; 0 already have an entry), 0 doubtful, 63 rejected, 1 left to other volumes.
 

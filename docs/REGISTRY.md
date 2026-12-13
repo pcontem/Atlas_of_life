@@ -56,7 +56,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 273 | 6896 |
 | Partial entries to complete | 31 | 567 |
 | Images | 35 | 3490 |
-| Scope checks | 19 | 411 |
+| Scope checks | 20 | 412 |
 
 ### 1. Genera to write
 
@@ -794,6 +794,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
+- [ ] **`scope-mammalia1-01`** — Check scope: harvested with Mammalia I — crown mammals outside Theria, family outside its clades (1)
+  Entelops
 - [ ] **`scope-afrotheria-01`** — Check scope: harvested with Afrotheria — elephants, sea cows, hyraxes, aardvarks, sengis, tenrecs and golden moles, family outside its clades (1)
   Stenotephanos
 - [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (248)
@@ -1192,7 +1194,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Chronoperates | `mammalia1` | other volume | A disputed late-surviving cynodont (PBDB Chronoperatidae), written in Synapsida II. |
 | Dicrocynodon | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Pantotheria, Dicrocynodontidae) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
 | Ennacodon | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Pantotheria, Dicrocynodontidae) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
-| Entelops | `mammalia1` | other volume | PBDB order Bruta (an old grouping of xenarthrans and pangolins); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Eobasileus | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Erythrotherium | `mammalia1` | other volume | A morganucodont mammaliaform, written in Synapsida II. |
 | Eutrochodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
