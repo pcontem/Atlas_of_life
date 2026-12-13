@@ -1,0 +1,80 @@
+name: Cophocetus
+rank: genus
+parent: cetotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Packard and Kellogg 1934
+type_species: Cophocetus oregonensis
+type_species_note: The only valid species.
+summary: Cophocetus is an extinct genus of Cetotheriidae from the Burdigalian–Serravallian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 11.63
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Cophocetus oregonensis
+  authority: Packard and Kellogg 1934
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Astoria
+  group: ''
+  members: []
+  country: United States
+  regions: [Oregon]
+  interval: Burdigalian
+  occurrences: 3
+  ma: [15.98, 20.45]
+  id: astoria-united-states
+- formation: Vaqueros
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Langhian–Serravallian
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: vaqueros-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/vector.svg
+  png: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/raster/512x155.png
+  page: https://www.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42
+  attribution: Jonathan Pople
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetotherium riabinini
+  matched: Cetotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. L. Packard and R. Kellogg. 1934. A new cetothere from the Miocene Astoria Formation of Newport, Oregon.
+    Contributions to Palaeontology Carnegie Institution of Washington 447(I):3-62
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cophocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cophocetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cophocetus”. English Wikipedia, revision 1381621798.
+  url: https://en.wikipedia.org/w/index.php?title=Cophocetus&oldid=1381621798
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

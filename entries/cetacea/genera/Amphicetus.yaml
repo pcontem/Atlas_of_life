@@ -1,0 +1,113 @@
+name: Amphicetus
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Balaenopteroidea without a family.
+authority: Van Beneden 1880
+type_species: Amphicetus later
+type_species_note: The only valid species.
+summary: Amphicetus is an extinct genus from the Langhian–Piacenzian of Belgium, Germany, Netherlands.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 2.58
+  early_interval: Langhian
+  late_interval: Piacenzian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Amphicetus later
+  authority: Van Beneden 1880
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Diest
+  group: ''
+  members: [Deurne Sand]
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Tortonian
+  occurrences: 3
+  ma: [7.246, 11.63]
+  id: diest-belgium
+- formation: Groote Heide
+  group: ''
+  members: [Eibergen]
+  country: Netherlands
+  regions: []
+  interval: Serravallian
+  occurrences: 3
+  ma: [11.63, 13.82]
+  id: groote-heide-netherlands
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Late Miocene–Late Pliocene
+  occurrences: 2
+  ma: [2.58, 11.63]
+  id: unnamed-anvers-belgium
+- formation: Berchem
+  group: ''
+  members: [Antwerp Sands]
+  country: Belgium
+  regions: []
+  interval: Langhian–Serravallian
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: berchem-belgium
+- formation: Breda
+  group: ''
+  members: [Zenderen]
+  country: Netherlands
+  regions: []
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: breda-netherlands
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Schleswig–Holstein]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: unnamed-tongrube-wienerberger-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3/vector.svg
+  png: https://images.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3/raster/512x174.png
+  page: https://www.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Agaphelus bonaerensis
+  matched: Balaenopteroidea
+  genus_level: false
+sources:
+- kind: original
+  text: P. J. Van Beneden. 1880. Les mysticetes a courts fanons des sables des environs d'anvers. Bulletins de L'Academie
+    Royale des Sciences, des Lettres et des Beaux-Arts de Belgique 1880:11-27
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Amphicetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amphicetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

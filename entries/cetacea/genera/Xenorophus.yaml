@@ -1,0 +1,110 @@
+name: Xenorophus
+rank: genus
+parent: xenorophidae
+incertae_sedis: false
+placement_note: ''
+authority: Kellogg 1923
+type_species: ''
+type_species_note: ''
+summary: Xenorophus is an extinct genus of Xenorophidae from the Rupelian–Messinian of United States with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 5.333
+  early_interval: Rupelian
+  late_interval: Messinian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Xenorophus simplicidens
+  authority: Boessenecker and Geisler 2023
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+- name: Xenorophus sloanii
+  authority: Kellogg 1923
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+formations:
+- formation: Ashley
+  group: Cooper
+  members: [Givhans Ferry]
+  country: United States
+  regions: [South Carolina]
+  interval: Rupelian
+  occurrences: 5
+  ma: [27.3, 33.9]
+  id: ashley-united-states
+- formation: Chandler Bridge
+  group: Cooper
+  members: [Bed 1A, Bed 2]
+  country: United States
+  regions: [South Carolina]
+  interval: Chattian
+  occurrences: 4
+  ma: [23.04, 27.3]
+  id: chandler-bridge-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Chattian–Late Miocene
+  occurrences: 1
+  ma: [5.333, 27.3]
+  id: belgrade-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/46b26498-57cc-4098-89e3-73dd0daa2733/vector.svg
+  png: https://images.phylopic.org/images/46b26498-57cc-4098-89e3-73dd0daa2733/raster/512x210.png
+  page: https://www.phylopic.org/images/46b26498-57cc-4098-89e3-73dd0daa2733
+  attribution: Robert W. Boessenecker and Jonathan H. Geisler
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Xenorophus sloanii
+  matched: Xenorophus
+  genus_level: true
+sources:
+- kind: original
+  text: R. Kellogg. 1923. Description of an apparently new toothed cetacean from South Carolina. Smithsonian Miscellaneous
+    Collections 76(7):1-7
+- kind: literature
+  text: 'Uhen, M.D. 2008. A new ''''Xenorophus''''-like odontocete cetacean from the Oligocene of North Carolina
+    and a discussion of the basal odontocete radiation. Journal of Systematic Palaeontology 6(4): 433–452. doi:10.1017/S1477201908002472'
+- kind: literature
+  text: 'Geisler, J.H.; Colbert, M.W.; Carew, J.L. 2014. A new fossil species supports an early origin for toothed
+    whale echolocation. Nature 508(7496): 383–386. doi:10.1038/nature13086'
+- kind: literature
+  text: 'Churchill, M.; Martinez-Caceres, M. 2016. The origin of high-frequency hearing in whales. Current Biology
+    26(16): 2144–2149. doi:10.1016/j.cub.2016.06.004'
+- kind: literature
+  text: 'Boessenecker, R.W.; Geisler, J.H. 2023. New skeletons of the ancient dolphin ''''Xenorophus sloanii''''
+    and ''''Xenorophus simplicidens'''' sp. nov. (Mammalia, Cetacea) from the Oligocene of South Carolina and the
+    ontogeny, functional anatomy, asymmetry, pathology, and evolution of the earliest Odontoceti. Diversity 15(11):
+    1154. doi:10.3390/d15111154'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Xenorophus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Xenorophus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Xenorophus”. English Wikipedia, revision 1387315944.
+  url: https://en.wikipedia.org/w/index.php?title=Xenorophus&oldid=1387315944
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

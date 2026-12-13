@@ -1,0 +1,77 @@
+name: Halicetus
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Chaeomysticeti (toothless mysticetes) without a family.
+authority: Kellogg 1969
+type_species: Halicetus ignotus
+type_species_note: The only valid species.
+summary: Halicetus is an extinct genus from the Serravallian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 11.63
+  early_interval: Serravallian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Halicetus ignotus
+  authority: Kellogg 1969
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Choptank
+  group: Chesapeake
+  members: [Boston Cliffs]
+  country: United States
+  regions: [Maryland]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: choptank-united-states
+- formation: Calvert
+  group: Chesapeake
+  members: [Plum Point]
+  country: United States
+  regions: [Virginia]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: calvert-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2/vector.svg
+  png: https://images.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2/raster/512x142.png
+  page: https://www.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Echericetus novellus
+  matched: Chaeomysticeti
+  genus_level: false
+sources:
+- kind: original
+  text: R Kellogg. 1969. Cetothere skeletons from the Miocene Choptank Formation of Maryland and Virginia. Bulletin
+    - U.S. National Museum 294:1-40
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Halicetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Halicetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

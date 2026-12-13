@@ -1,0 +1,87 @@
+name: Diaphorocetus
+rank: genus
+parent: physeteroidea
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1894
+type_species: ''
+type_species_note: ''
+summary: Diaphorocetus is an extinct genus of Physeteridae from the Burdigalian of Argentina, Peru with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Diaphorocetus ortegai
+  authority: Lambert et al. 2023
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+- name: Diaphorocetus poucheti
+  authority: (Moreno 1892)
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+formations:
+- formation: Chilcatay
+  group: ''
+  members: []
+  country: Peru
+  regions: []
+  interval: Burdigalian
+  occurrences: 2
+  ma: [15.98, 20.45]
+  id: chilcatay-peru
+- formation: Gaiman
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: gaiman-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/vector.svg
+  png: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/raster/512x102.png
+  page: https://www.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eophyseter damarcoi
+  matched: Physeteridae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1894. Enumeration synoptique des especes de mammifères fossiles des formations éocènes de Patagonie.
+    Boletin de la Academia Nacional de Ciencias en Cordoba (Republica Argentina) 13:259-452
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Diaphorocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diaphorocetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Diaphorocetus”. English Wikipedia, revision 1343646410.
+  url: https://en.wikipedia.org/w/index.php?title=Diaphorocetus&oldid=1343646410
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

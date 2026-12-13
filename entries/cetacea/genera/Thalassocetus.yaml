@@ -1,0 +1,86 @@
+name: Thalassocetus
+rank: genus
+parent: physeteroidea
+incertae_sedis: false
+placement_note: ''
+authority: Abel 1905
+type_species: Thalassocetus antwerpiensis
+type_species_note: The only valid species.
+summary: Thalassocetus is an extinct genus of Physeteridae from the Serravallian–Piacenzian of Belgium, Netherlands.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 2.58
+  early_interval: Serravallian
+  late_interval: Piacenzian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Thalassocetus antwerpiensis
+  authority: Abel 1905
+  first_ma: 11.63
+  last_ma: 2.58
+  interval: Tortonian–Piacenzian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Late Miocene–Late Pliocene
+  occurrences: 2
+  ma: [2.58, 11.63]
+  id: unnamed-anvers-belgium
+- formation: Groote Heide
+  group: ''
+  members: [Eibergen]
+  country: Netherlands
+  regions: []
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: groote-heide-netherlands
+- formation: Deist
+  group: ''
+  members: []
+  country: Belgium
+  regions: []
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: deist-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/vector.svg
+  png: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/raster/512x102.png
+  page: https://www.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eophyseter damarcoi
+  matched: Physeteridae
+  genus_level: false
+sources:
+- kind: original
+  text: O. Abel. 1905. Les Odontocètes du Boldérien (Miocène Supérieur) D'Anvers. Mémoires du Musée royal D'Histoire
+    Naturelle de Belgique 3:1-155
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Thalassocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thalassocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

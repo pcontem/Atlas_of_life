@@ -1,0 +1,71 @@
+name: Eodelphinus
+rank: genus
+parent: delphinidae
+incertae_sedis: false
+placement_note: ''
+authority: Murakami et al. 2014
+type_species: Eodelphinus kabatensis
+type_species_note: The only valid species.
+summary: Eodelphinus is an extinct genus of Delphinidae from the Tortonian of Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 7.246
+  early_interval: Tortonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eodelphinus kabatensis
+  authority: (Horikawa 1977)
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Mashike
+  group: Shintotsukawa
+  members: [Lower Mudstone]
+  country: Japan
+  regions: [Hokkaido]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: mashike-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4756b392-063c-4841-ac32-06719c9e71f5/vector.svg
+  png: https://images.phylopic.org/images/4756b392-063c-4841-ac32-06719c9e71f5/raster/512x223.png
+  page: https://www.phylopic.org/images/4756b392-063c-4841-ac32-06719c9e71f5
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Leucopleurus acutus
+  matched: Delphinidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. Murakami, C. Shimada, Y. Hikida, and Y. Soeda. 2014. Eodelphinus kabatensis, a replacement name for
+    Eodelphis kabatensis (Cetacea: Delphinoidea: Delphinidae). Journal of Vertebrate Paleontology 34(5):1261'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eodelphinus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eodelphinus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eodelphinus”. English Wikipedia, revision 1355364088.
+  url: https://en.wikipedia.org/w/index.php?title=Eodelphinus&oldid=1355364088
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

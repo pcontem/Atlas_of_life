@@ -1,0 +1,71 @@
+name: Urkudelphis
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Platanistoidea without a family.
+authority: Tanaka et al. 2017
+type_species: Urkudelphis chawpipacha
+type_species_note: The only valid species.
+summary: Urkudelphis is an extinct genus from the Chattian of Ecuador.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Urkudelphis chawpipacha
+  authority: Tanaka et al. 2017
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Dos Bocas
+  group: ''
+  members: [Zapotal]
+  country: Ecuador
+  regions: [Santa Elena]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: dos-bocas-ecuador
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9/vector.svg
+  png: https://images.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9/raster/512x152.png
+  page: https://www.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Platanista gangetica
+  matched: Platanistoidea
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Tanaka, J. Abella, G.l Aguirre-Fernández, M. Gregori, and R. E. Fordyce. 2017. A new tropical Oligocene
+    dolphin from Montañita/Oló, Santa Elena, Ecuador. PLoS One 12(12):e0188380
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Urkudelphis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Urkudelphis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Urkudelphis”. English Wikipedia, revision 1317620259.
+  url: https://en.wikipedia.org/w/index.php?title=Urkudelphis&oldid=1317620259
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

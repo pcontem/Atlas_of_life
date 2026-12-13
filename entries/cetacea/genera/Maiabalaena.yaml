@@ -1,0 +1,71 @@
+name: Maiabalaena
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Mysticeti without a family.
+authority: Peredo et al. 2018
+type_species: Maiabalaena nesbittae
+type_species_note: The only valid species.
+summary: Maiabalaena is an extinct genus from the Rupelian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Maiabalaena nesbittae
+  authority: Peredo et al. 2018
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Alsea
+  group: ''
+  members: []
+  country: United States
+  regions: [Oregon]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: alsea-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/vector.svg
+  png: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/raster/512x155.png
+  page: https://www.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42
+  attribution: Jonathan Pople
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetotherium riabinini
+  matched: Mysticeti
+  genus_level: false
+sources:
+- kind: original
+  text: C. M. Peredo, N. D. Pyenson, C. D. Marshall, and M. D. Uhen. 2018. Tooth loss precedes the origin of baleen
+    in whales. Current Biology 28:1-9
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Maiabalaena (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Maiabalaena
+- kind: encyclopedia
+  text: Wikipedia contributors. “Maiabalaena”. English Wikipedia, revision 1255783218.
+  url: https://en.wikipedia.org/w/index.php?title=Maiabalaena&oldid=1255783218
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,72 @@
+name: Calafiacetus
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Chaeomysticeti (toothless mysticetes) without a family.
+authority: Solis-Añorve et al. 2026
+type_species: Calafiacetus longipinna
+type_species_note: The only valid species.
+summary: Calafiacetus is an extinct genus from the Chattian of Mexico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Calafiacetus longipinna
+  authority: Solis-Añorve et al. 2026
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: El Cien
+  group: ''
+  members: [San Juan]
+  country: Mexico
+  regions: [Baja California Sur]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: el-cien-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2/vector.svg
+  png: https://images.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2/raster/512x142.png
+  page: https://www.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Echericetus novellus
+  matched: Chaeomysticeti
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. Solis-Añorve, M. R. Buono, J. A. Díaz-Cruz, T. Schwennicke, C. A. Aguilar-Cruz, and G. Gonzalez-Barba.
+    2026. A new chaeomysticete from the Late Oligocene of Baja California Sur, Mexico: expanding the diversity of
+    early baleen whales. Journal of Systematic Palaeontology 24(2):2693556'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Calafiacetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Calafiacetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Calafiacetus”. English Wikipedia, revision 1382746211.
+  url: https://en.wikipedia.org/w/index.php?title=Calafiacetus&oldid=1382746211
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

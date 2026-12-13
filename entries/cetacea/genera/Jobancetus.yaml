@@ -1,0 +1,72 @@
+name: Jobancetus
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Chaeomysticeti (toothless mysticetes) without a family.
+authority: Kimura et al. 2022
+type_species: Jobancetus pacificus
+type_species_note: The only valid species.
+summary: Jobancetus is an extinct genus from the Burdigalian of Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Jobancetus pacificus
+  authority: Kimura et al. 2022
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Minamishirado
+  group: Shirado
+  members: [lower]
+  country: Japan
+  regions: [Fukushima]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: minamishirado-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2/vector.svg
+  png: https://images.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2/raster/512x142.png
+  page: https://www.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Echericetus novellus
+  matched: Chaeomysticeti
+  genus_level: false
+sources:
+- kind: original
+  text: T. Kimura, Y. Hasegawa, and T. Suzuki. 2022. A new species of baleen whale (Isanacetus-Group) from the Early
+    Miocene, Japan. Paleontological Research 27(1):85-101
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jobancetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jobancetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Jobancetus”. English Wikipedia, revision 1381622709.
+  url: https://en.wikipedia.org/w/index.php?title=Jobancetus&oldid=1381622709
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

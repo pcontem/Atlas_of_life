@@ -1,0 +1,79 @@
+name: Goniodelphis
+rank: genus
+parent: iniidae
+incertae_sedis: false
+placement_note: ''
+authority: Allen 1941
+type_species: Goniodelphis hudsoni
+type_species_note: The only valid species.
+summary: Goniodelphis is an extinct genus of Iniidae from the Tortonian–Zanclean of Costa Rica, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 3.6
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Goniodelphis hudsoni
+  authority: Allen 1941
+  first_ma: 11.63
+  last_ma: 3.6
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Peace River
+  group: Hawthorn
+  members: [Bone Valley]
+  country: United States
+  regions: [Florida]
+  interval: Tortonian–Zanclean
+  occurrences: 4
+  ma: [3.6, 11.63]
+  id: peace-river-united-states
+- formation: Curré
+  group: 'Terraba Basin '
+  members: []
+  country: Costa Rica
+  regions: [Limón]
+  interval: Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: curre-costa-rica
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/177d03c8-3590-48fe-8c13-b20571628173/vector.svg
+  png: https://images.phylopic.org/images/177d03c8-3590-48fe-8c13-b20571628173/raster/512x212.png
+  page: https://www.phylopic.org/images/177d03c8-3590-48fe-8c13-b20571628173
+  attribution: Julia Molnar
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Isthminia panamensis
+  matched: Iniidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. M. Allen. 1941. A fossil river dolphin from Florida. Bulletin of the Museum of Comparative Zoology 89(1):1-8
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Goniodelphis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Goniodelphis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Goniodelphis”. English Wikipedia, revision 1255782079.
+  url: https://en.wikipedia.org/w/index.php?title=Goniodelphis&oldid=1255782079
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

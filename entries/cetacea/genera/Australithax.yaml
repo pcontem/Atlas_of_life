@@ -1,0 +1,77 @@
+name: Australithax
+rank: genus
+parent: phocoenidae
+incertae_sedis: false
+placement_note: ''
+authority: Muizon 1988
+type_species: Australithax intermedia
+type_species_note: The only valid species.
+summary: Australithax is an extinct genus of Phocoenidae from the Tortonian–Zanclean of Peru, South Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 3.6
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Australithax intermedia
+  authority: Muizon 1988
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Pisco
+  group: ''
+  members: [P1]
+  country: Peru
+  regions: []
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: pisco-peru
+- formation: Varswater
+  group: ''
+  members: [Muishond Fontein Pelletal Phosphorite]
+  country: South Africa
+  regions: []
+  interval: Zanclean
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: varswater-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6be9695e-14b4-401c-ac4b-236599cd1143/vector.svg
+  png: https://images.phylopic.org/images/6be9695e-14b4-401c-ac4b-236599cd1143/raster/512x176.png
+  page: https://www.phylopic.org/images/6be9695e-14b4-401c-ac4b-236599cd1143
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Phocoena dioptrica
+  matched: Phocoenidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'C. Muizon. 1988. Les vertebres fossiles de la Formation Pisco (Perou). Troisieme partie: Les Odontocetes
+    (Cetacea, Mammalia) du Miocene. Editions Recherche sur les Civilisations (78):1-244'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Australithax (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Australithax
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

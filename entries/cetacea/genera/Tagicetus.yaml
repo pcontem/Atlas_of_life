@@ -1,0 +1,83 @@
+name: Tagicetus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Delphinida without a family.
+authority: Lambert et al. 2005
+type_species: Tagicetus joneti
+type_species_note: The only valid species.
+summary: Tagicetus is an extinct genus from the Serravallian of Portugal.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 11.63
+  early_interval: Serravallian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tagicetus joneti
+  authority: Lambert et al. 2005
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Portugal
+  regions: []
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: unnamed-praia-do-penedo-norte-portugal
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Tagicetus joneti.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/82/Tagicetus_joneti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Tagicetus_joneti.jpg
+  artist: Lambert, O., Estevens, M., and Smith, R.
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2016-11-18'
+  caption: Tagicetus
+  width: 1069
+  height: 328
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/vector.svg
+  png: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/raster/512x154.png
+  page: https://www.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Parapontoporia sternbergi
+  matched: Delphinida
+  genus_level: false
+sources:
+- kind: original
+  text: O. Lambert, M. Estevens, and R. Smith. 2005. A new kentriodontine from the middle Miocene of Portugal. Acta
+    Palaeontologica Polonica 50(2):239-248
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tagicetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tagicetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tagicetus”. English Wikipedia, revision 1387314273.
+  url: https://en.wikipedia.org/w/index.php?title=Tagicetus&oldid=1387314273
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

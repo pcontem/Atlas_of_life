@@ -1,0 +1,105 @@
+name: Cetotheriopsis
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Chaeomysticeti (toothless mysticetes) without a family.
+authority: Brandt 1871
+type_species: Cetotheriopsis lintianus
+type_species_note: The only valid species.
+summary: Cetotheriopsis is an extinct genus from the Chattian–Messinian of Austria, Italy.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 5.333
+  early_interval: Chattian
+  late_interval: Messinian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Cetotheriopsis lintianus
+  authority: (Meyer 1849)
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Linz Sands
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: linz-sands-austria
+- formation: Pietra Leccese
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Burdigalian–Messinian
+  occurrences: 1
+  ma: [5.333, 20.45]
+  id: pietra-leccese-italy
+- formation: Linzer Sanden
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: linzer-sanden-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Aulocetus-lovisatiBologna.JPG
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Aulocetus-lovisatiBologna.JPG/960px-Aulocetus-lovisatiBologna.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Aulocetus-lovisatiBologna.JPG
+  artist: Khruner
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2013-12-05'
+  caption: Cetotheriopsis
+  width: 2020
+  height: 1168
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2/vector.svg
+  png: https://images.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2/raster/512x142.png
+  page: https://www.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Echericetus novellus
+  matched: Chaeomysticeti
+  genus_level: false
+sources:
+- kind: original
+  text: J. F. Brandt. 1871. Bericht uber den Fortgang meiner Studien uber di Cetaceen, welche das grosse zur Tertiarzeit
+    von Mitteleuropa bis Centralasien hinein ausgedehnte Meeresbechen bevolkerten. Bulletin de l'Academie Imperiale
+    de St. Petersbourg 1871:563-566
+- kind: literature
+  text: 'Steeman, M. E. 2007. Cladistic analysis and a revised classification of fossil and recent mysticetes. Zoological
+    Journal of the Linnean Society 150(4): 875–894. doi:10.1111/j.1096-3642.2007.00313.x'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cetotheriopsis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cetotheriopsis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cetotheriopsis”. English Wikipedia, revision 1387311947.
+  url: https://en.wikipedia.org/w/index.php?title=Cetotheriopsis&oldid=1387311947
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

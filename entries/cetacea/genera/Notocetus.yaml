@@ -1,0 +1,115 @@
+name: Notocetus
+rank: genus
+parent: squalodelphinidae
+incertae_sedis: false
+placement_note: ''
+authority: Moreno 1892
+type_species: Notocetus vanbenedeni
+type_species_note: The only valid species.
+summary: Notocetus is an extinct genus of Squalodelphinidae from the Aquitanian–Messinian of Argentina, Italy, Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Notocetus vanbenedeni
+  authority: (Moreno 1892)
+  first_ma: 23.04
+  last_ma: 15.98
+  interval: Aquitanian–Burdigalian
+  reference: original description
+formations:
+- formation: Chilcatay
+  group: ''
+  members: []
+  country: Peru
+  regions: [Ica]
+  interval: Burdigalian
+  occurrences: 5
+  ma: [15.98, 20.45]
+  id: chilcatay-peru
+- formation: Gaiman
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Early Miocene–Burdigalian
+  occurrences: 2
+  ma: [15.98, 23.04]
+  id: gaiman-argentina
+- formation: Monte Leon
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Aquitanian
+  occurrences: 1
+  ma: [20.45, 23.04]
+  id: monte-leon-argentina
+- formation: Pietra Leccese
+  group: ''
+  members: []
+  country: Italy
+  regions: [Apulia]
+  interval: Burdigalian–Messinian
+  occurrences: 1
+  ma: [5.333, 20.45]
+  id: pietra-leccese-italy
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Early Miocene
+  occurrences: 1
+  ma: [15.98, 23.04]
+  id: unnamed-pescadores-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/vector.svg
+  png: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/raster/512x112.png
+  page: https://www.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetacea
+  matched: Cetacea
+  genus_level: false
+sources:
+- kind: original
+  text: F. P. Moreno. 1892. Lijeros apuntes sobre dos generos de cetaceos fosiles de la Republica Argentina. Revista
+    del Museo de La Plata 3:393-400
+- kind: literature
+  text: 'Bianucci, Giovanni; Urbina, Mario; Lambert, Olivier 2015. A new record of ''''Notocetus vanbenedeni''''
+    (Squalodelphinidae, Odontoceti, Cetacea) from the Early Miocene of Peru. Comptes Rendus Palevol 14(1): 5–13.
+    doi:10.1016/j.crpv.2014.08.003'
+- kind: literature
+  text: 'Viglino, Mariana; Ezcurra, Martín D.; Fordyce, R. Ewan; Loch, Carolina 2023. The better to eat you with:
+    morphological disparity and enamel ultrastructure in odontocetes. Scientific Reports 13(1). doi:10.1038/s41598-023-44112-8'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Notocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Notocetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Notocetus”. English Wikipedia, revision 1368886149.
+  url: https://en.wikipedia.org/w/index.php?title=Notocetus&oldid=1368886149
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

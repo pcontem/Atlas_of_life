@@ -1,0 +1,78 @@
+name: Anoplonassa
+rank: genus
+parent: ziphiidae
+incertae_sedis: false
+placement_note: ''
+authority: Cope 1869
+type_species: Anoplonassa forcipata
+type_species_note: The only valid species.
+summary: Anoplonassa is an extinct genus of Ziphiidae from the Aquitanian–Late Pleistocene of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 0.0117
+  early_interval: Aquitanian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Anoplonassa forcipata
+  authority: Cope 1869
+  first_ma: 5.333
+  last_ma: 0.0117
+  interval: Zanclean–Late Pleistocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Georgia]
+  interval: Pliocene–Pleistocene
+  occurrences: 1
+  ma: [0.0117, 5.333]
+  id: unnamed-savannah-near-united-states
+- formation: Pungo River
+  group: ''
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Aquitanian–Langhian
+  occurrences: 1
+  ma: [13.82, 23.04]
+  id: pungo-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2c27b37e-baa8-467f-861c-10309de215ba/vector.svg
+  png: https://images.phylopic.org/images/2c27b37e-baa8-467f-861c-10309de215ba/raster/512x142.png
+  page: https://www.phylopic.org/images/2c27b37e-baa8-467f-861c-10309de215ba
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Tasmacetus shepherdi
+  matched: Ziphiidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. D. Cope. 1869. On two extinct marine Mammalia from the United States. Proceedings of the American Philosphical
+    Society 11:188-191
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anoplonassa (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anoplonassa
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

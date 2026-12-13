@@ -5,16 +5,22 @@ group: ''
 country: Pakistan
 regions: [North-West Frontier, Punjab]
 location:
-  lat: 33.703
-  lng: 72.302
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 33.643
+  lng: 72.189
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 48.07
   last_ma: 41.03
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., marine indet.]
-lithology: [conglomerate, mudstone]
-pbdb_collections: ['28978', '45529']
+environment:
+- marine indet.
+- foreshore
+- fluvial indet.
+- coastal indet.
+- terrestrial indet.
+- coarse channel fill
+lithology: [mudstone, siltstone, conglomerate, '"limestone"']
+pbdb_collections: ['28978', '45527', '45529', '45586', '45587', '49002', '93595', '95147', '95148']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,72 @@
+name: Aondelphis
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Platanistoidea without a family.
+authority: Viglino et al. 2018
+type_species: Aondelphis talen
+type_species_note: The only valid species.
+summary: Aondelphis is an extinct genus from the Burdigalian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aondelphis talen
+  authority: Viglino et al. 2018
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Gaiman
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: gaiman-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9/vector.svg
+  png: https://images.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9/raster/512x152.png
+  page: https://www.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Platanista gangetica
+  matched: Platanistoidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. Viglino, M. R. Buono, C. S. Gutstein, M. A. Cozzuol, and J. I. Cuitiño. 2018. A new dolphin from the
+    early Miocene of Patagonia, Argentina: Insights into the evolution of Platanistoidea in the Southern Hemisphere.
+    Acta Palaeontologica Polonica 63(2):261-277'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aondelphis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aondelphis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Aondelphis”. English Wikipedia, revision 1371815460.
+  url: https://en.wikipedia.org/w/index.php?title=Aondelphis&oldid=1371815460
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

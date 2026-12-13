@@ -1,0 +1,68 @@
+name: Miodelphis
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Delphinida without a family.
+authority: Wilson 1935
+type_species: Miodelphis californicus
+type_species_note: The only valid species.
+summary: Miodelphis is an extinct genus from the Chattian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Miodelphis californicus
+  authority: Wilson 1935
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Jewett
+  group: ''
+  members: [Pyramid Hill]
+  country: United States
+  regions: [California]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: jewett-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/vector.svg
+  png: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/raster/512x154.png
+  page: https://www.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Parapontoporia sternbergi
+  matched: Delphinida
+  genus_level: false
+sources:
+- kind: original
+  text: L. E. Wilson. 1935. Miocene marine mammals from the Bakersfield region, California. The Peabody Museum of
+    Natural History Bulletin 4:1-143
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Miodelphis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miodelphis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

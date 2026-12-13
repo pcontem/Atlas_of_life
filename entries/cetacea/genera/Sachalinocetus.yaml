@@ -1,0 +1,77 @@
+name: Sachalinocetus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Odontoceti without a family.
+authority: Siryk and Dubrovo 1970
+type_species: Sachalinocetus cholmicus
+type_species_note: The only valid species.
+summary: Sachalinocetus is an extinct genus from the Chattian–Aquitanian of Japan, Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 20.45
+  early_interval: Chattian
+  late_interval: Aquitanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Sachalinocetus cholmicus
+  authority: Siryk and Dubrovo 1970
+  first_ma: 27.3
+  last_ma: 20.45
+  interval: Chattian–Aquitanian
+  reference: original description
+formations:
+- formation: Kholmsk
+  group: ''
+  members: []
+  country: Russia
+  regions: [Sakhalin Oblast]
+  interval: Chattian–Aquitanian
+  occurrences: 1
+  ma: [20.45, 27.3]
+  id: kholmsk-russia
+- formation: Morawan
+  group: Kawakami
+  members: [Middle Hard Shale]
+  country: Japan
+  regions: [Hokkaido]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: morawan-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/vector.svg
+  png: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/raster/512x255.png
+  page: https://www.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab
+  attribution: Srosr2002
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rhaphicetus valenciae
+  matched: Odontoceti
+  genus_level: false
+sources:
+- kind: original
+  text: I. M. Siryk and I. A. Dubrovo. 1970. Fossil whale in the Miocene sediments of southern Sakhalin. Geologiya
+    i Geofizika 1970(9):123-129
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sachalinocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sachalinocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

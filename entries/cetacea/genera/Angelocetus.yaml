@@ -1,0 +1,70 @@
+name: Angelocetus
+rank: genus
+parent: physeteroidea
+incertae_sedis: true
+placement_note: PBDB places it in Physeteroidea without a family.
+authority: Peri et al. 2022
+type_species: Angelocetus cursiensis
+type_species_note: The only valid species.
+summary: Angelocetus is an extinct genus from the Burdigalian–Messinian of Italy.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 5.333
+  early_interval: Burdigalian
+  late_interval: Messinian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Angelocetus cursiensis
+  authority: Peri et al. 2022
+  first_ma: 20.45
+  last_ma: 5.333
+  interval: Burdigalian–Messinian
+  reference: original description
+formations:
+- formation: Pietra Leccese
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Burdigalian–Messinian
+  occurrences: 1
+  ma: [5.333, 20.45]
+  id: pietra-leccese-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/vector.svg
+  png: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/raster/512x102.png
+  page: https://www.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eophyseter damarcoi
+  matched: Physeteroidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'E. Peri, A. Collareta, G. Aringhieri, D. Carmella, L. M. Foresi, and G. Bianucci. 2022. A new physeteroid
+    cetacean from the Lower Miocene of southern Italy: CT imaging, retrodeformation, systematics and palaeobiology
+    of a sperm whale from the Pietra leccese. Bollettino della Società Paleontologica Italiana 61(2):187-206'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Angelocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Angelocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

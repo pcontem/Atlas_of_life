@@ -1,0 +1,90 @@
+name: Carolinacetus
+rank: genus
+parent: cetacea
+incertae_sedis: false
+placement_note: ''
+authority: Geisler et al. 2005
+type_species: Carolinacetus gingerichi
+type_species_note: The only valid species.
+summary: Carolinacetus is an extinct genus of Protocetidae from the Lutetian–Bartonian of Senegal, Togo, United
+  States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 37.71
+  early_interval: Lutetian
+  late_interval: Bartonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Carolinacetus gingerichi
+  authority: Geisler et al. 2005
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: original description
+formations:
+- formation: Tupelo Bay
+  group: ''
+  members: [Cross]
+  country: United States
+  regions: [South Carolina]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: tupelo-bay-united-states
+- formation: Taiba
+  group: ''
+  members: []
+  country: Senegal
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: taiba-senegal
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Togo
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: unnamed-kpogame-hahotoe-togo
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/111a45ce-a307-4396-b1af-ab4ab4e65b34/vector.svg
+  png: https://images.phylopic.org/images/111a45ce-a307-4396-b1af-ab4ab4e65b34/raster/512x118.png
+  page: https://www.phylopic.org/images/111a45ce-a307-4396-b1af-ab4ab4e65b34
+  attribution: Conty
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Peregocetus pacificus
+  matched: Protocetidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'J. H. Geisler, A. E. Sanders, and Z. Luo. 2005. A new protocetid whale (Cetacea: Archaeoceti) from the
+    late middle Eocene of South Carolina. American Museum Novitates 3480:1-65'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Carolinacetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Carolinacetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Carolinacetus”. English Wikipedia, revision 1373865051.
+  url: https://en.wikipedia.org/w/index.php?title=Carolinacetus&oldid=1373865051
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,82 @@
+name: Inticetus
+rank: genus
+parent: odontoceti
+incertae_sedis: false
+placement_note: ''
+authority: Lambert et al. 2017
+type_species: Inticetus vertizi
+type_species_note: The only valid species.
+summary: Inticetus is an extinct genus of Inticetidae from the Burdigalian–Tortonian of Italy, Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 7.246
+  early_interval: Burdigalian
+  late_interval: Tortonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Inticetus vertizi
+  authority: Lambert et al. 2017
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Chilcatay
+  group: ''
+  members: []
+  country: Peru
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: chilcatay-peru
+- formation: Pietra Leccese
+  group: ''
+  members: []
+  country: Italy
+  regions: [Lecce]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: pietra-leccese-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/vector.svg
+  png: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/raster/512x112.png
+  page: https://www.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetacea
+  matched: Cetacea
+  genus_level: false
+sources:
+- kind: original
+  text: O. Lambert, C. de Muizon, E. Malinverno, C. Di Celma, M. Urbina, and G. Bianucci. 2017. A new odontocete
+    (toothed cetacean) from the Early Miocene of Peru expands the morphological disparity of extinct heterodont
+    dolphins. Journal of Systematic Palaeontology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Inticetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Inticetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Inticetus”. English Wikipedia, revision 1387314695.
+  url: https://en.wikipedia.org/w/index.php?title=Inticetus&oldid=1387314695
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -7,7 +7,7 @@ regions: [Cape, Langebaanweg]
 location:
   lat: -32.976
   lng: 18.15
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 2.58
@@ -15,16 +15,31 @@ age:
 environment:
 - fluvial indet.
 - estuary/bay
-- foreshore
-- paralic indet.
-- cave
-- wet floodplain
 - coastal indet.
+- cave
+- paralic indet.
+- foreshore
+- marine indet.
+- wet floodplain
 - '"floodplain"'
 - '"channel"'
-lithology: [sandstone, conglomerate]
-pbdb_collections: ['21713', '22219', '22221', '22222', '22224', '22227', '22228', '22229', '22232', '59167', '100313',
-  '115166', '176419']
+lithology: [sandstone, not reported, conglomerate]
+pbdb_collections:
+- '21713'
+- '22219'
+- '22221'
+- '22222'
+- '22224'
+- '22227'
+- '22228'
+- '22229'
+- '22232'
+- '59167'
+- '100313'
+- '115166'
+- '115221'
+- '176419'
+- '230125'
 includes: []
 summary: ''
 paleoenvironment: ''

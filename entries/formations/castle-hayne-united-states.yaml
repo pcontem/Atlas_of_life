@@ -5,16 +5,21 @@ group: ''
 country: United States
 regions: [North Carolina]
 location:
-  lat: 34.685
-  lng: -77.72
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 34.837
+  lng: -77.574
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 41.03
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., deep subtidal indet.]
-lithology: [wackestone]
-pbdb_collections: ['5387', '5459']
+environment:
+- deep subtidal indet.
+- coastal indet.
+- marine indet.
+- shallow subtidal indet.
+- marginal marine indet.
+lithology: ['"limestone"', wackestone, not reported]
+pbdb_collections: ['5387', '5459', '7297', '7299', '60452', '75518', '99753', '127117', '132664']
 includes: []
 summary: ''
 paleoenvironment: ''

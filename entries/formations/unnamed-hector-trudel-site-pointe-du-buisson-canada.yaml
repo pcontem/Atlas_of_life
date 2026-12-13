@@ -3,18 +3,25 @@ name: Unnamed beds, Hector-Trudel site, Pointe-du-Buisson
 rank: formation
 group: ''
 country: Canada
-regions: [Newfoundland, Northwest Territories, Nunavut, Quebec, Yukon]
+regions:
+- New Brunswick
+- Newfoundland
+- Northwest Territories
+- Nunavut
+- Ontario
+- Quebec
+- Yukon
 location:
   lat: 45.317
   lng: -73.965
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.0117
+  first_ma: 0.129
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
+environment: [terrestrial indet., marginal marine indet.]
 lithology: [not reported]
-pbdb_collections: ['224189']
+pbdb_collections: ['51021', '221970', '224189']
 includes: []
 summary: ''
 paleoenvironment: ''

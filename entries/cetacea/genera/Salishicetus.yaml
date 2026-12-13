@@ -1,0 +1,84 @@
+name: Salishicetus
+rank: genus
+parent: mysticeti
+incertae_sedis: false
+placement_note: ''
+authority: Peredo and Pyenson 2018
+type_species: Salishicetus meadi
+type_species_note: The only valid species.
+summary: Salishicetus is an extinct genus of Aetiocetidae from the Chattian–Burdigalian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 15.98
+  early_interval: Chattian
+  late_interval: Burdigalian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Salishicetus meadi
+  authority: Peredo and Pyenson 2018
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Washington]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: unnamed-helsing-junction-united-states
+- formation: Vaqueros
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Late Oligocene–Early Miocene
+  occurrences: 1
+  ma: [15.98, 27.3]
+  id: vaqueros-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4329f267-5a5c-4fa8-9876-cebdec6f2aad/vector.svg
+  png: https://images.phylopic.org/images/4329f267-5a5c-4fa8-9876-cebdec6f2aad/raster/512x117.png
+  page: https://www.phylopic.org/images/4329f267-5a5c-4fa8-9876-cebdec6f2aad
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aetiocetus
+  matched: Aetiocetidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. M. Peredo and N. D. Pyenson. 2018. Salishicetus meadi, a new aetiocetid from the late Oligocene of Washington
+    State and implications for feeding transitions in early mysticete evolution. Royal Society Open Science 5(4):172336
+- kind: literature
+  text: Strauch, Rebecca J.; Pyenson, Nicholas D. 2026. New evidence of a toothed mysticete from the Vaqueros Formation
+    of California fills a gap in the palaeobiogeographic range of Aetiocetidae. Royal Society Open Science 13(3).
+    doi:10.1098/rsos.252108
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Salishicetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Salishicetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Salishicetus”. English Wikipedia, revision 1359973492.
+  url: https://en.wikipedia.org/w/index.php?title=Salishicetus&oldid=1359973492
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

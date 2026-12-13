@@ -1,0 +1,71 @@
+name: Anacharsis
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Delphinida without a family.
+authority: Bogachev 1956
+type_species: Anacharsis orbus
+type_species_note: The only valid species.
+summary: Anacharsis is an extinct genus from the Serravallian of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 12.8
+  last_ma: 11.63
+  early_interval: Serravallian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Anacharsis orbus
+  authority: Bogachev 1956
+  first_ma: 12.8
+  last_ma: 11.63
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Sarmatian
+  occurrences: 1
+  ma: [11.63, 12.8]
+  id: unnamed-stavropol-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/vector.svg
+  png: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/raster/512x154.png
+  page: https://www.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Parapontoporia sternbergi
+  matched: Delphinida
+  genus_level: false
+sources:
+- kind: original
+  text: V. V. Bogachev. 1956. A Sarmatian dolphin Anacharsis orbus from the vicinity of Stavropol in the Caucasus.
+    Materialy po izucheniiû Stavropol'skogo Kraiâ 8:237-254
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anacharsis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anacharsis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Anacharsis”. English Wikipedia, revision 1379854011.
+  url: https://en.wikipedia.org/w/index.php?title=Anacharsis&oldid=1379854011
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

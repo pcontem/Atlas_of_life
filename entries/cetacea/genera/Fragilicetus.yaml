@@ -1,0 +1,91 @@
+name: Fragilicetus
+rank: genus
+parent: balaenopteridae
+incertae_sedis: false
+placement_note: ''
+authority: Bisconti and Bosselaers 2016
+type_species: Fragilicetus velponi
+type_species_note: The only valid species.
+summary: Fragilicetus is an extinct genus of Balaenopteridae from the Aquitanian–Piacenzian of Netherlands, South
+  Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 2.58
+  early_interval: Aquitanian
+  late_interval: Piacenzian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Fragilicetus velponi
+  authority: Bisconti and Bosselaers 2016
+  first_ma: 5.333
+  last_ma: 3.6
+  interval: Zanclean
+  reference: original description
+formations:
+- formation: Varswater
+  group: ''
+  members: [MPPM, Muishond Fontein Pelletal Phosphorite]
+  country: South Africa
+  regions: []
+  interval: Zanclean
+  occurrences: 3
+  ma: [3.6, 5.333]
+  id: varswater-south-africa
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: South Africa
+  regions: []
+  interval: Neogene
+  occurrences: 3
+  ma: [2.58, 23.04]
+  id: [unnamed-station-a316-south-africa, unnamed-ysterplaats-south-africa]
+- formation: Kattendijk
+  group: ''
+  members: [Kattendijk]
+  country: Netherlands
+  regions: []
+  interval: Zanclean
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: kattendijk-netherlands
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3/vector.svg
+  png: https://images.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3/raster/512x174.png
+  page: https://www.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Agaphelus bonaerensis
+  matched: Balaenopteridae
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. Bisconti and M. Bosselaers. 2016. Fragilicetus velponi: a new mysticete genus and species and its implications
+    for the origin of Balaenopteridae (Mammalia, Cetacea, Mysticeti). Zoological Journal of the Linnean Society
+    177:450-474'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Fragilicetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fragilicetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Fragilicetus”. English Wikipedia, revision 1255781909.
+  url: https://en.wikipedia.org/w/index.php?title=Fragilicetus&oldid=1255781909
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

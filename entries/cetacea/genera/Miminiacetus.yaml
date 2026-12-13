@@ -1,0 +1,108 @@
+name: Miminiacetus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Delphinida without a family.
+authority: Godfrey and Lambert 2023
+type_species: ''
+type_species_note: ''
+summary: Miminiacetus is an extinct genus from the Aquitanian–Serravallian of Peru, United States with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 11.63
+  early_interval: Aquitanian
+  late_interval: Serravallian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Miminiacetus barrancai
+  authority: Lambert et al. 2026
+  first_ma: 15.98
+  last_ma: 11.63
+  interval: Langhian–Serravallian
+  reference: ''
+- name: Miminiacetus pappus
+  authority: (Kellogg 1955)
+  first_ma: 23.04
+  last_ma: 11.63
+  interval: Aquitanian–Serravallian
+  reference: ''
+formations:
+- formation: Calvert
+  group: Chesapeake
+  members: [Plum Point]
+  country: United States
+  regions: [Maryland]
+  interval: Langhian–Serravallian
+  occurrences: 4
+  ma: [11.63, 15.98]
+  id: calvert-united-states
+- formation: Pungo River
+  group: ''
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Aquitanian–Langhian
+  occurrences: 1
+  ma: [13.82, 23.04]
+  id: pungo-river-united-states
+- formation: Pisco
+  group: ''
+  members: [P0]
+  country: Peru
+  regions: [Ica]
+  interval: Langhian–Serravallian
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: pisco-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/vector.svg
+  png: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/raster/512x154.png
+  page: https://www.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Parapontoporia sternbergi
+  matched: Delphinida
+  genus_level: false
+sources:
+- kind: original
+  text: S. J. Godfrey and O. Lambert. 2023. Miocene toothed whales (Odontoceti) from Calvert Cliffs, Atlantic Coastal
+    Plain, USA. Smithsonian Contributions to Paleobiology 107:29-186
+- kind: literature
+  text: Lambert, Olivier; Laime, Manuel J.; Godfrey, Stephen J.; Varas-Malca, Rafael M.; Urbina, Mario; Bianucci,
+    Giovanni 2026. A new species of the large delphinidan genus Miminiacetus from the Middle Miocene of Peru. Journal
+    of Systematic Palaeontology 24(2). doi:10.1080/14772019.2026.2703036
+- kind: literature
+  text: 'Lambert, Olivier; Bianucci, Giovanni; Urbina, Mario; Geisler, Jonathan H. 2017. A new inioid (Cetacea,
+    Odontoceti, Delphinida) from the Miocene of Peru and the origin of modern dolphin and porpoise families. Zoological
+    Journal of the Linnean Society 179(4): 919–946. doi:10.1111/zoj.12479'
+- kind: literature
+  text: Post, Klaas; Louwye, Stephen; Lambert, Olivier 2017. Scaldiporia vandokkumi, a new pontoporiid (Mammalia,
+    Cetacea, Odontoceti) from the Late Miocene to earliest Pliocene of the Westerschelde estuary (The Netherlands).
+    PeerJ 5. doi:10.7717/peerj.3991
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Miminiacetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miminiacetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Miminiacetus”. English Wikipedia, revision 1387315923.
+  url: https://en.wikipedia.org/w/index.php?title=Miminiacetus&oldid=1387315923
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,83 @@
+name: Rhaphicetus
+rank: genus
+parent: physeteroidea
+incertae_sedis: true
+placement_note: PBDB places it in Physeteroidea without a family.
+authority: Lambert 2020
+type_species: Rhaphicetus valenciae
+type_species_note: The only valid species.
+summary: Rhaphicetus is an extinct genus from the Burdigalian of Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Rhaphicetus valenciae
+  authority: Lambert 2020
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Chilcatay
+  group: ''
+  members: []
+  country: Peru
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: chilcatay-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Rhaphicetus valenciae.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rhaphicetus_valenciae.png/960px-Rhaphicetus_valenciae.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Rhaphicetus_valenciae.png
+  artist: Srosr2002
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2023-12-14'
+  caption: Rhaphicetus
+  width: 4000
+  height: 2250
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/vector.svg
+  png: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/raster/512x102.png
+  page: https://www.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eophyseter damarcoi
+  matched: Physeteroidea
+  genus_level: false
+sources:
+- kind: original
+  text: O. Lambert. 2020. A new longirostrine sperm whale (Cetacea, Physeteroidea) from the lower Miocene of the
+    Pisco Basin (southern coast of Peru). Journal of Systematic Palaeontology 18(20):1707-1742
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rhaphicetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhaphicetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rhaphicetus”. English Wikipedia, revision 1387314737.
+  url: https://en.wikipedia.org/w/index.php?title=Rhaphicetus&oldid=1387314737
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

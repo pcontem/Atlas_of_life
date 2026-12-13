@@ -1,0 +1,77 @@
+name: Protodelphinus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Delphinoidea without a family.
+authority: Dal Piaz 1916
+type_species: Protodelphinus capellinii
+type_species_note: The only valid species.
+summary: Protodelphinus is an extinct genus from the Aquitanian–Messinian of Italy.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Protodelphinus capellinii
+  authority: Dal Piaz 1916
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: original description
+formations:
+- formation: Libàno Sandstone
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: libano-sandstone-italy
+- formation: Libano Sandstone
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Aquitanian
+  occurrences: 1
+  ma: [20.45, 23.04]
+  id: libano-sandstone-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4756b392-063c-4841-ac32-06719c9e71f5/vector.svg
+  png: https://images.phylopic.org/images/4756b392-063c-4841-ac32-06719c9e71f5/raster/512x223.png
+  page: https://www.phylopic.org/images/4756b392-063c-4841-ac32-06719c9e71f5
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Leucopleurus acutus
+  matched: Delphinoidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'G. Dal Piaz. 1916. Gli Odontoceti del Miocene Bellunese: Protodelphinus capellini. Memoirie dell''Instituto
+    geologico della R. Università di Padova 5(7):42-50'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protodelphinus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protodelphinus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

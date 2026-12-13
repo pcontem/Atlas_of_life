@@ -1,0 +1,92 @@
+name: Mixocetus
+rank: genus
+parent: mysticeti
+incertae_sedis: false
+placement_note: ''
+authority: Kellogg 1934
+type_species: Mixocetus elysius
+type_species_note: The only valid species.
+summary: Mixocetus is an extinct genus of Tranatocetidae from the Tortonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 7.246
+  early_interval: Tortonian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Mixocetus elysius
+  authority: Kellogg 1934
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Monterey
+  group: ''
+  members: [upper]
+  country: United States
+  regions: [California]
+  interval: Tortonian
+  occurrences: 2
+  ma: [7.246, 11.63]
+  id: monterey-united-states
+- formation: Modelo
+  group: ''
+  members: [Elysian Park Sandstone]
+  country: United States
+  regions: [California]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: modelo-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Mixocetus elysius LACM.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mixocetus_elysius_LACM.jpg/960px-Mixocetus_elysius_LACM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Mixocetus_elysius_LACM.jpg
+  artist: Jonathan Chen
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2022-07-31'
+  caption: Mixocetus
+  width: 2592
+  height: 913
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/vector.svg
+  png: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/raster/512x112.png
+  page: https://www.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetacea
+  matched: Cetacea
+  genus_level: false
+sources:
+- kind: original
+  text: R. Kellogg. 1934. A new cetothere from the Modelo Formation at Los Angeles, California. Carnegie Institution
+    of Washington 447:83-104
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mixocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mixocetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mixocetus”. English Wikipedia, revision 1255783871.
+  url: https://en.wikipedia.org/w/index.php?title=Mixocetus&oldid=1255783871
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

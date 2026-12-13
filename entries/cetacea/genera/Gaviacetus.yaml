@@ -1,0 +1,72 @@
+name: Gaviacetus
+rank: genus
+parent: cetacea
+incertae_sedis: false
+placement_note: ''
+authority: Gingerich et al. 1995
+type_species: Gaviacetus razai
+type_species_note: The only valid species.
+summary: Gaviacetus is an extinct genus of Protocetidae from the Lutetian of Pakistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 41.03
+  early_interval: Lutetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Gaviacetus razai
+  authority: Gingerich et al. 1995
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Domanda
+  group: ''
+  members: [middle]
+  country: Pakistan
+  regions: [Punjab]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: domanda-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/111a45ce-a307-4396-b1af-ab4ab4e65b34/vector.svg
+  png: https://images.phylopic.org/images/111a45ce-a307-4396-b1af-ab4ab4e65b34/raster/512x118.png
+  page: https://www.phylopic.org/images/111a45ce-a307-4396-b1af-ab4ab4e65b34
+  attribution: Conty
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Peregocetus pacificus
+  matched: Protocetidae
+  genus_level: false
+sources:
+- kind: original
+  text: P. D. Gingerich, M. Arif, and W. C. Clyde. 1995. New archaeocetes (Mammalia, Cetacea) from the Middle Eocene
+    Domanda Formation of the Sulaiman Range, Punjab (Pakistan). Contributions from the Museum of Paleontology, University
+    of Michigan 29(11):291-330
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gaviacetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gaviacetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Gaviacetus”. English Wikipedia, revision 1387333575.
+  url: https://en.wikipedia.org/w/index.php?title=Gaviacetus&oldid=1387333575
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
