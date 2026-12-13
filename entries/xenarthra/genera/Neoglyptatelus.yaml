@@ -1,0 +1,149 @@
+name: Neoglyptatelus
+rank: genus
+parent: cingulata
+incertae_sedis: true
+placement_note: PBDB places it in Pachyarmatheriidae, which is not used as a clade here; its relationships to the
+  armadillo families, pampatheres and glyptodonts are not settled in the cited revisions.
+authority: Carlini et al. 1997
+type_species: Neoglyptatelus originalis
+type_species_note: Wikipedia taxobox, revision 1380882977.
+summary: Neoglyptatelus is an extinct genus of Pachyarmatheriidae from the Chattian–Piacenzian of Brazil, Colombia,
+  Peru with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 2.58
+  early_interval: Chattian
+  late_interval: Piacenzian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Neoglyptatelus originalis
+  authority: Carlini et al. 1997
+  first_ma: 13.8
+  last_ma: 10
+  interval: Serravallian–Tortonian
+  reference: original description
+- name: Neoglyptatelus sincelejanus
+  authority: Villarroel and Clavijo 2005
+  first_ma: 5.333
+  last_ma: 2.58
+  interval: Zanclean–Piacenzian
+  reference: ''
+- name: Neoglyptatelus uruguayensis
+  authority: Fernicola et al. 2018
+  first_ma: 7.246
+  last_ma: 5.333
+  interval: Messinian
+  reference: ''
+formations:
+- formation: Villavieja
+  group: Honda
+  members: [Baraya, Cerro Colorado]
+  country: Colombia
+  regions: [Huila Department]
+  interval: Laventan–Mayoan
+  occurrences: 5
+  ma: [10.0, 13.8]
+  id: villavieja-colombia
+- formation: Camacho
+  group: ''
+  members: []
+  country: Uruguay
+  regions: [San José]
+  interval: Messinian
+  occurrences: 2
+  ma: [5.333, 7.246]
+  id: camacho-uruguay
+- formation: La Victoria
+  group: Honda
+  members: []
+  country: Colombia
+  regions: []
+  interval: Laventan
+  occurrences: 1
+  ma: [11.0, 13.8]
+  id: la-victoria-colombia
+- formation: Solimoes
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Acre]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: solimoes-brazil
+- formation: Sincelejo
+  group: ''
+  members: []
+  country: Colombia
+  regions: []
+  interval: Pliocene
+  occurrences: 1
+  ma: [2.58, 5.333]
+  id: sincelejo-colombia
+- formation: Ipururo
+  group: ''
+  members: []
+  country: Peru
+  regions: [Ucayali]
+  interval: Laventan
+  occurrences: 1
+  ma: [11.0, 13.8]
+  id: ipururo-peru
+- formation: Chambira
+  group: ''
+  members: []
+  country: Peru
+  regions: [Loreto]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: chambira-peru
+- formation: Pebas
+  group: ''
+  members: []
+  country: Peru
+  regions: []
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: pebas-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Cingulata
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. A. Carlini, S. F. Vizcaino, and G. J. Scillato-Yane. 1997. Armored Xenarthrans: A unique taxonomic and
+    ecologic assemblage. Vertebrate Paleontology in the Neotropics; The Miocene Fauna of La Venta, Colombia (R.
+    F. Kay, R. H. Madden, R. L. Cifelli, and J. J. Flynn, eds.; Smithsonian Institution Press, Washington)'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neoglyptatelus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neoglyptatelus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Neoglyptatelus”. English Wikipedia, revision 1380882977.
+  url: https://en.wikipedia.org/w/index.php?title=Neoglyptatelus&oldid=1380882977
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

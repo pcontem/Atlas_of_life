@@ -1,0 +1,79 @@
+name: Yuruatherium
+rank: genus
+parent: cingulata
+incertae_sedis: true
+placement_note: PBDB places it in Cingulata, which is not used as a clade here; its relationships to the armadillo
+  families, pampatheres and glyptodonts are not settled in the cited revisions.
+authority: Ciancio et al. 2012
+type_species: Yuruatherium tropicalis
+type_species_note: The only valid species.
+summary: Yuruatherium is an extinct genus from the Rupelian of Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Yuruatherium tropicalis
+  authority: Ciancio et al. 2012
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Yahuarango
+  group: ''
+  members: []
+  country: Peru
+  regions: [Departamento de Ucayali]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: yahuarango-peru
+- formation: Pozo
+  group: ''
+  members: [Pozo Shale]
+  country: Peru
+  regions: []
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: pozo-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Cingulata
+  genus_level: false
+sources:
+- kind: original
+  text: M. R. Ciancio, A. A. Carlini, K. E. Campbell, and G. J. Scillato-Yané. 2012. New Palaeogene cingulates (Mammalia,
+    Xenarthra) from Santa Rosa, Peru; and their importance in the context of South American faunas. Journal of Systematic
+    Palaeontology 11(6):727-741
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Yuruatherium (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yuruatherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

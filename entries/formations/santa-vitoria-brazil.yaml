@@ -3,19 +3,38 @@ name: Santa Vitória
 rank: formation
 group: ''
 country: Brazil
-regions: [Rio Grande do Sul]
+regions:
+- Alagoas
+- Bahia
+- Ceara
+- Ceará
+- Espirito Santo
+- Mato Grosso
+- Mato Grosso do Sul
+- Minas Gerais
+- Paraiba
+- Paraíba
+- Pernambuco
+- Piaui
+- Rio Grand do Sul
+- Rio Grande do Norte
+- Rio Grande do Sul
+- Rio de Janeiro
+- Sao Paulo
+- Sergipe
 location:
-  lat: -33.736
-  lng: -53.369
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -33.534
+  lng: -53.367
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['147598']
-includes: []
+environment: [lagoonal/restricted shallow subtidal, fluvial indet., terrestrial indet.]
+lithology: [sandstone, not reported]
+pbdb_collections: ['54181', '147598', '148417']
+includes:
+- PBDB collection “Chuí Creek,  Santa Vitória do Palmar” has no formation but is a locality of the Santa Vitória.
 summary: ''
 paleoenvironment: ''
 sources:

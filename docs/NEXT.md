@@ -4,6 +4,26 @@
 
 
 
+# Xenarthra — armadillos, glyptodonts, pampatheres, anteaters and sloths (2026-12-13)
+
+Done: atlas.yml runs 1–3 (census PBDB `Xenarthra`, COL Cingulata and Pilosa, Wikipedia; 311 valid genera, 15 living), 25 clade
+entries from the cited Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-13_xenarthra.json), 311 genus drafts from
+the data alone, placed by PBDB family and by the cited revisions (docs/TREE_REVIEW.md), 54 PBDB junior synonyms to excluded.yaml.
+Images, silhouettes and palaeo-positions come from media-fetch.yml; GBIF distribution of the living genera from gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Entelops (PBDB order Bruta, an old grouping of xenarthrans and pangolins) was released for a merge run (run 3), but the run found
+  no PBDB record under the xenarthran bases: it stays parked in not_written.yaml. Stenotephanos is a notoungulate (South American
+  ungulates volume), not a xenarthran.
+- Placement to check: the 25 genera PBDB lists only as Dasypodidae in its old wide sense, Pachyarmatheriidae and Palaeopeltidae
+  (Cingulata incertae sedis); Ortotheridae, Rathymotheriidae and PBDB "Phyllophaga" (Folivora incertae sedis); Megatherioidea
+  without family; Asiabradypus (Ernanodontidae, linked to pangolins by some studies); Adiastaltus, Anathitus, Argyromanis,
+  Orthoarthrus and Nabondasypus (Xenarthra incertae sedis); the Miocene South American genera PBDB keeps in Megalonychidae.
+- Caribbean sloths placed in Megalocnidae from their Antillean occurrences or revisions (PBDB keeps them in Megalonychidae): check
+  Imagocnus and Mesocnus.
+- Pampatheriidae kept in Cingulata (ear anatomy links pampatheres to glyptodonts inside Chlamyphoridae).
+
 # Afrotheria — elephants, sea cows, hyraxes, aardvarks, sengis, tenrecs and golden moles (2026-12-11)
 
 Done: atlas.yml runs 1–3 (census PBDB `Afrotheria`, COL living orders, Wikipedia; merges added Kelba, Cleopatrodon, Rukwasengi,

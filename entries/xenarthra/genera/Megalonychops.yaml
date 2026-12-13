@@ -1,0 +1,85 @@
+name: Megalonychops
+rank: genus
+parent: megalonychidae
+incertae_sedis: false
+placement_note: ''
+authority: Kraglievich 1927
+type_species: Megalonychops primigenius
+type_species_note: The only valid species.
+summary: Megalonychops is an extinct genus of Megalonychidae from the Tortonian–Late Pleistocene of Argentina, Brazil.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 8
+  last_ma: 0.0117
+  early_interval: Tortonian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Megalonychops primigenius
+  authority: Kraglievich 1926
+  first_ma: 8
+  last_ma: 0.0117
+  interval: Tortonian–Late Pleistocene
+  reference: original description
+formations:
+- formation: Ituzaingo
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Huayquerian
+  occurrences: 1
+  ma: [5.0, 8.0]
+  id: ituzaingo-argentina
+- formation: Miramar
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Ensenadan
+  occurrences: 1
+  ma: [0.4, 1.75]
+  id: miramar-argentina
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Rio Grande do Sul]
+  interval: Pleistocene
+  occurrences: 1
+  ma: [0.0117, 2.58]
+  id: unnamed-marco-portugues-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6b196b82-de81-478b-8a1a-98c8a0652e51/vector.svg
+  png: https://images.phylopic.org/images/6b196b82-de81-478b-8a1a-98c8a0652e51/raster/512x274.png
+  page: https://www.phylopic.org/images/6b196b82-de81-478b-8a1a-98c8a0652e51
+  attribution: Chris Forbes
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Megalonychidae
+  matched: Megalonychidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Megalonychops (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megalonychops
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

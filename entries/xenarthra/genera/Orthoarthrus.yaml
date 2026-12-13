@@ -1,0 +1,73 @@
+name: Orthoarthrus
+rank: genus
+parent: xenarthra
+incertae_sedis: true
+placement_note: PBDB places it in Xenarthra without an order or family; the sources harvested do not say where it
+  belongs.
+authority: Ameghino 1904
+type_species: Orthoarthrus mixtus
+type_species_note: The only valid species.
+summary: Orthoarthrus is an extinct genus from the Burdigalian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 17.5
+  last_ma: 16.3
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Orthoarthrus mixtus
+  authority: Ameghino 1904
+  first_ma: 17.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Santa Cruz
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Santacrucian
+  occurrences: 1
+  ma: [16.3, 17.5]
+  id: santa-cruz-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5437de35-2081-4e85-b03d-8edcec3fa23d/vector.svg
+  png: https://images.phylopic.org/images/5437de35-2081-4e85-b03d-8edcec3fa23d/raster/512x273.png
+  page: https://www.phylopic.org/images/5437de35-2081-4e85-b03d-8edcec3fa23d
+  attribution: Roberto Díaz Sibaja
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Pseudoglyptodon chilensis
+  matched: Xenarthra
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1904. Nuevas especies de mamíferos, cretáceos y terciarios de la República Argentina [New species
+    of mammals, Cretaceous and Tertiarty, from the Argentine Republic]. Anales de la Sociedad Cientifica Argentina
+    56–58:1-142
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Orthoarthrus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Orthoarthrus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Orthoarthrus”. English Wikipedia, revision 1384557104.
+  url: https://en.wikipedia.org/w/index.php?title=Orthoarthrus&oldid=1384557104
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

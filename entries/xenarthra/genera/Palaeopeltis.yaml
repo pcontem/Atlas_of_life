@@ -1,0 +1,104 @@
+name: Palaeopeltis
+rank: genus
+parent: cingulata
+incertae_sedis: true
+placement_note: PBDB places it in Palaeopeltidae, which is not used as a clade here; its relationships to the armadillo
+  families, pampatheres and glyptodonts are not settled in the cited revisions.
+authority: Ameghino 1895
+type_species: ''
+type_species_note: ''
+summary: Palaeopeltis is an extinct genus of Palaeopeltidae from the Lutetian–Aquitanian of Argentina, Uruguay with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48
+  last_ma: 21
+  early_interval: Lutetian
+  late_interval: Aquitanian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Palaeopeltis inornatus
+  authority: Ameghino 1894
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: ''
+- name: Palaeopeltis tesseratus
+  authority: Ameghino 1902
+  first_ma: 48
+  last_ma: 42
+  interval: Lutetian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut, Río Negro]
+  interval: Mustersan–Deseadan
+  occurrences: 2
+  ma: [21.0, 48.0]
+  id:
+  - unnamed-ingeniero-jacobacci-argentina
+  - unnamed-mustersan-of-patagonia-argentina
+- formation: Sarmiento
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: sarmiento-argentina
+- formation: Fray Bentos
+  group: ''
+  members: []
+  country: Uruguay
+  regions: [Soriano]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: fray-bentos-uruguay
+- formation: Agua de la Piedra
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Mendoza]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: agua-de-la-piedra-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Cingulata
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeopeltis (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeopeltis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -30,11 +30,13 @@ regions:
 - New Mexico
 - New York
 - North Carolina
+- North Dakota
 - Ohio
 - Oklahoma
 - Oregon
 - Pennsylvania
 - South Carolina
+- South Dakota
 - Tennessee
 - Texas
 - Utah
@@ -42,16 +44,16 @@ regions:
 - Washington
 - West Virginia
 location:
-  lat: 40.217
-  lng: -84.633
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 40.208
+  lng: -84.658
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [mire/swamp]
-lithology: [peat]
-pbdb_collections: ['82996']
+lithology: [peat, marl]
+pbdb_collections: ['82996', '93208']
 includes: []
 summary: ''
 paleoenvironment: ''
