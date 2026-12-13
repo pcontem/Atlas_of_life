@@ -6,7 +6,8 @@ placement_note: ''
 authority: Arcucci and Marsicano 1999
 type_species: Tarjadia ruthae
 type_species_note: The only valid species.
-summary: Tarjadia is an extinct genus of Doswelliidae from the Ladinian of Argentina.
+summary: Heavily armoured erpetosuchid from the Middle Triassic Chañares Formation of Argentina, long known mainly
+  from its bony plates.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -35,16 +36,18 @@ formations:
   members: [Lower]
   country: Argentina
   regions: [La Rioja]
-  interval: Ladinian–Judithian
+  interval: Ladinian
   occurrences: 4
-  ma: [72.2, 241.464]
+  ma: [237.0, 241.464]
   id: chanares-argentina
 fossil_material:
-  holotype: ''
-  material: ''
-  completeness: unknown
+  holotype: 'PULR 603: six complete osteoderms, three osteoderm fragments and at least six fragmentary vertebrae.'
+  material: Osteoderms, vertebrae and skull fragments described at first; partial skeletons, a nearly complete skull
+    and lower jaws and further remains described in 2017.
+  completeness: multiple
   exceptional: ''
-biology: ''
+biology: A fairly large predator with a very thick, pitted skull roof and rows of heavy osteoderms along the back.
+  Placed in Doswelliidae until specimens described in 2017 showed it to be an erpetosuchid.
 images:
 - kind: fossil
   file: Tarjadia.jpg
@@ -99,6 +102,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
-    sources; holotype; material; biology; completeness.'
+  - The Chañares formation item showed a Judithian (72.2 Ma) upper limit from one PBDB collection (col:26092), corrected
+    here to Ladinian; the formation entry still spans the wrong value.
+  - 'Naming year given as 1998 in the cited Wikipedia revision and 1999 in PBDB: check.'
   reviews: []
