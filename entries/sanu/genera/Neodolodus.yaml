@@ -1,0 +1,90 @@
+name: Neodolodus
+rank: genus
+parent: proterotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Hoffstetter and Soria 1986
+type_species: Neodolodus colombianus
+type_species_note: The only valid species.
+summary: Neodolodus is an extinct genus of Proterotheriidae from the Langhian–Tortonian of Colombia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 11
+  early_interval: Langhian
+  late_interval: Tortonian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Neodolodus colombianus
+  authority: (Hoffstetter and Soria 1986)
+  first_ma: 15.98
+  last_ma: 11
+  interval: Langhian–Tortonian
+  reference: original description
+formations:
+- formation: Villavieja
+  group: Honda
+  members: [Baraya, Monkey Beds]
+  country: Colombia
+  regions: [Huila, Huila Department]
+  interval: Serravallian–Laventan
+  occurrences: 6
+  ma: [11.0, 13.82]
+- formation: La Victoria
+  group: Honda
+  members: [Perico, Tatacoa Beds]
+  country: Colombia
+  regions: [Huila, Huila Department]
+  interval: Middle Miocene–Laventan
+  occurrences: 3
+  ma: [11.0, 15.98]
+- formation: Castilletes
+  group: ''
+  members: []
+  country: Colombia
+  regions: [Guajira]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0cd9f4e6-564f-4162-ba8b-875d7dd7652d/vector.svg
+  png: https://images.phylopic.org/images/0cd9f4e6-564f-4162-ba8b-875d7dd7652d/raster/512x405.png
+  page: https://www.phylopic.org/images/0cd9f4e6-564f-4162-ba8b-875d7dd7652d
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Neodolodus columbianus
+  matched: Neodolodus
+  genus_level: true
+sources:
+- kind: original
+  text: R. Hoffstetter and M. Soria. 1986. Neodolodus colombianus gen. et sp. nov. un noveau Condylarthre (Mammalia)
+    dans le Miocène de Colombie. Comptes Rendus de l'Academie des Sciences 303(II-17):1619-1622
+- kind: literature
+  text: 'McGrath, A.J.; Anaya, F.; Croft, D.A. 2020. New proterotheriids (Litopterna, Mammalia) from the middle
+    Miocene of Quebrada Honda, Bolivia, and trends in diversity and body size of proterotheriid and macraucheniid
+    litopterns. Ameghiniana 57(2): 159–188. doi:10.5710/AMGH.03.03.2020.3268'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neodolodus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neodolodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Neodolodus”. English Wikipedia, revision 1192670960.
+  url: https://en.wikipedia.org/w/index.php?title=Neodolodus&oldid=1192670960
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

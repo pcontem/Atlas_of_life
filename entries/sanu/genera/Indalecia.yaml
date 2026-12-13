@@ -1,0 +1,76 @@
+name: Indalecia
+rank: genus
+parent: adianthidae
+incertae_sedis: false
+placement_note: ''
+authority: Bond and Vucetich 1983
+type_species: Indalecia grandensis
+type_species_note: The only valid species.
+summary: Indalecia is an extinct genus of Adianthidae from the Thanetian–Lutetian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 41.03
+  early_interval: Thanetian
+  late_interval: Lutetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Indalecia grandensis
+  authority: Bond and Vucetich 1983
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Lumbrera
+  group: Salta
+  members: []
+  country: Argentina
+  regions: [Salta]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+- formation: Río Loro
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Tucumán]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d20c2e02-fea4-4480-9cda-5d461b3bd606/vector.svg
+  png: https://images.phylopic.org/images/d20c2e02-fea4-4480-9cda-5d461b3bd606/raster/512x187.png
+  page: https://www.phylopic.org/images/d20c2e02-fea4-4480-9cda-5d461b3bd606
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Hyopsodus
+  matched: Panameriungulata
+  genus_level: false
+sources:
+- kind: original
+  text: M. Bond and M. G. Vucetich. 1983. Indalecia grandensis gen. et sp. nov. del Eoceno temprano del noroeste
+    Argentino, tipo de una nueva subfamilia de los Adianthidae (Mammalia, Litopterna). Asociacion Geologica Argentino,
+    Revista 38(1):107-117
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Indalecia (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Indalecia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
