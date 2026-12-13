@@ -150,6 +150,16 @@ formations:
   occurrences: 1
   ma: [1.75, 3.0]
   id: san-andres-argentina
+distribution:
+  summary: ''
+  countries: [AR, BO, CL, PY]
+  introduced: []
+  records: 1565
+  gbif_key: 2440814
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-13: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -270,6 +280,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Chaetophractus”. English Wikipedia, revision 1356025626.
   url: https://en.wikipedia.org/w/index.php?title=Chaetophractus&oldid=1356025626
+- kind: database
+  text: GBIF.org — occurrence records of Chaetophractus per country (GBIF occurrence search, downloaded 2026-12-13).
+  url: https://www.gbif.org/species/2440814
 curation:
   status: draft
   origin: ai-draft

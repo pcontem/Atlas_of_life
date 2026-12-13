@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AR]
+  introduced: []
+  records: 20
+  gbif_key: 2440812
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-13: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -133,6 +143,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Pink fairy armadillo”. English Wikipedia, revision 1383460590.
   url: https://en.wikipedia.org/w/index.php?title=Pink_fairy_armadillo&oldid=1383460590
+- kind: database
+  text: GBIF.org — occurrence records of Chlamyphorus per country (GBIF occurrence search, downloaded 2026-12-13).
+  url: https://www.gbif.org/species/2440812
 curation:
   status: draft
   origin: ai-draft
