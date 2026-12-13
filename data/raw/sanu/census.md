@@ -1,6 +1,6 @@
 ## Atlas census: sanu — Notoungulata, Litopterna, Astrapotheria, Pyrotheria, Xenungulata (2026-12-13)
 
-**361 valid genera** (361 extinct, 0 living; 360 already have an entry), 0 doubtful, 129 rejected, 1 left to other volumes.
+**361 valid genera** (361 extinct, 0 living; 0 already have an entry), 0 doubtful, 129 rejected, 1 left to other volumes.
 
 - Sources: PBDB 468 valid + 22 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 0 living genera; Wikipedia 27 genus articles (categories: clades and families (automatic)).
 - Valid through one source only: PBDB 331, Wikipedia 0, COL 0.
@@ -16,135 +16,135 @@
 
 | Genus | Why |
 |---|---|
-| *Acrostylops* | excluded.yaml: junior synonym |
-| *Acrotherium* | excluded.yaml: junior synonym |
-| *Adelphotherium* | excluded.yaml: junior synonym |
-| *Adpithecus* | excluded.yaml: junior synonym |
-| *Ameghinotherium* | excluded.yaml: junior synonym |
-| *Amphitemnus* | excluded.yaml: junior synonym |
-| *Anastylops* | excluded.yaml: junior synonym |
-| *Anatrachytherus* | excluded.yaml: junior synonym |
-| *Anchistrum* | excluded.yaml: junior synonym |
-| *Anomodontherium* | excluded.yaml: junior synonym |
+| *Acrostylops* | PBDB: subjective synonym of Homalostylops |
+| *Acrotherium* | PBDB: subjective synonym of Nesodon |
+| *Adelphotherium* | PBDB: subjective synonym of Nesodon |
+| *Adpithecus* | PBDB: subjective synonym of Notopithecus |
+| *Ameghinotherium* | PBDB: subjective synonym of Trachytherus |
+| *Amphitemnus* | PBDB: subjective synonym of Isotemnus |
+| *Anastylops* | PBDB: subjective synonym of Notostylops |
+| *Anatrachytherus* | PBDB: subjective synonym of Trachytherus |
+| *Anchistrum* | PBDB: subjective synonym of Pleurostylodon |
+| *Anomodontherium* | PBDB: subjective synonym of Proterotherium |
 | *Blastoconus* | PBDB: nomen dubium Astrapotheria |
 | *Brandmayria* | PBDB: nomen dubium Notoungulata |
-| *Bunodontherium* | excluded.yaml: junior synonym |
+| *Bunodontherium* | PBDB: subjective synonym of Proterotherium |
 | *Carolodarwinia* | PBDB: nomen dubium Notoungulata |
-| *Catastylops* | excluded.yaml: junior synonym |
-| *Chiodon* | excluded.yaml: junior synonym |
-| *Coelodontotherium* | excluded.yaml: junior synonym |
-| *Coelostylops* | excluded.yaml: junior synonym |
+| *Catastylops* | PBDB: subjective synonym of Notostylops |
+| *Chiodon* | PBDB: subjective synonym of Trigonostylops |
+| *Coelodontotherium* | PBDB: subjective synonym of Periphragnis |
+| *Coelostylops* | PBDB: subjective synonym of Pleurostylodon |
 | *Colhuapia* | PBDB: nomen dubium Isotemnidae |
 | *Colhuelia* | PBDB: nomen dubium Isotemnidae |
-| *Ctalecarodnia* | excluded.yaml: junior synonym |
-| *Decaconus* | excluded.yaml: junior synonym |
-| *Degonia* | excluded.yaml: junior synonym |
-| *Dialophus* | excluded.yaml: junior synonym |
-| *Diaphragmodon* | excluded.yaml: junior synonym |
-| *Dimerostephanos* | excluded.yaml: junior synonym |
+| *Ctalecarodnia* | PBDB: subjective synonym of Carodnia |
+| *Decaconus* | PBDB: subjective synonym of Polyacrodon |
+| *Degonia* | PBDB: subjective synonym of Pseudhyrax |
+| *Dialophus* | PBDB: subjective synonym of Pleurostylodon |
+| *Diaphragmodon* | PBDB: subjective synonym of Proterotherium |
+| *Dimerostephanos* | PBDB: subjective synonym of Isotemnus |
 | *Edvardocopeia* | PBDB: nomen dubium Notoungulata |
-| *Entelostylops* | excluded.yaml: junior synonym |
-| *Eochalicotherium* | excluded.yaml: junior synonym |
-| *Eostylops* | excluded.yaml: junior synonym |
-| *Epipatriarchus* | excluded.yaml: junior synonym |
-| *Epipithecus* | excluded.yaml: junior synonym |
-| *Epitherium* | excluded.yaml: junior synonym |
-| *Ethegotherium* | excluded.yaml: junior synonym |
-| *Eulambda* | excluded.yaml: junior synonym |
-| *Eupachyrucos* | excluded.yaml: junior synonym |
-| *Eurygeniops* | excluded.yaml: junior synonym |
-| *Eutrachytherus* | excluded.yaml: junior synonym |
+| *Entelostylops* | PBDB: subjective synonym of Notostylops |
+| *Eochalicotherium* | PBDB: subjective synonym of Isotemnus |
+| *Eostylops* | PBDB: subjective synonym of Notostylops |
+| *Epipatriarchus* | PBDB: subjective synonym of Protypotherium |
+| *Epipithecus* | PBDB: subjective synonym of Notopithecus |
+| *Epitherium* | PBDB: subjective synonym of Proterotherium |
+| *Ethegotherium* | PBDB: subjective synonym of Prohegetotherium |
+| *Eulambda* | PBDB: subjective synonym of Anisolambda |
+| *Eupachyrucos* | PBDB: objective synonym of Eopachyrucos |
+| *Eurygeniops* | PBDB: objective synonym of Eurygenium |
+| *Eutrachytherus* | PBDB: objective synonym of Trachytherus |
 | *Glyphodon* | PBDB: replaced by Xesmodon |
-| *Gonopithecus* | excluded.yaml: junior synonym |
+| *Gonopithecus* | PBDB: subjective synonym of Notopithecus |
 | *Grypolophodon* | PBDB: nomen vanum Astrapotheria |
 | *Hedralophus* | PBDB: nomen dubium Trigonostylopidae |
-| *Helicolophodon* | excluded.yaml: junior synonym |
-| *Hemistylops* | excluded.yaml: junior synonym |
-| *Heptaconus* | excluded.yaml: junior synonym |
-| *Heterolambda* | excluded.yaml: junior synonym |
+| *Helicolophodon* | PBDB: subjective synonym of Parastrapotherium |
+| *Hemistylops* | PBDB: subjective synonym of Henricosbornia |
+| *Heptaconus* | PBDB: subjective synonym of Proterotherium |
+| *Heterolambda* | PBDB: subjective synonym of Ricardolydekkeria |
 | *Huayqueriana* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Icochilus* | excluded.yaml: junior synonym |
-| *Infrapithecus* | excluded.yaml: junior synonym |
+| *Icochilus* | PBDB: objective synonym of Interatherium |
+| *Infrapithecus* | PBDB: subjective synonym of Antepithecus |
 | *Interhippus* | PBDB: invalid subgroup of Toxodontia |
-| *Isoproedrium* | excluded.yaml: junior synonym |
-| *Isostylops* | excluded.yaml: junior synonym |
+| *Isoproedrium* | PBDB: subjective synonym of Trachytherus |
+| *Isostylops* | PBDB: subjective synonym of Notostylops |
 | *Isotypotherium* | PBDB: nomen dubium Notoungulata |
-| *Josepholeidya* | excluded.yaml: junior synonym |
+| *Josepholeidya* | PBDB: subjective synonym of Anisolambda |
 | *Lafkenia* | PBDB: nomen dubium Isotemnidae |
 | *Laventatherium* | PBDB: replaced by Huilatherium |
-| *Lelfunia* | excluded.yaml: junior synonym |
-| *Lemudeus* | excluded.yaml: junior synonym |
-| *Listriotherium* | excluded.yaml: junior synonym |
+| *Lelfunia* | PBDB: subjective synonym of Isotemnus |
+| *Lemudeus* | PBDB: subjective synonym of Periphragnis |
+| *Listriotherium* | PBDB: subjective synonym of Astrapotherium |
 | *Lithops* | PBDB: replaced by Palaeolithops |
 | *Lophiodonticulus* | PBDB: nomen dubium Notoungulata |
-| *Lopholambda* | excluded.yaml: junior synonym |
-| *Loxocoelus* | excluded.yaml: junior synonym |
-| *Megacrodon* | excluded.yaml: junior synonym |
+| *Lopholambda* | PBDB: subjective synonym of Ricardolydekkeria |
+| *Loxocoelus* | PBDB: subjective synonym of Parastrapotherium |
+| *Megacrodon* | PBDB: subjective synonym of Polymorphis |
 | *Megadolodus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Megalophodon* | excluded.yaml: junior synonym |
-| *Merycodon* | excluded.yaml: junior synonym |
-| *Mesembriotherium* | excluded.yaml: junior synonym |
-| *Microstylops* | excluded.yaml: junior synonym |
-| *Monolophodon* | excluded.yaml: junior synonym |
-| *Notamynus* | excluded.yaml: junior synonym |
-| *Notohyrax* | excluded.yaml: junior synonym |
+| *Megalophodon* | PBDB: subjective synonym of Astraponotus |
+| *Merycodon* | PBDB: subjective synonym of Thoatherium |
+| *Mesembriotherium* | PBDB: subjective synonym of Astrapotherium |
+| *Microstylops* | PBDB: subjective synonym of Henricosbornia |
+| *Monolophodon* | PBDB: subjective synonym of Henricosbornia |
+| *Notamynus* | PBDB: subjective synonym of Astraponotus |
+| *Notohyrax* | PBDB: subjective synonym of Argyrohyrax |
 | *Notorhinus* | PBDB: nomen vanum Astrapotheria |
-| *Oreomeryx* | excluded.yaml: junior synonym |
-| *Oroacrodon* | excluded.yaml: junior synonym |
+| *Oreomeryx* | PBDB: subjective synonym of Proterotherium |
+| *Oroacrodon* | PBDB: objective synonym of Polyacrodon |
 | *Orthogenium* | PBDB: replaced by Orthogeniops |
 | *Ortholophodon* | PBDB: nomen dubium Notoungulata |
-| *Pachynodon* | excluded.yaml: junior synonym |
-| *Pantostylops* | excluded.yaml: junior synonym |
-| *Paracochilius* | excluded.yaml: junior synonym |
-| *Paracoelodus* | excluded.yaml: junior synonym |
-| *Parastylops* | excluded.yaml: junior synonym |
-| *Paratemnus* | excluded.yaml: junior synonym |
-| *Patriarchippus* | excluded.yaml: junior synonym |
-| *Pedotherium* | excluded.yaml: junior synonym |
-| *Pehuenia* | excluded.yaml: junior synonym |
-| *Periacrodon* | excluded.yaml: junior synonym |
-| *Plagiarthrus* | excluded.yaml: junior synonym |
-| *Pleurystomus* | excluded.yaml: junior synonym |
+| *Pachynodon* | PBDB: subjective synonym of Haplodontherium |
+| *Pantostylops* | PBDB: subjective synonym of Henricosbornia |
+| *Paracochilius* | PBDB: objective synonym of Cochilius |
+| *Paracoelodus* | PBDB: subjective synonym of Maxschlosseria |
+| *Parastylops* | PBDB: subjective synonym of Pleurostylodon |
+| *Paratemnus* | PBDB: subjective synonym of Pleurostylodon |
+| *Patriarchippus* | PBDB: subjective synonym of Antepithecus |
+| *Pedotherium* | PBDB: subjective synonym of Pachyrukhos |
+| *Pehuenia* | PBDB: subjective synonym of Rhyphodon |
+| *Periacrodon* | PBDB: subjective synonym of Polyacrodon |
+| *Plagiarthrus* | PBDB: subjective synonym of Argyrohyrax |
+| *Pleurystomus* | PBDB: subjective synonym of Eomorphippus |
 | *Pleurystylops* | PBDB: nomen dubium Notoungulata |
-| *Plexotemnus* | excluded.yaml: junior synonym |
-| *Pliostylops* | excluded.yaml: junior synonym |
-| *Polystylops* | excluded.yaml: junior synonym |
-| *Porotemnus* | excluded.yaml: junior synonym |
-| *Postpithecus* | excluded.yaml: junior synonym |
+| *Plexotemnus* | PBDB: subjective synonym of Acoelohyrax |
+| *Pliostylops* | PBDB: subjective synonym of Notostylops |
+| *Polystylops* | PBDB: subjective synonym of Henricosbornia |
+| *Porotemnus* | PBDB: subjective synonym of Pleurostylodon |
+| *Postpithecus* | PBDB: subjective synonym of Othnielmarshia |
 | *Proacrodon* | PBDB: nomen vanum Litopterna |
-| *Proasmodeus* | excluded.yaml: junior synonym |
+| *Proasmodeus* | PBDB: subjective synonym of Periphragnis |
 | *Procolpodon* | PBDB: nomen dubium Notoungulata |
-| *Proedium* | excluded.yaml: junior synonym |
-| *Prohyracotherium* | excluded.yaml: junior synonym |
+| *Proedium* | PBDB: subjective synonym of Trachytherus |
+| *Prohyracotherium* | PBDB: subjective synonym of Henricosbornia |
 | *Promoeritherium* | PBDB: nomen dubium Pyrotheriidae |
-| *Prostylops* | excluded.yaml: junior synonym |
-| *Protoxodon* | excluded.yaml: junior synonym |
-| *Pseudadiantus* | excluded.yaml: junior synonym |
-| *Pseudopithecus* | excluded.yaml: junior synonym |
-| *Pseudostylops* | excluded.yaml: junior synonym |
+| *Prostylops* | PBDB: subjective synonym of Isotemnus |
+| *Protoxodon* | PBDB: subjective synonym of Gronotherium |
+| *Pseudadiantus* | PBDB: subjective synonym of Antepithecus |
+| *Pseudopithecus* | PBDB: subjective synonym of Pseudhyrax |
+| *Pseudostylops* | PBDB: subjective synonym of Eomorphippus |
 | *Pyramidon* | PBDB: nomen dubium Notoungulata |
-| *Rankelia* | excluded.yaml: junior synonym |
-| *Raulringueletia* | excluded.yaml: junior synonym |
-| *Rhagodon* | excluded.yaml: junior synonym |
-| *Scabellia* | excluded.yaml: junior synonym |
-| *Selenoconus* | excluded.yaml: junior synonym |
-| *Setebos* | excluded.yaml: junior synonym |
+| *Rankelia* | PBDB: subjective synonym of Pseudhyrax |
+| *Raulringueletia* | PBDB: subjective synonym of Paedotherium |
+| *Rhagodon* | PBDB: subjective synonym of Thoatherium |
+| *Scabellia* | PBDB: subjective synonym of Albertogaudrya |
+| *Selenoconus* | PBDB: subjective synonym of Henricosbornia |
+| *Setebos* | PBDB: subjective synonym of Rhyphodon |
 | *Seudenius* | PBDB: nomen dubium Trigonostylopidae |
 | *Shecenia* | PBDB: nomen dubium Trigonostylopidae |
-| *Staurodon* | excluded.yaml: junior synonym |
+| *Staurodon* | PBDB: subjective synonym of Trigonostylops |
 | *Stylophorus* | PBDB: replaced by Distylophorus |
-| *Synastrapotherium* | excluded.yaml: junior synonym |
-| *Tehuelia* | excluded.yaml: junior synonym |
-| *Tembotherium* | excluded.yaml: junior synonym |
-| *Tichodon* | excluded.yaml: junior synonym |
-| *Tomodus* | excluded.yaml: junior synonym |
+| *Synastrapotherium* | PBDB: subjective synonym of Xenastrapotherium |
+| *Tehuelia* | PBDB: subjective synonym of Periphragnis |
+| *Tembotherium* | PBDB: subjective synonym of Interatherium |
+| *Tichodon* | PBDB: subjective synonym of Proterotherium |
+| *Tomodus* | PBDB: subjective synonym of Eutomodus |
 | *Tonostylops* | PBDB: nomen dubium Notoungulata |
-| *Toxodontophanus* | excluded.yaml: junior synonym |
-| *Toxotemnus* | excluded.yaml: junior synonym |
-| *Traspoatherium* | excluded.yaml: junior synonym |
-| *Tychostylops* | excluded.yaml: junior synonym |
-| *Typotherium* | excluded.yaml: junior synonym |
-| *Xylotherium* | excluded.yaml: junior synonym |
+| *Toxodontophanus* | PBDB: subjective synonym of Protypotherium |
+| *Toxotemnus* | PBDB: subjective synonym of Anisotemnus |
+| *Traspoatherium* | PBDB: subjective synonym of Parastrapotherium |
+| *Tychostylops* | PBDB: subjective synonym of Pleurostylodon |
+| *Typotherium* | PBDB: objective synonym of Mesotherium |
+| *Xylotherium* | PBDB: subjective synonym of Astrapotherium |
 
 ### Left to the volume that already has them
 
