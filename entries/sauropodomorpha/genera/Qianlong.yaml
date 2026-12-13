@@ -6,11 +6,12 @@ placement_note: ''
 authority: Han et al. 2023
 type_species: Qianlong shouhu
 type_species_note: The only valid species listed by PBDB.
-summary: Early Jurassic sauropodomorph from the Ziliujing Formation of China, described in 2023 with fossils of
-  leathery eggs.
+summary: Sauropodomorph about 6 m long from the Early Jurassic of Guizhou, China, found with clutches of leathery
+  eggs holding embryos.
 size:
-  length_m: null
-  note: ''
+  length_m: [6, 6]
+  note: About 6 m long and one tonne, as given in the Chinese Academy of Sciences release on Han et al. (2023).
+  mass_kg: [1000, 1000]
 spotlight:
   oddity: 0
   oddity_why: ''
@@ -41,12 +42,14 @@ formations:
   ma: [192.9, 199.5]
   id: ziliujing-china
 fossil_material:
-  holotype: Not given in the sources used.
-  material: 'Not given in the sources used: the original article reports exceptional fossils together with leathery
-    eggs.'
+  holotype: GZPM VN001, a partial, semi-articulated skeleton, probably of an adult, with a partial skull and mandible
+    found nearby.
+  material: Three adult skeletons and five egg clutches with embryos, from the Zhenzhuchong Member of the Ziliujing
+    Formation at Zhuanpo, Anshun, Guizhou.
   completeness: multiple
-  exceptional: ''
-biology: Not given in the sources used.
+  exceptional: Five egg clutches with embryos, preserved with adult skeletons.
+biology: Its eggs had a leathery shell with a fairly thick calcareous layer. Limb proportions suggest hatchlings
+  walked on four legs and adults on two, and the authors propose that it may have nested in colonies.
 images: []
 silhouette:
   src: https://images.phylopic.org/images/8f3e5723-986f-4f1d-9292-ff041ce176ca/vector.svg
@@ -65,13 +68,20 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Qianlong (downloaded 2026-11-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Qianlong
+- kind: literature
+  text: Chinese Academy of Sciences. “Exceptional Fossils Shed Light on Dinosaur Reproduction.” News release on
+    Han et al. (2023), 13 November 2023 (read 2026-12-13).
+  url: https://english.cas.cn/research/highlight/palaeontology/202311/t20231113_643044.shtml
+- kind: literature
+  text: 'Novataxa: summary of Han, F. et al. (2023), Exceptional Early Jurassic fossils with leathery eggs shed
+    light on dinosaur reproductive biology, National Science Review, nwad258 (read 2026-12-13).'
+  url: https://novataxa.blogspot.com/2023/11/qianlong.html
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - Thin draft from PBDB and the title of the original article only; English Wikipedia has no page reached by the
-    harvest ("Qianlong" is the emperor). Read Han et al. (2023).
-  - Completeness 'multiple' is a placeholder; check Han et al. (2023).
+  - 'Holotype and measurements taken from news releases and a summary of Han et al. (2023), not from the article
+    itself: check against the paper (10.1093/nsr/nwad258).'
   reviews: []

@@ -9,17 +9,17 @@ Content level: **full** = holotype, material and biology written from the source
 | Volume | Built | Genera | Full | Partial | Thin | Checked | Clades | No image | Life art not accepted | To write |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | Pterosauria (`pterosauria`) | 2026-11-15 | 126 | 126 | 0 | 0 | 0 | 21 | 17 | 130 | 0 |
-| Pseudosuchia (`pseudosuchia`) | 2026-11-17 | 514 | 506 | 3 | 5 | 0 | 59 | 196 | 204 | 0 |
-| Sauropodomorpha (`sauropodomorpha`) | 2026-11-21 | 347 | 203 | 143 | 1 | 0 | 21 | 75 | 242 | 0 |
+| Pseudosuchia (`pseudosuchia`) | 2026-11-17 | 514 | 509 | 4 | 1 | 0 | 59 | 196 | 204 | 0 |
+| Sauropodomorpha (`sauropodomorpha`) | 2026-11-21 | 347 | 204 | 143 | 0 | 0 | 21 | 75 | 242 | 0 |
 | Marginocephalia (`marginocephalia`) | 2026-11-22 | 103 | 103 | 0 | 0 | 0 | 9 | 9 | 75 | 0 |
 | Thyreophora (`thyreophora`) | 2026-11-22 | 101 | 98 | 3 | 0 | 0 | 7 | 18 | 81 | 0 |
 | Heterodontosauria (`heterodontosauria`) | 2026-11-24 | 8 | 8 | 0 | 0 | 0 | 1 | 0 | 6 | 0 |
 | Basal Ornithischia (`ornithischia`) | 2026-11-24 | 17 | 5 | 12 | 0 | 0 | 1 | 3 | 14 | 0 |
 | Ornithopoda (`ornithopoda`) | 2026-11-24 | 202 | 62 | 140 | 0 | 0 | 16 | 33 | 131 | 0 |
-| Theropoda I (`theropoda1`) | 2026-11-26 | 258 | 26 | 40 | 192 | 0 | 36 | 29 | 164 | 0 |
+| Theropoda I (`theropoda1`) | 2026-11-26 | 258 | 38 | 40 | 180 | 0 | 36 | 29 | 164 | 0 |
 | Avialae (`avialae`) | 2026-11-27 | 206 | 73 | 119 | 14 | 0 | 21 | 103 | 96 | 0 |
 | Theropoda II (`theropoda2`) | 2026-11-27 | 204 | 202 | 2 | 0 | 0 | 15 | 39 | 119 | 0 |
-| Aves I (Palaeognathae and Galloanserae) (`aves1`) | 2026-11-28 | 387 | 0 | 98 | 289 | 0 | 27 | 202 | 56 | 4 |
+| Aves I (Palaeognathae and Galloanserae) (`aves1`) | 2026-11-28 | 388 | 0 | 98 | 290 | 0 | 27 | 203 | 56 | 1 |
 | Aves II (waterbirds and shorebirds) (`aves2`) | 2026-11-28 | 381 | 0 | 0 | 381 | 0 | 28 | 175 | 29 | 0 |
 | Aves III (pigeons, cuckoos, nightbirds, rails and relatives) (`aves3`) | 2026-11-29 | 474 | 0 | 0 | 474 | 0 | 30 | 144 | 28 | 0 |
 | Aves IV (landbirds without passerines) (`aves4`) | 2026-11-29 | 583 | 0 | 0 | 583 | 0 | 41 | 214 | 64 | 0 |
@@ -46,7 +46,7 @@ Content level: **full** = holotype, material and biology written from the source
 | South American native ungulates — notoungulates, litopterns, astrapotheres, pyrotheres and xenungulates (`sanu`) | 2026-12-13 | 360 | 0 | 0 | 360 | 0 | 13 | 288 | 43 | 0 |
 | Xenarthra — armadillos, glyptodonts, pampatheres, anteaters and sloths (`xenarthra`) | 2026-12-13 | 311 | 0 | 0 | 311 | 0 | 25 | 228 | 32 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **9549** | **1415** | **567** | **7567** | **0** | **940** | **4006** | **2792** | **4** |
+| **Total** | | **9550** | **1431** | **568** | **7551** | **0** | **940** | **4007** | **2792** | **1** |
 
 ## NEXT
 
@@ -54,31 +54,29 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 1 | 4 |
-| Thin drafts to rewrite | 299 | 7567 |
-| Partial entries to complete | 31 | 567 |
-| Images | 37 | 4006 |
+| Genera to write | 1 | 1 |
+| Thin drafts to rewrite | 298 | 7551 |
+| Partial entries to complete | 31 | 568 |
+| Images | 37 | 4007 |
 | Scope checks | 18 | 367 |
 
 ### 1. Genera to write
 
 _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.md for why each was left out._
 
-- [ ] **`write-aves1-01`** — Write missing genera of Aves I (Palaeognathae and Galloanserae) (4)
-  Caccabis, Eortyx, Pediocaetes, Percolinus
+- [ ] **`write-aves1-01`** — Write missing genera of Aves I (Palaeognathae and Galloanserae) (1)
+  Caccabis
 
 ### 2. Thin drafts to rewrite
 
 _read the cited Wikipedia revision and the primary paper (papers.json); write summary, holotype, material, biology; remove the Thin draft note._
 
-- [ ] **`thin-pseudosuchia-01`** — Rewrite thin drafts — Pseudosuchia: Pseudosuchia, Erpetosuchidae, Suchia, Goniopholididae (5)
-  Dasygnathoides, Archeopelta, Tarjadia, Euscolosuchus, Symptosuchus
-- [ ] **`thin-sauropodomorpha-01`** — Rewrite thin drafts — Sauropodomorpha: Sauropodomorpha (1)
-  Qianlong
-- [ ] **`thin-theropoda1-01`** — Rewrite thin drafts — Theropoda I: Theropoda, Neotheropoda, Abelisauridae, Brachyrostra, Furileusauria, Ceratosauridae (30)
-  Afromimus, Erythrovenator, Shuangbaisaurus, Sinosaurus, Notatesseraeraptor, Velocipes, Abelisaurus, Eoabelisaurus, Indosuchus, Kurupi, Lametasaurus, Niebla, Rugops, Spectrovenator, Xenotarsosaurus, Arcovenator, Dahalokely, Ekrixinatosaurus, Genusaurus, Rajasaurus, Skorpiovenator, Thanos, Aucasaurus, Caletodraco, Elemgasem, Koleken, Pycnonemosaurus, Quilmesaurus, Viavenator, Berberosaurus
-- [ ] **`thin-theropoda1-02`** — Rewrite thin drafts — Theropoda I: Noasauridae, Tetanurae, Avetheropoda, Allosauroidea, Allosauridae, Carcharodontosauria (24)
-  Austrocheirus, Velocisaurus, Vespersaurus, Becklespinax, Chuandongocoelurus, Cruxicheiros, Fukuiraptor, Gasosaurus, Kaijiangosaurus, Kayentavenator, Pandoravenator, Vectaerovenator, Yunyangosaurus, Bahariasaurus, Shanyangosaurus, Asfaltovenator, Erectopus, Monolophosaurus, Siamotyrannus, Saurophaganax, Datanglong, Lusovenator, Siamraptor, Ulughbegsaurus
+- [ ] **`thin-pseudosuchia-01`** — Rewrite thin drafts — Pseudosuchia: Goniopholididae (1)
+  Symptosuchus
+- [ ] **`thin-theropoda1-01`** — Rewrite thin drafts — Theropoda I: Neotheropoda, Abelisauridae, Brachyrostra, Furileusauria, Ceratosauridae, Noasauridae (21)
+  Notatesseraeraptor, Kurupi, Niebla, Arcovenator, Dahalokely, Ekrixinatosaurus, Genusaurus, Rajasaurus, Skorpiovenator, Thanos, Aucasaurus, Caletodraco, Elemgasem, Koleken, Pycnonemosaurus, Quilmesaurus, Viavenator, Berberosaurus, Austrocheirus, Velocisaurus, Vespersaurus
+- [ ] **`thin-theropoda1-02`** — Rewrite thin drafts — Theropoda I: Tetanurae, Avetheropoda, Allosauroidea, Allosauridae, Carcharodontosauria (21)
+  Becklespinax, Chuandongocoelurus, Cruxicheiros, Fukuiraptor, Gasosaurus, Kaijiangosaurus, Kayentavenator, Pandoravenator, Vectaerovenator, Yunyangosaurus, Bahariasaurus, Shanyangosaurus, Asfaltovenator, Erectopus, Monolophosaurus, Siamotyrannus, Saurophaganax, Datanglong, Lusovenator, Siamraptor, Ulughbegsaurus
 - [ ] **`thin-theropoda1-03`** — Rewrite thin drafts — Theropoda I: Carcharodontosauridae, Neovenatoridae, Metriacanthosauridae (18)
   Eocarcharia, Kelmayisaurus, Lajasvenator, Mapusaurus, Meraxes, Shaochilong, Tameryraptor, Taurovenator, Tyrannotitan, Unquillosaurus, Veterupristisaurus, Chilantaisaurus, Neovenator, Alpkarakush, Metriacanthosaurus, Sinraptor, Yangchuanosaurus, Yuanmouraptor
 - [ ] **`thin-theropoda1-04`** — Rewrite thin drafts — Theropoda I: Coelurosauria, Compsognathidae (22)
@@ -110,9 +108,9 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
 - [ ] **`thin-aves1-08`** — Rewrite thin drafts — Aves I (Palaeognathae and Galloanserae): Megapodiidae, Numididae, Odontophoridae, Phasianidae (30)
   Garrdimalga, Latagallina, Mwalau, Ngawupodius, Progura, Agelastes, Guttera, Telecrex, Callipepla, Dactylortyx, Dendrortyx, Miortyx, Nanortyx, Odontophorus, Philortyx, Rhynchortyx, Ammoperdix, Arborophila, Argusianus, Bambusicola, Bantamyx, Caloperdix, Campocolinus, Catreus, Centuriavis, Coturnipes, Crossoptilon, Diangallus, Eopavo, Francolinus
 - [ ] **`thin-aves1-09`** — Rewrite thin drafts — Aves I (Palaeognathae and Galloanserae): Phasianidae (30)
-  Galloperdix, Gracilisgallus, Haematortyx, Ithaginis, Lerwa, Linquornis, Litoripes, Lophogallus, Lophophorus, Megalocoturnix, Melanoperdix, Miogallus, Miophasianus, Ortygornis, Palaealectoris, Palaeocryptonyx, Palaeophasianus, Palaeortyx, Perdicula, Pliogallus, Plioperdix, Polyplectron, Pternistis, Pucrasia, Rheinardia, Rhizothera, Rollulus, Shanxiornis, Syrmaticus, Tetraophasis
-- [ ] **`thin-aves1-10`** — Rewrite thin drafts — Aves I (Palaeognathae and Galloanserae): Phasianidae, Gastornithiformes, Sylviornithidae, Palaeognathae, Aepyornithidae, Apterygidae, Casuariidae, Dinornithiformes, Ergilornithidae (28)
-  Titanoperdix, Tologuica, Tragopan, Tropicoperdix, Xenoperdix, Gastornis, Macrornis, Megavitiornis, Sylviornis, Diogenornis, Eremopezus, Orientornis, Palaeotis, Remiornis, Mullerornis, Metapteryx, Proapteryx, Emuarius, Anomalopteryx, Dinornis, Emeus, Euryapteryx, Megalapteryx, Pachyornis, Amphipelargus, Ergilornis, Proergilornis, Sinoergilornis
+  Galloperdix, Gracilisgallus, Haematortyx, Ithaginis, Lerwa, Linquornis, Litoripes, Lophogallus, Lophophorus, Megalocoturnix, Melanoperdix, Miogallus, Miophasianus, Ortygornis, Palaealectoris, Palaeocryptonyx, Palaeophasianus, Palaeortyx, Percolinus, Perdicula, Pliogallus, Plioperdix, Polyplectron, Pternistis, Pucrasia, Rheinardia, Rhizothera, Rollulus, Shanxiornis, Syrmaticus
+- [ ] **`thin-aves1-10`** — Rewrite thin drafts — Aves I (Palaeognathae and Galloanserae): Phasianidae, Gastornithiformes, Sylviornithidae, Palaeognathae, Aepyornithidae, Apterygidae, Casuariidae, Dinornithiformes, Ergilornithidae (29)
+  Tetraophasis, Titanoperdix, Tologuica, Tragopan, Tropicoperdix, Xenoperdix, Gastornis, Macrornis, Megavitiornis, Sylviornis, Diogenornis, Eremopezus, Orientornis, Palaeotis, Remiornis, Mullerornis, Metapteryx, Proapteryx, Emuarius, Anomalopteryx, Dinornis, Emeus, Euryapteryx, Megalapteryx, Pachyornis, Amphipelargus, Ergilornis, Proergilornis, Sinoergilornis
 - [ ] **`thin-aves1-11`** — Rewrite thin drafts — Aves I (Palaeognathae and Galloanserae): Lithornithidae, Rheidae, Tinamidae (14)
   Calciavis, Fissuravis, Lithornis, Paracathartes, Pseudocrypturus, Heterorhea, Hinasuri, Opisthodactylus, Protorhea, Crypturellus, Nothocercus, Querandiornis, Roveretornis, Tinamisornis
 - [ ] **`thin-aves2-01`** — Rewrite thin drafts — Aves II (waterbirds and shorebirds): Neoaves, Aequornithes, Ciconiidae, Gaviiformes (27)
@@ -674,8 +672,8 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
 
 _read the cited Wikipedia revision and the primary paper (papers.json); write summary, holotype, material, biology; remove the Thin draft note._
 
-- [ ] **`partial-pseudosuchia-01`** — Complete partial entries — Pseudosuchia: Alligatorinae, Gavialoidea, Gavialidae (3)
-  Arambourgia, Ferganosuchus, Dollosuchus
+- [ ] **`partial-pseudosuchia-01`** — Complete partial entries — Pseudosuchia: Suchia, Alligatorinae, Gavialoidea, Gavialidae (4)
+  Euscolosuchus, Arambourgia, Ferganosuchus, Dollosuchus
 - [ ] **`partial-sauropodomorpha-01`** — Complete partial entries — Sauropodomorpha: Sauropodomorpha, Massospondylidae, Plateosauridae, Riojasauridae (18)
   Ahvaytum, Asylosaurus, Efraasia, Gyposaurus, Huayracursor, Kholumolumo, Lamplughsaura, Nyana, Pantydraco, Tuebingosaurus, Xiangyunloong, Ignavusaurus, Massospondylus, Pradhania, Plateosaurus, Ruehleia, Xixiposaurus, Eucnemesaurus
 - [ ] **`partial-sauropodomorpha-02`** — Complete partial entries — Sauropodomorpha: Sauropodiformes, Sauropoda (30)
@@ -762,8 +760,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Abavornis, Abitusavis, Alamitornis, Alethoalaornis, Ambiortus, Antarcticavis, Apsaravis, Asiahesperornis, Austinornis, Baptornis, Beiguornis, Bellulia, Bellulornis, Boluochia, Brevidentavis, Canadaga, Catenoleimus, Ceramornis, Cerebavis, Chaoyangia, Chromeornis, Cimolopteryx, Concornis, Cretaaviculus, Dalingheornis, Dapingfangornis, Dingavis, Dunhuangia, Elbretornis, Elsornis, Enaliornis, Enantiophoenix, Eocathayornis, Explorornis, Fortunguavis, Gallornis, Gettyia, Gobipipus, Grabauornis, Gracilornis, Guildavis, Gurilynia, Halimornis, Holbotia, Houornis, Huoshanornis, Iaceornis, Ilerdopteryx, Imparavis, Incolornis, Jianchangornis, Jiuquanornis, Judinornis, Juehuaornis, Kaririavis, Khinganornis, Kompsornis, Kuszholia, Lenesornis, Limenavis, Linyiornis, Longchengornis, Longicrusavis, Martinavis, Meemannavis, Mengciusornis, Microenantiornis, Monoenantiornis, Musivavis, Neimengornis, Neuquenornis, Noguerornis, Omnivoropteryx, Otogornis, Parabohaiornis, Parahongshanornis, Paraprotopteryx, Pasquiaornis, Piscivoravis, Piscivorenantiornis, Platanavis, Praeornis, Pterygornis, Qinornis, Schizooura, Shangyang, Shenqiornis, Shuilingornis, Similiyanornis, Songlingornis, Tianyuornis, Vescornis, Vorona, Xiangornis, Xinghaiornis, Yangavis, Yatenavis, Yuanjiawaornis, Yuezhuornis, Yuornis, Zhengheornis, Zhongjianornis, Zhyraornis
 - [ ] **`images-theropoda2-01`** — Images of Theropoda II: 39 genera without image, 119 life restorations not yet accepted (I4) (39)
   Achillesaurus, Albinykus, Almas, Anomalipes, Anzu, Aorun, Bradycneme, Ceratonykus, Dinevenator, Dzharaonyx, Elopteryx, Eosinopteryx, Fujianvenator, Ganzhousaurus, Infernogallus, Jian, Jiangxisaurus, Kank, Khulsanurus, Koparion, Kuru, Leptorhynchos, Luoyanggia, Mahakala, Manipulonyx, Mei, Migmanychion, Ningyuansaurus, Norellraptor, Ornithodesmus, Qiupanykus, Shishugounykus, Shixinggia, Talos, Tugulusaurus, Xixianykus, Yi, Zanabazar, Zhongornis
-- [ ] **`images-aves1-01`** — Images of Aves I (Palaeognathae and Galloanserae): 202 genera without image, 56 life restorations not yet accepted (I4) (202)
-  Aldabranas, Ameripodius, Aminornis, Amitabha, Amphipelargus, Anabernicula, Anachronornis, Anatalavis, Ankonetta, Annakacygna, Anserobranta, Anserpica, Archaeocycnus, Argillipes, Australornis, Australotadorna, Awengkere, Balcanas, Bambusicola, Bantamyx, Bonibernicla, Boreortalis, Brantadorna, Bumbalavis, Bumbanipodius, Bumbanortyx, Caerulonettion, Calciavis, Callonetta, Cayaoa, Centuriavis, Chambiortyx, Chenoanas, Chenopis, Chenornis, Coturnipes, Cousteauvia, Crypturellus, Cyanochen, Cygnanser, Cygnavus, Cygnopterus, Dendrochen, Dendrocygna, Diangallus, Diogenornis, Dolichopterus, Dunstanetta, Emuarius, Eoanseranas, Eoneornis, Eonessa, Eopavo, Eremochen, Eremopezus, Ergilornis, Eurofluvioviridavis, Euryonotus, Eutelornis, Fissuravis, Foshanornis, Fuligula, Garrdimalga, Gigantibis, Gracanicanetta, Gracilisgallus, Gracilitarsus, Headonornis, Helonetta, Heteroanser, Heterochen, Heterorhea, Hinasuri, Ibidopodia, Ilbandornis, Jacamatia, Kustokazanser, Latagallina, Lavadytis, Lavanttalornis, Linquornis, Liptornis, Litoripes, Loncornis, Lophogallus, Loxornis, Lumbrerornis, Lyrurus, Macrornis, Manuherikia, Matanas, Megalocoturnix, Megalodytes, Megavitiornis, Melanoperdix, Metapteryx, Meterchen, Miogallus, Miophasianus, Mioquerquedula, Miortyx, Murgonornis, Mwalau, Namaortyx, Nannonetta, Nanortyx, Naranbulagornis, Neochen, Neogaeornis, Nettion, Ngawupodius, Nogusunna, Nothocercus, Notochen, Novacaesareala, Nyroca, Ocyplonessa, Odontophorus, Onychopteryx, Opisthodactylus, Oreophasis, Orientornis, Ortalis, Ortygornis, Palaealectoris, Palaeocryptonyx, Palaeolestes, Palaeonossax, Palaeopapia, Palaeophasianus, Palaeopsittacus, Palintropus, Papulavis, Paracathartes, Paracygnopterus, Paranyroca, Paraortygoides, Paraortyx, Perplexicervix, Petropluvialis, Pinpanetta, Pleistoanser, Pliogallus, Plioperdix, Polarornis, Presbychen, Proceriavis, Procrax, Proergilornis, Progura, Protomelanitta, Protorhea, Ptenornis, Pternistis, Querandiornis, Quercymegapodius, Querquedula, Remiornis, Riacama, Romainvillia, Roveretornis, Rustaviornis, Saintandrea, Scandiavis, Scaniornis, Scopelortyx, Shanxiornis, Sharganetta, Shiriyanetta, Sinoergilornis, Smiliornis, Sobniogallus, Sulcitarsus, Syrmaticus, Tachyeres, Talegalla, Tantalatos, Taoperdix, Taubacrex, Tegulavis, Telecrex, Teleornis, Telmabates, Teracus, Teviornis, Tinamisornis, Tirarinetta, Titanoperdix, Tologuica, Tshulia, Uyrekura, Vastanavis, Waltonortyx, Wasonaka, Wilaru, Wunketru, Xenavicula, Xorazmortyx, Yalavis, Zheroia, Zhylgaia, Zqueheanas
+- [ ] **`images-aves1-01`** — Images of Aves I (Palaeognathae and Galloanserae): 203 genera without image, 56 life restorations not yet accepted (I4) (203)
+  Aldabranas, Ameripodius, Aminornis, Amitabha, Amphipelargus, Anabernicula, Anachronornis, Anatalavis, Ankonetta, Annakacygna, Anserobranta, Anserpica, Archaeocycnus, Argillipes, Australornis, Australotadorna, Awengkere, Balcanas, Bambusicola, Bantamyx, Bonibernicla, Boreortalis, Brantadorna, Bumbalavis, Bumbanipodius, Bumbanortyx, Caerulonettion, Calciavis, Callonetta, Cayaoa, Centuriavis, Chambiortyx, Chenoanas, Chenopis, Chenornis, Coturnipes, Cousteauvia, Crypturellus, Cyanochen, Cygnanser, Cygnavus, Cygnopterus, Dendrochen, Dendrocygna, Diangallus, Diogenornis, Dolichopterus, Dunstanetta, Emuarius, Eoanseranas, Eoneornis, Eonessa, Eopavo, Eremochen, Eremopezus, Ergilornis, Eurofluvioviridavis, Euryonotus, Eutelornis, Fissuravis, Foshanornis, Fuligula, Garrdimalga, Gigantibis, Gracanicanetta, Gracilisgallus, Gracilitarsus, Headonornis, Helonetta, Heteroanser, Heterochen, Heterorhea, Hinasuri, Ibidopodia, Ilbandornis, Jacamatia, Kustokazanser, Latagallina, Lavadytis, Lavanttalornis, Linquornis, Liptornis, Litoripes, Loncornis, Lophogallus, Loxornis, Lumbrerornis, Lyrurus, Macrornis, Manuherikia, Matanas, Megalocoturnix, Megalodytes, Megavitiornis, Melanoperdix, Metapteryx, Meterchen, Miogallus, Miophasianus, Mioquerquedula, Miortyx, Murgonornis, Mwalau, Namaortyx, Nannonetta, Nanortyx, Naranbulagornis, Neochen, Neogaeornis, Nettion, Ngawupodius, Nogusunna, Nothocercus, Notochen, Novacaesareala, Nyroca, Ocyplonessa, Odontophorus, Onychopteryx, Opisthodactylus, Oreophasis, Orientornis, Ortalis, Ortygornis, Palaealectoris, Palaeocryptonyx, Palaeolestes, Palaeonossax, Palaeopapia, Palaeophasianus, Palaeopsittacus, Palintropus, Papulavis, Paracathartes, Paracygnopterus, Paranyroca, Paraortygoides, Paraortyx, Percolinus, Perplexicervix, Petropluvialis, Pinpanetta, Pleistoanser, Pliogallus, Plioperdix, Polarornis, Presbychen, Proceriavis, Procrax, Proergilornis, Progura, Protomelanitta, Protorhea, Ptenornis, Pternistis, Querandiornis, Quercymegapodius, Querquedula, Remiornis, Riacama, Romainvillia, Roveretornis, Rustaviornis, Saintandrea, Scandiavis, Scaniornis, Scopelortyx, Shanxiornis, Sharganetta, Shiriyanetta, Sinoergilornis, Smiliornis, Sobniogallus, Sulcitarsus, Syrmaticus, Tachyeres, Talegalla, Tantalatos, Taoperdix, Taubacrex, Tegulavis, Telecrex, Teleornis, Telmabates, Teracus, Teviornis, Tinamisornis, Tirarinetta, Titanoperdix, Tologuica, Tshulia, Uyrekura, Vastanavis, Waltonortyx, Wasonaka, Wilaru, Wunketru, Xenavicula, Xorazmortyx, Yalavis, Zheroia, Zhylgaia, Zqueheanas
 - [ ] **`images-aves2-01`** — Images of Aves II (waterbirds and shorebirds): 175 genera without image, 29 life restorations not yet accepted (I4) (175)
   Actiornis, Alle, Anthropodyptes, Anthropornis, Aprosdokitos, Apteribis, Archaeodyptes, Archaeospheniscus, Ardeacites, Ardeagrandis, Arenaria, Argyrodyptes, Arthrodytes, Australarus, Becassius, Bimbisula, Borvocarbo, Botaurites, Botauroides, Boutersemia, Cerestenia, Charadriisimilis, Cherevychnavis, Chionoides, Ciconiopsis, Cladorhynchus, Cladornis, Coenocorypha, Colymbiculus, Colymboides, Consoravis, Copepteryx, Cruschedula, Dakotornis, Daniadyptes, Dege, Delphinornis, Diomedavus, Divisulcus, Dorypaltus, Duntroonornis, Elorius, Empeirodytes, Empheresula, Enkurosula, Eoceornis, Eociconia, Eopuffinus, Eostega, Eretiscus, Esacus, Feducciavis, Fluviatilavis, Gaviella, Gaviota, Gerandibis, Graculavus, Grallavis, Hakawai, Himantopodarum, Hydrobates, Hydrotherikornis, Inguza, Inkayacu, Janipes, Jiliniornis, Kaiika, Kashinia, Kievornis, Korora, Kupoupou, Laornis, Laricola, Limicolavis, Limicorallus, Limosavis, Lonchodytes, Lophiornis, Macranhinga, Madrynornis, Makahala, Mancalla, Mangystania, Marambiornis, Marambiornopsis, Marinavis, Marplesornis, Matuku, Meganhinga, Mesetaornis, Microsula, Milnea, Minggangia, Miocepphus, Miocorax, Mioglareola, Miopelecanus, Miosula, Morsoravis, Muriwaimanu, Nambashag, Nasidytes, Nautilornis, Nectornis, Neilus, Nesofregetta, Notoleptos, Nucleornis, Nuntius, Nupharanassa, Nyctisoma, Ocyplanus, Oestrelata, Oligocorax, Oligonomus, Olympidytes, Oroanassa, Pakudyptes, Palaeochenoides, Palaeophoyx, Palaeotringa, Paleosula, Palnumenius, Paludavis, Paludiavis, Paracorax, Paractiornis, Paractitis, Parvelorius, Pelargodes, Perudyptes, Petradyptes, Phalaropus, Piscator, Platydyptes, Plotornis, Praecarbo, Praemancalla, Precursor, Primodroma, Proardeola, Propelargus, Prophalacrocorax, Protibis, Protopelicanus, Protoplotus, Pseudaptenodytes, Pseudocepphus, Pseudolarus, Pseudosterna, Pseudotantalus, Rhegminornis, Sanshuiornis, Sarmatosula, Scolopacimilis, Stenornis, Sternalara, Taphophoyx, Telmatornis, Tereingaornis, Tonniornis, Torotix, Turnipax, Tydea, Tytthostonyx, Vadaravis, Valenticarbo, Viator, Villetus, Volgavis, Waiparadyptes, Wimanornis, Xenibis, Xenicibis, Zeltornis
 - [ ] **`images-aves3-01`** — Images of Aves III (pigeons, cuckoos, nightbirds, rails and relatives): 144 genera without image, 28 life restorations not yet accepted (I4) (144)
@@ -908,6 +906,7 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Walbeckodon | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Louisinidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
 | Zionodon | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Amphilemuridae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
 | Iguanodonichnus | `archosauromorpha` | ichnotaxon | Footprint genus (PBDB: nomen dubium, Dinosauria) in the harvest of the Archosauromorpha volumes; trace-fossil names get no entry. |
+| Pediocaetes | `aves1` | misspelling | Variant spelling of Pedioecetes Baird 1858, itself a synonym of Tympanuchus (which has an entry); GBIF records that Pedioecetes was first printed as Pediocaetes. |
 | Diatopornis | `aves9` | misspelling | PBDB record without author (only Carroll 1988) for Diatropornis Mourer-Chauviré 1985, which has an entry. |
 | Ibidorhynchus | `aves9` | misspelling | Variant spelling of Ibidorhyncha Vigors 1832 (ibisbill, Aves II), which has an entry; GBIF treats it as a synonym of Ibidorhyncha. |
 | Palaeosula | `aves9` | misspelling | Variant spelling of Paleosula Howard 1958 (Aves II), which has an entry; GBIF treats it as a synonym of Paleosula. |
@@ -1218,10 +1217,10 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 
 ### Pseudosuchia (`pseudosuchia`) — 514 genera, 59 clades
 
-- **Pseudosuchia**: ○Dasygnathoides, ●Koilamasuchus, ●Mambawakale, ●Nundasuchus, ●Procerosuchus
-- **Erpetosuchidae**: ○Archeopelta, ●Dyoplax ⌀, ●Erpetosuchus, ●Pagosvenator ⌀, ●Parringtonia, ○Tarjadia
+- **Pseudosuchia**: ●Dasygnathoides, ●Koilamasuchus, ●Mambawakale, ●Nundasuchus, ●Procerosuchus
+- **Erpetosuchidae**: ●Archeopelta, ●Dyoplax ⌀, ●Erpetosuchus, ●Pagosvenator ⌀, ●Parringtonia, ●Tarjadia
 - **Ornithosuchidae**: ●Aenigmaspina ⌀, ●Dynamosuchus, ●Ornithosuchus, ●Riojasuchus, ●Venaticosuchus
-- **Suchia**: ●Basutodon ⌀, ●Decuriasuchus, ○Euscolosuchus ⌀, ●Stagonosuchus, ●Ticinosuchus, ●Youngosuchus
+- **Suchia**: ●Basutodon ⌀, ●Decuriasuchus, ◐Euscolosuchus ⌀, ●Stagonosuchus, ●Ticinosuchus, ●Youngosuchus
 - **Aetosauria**: ●Aetobarbakinoides ⌀, ●Aetosauroides, ●Chilenosuchus ⌀, ●Garzapelta, ●Hoplitosuchus ⌀, ●Polesinesuchus
 - **Aetosauridae**
 - **Aetosaurinae**: ●Aetosaurus, ●Coahomasuchus ⌀, ●Stenomyti ⌀
@@ -1280,7 +1279,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 
 ### Sauropodomorpha (`sauropodomorpha`) — 347 genera, 21 clades
 
-- **Sauropodomorpha**: ●Agnosphitys ⌀, ◐Ahvaytum ⌀, ●Anchisaurus, ●Arcusaurus, ◐Asylosaurus, ●Bagualosaurus, ●Buriolestes, ●Chromogisaurus, ◐Efraasia, ●Eoraptor, ●Guaibasaurus, ◐Gyposaurus, ◐Huayracursor ⌀, ◐Kholumolumo ⌀, ◐Lamplughsaura, ●Mbiresaurus ⌀, ●Musankwa, ●Nambalia ⌀, ◐Nyana ⌀, ●Pampadromaeus, ●Panphagia, ◐Pantydraco, ○Qianlong ⌀, ●Saturnalia ⌀, ●Thecodontosaurus, ◐Tuebingosaurus, ◐Xiangyunloong, ●Yimenosaurus
+- **Sauropodomorpha**: ●Agnosphitys ⌀, ◐Ahvaytum ⌀, ●Anchisaurus, ●Arcusaurus, ◐Asylosaurus, ●Bagualosaurus, ●Buriolestes, ●Chromogisaurus, ◐Efraasia, ●Eoraptor, ●Guaibasaurus, ◐Gyposaurus, ◐Huayracursor ⌀, ◐Kholumolumo ⌀, ◐Lamplughsaura, ●Mbiresaurus ⌀, ●Musankwa, ●Nambalia ⌀, ◐Nyana ⌀, ●Pampadromaeus, ●Panphagia, ◐Pantydraco, ●Qianlong ⌀, ●Saturnalia ⌀, ●Thecodontosaurus, ◐Tuebingosaurus, ◐Xiangyunloong, ●Yimenosaurus
 - **Massospondylidae**: ●Adeopapposaurus, ●Coloradisaurus, ●Glacialisaurus, ◐Ignavusaurus, ●Leyesaurus, ●Lufengosaurus, ◐Massospondylus, ●Ngwevu, ◐Pradhania, ●Sarahsaurus
 - **Plateosauridae**: ●Issi, ●Plateosauravus, ◐Plateosaurus, ◐Ruehleia, ◐Xixiposaurus ⌀
 - **Riojasauridae**: ◐Eucnemesaurus, ●Riojasaurus
@@ -1353,11 +1352,11 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 
 ### Theropoda I (`theropoda1`) — 258 genera, 36 clades
 
-- **Theropoda**: ○Afromimus ⌀, ◐Anteavis ⌀, ●Chilesaurus ⌀, ◐Eodromaeus ⌀, ○Erythrovenator, ○Shuangbaisaurus ⌀, ○Sinosaurus
-- **Neotheropoda**: ●Dilophosaurus, ●Dracovenator, ◐Liliensternus, ○Notatesseraeraptor ⌀, ○Velocipes, ◐Zupaysaurus
+- **Theropoda**: ●Afromimus ⌀, ◐Anteavis ⌀, ●Chilesaurus ⌀, ◐Eodromaeus ⌀, ●Erythrovenator, ●Shuangbaisaurus ⌀, ●Sinosaurus
+- **Neotheropoda**: ●Dilophosaurus, ●Dracovenator, ◐Liliensternus, ○Notatesseraeraptor ⌀, ●Velocipes, ◐Zupaysaurus
 - **Averostra**
 - **Ceratosauria**: ◐Genyodectes, ◐Saltriovenator, ◐Spinostropheus
-- **Abelisauridae**: ○Abelisaurus, ◐Chenanisaurus, ○Eoabelisaurus, ○Indosuchus, ◐Kryptops, ○Kurupi ⌀, ○Lametasaurus ⌀, ○Niebla ⌀, ○Rugops, ○Spectrovenator, ◐Tarascosaurus, ◐Tralkasaurus ⌀, ◐Vitosaura, ○Xenotarsosaurus ⌀
+- **Abelisauridae**: ●Abelisaurus, ◐Chenanisaurus, ●Eoabelisaurus, ●Indosuchus, ◐Kryptops, ○Kurupi ⌀, ●Lametasaurus ⌀, ○Niebla ⌀, ●Rugops, ●Spectrovenator, ◐Tarascosaurus, ◐Tralkasaurus ⌀, ◐Vitosaura, ●Xenotarsosaurus ⌀
 - **Brachyrostra**: ○Arcovenator, ○Dahalokely, ○Ekrixinatosaurus, ○Genusaurus ⌀, ◐Guemesia, ◐Ilokelesia, ◐Indosaurus, ◐Majungasaurus, ◐Rahiolisaurus, ○Rajasaurus, ○Skorpiovenator, ○Thanos ⌀
 - **Furileusauria**: ○Aucasaurus, ○Caletodraco, ●Carnotaurus, ○Elemgasem, ○Koleken, ◐Llukalkan ⌀, ○Pycnonemosaurus, ○Quilmesaurus, ○Viavenator
 - **Ceratosauridae**: ○Berberosaurus, ●Ceratosaurus, ◐Fosterovenator
@@ -1432,7 +1431,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Scansoriopterygidae**: ●Ambopteryx, ●Epidexipteryx, ●Scansoriopteryx, ●Yi ⌀
 - **Therizinosauria**: ●Alxasaurus, ●Beipiaosaurus, ●Duonychus, ●Enigmosaurus, ●Erliansaurus, ●Erlikosaurus, ●Eshanosaurus, ●Falcarius, ●Fukuivenator, ●Jianchangosaurus, ●Kayrasaurus, ●Lingyuanosaurus, ●Martharaptor, ●Nanshiungosaurus, ●Neimongosaurus, ●Nothronychus, ●Paralitherizinosaurus, ●Segnosaurus, ●Suzhousaurus, ●Therizinosaurus
 
-### Aves I (Palaeognathae and Galloanserae) (`aves1`) — 387 genera, 27 clades
+### Aves I (Palaeognathae and Galloanserae) (`aves1`) — 388 genera, 27 clades
 
 - **Aves**: ○Aenigmatorhynchus, ○Dolichopterus ⌀, ○Eurofluvioviridavis ⌀, ○Euryonotus ⌀, ○Fluvioviridavis, ○Foshanornis ⌀, ○Gracilitarsus ⌀, ○Ibidopodia ⌀, ○Jacamatia ⌀, ○Liptornis ⌀, ○Loncornis ⌀, ○Lumbrerornis ⌀, ○Manu, ○Novacaesareala ⌀, ○Onychopteryx ⌀, ○Palaeolestes ⌀, ○Palaeopsittacus ⌀, ○Papulavis ⌀, ○Proceriavis ⌀, ○Riacama ⌀, ○Scaniornis ⌀, ○Smiliornis ⌀, ○Sulcitarsus ⌀, ○Tantalatos ⌀, ○Teracus ⌀, ○Tshulia ⌀, ○Vanolimicola, ○Xenavicula ⌀, ○Yalavis ⌀, ○Zealandornis, ○Zheroia ⌀
 - **Neognathae**: ○Australornis ⌀, ○Brontornis, ○Maaqwi, ○Neogaeornis ⌀, ○Perplexicervix ⌀, ○Polarornis ⌀, ○Scandiavis ⌀, ○Vastanavis ⌀, ○Vegavis
@@ -1448,7 +1447,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Megapodiidae**: ◐Aepypodius, ◐Alectura, ◐Eulipoa, ○Garrdimalga ⌀, ○Latagallina ⌀, ◐Leipoa, ◐Macrocephalon, ◐Megapodius, ○Mwalau ⌀, ○Ngawupodius ⌀, ○Progura ⌀, ◐Talegalla ⌀
 - **Numididae**: ◐Acryllium, ○Agelastes, ○Guttera, ◐Numida, ○Telecrex ⌀
 - **Odontophoridae**: ○Callipepla, ◐Colinus, ◐Cyrtonyx, ○Dactylortyx, ○Dendrortyx, ○Miortyx ⌀, ○Nanortyx ⌀, ○Odontophorus ⌀, ◐Oreortyx, ○Philortyx, ◐Ptilopachus, ○Rhynchortyx
-- **Phasianidae**: ◐Afropavo, ◐Agriocharis, ◐Alectoris, ○Ammoperdix, ○Arborophila, ○Argusianus, ○Bambusicola ⌀, ○Bantamyx ⌀, ◐Bonasa, ○Caloperdix, ○Campocolinus, ○Catreus, ◐Centrocercus, ○Centuriavis ⌀, ◐Chrysolophus, ○Coturnipes ⌀, ◐Coturnix, ○Crossoptilon, ◐Dendragapus, ○Diangallus ⌀, ○Eopavo ⌀, ◐Falcipennis, ○Francolinus, ○Galloperdix, ◐Gallus, ○Gracilisgallus ⌀, ○Haematortyx, ○Ithaginis, ◐Lagopus, ○Lerwa, ○Linquornis ⌀, ○Litoripes ⌀, ○Lophogallus ⌀, ○Lophophorus, ◐Lophura, ◐Lyrurus ⌀, ◐Margaroperdix, ○Megalocoturnix ⌀, ○Melanoperdix ⌀, ◐Meleagris, ○Miogallus ⌀, ○Miophasianus ⌀, ○Ortygornis ⌀, ○Palaealectoris ⌀, ○Palaeocryptonyx ⌀, ○Palaeophasianus ⌀, ○Palaeortyx, ◐Pavo, ◐Peliperdix, ○Perdicula, ◐Perdix, ◐Phasianus, ○Pliogallus ⌀, ○Plioperdix ⌀, ○Polyplectron, ○Pternistis ⌀, ○Pucrasia, ○Rheinardia, ○Rhizothera, ○Rollulus, ◐Scleroptila, ○Shanxiornis ⌀, ◐Synoicus, ○Syrmaticus ⌀, ◐Tetrao, ◐Tetraogallus, ○Tetraophasis, ◐Tetrastes, ○Titanoperdix ⌀, ○Tologuica ⌀, ○Tragopan, ○Tropicoperdix, ◐Tympanuchus, ○Xenoperdix
+- **Phasianidae**: ◐Afropavo, ◐Agriocharis, ◐Alectoris, ○Ammoperdix, ○Arborophila, ○Argusianus, ○Bambusicola ⌀, ○Bantamyx ⌀, ◐Bonasa, ○Caloperdix, ○Campocolinus, ○Catreus, ◐Centrocercus, ○Centuriavis ⌀, ◐Chrysolophus, ○Coturnipes ⌀, ◐Coturnix, ○Crossoptilon, ◐Dendragapus, ○Diangallus ⌀, ○Eopavo ⌀, ◐Falcipennis, ○Francolinus, ○Galloperdix, ◐Gallus, ○Gracilisgallus ⌀, ○Haematortyx, ○Ithaginis, ◐Lagopus, ○Lerwa, ○Linquornis ⌀, ○Litoripes ⌀, ○Lophogallus ⌀, ○Lophophorus, ◐Lophura, ◐Lyrurus ⌀, ◐Margaroperdix, ○Megalocoturnix ⌀, ○Melanoperdix ⌀, ◐Meleagris, ○Miogallus ⌀, ○Miophasianus ⌀, ○Ortygornis ⌀, ○Palaealectoris ⌀, ○Palaeocryptonyx ⌀, ○Palaeophasianus ⌀, ○Palaeortyx, ◐Pavo, ◐Peliperdix, ○Percolinus ⌀, ○Perdicula, ◐Perdix, ◐Phasianus, ○Pliogallus ⌀, ○Plioperdix ⌀, ○Polyplectron, ○Pternistis ⌀, ○Pucrasia, ○Rheinardia, ○Rhizothera, ○Rollulus, ◐Scleroptila, ○Shanxiornis ⌀, ◐Synoicus, ○Syrmaticus ⌀, ◐Tetrao, ◐Tetraogallus, ○Tetraophasis, ◐Tetrastes, ○Titanoperdix ⌀, ○Tologuica ⌀, ○Tragopan, ○Tropicoperdix, ◐Tympanuchus, ○Xenoperdix
 - **Gastornithiformes**: ○Gastornis, ○Macrornis ⌀
 - **Sylviornithidae**: ○Megavitiornis ⌀, ○Sylviornis
 - **Palaeognathae**: ○Diogenornis ⌀, ○Eremopezus ⌀, ○Orientornis ⌀, ○Palaeotis, ○Remiornis ⌀
