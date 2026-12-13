@@ -6,15 +6,34 @@ country: Argentina
 regions: [Jujuy, Salta]
 location:
   lat: -25.517
-  lng: -65.53
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lng: -65.533
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lacustrine indet., fluvial indet., '"floodplain"']
-lithology: [mudstone, siltstone, sandstone, not reported]
-pbdb_collections: ['13775', '20983', '20984', '41706', '92655', '132937', '142855', '176659', '176662', '224372']
+environment: [terrestrial indet., lacustrine indet., '"floodplain"', fluvial indet.]
+lithology: [not reported, mudstone, sandstone, siltstone]
+pbdb_collections:
+- '13775'
+- '20983'
+- '20984'
+- '41706'
+- '41712'
+- '44957'
+- '92655'
+- '132937'
+- '142855'
+- '175864'
+- '175865'
+- '175866'
+- '175867'
+- '175897'
+- '175898'
+- '176659'
+- '176662'
+- '176663'
+- '224372'
 includes: []
 summary: ''
 paleoenvironment: ''

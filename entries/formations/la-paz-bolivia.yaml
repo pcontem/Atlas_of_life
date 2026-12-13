@@ -3,19 +3,21 @@ name: La Paz
 rank: formation
 group: ''
 country: Bolivia
-regions: [La Paz]
+regions: [La Paz, Tarija]
 location:
-  lat: -16.5
-  lng: -68.15
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -17.267
+  lng: -67.333
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 5.333
-  last_ma: 3.6
+  first_ma: 11.63
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet.]
+environment: [terrestrial indet., fluvial-lacustrine indet.]
 lithology: [not reported]
-pbdb_collections: ['70642']
-includes: []
+pbdb_collections: ['68796', '70642', '71585']
+includes:
+- PBDB collection “Estación Abaroa, La Paz, Bolivia” has no formation but is a locality of the La Paz.
+- PBDB collection “Puchuni, La Paz” has no formation but is a locality of the La Paz.
 summary: ''
 paleoenvironment: ''
 sources:

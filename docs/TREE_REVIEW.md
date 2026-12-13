@@ -1197,3 +1197,16 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Proplatyarthrus in Megalonychidae (their revisions).
 - Not used as clades: Pachyarmatheriidae, Palaeopeltidae, Ortotheridae, Rathymotheriidae, Ernanodontidae (one or two genera, no
   defining features in the harvested revisions); Orophodontidae (its title redirects to Mylodontidae).
+
+## 2026-12-13 — South American native ungulates volume
+- Backbone node Meridiungulata (under Panperissodactyla) with Litopterna, Notoungulata, Xenungulata, Pyrotheria, Astrapotheria and
+  their genus nodes is replaced by the volume `sanu`, five roots attached to Panperissodactyla. "Meridiungulata" is not used as a
+  clade (its monophyly is doubtful; South American native ungulates revision). Didolodus stays under Panperissodactyla.
+- Literature over PBDB: the five orders in Panperissodactyla, not Afrotheria (collagen and mitochondrial DNA put notoungulates and
+  litopterns as the sister group of perissodactyls; Notoungulata, Litopterna and Panperissodactyla revisions); astrapotheres,
+  pyrotheres and xenungulates attached there provisionally, as the Panperissodactyla revision lists them with a query (M2).
+- Structure from the cited revisions checked against PBDB: Notoungulata > Toxodontia (Toxodontidae) and Typotheria
+  (Mesotheriidae, Hegetotheriidae); Litopterna > Macraucheniidae, Proterotheriidae, Adianthidae. PBDB Typotheriidae is placed in
+  Mesotheriidae (Typotherium is a synonym of Mesotherium, Typotheria revision); Haplodontheriidae, Notopithecidae and other PBDB
+  families without a description follow the genus revisions when they name the group (Trigodon in Toxodontidae; Notopithecus and
+  Transpithecus in Typotheria; Thoatheriopsis in Proterotheriidae), else the order incertae sedis.
