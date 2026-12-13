@@ -3,24 +3,26 @@ name: Pisco
 rank: formation
 group: ''
 country: Peru
-regions: [Arequipa, Caraveli, Ica]
+regions: [Arequipa, Caraveli, Ica, Lima, Tumbes]
 location:
   lat: -15.483
   lng: -74.802
-  basis: median of 18 PBDB collections that yielded the atlas genera
+  basis: median of 22 PBDB collections that yielded the atlas genera
 age:
   first_ma: 15.98
-  last_ma: 3.6
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - marine indet.
 - paralic indet.
 - foreshore
 - coastal indet.
-- shoreface
 - lagoonal
+- terrestrial indet.
+- shoreface
 - offshore shelf
-lithology: [siltstone, not reported, sandstone]
+- alluvial fan
+lithology: [not reported, siltstone, sandstone]
 pbdb_collections:
 - '13079'
 - '45485'
@@ -30,8 +32,12 @@ pbdb_collections:
 - '46084'
 - '67634'
 - '78518'
+- '84485'
 - '95373'
 - '96800'
+- '131911'
+- '144923'
+- '145359'
 - '183918'
 - '189536'
 - '211787'

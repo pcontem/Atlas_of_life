@@ -3,18 +3,32 @@ name: Unnamed beds, San Nicolás de los Arroyos
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires, Chaco, Córdoba, Santa Fe, Santiago del Estero]
+regions:
+- Buenos Aires
+- Catamarca
+- Chaco
+- Cordoba
+- Corrientes
+- Córdoba
+- Entre Rios
+- Jujuy
+- Mendoza
+- Salta
+- San Luis
+- Santa Cruz
+- Santa Fe
+- Santiago del Estero
 location:
-  lat: -33.333
-  lng: -60.211
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -33.233
+  lng: -60.333
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 1.75
-  last_ma: 0.4
+  first_ma: 2.58
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [not reported]
-pbdb_collections: ['213446']
+pbdb_collections: ['213446', '232457', '232458']
 includes: []
 summary: ''
 paleoenvironment: ''

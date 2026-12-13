@@ -1,0 +1,68 @@
+name: Neophractus
+rank: genus
+parent: euphractinae
+incertae_sedis: false
+placement_note: ''
+authority: Esteban and Nasif 1996
+type_species: Neophractus martae
+type_species_note: The only valid species.
+summary: Neophractus is an extinct genus of Dasypodidae from the Tortonian–Zanclean of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 8
+  last_ma: 5
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Neophractus martae
+  authority: Esteban and Nasif 1996
+  first_ma: 8
+  last_ma: 5
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: El Morterito
+  group: El Bolsón
+  members: ['Aloformation Playa del Zorro, Sub sequences IIb and IIc']
+  country: Argentina
+  regions: [Catamarca]
+  interval: Huayquerian
+  occurrences: 1
+  ma: [5.0, 8.0]
+  id: el-morterito-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Dasypodidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. I. Esteban and N. L. Nasif. 1996. Nuevos Dasypodidae (Mammalia, Xenarthra) del Mioceno tardio del Valle
+    del Cajon, Catamarca, Argentina. Ameghiniana 33(3):327-334
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neophractus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neophractus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

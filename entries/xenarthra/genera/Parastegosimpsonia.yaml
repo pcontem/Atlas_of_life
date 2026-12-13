@@ -1,0 +1,87 @@
+name: Parastegosimpsonia
+rank: genus
+parent: dasypodidae
+incertae_sedis: false
+placement_note: ''
+authority: Ciancio et al. 2012
+type_species: Parastegosimpsonia peruana
+type_species_note: The only valid species.
+summary: Parastegosimpsonia is an extinct genus of Dasypodidae from the Priabonian–Chattian of Argentina, Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 23.04
+  early_interval: Priabonian
+  late_interval: Chattian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Parastegosimpsonia peruana
+  authority: Ciancio et al. 2012
+  first_ma: 37.71
+  last_ma: 23.04
+  interval: Priabonian–Chattian
+  reference: original description
+formations:
+- formation: Yahuarango
+  group: ''
+  members: []
+  country: Peru
+  regions: [Departamento de Ucayali]
+  interval: Rupelian
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: yahuarango-peru
+- formation: Pozo
+  group: ''
+  members: [Pozo Shale]
+  country: Peru
+  regions: []
+  interval: Rupelian–Chattian
+  occurrences: 2
+  ma: [23.04, 33.9]
+  id: pozo-peru
+- formation: Geste
+  group: Pastos Grande
+  members: [middle]
+  country: Argentina
+  regions: [Catamarca]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: geste-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Dasypodidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. R. Ciancio, A. A. Carlini, K. E. Campbell, and G. J. Scillato-Yané. 2012. New Palaeogene cingulates (Mammalia,
+    Xenarthra) from Santa Rosa, Peru; and their importance in the context of South American faunas. Journal of Systematic
+    Palaeontology 11(6):727-741
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parastegosimpsonia (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parastegosimpsonia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

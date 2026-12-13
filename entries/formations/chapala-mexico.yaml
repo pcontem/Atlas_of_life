@@ -3,19 +3,36 @@ name: Chapala
 rank: formation
 group: ''
 country: Mexico
-regions: [Jalisco]
+regions:
+- Chiapas
+- Colima
+- Estado de México
+- Guanajuato
+- Guerrero
+- Jalisco
+- Michoacán
+- Morelos
+- Oaxaca
+- Quintana Roo
+- San Luis Potosi
+- Santiago Chazumba
+- Santiago chazumba
+- Tabasco
+- Tlaxcala
+- Veracruz
 location:
-  lat: 20.315
-  lng: -103.195
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 20.307
+  lng: -103.197
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 4.7
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet., lacustrine - large]
 lithology: [not reported, claystone]
-pbdb_collections: ['20285', '192626', '204315']
-includes: []
+pbdb_collections: ['20285', '192626', '204315', '212360']
+includes:
+- PBDB collection “Zacoalco, Lake Chapala” has no formation but is a locality of the Chapala.
 summary: ''
 paleoenvironment: ''
 sources:

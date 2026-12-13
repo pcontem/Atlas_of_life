@@ -1,0 +1,76 @@
+name: Propanochthus
+rank: genus
+parent: glyptodontinae
+incertae_sedis: false
+placement_note: ''
+authority: Castellanos 1925
+type_species: Propanochthus bullifer
+type_species_note: The only valid species.
+summary: Propanochthus is an extinct genus of Panochthidae from the Zanclean–Late Pleistocene of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5
+  last_ma: 0.0117
+  early_interval: Zanclean
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Propanochthus bullifer
+  authority: (Burmeister 1872)
+  first_ma: 5
+  last_ma: 0.0117
+  interval: Zanclean–Late Pleistocene
+  reference: original description
+formations:
+- formation: La Invernada
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Cordoba]
+  interval: Lujanian
+  occurrences: 1
+  ma: [0.0117, 0.4]
+  id: la-invernada-argentina
+- formation: Brochero
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Córdoba]
+  interval: Montehermosan–Chapadmalalan
+  occurrences: 1
+  ma: [3.0, 5.0]
+  id: brochero-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/989bff0e-957b-45f9-ab40-9d9c3a5f51fc/vector.svg
+  png: https://images.phylopic.org/images/989bff0e-957b-45f9-ab40-9d9c3a5f51fc/raster/512x208.png
+  page: https://www.phylopic.org/images/989bff0e-957b-45f9-ab40-9d9c3a5f51fc
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Panochthus
+  matched: Panochthini
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Propanochthus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Propanochthus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,69 @@
+name: Megatheriops
+rank: genus
+parent: megatheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino and Kraglievich 1921
+type_species: Megatheriops rectidens
+type_species_note: The only valid species.
+summary: Megatheriops is an extinct genus of Megatheriidae from the Zanclean of Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 3.6
+  early_interval: Zanclean
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Megatheriops rectidens
+  authority: Rovereto 1914
+  first_ma: 5.333
+  last_ma: 3.6
+  interval: Zanclean
+  reference: original description
+formations:
+- formation: Descanso
+  group: ''
+  members: [C]
+  country: Peru
+  regions: [Espinar]
+  interval: Early Pliocene
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: descanso-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/499feceb-82c6-4218-98c0-a2057f922159/vector.svg
+  png: https://images.phylopic.org/images/499feceb-82c6-4218-98c0-a2057f922159/raster/512x403.png
+  page: https://www.phylopic.org/images/499feceb-82c6-4218-98c0-a2057f922159
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Eremotherium laurillardi
+  matched: Megatheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. Brandoni, A. A. Carlini, F. Anaya, P. Gans, and D. A. Croft. 2018. New Remains of Megathericulus patagonicus
+    Ameghino, 1904 (Xenarthra, Tardigrada) from the Serravallian (Middle Miocene) of Bolivia; Chronological and
+    Biogeographical Implications. Journal of Mammalian Evolution 25:327-337
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Megatheriops (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megatheriops
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

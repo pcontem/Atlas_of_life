@@ -1,0 +1,77 @@
+name: Palaehoplophoroides
+rank: genus
+parent: glyptodontinae
+incertae_sedis: false
+placement_note: ''
+authority: Scillato-Yané and Carlini 1998
+type_species: Palaehoplophoroides rothi
+type_species_note: The only valid species.
+summary: Palaehoplophoroides is an extinct genus from the Tortonian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 7.246
+  early_interval: Tortonian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Palaehoplophoroides rothi
+  authority: Scillato-Yané and Carlini 1998
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Río Mayo
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Mayoan
+  occurrences: 1
+  ma: [10.0, 11.0]
+  id: rio-mayo-argentina
+- formation: Collón Curá
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: collon-cura-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Cingulata
+  genus_level: false
+sources:
+- kind: original
+  text: G. J. Scillato-Yané and A. A. Carlini. 1998. Nuevos Xenarthra del Friasense (Mioceno medio) de Argentina.
+    Studia geologica salmanticensia 34:43-67
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaehoplophoroides (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaehoplophoroides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
