@@ -1,0 +1,69 @@
+name: Similhapalops
+rank: genus
+parent: megatherioidea
+incertae_sedis: true
+placement_note: PBDB places it in Megatherioidea without a family.
+authority: Pujos et al. 2021
+type_species: Similhapalops nivis
+type_species_note: The only valid species.
+summary: Similhapalops is an extinct genus from the Chattian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Similhapalops nivis
+  authority: Pujos et al. 2021
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Agua de la Piedra
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Mendoza]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: agua-de-la-piedra-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6d0c872b-1d01-4d4d-a4ba-3448aebfadcf/vector.svg
+  png: https://images.phylopic.org/images/6d0c872b-1d01-4d4d-a4ba-3448aebfadcf/raster/512x314.png
+  page: https://www.phylopic.org/images/6d0c872b-1d01-4d4d-a4ba-3448aebfadcf
+  attribution: FunkMonk
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Nothrotheriops shastaensis
+  matched: Megatherioidea
+  genus_level: false
+sources:
+- kind: original
+  text: F. Pujos, M. R. Ciancio, A. M. Forasiepi, M. Pujos, A. M. Candela, B. Vera, M. A. REGUERO, A. M. Combina,
+    and E. Cerndeño. 2021. The late Oligocene Xenarthran fauna of Quebrada Fiera (Mendoza, Argentina) and its implications
+    for sloth origins and the diversity of Palaeogene cingulates. Papers in Palaeontology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Similhapalops (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Similhapalops
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,18 +3,28 @@ name: Unnamed beds, Abismo de Simão Dias
 rank: formation
 group: ''
 country: Brazil
-regions: [Bahia, Rio Grande do Sul, Rio de Janeiro, Sergipe]
+regions:
+- Bahia
+- Mato Grosso do Sul
+- Piaui
+- Piauí
+- Rio Grand do Sul
+- Rio Grande do Norte
+- Rio Grande do Sul
+- Rio de Janeiro
+- Sao Paulo
+- Sergipe
 location:
-  lat: -10.77
-  lng: -37.789
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -10.754
+  lng: -37.8
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.129
+  first_ma: 2.58
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [sinkhole]
-lithology: [not reported]
-pbdb_collections: ['236217']
+environment: [sinkhole, cave]
+lithology: [not reported, '"limestone"']
+pbdb_collections: ['113472', '236217']
 includes: []
 summary: ''
 paleoenvironment: ''

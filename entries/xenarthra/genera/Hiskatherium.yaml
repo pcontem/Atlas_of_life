@@ -1,0 +1,72 @@
+name: Hiskatherium
+rank: genus
+parent: megatherioidea
+incertae_sedis: true
+placement_note: PBDB places it in Megatherioidea without a family.
+authority: Pujos et al. 2011
+type_species: Hiskatherium saintandrei
+type_species_note: The only valid species.
+summary: Hiskatherium is an extinct genus from the Serravallian–Tortonian of Bolivia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.8
+  last_ma: 11
+  early_interval: Serravallian
+  late_interval: Tortonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Hiskatherium saintandrei
+  authority: Pujos et al. 2011
+  first_ma: 13.8
+  last_ma: 11
+  interval: Serravallian–Tortonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Honda
+  members: []
+  country: Bolivia
+  regions: [Tarija]
+  interval: Laventan
+  occurrences: 1
+  ma: [11.0, 13.8]
+  id: honda-group-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6d0c872b-1d01-4d4d-a4ba-3448aebfadcf/vector.svg
+  png: https://images.phylopic.org/images/6d0c872b-1d01-4d4d-a4ba-3448aebfadcf/raster/512x314.png
+  page: https://www.phylopic.org/images/6d0c872b-1d01-4d4d-a4ba-3448aebfadcf
+  attribution: FunkMonk
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Nothrotheriops shastaensis
+  matched: Megatherioidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'F. Pujos, G. De Iuliis, and B. M. Quispe. 2011. Hiskatherium saintandrei, gen. et sp. nov.: An Unusual
+    Sloth from the Santacrucian of Quebrada Honda (Bolivia) and an Overview of Middle Miocene, Small Megatherioids.
+    Journal of Vertebrate Paleontology 31(5):1131-1149'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hiskatherium (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hiskatherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Hiskatherium”. English Wikipedia, revision 1258127238.
+  url: https://en.wikipedia.org/w/index.php?title=Hiskatherium&oldid=1258127238
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

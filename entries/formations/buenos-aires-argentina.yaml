@@ -5,27 +5,41 @@ group: ''
 country: Argentina
 regions:
 - Buenos Aires
+- Catamarca
 - Chaco
 - Chubut
+- Cordoba
+- Corrientes
 - Córdoba
+- Entre Rios
+- Jujuy
 - La Pampa
+- Mendoza
+- Salta
+- San Luis
 - Santa Cruz
 - Santa Fe
 - Santiago del Estero
+- Tucumán
 location:
-  lat: -36.967
+  lat: -34.6
   lng: -60.25
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
-lithology: [sandstone, conglomerate, not reported]
-pbdb_collections: ['63335', '213420', '223987']
+lithology: [not reported, conglomerate, sandstone, '"siliciclastic"']
+pbdb_collections: ['63335', '63336', '113413', '210228', '213420', '213470', '223987']
 includes:
+- PBDB collection “Arroyo del Medio, Buenos Aires” has no formation but is a locality of the Buenos Aires.
 - PBDB collection “Bajo San José Lower Section, Buenos Aires, Argentina” has no formation but is a locality of the
   Buenos Aires.
+- PBDB collection “Bajo San José Upper Section, Buenos Aires, Argentina” has no formation but is a locality of the
+  Buenos Aires.
+- PBDB collection “Ciudad Autonoma de Buenos Aires - type locality of Panochthus subintermedius” has no formation
+  but is a locality of the Buenos Aires.
 - PBDB collection “Loma Negra, Olavarría, Buenos Aires” has no formation but is a locality of the Buenos Aires.
 summary: ''
 paleoenvironment: ''

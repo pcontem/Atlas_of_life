@@ -1,0 +1,77 @@
+name: Adiastaltus
+rank: genus
+parent: xenarthra
+incertae_sedis: true
+placement_note: PBDB places it in Xenarthra without an order or family; the sources harvested do not say where it
+  belongs.
+authority: Ameghino 1893
+type_species: ''
+type_species_note: ''
+summary: Adiastaltus is an extinct genus from the Burdigalian of Argentina with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 17.5
+  last_ma: 16.3
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Adiastaltus habilis
+  authority: Ameghino 1893
+  first_ma: 17.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: ''
+- name: Adiastaltus procerus
+  authority: Ameghino 1894
+  first_ma: 17.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: ''
+formations:
+- formation: Santa Cruz
+  group: ''
+  members: [Estancia La Costa]
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Santacrucian
+  occurrences: 3
+  ma: [16.3, 17.5]
+  id: santa-cruz-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5437de35-2081-4e85-b03d-8edcec3fa23d/vector.svg
+  png: https://images.phylopic.org/images/5437de35-2081-4e85-b03d-8edcec3fa23d/raster/512x273.png
+  page: https://www.phylopic.org/images/5437de35-2081-4e85-b03d-8edcec3fa23d
+  attribution: Roberto Díaz Sibaja
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Pseudoglyptodon chilensis
+  matched: Xenarthra
+  genus_level: false
+  w: 512
+  h: 273
+sources:
+- kind: original
+  text: H. G. McDonald, S. F. Vizcaíno, and M. S. Bargo. 2008. Skeletal anatomy and the fossil history of the Vermilingua.  In
+    S. F. Vizcaíno, W. J. Loughry (eds.), The Biology of the Xenarthra
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Adiastaltus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Adiastaltus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

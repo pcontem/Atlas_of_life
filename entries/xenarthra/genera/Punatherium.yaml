@@ -1,0 +1,73 @@
+name: Punatherium
+rank: genus
+parent: cingulata
+incertae_sedis: true
+placement_note: PBDB places it in Dasypodidae in its older, wide sense (all armadillos); since molecular studies
+  split the armadillos between Dasypodidae and Chlamyphoridae (Chlamyphoridae and Armadillo revisions), its family
+  is unresolved.
+authority: Ciancio et al. 2016
+type_species: Punatherium catamarcensis
+type_species_note: Wikipedia taxobox, revision 1288552698.
+summary: Punatherium is an extinct genus of Dasypodidae from the Priabonian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Punatherium catamarcensis
+  authority: Ciancio et al. 2016
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Geste
+  group: Pastos Grande
+  members: [middle]
+  country: Argentina
+  regions: [Catamarca]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: geste-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/vector.svg
+  png: https://images.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb/raster/512x187.png
+  page: https://www.phylopic.org/images/3a167b34-82f9-4394-a3b0-4635716ca0eb
+  attribution: Charles R. Knight, vectorized by Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Stegotherium tesselatum
+  matched: Dasypodidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. R. Ciancio, C. Herrera, A. Aramayo, P. Payrola, and J. Babot. 2016. Diversity of cingulate xenarthrans
+    in the middle–late Eocene of Northwestern Argentina. Acta Palaeontologica Polonica 61(3):575-590
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Punatherium (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Punatherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Punatherium”. English Wikipedia, revision 1288552698.
+  url: https://en.wikipedia.org/w/index.php?title=Punatherium&oldid=1288552698
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

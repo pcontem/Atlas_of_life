@@ -1,0 +1,80 @@
+name: Brievabradys
+rank: genus
+parent: mylodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Villarroel 2000
+type_species: Brievabradys laventensis
+type_species_note: The only valid species.
+summary: Brievabradys is an extinct genus of Mylodontidae from the Serravallian–Tortonian of Colombia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.8
+  last_ma: 11
+  early_interval: Serravallian
+  late_interval: Tortonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Brievabradys laventensis
+  authority: Villarroel 2000
+  first_ma: 13.8
+  last_ma: 11
+  interval: Serravallian–Tortonian
+  reference: original description
+formations:
+- formation: La Victoria
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 1
+  ma: [11.0, 13.8]
+  id: la-victoria-colombia
+- formation: Villavieja
+  group: Honda
+  members: [Baraya]
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 1
+  ma: [11.0, 13.8]
+  id: villavieja-colombia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/73e9b860-471b-4703-9622-be2772305c43/vector.svg
+  png: https://images.phylopic.org/images/73e9b860-471b-4703-9622-be2772305c43/raster/512x472.png
+  page: https://www.phylopic.org/images/73e9b860-471b-4703-9622-be2772305c43
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Mylodon darwini
+  matched: Mylodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'C. Villarroel. 2000. Un nuevo Mylodontinae (Xenarthra, Tardigrada) en la fauna de La Venta, Mioceno de
+    Colombia: El estado actual de la familia Orophodontidae. Revista Acad. Colombia Cienc 24(90):117-127'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Brievabradys (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brievabradys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Brievabradys”. English Wikipedia, revision 1305959679.
+  url: https://en.wikipedia.org/w/index.php?title=Brievabradys&oldid=1305959679
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

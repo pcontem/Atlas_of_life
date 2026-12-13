@@ -1,0 +1,71 @@
+name: Chlamydophractus
+rank: genus
+parent: chlamyphorinae
+incertae_sedis: false
+placement_note: ''
+authority: Barasoain et al. 2020
+type_species: Chlamydophractus dimartinoi
+type_species_note: The only valid species.
+summary: Chlamydophractus is a living genus of Chlamyphoridae known from the species Chlamydophractus dimartinoi.
+extant: false
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 10
+  last_ma: 8
+  early_interval: Tortonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: PBDB marks the genus as extant; written as extinct (the Chlamyphorinae revision lists it as extinct), with
+    the last appearance at the end of the range PBDB gives for its only species, C. dimartinoi (10–8 Ma).
+species:
+- name: Chlamydophractus dimartinoi
+  authority: (Barasoain et al. 2019)
+  first_ma: 10
+  last_ma: 8
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Arroyo Chasicó
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Chasicoan
+  occurrences: 1
+  ma: [8.0, 10.0]
+  id: arroyo-chasico-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/06719808-32ca-4258-b2ec-9c7e1b1c24bb/vector.svg
+  png: https://images.phylopic.org/images/06719808-32ca-4258-b2ec-9c7e1b1c24bb/raster/512x233.png
+  page: https://www.phylopic.org/images/06719808-32ca-4258-b2ec-9c7e1b1c24bb
+  attribution: T. Michael Keesey, from a photo by David Stang
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Chlamyphorus truncatus
+  matched: Chlamyphoridae
+  genus_level: false
+sources:
+- kind: original
+  text: D. Barasoain, R. L. Tomassini, A. E. Zurita, C. I. Montalvo, and M. Superina. 2020. Chlamydophractus, new
+    name for Chlamyphractus Barasoain et al., 2020 (Xenarthra, Chlamyphorinae), non Chlamyphractus Castellanos,
+    1940 (Xenarthra, Glyptodontidae). Journal of Vertebrate Paleontology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chlamydophractus (downloaded 2026-12-12).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chlamydophractus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

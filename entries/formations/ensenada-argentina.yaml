@@ -3,19 +3,20 @@ name: Ensenada
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires]
+regions: [Buenos Aires, Santa Fe]
 location:
-  lat: -34.529
-  lng: -58.469
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -34.51
+  lng: -58.475
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 1.75
   last_ma: 0.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['189518']
-includes: []
+lithology: [not reported, '"carbonate"']
+pbdb_collections: ['170007', '189518', '212352', '212473']
+includes:
+- PBDB collection “Colón street, Ensenada city” has no formation but is a locality of the Ensenada.
 summary: ''
 paleoenvironment: ''
 sources:
