@@ -41,18 +41,58 @@
     "Paleoparadoxiidae",
     "Paraceratheriidae",
     "Rhinocerotidae",
-    "Tapiridae"
+    "Tapiridae",
+    "Prehistoric perissodactyls",
+    "Prehistoric odd-toed ungulates",
+    "Odd-toed ungulates",
+    "Prehistoric rhinoceroses",
+    "Rhinoceroses",
+    "Rhinocerotoidea",
+    "Prehistoric horses",
+    "Equines",
+    "Brontotheres",
+    "Chalicotheres",
+    "Prehistoric tapirs",
+    "Tapirs",
+    "Desmostylians",
+    "Condylarths"
    ],
-   "depth": 2
+   "depth": 3,
+   "probe": [
+    "Rhinoceros",
+    "Equus",
+    "Tapirus",
+    "Megacerops",
+    "Chalicotherium",
+    "Paraceratherium",
+    "Hyracodon",
+    "Palaeotherium",
+    "Merychippus",
+    "Nesorhinus",
+    "Desmostylus",
+    "Phenacodus",
+    "Anthracobune"
+   ]
   },
   "literature": [
    "Perissodactyla",
    "Phenacodontidae",
    "Anthracobunidae",
    "Desmostylia",
-   "Didolodontidae"
+   "Didolodontidae",
+   "perissodactyl",
+   "rhinocerotid",
+   "rhinocerotoid",
+   "equid",
+   "horse",
+   "tapir",
+   "brontothere",
+   "chalicothere",
+   "desmostylian",
+   "phenacodontid"
   ],
-  "source": "clades and families (automatic)"
+  "source": "data/census/sources.yaml",
+  "pbdb": "Perissodactyla,Phenacodontidae,Anthracobunidae,Desmostylia,Didolodontidae"
  },
  "wikipedia_missing_categories": [
   "Category:Desmostylia",
@@ -70,7 +110,9 @@
   "Category:Pachynolophidae",
   "Category:Paleoparadoxiidae",
   "Category:Rhinocerotidae",
-  "Category:Tapiridae"
+  "Category:Tapiridae",
+  "Category:Prehistoric perissodactyls",
+  "Category:Prehistoric odd-toed ungulates"
  ],
  "gbif_missing": [
   "Desmostylia"
@@ -81,7 +123,8 @@
  "valid": {
   "Aceratherium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -90,19 +133,20 @@
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Aceratherium"
   },
   "Acerorhinus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Acerorhinus"
   },
   "Acritohippus": {
    "sources": [
@@ -120,7 +164,8 @@
   "Acrocodia": {
    "sources": [
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [
@@ -129,7 +174,7 @@
    "has_entry": false,
    "family": "Tapiridae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Acrocodia"
   },
   "Acrotitan": {
    "sources": [
@@ -146,7 +191,8 @@
   },
   "Aegyrcitherium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -155,23 +201,25 @@
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Aegyrcitherium"
   },
   "Aktautitan": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Aktautitan"
   },
   "Alicornops": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -180,19 +228,20 @@
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Alicornops"
   },
   "Allacerops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eggysodontidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Allacerops"
   },
   "Allohippus": {
    "sources": [
@@ -350,14 +399,15 @@
   "Aphelops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Aphelops"
   },
   "Aprotodon": {
    "sources": [
@@ -411,14 +461,15 @@
   },
   "Archaeoparadoxia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Paleoparadoxiidae",
    "order": "Desmostyloidea",
-   "wikipedia": null
+   "wikipedia": "Archaeoparadoxia"
   },
   "Arctotitan": {
    "sources": [
@@ -459,7 +510,8 @@
   },
   "Armania": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -468,18 +520,19 @@
    "has_entry": false,
    "family": "Hyracodontidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Armania (mammal)"
   },
   "Ashoroa": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Desmostylidae",
    "order": "Desmostyloidea",
-   "wikipedia": null
+   "wikipedia": "Ashoroa"
   },
   "Astrohippus": {
    "sources": [
@@ -537,25 +590,27 @@
   "Balochititanops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Balochititanops"
   },
   "Behemotops": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Desmostylia",
-   "wikipedia": null
+   "wikipedia": "Behemotops"
   },
   "Benaratherium": {
    "sources": [
@@ -595,7 +650,8 @@
   },
   "Borissiakia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -604,19 +660,20 @@
    "has_entry": false,
    "family": "Chalicotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Borissiakia"
   },
   "Brachydiastematherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Brachydiastematherium"
   },
   "Brachydiceratherium": {
    "sources": [
@@ -648,14 +705,15 @@
   "Brachypotherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Brachypotherium"
   },
   "Breviodon": {
    "sources": [
@@ -672,26 +730,28 @@
   "Bugtirhinus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Bugtirhinus"
   },
   "Bunobrontops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Bunobrontops"
   },
   "Cadurcodon": {
    "sources": [
@@ -721,14 +781,15 @@
   },
   "Caementodon": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Caementodon"
   },
   "Caenolophus": {
    "sources": [
@@ -808,14 +869,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Ceratotherium"
   },
   "Chalicotherium": {
    "sources": [
@@ -859,14 +921,15 @@
   "Chilotherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Chilotherium"
   },
   "Chowliia": {
    "sources": [
@@ -895,14 +958,15 @@
   "Coelodonta": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Coelodonta"
   },
   "Colodon": {
    "sources": [
@@ -945,14 +1009,15 @@
   },
   "Cornwallius": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Desmostylidae",
    "order": "Desmostyloidea",
-   "wikipedia": null
+   "wikipedia": "Cornwallius"
   },
   "Cremohipparion": {
    "sources": [
@@ -1035,110 +1100,119 @@
   "Desmatotitan": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Desmatotitan"
   },
   "Desmostylus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Desmostylidae",
    "order": "Desmostyloidea",
-   "wikipedia": null
+   "wikipedia": "Desmostylus"
   },
   "Diaceratherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Diaceratherium"
   },
   "Dianotitan": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Dianotitan"
   },
   "Diceratherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Diceratherium"
   },
   "Dicerorhinus": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Dicerorhinus"
   },
   "Diceros": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Diceros"
   },
   "Didolodus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Didolodontidae",
    "order": "Panameriungulata",
-   "wikipedia": null
+   "wikipedia": "Didolodus"
   },
   "Dihoplus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Dihoplus"
   },
   "Dilophodon": {
    "sources": [
@@ -1169,14 +1243,15 @@
   "Diplacodon": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Diplacodon"
   },
   "Dromoceratherium": {
    "sources": [
@@ -1244,38 +1319,41 @@
   "Eggysodon": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Eggysodontidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Eggysodon"
   },
   "Elasmotherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Elasmotherium"
   },
   "Embolotherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Embolotherium"
   },
   "Enneoconus": {
    "sources": [
@@ -1377,14 +1455,15 @@
   "Epiaceratherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Epiaceratherium"
   },
   "Epihippus": {
    "sources": [
@@ -1402,14 +1481,15 @@
   "Epimanteoceras": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Epimanteoceras"
   },
   "Epitriplopus": {
    "sources": [
@@ -1475,14 +1555,15 @@
   "Ernestokokenia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Didolodontidae",
    "order": "Panameriungulata",
-   "wikipedia": null
+   "wikipedia": "Ernestokokenia"
   },
   "Escribania": {
    "sources": [
@@ -1498,14 +1579,15 @@
   "Eubrontotherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Eubrontotherium"
   },
   "Eurohippus": {
    "sources": [
@@ -1547,14 +1629,15 @@
   "Floridaceras": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Floridaceras"
   },
   "Forstercooperia": {
    "sources": [
@@ -1609,14 +1692,15 @@
   "Gaindatherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Gaindatherium"
   },
   "Galushaceras": {
    "sources": [
@@ -1671,14 +1755,15 @@
   "Gnathotitan": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Gnathotitan"
   },
   "Gobihippus": {
    "sources": [
@@ -1720,7 +1805,8 @@
   },
   "Guixia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -1729,19 +1815,20 @@
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Guixia"
   },
   "Gulfoceras": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Gulfoceras"
   },
   "Haagella": {
    "sources": [
@@ -2148,26 +2235,28 @@
   "Indolophus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Indolophidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Indolophus"
   },
   "Iranotherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Iranotherium"
   },
   "Irdinolophus": {
    "sources": [
@@ -2318,14 +2407,15 @@
   },
   "Kronokotherium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Desmostylia",
-   "wikipedia": null
+   "wikipedia": "Kronokotherium"
   },
   "Lambdotherium": {
    "sources": [
@@ -2343,14 +2433,15 @@
   "Lamegoia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Didolodontidae",
    "order": "Panameriungulata",
-   "wikipedia": null
+   "wikipedia": "Lamegoia"
   },
   "Lammidhania": {
    "sources": [
@@ -2369,14 +2460,15 @@
   "Lartetotherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Lartetotherium"
   },
   "Leptolophus": {
    "sources": [
@@ -2534,26 +2626,28 @@
   "Maobrontops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Maobrontops"
   },
   "Megacerops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Megacerops"
   },
   "Megahippus": {
    "sources": [
@@ -2597,14 +2691,15 @@
   "Menoceras": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Menoceras"
   },
   "Meridiolophus": {
    "sources": [
@@ -2622,14 +2717,15 @@
   "Mesaceratherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Mesaceratherium"
   },
   "Mesatirhinus": {
    "sources": [
@@ -2734,7 +2830,8 @@
   },
   "Metaschizotherium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -2743,7 +2840,7 @@
    "has_entry": false,
    "family": "Chalicotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Metaschizotherium"
   },
   "Metatelmatherium": {
    "sources": [
@@ -2761,26 +2858,28 @@
   "Metatitan": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Metatitan"
   },
   "Microtitan": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Microtitan"
   },
   "Minchenoletes": {
    "sources": [
@@ -2910,26 +3009,28 @@
   "Nanotitanops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Nanotitanops"
   },
   "Nasamplus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Nasamplus"
   },
   "Neohipparion": {
    "sources": [
@@ -2946,18 +3047,20 @@
   },
   "Neoparadoxia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Paleoparadoxiidae",
    "order": "Desmostyloidea",
-   "wikipedia": null
+   "wikipedia": "Neoparadoxia"
   },
   "Nestoritherium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -2966,7 +3069,7 @@
    "has_entry": false,
    "family": "Chalicotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Nestoritherium"
   },
   "Nexuotapirus": {
    "sources": [
@@ -3094,25 +3197,27 @@
   "Ougandatherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Ougandatherium"
   },
   "Ounalashkastylus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Desmostylidae",
    "order": "Desmostyloidea",
-   "wikipedia": null
+   "wikipedia": "Ounalashkastylus"
   },
   "Pachynolophus": {
    "sources": [
@@ -3129,14 +3234,15 @@
   "Pachytitan": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Pachytitan"
   },
   "Pakitherium": {
    "sources": [
@@ -3152,14 +3258,15 @@
   "Pakotitanops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Pakotitanops"
   },
   "Palaeotapirus": {
    "sources": [
@@ -3200,14 +3307,15 @@
   },
   "Paleoparadoxia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Paleoparadoxiidae",
    "order": "Desmostyloidea",
-   "wikipedia": null
+   "wikipedia": "Paleoparadoxia"
   },
   "Pappaceras": {
    "sources": [
@@ -3250,14 +3358,15 @@
   "Parabrontops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Parabrontops"
   },
   "Paracadurcodon": {
    "sources": [
@@ -3302,14 +3411,15 @@
   "Paradiceros": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Paradiceros"
   },
   "Parahippus": {
    "sources": [
@@ -3404,25 +3514,27 @@
   "Parvicornus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Parvicornus"
   },
   "Paschatherium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Paschatherium"
   },
   "Pataecops": {
    "sources": [
@@ -3440,14 +3552,15 @@
   "Paulogervaisia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Didolodontidae",
    "order": "Panameriungulata",
-   "wikipedia": null
+   "wikipedia": "Paulogervaisia"
   },
   "Penetrigonias": {
    "sources": [
@@ -3464,14 +3577,15 @@
   "Peraceras": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Peraceras"
   },
   "Perissobune": {
    "sources": [
@@ -3576,14 +3690,15 @@
   "Plesiaceratherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Plesiaceratherium"
   },
   "Plesiocolopirus": {
    "sources": [
@@ -3677,14 +3792,15 @@
   "Pollyosbornia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Pollyosbornia"
   },
   "Praeaceratherium": {
    "sources": [
@@ -3825,25 +3941,27 @@
   "Prosantorhinus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Prosantorhinus"
   },
   "Protaceratherium": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Protaceratherium"
   },
   "Protapirus": {
    "sources": [
@@ -3861,14 +3979,15 @@
   "Protembolotherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Protembolotherium"
   },
   "Protitan": {
    "sources": [
@@ -3886,14 +4005,15 @@
   "Protitanops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Protitanops"
   },
   "Protitanotherium": {
    "sources": [
@@ -4035,14 +4155,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Rhinoceros"
   },
   "Rhinotitan": {
    "sources": [
@@ -4123,14 +4244,15 @@
   "Saltaodus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Didolodontidae",
    "order": "Panameriungulata",
-   "wikipedia": null
+   "wikipedia": "Saltaodus"
   },
   "Sastrilophus": {
    "sources": [
@@ -4173,14 +4295,15 @@
   "Schizotherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Chalicotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Schizotherium"
   },
   "Schizotheroides": {
    "sources": [
@@ -4245,14 +4368,15 @@
   "Shansirhinus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Shansirhinus"
   },
   "Sharamynodon": {
    "sources": [
@@ -4270,14 +4394,15 @@
   "Shennongtherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Shennongtherium"
   },
   "Siamolophus": {
    "sources": [
@@ -4334,14 +4459,15 @@
   "Sinotherium": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Sinotherium"
   },
   "Sivalhippus": {
    "sources": [
@@ -4359,14 +4485,15 @@
   "Sivatitanops": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Sivatitanops"
   },
   "Skinneroceras": {
    "sources": [
@@ -4408,14 +4535,15 @@
   "Stephanorhinus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Stephanorhinus"
   },
   "Sthenodectes": {
    "sources": [
@@ -4458,14 +4586,15 @@
   "Subhyracodon": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Subhyracodon"
   },
   "Symphysorrhachis": {
    "sources": [
@@ -4534,14 +4663,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Tapiridae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Tapirus"
   },
   "Teilhardia": {
    "sources": [
@@ -4572,14 +4702,15 @@
   "Teleoceras": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Teleoceras"
   },
   "Teleolophus": {
    "sources": [
@@ -4656,11 +4787,12 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Perissodactyla",
-   "wikipedia": "Thuliadanta"
+   "wikipedia": null
   },
   "Titanodectes": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [
@@ -4669,7 +4801,7 @@
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Titanodectes"
   },
   "Toxotherium": {
    "sources": [
@@ -4750,14 +4882,15 @@
   "Uintaceras": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Rhinocerotidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Uintaceras"
   },
   "Ulania": {
    "sources": [
@@ -4775,14 +4908,15 @@
   "Umayodus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Didolodontidae",
    "order": "Panameriungulata",
-   "wikipedia": null
+   "wikipedia": "Umayodus"
   },
   "Urtinotherium": {
    "sources": [
@@ -4871,14 +5005,15 @@
   },
   "Xylotitan": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Brontotheriidae",
    "order": "Perissodactyla",
-   "wikipedia": null
+   "wikipedia": "Xylotitan"
   },
   "Yimengia": {
    "sources": [
@@ -4929,6 +5064,470 @@
    "family": "Lophialetidae",
    "order": "Perissodactyla",
    "wikipedia": null
+  },
+  "Anacodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Anacodon"
+  },
+  "Anisonchanus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Anisonchanus"
+  },
+  "Arctocyon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Arctocyon"
+  },
+  "Asinus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Equus",
+    "GBIF: synonym of Equus Linnaeus, 1758"
+   ],
+   "has_entry": false,
+   "family": "Equidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Asinus"
+  },
+  "Beornus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Beornus"
+  },
+  "Carsioptychus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Carsioptychus"
+  },
+  "Chacomylus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Chacomylus"
+  },
+  "Chriacus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Chriacus"
+  },
+  "Dolichohippus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Equus"
+   ],
+   "has_entry": false,
+   "family": "Equidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Dolichohippus"
+  },
+  "Dolichorhinus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Sphenocoelus",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Brontotheriidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Dolichorhinus"
+  },
+  "Ectoconus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ectoconus"
+  },
+  "Eoazara": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Rhinocerotidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Eoazara"
+  },
+  "Gyrostigma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Gyrostigma"
+  },
+  "Hesperotherium": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Chalicotheriidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Hesperotherium"
+  },
+  "Hyopsodus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hyopsodus"
+  },
+  "Iriritherium": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Iriritherium"
+  },
+  "Kalimantsia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Chalicotheriidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Kalimantsia"
+  },
+  "Lambertocyon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lambertocyon"
+  },
+  "Loxolophus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Loxolophus"
+  },
+  "Megacanodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Megacanodon"
+  },
+  "Meninatherium": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Prohyracodon"
+   ],
+   "has_entry": false,
+   "family": "Hyracodontidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Meninatherium"
+  },
+  "Mentoclaenodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mentoclaenodon"
+  },
+  "Merychippus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Equidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Merychippus"
+  },
+  "Militocodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Militocodon"
+  },
+  "Molinodus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Molinodus"
+  },
+  "Nesorhinus": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Rhinocerotidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Nesorhinus"
+  },
+  "Orthaspidotherium": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Orthaspidotherium"
+  },
+  "Oxyacodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Oxyacodon"
+  },
+  "Palaeosyops": {
+   "sources": [
+    "wikipedia",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of"
+   ],
+   "has_entry": false,
+   "family": "Brontotheriidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Palaeosyops"
+  },
+  "Periptychus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Periptychus"
+  },
+  "Pleuraspidotherium": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pleuraspidotherium"
+  },
+  "Pliorhinus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Rhinocerotidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Pliorhinus"
+  },
+  "Rusingaceros": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Rhinocerotidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Rusingaceros"
+  },
+  "Samburuceros": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Samburuceros"
+  },
+  "Tapir": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Tapirus",
+    "GBIF: synonym of Tapirus Brisson, 1762"
+   ],
+   "has_entry": false,
+   "family": "Tapiridae",
+   "order": "Perissodactyla",
+   "wikipedia": "Tapir"
+  },
+  "Tingamarra": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tingamarra"
+  },
+  "Tongxinotherium": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tongxinotherium"
+  },
+  "Victoriaceros": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Rhinocerotidae",
+   "order": "Perissodactyla",
+   "wikipedia": "Victoriaceros"
+  },
+  "Victorlemoinea": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Victorlemoinea"
   }
  },
  "doubtful": {
@@ -5087,7 +5686,7 @@
   "Helotherium": "PBDB: subjective synonym of Orohippus",
   "Hemihipparion": "PBDB: subjective synonym of Hipparion",
   "Hemiomus": "GBIF: synonym of Equus Linnaeus, 1758",
-  "Hemionus": "GBIF: synonym of Equus Linnaeus, 1758",
+  "Hemionus": "GBIF: synonym of Equus Linnaeus, 1758; Wikipedia redirects to Onager",
   "Hemippus": "GBIF: synonym of Equus Linnaeus, 1758",
   "Hesperohipparion": "PBDB: subjective synonym of Neohipparion; GBIF: doubtful",
   "Hesperotherium": "GBIF: doubtful",
@@ -5248,14 +5847,17 @@
   "Victoriaceros": "GBIF: doubtful",
   "Xuodon": "GBIF: synonym of Euryodon Xu, Yan, Zhou, Han & Zhang, 1979",
   "Xyphodon": "GBIF: synonym of Xiphodon Cuvier, 1822",
-  "Zebra": "GBIF: synonym of Equus Linnaeus, 1758"
+  "Zebra": "GBIF: synonym of Equus Linnaeus, 1758",
+  "Aletodon": "not_written.yaml: other volume"
  },
  "other_volume": {
   "Indotherium": "synapsida2",
   "Lunania": "afrotheria",
   "Neodolodus": "sanu",
   "Postschizotherium": "afrotheria",
-  "Selenolophodon": "afrotheria"
+  "Selenolophodon": "afrotheria",
+  "Asmithwoodwardia": "sanu",
+  "Protolipterna": "sanu"
  },
  "leads": [
   {
@@ -5266,6 +5868,15 @@
    "journal": "Sci Rep",
    "via": "europepmc",
    "term": "Perissodactyla"
+  },
+  {
+   "name": "Scythicorhinus",
+   "title": "Scythicorhinus vekuai gen. nov. et comb. nov. (Mammalia, Rhinocerotidae) from the Pliocene of Georgia and its implications for the early evolution of Coelodonta and Stephanorhinus",
+   "doi": "10.1038/s41598-026-57113-0",
+   "year": 2026,
+   "journal": "Sci Rep",
+   "via": "europepmc",
+   "term": "rhinocerotid"
   }
  ]
 }

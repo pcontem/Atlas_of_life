@@ -1,38 +1,43 @@
 ## Atlas census: perissodactyla — Perissodactyla, Phenacodontidae, Anthracobunidae, Desmostylia, Didolodontidae (2026-12-13)
 
-**389 valid genera** (378 extinct, 11 living; 0 already have an entry), 10 doubtful, 255 rejected, 5 left to other volumes.
+**428 valid genera** (414 extinct, 14 living; 0 already have an entry), 10 doubtful, 242 rejected, 7 left to other volumes.
 
-- Sources: PBDB 512 valid + 8 invalid names; GBIF 577 names (311 accepted); Catalogue of Life 8 living genera; Wikipedia 157 genus articles (categories: clades and families (automatic)).
-- Valid through one source only: PBDB 65, Wikipedia 11, COL 0.
+- Sources: PBDB 512 valid + 8 invalid names; GBIF 577 names (311 accepted); Catalogue of Life 8 living genera; Wikipedia 288 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 42, Wikipedia 45, COL 0.
 - PBDB base: `Perissodactyla,Phenacodontidae,Anthracobunidae,Desmostylia,Didolodontidae`; COL bases: Perissodactyla.
 - **GBIF has no backbone taxon named** Desmostylia (give its families or orders as clades).
-- Wikipedia categories not found: Category:Desmostylia, Category:Didolodontidae, Category:Brontotheriidae, Category:Cambaytheriidae, Category:Chalicotheriidae, Category:Desmostylidae, Category:Eggysodontidae, Category:Eomoropidae, Category:Forstercooperiidae, Category:Hyrachyidae, Category:Hyracodontidae, Category:Indolophidae, Category:Pachynolophidae, Category:Paleoparadoxiidae, Category:Rhinocerotidae, Category:Tapiridae.
+- Wikipedia categories not found: Category:Prehistoric perissodactyls, Category:Prehistoric odd-toed ungulates, Category:Desmostylia.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
-- *Aceratherium* (pbdb): GBIF: doubtful
-- *Acrocodia* (col, gbif): PBDB: subjective synonym of Tapirus
-- *Aegyrcitherium* (pbdb): GBIF: synonym of Hispanotherium Crusafont-Pairó & Villalta, 1947
-- *Alicornops* (pbdb): GBIF: synonym of Aceratherium Kaup, 1832
+- *Aceratherium* (pbdb, wikipedia): GBIF: doubtful
+- *Acrocodia* (wikipedia, col, gbif): PBDB: subjective synonym of Tapirus
+- *Aegyrcitherium* (pbdb, wikipedia): GBIF: synonym of Hispanotherium Crusafont-Pairó & Villalta, 1947
+- *Alicornops* (pbdb, wikipedia): GBIF: synonym of Aceratherium Kaup, 1832
 - *Allohippus* (pbdb): GBIF: synonym of Equus Linnaeus, 1758
 - *Almogaver* (pbdb, wikipedia): GBIF: synonym of Phenacodus Cope, 1873
 - *Archaeohyracotherium* (pbdb): GBIF: synonym of Ernestokokenia Ameghino, 1901
-- *Armania* (pbdb): GBIF: doubtful
+- *Armania* (pbdb, wikipedia): GBIF: doubtful
+- *Asinus* (wikipedia): PBDB: subjective synonym of Equus; GBIF: synonym of Equus Linnaeus, 1758
 - *Atalonodon* (pbdb, wikipedia): GBIF: doubtful
 - *Atelodus* (pbdb): GBIF: doubtful
-- *Borissiakia* (pbdb): GBIF: doubtful
+- *Borissiakia* (pbdb, wikipedia): GBIF: doubtful
 - *Brachydiceratherium* (pbdb, wikipedia): GBIF: doubtful
 - *Brachypodella* (pbdb): GBIF: doubtful
 - *Chemositia* (wikipedia): PBDB: subjective synonym of Ancylotherium; GBIF: doubtful
 - *Cremohipparion* (pbdb, wikipedia): GBIF: synonym of Hipparion Christol, 1832
 - *Desmatippus* (pbdb, wikipedia): GBIF: synonym of Parahippus Leidy, 1858
+- *Dolichohippus* (wikipedia): PBDB: subjective synonym of Equus
+- *Dolichorhinus* (wikipedia): PBDB: subjective synonym of Sphenocoelus; GBIF: doubtful
+- *Eoazara* (wikipedia): GBIF: doubtful
 - *Fossendorhinus* (pbdb): GBIF: doubtful
 - *Gigantamynodon* (wikipedia, gbif): PBDB: nomen dubium Amynodontidae
 - *Gobihippus* (pbdb): GBIF: doubtful
 - *Gobitherium* (pbdb): GBIF: doubtful
-- *Guixia* (pbdb): GBIF: doubtful
+- *Guixia* (pbdb, wikipedia): GBIF: doubtful
 - *Haagella* (pbdb): GBIF: doubtful
 - *Haringtonhippus* (wikipedia, gbif): PBDB: subjective synonym of Equus
+- *Hesperotherium* (owner): GBIF: doubtful
 - *Hipphaplus* (pbdb): GBIF: synonym of Hipphaplous Ameghino, 1885
 - *Hippotherium* (pbdb, wikipedia): GBIF: synonym of Hipparion Christol, 1832
 - *Huananodon* (wikipedia): PBDB: nomen dubium Rhinocerotoidea; GBIF: doubtful
@@ -42,14 +47,18 @@
 - *Hypsamynodon* (wikipedia): PBDB: subjective synonym of Cadurcotherium; GBIF: doubtful
 - *Hyracodon* (pbdb, wikipedia): GBIF: doubtful
 - *Indobune* (wikipedia): PBDB: subjective synonym of Cambaytherium; GBIF: doubtful
+- *Kalimantsia* (owner): GBIF: doubtful
 - *Kalitherium* (pbdb): GBIF: doubtful
 - *Lammidhania* (pbdb, wikipedia): GBIF: doubtful
 - *Limognitherium* (pbdb): GBIF: doubtful
 - *Lophiodochoerus* (pbdb): GBIF: doubtful
 - *Lushiamynodon* (wikipedia): PBDB: subjective synonym of Sharamynodon; GBIF: doubtful
 - *Macrotherium* (pbdb): GBIF: doubtful
-- *Metaschizotherium* (pbdb): GBIF: doubtful
-- *Nestoritherium* (pbdb): GBIF: doubtful
+- *Meninatherium* (wikipedia): PBDB: subjective synonym of Prohyracodon
+- *Metaschizotherium* (pbdb, wikipedia): GBIF: doubtful
+- *Nesorhinus* (wikipedia, owner): GBIF: doubtful
+- *Nestoritherium* (pbdb, wikipedia): GBIF: doubtful
+- *Palaeosyops* (wikipedia, gbif, owner): PBDB: subjective synonym of
 - *Parabreviodon* (pbdb): GBIF: doubtful
 - *Paracadurcodon* (wikipedia): PBDB: subjective synonym of Cadurcodon; GBIF: synonym of Cadurcodon Kretzoi, 1942
 - *Paramynodon* (pbdb, wikipedia): GBIF: doubtful
@@ -57,19 +66,23 @@
 - *Pernatherium* (pbdb): GBIF: synonym of Lophiodon Cuvier, 1822
 - *Phenacodus* (pbdb, wikipedia): GBIF: doubtful
 - *Pilgrimella* (pbdb, wikipedia): GBIF: doubtful
+- *Pliorhinus* (wikipedia): GBIF: doubtful
 - *Praeaceratherium* (pbdb): GBIF: doubtful
 - *Pristinotherium* (pbdb): GBIF: doubtful
 - *Proaceratherium* (pbdb): GBIF: doubtful
 - *Proboscidipparion* (wikipedia): GBIF: doubtful
 - *Protitanotherium* (pbdb, wikipedia): GBIF: doubtful
 - *Punjabitherium* (pbdb): GBIF: doubtful
+- *Rusingaceros* (wikipedia): GBIF: doubtful
 - *Schizolophodon* (pbdb): GBIF: doubtful
 - *Sianodon* (wikipedia): PBDB: subjective synonym of Cadurcodon; GBIF: doubtful
 - *Subhyrachyus* (pbdb): GBIF: doubtful
+- *Tapir* (wikipedia): PBDB: subjective synonym of Tapirus; GBIF: synonym of Tapirus Brisson, 1762
 - *Teilhardia* (wikipedia): PBDB: subjective synonym of Caenolophus; GBIF: synonym of Caenolophus Matthew & Granger, 1928
 - *Tenisia* (pbdb): GBIF: synonym of Allacerops Wood, 1932
-- *Titanodectes* (pbdb): GBIF: doubtful
+- *Titanodectes* (pbdb, wikipedia): GBIF: doubtful
 - *Ulania* (pbdb): GBIF: synonym of Ulanodon Bai & Qi, 2022
+- *Victoriaceros* (wikipedia): GBIF: doubtful
 - *Zalabis* (pbdb): GBIF: doubtful
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
@@ -91,6 +104,7 @@
 |---|---|
 | *Acerotherium* | GBIF: synonym of Aceratherium Kaup, 1832 |
 | *Achitherium* | GBIF: synonym of Anchitherium von Meyer, 1844 |
+| *Aletodon* | not_written.yaml: other volume |
 | *Allops* | PBDB: subjective synonym of Megacerops |
 | *Allozebra* | PBDB: subjective synonym of Equus; GBIF: synonym of Equus Linnaeus, 1758 |
 | *Altippus* | PBDB: subjective synonym of Miohippus; GBIF: synonym of Parahippus Leidy, 1858 |
@@ -104,7 +118,6 @@
 | *Arctotian* | GBIF: doubtful |
 | *Arenahippus* | PBDB: subjective synonym of Sifrhippus; GBIF: doubtful |
 | *Asinohippus* | GBIF: synonym of Equus Linnaeus, 1758 |
-| *Asinus* | PBDB: subjective synonym of Equus; GBIF: synonym of Equus Linnaeus, 1758 |
 | *Ateleodon* | PBDB: subjective synonym of Megacerops; GBIF: synonym of Megacerops Leidy, 1870 |
 | *Aulaxolophus* | PBDB: subjective synonym of Kalakotia |
 | *Baluchitherium* | PBDB: subjective synonym of Paraceratherium; GBIF: doubtful |
@@ -147,13 +160,10 @@
 | *Diploceras* | PBDB: subjective synonym of Diplacodon; GBIF: synonym of Diplacodon Marsh, 1875 |
 | *Diploclonus* | PBDB: subjective synonym of Megacerops; GBIF: synonym of Megacerops Leidy, 1870 |
 | *Diplolophodon* | PBDB: subjective synonym of Deperetella; GBIF: doubtful |
-| *Dolichohippus* | PBDB: subjective synonym of Equus |
 | *Dolichorhinoides* | PBDB: subjective synonym of Sphenocoelus; GBIF: doubtful |
-| *Dolichorhinus* | PBDB: subjective synonym of Sphenocoelus; GBIF: doubtful |
 | *Elasmoganthus* | GBIF: synonym of Tapirus Brisson, 1762 |
 | *Elasmognathus* | PBDB: replaced by Tapirella |
 | *Engyodon* | PBDB: subjective synonym of Eggysodon; GBIF: synonym of Eggysodon Roman, 1910 |
-| *Eoazara* | GBIF: doubtful |
 | *Eochilotherium* | GBIF: synonym of Chilotherium Ringström, 1924 |
 | *Eoequus* | PBDB: subjective synonym of Protohippus; GBIF: doubtful |
 | *Eohyus* | PBDB: subjective synonym of Phenacodus; GBIF: synonym of Phenacodus Cope, 1873 |
@@ -182,10 +192,9 @@
 | *Helotherium* | PBDB: subjective synonym of Orohippus |
 | *Hemihipparion* | PBDB: subjective synonym of Hipparion |
 | *Hemiomus* | GBIF: synonym of Equus Linnaeus, 1758 |
-| *Hemionus* | GBIF: synonym of Equus Linnaeus, 1758 |
+| *Hemionus* | GBIF: synonym of Equus Linnaeus, 1758; Wikipedia redirects to Onager |
 | *Hemippus* | GBIF: synonym of Equus Linnaeus, 1758 |
 | *Hesperohipparion* | PBDB: subjective synonym of Neohipparion; GBIF: doubtful |
-| *Hesperotherium* | GBIF: doubtful |
 | *Heterotitanops* | PBDB: subjective synonym of Metarhinus |
 | *Hipparitherium* | PBDB: subjective synonym of Hipparion |
 | *Hipparium* | GBIF: synonym of Hipparion Christol, 1832 |
@@ -207,7 +216,6 @@
 | *Indracotherium* | GBIF: synonym of Indricotherium Borisiak, 1915 |
 | *Indricotherium* | PBDB: subjective synonym of Paraceratherium; GBIF: doubtful |
 | *Itanzatherium* | GBIF: doubtful |
-| *Kalimantsia* | GBIF: doubtful |
 | *Keitloa* | GBIF: synonym of Diceros Gray, 1821 |
 | *Kolpohippus* | PBDB: subjective synonym of Equus |
 | *Kraterohippus* | PBDB: subjective synonym of Equus |
@@ -229,11 +237,9 @@
 | *Megaceratops* | PBDB: subjective synonym of Megacerops; GBIF: synonym of Megacerops Leidy, 1870 |
 | *Megatapirus* | GBIF: doubtful |
 | *Mekodontherium* | GBIF: doubtful |
-| *Meninatherium* | PBDB: subjective synonym of Prohyracodon |
 | *Menodus* | PBDB: subjective synonym of Megacerops; GBIF: synonym of Megacerops Leidy, 1870 |
 | *Menops* | PBDB: subjective synonym of Megacerops |
 | *Menopus* | GBIF: doubtful |
-| *Merychippus* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Meryhippus* | GBIF: synonym of Merychippus Leidy, 1856 |
 | *Mesamynodon* | PBDB: subjective synonym of Hyracodon |
 | *Mesioceras* | GBIF: synonym of Teleoceras Hatcher, 1894 |
@@ -252,7 +258,6 @@
 | *Naricornis* | GBIF: synonym of Rhinoceros Linnaeus, 1758 |
 | *Neohippus* | PBDB: subjective synonym of Equus; GBIF: synonym of Equus Linnaeus, 1758 |
 | *Nephacodus* | PBDB: subjective synonym of Didolodus |
-| *Nesorhinus* | GBIF: doubtful |
 | *Notiocradohipparion* | GBIF: doubtful |
 | *Notohipparion* | PBDB: subjective synonym of Eurygnathohippus |
 | *Notoprotogonia* | PBDB: subjective synonym of Ernestokokenia; GBIF: synonym of Ernestokokenia Ameghino, 1901 |
@@ -268,7 +273,6 @@
 | *Pachylophus* | PBDB: subjective synonym of Teleolophus; GBIF: doubtful |
 | *Palacotherium* | GBIF: synonym of Palaeotherium Cuvier, 1804 |
 | *Palaeomoropus* | GBIF: doubtful |
-| *Palaeosyops* | PBDB: subjective synonym of |
 | *Palaetherium* | GBIF: synonym of Palaeotherium Cuvier, 1804 |
 | *Paleotherium* | GBIF: synonym of Palaeotherium Cuvier, 1804 |
 | *Palhoplotherium* | GBIF: synonym of Paloplotherium Owen, 1848 |
@@ -288,7 +292,6 @@
 | *Pinchacus* | PBDB: subjective synonym of Tapirus; GBIF: synonym of Tapirus Brisson, 1762 |
 | *Plagiolophustipus* | GBIF: doubtful |
 | *Pliohipparion* | GBIF: doubtful |
-| *Pliorhinus* | GBIF: doubtful |
 | *Praehemionus* | GBIF: doubtful |
 | *Procaenopus* | PBDB: subjective synonym of Trigonias |
 | *Prohippus* | GBIF: synonym of Protohippus Leidy, 1858 |
@@ -307,7 +310,6 @@
 | *Rhinocerus* | GBIF: synonym of Rhinoceros Linnaeus, 1758 |
 | *Rhinochoerus* | PBDB: subjective synonym of Tapirus |
 | *Ronzotherichnus* | GBIF: doubtful |
-| *Rusingaceros* | GBIF: doubtful |
 | *Salaeotherium* | GBIF: synonym of Palaeotherium Cuvier, 1804 |
 | *Schizotheriodes* | GBIF: synonym of Schizotheroides Hough, 1955 |
 | *Simplaletes* | PBDB: subjective synonym of Schlosseria; GBIF: doubtful |
@@ -320,7 +322,6 @@
 | *Syspotamus* | PBDB: subjective synonym of Tapirus; GBIF: synonym of Tapirus Brisson, 1762 |
 | *Tanyops* | PBDB: subjective synonym of Protapirus; GBIF: doubtful |
 | *Tanyorhinus* | PBDB: subjective synonym of Sphenocoelus |
-| *Tapir* | PBDB: subjective synonym of Tapirus; GBIF: synonym of Tapirus Brisson, 1762 |
 | *Tapirotherium* | GBIF: synonym of Lophiodon Cuvier, 1822 |
 | *Tapirussa* | GBIF: synonym of Tapirus Brisson, 1762 |
 | *Tapyra* | PBDB: subjective synonym of Tapirus; GBIF: synonym of Tapirus Brisson, 1762 |
@@ -340,14 +341,13 @@
 | *Trispondylus* | PBDB: replaced by Phenacodus; GBIF: synonym of Phenacodus Cope, 1873 |
 | *Unicornus* | GBIF: synonym of Rhinoceros Linnaeus, 1758 |
 | *Vekuahippus* | GBIF: synonym of Equus Linnaeus, 1758 |
-| *Victoriaceros* | GBIF: doubtful |
 | *Xuodon* | GBIF: synonym of Euryodon Xu, Yan, Zhou, Han & Zhang, 1979 |
 | *Xyphodon* | GBIF: synonym of Xiphodon Cuvier, 1822 |
 | *Zebra* | GBIF: synonym of Equus Linnaeus, 1758 |
 
 ### Left to the volume that already has them
 
-*Indotherium* (synapsida2), *Lunania* (afrotheria), *Neodolodus* (sanu), *Postschizotherium* (afrotheria), *Selenolophodon* (afrotheria)
+*Asmithwoodwardia* (sanu), *Indotherium* (synapsida2), *Lunania* (afrotheria), *Neodolodus* (sanu), *Postschizotherium* (afrotheria), *Protolipterna* (sanu), *Selenolophodon* (afrotheria)
 
 ### Literature leads (new names in titles; check each, then add with `extra`)
 
