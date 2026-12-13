@@ -1,0 +1,116 @@
+name: Bahinolophus
+rank: genus
+parent: tapiroidea
+incertae_sedis: false
+placement_note: ''
+authority: Tsubamoto 2005
+type_species: Bahinolophus birmanicus
+type_species_note: The only valid species.
+summary: Bahinolophus is an extinct genus of Deperetellidae from the Ypresian–Priabonian of China, Mongolia, Myanmar.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Bahinolophus birmanicus
+  authority: (Pilgrim 1925)
+  first_ma: 56
+  last_ma: 33.9
+  interval: Ypresian–Priabonian
+  reference: original description
+formations:
+- formation: Pondaung
+  group: ''
+  members: [Upper, upper, “Upper”]
+  country: Myanmar
+  regions: [Magway, Magway Division]
+  interval: Bartonian
+  occurrences: 6
+  ma: [37.71, 41.03]
+  id: pondaung-myanmar
+- formation: Hedi
+  group: ''
+  members: [Rencun]
+  country: China
+  regions: [Henan]
+  interval: Sharamurunian
+  occurrences: 2
+  ma: [37.71, 56.0]
+  id: hedi-china
+- formation: Heti
+  group: ''
+  members: [Rencun]
+  country: China
+  regions: [Shanxi]
+  interval: Sharamurunian
+  occurrences: 1
+  ma: [37.71, 56.0]
+  id: heti-china
+- formation: Huangzhuang
+  group: ''
+  members: []
+  country: China
+  regions: [Shandong]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: huangzhuang-china
+- formation: Ergilin Dzo
+  group: ''
+  members: [Sevkhul]
+  country: Mongolia
+  regions: [Dornogov]
+  interval: Late Eocene
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: ergilin-dzo-mongolia
+- formation: Dongjun
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: dongjun-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b/vector.svg
+  png: https://images.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b/raster/512x379.png
+  page: https://www.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b
+  attribution: Mary Harrsch (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Hyracotherium leporinum
+  matched: Perissodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: 'T. Tsubamoto, N. Egi, M. Takai, C. Sein, and M. Maung. 2005. Middle Eocene ungulate mammals from Myanmar:
+    A review with description of new specimens. Acta Palaeontologica Polonica 50(1):117-138'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bahinolophus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bahinolophus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bahinolophus”. English Wikipedia, revision 1384912963.
+  url: https://en.wikipedia.org/w/index.php?title=Bahinolophus&oldid=1384912963
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

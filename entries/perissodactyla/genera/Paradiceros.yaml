@@ -1,0 +1,92 @@
+name: Paradiceros
+rank: genus
+parent: rhinocerotidae
+incertae_sedis: false
+placement_note: ''
+authority: Hooijer 1968
+type_species: Paradiceros mukirii
+type_species_note: The only valid species.
+summary: Paradiceros is an extinct genus of Rhinocerotidae from the Aquitanian–Messinian of Kenya, Uganda.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Paradiceros mukirii
+  authority: Hooijer 1968
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: original description
+formations:
+- formation: Tiim
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Langhian–Serravallian
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: tiim-kenya
+- formation: Upper Koru Series
+  group: Kericho Phonolites
+  members: [Fort Ternan "B" Beds]
+  country: Kenya
+  regions: [Central Nyanza]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: upper-koru-series-kenya
+- formation: Kisegi
+  group: Albertine
+  members: []
+  country: Uganda
+  regions: []
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: kisegi-uganda
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8e105563-f5a2-4613-a59d-ac1a155fb09b/vector.svg
+  png: https://images.phylopic.org/images/8e105563-f5a2-4613-a59d-ac1a155fb09b/raster/512x272.png
+  page: https://www.phylopic.org/images/8e105563-f5a2-4613-a59d-ac1a155fb09b
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Parvorhinus steinheimensis
+  matched: Rhinocerotidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. A. Hooijer. 1968. A rhinoceros from the Late Miocene of Fort Ternan, Kenya. Zoologische Mededelingen
+    43(6):77-92
+- kind: literature
+  text: Tsujikawa, Hiroshi 2005. The Updated Late Miocene Large Mammal Fauna from Samburu Hills, Northern Kenya.
+    African Study Monographs 32. doi:10.14989/68471
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paradiceros (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paradiceros
+- kind: encyclopedia
+  text: Wikipedia contributors. “Paradiceros”. English Wikipedia, revision 1336747025.
+  url: https://en.wikipedia.org/w/index.php?title=Paradiceros&oldid=1336747025
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

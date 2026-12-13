@@ -17,17 +17,23 @@ regions:
 - Centre-Val de Loire
 - Charente
 - Corse
+- Cote d'Azur
+- Cote d'Or
 - Gers
+- Haute-Garonne
 - Haute-Loire
 - Herault
 - Indre-et-Loire
+- Languedoc-Roussillon
 - Languedoc-Roussillon Region
 - Limousin Region
 - Loir-et-Cher
 - Lot
+- Maine-et-Loire
 - Midi-Pyrenees
 - Occitania
 - Pas de Calais
+- Poitou-Charentes
 - Provence
 - Provence-Alpes-Cote d'Azur Region
 - Puy-de-Dôme
@@ -40,16 +46,16 @@ regions:
 - Tarn-et-Garonne
 - Vaucluse
 location:
-  lat: 45.15
+  lat: 45.142
   lng: 3.45
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine indet., fluvial-lacustrine indet., terrestrial indet.]
+environment: [terrestrial indet., fluvial-lacustrine indet., lacustrine indet.]
 lithology: [tuff]
-pbdb_collections: ['32105', '42241', '47133', '47188', '47624']
+pbdb_collections: ['32105', '32106', '42241', '47133', '47188', '47624']
 includes: []
 summary: ''
 paleoenvironment: ''

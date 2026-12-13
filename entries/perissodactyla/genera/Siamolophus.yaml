@@ -1,0 +1,68 @@
+name: Siamolophus
+rank: genus
+parent: rhinocerotoidea
+incertae_sedis: true
+placement_note: PBDB places it in Rhinocerotoidea without a family.
+authority: Ducrocq et al. 2006
+type_species: Siamolophus krabiense
+type_species_note: The only valid species.
+summary: Siamolophus is an extinct genus from the Priabonian of Thailand.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Siamolophus krabiense
+  authority: Ducrocq et al. 2006
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Krabi Basin B2
+  group: ''
+  members: []
+  country: Thailand
+  regions: []
+  interval: Late Eocene
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: krabi-basin-b2-thailand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e/vector.svg
+  png: https://images.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e/raster/512x288.png
+  page: https://www.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e
+  attribution: Charles R. Knight (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hyracodon
+  matched: Rhinocerotoidea
+  genus_level: false
+sources:
+- kind: original
+  text: S. Ducrocq, Y. Chaimanee, J.-J. Jaeger, and G. Métais. 2006. A new ceratomorph (Perissodactyla, Mammalia)
+    from the late Eocene of southeast Asia. Journal of Vertebrate Paleontology 26(4):1024-1027
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Siamolophus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Siamolophus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

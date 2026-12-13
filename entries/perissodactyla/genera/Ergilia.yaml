@@ -1,0 +1,80 @@
+name: Ergilia
+rank: genus
+parent: rhinocerotoidea
+incertae_sedis: true
+placement_note: PBDB places it in Rhinocerotoidea without a family.
+authority: Gromova 1952
+type_species: Ergilia kazachstanica
+type_species_note: The only valid species.
+summary: Ergilia is an extinct genus from the Priabonian–Burdigalian of Kazakhstan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 15.98
+  early_interval: Priabonian
+  late_interval: Burdigalian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Ergilia kazachstanica
+  authority: Gromov 1960
+  first_ma: 37.71
+  last_ma: 15.98
+  interval: Priabonian–Burdigalian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: [Aktyubinskaya]
+  interval: Late Eocene–Early Miocene
+  occurrences: 3
+  ma: [15.98, 37.71]
+  id: unnamed-lake-chelkar-teniz-kazakhstan
+- formation: Aral
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: aral-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e/vector.svg
+  png: https://images.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e/raster/512x288.png
+  page: https://www.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e
+  attribution: Charles R. Knight (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hyracodon
+  matched: Rhinocerotoidea
+  genus_level: false
+sources:
+- kind: original
+  text: D. R. Prothero and R. M. Schoch. 1989. Classification of the Perissodactyla.  In D. R. Prothero, R. M. Schoch
+    (eds.), The Evolution of Perissodactyla
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ergilia (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ergilia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ardynia”. English Wikipedia, revision 1390085010.
+  url: https://en.wikipedia.org/w/index.php?title=Ardynia&oldid=1390085010
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

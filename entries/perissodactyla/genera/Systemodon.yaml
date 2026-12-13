@@ -1,0 +1,107 @@
+name: Systemodon
+rank: genus
+parent: perissodactyla
+incertae_sedis: true
+placement_note: PBDB places it in Tapiromorpha without a family; not resolved further in the sources harvested.
+authority: Cope 1881
+type_species: ''
+type_species_note: ''
+summary: Systemodon is an extinct genus from the Ypresian of United States with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 51.1
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Systemodon cristatus
+  authority: (Wortman 1896)
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+- name: Systemodon tapirinus
+  authority: (Cope 1875)
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 4
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+- formation: San Jose
+  group: ''
+  members: [Regina, Tapicitos]
+  country: United States
+  regions: [New Mexico]
+  interval: Wasatchian
+  occurrences: 3
+  ma: [51.1, 56.0]
+  id: san-jose-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Systemodon tapirinus 2.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/ae/Systemodon_tapirinus_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Systemodon_tapirinus_2.jpg
+  artist: Ghedoghedo
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2018-09-12'
+  caption: Systemodon
+  width: 1044
+  height: 696
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/df825255-2506-4d32-ae2f-0a139101dfc5/vector.svg
+  png: https://images.phylopic.org/images/df825255-2506-4d32-ae2f-0a139101dfc5/raster/512x251.png
+  page: https://www.phylopic.org/images/df825255-2506-4d32-ae2f-0a139101dfc5
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Lophiodon leptorhynchum
+  matched: Tapiromorpha
+  genus_level: false
+sources:
+- kind: original
+  text: E. D. Cope. 1881. New genus of Perissodactyla diplarthra. American Naturalist 15:1018-1018
+- kind: literature
+  text: 'Cope, E. D. 1887. The Perissodactyla. The American Naturalist 21(11): 985–1007. doi:10.1086/274588'
+- kind: literature
+  text: 'Radinsky, Leonard 1984. Ontogeny and Phylogeny in Horse Skull Evolution. Evolution 38(1): 1–15. doi:10.1111/j.1558-5646.1984.tb00254.x'
+- kind: literature
+  text: 'Froehlich, David J. 2002. Quo vadis eohippus? The systematics and taxonomy of the early Eocene equids (Perissodactyla).
+    Zoological Journal of the Linnean Society 134(2): 141–256. doi:10.1046/j.1096-3642.2002.00005.x'
+- kind: literature
+  text: Gingerich, Philip D. 1980. 1980AREPS...8..407G Page 407. Annual Review of Earth and Planetary Sciences 8.
+    doi:10.1146/annurev.ea.08.050180.002203
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Systemodon (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Systemodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Systemodon”. English Wikipedia, revision 1384655248.
+  url: https://en.wikipedia.org/w/index.php?title=Systemodon&oldid=1384655248
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,74 @@
+name: Perissobune
+rank: genus
+parent: perissodactyla
+incertae_sedis: true
+placement_note: PBDB places it in Perissodactyla without a family.
+authority: Missiaen and Gingerich 2014
+type_species: ''
+type_species_note: ''
+summary: Perissobune is an extinct genus from the Ypresian of Pakistan with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 34
+  note: ''
+species:
+- name: Perissobune intizarkhani
+  authority: Missiaen and Gingerich 2014
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Perissobune munirulhaqi
+  authority: Missiaen and Gingerich 2014
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Ghazij
+  group: ''
+  members: [Upper, lower part of upper]
+  country: Pakistan
+  regions: [Balochistan]
+  interval: Ypresian
+  occurrences: 34
+  ma: [48.07, 56.0]
+  id: ghazij-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b/vector.svg
+  png: https://images.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b/raster/512x379.png
+  page: https://www.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b
+  attribution: Mary Harrsch (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Hyracotherium leporinum
+  matched: Perissodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: P. Missiaen and P. D. Gingerich. 2014. New Basal Perissodactyla (Mammalia) From The Lower Eocene Ghazij
+    Formation of Pakistan. Contributions from the Museum of Paleontology, University of Michigan 32(9):139-160
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Perissobune (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Perissobune
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
