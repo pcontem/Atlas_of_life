@@ -880,3 +880,8 @@ after Afrotheria that are each one volume: Xenarthra (311 genera, 15 living) and
 generated site files: merged in that order, neither needs a rebuild after the other.
 Xenarthra follows the molecular classification where PBDB keeps the older one (glyptodonts inside Chlamyphoridae; Megalocnidae,
 Choloepodidae and Scelidotheriidae as families; docs/TREE_REVIEW.md).
+South American native ungulates (volume `sanu`): the five orders conventionally grouped as South American native ungulates
+(Notoungulata, Litopterna, Astrapotheria, Pyrotheria, Xenungulata) as one fossil-only volume of 360 genera, five roots attached to
+Panperissodactyla; "Meridiungulata" is not used as a clade (doubtful monophyly). Diadiaphorus is written although PBDB sinks it
+into Proterotherium (its revisions treat it as valid; M1 note), and pre-1950 restorations suggested from Commons (Knight, Harder,
+Abel) are removed from both volumes.
