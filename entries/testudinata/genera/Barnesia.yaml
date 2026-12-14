@@ -6,7 +6,7 @@ placement_note: ''
 authority: Karl 2018
 type_species: ''
 type_species_note: ''
-summary: Barnesia is an extinct genus of Testudinidae from the Eocene.
+summary: Barnesia is an extinct genus of Testudinidae.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -16,12 +16,13 @@ spotlight:
   size_rank: 0
   size_rank_why: ''
 age:
-  first_ma: 56.0
-  last_ma: 33.9
-  early_interval: Eocene
+  first_ma: null
+  last_ma: null
+  early_interval: ''
   late_interval: ''
   pbdb_occurrences: 0
-  note: Age from Wikipedia taxobox fossil range "[[Eocene|Middle Eocene]]", revision 1358256141.
+  note: 'Age not yet established: the date first given here came from an article on a primate genus of the same
+    name (pending).'
 species: []
 formations: []
 fossil_material:
@@ -48,9 +49,6 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Barnesia (downloaded 2026-12-03).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Barnesia
-- kind: encyclopedia
-  text: Wikipedia contributors. “Barnesia”. English Wikipedia, revision 1358256141.
-  url: https://en.wikipedia.org/w/index.php?title=Barnesia&oldid=1358256141
 curation:
   status: draft
   origin: ai-draft
@@ -59,4 +57,6 @@ curation:
   notes:
   - 'PENDING (not given by the harvested sources): type species; species list; geological formation; summary written
     from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.'
+  - 'PENDING: the harvested English Wikipedia page was not about this genus and was removed from the sources (2026-12-14);
+    cite the correct article or the primary literature.'
   reviews: []
