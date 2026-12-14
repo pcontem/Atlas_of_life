@@ -885,3 +885,12 @@ South American native ungulates (volume `sanu`): the five orders conventionally 
 Panperissodactyla; "Meridiungulata" is not used as a clade (doubtful monophyly). Diadiaphorus is written although PBDB sinks it
 into Proterotherium (its revisions treat it as valid; M1 note), and pre-1950 restorations suggested from Commons (Knight, Harder,
 Abel) are removed from both volumes.
+
+## 2026-12-13 — Taxa of a place grouped by the tree, not by volume
+
+Owner: the taxa listed in a formation entry and in the Biota card were grouped by the volume they came in with (Theropoda I,
+Aves VII…), which says nothing about the animals. They are now grouped by clades of the tree of life (`taxonTree` in
+`site/js/core.js`): the subclades of the clade that holds the whole list, each group of more than 12 taxa split again (at most
+4 levels), every group named by the least inclusive clade of its members; a subclade with 95 % (or all but two) of its group's
+taxa is skipped so chains such as Coelurosauria → Maniraptora → Paraves do not add empty levels. Real clades only (T1):
+genera sitting directly in a clade stay under that clade's name.

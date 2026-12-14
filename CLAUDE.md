@@ -592,9 +592,11 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   when its page is opened. Views other than the genus entry must work from the index alone. Lists,
   cards, the tree and maps use the 240-px thumbnails (`thumbSrc`); only the gallery's main image uses
   the full file.
-- **Taxa of a place** (Biota card, formation entry) are grouped by volume and then by parent clade in
-  collapsible groups; up to 12 taxa everything is open, above that the clade groups start closed with
-  their count and first names.
+- **Taxa of a place** (Biota card, formation entry) are grouped by the **tree of life**, never by the volume that brought
+  them in (owner, 2026-12-13; `taxonTree` in `core.js`): the subclades of the clade holding them all, each group of more than
+  12 split again the same way (at most 4 levels), named by the least inclusive clade of its members; a subclade with nearly all
+  the taxa of its group (95 % or all but two) is skipped. Groups of up to 12 list their genera by parent clade. Up to 12 taxa
+  everything is open; above that the inner groups start closed with their count and first names.
 
 ## 7. Getting data from the web
 
