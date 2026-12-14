@@ -1,0 +1,74 @@
+name: Indolophus
+rank: genus
+parent: perissodactyla
+incertae_sedis: true
+placement_note: PBDB places it in Indolophidae (in Hippomorpha), a family not described in the cited revisions.
+authority: Pilgrim 1925
+type_species: Indolophus guptai
+type_species_note: The only valid species.
+summary: Indolophus is an extinct genus of Indolophidae from the Bartonian of Myanmar.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 37.71
+  early_interval: Bartonian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Indolophus guptai
+  authority: Pilgrim 1925
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: original description
+formations:
+- formation: Pondaung
+  group: ''
+  members: [upper]
+  country: Myanmar
+  regions: []
+  interval: Bartonian
+  occurrences: 4
+  ma: [37.71, 41.03]
+  id: pondaung-myanmar
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b/vector.svg
+  png: https://images.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b/raster/512x379.png
+  page: https://www.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b
+  attribution: Mary Harrsch (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Hyracotherium leporinum
+  matched: Perissodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Tsubamoto, Takehisa; Tun, Soe Thura; Egi, Naoko; Takai, Masanaru; Shigehara, Nobuo; Soe, Aung Naing; Aung,
+    Aye Ko; Thein, Tin 2003. Reevaluation of some ungulate mammals from the Eocene Pondaung Formation, Myanmar.
+    Paleontological Research 7(3): 219–243. doi:10.2517/prpsj.7.219'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Indolophus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Indolophus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Indolophus”. English Wikipedia, revision 1389101453.
+  url: https://en.wikipedia.org/w/index.php?title=Indolophus&oldid=1389101453
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

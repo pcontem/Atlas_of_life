@@ -1223,3 +1223,20 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Mesotheriidae (Typotherium is a synonym of Mesotherium, Typotheria revision); Haplodontheriidae, Notopithecidae and other PBDB
   families without a description follow the genus revisions when they name the group (Trigodon in Toxodontidae; Notopithecus and
   Transpithecus in Typotheria; Thoatheriopsis in Proterotheriidae), else the order incertae sedis.
+
+## 2026-12-13 — Perissodactyla volume
+- Backbone node Perissodactyla with its families and genus nodes, the Desmostylia node and the informal "Condylarths" node (T1)
+  under Panperissodactyla are replaced by the volume `perissodactyla`: four roots attached to Panperissodactyla (Perissodactyla,
+  Phenacodontidae, Anthracobunidae, Desmostylia). Hyopsodus moves directly under Panperissodactyla (Hyopsodontidae is linked to
+  horses and brontotheres by some analyses; Perissodactyla revision). Eozara and Palaeoparadoxia (misspellings of Eoazara and
+  Paleoparadoxia) are dropped; Paraelasmotherium stays as an outline node under Rhinocerotidae.
+- Structure from the cited revisions checked against PBDB: Perissodactyla > Brontotheriidae; Equoidea (Equidae, Palaeotheriidae);
+  Ancylopoda > Chalicotherioidea > Chalicotheriidae; Tapiroidea > Tapiridae; Rhinocerotoidea (Rhinocerotidae, Amynodontidae,
+  Paraceratheriidae). Hippomorpha, Tapiromorpha and Ceratomorpha are not used (their content and the place of brontotheres and
+  chalicotheres are debated; Perissodactyla revision).
+- Literature over PBDB: Desmostylia outside Perissodactyla (PBDB files it in the order; the Desmostylia and Panperissodactyla
+  revisions report it as near perissodactyls in some analyses and near paenungulates in others); Cambaytheriidae as a sister
+  group of the order rather than inside it (Cambaytheriidae and Perissodactyla revisions); Paraceratheriidae as a family apart
+  from Hyracodontidae (Rhinocerotoidea revision); Lophiodontidae in Ancylopoda (Hooker 1984, Perissodactyla revision; PBDB:
+  Chalicotherioidea).
+

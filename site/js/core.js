@@ -74,12 +74,39 @@ function loadGenus(id){const n=byId[id];if(!n||n.type!=="genus"||!n.ficha||n.ful
     .then(d=>{Object.assign(n,d,{full:true});return n}).catch(e=>{delete GLOAD[id];throw e})}
 // taxa of a place, grouped by volume (Pterosauria, Dinosauria…) and then by parent clade; collapsible <details>.
 // Small lists (≤ 12 taxa) open fully; larger ones open the volumes but close the clade groups (counts shown).
-function taxaBlock(gs,tile,gridClass){const big=gs.length>12,vols={};
-  for(const g of gs){const v=byId[g.vol]?byId[g.vol].name:(g.vol||"Other"),p=byId[g.parent];((vols[v]=vols[v]||{})[p?p.name:"—"]=(vols[v][p?p.name:"—"]||[])).push(g)}
-  const inner=groups=>Object.entries(groups).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0])).map(([k,v])=>
-    `<details class="tgrp"${big?"":" open"}><summary>${esc(k)} <span class="note">${v.length}${big?" · "+v.slice(0,3).map(g=>"<i>"+esc(g.name)+"</i>").join(", ")+(v.length>3?"…":""):""}</span></summary><div class="${gridClass}">${v.sort((a,b)=>a.name.localeCompare(b.name)).map(tile).join("")}</div></details>`).join("");
-  const vs=Object.entries(vols);
-  return vs.length===1?inner(vs[0][1]):vs.map(([v,groups])=>`<details class="tvol" open><summary>${esc(v)} <span class="note">${Object.values(groups).flat().length}</span></summary>${inner(groups)}</details>`).join("")}
+// Taxa of a place (Biota card, formation entry) are grouped by the tree of life, not by the volume that brought them in
+// (owner, 2026-12-13). The list is split into the subclades of the clade that holds them all, and every group of more
+// than 12 taxa is split again the same way, so the groups nest like the tree (at most 4 levels: below that, the groups
+// of up to 12 are listed side by side). Each group is named by the least inclusive clade holding its members; genera
+// sitting directly in a clade that is split stay under that clade's name. A subclade holding nearly all the taxa of its
+// group (95 %, or all but two) adds a level without telling much: its subgroups take its place inside the group.
+function taxonTree(gs){
+  const P=new Map(gs.map(g=>[g,path(g.id||g.name).slice(0,-1).map(n=>n.id)]));
+  const lca=ms=>{let a=P.get(ms[0]);for(const g of ms){const b=P.get(g);let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;a=a.slice(0,i)}return a.length?a[a.length-1]:null};
+  const subs=G=>{const d=P.get(G.ms[0]).indexOf(G.node),by={},here=[];
+    for(const g of G.ms){const c=P.get(g)[d+1];c?(by[c]=by[c]||[]).push(g):here.push(g)}
+    const out=Object.values(by).map(ms=>({node:lca(ms),ms,kids:[]}));if(here.length)out.push({node:G.node,ms:here,kids:[],here:1});return out};
+  const most=(K,n)=>K.ms.length>=0.95*n||n-K.ms.length<=2;
+  const grow=G=>{if(G.ms.length<=12||G.here)return G;let ks=subs(G);if(ks.length<2)return G;
+    for(let k;(k=ks.find(K=>!K.here&&most(K,G.ms.length)));){const s=subs(k);if(s.length<2)break;ks.splice(ks.indexOf(k),1,...s)}
+    G.kids=ks.map(grow);return G};
+  const leaves=G=>G.kids.length?G.kids.flatMap(leaves):[G];
+  const cap=(G,d)=>{if(d>=4)G.kids=G.kids.flatMap(leaves);else G.kids.forEach(K=>cap(K,d+1));return G};
+  const T={node:lca(gs),ms:gs,kids:[]};if(gs.length<2)return T;
+  let top=subs(T).map(grow);
+  for(let k;(k=top.find(K=>K.kids.length&&most(K,gs.length)));)top.splice(top.indexOf(k),1,...k.kids);
+  T.kids=top;T.kids.forEach(K=>cap(K,1));return T}
+function taxaBlock(gs,tile,gridClass){const big=gs.length>12,nm=G=>byId[G.node]?byId[G.node].name:"—";
+  const cnt=(a,b)=>b.ms.length-a.ms.length||nm(a).localeCompare(nm(b));
+  const grid=ms=>`<div class="${gridClass}">${ms.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(tile).join("")}</div>`;
+  const peek=ms=>big?" · "+ms.slice(0,3).map(g=>"<i>"+esc(g.name)+"</i>").join(", ")+(ms.length>3?"…":""):"";
+  const box=(cls,open,title,ms,body)=>`<details class="${cls}"${open?" open":""}><summary>${esc(title)} <span class="note">${ms.length}${open?"":peek(ms)}</span></summary>${body}</details>`;
+  const leaf=G=>{const o={};for(const g of G.ms){const p=byId[g.parent],k=p?p.name:"—";(o[k]=o[k]||[]).push(g)}
+    const ps=Object.entries(o).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
+    return ps.length===1&&ps[0][0]===nm(G)?grid(G.ms):ps.map(([k,v])=>box("tgrp",!big,k,v,grid(v))).join("")};
+  const body=G=>G.kids.length?G.kids.slice().sort(cnt).map(K=>box("tgrp tsub",!big,nm(K),K.ms,body(K))).join(""):leaf(G);
+  const T=taxonTree(gs);
+  return T.kids.length?T.kids.slice().sort(cnt).map(K=>box("tvol",true,nm(K),K.ms,body(K))).join(""):leaf(T)}
 /* ---------- review status and contributions (CONTRIBUTING.md) ---------- */
 const REPO="https://github.com/pcontem/Atlas_of_life";
 const issueUrl=(tpl,entry,title)=>`${REPO}/issues/new?template=${tpl}&entry=${encodeURIComponent(entry)}&title=${encodeURIComponent(title+entry)}`;

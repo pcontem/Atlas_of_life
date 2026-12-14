@@ -4,6 +4,42 @@
 
 
 
+# Perissodactyla — horses, rhinoceroses, tapirs, brontotheres, chalicotheres and stem relatives (2026-12-13)
+
+Done: atlas.yml runs 1–2 (census PBDB `Perissodactyla,Phenacodontidae,Anthracobunidae,Desmostylia,Didolodontidae`, COL
+Perissodactyla, Wikipedia; run 2 merged the vernacular Wikipedia categories of `sources.yaml` and the genera the triage had
+rejected: Merychippus, PBDB form-taxon flag; Palaeosyops, PBDB synonym with no senior name; Kalimantsia, Hesperotherium and
+Nesorhinus, GBIF only), 17 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-13_perissodactyla.json), 405 genus drafts from the data alone, placed by PBDB family and
+the cited revisions (docs/TREE_REVIEW.md), 117 PBDB junior synonyms to excluded.yaml. The seven desmostylians and Phenacolophus
+that Afrotheria had parked in not_written.yaml are written here; 23 names run 2 brought in through the Wikipedia
+"Condylarths" and rhinoceros categories went to not_written.yaml (arctocyonids, periptychids, pleuraspidotheriids, Hyopsodus,
+Molinodus, Tingamarra; Victorlemoinea for the SANU volume; the botfly Gyrostigma; Asinus, Dolichohippus and Tapir, which are
+not genera). Images, silhouettes and palaeo-positions come from media-fetch.yml; GBIF distribution of the living genera from
+gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Families not used as clades (paraphyletic, of unsettled place, or without defining features in the cited revisions):
+  Hyracodontidae, Eggysodontidae, Hyrachyidae (in Rhinocerotoidea); Helaletidae, Lophialetidae, Deperetellidae (in Tapiroidea);
+  Lophiodontidae (in Ancylopoda); Eomoropidae (in Chalicotherioidea); 'Pachynolophinae' (in Equoidea); Isectolophidae and
+  Indolophidae (Perissodactyla incertae sedis); Desmostylidae and Paleoparadoxiidae (Behemotops changes family between
+  classifications); Didolodontidae and Cambaytheriidae (Panperissodactyla incertae sedis). Hippomorpha, Tapiromorpha and
+  Ceratomorpha are not used either.
+- Placement to check: Phenacodontidae, Anthracobunidae and Desmostylia attached to Panperissodactyla beside the order (stem
+  perissodactyls in some analyses; desmostylians equally close to paenungulates in another); the 28 genera in Perissodactyla
+  incertae sedis (PBDB Perissodactyla, Ceratomorpha, Tapiromorpha or Lophodontomorpha without a family); Meninatherium
+  (Wikipedia: rhinocerotid; PBDB: Hyracodontidae); Tongxinotherium and Megacanodon (Wikipedia only).
+- Validity (M1): Haringtonhippus and Acrocodia are PBDB synonyms (of Equus and Tapirus) kept as Wikipedia-recognised genera;
+  their PBDB ages were those of the senior genus and are not used. Eridanosaurus rests on one rhinoceros vertebra. Paraceratherium,
+  Epiaceratherium (and Ankylorhiza in Cetacea) came flagged as living from the harvest: corrected to extinct.
+- Brontotherium and Brontops are PBDB synonyms of Megacerops (excluded.yaml); Brontotheriidae therefore holds no genus of its
+  own name (T2 warning).
+- Paraelasmotherium, a genus node of the tree outline, appeared in no source of the census: left in the outline under
+  Rhinocerotidae. Eozara (outline) was a misspelling of Eoazara and Palaeoparadoxia of Paleoparadoxia.
+- Hyopsodus stays in the tree outline under Panperissodactyla, with the arctocyonids and periptychids, for a later placental
+  volume.
+
 # South American native ungulates — notoungulates, litopterns, astrapotheres, pyrotheres, xenungulates (2026-12-13)
 
 Done: atlas.yml runs 1–2 (census PBDB `Notoungulata,Litopterna,Astrapotheria,Pyrotheria,Xenungulata`, Wikipedia; the 273 names

@@ -1,0 +1,78 @@
+name: Circotherium
+rank: genus
+parent: chalicotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Holland and Peterson 1913
+type_species: Circotherium sivalense
+type_species_note: The only valid species.
+summary: Circotherium is an extinct genus of Chalicotheriidae from the Piacenzian–Chibanian of China, India.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 3.6
+  last_ma: 0.129
+  early_interval: Piacenzian
+  late_interval: Chibanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Circotherium sivalense
+  authority: (Falconer and Cautley 1847)
+  first_ma: 3.6
+  last_ma: 0.129
+  interval: Piacenzian–Chibanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Siwalik
+  members: []
+  country: India
+  regions: [Punjab]
+  interval: Late Pliocene–Middle Pleistocene
+  occurrences: 1
+  ma: [0.129, 3.6]
+  id: siwalik-group-india
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Hebei]
+  interval: Late Pliocene–Early Pleistocene
+  occurrences: 1
+  ma: [0.774, 3.6]
+  id: unnamed-nihowan-n-of-sanggan-river-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/28f8e6a2-0b5c-430b-a83b-067984ce4546/vector.svg
+  png: https://images.phylopic.org/images/28f8e6a2-0b5c-430b-a83b-067984ce4546/raster/512x411.png
+  page: https://www.phylopic.org/images/28f8e6a2-0b5c-430b-a83b-067984ce4546
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Moropus elatus
+  matched: Chalicotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: W. J. Holland and O. A. Peterson. 1913. The osteology of the Chalicotheroidea, with special reference to
+    a mounted skeleton of Moropus elatus Marsh, now installed in the Carnegie Museum. Memoirs of the Carnegie Museum
+    3(2):189-406
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Circotherium (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Circotherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,19 +3,37 @@ name: Harrison
 rank: formation
 group: Arikaree
 country: United States
-regions: [Nebraska]
+regions: [Nebraska, South Dakota, Wyoming]
 location:
   lat: 42.4
   lng: -103.8
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 23.1
-  last_ma: 18.5
+  first_ma: 29.5
+  last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [not reported, sandstone]
-pbdb_collections: ['17802', '17816', '17845', '17862', '191903']
-includes: []
+pbdb_collections:
+- '17451'
+- '17458'
+- '17511'
+- '17740'
+- '17794'
+- '17802'
+- '17807'
+- '17816'
+- '17818'
+- '17819'
+- '17821'
+- '17823'
+- '17845'
+- '17846'
+- '17862'
+- '22630'
+- '191903'
+includes:
+- PBDB collection “Raw Hide Buttes (Lower Harrison)” has no formation but is a locality of the Harrison.
 summary: ''
 paleoenvironment: ''
 sources:

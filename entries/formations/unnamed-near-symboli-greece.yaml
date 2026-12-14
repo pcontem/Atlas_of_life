@@ -6,6 +6,7 @@ country: Greece
 regions:
 - Achaia
 - Askion
+- Chalkidiki
 - Chalkidona
 - Corinthus
 - Crete
@@ -28,23 +29,25 @@ regions:
 - Lesvos
 - Macedonia
 - Naxos
+- Nea Michaniona
 - Peloponnesus
 - Peloponnisos
 - Ptolemais
 - Sterea Ellada
 - Thessalia
 - Thessaloniki
+- Thessaly
 location:
   lat: 41.027
   lng: 24.034
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet.]
-lithology: [not reported]
-pbdb_collections: ['204807', '204808']
+environment: [fluvial indet., '"floodplain"']
+lithology: [not reported, claystone]
+pbdb_collections: ['195881', '204807', '204808']
 includes: []
 summary: ''
 paleoenvironment: ''

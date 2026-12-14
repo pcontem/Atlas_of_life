@@ -1,0 +1,113 @@
+name: Eoletes
+rank: genus
+parent: tapiroidea
+incertae_sedis: false
+placement_note: ''
+authority: Biryukov 1974
+type_species: ''
+type_species_note: ''
+summary: Eoletes is an extinct genus of Lophialetidae from the Ypresian–Rupelian of China, Kazakhstan, Kyrgyzstan
+  with 4 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 27.3
+  early_interval: Ypresian
+  late_interval: Rupelian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Eoletes gracilis
+  authority: Biryukov 1974
+  first_ma: 56
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: ''
+- name: Eoletes tianshanicus
+  authority: Averianov and Godinot 2005
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Eoletes tshakpaktasensis
+  authority: (Gabunia 1999)
+  first_ma: 56
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: ''
+- name: Eoletes xianensis
+  authority: (Zhang and Qi 1981)
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: ''
+formations:
+- formation: Chakpaktas
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Arshantan
+  occurrences: 2
+  ma: [37.71, 56.0]
+  id: chakpaktas-kazakhstan
+- formation: Kolpak
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Irdinmanhan
+  occurrences: 1
+  ma: [37.71, 56.0]
+  id: kolpak-kazakhstan
+- formation: Bailuyuan
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Late Eocene–Early Oligocene
+  occurrences: 1
+  ma: [27.3, 37.71]
+  id: bailuyuan-china
+- formation: Alai Beds
+  group: ''
+  members: []
+  country: Kyrgyzstan
+  regions: [Osh]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: alai-beds-kyrgyzstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f76ae81c-17fc-4cf2-beb9-d6d1cacbb62e/vector.svg
+  png: https://images.phylopic.org/images/f76ae81c-17fc-4cf2-beb9-d6d1cacbb62e/raster/512x314.png
+  page: https://www.phylopic.org/images/f76ae81c-17fc-4cf2-beb9-d6d1cacbb62e
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Lophialetes expeditus
+  matched: Lophialetidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eoletes (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eoletes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

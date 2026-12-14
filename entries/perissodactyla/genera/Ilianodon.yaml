@@ -1,0 +1,77 @@
+name: Ilianodon
+rank: genus
+parent: rhinocerotoidea
+incertae_sedis: false
+placement_note: ''
+authority: Chow 1961
+type_species: Ilianodon lunanensis
+type_species_note: The only valid species.
+summary: Ilianodon is an extinct genus of Hyracodontidae from the Lutetian–Bartonian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 37.71
+  early_interval: Lutetian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ilianodon lunanensis
+  authority: Chow 1961
+  first_ma: 48.07
+  last_ma: 37.71
+  interval: Lutetian–Bartonian
+  reference: original description
+formations:
+- formation: Lumeiyi
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: lumeiyi-china
+- formation: Dongjun
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: dongjun-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e/vector.svg
+  png: https://images.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e/raster/512x288.png
+  page: https://www.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e
+  attribution: Charles R. Knight (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hyracodon
+  matched: Hyracodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: M.-C. Chow. 1961. New Primitive True Rhinoceroses from the Eocene of Iliang, Yunnan. Vertebrata PalAsiatica
+    5(4):291-304
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ilianodon (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ilianodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

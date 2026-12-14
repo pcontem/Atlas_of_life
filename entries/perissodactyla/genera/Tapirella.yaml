@@ -1,0 +1,80 @@
+name: Tapirella
+rank: genus
+parent: tapiridae
+incertae_sedis: false
+placement_note: ''
+authority: Palmer 1903
+type_species: Tapirella bairdii
+type_species_note: The only valid species.
+summary: Tapirella is a living genus of Tapiridae known from the species Tapirella bairdii.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Tapirella bairdii
+  authority: (Gill 1865)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [BZ, CO, CR, GT, HN, MX, NI, PA]
+  introduced: []
+  records: 6111
+  gbif_key: 7918610
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-14: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/21142af0-58f1-494d-8b2c-b2d9d0eada4c/vector.svg
+  png: https://images.phylopic.org/images/21142af0-58f1-494d-8b2c-b2d9d0eada4c/raster/512x241.png
+  page: https://www.phylopic.org/images/21142af0-58f1-494d-8b2c-b2d9d0eada4c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Tapirus augustus
+  matched: Tapirella
+  genus_level: true
+  w: 512
+  h: 241
+sources:
+- kind: original
+  text: E. C. Olson. 1940. A late Pleistocene fauna from Herculaneum, Missouri. Journal of Geology 48(1):32-57
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tapirella (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tapirella
+- kind: database
+  text: Catalogue of Life, latest release — Tapirella Palmer, 1903 and its accepted living species (downloaded 2026-12-13).
+  url: https://www.catalogueoflife.org/data/taxon/7SPV
+- kind: encyclopedia
+  text: Wikipedia contributors. “Baird's tapir”. English Wikipedia, revision 1390068059.
+  url: https://en.wikipedia.org/w/index.php?title=Baird's_tapir&oldid=1390068059
+- kind: database
+  text: GBIF.org — occurrence records of Tapirella per country (GBIF occurrence search, downloaded 2026-12-14).
+  url: https://www.gbif.org/species/7918610
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

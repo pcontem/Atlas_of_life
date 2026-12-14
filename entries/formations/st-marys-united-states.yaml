@@ -3,13 +3,13 @@ name: St Marys
 rank: formation
 group: Chesapeake
 country: United States
-regions: [Maryland, Virginia]
+regions: [Florida, Kansas, Maryland, Oklahoma, Oregon, South Dakota, Texas, Virginia]
 location:
-  lat: 38.354
+  lat: 38.358
   lng: -76.422
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 11.63
+  first_ma: 23.04
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
@@ -17,13 +17,28 @@ environment:
 - marine indet.
 - foreshore
 - offshore shelf
-- shallow subtidal indet.
+- terrestrial indet.
 - estuary/bay
+- shallow subtidal indet.
 - lagoonal
-lithology: [claystone, not reported, '"siliciclastic"', mudstone]
-pbdb_collections: ['51717', '52050', '55395', '70547', '70851', '70852', '73637', '81588', '86500', '152251', '219172',
-  '221449', '231781']
-includes: []
+lithology: [claystone, not reported, mudstone, '"siliciclastic"']
+pbdb_collections:
+- '18593'
+- '51717'
+- '52050'
+- '55395'
+- '70547'
+- '70851'
+- '70852'
+- '73637'
+- '81588'
+- '86500'
+- '152251'
+- '219172'
+- '221449'
+- '231781'
+includes:
+- PBDB collection “St. Marys Formation” has no formation but is a locality of the St. Marys.
 summary: ''
 paleoenvironment: ''
 sources:

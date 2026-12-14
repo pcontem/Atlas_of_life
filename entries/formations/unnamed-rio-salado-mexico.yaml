@@ -3,18 +3,27 @@ name: Unnamed beds, Rio Salado
 rank: formation
 group: ''
 country: Mexico
-regions: [Chiapas, Hidalgo, Jalisco, Oaxaca, Queretaro]
+regions:
+- Chiapas
+- Chihuahua
+- Guanajuato
+- Hidalgo
+- Jalisco
+- Michoacán
+- Nayarit
+- Oaxaca
+- Queretaro
 location:
-  lat: 16.7
-  lng: -93.1
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 16.75
+  lng: -93.0
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: []
-pbdb_collections: ['18742']
+pbdb_collections: ['18726', '18742']
 includes: []
 summary: ''
 paleoenvironment: ''
