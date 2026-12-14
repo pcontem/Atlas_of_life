@@ -613,3 +613,5 @@ Still open:
 - **Abelisaurids.** Majungasaurinae (Tortosa 2014) has no clade entry; its genera sit directly in Abelisauridae.
 - **Theropoda I.** Kurupi, Niebla and Thanos: the harvested Wikipedia page is another subject; rewrite from the naming papers.
   Quilmesaurus may be a nomen dubium (M1).
+- **Maps.** Removed: every map found among files named as maps or ranges and among PNG/SVG/GIF `photo` and `fossil` images.
+  Not checked: JPEG maps with neutral file names, and PNG images of kind `life` or `skeletal`.
