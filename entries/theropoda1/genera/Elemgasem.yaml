@@ -1,12 +1,13 @@
 name: Elemgasem
 rank: genus
-parent: furileusauria
-incertae_sedis: false
-placement_note: ''
+parent: brachyrostra
+incertae_sedis: true
+placement_note: Phylogenetic analyses recover it either as the sister group of Furileusauria or in various positions
+  inside that group.
 authority: Baiano et al. 2022
 type_species: Elemgasem nubilus
 type_species_note: ''
-summary: Brachyrostran abelisaurid from the Late Cretaceous Portezuelo Formation of Patagonia, Argentina.
+summary: Small brachyrostran abelisaurid from the Late Cretaceous Portezuelo Formation of Patagonia, Argentina.
 size:
   length_m: [3.58, 3.58]
   note: Estimated body length 3.58 m, according to the cited Wikipedia revision.
@@ -40,11 +41,13 @@ formations:
   ma: [85.7, 93.9]
   id: portezuelo-argentina
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
-  completeness: fragmentary
+  holotype: 'MCF-PVPH-380: neck and tail vertebrae, right femur, left tibia, both fibulae, left ankle bones, metatarsals
+    and toe bones; found in 2002 in the Portezuelo Formation west of Cutral Có, Neuquén Province, Argentina.'
+  material: The holotype, parts of the backbone and hind limbs.
+  completeness: partial
   exceptional: ''
-biology: Not given in the sources used.
+biology: A small abelisaurid. The tail vertebrae of the holotype show spondyloarthropathy, a disease of the vertebral
+  joints, the first case reported in a theropod outside Tetanurae.
 images:
 - kind: life
   file: Elemgasem nubilus.jpg
@@ -89,5 +92,5 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Text rests on the cited Wikipedia revision; not checked against the naming paper.
   reviews: []
