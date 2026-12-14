@@ -1,0 +1,72 @@
+name: Brujadelphis
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Inioidea without a family.
+authority: Lambert et al. 2017
+type_species: Brujadelphis ankylorostris
+type_species_note: The only valid species.
+summary: Brujadelphis is an extinct genus from the Serravallian of Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 11.63
+  early_interval: Serravallian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Brujadelphis ankylorostris
+  authority: Lambert et al. 2017
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Pisco
+  group: ''
+  members: []
+  country: Peru
+  regions: [Ica]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: pisco-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/vector.svg
+  png: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/raster/512x154.png
+  page: https://www.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Parapontoporia sternbergi
+  matched: Inioidea
+  genus_level: false
+sources:
+- kind: original
+  text: O. Lambert, G. Bianucci, M. Urbina, and J. H. Geisler. 2017. A new inioid (Cetacea, Odontoceti, Delphinida)
+    from the Miocene of Peru and the origin of modern dolphin and porpoise families. Zoological Journal of the Linnean
+    Society 179:919-946
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Brujadelphis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brujadelphis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Brujadelphis”. English Wikipedia, revision 1387315003.
+  url: https://en.wikipedia.org/w/index.php?title=Brujadelphis&oldid=1387315003
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

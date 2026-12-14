@@ -1,0 +1,80 @@
+name: Araeodelphis
+rank: genus
+parent: platanistidae
+incertae_sedis: false
+placement_note: ''
+authority: Kellogg 1957
+type_species: Araeodelphis natator
+type_species_note: The only valid species.
+summary: Araeodelphis is an extinct genus of Platanistidae from the Aquitanian–Langhian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 13.82
+  early_interval: Aquitanian
+  late_interval: Langhian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Araeodelphis natator
+  authority: Kellogg 1957
+  first_ma: 23.04
+  last_ma: 13.82
+  interval: Aquitanian–Langhian
+  reference: original description
+formations:
+- formation: Calvert
+  group: Chesapeake
+  members: [Fairhaven, Plum Point]
+  country: United States
+  regions: [Maryland]
+  interval: Burdigalian
+  occurrences: 2
+  ma: [15.98, 20.45]
+  id: calvert-united-states
+- formation: Pungo River
+  group: ''
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Aquitanian–Langhian
+  occurrences: 1
+  ma: [13.82, 23.04]
+  id: pungo-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9/vector.svg
+  png: https://images.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9/raster/512x152.png
+  page: https://www.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Platanista gangetica
+  matched: Platanistidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. Kellogg. 1957. Two additional Miocene porpoises from the Calvert Cliffs Maryland. Proceedings of the
+    United States National Museum 107(3387):279-337
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Araeodelphis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Araeodelphis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Araeodelphis”. English Wikipedia, revision 1387315905.
+  url: https://en.wikipedia.org/w/index.php?title=Araeodelphis&oldid=1387315905
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

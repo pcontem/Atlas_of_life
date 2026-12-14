@@ -1,0 +1,114 @@
+name: Hadrodelphis
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Delphinida without a family.
+authority: Kellogg 1966
+type_species: ''
+type_species_note: ''
+summary: Hadrodelphis is an extinct genus from the Langhian–Zanclean of Costa Rica, France, United States with 2
+  species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 3.6
+  early_interval: Langhian
+  late_interval: Zanclean
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Hadrodelphis calvertense
+  authority: Kellogg 1966
+  first_ma: 15.98
+  last_ma: 11.63
+  interval: Langhian–Serravallian
+  reference: ''
+- name: Hadrodelphis poseidon
+  authority: Ginsburg and Janvier 1971
+  first_ma: 15.98
+  last_ma: 7.246
+  interval: Langhian–Tortonian
+  reference: ''
+formations:
+- formation: Calvert
+  group: Chesapeake
+  members: [Calvert Beach, Plum Point]
+  country: United States
+  regions: [Maryland, Virginia]
+  interval: Langhian–Serravallian
+  occurrences: 5
+  ma: [11.63, 15.98]
+  id: calvert-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Maine-et-Loire]
+  interval: Langhian–Tortonian
+  occurrences: 3
+  ma: [7.246, 15.98]
+  id: [unnamed-doue-la-fontaine-france, unnamed-pelmer-france]
+- formation: Peace River
+  group: Hawthorn
+  members: [Bone Valley]
+  country: United States
+  regions: [Florida]
+  interval: Late Hemphillian–Zanclean
+  occurrences: 1
+  ma: [3.6, 9.4]
+  id: peace-river-united-states
+- formation: Curré
+  group: 'Terraba Basin '
+  members: []
+  country: Costa Rica
+  regions: [Limón]
+  interval: Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: curre-costa-rica
+- formation: Eastover
+  group: Chesapeake
+  members: [Claremont Manor]
+  country: United States
+  regions: [Virginia]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: eastover-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/vector.svg
+  png: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/raster/512x154.png
+  page: https://www.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Parapontoporia sternbergi
+  matched: Delphinida
+  genus_level: false
+sources:
+- kind: original
+  text: R. Kellogg. 1966. A new odontocete from the Calvert Miocene of Maryland. Proceedings of the United States
+    National Museum 247(4):99-101
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hadrodelphis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hadrodelphis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Hadrodelphis”. English Wikipedia, revision 1236768124.
+  url: https://en.wikipedia.org/w/index.php?title=Hadrodelphis&oldid=1236768124
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

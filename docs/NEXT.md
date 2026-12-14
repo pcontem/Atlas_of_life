@@ -63,6 +63,35 @@ Open:
   taxon). Hulatherium, an outline genus with no source found, parked in not_written.yaml.
 - Didolodus (Didolodontidae, a South American "condylarth") stays in the tree outline under Panperissodactyla.
 
+# Cetacea — whales, dolphins and porpoises (2026-12-13)
+
+Done: atlas.yml runs 1–2 (census PBDB `Cetacea`, COL Cetacea, Wikipedia; run 2 merged the vernacular Wikipedia categories of
+`sources.yaml`, adding Acrodelphis, Aethalodelphis, Flandriacetus, Mesocetus, Parasqualodon and Plesiocetus), 21 clade entries
+from the cited Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-13_cetacea.json), 456 genus drafts from the
+data alone (44 living), placed by PBDB family and the cited revisions (docs/TREE_REVIEW.md), 141 PBDB junior synonyms to
+excluded.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml; GBIF distribution of the living genera from
+gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Not used as clades: the archaeocetes, Protocetidae, Basilosauridae (paraphyletic: their genera sit directly in Cetacea);
+  Neoceti, Pelagiceti, Chaeomysticeti, Balaenopteroidea, Delphinida, Delphinoidea, Inioidea, Platanistoidea (no separate
+  description in the cited revisions, or not needed to place genera); Aetiocetidae (monophyly uncertain), Eschrichtiidae (nested
+  in Balaenopteridae by some studies), Kentriodontidae (paraphyletic in some analyses), Squalodontidae (monophyly uncertain),
+  Physeteridae (described only inside Physeteroidea), Eurhinodelphinidae, Pontoporiidae, Lipotidae, Allodelphinidae,
+  Waipatiidae and the small families of single genera: their genera sit in the nearest clade (Mysticeti, Odontoceti,
+  Physeteroidea).
+- Placement to check: 102 genera incertae sedis (PBDB places them in a superfamily or suborder without a family); Mesocetus
+  (PBDB: Physeteridae; Wikipedia: a baleen whale near the tranatocetids, followed); Kekenodontidae (late archaeocete-grade,
+  Cetacea incertae sedis).
+- Aethalodelphis (2025, for the Pacific white-sided and dusky dolphins): species and authorities pending; Lagenorhynchus still
+  lists L. obscurus from PBDB and COL, and Sagmatias (PBDB) overlaps the same species: settle the three genera together (M3).
+- Ankylorhiza came flagged as living from the harvest: corrected to extinct. Epiodon (PBDB valid, GBIF synonym of Ziphius) and
+  Parasqualodon (possibly a nomen dubium per its Wikipedia revision) to check for validity (M1).
+- Several Holocene seafloor finds of beaked whales (Khoikhoicetus, Izikoziphius, Xhosacetus, Africanacetus, Pterocetus) carry PBDB
+  ages that end at 0: check their real stratigraphic ages.
+- Raoellidae (Indohyus, Khirtharia) moved out of Cetacea to Whippomorpha in the tree outline; it waits for the Artiodactyla volumes.
+
 # Xenarthra — armadillos, glyptodonts, pampatheres, anteaters and sloths (2026-12-13)
 
 Done: atlas.yml runs 1–3 (census PBDB `Xenarthra`, COL Cingulata and Pilosa, Wikipedia; 311 valid genera, 15 living), 25 clade

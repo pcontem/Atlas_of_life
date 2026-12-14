@@ -1,0 +1,103 @@
+name: Kekenodon
+rank: genus
+parent: cetacea
+incertae_sedis: true
+placement_note: PBDB places it in Kekenodontidae (in Pelagiceti), a family of late archaeocete-grade whales whose
+  relation to the two suborders is not settled in the sources harvested.
+authority: Hector 1881
+type_species: Kekenodon onamata
+type_species_note: The only valid species.
+summary: Kekenodon is an extinct genus of Kekenodontidae from the Chattian of New Zealand.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Kekenodon onamata
+  authority: Hector 1881
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Kokoamu Greensand
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Duntroonian
+  occurrences: 1
+  ma: [25.2, 27.3]
+  id: kokoamu-greensand-new-zealand
+- formation: Otekaike Limestone
+  group: Otiake
+  members: []
+  country: New Zealand
+  regions: []
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: otekaike-limestone-new-zealand
+- formation: Mahurangi Limestone
+  group: ''
+  members: []
+  country: New Zealand
+  regions: []
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: mahurangi-limestone-new-zealand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Kekenodon onamata.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kekenodon_onamata.jpg/960px-Kekenodon_onamata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kekenodon_onamata.jpg
+  artist: Unknown author Unknown author
+  license: Public domain
+  license_url: ''
+  date: '1880'
+  caption: Kekenodon
+  width: 4412
+  height: 2482
+  review: unreviewed
+  local: img/gallery/Kekenodon_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/vector.svg
+  png: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/raster/512x112.png
+  page: https://www.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetacea
+  matched: Cetacea
+  genus_level: false
+sources:
+- kind: original
+  text: J. Hector. 1881. Notes on New Zealand Cetacea, recent and fossil. Transactions and Proceedings of the New
+    Zealand Institute 13:434-437
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kekenodon (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kekenodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kekenodon”. English Wikipedia, revision 1255782964.
+  url: https://en.wikipedia.org/w/index.php?title=Kekenodon&oldid=1255782964
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

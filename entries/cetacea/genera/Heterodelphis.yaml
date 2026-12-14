@@ -1,0 +1,99 @@
+name: Heterodelphis
+rank: genus
+parent: odontoceti
+incertae_sedis: false
+placement_note: ''
+authority: Brandt 1873
+type_species: ''
+type_species_note: ''
+summary: Heterodelphis is an extinct genus of Kentriodontidae from the Langhian–Tortonian of Austria, Croatia, Ukraine
+  with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 7.246
+  early_interval: Langhian
+  late_interval: Tortonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Heterodelphis croatica
+  authority: (Gorjanovic-Kramberger 1892)
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: ''
+- name: Heterodelphis klinderi
+  authority: Brandt 1873
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: ''
+- name: Heterodelphis leiodontus
+  authority: Papp 1905
+  first_ma: 15.98
+  last_ma: 13.82
+  interval: Langhian
+  reference: ''
+formations:
+- formation: Chersonian
+  group: ''
+  members: []
+  country: Ukraine
+  regions: [Mykolaiv Oblast]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: chersonian-ukraine
+- formation: Leitha
+  group: Baden
+  members: []
+  country: Austria
+  regions: [Burgenland]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: leitha-austria
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Croatia
+  regions: []
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: unnamed-otrusevac-croatia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/vector.svg
+  png: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/raster/512x112.png
+  page: https://www.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetacea
+  matched: Cetacea
+  genus_level: false
+sources:
+- kind: original
+  text: J. F. Brandt. 1873. Untersuchungen über die fossilen und subfossilen cetaceen Europa's. Mémoires de L'Académie
+    Impériale des Sciences de Saint-Petersbourg, Series 7 20(1):1-372
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heterodelphis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heterodelphis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

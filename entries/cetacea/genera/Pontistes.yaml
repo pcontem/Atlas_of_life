@@ -1,0 +1,95 @@
+name: Pontistes
+rank: genus
+parent: odontoceti
+incertae_sedis: false
+placement_note: ''
+authority: Burmeister 1885
+type_species: Pontistes rectifrons
+type_species_note: The only valid species.
+summary: Pontistes is an extinct genus of Pontoporiidae from the Serravallian–Messinian of Argentina, Chile, Denmark.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 5.333
+  early_interval: Serravallian
+  late_interval: Messinian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Pontistes rectifrons
+  authority: (Bravard 1858)
+  first_ma: 13.82
+  last_ma: 7.246
+  interval: Serravallian–Tortonian
+  reference: original description
+formations:
+- formation: Bahía Inglesa
+  group: ''
+  members: [Unit 1]
+  country: Chile
+  regions: [Atacama]
+  interval: Tortonian–Messinian
+  occurrences: 2
+  ma: [5.333, 11.63]
+  id: bahia-inglesa-chile
+- formation: Entre Rios
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: entre-rios-argentina
+- formation: Parana
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: parana-argentina
+- formation: Gram
+  group: ''
+  members: []
+  country: Denmark
+  regions: []
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: gram-denmark
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/vector.svg
+  png: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/raster/512x112.png
+  page: https://www.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetacea
+  matched: Cetacea
+  genus_level: false
+sources:
+- kind: original
+  text: G. Burmeister. 1885. Examen critico de los mamiferos y reptiles fosiles denominados por D. Augusto Bravard
+    y mencionados en su obra precedente. Annales del Museo Nacional de Buenos Aires 3:93-174
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pontistes (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pontistes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

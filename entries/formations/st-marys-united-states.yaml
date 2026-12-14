@@ -5,21 +5,38 @@ group: Chesapeake
 country: United States
 regions: [Florida, Kansas, Maryland, Oklahoma, Oregon, South Dakota, Texas, Virginia]
 location:
-  lat: 38.32
-  lng: -76.451
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lat: 38.358
+  lng: -76.422
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- marine indet.
 - coastal indet.
+- marine indet.
+- foreshore
+- offshore shelf
 - terrestrial indet.
 - estuary/bay
 - shallow subtidal indet.
-lithology: [not reported, claystone, '"siliciclastic"']
-pbdb_collections: ['18593', '51717', '152251', '219172', '221449']
+- lagoonal
+lithology: [claystone, not reported, mudstone, '"siliciclastic"']
+pbdb_collections:
+- '18593'
+- '51717'
+- '52050'
+- '55395'
+- '70547'
+- '70851'
+- '70852'
+- '73637'
+- '81588'
+- '86500'
+- '152251'
+- '219172'
+- '221449'
+- '231781'
 includes:
 - PBDB collection “St. Marys Formation” has no formation but is a locality of the St. Marys.
 summary: ''

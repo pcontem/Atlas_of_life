@@ -5,17 +5,18 @@ group: ''
 country: Japan
 regions: [Hokkaido]
 location:
-  lat: 42.432
-  lng: 139.868
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 42.417
+  lng: 139.883
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 15.98
-  last_ma: 11.63
+  last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
 lithology: [not reported]
-pbdb_collections: ['91515', '91516']
-includes: []
+pbdb_collections: ['76000', '91515', '91516']
+includes:
+- PBDB collection “Yakumo” has no formation but is a locality of the Yakumo.
 summary: ''
 paleoenvironment: ''
 sources:

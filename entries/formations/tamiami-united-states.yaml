@@ -6,15 +6,20 @@ country: United States
 regions: [Florida]
 location:
   lat: 27.3
-  lng: -82.0
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  lng: -81.9
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 4.7
+  first_ma: 5.333
   last_ma: 1.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., mire/swamp, estuary/bay, lagoonal]
-lithology: [mudstone, sandstone, '"mixed carbonate-siliciclastic"']
-pbdb_collections: ['19745', '19747', '19753', '19754', '19755', '19764', '22712']
+environment:
+- terrestrial indet.
+- mire/swamp
+- lagoonal/restricted shallow subtidal
+- lagoonal
+- estuary/bay
+lithology: [mudstone, '"limestone"', '"mixed carbonate-siliciclastic"', sandstone]
+pbdb_collections: ['19745', '19747', '19753', '19754', '19755', '19764', '22712', '46369']
 includes: []
 summary: ''
 paleoenvironment: ''

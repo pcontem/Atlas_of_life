@@ -1,0 +1,77 @@
+name: Palaeobalaena
+rank: genus
+parent: cetotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Moreno 1882
+type_species: Palaeobalaena bergi
+type_species_note: The only valid species.
+summary: Palaeobalaena is an extinct genus of Cetotheriidae from the Burdigalian–Tortonian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 17.5
+  last_ma: 7.246
+  early_interval: Burdigalian
+  late_interval: Tortonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Palaeobalaena bergi
+  authority: (Moreno 1882)
+  first_ma: 17.5
+  last_ma: 7.246
+  interval: Burdigalian–Tortonian
+  reference: original description
+formations:
+- formation: Entre Rios
+  group: ''
+  members: [Mesopotamico]
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Tortonian
+  occurrences: 2
+  ma: [7.246, 11.63]
+  id: entre-rios-argentina
+- formation: Santa Cruz
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Santacrucian
+  occurrences: 1
+  ma: [16.3, 17.5]
+  id: santa-cruz-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/vector.svg
+  png: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/raster/512x155.png
+  page: https://www.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42
+  attribution: Jonathan Pople
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetotherium riabinini
+  matched: Cetotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. P. Moreno. 1882. Patagonia resto de un antiguo continente hoy sumerjido. Contributions al Estudio de
+    las Collecciones del Museo Antropologico y Arqueologico 1882:1-37
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeobalaena (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeobalaena
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

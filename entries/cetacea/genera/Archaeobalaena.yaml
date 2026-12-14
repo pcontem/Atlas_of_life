@@ -1,0 +1,71 @@
+name: Archaeobalaena
+rank: genus
+parent: balaenidae
+incertae_sedis: false
+placement_note: ''
+authority: Tanaka et al. 2020
+type_species: Archaeobalaena dosanko
+type_species_note: The only valid species.
+summary: Archaeobalaena is an extinct genus of Balaenidae from the Zanclean of Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 3.6
+  early_interval: Zanclean
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Archaeobalaena dosanko
+  authority: Tanaka et al. 2020
+  first_ma: 5.333
+  last_ma: 3.6
+  interval: Zanclean
+  reference: original description
+formations:
+- formation: Chippubetsu
+  group: Fukagawa
+  members: []
+  country: Japan
+  regions: [Hokkaido]
+  interval: Zanclean
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: chippubetsu-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/18438875-f6e8-4e46-8fda-5a07bd4c1a85/vector.svg
+  png: https://images.phylopic.org/images/18438875-f6e8-4e46-8fda-5a07bd4c1a85/raster/512x170.png
+  page: https://www.phylopic.org/images/18438875-f6e8-4e46-8fda-5a07bd4c1a85
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Balaena mysticetus
+  matched: Balaenidae
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Tanaka, H. Furusawa, and M. Kimura. 2020. A new member of fossil balaenid (Mysticeti, Cetacea) from the
+    early Pliocene of Hokkaido, Japan. Royal Society Open Science 7:192182
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Archaeobalaena (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Archaeobalaena
+- kind: encyclopedia
+  text: Wikipedia contributors. “Archaeobalaena”. English Wikipedia, revision 1371815482.
+  url: https://en.wikipedia.org/w/index.php?title=Archaeobalaena&oldid=1371815482
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

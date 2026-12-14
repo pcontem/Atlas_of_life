@@ -5,16 +5,22 @@ group: ''
 country: United States
 regions: [California]
 location:
-  lat: 33.78
-  lng: -117.8
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  lat: 34.305
+  lng: -118.668
+  basis: median of 11 PBDB collections that yielded the atlas genera
 age:
   first_ma: 29.5
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marine indet., fluvial-deltaic indet.]
-lithology: [sandstone, not reported]
-pbdb_collections: ['17762', '59072', '91486', '91540', '167836', '167840', '167841']
+environment:
+- marine indet.
+- terrestrial indet.
+- deltaic indet.
+- lagoonal
+- fluvial-deltaic indet.
+lithology: [sandstone, not reported, conglomerate]
+pbdb_collections: ['17762', '45496', '51110', '59072', '91486', '91540', '100260', '167836', '167840', '167841',
+  '278360']
 includes: []
 summary: ''
 paleoenvironment: ''

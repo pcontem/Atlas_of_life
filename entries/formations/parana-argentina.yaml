@@ -3,19 +3,31 @@ name: Parana
 rank: formation
 group: ''
 country: Argentina
-regions: [Entre Rios]
+regions:
+- Buenos Aires
+- Catamarca
+- Chaco
+- Cordoba
+- Corrientes
+- Córdoba
+- Entre Rios
+- Salta
+- San Luis
+- Santa Fe
+- Santiago del Estero
 location:
   lat: -31.765
-  lng: -60.3
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lng: -60.35
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 13.82
-  last_ma: 5.333
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [shallow subtidal indet., estuary/bay, marine indet.]
-lithology: [sandstone, mudstone, not reported]
-pbdb_collections: ['55599', '141508', '141513', '199484']
-includes: []
+environment: [marine indet., shallow subtidal indet., terrestrial indet., estuary/bay]
+lithology: [not reported, sandstone, mudstone]
+pbdb_collections: ['55599', '141508', '141513', '199484', '232458', '280967']
+includes:
+- PBDB collection “Villa Constitución, Barranca del Paraná” has no formation but is a locality of the Paraná.
 summary: ''
 paleoenvironment: ''
 sources:

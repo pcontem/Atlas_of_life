@@ -1,0 +1,76 @@
+name: Phococetus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Odontoceti without a family.
+authority: Gervais 1876
+type_species: Phococetus vasconum
+type_species_note: The only valid species.
+summary: Phococetus is an extinct genus from the Aquitanian–Langhian of France, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 13.82
+  early_interval: Aquitanian
+  late_interval: Langhian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Phococetus vasconum
+  authority: (Delfortrie 1873)
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Saint Médard-en-Jalle Molasse
+  group: ''
+  members: []
+  country: France
+  regions: [New Aquitaine]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: saint-medard-en-jalle-molasse-france
+- formation: Pungo River
+  group: ''
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Aquitanian–Langhian
+  occurrences: 1
+  ma: [13.82, 23.04]
+  id: pungo-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/vector.svg
+  png: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/raster/512x255.png
+  page: https://www.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab
+  attribution: Srosr2002
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rhaphicetus valenciae
+  matched: Odontoceti
+  genus_level: false
+sources:
+- kind: original
+  text: P. Gervais. 1876. Remarques au sujet du genre Phocodon d'Agasiz. Journal e Zoologie 5:64-70
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Phococetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phococetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

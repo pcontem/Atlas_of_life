@@ -1,0 +1,68 @@
+name: Enigmatocetus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Odontoceti without a family.
+authority: Godfrey and Lambert 2023
+type_species: Enigmatocetus posidoni
+type_species_note: The only valid species.
+summary: Enigmatocetus is an extinct genus from the Langhian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 13.82
+  early_interval: Langhian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Enigmatocetus posidoni
+  authority: Godfrey and Lambert 2023
+  first_ma: 15.98
+  last_ma: 13.82
+  interval: Langhian
+  reference: original description
+formations:
+- formation: Calvert
+  group: Chesapeake
+  members: [Plum Point]
+  country: United States
+  regions: [Virginia]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: calvert-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/vector.svg
+  png: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/raster/512x255.png
+  page: https://www.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab
+  attribution: Srosr2002
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rhaphicetus valenciae
+  matched: Odontoceti
+  genus_level: false
+sources:
+- kind: original
+  text: S. J. Godfrey and O. Lambert. 2023. Miocene toothed whales (Odontoceti) from Calvert Cliffs, Atlantic Coastal
+    Plain, USA. Smithsonian Contributions to Paleobiology 107:29-186
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Enigmatocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Enigmatocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

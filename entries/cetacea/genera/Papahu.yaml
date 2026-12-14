@@ -1,0 +1,80 @@
+name: Papahu
+rank: genus
+parent: odontoceti
+incertae_sedis: false
+placement_note: ''
+authority: Aguirre-Fernández and Fordyce 2014
+type_species: Papahu taitapu
+type_species_note: The only valid species.
+summary: Papahu is an extinct genus of Waipatiidae from the Aquitanian–Burdigalian of New Zealand.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 15.98
+  early_interval: Aquitanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Papahu taitapu
+  authority: Aguirre-Fernández and Fordyce 2014
+  first_ma: 21.7
+  last_ma: 18.7
+  interval: Aquitanian–Burdigalian
+  reference: original description
+formations:
+- formation: Kaipuke
+  group: Westhaven
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Otaian
+  occurrences: 1
+  ma: [18.7, 21.7]
+  id: kaipuke-new-zealand
+- formation: Waima
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [South Island]
+  interval: Aquitanian–Burdigalian
+  occurrences: 1
+  ma: [15.98, 23.04]
+  id: waima-new-zealand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/95a73c63-e7c7-4e81-8e6d-592f647b07bc/vector.svg
+  png: https://images.phylopic.org/images/95a73c63-e7c7-4e81-8e6d-592f647b07bc/raster/512x143.png
+  page: https://www.phylopic.org/images/95a73c63-e7c7-4e81-8e6d-592f647b07bc
+  attribution: Craig Dylke
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Squalodon
+  matched: Waipatiidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. Aguirre-Fernández and R. E. Fordyce. 2014. Papahu taitapu, gen. et sp. nov., an early Miocene stem odontocete
+    (Cetacea) from New Zealand. Journal of Vertebrate Paleontology 34(1):195-210
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Papahu (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Papahu
+- kind: encyclopedia
+  text: Wikipedia contributors. “Papahu”. English Wikipedia, revision 1387385817.
+  url: https://en.wikipedia.org/w/index.php?title=Papahu&oldid=1387385817
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,89 @@
+name: Echovenator
+rank: genus
+parent: xenorophidae
+incertae_sedis: false
+placement_note: ''
+authority: Churchill et al. 2016
+type_species: Echovenator sandersi
+type_species_note: The only valid species.
+summary: Echovenator is an extinct genus of Xenorophidae from the Chattian–Messinian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 5.333
+  early_interval: Chattian
+  late_interval: Messinian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Echovenator sandersi
+  authority: Churchill et al. 2016
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Chattian–Late Miocene
+  occurrences: 2
+  ma: [5.333, 27.3]
+  id: belgrade-united-states
+- formation: Chandler Bridge
+  group: ''
+  members: []
+  country: United States
+  regions: [South Carolina]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: chandler-bridge-united-states
+- formation: Belgrade
+  group: ''
+  members: [Haywood Landing]
+  country: United States
+  regions: [North Carolina]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: belgrade-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/46b26498-57cc-4098-89e3-73dd0daa2733/vector.svg
+  png: https://images.phylopic.org/images/46b26498-57cc-4098-89e3-73dd0daa2733/raster/512x210.png
+  page: https://www.phylopic.org/images/46b26498-57cc-4098-89e3-73dd0daa2733
+  attribution: Robert W. Boessenecker and Jonathan H. Geisler
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Xenorophus sloanii
+  matched: Xenorophidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. Churchill, M. Martinez-Cáceres, C. de Muizon, J. Mnieckowski, and J. H. Geisler. 2016. The Origin of
+    High-Frequency Hearing in Whales. Current Biology 26:1-6
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Echovenator (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Echovenator
+- kind: encyclopedia
+  text: Wikipedia contributors. “Echovenator”. English Wikipedia, revision 1237601536.
+  url: https://en.wikipedia.org/w/index.php?title=Echovenator&oldid=1237601536
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

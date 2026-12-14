@@ -1,0 +1,69 @@
+name: Crisocetus
+rank: genus
+parent: odontoceti
+incertae_sedis: false
+placement_note: ''
+authority: Gaetán et al. 2023
+type_species: Crisocetus lydekkeri
+type_species_note: The only valid species.
+summary: Crisocetus is an extinct genus of Squaloziphiidae from the Burdigalian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Crisocetus lydekkeri
+  authority: Gaetán et al. 2023
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Gaiman
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: gaiman-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e53f369d-de93-4980-b176-5cb20e3b4eca/vector.svg
+  png: https://images.phylopic.org/images/e53f369d-de93-4980-b176-5cb20e3b4eca/raster/512x227.png
+  page: https://www.phylopic.org/images/e53f369d-de93-4980-b176-5cb20e3b4eca
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Yaquinacetus meadi
+  matched: Squaloziphiidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. M. Gaetán, F. Paolucci, and M. R. Buono. 2023. A new squaloziphiid-like odontocete from the Early Miocene
+    of Patagonia expands the cetacean diversity in the southwestern Atlantic Ocean. Journal of Vertebrate Paleontology
+    (e2232425):1-13
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Crisocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Crisocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

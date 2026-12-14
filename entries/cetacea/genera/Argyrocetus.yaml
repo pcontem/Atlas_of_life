@@ -1,0 +1,125 @@
+name: Argyrocetus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Odontoceti without a family.
+authority: Lydekker 1894
+type_species: ''
+type_species_note: ''
+summary: Argyrocetus is an extinct genus from the Chattian–Messinian of Argentina, Italy, Peru with 3 species in
+  the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 5.333
+  early_interval: Chattian
+  late_interval: Messinian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Argyrocetus bakersfieldensis
+  authority: (Wilson 1935)
+  first_ma: 27.3
+  last_ma: 15.98
+  interval: Chattian–Burdigalian
+  reference: ''
+- name: Argyrocetus joaquinensis
+  authority: Kellogg 1932
+  first_ma: 27.3
+  last_ma: 20.45
+  interval: Chattian–Aquitanian
+  reference: ''
+- name: Argyrocetus patagonicus
+  authority: Lydekker 1894
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+formations:
+- formation: Jewett
+  group: ''
+  members: [Pyramid Hill]
+  country: United States
+  regions: [California]
+  interval: Chattian–Aquitanian
+  occurrences: 6
+  ma: [20.45, 27.3]
+  id: jewett-united-states
+- formation: Pietra Leccese
+  group: ''
+  members: []
+  country: Italy
+  regions: [Apulia]
+  interval: Burdigalian–Messinian
+  occurrences: 2
+  ma: [5.333, 20.45]
+  id: pietra-leccese-italy
+- formation: Drakes Bay
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: drakes-bay-united-states
+- formation: Skooner Gulch
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Aquitanian
+  occurrences: 1
+  ma: [20.45, 23.04]
+  id: skooner-gulch-united-states
+- formation: Gaiman
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: gaiman-argentina
+- formation: Chilcatay
+  group: ''
+  members: []
+  country: Peru
+  regions: [Ica]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: chilcatay-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/vector.svg
+  png: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/raster/512x255.png
+  page: https://www.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab
+  attribution: Srosr2002
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rhaphicetus valenciae
+  matched: Odontoceti
+  genus_level: false
+sources:
+- kind: original
+  text: R. Lydekker. 1894. Cetacean skulls from Patagonia. Anales del Museo de la Plata II:1-13
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Argyrocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Argyrocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

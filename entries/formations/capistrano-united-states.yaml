@@ -3,19 +3,20 @@ name: Capistrano
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions: [California, Florida, Virginia]
 location:
-  lat: 33.517
-  lng: -117.706
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 33.527
+  lng: -117.689
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 7.246
-  last_ma: 2.58
+  last_ma: 0.014
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet., basinal (siliceous), offshore]
-lithology: [siltstone, sandstone]
-pbdb_collections: ['52223', '52227', '55448', '59067']
-includes: []
+lithology: [siltstone, not reported, sandstone]
+pbdb_collections: ['52223', '52227', '55448', '59067', '84896', '241726']
+includes:
+- PBDB collection “San Juan Capistrano” has no formation but is a locality of the Capistrano.
 summary: ''
 paleoenvironment: ''
 sources:

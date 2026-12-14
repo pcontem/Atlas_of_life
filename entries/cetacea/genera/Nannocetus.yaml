@@ -1,0 +1,107 @@
+name: Nannocetus
+rank: genus
+parent: cetotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Kellogg 1929
+type_species: Nannocetus eremus
+type_species_note: The only valid species.
+summary: Nannocetus is an extinct genus of Cetotheriidae from the Langhian–Zanclean of Mexico, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 3.6
+  early_interval: Langhian
+  late_interval: Zanclean
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Nannocetus eremus
+  authority: Kellogg 1929
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: original description
+formations:
+- formation: San Mateo
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tortonian–Zanclean
+  occurrences: 2
+  ma: [3.6, 11.63]
+  id: san-mateo-united-states
+- formation: Santa Margarita
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tortonian
+  occurrences: 2
+  ma: [7.246, 11.63]
+  id: santa-margarita-united-states
+- formation: Towsley
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: towsley-united-states
+- formation: Torgugas
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Baja California Sur]
+  interval: Langhian–Tortonian
+  occurrences: 1
+  ma: [7.246, 15.98]
+  id: torgugas-mexico
+- formation: Monterey
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: monterey-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/vector.svg
+  png: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/raster/512x155.png
+  page: https://www.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42
+  attribution: Jonathan Pople
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetotherium riabinini
+  matched: Cetotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. Kellogg. 1929. A new cetothere from southern California. University of California Publications in Geological
+    Sciences 18(15):449-457
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nannocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nannocetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Nannocetus”. English Wikipedia, revision 1265801929.
+  url: https://en.wikipedia.org/w/index.php?title=Nannocetus&oldid=1265801929
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

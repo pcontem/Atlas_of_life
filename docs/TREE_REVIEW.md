@@ -1198,6 +1198,19 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
 - Not used as clades: Pachyarmatheriidae, Palaeopeltidae, Ortotheridae, Rathymotheriidae, Ernanodontidae (one or two genera, no
   defining features in the harvested revisions); Orophodontidae (its title redirects to Mylodontidae).
 
+## 2026-12-13 — Cetacea volume
+- Backbone node Cetacea (under Whippomorpha) with Archaeoceti, Mysticeti, Odontoceti, their families and genus nodes is replaced by
+  the volume `cetacea`, root Cetacea attached to Whippomorpha. Raoellidae, which the outline had inside Archaeoceti, moves to
+  Whippomorpha: PBDB does not place raoellids in Cetacea (none of their genera came up in the PBDB census of the order).
+  Rhodocetus and Dadonodum (misspellings of Rodhocetus and Dagonodum, which have entries) are dropped.
+- Structure from the cited revisions checked against PBDB: Cetacea > Pakicetidae, Ambulocetidae, Remingtonocetidae; Mysticeti
+  (Mammalodontidae, Eomysticetidae, Cetotheriidae, Balaenidae, Balaenopteridae); Odontoceti (Xenorophidae, Physeteroidea >
+  Kogiidae, Ziphiidae, Platanistidae, Squalodelphinidae, Iniidae, Delphinidae, Phocoenidae, Monodontidae). Archaeoceti,
+  Protocetidae and Basilosauridae are paraphyletic (their revisions) and are not used; neither are the intermediate PBDB ranks
+  (Pelagiceti, Neoceti, Chaeomysticeti, Delphinida, Delphinoidea, Inioidea, Platanistoidea).
+- Literature over PBDB: Cetotheriidae as a family (Cetotheriidae revision; PBDB: subfamily); Mesocetus with the baleen whales
+  (its revision; PBDB: Physeteridae).
+
 ## 2026-12-13 — South American native ungulates volume
 - Backbone node Meridiungulata (under Panperissodactyla) with Litopterna, Notoungulata, Xenungulata, Pyrotheria, Astrapotheria and
   their genus nodes is replaced by the volume `sanu`, five roots attached to Panperissodactyla. "Meridiungulata" is not used as a

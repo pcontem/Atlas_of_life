@@ -1,0 +1,80 @@
+name: Miobalaenoptera
+rank: genus
+parent: balaenopteridae
+incertae_sedis: false
+placement_note: ''
+authority: Tanaka and Watanabe 2019
+type_species: Miobalaenoptera numataensis
+type_species_note: The only valid species.
+summary: Miobalaenoptera is an extinct genus of Balaenopteridae from the Tortonian–Zanclean of Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 3.6
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Miobalaenoptera numataensis
+  authority: Tanaka and Watanabe 2019
+  first_ma: 11.63
+  last_ma: 3.6
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Horokaoshirarika
+  group: ''
+  members: []
+  country: Japan
+  regions: [Hokkaido]
+  interval: Tortonian–Messinian
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: horokaoshirarika-japan
+- formation: Noguchi or Furukuchi
+  group: ''
+  members: []
+  country: Japan
+  regions: [Yamagata]
+  interval: Late Miocene–Early Pliocene
+  occurrences: 1
+  ma: [3.6, 11.63]
+  id: noguchi-or-furukuchi-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3/vector.svg
+  png: https://images.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3/raster/512x174.png
+  page: https://www.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Agaphelus bonaerensis
+  matched: Balaenopteridae
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Tanaka and M. Watanabe. 2019. An early and new member of Balaenopteridae from the upper Miocene of Hokkaido,
+    Japan. Journal of Systematic Palaeontology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Miobalaenoptera (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miobalaenoptera
+- kind: encyclopedia
+  text: Wikipedia contributors. “Miobalaenoptera”. English Wikipedia, revision 1361302291.
+  url: https://en.wikipedia.org/w/index.php?title=Miobalaenoptera&oldid=1361302291
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

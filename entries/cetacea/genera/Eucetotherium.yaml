@@ -1,0 +1,79 @@
+name: Eucetotherium
+rank: genus
+parent: cetotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Brandt 1873
+type_species: Eucetotherium helmersenii
+type_species_note: The only valid species.
+summary: Eucetotherium is an extinct genus of Cetotheriidae from the Serravallian of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 11.63
+  early_interval: Serravallian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eucetotherium helmersenii
+  authority: (Brandt 1871)
+  first_ma: 12.8
+  last_ma: 11.63
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Dagestan, Krasnodar]
+  interval: Serravallian–Sarmatian
+  occurrences: 2
+  ma: [11.63, 13.82]
+  id: [unnamed-derbent-russia, unnamed-kuchugury-russia]
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/vector.svg
+  png: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/raster/512x155.png
+  page: https://www.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42
+  attribution: Jonathan Pople
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetotherium riabinini
+  matched: Cetotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. F. Brandt. 1873. Untersuchungen über die fossilen und subfossilen cetaceen Europa's. Mémoires de L'Académie
+    Impériale des Sciences de Saint-Petersbourg, Series 7 20(1):1-372
+- kind: literature
+  text: 'Gol’din, Pavel; Startsev, Dmitry 2014. ''''Brandtocetus'''', a new genus of baleen whales (Cetacea, Cetotheriidae)
+    from the late Miocene of Crimea, Ukraine. Journal of Vertebrate Paleontology 34(2): 419–433. doi:10.1080/02724634.2013.799482'
+- kind: literature
+  text: 'Gol''din, Pavel; Startsev, Dmitry; Smith, Andrew 2016. A systematic review of cetothere baleen whales (Cetacea,
+    Cetotheriidae) from the Late Miocene of Crimea and Caucasus, with a new genus. Papers in Palaeontology 3: 49–68.
+    doi:10.1002/spp2.1066'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eucetotherium (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eucetotherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eucetotherium”. English Wikipedia, revision 1387311972.
+  url: https://en.wikipedia.org/w/index.php?title=Eucetotherium&oldid=1387311972
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Cetotherium Brandt, 1843.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

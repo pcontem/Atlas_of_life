@@ -1,0 +1,80 @@
+name: Zygiocetus
+rank: genus
+parent: cetotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Tarasenko 2014
+type_species: Zygiocetus nartorum
+type_species_note: The only valid species.
+summary: Zygiocetus is an extinct genus of Cetotheriidae from the Tortonian–Messinian of Russia, Ukraine.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5.333
+  early_interval: Tortonian
+  late_interval: Messinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Zygiocetus nartorum
+  authority: Tarasenko 2014
+  first_ma: 7.246
+  last_ma: 5.333
+  interval: Messinian
+  reference: original description
+formations:
+- formation: Krasnooktyabr’sk
+  group: ''
+  members: []
+  country: Russia
+  regions: [Adygea]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: krasnooktyabrsk-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: unnamed-melek-chesme-ukraine
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/vector.svg
+  png: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/raster/512x155.png
+  page: https://www.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42
+  attribution: Jonathan Pople
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetotherium riabinini
+  matched: Cetotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'K. K. Tarasenko. 2014. New Genera of Baleen Whales (Cetacea, Mammalia) from the Miocene of the Northern
+    Caucasus and Ciscaucasia: 3. Zygiocetus gen. nov. (Middle Sarmatian, Adygea). Paleontological Journal 48(5):551-562'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Zygiocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zygiocetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Zygiocetus”. English Wikipedia, revision 1255787467.
+  url: https://en.wikipedia.org/w/index.php?title=Zygiocetus&oldid=1255787467
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

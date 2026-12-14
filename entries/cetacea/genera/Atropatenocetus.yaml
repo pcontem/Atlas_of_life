@@ -1,0 +1,68 @@
+name: Atropatenocetus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Odontoceti without a family.
+authority: Aslanova 1977
+type_species: Atropatenocetus posteocenicus
+type_species_note: The only valid species.
+summary: Atropatenocetus is an extinct genus from the Chattian of Azerbaijan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Atropatenocetus posteocenicus
+  authority: Aslanova 1977
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Maikop
+  members: []
+  country: Azerbaijan
+  regions: []
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: maikop-group-azerbaijan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/vector.svg
+  png: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/raster/512x255.png
+  page: https://www.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab
+  attribution: Srosr2002
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rhaphicetus valenciae
+  matched: Odontoceti
+  genus_level: false
+sources:
+- kind: original
+  text: S. M. Aslanova. 1977. Noviy rod kitoobraznykh (Atropatenocetus posteocenicus gen. et sp. nov.) iz oligotsena
+    Azerbaydzhana. Doklady 33(7):60-64
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Atropatenocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Atropatenocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

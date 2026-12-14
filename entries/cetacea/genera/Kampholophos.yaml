@@ -1,0 +1,86 @@
+name: Kampholophos
+rank: genus
+parent: odontoceti
+incertae_sedis: false
+placement_note: ''
+authority: Rensberger 1969
+type_species: Kampholophos serrulus
+type_species_note: The only valid species.
+summary: Kampholophos is an extinct genus of Kentriodontidae from the Burdigalian–Zanclean of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 4.7
+  early_interval: Burdigalian
+  late_interval: Zanclean
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Kampholophos serrulus
+  authority: Rensberger 1969
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Monterey
+  group: ''
+  members: [lower]
+  country: United States
+  regions: [California]
+  interval: Langhian–Hemphillian
+  occurrences: 2
+  ma: [4.7, 15.98]
+  id: monterey-united-states
+- formation: Claremont
+  group: Monterey
+  members: []
+  country: United States
+  regions: [California]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: claremont-united-states
+- formation: Temblor
+  group: ''
+  members: [Olcese Sand]
+  country: United States
+  regions: [California]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: temblor-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/vector.svg
+  png: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/raster/512x112.png
+  page: https://www.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetacea
+  matched: Cetacea
+  genus_level: false
+sources:
+- kind: original
+  text: J. M. Rensberger. 1969. A new iniid cetacean from the Miocene of California. University of California Publications
+    in Geological Sciences 82:1-34
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kampholophos (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kampholophos
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

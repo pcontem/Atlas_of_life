@@ -1,0 +1,68 @@
+name: Piscocetus
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Chaeomysticeti (toothless mysticetes) without a family.
+authority: Pilleri and Pilleri 1989
+type_species: Piscocetus sacaco
+type_species_note: The only valid species.
+summary: Piscocetus is an extinct genus from the Tortonian–Messinian of Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5.333
+  early_interval: Tortonian
+  late_interval: Messinian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Piscocetus sacaco
+  authority: Pilleri and Pilleri 1989
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: original description
+formations:
+- formation: Pisco
+  group: ''
+  members: [P2]
+  country: Peru
+  regions: []
+  interval: Tortonian–Messinian
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: pisco-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2/vector.svg
+  png: https://images.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2/raster/512x142.png
+  page: https://www.phylopic.org/images/a3e4c294-9d35-4f17-915a-02fa4aa499b2
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Echericetus novellus
+  matched: Chaeomysticeti
+  genus_level: false
+sources:
+- kind: original
+  text: G. Pilleri and O. Pilleri. 1989. Bartenwale aus der Pisco-Formation Perus. Beitrage zur Palaontologie der
+    cetaceen Perus
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Piscocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Piscocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
