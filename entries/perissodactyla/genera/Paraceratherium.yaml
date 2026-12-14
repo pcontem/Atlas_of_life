@@ -7,17 +7,17 @@ authority: Forster Cooper 1911
 type_species: ''
 type_species_note: ''
 summary: Paraceratherium is a living genus of Paraceratheriidae with 9 living species in the sources.
-extant: true
+extant: false
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
 age:
   first_ma: 37.71
-  last_ma: 0
+  last_ma: 15.98
   early_interval: Priabonian
   late_interval: Burdigalian
   pbdb_occurrences: 38
-  note: ''
+  note: Last appearance taken as the end of the Burdigalian, the latest interval of its PBDB occurrences.
 species:
 - name: Paraceratherium asiaticum
   authority: (Borissiak 1923)
@@ -393,4 +393,6 @@ curation:
   notes:
   - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
     from the sources; holotype; material; biology; completeness.'
+  - 'Check: the harvest flagged this genus as living (PBDB extant flag); it is extinct, last_ma set to the end of
+    its last PBDB interval.'
   reviews: []

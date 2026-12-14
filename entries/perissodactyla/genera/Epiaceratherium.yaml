@@ -7,17 +7,17 @@ authority: Borissiak 1915
 type_species: ''
 type_species_note: ''
 summary: Epiaceratherium is a living genus of Rhinocerotidae with 4 living species in the sources.
-extant: true
+extant: false
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
 age:
   first_ma: 41.03
-  last_ma: 0
+  last_ma: 15.98
   early_interval: Bartonian
   late_interval: Burdigalian
   pbdb_occurrences: 7
-  note: ''
+  note: Last appearance taken as the end of the Burdigalian, the latest interval of its PBDB occurrences.
 species:
 - name: Epiaceratherium bolcense
   authority: Abel 1910
@@ -167,4 +167,6 @@ curation:
   notes:
   - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
     from the sources; holotype; material; biology; completeness.'
+  - 'Check: the harvest flagged this genus as living (PBDB extant flag); it is extinct, last_ma set to the end of
+    its last PBDB interval.'
   reviews: []
