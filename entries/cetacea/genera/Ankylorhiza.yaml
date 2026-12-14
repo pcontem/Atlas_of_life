@@ -7,17 +7,17 @@ authority: Boessenecker et al. 2020
 type_species: ''
 type_species_note: ''
 summary: Ankylorhiza is a living genus of Agorophiidae with 2 living species in the sources.
-extant: true
+extant: false
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
 age:
   first_ma: 33.9
-  last_ma: 0
+  last_ma: 5.333
   early_interval: Rupelian
   late_interval: Messinian
   pbdb_occurrences: 9
-  note: ''
+  note: Last appearance taken as the end of the Messinian, the latest interval of its PBDB occurrences.
 species:
 - name: Ankylorhiza serratidens
   authority: Boessenecker 2026
@@ -158,4 +158,6 @@ curation:
   notes:
   - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
     from the sources; holotype; material; biology; completeness.'
+  - 'Check: the harvest flagged this genus as living (PBDB extant flag); it is extinct, last_ma set to the end of
+    its last PBDB interval.'
   reviews: []
