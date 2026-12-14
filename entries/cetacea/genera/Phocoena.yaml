@@ -254,6 +254,16 @@ formations:
   occurrences: 1
   ma: [3.6, 5.333]
   id: goose-creek-united-states
+distribution:
+  summary: ''
+  countries: [BE, BG, CA, DE, DK, FI, FR, GB, IE, NL, 'NO', PT, SE, UA, US]
+  introduced: []
+  records: 477871
+  gbif_key: 2440664
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-14: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -362,6 +372,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Phocoena”. English Wikipedia, revision 1347482520.
   url: https://en.wikipedia.org/w/index.php?title=Phocoena&oldid=1347482520
+- kind: database
+  text: GBIF.org — occurrence records of Phocoena per country (GBIF occurrence search, downloaded 2026-12-14).
+  url: https://www.gbif.org/species/2440664
 curation:
   status: draft
   origin: ai-draft

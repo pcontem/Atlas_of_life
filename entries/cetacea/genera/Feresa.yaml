@@ -113,6 +113,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-whaling-survey-tanzania
+distribution:
+  summary: ''
+  countries: [AU, BR, GF, GP, GU, MG, MQ, MX, NC, PF, RE, SC, TW, US, YT, ZA]
+  introduced: []
+  records: 600
+  gbif_key: 2440529
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-14: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -222,6 +232,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Pygmy killer whale”. English Wikipedia, revision 1384639252.
   url: https://en.wikipedia.org/w/index.php?title=Pygmy_killer_whale&oldid=1384639252
+- kind: database
+  text: GBIF.org — occurrence records of Feresa per country (GBIF occurrence search, downloaded 2026-12-14).
+  url: https://www.gbif.org/species/2440529
 curation:
   status: draft
   origin: ai-draft

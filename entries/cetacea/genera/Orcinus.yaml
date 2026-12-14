@@ -339,6 +339,17 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-jortveit-norway
+distribution:
+  summary: ''
+  countries: [AQ, AR, AU, BR, CA, CL, DK, EC, ES, FK, FO, FR, GB, GL, GP, GS, IE, IS, JP, MA, MX, NL, 'NO', NZ,
+    PM, PT, RU, SE, SJ, TF, US, VE, ZA]
+  introduced: []
+  records: 38519
+  gbif_key: 2440482
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-14: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -460,6 +471,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Orcinus”. English Wikipedia, revision 1382748867.
   url: https://en.wikipedia.org/w/index.php?title=Orcinus&oldid=1382748867
+- kind: database
+  text: GBIF.org — occurrence records of Orcinus per country (GBIF occurrence search, downloaded 2026-12-14).
+  url: https://www.gbif.org/species/2440482
 curation:
   status: draft
   origin: ai-draft

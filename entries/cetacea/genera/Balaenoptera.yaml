@@ -997,6 +997,16 @@ formations:
   occurrences: 1
   ma: [5.333, 7.246]
   id: parana-argentina
+distribution:
+  summary: ''
+  countries: [AQ, AU, CA, CL, EC, ES, FR, GB, GS, IE, IS, IT, MX, 'NO', PM, PT, SJ, US]
+  introduced: []
+  records: 560980
+  gbif_key: 2440708
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-14: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -1118,6 +1128,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Balaenoptera”. English Wikipedia, revision 1385146207.
   url: https://en.wikipedia.org/w/index.php?title=Balaenoptera&oldid=1385146207
+- kind: database
+  text: GBIF.org — occurrence records of Balaenoptera per country (GBIF occurrence search, downloaded 2026-12-14).
+  url: https://www.gbif.org/species/2440708
 curation:
   status: draft
   origin: ai-draft
