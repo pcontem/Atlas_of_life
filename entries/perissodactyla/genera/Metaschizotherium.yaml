@@ -1,0 +1,77 @@
+name: Metaschizotherium
+rank: genus
+parent: chalicotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: von Koenigswald 1932
+type_species: Metaschizotherium henningi
+type_species_note: The only valid species listed by PBDB.
+summary: Metaschizotherium is an extinct genus of Chalicotheriidae from the Zanclean–Piacenzian of South Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 2.58
+  early_interval: Zanclean
+  late_interval: Piacenzian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Metaschizotherium henningi
+  authority: (Dietrich 1942)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Makapansgat
+  group: ''
+  members: ['"3, 4, & 5"']
+  country: South Africa
+  regions: []
+  interval: Pliocene
+  occurrences: 1
+  ma: [2.58, 5.333]
+  id: makapansgat-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/28f8e6a2-0b5c-430b-a83b-067984ce4546/vector.svg
+  png: https://images.phylopic.org/images/28f8e6a2-0b5c-430b-a83b-067984ce4546/raster/512x411.png
+  page: https://www.phylopic.org/images/28f8e6a2-0b5c-430b-a83b-067984ce4546
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Moropus elatus
+  matched: Chalicotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. Geraads, E. Tsoukala, and N. Spassov. 2007. A skull of Ancylotherium (Chalicotheriidae, Mammalia) from
+    the late Miocene of Thermopigi (Serres, N. Greece) and the relationships of the genus. Journal of Vertebrate
+    Paleontology 27(2):461-466
+- kind: literature
+  text: 'Coombs, Margery C. 2009. The chalicothere Metaschizotherium bavaricum (Perissodactyla, Chalicotheriidae,
+    Schizotheriinae) from the Miocene (MN5) Lagerstatte of Sandelzhausen (Germany): description, comparison, and
+    paleoecological significance. Paläontologische Zeitschrift 83(1): 85–129. doi:10.1007/s12542-009-0004-x'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Metaschizotherium (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Metaschizotherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Metaschizotherium”. English Wikipedia, revision 1384668439.
+  url: https://en.wikipedia.org/w/index.php?title=Metaschizotherium&oldid=1384668439
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,84 @@
+name: Iberolophus
+rank: genus
+parent: palaeotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Badiola and Cuesta 2008
+type_species: ''
+type_species_note: ''
+summary: Iberolophus is an extinct genus of Palaeotheriidae from the Bartonian–Priabonian of Spain with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 33.9
+  early_interval: Bartonian
+  late_interval: Priabonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Iberolophus arabensis
+  authority: Badiola and Cuesta 2008
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: ''
+- name: Iberolophus jimenezi
+  authority: Badiola and Cuesta 2008
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: ''
+formations:
+- formation: Mazaterón
+  group: ''
+  members: []
+  country: Spain
+  regions: [Castilla y Leon]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: mazateron-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: [Basque County]
+  interval: MP 18
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: unnamed-zambrana-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b/vector.svg
+  png: https://images.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b/raster/512x379.png
+  page: https://www.phylopic.org/images/ada31dce-609c-459b-b51b-e28277079f8b
+  attribution: Mary Harrsch (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Hyracotherium leporinum
+  matched: Palaeotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Badiola and M.-A. Cuesta. 2008. New endemic Eocene equoids from the Iberian Peninsula (western Europe).
+    Journal of Vertebrate Paleontology 28(4):1149-1161
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Iberolophus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Iberolophus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

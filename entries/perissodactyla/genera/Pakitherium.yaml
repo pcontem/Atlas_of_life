@@ -1,0 +1,69 @@
+name: Pakitherium
+rank: genus
+parent: rhinocerotoidea
+incertae_sedis: true
+placement_note: PBDB places it in Rhinocerotoidea without a family.
+authority: Malkani et al. 2013
+type_species: Pakitherium shagalai
+type_species_note: The only valid species.
+summary: Pakitherium is an extinct genus from the Ypresian–Priabonian of Pakistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pakitherium shagalai
+  authority: Malkani et al. 2013
+  first_ma: 56
+  last_ma: 33.9
+  interval: Ypresian–Priabonian
+  reference: original description
+formations:
+- formation: Shagala
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [Balochistan]
+  interval: Eocene
+  occurrences: 1
+  ma: [33.9, 56.0]
+  id: shagala-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e/vector.svg
+  png: https://images.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e/raster/512x288.png
+  page: https://www.phylopic.org/images/a53719a5-267a-425e-8b4b-a0f46604a73e
+  attribution: Charles R. Knight (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hyracodon
+  matched: Rhinocerotoidea
+  genus_level: false
+sources:
+- kind: original
+  text: "M. S. Malkani, M. S. I. Dhantor, A. Latif, and H. M. Saeed. 2013. New remains of Basilosauridae-the giant\
+    \ basal whale, and baluchithere-the giant rhinoceros discovered from Balochistan Province (Pakistan)\r\n. Sindh\
+    \ University Research Journal (Science Series) 45(A-1):177-188"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pakitherium (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pakitherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

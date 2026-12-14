@@ -1,0 +1,89 @@
+name: Kronokotherium
+rank: genus
+parent: desmostylia
+incertae_sedis: false
+placement_note: ''
+authority: Pronina 1957
+type_species: Kronokotherium brevimaxillare
+type_species_note: The only valid species.
+summary: Kronokotherium is an extinct genus from the Chattian–Messinian of Russia, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 5.333
+  early_interval: Chattian
+  late_interval: Messinian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Kronokotherium brevimaxillare
+  authority: Pronina 1957
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: original description
+formations:
+- formation: Pysht
+  group: ''
+  members: []
+  country: United States
+  regions: [Washington]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: pysht-united-states
+- formation: Clallam
+  group: ''
+  members: []
+  country: United States
+  regions: [Washington]
+  interval: Aquitanian
+  occurrences: 1
+  ma: [20.45, 23.04]
+  id: clallam-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: unnamed-raktinskaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1312a89c-25ac-4fb8-85cc-eebc84329c28/vector.svg
+  png: https://images.phylopic.org/images/1312a89c-25ac-4fb8-85cc-eebc84329c28/raster/512x279.png
+  page: https://www.phylopic.org/images/1312a89c-25ac-4fb8-85cc-eebc84329c28
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Desmostylus
+  matched: Desmostylia
+  genus_level: false
+sources:
+- kind: original
+  text: I. G. Pronina. 1957. A new representative of Desmostylides Kronokotherium brevimaxillare gen. nov. sp. nov.
+    from Miocene deposits at the Kamchatka Peninsula. Doklady Akademii Nauk SSSR, NS 117:310-312
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kronokotherium (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kronokotherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kronokotherium”. English Wikipedia, revision 1354740313.
+  url: https://en.wikipedia.org/w/index.php?title=Kronokotherium&oldid=1354740313
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

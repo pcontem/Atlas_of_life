@@ -1,22 +1,69 @@
 id: ogallala-united-states
 name: Ogallala
 rank: formation
-group: ''
+group: Ogallala
 country: United States
-regions: [Kansas, Oklahoma]
+regions:
+- Alabama
+- Arizona
+- California
+- Colorado
+- Florida
+- Idaho
+- Indiana
+- Kansas
+- Louisiana
+- Montana
+- Nebraska
+- Nevada
+- New Mexico
+- Oklahoma
+- Oregon
+- South Carolina
+- South Dakota
+- Tennessee
+- Texas
 location:
-  lat: 36.7
-  lng: -99.652
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  lat: 35.889
+  lng: -99.761
+  basis: median of 28 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 16.3
+  first_ma: 23.04
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"floodplain"', '"channel"']
-lithology: [not reported, sandstone, siltstone]
-pbdb_collections: ['18237', '18304', '18449', '18450', '18451', '70119', '170185', '170191', '170193', '170197',
-  '191555']
-includes: []
+environment: [terrestrial indet., '"floodplain"', pond, '"channel"']
+lithology: [not reported, sandstone, marl, siltstone]
+pbdb_collections:
+- '18094'
+- '18237'
+- '18298'
+- '18304'
+- '18340'
+- '18342'
+- '18358'
+- '18415'
+- '18449'
+- '18450'
+- '18451'
+- '70119'
+- '79633'
+- '110829'
+- '170180'
+- '170181'
+- '170182'
+- '170183'
+- '170185'
+- '170186'
+- '170187'
+- '170191'
+- '170193'
+- '170194'
+- '170197'
+- '170203'
+- '178780'
+- '191555'
+includes:
+- PBDB collection “Ogallala Beach” has no formation but is a locality of the Ogallala.
 summary: ''
 paleoenvironment: ''
 sources:

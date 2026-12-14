@@ -17,22 +17,27 @@ regions:
 - Ioannina
 - Kassandra
 - Kavala
+- Kilkis
 - Kozani
 - Lesvos
 - Peloponnesus
+- Peloponnisos
+- Rhodes
 - Samos Island
+- Thessalia
 - Thessaloniki
+- Thessaly
 location:
-  lat: 37.99
-  lng: 23.621
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 37.989
+  lng: 23.612
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
-  last_ma: 0.0117
+  last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
-lithology: [sandstone]
-pbdb_collections: ['182753']
+environment: [fissure fill, cave]
+lithology: [sandstone, not reported]
+pbdb_collections: ['182753', '203846']
 includes: []
 summary: ''
 paleoenvironment: ''

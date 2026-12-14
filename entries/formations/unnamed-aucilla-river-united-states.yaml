@@ -9,6 +9,7 @@ regions:
 - Arizona
 - Arkansas
 - California
+- Colorado
 - Florida
 - Georgia
 - Idaho
@@ -16,6 +17,7 @@ regions:
 - Indiana
 - Iowa
 - Kansas
+- Kentucky
 - Louisiana
 - Maryland
 - Massachusetts
@@ -34,6 +36,7 @@ regions:
 - Ohio
 - Oklahoma
 - Oregon
+- 'Oregon '
 - Pennsylvania
 - South Carolina
 - South Dakota
@@ -43,17 +46,18 @@ regions:
 - Virginia
 - Washington
 - West Virginia
+- Wyoming
 location:
-  lat: 30.109
-  lng: -83.978
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 30.133
+  lng: -83.967
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., marine indet.]
-lithology: [not reported]
-pbdb_collections: ['74294', '150575']
+environment: [fluvial indet., marine indet., pond]
+lithology: [not reported, sandstone]
+pbdb_collections: ['74294', '74361', '150575']
 includes: []
 summary: ''
 paleoenvironment: ''

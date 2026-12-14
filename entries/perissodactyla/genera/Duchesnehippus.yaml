@@ -1,0 +1,79 @@
+name: Duchesnehippus
+rank: genus
+parent: equidae
+incertae_sedis: false
+placement_note: ''
+authority: Peterson 1932
+type_species: Duchesnehippus intermedius
+type_species_note: The only valid species.
+summary: Duchesnehippus is an extinct genus of Equidae from the Lutetian–Priabonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 45.9
+  last_ma: 37
+  early_interval: Lutetian
+  late_interval: Priabonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Duchesnehippus intermedius
+  authority: (Peterson 1932)
+  first_ma: 45.9
+  last_ma: 37
+  interval: Lutetian–Priabonian
+  reference: original description
+formations:
+- formation: Slim Buttes
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Duchesnean
+  occurrences: 2
+  ma: [37.0, 39.7]
+  id: slim-buttes-united-states
+- formation: Duchesne River
+  group: ''
+  members: [Dry Gulch Creek]
+  country: United States
+  regions: [Utah]
+  interval: Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: duchesne-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/5a4c2499-1363-4a6c-b5ab-ce1e215f7bd7/vector.svg
+  png: https://images.phylopic.org/images/5a4c2499-1363-4a6c-b5ab-ce1e215f7bd7/raster/512x268.png
+  page: https://www.phylopic.org/images/5a4c2499-1363-4a6c-b5ab-ce1e215f7bd7
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sifrhippus sandrae
+  matched: Equidae
+  genus_level: false
+sources:
+- kind: original
+  text: O. A. Peterson. 1932. New species from the Oligocene of the Uinta. Annals of Carnegie Museum 21(2):61-78
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Duchesnehippus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Duchesnehippus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Epihippus”. English Wikipedia, revision 1384668395.
+  url: https://en.wikipedia.org/w/index.php?title=Epihippus&oldid=1384668395
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

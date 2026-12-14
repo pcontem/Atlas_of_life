@@ -1,21 +1,40 @@
 id: white-river-united-states
 name: White River
 rank: formation
-group: ''
+group: Vieja, White River
 country: United States
-regions: [Colorado, Wyoming]
+regions: [California, Colorado, Montana, Nebraska, North Dakota, South Dakota, Texas, Wyoming]
 location:
-  lat: 42.05
-  lng: -105.983
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 43.2
+  lng: -107.1
+  basis: median of 18 PBDB collections that yielded the atlas genera
 age:
   first_ma: 37.0
   last_ma: 29.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['13296', '16960', '16961', '16962', '16977', '17426']
-includes: []
+lithology: [not reported, siltstone]
+pbdb_collections:
+- '13296'
+- '16896'
+- '16903'
+- '16906'
+- '16908'
+- '16920'
+- '16922'
+- '16923'
+- '16960'
+- '16961'
+- '16962'
+- '16963'
+- '16964'
+- '16977'
+- '16993'
+- '17064'
+- '17426'
+- '156988'
+includes:
+- PBDB collection “Bates Hole Upper White River 2” has no formation but is a locality of the White River.
 summary: ''
 paleoenvironment: ''
 sources:

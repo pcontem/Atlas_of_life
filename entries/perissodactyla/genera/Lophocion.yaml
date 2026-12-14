@@ -1,0 +1,84 @@
+name: Lophocion
+rank: genus
+parent: phenacodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Wang and Tong 1997
+type_species: ''
+type_species_note: ''
+summary: Lophocion is an extinct genus of Phenacodontidae from the Thanetian–Ypresian of China, United States with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 57.5
+  last_ma: 48.07
+  early_interval: Thanetian
+  late_interval: Ypresian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lophocion asiaticus
+  authority: Wang and Tong 1997
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Lophocion grangeri
+  authority: Bai et al. 2019
+  first_ma: 57.5
+  last_ma: 56
+  interval: Thanetian
+  reference: ''
+formations:
+- formation: Wutu
+  group: ''
+  members: []
+  country: China
+  regions: [Shandong]
+  interval: Early Eocene
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: wutu-china
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Clarkforkian
+  occurrences: 1
+  ma: [56.0, 57.5]
+  id: willwood-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4d15d8a6-f816-4704-acb0-847500908903/vector.svg
+  png: https://images.phylopic.org/images/4d15d8a6-f816-4704-acb0-847500908903/raster/512x197.png
+  page: https://www.phylopic.org/images/4d15d8a6-f816-4704-acb0-847500908903
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Phenacodontidae
+  matched: Phenacodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. Wang and Y. Tong. 1997. A new phenacodontid condylarth (Mammalia) from the Early Eocene of the Wutu Basin,
+    Shandong. Vertebrata PalAsiatica 35(4):283-289
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lophocion (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lophocion
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
