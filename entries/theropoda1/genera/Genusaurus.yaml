@@ -1,16 +1,19 @@
 name: Genusaurus
 rank: genus
-parent: brachyrostra
+parent: ceratosauria
 incertae_sedis: true
-placement_note: PBDB places it in Majungasaurini; the position of this French Early Cretaceous abelisaurid within
-  Abelisauridae varies between studies.
+placement_note: 'Position has varied: Coelophysoidea in the original description (1995), Noasauridae in Carrano
+  and Sampson (2008), Noasauridae or Abelisauridae in later analyses, and Furileusauria in a 2025 re-examination
+  of the holotype by Buffetaut. PBDB places it in Majungasaurini.'
 authority: Accarie et al. 1995
 type_species: Genusaurus sisteronis
 type_species_note: ''
-summary: Albian abelisaurid from France whose name means knee lizard.
+summary: Small Albian abelisaurid from Sisteron, France, whose name, knee lizard, refers to the large crest on its
+  shin.
 size:
   length_m: [3.0, 3.6]
-  note: Length estimates 3-3.6 m, mass 35-130 kg, according to the cited Wikipedia revision.
+  note: Originally estimated at 3.16 m and 129.6 kg (from the 38 cm thighbone); later estimates give about 3 m and
+    35-50 kg, and 3.6 m was estimated in 2016, according to the cited Wikipedia revision.
   mass_kg: [35.0, 129.6]
 spotlight:
   oddity: 0
@@ -42,11 +45,13 @@ formations:
   ma: [106.3, 110.1]
   id: marnes-bleues-france
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: MNHN Bev.1, a partial skeleton found in 1984-1986 — Bevons Beds (Albian), near Sisteron, France.
+  material: 'Only the holotype: seven partial dorsal vertebrae, pieces of the sacrum, ilium and pubis, a thighbone,
+    the upper ends of the shinbone and fibula, and a metatarsal.'
   completeness: fragmentary
   exceptional: ''
-biology: Not given in the sources used.
+biology: It had elongated dorsal vertebrae, a strongly fused pelvis and a shinbone crest that projected far forward
+  and curved upwards.
 images: []
 silhouette:
   src: https://images.phylopic.org/images/1730665f-ffb8-4026-b9a6-e36ba92bbc24/vector.svg
@@ -83,5 +88,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Holotype, material and biology taken from the cited Wikipedia revision, not checked against the naming paper.
+  - 'Review the parent: the sources variously support Noasauridae, a majungasaurine abelisaurid and Furileusauria.'
+  - 'Moved out of Brachyrostra (2026-12-14) on the basis of the English Wikipedia revision: majungasaurines and
+    disputed forms are not brachyrostrans; check against the phylogenetic studies it cites.'
   reviews: []

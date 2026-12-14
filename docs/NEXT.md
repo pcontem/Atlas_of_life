@@ -659,3 +659,24 @@ Open for the owner:
   (the last two are PBDB synonyms of Chasmatosuchus); check each against recent literature (M1).
 - Ancistrodon (age Ypresian in PBDB, no Wikipedia text), Soumyasaurus and Rewasaurus (no Wikipedia text): placement and age are pending.
 - Clade texts were written from the cited Wikipedia revisions; Teraterpetidae has no article and needs a literature source.
+
+## Data quality, nightly pass of 2026-12-14
+
+Done: map images removed from the genus entries; unrelated pictures, homonym silhouettes and wrong English Wikipedia citations
+removed where found.
+
+Still open:
+- **Homonym pictures.** Genera whose name is also a plant, person, place or thing (mostly living birds) took pictures from the
+  Commons category of that other subject. The pass found them by file type and by wrong article; photographs filed as JPEG in
+  other entries were not all looked at. Check living genera whose image file names mention neither the genus nor a species.
+- **Silhouettes.** Only silhouettes whose `depicts` differs from the genus name were checked; one of the same name can still be a
+  homonym. The harvest scripts should reject matches outside the genus's class.
+- **Harvest.** `harvest.py` accepts disambiguation pages and homonym articles; it should verify the page is about the genus.
+- **Calliope (aves7), Triglyphus (synapsida2).** The only cited source was the wrong article: find a source or move the name out.
+- **Caccabis (aves1).** Not written: PBDB lists it, but it is commonly treated as a synonym of *Alectoris*; no source for that
+  was verified.
+- **Abelisaurids.** Majungasaurinae (Tortosa 2014) has no clade entry; its genera sit directly in Abelisauridae.
+- **Theropoda I.** Kurupi, Niebla and Thanos: the harvested Wikipedia page is another subject; rewrite from the naming papers.
+  Quilmesaurus may be a nomen dubium (M1).
+- **Maps.** Removed: every map found among files named as maps or ranges and among PNG/SVG/GIF `photo` and `fossil` images.
+  Not checked: JPEG maps with neutral file names, and PNG images of kind `life` or `skeletal`.

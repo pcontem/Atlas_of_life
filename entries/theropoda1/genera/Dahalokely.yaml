@@ -1,17 +1,19 @@
 name: Dahalokely
 rank: genus
-parent: brachyrostra
+parent: ceratosauria
 incertae_sedis: true
-placement_note: Described as an abelisauroid (Farke and Sertich 2013); Gianechini et al. 2020 cited in the article
-  treat related forms as furileusaurians.
+placement_note: Position within Abelisauroidea uncertain. The describing analysis (Farke and Sertich 2013) found
+  a basal noasaurid with weak support, as did a 2014 treatment and studies of 2018 and 2022; another 2018 phylogeny
+  grouped it with Rahiolisaurus in Majungasaurinae, and the 2021 description of Llukalkan recovered both as early
+  brachyrostrans.
 authority: Farke and Sertich 2013
 type_species: Dahalokely tokana
 type_species_note: ''
-summary: Turonian abelisauroid from northern Madagascar, discovered in 2007 near Antsiranana.
+summary: Turonian abelisauroid from northern Madagascar, known from vertebrae and ribs of a subadult.
 size:
   length_m: [3.5, 5.6]
-  note: 3.5-3.8 m assuming an abelisaurid build, 4.2-5.6 m if built like a noasaurid, according to the cited Wikipedia
-    revision.
+  note: 3.5 m assuming an abelisaurid build, 4.2-5.6 m with the longer build of a noasaurid, and 3.8 m in a 2016
+    estimate, according to the cited Wikipedia revision. The only known individual is a subadult.
 spotlight:
   oddity: 0
   oddity_why: ''
@@ -42,11 +44,15 @@ formations:
   ma: [89.8, 93.9]
   id: ambolafotsy-madagascar
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: UA 9855, a partial skeleton of a subadult without the skull (vertebrae and ribs) — informally named
+    Ambolafotsy Formation, Diego Basin, near Antsiranana, Madagascar.
+  material: 'Only the holotype: the fifth neck vertebra, dorsal vertebrae 1, 2 and 6 to 9, and ribs and rib fragments,
+    with tentative positions. Not articulated, but found less than a metre apart and taken to be one individual.'
   completeness: fragmentary
   exceptional: ''
-biology: Not given in the sources used.
+biology: A carnivorous abelisauroid whose vertebrae and ribs show features of both abelisaurids and noasaurids.
+  It is the only dinosaur known from Madagascar from the time when the island had separated from the rest of Gondwana
+  but was still joined to India.
 images:
 - kind: life
   file: Dahalokely restoration.jpg
@@ -94,5 +100,9 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Holotype, material and biology taken from the cited Wikipedia revision, not checked against the naming paper.
+  - Analyses disagree between Noasauridae and Abelisauridae, so under rule M2 the parent (brachyrostra) should probably
+    be a more inclusive clade; review the placement.
+  - 'Moved out of Brachyrostra (2026-12-14) on the basis of the English Wikipedia revision: majungasaurines and
+    disputed forms are not brachyrostrans; check against the phylogenetic studies it cites.'
   reviews: []

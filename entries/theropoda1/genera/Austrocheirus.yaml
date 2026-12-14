@@ -1,13 +1,15 @@
 name: Austrocheirus
 rank: genus
-parent: noasauridae
+parent: averostra
 incertae_sedis: true
-placement_note: Described as an abelisauroid (Ezcurra et al. 2010); later studies find it a noasaurid or leave it
-  unresolved.
+placement_note: Described as an abelisauroid (Ezcurra et al. 2010); Rauhut (2012) and later material leave it as
+  a theropod of uncertain position, within Averostra; Hendrickx et al. (2024) recover it in Berthasauridae, outside
+  Noasauridae.
 authority: Ezcurra et al. 2010
 type_species: Austrocheirus isasii
 type_species_note: ''
-summary: Late Cretaceous theropod from Patagonia named in 2010, whose name means southern hand.
+summary: Medium-sized theropod from the Late Cretaceous of Patagonia, Argentina, of disputed relationships; its
+  name means southern hand.
 size:
   length_m: [5.5, 6.5]
   note: Estimated 5.5-6.5 m, according to the cited Wikipedia revision.
@@ -41,11 +43,14 @@ formations:
   ma: [72.2, 83.6]
   id: cerro-fortaleza-argentina
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: Partial skeleton with hand bones, a tibia, bones of the axial skeleton and a foot bone, plus a partial
+    ulna, a hand claw and a metatarsal; found in 2002 in the Pari Aike Formation, Argentina (specimen number not
+    given in the sources used).
+  material: Only the holotype.
   completeness: fragmentary
   exceptional: ''
-biology: Not given in the sources used.
+biology: A medium-sized theropod. If it is an abelisauroid, it would be the first mid-sized one known without the
+  shortened forelimbs of other members of that group.
 images:
 - kind: skeletal
   file: AustrocheirusSkelWiki.png
@@ -93,5 +98,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Text rests on the cited Wikipedia revision; not checked against the naming paper.
+  - 'Parent moved from Noasauridae to Averostra: the cited revision reports no analysis placing it among noasaurids.'
+  - The cited revision names the Pari Aike Formation; the entry formation follows PBDB (Cerro Fortaleza).
+  - Ezcurra et al. 2010 appears twice in the sources (original and literature); merge.
   reviews: []

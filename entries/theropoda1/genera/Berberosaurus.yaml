@@ -1,13 +1,15 @@
 name: Berberosaurus
 rank: genus
-parent: ceratosauridae
+parent: ceratosauria
 incertae_sedis: true
-placement_note: Original description called it a basal abelisauroid; later analyses place it among ceratosaurs or
-  neotheropods; Wikipedia says possibly a ceratosaur.
+placement_note: 'Analyses disagree: basal abelisauroid (Allain et al. 2007), basal ceratosaur (Carrano and Sampson
+  2008), unresolved with Ceratosaurus and Abelisauroidea (Ezcurra et al. 2010), sister of Saltriovenator (2018);
+  one (Xu et al. 2009) puts it among dilophosaurids.'
 authority: Allain et al. 2007
 type_species: Berberosaurus liassicus
 type_species_note: ''
-summary: Toarcian neotheropod from the Azilal Formation of Morocco, possibly a ceratosaur.
+summary: Early Jurassic theropod from Morocco, possibly the oldest known ceratosaur, based on a partial skeleton
+  without a described skull.
 size:
   length_m: [4.58, 5.0]
   note: Estimated 4.58-5 m and 300 kg, according to the cited Wikipedia revision.
@@ -42,11 +44,15 @@ formations:
   ma: [174.7, 192.9]
   id: toundoute-group-morocco
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
-  completeness: fragmentary
+  holotype: 'Associated partial skeleton, without skull, of a subadult (Muséum d''Histoire Naturelle de Marrakech,
+    MHNM-Pt numbers): a neck vertebra, part of the sacrum, a metacarpal, a femur, both tibiae in part and a fibula;
+    Toundoute, Ouarzazate, Morocco.'
+  material: The associated skeleton, plus part of another femur (MHNM-To1-218). Further material from the same area,
+    including skull bones and teeth, is reported to be under study.
+  completeness: partial
   exceptional: ''
-biology: Not given in the sources used.
+biology: A bipedal carnivore with a highly pneumatic neck vertebra. It was found in mudflow bone beds with the sauropod
+  Tazoudasaurus, in river channel and floodplain deposits of a region with alternating wet and dry seasons.
 images:
 - kind: life
   file: Berberosaurus life restoration 2019.jpg
@@ -94,5 +100,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Text rests on the cited Wikipedia revision; not checked against the naming paper.
+  - 'Parent moved from Ceratosauridae to Ceratosauria: no analysis in the cited revision places it in that family.'
   reviews: []
