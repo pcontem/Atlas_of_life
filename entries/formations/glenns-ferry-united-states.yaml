@@ -42,16 +42,33 @@ regions:
 - Wisconsin
 - Wyoming
 location:
-  lat: 43.0
-  lng: -116.25
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 43.6
+  lng: -116.8
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 5.333
   last_ma: 0.21
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet., '"floodplain"']
 lithology: [not reported]
-pbdb_collections: ['19768', '19808', '19915', '19916', '20343', '181255']
+pbdb_collections:
+- '19767'
+- '19768'
+- '19770'
+- '19773'
+- '19777'
+- '19786'
+- '19793'
+- '19794'
+- '19798'
+- '19800'
+- '19803'
+- '19808'
+- '19915'
+- '19916'
+- '19921'
+- '20343'
+- '181255'
 includes:
 - PBDB collection “Glenns Ferry (Bruneau Formation)” has no formation but is a locality of the Glenns Ferry.
 summary: ''

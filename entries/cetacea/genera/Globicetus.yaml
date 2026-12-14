@@ -1,0 +1,80 @@
+name: Globicetus
+rank: genus
+parent: ziphiidae
+incertae_sedis: false
+placement_note: ''
+authority: Bianucci et al. 2013
+type_species: Globicetus hiberus
+type_species_note: The only valid species.
+summary: Globicetus is an extinct genus of Ziphiidae from the Messinian–Zanclean of Portugal, Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 7.246
+  last_ma: 3.6
+  early_interval: Messinian
+  late_interval: Zanclean
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Globicetus hiberus
+  authority: Bianucci et al. 2013
+  first_ma: 7.246
+  last_ma: 3.6
+  interval: Messinian–Zanclean
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: []
+  interval: Messinian–Zanclean
+  occurrences: 2
+  ma: [3.6, 7.246]
+  id: [unnamed-ieo-dr26-026-spain, unnamed-tourinan-cape-near-spain]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Portugal
+  regions: []
+  interval: Messinian–Zanclean
+  occurrences: 1
+  ma: [3.6, 7.246]
+  id: unnamed-nazare-canyon-portugal
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2c27b37e-baa8-467f-861c-10309de215ba/vector.svg
+  png: https://images.phylopic.org/images/2c27b37e-baa8-467f-861c-10309de215ba/raster/512x142.png
+  page: https://www.phylopic.org/images/2c27b37e-baa8-467f-861c-10309de215ba
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Tasmacetus shepherdi
+  matched: Ziphiidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. Bianucci, I. Miján, and O. Lambert. 2013. Bizarre fossil beaked whales (Odontoceti, Ziphiidae) fished
+    from the Atlantic Ocean floor off the Iberian Peninsula. Geodiversitas 35(1):105-153
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Globicetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Globicetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Globicetus”. English Wikipedia, revision 1387308637.
+  url: https://en.wikipedia.org/w/index.php?title=Globicetus&oldid=1387308637
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,11 +3,11 @@ name: Chadron
 rank: formation
 group: White River
 country: United States
-regions: [Colorado, Montana, Nebraska, North Dakota, South Dakota, Wyoming]
+regions: [Colorado, Montana, Nebraska, North Dakota, South Dakota, Texas, Wyoming]
 location:
-  lat: 42.866
-  lng: -103.507
-  basis: median of 42 PBDB collections that yielded the atlas genera
+  lat: 42.858
+  lng: -103.508
+  basis: median of 51 PBDB collections that yielded the atlas genera
 age:
   first_ma: 37.0
   last_ma: 31.8
@@ -16,16 +16,22 @@ environment:
 - terrestrial indet.
 - fluvial-lacustrine indet.
 - fluvial indet.
+- wet floodplain
 - '"channel"'
 - lacustrine indet.
-- wet floodplain
-lithology: [not reported, '"siliciclastic"', siltstone, '"volcaniclastic"']
+lithology: [not reported, '"siliciclastic"', siltstone, tuff]
 pbdb_collections:
 - '16885'
+- '16899'
 - '16900'
 - '16917'
+- '16918'
+- '16929'
 - '16930'
+- '16936'
+- '16937'
 - '16938'
+- '16940'
 - '16941'
 - '16942'
 - '16978'
@@ -37,6 +43,9 @@ pbdb_collections:
 - '17013'
 - '17014'
 - '17033'
+- '17034'
+- '17036'
+- '17040'
 - '17045'
 - '74636'
 - '99591'
@@ -63,7 +72,10 @@ pbdb_collections:
 - '223999'
 - '224000'
 - '230806'
-includes: []
+includes:
+- PBDB collection “Chadron in Place” has no formation but is a locality of the Chadron.
+- PBDB collection “UNSM Sx-14 (Chadron)” has no formation but is a locality of the Chadron.
+- PBDB collection “Warbonnet Creek (Chadron)” has no formation but is a locality of the Chadron.
 summary: ''
 paleoenvironment: ''
 sources:

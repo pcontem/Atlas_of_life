@@ -1,0 +1,71 @@
+name: Ediscetus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Odontoceti without a family.
+authority: Albright et al. 2018
+type_species: Ediscetus osbornei
+type_species_note: The only valid species.
+summary: Ediscetus is an extinct genus from the Rupelian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ediscetus osbornei
+  authority: Albright et al. 2018
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Ashley
+  group: Cooper
+  members: [Givhans Ferry]
+  country: United States
+  regions: [South Carolina]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: ashley-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/vector.svg
+  png: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/raster/512x255.png
+  page: https://www.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab
+  attribution: Srosr2002
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rhaphicetus valenciae
+  matched: Odontoceti
+  genus_level: false
+sources:
+- kind: original
+  text: L. B. Albright, A. E. Sanders, and J. H. Geisler. 2018. An unexpectedly derived odontocete from the Ashley
+    Formation (upper Rupelian) of South Carolina, U.S.A. Journal of Vertebrate Paleontology 38(4):e1482555
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ediscetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ediscetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ediscetus”. English Wikipedia, revision 1371816390.
+  url: https://en.wikipedia.org/w/index.php?title=Ediscetus&oldid=1371816390
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

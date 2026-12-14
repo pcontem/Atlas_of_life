@@ -1,0 +1,68 @@
+name: Palaeophocaena
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Delphinoidea without a family.
+authority: Abel 1905
+type_species: Palaeophocaena andrussowi
+type_species_note: The only valid species.
+summary: Palaeophocaena is an extinct genus from the Serravallian of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 11.63
+  early_interval: Serravallian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Palaeophocaena andrussowi
+  authority: Abel 1905
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: unnamed-taman-peninsula-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4756b392-063c-4841-ac32-06719c9e71f5/vector.svg
+  png: https://images.phylopic.org/images/4756b392-063c-4841-ac32-06719c9e71f5/raster/512x223.png
+  page: https://www.phylopic.org/images/4756b392-063c-4841-ac32-06719c9e71f5
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Leucopleurus acutus
+  matched: Delphinoidea
+  genus_level: false
+sources:
+- kind: original
+  text: O. Abel. 1905. Eine Stammtype der Delphiniden aus dem Miocan der Halbinsel Taman. Jahrbuch der Kaiserlich-Koniglichen
+    Geologischen Reichsanstalt 60:375-388
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeophocaena (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeophocaena
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

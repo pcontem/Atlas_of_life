@@ -1,0 +1,80 @@
+name: Norrisanima
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Panbalaenopteroidea without a family.
+authority: Leslie et al. 2019
+type_species: Norrisanima miocaena
+type_species_note: The only valid species.
+summary: Norrisanima is an extinct genus from the Tortonian–Messinian of Japan, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5.333
+  early_interval: Tortonian
+  late_interval: Messinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Norrisanima miocaena
+  authority: (Kellogg 1922)
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: original description
+formations:
+- formation: Monterey
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: monterey-united-states
+- formation: Funakawa
+  group: ''
+  members: []
+  country: Japan
+  regions: [Akita]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: funakawa-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/vector.svg
+  png: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/raster/512x112.png
+  page: https://www.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetacea
+  matched: Cetacea
+  genus_level: false
+sources:
+- kind: original
+  text: M. S. Leslie, C. M. Peredo, and N. D. Pyenson. 2019. Norrisanima miocaena, a new generic name and redescription
+    of a stem balaenopteroid mysticete (Mammalia, Cetacea) from the Miocene of California. PeerJ 7:e7629
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Norrisanima (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Norrisanima
+- kind: encyclopedia
+  text: Wikipedia contributors. “Norrisanima”. English Wikipedia, revision 1381621889.
+  url: https://en.wikipedia.org/w/index.php?title=Norrisanima&oldid=1381621889
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

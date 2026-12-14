@@ -1,0 +1,95 @@
+name: Pithanodelphis
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Delphinida without a family.
+authority: Abel 1905
+type_species: Pithanodelphis cornutus
+type_species_note: The only valid species.
+summary: Pithanodelphis is an extinct genus from the Langhian–Calabrian of Belgium, Netherlands, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 0.774
+  early_interval: Langhian
+  late_interval: Calabrian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Pithanodelphis cornutus
+  authority: (Du Bus 1872)
+  first_ma: 15.98
+  last_ma: 0.774
+  interval: Langhian–Calabrian
+  reference: original description
+formations:
+- formation: Monterey
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tortonian–Hemphillian
+  occurrences: 3
+  ma: [4.7, 11.63]
+  id: monterey-united-states
+- formation: Calvert
+  group: Chesapeake
+  members: [Plum Point]
+  country: United States
+  regions: [Maryland]
+  interval: Langhian–Serravallian
+  occurrences: 2
+  ma: [11.63, 15.98]
+  id: calvert-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Late Miocene–Late Pliocene
+  occurrences: 1
+  ma: [2.58, 11.63]
+  id: unnamed-anvers-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Netherlands
+  regions: []
+  interval: Messinian–Early Pleistocene
+  occurrences: 1
+  ma: [0.774, 7.246]
+  id: unnamed-domburg-netherlands
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/vector.svg
+  png: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/raster/512x154.png
+  page: https://www.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Parapontoporia sternbergi
+  matched: Delphinida
+  genus_level: false
+sources:
+- kind: original
+  text: O. Abel. 1905. Les Odontocètes du Boldérien (Miocène Supérieur) D'Anvers. Mémoires du Musée royal D'Histoire
+    Naturelle de Belgique 3:1-155
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pithanodelphis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pithanodelphis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

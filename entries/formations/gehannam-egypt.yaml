@@ -3,19 +3,48 @@ name: Gehannam
 rank: formation
 group: ''
 country: Egypt
-regions: []
+regions: [Fayum]
 location:
   lat: 29.301
-  lng: 30.052
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lng: 30.056
+  basis: median of 23 PBDB collections that yielded the atlas genera
 age:
   first_ma: 41.03
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet., coastal indet.]
-lithology: ['"shale"']
-pbdb_collections: ['47934', '124905']
-includes: []
+environment:
+- offshore
+- coastal indet.
+- marine indet.
+- open shallow subtidal
+- marginal marine indet.
+lithology: ['"shale"', claystone, mudstone]
+pbdb_collections:
+- '13103'
+- '13402'
+- '13403'
+- '47934'
+- '124905'
+- '124990'
+- '124992'
+- '124993'
+- '124994'
+- '125000'
+- '125001'
+- '125002'
+- '125004'
+- '125010'
+- '125015'
+- '125020'
+- '125022'
+- '125023'
+- '125026'
+- '137544'
+- '153755'
+- '164491'
+- '198761'
+includes:
+- PBDB collection “Garet Umm Rigl, Gehannam Formation” has no formation but is a locality of the Gehannam.
 summary: ''
 paleoenvironment: ''
 sources:

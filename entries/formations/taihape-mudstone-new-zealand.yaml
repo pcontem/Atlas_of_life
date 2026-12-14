@@ -5,17 +5,18 @@ group: ''
 country: New Zealand
 regions: [North Island]
 location:
-  lat: -39.678
-  lng: 175.721
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -39.677
+  lng: 175.758
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 3.7
+  first_ma: 5.333
   last_ma: 3.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [marine indet.]
 lithology: [mudstone]
-pbdb_collections: ['175682']
-includes: []
+pbdb_collections: ['74753', '175682']
+includes:
+- PBDB collection “Taihape” has no formation but is a locality of the Taihape Mudstone.
 summary: ''
 paleoenvironment: ''
 sources:

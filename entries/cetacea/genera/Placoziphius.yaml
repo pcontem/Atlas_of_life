@@ -1,0 +1,80 @@
+name: Placoziphius
+rank: genus
+parent: physeteroidea
+incertae_sedis: false
+placement_note: ''
+authority: Van Beneden 1869
+type_species: Placoziphius duboisii
+type_species_note: The only valid species.
+summary: Placoziphius is an extinct genus of Physeteridae from the Aquitanian–Langhian of Austria, Belgium.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 13.82
+  early_interval: Aquitanian
+  late_interval: Langhian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Placoziphius duboisii
+  authority: Van Beneden 1869
+  first_ma: 23.04
+  last_ma: 13.82
+  interval: Aquitanian–Langhian
+  reference: original description
+formations:
+- formation: Berchem
+  group: ''
+  members: [Edegem Sands]
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Aquitanian–Burdigalian
+  occurrences: 2
+  ma: [15.98, 23.04]
+  id: berchem-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: unnamed-leithagebirge-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/vector.svg
+  png: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/raster/512x102.png
+  page: https://www.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eophyseter damarcoi
+  matched: Physeteridae
+  genus_level: false
+sources:
+- kind: original
+  text: P. J. Van Beneden. 1869. Sur un nouveau genre de ziphioide fossil (Placoziphius), trouve a Edeghem, pres
+    d'Anvers. Memoires de L'Academie Royale des Sciences, des Lettres et des Beaux-arts de Belgique 28:2-12
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Placoziphius (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Placoziphius
+- kind: encyclopedia
+  text: Wikipedia contributors. “Placoziphius”. English Wikipedia, revision 1346356438.
+  url: https://en.wikipedia.org/w/index.php?title=Placoziphius&oldid=1346356438
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

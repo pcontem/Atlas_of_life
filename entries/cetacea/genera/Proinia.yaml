@@ -1,0 +1,69 @@
+name: Proinia
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Odontoceti without a family.
+authority: True 1909
+type_species: Proinia patagonica
+type_species_note: The only valid species.
+summary: Proinia is an extinct genus from the Aquitanian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 20.45
+  early_interval: Aquitanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Proinia patagonica
+  authority: True 1909
+  first_ma: 23.04
+  last_ma: 20.45
+  interval: Aquitanian
+  reference: original description
+formations:
+- formation: Monte Leon
+  group: ''
+  members: []
+  country: Argentina
+  regions: []
+  interval: Aquitanian
+  occurrences: 1
+  ma: [20.45, 23.04]
+  id: monte-leon-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/vector.svg
+  png: https://images.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab/raster/512x255.png
+  page: https://www.phylopic.org/images/078d9085-8d61-4dcf-95c8-58ec145ae9ab
+  attribution: Srosr2002
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Rhaphicetus valenciae
+  matched: Odontoceti
+  genus_level: false
+sources:
+- kind: original
+  text: F. W. True. 1909. A new genus of fossil cetaceans from the Santa Cruz Territory, Patagonia; and description
+    of a mandible and vertebrae of Prosqualodon. Smithsonian Miscellaneous Collections 52:441-455
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proinia (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proinia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

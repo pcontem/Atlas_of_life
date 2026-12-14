@@ -4,6 +4,7 @@ rank: formation
 group: ''
 country: Germany
 regions:
+- Baden-Wuerttemberg
 - Baden-Wurttemberg
 - Bayern
 - Brandenburg
@@ -17,14 +18,14 @@ regions:
 location:
   lat: 50.967
   lng: 11.35
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [loess, fluvial indet., terrestrial indet.]
+environment: [terrestrial indet., loess, fluvial indet.]
 lithology: [marl, conglomerate]
-pbdb_collections: ['45063', '45067', '45072']
+pbdb_collections: ['45063', '45067', '45068', '45072']
 includes: []
 summary: ''
 paleoenvironment: ''

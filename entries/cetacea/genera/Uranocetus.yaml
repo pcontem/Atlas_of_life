@@ -1,0 +1,68 @@
+name: Uranocetus
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Balaenopteroidea without a family.
+authority: Steeman 2009
+type_species: Uranocetus gramensis
+type_species_note: The only valid species.
+summary: Uranocetus is an extinct genus from the Tortonian of Denmark.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 7.246
+  early_interval: Tortonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Uranocetus gramensis
+  authority: Steeman 2009
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Gram
+  group: ''
+  members: [Gram Clay]
+  country: Denmark
+  regions: [Jutland]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: gram-denmark
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3/vector.svg
+  png: https://images.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3/raster/512x174.png
+  page: https://www.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Agaphelus bonaerensis
+  matched: Balaenopteroidea
+  genus_level: false
+sources:
+- kind: original
+  text: M. E. Steeman. 2009. A new baleen whale from the Late Miocene of Denmark and early mysticete hearing. Palaeontology
+    52(5):1169-1190
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Uranocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Uranocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

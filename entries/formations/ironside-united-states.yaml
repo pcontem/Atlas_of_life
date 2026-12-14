@@ -3,19 +3,20 @@ name: Ironside
 rank: formation
 group: ''
 country: United States
-regions: [oregon]
+regions: [Florida, Kansas, Maryland, Oklahoma, Oregon, South Dakota, Texas, oregon]
 location:
-  lat: 44.45
-  lng: -118.15
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 44.025
+  lng: -117.825
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 12.5
-  last_ma: 9.4
+  first_ma: 23.04
+  last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [not reported]
-pbdb_collections: ['231897']
-includes: []
+pbdb_collections: ['18930', '231897']
+includes:
+- PBDB collection “Ironside” has no formation but is a locality of the Ironside.
 summary: ''
 paleoenvironment: ''
 sources:

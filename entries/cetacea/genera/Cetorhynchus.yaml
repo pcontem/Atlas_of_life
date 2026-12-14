@@ -1,0 +1,86 @@
+name: Cetorhynchus
+rank: genus
+parent: ziphiidae
+incertae_sedis: false
+placement_note: ''
+authority: Gervais 1861
+type_species: ''
+type_species_note: ''
+summary: Cetorhynchus is an extinct genus of Ziphiidae from the Aquitanian–Messinian of Belgium, France with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cetorhynchus atavus
+  authority: Abel 1905
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: ''
+- name: Cetorhynchus christoli
+  authority: (Gervais 1861)
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: ''
+formations:
+- formation: Diest
+  group: ''
+  members: [Deurne Sand]
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: diest-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: unnamed-poussan-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2c27b37e-baa8-467f-861c-10309de215ba/vector.svg
+  png: https://images.phylopic.org/images/2c27b37e-baa8-467f-861c-10309de215ba/raster/512x142.png
+  page: https://www.phylopic.org/images/2c27b37e-baa8-467f-861c-10309de215ba
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Tasmacetus shepherdi
+  matched: Ziphiidae
+  genus_level: false
+sources:
+- kind: original
+  text: P. Gervais. 1861. Sur différents espèces de vertébrés fossiles observées pour la plupart dans le Midi de
+    la France [On different species of vertebrate fossils observed mostly in the South of France]. Académie des
+    Sciences et Lettres de Montpellier, Mémoires de la Section des Sciences 5:117-132
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cetorhynchus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cetorhynchus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

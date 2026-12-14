@@ -3,18 +3,22 @@ name: Chersonian
 rank: formation
 group: ''
 country: Ukraine
-regions: []
+regions: [Crimea, Mykolaiv Oblast]
 location:
-  lat: 46.294
-  lng: 32.572
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 45.338
+  lng: 36.317
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 11.63
+  first_ma: 12.8
   last_ma: 7.246
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal, terrestrial indet.]
-lithology: [claystone, not reported]
-pbdb_collections: ['75089', '152254']
+environment:
+- shallow subtidal indet.
+- lagoonal
+- terrestrial indet.
+- marginal marine indet.
+lithology: [not reported, siltstone, claystone]
+pbdb_collections: ['52073', '75089', '152254', '152864', '152869']
 includes: []
 summary: ''
 paleoenvironment: ''

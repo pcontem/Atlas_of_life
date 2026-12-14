@@ -1,0 +1,93 @@
+name: Thuliadanta
+rank: genus
+parent: tapiroidea
+incertae_sedis: true
+placement_note: PBDB places it in Tapiroidea without a family.
+authority: Eberle 2005
+type_species: Thuliadanta mayri
+type_species_note: The only valid species.
+summary: Thuliadanta is an extinct genus from the Ypresian of Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 51.1
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Thuliadanta mayri
+  authority: Eberle 2005
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Margaret
+  group: Eureka Sound
+  members: []
+  country: Canada
+  regions: [Northwest Territories]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: margaret-canada
+- formation: Unnamed unit
+  group: Eureka Sound
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: eureka-sound-group-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Thuliadanta mayri.png
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e0/Thuliadanta_mayri.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Thuliadanta_mayri.png
+  artist: SeismicShrimp
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2024-10-11'
+  caption: Thuliadanta
+  width: 947
+  height: 696
+  review: unreviewed
+  local: img/gallery/Thuliadanta_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/0416b344-e624-47dd-aad4-ce0aa60dbf0a/vector.svg
+  png: https://images.phylopic.org/images/0416b344-e624-47dd-aad4-ce0aa60dbf0a/raster/512x254.png
+  page: https://www.phylopic.org/images/0416b344-e624-47dd-aad4-ce0aa60dbf0a
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Helaletes nanus
+  matched: Tapiroidea
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Eberle. 2005. A new 'tapir' from Ellesmere Island, Arctic Canada - Implications for northern high
+    latitude palaeobiogeography and tapir palaeobiology. Palaeogeography, Palaeoclimatology, Palaeoecology 227:311-322
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Thuliadanta (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thuliadanta
+- kind: encyclopedia
+  text: Wikipedia contributors. “Thuliadanta”. English Wikipedia, revision 1387125848.
+  url: https://en.wikipedia.org/w/index.php?title=Thuliadanta&oldid=1387125848
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

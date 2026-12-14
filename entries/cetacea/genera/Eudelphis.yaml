@@ -1,0 +1,80 @@
+name: Eudelphis
+rank: genus
+parent: physeteroidea
+incertae_sedis: true
+placement_note: PBDB places it in Physeteroidea without a family.
+authority: Du Bus 1872
+type_species: Eudelphis mortezelensis
+type_species_note: The only valid species.
+summary: Eudelphis is an extinct genus from the Burdigalian–Messinian of Belgium, Italy.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 5.333
+  early_interval: Burdigalian
+  late_interval: Messinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eudelphis mortezelensis
+  authority: (Du Bus 1872)
+  first_ma: 20.45
+  last_ma: 5.333
+  interval: Burdigalian–Messinian
+  reference: original description
+formations:
+- formation: Pietra Leccese
+  group: ''
+  members: []
+  country: Italy
+  regions: [Apulia]
+  interval: Burdigalian–Messinian
+  occurrences: 1
+  ma: [5.333, 20.45]
+  id: pietra-leccese-italy
+- formation: Berchem
+  group: ''
+  members: [Antwerpen Sands]
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Langhian–Serravallian
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: berchem-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/vector.svg
+  png: https://images.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52/raster/512x102.png
+  page: https://www.phylopic.org/images/cd6a15bb-822d-40c0-b485-98dbfbd02b52
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eophyseter damarcoi
+  matched: Physeteroidea
+  genus_level: false
+sources:
+- kind: original
+  text: "B. Du Bus. 1872. Mammiferes nouveaux du crag d'Anvers. Bulletins de L'Academie Royale des Sciences, des\
+    \ Letteres et des Beaux-Arts\r\n 34:491-509"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eudelphis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eudelphis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eudelphis”. English Wikipedia, revision 1326831659.
+  url: https://en.wikipedia.org/w/index.php?title=Eudelphis&oldid=1326831659
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

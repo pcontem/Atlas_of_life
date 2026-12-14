@@ -1,0 +1,89 @@
+name: Isocetus
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Thalassotherii without a family.
+authority: Van Beneden 1880
+type_species: Isocetus depauwi
+type_species_note: The only valid species.
+summary: Isocetus is an extinct genus from the Langhian–Tortonian of Belgium, Denmark, Netherlands.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 7.246
+  early_interval: Langhian
+  late_interval: Tortonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Isocetus depauwi
+  authority: (Van Beneden and Gervais 1868)
+  first_ma: 15.98
+  last_ma: 7.246
+  interval: Langhian–Tortonian
+  reference: original description
+formations:
+- formation: Berchem
+  group: ''
+  members: [Antwerpen Sands]
+  country: Belgium
+  regions: [Antwerpen, Nijlen]
+  interval: Langhian–Serravallian
+  occurrences: 2
+  ma: [11.63, 15.98]
+  id: berchem-belgium
+- formation: Gram
+  group: ''
+  members: [Gram Clay]
+  country: Denmark
+  regions: [Jutland]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: gram-denmark
+- formation: Groote Heide
+  group: ''
+  members: [Eibergen]
+  country: Netherlands
+  regions: []
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: groote-heide-netherlands
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/vector.svg
+  png: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/raster/512x112.png
+  page: https://www.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetacea
+  matched: Cetacea
+  genus_level: false
+sources:
+- kind: original
+  text: P. J. Van Beneden. 1880. Les mysticetes a courts fanons des sables des environs d'anvers. Bulletins de L'Academie
+    Royale des Sciences, des Lettres et des Beaux-Arts de Belgique 1880:11-27
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Isocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Isocetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Isocetus”. English Wikipedia, revision 1255782850.
+  url: https://en.wikipedia.org/w/index.php?title=Isocetus&oldid=1255782850
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,69 @@
+name: Furcacetus
+rank: genus
+parent: squalodelphinidae
+incertae_sedis: false
+placement_note: ''
+authority: Bianucci et al. 2020
+type_species: Furcacetus flexirostrum
+type_species_note: The only valid species.
+summary: Furcacetus is an extinct genus of Squalodelphinidae from the Burdigalian of Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Furcacetus flexirostrum
+  authority: Bianucci et al. 2020
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Chilcatay
+  group: ''
+  members: []
+  country: Peru
+  regions: [Ica]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: chilcatay-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/vector.svg
+  png: https://images.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a/raster/512x112.png
+  page: https://www.phylopic.org/images/e68270c1-3091-4aee-92ae-51341a40e94a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetacea
+  matched: Cetacea
+  genus_level: false
+sources:
+- kind: original
+  text: G. Bianucci, C. de Muizon, M. Urbina, and O. Lambert. 2020. Extensive diversity and disparity of the early
+    Miocene platanistoids (Cetacea, Odontoceti) in the Southeastern Pacific (Chilcatay Formation, Peru). Life 10(27):1-62
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Furcacetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Furcacetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

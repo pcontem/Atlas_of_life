@@ -1,0 +1,98 @@
+name: Ischyrorhynchus
+rank: genus
+parent: iniidae
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1891
+type_species: Ischyrorhynchus vanbenedeni
+type_species_note: The only valid species.
+summary: Ischyrorhynchus is an extinct genus of Iniidae from the Tortonian–Zanclean of Argentina, Brazil, Venezuela.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 3.6
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Ischyrorhynchus vanbenedeni
+  authority: Ameghino 1891
+  first_ma: 11.63
+  last_ma: 3.6
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Urumaco
+  group: ''
+  members: [Medio]
+  country: Venezuela
+  regions: [Falcon, Falcon State]
+  interval: Late Miocene
+  occurrences: 3
+  ma: [5.333, 11.63]
+  id: urumaco-venezuela
+- formation: Entre Rios
+  group: ''
+  members: [Mesopotamico]
+  country: Argentina
+  regions: [Entre Rios]
+  interval: Tortonian
+  occurrences: 2
+  ma: [7.246, 11.63]
+  id: entre-rios-argentina
+- formation: Solimoes
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Acre]
+  interval: Tortonian
+  occurrences: 2
+  ma: [7.246, 11.63]
+  id: solimoes-brazil
+- formation: Codore
+  group: ''
+  members: [Chiguaje]
+  country: Venezuela
+  regions: [Falcon State]
+  interval: Early Pliocene
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: codore-venezuela
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/177d03c8-3590-48fe-8c13-b20571628173/vector.svg
+  png: https://images.phylopic.org/images/177d03c8-3590-48fe-8c13-b20571628173/raster/512x212.png
+  page: https://www.phylopic.org/images/177d03c8-3590-48fe-8c13-b20571628173
+  attribution: Julia Molnar
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Isthminia panamensis
+  matched: Iniidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1891. Caracteres diagnosticos de cincuenta especies nuevas de mamiferos fosiles argentinos.
+    Revista Argentina de Historia Natural 1(3):129-167
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ischyrorhynchus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ischyrorhynchus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ischyrorhynchus”. English Wikipedia, revision 1387339894.
+  url: https://en.wikipedia.org/w/index.php?title=Ischyrorhynchus&oldid=1387339894
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

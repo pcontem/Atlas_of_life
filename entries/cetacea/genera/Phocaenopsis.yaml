@@ -1,0 +1,93 @@
+name: Phocaenopsis
+rank: genus
+parent: odontoceti
+incertae_sedis: false
+placement_note: ''
+authority: Huxley 1859
+type_species: ''
+type_species_note: ''
+summary: Phocaenopsis is an extinct genus of Eurhinodelphinidae from the Burdigalian–Piacenzian of Belgium, Netherlands,
+  New Zealand with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 18.7
+  last_ma: 2.58
+  early_interval: Burdigalian
+  late_interval: Piacenzian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Phocaenopsis mantelli
+  authority: Huxley 1859
+  first_ma: 18.7
+  last_ma: 15.9
+  interval: Burdigalian–Langhian
+  reference: ''
+- name: Phocaenopsis scheynensis
+  authority: (Du Bus 1872)
+  first_ma: 13.82
+  last_ma: 2.58
+  interval: Serravallian–Piacenzian
+  reference: ''
+formations:
+- formation: Mount Harris
+  group: ''
+  members: []
+  country: New Zealand
+  regions: [North Otago]
+  interval: Altonian
+  occurrences: 1
+  ma: [15.9, 18.7]
+  id: mount-harris-new-zealand
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Late Miocene–Late Pliocene
+  occurrences: 1
+  ma: [2.58, 11.63]
+  id: unnamed-anvers-belgium
+- formation: Groote Heide
+  group: ''
+  members: [Eibergen]
+  country: Netherlands
+  regions: []
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: groote-heide-netherlands
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e53f369d-de93-4980-b176-5cb20e3b4eca/vector.svg
+  png: https://images.phylopic.org/images/e53f369d-de93-4980-b176-5cb20e3b4eca/raster/512x227.png
+  page: https://www.phylopic.org/images/e53f369d-de93-4980-b176-5cb20e3b4eca
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Yaquinacetus meadi
+  matched: Eurhinodelphinidae
+  genus_level: false
+sources:
+- kind: original
+  text: T. H. Huxley. 1859. On a fossil bird and a fossil cetacean from New Zealand. Quarterly Journal of the Geological
+    Society of London 15:670-677
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Phocaenopsis (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phocaenopsis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,67 @@
+name: Delphinavus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Delphinida without a family.
+authority: Lull 1914
+type_species: Delphinavus newhalli
+type_species_note: The only valid species.
+summary: Delphinavus is an extinct genus from the Serravallian–Tortonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 12.5
+  last_ma: 9.4
+  early_interval: Serravallian
+  late_interval: Tortonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Delphinavus newhalli
+  authority: Lull 1914
+  first_ma: 12.5
+  last_ma: 9.4
+  interval: Serravallian–Tortonian
+  reference: original description
+formations:
+- formation: Monterey
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: monterey-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/vector.svg
+  png: https://images.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c/raster/512x154.png
+  page: https://www.phylopic.org/images/66a4b2a4-080c-4447-8c52-502828da5a2c
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Parapontoporia sternbergi
+  matched: Delphinida
+  genus_level: false
+sources:
+- kind: original
+  text: R. S. Lull. 1914. Fossil dolphin from California. American journal of Science 37:209-220
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Delphinavus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Delphinavus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

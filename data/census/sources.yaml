@@ -139,6 +139,13 @@ metatheria2:
   pbdb: Australidelphia
   wikipedia: { categories: [Australidelphians, Prehistoric marsupials, Microbiotheria, Dasyuromorphs, Dasyuromorphia, Dasyuridae, Thylacinidae, Peramelemorphs, Peramelemorphia, Bandicoots, Marsupial moles, Diprotodonts, Diprotodontia, Prehistoric diprotodonts, Vombatiformes, Wombats, Koalas, Diprotodontidae, Thylacoleonidae, Phalangeriformes, Possums, Macropodiformes, Macropods, Prehistoric macropods], depth: 2, probe: [Dromiciops, Dasyurus, Thylacinus, Myrmecobius, Perameles, Notoryctes, Yalkaparidon, Diprotodon, Thylacoleo, Phascolarctos, Vombatus, Macropus, Petaurus, Trichosurus, Procoptodon] }
   literature: [australidelphian, dasyurid, thylacinid, bandicoot, peramelemorphian, diprotodontian, macropodid, kangaroo, wombat, possum, phalangeriform, microbiotherian]
+cetacea:
+  # Cetacea (owner, 2026-12-13, overnight request): whales, dolphins and porpoises, fossil and living; hippos and
+  # anthracotheres wait for the Artiodactyla volumes, raoellids stay outside Cetacea. Run 1 found no Wikipedia category for
+  # most families: the vernacular and "Prehistoric …" categories below are where Wikipedia files these genera.
+  pbdb: Cetacea
+  wikipedia: { categories: [Cetaceans, Prehistoric cetaceans, Prehistoric cetacean genera, Archaeocetes, Archaeoceti, Baleen whales, Prehistoric baleen whales, Mysticeti, Toothed whales, Prehistoric toothed whales, Odontoceti, Oceanic dolphins, Porpoises, Beaked whales, Sperm whales, River dolphins, Monodontidae, Squalodontidae, Kentriodontidae, Cetotheriidae, Basilosauridae, Protocetidae], depth: 2, probe: [Basilosaurus, Pakicetus, Ambulocetus, Rodhocetus, Dorudon, Aetiocetus, Cetotherium, Balaenoptera, Balaena, Squalodon, Livyatan, Physeter, Ziphius, Kentriodon, Delphinus, Orcinus, Phocoena, Monodon, Inia, Platanista, Odobenocetops] }
+  literature: [cetacean, whale, dolphin, porpoise, mysticete, odontocete, archaeocete, protocetid, basilosaurid, ziphiid]
 eutheria1:
   # Eutheria I (owner, 2026-12-11, overnight request): therians outside Metatheria and Placentalia — stem therians
   # (Holoclemensia…), Cretaceous and early Cenozoic stem eutherians (Juramaia, Eomaia, Acristatherium, zhelestids,
@@ -154,3 +161,10 @@ afrotheria:
   pbdb: Afrotheria
   wikipedia: { categories: [Afrotheria, Prehistoric afrotherians, Proboscideans, Prehistoric proboscideans, Elephantidae, Elephants, Mammoths, Mammutidae, Gomphotheriidae, Gomphotheres, Deinotheriidae, Stegodontidae, Amebelodontidae, Palaeomastodontidae, Sirenians, Prehistoric sirenians, Dugongidae, Manatees, Hyraxes, Prehistoric hyraxes, Hyracoidea, Embrithopoda, Tubulidentata, Aardvarks, Afrosoricida, Tenrecs, Golden moles, Elephant shrews, Macroscelidea, Prehistoric afrosoricids], depth: 2, probe: [Loxodonta, Elephas, Mammuthus, Mammut, Gomphotherium, Deinotherium, Moeritherium, Phosphatherium, Dugong, Trichechus, Hydrodamalis, Procavia, Titanohyrax, Arsinoitherium, Orycteropus, Tenrec, Chrysochloris, Macroscelides, Elephantulus] }
   literature: [proboscidean, gomphothere, mammoth, sirenian, dugongid, hyracoid, hyrax, embrithopod, afrotherian, tenrec, golden mole, elephant shrew, sengi, aardvark]
+perissodactyla:
+  # Perissodactyla (owner, 2026-12-13, overnight request) with phenacodontids, anthracobunids, desmostylians and didolodontids.
+  # Run 1 found no Wikipedia category for most families (Category:Rhinocerotidae, Brontotheriidae… do not exist): the
+  # vernacular and "Prehistoric …" categories below are where Wikipedia files these genera.
+  pbdb: Perissodactyla,Phenacodontidae,Anthracobunidae,Desmostylia,Didolodontidae
+  wikipedia: { categories: [Perissodactyla, Prehistoric perissodactyls, Prehistoric odd-toed ungulates, Odd-toed ungulates, Prehistoric rhinoceroses, Rhinoceroses, Rhinocerotoidea, Prehistoric horses, Equidae, Equines, Brontotheres, Chalicotheres, Prehistoric tapirs, Tapirs, Desmostylians, Desmostylia, Condylarths, Phenacodontidae, Anthracobunidae], depth: 3, probe: [Rhinoceros, Equus, Tapirus, Megacerops, Chalicotherium, Paraceratherium, Hyracodon, Palaeotherium, Merychippus, Nesorhinus, Desmostylus, Phenacodus, Anthracobune] }
+  literature: [perissodactyl, rhinocerotid, rhinocerotoid, equid, horse, tapir, brontothere, chalicothere, desmostylian, phenacodontid]

@@ -1,0 +1,77 @@
+name: Tiphyocetus
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Balaenopteroidea without a family.
+authority: Kellogg 1931
+type_species: Tiphyocetus temblorensis
+type_species_note: The only valid species.
+summary: Tiphyocetus is an extinct genus from the Langhian–Serravallian of Mexico, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 11.63
+  early_interval: Langhian
+  late_interval: Serravallian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Tiphyocetus temblorensis
+  authority: Kellogg 1931
+  first_ma: 15.98
+  last_ma: 13.82
+  interval: Langhian
+  reference: original description
+formations:
+- formation: Rosarito Beach
+  group: ''
+  members: [Los Indios]
+  country: Mexico
+  regions: [Baja California]
+  interval: Langhian–Serravallian
+  occurrences: 2
+  ma: [11.63, 15.98]
+  id: rosarito-beach-mexico
+- formation: Temblor
+  group: ''
+  members: [Round Mountain]
+  country: United States
+  regions: [California]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: temblor-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3/vector.svg
+  png: https://images.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3/raster/512x174.png
+  page: https://www.phylopic.org/images/a932e70f-1323-4246-95e4-e77b49d719d3
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Agaphelus bonaerensis
+  matched: Balaenopteroidea
+  genus_level: false
+sources:
+- kind: original
+  text: R. Kellogg. 1931. Pelagic mammals of the Temblor Formation of the Kern River region, California. Proceedings
+    of the California Academy of Science 19(12):217-397
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tiphyocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tiphyocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

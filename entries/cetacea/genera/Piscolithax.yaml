@@ -1,0 +1,99 @@
+name: Piscolithax
+rank: genus
+parent: phocoenidae
+incertae_sedis: false
+placement_note: ''
+authority: Muizon 1983
+type_species: ''
+type_species_note: ''
+summary: Piscolithax is an extinct genus of Phocoenidae from the Tortonian–Messinian of Mexico, Peru, United States
+  with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5.333
+  early_interval: Tortonian
+  late_interval: Messinian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Piscolithax boreios
+  authority: Barnes 1984
+  first_ma: 7.246
+  last_ma: 5.333
+  interval: Messinian
+  reference: ''
+- name: Piscolithax longirostris
+  authority: Muizon 1983
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: ''
+- name: Piscolithax tedfordi
+  authority: Barnes 1984
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: ''
+formations:
+- formation: Pisco
+  group: ''
+  members: [P2, upper]
+  country: Peru
+  regions: [Arequipa, Caraveli]
+  interval: Tortonian–Messinian
+  occurrences: 4
+  ma: [5.333, 11.63]
+  id: pisco-peru
+- formation: Almejas
+  group: ''
+  members: [lower]
+  country: Mexico
+  regions: [Baja California]
+  interval: Messinian
+  occurrences: 2
+  ma: [5.333, 7.246]
+  id: almejas-mexico
+- formation: Monterey
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: monterey-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6be9695e-14b4-401c-ac4b-236599cd1143/vector.svg
+  png: https://images.phylopic.org/images/6be9695e-14b4-401c-ac4b-236599cd1143/raster/512x176.png
+  page: https://www.phylopic.org/images/6be9695e-14b4-401c-ac4b-236599cd1143
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Phocoena dioptrica
+  matched: Phocoenidae
+  genus_level: false
+sources:
+- kind: original
+  text: C Muizon. 1983. Un nouveau Phocoenidae (Cetacea) du Pliocene inferieur du Perou. Comptes Rendus de l'Academie
+    des Sciences Paris Serie II (296):1203-1206
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Piscolithax (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Piscolithax
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

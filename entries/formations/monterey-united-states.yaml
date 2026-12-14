@@ -3,32 +3,51 @@ name: Monterey
 rank: formation
 group: ''
 country: United States
-regions: [California]
+regions: [California, Florida, Virginia]
 location:
-  lat: 33.598
-  lng: -117.713
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  lat: 33.597
+  lng: -117.714
+  basis: median of 25 PBDB collections that yielded the atlas genera
 age:
   first_ma: 15.98
-  last_ma: 3.6
+  last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., basinal (siliciclastic), marginal marine indet.]
-lithology: [sandstone, '"shale"', mudstone, siltstone]
+environment:
+- marine indet.
+- basinal (siliciclastic)
+- marginal marine indet.
+- slope
+- slope/ramp reef
+- coastal indet.
+lithology: [sandstone, '"shale"', not reported, siltstone]
 pbdb_collections:
 - '13300'
 - '19342'
+- '45462'
+- '45483'
 - '45489'
+- '45501'
+- '46066'
 - '46069'
+- '47432'
 - '52213'
 - '52214'
 - '52215'
+- '86891'
 - '121152'
 - '124690'
+- '151009'
+- '225292'
+- '225297'
 - '225299'
 - '225301'
+- '225305'
+- '225310'
+- '225311'
 - '225312'
 - '225314'
-includes: []
+includes:
+- PBDB collection “Monterey” has no formation but is a locality of the Monterey.
 summary: ''
 paleoenvironment: ''
 sources:

@@ -1,0 +1,77 @@
+name: Thinocetus
+rank: genus
+parent: mysticeti
+incertae_sedis: true
+placement_note: PBDB places it in Balaenomorpha without a family.
+authority: Kellogg 1969
+type_species: Thinocetus arthritus
+type_species_note: The only valid species.
+summary: Thinocetus is an extinct genus from the Serravallian–Tortonian of Germany, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 7.246
+  early_interval: Serravallian
+  late_interval: Tortonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Thinocetus arthritus
+  authority: Kellogg 1969
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Choptank
+  group: Chesapeake
+  members: [Boston Cliffs, Drumcliff]
+  country: United States
+  regions: [Maryland, Virginia]
+  interval: Serravallian
+  occurrences: 4
+  ma: [11.63, 13.82]
+  id: choptank-united-states
+- formation: Gram
+  group: ''
+  members: []
+  country: Germany
+  regions: [Schleswig-Holstein]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: gram-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/vector.svg
+  png: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/raster/512x155.png
+  page: https://www.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42
+  attribution: Jonathan Pople
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetotherium riabinini
+  matched: Balaenomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: R Kellogg. 1969. Cetothere skeletons from the Miocene Choptank Formation of Maryland and Virginia. Bulletin
+    - U.S. National Museum 294:1-40
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Thinocetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thinocetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

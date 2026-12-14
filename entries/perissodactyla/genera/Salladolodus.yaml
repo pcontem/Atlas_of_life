@@ -1,0 +1,79 @@
+name: Salladolodus
+rank: genus
+parent: panperissodactyla
+incertae_sedis: true
+placement_note: Didolodontidae, a possibly paraphyletic family of South American 'condylarths' sometimes linked
+  to litopterns (Didolodontidae revision); not used as a clade.
+authority: Soria and Hoffstetter 1983
+type_species: Salladolodus deuterotherioides
+type_species_note: The only valid species.
+summary: Salladolodus is an extinct genus of Didolodontidae from the Rupelian–Aquitanian of Bolivia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29
+  last_ma: 21
+  early_interval: Rupelian
+  late_interval: Aquitanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Salladolodus deuterotherioides
+  authority: Soria and Hoffstetter 1983
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Bolivia
+  regions: [La Paz]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: salla-beds-bolivia
+- formation: Salla
+  group: ''
+  members: []
+  country: Bolivia
+  regions: []
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: salla-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d20c2e02-fea4-4480-9cda-5d461b3bd606/vector.svg
+  png: https://images.phylopic.org/images/d20c2e02-fea4-4480-9cda-5d461b3bd606/raster/512x187.png
+  page: https://www.phylopic.org/images/d20c2e02-fea4-4480-9cda-5d461b3bd606
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Hyopsodus
+  matched: Panameriungulata
+  genus_level: false
+sources:
+- kind: original
+  text: B. J. MacFadden, K. E. Campbell, R. C. Cifelli, O. Siles, N. M. Johnson, C. W. Naeser, and P. K. Zeitler.
+    1985. Magnetic polarity stratigraphy and Mammalian fauna of the Deseadan (late Oligocene-early Miocene) Salla
+    Beds of Northern Bolivia. Journal of Geology 93(3):223-250
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Salladolodus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Salladolodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

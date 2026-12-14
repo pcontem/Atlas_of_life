@@ -1,0 +1,71 @@
+name: Taikicetus
+rank: genus
+parent: cetotheriidae
+incertae_sedis: false
+placement_note: ''
+authority: Tanaka et al. 2018
+type_species: Taikicetus inouei
+type_species_note: The only valid species.
+summary: Taikicetus is an extinct genus of Cetotheriidae from the Langhian–Serravallian of Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 11.63
+  early_interval: Langhian
+  late_interval: Serravallian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Taikicetus inouei
+  authority: Tanaka et al. 2018
+  first_ma: 15.98
+  last_ma: 11.63
+  interval: Langhian–Serravallian
+  reference: original description
+formations:
+- formation: Hikatagawa
+  group: Nupinai
+  members: []
+  country: Japan
+  regions: [Hokkaido]
+  interval: Langhian–Serravallian
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: hikatagawa-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/vector.svg
+  png: https://images.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42/raster/512x155.png
+  page: https://www.phylopic.org/images/93d5c0be-5e91-4b88-a8be-8e24fd91fd42
+  attribution: Jonathan Pople
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cetotherium riabinini
+  matched: Cetotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Tanaka, T. Ando, and H. Sawamura. 2018. A new species of Middle Miocene baleen whale from the Nupinai
+    Group, Hikatagawa Formation of Hokkaido, Japan. PeerJ 6:e4934
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Taikicetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Taikicetus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Taikicetus”. English Wikipedia, revision 1294577485.
+  url: https://en.wikipedia.org/w/index.php?title=Taikicetus&oldid=1294577485
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

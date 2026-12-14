@@ -1,0 +1,68 @@
+name: Perditicetus
+rank: genus
+parent: odontoceti
+incertae_sedis: true
+placement_note: PBDB places it in Platanistoidea without a family.
+authority: Nelson and Uhen 2020
+type_species: Perditicetus yaconensis
+type_species_note: The only valid species.
+summary: Perditicetus is an extinct genus from the Chattian–Aquitanian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 20.45
+  early_interval: Chattian
+  late_interval: Aquitanian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Perditicetus yaconensis
+  authority: Nelson and Uhen 2020
+  first_ma: 27.3
+  last_ma: 20.45
+  interval: Chattian–Aquitanian
+  reference: original description
+formations:
+- formation: Nye
+  group: ''
+  members: []
+  country: United States
+  regions: [Oregon]
+  interval: Chattian–Aquitanian
+  occurrences: 1
+  ma: [20.45, 27.3]
+  id: nye-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9/vector.svg
+  png: https://images.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9/raster/512x152.png
+  page: https://www.phylopic.org/images/a55581b9-72c9-4ede-8fba-b908b08d94c9
+  attribution: Chris huh
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Platanista gangetica
+  matched: Platanistoidea
+  genus_level: false
+sources:
+- kind: original
+  text: "M. D. Nelson and M. D. Uhen. 2020. A new platanistoid, Perditicetus yaconensis gen.\r\net sp. nov. (Cetacea,\
+    \ Odontoceti), from the\r\nChattian–Aquitanian Nye Formation of Oregon. Journal of Systematic Paleontology"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Perditicetus (downloaded 2026-12-13).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Perditicetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,19 +3,20 @@ name: Coquimbo
 rank: formation
 group: ''
 country: Chile
-regions: [Huasco]
+regions: [Coquimbo, Huasco]
 location:
-  lat: -29.532
-  lng: -71.411
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: -29.973
+  lng: -71.367
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet.]
-lithology: [sandstone, siltstone]
-pbdb_collections: ['100178', '192000']
-includes: []
+environment: [slope, coastal indet., marine indet., marginal marine indet.]
+lithology: [not reported, siltstone, sandstone]
+pbdb_collections: ['56460', '56686', '73840', '100178', '153810', '192000']
+includes:
+- PBDB collection “Coquimbo, west” has no formation but is a locality of the Coquimbo.
 summary: ''
 paleoenvironment: ''
 sources:
