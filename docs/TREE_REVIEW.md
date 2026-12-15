@@ -1240,3 +1240,14 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   from Hyracodontidae (Rhinocerotoidea revision); Lophiodontidae in Ancylopoda (Hooker 1984, Perissodactyla revision; PBDB:
   Chalicotherioidea).
 
+## Nightly pass of 2026-12-15
+
+- Backbone node "Paraelasmotherium" removed: misspelling of Parelasmotherium, which has an entry.
+- Monolophosaurus: Allosauroidea → Tetanurae, *incertae sedis* (Smith et al. 2007; Benson 2008; Carrano et al. 2012;
+  Rauhut and Pol 2019; Cau 2024 disagree).
+- Siamotyrannus: Allosauroidea → Avetheropoda, *incertae sedis* (tyrannosauroid, metriacanthosaurid or uncertain within
+  Avetheropoda; Cau 2024 places it outside Orionides).
+- Datanglong: Carcharodontosauria → Avetheropoda, *incertae sedis* (Mo et al. 2014 and Kellermann et al. 2025 against Cau
+  and Samathi et al. 2024).
+- All as reported in the Wikipedia revisions cited by each entry.
+

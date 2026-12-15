@@ -1,15 +1,16 @@
 name: Monolophosaurus
 rank: genus
-parent: allosauroidea
-incertae_sedis: false
-placement_note: ''
+parent: tetanurae
+incertae_sedis: true
+placement_note: Basal tetanuran (Smith et al. 2007; Carrano et al. 2012), megalosauroid (Benson 2008) or carnosaur/allosauroid
+  (Rauhut and Pol 2019; Cau 2024).
 authority: Zhao and Currie 1994
 type_species: Monolophosaurus jiangi
 type_species_note: ''
-summary: Tetanuran theropod with a single crest, from the Middle Jurassic Shishugou Formation of Xinjiang, China.
+summary: Mid-sized Jurassic theropod from Xinjiang, China, with a single large, air-filled crest along its snout.
 size:
   length_m: [5.0, 5.5]
-  note: Only known individual, 5-5.5 m, according to the cited Wikipedia revision.
+  note: About 5–5.5 m and 475 kg.
   mass_kg: [475.0, 475.0]
 spotlight:
   oddity: 1
@@ -47,11 +48,14 @@ formations:
   ma: [161.5, 165.3]
   id: shishugou-china
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: IVPP 84019, nearly complete skull and lower jaws with vertebral column and pelvis, adult or subadult
+    — Shishugou (Wucaiwan) Formation, Junggar Basin, China.
+  material: The holotype lacks the end of the tail, the shoulder girdle and the limbs.
   completeness: partial
   exceptional: ''
-biology: Not given in the sources used.
+biology: A predator with a hollow crest formed mostly by the nasal bones; some neck or back spines had been broken
+  and healed together, and parallel grooves on a jaw may be tooth marks. It lived on floodplains in a warm, strongly
+  seasonal climate.
 images:
 - kind: fossil
   file: Monolophosaurus jiangi holotype at Paleozoological Museum of China.jpg
@@ -115,5 +119,5 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
   reviews: []

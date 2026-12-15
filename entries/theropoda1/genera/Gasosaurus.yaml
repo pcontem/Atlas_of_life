@@ -1,15 +1,17 @@
 name: Gasosaurus
 rank: genus
 parent: tetanurae
-incertae_sedis: false
-placement_note: ''
+incertae_sedis: true
+placement_note: Regarded as a megalosauroid, a basal coelurosaur (Holtz 2000) or a carnosaur (Holtz et al. 2004);
+  probably outside Coelurosauria.
 authority: Dong and Tang 1985
 type_species: Gasosaurus constructus
 type_species_note: ''
-summary: Middle Jurassic tetanuran theropod from China whose name refers to gasoline.
+summary: Middle Jurassic tetanuran from Sichuan, China, named after the gasoline company whose works exposed the
+  quarry.
 size:
   length_m: [3.5, 4.0]
-  note: 3.5-4 m; mass estimates 150-400 kg, according to the cited Wikipedia revision.
+  note: About 3.5–4 m; mass estimates run from about 150 to 400 kg.
   mass_kg: [150.0, 400.0]
 spotlight:
   oddity: 0
@@ -41,11 +43,13 @@ formations:
   ma: [154.8, 170.9]
   id: shaximiao-china
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
-  completeness: fragmentary
+  holotype: IVPP V7264, skeleton without a skull — Lower Shaximiao Formation, Dashanpu quarry, Sichuan, China.
+  material: Teeth; neck, back, hip and tail vertebrae; both humeri; and worn, partly reconstructed pelvis and left
+    hindlimb.
+  completeness: partial
   exceptional: ''
-biology: Not given in the sources used.
+biology: A meat-eating theropod with strong legs and short arms; it shared its environment with Chuandongocoelurus
+  and Kaijiangosaurus.
 images:
 - kind: life
   file: Gasosaurus constructus.png
@@ -107,5 +111,5 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
   reviews: []
