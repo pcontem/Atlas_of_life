@@ -35,8 +35,8 @@ Open:
   Epiaceratherium (and Ankylorhiza in Cetacea) came flagged as living from the harvest: corrected to extinct.
 - Brontotherium and Brontops are PBDB synonyms of Megacerops (excluded.yaml); Brontotheriidae therefore holds no genus of its
   own name (T2 warning).
-- Paraelasmotherium, a genus node of the tree outline, appeared in no source of the census: left in the outline under
-  Rhinocerotidae. Eozara (outline) was a misspelling of Eoazara and Palaeoparadoxia of Paleoparadoxia.
+- Paraelasmotherium, a genus node of the tree outline, was a misspelling of Parelasmotherium (which has an entry): node
+  removed 2026-12-15. Eozara (outline) was a misspelling of Eoazara and Palaeoparadoxia of Paleoparadoxia.
 - Hyopsodus stays in the tree outline under Panperissodactyla, with the arctocyonids and periptychids, for a later placental
   volume.
 
@@ -680,3 +680,13 @@ Still open:
   Quilmesaurus may be a nomen dubium (M1).
 - **Maps.** Removed: every map found among files named as maps or ranges and among PNG/SVG/GIF `photo` and `fossil` images.
   Not checked: JPEG maps with neutral file names, and PNG images of kind `life` or `skeletal`.
+
+## Nightly pass of 2026-12-15
+
+- **Maps.** 23 more removed (JPEG and PNG of the two newest volumes, range maps filed as life restorations). The check used
+  file names and colour-filtered contact sheets, so a black-and-white map with a neutral name could remain.
+- **Morenocetus_001** (cross-section and site photographs, no specimen): not a map, left in; owner to decide.
+- **Kayentavenator.** Ezcurra (2012, 2017) treats it as Megapnosaurus kayentakatae: move to excluded.yaml? (owner).
+- **Still thin in theropoda1-01:** Kurupi, Niebla, Thanos (wrong harvested page), Becklespinax, Pandoravenator, Saurophaganax
+  (validity doubtful). Symptosuchus has no further source in the raw data.
+- **Spotlight:** 684 genera still to score (Perissodactyla and Cetacea).
