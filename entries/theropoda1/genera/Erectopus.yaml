@@ -2,16 +2,16 @@ name: Erectopus
 rank: genus
 parent: allosauroidea
 incertae_sedis: true
-placement_note: PBDB places it in Metriacanthosauridae while Wikipedia calls it a basal allosauroid; the family-level
-  assignment is not settled.
+placement_note: Allosauroidea (Allain 2005); possibly a metriacanthosaurid (Carrano et al. 2012, without listed
+  characters).
 authority: Huene 1923
 type_species: Erectopus superbus
 type_species_note: Filled from the PBDB species list (Megalosaurus superbus Sauvage 1882, moved to Erectopus by
   Huene 1923); check against the original.
-summary: Basal allosauroid of the Lower Cretaceous of France, possibly also found in southern Romania.
+summary: Allosauroid from the Early Cretaceous of France, first described in 1882 as a species of Megalosaurus.
 size:
   length_m: [5.0, 5.0]
-  note: 2016 estimate, according to the cited Wikipedia revision.
+  note: About 5 m and 315 kg (2016 estimate); an earlier estimate gave 200 kg.
   mass_kg: [315.0, 315.0]
 spotlight:
   oddity: 0
@@ -79,11 +79,13 @@ formations:
   ma: [121.4, 125.77]
   id: papo-seco-portugal
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: 'MNHN 2001-4: a maxilla fragment (lectotype) and casts of limb bones — La Penthiève Beds (lower Albian),
+    Louppy-le-Château, France.'
+  material: Casts of a partial right hand, left femur, calcaneum, tibia and right second metatarsal; most original
+    fossils of the private Pierson collection are lost.
   completeness: fragmentary
   exceptional: ''
-biology: Not given in the sources used.
+biology: ''
 images:
 - kind: life
   file: Erectopus.jpg
@@ -130,5 +132,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - A tooth from Romania once referred to it is most likely carcharodontosaurid (cited revision).
+  - Check the PBDB occurrence listed in the Baharîje Formation of Egypt.
+  - 'PENDING biology: nothing in the cited revision.'
+  - Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
   reviews: []

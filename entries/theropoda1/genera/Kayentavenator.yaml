@@ -1,15 +1,16 @@
 name: Kayentavenator
 rank: genus
 parent: tetanurae
-incertae_sedis: false
-placement_note: ''
+incertae_sedis: true
+placement_note: Gay (2010) recovered it closer to Allosaurus than to coelophysids; Ezcurra (2017) treats it as a
+  coelophysoid specimen.
 authority: Gay 2010
 type_species: Kayentavenator elysiae
 type_species_note: ''
-summary: Small carnivorous tetanuran from the Early Jurassic Kayenta Formation of Arizona.
+summary: Small theropod from the Early Jurassic Kayenta Formation of Arizona, possibly a juvenile of a coelophysoid.
 size:
   length_m: null
-  note: ''
+  note: 'Unknown: the only specimen is a juvenile.'
 spotlight:
   oddity: 0
   oddity_why: ''
@@ -40,11 +41,12 @@ formations:
   ma: [184.2, 199.5]
   id: kayenta-united-states
 fossil_material:
-  holotype: Not given in the sources used.
-  material: Not given in the sources used.
+  holotype: UCMP V128659, partial skeleton of a juvenile — Silty Facies Member, Kayenta Formation, northeastern
+    Arizona, United States.
+  material: Part of the pelvis, partial hindlimbs and vertebrae.
   completeness: fragmentary
   exceptional: ''
-biology: Not given in the sources used.
+biology: A small predator; the only individual was young (about 0.5 m high at the hip) and the adult size is unknown.
 images:
 - kind: life
   file: Kayentavenator.jpg
@@ -89,5 +91,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.'
+  - 'Ezcurra (2012, 2017) treats the holotype as Megapnosaurus (Syntarsus) kayentakatae; Mortimer (2010) questions
+    its availability. Owner decision: move to excluded.yaml as junior synonym? (M1)'
+  - Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
   reviews: []
