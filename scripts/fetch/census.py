@@ -56,6 +56,10 @@ def title_to_name(title):
 
 HIGHER_SUFFIX = re.compile(r"(idae|inae|oidea|oidae|ineae|iformes|morpha)$")   # families, subfamilies, superfamilies, orders, clades
 HIGHER_WORDS = re.compile(r"\b(family|subfamily|superfamily|clade|order|suborder|infraorder|tribe|group|grade)\b")
+# "X is a common name for … of the genus Y", "A camel is an … ungulate in the genus Camelus", "Candidiasis is a fungal
+# infection due to … yeasts in the genus Candida": the lead names another genus, so the article is not about genus X
+# (owner, 2026-12-16, after Reedbuck, Warthog, Camel and Candidiasis were written as genera)
+OTHER_GENUS = re.compile(r"\b(names?|members?|species)\b|\b(in|of|from|within|to|by)\s+(?:the\s+)?$")
 
 
 def wiki_is_genus(wikitext, name):
@@ -69,7 +73,7 @@ def wiki_is_genus(wikitext, name):
     if "type_genus" in wikitext[:3000] and "type_species" not in wikitext[:3000]:
         return False
     m = re.search(r"'''+\s*(?:\[\[)?" + re.escape(name) + r"[^.]{0,80}?\b(?:is|was|are|were) (?:a|an|the) ([^.]{0,100}?)\bgenus\b", wikitext[:4000])
-    return bool(m) and not HIGHER_WORDS.search(m.group(1))
+    return bool(m) and not HIGHER_WORDS.search(m.group(1)) and not OTHER_GENUS.search(m.group(1))
 
 
 LEADS = [  # a new genus announced in a title: "Foo bar gen. et sp. nov.", "Foo bar, a new …", "a new genus … : Foo"
