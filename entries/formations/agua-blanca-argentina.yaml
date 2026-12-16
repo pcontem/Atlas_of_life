@@ -3,19 +3,21 @@ name: Agua Blanca
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires]
+regions: [Buenos Aires, Catamarca, Chubut, Jujuy, La Pampa, Santa Cruz, Santiago del Estero]
 location:
-  lat: -38.483
-  lng: -61.8
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -38.424
+  lng: -61.976
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
-  last_ma: 0.0117
+  last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet.]
-lithology: [not reported]
-pbdb_collections: ['71316']
-includes: []
+environment: [crevasse splay, fluvial indet.]
+lithology: [mudstone, not reported]
+pbdb_collections: ['71316', '198874']
+includes:
+- PBDB collection “Arroyo Napostá Grande (Agua Blanca Sequence)” has no formation but is a locality of the Agua
+  Blanca.
 summary: ''
 paleoenvironment: ''
 sources:

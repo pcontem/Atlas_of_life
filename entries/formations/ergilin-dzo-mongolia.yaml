@@ -3,19 +3,23 @@ name: Ergilin Dzo
 rank: formation
 group: ''
 country: Mongolia
-regions: [Dornogov]
+regions: [Dornogobi Aimag, Dornogov]
 location:
-  lat: 43.733
+  lat: 43.73
   lng: 111.0
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 37.71
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial-lacustrine indet., fluvial indet.]
-lithology: [sandstone, not reported, conglomerate, gravel]
-pbdb_collections: ['38303', '38309', '73781', '128691', '174647', '174715', '174716', '174972', '176016', '180387',
-  '205811']
+environment:
+- terrestrial indet.
+- fluvial-lacustrine indet.
+- fluvial indet.
+- lacustrine deltaic indet.
+lithology: [not reported, sandstone, conglomerate, gravel]
+pbdb_collections: ['38303', '38309', '73781', '128691', '152082', '174647', '174715', '174716', '174972', '176016',
+  '180387', '205811']
 includes: []
 summary: ''
 paleoenvironment: ''

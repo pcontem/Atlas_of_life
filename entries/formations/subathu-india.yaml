@@ -3,18 +3,24 @@ name: Subathu
 rank: formation
 group: ''
 country: India
-regions: [Himachal Pradesh, Jammu and Kashmir, Jammu and Kasmir]
+regions: [Himachal Pradesh, Jammu & Kashmir, Jammu and Kashmir, Jammu and Kasmir]
 location:
-  lat: 33.239
-  lng: 74.376
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  lat: 33.233
+  lng: 74.404
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
   last_ma: 37.71
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marine indet., fluvial indet., carbonate indet.]
-lithology: [sandstone, '"shale"', not reported, '"limestone"']
-pbdb_collections: ['13303', '45584', '45588', '93700', '93702', '180652', '180653']
+environment:
+- marine indet.
+- terrestrial indet.
+- fluvial indet.
+- channel lag
+- carbonate indet.
+lithology: ['"shale"', sandstone, not reported, '"limestone"']
+pbdb_collections: ['13303', '31106', '31160', '31299', '45584', '45588', '93699', '93700', '93702', '180524', '180652',
+  '180653', '278654']
 includes: []
 summary: ''
 paleoenvironment: ''

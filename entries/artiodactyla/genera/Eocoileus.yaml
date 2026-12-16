@@ -1,0 +1,77 @@
+name: Eocoileus
+rank: genus
+parent: cervidae
+incertae_sedis: false
+placement_note: ''
+authority: Webb 2000
+type_species: Eocoileus gentryorum
+type_species_note: The only valid species.
+summary: Eocoileus is an extinct genus of Cervidae from the Tortonian–Calabrian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 9.4
+  last_ma: 1.4
+  early_interval: Tortonian
+  late_interval: Calabrian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eocoileus gentryorum
+  authority: Webb 2000
+  first_ma: 9.4
+  last_ma: 1.4
+  interval: Tortonian–Calabrian
+  reference: original description
+formations:
+- formation: Peace River
+  group: Hawthorn
+  members: [Bone Valley]
+  country: United States
+  regions: [Florida]
+  interval: Zanclean
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: peace-river-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Tennessee]
+  interval: Late Hemphillian–Blancan
+  occurrences: 1
+  ma: [1.4, 9.4]
+  id: unnamed-gray-fossil-site-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b36a215a-adb3-445d-b364-1e63dddd6950/vector.svg
+  png: https://images.phylopic.org/images/b36a215a-adb3-445d-b364-1e63dddd6950/raster/512x493.png
+  page: https://www.phylopic.org/images/b36a215a-adb3-445d-b364-1e63dddd6950
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Capreolus capreolus
+  matched: Cervidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'S. D. Webb. 2000. Evolutionary history of New World Cervidae.  In E. Vrba, G. Schaller (eds.), Antelopes,
+    deer, and relatives: Fossil record, behavioral ecology, systematics and conservation'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eocoileus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eocoileus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

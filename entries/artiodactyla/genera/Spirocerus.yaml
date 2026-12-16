@@ -1,0 +1,113 @@
+name: Spirocerus
+rank: genus
+parent: bovidae
+incertae_sedis: false
+placement_note: ''
+authority: Boule and Teilhard de Jardin 1928
+type_species: Spirocerus wongi
+type_species_note: The only valid species.
+summary: Spirocerus is an extinct genus of Bovidae from the Zanclean–Late Pleistocene of China, Mongolia, Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 0.0117
+  early_interval: Zanclean
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Spirocerus wongi
+  authority: Teilhard de Chardin and Piveteau 1930
+  first_ma: 3.6
+  last_ma: 0.774
+  interval: Piacenzian–Calabrian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Western Transbaikalia]
+  interval: Early Pleistocene–Late Pleistocene
+  occurrences: 3
+  ma: [0.0117, 2.58]
+  id: unnamed-zasuchino-western-transbaikalia-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Hebei]
+  interval: Late Pliocene–Early Pleistocene
+  occurrences: 2
+  ma: [0.774, 3.6]
+  id: [unnamed-nihowan-n-of-sanggan-river-china, unnamed-shanshenmiaozui-china]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Turkey
+  regions: []
+  interval: Pliocene–Pleistocene
+  occurrences: 1
+  ma: [0.0117, 5.333]
+  id: unnamed-kamisili-turkey
+- formation: Sergeyevsk suite
+  group: ''
+  members: []
+  country: Russia
+  regions: [West Siberia]
+  interval: Early Pleistocene
+  occurrences: 1
+  ma: [0.774, 2.58]
+  id: sergeyevsk-suite-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Early Pleistocene
+  occurrences: 1
+  ma: [0.774, 2.58]
+  id: unnamed-nalaikha-mongolia
+- formation: Guxiangtun
+  group: ''
+  members: []
+  country: China
+  regions: [Heilongjiang]
+  interval: Late Pleistocene
+  occurrences: 1
+  ma: [0.0117, 0.129]
+  id: guxiangtun-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/vector.svg
+  png: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/raster/512x360.png
+  page: https://www.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5
+  attribution: '[unknown]'
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Aepyceros melampus
+  matched: Bovidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Spirocerus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spirocerus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

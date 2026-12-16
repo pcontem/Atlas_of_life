@@ -1,0 +1,78 @@
+name: Ibarus
+rank: genus
+parent: artiodactyla
+incertae_sedis: true
+placement_note: PBDB family Leptochoeridae, not used as a clade in the atlas; placed in Artiodactyla pending a revision
+  of the family.
+authority: Storer 1984
+type_species: Ibarus ignotus
+type_species_note: The only valid species.
+summary: Ibarus is an extinct genus of Leptochoeridae from the Lutetian–Bartonian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 45.9
+  last_ma: 39.7
+  early_interval: Lutetian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ibarus ignotus
+  authority: Storer 1984
+  first_ma: 45.9
+  last_ma: 39.7
+  interval: Lutetian–Bartonian
+  reference: original description
+formations:
+- formation: Santiago
+  group: ''
+  members: [upper]
+  country: United States
+  regions: [California]
+  interval: Late Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: santiago-united-states
+- formation: Cypress Hills
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Late Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: cypress-hills-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/407f51d5-aa40-4e71-a5a7-7a6d6f328b5d/vector.svg
+  png: https://images.phylopic.org/images/407f51d5-aa40-4e71-a5a7-7a6d6f328b5d/raster/512x267.png
+  page: https://www.phylopic.org/images/407f51d5-aa40-4e71-a5a7-7a6d6f328b5d
+  attribution: T. Michael Keesey (after C. De Muizon)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Diacodexis
+  matched: Leptochoeridae
+  genus_level: false
+sources:
+- kind: original
+  text: 'J. E. Storer. 1984. Mammals of the Swift Current Creek Local Fauna (Eocene: Uintan), Saskatchewan. Natural
+    History Contributions, Museum of Natural History, Regina 7:1-158'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ibarus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ibarus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

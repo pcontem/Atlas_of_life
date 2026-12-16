@@ -1,0 +1,86 @@
+name: Macrogenis
+rank: genus
+parent: tayassuidae
+incertae_sedis: false
+placement_note: ''
+authority: Wright 1993
+type_species: Macrogenis crassigenis
+type_species_note: The only valid species.
+summary: Macrogenis is an extinct genus of Tayassuidae from the Serravallian–Zanclean of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 12.5
+  last_ma: 4.7
+  early_interval: Serravallian
+  late_interval: Zanclean
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Macrogenis crassigenis
+  authority: (Matthew and Gidley 1904)
+  first_ma: 12.5
+  last_ma: 4.7
+  interval: Serravallian–Zanclean
+  reference: original description
+formations:
+- formation: Ash Hollow
+  group: Ogallala
+  members: ['? Cap Rock', Merritt Dam]
+  country: United States
+  regions: [Nebraska, South Dakota]
+  interval: Clarendonian–Hemphillian
+  occurrences: 10
+  ma: [4.7, 12.5]
+  id: ash-hollow-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: unnamed-big-spring-canyon-united-states
+- formation: Snake Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: snake-creek-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/44fb7d4f-6d59-432b-9583-a87490259789/vector.svg
+  png: https://images.phylopic.org/images/44fb7d4f-6d59-432b-9583-a87490259789/raster/512x305.png
+  page: https://www.phylopic.org/images/44fb7d4f-6d59-432b-9583-a87490259789
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dicotyles tajacu
+  matched: Tayassuidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. B. Wright. 1993. Evolution of sexually dimorphic characters in peccaries (Mammalia, Tayassuidae). Paleobiology
+    19(1):52-70
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Macrogenis (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Macrogenis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

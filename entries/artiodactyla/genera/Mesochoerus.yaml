@@ -1,0 +1,125 @@
+name: Mesochoerus
+rank: genus
+parent: suidae
+incertae_sedis: false
+placement_note: ''
+authority: Shaw and Cooke 1941
+type_species: Mesochoerus hesseloni
+type_species_note: The only valid species.
+summary: Mesochoerus is an extinct genus of Suidae from the Piacenzian–Holocene of Ethiopia, Kenya, South Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 3.6
+  last_ma: 0
+  early_interval: Piacenzian
+  late_interval: Holocene
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Mesochoerus hesseloni
+  authority: (Leakey 1943)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Chemoigut
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Pleistocene
+  occurrences: 3
+  ma: [0.0117, 2.58]
+  id: chemoigut-kenya
+- formation: Kapthurin
+  group: ''
+  members: [Middle Silts and Gravels]
+  country: Kenya
+  regions: []
+  interval: Middle Pleistocene–Late Pleistocene
+  occurrences: 2
+  ma: [0.0117, 0.774]
+  id: kapthurin-kenya
+- formation: Olorgesailie
+  group: ''
+  members: ['10']
+  country: Kenya
+  regions: []
+  interval: Pleistocene
+  occurrences: 2
+  ma: [0.0117, 2.58]
+  id: olorgesailie-kenya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: South Africa
+  regions: []
+  interval: Pleistocene–Holocene
+  occurrences: 2
+  ma: [0.0, 2.58]
+  id: unnamed-elandsfontein-south-africa
+- formation: Kaiso Village
+  group: Albertine
+  members: []
+  country: Uganda
+  regions: []
+  interval: Late Pliocene–Late Pleistocene
+  occurrences: 1
+  ma: [0.0117, 3.6]
+  id: kaiso-village-uganda
+- formation: Olduvai
+  group: ''
+  members: []
+  country: Tanzania
+  regions: []
+  interval: Gelasian
+  occurrences: 1
+  ma: [1.8, 2.58]
+  id: olduvai-tanzania
+- formation: Shungura
+  group: Omo
+  members: []
+  country: Ethiopia
+  regions: []
+  interval: Late Pliocene–Early Pleistocene
+  occurrences: 1
+  ma: [0.774, 3.6]
+  id: shungura-ethiopia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0133f25d-e11e-4102-9e66-d907309ed1bf/vector.svg
+  png: https://images.phylopic.org/images/0133f25d-e11e-4102-9e66-d907309ed1bf/raster/512x324.png
+  page: https://www.phylopic.org/images/0133f25d-e11e-4102-9e66-d907309ed1bf
+  attribution: T. Michael Keesey (after Masteraah)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Babyrousa celebensis
+  matched: Suidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mesochoerus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesochoerus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kolpochoerus”. English Wikipedia, revision 1354647214.
+  url: https://en.wikipedia.org/w/index.php?title=Kolpochoerus&oldid=1354647214
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Mesochaerus Depéret, 1887.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

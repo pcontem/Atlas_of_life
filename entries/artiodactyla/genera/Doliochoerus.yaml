@@ -1,0 +1,86 @@
+name: Doliochoerus
+rank: genus
+parent: artiodactyla
+incertae_sedis: false
+placement_note: ''
+authority: Filhol 1882
+type_species: Doliochoerus quercyi
+type_species_note: The only valid species.
+summary: Doliochoerus is an extinct genus from the Rupelian–Chattian of France, Italy.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 23.04
+  early_interval: Rupelian
+  late_interval: Chattian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Doliochoerus quercyi
+  authority: (Filhol 1882)
+  first_ma: 33.9
+  last_ma: 23.04
+  interval: Rupelian–Chattian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Aquitaine]
+  interval: MP 29
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: unnamed-la-milloque-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Cuneo]
+  interval: Oligocene
+  occurrences: 1
+  ma: [23.04, 33.9]
+  id: unnamed-nuceto-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c41cc845-7040-4a7e-aeba-7e6909573501/vector.svg
+  png: https://images.phylopic.org/images/c41cc845-7040-4a7e-aeba-7e6909573501/raster/512x283.png
+  page: https://www.phylopic.org/images/c41cc845-7040-4a7e-aeba-7e6909573501
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Kubanochoerus gigas
+  matched: Suoidea
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Martinez, Jean‐Noël; Sudre, Jean 1995. The astragalus of Paleogene artiodactyls: comparative morphology,
+    variability and prediction of body mass. Lethaia 28(3): 197–209. doi:10.1111/j.1502-3931.1995.tb01423.x'
+- kind: literature
+  text: 'Scherler, Laureline; Mennecart, Bastien; Hiard, Florent; Becker, Damien 2013. Evolutionary history of hoofed
+    mammals during the Oligocene–Miocene transition in Western Europe. Swiss Journal of Geosciences 106(2): 349–369.
+    doi:10.1007/s00015-013-0140-x'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Doliochoerus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Doliochoerus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Doliochoerus”. English Wikipedia, revision 1387351920.
+  url: https://en.wikipedia.org/w/index.php?title=Doliochoerus&oldid=1387351920
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

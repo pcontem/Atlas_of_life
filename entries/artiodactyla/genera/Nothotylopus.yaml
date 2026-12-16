@@ -1,0 +1,97 @@
+name: Nothotylopus
+rank: genus
+parent: camelidae
+incertae_sedis: false
+placement_note: ''
+authority: Patton 1969
+type_species: Nothotylopus camptognathus
+type_species_note: The only valid species.
+summary: Nothotylopus is an extinct genus of Camelidae from the Burdigalian–Tortonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 16.3
+  last_ma: 9.4
+  early_interval: Burdigalian
+  late_interval: Tortonian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Nothotylopus camptognathus
+  authority: Patton 1969
+  first_ma: 16.3
+  last_ma: 9.4
+  interval: Burdigalian–Tortonian
+  reference: original description
+formations:
+- formation: Tesuque
+  group: ''
+  members: [Nambe, Skull Ridge, lower Pojoaque]
+  country: United States
+  regions: [New Mexico]
+  interval: Barstovian
+  occurrences: 4
+  ma: [12.5, 16.3]
+  id: tesuque-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska, Texas]
+  interval: Barstovian–Clarendonian
+  occurrences: 2
+  ma: [9.4, 16.3]
+  id:
+  - unnamed-bromley-ranch-united-states
+  - unnamed-hazard-homestead-quarry-united-states
+- formation: Goliad
+  group: ''
+  members: [Lapara]
+  country: United States
+  regions: [Texas]
+  interval: Clarendonian
+  occurrences: 2
+  ma: [9.4, 12.5]
+  id: goliad-united-states
+- formation: Ash Hollow
+  group: ''
+  members: [Merritt Dam]
+  country: United States
+  regions: [Nebraska]
+  interval: Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: ash-hollow-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9/vector.svg
+  png: https://images.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9/raster/512x378.png
+  page: https://www.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Palaeolama weddeli
+  matched: Camelidae
+  genus_level: false
+sources:
+- kind: original
+  text: T. H. Patton. 1969. Miocene and Pliocene Artiodactyls, Texas Gulf Coastal Plain. Bulletin of the Florida
+    State Museum 14(2)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nothotylopus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nothotylopus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,68 @@
+name: Myaingtherium
+rank: genus
+parent: artiodactyla
+incertae_sedis: false
+placement_note: ''
+authority: Tsubamoto et al. 2011
+type_species: Myaingtherium kenyapotamoides
+type_species_note: The only valid species.
+summary: Myaingtherium is an extinct genus from the Bartonian of Myanmar.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 37.71
+  early_interval: Bartonian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Myaingtherium kenyapotamoides
+  authority: Tsubamoto et al. 2011
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: original description
+formations:
+- formation: Pondaung
+  group: ''
+  members: [upper]
+  country: Myanmar
+  regions: []
+  interval: Bartonian
+  occurrences: 2
+  ma: [37.71, 41.03]
+  id: pondaung-myanmar
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b488e5f2-820c-400b-86f0-14145653e66d/vector.svg
+  png: https://images.phylopic.org/images/b488e5f2-820c-400b-86f0-14145653e66d/raster/512x239.png
+  page: https://www.phylopic.org/images/b488e5f2-820c-400b-86f0-14145653e66d
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elomeryx armatus
+  matched: Hippopotamoidea
+  genus_level: false
+sources:
+- kind: original
+  text: T. Tsubamoto, Zin-Maung-Maung-Thein, N. Egi, T. Nishimura, Thaung-Htike, and M. Takai. 2011. A new anthracotheriid
+    artiodactyl from the Eocene Pondaung Formation of Myanmar. Vertebrata PalAsiatica 49(1):85-113
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Myaingtherium (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Myaingtherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

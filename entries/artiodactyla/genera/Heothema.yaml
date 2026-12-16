@@ -1,0 +1,105 @@
+name: Heothema
+rank: genus
+parent: whippomorpha
+incertae_sedis: false
+placement_note: ''
+authority: Tang 1978
+type_species: ''
+type_species_note: ''
+summary: Heothema is an extinct genus of Anthracotheriidae from the Priabonian–Chattian of China with 4 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 23.04
+  early_interval: Priabonian
+  late_interval: Chattian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Heothema angnsticalxia
+  authority: Tang 1978
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: ''
+- name: Heothema media
+  authority: Tang 1978
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: ''
+- name: Heothema nanningensis
+  authority: Zhao 1981
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: ''
+- name: Heothema youngi
+  authority: Zhao 1983
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: ''
+formations:
+- formation: Nadu
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Late Eocene
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: nadu-china
+- formation: Gongkang
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Late Eocene
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: gongkang-china
+- formation: Yongning
+  group: ''
+  members: [upper]
+  country: China
+  regions: [Guangxi]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: yongning-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0e63ddb9-aa9f-4c9f-860f-47a336b1eb59/vector.svg
+  png: https://images.phylopic.org/images/0e63ddb9-aa9f-4c9f-860f-47a336b1eb59/raster/512x216.png
+  page: https://www.phylopic.org/images/0e63ddb9-aa9f-4c9f-860f-47a336b1eb59
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Anthracotherium magnum
+  matched: Anthracotheriidae
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Tang. 1978. Two New Genera of Anthracotheriidae from Kwangsi. Vertebrata PalAsiatica 16(1):13-21
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heothema (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heothema
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,72 @@
+name: Gagadon
+rank: genus
+parent: artiodactyla
+incertae_sedis: true
+placement_note: PBDB family Homacodontidae, not used as a clade in the atlas; placed in Artiodactyla pending a revision
+  of the family.
+authority: Stucky and Covert 2014
+type_species: Gagadon minimonstrum
+type_species_note: The only valid species.
+summary: Gagadon is an extinct genus of Homacodontidae from the Ypresian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 51.1
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Gagadon minimonstrum
+  authority: Stucky and Covert 2014
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Wasatch
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 3
+  ma: [51.1, 56.0]
+  id: wasatch-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/vector.svg
+  png: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/raster/512x237.png
+  page: https://www.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anoplotherium commune
+  matched: Artiodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: R. K. Stucky and H. H. Covert. 2014. A new genus and species of early Eocene (Ypresian) Artiodactyla (Mammalia),
+    Gagadon minimonstrum, from Bitter Creek, Wyoming, U.S.A. Journal of Vertebrate Paleontology 34(3):731-736
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gagadon (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gagadon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Gagadon”. English Wikipedia, revision 1361064741.
+  url: https://en.wikipedia.org/w/index.php?title=Gagadon&oldid=1361064741
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

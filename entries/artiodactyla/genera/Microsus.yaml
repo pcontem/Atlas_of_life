@@ -1,0 +1,88 @@
+name: Microsus
+rank: genus
+parent: artiodactyla
+incertae_sedis: true
+placement_note: PBDB family Homacodontidae, not used as a clade in the atlas; placed in Artiodactyla pending a revision
+  of the family.
+authority: Leidy 1870
+type_species: Microsus cuspidatus
+type_species_note: The only valid species.
+summary: Microsus is an extinct genus of Homacodontidae from the Ypresian–Lutetian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 51.1
+  last_ma: 45.9
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 22
+  note: ''
+species:
+- name: Microsus cuspidatus
+  authority: (Leidy 1870)
+  first_ma: 51.1
+  last_ma: 45.9
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Bridger
+  group: ''
+  members: [lower, upper]
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 20
+  ma: [45.9, 51.1]
+  id: bridger-united-states
+- formation: Green River
+  group: ''
+  members: [Cathedral Bluffs Tongue]
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: green-river-united-states
+- formation: Wasatch
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: wasatch-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/vector.svg
+  png: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/raster/512x237.png
+  page: https://www.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anoplotherium commune
+  matched: Artiodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: J. Leidy. 1870. [Abstract of remarks made before a meeting of the Academy of Natural Sciences of Philadelphia,
+    October 25th, 1870]. Proceedings of the Academy of Natural Sciences of Philadelphia 22(3):113-114
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Microsus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microsus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Sus Linnaeus, 1758.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

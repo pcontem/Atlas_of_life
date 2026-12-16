@@ -6,16 +6,18 @@ country: Bolivia
 regions: [Tarija, 'Tarija ']
 location:
   lat: -21.516
-  lng: -64.742
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lng: -64.75
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., fine channel fill, '"floodplain"']
-lithology: [not reported, siltstone]
-pbdb_collections: ['70673', '142016', '142327', '144731']
-includes: []
+environment: [fluvial indet., '"floodplain"', fine channel fill, lacustrine - large]
+lithology: [siltstone, not reported]
+pbdb_collections: ['70673', '142016', '142327', '142544', '143054', '144731']
+includes:
+- PBDB collection “Pueblo Viejo (Tarija)” has no formation but is a locality of the Tarija.
+- PBDB collection “Tarija-3” has no formation but is a locality of the Tarija.
 summary: ''
 paleoenvironment: ''
 sources:

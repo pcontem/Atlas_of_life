@@ -1,0 +1,69 @@
+name: Rhynchotragus
+rank: genus
+parent: bovidae
+incertae_sedis: false
+placement_note: ''
+authority: Neumann 1905
+type_species: Rhynchotragus kirkii
+type_species_note: The only valid species.
+summary: Rhynchotragus is a living genus of Bovidae known from the species Rhynchotragus kirkii.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 0
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Rhynchotragus kirkii
+  authority: (Günther 1880)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Nawata and Nachukui
+  group: ''
+  members: [Lower/Upper Nawata & Apak]
+  country: Kenya
+  regions: []
+  interval: Tortonian–Zanclean
+  occurrences: 1
+  ma: [3.6, 11.63]
+  id: nawata-and-nachukui-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0498d64e-cc5f-4bd6-b385-e7dbb19355b3/vector.svg
+  png: https://images.phylopic.org/images/0498d64e-cc5f-4bd6-b385-e7dbb19355b3/raster/512x510.png
+  page: https://www.phylopic.org/images/0498d64e-cc5f-4bd6-b385-e7dbb19355b3
+  attribution: Kai Caspar
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Madoqua kirkii
+  matched: Rhynchotragus
+  genus_level: true
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rhynchotragus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhynchotragus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Madoqua Ogilby, 1837.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

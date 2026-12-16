@@ -3,18 +3,31 @@ name: Unnamed beds, Chugwater
 rank: formation
 group: Arikaree
 country: United States
-regions: [Florida, Nebraska, Nevada, Wyoming]
+regions:
+- Arizona
+- Florida
+- Idaho
+- Kansas
+- Louisiana
+- Montana
+- Nebraska
+- Nevada
+- New Mexico
+- Oklahoma
+- South Dakota
+- Texas
+- Wyoming
 location:
   lat: 42.1
   lng: -105.0
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.1
   last_ma: 18.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: []
-pbdb_collections: ['17777']
+pbdb_collections: ['17759', '17777']
 includes: []
 summary: ''
 paleoenvironment: ''
