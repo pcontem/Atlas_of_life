@@ -3,18 +3,31 @@ name: Unnamed beds, Barro Negro Stratum I
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires, Chubut, Jujuy, Santa Cruz, Santa Fe]
+regions:
+- Buenos Aires
+- Catamarca
+- Chubut
+- Jujuy
+- La Pampa
+- Santa Cruz
+- Santa Fe
+- Santiago del Estero
 location:
   lat: -23.0
   lng: -65.617
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
-  last_ma: 0.0117
+  last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lacustrine indet., spring]
-lithology: [tuff, not reported, claystone]
-pbdb_collections: ['71271', '140809', '140909']
+environment:
+- fluvial-lacustrine indet.
+- fluvial indet.
+- spring
+- terrestrial indet.
+- lacustrine indet.
+lithology: [claystone, tuff, not reported]
+pbdb_collections: ['71271', '71272', '71273', '140809', '140909']
 includes: []
 summary: ''
 paleoenvironment: ''

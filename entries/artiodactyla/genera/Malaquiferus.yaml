@@ -1,0 +1,86 @@
+name: Malaquiferus
+rank: genus
+parent: oromerycidae
+incertae_sedis: false
+placement_note: ''
+authority: Gazin 1955
+type_species: Malaquiferus tourteloti
+type_species_note: The only valid species.
+summary: Malaquiferus is an extinct genus of Oromerycidae from the Lutetian–Priabonian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 45.9
+  last_ma: 33.9
+  early_interval: Lutetian
+  late_interval: Priabonian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Malaquiferus tourteloti
+  authority: Gazin 1955
+  first_ma: 45.9
+  last_ma: 39.7
+  interval: Lutetian–Bartonian
+  reference: original description
+formations:
+- formation: Wagon Bed ("Tepee Trail")
+  group: ''
+  members: [Hendry Ranch, lower Hendry Ranch]
+  country: United States
+  regions: [Wyoming]
+  interval: Uintan
+  occurrences: 4
+  ma: [39.7, 45.9]
+  id: wagon-bed-united-states
+- formation: Devil's Graveyard
+  group: ''
+  members: [Middle]
+  country: United States
+  regions: [Texas]
+  interval: Late Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: devil-s-graveyard-united-states
+- formation: Cypress Hills
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Chadronian
+  occurrences: 1
+  ma: [33.9, 37.0]
+  id: cypress-hills-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/vector.svg
+  png: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/raster/512x237.png
+  page: https://www.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anoplotherium commune
+  matched: Artiodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: C. L. Gazin. 1955. A review of the Upper Eocene Artiodactyla of North America. Smithsonian Miscellaneous
+    Collections 128(8):1-96
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Malaquiferus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Malaquiferus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

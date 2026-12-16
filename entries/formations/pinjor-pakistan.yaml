@@ -3,19 +3,33 @@ name: Pinjor
 rank: formation
 group: Siwalik
 country: Pakistan
-regions: ['Jhelem, Punjab']
+regions: [Bhimber, 'Jhelem, Punjab', Pubjab, Punjab]
 location:
-  lat: 30.733
-  lng: 76.881
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  lat: 30.774
+  lng: 76.783
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 3.6
-  last_ma: 0.774
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial indet.]
+environment: [terrestrial indet., fluvial indet., '"floodplain"']
 lithology: [not reported, sandstone, claystone, '"shale"']
-pbdb_collections: ['13448', '13453', '92070', '92072', '195860', '198812', '224298', '224301', '224312', '236041',
-  '236047']
+pbdb_collections:
+- '13448'
+- '13453'
+- '92070'
+- '92072'
+- '189825'
+- '195860'
+- '198812'
+- '224298'
+- '224301'
+- '224312'
+- '225496'
+- '236037'
+- '236038'
+- '236041'
+- '236047'
 includes: []
 summary: ''
 paleoenvironment: ''

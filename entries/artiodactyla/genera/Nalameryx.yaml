@@ -1,0 +1,97 @@
+name: Nalameryx
+rank: genus
+parent: ruminantia
+incertae_sedis: true
+placement_note: PBDB family Lophiomerycidae, not used as a clade in the atlas; placed in Ruminantia pending a revision
+  of the family.
+authority: Métais et al. 2009
+type_species: ''
+type_species_note: ''
+summary: Nalameryx is an extinct genus of Lophiomerycidae from the Rupelian–Chattian of India, Pakistan, Turkey
+  with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 23.04
+  early_interval: Rupelian
+  late_interval: Chattian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Nalameryx savagei
+  authority: (Nanda and Sahni 1990)
+  first_ma: 33.9
+  last_ma: 23.04
+  interval: Rupelian–Chattian
+  reference: ''
+- name: Nalameryx sulaimani
+  authority: Métais et al. 2009
+  first_ma: 33.9
+  last_ma: 23.04
+  interval: Rupelian–Chattian
+  reference: ''
+formations:
+- formation: Chitarwata
+  group: ''
+  members: [Bugti]
+  country: Pakistan
+  regions: [Balochistan, Baluchistan]
+  interval: Rupelian–Late Oligocene
+  occurrences: 3
+  ma: [23.04, 33.9]
+  id: chitarwata-pakistan
+- formation: Kargil
+  group: Ladakh Molasse
+  members: []
+  country: India
+  regions: [Jammu and Kashmir]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: kargil-india
+- formation: Güngörmez
+  group: ''
+  members: []
+  country: Turkey
+  regions: [Anatolia]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: gungormez-turkey
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/vector.svg
+  png: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/raster/512x237.png
+  page: https://www.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anoplotherium commune
+  matched: Artiodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: G. Métais, J.-L. Welcomme, and S. Ducrocq. 2009. New lophiomerycid ruminants from the Oligocene of the Bugti
+    Hills (Balochistan, Pakistan). Journal of Vertebrate Paleontology 29(1):231-241
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nalameryx (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nalameryx
+- kind: encyclopedia
+  text: Wikipedia contributors. “Nalameryx”. English Wikipedia, revision 1375051052.
+  url: https://en.wikipedia.org/w/index.php?title=Nalameryx&oldid=1375051052
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

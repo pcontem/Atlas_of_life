@@ -1,0 +1,86 @@
+name: Helicoportax
+rank: genus
+parent: bovidae
+incertae_sedis: false
+placement_note: ''
+authority: Pilgrim 1937
+type_species: Helicoportax praecox
+type_species_note: The only valid species.
+summary: Helicoportax is an extinct genus of Bovidae from the Langhian–Messinian of India, Pakistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 5.333
+  early_interval: Langhian
+  late_interval: Messinian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Helicoportax praecox
+  authority: Pilgrim 1937
+  first_ma: 15.98
+  last_ma: 5.333
+  interval: Langhian–Messinian
+  reference: original description
+formations:
+- formation: Chinji
+  group: Siwalik
+  members: []
+  country: Pakistan
+  regions: [Punjab]
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: chinji-pakistan
+- formation: Nagri
+  group: Siwalik
+  members: []
+  country: Pakistan
+  regions: [Punjab]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: nagri-pakistan
+- formation: Chinji
+  group: Siwalik
+  members: []
+  country: India
+  regions: [Jammu and Kashmir]
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: chinji-india
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/vector.svg
+  png: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/raster/512x360.png
+  page: https://www.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5
+  attribution: '[unknown]'
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Aepyceros melampus
+  matched: Bovidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Helicoportax (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Helicoportax
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

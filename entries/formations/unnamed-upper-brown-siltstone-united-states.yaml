@@ -1,10 +1,11 @@
 id: unnamed-upper-brown-siltstone-united-states
 name: Unnamed beds, Upper Brown Siltstone
 rank: formation
-group: Arikaree
+group: Arikaree, lower Arikaree
 country: United States
 regions:
 - Arizona
+- Colorado
 - Idaho
 - Montana
 - Nebraska
@@ -15,17 +16,18 @@ regions:
 - Washington
 - Wyoming
 location:
-  lat: 42.3
-  lng: -103.45
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 42.35
+  lng: -103.625
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 29.5
   last_ma: 18.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: []
-pbdb_collections: ['17719']
-includes: []
+pbdb_collections: ['17718', '17719']
+includes:
+- PBDB collection “Upper Brown Siltstone” has no formation but is a locality of the Brown Siltstone Beds.
 summary: ''
 paleoenvironment: ''
 sources:

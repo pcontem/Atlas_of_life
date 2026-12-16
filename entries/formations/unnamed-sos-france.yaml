@@ -16,6 +16,7 @@ regions:
 - Bordeaux
 - Bouches du Rhone
 - Bouches-du-Rhône
+- Centre
 - Centre Region
 - Centre-Val de Loire
 - Champagne-Ardenne
@@ -30,7 +31,9 @@ regions:
 - Lot-et-Garonne
 - Maine-et-Loire
 - Marne
+- Midi-Pyrenees
 - Midi-Pyrenees Region
+- Midi-Pyrenees region
 - Midi-Pyrénées
 - Nouvelle-Aquitaine
 - Occitanie
@@ -42,15 +45,15 @@ regions:
 - Tarn-et-Garonne
 location:
   lat: 44.05
-  lng: 0.133
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lng: 0.178
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 15.98
+  first_ma: 16.9
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., terrestrial indet.]
-lithology: [sandstone, not reported]
-pbdb_collections: ['31316', '181667', '240188']
+environment: [coastal indet., terrestrial indet., fluvial-lacustrine indet.]
+lithology: [sandstone, not reported, marl]
+pbdb_collections: ['31316', '136919', '181667', '240188']
 includes: []
 summary: ''
 paleoenvironment: ''

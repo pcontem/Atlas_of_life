@@ -3,18 +3,31 @@ name: Loh
 rank: formation
 group: ''
 country: Mongolia
-regions: [Övörkhangai]
+regions: [Bayankhongor, Övörkhangai]
 location:
-  lat: 45.494
+  lat: 45.487
   lng: 101.205
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 27.3
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., dry floodplain, fluvial indet.]
-lithology: [not reported, siltstone, sandstone]
-pbdb_collections: ['75600', '176447', '176449', '180965', '180976', '180987', '181061', '181062', '181063', '181064']
+environment: [terrestrial indet., fluvial indet., dry floodplain]
+lithology: [not reported, sandstone, siltstone]
+pbdb_collections:
+- '75598'
+- '75600'
+- '85060'
+- '176447'
+- '176449'
+- '180965'
+- '180976'
+- '180987'
+- '181061'
+- '181062'
+- '181063'
+- '181064'
+- '182120'
 includes: []
 summary: ''
 paleoenvironment: ''

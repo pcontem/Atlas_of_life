@@ -1,0 +1,78 @@
+name: Germanomeryx
+rank: genus
+parent: palaeomerycidae
+incertae_sedis: false
+placement_note: ''
+authority: Rössner 2010
+type_species: Germanomeryx fahlbuschi
+type_species_note: The only valid species.
+summary: Germanomeryx is an extinct genus of Palaeomerycidae from the Langhian of Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 13.82
+  early_interval: Langhian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Germanomeryx fahlbuschi
+  authority: Rössner 2010
+  first_ma: 15.98
+  last_ma: 13.82
+  interval: Langhian
+  reference: original description
+formations:
+- formation: Ober Süßwassermolasse
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: MN 5
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: ober-suwassermolasse-germany
+- formation: Upper Freshwater Molasse
+  group: Molasse
+  members: []
+  country: Germany
+  regions: [Bavaria]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: upper-freshwater-molasse-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d76d7ce8-1c9a-4e51-80f0-1db98a538c0f/vector.svg
+  png: https://images.phylopic.org/images/d76d7ce8-1c9a-4e51-80f0-1db98a538c0f/raster/512x443.png
+  page: https://www.phylopic.org/images/d76d7ce8-1c9a-4e51-80f0-1db98a538c0f
+  attribution: Andrew A. Farke
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ampelomeryx tricornis
+  matched: Palaeomerycidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. E. Rössner. 2010. Systematics and palaeoecology of Ruminantia (Artiodactyla, Mammalia) from the Miocene
+    of Sandelzhausen (southern Germany, Northern Alpine Foreland Basin). Paläontologische Zeitschrift 84(1):123-162
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Germanomeryx (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Germanomeryx
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

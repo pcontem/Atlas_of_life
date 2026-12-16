@@ -1,0 +1,104 @@
+name: Neotragocerus
+rank: genus
+parent: bovinae
+incertae_sedis: false
+placement_note: ''
+authority: Matthew and Cook 1909
+type_species: Neotragocerus improvisus
+type_species_note: The only valid species.
+summary: Neotragocerus is an extinct genus of Bovidae from the Serravallian–Zanclean of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 12.5
+  last_ma: 4.7
+  early_interval: Serravallian
+  late_interval: Zanclean
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Neotragocerus improvisus
+  authority: Matthew and Cook 1909
+  first_ma: 9.4
+  last_ma: 4.7
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Snake Creek
+  group: ''
+  members: [Johnson]
+  country: United States
+  regions: [Nebraska]
+  interval: Hemphillian
+  occurrences: 3
+  ma: [4.7, 9.4]
+  id: snake-creek-united-states
+- formation: Ash Hollow
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Clarendonian–Hemphillian
+  occurrences: 1
+  ma: [4.7, 12.5]
+  id: ash-hollow-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Late Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: unnamed-courtney-pit-canada
+- formation: Muddy Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: muddy-creek-united-states
+- formation: Chalk Hills
+  group: Idaho
+  members: []
+  country: United States
+  regions: [Idaho]
+  interval: Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: chalk-hills-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/vector.svg
+  png: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/raster/512x360.png
+  page: https://www.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5
+  attribution: '[unknown]'
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Aepyceros melampus
+  matched: Bovidae
+  genus_level: false
+sources:
+- kind: original
+  text: W. D. Matthew and H. J. Cook. 1909. A Pliocene fauna from western Nebraska. Bulletin of the American Museum
+    of Natural History 26(27):361-414
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neotragocerus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neotragocerus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

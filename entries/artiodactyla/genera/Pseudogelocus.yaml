@@ -1,0 +1,93 @@
+name: Pseudogelocus
+rank: genus
+parent: ruminantia
+incertae_sedis: true
+placement_note: Gelocidae is not recovered as a natural group in recent analyses; placed in Ruminantia pending revision.
+authority: Schlosser 1902
+type_species: ''
+type_species_note: ''
+summary: Pseudogelocus is an extinct genus of Gelocidae from the Rupelian of France, Germany, Mongolia with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Pseudogelocus mongolicus
+  authority: Vislobokova and Daxner-Höck 2002
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+- name: Pseudogelocus suevicus
+  authority: Schlosser 1902
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Hsanda Gol
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Övörkhangai]
+  interval: Early Oligocene
+  occurrences: 5
+  ma: [27.3, 33.9]
+  id: hsanda-gol-mongolia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Quercy]
+  interval: MP 22
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: unnamed-itardies-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-ronheim-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/926c8469-b5f3-43bb-8f90-b1d4f0f6568e/vector.svg
+  png: https://images.phylopic.org/images/926c8469-b5f3-43bb-8f90-b1d4f0f6568e/raster/512x335.png
+  page: https://www.phylopic.org/images/926c8469-b5f3-43bb-8f90-b1d4f0f6568e
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Bachitherium insigne
+  matched: Gelocidae
+  genus_level: false
+sources:
+- kind: original
+  text: I. A. Vislobokova and G. Daxner-Höck. 2002. Oligocene - Early Miocene Ruminants from the Valley of Lakes
+    (Central Mongolia). Annalen des Naturhistorischen Museums in Wien, Serie A 103:213-235
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudogelocus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudogelocus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

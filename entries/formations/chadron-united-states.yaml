@@ -3,11 +3,11 @@ name: Chadron
 rank: formation
 group: White River
 country: United States
-regions: [Colorado, Montana, Nebraska, North Dakota, South Dakota, Texas, Wyoming]
+regions: [Colorado, Montana, Nebraska, North Dakota, South Dakota, Texas, Utah, Wyoming]
 location:
-  lat: 42.858
-  lng: -103.508
-  basis: median of 51 PBDB collections that yielded the atlas genera
+  lat: 42.8
+  lng: -103.567
+  basis: median of 65 PBDB collections that yielded the atlas genera
 age:
   first_ma: 37.0
   last_ma: 31.8
@@ -16,12 +16,14 @@ environment:
 - terrestrial indet.
 - fluvial-lacustrine indet.
 - fluvial indet.
+- lacustrine indet.
 - wet floodplain
 - '"channel"'
-- lacustrine indet.
-lithology: [not reported, '"siliciclastic"', siltstone, tuff]
+lithology: [not reported, '"siliciclastic"', siltstone, '"limestone"']
 pbdb_collections:
 - '16885'
+- '16892'
+- '16895'
 - '16899'
 - '16900'
 - '16917'
@@ -34,19 +36,31 @@ pbdb_collections:
 - '16940'
 - '16941'
 - '16942'
+- '16967'
+- '16970'
+- '16972'
+- '16973'
+- '16974'
 - '16978'
+- '16980'
 - '16990'
 - '16991'
+- '17000'
 - '17006'
 - '17007'
 - '17012'
 - '17013'
 - '17014'
+- '17018'
+- '17031'
 - '17033'
 - '17034'
+- '17035'
 - '17036'
+- '17037'
 - '17040'
 - '17045'
+- '17047'
 - '74636'
 - '99591'
 - '99593'
@@ -74,6 +88,7 @@ pbdb_collections:
 - '230806'
 includes:
 - PBDB collection “Chadron in Place” has no formation but is a locality of the Chadron.
+- PBDB collection “Head of Indian Creek (Chadron/Wyoming)” has no formation but is a locality of the Chadron.
 - PBDB collection “UNSM Sx-14 (Chadron)” has no formation but is a locality of the Chadron.
 - PBDB collection “Warbonnet Creek (Chadron)” has no formation but is a locality of the Chadron.
 summary: ''

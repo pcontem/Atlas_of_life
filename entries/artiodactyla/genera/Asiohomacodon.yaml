@@ -1,0 +1,69 @@
+name: Asiohomacodon
+rank: genus
+parent: artiodactyla
+incertae_sedis: true
+placement_note: PBDB family Homacodontidae, not used as a clade in the atlas; placed in Artiodactyla pending a revision
+  of the family.
+authority: Tsubamoto et al. 2003
+type_species: Asiohomacodon myanmarensis
+type_species_note: The only valid species.
+summary: Asiohomacodon is an extinct genus of Homacodontidae from the Bartonian of Myanmar.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 37.71
+  early_interval: Bartonian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Asiohomacodon myanmarensis
+  authority: Tsubamoto et al. 2003
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: original description
+formations:
+- formation: Pondaung
+  group: ''
+  members: [upper]
+  country: Myanmar
+  regions: []
+  interval: Bartonian
+  occurrences: 3
+  ma: [37.71, 41.03]
+  id: pondaung-myanmar
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/vector.svg
+  png: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/raster/512x237.png
+  page: https://www.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anoplotherium commune
+  matched: Artiodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: T. Tsubamoto, S. T. Tun, N. Egi, M. Takai, N. Shigehara, A. N. Soe, A. K. Aung, and T. Thein. 2003. Reevaluation
+    of some ungulate mammals from the Eocene Pondaung Formation, Myanmar. Paleontological Research 7(3):219-243
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Asiohomacodon (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Asiohomacodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -690,3 +690,20 @@ Still open:
 - **Still thin in theropoda1-01:** Kurupi, Niebla, Thanos (wrong harvested page), Becklespinax, Pandoravenator, Saurophaganax
   (validity doubtful). Symptosuchus has no further source in the raw data.
 - **Spotlight:** 684 genera still to score (Perissodactyla and Cetacea).
+
+## Artiodactyla volume (2026-12-16, overnight)
+
+- 888 genus entries written **from the data alone** (`draft_genera.py fill`): authority, ages, species, formations, sources, up
+  to six suggested images (unreviewed) and silhouettes; summary, size, holotype, material and biology are PENDING. Next:
+  rewrite the famous and unusual genera first (registry NEXT), and run gbif.yml for the distribution of the 114 living genera.
+- Not written: *Babirusa* (vernacular spelling of *Babyrousa*) and *Blastoceros* (spelling of *Blastocerus*), in
+  `data/census/not_written.yaml`. PBDB junior synonyms whose senior genus has an entry are in `excluded.yaml`.
+- Doubtful (GBIF only; check and add with `"extra"`): Andrewsarchus, Eostyloceros, Harana, Jamous, Lophiochoerus,
+  Nemorhaedus, Scontromeryx. *Andrewsarchus* and six other old backbone genus nodes (Bothriogenys — flagged as a form taxon
+  by PBDB —, Shansitherium, Passalites, Andinocervus, Duboisia, Nilgiritragus) stay as tree-outline nodes in the volume clades.
+- Placement: genera with only a family in PBDB stay at family level (many bovids and cervids); subfamilies of Bovidae
+  follow PBDB's broad Antilopinae (hartebeests, reedbucks, duikers, impala inside it) and Caprinae. Families not used as
+  clades (Homacodontidae, Leptochoeridae, Tapirulidae, Robiacinidae, Gelocidae, Lophiomerycidae, Praetragulidae,
+  Bachitheriidae, Andegamerycidae, Hypisodontidae, Lagomerycidae, Hoplitomerycidae) sit in the nearest clade incertae sedis;
+  anthracotheres sit directly in Whippomorpha. Open question: Protoceratidae and Dromomerycidae kept at their broad level.
+- The Cetacea volume now attaches to the volume clade Whippomorpha (was the backbone node `artiodactyla__whippomorpha`).

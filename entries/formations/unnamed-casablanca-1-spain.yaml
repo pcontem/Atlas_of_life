@@ -3,18 +3,33 @@ name: Unnamed beds, Casablanca 1
 rank: formation
 group: ''
 country: Spain
-regions: [Albacete, Andalucia, Castellon, Catalonia, Granada, Murcia, Teruel]
+regions:
+- Albacete
+- Andalucia
+- Burgos
+- Castellon
+- Castellón
+- Castilla-Leon
+- Catalonia
+- Ciudad Real
+- Granada
+- La Rioja
+- Murcia
+- Segovia
+- Soria
+- Teruel
+- Valencia
 location:
-  lat: 39.85
-  lng: -0.15
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 39.802
+  lng: -0.187
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 3.55
-  last_ma: 1.8
+  first_ma: 11.63
+  last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
-lithology: []
-pbdb_collections: ['34929']
+environment: [fissure fill, cave]
+lithology: [claystone]
+pbdb_collections: ['34929', '183092']
 includes: []
 summary: ''
 paleoenvironment: ''

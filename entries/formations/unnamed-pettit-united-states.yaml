@@ -3,18 +3,29 @@ name: Unnamed beds, Pettit
 rank: formation
 group: Ogallala
 country: United States
-regions: [Colorado, Florida, Georgia, Kansas, Montana, Nebraska, Oklahoma, South Dakota, Texas]
+regions:
+- Colorado
+- Florida
+- Georgia
+- Kansas
+- Montana
+- Nebraska
+- Nevada
+- New Mexico
+- Oklahoma
+- South Dakota
+- Texas
 location:
   lat: 43.2
   lng: -99.8
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: []
-pbdb_collections: ['18318']
+pbdb_collections: ['18084', '18085', '18318']
 includes: []
 summary: ''
 paleoenvironment: ''
