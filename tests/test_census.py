@@ -164,6 +164,12 @@ c2 = census.run_census("future", dict(pbdb="Demo"), 2023, atlas, fake_net())
 assert c2["counts"]["wikipedia_pages"] == 0 and c2["atlas_unconfirmed"] == [] and c2["literature_leads"] == []
 assert {m["name"] for m in c2["missing"]} == {"Newsuchus", "Oldsaurus", "Aaasaurus"}   # PBDB alone still works (form taxa apart)
 
+# vernacular and medical articles that point at another genus are not genus articles (2026-12-16)
+assert not census.wiki_is_genus("'''Reedbuck''' is a common name for African antelopes from the genus ''Redunca''.", "Reedbuck")
+assert not census.wiki_is_genus("A '''camel''' is an even-toed ungulate in the genus ''Camelus''.", "Camel")
+assert not census.wiki_is_genus("'''Candidiasis''' is a fungal infection due to any species of yeasts in the genus ''Candida''.", "Candidiasis")
+assert census.wiki_is_genus("'''Redunca''' is a genus of antelopes from Africa.", "Redunca")
+
 # the real configuration parses and names real folders
 import yaml
 src = yaml.safe_load((ROOT / "data/census/sources.yaml").read_text())

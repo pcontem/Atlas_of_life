@@ -723,3 +723,16 @@ Still open:
   Bachitheriidae, Andegamerycidae, Hypisodontidae, Lagomerycidae, Hoplitomerycidae) sit in the nearest clade incertae sedis;
   anthracotheres sit directly in Whippomorpha. Open question: Protoceratidae and Dromomerycidae kept at their broad level.
 - The Cetacea volume now attaches to the volume clade Whippomorpha (was the backbone node `artiodactyla__whippomorpha`).
+
+## Vernacular and non-taxon names removed (2026-12-16, owner)
+
+- Wikipedia-only names written by the Artiodactyla and Carnivora fills that are not genera: vernacular titles (Camel,
+  Gazelle, Reedbuck, Warthog, Wildebeest, Genet, Marten, Tayra, Weasel), tribe/subtribe names (Tragelaphini, Bubalina),
+  medical or parasite articles (Candidiasis, Thelaziasis, Dictyocaulus), a subgenus (Adenota) and two names with no
+  readable page (Garobunodon, Palaeopanthera): in `data/census/not_written.yaml`.
+- Junior synonyms moved to `excluded.yaml`: Catoblepas (Connochaetes), Lyncus (Lynx), Putorius (Mustela; authority not in
+  the harvested data — to fill), and in Afrotheria Mastodon (Mammut) and Hyrax (Procavia), whose Wikipedia articles are
+  about the vernacular names.
+- Kept after checking: Anthracohyus (synonymy with Anthracotherium rejected by Lihoreau and Ducrocq 2007), Cephalophorus
+  (recognised by Burgin et al. 2025), Pudella and Subulo (recent revisions of the brocket deer and pudus).
+- Check of the other volumes: only Mastodon and Hyrax were vernacular among their Wikipedia-only genera.
