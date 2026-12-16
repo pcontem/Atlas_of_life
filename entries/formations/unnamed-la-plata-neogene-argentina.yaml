@@ -3,18 +3,28 @@ name: Unnamed beds, La Plata, Neogene
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires, Chaco, Cordoba, Corrientes, Córdoba, Salta, San Luis, Santa Fe]
+regions:
+- Buenos Aires
+- Catamarca
+- Chaco
+- Cordoba
+- Corrientes
+- Córdoba
+- Salta
+- San Luis
+- Santa Fe
+- Santiago del Estero
 location:
-  lat: -34.894
-  lng: -57.946
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: -34.921
+  lng: -57.947
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 1.75
   last_ma: 0.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
+environment: [terrestrial indet., marine indet.]
 lithology: [not reported]
-pbdb_collections: ['86306']
+pbdb_collections: ['86306', '212113']
 includes: []
 summary: ''
 paleoenvironment: ''

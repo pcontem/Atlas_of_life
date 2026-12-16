@@ -4,8 +4,10 @@ rank: formation
 group: ''
 country: Canada
 regions:
+- Manitoba
 - New Brunswick
 - Newfoundland
+- Newfoundland and Labrador
 - Northwest Territories
 - Nunavut
 - Ontario
@@ -13,15 +15,15 @@ regions:
 - Yukon
 location:
   lat: 45.445
-  lng: -75.653
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lng: -75.701
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported]
-pbdb_collections: ['51011']
+environment: [marine indet., coastal indet.]
+lithology: [not reported, sandstone]
+pbdb_collections: ['51011', '51023', '81834']
 includes: []
 summary: ''
 paleoenvironment: ''

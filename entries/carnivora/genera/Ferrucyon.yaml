@@ -1,0 +1,80 @@
+name: Ferrucyon
+rank: genus
+parent: caninae
+incertae_sedis: false
+placement_note: ''
+authority: Ruiz-Ramoni et al. 2020
+type_species: Ferrucyon avius
+type_species_note: The only valid species.
+summary: Ferrucyon is an extinct genus of Canidae from the Zanclean–Calabrian of Mexico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 4.7
+  last_ma: 1.4
+  early_interval: Zanclean
+  late_interval: Calabrian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ferrucyon avius
+  authority: (Torres and Ferrusquia 1981)
+  first_ma: 4.7
+  last_ma: 1.4
+  interval: Zanclean–Calabrian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Baja California Sur]
+  interval: Blancan
+  occurrences: 1
+  ma: [1.4, 4.7]
+  id: unnamed-las-tunas-mexico
+- formation: Refugio
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Baja California Sur]
+  interval: Blancan
+  occurrences: 1
+  ma: [1.4, 4.7]
+  id: refugio-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/20da6c7c-2584-4cee-921b-ebd09384567b/vector.svg
+  png: https://images.phylopic.org/images/20da6c7c-2584-4cee-921b-ebd09384567b/raster/512x371.png
+  page: https://www.phylopic.org/images/20da6c7c-2584-4cee-921b-ebd09384567b
+  attribution: Brian Gratwicke (photo) and T. Michael Keesey (vectorization)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Urocyon cinereoargenteus furvus
+  matched: Canidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. Ruiz-Ramoni, F. J. Prevosti, S. Bartolini Lucenti, M. Montellano-Ballesteros, and A. L. Carreño. 2020.
+    The Pliocene canid Cerdocyon avius was not the type of fox that we thought. Journal of Vertebrate Paleontology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ferrucyon (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ferrucyon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ferrucyon”. English Wikipedia, revision 1387303342.
+  url: https://en.wikipedia.org/w/index.php?title=Ferrucyon&oldid=1387303342
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

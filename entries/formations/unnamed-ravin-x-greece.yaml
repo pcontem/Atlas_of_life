@@ -6,8 +6,10 @@ country: Greece
 regions:
 - Aegean
 - Attica
+- Chalkidiki
 - Chalkidona
 - Crete
+- Dodecanese
 - Euboea
 - Evros
 - Grevena
@@ -15,21 +17,22 @@ regions:
 - Kozani
 - Larissa
 - Macedonia
+- Peloponnesus
 - Samos
 - Samos Island
 - Thessaloniki
 - Xanthi
 location:
   lat: 40.782
-  lng: 22.712
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lng: 22.742
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 11.63
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [fluvial indet., terrestrial indet.]
-lithology: [claystone, not reported, mudstone]
-pbdb_collections: ['182745', '182749', '210627']
+lithology: [not reported, mudstone, claystone]
+pbdb_collections: ['182745', '182749', '195490', '210627']
 includes: []
 summary: ''
 paleoenvironment: ''

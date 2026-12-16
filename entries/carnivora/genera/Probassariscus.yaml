@@ -1,0 +1,80 @@
+name: Probassariscus
+rank: genus
+parent: procyonidae
+incertae_sedis: false
+placement_note: ''
+authority: Merriam 1911
+type_species: Probassariscus matthewi
+type_species_note: The only valid species.
+summary: Probassariscus is an extinct genus of Procyonidae from the Burdigalian–Serravallian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 16.3
+  last_ma: 12.5
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Probassariscus matthewi
+  authority: (Merriam 1911)
+  first_ma: 16.3
+  last_ma: 12.5
+  interval: Burdigalian–Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Early Barstovian
+  occurrences: 2
+  ma: [12.5, 16.3]
+  id:
+  - unnamed-forked-hills-of-hayden-united-states
+  - unnamed-observation-quarry-united-states
+- formation: Fleming
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Early Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: fleming-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2b377634-5b34-48e1-a675-64e90c837137/vector.svg
+  png: https://images.phylopic.org/images/2b377634-5b34-48e1-a675-64e90c837137/raster/512x140.png
+  page: https://www.phylopic.org/images/2b377634-5b34-48e1-a675-64e90c837137
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bassariscus astutus
+  matched: Procyonidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. C. Merriam. 1911. Tertiary Mammal Beds Of Virgin Valley and Thousand Creek In Northwestern Nevada. Part
+    II.-Vertebrate Faunas. University of California Publications Bulletin of the Department of Geology 6(11):199-304
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Probassariscus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Probassariscus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Bassariscus Coues, 1887.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

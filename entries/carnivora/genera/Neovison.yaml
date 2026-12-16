@@ -1,0 +1,91 @@
+name: Neovison
+rank: genus
+parent: mustelidae
+incertae_sedis: false
+placement_note: ''
+authority: Baryshnikov and Abramov 1997
+type_species: Neovison macrodon
+type_species_note: The only valid species.
+summary: Neovison is a living genus of Mustelidae known from the species Neovison macrodon.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Neovison macrodon
+  authority: (Prentiss 1903)
+  first_ma: 0.0117
+  last_ma: 0
+  interval: Holocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Maine, Massachusetts]
+  interval: Holocene
+  occurrences: 5
+  ma: [0.0, 0.0117]
+  id:
+  - unnamed-assawompset-pond-united-states
+  - unnamed-boothbay-united-states
+  - unnamed-brooklin-united-states
+  - unnamed-castine-united-states
+  - unnamed-turner-farm-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Neovison macrodon.png
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a0/Neovison_macrodon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Neovison_macrodon.png
+  artist: Prentiss, Daniel Webster
+  license: Public domain
+  license_url: ''
+  date: '1903'
+  caption: Neovison
+  width: 585
+  height: 612
+  review: unreviewed
+  local: img/gallery/Neovison_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/ab4612e6-f2dc-4caa-9de9-f5e104ad73bc/vector.svg
+  png: https://images.phylopic.org/images/ab4612e6-f2dc-4caa-9de9-f5e104ad73bc/raster/512x270.png
+  page: https://www.phylopic.org/images/ab4612e6-f2dc-4caa-9de9-f5e104ad73bc
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Neogale vison
+  matched: Neovison
+  genus_level: true
+sources:
+- kind: original
+  text: G. F. Baryshnikov. 2009. Pleistocene Mustelidae (Carnivora) from Paleolithic site in Kudaro Caves in the
+    Caucasus. Russian Journal of Theriology 8(2):75-95
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neovison (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neovison
+- kind: encyclopedia
+  text: Wikipedia contributors. “Neogale”. English Wikipedia, revision 1355931818.
+  url: https://en.wikipedia.org/w/index.php?title=Neogale&oldid=1355931818
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Mustela Linnaeus, 1758.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

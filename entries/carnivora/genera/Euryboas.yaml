@@ -1,0 +1,98 @@
+name: Euryboas
+rank: genus
+parent: hyaenidae
+incertae_sedis: false
+placement_note: ''
+authority: Schaub 1941
+type_species: Euryboas bielawskyi
+type_species_note: The only valid species.
+summary: Euryboas is an extinct genus of Hyaenidae from the Tortonian–Gelasian of France, Kenya, Libya.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 1.8
+  early_interval: Tortonian
+  late_interval: Gelasian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Euryboas bielawskyi
+  authority: Schaub 1941
+  first_ma: 2.245
+  last_ma: 1.8
+  interval: Gelasian
+  reference: original description
+formations:
+- formation: Nawata and Nachukui
+  group: ''
+  members: [Lower/Upper Nawata & Apak]
+  country: Kenya
+  regions: []
+  interval: Tortonian–Zanclean
+  occurrences: 1
+  ma: [3.6, 11.63]
+  id: nawata-and-nachukui-kenya
+- formation: Varswater
+  group: ''
+  members: []
+  country: South Africa
+  regions: [Cape]
+  interval: Messinian–Piacenzian
+  occurrences: 1
+  ma: [2.58, 7.246]
+  id: varswater-south-africa
+- formation: Sahabi
+  group: ''
+  members: [T]
+  country: Libya
+  regions: [Al Wahat]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: sahabi-libya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: MN 17
+  occurrences: 1
+  ma: [1.8, 2.245]
+  id: unnamed-pardines-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/66dcc718-b94d-4a15-bfc5-1914b71b24ea/vector.svg
+  png: https://images.phylopic.org/images/66dcc718-b94d-4a15-bfc5-1914b71b24ea/raster/512x297.png
+  page: https://www.phylopic.org/images/66dcc718-b94d-4a15-bfc5-1914b71b24ea
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ictitherium viverrinum
+  matched: Hyaenidae
+  genus_level: false
+sources:
+- kind: original
+  text: B. Kurten. 1968. Pleistocene Mammals of Europe.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Euryboas (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Euryboas
+- kind: encyclopedia
+  text: Wikipedia contributors. “Chasmaporthetes”. English Wikipedia, revision 1382744541.
+  url: https://en.wikipedia.org/w/index.php?title=Chasmaporthetes&oldid=1382744541
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Chasmaporthetes Hay, 1921.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

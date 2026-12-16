@@ -5,6 +5,7 @@ group: Idaho
 country: United States
 regions:
 - Alabama
+- Alaska
 - Arizona
 - Arkansas
 - California
@@ -42,17 +43,18 @@ regions:
 - Virginia
 - Washington
 - West Virginia
+- Wyoming
 location:
   lat: 34.7
   lng: -87.9
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 1.4
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave, terrestrial indet.]
+environment: [terrestrial indet., cave]
 lithology: [not reported]
-pbdb_collections: ['20281', '20584']
+pbdb_collections: ['20281', '20282', '20584']
 includes: []
 summary: ''
 paleoenvironment: ''

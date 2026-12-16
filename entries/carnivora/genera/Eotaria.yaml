@@ -1,0 +1,83 @@
+name: Eotaria
+rank: genus
+parent: otariidae
+incertae_sedis: false
+placement_note: ''
+authority: Boessenecker and Churchill 2015
+type_species: ''
+type_species_note: ''
+summary: Eotaria is an extinct genus of Otariidae from the Burdigalian–Langhian of United States with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 13.82
+  early_interval: Burdigalian
+  late_interval: Langhian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eotaria citrica
+  authority: Velez-Juarbe 2017
+  first_ma: 15.98
+  last_ma: 13.82
+  interval: Langhian
+  reference: ''
+- name: Eotaria crypta
+  authority: Boessenecker and Churchill 2015
+  first_ma: 20.45
+  last_ma: 13.82
+  interval: Burdigalian–Langhian
+  reference: ''
+formations:
+- formation: Topanga
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Burdigalian–Langhian
+  occurrences: 1
+  ma: [13.82, 20.45]
+  id: topanga-united-states
+- formation: '"Topanga"'
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: topanga-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b00e49c6-b365-4924-bf57-878e0a35e7e4/vector.svg
+  png: https://images.phylopic.org/images/b00e49c6-b365-4924-bf57-878e0a35e7e4/raster/512x373.png
+  page: https://www.phylopic.org/images/b00e49c6-b365-4924-bf57-878e0a35e7e4
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Callorhinus ursinus
+  matched: Otariidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. W. Boessenecker and M. Churchill. 2015. The oldest known fur seal. Biology Letters
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eotaria (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eotaria
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

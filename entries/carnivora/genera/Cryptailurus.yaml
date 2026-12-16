@@ -1,0 +1,86 @@
+name: Cryptailurus
+rank: genus
+parent: carnivora
+incertae_sedis: true
+placement_note: PBDB family Palaeogalidae, not used as a clade in the atlas; placed in Carnivora pending revision.
+authority: Martin and Lim 2001
+type_species: ''
+type_species_note: ''
+summary: Cryptailurus is an extinct genus of Palaeogalidae from the Burdigalian of United States with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 18.5
+  last_ma: 16.3
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cryptailurus tedfordi
+  authority: Martin and Lim 2001
+  first_ma: 18.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: ''
+- name: Cryptailurus tinaynakti
+  authority: Barrett et al. 2020
+  first_ma: 18.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: ''
+formations:
+- formation: Mascall
+  group: ''
+  members: []
+  country: United States
+  regions: [Oregon]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: mascall-united-states
+- formation: Runningwater
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Early Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: runningwater-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ec56fa32-947b-4f0c-976b-c456132f2d6e/vector.svg
+  png: https://images.phylopic.org/images/ec56fa32-947b-4f0c-976b-c456132f2d6e/raster/917x1024.png
+  page: https://www.phylopic.org/images/ec56fa32-947b-4f0c-976b-c456132f2d6e
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Nandinia binotata
+  matched: Carnivora
+  genus_level: false
+sources:
+- kind: original
+  text: P. Z. Barrett, L. Finkelman, G. Perdue, W. N. F. McLaughlin, D. M. Reuter, and S. S. B. Hopkins. 2020. Small
+    carnivoran fauna of the Mascall Formation, Crooked River Basin, central Oregon. Journal of Vertebrate Paleontology
+    (e1717506):1-11
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cryptailurus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cryptailurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -169,5 +169,5 @@ import yaml
 src = yaml.safe_load((ROOT / "data/census/sources.yaml").read_text())
 assert {"pterosauria", "pseudosuchia"} <= set(src) and all("pbdb" in v for v in src.values())
 a = census.load_atlas()
-assert len(a["entries"]) > 600 and "Pteranodon" in a["entries"] and len(a["backbone"]) > 1000
+assert len(a["entries"]) > 600 and "Pteranodon" in a["entries"] and len(a["backbone"]) > 500   # shrinks as volumes absorb backbone genera (986 after Carnivora)
 print("census tests: all passed")

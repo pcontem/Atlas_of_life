@@ -1,0 +1,81 @@
+name: Brachyopsigale
+rank: genus
+parent: mephitidae
+incertae_sedis: false
+placement_note: ''
+authority: Hibbard 1954
+type_species: Brachyopsigale dubius
+type_species_note: The only valid species.
+summary: Brachyopsigale is an extinct genus of Mephitidae from the Tortonian–Calabrian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 9.4
+  last_ma: 1.4
+  early_interval: Tortonian
+  late_interval: Calabrian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Brachyopsigale dubius
+  authority: Hibbard 1954
+  first_ma: 9.4
+  last_ma: 1.4
+  interval: Tortonian–Calabrian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska, Texas]
+  interval: Late Hemphillian–Blancan
+  occurrences: 3
+  ma: [1.4, 9.4]
+  id:
+  - unnamed-beck-ranch-united-states
+  - unnamed-devil-s-nest-airstrip-united-states
+- formation: Rexroad
+  group: ''
+  members: [upper]
+  country: United States
+  regions: [Kansas]
+  interval: Blancan
+  occurrences: 1
+  ma: [1.4, 4.7]
+  id: rexroad-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/281db5fb-1253-40f4-b281-500674d0a64c/vector.svg
+  png: https://images.phylopic.org/images/281db5fb-1253-40f4-b281-500674d0a64c/raster/512x218.png
+  page: https://www.phylopic.org/images/281db5fb-1253-40f4-b281-500674d0a64c
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Mydaus javanensis
+  matched: Mephitidae
+  genus_level: false
+  w: 512
+  h: 218
+sources:
+- kind: original
+  text: C. W. Hibbard. 1954. Second Contribution to the Rexroad Fauna. Transactions of the Kansas Academy of Sciences
+    57(2):221-237
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Brachyopsigale (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brachyopsigale
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

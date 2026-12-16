@@ -28,16 +28,40 @@ regions:
 - Utah
 - Wyoming
 location:
-  lat: 38.9
-  lng: -99.9
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  lat: 40.276
+  lng: -100.5
+  basis: median of 24 PBDB collections that yielded the atlas genera
 age:
   first_ma: 16.3
   last_ma: 4.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"channel"', fluvial indet.]
+environment: [terrestrial indet., fluvial indet., '"channel"']
 lithology: [not reported, sandstone]
-pbdb_collections: ['18046', '18055', '18111', '18149', '18249', '18282', '18283', '18360', '18373', '18497', '27481']
+pbdb_collections:
+- '18046'
+- '18055'
+- '18111'
+- '18149'
+- '18188'
+- '18193'
+- '18249'
+- '18254'
+- '18282'
+- '18283'
+- '18309'
+- '18360'
+- '18365'
+- '18373'
+- '18403'
+- '18405'
+- '18431'
+- '18432'
+- '18444'
+- '18461'
+- '18494'
+- '18497'
+- '27481'
+- '230947'
 includes:
 - PBDB places these beds in the Ogallala Group without naming the formation.
 summary: ''

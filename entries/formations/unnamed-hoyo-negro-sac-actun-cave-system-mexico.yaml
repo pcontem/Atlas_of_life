@@ -4,7 +4,9 @@ rank: formation
 group: ''
 country: Mexico
 regions:
+- Baja California Sur
 - Chiapas
+- Chihuahua
 - Colima
 - Hidalgo
 - Morelos
@@ -13,21 +15,22 @@ regions:
 - Nuevo León
 - Puebla
 - Quintana Roo
+- San Luis Potosi
 - Santiago Chazumba
 - Santiago chazumba
 - Sonora
 - Tlaxcala
 location:
-  lat: 20.283
-  lng: -87.466
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 20.315
+  lng: -87.431
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave, karst indet.]
-lithology: [not reported]
-pbdb_collections: ['194478', '212361']
+environment: [sinkhole, karst indet., cave]
+lithology: [not reported, '"carbonate"']
+pbdb_collections: ['194478', '212361', '212363']
 includes: []
 summary: ''
 paleoenvironment: ''

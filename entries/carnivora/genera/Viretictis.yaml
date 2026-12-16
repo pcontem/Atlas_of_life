@@ -1,0 +1,83 @@
+name: Viretictis
+rank: genus
+parent: feliformia
+incertae_sedis: true
+placement_note: PBDB places it in Feloidea without a family; its family within Feliformia is not settled.
+authority: de Bonis et al. 1999
+type_species: ''
+type_species_note: ''
+summary: Viretictis is an extinct genus from the Chattian–Burdigalian of France, Germany with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 20
+  early_interval: Chattian
+  late_interval: Burdigalian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Viretictis gaillardi
+  authority: (Viret 1929)
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+- name: Viretictis julieni
+  authority: (Filhol 1879)
+  first_ma: 22.4
+  last_ma: 20
+  interval: Aquitanian–Burdigalian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [R.-P. and Hesse]
+  interval: MN 2
+  occurrences: 1
+  ma: [20.0, 22.4]
+  id: unnamed-budenheim-and-heler-quarries-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Auvergne-Rhône-Alpes]
+  interval: MP 30
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: unnamed-coderet-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a8a3290-8d5e-451d-960c-35fbb7de7a0a/vector.svg
+  png: https://images.phylopic.org/images/1a8a3290-8d5e-451d-960c-35fbb7de7a0a/raster/512x228.png
+  page: https://www.phylopic.org/images/1a8a3290-8d5e-451d-960c-35fbb7de7a0a
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Prionodon linsang
+  matched: Feloidea
+  genus_level: false
+sources:
+- kind: original
+  text: L. de Bonis, S. Peigné, and M. Hugueney. 1999. Carnivores féloïdes de l'Oligocène supérieur de Coderet-Bransat
+    (Allier, France). Bulletin de la Société géologique de France 170(6):939-949
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Viretictis (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Viretictis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

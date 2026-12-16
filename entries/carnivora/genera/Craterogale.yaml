@@ -1,0 +1,95 @@
+name: Craterogale
+rank: genus
+parent: mustelidae
+incertae_sedis: false
+placement_note: ''
+authority: Gazin 1936
+type_species: Craterogale simus
+type_species_note: The only valid species.
+summary: Craterogale is an extinct genus of Mustelidae from the Chattian–Burdigalian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 16.3
+  early_interval: Chattian
+  late_interval: Burdigalian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Craterogale simus
+  authority: Gazin 1936
+  first_ma: 27.3
+  last_ma: 16.3
+  interval: Chattian–Burdigalian
+  reference: original description
+formations:
+- formation: Runningwater
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Early Hemingfordian
+  occurrences: 3
+  ma: [16.3, 18.5]
+  id: runningwater-united-states
+- formation: Arikaree
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Hemingfordian
+  occurrences: 2
+  ma: [16.3, 18.5]
+  id: arikaree-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida]
+  interval: Early Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: unnamed-miller-locality-united-states
+- formation: Belgrade
+  group: ''
+  members: [Haywood Landing]
+  country: United States
+  regions: [North Carolina]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: belgrade-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73/vector.svg
+  png: https://images.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73/raster/512x186.png
+  page: https://www.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Chamitataxus avitus
+  matched: Mustelidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. L. Gazin. 1936. A new mustelid carnivore from the Neocene beds of northwestern Nebraska. Journal of the
+    Washington Academy of Sciences 26(5):199-207
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Craterogale (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Craterogale
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
