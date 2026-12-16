@@ -132,6 +132,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 2.58]
   id: swartkrans-south-africa
+distribution:
+  summary: ''
+  countries: [BF, BJ, CD, CF, CI, CM, ET, KE, MW, MZ, NE, RW, SN, SS, SZ, TD, TZ, UG, ZA, ZM]
+  introduced: []
+  records: 3314
+  gbif_key: 2441134
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -242,6 +252,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Oribi”. English Wikipedia, revision 1314607580.
   url: https://en.wikipedia.org/w/index.php?title=Oribi&oldid=1314607580
+- kind: database
+  text: GBIF.org — occurrence records of Ourebia per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2441134
 curation:
   status: draft
   origin: ai-draft

@@ -232,6 +232,16 @@ formations:
   occurrences: 1
   ma: [5.333, 7.246]
   id: lukeino-kenya
+distribution:
+  summary: ''
+  countries: [BF, BJ, CD, CF, CG, CI, CM, GA, GH, GN, GQ, KE, LR, MZ, NG, SN, SZ, TZ, UG, ZA]
+  introduced: []
+  records: 4690
+  gbif_key: 2441152
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -341,6 +351,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Cephalophus”. English Wikipedia, revision 1391451331.
   url: https://en.wikipedia.org/w/index.php?title=Cephalophus&oldid=1391451331
+- kind: database
+  text: GBIF.org — occurrence records of Cephalophus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2441152
 curation:
   status: draft
   origin: ai-draft

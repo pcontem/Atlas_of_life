@@ -83,6 +83,16 @@ formations:
   occurrences: 1
   ma: [null, 2.58]
   id: solimoes-brazil
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, BZ, CO, CR, EC, GF, GT, HN, MX, PA, PE, SR]
+  introduced: []
+  records: 11283
+  gbif_key: 2433715
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -202,6 +212,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Tayra”. English Wikipedia, revision 1387278045.
   url: https://en.wikipedia.org/w/index.php?title=Tayra&oldid=1387278045
+- kind: database
+  text: GBIF.org — occurrence records of Eira per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2433715
 curation:
   status: draft
   origin: ai-draft

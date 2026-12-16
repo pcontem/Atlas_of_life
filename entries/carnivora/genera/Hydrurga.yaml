@@ -65,6 +65,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-extant-distribution-argentina
+distribution:
+  summary: ''
+  countries: [AQ, AR, AU, CL, FK, GS, HM, NZ, TF, ZA]
+  introduced: []
+  records: 5201
+  gbif_key: 2434789
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -158,6 +168,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Leopard seal”. English Wikipedia, revision 1390419670.
   url: https://en.wikipedia.org/w/index.php?title=Leopard_seal&oldid=1390419670
+- kind: database
+  text: GBIF.org — occurrence records of Hydrurga per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2434789
 curation:
   status: draft
   origin: ai-draft
