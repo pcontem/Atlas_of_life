@@ -149,6 +149,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 2.58]
   id: sucesion-litoral-de-mejillones-chile
+distribution:
+  summary: ''
+  countries: [AQ, AR, AU, BV, CL, FK, GS, HM, NZ, SH, TF, US, ZA]
+  introduced: []
+  records: 683697
+  gbif_key: 2434812
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -258,6 +268,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Elephant seal”. English Wikipedia, revision 1390284560.
   url: https://en.wikipedia.org/w/index.php?title=Elephant_seal&oldid=1390284560
+- kind: database
+  text: GBIF.org — occurrence records of Mirounga per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2434812
 curation:
   status: draft
   origin: ai-draft

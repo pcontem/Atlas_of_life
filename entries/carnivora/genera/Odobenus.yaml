@@ -470,6 +470,16 @@ formations:
   occurrences: 1
   ma: [0.129, 0.774]
   id: kiyokawa-japan
+distribution:
+  summary: ''
+  countries: [CA, DE, DK, FR, GB, GL, IE, NL, 'NO', RU, SE, SJ, US]
+  introduced: []
+  records: 8453
+  gbif_key: 2433626
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -524,6 +534,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Walrus”. English Wikipedia, revision 1388641975.
   url: https://en.wikipedia.org/w/index.php?title=Walrus&oldid=1388641975
+- kind: database
+  text: GBIF.org — occurrence records of Odobenus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2433626
 curation:
   status: draft
   origin: ai-draft

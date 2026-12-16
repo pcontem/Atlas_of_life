@@ -16,7 +16,11 @@ def fake(url, params=None):
         return {"Anas": dict(matchType="EXACT", rank="GENUS", status="ACCEPTED", kingdom="Animalia", usageKey=2498,
                              family="Anatidae", order="Anseriformes", **{"class": "Aves"}),
                 "Dodo": dict(matchType="FUZZY", rank="GENUS"),
-                "Oldname": dict(matchType="EXACT", rank="GENUS", status="SYNONYM", kingdom="Animalia")}[params["name"]]
+                "Oldname": dict(matchType="EXACT", rank="GENUS", status="SYNONYM", kingdom="Animalia"),
+                "Panthera": dict(matchType="HIGHERRANK", rank="FAMILY")}[params["name"]]
+    if url.endswith("/species/search"):   # a homonym: the moth genus and the cat genus
+        return dict(results=[dict(key=1, canonicalName="Panthera", kingdom="Animalia", taxonomicStatus="ACCEPTED", family="Geometridae", order="Lepidoptera"),
+                             dict(key=5219404, canonicalName="Panthera", kingdom="Animalia", taxonomicStatus="ACCEPTED", family="Felidae", order="Carnivora")])
     if url.endswith("/occurrence/search"):
         b = params["basisOfRecord"]
         assert not set(b) & {"FOSSIL_SPECIMEN", "LIVING_SPECIMEN", "MATERIAL_SAMPLE", "OCCURRENCE"}, b
@@ -43,6 +47,8 @@ def test_match_and_counts():
     p = [c for c in calls if c[0].endswith("/species/match")][-1][1]
     assert p["family"] == "Anatidae" and p["kingdom"] == "Animalia" and p["rank"] == "GENUS"
     assert not G.genus_record(fake, "Dodo", {})["matched"]
+    r = G.genus_record(fake, "Panthera", {"family": "Felidae", "order": "Carnivora"})   # homonym resolved by the family hint
+    assert r["matched"] and r["key"] == 5219404, r
     assert "synonym" in G.genus_record(fake, "Oldname", {})["reason"]
 
 

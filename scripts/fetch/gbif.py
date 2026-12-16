@@ -44,11 +44,25 @@ def fetch_json(url, params=None, tries=4):
             time.sleep(3 * (k + 1))
 
 
+BACKBONE = "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"   # GBIF backbone taxonomy
+
+
 def match(get, genus, hints):
     """Exact accepted GBIF backbone genus, or (None, reason)."""
     p = dict(name=genus, rank="GENUS", kingdom="Animalia", strict="true", verbose="false")
     p.update({k: v for k, v in hints.items() if v})
     m = get(f"{API}/species/match", p) or {}
+    if m.get("matchType") == "HIGHERRANK":
+        # homonyms (Panthera, Axis, Oryx, Lama … are also genera of insects or plants): the match service gives up and
+        # answers with a higher rank; look the name up in the backbone and keep the accepted animal genus whose family
+        # or order agrees with the hints (2026-12-16, 23 living artiodactyl and carnivoran genera were left unmapped)
+        r = get(f"{API}/species/search", dict(q=genus, rank="GENUS", status="ACCEPTED", datasetKey=BACKBONE, limit=50)) or {}
+        hit = [x for x in r.get("results") or [] if x.get("canonicalName") == genus and x.get("kingdom") == "Animalia"
+               and x.get("taxonomicStatus") == "ACCEPTED"
+               and any(hints.get(k) and x.get(k) == hints[k] for k in ("family", "order", "class"))]
+        if len(hit) == 1:
+            x = hit[0]
+            return dict(usageKey=x["key"], family=x.get("family", ""), order=x.get("order", ""), **{"class": x.get("class", "")}), None
     if m.get("matchType") != "EXACT" or m.get("rank") != "GENUS":
         return None, f"no exact genus match ({m.get('matchType', 'no answer')})"
     if m.get("status") != "ACCEPTED":

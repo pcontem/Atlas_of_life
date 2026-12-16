@@ -253,11 +253,14 @@ formations:
   id: unnamed-whaling-survey-antarctica
 distribution:
   summary: ''
-  countries: []
+  countries: [AQ, AR, BE, CA, CL, DK, FK, FO, FR, GB, GS, IE, IS, JP, MX, NL, 'NO', NZ, PE, PM, RU, SJ, TF, US,
+    UY]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-14
+  records: 25784
+  gbif_key: 2440608
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
@@ -384,6 +387,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Lagenorhynchus”. English Wikipedia, revision 1313494232.
   url: https://en.wikipedia.org/w/index.php?title=Lagenorhynchus&oldid=1313494232
+- kind: database
+  text: GBIF.org — occurrence records of Lagenorhynchus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2440608
 curation:
   status: draft
   origin: ai-draft

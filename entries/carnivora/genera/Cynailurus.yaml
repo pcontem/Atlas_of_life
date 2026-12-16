@@ -40,6 +40,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 2.58]
   id: yuanmou-china
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 4833955
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -63,6 +73,9 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cynailurus (downloaded 2026-12-15).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cynailurus
+- kind: database
+  text: GBIF.org — occurrence records of Cynailurus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/4833955
 curation:
   status: draft
   origin: ai-draft

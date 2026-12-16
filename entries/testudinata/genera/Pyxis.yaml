@@ -48,11 +48,13 @@ formations:
   id: unnamed-anjohingidrobe-cave-madagascar
 distribution:
   summary: ''
-  countries: []
+  countries: [MG]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-14
+  records: 169
+  gbif_key: 2441850
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
@@ -158,6 +160,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Pyxis (turtle)”. English Wikipedia, revision 1347136967.
   url: https://en.wikipedia.org/w/index.php?title=Pyxis_(turtle)&oldid=1347136967
+- kind: database
+  text: GBIF.org — occurrence records of Pyxis per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2441850
 curation:
   status: draft
   origin: ai-draft

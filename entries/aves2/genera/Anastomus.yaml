@@ -57,11 +57,13 @@ formations:
   id: unnamed-locality-ii-sw-of-ampoza-madagascar
 distribution:
   summary: ''
-  countries: []
+  countries: [BD, BW, CN, IN, KE, KH, LA, LK, MM, MW, MY, MZ, NA, NP, RW, SG, TH, TZ, UG, VN, ZA, ZM, ZW]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-14
+  records: 379083
+  gbif_key: 2481924
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -131,6 +133,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Openbill stork”. English Wikipedia, revision 1379748355.
   url: https://en.wikipedia.org/w/index.php?title=Openbill_stork&oldid=1379748355
+- kind: database
+  text: GBIF.org — occurrence records of Anastomus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2481924
 curation:
   status: draft
   origin: ai-draft

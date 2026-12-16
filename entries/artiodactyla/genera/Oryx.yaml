@@ -233,6 +233,16 @@ formations:
   occurrences: 1
   ma: [0.129, 0.774]
   id: unnamed-nadaouiyeh-ain-askar-syria
+distribution:
+  summary: ''
+  countries: [AE, BW, ET, IL, KE, MA, NA, SA, TN, TZ, US, ZA]
+  introduced: []
+  records: 8874
+  gbif_key: 2441123
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
   material: ''
@@ -344,6 +354,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Oryx”. English Wikipedia, revision 1386755168.
   url: https://en.wikipedia.org/w/index.php?title=Oryx&oldid=1386755168
+- kind: database
+  text: GBIF.org — occurrence records of Oryx per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2441123
 curation:
   status: draft
   origin: ai-draft

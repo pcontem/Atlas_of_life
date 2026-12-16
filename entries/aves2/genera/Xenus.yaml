@@ -42,11 +42,69 @@ formations:
   id: [unnamed-dyuktai-cave-russia, unnamed-extant-distribution-russia]
 distribution:
   summary: ''
-  countries: []
+  countries:
+  - AE
+  - AU
+  - AZ
+  - BD
+  - BE
+  - BH
+  - BY
+  - CN
+  - DE
+  - DJ
+  - DK
+  - EE
+  - ES
+  - FI
+  - FR
+  - GB
+  - GE
+  - GR
+  - HK
+  - ID
+  - IL
+  - IN
+  - IR
+  - JP
+  - KE
+  - KR
+  - KW
+  - KZ
+  - LK
+  - MG
+  - MM
+  - MN
+  - MY
+  - MZ
+  - NA
+  - NL
+  - 'NO'
+  - NZ
+  - OM
+  - PH
+  - PL
+  - PW
+  - QA
+  - RU
+  - SA
+  - SC
+  - SE
+  - SG
+  - TH
+  - TR
+  - TW
+  - TZ
+  - UA
+  - US
+  - VN
+  - ZA
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-14
+  records: 117989
+  gbif_key: 2481702
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -116,6 +174,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Xenus”. English Wikipedia, revision 1107972861.
   url: https://en.wikipedia.org/w/index.php?title=Xenus&oldid=1107972861
+- kind: database
+  text: GBIF.org — occurrence records of Xenus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2481702
 curation:
   status: draft
   origin: ai-draft
