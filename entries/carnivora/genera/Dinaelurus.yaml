@@ -1,0 +1,73 @@
+name: Dinaelurus
+rank: genus
+parent: nimravidae
+incertae_sedis: false
+placement_note: ''
+authority: Eaton 1922
+type_species: Dinaelurus crassus
+type_species_note: The only valid species.
+summary: Dinaelurus is an extinct genus of Nimravidae from the Rupelian–Chattian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29.5
+  last_ma: 24.7
+  early_interval: Rupelian
+  late_interval: Chattian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dinaelurus crassus
+  authority: Eaton 1922
+  first_ma: 29.5
+  last_ma: 24.7
+  interval: Rupelian–Chattian
+  reference: original description
+formations:
+- formation: John Day
+  group: ''
+  members: [Turtle Cove]
+  country: United States
+  regions: [Oregon]
+  interval: Geringian
+  occurrences: 1
+  ma: [24.7, 29.5]
+  id: john-day-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/dbcad538-3660-452a-a686-629105634812/vector.svg
+  png: https://images.phylopic.org/images/dbcad538-3660-452a-a686-629105634812/raster/512x212.png
+  page: https://www.phylopic.org/images/dbcad538-3660-452a-a686-629105634812
+  attribution: Narimane Chatar
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Maofelis cantonensis
+  matched: Nimravidae
+  genus_level: false
+sources:
+- kind: original
+  text: G. F. Eaton. 1922. John Day Felidae in the Marsh collection. American Journal of Science 4(24):425-452
+- kind: literature
+  text: 'Barrett, Paul Zachary 2021. The largest hoplophonine and a complex new hypothesis of nimravid evolution.
+    Scientific Reports 11(1): 21078. doi:10.1038/s41598-021-00521-1'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dinaelurus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dinaelurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dinaelurus”. English Wikipedia, revision 1373195052.
+  url: https://en.wikipedia.org/w/index.php?title=Dinaelurus&oldid=1373195052
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

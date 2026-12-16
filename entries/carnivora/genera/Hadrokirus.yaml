@@ -1,0 +1,96 @@
+name: Hadrokirus
+rank: genus
+parent: phocidae
+incertae_sedis: false
+placement_note: ''
+authority: Amson and Muizon 2013
+type_species: Hadrokirus martini
+type_species_note: Wikipedia taxobox, revision 1345024257.
+summary: Hadrokirus is an extinct genus of Phocidae from the Tortonian–Piacenzian of Chile, Peru, United States
+  with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 2.58
+  early_interval: Tortonian
+  late_interval: Piacenzian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Hadrokirus martini
+  authority: Amson and Muizon 2013
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: original description
+- name: Hadrokirus novotini
+  authority: Hafed et al. 2023
+  first_ma: 5.333
+  last_ma: 2.58
+  interval: Zanclean–Piacenzian
+  reference: ''
+formations:
+- formation: Bahía Inglesa
+  group: ''
+  members: []
+  country: Chile
+  regions: [Atacama]
+  interval: Tortonian–Messinian
+  occurrences: 2
+  ma: [5.333, 11.63]
+  id: bahia-inglesa-chile
+- formation: Pisco
+  group: ''
+  members: []
+  country: Peru
+  regions: []
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: pisco-peru
+- formation: Yorktown
+  group: ''
+  members: []
+  country: United States
+  regions: [North Carolina]
+  interval: Pliocene
+  occurrences: 1
+  ma: [2.58, 5.333]
+  id: yorktown-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/94d7d1d1-c4d6-4863-9038-13fe4b16e28b/vector.svg
+  png: https://images.phylopic.org/images/94d7d1d1-c4d6-4863-9038-13fe4b16e28b/raster/512x175.png
+  page: https://www.phylopic.org/images/94d7d1d1-c4d6-4863-9038-13fe4b16e28b
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Hadrokirus martini
+  matched: Hadrokirus
+  genus_level: true
+sources:
+- kind: original
+  text: 'E. Amson and C. Muizon. 2013. A new durophagous phocid (Mammalia: Carnivora) from the late Neogene of Peru
+    and considerations on monachine seals phylogeny. Journal of Systematic Palaeontology 12(5):523-548'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hadrokirus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hadrokirus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Hadrokirus”. English Wikipedia, revision 1345024257.
+  url: https://en.wikipedia.org/w/index.php?title=Hadrokirus&oldid=1345024257
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

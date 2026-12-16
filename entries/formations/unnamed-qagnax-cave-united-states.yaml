@@ -13,14 +13,18 @@ regions:
 - Florida
 - Georgia
 - Idaho
+- Illinois
+- Indiana
 - Iowa
 - Kansas
 - Kentucky
+- Louisiana
 - Maine
 - Maryland
 - Massachusetts
 - Michigan
 - Minnesota
+- Mississippi
 - Missouri
 - Montana
 - Nebraska
@@ -28,6 +32,7 @@ regions:
 - New Jersey
 - New Mexico
 - New York
+- Ohio
 - Oklahoma
 - Oregon
 - 'Oregon '
@@ -42,16 +47,16 @@ regions:
 - Wisconsin
 - Wyoming
 location:
-  lat: 57.215
-  lng: -170.329
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 57.204
+  lng: -170.314
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.129
+  first_ma: 2.58
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave]
-lithology: [siltstone, not reported]
-pbdb_collections: ['92955', '225173']
+environment: [cave, marine indet., coastal indet.]
+lithology: [not reported, siltstone]
+pbdb_collections: ['81912', '81914', '90116', '92955', '225173']
 includes: []
 summary: ''
 paleoenvironment: ''

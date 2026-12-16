@@ -3,20 +3,36 @@ name: Gering
 rank: formation
 group: Vieja
 country: United States
-regions: [Montana, Nebraska, South Dakota, Texas, Wyoming]
+regions: [Florida, Montana, Nebraska, South Dakota, Texas, Washington, Wyoming]
 location:
   lat: 41.7
   lng: -103.1
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 29.5
   last_ma: 18.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [not reported]
-pbdb_collections: ['17494', '17495', '17513', '17532', '17544', '17566', '17581', '17597', '17721']
+pbdb_collections:
+- '17474'
+- '17486'
+- '17494'
+- '17495'
+- '17513'
+- '17514'
+- '17515'
+- '17532'
+- '17544'
+- '17566'
+- '17571'
+- '17581'
+- '17597'
+- '17721'
 includes:
 - PBDB collection “Gering A” has no formation but is a locality of the Gering.
+- PBDB collection “Gering B” has no formation but is a locality of the Gering.
+- PBDB collection “North of Jeriah (Gering)” has no formation but is a locality of the Gering.
 summary: ''
 paleoenvironment: ''
 sources:

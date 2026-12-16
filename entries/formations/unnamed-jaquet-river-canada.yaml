@@ -3,18 +3,27 @@ name: Unnamed beds, Jaquet River
 rank: formation
 group: ''
 country: Canada
-regions: [New Brunswick, Newfoundland and Labrador, Nunavut, Quebec]
+regions:
+- Manitoba
+- New Brunswick
+- Newfoundland
+- Newfoundland and Labrador
+- Northwest Territories
+- Nunavut
+- Ontario
+- Quebec
+- Yukon
 location:
-  lat: 47.933
-  lng: -66.033
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 48.017
+  lng: -66.074
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet.]
-lithology: [claystone]
-pbdb_collections: ['73672']
+environment: [marginal marine indet., coastal indet.]
+lithology: [claystone, sandstone]
+pbdb_collections: ['73672', '96881']
 includes: []
 summary: ''
 paleoenvironment: ''

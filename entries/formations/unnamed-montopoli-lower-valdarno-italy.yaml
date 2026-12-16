@@ -12,9 +12,11 @@ regions:
 - Lazio Region
 - Lazio region
 - Molise
+- Piedmont
 - Pisa
 - Puglia
 - Roma
+- Sardinia
 - Sicily
 - Siena
 - Toscana
@@ -24,16 +26,16 @@ regions:
 - Verona
 - Vicenza
 location:
-  lat: 43.667
-  lng: 10.75
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 43.675
+  lng: 10.708
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 3.55
-  last_ma: 1.8
+  first_ma: 5.333
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
+environment: ['"channel"', terrestrial indet.]
 lithology: [mudstone]
-pbdb_collections: ['44089']
+pbdb_collections: ['44089', '51812']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -4,10 +4,13 @@ rank: formation
 group: ''
 country: France
 regions:
+- Aude
 - Auvergne Region
+- Herault
 - Ile-de-France Region
 - Languedoc-Roussillon
 - Languedoc-Roussillon Region
+- Languedoc-Roussillon Region Region
 - Languedoc-Roussillon-Midi-Pyrénées
 - Midi-Pyrenées
 - Nouvelle-Aquitaine
@@ -18,14 +21,14 @@ regions:
 location:
   lat: 44.267
   lng: 1.633
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 48.07
   last_ma: 15.98
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill, karst indet., terrestrial indet.]
+environment: [karst indet., terrestrial indet., fissure fill]
 lithology: [phosphorite, mudstone]
-pbdb_collections: ['36875', '179194', '183665']
+pbdb_collections: ['36875', '179194', '183665', '183670', '184039', '184172']
 includes:
 - PBDB collection “Cuzal (Quercy Phosphorites)” has no formation but is a locality of the Quercy Phosphorites.
 summary: ''

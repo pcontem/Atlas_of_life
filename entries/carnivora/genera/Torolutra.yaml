@@ -1,0 +1,104 @@
+name: Torolutra
+rank: genus
+parent: mustelidae
+incertae_sedis: false
+placement_note: ''
+authority: Petter 1991
+type_species: Torolutra ougandensis
+type_species_note: The only valid species.
+summary: Torolutra is an extinct genus of Mustelidae from the Aquitanian–Piacenzian of Ethiopia, Kenya, Uganda.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 2.58
+  early_interval: Aquitanian
+  late_interval: Piacenzian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Torolutra ougandensis
+  authority: Petter et al. 1991
+  first_ma: 23.04
+  last_ma: 2.58
+  interval: Aquitanian–Piacenzian
+  reference: original description
+formations:
+- formation: Nyaburogo
+  group: Albertine
+  members: []
+  country: Uganda
+  regions: []
+  interval: Miocene–Pliocene
+  occurrences: 1
+  ma: [2.58, 23.04]
+  id: nyaburogo-uganda
+- formation: Warwire
+  group: Albertine
+  members: []
+  country: Uganda
+  regions: []
+  interval: Pliocene
+  occurrences: 1
+  ma: [2.58, 5.333]
+  id: warwire-uganda
+- formation: Nkondo
+  group: Albertine
+  members: [Nyaweiga]
+  country: Uganda
+  regions: []
+  interval: Miocene–Pliocene
+  occurrences: 1
+  ma: [2.58, 23.04]
+  id: nkondo-uganda
+- formation: Sagantole
+  group: Awash
+  members: [Aramis]
+  country: Ethiopia
+  regions: []
+  interval: Zanclean
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: sagantole-ethiopia
+- formation: Lukeino
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: lukeino-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73/vector.svg
+  png: https://images.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73/raster/512x186.png
+  page: https://www.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Chamitataxus avitus
+  matched: Mustelidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Werdelin and S. Peigne. 2010. Carnivora.  In L. Werdelin, W. J. Sanders (eds.), Cenozoic Mammals of Africa
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Torolutra (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Torolutra
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,78 @@
+name: Australophoca
+rank: genus
+parent: phocidae
+incertae_sedis: false
+placement_note: ''
+authority: Valenzuela-Toro et al. 2016
+type_species: Australophoca changorum
+type_species_note: The only valid species.
+summary: Australophoca is an extinct genus of Phocidae from the Tortonian–Messinian of Chile, Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5.333
+  early_interval: Tortonian
+  late_interval: Messinian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Australophoca changorum
+  authority: Valenzuela-Toro et al. 2016
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: original description
+formations:
+- formation: Bahía Inglesa
+  group: ''
+  members: [Lechero]
+  country: Chile
+  regions: []
+  interval: Tortonian–Messinian
+  occurrences: 2
+  ma: [5.333, 11.63]
+  id: bahia-inglesa-chile
+- formation: Pisco
+  group: ''
+  members: []
+  country: Peru
+  regions: [Arequipa]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: pisco-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/64c27f60-ffbf-4ee8-ae1e-726042c477ff/vector.svg
+  png: https://images.phylopic.org/images/64c27f60-ffbf-4ee8-ae1e-726042c477ff/raster/512x222.png
+  page: https://www.phylopic.org/images/64c27f60-ffbf-4ee8-ae1e-726042c477ff
+  attribution: Jakovche
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Phocidae
+  matched: Phocidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Valenzuela-Toro, N. D. Pyenson, C. S. Gutstein, and M. E. Suarez. 2016. A new dwarf seal from the Late
+    Neogene of South America and the evolution of pinnipeds in the southern hemisphere. Papers in Palaeontology
+    2(1):101-115
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Australophoca (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Australophoca
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

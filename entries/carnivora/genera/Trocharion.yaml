@@ -1,0 +1,112 @@
+name: Trocharion
+rank: genus
+parent: mustelidae
+incertae_sedis: false
+placement_note: ''
+authority: Forsyth Major 1903
+type_species: Trocharion albanense
+type_species_note: The only valid species.
+summary: Trocharion is an extinct genus of Mustelidae from the Aquitanian–Messinian of France, Germany, Slovakia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Trocharion albanense
+  authority: Forsyth-Major 1903
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Alsac, Rhône-Alpes]
+  interval: Miocene
+  occurrences: 4
+  ma: [5.333, 23.04]
+  id: [unnamed-baigneaux-en-beauce-france, unnamed-la-grive-saint-alban-france]
+- formation: Studienka
+  group: Baden
+  members: [Sandberg]
+  country: Slovakia
+  regions: [Bratislava]
+  interval: Serravallian–MN 7 + 8
+  occurrences: 2
+  ma: [11.1, 13.82]
+  id: studienka-slovakia
+- formation: Ville
+  group: ''
+  members: [Frimmersdorf]
+  country: Germany
+  regions: []
+  interval: MN 5
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: ville-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Slovakia
+  regions: [Bratislava]
+  interval: MN 6
+  occurrences: 1
+  ma: [12.75, 13.82]
+  id: unnamed-devinska-nova-ves-sandberg-slovakia
+- formation: Upper Freshwater Molasse
+  group: Molasse
+  members: []
+  country: Germany
+  regions: [Baden-Wurttemberg]
+  interval: MN 5
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: upper-freshwater-molasse-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bavaria]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: unnamed-hammerschmiede-5-channel-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73/vector.svg
+  png: https://images.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73/raster/512x186.png
+  page: https://www.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Chamitataxus avitus
+  matched: Mustelidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trocharion (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trocharion
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

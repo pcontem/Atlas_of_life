@@ -1,0 +1,80 @@
+name: Oxetocyon
+rank: genus
+parent: borophaginae
+incertae_sedis: false
+placement_note: ''
+authority: Green 1954
+type_species: Oxetocyon cuspidatus
+type_species_note: The only valid species.
+summary: Oxetocyon is an extinct genus of Canidae from the Rupelian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 31.8
+  last_ma: 29.5
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Oxetocyon cuspidatus
+  authority: Green 1954
+  first_ma: 31.8
+  last_ma: 29.5
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Brule
+  group: ''
+  members: [Poleslide, Whitney]
+  country: United States
+  regions: [Nebraska, South Dakota]
+  interval: Whitneyan
+  occurrences: 6
+  ma: [29.5, 31.8]
+  id: brule-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Montana]
+  interval: Whitneyan
+  occurrences: 1
+  ma: [29.5, 31.8]
+  id: unnamed-lion-mountain-high-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/20da6c7c-2584-4cee-921b-ebd09384567b/vector.svg
+  png: https://images.phylopic.org/images/20da6c7c-2584-4cee-921b-ebd09384567b/raster/512x371.png
+  page: https://www.phylopic.org/images/20da6c7c-2584-4cee-921b-ebd09384567b
+  attribution: Brian Gratwicke (photo) and T. Michael Keesey (vectorization)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Urocyon cinereoargenteus furvus
+  matched: Canidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. Green. 1954. A Cynarctine from the Upper Oligocene of South Dakota. Transactions of the Kansas Academy
+    of Sciences 57(2):218-220
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oxetocyon (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oxetocyon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Oxetocyon”. English Wikipedia, revision 1317820355.
+  url: https://en.wikipedia.org/w/index.php?title=Oxetocyon&oldid=1317820355
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

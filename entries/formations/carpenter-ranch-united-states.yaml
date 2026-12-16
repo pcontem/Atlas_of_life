@@ -3,19 +3,20 @@ name: Carpenter Ranch
 rank: formation
 group: ''
 country: United States
-regions: [Wyoming]
+regions: [Florida, Nebraska, Wyoming]
 location:
-  lat: 42.241
-  lng: -104.218
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 42.239
+  lng: -104.139
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 18.5
   last_ma: 16.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [sandstone]
-pbdb_collections: ['167861']
-includes: []
+pbdb_collections: ['17886', '167861', '167862', '167863']
+includes:
+- PBDB collection “Carpenter Ranch Beds” has no formation but is a locality of the Carpenter Ranch.
 summary: ''
 paleoenvironment: ''
 sources:

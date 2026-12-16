@@ -1,0 +1,84 @@
+name: Pangurban
+rank: genus
+parent: nimravidae
+incertae_sedis: false
+placement_note: ''
+authority: Poust et al. 2022
+type_species: Pangurban egiae
+type_species_note: The only valid species.
+summary: Pangurban is an extinct genus of Nimravidae from the Bartonian–Priabonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 39.7
+  last_ma: 37
+  early_interval: Bartonian
+  late_interval: Priabonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pangurban egiae
+  authority: Poust et al. 2022
+  first_ma: 39.7
+  last_ma: 37
+  interval: Bartonian–Priabonian
+  reference: original description
+formations:
+- formation: Pomerado
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Duchesnean
+  occurrences: 1
+  ma: [37.0, 39.7]
+  id: pomerado-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: PangurbanTeethOcclusal.png
+  url: https://upload.wikimedia.org/wikipedia/commons/7/72/PangurbanTeethOcclusal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:PangurbanTeethOcclusal.png
+  artist: Paleoaskari
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2022-11-22'
+  caption: Pangurban
+  width: 1129
+  height: 910
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/dbcad538-3660-452a-a686-629105634812/vector.svg
+  png: https://images.phylopic.org/images/dbcad538-3660-452a-a686-629105634812/raster/512x212.png
+  page: https://www.phylopic.org/images/dbcad538-3660-452a-a686-629105634812
+  attribution: Narimane Chatar
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Maofelis cantonensis
+  matched: Nimravidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. W. Poust, P. Z. Barrett, and S. Tomiya. 2022. An early nimravid from California and the rise of hypercarnivorous
+    mammals after the middle Eocene climatic optimum. Biology Letters 18(20220291):1-6
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pangurban (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pangurban
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pangurban”. English Wikipedia, revision 1383659807.
+  url: https://en.wikipedia.org/w/index.php?title=Pangurban&oldid=1383659807
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

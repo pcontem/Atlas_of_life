@@ -3,25 +3,48 @@ name: Harrison
 rank: formation
 group: Arikaree
 country: United States
-regions: [Nebraska, South Dakota, Wyoming]
+regions:
+- Florida
+- Kansas
+- Montana
+- Nebraska
+- Nevada
+- New Mexico
+- North Dakota
+- Oregon
+- South Dakota
+- Washington
+- Wyoming
 location:
   lat: 42.4
   lng: -103.8
-  basis: median of 17 PBDB collections that yielded the atlas genera
+  basis: median of 32 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 29.5
+  first_ma: 33.9
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [not reported, sandstone]
 pbdb_collections:
+- '17049'
+- '17050'
+- '17052'
 - '17451'
+- '17455'
+- '17456'
 - '17458'
+- '17466'
 - '17511'
+- '17519'
+- '17574'
+- '17704'
 - '17740'
+- '17743'
+- '17779'
 - '17794'
 - '17802'
 - '17807'
+- '17811'
 - '17816'
 - '17818'
 - '17819'
@@ -29,10 +52,16 @@ pbdb_collections:
 - '17823'
 - '17845'
 - '17846'
+- '17857'
 - '17862'
+- '17863'
 - '22630'
 - '191903'
+- '277763'
 includes:
+- PBDB collection “8 Mi. Northeast of Harrison” has no formation but is a locality of the Harrison.
+- PBDB collection “Eagle Nest Butte (Harrison)” has no formation but is a locality of the Harrison.
+- PBDB collection “North of Jeriah (Harrison)” has no formation but is a locality of the Harrison.
 - PBDB collection “Raw Hide Buttes (Lower Harrison)” has no formation but is a locality of the Harrison.
 summary: ''
 paleoenvironment: ''

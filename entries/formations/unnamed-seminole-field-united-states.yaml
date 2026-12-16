@@ -39,27 +39,29 @@ regions:
 - Oregon
 - 'Oregon '
 - Pennsylvania
+- Puerto Rico
 - South Carolina
 - South Dakota
 - Tennessee
 - Texas
 - Utah
+- Virgin Islands
 - Virginia
 - Washington
 - West Virginia
 - Wisconsin
 - Wyoming
 location:
-  lat: 27.8
-  lng: -82.7
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 27.783
+  lng: -82.683
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.129
-  last_ma: 0.0117
+  first_ma: 2.58
+  last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet.]
-lithology: [sandstone]
-pbdb_collections: ['154771']
+environment: [marine indet., fluvial indet., coastal indet., terrestrial indet.]
+lithology: [not reported, sandstone]
+pbdb_collections: ['100340', '154771', '183391', '280832']
 includes: []
 summary: ''
 paleoenvironment: ''

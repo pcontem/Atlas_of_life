@@ -1,0 +1,117 @@
+name: Nanophoca
+rank: genus
+parent: phocidae
+incertae_sedis: false
+placement_note: ''
+authority: Dewaele et al. 2017
+type_species: Nanophoca vitulinoides
+type_species_note: The only valid species.
+summary: Nanophoca is an extinct genus of Phocidae from the Aquitanian–Zanclean of Belgium, Netherlands.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 3.6
+  early_interval: Aquitanian
+  late_interval: Zanclean
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Nanophoca vitulinoides
+  authority: (Van Beneden 1876)
+  first_ma: 23.04
+  last_ma: 3.6
+  interval: Aquitanian–Zanclean
+  reference: original description
+formations:
+- formation: Deist
+  group: ''
+  members: [layer V]
+  country: Belgium
+  regions: []
+  interval: Tortonian
+  occurrences: 2
+  ma: [7.246, 11.63]
+  id: deist-belgium
+- formation: Kattendijk
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Zanclean
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: kattendijk-belgium
+- formation: Diest
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Antwerpen]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: diest-belgium
+- formation: Groote Heide
+  group: ''
+  members: [Eibergen]
+  country: Netherlands
+  regions: []
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: groote-heide-netherlands
+- formation: Ajiri
+  group: Natori
+  members: []
+  country: Belgium
+  regions: []
+  interval: Langhian–Serravallian
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: ajiri-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Netherlands
+  regions: []
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: unnamed-kaloot-netherlands
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/64c27f60-ffbf-4ee8-ae1e-726042c477ff/vector.svg
+  png: https://images.phylopic.org/images/64c27f60-ffbf-4ee8-ae1e-726042c477ff/raster/512x222.png
+  page: https://www.phylopic.org/images/64c27f60-ffbf-4ee8-ae1e-726042c477ff
+  attribution: Jakovche
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Phocidae
+  matched: Phocidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Dewaele, E. Amson, O. Lambert, and S. Louwye. 2017. Reappraisal of the extinct seal “Phoca” vitulinoides
+    from the Neogene of the North Sea Basin, with bearing on its geological age, phylogenetic affinities, and locomotion.
+    PeerJ 5:e3316
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nanophoca (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nanophoca
+- kind: encyclopedia
+  text: Wikipedia contributors. “Nanophoca”. English Wikipedia, revision 1387314718.
+  url: https://en.wikipedia.org/w/index.php?title=Nanophoca&oldid=1387314718
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

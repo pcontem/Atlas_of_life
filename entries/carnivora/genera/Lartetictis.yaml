@@ -1,0 +1,95 @@
+name: Lartetictis
+rank: genus
+parent: mustelidae
+incertae_sedis: false
+placement_note: ''
+authority: Ginsburg and Morales 1996
+type_species: Lartetictis dubia
+type_species_note: The only valid species.
+summary: Lartetictis is an extinct genus of Mustelidae from the Langhian–Piacenzian of France, Germany, Slovakia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 2.58
+  early_interval: Langhian
+  late_interval: Piacenzian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Lartetictis dubia
+  authority: (Blainville 1841)
+  first_ma: 15.98
+  last_ma: 2.58
+  interval: Langhian–Piacenzian
+  reference: original description
+formations:
+- formation: Studienka
+  group: ''
+  members: [Sandberg]
+  country: Slovakia
+  regions: []
+  interval: MN 6–MN 7 + 8
+  occurrences: 1
+  ma: [11.1, 13.82]
+  id: studienka-slovakia
+- formation: Red Crag
+  group: ''
+  members: [Walton Crag]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Pliocene
+  occurrences: 1
+  ma: [2.58, 3.6]
+  id: red-crag-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Midi-Pyrenees]
+  interval: Langhian–Serravallian
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: unnamed-sansan-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bayern]
+  interval: MN 6
+  occurrences: 1
+  ma: [12.75, 13.82]
+  id: unnamed-goldberg-close-to-nordlingen-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73/vector.svg
+  png: https://images.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73/raster/512x186.png
+  page: https://www.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Chamitataxus avitus
+  matched: Mustelidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. J. Heizmann and M. Morlo. 1998. Die semisquatische Lartetictis dubia (Mustelinae, Carnivora, Mammala)
+    vom Goldberg/Ries (Baden-Württemberg). Mainzer Naturwissenschaftliches Archiv Beiheft 21:141-153
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lartetictis (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lartetictis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,92 @@
+name: Vishnuonyx
+rank: genus
+parent: mustelidae
+incertae_sedis: false
+placement_note: ''
+authority: Pilgrim 1932
+type_species: ''
+type_species_note: ''
+summary: Vishnuonyx is an extinct genus of Mustelidae from the Langhian–Messinian of Germany, Kenya, Pakistan with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 5.333
+  early_interval: Langhian
+  late_interval: Messinian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Vishnuonyx chinjiensis
+  authority: Pilgrim 1932
+  first_ma: 15.98
+  last_ma: 11.63
+  interval: Langhian–Serravallian
+  reference: ''
+- name: Vishnuonyx neptuni
+  authority: Kargopoulos et al. 2021
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: ''
+formations:
+- formation: Chinji
+  group: Siwalik
+  members: []
+  country: Pakistan
+  regions: [Punjab]
+  interval: Middle Miocene
+  occurrences: 3
+  ma: [11.63, 15.98]
+  id: chinji-pakistan
+- formation: Nawata
+  group: ''
+  members: [Lower Nawata]
+  country: Kenya
+  regions: []
+  interval: Tortonian–Messinian
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: nawata-kenya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bavaria]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: unnamed-hammerschmiede-5-channel-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ab5d097e-faf2-43af-baaa-ee0995abd101/vector.svg
+  png: https://images.phylopic.org/images/ab5d097e-faf2-43af-baaa-ee0995abd101/raster/512x128.png
+  page: https://www.phylopic.org/images/ab5d097e-faf2-43af-baaa-ee0995abd101
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Vishnuonyx maemohensis
+  matched: Vishnuonyx
+  genus_level: true
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vishnuonyx (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vishnuonyx
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
