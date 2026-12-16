@@ -48,11 +48,13 @@ formations:
   id: entre-rios-argentina
 distribution:
   summary: ''
-  countries: []
+  countries: [MM]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 10
+  gbif_key: 2443311
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
@@ -93,6 +95,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Morenia”. English Wikipedia, revision 1009615672.
   url: https://en.wikipedia.org/w/index.php?title=Morenia&oldid=1009615672
+- kind: database
+  text: GBIF.org — occurrence records of Morenia per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2443311
 curation:
   status: draft
   origin: ai-draft

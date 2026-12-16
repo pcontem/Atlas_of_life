@@ -154,11 +154,13 @@ formations:
   id: unnamed-gruta-da-figueira-brava-portugal
 distribution:
   summary: ''
-  countries: []
+  countries: [CA, EE, FI, FR, GL, KZ, NL, 'NO', PL, RU, SE, SJ, US]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 16894
+  gbif_key: 2434764
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
@@ -275,6 +277,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Pusa”. English Wikipedia, revision 1390426888.
   url: https://en.wikipedia.org/w/index.php?title=Pusa&oldid=1390426888
+- kind: database
+  text: GBIF.org — occurrence records of Pusa per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2434764
 curation:
   status: draft
   origin: ai-draft

@@ -79,11 +79,13 @@ formations:
   id: unnamed-extant-distribution-svalbard
 distribution:
   summary: ''
-  countries: []
+  countries: [AU, BE, BL, CA, DK, FR, GB, GL, GP, IS, NL, 'NO', PM, SJ, US]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 1244
+  gbif_key: 2434785
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
@@ -142,6 +144,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Hooded seal”. English Wikipedia, revision 1390416539.
   url: https://en.wikipedia.org/w/index.php?title=Hooded_seal&oldid=1390416539
+- kind: database
+  text: GBIF.org — occurrence records of Cystophora per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2434785
 curation:
   status: draft
   origin: ai-draft

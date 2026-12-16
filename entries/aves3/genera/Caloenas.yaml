@@ -68,11 +68,13 @@ formations:
   - unnamed-matenkupkum-cave-new-ireland-papua-new-guinea
 distribution:
   summary: ''
-  countries: []
+  countries: [AU, ID, IN, MM, MY, PG, PH, PW, SB, TH, VN]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 2502
+  gbif_key: 2495929
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -106,6 +108,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Caloenas”. English Wikipedia, revision 1342139165.
   url: https://en.wikipedia.org/w/index.php?title=Caloenas&oldid=1342139165
+- kind: database
+  text: GBIF.org — occurrence records of Caloenas per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2495929
 curation:
   status: draft
   origin: ai-draft

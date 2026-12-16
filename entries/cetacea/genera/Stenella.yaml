@@ -267,11 +267,48 @@ formations:
   id: caracoles-peru
 distribution:
   summary: ''
-  countries: []
+  countries:
+  - AU
+  - BR
+  - BS
+  - CA
+  - CO
+  - CR
+  - EC
+  - EG
+  - EH
+  - ES
+  - FR
+  - GB
+  - GF
+  - GP
+  - GR
+  - GT
+  - GU
+  - ID
+  - IT
+  - LK
+  - MA
+  - MP
+  - MQ
+  - MV
+  - MX
+  - NC
+  - PA
+  - PF
+  - PT
+  - RE
+  - SR
+  - SV
+  - TW
+  - US
+  - YT
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 101012
+  gbif_key: 2440546
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
@@ -393,6 +430,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Stenella”. English Wikipedia, revision 1354820684.
   url: https://en.wikipedia.org/w/index.php?title=Stenella&oldid=1354820684
+- kind: database
+  text: GBIF.org — occurrence records of Stenella per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2440546
 curation:
   status: draft
   origin: ai-draft

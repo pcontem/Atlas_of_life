@@ -274,11 +274,57 @@ formations:
   id: unnamed-bir-tarfawi-egypt
 distribution:
   summary: ''
-  countries: []
+  countries:
+  - AE
+  - AR
+  - AT
+  - AU
+  - BE
+  - BG
+  - CA
+  - CL
+  - CN
+  - CZ
+  - DE
+  - DK
+  - EE
+  - ES
+  - FI
+  - FR
+  - GB
+  - GE
+  - GN
+  - GR
+  - HU
+  - IL
+  - IN
+  - IT
+  - KE
+  - MA
+  - ML
+  - MR
+  - MX
+  - NL
+  - 'NO'
+  - NZ
+  - PL
+  - PT
+  - RO
+  - RU
+  - SE
+  - SN
+  - TH
+  - TR
+  - TW
+  - UA
+  - US
+  - ZA
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 9303502
+  gbif_key: 2480481
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -409,6 +455,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Circus Lacépède, 1799 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/3Q54
+- kind: database
+  text: GBIF.org — occurrence records of Circus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2480481
 curation:
   status: draft
   origin: ai-draft

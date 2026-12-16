@@ -42,11 +42,71 @@ formations:
   id: unnamed-marfells-beach-dune-deposits-new-zealand
 distribution:
   summary: ''
-  countries: []
+  countries:
+  - AE
+  - AR
+  - AU
+  - BO
+  - BQ
+  - BR
+  - BS
+  - BW
+  - BZ
+  - CL
+  - CN
+  - CO
+  - CR
+  - CU
+  - CW
+  - EC
+  - FK
+  - GP
+  - GT
+  - HK
+  - HN
+  - ID
+  - IN
+  - JP
+  - KE
+  - KR
+  - KW
+  - LK
+  - MG
+  - MX
+  - MY
+  - MZ
+  - NA
+  - NI
+  - NZ
+  - OM
+  - PA
+  - PE
+  - PH
+  - PR
+  - PY
+  - SA
+  - SG
+  - SN
+  - SV
+  - TH
+  - TL
+  - TW
+  - TZ
+  - UG
+  - US
+  - UY
+  - VE
+  - VI
+  - VN
+  - ZA
+  - ZM
+  - ZW
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 826251
+  gbif_key: 2480251
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -115,6 +175,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Anarhynchus”. English Wikipedia, revision 1385814022.
   url: https://en.wikipedia.org/w/index.php?title=Anarhynchus&oldid=1385814022
+- kind: database
+  text: GBIF.org — occurrence records of Anarhynchus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2480251
 curation:
   status: draft
   origin: ai-draft

@@ -99,11 +99,13 @@ formations:
   id: pampean-argentina
 distribution:
   summary: ''
-  countries: []
+  countries: [AR, BE, BO, CL, FK, NL, PE, PT, ZA]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 171282
+  gbif_key: 2497988
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -258,6 +260,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Chloephaga Eyton, 1838 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/3NJP
+- kind: database
+  text: GBIF.org — occurrence records of Chloephaga per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2497988
 curation:
   status: draft
   origin: ai-draft

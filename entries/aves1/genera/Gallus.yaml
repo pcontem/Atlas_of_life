@@ -328,11 +328,59 @@ formations:
   id: unnamed-naigani-lapita-site-vl21-5-fiji
 distribution:
   summary: ''
-  countries: []
+  countries:
+  - AR
+  - AU
+  - BD
+  - BE
+  - BQ
+  - BR
+  - BS
+  - BT
+  - CC
+  - CK
+  - CN
+  - CO
+  - CU
+  - CX
+  - DE
+  - DO
+  - ES
+  - FR
+  - GP
+  - ID
+  - IL
+  - IN
+  - KH
+  - KY
+  - LA
+  - LK
+  - MM
+  - MP
+  - MS
+  - MX
+  - MY
+  - NF
+  - NL
+  - NP
+  - NZ
+  - PF
+  - PH
+  - PR
+  - PT
+  - PW
+  - SG
+  - TH
+  - US
+  - VI
+  - VN
+  - VU
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 391258
+  gbif_key: 2473720
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -374,6 +422,9 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gallus (downloaded 2026-11-27).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gallus
+- kind: database
+  text: GBIF.org — occurrence records of Gallus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2473720
 curation:
   status: draft
   origin: ai-draft

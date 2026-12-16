@@ -370,11 +370,64 @@ formations:
   id: unnamed-teouma-vanuatu
 distribution:
   summary: ''
-  countries: []
+  countries:
+  - AE
+  - AR
+  - AT
+  - AU
+  - BE
+  - BG
+  - BR
+  - CA
+  - CH
+  - CL
+  - CO
+  - CR
+  - CZ
+  - DE
+  - DK
+  - EE
+  - ES
+  - FI
+  - FR
+  - GB
+  - GR
+  - HR
+  - HU
+  - IE
+  - IL
+  - IN
+  - IT
+  - JP
+  - KE
+  - LK
+  - MA
+  - MX
+  - NL
+  - 'NO'
+  - NP
+  - NZ
+  - PA
+  - PE
+  - PL
+  - PR
+  - PT
+  - RS
+  - RU
+  - SE
+  - TH
+  - TR
+  - TW
+  - UA
+  - US
+  - VE
+  - ZA
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 27960912
+  gbif_key: 2495404
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -562,6 +615,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Columba Linnaeus, 1758 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/3SMP
+- kind: database
+  text: GBIF.org — occurrence records of Columba per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2495404
 curation:
   status: draft
   origin: ai-draft

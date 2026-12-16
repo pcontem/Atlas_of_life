@@ -116,11 +116,61 @@ formations:
   id: unnamed-kap-peter-henrik-greenland
 distribution:
   summary: ''
-  countries: []
+  countries:
+  - AE
+  - AU
+  - BB
+  - BE
+  - BM
+  - BQ
+  - BR
+  - BS
+  - BZ
+  - CA
+  - CL
+  - CN
+  - CO
+  - CR
+  - CU
+  - DE
+  - DK
+  - EC
+  - EE
+  - ES
+  - FI
+  - FR
+  - GB
+  - GP
+  - IE
+  - IL
+  - IM
+  - IN
+  - IS
+  - IT
+  - JP
+  - KY
+  - MA
+  - MX
+  - NA
+  - NL
+  - 'NO'
+  - NZ
+  - PA
+  - PE
+  - PR
+  - PT
+  - SE
+  - TH
+  - TW
+  - UM
+  - US
+  - ZA
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 2294895
+  gbif_key: 2481774
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -147,6 +197,9 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Arenaria (downloaded 2026-11-27).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Arenaria
+- kind: database
+  text: GBIF.org — occurrence records of Arenaria per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2481774
 curation:
   status: draft
   origin: ai-draft

@@ -302,11 +302,13 @@ formations:
   id: touro-passo-brazil
 distribution:
   summary: ''
-  countries: []
+  countries: [AR, BO, CL, EC, PE]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 63552
+  gbif_key: 2441239
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
@@ -424,6 +426,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Lama (genus)”. English Wikipedia, revision 1368051595.
   url: https://en.wikipedia.org/w/index.php?title=Lama_(genus)&oldid=1368051595
+- kind: database
+  text: GBIF.org — occurrence records of Lama per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2441239
 curation:
   status: draft
   origin: ai-draft

@@ -58,11 +58,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: []
+  countries: [BO, BR, CO, CR, EC, GY, NI, PA, PE, VE]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 2765
+  gbif_key: 2496604
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -188,6 +190,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Neomorphus”. English Wikipedia, revision 1385828245.
   url: https://en.wikipedia.org/w/index.php?title=Neomorphus&oldid=1385828245
+- kind: database
+  text: GBIF.org — occurrence records of Neomorphus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2496604
 curation:
   status: draft
   origin: ai-draft

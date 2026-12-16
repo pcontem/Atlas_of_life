@@ -561,11 +561,53 @@ formations:
   id: unnamed-rs2-rockshelter-philippines
 distribution:
   summary: ''
-  countries: []
+  countries:
+  - AE
+  - BD
+  - BG
+  - BW
+  - CH
+  - CN
+  - CY
+  - ES
+  - FR
+  - GM
+  - GR
+  - HK
+  - HR
+  - ID
+  - IL
+  - IN
+  - IT
+  - JP
+  - KE
+  - KH
+  - KR
+  - LK
+  - MG
+  - MY
+  - NA
+  - NL
+  - NP
+  - OM
+  - PH
+  - PT
+  - RS
+  - RU
+  - SG
+  - TH
+  - TR
+  - TW
+  - TZ
+  - VN
+  - ZA
+  - ZW
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-16
+  records: 893071
+  gbif_key: 2497654
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -661,6 +703,9 @@ sources:
 - kind: database
   text: Catalogue of Life, latest release — Otus Pennant, 1769 and its accepted living species (downloaded 2026-11-28).
   url: https://www.catalogueoflife.org/data/taxon/63HPD
+- kind: database
+  text: GBIF.org — occurrence records of Otus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2497654
 curation:
   status: draft
   origin: ai-draft
