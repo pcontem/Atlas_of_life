@@ -60,7 +60,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 329 | 8376 |
 | Partial entries to complete | 31 | 575 |
 | Images | 39 | 4503 |
-| Scope checks | 18 | 282 |
+| Scope checks | 18 | 257 |
 
 ### 1. Genera to write
 
@@ -918,8 +918,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
-- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (120)
-  Akhnatenavus, Alilepus, Allohyaena, Amphechinus, Anatolianycteris, Anatolomys, Anictops, Apataelurus, Apternodus, Aragonictis, Arcius, Aztlanolagus, Baranomys, Bryanictis, Brychotherium, Carolodarwinia, Chailicyon, Chiromyoides, Cryptomanis, Cubanycteris, Cynohyaenodon, Dawsonicyon, Dermotherium, Desmatolagus, Didymictis, Dimylus, Dracontolestes, Dzavui, Edworthia, Eionaletherium, Eosictis, Eumeryx, Euromanis, Eurotherium, Exiguodon, Galecyon, Galerix, Gobiocylindrodon, Gomphos, Goniacodon, Gracilocyon, Hapalorestes, Honanodon, Hoplictis, Huayqueriana, Hukoutherium, Hyaenictitherium, Hyaenodictis, Hypolagus, Ictidopappus, Indohyaenodon, Intyrictis, Isohyaenodon, Kharmerungulatum, Lacrimodon, Lamugaulus, Lazibemys, Lohoodon, Lophicylindrodon, Magophoca, Maizotemnus, Megadolodus, Metapterodon, Metasinopa, Microtodon, Mimomys, Mondegodon, Mongolestes, Necromanis, Neurogymnurus, Niptomomys, Ocajila, Oligoechinus, Oodectes, Orienspterodon, Otronia, Oxyclaenus, Paenelimnoecus, Palaearctonyx, Paramiacis, Peignictis, Phoxomylus, Plagiomene, Planetetherium, Pristinictis, Proacrodon, Prodaphaenus, Prolimnocyon, Proscalops, Protictis, Protozetamys, Proviverra, Pyrocyon, Quercygale, Raphictis, Sectisodon, Sekhmetops, Serengetilagus, Shamolagus, Shecenia, Siamotragulus, Sivapterodon, Stelocyon, Stephanomys, Talquinodus, Tapiruloides, Tetracus, Tongxinictis, Tonomochota, Turiasorex, Tyrrhenotragus, Tytthaena, Uintacyon, Ursolestes, Uruguayodon, Vassacyon, Veratalpa, Wushanomys, Xinyuictis, Yantanglestes
+- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (95)
+  Akhnatenavus, Alilepus, Amphechinus, Anatolianycteris, Anatolomys, Anictops, Apataelurus, Apternodus, Arcius, Aztlanolagus, Baranomys, Brychotherium, Carolodarwinia, Chiromyoides, Cryptomanis, Cubanycteris, Cynohyaenodon, Dawsonicyon, Dermotherium, Desmatolagus, Dimylus, Dracontolestes, Dzavui, Edworthia, Eionaletherium, Eumeryx, Euromanis, Eurotherium, Exiguodon, Galecyon, Galerix, Gobiocylindrodon, Gomphos, Goniacodon, Hapalorestes, Honanodon, Huayqueriana, Hukoutherium, Hyaenodictis, Hypolagus, Indohyaenodon, Isohyaenodon, Kharmerungulatum, Lacrimodon, Lamugaulus, Lazibemys, Lohoodon, Lophicylindrodon, Maizotemnus, Megadolodus, Metapterodon, Metasinopa, Microtodon, Mimomys, Mondegodon, Mongolestes, Necromanis, Neurogymnurus, Niptomomys, Ocajila, Oligoechinus, Orienspterodon, Otronia, Oxyclaenus, Paenelimnoecus, Phoxomylus, Plagiomene, Planetetherium, Proacrodon, Prolimnocyon, Proscalops, Protozetamys, Proviverra, Pyrocyon, Sectisodon, Sekhmetops, Serengetilagus, Shamolagus, Shecenia, Siamotragulus, Sivapterodon, Stelocyon, Stephanomys, Talquinodus, Tapiruloides, Tetracus, Tonomochota, Turiasorex, Tyrrhenotragus, Tytthaena, Ursolestes, Uruguayodon, Veratalpa, Wushanomys, Yantanglestes
 
 ## Left out on purpose
 
