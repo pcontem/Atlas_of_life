@@ -1,0 +1,86 @@
+name: Paranasua
+rank: genus
+parent: procyonidae
+incertae_sedis: false
+placement_note: ''
+authority: Baskin 1982
+type_species: Paranasua biradica
+type_species_note: The only valid species.
+summary: Paranasua is an extinct genus of Procyonidae from the Serravallian–Zanclean of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 12.5
+  last_ma: 4.7
+  early_interval: Serravallian
+  late_interval: Zanclean
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Paranasua biradica
+  authority: Baskin 1982
+  first_ma: 12.5
+  last_ma: 9.4
+  interval: Serravallian–Tortonian
+  reference: original description
+formations:
+- formation: Ogallala
+  group: ''
+  members: []
+  country: United States
+  regions: [Kansas]
+  interval: Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: ogallala-united-states
+- formation: Laverne
+  group: ''
+  members: []
+  country: United States
+  regions: [Oklahoma]
+  interval: Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: laverne-united-states
+- formation: Alachua
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida]
+  interval: Late Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: alachua-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2b377634-5b34-48e1-a675-64e90c837137/vector.svg
+  png: https://images.phylopic.org/images/2b377634-5b34-48e1-a675-64e90c837137/raster/512x140.png
+  page: https://www.phylopic.org/images/2b377634-5b34-48e1-a675-64e90c837137
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bassariscus astutus
+  matched: Procyonidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'J. A. Baskin. 1982. Tertiary Procyoninae (Mammalia: Carnivora) of North America. Journal of Vertebrate
+    Paleontology 2(1):71-93'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paranasua (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paranasua
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

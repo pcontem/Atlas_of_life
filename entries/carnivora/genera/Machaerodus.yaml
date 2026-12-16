@@ -1,0 +1,120 @@
+name: Machaerodus
+rank: genus
+parent: felidae
+incertae_sedis: false
+placement_note: ''
+authority: Kaup 1833
+type_species: ''
+type_species_note: ''
+summary: Machaerodus is an extinct genus of Felidae from the Aquitanian–Calabrian of Bolivia, Greece, Turkey with
+  3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 0.774
+  early_interval: Aquitanian
+  late_interval: Calabrian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Machaerodus ensenadensis
+  authority: (Ameghino 1888)
+  first_ma: 2.58
+  last_ma: 0.774
+  interval: Gelasian–Calabrian
+  reference: ''
+- name: Machaerodus floridanus
+  authority: (Leidy 1889)
+  first_ma: 2.58
+  last_ma: 0
+  interval: Gelasian–Holocene
+  reference: ''
+- name: Machaerodus niobrarensis
+  authority: Thorpe 1922
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Turkey
+  regions: []
+  interval: Late Miocene–Early Pliocene
+  occurrences: 1
+  ma: [3.6, 11.63]
+  id: unnamed-yozgat-turkey
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: [Attica]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: pikermi-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Ukraine
+  regions: []
+  interval: Neogene
+  occurrences: 1
+  ma: [2.58, 23.04]
+  id: unnamed-zhovtokam-yanka-ukraine
+- formation: Valentine
+  group: Ogallala
+  members: [Devil's Gulch]
+  country: United States
+  regions: [Nebraska]
+  interval: Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: valentine-united-states
+- formation: Tarija
+  group: ''
+  members: []
+  country: Bolivia
+  regions: ['Tarija ']
+  interval: Early Pleistocene
+  occurrences: 1
+  ma: [0.774, 2.58]
+  id: tarija-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cf57bcb2-d369-406f-a27a-96243328fa75/vector.svg
+  png: https://images.phylopic.org/images/cf57bcb2-d369-406f-a27a-96243328fa75/raster/512x192.png
+  page: https://www.phylopic.org/images/cf57bcb2-d369-406f-a27a-96243328fa75
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Neofelis nebulosa
+  matched: Felidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Kaup. 1833. Description d'Ossements Fossiles de Mammifères Inconnus Jusqu'à-Présent. 2:1-31
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Machaerodus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Machaerodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Machairodus”. English Wikipedia, revision 1388025981.
+  url: https://en.wikipedia.org/w/index.php?title=Machairodus&oldid=1388025981
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Drepanodon Nesti, 1826.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

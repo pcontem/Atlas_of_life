@@ -3,22 +3,23 @@ name: Hadar
 rank: formation
 group: Awash
 country: Ethiopia
-regions: []
+regions: [Afar]
 location:
-  lat: 11.131
+  lat: 11.119
   lng: 40.586
-  basis: median of 15 PBDB collections that yielded the atlas genera
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 3.6
+  first_ma: 5.333
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - lacustrine indet.
 - wet floodplain
 - fluvial-lacustrine indet.
-- lacustrine - small
 - fluvial-deltaic indet.
-lithology: [claystone, sandstone, siltstone]
+- lacustrine - small
+- terrestrial indet.
+lithology: [claystone, sandstone, not reported, siltstone]
 pbdb_collections:
 - '21756'
 - '21757'
@@ -35,6 +36,8 @@ pbdb_collections:
 - '21783'
 - '21784'
 - '21785'
+- '107488'
+- '230145'
 includes: []
 summary: ''
 paleoenvironment: ''

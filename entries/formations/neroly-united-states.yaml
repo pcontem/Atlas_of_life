@@ -1,21 +1,35 @@
 id: neroly-united-states
 name: Neroly
 rank: formation
-group: ''
+group: Ogallala
 country: United States
-regions: [California]
+regions:
+- Arizona
+- California
+- Colorado
+- Florida
+- Idaho
+- Indiana
+- Kansas
+- Nebraska
+- Nevada
+- Oregon
+- South Carolina
+- Tennessee
+- Texas
 location:
   lat: 37.6
   lng: -120.8
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: []
-pbdb_collections: ['19378', '19379', '19382']
-includes: []
+pbdb_collections: ['19378', '19379', '19380', '19382']
+includes:
+- PBDB collection “Ingram Creek Site 2 (Neroly)” has no formation but is a locality of the Neroly.
 summary: ''
 paleoenvironment: ''
 sources:

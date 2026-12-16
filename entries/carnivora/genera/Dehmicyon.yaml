@@ -1,0 +1,69 @@
+name: Dehmicyon
+rank: genus
+parent: amphicyonidae
+incertae_sedis: false
+placement_note: ''
+authority: Morales et al. 2021
+type_species: Dehmicyon schlosseri
+type_species_note: The only valid species.
+summary: Dehmicyon is an extinct genus of Amphicyonidae from the Burdigalian of Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20
+  last_ma: 16.9
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dehmicyon schlosseri
+  authority: (Dehm 1950)
+  first_ma: 20
+  last_ma: 16.9
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bavaria]
+  interval: MN 3
+  occurrences: 1
+  ma: [16.9, 20.0]
+  id: unnamed-wintershof-west-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/82cf52c3-adae-4b52-a7c7-647f35078d6a/vector.svg
+  png: https://images.phylopic.org/images/82cf52c3-adae-4b52-a7c7-647f35078d6a/raster/512x191.png
+  page: https://www.phylopic.org/images/82cf52c3-adae-4b52-a7c7-647f35078d6a
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Temnocyon subferox
+  matched: Amphicyonidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. Morales, O. Fejfar, J. Wagner, A. Valenciano, and J. Abella. 2021. The Amphicyoninae (Amphicyonidae,
+    Carnivora, Mammalia) of the early Miocene from Tuchorice, the Czech Republic. Fossil Imprint 77(1):126-144
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dehmicyon (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dehmicyon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

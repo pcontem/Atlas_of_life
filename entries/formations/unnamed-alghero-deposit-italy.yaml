@@ -9,24 +9,26 @@ regions:
 - Foggia
 - Lazio
 - Piedmont
+- Sardegna
 - Sardinia
 - Sicily
 - Siracusa
+- Southern Sardinia
 - Toscana
 - Trieste
 - Tuscany
 - Verona
 location:
-  lat: 40.543
-  lng: 8.249
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 40.558
+  lng: 8.32
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
-  last_ma: 0.0117
+  last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [breccia, sandstone]
-pbdb_collections: ['214535', '226834']
+environment: [terrestrial indet., cave]
+lithology: [sandstone, breccia, not reported]
+pbdb_collections: ['34769', '92675', '214535', '226834']
 includes: []
 summary: ''
 paleoenvironment: ''

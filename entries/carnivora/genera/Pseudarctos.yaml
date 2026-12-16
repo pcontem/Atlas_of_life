@@ -1,0 +1,104 @@
+name: Pseudarctos
+rank: genus
+parent: amphicyonidae
+incertae_sedis: false
+placement_note: ''
+authority: Schlosser 1899
+type_species: Pseudarctos bavaricus
+type_species_note: The only valid species.
+summary: Pseudarctos is an extinct genus of Amphicyonidae from the Aquitanian–Messinian of China, France, Slovakia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Pseudarctos bavaricus
+  authority: Schlosser 1899
+  first_ma: 20.45
+  last_ma: 7.246
+  interval: Burdigalian–Tortonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Alsac, Maine-et-Loire, Midi-Pyrenees, Midi-Pyrenees Region, Midi-Pyrénées]
+  interval: Miocene
+  occurrences: 9
+  ma: [5.333, 23.04]
+  id:
+  - unnamed-baigneaux-en-beauce-france
+  - unnamed-bezian-france
+  - unnamed-birosse-a-castelnau-d-arbieu-france
+  - unnamed-en-pejouan-france
+  - unnamed-pelmer-france
+  - unnamed-sansan-france
+- formation: Xianshuihe
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Middle Miocene–Late Miocene
+  occurrences: 1
+  ma: [5.333, 15.98]
+  id: xianshuihe-china
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Switzerland
+  regions: [Baselland]
+  interval: MN 7 + 8
+  occurrences: 1
+  ma: [11.1, 12.75]
+  id: unnamed-anwil-baselland-switzerland
+- formation: Studienka
+  group: ''
+  members: [Sandberg]
+  country: Slovakia
+  regions: []
+  interval: MN 6–MN 7 + 8
+  occurrences: 1
+  ma: [11.1, 13.82]
+  id: studienka-slovakia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/82cf52c3-adae-4b52-a7c7-647f35078d6a/vector.svg
+  png: https://images.phylopic.org/images/82cf52c3-adae-4b52-a7c7-647f35078d6a/raster/512x191.png
+  page: https://www.phylopic.org/images/82cf52c3-adae-4b52-a7c7-647f35078d6a
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Temnocyon subferox
+  matched: Amphicyonidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudarctos (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudarctos
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pseudarctos”. English Wikipedia, revision 1387306649.
+  url: https://en.wikipedia.org/w/index.php?title=Pseudarctos&oldid=1387306649
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
