@@ -1,0 +1,80 @@
+name: Wallia
+rank: genus
+parent: molossidae
+incertae_sedis: false
+placement_note: ''
+authority: Storer 1984
+type_species: Wallia scalopidens
+type_species_note: The only valid species.
+summary: Wallia is an extinct genus of Molossidae from the Lutetian–Priabonian of Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 45.9
+  last_ma: 33.9
+  early_interval: Lutetian
+  late_interval: Priabonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Wallia scalopidens
+  authority: Storer 1984
+  first_ma: 45.9
+  last_ma: 37
+  interval: Lutetian–Priabonian
+  reference: original description
+formations:
+- formation: Cypress Hills
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Late Uintan–Chadronian
+  occurrences: 3
+  ma: [33.9, 45.9]
+  id: cypress-hills-canada
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Chadronian
+  occurrences: 1
+  ma: [33.9, 37.0]
+  id: unnamed-irish-spring-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/03454e70-b390-475c-a04d-40abc09569e4/vector.svg
+  png: https://images.phylopic.org/images/03454e70-b390-475c-a04d-40abc09569e4/raster/512x341.png
+  page: https://www.phylopic.org/images/03454e70-b390-475c-a04d-40abc09569e4
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Potamops mascahehenes
+  matched: Molossidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'J. E. Storer. 1984. Mammals of the Swift Current Creek Local Fauna (Eocene: Uintan), Saskatchewan. Natural
+    History Contributions, Museum of Natural History, Regina 7:1-158'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Wallia (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wallia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Platyplectrurus”. English Wikipedia, revision 1352537976.
+  url: https://en.wikipedia.org/w/index.php?title=Platyplectrurus&oldid=1352537976
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
