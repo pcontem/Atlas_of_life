@@ -41,7 +41,18 @@ groups:
     local: img/pages/bacteria/cyanobacteria.webp
 - label: Pseudomonadota
   wiki: Salmonella
-  image: {}
+  image:
+    file: SalmonellaNIAID.jpg
+    page: https://commons.wikimedia.org/wiki/File:SalmonellaNIAID.jpg
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/SalmonellaNIAID.jpg/960px-SalmonellaNIAID.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    artist: Unknown (Commons names no author)
+    license: Public domain
+    license_url: ''
+    width: 2100
+    height: 1761
+    caption: 'Color-enhanced scanning electron micrograph showing Salmonella Typhimurium (red) invading cultured
+      human cells Credit: Rocky Mountain Laboratories, NIAID, NIH All the images, except specified ones fro'
+    local: img/pages/bacteria/pseudomonadota.webp
 - label: Bacillota
   wiki: Bacillota
   image:
@@ -103,5 +114,6 @@ curation:
   origin: ai-draft
   checked_by: ''
   checked_on: ''
-  notes: []
+  notes:
+  - 'CAPTION: rewrite the caption of ''Pseudomonadota'' after looking at the picture (SalmonellaNIAID.jpg)'
   reviews: []
