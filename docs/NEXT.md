@@ -736,3 +736,30 @@ Still open:
 - Kept after checking: Anthracohyus (synonymy with Anthracotherium rejected by Lihoreau and Ducrocq 2007), Cephalophorus
   (recognised by Burgin et al. 2025), Pudella and Subulo (recent revisions of the brocket deer and pudus).
 - Check of the other volumes: only Mastodon and Hyrax were vernacular among their Wikipedia-only genera.
+
+## Chiroptera volume (2026-12-17, overnight)
+
+- 335 genus entries (240 living, 95 extinct) written **from the data alone** (`draft_genera.py fill`): authority, ages,
+  species, formations, sources, up to six suggested images (unreviewed) and silhouettes; summary, size, holotype, material and
+  biology are PENDING. Next: rewrite the famous and unusual genera first (registry NEXT), and run gbif.yml for the
+  distribution of the living genera. 149 suggested images that were range maps (file name or Commons description) were
+  dropped before writing.
+- Scope: all bats, one volume; 33 clades. Yinpterochiroptera (Pteropodidae, Rhinolophoidea) and Yangochiroptera
+  (Emballonuroidea, Noctilionoidea, Vespertilionoidea); the Eocene stem families (Onychonycteridae, Icaronycteridae,
+  Archaeonycteridae, Palaeochiropterygidae) and Philisidae directly in Chiroptera; Myzopodidae directly in Yangochiroptera
+  (superfamily disputed). Mormoopidae in Noctilionoidea and Miniopteridae in Vespertilionoidea (literature; PBDB puts both
+  directly in Yangochiroptera). Rhinonycteridae as a family (Cloeotis, Triaenops, Paratriaenops, Rhinonicteris and the
+  fossil genera PBDB files as subtribe Rhinonycterina of Hipposideridae). Families of one or two fossil genera without a
+  PBDB record or a Wikipedia article (Hassianycterididae, Tanzanycterididae, Aegyptonycteridae, Necromantidae) are not
+  clades: their genera sit in Chiroptera incertae sedis (14 genera in all). Phyllostomid, pteropodid and vespertilionid
+  subfamilies are not used yet (PBDB gives only the family for most genera).
+- Not written: nine parasite genera picked up from bat categories of Wikipedia (mites, bat flies, apicomplexans) and
+  *Rhinonycteris* (spelling of *Rhinonicteris*; its one Miocene PBDB occurrence should move to *Rhinonicteris*), in
+  `data/census/not_written.yaml`. PBDB junior synonyms whose senior genus has an entry are in `excluded.yaml` (10).
+- *Myotis*: PBDB gives no family and the harvested Wikipedia page was empty; placed in Vespertilionidae (check, add the
+  Wikipedia revision).
+- Doubtful (GBIF only; check and add with `"extra"`): Phasmatonycteris, Propotto, Pseudorhinolophus, Quinetia,
+  Rhyneptesicus, Speonycteris (the other six are misspellings). *Baerus*, an old backbone genus node, stays as a
+  tree-outline node in Chiroptera.
+- Wikipedia: 16 vernacular category names did not exist (Category:Horseshoe bats, Vesper bats…); 265 genus articles were
+  still found through the others. Fix `sources.yaml` before a census re-run.

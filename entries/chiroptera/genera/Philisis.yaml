@@ -1,0 +1,84 @@
+name: Philisis
+rank: genus
+parent: philisidae
+incertae_sedis: false
+placement_note: ''
+authority: Sigé 1985
+type_species: ''
+type_species_note: ''
+summary: Philisis is an extinct genus of Philisidae from the Rupelian of Egypt, Oman with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Philisis sevketi
+  authority: Sigé et al. 1994
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+- name: Philisis sphingis
+  authority: Sigé 1985
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+formations:
+- formation: Ashawq
+  group: ''
+  members: [Shizar]
+  country: Oman
+  regions: [Dhofar]
+  interval: Rupelian
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: ashawq-oman
+- formation: Jebel Qatrani
+  group: ''
+  members: []
+  country: Egypt
+  regions: [Fayum]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: jebel-qatrani-egypt
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0d386ce5-28e2-407c-b985-c1aac350bd1a/vector.svg
+  png: https://images.phylopic.org/images/0d386ce5-28e2-407c-b985-c1aac350bd1a/raster/754x1536.png
+  page: https://www.phylopic.org/images/0d386ce5-28e2-407c-b985-c1aac350bd1a
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhinolophus hipposideros
+  matched: Chiroptera
+  genus_level: false
+sources:
+- kind: original
+  text: 'G. F. Gunnell, E. L. Simons, and E. R. Seiffert. 2008. New bats (Mammalia: Chiroptera) from the late Eocene
+    and early Oligocene, Fayum Depression, Egypt. Journal of Vertebrate Paleontology 28(1):1-11'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Philisis (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Philisis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Vampyravus Schlosser, 1910.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
