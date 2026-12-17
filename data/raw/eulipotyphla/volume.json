@@ -8,19 +8,19 @@
 "census_date": "2026-12-17",
 "built": "2026-12-17",
 "counts": {
-"valid": 339,
-"extinct": 312,
-"living": 27,
+"valid": 349,
+"extinct": 321,
+"living": 28,
 "with_entry": 0,
 "gaps": {
 "authority": 1,
-"type_species": 162,
+"type_species": 168,
 "species": 36,
-"age": 29,
-"formations": 41,
-"wikipedia": 268,
-"literature": 214,
-"images": 271,
+"age": 30,
+"formations": 42,
+"wikipedia": 276,
+"literature": 216,
+"images": 279,
 "silhouette": 88,
 "distribution": 4
 }
@@ -832,6 +832,87 @@
 "images"
 ]
 },
+"Alsaticopithecus": {
+"name": "Alsaticopithecus",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [
+"GBIF: synonym of Amphilemur Heller, 1935"
+],
+"has_entry": false,
+"authority": {
+"value": "Hürzeler 1947",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Alsaticopithecus leemani",
+"authority": "Hürzeler 1947",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Alsaticopithecus leemanni",
+"authority": "Hürzeler 1947",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Amphilemuridae",
+"family": "Amphilemuridae",
+"order": "Macroscelidea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2008,
+"authors": "Elodie Maître, Gilles Escarguel, Bernard Sigé",
+"title": "Eocene Amphilemuridae of Western Europe - New data, Systematics, Related forms, Phylogeny",
+"doi": "10.1127/pala/283/2008/35",
+"oa": false,
+"in_title": false,
+"abstract": "Fax: 04. 72. 44. 83. 82. Summary This study deals with Eocene lipotyphlans, especially the erinaceomorph amphilemurids. The species known to date belong to six, variably diversified genera: Macrocranion, Gesneropithex, Amphilemur, Alsaticopithecus, Pholidocercus, and Echinolestes nob., all European except Macrocranion which is also North-American. The studied material mostly consists in original tooth specimens, obtained from 18 French localities, the age of which spanning the early, middle and late Eocene. The sedimentological and environmental characters of these localities extend from lacustrine or fluviatile sediments within continental open basins to paleokarstic fillings within older c"
+},
+{
+"n": 2,
+"year": 2006,
+"authors": "Elodie Maître, Gilles Escarguel, Bernard Sigé",
+"title": "Amphilemuridae (Lipotyphla, Mammalia) éocènes d'Europe occidentale : nouvelles données taxonomiques",
+"doi": "10.1016/j.crpv.2006.01.005",
+"oa": true,
+"in_title": false,
+"abstract": "Eocene Amphilemuridae (Lipotyphla, Mammalia) of Western Europe: new taxonomical data. This work deals with amphilemurids, a very specialised group of Eocene small placental mammals currently considered as erinaceomorph members of the Lipotyphla order. Five European and North-American genera, including 17 species, have been recognized until now: Macrocranion, Gesneropithex, Amphilemur, Alsaticopithecus, and Pholidocercus. The study is based on mostly original tooth material, the origin of which being several European localities within either continental basin or endokarstic sediments. Tooth morphology is used to establish the systematic position, as well as to reconsider some previous determi"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/eulipotyphla: Alsaticopithecus.jpg"
+},
+"silhouette": {
+"matched": "Amphilemuridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Amblycoptus": {
 "name": "Amblycoptus",
 "extant": false,
@@ -1592,6 +1673,106 @@
 "silhouette"
 ]
 },
+"Amphilemur": {
+"name": "Amphilemur",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Heller 1935",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Amphilemur eocaenicus",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Amphilemur eocaenicus",
+"authority": "Heller 1935",
+"first_ma": 48.07,
+"last_ma": 41.03
+}
+],
+"age": {
+"first_ma": 48.07,
+"last_ma": 33.9,
+"early": "Lutetian",
+"late": "Priabonian",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Wagon Bed (\"Tepee Trail\")",
+"country": "United States",
+"interval": "Duchesnean",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Switzerland",
+"interval": "Priabonian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Germany",
+"interval": "Lutetian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Amphilemuridae",
+"family": "Amphilemuridae",
+"order": "Macroscelidea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2008,
+"authors": "Elodie Maître, Gilles Escarguel, Bernard Sigé",
+"title": "Eocene Amphilemuridae of Western Europe - New data, Systematics, Related forms, Phylogeny",
+"doi": "10.1127/pala/283/2008/35",
+"oa": false,
+"in_title": true,
+"abstract": "Fax: 04. 72. 44. 83. 82. Summary This study deals with Eocene lipotyphlans, especially the erinaceomorph amphilemurids. The species known to date belong to six, variably diversified genera: Macrocranion, Gesneropithex, Amphilemur, Alsaticopithecus, Pholidocercus, and Echinolestes nob., all European except Macrocranion which is also North-American. The studied material mostly consists in original tooth specimens, obtained from 18 French localities, the age of which spanning the early, middle and late Eocene. The sedimentological and environmental characters of these localities extend from lacustrine or fluviatile sediments within continental open basins to paleokarstic fillings within older c"
+},
+{
+"n": 2,
+"year": 2006,
+"authors": "Elodie Maître, Gilles Escarguel, Bernard Sigé",
+"title": "Amphilemuridae (Lipotyphla, Mammalia) éocènes d'Europe occidentale : nouvelles données taxonomiques",
+"doi": "10.1016/j.crpv.2006.01.005",
+"oa": true,
+"in_title": true,
+"abstract": "Eocene Amphilemuridae (Lipotyphla, Mammalia) of Western Europe: new taxonomical data. This work deals with amphilemurids, a very specialised group of Eocene small placental mammals currently considered as erinaceomorph members of the Lipotyphla order. Five European and North-American genera, including 17 species, have been recognized until now: Macrocranion, Gesneropithex, Amphilemur, Alsaticopithecus, and Pholidocercus. The study is based on mostly original tooth material, the origin of which being several European localities within either continental basin or endokarstic sediments. Tooth morphology is used to establish the systematic position, as well as to reconsider some previous determi"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/eulipotyphla: Amphilemur.jpg"
+},
+"silhouette": {
+"matched": "Amphilemuridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
+]
+},
 "Anatolechinos": {
 "name": "Anatolechinos",
 "extant": false,
@@ -1968,6 +2149,154 @@
 "gaps": [
 "type_species",
 "wikipedia"
+]
+},
+"Ankylodon": {
+"name": "Ankylodon",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Patterson and McGrew 1937",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Ankylodon annectens",
+"authority": "Patterson and McGrew 1937",
+"first_ma": 33.9,
+"last_ma": 24.7
+},
+{
+"name": "Ankylodon progressus",
+"authority": "Galbreath 1953",
+"first_ma": 37,
+"last_ma": 31.8
+}
+],
+"age": {
+"first_ma": 45.9,
+"last_ma": 24.7,
+"early": "Lutetian",
+"late": "Chattian",
+"source": "PBDB",
+"occurrences": 16
+},
+"formations": [
+{
+"formation": "Wagon Bed (\"Tepee Trail\")",
+"country": "United States",
+"interval": "Uintan–Duchesnean",
+"n": 4
+},
+{
+"formation": "White River",
+"country": "United States",
+"interval": "Chadronian",
+"n": 3
+},
+{
+"formation": "Chadron",
+"country": "United States",
+"interval": "Chadronian–Orellan",
+"n": 3
+},
+{
+"formation": "Cypress Hills",
+"country": "Canada",
+"interval": "Chadronian",
+"n": 2
+},
+{
+"formation": "Brule",
+"country": "United States",
+"interval": "Orellan",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "United States",
+"interval": "Orellan–Geringian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Amphilemuridae",
+"family": "Amphilemuridae",
+"order": "Macroscelidea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "B. Patterson and P. O. McGrew. 1937. A soricid and two erinaceids from the White River Oligocene [Colorado]. Field Museum of Natural History, Geological Series 6(18):245-272",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1983,
+"authors": "Richard C. Fox",
+"title": "New evidence on the relationships of the Tertiary insectivoran Ankylodon (Mammalia)",
+"doi": "10.1139/e83-086",
+"oa": false,
+"in_title": true,
+"abstract": "Features of the snout, face, palate, and anterior upper dentition of the Tertiary insectivoran Ankylodon Patterson and McGrew are described for the first time. Instead of corroborating the widely held view (based on the anatomy of the molars) that Ankylodon is most closely related to the Adapisoricidae and, hence, to the Erinaceomorpha among the Insectivora, these features suggest that Ankylodon is most closely related to soricomorph insectivorans. The hypothesis that Ankylodon and the Tertiary soricomorph Centetodon Marsh represent insectivoran lineages that had been separate since the Late Cretaceous is shown to be largely based on differences between Ankylodon and advanced species of Cent"
+},
+{
+"n": 2,
+"year": 1982,
+"authors": "Anthony D. Barnosky",
+"title": "Review of Jason A. Lillegraven, Malcolm C. McKenna & Leonard Krishtalka, Evolutionary Relationships of Middle Eocene and Younger Species of ",
+"doi": "10.1080/02724634.1982.10011934",
+"oa": false,
+"in_title": true,
+"abstract": ""
+},
+{
+"n": 3,
+"year": 1985,
+"authors": "Michael J. Novacek",
+"title": "The Sespedectinae, a new subfamily of hedgehog-like insectivores. American Museum novitates ; no. 2822",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1977,
+"authors": "Leonard Krishtalka, Takeshi Setoguchi",
+"title": "Paleontology and geology of the Badwater Creek area, central Wyoming. Part 13. The late Eocene Insectivora and Dermoptera",
+"doi": "10.5962/p.330523",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1976,
+"authors": "Leonard Krishtalka",
+"title": "Early Tertiary Adapisoricidae and Erinaceidae (Mammalia, Insectivora) of North America",
+"doi": "10.5962/p.228580",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/eulipotyphla: Ankylodon.jpg"
+},
+"silhouette": {
+"matched": "Amphilemuridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"images"
 ]
 },
 "Anourosorex": {
@@ -16758,6 +17087,125 @@
 "images"
 ]
 },
+"Gesneropithex": {
+"name": "Gesneropithex",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Hürzeler 1946",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Gesneropithex fingularis",
+"authority": "Hooker 1986",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Gesneropithex peyeri",
+"authority": "Hürzeler 1946",
+"first_ma": 56,
+"last_ma": 33.9
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 33.9,
+"early": "Ypresian",
+"late": "Priabonian",
+"source": "PBDB",
+"occurrences": 5
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Switzerland",
+"interval": "Eocene",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Bartonian",
+"n": 1
+},
+{
+"formation": "Creechbarrow Limestone",
+"country": "United Kingdom",
+"interval": "Bartonian",
+"n": 1
+},
+{
+"formation": "Headon Beds",
+"country": "United Kingdom",
+"interval": "Priabonian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Amphilemuridae",
+"family": "Amphilemuridae",
+"order": "Macroscelidea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Jerry J. Hooker",
+"title": "The Mammals of the Late Eocene - Early Oligocene Solent Group. Part 2, Euarchonta (Nyctitheriidae and Primates), Lipotyphla, Chiroptera, Pse",
+"doi": "10.1080/02693445.2023.2339592",
+"oa": true,
+"in_title": false,
+"abstract": "In part 2, the description of Nyctitheriidae is completed with newly found postcranial bones. These include pisiform, magnum, unciform, entocuneiform and first metatarsal. The last two demonstrate a degree of hindfoot grasping in subfamily Amphidozotheriinae. Specimens previously attributed to the adapid primate Leptadapis magnus are referred to an undetermined species of the genus Magnadapis. The adapid Leptadapis stintoni is returned to the genus Adapis and its upper dentition described. Postcranial bones of the omomyid primate Pseudoloris are described for the first time. New associated postcranial bones of the omomyid Microchoerus erinaceus are described, with interpretation of hindfoot "
+},
+{
+"n": 2,
+"year": 2008,
+"authors": "Elodie Maître, Gilles Escarguel, Bernard Sigé",
+"title": "Eocene Amphilemuridae of Western Europe - New data, Systematics, Related forms, Phylogeny",
+"doi": "10.1127/pala/283/2008/35",
+"oa": false,
+"in_title": false,
+"abstract": "Fax: 04. 72. 44. 83. 82. Summary This study deals with Eocene lipotyphlans, especially the erinaceomorph amphilemurids. The species known to date belong to six, variably diversified genera: Macrocranion, Gesneropithex, Amphilemur, Alsaticopithecus, Pholidocercus, and Echinolestes nob., all European except Macrocranion which is also North-American. The studied material mostly consists in original tooth specimens, obtained from 18 French localities, the age of which spanning the early, middle and late Eocene. The sedimentological and environmental characters of these localities extend from lacustrine or fluviatile sediments within continental open basins to paleokarstic fillings within older c"
+},
+{
+"n": 3,
+"year": 2006,
+"authors": "Elodie Maître, Gilles Escarguel, Bernard Sigé",
+"title": "Amphilemuridae (Lipotyphla, Mammalia) éocènes d'Europe occidentale : nouvelles données taxonomiques",
+"doi": "10.1016/j.crpv.2006.01.005",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/eulipotyphla: Gesneropithex.jpg"
+},
+"silhouette": {
+"matched": "Amphilemuridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"images"
+]
+},
 "Ghamidtherium": {
 "name": "Ghamidtherium",
 "extant": false,
@@ -17953,6 +18401,74 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Hylomysoides": {
+"name": "Hylomysoides",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Tong and Wang 2006",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Hylomysoides qiensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Hylomysoides qiensis",
+"authority": "Tong and Wang 2006",
+"first_ma": 56,
+"last_ma": 48.07
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 48.07,
+"early": "Ypresian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Wutu",
+"country": "China",
+"interval": "Early Eocene",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Hylomysoidinae",
+"family": "Amphilemuridae",
+"order": "Macroscelidea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "Y. Tong and J. Wang. 2006. Fossil Mammals from the Early Eocene Wutu Formation of Shandong Province. Palaeontologica Sinica, New Series C 192(28):1-195",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/eulipotyphla: Hylomysoides.jpg"
+},
+"silhouette": {
+"matched": "Amphilemuridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images"
+]
 },
 "Hyporyssus": {
 "name": "Hyporyssus",
@@ -20252,6 +20768,393 @@
 "distribution": null,
 "gaps": [
 "literature"
+]
+},
+"Macrocranion": {
+"name": "Macrocranion",
+"extant": true,
+"sources": [
+"pbdb",
+"wikipedia",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Weitzel 1949",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Macrocranion germonpreae",
+"authority": "Smith 1997",
+"first_ma": 56,
+"last_ma": 48.07
+},
+{
+"name": "Macrocranion junnei",
+"authority": "Smith et al. 2002",
+"first_ma": 56,
+"last_ma": 48.07
+},
+{
+"name": "Macrocranion nitens",
+"authority": "(Matthew 1918)",
+"first_ma": 59.24,
+"last_ma": 48.07
+},
+{
+"name": "Macrocranion robinsoni",
+"authority": "(Krishtalka and Setoguchi 1977)",
+"first_ma": 45.9,
+"last_ma": 37
+},
+{
+"name": "Macrocranion tenerum",
+"authority": "Tobien 1962",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Macrocranion tupaiodon",
+"authority": "Weitzel 1949",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Macrocranion vandebroeki",
+"authority": "(Quinet 1964)",
+"first_ma": 56,
+"last_ma": 48.07
+}
+],
+"age": {
+"first_ma": 59.24,
+"last_ma": 0.0,
+"early": "Thanetian",
+"late": "Holocene",
+"source": "PBDB",
+"occurrences": 53
+},
+"formations": [
+{
+"formation": "Willwood",
+"country": "United States",
+"interval": "Wasatchian–Early Eocene",
+"n": 17
+},
+{
+"formation": "Wasatch",
+"country": "United States",
+"interval": "Wasatchian",
+"n": 8
+},
+{
+"formation": "Wind River",
+"country": "United States",
+"interval": "Wasatchian",
+"n": 6
+},
+{
+"formation": "San Jose",
+"country": "United States",
+"interval": "Wasatchian",
+"n": 3
+},
+{
+"formation": "Tienen",
+"country": "Belgium",
+"interval": "Ypresian",
+"n": 3
+},
+{
+"formation": "Aycross",
+"country": "United States",
+"interval": "Bridgerian",
+"n": 2
+},
+{
+"formation": "Wagon Bed (\"Tepee Trail\")",
+"country": "United States",
+"interval": "Uintan–Duchesnean",
+"n": 2
+},
+{
+"formation": "Lignites de Soissonais",
+"country": "France",
+"interval": "Ypresian",
+"n": 2
+},
+{
+"formation": "DeBeque",
+"country": "United States",
+"interval": "Wasatchian",
+"n": 1
+},
+{
+"formation": "\"Wasatch\"",
+"country": "United States",
+"interval": "Wasatchian",
+"n": 1
+},
+{
+"formation": "Argiles d'lignite du Soissonnais",
+"country": "France",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Tielt",
+"country": "Belgium",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Marnes de Dormans",
+"country": "France",
+"interval": "Thanetian–Early Eocene",
+"n": 1
+},
+{
+"formation": "Vaugirard",
+"country": "France",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Blackheath Beds",
+"country": "United Kingdom",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Mortemer",
+"country": "France",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Suffolk Pebble Beds",
+"country": "United Kingdom",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Ypresian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Amphilemuridae",
+"family": "Amphilemuridae",
+"order": "Macroscelidea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
+"wikipedia": {
+"title": "Macrocranion",
+"revid": 1338479537,
+"lead": "Macrocranion is a genus of extinct mammal from the Eocene epoch of Europe and North America. Exceptional fossils have been found in the Messel Pit of Germany. Macrocranion species are often described as forest-floor predators, about the size of small squirrels but with longer limbs. The genus is represented at the Messel Pit site by two species, M. tupaidon and M.",
+"facts": "Although possibly an omnivore, fossil remains indicate the specimen had eaten fish near the time of its death. This small animal was approximately fifteen cm in length, with long back legs capable of considerable speed. tenerum is five cm long. The species also had long legs for rapid movement, but its fur included a spiky protection. The long legs, however, indicate the animal could not have effectively rolled up for defense. tenerum's diet included ants, so it may have been an insectivore.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "''Macrocranion'' general information",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Rose",
+"year": "2006",
+"title": "The beginning of the age of mammals",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Maier",
+"year": "1977",
+"title": "''Macrocranion tupaiodon'' Weitzel, 1949, - ein igelartiger Insektivor aus dem Eozän von Messel und seine Bezi",
+"doi": "10.1111/j.1439-0469.1977.tb00544.x"
+},
+{
+"n": 4,
+"who": "Maier",
+"year": "1979",
+"title": "''Macrocranion tupaiodon'', an adapisoricid (?) Insectivore from the Eocene of 'Grube Messel' (Western Germany",
+"doi": "10.1007/BF02987787"
+},
+{
+"n": 5,
+"who": "",
+"year": "2002",
+"title": "New species of ''Macrocranion'' (Mammalia, Lipotyphla) from the earliest Eocene of North America and its bioge",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2002,
+"authors": "Thierry Smith, Jonathan I. Bloch, Suzanne G. Strait, Philip ",
+"title": "New species of Macrocranion (Mammalia, Lipotyphla) from the earliest Eocene of North America and its biogeographic implications",
+"doi": null,
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.2ftd93",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2021,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.89gs5v",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2021,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.9jd8ux",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2016,
+"authors": "Tonya A. Penkrot, Shawn P. Zack",
+"title": "Tarsals of Sespedectinae (?Lipotyphla) from the middle Eocene of southern California, and the affinities of Eocene ‘erinaceomorphs’",
+"doi": "10.1080/02724634.2016.1212059",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2013,
+"authors": "Thierry Smith, Richard W. Smith",
+"title": "A land micro-mammal fauna from the Early Eocene marine Egem deposits (NP12, Belgium) and the first occurrence of the peradectid marsupial Ar",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2012,
+"authors": "Kenneth D. Rose",
+"title": "The importance of Messel for interpreting Eocene Holarctic mammalian faunas",
+"doi": "10.1007/s12549-012-0090-8",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2010,
+"authors": "Jerry J. Hooker",
+"title": "The Mammal Fauna of the Early Eocene Blackheath Formation of Abbey Wood, London",
+"doi": "10.1080/25761900.2022.12131814",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+3,
+"photo",
+"Igel-ähnlicher Insektenfresser 01.jpg"
+],
+[
+4,
+"photo",
+"Igel-ähnlicher Insektenfresser 02.jpg"
+],
+[
+5,
+"photo",
+"Igel-ähnlicher Insektenfresser 03.jpg"
+],
+[
+6,
+"photo",
+"Igel-ähnlicher Insektenfresser 04.jpg"
+],
+[
+7,
+"photo",
+"Igelverwandter (Macrocranion tupaiodon) 01.jpg"
+],
+[
+8,
+"photo",
+"Igelverwandter (Macrocranion tupaiodon) 02.jpg"
+],
+[
+11,
+"photo",
+"Macrocranion San Diego.jpg"
+],
+[
+13,
+"photo",
+"Macrocranion tupaiodon 01.jpg"
+],
+[
+1,
+"fossil",
+"Fossil of Macrocranion sp.jpg"
+],
+[
+9,
+"fossil",
+"Liaoning Palaeontological Museum 20250103 114017.jpg"
+],
+[
+10,
+"fossil",
+"Macrocranion (Entomolestes) nitens.tif"
+],
+[
+12,
+"life",
+"Macrocranion tenerum - reconstruction.png"
+],
+[
+14,
+"fossil",
+"Macrocranion tupaiodon 1.JPG"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/eulipotyphla: Macrocranion.jpg"
+},
+"silhouette": {
+"matched": "Macrocranion",
+"genus_level": true
+},
+"distribution": {
+"gbif_key": 4826479,
+"countries": [],
+"introduced": []
+},
+"gaps": [
+"type_species"
 ]
 },
 "Mafia": {
@@ -23273,6 +24176,106 @@
 "distribution": null,
 "gaps": [
 "formations",
+"images"
+]
+},
+"Neomatronella": {
+"name": "Neomatronella",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Russell et al. 1975",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Neomatronella gassoni",
+"authority": "Hooker 2010",
+"first_ma": 56,
+"last_ma": 48.07
+},
+{
+"name": "Neomatronella luciannae",
+"authority": "Russell et al. 1975",
+"first_ma": 56,
+"last_ma": 48.07
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 48.07,
+"early": "Ypresian",
+"late": "",
+"source": "PBDB",
+"occurrences": 4
+},
+"formations": [
+{
+"formation": "Vaugirard",
+"country": "France",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Lignites de Soissonais",
+"country": "France",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Blackheath Beds",
+"country": "United Kingdom",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Woolwich",
+"country": "United Kingdom",
+"interval": "Ypresian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Amphilemuridae",
+"family": "Amphilemuridae",
+"order": "Macroscelidea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2010,
+"authors": "Jerry J. Hooker",
+"title": "The Mammal Fauna of the Early Eocene Blackheath Formation of Abbey Wood, London",
+"doi": "10.1080/25761900.2022.12131814",
+"oa": false,
+"in_title": false,
+"abstract": "Forty-six species-group land mammal taxa are described from the newly named marine Blackheath Formation (early Ypresian, Eocene) of Abbey Wood, London, UK. Of these, nine are new: Ailuravus mitchelli, Sparnacomys georgei, Neomatronella gassoni, Apatemys prouti, Viverravus lawsoni, Miacis rundlei, Arctocyonides jefferyi, Diacodexis morrisi and Pliolophus barnesi. The genera Peradectes, Palaeosinopa, Plesiesthonyx, Pseudoparamys, Sparnacomys, Neomatronella, Macrocranion, Wyonycteris, Didelphodus, Apatemys, Palaeonictis, Prototomus, Viverravus, Uintacyon, Pachyaena and Phenacodus and the orders Tillodontia and Mesonychia are described for the first time from the UK. The tillodont Franchaius is "
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/eulipotyphla: Neomatronella.jpg"
+},
+"silhouette": {
+"matched": "Amphilemuridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
 "images"
 ]
 },
@@ -29589,6 +30592,126 @@
 "images"
 ]
 },
+"Pholidocercus": {
+"name": "Pholidocercus",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "von Koenigswald and Storch 1983",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Pholidocercus hassiacus",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Pholidocercus hassiacus",
+"authority": "von Koenigswald and Storch 1983",
+"first_ma": 48.07,
+"last_ma": 41.03
+}
+],
+"age": {
+"first_ma": 48.07,
+"last_ma": 41.03,
+"early": "Lutetian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Messel",
+"country": "Germany",
+"interval": "MP 11",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Amphilemuridae",
+"family": "Amphilemuridae",
+"order": "Macroscelidea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": {
+"title": "Pholidocercus",
+"revid": 1382795771,
+"lead": "Pholidocercus is an extinct genus of mammal from the Messel pit related to and resembling the modern-day hedgehog with a single species, Pholidocercus hassiacus. Like the hedgehog, it was covered in thin spines. Unlike hedgehogs, it had scales on its head in a helmet-like formation, and had a long, thick, scaled tail. == External links == Mikko's Phylogeny Archive",
+"facts": "",
+"original_guess": null
+},
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2008,
+"authors": "Elodie Maître, Gilles Escarguel, Bernard Sigé",
+"title": "Eocene Amphilemuridae of Western Europe - New data, Systematics, Related forms, Phylogeny",
+"doi": "10.1127/pala/283/2008/35",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2006,
+"authors": "Elodie Maître, Gilles Escarguel, Bernard Sigé",
+"title": "Amphilemuridae (Lipotyphla, Mammalia) éocènes d'Europe occidentale : nouvelles données taxonomiques",
+"doi": "10.1016/j.crpv.2006.01.005",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 1996,
+"authors": "Gerhard Storch",
+"title": "Paleobiology of Messel Erinaceomorphs",
+"doi": "10.18563/pv.25.2-4.215-224",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 14,
+"suggested": [
+[
+7,
+"life",
+"Pholidocercus - reconstruction.png"
+],
+[
+8,
+"fossil",
+"Pholidocercus hassiacus 34.JPG"
+],
+[
+12,
+"fossil",
+"Pholidocercus hassiacus.jpg"
+],
+[
+13,
+"fossil",
+"Pholidocercus hassiacus1.JPG"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/eulipotyphla: Pholidocercus.jpg"
+},
+"silhouette": {
+"matched": "Pholidocercus",
+"genus_level": true
+},
+"distribution": null,
+"gaps": []
+},
 "Placentidens": {
 "name": "Placentidens",
 "extant": false,
@@ -32153,6 +33276,74 @@
 "distribution": null,
 "gaps": [
 "type_species",
+"wikipedia",
+"literature",
+"images"
+]
+},
+"Qilulestes": {
+"name": "Qilulestes",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Tong and Wang 2006",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Qilulestes schieboutae",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Qilulestes schieboutae",
+"authority": "Tong and Wang 2006",
+"first_ma": 56,
+"last_ma": 48.07
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 48.07,
+"early": "Ypresian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Wutu",
+"country": "China",
+"interval": "Early Eocene",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Hylomysoidinae",
+"family": "Amphilemuridae",
+"order": "Macroscelidea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "Y. Tong and J. Wang. 2006. Fossil Mammals from the Early Eocene Wutu Formation of Shandong Province. Palaeontologica Sinica, New Series C 192(28):1-195",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/eulipotyphla: Qilulestes.jpg"
+},
+"silhouette": {
+"matched": "Amphilemuridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
 "wikipedia",
 "literature",
 "images"
@@ -41222,6 +42413,98 @@
 "gaps": [
 "wikipedia",
 "literature",
+"images"
+]
+},
+"Zionodon": {
+"name": "Zionodon",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Dunn and Rasmussen 2009",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Zionodon satanus",
+"authority": "Dunn and Rasmussen 2009",
+"first_ma": 45.9,
+"last_ma": 39.7
+},
+{
+"name": "Zionodon walshi",
+"authority": "Dunn and Rasmussen 2009",
+"first_ma": 45.9,
+"last_ma": 39.7
+}
+],
+"age": {
+"first_ma": 45.9,
+"last_ma": 39.7,
+"early": "Lutetian",
+"late": "Bartonian",
+"source": "PBDB",
+"occurrences": 4
+},
+"formations": [
+{
+"formation": "Uinta",
+"country": "United States",
+"interval": "Early Uintan",
+"n": 4
+}
+],
+"placement": {
+"pbdb_parent": "Amphilemuridae",
+"family": "Amphilemuridae",
+"order": "Macroscelidea",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. H. Dunn and D. T. Rasmussen. 2009. Skeletal morphology of a new genus of Eocene insectivore (Mammalia, Erinaceomorpha) from Utah. Journal of Mammalogy 90(2):321-331",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2020,
+"authors": "Rachel Heather Dunn, Tonya A. Penkrot, Shawn P. Zack",
+"title": "Morphology of the Semicircular Canals and Locomotion of Zionodon satanus",
+"doi": "10.1096/fasebj.2020.34.s1.05197",
+"oa": false,
+"in_title": true,
+"abstract": "Zionodon satanus is a relatively large “insectivore” from the Uinta Formation of Utah, known from associated fragmentary dental, cranial, and postcranial elements. Features of the postcrania, particularly the knee and ankle joints, suggest that this species primarily engaged in swift terrestrial locomotion, but with some climbing and digging capability. Among the cranial fragments of Z. satanus are two petrosal bones preserving portions of the bony labyrinth, particularly the semicircular canals, which are known to vary among extant mammals according to locomotor agility, with more agile animals having semicircular canals with a larger radius of curvature than slower ones. Thus, semicircular"
+},
+{
+"n": 2,
+"year": 2016,
+"authors": "Tonya A. Penkrot, Shawn P. Zack",
+"title": "Tarsals of Sespedectinae (?Lipotyphla) from the middle Eocene of southern California, and the affinities of Eocene ‘erinaceomorphs’",
+"doi": "10.1080/02724634.2016.1212059",
+"oa": true,
+"in_title": false,
+"abstract": "Postcranial morphology of Paleogene lipotyphlans (Mammalia: Laurasiatheria) is poorly known relative to dental morphology. When these elements can be referred, they have proven to be a rich source of data for phylogenetic and ecological inferences. In particular, tarsal morphology has challenged hypothesized relationships of several taxa. We refer isolated tarsals from several early and late Uintan (middle Eocene) localities in the San Diego area to three genera of sespedectine erinaceomorph lipotyphlan, Crypholestes, Proterixoides, and Sespedectes, based on patterns of size, morphology, and abundance. Astragali and calcanei are confidently referred to all three genera, whereas naviculars ar"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/eulipotyphla: Zionodon.jpg"
+},
+"silhouette": {
+"matched": "Amphilemuridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
 "images"
 ]
 }
