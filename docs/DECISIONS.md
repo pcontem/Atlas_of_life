@@ -894,3 +894,11 @@ Aves VII…), which says nothing about the animals. They are now grouped by clad
 4 levels), every group named by the least inclusive clade of its members; a subclade with 95 % (or all but two) of its group's
 taxa is skipped so chains such as Coelurosauria → Maniraptora → Paraves do not add empty levels. Real clades only (T1):
 genera sitting directly in a clade stay under that clade's name.
+
+## 2026-12-17 — Group pages in the style of the start page
+
+Owner: every group linked from the start page gets a page in the start page's style. Done as `entries/pages/<node>.yaml`
+(lead, intro, hero picture, cards of subgroups, sources), drawn on top of the node's entry (which follows below, so
+classification, subgroups and genera stay). Text from the fixed Wikipedia revisions already harvested; pictures are the free
+lead pictures of the cited articles, licence-checked by `scripts/fetch/page_media.py` and captioned after a visual check. Cards
+link a tree node only where the tree has it; others are plain pictures. Rules H1–H3 extended to these pages (CLAUDE.md §4.10).
