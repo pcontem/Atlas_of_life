@@ -1,0 +1,85 @@
+name: Paleptesicus
+rank: genus
+parent: vespertilionidae
+incertae_sedis: false
+placement_note: ''
+authority: Zapfe 1970
+type_species: Paleptesicus priscus
+type_species_note: The only valid species.
+summary: Paleptesicus is an extinct genus of Vespertilionidae from the Langhian–Tortonian of Austria, Germany, Slovakia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 7.9
+  early_interval: Langhian
+  late_interval: Tortonian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Paleptesicus priscus
+  authority: Zapfe 1950
+  first_ma: 13.82
+  last_ma: 12.75
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Austria
+  regions: [Niederoesterreich, Niederösterreich]
+  interval: MN 9–MN 11
+  occurrences: 5
+  ma: [7.9, 11.1]
+  id: unnamed-richardhof-golfplatz-austria
+- formation: Upper Freshwater Molasse
+  group: Molasse
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: MN 5
+  occurrences: 2
+  ma: [13.82, 15.98]
+  id: upper-freshwater-molasse-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Slovakia
+  regions: [Bratislava]
+  interval: MN 6
+  occurrences: 1
+  ma: [12.75, 13.82]
+  id: unnamed-devinska-nova-ves-sandberg-slovakia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e7da460a-e04d-42f4-989f-1b2c6b51350b/vector.svg
+  png: https://images.phylopic.org/images/e7da460a-e04d-42f4-989f-1b2c6b51350b/raster/512x299.png
+  page: https://www.phylopic.org/images/e7da460a-e04d-42f4-989f-1b2c6b51350b
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Eptesicus fuscus
+  matched: Vespertilionidae
+  genus_level: false
+sources:
+- kind: original
+  text: B. Kurten and E. Anderson. 1980. Pleistocene mammals of North America
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paleptesicus (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paleptesicus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

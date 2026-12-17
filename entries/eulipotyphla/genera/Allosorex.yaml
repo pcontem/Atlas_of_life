@@ -1,0 +1,76 @@
+name: Allosorex
+rank: genus
+parent: soricidae
+incertae_sedis: false
+placement_note: ''
+authority: Fejfar 1966
+type_species: Allosorex gracilidens
+type_species_note: The only valid species.
+summary: Allosorex is an extinct genus of Soricidae from the Langhian–Serravallian of Germany, Slovakia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 12.75
+  early_interval: Langhian
+  late_interval: Serravallian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Allosorex gracilidens
+  authority: (Viret and Zapfe 1951)
+  first_ma: 15.98
+  last_ma: 13.82
+  interval: Langhian
+  reference: original description
+formations:
+- formation: Ville
+  group: ''
+  members: [Frimmersdorf]
+  country: Germany
+  regions: []
+  interval: MN 5
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: ville-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Slovakia
+  regions: [Bratislava]
+  interval: MN 6
+  occurrences: 1
+  ma: [12.75, 13.82]
+  id: unnamed-devinska-nova-ves-sandberg-slovakia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/vector.svg
+  png: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/raster/512x266.png
+  page: https://www.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb
+  attribution: Becky Barnes
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sorex araneus
+  matched: Soricidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Allosorex (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Allosorex
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

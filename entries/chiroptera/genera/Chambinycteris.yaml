@@ -1,0 +1,69 @@
+name: Chambinycteris
+rank: genus
+parent: vespertilionoidea
+incertae_sedis: true
+placement_note: PBDB places it in Vespertilionoidea without a family.
+authority: Ravel et al. 2016
+type_species: Chambinycteris pusilli
+type_species_note: The only valid species.
+summary: Chambinycteris is an extinct genus from the Ypresian–Lutetian of Tunisia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Chambinycteris pusilli
+  authority: Ravel et al. 2016
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Chambi
+  group: ''
+  members: []
+  country: Tunisia
+  regions: []
+  interval: Ypresian–Lutetian
+  occurrences: 1
+  ma: [41.03, 56.0]
+  id: chambi-tunisia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e7da460a-e04d-42f4-989f-1b2c6b51350b/vector.svg
+  png: https://images.phylopic.org/images/e7da460a-e04d-42f4-989f-1b2c6b51350b/raster/512x299.png
+  page: https://www.phylopic.org/images/e7da460a-e04d-42f4-989f-1b2c6b51350b
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Eptesicus fuscus
+  matched: Vespertilionoidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. Ravel, M. Adaci, M. Bensalah, A.-L. Charruault, E. M. Essid, H. K. Ammar, W. Marzougui, M. Mahboubi,
+    F. Merbrouk, G. Merzeraud, M. Vianey-Liaud, R. Tabuce, and L. Marvaux. 2016. Origine et radiation initiale des
+    chauves-souris modernes : nouvelles découvertes dans l’Éocène d’Afrique du Nord. Geodiversitas 38(3):355-434'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chambinycteris (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chambinycteris
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

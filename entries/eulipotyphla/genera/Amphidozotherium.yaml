@@ -1,0 +1,88 @@
+name: Amphidozotherium
+rank: genus
+parent: eulipotyphla
+incertae_sedis: true
+placement_note: 'Placed directly in Eulipotyphla: PBDB groups it in Erinaceoidae (erinaceomorph) without a family;
+  its family is not settled.'
+authority: Filhol 1877
+type_species: Amphidozotherium cayluxi
+type_species_note: The only valid species.
+summary: Amphidozotherium is an extinct genus of Erinaceoidae from the Priabonian–Rupelian of Belgium, France, United
+  Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 27.3
+  early_interval: Priabonian
+  late_interval: Rupelian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Amphidozotherium cayluxi
+  authority: Filhol 1877
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Occitanie, 'Quercy, Midi-Pyrenees Region']
+  interval: Priabonian–MP 21
+  occurrences: 2
+  ma: [27.3, 37.71]
+  id: unnamed-gousnat-france
+- formation: Borgloon
+  group: Tongeren
+  members: [Boutersem, Boutersem Sand]
+  country: Belgium
+  regions: [Brabant]
+  interval: Rupelian
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: borgloon-belgium
+- formation: Headon Hill
+  group: ''
+  members: [Fishbourne]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Eocene
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: headon-hill-united-kingdom
+- formation: Lower Hamstead Beds
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Eocene
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: lower-hamstead-beds-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J.-Y. Crochet. 1974. Les Insectivores des Phosphorites du Quercy. [Insectivores of the Quercy Phosphorites].
+    Palaeovertebrata, Montpellier 6(1-2):109-159
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Amphidozotherium (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amphidozotherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,88 @@
+name: Adeloblarina
+rank: genus
+parent: soricinae
+incertae_sedis: false
+placement_note: ''
+authority: Repenning 1967
+type_species: Adeloblarina berklandi
+type_species_note: The only valid species.
+summary: Adeloblarina is an extinct genus of Soricidae from the Burdigalian–Serravallian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 18.5
+  last_ma: 12.5
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Adeloblarina berklandi
+  authority: Repenning 1967
+  first_ma: 16.3
+  last_ma: 12.5
+  interval: Burdigalian–Serravallian
+  reference: original description
+formations:
+- formation: Sheep Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Late Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: sheep-creek-united-states
+- formation: Fort Randall
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: fort-randall-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Oregon]
+  interval: Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: unnamed-bowden-hills-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/vector.svg
+  png: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/raster/512x266.png
+  page: https://www.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb
+  attribution: Becky Barnes
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sorex araneus
+  matched: Soricidae
+  genus_level: false
+  w: 512
+  h: 266
+sources:
+- kind: original
+  text: C. A. Repenning. 1967. Subfamilies and genera of the Soricidae. United States Geological Survey Professional
+    Paper 565:1-74
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Adeloblarina (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Adeloblarina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,82 @@
+name: Seia
+rank: genus
+parent: eulipotyphla
+incertae_sedis: true
+placement_note: 'Placed directly in Eulipotyphla: PBDB places it in Erinaceomorpha without a family; its family
+  is not settled.'
+authority: Russell and Gingerich 1981
+type_species: Seia shahi
+type_species_note: The only valid species.
+summary: Seia is an extinct genus from the Thanetian–Lutetian of Pakistan, Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 41.03
+  early_interval: Thanetian
+  late_interval: Lutetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Seia shahi
+  authority: Russell and Gingerich 1981
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Kuldana
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [North-West Frontier]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: kuldana-pakistan
+- formation: Unnamed unit
+  group: Tremp
+  members: []
+  country: Spain
+  regions: [Cataluña]
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: tremp-group-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/vector.svg
+  png: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/raster/512x266.png
+  page: https://www.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb
+  attribution: Becky Barnes
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sorex araneus
+  matched: Erinaceomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: D. E. Russell and P. D. Gingerich. 1981. Lipotyphla, Proteutheria(?), and Chiroptera (Mammalia) from the
+    early-middle Eocene Kuldana Formation of Kohat (Pakistan). Contributions from the Museum of Paleontology, University
+    of Michigan 25(14):277-287
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Seia (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Seia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Seia”. English Wikipedia, revision 1376843755.
+  url: https://en.wikipedia.org/w/index.php?title=Seia&oldid=1376843755
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
