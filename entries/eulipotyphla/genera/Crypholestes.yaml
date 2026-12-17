@@ -1,0 +1,95 @@
+name: Crypholestes
+rank: genus
+parent: sespedectidae
+incertae_sedis: false
+placement_note: ''
+authority: Novacek 1980
+type_species: Crypholestes vaughni
+type_species_note: The only valid species.
+summary: Crypholestes is an extinct genus of Sespedectidae from the Ypresian–Priabonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 51.1
+  last_ma: 37
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 38
+  note: ''
+species:
+- name: Crypholestes vaughni
+  authority: (Novacek 1976)
+  first_ma: 45.9
+  last_ma: 37
+  interval: Lutetian–Priabonian
+  reference: original description
+formations:
+- formation: Friars
+  group: La Jolla
+  members: [Conglomerate Tongue, Lower Tongue, Upper Tongue]
+  country: United States
+  regions: [California]
+  interval: Early Uintan
+  occurrences: 31
+  ma: [39.7, 45.9]
+  id: friars-united-states
+- formation: Santiago
+  group: ''
+  members: [B]
+  country: United States
+  regions: [California]
+  interval: Late Uintan–Duchesnean
+  occurrences: 3
+  ma: [37.0, 45.9]
+  id: santiago-united-states
+- formation: Stadium
+  group: ''
+  members: [lower]
+  country: United States
+  regions: [California]
+  interval: Early Uintan
+  occurrences: 2
+  ma: [39.7, 45.9]
+  id: stadium-united-states
+- formation: Green River
+  group: ''
+  members: [Douglas Creek]
+  country: United States
+  regions: [Utah]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: green-river-united-states
+- formation: Scripps
+  group: La Jolla
+  members: []
+  country: United States
+  regions: [California]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: scripps-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. J. Novacek. 1980. Crypholestes, a New Name for the Early Tertiary Insectivore (Mammalia) Cryptolestes
+    Novacek, 1976. Journal of Paleontology 54(5):1135-1135
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Crypholestes (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Crypholestes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

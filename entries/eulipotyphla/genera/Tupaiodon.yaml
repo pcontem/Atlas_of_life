@@ -1,0 +1,78 @@
+name: Tupaiodon
+rank: genus
+parent: eulipotyphla
+incertae_sedis: true
+placement_note: 'Placed directly in Eulipotyphla: PBDB family Changlelestidae (erinaceomorph), which has no entry
+  here; its family is not settled.'
+authority: Matthew and Granger 1924
+type_species: Tupaiodon morrisi
+type_species_note: The only valid species.
+summary: Tupaiodon is an extinct genus of Changlelestidae from the Rupelian of China, Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Tupaiodon morrisi
+  authority: Matthew and Granger 1924
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Ulantatal
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: ulantatal-china
+- formation: Hsanda Gol
+  group: ''
+  members: [Tatal]
+  country: Mongolia
+  regions: []
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: hsanda-gol-mongolia
+- formation: Keziletuogayi
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: keziletuogayi-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: W. D. Matthew and W. Granger. 1924. New insectivores and ruminants from the Tertiary of Mongolia, with remarks
+    on the correlation. American Museum Novitates 105:1-7
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tupaiodon (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tupaiodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

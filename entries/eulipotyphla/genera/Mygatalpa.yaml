@@ -1,0 +1,76 @@
+name: Mygatalpa
+rank: genus
+parent: talpinae
+incertae_sedis: false
+placement_note: ''
+authority: Schreuder 1940
+type_species: Mygatalpa arvernensis
+type_species_note: The only valid species.
+summary: Mygatalpa is an extinct genus of Talpidae from the Chattian–Aquitanian of France, Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 22.4
+  early_interval: Chattian
+  late_interval: Aquitanian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Mygatalpa arvernensis
+  authority: Schreuder 1940
+  first_ma: 27.3
+  last_ma: 22.4
+  interval: Chattian–Aquitanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Auvergne-Rhône-Alpes, Quercy]
+  interval: MP 30
+  occurrences: 2
+  ma: [23.04, 27.3]
+  id: [unnamed-coderet-france, unnamed-pech-du-fraysse-france]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: MN 1
+  occurrences: 1
+  ma: [22.4, 23.04]
+  id: unnamed-tomerdingen-2-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/09ca6201-fd21-4d68-b0d0-af649c74d3cc/vector.svg
+  png: https://images.phylopic.org/images/09ca6201-fd21-4d68-b0d0-af649c74d3cc/raster/700x1536.png
+  page: https://www.phylopic.org/images/09ca6201-fd21-4d68-b0d0-af649c74d3cc
+  attribution: Guillaume Dera
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Urotrichus talpoides
+  matched: Talpidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mygatalpa (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mygatalpa
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

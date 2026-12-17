@@ -1,0 +1,96 @@
+name: Talpavoides
+rank: genus
+parent: eulipotyphla
+incertae_sedis: true
+placement_note: 'Placed directly in Eulipotyphla: PBDB places it in Erinaceomorpha without a family; its family
+  is not settled.'
+authority: Bown and Schankler 1982
+type_species: Talpavoides dartoni
+type_species_note: The only valid species.
+summary: Talpavoides is an extinct genus from the Selandian–Ypresian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 60.9
+  last_ma: 51.1
+  early_interval: Selandian
+  late_interval: Ypresian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Talpavoides dartoni
+  authority: Bown and Schankler 1982
+  first_ma: 60.9
+  last_ma: 51.1
+  interval: Selandian–Ypresian
+  reference: original description
+formations:
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 5
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+- formation: Wind River
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 2
+  ma: [51.1, 56.0]
+  id: wind-river-united-states
+- formation: Fort Union
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Tiffanian
+  occurrences: 1
+  ma: [57.5, 60.9]
+  id: fort-union-united-states
+- formation: Tuscahoma
+  group: ''
+  members: []
+  country: United States
+  regions: [Mississippi]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: tuscahoma-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/vector.svg
+  png: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/raster/512x266.png
+  page: https://www.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb
+  attribution: Becky Barnes
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sorex araneus
+  matched: Erinaceomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: T. M. Bown and D. Schankler. 1982. A review of the Proteutheria and Insectivora of the Willwood Formation
+    (Lower Eocene), Bighorn Basin, Wyoming. United States Geological Survey Bulletin 1523:1-79
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Talpavoides (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Talpavoides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

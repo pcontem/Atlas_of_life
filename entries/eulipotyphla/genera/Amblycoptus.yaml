@@ -1,0 +1,112 @@
+name: Amblycoptus
+rank: genus
+parent: soricinae
+incertae_sedis: false
+placement_note: ''
+authority: Kormos 1926
+type_species: Amblycoptus jessiae
+type_species_note: The only valid species.
+summary: Amblycoptus is an extinct genus of Soricidae from the Tortonian–Zanclean of Greece, Hungary, Turkey.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 3.6
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Amblycoptus jessiae
+  authority: Doukas et al. 1995
+  first_ma: 11.63
+  last_ma: 3.6
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Lefkon
+  group: ''
+  members: []
+  country: Greece
+  regions: [Central Macedonia]
+  interval: MN 10–Turolian
+  occurrences: 3
+  ma: [5.09, 9.67]
+  id: lefkon-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Turkey
+  regions: [Aydin, Cankiri]
+  interval: MN 13
+  occurrences: 2
+  ma: [5.09, 6.965]
+  id: [unnamed-amasya-turkey, unnamed-kavurca-turkey]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Hungary
+  regions: []
+  interval: MN 11
+  occurrences: 1
+  ma: [7.9, 8.725]
+  id: unnamed-esterhazy-cave-csakvar-hungary
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Ukraine
+  regions: [Odessa]
+  interval: MN 14
+  occurrences: 1
+  ma: [4.16, 5.09]
+  id: unnamed-frunzovka-2-ukraine
+- formation: Gonia
+  group: ''
+  members: [Silata]
+  country: Greece
+  regions: [Chalkidiki]
+  interval: Late Miocene–Early Pliocene
+  occurrences: 1
+  ma: [3.6, 11.63]
+  id: gonia-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: [Kozani]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: unnamed-servia-greece
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/vector.svg
+  png: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/raster/512x266.png
+  page: https://www.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb
+  attribution: Becky Barnes
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sorex araneus
+  matched: Soricidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Amblycoptus (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amblycoptus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

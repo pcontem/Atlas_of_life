@@ -1,0 +1,88 @@
+name: Petenyiella
+rank: genus
+parent: soricidae
+incertae_sedis: false
+placement_note: ''
+authority: Kretzoi 1956
+type_species: Petenyiella zelcea
+type_species_note: The only valid species.
+summary: Petenyiella is an extinct genus of Soricidae from the Tortonian–Gelasian of Austria, Hungary, Poland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 8.725
+  last_ma: 1.8
+  early_interval: Tortonian
+  late_interval: Gelasian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Petenyiella zelcea
+  authority: (Sulimski 1959)
+  first_ma: 4.16
+  last_ma: 3.55
+  interval: Zanclean–Piacenzian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: MN 14–MN 15
+  occurrences: 2
+  ma: [3.55, 5.09]
+  id: [unnamed-podlesice-poland, unnamed-weze-poland]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Hungary
+  regions: [Barany, Borsodabaujzemplen]
+  interval: Ruscinian–Villafranchian
+  occurrences: 2
+  ma: [1.8, 5.09]
+  id:
+  - unnamed-csarnota-locality-2-hungary
+  - unnamed-osztramos-locality-7-hungary
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Austria
+  regions: [Niederoesterreich]
+  interval: MN 11
+  occurrences: 1
+  ma: [7.9, 8.725]
+  id: unnamed-richardhof-golfplatz-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/vector.svg
+  png: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/raster/512x266.png
+  page: https://www.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb
+  attribution: Becky Barnes
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sorex araneus
+  matched: Soricidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. K. Agadjanian and K. Kowalski. 1978. Prosomys insuliferus (Kowalski 1958) (Rodentia, Mammalia) from the
+    Pliocene of Poland and the European part of the USSR. Acta Zoologica Cracoviensia 31(3):29-53
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Petenyiella (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Petenyiella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
