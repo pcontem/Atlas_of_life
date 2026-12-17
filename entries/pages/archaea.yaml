@@ -41,7 +41,17 @@ groups:
     local: img/pages/archaea/halobacteria.webp
 - label: Methanogens
   wiki: Methanosarcina
-  image: {}
+  image:
+    file: Methanosarcina barkeri MS.jpg
+    page: https://commons.wikimedia.org/wiki/File:Methanosarcina_barkeri_MS.jpg
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Methanosarcina_barkeri_MS.jpg/960px-Methanosarcina_barkeri_MS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    artist: Microvenator
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    width: 1006
+    height: 755
+    caption: Phase-contrast photo of Methanosarcina barkeri, type strain MS
+    local: img/pages/archaea/methanogens.webp
 - label: Thermoproteota
   wiki: Thermoproteota
   image:
@@ -85,7 +95,17 @@ groups:
     local: img/pages/archaea/asgard-archaea.webp
 - label: Haloquadratum
   wiki: Haloquadratum
-  image: {}
+  image:
+    file: Haloquadratum walsbyi00.jpg
+    page: https://commons.wikimedia.org/wiki/File:Haloquadratum_walsbyi00.jpg
+    url: https://upload.wikimedia.org/wikipedia/commons/0/03/Haloquadratum_walsbyi00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    artist: Rotational
+    license: Public domain
+    license_url: ''
+    width: 357
+    height: 375
+    caption: Drawing of Haloquadratum walsbyi
+    local: img/pages/archaea/haloquadratum.webp
 sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Archaea”. English Wikipedia, revision 1385819730 (accessed 2026-11-16).
@@ -95,5 +115,7 @@ curation:
   origin: ai-draft
   checked_by: ''
   checked_on: ''
-  notes: []
+  notes:
+  - 'CAPTION: rewrite the caption of ''Methanogens'' after looking at the picture (Methanosarcina barkeri MS.jpg)'
+  - 'CAPTION: rewrite the caption of ''Haloquadratum'' after looking at the picture (Haloquadratum walsbyi00.jpg)'
   reviews: []

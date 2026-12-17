@@ -79,7 +79,17 @@ groups:
     local: img/pages/rhodophyta/irish-moss.webp
 - label: Dulse
   wiki: Palmaria palmata
-  image: {}
+  image:
+    file: Palmeria palmata.jpg
+    page: https://commons.wikimedia.org/wiki/File:Palmeria_palmata.jpg
+    url: https://upload.wikimedia.org/wikipedia/commons/6/65/Palmeria_palmata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    artist: Cwmhiraeth
+    license: CC BY-SA 3.0
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    width: 946
+    height: 1474
+    caption: Palmaria palmata at Gilfach yr Halen, Ceredigion, Wales.
+    local: img/pages/rhodophyta/dulse.webp
 - label: Cyanidiophyceae
   wiki: Cyanidiophyceae
   image:
@@ -102,5 +112,6 @@ curation:
   origin: ai-draft
   checked_by: ''
   checked_on: ''
-  notes: []
+  notes:
+  - 'CAPTION: rewrite the caption of ''Dulse'' after looking at the picture (Palmeria palmata.jpg)'
   reviews: []
