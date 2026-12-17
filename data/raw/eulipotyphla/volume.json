@@ -1,27 +1,28 @@
 {
 "volume": "eulipotyphla",
 "clades": [
-"Eulipotyphla"
+"Eulipotyphla",
+"Amphilemuridae"
 ],
 "exclude": [],
-"census_date": "2026-12-16",
-"built": "2026-12-16",
+"census_date": "2026-12-17",
+"built": "2026-12-17",
 "counts": {
 "valid": 339,
-"extinct": 277,
-"living": 62,
+"extinct": 312,
+"living": 27,
 "with_entry": 0,
 "gaps": {
 "authority": 1,
 "type_species": 162,
 "species": 36,
-"age": 23,
-"formations": 31,
+"age": 29,
+"formations": 41,
 "wikipedia": 268,
-"literature": 225,
+"literature": 214,
 "images": 271,
 "silhouette": 88,
-"distribution": 5
+"distribution": 4
 }
 },
 "rule": "Every genus here is written, whatever its gaps: a gap becomes a pending item of the entry (owner, 2026-12-02).",
@@ -1006,7 +1007,6 @@
 "name": "Amphechinus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -1342,8 +1342,8 @@
 ],
 "placement": {
 "pbdb_parent": "Amphechinini",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -2241,7 +2241,6 @@
 "name": "Apternodus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2361,8 +2360,8 @@
 ],
 "placement": {
 "pbdb_parent": "Apternodontidae",
-"family": "Apternodontidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "W. D. Matthew. 1903. The fauna of the Titanotherium Beds at Pipestone Springs, Montana. Bulletin of the American Museum of Natural History 19(6):197-226",
@@ -3426,11 +3425,9 @@
 },
 "Atelerix": {
 "name": "Atelerix",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -3467,7 +3464,7 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Aquitanian",
 "late": "Holocene",
 "source": "PBDB",
@@ -3495,8 +3492,8 @@
 ],
 "placement": {
 "pbdb_parent": "Erinaceinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "G. C. Gould. 1995. Hedgehog phylogeny (Mammalia, Erinaceidae); the reciprocal illumination of the quick and the dead. American Museum Novitates 3131:1-65",
@@ -3583,7 +3580,7 @@
 }
 ],
 "images": {
-"candidates": 16,
+"candidates": 22,
 "suggested": [
 [
 1,
@@ -3591,47 +3588,67 @@
 "African Pygmy Hedgehog (Atelerix albiventris) infected by Caparin"
 ],
 [
-4,
-"photo",
-"Atelerix albiventris young.jpg"
-],
-[
-5,
-"photo",
-"Atelerix albiventris.jpg"
-],
-[
 6,
 "photo",
-"Atelerix sclateri.JPG"
+"Antigua village - Calle El Molino - Atelerix algirus 01 ies.jpg"
 ],
 [
 7,
 "photo",
-"Erizo moruno (Atelerix algirus).jpg"
+"Antigua village - Calle El Molino - Atelerix algirus 02 ies.jpg"
 ],
 [
 8,
 "photo",
-"Four-toed Hedgehog area.png"
+"Antigua village - Calle El Molino - Atelerix algirus 03 ies.jpg"
+],
+[
+9,
+"photo",
+"Atelerix albiventris young.jpg"
 ],
 [
 10,
 "photo",
-"North African Hedgehog area.png"
+"Atelerix albiventris.jpg"
+],
+[
+11,
+"photo",
+"Atelerix frontalis 258633784.jpg"
 ],
 [
 12,
 "photo",
-"Somali Hedgehog area.png"
+"Atelerix sclateri.JPG"
+],
+[
+13,
+"photo",
+"Erizo moruno (Atelerix algirus).jpg"
 ],
 [
 14,
 "photo",
+"Four-toed Hedgehog area.png"
+],
+[
+16,
+"photo",
+"North African Hedgehog area.png"
+],
+[
+18,
+"photo",
+"Somali Hedgehog area.png"
+],
+[
+20,
+"photo",
 "Southern African Hedgehog area.png"
 ],
 [
-15,
+21,
 "photo",
 "iNaturalist photo 15011883"
 ]
@@ -3643,35 +3660,7 @@
 "matched": "Atelerix",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2437131,
-"countries": [
-"BJ",
-"BW",
-"CN",
-"DE",
-"DZ",
-"ES",
-"GH",
-"KE",
-"MA",
-"ML",
-"MR",
-"MT",
-"MW",
-"NA",
-"NE",
-"NG",
-"SN",
-"TN",
-"TZ",
-"US",
-"ZA",
-"ZM",
-"ZW"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
@@ -3888,7 +3877,6 @@
 "name": "Batodonoides",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -3966,8 +3954,8 @@
 ],
 "placement": {
 "pbdb_parent": "Geolabididae",
-"family": "Geolabididae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. J. Novacek. 1976. Early Tertiary Vertebrate Faunas, Vieja Group, Trans-Pecos Texas: Insectivora. Pearce-Sellards Series 23",
@@ -4205,7 +4193,6 @@
 "name": "Beremendia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -4358,8 +4345,8 @@
 ],
 "placement": {
 "pbdb_parent": "Soricidae",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -4678,11 +4665,9 @@
 },
 "Blarina": {
 "name": "Blarina",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -4731,7 +4716,7 @@
 ],
 "age": {
 "first_ma": 4.7,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Zanclean",
 "late": "Holocene",
 "source": "PBDB",
@@ -4801,8 +4786,8 @@
 ],
 "placement": {
 "pbdb_parent": "Blarinini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -4911,7 +4896,7 @@
 }
 ],
 "images": {
-"candidates": 16,
+"candidates": 18,
 "suggested": [
 [
 3,
@@ -4931,35 +4916,45 @@
 [
 8,
 "photo",
-"Blarina carolinensisPCSL20931B.jpg"
+"Blarina brevicauda - Dawn Nelson - 608925354.jpeg"
 ],
 [
 9,
 "photo",
-"Blarina carolinensisPCSL20933B.jpg"
+"Blarina brevicauda 129745864.jpg"
 ],
 [
 10,
 "photo",
-"Blarina peninsulae.jpg"
+"Blarina carolinensisPCSL20931B.jpg"
 ],
 [
 11,
 "photo",
-"Elliot's Short-tailed Shrew area.png"
+"Blarina carolinensisPCSL20933B.jpg"
 ],
 [
 12,
 "photo",
-"Short-tailed Shrew (Blarina sp.) - Gatineau, Quebec 2026-09-01.jp"
+"Blarina peninsulae.jpg"
+],
+[
+13,
+"photo",
+"Elliot's Short-tailed Shrew area.png"
 ],
 [
 14,
 "photo",
-"Southern Short-tailed Shrew (Blarina carolinensis) - Flickr - Gre"
+"Short-tailed Shrew (Blarina sp.) - Gatineau, Quebec 2026-09-01.jp"
 ],
 [
 16,
+"photo",
+"Southern Short-tailed Shrew (Blarina carolinensis) - Flickr - Gre"
+],
+[
+18,
 "photo",
 "iNaturalist photo 12966"
 ]
@@ -4971,25 +4966,16 @@
 "matched": "Blarina",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2435858,
-"countries": [
-"CA",
-"US"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
 },
 "Blarinella": {
 "name": "Blarinella",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -5014,9 +5000,9 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 0.0117,
 "early": "Aquitanian",
-"late": "Holocene",
+"late": "Late Pleistocene",
 "source": "PBDB",
 "occurrences": 17
 },
@@ -5060,8 +5046,8 @@
 ],
 "placement": {
 "pbdb_parent": "Soricini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -5193,11 +5179,7 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435762,
-"countries": [],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
@@ -7326,11 +7308,9 @@
 },
 "Chodsigoa": {
 "name": "Chodsigoa",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -7401,19 +7381,12 @@
 "last_ma": null
 }
 ],
-"age": {
-"first_ma": 0.0117,
-"last_ma": 0.0,
-"early": "Holocene",
-"late": "",
-"source": "living genus without fossil record in PBDB",
-"occurrences": 0
-},
+"age": null,
 "formations": [],
 "placement": {
 "pbdb_parent": "Neomyini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. B. George. 1986. Evolution and historical biogeography of soricine shrews. Systematic Zoology 35(2):153-162",
@@ -7617,13 +7590,11 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435894,
-"countries": [],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
-"type_species"
+"type_species",
+"age",
+"formations"
 ]
 },
 "Clapasorex": {
@@ -7971,11 +7942,9 @@
 },
 "Condylura": {
 "name": "Condylura",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -7997,9 +7966,9 @@
 ],
 "age": {
 "first_ma": 2.58,
-"last_ma": 0.0,
+"last_ma": 0.0117,
 "early": "Gelasian",
-"late": "Holocene",
+"late": "Late Pleistocene",
 "source": "PBDB",
 "occurrences": 13
 },
@@ -8019,8 +7988,8 @@
 ],
 "placement": {
 "pbdb_parent": "Condylurini",
-"family": "Talpidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -8129,7 +8098,7 @@
 }
 ],
 "images": {
-"candidates": 15,
+"candidates": 16,
 "suggested": [
 [
 1,
@@ -8179,6 +8148,11 @@
 [
 14,
 "photo",
+"Condylura cristata (Wild animals of North America - Page 563).jpg"
+],
+[
+15,
+"photo",
 "Condylura.jpg"
 ]
 ],
@@ -8189,14 +8163,7 @@
 "matched": "Condylura",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2436247,
-"countries": [
-"CA",
-"US"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": []
 },
 "Congosorex": {
@@ -8674,11 +8641,9 @@
 },
 "Crocidura": {
 "name": "Crocidura",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -8769,7 +8734,7 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Aquitanian",
 "late": "Holocene",
 "source": "PBDB",
@@ -8977,8 +8942,8 @@
 ],
 "placement": {
 "pbdb_parent": "Crocidurinae",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -9249,42 +9214,7 @@
 "matched": "Crocidura",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2435528,
-"countries": [
-"AT",
-"BE",
-"BG",
-"BJ",
-"CH",
-"CI",
-"DE",
-"ES",
-"FR",
-"GB",
-"GE",
-"GH",
-"GN",
-"IE",
-"IL",
-"IT",
-"JP",
-"KE",
-"KR",
-"LI",
-"LU",
-"NL",
-"NO",
-"PL",
-"PT",
-"RU",
-"TW",
-"UA",
-"UG",
-"ZA"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
@@ -9841,11 +9771,9 @@
 },
 "Cryptotis": {
 "name": "Cryptotis",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -9906,7 +9834,7 @@
 ],
 "age": {
 "first_ma": 9.4,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Tortonian",
 "late": "Holocene",
 "source": "PBDB",
@@ -9976,8 +9904,8 @@
 ],
 "placement": {
 "pbdb_parent": "Blarinini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -10145,17 +10073,7 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435817,
-"countries": [
-"CO",
-"CR",
-"EC",
-"MX",
-"US"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species",
 "wikipedia"
@@ -12295,7 +12213,6 @@
 "name": "Dimylus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -12340,8 +12257,8 @@
 ],
 "placement": {
 "pbdb_parent": "Dimylidae",
-"family": "Dimylidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -12405,7 +12322,6 @@
 "name": "Dinosorex",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -12567,8 +12483,8 @@
 ],
 "placement": {
 "pbdb_parent": "Heterosoricinae",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "B. Engesser. 1972. Die obermiozäne Säugetierfauna von Anwil (Baselland); (The Upper Miocene mammalian fauna of Anwil, Baselland). Tätigkeitsberichte der Naturforschenden Gesellschaft Baselland 28:35-364",
@@ -12701,11 +12617,9 @@
 },
 "Diplomesodon": {
 "name": "Diplomesodon",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -12727,9 +12641,9 @@
 ],
 "age": {
 "first_ma": 5.333,
-"last_ma": 0.0,
+"last_ma": 2.58,
 "early": "Zanclean",
-"late": "Holocene",
+"late": "Piacenzian",
 "source": "PBDB",
 "occurrences": 3
 },
@@ -12743,8 +12657,8 @@
 ],
 "placement": {
 "pbdb_parent": "Crocidurini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -12778,7 +12692,26 @@
 "doi": "10.11646/zootaxa.4382.3.10"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2008,
+"authors": "Sylvain Dubey, Nicolas Salamin, Manuel Rüedi, Patrick Barriè",
+"title": "Biogeographic origin and radiation of the Old World crocidurine shrews (Mammalia: Soricidae) inferred from mitochondrial and nuclear genes",
+"doi": "10.1016/j.ympev.2008.07.002",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2006,
+"authors": "Sylvain Dubey",
+"title": "Phylogeny of shrews (Soricidae) : taxonomic and biogeographic implications",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 4,
 "suggested": [
@@ -12810,11 +12743,7 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435916,
-"countries": [],
-"introduced": []
-},
+"distribution": null,
 "gaps": []
 },
 "Dolinasorex": {
@@ -13615,7 +13544,6 @@
 "name": "Dzavui",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -13654,8 +13582,8 @@
 ],
 "placement": {
 "pbdb_parent": "Galericinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. Jiménez-Hidalgo, R. Guerrero-Arenas, and V. D. Crespo. 2023. First galericine erinaceid (Mammalia: Eulipotyphla) from the early Oligocene of tropical North America. Historical Biology 35(6)",
@@ -13675,7 +13603,17 @@
 "doi": "10.1080/08912963.2022.2070018"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Eduardo Jiménez-Hidalgo, Rosalía Guerrero-Arenas, Vicente Da",
+"title": "First galericine erinaceid (Mammalia: Eulipotyphla) from the early Oligocene of tropical North America",
+"doi": "10.1080/08912963.2022.2070018",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -14323,11 +14261,9 @@
 },
 "Episoriculus": {
 "name": "Episoriculus",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -14352,7 +14288,7 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Aquitanian",
 "late": "Holocene",
 "source": "PBDB",
@@ -14434,8 +14370,8 @@
 ],
 "placement": {
 "pbdb_parent": "Neomyini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -14469,7 +14405,80 @@
 "doi": "10.1016/j.ympev.2018.03.028"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "ZhongZheng Chen, Shen Yicheng, Min Zhang, Xiaoxin Pei, Yifan",
+"title": "Systematic revision and species diversification of the genus Episoriculus (Mammalia: Eulipotyphla: Soricidae), with descriptions of two new ",
+"doi": "10.57760/sciencedb.j00139.000a9",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "陈中正, Shen Yicheng, Zhang Min, Xiaoxin Pei, Xu Yifan, Wenyu S",
+"title": "Systematic revision and species diversification of the genus Episoriculus (Mammalia: Eulipotyphla: Soricidae), with descriptions of two new ",
+"doi": "10.24272/j.issn.2095-8137.2026.291",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2025,
+"authors": "Hugo Bert, Loïc Costeur, Sergei Lazarev, G. V. Schulz, Davit",
+"title": "An almost complete cranium of Asoriculus gibberodon (Petényi, 1864) (Mammalia, Soricidae) from the early Pliocene of the Jradzor site, Armen",
+"doi": "10.1186/s13358-025-00357-6",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2010,
+"authors": "Kai He, Ya-Jie Li, Matthew C. Brandley, Liang‐Kong Lin, Ying",
+"title": "A multi-locus phylogeny of Nectogalini shrews and influences of the paleoclimate on speciation and evolution",
+"doi": "10.1016/j.ympev.2010.03.039",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2006,
+"authors": "Marta Arzarello, F. Marcolini, Giulio Pavia, Marco Pavia, Ca",
+"title": "Evidence of earliest human occurrence in Europe: the site of Pirro Nord (Southern Italy)",
+"doi": "10.1007/s00114-006-0173-3",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2005,
+"authors": "Bahadur Singh Kotlia, Jaishri Sanwal",
+"title": "The First Fossil Soriculus (Tribe Soriculini) in the Indian Subcontinent from the Karewas of Kashmir, India",
+"doi": "10.17491/jgsi/2005/650104",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1995,
+"authors": "Denis Geraads",
+"title": "Rongeurs et insectivores (Mammalia)du Pliocene final de Ahl Al Oughlam (Casablanca, Maroc)",
+"doi": "10.1016/s0016-6995(95)80206-1",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1991,
+"authors": "Bahadur Singh Kotlia",
+"title": "Pliocene Soricidae (Insectivora, Mammalia) from Kashmir Intermontane Basin, Northwestern Himalaya",
+"doi": "10.17491/jgsi/1991/380303",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 9,
 "suggested": [
@@ -14511,13 +14520,7 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435880,
-"countries": [
-"TW"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
@@ -14568,7 +14571,17 @@
 "doi": "10.1134/S0012496620020064"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2020,
+"authors": "Alexey V. Lopatin",
+"title": "A New Genus of the Brachyericinae (Erinaceidae, Erinaceomorpha) from the Lower Miocene of Mongolia",
+"doi": "10.1134/s0012496620020064",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -14587,11 +14600,9 @@
 },
 "Erinaceus": {
 "name": "Erinaceus",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -14643,7 +14654,7 @@
 ],
 "age": {
 "first_ma": 11.63,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Tortonian",
 "late": "Holocene",
 "source": "PBDB",
@@ -14839,8 +14850,8 @@
 ],
 "placement": {
 "pbdb_parent": "Erinaceinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824",
@@ -14867,57 +14878,135 @@
 "doi": "10.1134/S106235900906017X"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.wjyhyy",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.zm2e35",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.parwnf",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.veb4cm",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.hprrb9",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.gqd2cp",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.fu4twg",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.e9ka9p",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
-"candidates": 17,
+"candidates": 19,
 "suggested": [
 [
-6,
+4,
 "photo",
-"Amur Hedgehog area without borders.png"
+"2008 Hedgehog 1020932.jpg"
 ],
 [
 7,
 "photo",
+"Amur Hedgehog area without borders.png"
+],
+[
+8,
+"photo",
 "Amur Hedgehog area.png"
-],
-[
-10,
-"photo",
-"Erinaceus europaeus, Lalinačka slatina, Srbija (7).jpg"
-],
-[
-11,
-"photo",
-"Erinaceus europeaus (DarkAn9el).jpg"
 ],
 [
 12,
 "photo",
-"Erinaceus-concolor-transcaucasus.jpg"
+"Erinaceus europaeus, Lalinačka slatina, Srbija (7).jpg"
 ],
 [
 13,
 "photo",
-"European Hedgehog area2.png"
+"Erinaceus europeaus (DarkAn9el).jpg"
 ],
 [
 14,
 "photo",
-"Hedgehog (42787816054).jpg"
+"Erinaceus-concolor-transcaucasus.jpg"
 ],
 [
 15,
 "photo",
-"Hedgehog (Erinaceus europaeus), Skaw - geograph.org.uk - 3621064."
+"European Hedgehog area2.png"
 ],
 [
 16,
 "photo",
-"iNaturalist photo 132296376"
+"Hedgehog (42787816054).jpg"
 ],
 [
 17,
+"photo",
+"Hedgehog (Erinaceus europaeus), Skaw - geograph.org.uk - 3621064."
+],
+[
+18,
+"photo",
+"iNaturalist photo 132296376"
+],
+[
+19,
 "photo",
 "iNaturalist photo 50232962"
 ]
@@ -14929,35 +15018,7 @@
 "matched": "Erinaceus",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 8216553,
-"countries": [
-"AT",
-"BE",
-"CH",
-"DE",
-"DK",
-"EE",
-"ES",
-"FI",
-"FR",
-"GB",
-"IE",
-"IL",
-"IM",
-"IT",
-"NL",
-"NO",
-"NZ",
-"PL",
-"PT",
-"RU",
-"SE",
-"TR",
-"UA"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": []
 },
 "Ernosorex": {
@@ -15138,14 +15199,11 @@
 },
 "Euroscaptor": {
 "name": "Euroscaptor",
-"extant": true,
+"extant": false,
 "sources": [
-"wikipedia",
-"col"
+"wikipedia"
 ],
-"conflicts": [
-"PBDB: subjective synonym of Talpa"
-],
+"conflicts": [],
 "has_entry": false,
 "authority": {
 "value": "Miller 1940",
@@ -15210,7 +15268,7 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Aquitanian",
 "late": "Holocene",
 "source": "PBDB",
@@ -15219,8 +15277,8 @@
 "formations": [],
 "placement": {
 "pbdb_parent": "Talpidae",
-"family": "Talpidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. Van Valen. 1967. New Paleocene insectivores and insectivore classification. Bulletin of the American Museum of Natural History 135(5):217-284",
@@ -15254,9 +15312,28 @@
 "doi": "10.1644/11-MAMM-A-296.1"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Meijing Chang, Qijun Ruan, Qingfeng Shao, Jianhui Liu, Qiang",
+"title": "Late Middle Pleistocene micromammals of the Bianfudong paleolithic site, Heqing, western Yunnan",
+"doi": "10.1016/j.quaint.2024.05.010",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2013,
+"authors": "Kai He, Akio Shinohara, Xuelong Jiang, Kevin L. Campbell",
+"title": "Multilocus phylogeny of talpine moles (Talpini, Talpidae, Eulipotyphla) and its implications for systematics",
+"doi": "10.1016/j.ympev.2013.10.002",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
-"candidates": 17,
+"candidates": 18,
 "suggested": [
 [
 4,
@@ -15296,30 +15373,35 @@
 [
 11,
 "photo",
-"Euroscaptor subanura.jpg"
+"Euroscaptor mizura - National Museum of Nature and Science, Tokyo"
 ],
 [
 12,
 "photo",
-"Greater Chinese Mole area.png"
+"Euroscaptor subanura.jpg"
 ],
 [
 13,
 "photo",
-"Himalayan Mole area.png"
+"Greater Chinese Mole area.png"
 ],
 [
 14,
 "photo",
+"Himalayan Mole area.png"
+],
+[
+15,
+"photo",
 "Long-nosed Mole area.png"
 ],
 [
-16,
+17,
 "photo",
 "iNaturalist photo 2759381"
 ],
 [
-17,
+18,
 "photo",
 "iNaturalist photo 602758857"
 ],
@@ -15327,11 +15409,6 @@
 1,
 "fossil",
 "Euroscaptor darwini and Euroscaptor subanura skulls - Nguyen et a"
-],
-[
-2,
-"fossil",
-"Euroscaptor darwini and Euroscaptor subanura skulls2 - Nguyen et "
 ]
 ],
 "oa_figures": 0,
@@ -15341,15 +15418,10 @@
 "matched": "Talpidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2436212,
-"countries": [
-"TH"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
-"type_species"
+"type_species",
+"formations"
 ]
 },
 "Exallerix": {
@@ -16025,7 +16097,6 @@
 "name": "Galerix",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -16313,8 +16384,8 @@
 ],
 "placement": {
 "pbdb_parent": "Erinaceidae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -16334,7 +16405,80 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Florentin Cailleux",
+"title": "Supplementary material - Dental disorders and mandibular trauma: The Last Stand of the Miocene gymnure Galerix stehlini (Mammalia, Eulipotyp",
+"doi": "10.6084/m9.figshare.30273418",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Florentin Cailleux",
+"title": "Dental disorders and mandibular trauma: the last stand of the Miocene gymnure Galerix stehlini (Mammalia, Erinaceidae)",
+"doi": "10.1007/s10914-026-09822-6",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2022,
+"authors": "Marguerite Hugueney, Olivier Maridet",
+"title": "The Erinaceidae from the late Oligocene of Coderet-Bransat and Peublanc (Allier, France; MP 30): new data on Amphechinus pomeli (Schlosser, ",
+"doi": "10.5281/zenodo.6858370",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "Melike Bilgin, Serdar Mayda, Florentin Cailleux, Fikret Gökt",
+"title": "Early Miocene small mammals from Harta 2 (western Anatolia) and their implications for systematics and biostratigraphy",
+"doi": "10.21203/rs.3.rs-10551190/v1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "Florentin Cailleux",
+"title": "Supplementary files - A seven million years record from the Daroca-Calamocha area (Miocene, Spain) brings new clues on Erinaceidae phylogeny",
+"doi": "10.6084/m9.figshare.30264655",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "Florentin Cailleux, Pablo Peláez‐Campomanes, Jérôme Prieto, ",
+"title": "A seven-million-year record from the Daroca-Calamocha area (Miocene, Spain) brings new clues to Erinaceidae phylogeny and paleobiogeography",
+"doi": "10.1080/08912963.2026.2634175",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2026,
+"authors": "Florentin Cailleux, Pablo Peláez‐Campomanes, Jérôme Prieto, ",
+"title": "A seven-million-year record from the Daroca-Calamocha area (Miocene, Spain) brings new clues to Erinaceidae phylogeny and paleobiogeography",
+"doi": "10.6084/m9.figshare.31851294",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2025,
+"authors": "Lars W. van den Hoek Ostende, Isaac Casanovas‐Vilar, Marc Fu",
+"title": "Stuck in the middle. A geographical appraisal of the oldest insectivores - and a marsupial - from the Vallès-Penedès Basin (early Miocene, C",
+"doi": "10.15468/rwru4e",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -16975,11 +17119,9 @@
 },
 "Hemiechinus": {
 "name": "Hemiechinus",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -17001,9 +17143,9 @@
 ],
 "age": {
 "first_ma": 5.09,
-"last_ma": 0.0,
+"last_ma": 1.8,
 "early": "Zanclean",
-"late": "Holocene",
+"late": "Gelasian",
 "source": "PBDB",
 "occurrences": 1
 },
@@ -17017,8 +17159,8 @@
 ],
 "placement": {
 "pbdb_parent": "Erinaceinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
@@ -17030,52 +17172,130 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [],
-"images": {
-"candidates": 18,
-"suggested": [
-[
-7,
-"photo",
-"Hemiechinus collaris - Indian long-eared hedgehog.jpg"
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.me232w",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.wkdrgq",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2024,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.6rghqk",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2024,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.ftxnar",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2023,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.etj34k",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2014,
+"authors": "Anna A. Bannikova, Vladimir S. Lebedev, Alexei Vladimirovich",
+"title": "Contrasting evolutionary history of hedgehogs and gymnures (Mammalia: Erinaceomorpha) as inferred from a multigene study",
+"doi": "10.1111/bij.12299",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2012,
+"authors": "Kai He, Jianhai Chen, Gina C. Gould, Nobuyuki Yamaguchi, Hua",
+"title": "An Estimation of Erinaceidae Phylogeny: A Combined Analysis Approach",
+"doi": "10.1371/journal.pone.0039304",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1988,
+"authors": "Gordon B. Corbet",
+"title": "The family Erinaceidae: a synthesis of its taxonomy, phylogeny, ecology and zoogeography",
+"doi": "10.1111/j.1365-2907.1988.tb00082.x",
+"oa": false,
+"in_title": false
+}
 ],
+"images": {
+"candidates": 20,
+"suggested": [
 [
 8,
 "photo",
-"Hemiechinus collaris 121329385.jpg"
+"Hemiechinus auritus - Museo Civico di Storia Naturale Giacomo Dor"
 ],
 [
 9,
 "photo",
-"Hemiechinus collaris Hardwicke.jpg"
+"Hemiechinus collaris - Indian long-eared hedgehog.jpg"
 ],
 [
 10,
 "photo",
-"Hemiechinus collaris.jpg"
+"Hemiechinus collaris 121329385.jpg"
 ],
 [
 11,
 "photo",
+"Hemiechinus collaris Hardwicke.jpg"
+],
+[
+12,
+"photo",
+"Hemiechinus collaris.jpg"
+],
+[
+13,
+"photo",
 "Hemiechinus.jpg"
 ],
 [
-17,
+19,
 "photo",
 "Вухатий їжак (Hemiechinus Fitzinger).jpg"
 ],
 [
-14,
+16,
 "photo",
 "iNaturalist photo 38866136"
 ],
 [
-15,
+17,
 "photo",
 "iNaturalist photo 48581221"
 ],
 [
-16,
+18,
 "photo",
 "iNaturalist photo 48581457"
 ],
@@ -17092,30 +17312,8 @@
 "matched": "Erinaceidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2437123,
-"countries": [
-"CN",
-"CY",
-"IL",
-"IN",
-"IQ",
-"IR",
-"KG",
-"KW",
-"KZ",
-"MN",
-"PK",
-"RU",
-"TM",
-"TR",
-"UZ"
-],
-"introduced": []
-},
-"gaps": [
-"literature"
-]
+"distribution": null,
+"gaps": []
 },
 "Hemisorex": {
 "name": "Hemisorex",
@@ -17540,11 +17738,9 @@
 },
 "Hylomys": {
 "name": "Hylomys",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -17578,9 +17774,9 @@
 ],
 "age": {
 "first_ma": 20.45,
-"last_ma": 0.0,
+"last_ma": 0.0117,
 "early": "Burdigalian",
-"late": "Holocene",
+"late": "Late Pleistocene",
 "source": "PBDB",
 "occurrences": 7
 },
@@ -17600,8 +17796,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hylomyinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "G. C. Gould. 1995. Hedgehog phylogeny (Mammalia, Erinaceidae); the reciprocal illumination of the quick and the dead. American Museum Novitates 3131:1-65",
@@ -17613,9 +17809,64 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Arlo Hinckley, Miguel Camacho‐Sanchez, Marcus A.H. Chua, Man",
+"title": "An integrative taxonomic revision of lesser gymnures (Eulipotyphla: Hylomys) reveals five new species and emerging patterns of local endemis",
+"doi": "10.1093/zoolinnean/zlad177",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2014,
+"authors": "Anna A. Bannikova, Vladimir S. Lebedev, Alexei Vladimirovich",
+"title": "Contrasting evolutionary history of hedgehogs and gymnures (Mammalia: Erinaceomorpha) as inferred from a multigene study",
+"doi": "10.1111/bij.12299",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2012,
+"authors": "Kai He, Jianhai Chen, Gina C. Gould, Nobuyuki Yamaguchi, Hua",
+"title": "An Estimation of Erinaceidae Phylogeny: A Combined Analysis Approach",
+"doi": "10.1371/journal.pone.0039304",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1997,
+"authors": "Léonard Ginsburg, Pierre Mein",
+"title": "Les mammifères du gisement miocène inférieur de Li Mae Long, Thaïlande : systématique, biostratigraphie et paléoenvironnement",
+"doi": "10.5962/p.266982",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1991,
+"authors": "Gerhard Storch, Shuding Qiu",
+"title": "Insectivores (Mammalia:Erinaceidae, Soricidae, Talpidae) from the Lufeng hominoid locality, late Miocene of China",
+"doi": "10.1016/0016-6995(91)80025-u",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1948,
+"authors": "Percy M. Butler",
+"title": "On the Evolution of the Skull and Teeth in the Erinaceidae, with Special Reference to Fossil Material in the British Museum",
+"doi": "10.1111/j.1096-3642.1948.tb00389.x",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
-"candidates": 17,
+"candidates": 18,
 "suggested": [
 [
 1,
@@ -17678,19 +17929,19 @@
 "Hylomys suillus - Naturmuseum Senckenberg - DSC02077a.JPG"
 ],
 [
-15,
+14,
 "photo",
-"Long-eared Gymnure area.png"
+"Hylomys suillus 88153567.jpg"
 ],
 [
 16,
 "photo",
-"iNaturalist photo 311527101"
+"Long-eared Gymnure area.png"
 ],
 [
 17,
 "photo",
-"iNaturalist photo 61271783"
+"iNaturalist photo 311527101"
 ]
 ],
 "oa_figures": 0,
@@ -17700,18 +17951,8 @@
 "matched": "Hylomys",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2437166,
-"countries": [
-"ID",
-"MY",
-"VN"
-],
-"introduced": []
-},
-"gaps": [
-"literature"
-]
+"distribution": null,
+"gaps": []
 },
 "Hyporyssus": {
 "name": "Hyporyssus",
@@ -18096,7 +18337,26 @@
 "doi": "10.26879/1209"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Vladimir S. Zazhigin, L.L. Voyta",
+"title": "New Neogene anourosoricin shrews from northern Asia",
+"doi": "10.15468/aaer9w",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2022,
+"authors": "Vladimir S. Zazhigin, L.L. Voyta",
+"title": "New Neogene anourosoricin shrews from northern Asia",
+"doi": "10.26879/1209",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -18159,7 +18419,17 @@
 "doi": "10.1017/jpa.2024.23"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Florentin Cailleux, Lars W. van den Hoek Ostende, Peter Joni",
+"title": "The Late Miocene Plesiosoricidae and Soricidae (Eulipotyphla, Mammalia) from the Pannonian region, Slovakia",
+"doi": "10.1017/jpa.2024.23",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -18474,7 +18744,17 @@
 "doi": "10.1007/s12549-015-0210-3"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2015,
+"authors": "Lars W. van den Hoek Ostende, Oldřich Fejfar",
+"title": "All time high: Dimylidae (Eulipotyphla, Mammalia) diversity in the early Miocene locality of Ahníkov 1 (Czech Republic, MN 3)",
+"doi": "10.1007/s12549-015-0210-3",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -19901,7 +20181,6 @@
 "name": "Lusorex",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -19940,8 +20219,8 @@
 ],
 "placement": {
 "pbdb_parent": "Heterosoricinae",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "G. Storch and Z. Qiu. 2004. First complete heterosoricine shrew: A new genus and species from the Miocene of China. Acta Palaeontologica Polonica 49(3):357-363",
@@ -20044,7 +20323,6 @@
 "name": "Magnatalpa",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -20083,8 +20361,8 @@
 ],
 "placement": {
 "pbdb_parent": "Talpinae",
-"family": "Talpidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "D. E. Oberg and J. X. Samuels. 2022. Fossil moles from the Gray Fossil Site, Tennessee: Implications for diversification and evolution of North American Talpidae. Palaeontologia Electronica 25(3:a33):1-39",
@@ -20104,7 +20382,17 @@
 "doi": "10.26879/1150"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Danielle Oberg, Joshua Xavier Samuels",
+"title": "Fossil moles from the Gray Fossil Site (Tennessee): Implications for diversification and evolution of North American Talpidae",
+"doi": "10.26879/1150",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -20317,11 +20605,9 @@
 },
 "Mesechinus": {
 "name": "Mesechinus",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -20362,19 +20648,12 @@
 "last_ma": null
 }
 ],
-"age": {
-"first_ma": 0.0117,
-"last_ma": 0.0,
-"early": "Holocene",
-"late": "",
-"source": "living genus without fossil record in PBDB",
-"occurrences": 0
-},
+"age": null,
 "formations": [],
 "placement": {
 "pbdb_parent": "Erinaceinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "G. C. Gould. 1995. Hedgehog phylogeny (Mammalia, Erinaceidae); the reciprocal illumination of the quick and the dead. American Museum Novitates 3131:1-65",
@@ -20386,9 +20665,46 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Weipeng Bai, Wei Dong, Wenhui Liu, Limin Zhang, Lu Li, Qiang",
+"title": "Pleistocene Hedgehog Mesechinus (Eulipotyphla, Mammalia) in China",
+"doi": "10.1007/s10914-022-09612-w",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.wkdrgq",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2014,
+"authors": "Anna A. Bannikova, Vladimir S. Lebedev, Alexei Vladimirovich",
+"title": "Contrasting evolutionary history of hedgehogs and gymnures (Mammalia: Erinaceomorpha) as inferred from a multigene study",
+"doi": "10.1111/bij.12299",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2012,
+"authors": "Kai He, Jianhai Chen, Gina C. Gould, Nobuyuki Yamaguchi, Hua",
+"title": "An Estimation of Erinaceidae Phylogeny: A Combined Analysis Approach",
+"doi": "10.1371/journal.pone.0039304",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
-"candidates": 15,
+"candidates": 16,
 "suggested": [
 [
 1,
@@ -20458,18 +20774,11 @@
 "matched": "Erinaceidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2437141,
-"countries": [
-"CN",
-"MN",
-"RU"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species",
-"literature"
+"age",
+"formations"
 ]
 },
 "Mesoscalops": {
@@ -21448,11 +21757,9 @@
 },
 "Mogera": {
 "name": "Mogera",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -21483,9 +21790,9 @@
 ],
 "age": {
 "first_ma": 2.58,
-"last_ma": 0.0,
+"last_ma": 0.0117,
 "early": "Gelasian",
-"late": "Holocene",
+"late": "Late Pleistocene",
 "source": "PBDB",
 "occurrences": 4
 },
@@ -21505,8 +21812,8 @@
 ],
 "placement": {
 "pbdb_parent": "Talpidae",
-"family": "Talpidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "T. L. Yates and D. J. Schmidly. 1975. Karyotype of the eastern mole (Scalopus aquaticus), with comments on the karyology of the family Talpidae. Journal of Mammalogy 56(4):902-905",
@@ -21533,7 +21840,44 @@
 "doi": "10.3106/041.041.0404"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Kazım Halaçlar, YUN-CHI CHAO, Huan-Wei Chen, De-Cian Chen, Y",
+"title": "First fossil record of Eulipotyphla (Mammalia) from Middle Pleistocene Tainan, Taiwan",
+"doi": "10.21203/rs.3.rs-11819561/v1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2012,
+"authors": "Nick Crumpton, Richard S. Thompson",
+"title": "The Holes of Moles: Osteological Correlates of the Trigeminal Nerve in Talpidae",
+"doi": "10.1007/s10914-012-9213-2",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2000,
+"authors": "Masaharu Motokawa",
+"title": "Biogeography of Living Mammals in the Ryukyu Islands.",
+"doi": "10.3759/tropics.10.63",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1952,
+"authors": "Nobuo Naora",
+"title": "On the Fossil Men discovered at Kuzu",
+"doi": "10.1537/ase1911.62.115",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 16,
 "suggested": [
@@ -21620,15 +21964,7 @@
 "matched": "Talpidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2436164,
-"countries": [
-"JP",
-"KR",
-"TW"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
@@ -22055,11 +22391,9 @@
 },
 "Myosorex": {
 "name": "Myosorex",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -22186,7 +22520,7 @@
 ],
 "age": {
 "first_ma": 7.246,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Messinian",
 "late": "Holocene",
 "source": "PBDB",
@@ -22250,8 +22584,8 @@
 ],
 "placement": {
 "pbdb_parent": "Crocidurini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -22292,7 +22626,80 @@
 "doi": "10.1111/zoj.12083"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2010,
+"authors": "Thalassa Matthews, Deano D. Stynder",
+"title": "An analysis of two Myosorex species (Soricidae) from the Early Pliocene site of Langebaanweg (West coast, South Africa) using geometric morp",
+"doi": "10.1016/j.geobios.2010.07.003",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.me232w",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.e7uvn4",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "Jordi Agustí, Marc Furió, Pedro Piñero, Josep Quintana Cardo",
+"title": "Insectivores and rodents (Mammalia) from Ses Fontanelles (Eivissa, Pityusic Islands) and their implications for the Early Pliocene evolution",
+"doi": "10.1007/s10914-025-09792-1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.n24j2g",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2025,
+"authors": "Rainer Hutterer, Mark T. Swanson, Jacob A. Esselstyn, Lawren",
+"title": "The Shrew of Nagaland: A Remarkable New Genus and Species from Northeast India, With A Discussion of The Phylogeny and Classification of The",
+"doi": "10.1206/0003-0090.474.1.1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2010,
+"authors": "Raef Minwer‐Barakat, Antonio García‐Alix, Elvira Martín Suár",
+"title": "Soricidae (Soricomorpha, Mammalia) from the Pliocene of Tollo de Chiclana (Guadix Basin, southern Spain)",
+"doi": "10.1080/02724631003622001",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2009,
+"authors": "Werner Haberl",
+"title": "Merritt, J. F., S. Churchfield, R. Hutterer, and B. I. Sheftel (eds.).2005. Advances in the Biology of Shrews II. Special Publication of the",
+"doi": "10.1644/08-mamm-r-331.1",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 19,
 "suggested": [
@@ -22389,13 +22796,7 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435918,
-"countries": [
-"ZA"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
@@ -22793,14 +23194,11 @@
 },
 "Neohylomys": {
 "name": "Neohylomys",
-"extant": true,
+"extant": false,
 "sources": [
-"wikipedia",
-"col"
+"wikipedia"
 ],
-"conflicts": [
-"PBDB: subjective synonym of Hylomys"
-],
+"conflicts": [],
 "has_entry": false,
 "authority": {
 "value": "Shaw and Wong 1959",
@@ -22820,17 +23218,17 @@
 ],
 "age": {
 "first_ma": 20.45,
-"last_ma": 0.0,
+"last_ma": 0.0117,
 "early": "Burdigalian",
-"late": "Holocene",
+"late": "Late Pleistocene",
 "source": "PBDB",
 "occurrences": 7
 },
 "formations": [],
 "placement": {
 "pbdb_parent": "Hylomyinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. Van Valen. 1967. New Paleocene insectivores and insectivore classification. Bulletin of the American Museum of Natural History 135(5):217-284",
@@ -22842,7 +23240,26 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.b4bay2",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2012,
+"authors": "Kai He, Jianhai Chen, Gina C. Gould, Nobuyuki Yamaguchi, Hua",
+"title": "An Estimation of Erinaceidae Phylogeny: A Combined Analysis Approach",
+"doi": "10.1371/journal.pone.0039304",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -22853,23 +23270,17 @@
 "matched": "Erinaceidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2437120,
-"countries": [],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
-"literature",
+"formations",
 "images"
 ]
 },
 "Neomys": {
 "name": "Neomys",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -22891,7 +23302,7 @@
 ],
 "age": {
 "first_ma": 5.09,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Zanclean",
 "late": "Holocene",
 "source": "PBDB",
@@ -22985,16 +23396,91 @@
 ],
 "placement": {
 "pbdb_parent": "Neomyini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.kkknwe",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 2123763 species occurrences available in GBIF matching the query: { \"and\" : [ \"TaxonKey is one of (Ondatra zibethicus [GBIF Backbone Taxonomy], Castor fiber [GBIF Backbone Taxonomy], Lutra lutra [GBIF Backbone Taxonomy], Arvicola amphibius [GBIF Backbone Taxonomy], Neomys fodiens [GBIF Backbone Taxonomy], Castor canadensis [GBIF Backbone Taxonomy], Lontra canadensis [GBIF Backbone Taxonomy], Hydrochoerus hydrochaeris [GBIF Backbone Taxonomy], Lontra longicaudis [GBIF Backbone Taxonomy], Lontra provocax [GBIF Backbone Taxonomy], Aonyx capensis [GBIF Backbone Taxonomy])\", \"HasCoordinate is true\", \"HasGeospatialIssue is false\", \"OccurrenceStatus is Present\", \"Year is greate"
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.me232w",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 91729 species occurrences available in GBIF matching the query: { \"and\" : [ \"TaxonKey is one of (Crocidura fuscomurina, Neomys fodiens, Blarina brevicauda, Myosorex varius, Sorex minutissimus, Sorex cinereus, Sorex tundrensis, Sorex alpinus, Sorex caecutiens, Sorex palustris, Sorex isodon, Sorex hoyi, Sorex coronatus, Sorex arcticus, Talpa romana, Talpa occidentalis, Talpa altaica, Scalopus aquaticus, Tupaia belangeri, Tupaia glis, Lemur catta, Homo sapiens, Microcebus murinus, Cheirogaleus medius, Trachypithecus cristatus, Semnopithecus entellus, Chlorocebus aethiops, Macaca fascicularis, Macaca mulatta, Macaca arctoides, Macaca thibetana, Macaca nemestrina, Macaca sini"
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.35vzrf",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.69amey",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.qgdn2c",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.f2fyz2",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.5tsqj3",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2025,
+"authors": "Hugo Bert, Loïc Costeur, Sergei Lazarev, G. V. Schulz, Davit",
+"title": "An almost complete cranium of Asoriculus gibberodon (Petényi, 1864) (Mammalia, Soricidae) from the early Pliocene of the Jradzor site, Armen",
+"doi": "10.1186/s13358-025-00357-6",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
-"candidates": 16,
+"candidates": 17,
 "suggested": [
 [
 6,
@@ -23019,25 +23505,30 @@
 [
 12,
 "photo",
-"Neomys anomalus.jpg"
+"Neomys anomalus 03 by-dpc.jpg"
 ],
 [
 13,
 "photo",
-"Neomys teres 385455441.jpg"
+"Neomys anomalus.jpg"
 ],
 [
 14,
 "photo",
-"Neomys teres 385455805.jpg"
+"Neomys teres 385455441.jpg"
 ],
 [
 15,
 "photo",
-"Transcaucasian water shrew (Neomys teres) 01.jpg"
+"Neomys teres 385455805.jpg"
 ],
 [
 16,
+"photo",
+"Transcaucasian water shrew (Neomys teres) 01.jpg"
+],
+[
+17,
 "photo",
 "iNaturalist photo 1096567"
 ]
@@ -23049,37 +23540,9 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435766,
-"countries": [
-"AD",
-"AT",
-"BE",
-"BG",
-"CH",
-"DE",
-"DK",
-"EE",
-"ES",
-"FI",
-"FR",
-"GB",
-"IT",
-"LU",
-"NL",
-"NO",
-"PL",
-"RO",
-"RU",
-"SE",
-"SK",
-"UA"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
-"wikipedia",
-"literature"
+"wikipedia"
 ]
 },
 "Neomysorex": {
@@ -23143,14 +23606,11 @@
 },
 "Neotetracus": {
 "name": "Neotetracus",
-"extant": true,
+"extant": false,
 "sources": [
-"wikipedia",
-"col"
+"wikipedia"
 ],
-"conflicts": [
-"PBDB: subjective synonym of Hylomys"
-],
+"conflicts": [],
 "has_entry": false,
 "authority": {
 "value": "Trouessart 1909",
@@ -23170,17 +23630,17 @@
 ],
 "age": {
 "first_ma": 20.45,
-"last_ma": 0.0,
+"last_ma": 0.0117,
 "early": "Burdigalian",
-"late": "Holocene",
+"late": "Late Pleistocene",
 "source": "PBDB",
 "occurrences": 7
 },
 "formations": [],
 "placement": {
 "pbdb_parent": "Hylomyinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. Mein and L. Ginsburg. 1997. Les mammiferes du gisement miocene inferieure de Li Mae Long, Thailande; Systematique biostratigraphie et paleoenvironment. Geodiversitas 19(4):783-844",
@@ -23207,7 +23667,44 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Meijing Chang, Chunxia Zhang, Xueping Ji, Qiang Li, Xijun Ni",
+"title": "A new Rattus species and its associated micromammals from the Pliocene Yangyi Formation in Baoshan, western Yunnan, China",
+"doi": "10.1080/02724634.2023.2249063",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2023,
+"authors": "Meijing Chang, Chunxia Zhang, Xueping Ji, Li, Qiang, Xijun N",
+"title": "A new Rattus species and its associated micromammals from the Pliocene Yangyi Formation in Baoshan, western Yunnan, China",
+"doi": "10.6084/m9.figshare.24356550",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2012,
+"authors": "Kai He, Jianhai Chen, Gina C. Gould, Nobuyuki Yamaguchi, Hua",
+"title": "An Estimation of Erinaceidae Phylogeny: A Combined Analysis Approach",
+"doi": "10.1371/journal.pone.0039304",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1997,
+"authors": "Léonard Ginsburg, Pierre Mein",
+"title": "Les mammifères du gisement miocène inférieur de Li Mae Long, Thaïlande : systématique, biostratigraphie et paléoenvironnement",
+"doi": "10.5962/p.266982",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [
@@ -23224,20 +23721,15 @@
 "matched": "Erinaceidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2437163,
-"countries": [
-"VN"
-],
-"introduced": []
-},
-"gaps": []
+"distribution": null,
+"gaps": [
+"formations"
+]
 },
 "Nesiotites": {
 "name": "Nesiotites",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -23297,8 +23789,8 @@
 ],
 "placement": {
 "pbdb_parent": "Soricidae",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -23388,7 +23880,80 @@
 "doi": "10.1177/09596836211060491"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Pere Rosselló Bover, Kieren J. Mitchell, Bastien Llamas, Jua",
+"title": "Molecular phylogenetics supports the origin of an endemic Balearic shrew lineage (Nesiotites) coincident with the Messinian Salinity Crisis",
+"doi": "10.1016/j.ympev.2018.03.028",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2012,
+"authors": "Guillem Pons-Monjo, Salvador Moyà‐Solà, Marc Furió",
+"title": "New data on the origin of Nesiotites (Soricidae, Mammalia) in Menorca (Balearic Islands, Spain)",
+"doi": "10.1016/j.crpv.2012.03.001",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2024,
+"authors": "Enric Torres‐Roig, Josep Antoni Alcover",
+"title": "Na Burguesa-2: un nou jaciment del zanclià (pliocè inferior) amb fauna de Myotragus (Mallorca, Illes Balears)",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2021,
+"authors": "Barbora Pažitková",
+"title": "Genus Neomys (Mammalia, Eulipotyphla, Soricomorpha): history and range dynamics.",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2019,
+"authors": "L.L. Voyta, Vladimir S. Zazhigin, Aleksei A. Miroliubov",
+"title": "Comparative analysis of shrew tooth pigmentation using energy-dispersive X-ray spectroscopy (EDX)",
+"doi": "10.31610/trudyzin/2019.323.3.347",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2016,
+"authors": "Enric Torres‐Roig, J. A. Alcover, P. Bover, Salvador Bailón,",
+"title": "An unexpected vertebrate fossil assemblage on Mallorca (Balearic Islands, Western Mediterranean Sea).",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2016,
+"authors": "Blanca Moncunill-Solé, Xavier Jordana, Meike Köhler",
+"title": "How common is gigantism in insular fossil shrews? Examining the ‘Island Rule’ in soricids (Mammalia: Soricomorpha) from Mediterranean Island",
+"doi": "10.1111/zoj.12399",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2014,
+"authors": "Pere Rosselló Bover, Alejandro Valenzuela, Carmen Guerra, Ju",
+"title": "The Cova des Pas de Vallgornera (Llucmajor, Mallorca): a singular deposit bearing an exceptional well preserved Early Pleistocene vertebrate",
+"doi": "10.5038/1827-806x.43.2.6",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -23407,9 +23972,8 @@
 },
 "Nesophontes": {
 "name": "Nesophontes",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -23432,7 +23996,7 @@
 ],
 "age": {
 "first_ma": 2.58,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Gelasian",
 "late": "Holocene",
 "source": "PBDB",
@@ -23466,8 +24030,8 @@
 ],
 "placement": {
 "pbdb_parent": "Nesophontidae",
-"family": "Nesophontidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. Van Valen. 1967. New Paleocene insectivores and insectivore classification. Bulletin of the American Museum of Natural History 135(5):217-284",
@@ -23515,7 +24079,80 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2014,
+"authors": "Johanset Orihuela",
+"title": "Endocranial Morphology of the Extinct Antillean Shrew Nesophontes (Lipotyphla: Nesophontidae) from Natural and Digital Endocasts of Cuban Ta",
+"doi": "10.1017/s2475262200013253",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2024,
+"authors": "Lázaro W. Viñola López, Juan N. Almonte-Milán, Alisa Luthra,",
+"title": "New Quaternary mammals support regional endemism in western Hispaniola",
+"doi": "10.1007/s10914-024-09722-7",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2021,
+"authors": "Alexey V. Lopatin",
+"title": "Dental Replacement in Nesophontidae (Lipotyphla, Mammalia) from the Pleistocene of Cuba",
+"doi": "10.1134/s001249662102006x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2020,
+"authors": "Roseina Woods, Samuel T. Turvey, Selina Brace, Christopher V",
+"title": "Rapid size change associated with intra-island evolutionary radiation in extinct Caribbean “island-shrews”",
+"doi": "10.1186/s12862-020-01668-7",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2020,
+"authors": "Johanset Orihuela, Leonel Pérez Orozco, Jorge L. Álvarez Lic",
+"title": "Late Holocene land vertebrate fauna from Cueva de los Nesofontes, Western Cuba: Stratigraphy, chronology, diversity, and paleoecology",
+"doi": "10.26879/995",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2019,
+"authors": "Gary S. Morgan, R. D. E. MacPhee, Roseina Woods, Samuel T. T",
+"title": "Late Quaternary Fossil Mammals from the Cayman Islands, West Indies",
+"doi": "10.1206/0003-0090.428.1.1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2016,
+"authors": "Joseph J. Caspermeyer",
+"title": "Ancient DNA Traces Extinct Caribbean “Island Murderer” Back to the Dawn of Mammals",
+"doi": "10.1093/molbev/msw208",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2016,
+"authors": "Krzysztof Kowalski, Katarzyna Duk",
+"title": "Kopalne ssaki jadowite z nadrzędu Eulipotyphla",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 7,
 "suggested": [
@@ -23562,18 +24199,13 @@
 "matched": "Nesophontes",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2435482,
-"countries": [],
-"introduced": []
-},
+"distribution": null,
 "gaps": []
 },
 "Neurogymnurus": {
 "name": "Neurogymnurus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -23639,8 +24271,8 @@
 ],
 "placement": {
 "pbdb_parent": "Galericinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -23652,7 +24284,26 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1992,
+"authors": "Lars W. van den Hoek Ostende",
+"title": "Insectivore faunas from the Lower Miocene Anatolia. Part 1: Erinaceidae",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1948,
+"authors": "Percy M. Butler",
+"title": "On the Evolution of the Skull and Teeth in the Erinaceidae, with Special Reference to Fossil Material in the British Museum",
+"doi": "10.1111/j.1096-3642.1948.tb00389.x",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -23666,17 +24317,14 @@
 "distribution": null,
 "gaps": [
 "type_species",
-"literature",
 "images"
 ]
 },
 "Neurotrichus": {
 "name": "Neurotrichus",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -23713,7 +24361,7 @@
 ],
 "age": {
 "first_ma": 9.4,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Tortonian",
 "late": "Holocene",
 "source": "PBDB",
@@ -23735,8 +24383,8 @@
 ],
 "placement": {
 "pbdb_parent": "Talpidae",
-"family": "Talpidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -23756,7 +24404,62 @@
 "doi": "10.4202/app.00116.2014"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.hc6ufd",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2022,
+"authors": "Danielle Oberg, Joshua Xavier Samuels",
+"title": "Fossil moles from the Gray Fossil Site (Tennessee): Implications for diversification and evolution of North American Talpidae",
+"doi": "10.26879/1150",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2015,
+"authors": "Achim H. Schwermann, Richard S. Thompson",
+"title": "Extraordinarily preserved talpids (Mammalia, Lipotyphla) and the evolution of fossoriality",
+"doi": "10.1080/02724634.2014.934828",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2014,
+"authors": "Gabriele Sansalone, Tassos Kotsakis, Paolo Piras",
+"title": "New systematic insights about Plio-Pleistocene Polish moles",
+"doi": "10.4202/app.00116.2014",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2012,
+"authors": "Nick Crumpton, Richard S. Thompson",
+"title": "The Holes of Moles: Osteological Correlates of the Trigeminal Nerve in Talpidae",
+"doi": "10.1007/s10914-012-9213-2",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1968,
+"authors": "J. Howard Hutchison",
+"title": "FOSSIL TALPIDAE (lnsectivora, Mammalia) FROM THE LATER TERTIARY OF OREGON",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -23767,14 +24470,7 @@
 "matched": "Talpidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2436207,
-"countries": [
-"CA",
-"US"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species",
 "images"
@@ -23871,11 +24567,9 @@
 },
 "Notiosorex": {
 "name": "Notiosorex",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -23906,7 +24600,7 @@
 ],
 "age": {
 "first_ma": 9.4,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Tortonian",
 "late": "Holocene",
 "source": "PBDB",
@@ -23988,8 +24682,8 @@
 ],
 "placement": {
 "pbdb_parent": "Nectogalini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -24009,7 +24703,80 @@
 "doi": "10.3398/064.070.0202"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Issac Camargo, Paul David Polly, Sergio Ticul Álvarez-Castañ",
+"title": "Paleophylogeography of Notiosorex desert shrews with description of a new species",
+"doi": "10.1093/jmammal/gyae049",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2010,
+"authors": "Leslie N. Carraway",
+"title": "Fossil History of Notiosorex(Soricomorpha: Soricidae) Shrews with Descriptions of New Fossil Species",
+"doi": "10.3398/064.070.0202",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2023,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.4rcthq",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2020,
+"authors": "Wighart von Koenigswald, Jelle W. F. Reumer",
+"title": "The enamel microstructure of fossil and extant shrews (Soricidae and Heterosoricidae, Mammalia) and its taxonomical significance",
+"doi": "10.1127/pala/2020/0095",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2019,
+"authors": "Wighart von Koenigswald",
+"title": "Tooth Enamel Microstructure in Megasorex gigas (Merriam, 1897) and Cryptotis magna (Merriam, 1895) from Mexico – In Comparison to the Schmel",
+"doi": "10.2478/if-2019-0019",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2014,
+"authors": "Nicholas J. Czaplewski, Gary S. Morgan, Joaquín Arroyo‐Cabra",
+"title": "Late Pleistocene shrews and bats (Mammalia: Soricomorpha and Chiroptera) from Térapa, a neotropical–nearctic transitional locality in Sonora",
+"doi": "10.1894/tal-65.1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2011,
+"authors": "Ker Shun Young",
+"title": "A new Pleistocene vertebrate fauna from Austin, Texas",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1972,
+"authors": "Walter W. Dalquest",
+"title": "A new Genus and Species of Shrew from the Upper Pliocene of Texas",
+"doi": "10.2307/1379046",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 12,
 "suggested": [
@@ -24071,14 +24838,7 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435809,
-"countries": [
-"MX",
-"US"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
@@ -24432,7 +25192,6 @@
 "name": "Ocajila",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -24522,8 +25281,8 @@
 ],
 "placement": {
 "pbdb_parent": "Galericini",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. R. Macdonald. 1963. The Miocene faunas from the Wounded Knee area of western South Dakota. Bulletin of the American Museum of Natural History 125(3):139-238",
@@ -24564,7 +25323,35 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Eduardo Jiménez-Hidalgo, Rosalía Guerrero-Arenas, Vicente Da",
+"title": "First galericine erinaceid (Mammalia: Eulipotyphla) from the early Oligocene of tropical North America",
+"doi": "10.1080/08912963.2022.2070018",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2007,
+"authors": "Florence Hayes",
+"title": "Magnetostratigraphy and paleontology of Wagner Quarry, (late Oligocene, early Arikareean) basal Arikareean Group of the Pine Ridge Region, D",
+"doi": "10.58782/flmnh.pfno1183",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 1972,
+"authors": "J. Howard Hutchison",
+"title": "Review of the Insectivora from early Miocene Sharps formation of South Dakota",
+"doi": "10.5962/p.241219",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -24717,7 +25504,6 @@
 "name": "Oligoechinus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -24756,8 +25542,8 @@
 ],
 "placement": {
 "pbdb_parent": "Erinaceinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "Z. Li, Y. Li, X. Xue, W. Li, Y. Zhang, and F. Yang. 2019. A New Fossil Erinaceidae from the Shajingyi Area in the Lanzhou Basin, China. Acta Geologica Sinica (English Edition) 93(4):789-798",
@@ -24777,7 +25563,17 @@
 "doi": "10.1111/1755-6724.13797"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "Zhichao Li, Yong Xiang Li, Xiangxu Xue, Wenhou Li, Yunxiang ",
+"title": "A New Fossil Erinaceidae from the Shajingyi Area in the Lanzhou Basin, China",
+"doi": "10.1111/1755-6724.13797",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -25582,7 +26378,6 @@
 "name": "Paenelimnoecus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -25708,8 +26503,8 @@
 ],
 "placement": {
 "pbdb_parent": "Allosoricini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -25729,7 +26524,80 @@
 "doi": "10.4202/app.2009.0117"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Lars W. van den Hoek Ostende, Isaac Casanovas‐Vilar, Marc Fu",
+"title": "Stuck in the middle. A geographical appraisal of the oldest insectivores - and a marsupial - from the Vallès-Penedès Basin (early Miocene, C",
+"doi": "10.15468/rwru4e",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2024,
+"authors": "Florentin Cailleux, Lars W. van den Hoek Ostende, Peter Joni",
+"title": "The Late Miocene Plesiosoricidae and Soricidae (Eulipotyphla, Mammalia) from the Pannonian region, Slovakia",
+"doi": "10.1017/jpa.2024.23",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2020,
+"authors": "Lars W. van den Hoek Ostende, Isaac Casanovas‐Vilar, Marc Fu",
+"title": "Stuck in the middle. A geographical appraisal of the oldest insectivores – and a marsupial – from the Vallès-Penedès Basin (early Miocene, C",
+"doi": "10.5852/cr-palevol2020v19a1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2019,
+"authors": "Vicente Daniel Crespo, Ana Fagoaga, Plini Montoya, Francisco",
+"title": "Old-timers and newcomers: The shrews and heterosoricids from the Ribesalbes-Alcora Basin (East of Spain)",
+"doi": "10.26879/999",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2017,
+"authors": "Lars W. van den Hoek Ostende, María Sierra, Israel García‐Pa",
+"title": "Alto de Ballester, biogeographical consequences of atypical MN 3 micromammal assemblages from eastern Spain",
+"doi": "10.1127/pala/308/2017/127",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2015,
+"authors": "Joshua R. Doby",
+"title": "A Systematic Review of the Soricimorph Eulipotyphla (Soricidae: Mammalia) from the Gray Fossil Site (Hemphillian), Tennessee",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2014,
+"authors": "Marc Furió, Jacques Dam, Ferhat Kaya",
+"title": "New insectivores (Lipotyphla, Mammalia) from the Late Miocene of the Sivas Basin, Central Anatolia",
+"doi": "10.3140/bull.geosci.1472",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2013,
+"authors": "Johannes Klietmann, Doris Nagel, Michael Rummel, Lars W. van",
+"title": "Heterosorex and Soricidae (Eulipotyphla, Mammalia) of the fissure Petersbuch 28; micro-evolution as indicator of temporal mixing?",
+"doi": "10.1016/j.crpv.2013.10.001",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [
@@ -26726,10 +27594,9 @@
 },
 "Parablarinella": {
 "name": "Parablarinella",
-"extant": true,
+"extant": false,
 "sources": [
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -26752,19 +27619,12 @@
 "last_ma": null
 }
 ],
-"age": {
-"first_ma": 0.0117,
-"last_ma": 0.0,
-"early": "Holocene",
-"late": "",
-"source": "living genus without fossil record in PBDB",
-"occurrences": 0
-},
+"age": null,
 "formations": [],
 "placement": {
 "pbdb_parent": "",
-"family": "Soricidae",
-"order": "Eulipotyphla",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "",
@@ -26814,16 +27674,15 @@
 "distribution": null,
 "gaps": [
 "type_species",
-"distribution"
+"age",
+"formations"
 ]
 },
 "Paracrocidura": {
 "name": "Paracrocidura",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -26855,19 +27714,12 @@
 "last_ma": null
 }
 ],
-"age": {
-"first_ma": 0.0117,
-"last_ma": 0.0,
-"early": "Holocene",
-"late": "",
-"source": "living genus without fossil record in PBDB",
-"occurrences": 0
-},
+"age": null,
 "formations": [],
 "placement": {
 "pbdb_parent": "Crocidurini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. Van Valen. 1967. New Paleocene insectivores and insectivore classification. Bulletin of the American Museum of Natural History 135(5):217-284",
@@ -26879,7 +27731,17 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2001,
+"authors": "Sophie Quérouil, Rainer Hutterer, Patrick Barrière, Marc Col",
+"title": "Phylogeny and Evolution of African Shrews (Mammalia: Soricidae) Inferred from 16s rRNA Sequences",
+"doi": "10.1006/mpev.2001.0974",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 5,
 "suggested": [
@@ -26911,13 +27773,10 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435497,
-"countries": [],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
-"literature"
+"age",
+"formations"
 ]
 },
 "Paracryptotis": {
@@ -27096,14 +27955,11 @@
 },
 "Paraechinus": {
 "name": "Paraechinus",
-"extant": true,
+"extant": false,
 "sources": [
-"wikipedia",
-"col"
+"wikipedia"
 ],
-"conflicts": [
-"PBDB: subjective synonym of Hemiechinus"
-],
+"conflicts": [],
 "has_entry": false,
 "authority": {
 "value": "Trouessart 1879",
@@ -27138,17 +27994,17 @@
 ],
 "age": {
 "first_ma": 5.09,
-"last_ma": 0.0,
+"last_ma": 1.8,
 "early": "Zanclean",
-"late": "Holocene",
+"late": "Gelasian",
 "source": "PBDB",
 "occurrences": 1
 },
 "formations": [],
 "placement": {
 "pbdb_parent": "Erinaceinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "G. C. Gould. 1995. Hedgehog phylogeny (Mammalia, Erinaceidae); the reciprocal illumination of the quick and the dead. American Museum Novitates 3131:1-65",
@@ -27175,9 +28031,64 @@
 "doi": "10.1111/bij.12842"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Thapasya Vijayan, Harald Meimberg, Brawin Kumar",
+"title": "Mitochondrial genome of the lesser known – Madras hedgehog (Paraechinus nudiventris): genomic characterization and comparative analysis with",
+"doi": "10.1080/24701394.2026.2648118",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 1971,
+"authors": "Thomas H. Rich, Patricia Vickers-Rich",
+"title": "Brachyerix, a Miocene hedgehog from western North America, with a description of the tympanic regions of Paraechinus and Podogymnura. Americ",
+"doi": null,
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2014,
+"authors": "Anna A. Bannikova, Vladimir S. Lebedev, Alexei Vladimirovich",
+"title": "Contrasting evolutionary history of hedgehogs and gymnures (Mammalia: Erinaceomorpha) as inferred from a multigene study",
+"doi": "10.1111/bij.12299",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2012,
+"authors": "Kai He, Jianhai Chen, Gina C. Gould, Nobuyuki Yamaguchi, Hua",
+"title": "An Estimation of Erinaceidae Phylogeny: A Combined Analysis Approach",
+"doi": "10.1371/journal.pone.0039304",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1988,
+"authors": "Gordon B. Corbet",
+"title": "The family Erinaceidae: a synthesis of its taxonomy, phylogeny, ecology and zoogeography",
+"doi": "10.1111/j.1365-2907.1988.tb00082.x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1985,
+"authors": "C. Brian Robbins, Henry W. Setzer",
+"title": "Morphometrics And Distinctness Of The Hedgehog Genera (Insectivora - Erinaceidae)",
+"doi": "10.5281/zenodo.13669027",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
-"candidates": 17,
+"candidates": 19,
 "suggested": [
 [
 5,
@@ -27195,32 +28106,32 @@
 "Desert Hedgehog area.png"
 ],
 [
-11,
+13,
 "photo",
 "Indian Hedgehog area.png"
 ],
 [
-12,
+14,
 "photo",
 "Indian Hedgehog range.png"
 ],
 [
-13,
+15,
 "photo",
 "Paraechinus micropus.jpg"
 ],
 [
-15,
+17,
 "photo",
 "Yezhik.jpg"
 ],
 [
-16,
+18,
 "photo",
 "iNaturalist photo 334019999"
 ],
 [
-17,
+19,
 "photo",
 "iNaturalist photo 37738582"
 ],
@@ -27237,28 +28148,10 @@
 "matched": "Erinaceidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 8588598,
-"countries": [
-"AE",
-"DZ",
-"EH",
-"IL",
-"IN",
-"IR",
-"JO",
-"MA",
-"MR",
-"OM",
-"PK",
-"PS",
-"SA",
-"UZ"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
-"type_species"
+"type_species",
+"formations"
 ]
 },
 "Paranotiosorex": {
@@ -27307,7 +28200,17 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1999,
+"authors": "Yun Mou",
+"title": "Biochronology and magnetostratigraphy of the Pliocene Panaca Formation, southeast Nevada",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -29527,11 +30430,9 @@
 },
 "Podogymnura": {
 "name": "Podogymnura",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -29551,19 +30452,12 @@
 "last_ma": null
 }
 ],
-"age": {
-"first_ma": 0.0117,
-"last_ma": 0.0,
-"early": "Holocene",
-"late": "",
-"source": "living genus without fossil record in PBDB",
-"occurrences": 0
-},
+"age": null,
 "formations": [],
 "placement": {
 "pbdb_parent": "Hylomyinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. A. Mearns. 1905. Descriptions of new genera and species of mammals from the Philippine Islands. Proceedings of the United States National Museum 28(1402):425-460",
@@ -29583,7 +30477,17 @@
 "doi": "10.11646/zootaxa.5228.3.2"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1971,
+"authors": "Thomas H. Rich, Patricia Vickers-Rich",
+"title": "Brachyerix, a Miocene hedgehog from western North America, with a description of the tympanic regions of Paraechinus and Podogymnura. Americ",
+"doi": null,
+"oa": false,
+"in_title": true
+}
+],
 "images": {
 "candidates": 6,
 "suggested": [
@@ -29620,12 +30524,11 @@
 "matched": "Erinaceidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2437117,
-"countries": [],
-"introduced": []
-},
-"gaps": []
+"distribution": null,
+"gaps": [
+"age",
+"formations"
+]
 },
 "Pontifactor": {
 "name": "Pontifactor",
@@ -30162,7 +31065,6 @@
 "name": "Proscalops",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -30318,8 +31220,8 @@
 ],
 "placement": {
 "pbdb_parent": "Proscalopidae",
-"family": "Proscalopidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "W. D. Matthew. 1901. Fossil mammals of the Tertiary of northeastern Colorado: Ameican Museum collection of 1898. Memoirs of the American Museum of Natural History 1(7):353-447",
@@ -30353,7 +31255,53 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1982,
+"authors": "Anthony D. Barnosky",
+"title": "A NEW SPECIES OF PROSCALOPS (MAMMALIA, INSECTIVORA) FROM THE ARIKAREEAN DEEP RIVER FORMATION, MEAGHER COUNTY, MONTANA",
+"doi": null,
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Elena De Santo, Jason Moore",
+"title": "Tooth Indentations of Microfossils from Micro Vertebrates in the Chadronian and Orellan Periods from the White River Group NE",
+"doi": "10.1130/abs/2026rm-14168",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2007,
+"authors": "Florence Hayes",
+"title": "Magnetostratigraphy and paleontology of Wagner Quarry, (late Oligocene, early Arikareean) basal Arikareean Group of the Pine Ridge Region, D",
+"doi": "10.58782/flmnh.pfno1183",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1981,
+"authors": "Anthony D. Barnosky",
+"title": "A skeleton of Mesoscalops(Mammalia, Insectivora) from the Miocene Deep River Formation, Montana, and a review of the proscalopid moles: evol",
+"doi": "10.1080/02724634.1981.10011904",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1972,
+"authors": "J. Howard Hutchison",
+"title": "Review of the Insectivora from early Miocene Sharps formation of South Dakota",
+"doi": "10.5962/p.241219",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 3,
 "suggested": [
@@ -30573,7 +31521,6 @@
 "name": "Proterix",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -30639,8 +31586,8 @@
 ],
 "placement": {
 "pbdb_parent": "Protericini",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -30681,7 +31628,26 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Elena De Santo, Jason Moore",
+"title": "Tooth Indentations of Microfossils from Micro Vertebrates in the Chadronian and Orellan Periods from the White River Group NE",
+"doi": "10.1130/abs/2026rm-14168",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1935,
+"authors": "Chester Stock",
+"title": "Insectivora from the Sespe Uppermost Eocene, California",
+"doi": "10.1073/pnas.21.4.214",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -31690,7 +32656,17 @@
 "doi": "10.4202/app.00116.2014"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2014,
+"authors": "Gabriele Sansalone, Tassos Kotsakis, Paolo Piras",
+"title": "New systematic insights about Plio-Pleistocene Polish moles",
+"doi": "10.4202/app.00116.2014",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -32443,11 +33419,9 @@
 },
 "Scapanus": {
 "name": "Scapanus",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -32502,9 +33476,9 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 0.0117,
 "early": "Aquitanian",
-"late": "Holocene",
+"late": "Late Pleistocene",
 "source": "PBDB",
 "occurrences": 58
 },
@@ -32650,8 +33624,8 @@
 ],
 "placement": {
 "pbdb_parent": "Scalopini",
-"family": "Talpidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -32706,7 +33680,71 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.7pwdcx",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2023,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.cnqsma",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2002,
+"authors": "Mary Teresa Silcox, Mark F. Teaford",
+"title": "THE DIET OF WORMS: AN ANALYSIS OF MOLE DENTAL MICROWEAR",
+"doi": "10.1644/1545-1542(2002)083<0804:tdowaa>2.0.co;2",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1978,
+"authors": "Eric Paul Gustafson",
+"title": "THE VERTEBRATE FAUNAS OF THE PLIOCENE RINGOLD FORMATION, SOUTH-CENTRAL WASHINGTON",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1973,
+"authors": "Ronald G. Wolff",
+"title": "Hydrodynamic sorting and ecology of a Pleistocene mammalian assemblage from California (U.S.A.)",
+"doi": "10.1016/0031-0182(73)90038-2",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1968,
+"authors": "J. Howard Hutchison",
+"title": "FOSSIL TALPIDAE (lnsectivora, Mammalia) FROM THE LATER TERTIARY OF OREGON",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1900,
+"authors": "Claudius Gaillard",
+"title": "À propos de l'ours miocène de la Grive-Saint-Alban (Isère)",
+"doi": "10.5962/bhl.title.86383",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 17,
 "suggested": [
@@ -32793,14 +33831,7 @@
 "matched": "Talpidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2436187,
-"countries": [
-"CA",
-"US"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
@@ -33378,11 +34409,9 @@
 },
 "Scutisorex": {
 "name": "Scutisorex",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -33404,7 +34433,7 @@
 ],
 "age": {
 "first_ma": 2.58,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Gelasian",
 "late": "Holocene",
 "source": "PBDB",
@@ -33420,8 +34449,8 @@
 ],
 "placement": {
 "pbdb_parent": "Scutisoricini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. Van Valen. 1967. New Paleocene insectivores and insectivore classification. Bulletin of the American Museum of Natural History 135(5):217-284",
@@ -33448,7 +34477,17 @@
 "doi": "10.1098/rsbl.2013.0486"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2001,
+"authors": "Sophie Quérouil, Rainer Hutterer, Patrick Barrière, Marc Col",
+"title": "Phylogeny and Evolution of African Shrews (Mammalia: Soricidae) Inferred from 16s rRNA Sequences",
+"doi": "10.1006/mpev.2001.0974",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [
@@ -33465,13 +34504,7 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435788,
-"countries": [
-"UG"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": []
 },
 "Scymnerix": {
@@ -33912,7 +34945,6 @@
 "name": "Silvacola",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -33951,8 +34983,8 @@
 ],
 "placement": {
 "pbdb_parent": "Erinaceidae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. J. Eberle, N. Rybczynski, and D. R. Greenwood. 2014. Early Eocene mammals from the Driftwood Creek beds, Driftwood Canyon Provincial Park, northern British Columbia. Journal of Vertebrate Paleontology 34(4):739-746",
@@ -33979,7 +35011,17 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2014,
+"authors": "Jaelyn J. Eberle, Natalia Rybczynski, David R. Greenwood",
+"title": "Early Eocene mammals from the Driftwood Creek beds, Driftwood Canyon Provincial Park, northern British Columbia",
+"doi": "10.1080/02724634.2014.838175",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -34392,7 +35434,6 @@
 "name": "Sonidolestes",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -34431,8 +35472,8 @@
 ],
 "placement": {
 "pbdb_parent": "Erinaceinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. Li, F. Cailleux, E. Mutu, L. W. Van den Hoek Ostende, and Z. Qiu. 2024. Sonidolestes wendusui, a new genus of Erinaceinae (Eulipotyphla, Mammalia) from the Lower Miocene of Inner Mongolia, China. Historical Biology 36(1):1-11",
@@ -34452,7 +35493,17 @@
 "doi": "10.1080/08912963.2022.2141628"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Lu Li, Florentin Cailleux, Eerdeng Mutu, Lars W. van den Hoe",
+"title": "Sonidolestes wendusui, a new genus of Erinaceinae (Eulipotyphla, Mammalia) from the Lower Miocene of Inner Mongolia, China",
+"doi": "10.1080/08912963.2022.2141628",
+"oa": false,
+"in_title": true
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -34470,11 +35521,9 @@
 },
 "Sorex": {
 "name": "Sorex",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -34829,7 +35878,7 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Aquitanian",
 "late": "Holocene",
 "source": "PBDB",
@@ -35169,14 +36218,89 @@
 ],
 "placement": {
 "pbdb_parent": "Soricini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.bwqnbd",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 6101 species occurrences available in GBIF matching the query: { \"and\" : [\"TaxonKey is one of (Limulus polyphemus, Cicindela purpurea, Cicindela tranquebarica, Cicindela limbalis, Cicindela scutellaris, Cicindela hirticollis, Cicindela rufiventris, Cicindela formosa, Amara chalcea, Brachinus cyanipennis, Bembidion confusum, Carabus vinctus, Carabus sylvosus, Geopinus incrassatus, Cybister fimbriolatus, Nicrophorus americanus, Spilodiscus arcuatus, Phyllotreta chalybeipennis, Canthon pilularius, Canthon vigilans, Dichotomius carolinus, Desmocerus palliatus, Bombus pensylvanicus, Bombus affinis, Bombus terricola, Cordulegaster diastatops, Nehalennia integricollis, Gomphaes"
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.cymyrj",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 1508516 species occurrences available in GBIF matching the query: { \"and\" : [\"TaxonKey is one of (Peromyscus leucopus, Peromyscus maniculatus, Peromyscus gossypinus, Ochrotomys nuttalli, Microtus pennsylvanicus, Microtus pinetorum, Myodes gapperi, Blarina brevicauda, Blarina carolinensis, Sorex cinereus, Sorex fumeus, Sorex longirostris, Tamias striatus, Sciurus carolinensis, Tamiasciurus hudsonicus, Glaucomys volans, Didelphis virginiana, Procyon lotor, Mephitis mephitis, Odocoileus virginianus, Plestiodon fasciatus, Plestiodon laticeps, Plestiodon inexpectatus, Ophisaurus ventralis, Scincella lateralis)\", \"HasCoordinate is true\", \"HasGeospatialIssue is false\", \"Occurre"
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.8henmq",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.kv7j4d",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.me232w",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.amw5xm",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.be7ta8",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.3hb4uz",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 87,
 "suggested": [
@@ -35473,40 +36597,10 @@
 "matched": "Sorex",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2435935,
-"countries": [
-"AT",
-"BE",
-"BG",
-"CA",
-"CH",
-"DE",
-"DK",
-"EE",
-"ES",
-"FI",
-"FR",
-"GB",
-"IE",
-"IM",
-"IT",
-"JP",
-"LU",
-"NL",
-"NO",
-"PL",
-"RU",
-"SE",
-"UA",
-"US"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species",
-"wikipedia",
-"literature"
+"wikipedia"
 ]
 },
 "Soricella": {
@@ -36246,11 +37340,9 @@
 },
 "Suncus": {
 "name": "Suncus",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -36293,7 +37385,7 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Aquitanian",
 "late": "Holocene",
 "source": "PBDB",
@@ -36423,8 +37515,8 @@
 ],
 "placement": {
 "pbdb_parent": "Crocidurinae",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -36436,7 +37528,80 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Kazım Halaçlar, YUN-CHI CHAO, Huan-Wei Chen, De-Cian Chen, Y",
+"title": "First fossil record of Eulipotyphla (Mammalia) from Middle Pleistocene Tainan, Taiwan",
+"doi": "10.21203/rs.3.rs-11819561/v1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.pxu3w4",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.dqk3nz",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.ab573e",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.ytedc6",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.fphvmu",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2026,
+"authors": "Deepak Choudhary, Ningthoujam Premjit Singh, K. Milankumar S",
+"title": "Additional mammalian record from the Miocene (Tortonian; ~10 Ma) locality of Tapar, Kutch Region, Gujarat State, western India: Biochronolog",
+"doi": "10.1002/ar.70275",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.b2xxgc",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 24,
 "suggested": [
@@ -36523,52 +37688,16 @@
 "matched": "Suncus",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2435504,
-"countries": [
-"BD",
-"BG",
-"CH",
-"CN",
-"ES",
-"FR",
-"GR",
-"HK",
-"HR",
-"ID",
-"IL",
-"IN",
-"IT",
-"JP",
-"MG",
-"MU",
-"MY",
-"NP",
-"PH",
-"PK",
-"RE",
-"SG",
-"TH",
-"TW",
-"UG",
-"VN",
-"YT",
-"ZA"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
-"type_species",
-"literature"
+"type_species"
 ]
 },
 "Surdisorex": {
 "name": "Surdisorex",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -36600,19 +37729,12 @@
 "last_ma": null
 }
 ],
-"age": {
-"first_ma": 0.0117,
-"last_ma": 0.0,
-"early": "Holocene",
-"late": "",
-"source": "living genus without fossil record in PBDB",
-"occurrences": 0
-},
+"age": null,
 "formations": [],
 "placement": {
 "pbdb_parent": "Crocidurini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. Van Valen. 1967. New Paleocene insectivores and insectivore classification. Bulletin of the American Museum of Natural History 135(5):217-284",
@@ -36632,7 +37754,17 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Rainer Hutterer, Mark T. Swanson, Jacob A. Esselstyn, Lawren",
+"title": "The Shrew of Nagaland: A Remarkable New Genus and Species from Northeast India, With A Discussion of The Phylogeny and Classification of The",
+"doi": "10.1206/0003-0090.474.1.1",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 4,
 "suggested": [
@@ -36664,22 +37796,17 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435501,
-"countries": [
-"KE"
-],
-"introduced": []
-},
-"gaps": []
+"distribution": null,
+"gaps": [
+"age",
+"formations"
+]
 },
 "Sylvisorex": {
 "name": "Sylvisorex",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -36710,7 +37837,7 @@
 ],
 "age": {
 "first_ma": 2.58,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Gelasian",
 "late": "Holocene",
 "source": "PBDB",
@@ -36732,14 +37859,71 @@
 ],
 "placement": {
 "pbdb_parent": "Crocidurini",
-"family": "Soricidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.n24j2g",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 2140 species occurrences available in GBIF matching the query: { \"and\" : [ \"TaxonKey is one of (Triaenops afer, Sylvisorex konganensis, Redunca arundinum, Myotis dieteri, Rhinolophus adami, Dendroprionomys rousseloti, Piliocolobus bouvieri, Macronycteris gigas, Dendrohyrax dorsalis, Neoromicia tenuipinnis, Hybomys basilii, Mandrillus leucophaeus, Myosorex eisentrauti, Crocidura turba, Mops spurrelli, Allochrocebus preussi, Cercopithecus nictitans, Genetta poensis, Rousettus aegyptiacus, Mops pusillus, Rhinolophus alcyone, Poiana richardsonii, Crocidura manengubae, Nycteris arge, Funisciurus leucogenys, Eptesicus platyops, Nycteris hispida, Rhinolophus landeri, Taphozous "
+},
+{
+"n": 2,
+"year": 2023,
+"authors": "GBIF.Org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.etj34k",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 6853504 species occurrences available in GBIF matching the query: { \"and\" : [ \"TaxonKey is one of (Acerodon celebensis (Peters, 1867), Acerodon jubatus (Eschscholtz, 1831), Acinonyx jubatus (Schreber, 1775), Acomys cahirinus (É.Geoffroy, 1803), Aepyceros melampus (Lichtenstein, 1812), Alcelaphus buselaphus (Pallas, 1766), Alouatta guariba (Humboldt, 1812), Antidorcas marsupialis (Zimmermann, 1780), Arctictis binturong (Raffles, 1821), Artibeus jamaicensis Leach, 1821, Artibeus planirostris (Spix, 1823), Arvicanthis niloticus (É.Geoffroy, 1803), Aselliscus stoliczkanus (Dobson, 1871), Atelerix albiventris (Wagner, 1841), Bandicota indica (Bechstein, 1800), Bandicota savil"
+},
+{
+"n": 3,
+"year": 2013,
+"authors": "Terrence C. Demos, Julian C. Kerbis Peterhans, Bernard Risky",
+"title": "Uncovering cryptic diversity and refugial persistence among small mammal lineages across the Eastern Afromontane biodiversity hotspot",
+"doi": "10.1016/j.ympev.2013.10.014",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2008,
+"authors": "Sylvain Dubey, Nicolas Salamin, Manuel Rüedi, Patrick Barriè",
+"title": "Biogeographic origin and radiation of the Old World crocidurine shrews (Mammalia: Soricidae) inferred from mitochondrial and nuclear genes",
+"doi": "10.1016/j.ympev.2008.07.002",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2006,
+"authors": "Sylvain Dubey, Nicolas Salamin, Satoshi D. Ohdachi, Patrick ",
+"title": "Molecular phylogenetics of shrews (Mammalia: Soricidae) reveal timing of transcontinental colonizations",
+"doi": "10.1016/j.ympev.2006.12.002",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2001,
+"authors": "Sophie Quérouil, Rainer Hutterer, Patrick Barrière, Marc Col",
+"title": "Phylogeny and Evolution of African Shrews (Mammalia: Soricidae) Inferred from 16s rRNA Sequences",
+"doi": "10.1006/mpev.2001.0974",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 15,
 "suggested": [
@@ -36811,17 +37995,10 @@
 "matched": "Soricidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2435792,
-"countries": [
-"UG"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species",
-"wikipedia",
-"literature"
+"wikipedia"
 ]
 },
 "Synexallerix": {
@@ -36970,11 +38147,9 @@
 },
 "Talpa": {
 "name": "Talpa",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -37074,7 +38249,7 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Aquitanian",
 "late": "Holocene",
 "source": "PBDB",
@@ -37294,8 +38469,8 @@
 ],
 "placement": {
 "pbdb_parent": "Talpidae",
-"family": "Talpidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824",
@@ -37350,7 +38525,80 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Mounir R. Abi-Said, Khaled Taleb, Othman Taleb, Ortaç Çetint",
+"title": "First confirmed record of Père David’s mole, Talpa davidiana (Mammalia: Eulipotyphla), from Lebanon: molecular evidence for a southward rang",
+"doi": "10.1515/mammalia-2026-0078",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.me232w",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.35vzrf",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.amw5xm",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.3hb4uz",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.ayvetf",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2026,
+"authors": "Krystalia Chitoglou, Effrosyni Roditi, George E. Konidaris, ",
+"title": "New Insights Into the Small Mammal Assemblage (Eulipotyphla, Rodentia, Lagomorpha) From the Apidima Cave C Legacy Collection: Taxonomy and P",
+"doi": "10.48738/2026.iss2.4069",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.6y84p7",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 16,
 "suggested": [
@@ -37382,30 +38630,7 @@
 "matched": "Talpa",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2436127,
-"countries": [
-"AT",
-"BE",
-"CH",
-"CZ",
-"DE",
-"DK",
-"EE",
-"ES",
-"FR",
-"GB",
-"IT",
-"LT",
-"NL",
-"PL",
-"PT",
-"RU",
-"SE",
-"UA"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": []
 },
 "Talpavoides": {
@@ -37888,7 +39113,6 @@
 "name": "Tetracus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -37939,8 +39163,8 @@
 ],
 "placement": {
 "pbdb_parent": "Galericinae",
-"family": "Erinaceidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J.-Y. Crochet. 1995. Le Garouillas et les sites contemporains (Oligocene, MP 25) des phosphorites du Quercy (Lot, Tarn-et garonne, France) et leurs faunes de vertebres. 4. Marsupiaux et insectivores. Palaeontographica Abteilung A 236(1-6):39-75",
@@ -37952,7 +39176,35 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Vicente Daniel Crespo, Plini Montoya, Rafael Marquina, Franc",
+"title": "Parasorex ibericus from Venta del Moro (late Miocene, Iberian Peninsula): a new light on the tribe Galericini",
+"doi": "10.1127/pala/2021/0116",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2004,
+"authors": "R. Smith",
+"title": "Insectivores (Mammalia) from the earliest Oligocene (MP 21) of Belgium",
+"doi": "10.1017/s0016774600020254",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2001,
+"authors": "Lars W. van den Hoek Ostende",
+"title": "A revised generic classification of the Galericini (Insectivora, Mammalia) with some remarks on their palaeobiogeography and phylogeny",
+"doi": "10.1016/s0016-6995(01)80029-2",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -37965,7 +39217,6 @@
 },
 "distribution": null,
 "gaps": [
-"literature",
 "images"
 ]
 },
@@ -38352,7 +39603,35 @@
 "doi": "10.1016/j.geobios.2010.11.007"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "Jordi Agustí, Pedro Piñero, Marc Furió, Hugues‐Alexandre Bla",
+"title": "Small vertebrates from the upper Miocene hominoid-bearing site of Udabno, Georgia",
+"doi": "10.1080/02724634.2019.1716776",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2012,
+"authors": "Marguerite Hugueney, Pierre Mein, Olivier Maridet",
+"title": "Revision and new data on the Early and Middle Miocene soricids (Soricomorpha, Mammalia) from Central and South-Eastern France",
+"doi": "10.1007/s13358-011-0036-1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2011,
+"authors": "Jacques Dam, Lars W. van den Hoek Ostende, Jelle W. F. Reume",
+"title": "A new short-snouted shrew from the Miocene of Spain",
+"doi": "10.1016/j.geobios.2010.11.007",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -38620,11 +39899,9 @@
 },
 "Uropsilus": {
 "name": "Uropsilus",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -38646,9 +39923,9 @@
 ],
 "age": {
 "first_ma": 2.58,
-"last_ma": 0.0,
+"last_ma": 0.0117,
 "early": "Gelasian",
-"late": "Holocene",
+"late": "Late Pleistocene",
 "source": "PBDB",
 "occurrences": 2
 },
@@ -38662,8 +39939,8 @@
 ],
 "placement": {
 "pbdb_parent": "Uropsilinae",
-"family": "Talpidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "T. S. Palmer. 1904. Index generum mammalium: a list of the genera and families of mammals. North American Fauna 23:1-984",
@@ -38704,9 +39981,37 @@
 "doi": "10.3897/zookeys.1186.111592"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2013,
+"authors": "Tao Wan, Kai He, Xuelong Jiang",
+"title": "Multilocus phylogeny and cryptic diversity in Asian shrew-like moles (Uropsilus, Talpidae): implications for taxonomy and conservation",
+"doi": "10.1186/1471-2148-13-232",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Sergey A. Kosushkin, Nikita S. Vassetzky, Olga R. Borodulina",
+"title": "A dimeric SINE discovered in shrew mole is structurally similar to primate Alu",
+"doi": "10.1186/s12915-026-02550-6",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2015,
+"authors": "Jerry J. Hooker",
+"title": "Skeletal adaptations and phylogeny of the oldest mole E otalpa ( T alpidae, L ipotyphla, M ammalia) from the UK E ocene: the beginning of fo",
+"doi": "10.1111/pala.12221",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
-"candidates": 16,
+"candidates": 17,
 "suggested": [
 [
 1,
@@ -38719,42 +40024,42 @@
 "Gracile Shrew Mole area.png"
 ],
 [
-12,
+13,
 "photo",
 "Uropsilus dabieshanensis.jpg"
 ],
 [
-13,
+14,
 "photo",
 "Uropsilus funiushanensis - Jiang et al 2025.jpg"
 ],
 [
-15,
+16,
 "photo",
 "Uropsilus1sm.jpg"
 ],
 [
-16,
+17,
 "photo",
 "iNaturalist photo 187503786"
 ],
 [
-9,
+10,
 "fossil",
 "U huanggangensis-U gracilis-U dabieshanensis skulls - Ren et al 2"
 ],
 [
-10,
+11,
 "fossil",
 "U huanggangensis-U gracilis-U dabieshanensis specimens - Ren et a"
 ],
 [
-11,
+12,
 "fossil",
 "Uropsilus dabieshanensis - Jiang et al 2025.jpg"
 ],
 [
-14,
+15,
 "fossil",
 "Uropsilus funiushanensis skull - Jiang et al 2025.jpg"
 ]
@@ -38766,20 +40071,14 @@
 "matched": "Talpidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 2436251,
-"countries": [],
-"introduced": []
-},
+"distribution": null,
 "gaps": []
 },
 "Urotrichus": {
 "name": "Urotrichus",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -38810,9 +40109,9 @@
 ],
 "age": {
 "first_ma": 13.82,
-"last_ma": 0.0,
+"last_ma": 0.0117,
 "early": "Serravallian",
-"late": "Holocene",
+"late": "Late Pleistocene",
 "source": "PBDB",
 "occurrences": 9
 },
@@ -38850,8 +40149,8 @@
 ],
 "placement": {
 "pbdb_parent": "Urotrichini",
-"family": "Talpidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -38885,7 +40184,53 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2013,
+"authors": "Gabriele Sansalone, Luciano Teresi, Timothy C. Cox, Marco Mo",
+"title": "Unveiling the digging adaptations in Proscalopidae humerus by means of comparative 3D finite element analysis",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2006,
+"authors": "Reinhard Ziegler",
+"title": "Insectivores (Lipotyphla) and bats (Chiroptera) from the Late Miocene of Austria",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 1988,
+"authors": "Tadao Kamei, Hiroyuki Taruno, Yoshinari Kawamura",
+"title": "Implication of Mammal Fauna for the Quaternary Geohistory of the Japanese Islands",
+"doi": "10.4116/jaqua.26.3_293",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1952,
+"authors": "Nobuo Naora",
+"title": "On the Fossil Men discovered at Kuzu",
+"doi": "10.1537/ase1911.62.115",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1884,
+"authors": "",
+"title": "Leche's Anatomy of the Pelvic Region in the Insectivora Zur Anatomie der Beckenregion bei Insectivora mit besonderer Berucksichtigung ihrer ",
+"doi": "10.1086/273763",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [
@@ -38902,13 +40247,7 @@
 "matched": "Urotrichus",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2436118,
-"countries": [
-"JP"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
@@ -39024,7 +40363,17 @@
 "doi": "10.1038/s41598-025-10396-1"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Adriana Linares-Martín, Marc Furió, Bruno Gómez de Soler, Jo",
+"title": "An unexpected Scalopini mole (Talpidae, Mammalia) from the Pliocene of Europe sheds light on the phylogeny of talpids",
+"doi": "10.1038/s41598-025-10396-1",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 5,
 "suggested": [
@@ -39159,7 +40508,6 @@
 "name": "Wyonycteris",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -39270,8 +40618,8 @@
 ],
 "placement": {
 "pbdb_parent": "Placentidentinae",
-"family": "Nyctitheriidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. D. Gingerich. 1987. Early Eocene bats (Mammalia, Chiroptera) and other vertebrates in freshwater limestones of the Willlwood Formation, Clark's Fork Basin, Wyoming. Contributions from the Museum of Paleontology, University of Michigan 27(11):275-320",
@@ -39319,7 +40667,80 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1995,
+"authors": "Thierry Smith",
+"title": "Présence du genre Wyonycteris (Mammalia, Lipotyphla) à la limite Paléocène-Éocène en Europe",
+"doi": null,
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Rodolphe Tabuce, Jean M. Philip, Delphine Angst, Romain Amio",
+"title": "Early Eocene vertebrate diversity of the Rians syncline (Provence, southern France): systematics, biostratigraphy, palaeoenvironments, palae",
+"doi": "10.1007/s12549-026-00728-y",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2023,
+"authors": "Matthew F. Jones, K. Christopher Beard",
+"title": "Nyctitheriidae (Mammalia, ?Eulipotyphla) from the Late Paleocene of Big Multi Quarry, Southern Wyoming, and a Revision of the Subfamily Plac",
+"doi": "10.2992/007.088.0202",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2022,
+"authors": "Matthew F. Jones",
+"title": "ORIGIN AND EVOLUTION OF BATS: EVALUATING A POTENTIAL STEM GROUP IN THE FOSSIL RECORD",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2018,
+"authors": "Jerry J. Hooker",
+"title": "A mammal fauna from the Paleocene-Eocene Thermal Maximum of Croydon, London, UK",
+"doi": "10.1016/j.pgeola.2018.01.001",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2014,
+"authors": "Carly L. Manz, Jonathan I. Bloch",
+"title": "Systematics and Phylogeny of Paleocene-Eocene Nyctitheriidae (Mammalia, Eulipotyphla?) with Description of a new Species from the Late Paleo",
+"doi": "10.1007/s10914-014-9284-3",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2013,
+"authors": "Michael G. Christiansen, Richard Keith Stucky",
+"title": "Revision of the Wind River Faunas, Early Eocene of Central Wyoming. Part 15. New Nyctitheriidae (?Lipotyphla) with Analysis of the Relations",
+"doi": "10.55485/xmjs8079",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2010,
+"authors": "Jerry J. Hooker",
+"title": "The Mammal Fauna of the Early Eocene Blackheath Formation of Abbey Wood, London",
+"doi": "10.1080/25761900.2022.12131814",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 4,
 "suggested": [],
@@ -39485,7 +40906,6 @@
 "name": "Yunoscaptor",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -39524,8 +40944,8 @@
 ],
 "placement": {
 "pbdb_parent": "Talpinae",
-"family": "Talpidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "G. Storch and Z. Qiu. 1991. Insectivores (Mammalia: Erinaceidae, Soricidae, Talpidae) from the Lufeng hominoid locality, Late Miocene of China. Geobios 24(5):601-621",
@@ -39545,7 +40965,26 @@
 "doi": "10.1016/j.palaeo.2024.112112"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2017,
+"authors": "Lawrence J. Flynn, Wen-Yu Wu",
+"title": "The Lipotyphla of Yushe Basin",
+"doi": "10.1007/978-94-024-1050-1_2",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1991,
+"authors": "Gerhard Storch, Shuding Qiu",
+"title": "Insectivores (Mammalia:Erinaceidae, Soricidae, Talpidae) from the Lufeng hominoid locality, late Miocene of China",
+"doi": "10.1016/0016-6995(91)80025-u",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
