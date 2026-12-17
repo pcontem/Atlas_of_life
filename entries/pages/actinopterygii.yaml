@@ -11,21 +11,90 @@ intro:
 - The oldest possible ray-finned fish, Andreolepis, lived about 420 million years ago in the Late Silurian. The
   living lineages probably arose near the Devonian–Carboniferous boundary, and the earliest relatives of modern
   teleosts date from the Triassic.
-hero: {}
+hero:
+  file: Actinopterygii.jpg
+  page: https://commons.wikimedia.org/wiki/File:Actinopterygii.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Actinopterygii.jpg/960px-Actinopterygii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  artist: Stevenj NOAA Photo Library Pedro Lastra Gregory Moine Chmehl Jik jik Debra Becker WenOficial Springcold
+    Hectonichus Amada44 Jrosindell Guillaume Baviere Vassil ZiskoW Brian.gratwicke Jackiemora01 Tylw
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  width: 999
+  height: 1392
+  caption: 'A collage of the class Actinopterygii also known as ray-finned fish who incluides species from different
+    18 orders: Gymnotiformes, Scombriformes, Perciformes, Characiformes, Scorpaeniformes, Esociform'
+  local: img/pages/actinopterygii/hero.webp
 groups:
 - label: Bichirs
   wiki: Bichir
+  image:
+    file: Delhezi.JPG
+    page: https://commons.wikimedia.org/wiki/File:Delhezi.JPG
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Delhezi.JPG/960px-Delhezi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    artist: ばぶじ～
+    license: CC BY-SA 3.0
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    width: 4320
+    height: 3240
+    caption: Polypterus delhezi
+    local: img/pages/actinopterygii/bichirs.webp
 - label: Sturgeons
   wiki: Sturgeon
+  image: {}
 - label: Gars
   wiki: Gar
+  image:
+    file: Lepisosteus oculatus.jpg
+    page: https://commons.wikimedia.org/wiki/File:Lepisosteus_oculatus.jpg
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Lepisosteus_oculatus.jpg/960px-Lepisosteus_oculatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    artist: Unknown (Commons names no author)
+    license: Public domain
+    license_url: ''
+    width: 2667
+    height: 1799
+    caption: Lepisosteus oculatus
+    local: img/pages/actinopterygii/gars.webp
 - label: Bowfin
   wiki: Bowfin
+  image:
+    file: Amia calva.png
+    page: https://commons.wikimedia.org/wiki/File:Amia_calva.png
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Amia_calva.png/960px-Amia_calva.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    artist: Zachary Randall
+    license: CC BY 3.0
+    license_url: https://creativecommons.org/licenses/by/3.0
+    width: 1841
+    height: 619
+    caption: Amia calva
+    local: img/pages/actinopterygii/bowfin.webp
 - label: Teleosts
   node: teleostei
   wiki: Teleostei
+  image:
+    file: F de Castelnau-poissons - Diversity of Fishes (Composite Image).jpg
+    page: https://commons.wikimedia.org/wiki/File:F_de_Castelnau-poissons_-_Diversity_of_Fishes_(Composite_Image).jpg
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/F_de_Castelnau-poissons_-_Diversity_of_Fishes_%28Composite_Image%29.jpg/960px-F_de_Castelnau-poissons_-_Diversity_of_Fishes_%28Composite_Image%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    artist: Chiswick Chap ; Francis de Laporte de Castelnau
+    license: Public domain
+    license_url: ''
+    width: 2586
+    height: 2980
+    caption: Selection of paintings of teleost fish by Francis de Laporte de Castelnau from his Expédition dans
+      les parties centrales de l'Amérique du Sud, de Rio de Janeiro à Lima et de Lima au Para sous la direc
+    local: img/pages/actinopterygii/teleosts.webp
 - label: Saurichthys
   wiki: Saurichthys
+  image:
+    file: Saurichthys NGMC.jpg
+    page: https://commons.wikimedia.org/wiki/File:Saurichthys_NGMC.jpg
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Saurichthys_NGMC.jpg/960px-Saurichthys_NGMC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    artist: Jonathan Chen
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    width: 2592
+    height: 1728
+    caption: Fossil specimen of Saurichthys sp. on display at the Geological Museum of China.
+    local: img/pages/actinopterygii/saurichthys.webp
 sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Actinopterygii”. English Wikipedia, revision 1380779090 (accessed 2026-11-16).
@@ -35,5 +104,13 @@ curation:
   origin: ai-draft
   checked_by: ''
   checked_on: ''
-  notes: []
+  notes:
+  - 'CAPTION: rewrite the caption of ''hero'' after looking at the picture (Actinopterygii.jpg)'
+  - 'CAPTION: rewrite the caption of ''Bichirs'' after looking at the picture (Delhezi.JPG)'
+  - 'PICTURE: no free lead picture in the Wikipedia article ''Sturgeon''; choose one by hand'
+  - 'CAPTION: rewrite the caption of ''Gars'' after looking at the picture (Lepisosteus oculatus.jpg)'
+  - 'CAPTION: rewrite the caption of ''Bowfin'' after looking at the picture (Amia calva.png)'
+  - 'CAPTION: rewrite the caption of ''Teleosts'' after looking at the picture (F de Castelnau-poissons - Diversity
+    of Fishes (Composite Image).jpg)'
+  - 'CAPTION: rewrite the caption of ''Saurichthys'' after looking at the picture (Saurichthys NGMC.jpg)'
   reviews: []

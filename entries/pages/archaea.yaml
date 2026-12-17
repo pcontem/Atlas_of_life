@@ -14,21 +14,94 @@ intro:
 - 'Eukaryotes evolved from within the archaea: the Asgard group, proposed in 2017, is regarded as the closest relative
   of the first eukaryotic cell. Archaea living in the guts of humans and ruminants help digestion, and methane-producing
   species are used to make biogas and treat sewage.'
-hero: {}
+hero:
+  file: Archaea.png
+  page: https://commons.wikimedia.org/wiki/File:Archaea.png
+  url: https://upload.wikimedia.org/wikipedia/commons/a/ad/Archaea.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  artist: Maulucioni
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  width: 586
+  height: 804
+  caption: 'Composite image to illustrate the morphological diversity of Archaea. Left column, from top to bottom:
+    Methanosarcina barkeri ; Ignicoccus hospitalis with two smaller Nanoarchaeum equitans ; an Archae'
+  local: img/pages/archaea/hero.webp
 groups:
 - label: Halobacteria
   wiki: Halobacteria
+  image:
+    file: Halobacteria.jpg
+    page: https://commons.wikimedia.org/wiki/File:Halobacteria.jpg
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a1/Halobacteria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    artist: NASA
+    license: Public domain
+    license_url: ''
+    width: 280
+    height: 251
+    caption: Cluster of cells of Halobacterium sp. strain NRC-1
+    local: img/pages/archaea/halobacteria.webp
 - label: Methanogens
   wiki: Methanogen
+  image: {}
 - label: Thermoproteota
   wiki: Thermoproteota
+  image:
+    file: RT8-4.jpg
+    page: https://commons.wikimedia.org/wiki/File:RT8-4.jpg
+    url: https://upload.wikimedia.org/wikipedia/commons/4/46/RT8-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    artist: Xiangyux
+    license: Public domain
+    license_url: ''
+    width: 539
+    height: 558
+    caption: 'Cell of Sulfolobus infected by virus STSV1 observed under microscopy. Two spindle-shaped viruses were
+      being released from the host cell. The strain of Sulfolobus and STSV1 ( Sulfolobus tengchongensis '
+    local: img/pages/archaea/thermoproteota.webp
 - label: Nitrososphaerota
   wiki: Nitrososphaerota
+  image:
+    file: ThaspiviridaeFig1rv2.png
+    page: https://commons.wikimedia.org/wiki/File:ThaspiviridaeFig1rv2.png
+    url: https://upload.wikimedia.org/wikipedia/commons/6/62/ThaspiviridaeFig1rv2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    artist: Jong-Geol Kim, Khaled S. Gazi, Mart Krupovic, Sung-Keun Rhee
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    width: 347
+    height: 346
+    caption: Thaspiviridae , species Nitmarvirus NSV1 . Nitrosopumilus spindle-shaped virus 1 particles attached
+      to the surface of a host cell. Scale bar, 200 nm
+    local: img/pages/archaea/nitrososphaerota.webp
 - label: Asgard archaea
   node: asgard
   wiki: Asgard (archaea)
+  image:
+    file: Promethearchaeum syntrophicum.jpg
+    page: https://commons.wikimedia.org/wiki/File:Promethearchaeum_syntrophicum.jpg
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Promethearchaeum_syntrophicum.jpg/960px-Promethearchaeum_syntrophicum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    artist: Hiroyuki Imachi, Masaru K. Nobu,Nozomi Nakahara,Yuki Morono, Miyuki Ogawara, Yoshihiro Takaki, Yoshinori
+      Takano, Katsuyuki Uematsu, Tetsuro Ikuta, Motoo Ito, Yohei Matsui, Masayuki Miyazaki, Kazuyoshi
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    width: 2048
+    height: 2048
+    caption: MK-D1 cells producing long branching membrane protrusions. White arrows indicate large membrane vesicles.
+      Scale bar = 1 μm
+    local: img/pages/archaea/asgard-archaea.webp
 - label: Lokiarchaeota
   wiki: Lokiarchaeota
+  image:
+    file: Promethearchaeum syntrophicum.jpg
+    page: https://commons.wikimedia.org/wiki/File:Promethearchaeum_syntrophicum.jpg
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Promethearchaeum_syntrophicum.jpg/960px-Promethearchaeum_syntrophicum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    artist: Hiroyuki Imachi, Masaru K. Nobu,Nozomi Nakahara,Yuki Morono, Miyuki Ogawara, Yoshihiro Takaki, Yoshinori
+      Takano, Katsuyuki Uematsu, Tetsuro Ikuta, Motoo Ito, Yohei Matsui, Masayuki Miyazaki, Kazuyoshi
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0
+    width: 2048
+    height: 2048
+    caption: MK-D1 cells producing long branching membrane protrusions. White arrows indicate large membrane vesicles.
+      Scale bar = 1 μm
+    local: img/pages/archaea/lokiarchaeota.webp
 sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Archaea”. English Wikipedia, revision 1385819730 (accessed 2026-11-16).
@@ -38,5 +111,12 @@ curation:
   origin: ai-draft
   checked_by: ''
   checked_on: ''
-  notes: []
+  notes:
+  - 'CAPTION: rewrite the caption of ''hero'' after looking at the picture (Archaea.png)'
+  - 'CAPTION: rewrite the caption of ''Halobacteria'' after looking at the picture (Halobacteria.jpg)'
+  - 'PICTURE: no free lead picture in the Wikipedia article ''Methanogen''; choose one by hand'
+  - 'CAPTION: rewrite the caption of ''Thermoproteota'' after looking at the picture (RT8-4.jpg)'
+  - 'CAPTION: rewrite the caption of ''Nitrososphaerota'' after looking at the picture (ThaspiviridaeFig1rv2.png)'
+  - 'CAPTION: rewrite the caption of ''Asgard archaea'' after looking at the picture (Promethearchaeum syntrophicum.jpg)'
+  - 'CAPTION: rewrite the caption of ''Lokiarchaeota'' after looking at the picture (Promethearchaeum syntrophicum.jpg)'
   reviews: []
