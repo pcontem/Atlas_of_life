@@ -763,3 +763,32 @@ Still open:
   tree-outline node in Chiroptera.
 - Wikipedia: 16 vernacular category names did not exist (Category:Horseshoe bats, Vesper bats…); 265 genus articles were
   still found through the others. Fix `sources.yaml` before a census re-run.
+
+## Eulipotyphla volume (2026-12-17, overnight)
+
+- 324 genus entries (60 living, 264 extinct) written **from the data alone** (`draft_genera.py fill`): authority, ages,
+  species, formations, sources, up to six suggested images (unreviewed) and silhouettes; summary, size, holotype, material and
+  biology are PENDING. Next: rewrite the famous and unusual genera first (registry NEXT), and run gbif.yml for the
+  distribution of the living genera. 100 suggested range-map images were dropped.
+- Scope: hedgehogs and gymnures, shrews, moles and desmans, solenodons, nesophontids and the extinct families PBDB keeps in
+  the order; 27 clades. Soricomorpha (paraphyletic) and Erinaceomorpha (merged into the order) are not used. Subfamilies
+  from PBDB subfamilies and tribes: Erinaceinae, Galericinae (PBDB Hylomyinae genera stay at family level), Brachyericinae;
+  Soricinae, Crocidurinae, Heterosoricinae, Crocidosoricinae, Limnoecinae (Allosoricini, Oligosoricini, Scutisoricini and
+  Soricolestinae genera at family level); Talpinae (with the desmans, following the cited revision; PBDB: Desmaninae) and
+  Uropsilinae; New World moles (Scalopini, Condylurini) at family level until Scalopinae gets an entry.
+- Families without an entry (Changlelestidae, Vastanidae, Chambelestidae, PBDB "Erinaceoidae") and genera with no family:
+  Eulipotyphla incertae sedis (22 genera). Nyctitheriidae and the apternodontid–geolabidid families sit directly in the
+  order; their affinities are debated.
+- **Amphilemurids** (PBDB: Macroscelidea; Hooker and Russell 2012) were held in `not_written.yaml` by the Afrotheria volume
+  for a later placental volume; the cited Amphilemuridae revision puts them at the base of Eulipotyphla, so ten genera were
+  released and harvested here (merge run 3). Adapisorex and the louisinids/apheliscids stay in not_written (Afrotheria).
+- **Pantolestids** (24 genera): PBDB lists them under Eulipotyphla, but they belong to the order Pantolesta; in
+  `not_written.yaml` (other volume) for a later volume with the rest of Ferae (pangolins, palaeanodonts, hyaenodonts,
+  oxyaenids).
+- Corrected flags: *Macrocranion* (living in the data; an Eocene genus) and *Nesophontes* (historically extinct) are not
+  living.
+- PBDB junior synonyms whose senior genus has an entry are in `excluded.yaml` (87, *Desman* included). Living genera that
+  PBDB sinks but the Catalogue of Life and Wikipedia accept (Atopogale, Congosorex, Euroscaptor, Neohylomys, Neotetracus,
+  Paraechinus) are written, with the disagreement in their notes.
+- GBIF has no backbone taxon Eulipotyphla (doubtful names were not checked against GBIF); 18 Wikipedia category names did
+  not exist. Fix `sources.yaml` (families or orders as clades) before a census re-run.

@@ -1,0 +1,105 @@
+name: Aethomylos
+rank: genus
+parent: eulipotyphla
+incertae_sedis: true
+placement_note: 'Placed directly in Eulipotyphla: PBDB places it in Eulipotyphla without a family; its family is
+  not settled.'
+authority: Novacek 1976
+type_species: Aethomylos simplicidens
+type_species_note: The only valid species.
+summary: Aethomylos is an extinct genus from the Ypresian–Bartonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 51.1
+  last_ma: 39.7
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 18
+  note: ''
+species:
+- name: Aethomylos simplicidens
+  authority: Novacek 1976
+  first_ma: 51.1
+  last_ma: 39.7
+  interval: Ypresian–Bartonian
+  reference: original description
+formations:
+- formation: Friars
+  group: La Jolla
+  members: [Lower Tongue, Upper Tongue]
+  country: United States
+  regions: [California]
+  interval: Early Uintan
+  occurrences: 14
+  ma: [39.7, 45.9]
+  id: friars-united-states
+- formation: Green River
+  group: ''
+  members: [Douglas Creek]
+  country: United States
+  regions: [Utah]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: green-river-united-states
+- formation: Santiago
+  group: ''
+  members: [upper]
+  country: United States
+  regions: [California]
+  interval: Late Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: santiago-united-states
+- formation: Stadium
+  group: ''
+  members: [upper]
+  country: United States
+  regions: [California]
+  interval: Early Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: stadium-united-states
+- formation: Mission Valley
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Early Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: mission-valley-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3af82895-2953-428d-b529-f229231ab69f/vector.svg
+  png: https://images.phylopic.org/images/3af82895-2953-428d-b529-f229231ab69f/raster/512x299.png
+  page: https://www.phylopic.org/images/3af82895-2953-428d-b529-f229231ab69f
+  attribution: Reverie
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Nesophontes edithae
+  matched: Eulipotyphla
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. J. Novacek. 1976. Early Tertiary Vertebrate Faunas, Vieja Group, Trans-Pecos Texas: Insectivora. Pearce-Sellards
+    Series 23'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aethomylos (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aethomylos
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

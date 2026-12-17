@@ -1,0 +1,88 @@
+name: Soricella
+rank: genus
+parent: crocidosoricinae
+incertae_sedis: false
+placement_note: ''
+authority: Doben-Florin 1964
+type_species: Soricella discrepans
+type_species_note: The only valid species.
+summary: Soricella is an extinct genus of Soricidae from the Aquitanian–Serravallian of Germany, Spain, Switzerland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 11.63
+  early_interval: Aquitanian
+  late_interval: Serravallian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Soricella discrepans
+  authority: Doben-Florin 1964
+  first_ma: 22.4
+  last_ma: 11.63
+  interval: Aquitanian–Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg, Bavaria]
+  interval: MN 2–MN 4
+  occurrences: 6
+  ma: [15.98, 22.4]
+  id:
+  - unnamed-petersbuch-2-germany
+  - unnamed-stubersheim-3-germany
+  - unnamed-wintershof-west-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: [Zaragoza]
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: unnamed-artesilla-villafeliche-spain
+- formation: Lower Freshwater Molasse
+  group: ''
+  members: []
+  country: Switzerland
+  regions: [Fribourg]
+  interval: Agenian
+  occurrences: 1
+  ma: [20.0, 23.04]
+  id: lower-freshwater-molasse-switzerland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/vector.svg
+  png: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/raster/512x266.png
+  page: https://www.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb
+  attribution: Becky Barnes
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sorex araneus
+  matched: Soricidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Soricella (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Soricella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

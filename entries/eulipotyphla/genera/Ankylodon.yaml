@@ -1,0 +1,120 @@
+name: Ankylodon
+rank: genus
+parent: amphilemuridae
+incertae_sedis: false
+placement_note: ''
+authority: Patterson and McGrew 1937
+type_species: ''
+type_species_note: ''
+summary: Ankylodon is an extinct genus of Amphilemuridae from the Lutetian–Chattian of Canada, United States with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 45.9
+  last_ma: 24.7
+  early_interval: Lutetian
+  late_interval: Chattian
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Ankylodon annectens
+  authority: Patterson and McGrew 1937
+  first_ma: 33.9
+  last_ma: 24.7
+  interval: Rupelian–Chattian
+  reference: ''
+- name: Ankylodon progressus
+  authority: Galbreath 1953
+  first_ma: 37
+  last_ma: 31.8
+  interval: Priabonian–Rupelian
+  reference: ''
+formations:
+- formation: Wagon Bed ("Tepee Trail")
+  group: ''
+  members: [lower Hendry Ranch, upper Hendry Ranch]
+  country: United States
+  regions: [Wyoming]
+  interval: Uintan–Duchesnean
+  occurrences: 4
+  ma: [37.0, 45.9]
+  id: wagon-bed-united-states
+- formation: White River
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Chadronian
+  occurrences: 3
+  ma: [33.9, 37.0]
+  id: white-river-united-states
+- formation: Chadron
+  group: ''
+  members: [Big Cottonwood Creek, Chalky Buttes]
+  country: United States
+  regions: [Nebraska, North Dakota]
+  interval: Chadronian–Orellan
+  occurrences: 3
+  ma: [31.8, 37.0]
+  id: chadron-united-states
+- formation: Cypress Hills
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Chadronian
+  occurrences: 2
+  ma: [33.9, 37.0]
+  id: cypress-hills-canada
+- formation: Brule
+  group: White River
+  members: [Cedar Creek]
+  country: United States
+  regions: [Colorado]
+  interval: Orellan
+  occurrences: 2
+  ma: [31.8, 33.9]
+  id: brule-united-states
+- formation: Unnamed unit
+  group: Arikaree
+  members: []
+  country: United States
+  regions: [Nebraska, Wyoming]
+  interval: Orellan–Geringian
+  occurrences: 2
+  ma: [24.7, 33.9]
+  id: [arikaree-group-united-states, unnamed-cedar-ridge-united-states]
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a97aaed2-f3b1-4c87-9aa9-c3abf67f7e1a/vector.svg
+  png: https://images.phylopic.org/images/a97aaed2-f3b1-4c87-9aa9-c3abf67f7e1a/raster/512x297.png
+  page: https://www.phylopic.org/images/a97aaed2-f3b1-4c87-9aa9-c3abf67f7e1a
+  attribution: DagdaMor (original drawing)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Pholidocercus hassiacus
+  matched: Amphilemuridae
+  genus_level: false
+sources:
+- kind: original
+  text: B. Patterson and P. O. McGrew. 1937. A soricid and two erinaceids from the White River Oligocene [Colorado].
+    Field Museum of Natural History, Geological Series 6(18):245-272
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ankylodon (downloaded 2026-12-17).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ankylodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

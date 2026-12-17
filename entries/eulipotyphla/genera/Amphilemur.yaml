@@ -1,0 +1,86 @@
+name: Amphilemur
+rank: genus
+parent: amphilemuridae
+incertae_sedis: false
+placement_note: ''
+authority: Heller 1935
+type_species: Amphilemur eocaenicus
+type_species_note: The only valid species.
+summary: Amphilemur is an extinct genus of Amphilemuridae from the Lutetian–Priabonian of Germany, Switzerland,
+  United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 33.9
+  early_interval: Lutetian
+  late_interval: Priabonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Amphilemur eocaenicus
+  authority: Heller 1935
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Wagon Bed ("Tepee Trail")
+  group: ''
+  members: [upper Hendry Ranch]
+  country: United States
+  regions: [Wyoming]
+  interval: Duchesnean
+  occurrences: 1
+  ma: [37.0, 39.7]
+  id: wagon-bed-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Switzerland
+  regions: [Solothurn]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: unnamed-gosgen-canal-switzerland
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Sachsen-Anhalt]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: unnamed-geiseltal-mittelkohle-zone-i-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a97aaed2-f3b1-4c87-9aa9-c3abf67f7e1a/vector.svg
+  png: https://images.phylopic.org/images/a97aaed2-f3b1-4c87-9aa9-c3abf67f7e1a/raster/512x297.png
+  page: https://www.phylopic.org/images/a97aaed2-f3b1-4c87-9aa9-c3abf67f7e1a
+  attribution: DagdaMor (original drawing)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Pholidocercus hassiacus
+  matched: Amphilemuridae
+  genus_level: false
+sources:
+- kind: original
+  text: J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Amphilemur (downloaded 2026-12-17).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amphilemur
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

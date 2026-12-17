@@ -1,0 +1,77 @@
+name: Quyania
+rank: genus
+parent: talpinae
+incertae_sedis: false
+placement_note: ''
+authority: Storch and Qiu 1983
+type_species: Quyania chowi
+type_species_note: The only valid species.
+summary: Quyania is an extinct genus of Talpidae from the Langhian–Piacenzian of China, Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 2.58
+  early_interval: Langhian
+  late_interval: Piacenzian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Quyania chowi
+  authority: Storch and Qiu 1983
+  first_ma: 11.63
+  last_ma: 2.58
+  interval: Tortonian–Piacenzian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Late Miocene–Pliocene
+  occurrences: 3
+  ma: [2.58, 11.63]
+  id: [unnamed-bilike-china, unnamed-ertemte-2-china]
+- formation: Tagay Khalagay
+  group: ''
+  members: []
+  country: Russia
+  regions: [Irkutsk]
+  interval: MN 5
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: tagay-khalagay-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/09ca6201-fd21-4d68-b0d0-af649c74d3cc/vector.svg
+  png: https://images.phylopic.org/images/09ca6201-fd21-4d68-b0d0-af649c74d3cc/raster/700x1536.png
+  page: https://www.phylopic.org/images/09ca6201-fd21-4d68-b0d0-af649c74d3cc
+  attribution: Guillaume Dera
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Urotrichus talpoides
+  matched: Talpidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'G. Storch and Z. Qiu. 1983. The Neogene mammalian faunas of Ertemte and Harr Obo in Inner Mongolia (Nei
+    Mongol), China. – 2. Moles – Insectivora: Talpidae. Senckenbergiana lethaea 64(2/4):89-127'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Quyania (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Quyania
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

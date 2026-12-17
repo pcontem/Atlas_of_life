@@ -1,0 +1,111 @@
+name: Diacodon
+rank: genus
+parent: eulipotyphla
+incertae_sedis: true
+placement_note: 'Placed directly in Eulipotyphla: PBDB places it in Erinaceomorpha without a family; its family
+  is not settled.'
+authority: Cope 1875
+type_species: ''
+type_species_note: ''
+summary: Diacodon is an extinct genus from the Danian–Ypresian of Canada, United States with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 63.4
+  last_ma: 51.1
+  early_interval: Danian
+  late_interval: Ypresian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Diacodon alticuspis
+  authority: Cope 1875
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+- name: Diacodon puercensis
+  authority: (Matthew 1918)
+  first_ma: 63.4
+  last_ma: 57.5
+  interval: Danian–Thanetian
+  reference: ''
+formations:
+- formation: Nacimiento
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Torrejonian
+  occurrences: 5
+  ma: [60.9, 63.4]
+  id: nacimiento-united-states
+- formation: Fort Union
+  group: ''
+  members: [Overland]
+  country: United States
+  regions: [Wyoming]
+  interval: Torrejonian–Tiffanian
+  occurrences: 3
+  ma: [57.5, 63.4]
+  id: fort-union-united-states
+- formation: Paskapoo
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Ti1
+  occurrences: 1
+  ma: [57.5, 60.9]
+  id: paskapoo-canada
+- formation: DeBeque
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: debeque-united-states
+- formation: San Jose
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: san-jose-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/vector.svg
+  png: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/raster/512x266.png
+  page: https://www.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb
+  attribution: Becky Barnes
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sorex araneus
+  matched: Erinaceomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: E. D. Cope. 1875. Systematic Catalogue of Vertebrata of the Eocene of New Mexico, Collected in 1874. Geographical
+    Explorations and Surveys West of the 100th Meridian, Engineer Department, U. S. Army
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Diacodon (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diacodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; type species; summary written from the data alone;
+    to be rewritten from the sources; holotype; material; biology; completeness.'
+  reviews: []

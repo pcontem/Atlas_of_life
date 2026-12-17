@@ -1,0 +1,77 @@
+name: Oncocherus
+rank: genus
+parent: erinaceidae
+incertae_sedis: false
+placement_note: ''
+authority: Scott 2006
+type_species: Oncocherus krishtalkai
+type_species_note: The only valid species.
+summary: Oncocherus is an extinct genus of Erinaceidae from the Selandian–Thanetian of Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 60.9
+  last_ma: 57.5
+  early_interval: Selandian
+  late_interval: Thanetian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Oncocherus krishtalkai
+  authority: Scott 2006
+  first_ma: 60.9
+  last_ma: 57.5
+  interval: Selandian–Thanetian
+  reference: original description
+formations:
+- formation: Paskapoo
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Tiffanian
+  occurrences: 2
+  ma: [57.5, 60.9]
+  id: paskapoo-canada
+- formation: Ravenscrag
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Ti4
+  occurrences: 1
+  ma: [57.5, 60.9]
+  id: ravenscrag-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b107eb06-290a-48b8-8bca-d4cae8392119/vector.svg
+  png: https://images.phylopic.org/images/b107eb06-290a-48b8-8bca-d4cae8392119/raster/512x283.png
+  page: https://www.phylopic.org/images/b107eb06-290a-48b8-8bca-d4cae8392119
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Hylomys suillus
+  matched: Erinaceidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. S. Scott. 2006. A new erinaceid (Mammalia, Insectivora) from the Late Paleocene of western Canada. Canadian
+    Journal of Earth Sciences 43(11):1695-1709
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oncocherus (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oncocherus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

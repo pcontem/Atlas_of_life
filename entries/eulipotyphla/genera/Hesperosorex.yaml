@@ -1,0 +1,76 @@
+name: Hesperosorex
+rank: genus
+parent: soricinae
+incertae_sedis: false
+placement_note: ''
+authority: Hibbard 1957
+type_species: Hesperosorex lovei
+type_species_note: The only valid species.
+summary: Hesperosorex is an extinct genus of Soricidae from the Aquitanian–Messinian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Hesperosorex lovei
+  authority: Hibbard 1957
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: original description
+formations:
+- formation: Juntura
+  group: ''
+  members: []
+  country: United States
+  regions: [Oregon]
+  interval: Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: juntura-united-states
+- formation: Teewinot
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: teewinot-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/vector.svg
+  png: https://images.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb/raster/512x266.png
+  page: https://www.phylopic.org/images/822c549b-b29b-47eb-9fe3-dc5bbb0abccb
+  attribution: Becky Barnes
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Sorex araneus
+  matched: Soricidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hesperosorex (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hesperosorex
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

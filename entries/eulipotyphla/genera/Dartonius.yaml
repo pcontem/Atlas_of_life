@@ -1,0 +1,69 @@
+name: Dartonius
+rank: genus
+parent: eulipotyphla
+incertae_sedis: true
+placement_note: 'Placed directly in Eulipotyphla: PBDB groups it in Erinaceoidae (erinaceomorph) without a family;
+  its family is not settled.'
+authority: Novacek et al. 1985
+type_species: Dartonius jepseni
+type_species_note: The only valid species.
+summary: Dartonius is an extinct genus of Erinaceoidae from the Ypresian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 51.1
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Dartonius jepseni
+  authority: (McKenna 1960)
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Wasatch
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Wasatchian
+  occurrences: 2
+  ma: [51.1, 56.0]
+  id: wasatch-united-states
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: M. J. Novacek, T. M. Bown, and D. Schankler. 1985. On the classification of early Tertiary Erinaceomorpha
+    (Insectivora, Mammalia). American Museum Novitates 2813:1-22
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dartonius (downloaded 2026-12-16).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dartonius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
