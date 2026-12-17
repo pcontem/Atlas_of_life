@@ -218,12 +218,18 @@ def main():
     timescale = [dict(name=r[0], type=r[1], base=r[2], top=r[3], parent=r[4], no=r[5], color=r[6]) for r in ts["records"]]
     formations, paleo = formations_to_site(genera)
     home = load(ENTRIES / "home.yaml") if (ENTRIES / "home.yaml").exists() else None
+    # group pages in the style of the start page (entries/pages/<node>.yaml), shown on top of that node's entry
+    pages = {}
+    for pp in sorted((ENTRIES / "pages").glob("*.yaml")):
+        pg = load(pp)
+        pages[pg["node"]] = {k: pg[k] for k in ("title", "lead", "intro", "hero", "groups", "sources") if k in pg}
+        pages[pg["node"]]["cur"] = {k: v for k, v in (pg.get("curation") or {}).items() if k != "notes"}
     m = max(metas, key=lambda x: str(x["built"]))
     media_cfg = json.loads((ROOT / "media/config.json").read_text()) if (ROOT / "media/config.json").exists() else {}
     base = (media_cfg.get("base_url") or "").strip()
     data = dict(media_base=base + ("/" if base and not base.endswith("/") else ""),meta=dict(title="Atlas of Life", group=", ".join(x["title"] for x in metas), built=m["built"],
                           method=m["method"]),
-                clades=clades, genera=genera, excluded=excluded, formations=formations, paleo=paleo, home=home,
+                clades=clades, genera=genera, excluded=excluded, formations=formations, paleo=paleo, home=home, pages=pages,
                 timescale=timescale, timescale_source=ts["reference"] + " Via " + ts["source"] + ".")
     # Genus spotlight weights (scripts/spotlight.py, data/spotlight.yaml): sp = how often a genus is drawn, sg = its group
     sys.path.insert(0, str(ROOT / "scripts"))

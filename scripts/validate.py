@@ -531,6 +531,40 @@ def check_home():
             err("H3", f"home group {g.get('label')}", f"node '{g.get('node')}' is not in the tree")
 
 
+def check_pages():
+    """H rules for the group pages (entries/pages/<node>.yaml), the start page's layout applied to one group: same text,
+    picture and source rules as entries/home.yaml; `node` and every card's `node` (optional) are tree nodes."""
+    known = {n[0] for n in json.loads((ROOT / "data/tree/backbone.json").read_text())}
+    known |= {p.stem for p in (ROOT / "entries").glob("*/clades/*.yaml")} | {p.stem for p in (ROOT / "entries").glob("*/genera/*.yaml")}
+    for p in sorted((ROOT / "entries/pages").glob("*.yaml")):
+        h = yaml.safe_load(p.read_text())
+        w = f"page {p.stem}"
+        if h.get("node") != p.stem:
+            err("H1", w, "node must equal the file name")
+        if h.get("node") not in known:
+            err("H3", w, f"node '{h.get('node')}' is not in the tree")
+        if not h.get("title") or not h.get("lead") or not h.get("intro"):
+            err("H1", w, "needs title, lead and intro")
+        check_sources(w, h.get("sources"), need_original=False)
+        check_curation(w, h.get("curation"))
+        for i in [h.get("hero")] + [g.get("image") for g in h.get("groups") or []]:
+            if not (i or {}).get("local"):
+                continue  # picture still to fetch (scripts/fetch/page_media.py) or refused: the card shows no picture
+            wi = f"{w} image {i.get('file')}"
+            for k in ("page", "artist", "license", "caption"):
+                if not i.get(k):
+                    err("H2", wi, f"missing {k}")
+            if not LICENSE_OK.match(i.get("license") or ""):
+                err("H2", wi, f"licence '{i.get('license')}' not allowed")
+            if i.get("local") not in MEDIA:
+                err("H2", wi, f"image not in media/manifest.json: {i.get('local')}")
+        for g in h.get("groups") or []:
+            if not g.get("label"):
+                err("H1", w, "every group card needs a label")
+            if g.get("node") and g["node"] not in known:
+                err("H3", f"{w} card {g.get('label')}", f"node '{g['node']}' is not in the tree")
+
+
 def main():
     args = set(sys.argv[1:])
     backbone = {n[0]: n for n in json.loads((ROOT / "data/tree/backbone.json").read_text())}
@@ -543,6 +577,7 @@ def main():
         genus_forms += [(g["name"], g.get("formations") or []) for g in genera.values()]
     check_formations(genus_forms)
     check_home()
+    check_pages()
     for n, vs in all_names.items():
         if len(vs) > 1 or n in backbone:
             err("G1", f"genus {n}", "name appears more than once in the atlas")
