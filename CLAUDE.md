@@ -25,6 +25,7 @@ The word for a page about a taxon is **entry** (never "ficha").
 | `entries/<volume>/excluded.yaml` | names left out (nomina dubia etc.) and why | yes |
 | `entries/formations/<id>.yaml` | one geological formation (a place in Biota mode), shared by all volumes | **yes** (prose); PBDB fields via script |
 | `entries/home.yaml` | the start page ("Life on Earth"): intro text, sources, group pictures with credits | yes |
+| `entries/pages/<node>.yaml` | **group page** in the start page's layout for one tree node (lead, intro, hero, subgroup cards, sources), drawn on top of that node's entry; pictures filled by `scripts/fetch/page_media.py` (media-fetch.yml) | yes |
 | `entries/<volume>/_volume.yaml` | volume root clade and where it attaches to the tree | rarely |
 | `data/tree/backbone.json` | tree-of-life nodes that are not entries yet | rarely |
 | `data/raw/` | downloads from PBDB, Wikipedia, Commons, PhyloPic (provenance); `timescale/` = ICS chart v2024/12 via PBDB | **never** |
@@ -432,6 +433,16 @@ id, `label`, `image` with `file`, `page`, `artist`, `license`, `license_url`, `c
 the media store; **H3 E** every group node exists in the tree. Facts in the text follow §3 like any
 entry (sources: fixed Wikipedia revisions or literature).
 
+### 4.10 Group pages (`entries/pages/<node>.yaml`, owner 2026-12-17)
+
+The start page's layout applied to one group of the tree (the 19 groups of the start page's grid first): `node` (= file
+name, a tree node), `title`, `wiki` (article whose lead picture is the hero), `lead`, `intro` (paragraphs in our own words),
+`hero`, `groups` (cards: `label`, optional `node` = tree node the card opens, `wiki` = article whose lead picture the card
+shows, or a chosen `image.file`), `sources`, `curation`. Same rules as §4.9 (**H1–H3**); a card or hero without `local` has no
+picture yet. Pictures: `scripts/fetch/page_media.py` (run by media-fetch.yml) takes the free lead picture of the `wiki` article
+(or the given `file`), checks the Commons licence (I3), stores WebP in `img/pages/<node>/`; captions are then rewritten after a
+visual check. Museum models and maps are not used here either.
+
 ## 5. Workflow: from a request to a commit
 
 Every request follows these steps. Do not skip validation or the visual check.
@@ -477,7 +488,7 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   and "Excluded names" (`#excluded`). Clicking the title returns to the start page.
 - **Start page** = the root of the tree ("Life", `#vida`): "Life on Earth" — lead, a short sourced
   introduction, a hero picture, links to the three modes, counts, and a grid of pictures of very
-  different groups (bacteria to mammals); each card opens that group in the tree. Sources and
+  different groups (bacteria to mammals); each card opens that group: its entry, topped by its group page (§4.10) when it has one. Sources and
   picture credits at the bottom. Content from `entries/home.yaml`.
 - **One selection shared by all views** (`cur` in `core.js`): the entry being read is the node
   highlighted in the Tree of life and the focus of the Timeline, and vice versa. Switching mode keeps it.

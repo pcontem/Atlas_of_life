@@ -70,7 +70,8 @@ function distCard(d){
   return h}
 
 /* ---------- genus entry ---------- */
-function renderFicha(id){const n=byId[id];if(id==="vida"&&D.home)return renderHome();if(!n.ficha)return renderBasic(id);if(n.type==="clade")return n.scope==="tree"||allGenera(id).some(g=>!g.ficha)?renderTreeClade(id):renderClade(id); // a volume still being written keeps the outline view until all its genera have entries
+function renderFicha(id){renderEntry(id);if(id!=="vida"&&D.pages&&D.pages[id]&&cur===id)groupPage(id)} // group pages (home.js) on top of the entry
+function renderEntry(id){const n=byId[id];if(id==="vida"&&D.home)return renderHome();if(!n.ficha)return renderBasic(id);if(n.type==="clade")return n.scope==="tree"||allGenera(id).some(g=>!g.ficha)?renderTreeClade(id):renderClade(id); // a volume still being written keeps the outline view until all its genera have entries
   
   if(!n.full){$("#view").innerHTML=`<div class="empty">Loading <i>${esc(n.name)}</i>…</div>`;
     loadGenus(id).then(()=>{if(cur===id&&view==="tree")renderFicha(id)}).catch(()=>{if(cur===id)$("#view").innerHTML=`<div class="empty">Could not load the entry of <i>${esc(n.name)}</i>.</div>`});return}

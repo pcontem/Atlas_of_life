@@ -29,6 +29,7 @@ jobs:
           [ -z "$VOL" ] && [ -f media/fetch_request.json ] && VOL=$(python3 -c "import json;print(json.load(open('media/fetch_request.json')).get('volume',''))")
           python3 scripts/media.py pull missing-ok
           python3 scripts/media.py fetch $VOL
+          python3 scripts/fetch/page_media.py
           python3 scripts/fmt.py
           python3 scripts/media.py push
           python3 scripts/fetch/gplates.py || echo "::warning::some palaeo-positions are still missing; run media-fetch again"
