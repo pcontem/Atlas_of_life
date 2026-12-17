@@ -1,0 +1,91 @@
+name: Homacodon
+rank: genus
+parent: artiodactyla
+incertae_sedis: true
+placement_note: PBDB family Homacodontidae, not used as a clade in the atlas; placed in Artiodactyla pending a revision
+  of the family.
+authority: Marsh 1872
+type_species: ''
+type_species_note: ''
+summary: Homacodon is an extinct genus of Homacodontidae from the Ypresian–Bartonian of United States with 3 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 51.1
+  last_ma: 39.7
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 15
+  note: ''
+species:
+- name: Homacodon priscus
+  authority: Marsh 1894
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Homacodon pucillus
+  authority: Marsh 1894
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Homacodon vagans
+  authority: Marsh 1872
+  first_ma: 51.1
+  last_ma: 39.7
+  interval: Ypresian–Bartonian
+  reference: ''
+formations:
+- formation: Bridger
+  group: ''
+  members: [Turtle Bluff, lower, upper]
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian–Early Uintan
+  occurrences: 14
+  ma: [39.7, 51.1]
+  id: bridger-united-states
+- formation: Washakie
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: washakie-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/vector.svg
+  png: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/raster/512x237.png
+  page: https://www.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anoplotherium commune
+  matched: Artiodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: O. C. Marsh. 1872. Preliminary description of new Tertiary mammals. Part I. American Journal of Science
+    4(20):122-128
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Homacodon (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Homacodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

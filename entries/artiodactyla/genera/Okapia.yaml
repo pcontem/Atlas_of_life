@@ -1,0 +1,121 @@
+name: Okapia
+rank: genus
+parent: giraffidae
+incertae_sedis: false
+placement_note: ''
+authority: Lankester 1901
+type_species: Okapia johnstoni
+type_species_note: The only valid species.
+summary: Okapia is a living genus of Giraffidae known from the species Okapia johnstoni.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 0
+  early_interval: Zanclean
+  late_interval: Holocene
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Okapia johnstoni
+  authority: Sclater 1901
+  first_ma: 2.58
+  last_ma: 0
+  interval: Gelasian–Holocene
+  reference: original description
+formations:
+- formation: Olduvai
+  group: ''
+  members: []
+  country: Tanzania
+  regions: []
+  interval: Gelasian–Calabrian
+  occurrences: 3
+  ma: [0.774, 2.58]
+  id: olduvai-tanzania
+- formation: Kanapoi
+  group: ''
+  members: []
+  country: Kenya
+  regions: [Turkana District]
+  interval: Zanclean
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: kanapoi-kenya
+- formation: Unnamed unit
+  group: ''
+  members: [Unit Matupi II]
+  country: DR Congo
+  regions: []
+  interval: Pleistocene–Holocene
+  occurrences: 1
+  ma: [0.0, 2.58]
+  id: unnamed-matupi-cave-unit-matupi-i-dr-congo
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 5
+  gbif_key: 2441206
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Okapi (Okapia johnstoni) 2009-04-04 04.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/0/0e/Okapi_%28Okapia_johnstoni%29_2009-04-04_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Okapi_(Okapia_johnstoni)_2009-04-04_04.jpg
+  artist: derekkeats
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  date: '2009-04-04'
+  caption: Okapia
+  width: 587
+  height: 768
+  review: unreviewed
+  local: img/gallery/Okapia_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/44eea793-5a86-4801-ac56-0962e62491d8/vector.svg
+  png: https://images.phylopic.org/images/44eea793-5a86-4801-ac56-0962e62491d8/raster/512x342.png
+  page: https://www.phylopic.org/images/44eea793-5a86-4801-ac56-0962e62491d8
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Okapia johnstoni
+  matched: Okapia
+  genus_level: true
+  w: 512
+  h: 342
+sources:
+- kind: original
+  text: A. Hassanin and E. J. P. Douzery. 2003. Molecular and morphological phylogenies of Ruminantia and the alternative
+    position of the Moschidae. Systematic Biology 52(2):206-228
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Okapia (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Okapia
+- kind: database
+  text: Catalogue of Life, latest release — Okapia Lankester, 1901 and its accepted living species (downloaded 2026-12-15).
+  url: https://www.catalogueoflife.org/data/taxon/67H6
+- kind: encyclopedia
+  text: Wikipedia contributors. “Okapi”. English Wikipedia, revision 1389119103.
+  url: https://en.wikipedia.org/w/index.php?title=Okapi&oldid=1389119103
+- kind: database
+  text: GBIF.org — occurrence records of Okapia per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2441206
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

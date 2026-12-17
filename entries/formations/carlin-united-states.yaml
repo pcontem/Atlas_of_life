@@ -3,19 +3,20 @@ name: Carlin
 rank: formation
 group: ''
 country: United States
-regions: [Nevada]
+regions: [Arizona, Idaho, Kansas, Nebraska, Nevada, South Dakota, Texas]
 location:
   lat: 40.7
   lng: -116.1
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 18.5
-  last_ma: 12.5
+  first_ma: 23.04
+  last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [not reported]
-pbdb_collections: ['18866']
-includes: []
+pbdb_collections: ['18840', '18866']
+includes:
+- PBDB collection “Carlin” has no formation but is a locality of the Carlin.
 summary: ''
 paleoenvironment: ''
 sources:

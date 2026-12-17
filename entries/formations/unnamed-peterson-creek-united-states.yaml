@@ -7,15 +7,16 @@ regions: [Florida, Idaho, Montana, Nebraska, South Dakota, Washington, Wyoming]
 location:
   lat: 45.0
   lng: -113.6
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 29.5
   last_ma: 18.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: []
-pbdb_collections: ['17586']
-includes: []
+pbdb_collections: ['17584', '17586']
+includes:
+- PBDB collection “Peterson Creek (MV 7304)” has no formation but is a locality of the Peterson Creek Beds.
 summary: ''
 paleoenvironment: ''
 sources:

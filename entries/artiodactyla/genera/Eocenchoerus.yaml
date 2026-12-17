@@ -1,0 +1,68 @@
+name: Eocenchoerus
+rank: genus
+parent: suidae
+incertae_sedis: false
+placement_note: ''
+authority: Liu 2001
+type_species: Eocenchoerus savagei
+type_species_note: The only valid species.
+summary: Eocenchoerus is an extinct genus of Suidae from the Priabonian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eocenchoerus savagei
+  authority: Liu 2001
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Gongkang
+  group: ''
+  members: []
+  country: China
+  regions: [Guangxi]
+  interval: Late Eocene
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: gongkang-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0133f25d-e11e-4102-9e66-d907309ed1bf/vector.svg
+  png: https://images.phylopic.org/images/0133f25d-e11e-4102-9e66-d907309ed1bf/raster/512x324.png
+  page: https://www.phylopic.org/images/0133f25d-e11e-4102-9e66-d907309ed1bf
+  attribution: T. Michael Keesey (after Masteraah)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Babyrousa celebensis
+  matched: Suidae
+  genus_level: false
+sources:
+- kind: original
+  text: L.-P. Liu. 2001. Eocene suoids (Artiodactyla, Mammalia) from Bose and Yongle basins, China, and the classification
+    and evolution of the Paleogene suoids. Vertebrata PalAsiatica 39(2):115-128
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eocenchoerus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eocenchoerus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

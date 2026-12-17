@@ -681,6 +681,22 @@ Still open:
 - **Maps.** Removed: every map found among files named as maps or ranges and among PNG/SVG/GIF `photo` and `fossil` images.
   Not checked: JPEG maps with neutral file names, and PNG images of kind `life` or `skeletal`.
 
+## Carnivora volume (2026-12-16, overnight)
+
+- 728 genus entries written **from the data alone** (`draft_genera.py fill`): authority, ages, species, formations, sources, up
+  to six suggested images (unreviewed) and silhouettes; summary, size, holotype, material and biology are PENDING. Next:
+  rewrite the famous and unusual genera first (registry NEXT), and run gbif.yml for the distribution of the 151 living genera.
+- Scope: crown Carnivora with the stem carnivoramorphs (viverravids, "miacids"); hyaenodonts and oxyaenids stay in the tree
+  outline under Pan-Carnivora. PBDB junior synonyms whose senior genus has an entry are in `excluded.yaml` (185).
+- Doubtful (GBIF only; check and add with `"extra"`): Aecnocyon, Bestiopeda, Borocyon, Cams, Dormaalocyon, Neovulpavus,
+  Pararctotherium, Paratriisodon, Protictoides, Remiculus. *Dormaalocyon* stays as a tree-outline node in Carnivoramorpha.
+- Placement: subfamilies of Felidae, Canidae, Ursidae and Nimravidae from PBDB tribes and subfamilies; *Panthera* and
+  *Neofelis* in Pantherinae; other genera with only a family stay at family level. "Miacids" in Carnivoramorpha incertae
+  sedis; PBDB Aeluroidea/Feloidea genera without family in Feliformia incertae sedis; Mustelida genera without family in
+  Arctoidea incertae sedis; Subparictidae and Palaeogalidae genera incertae sedis. Barbourofelines are a subfamily of
+  Nimravidae (PBDB: family); amphicyonids a caniform family (PBDB: a subfamily of Canidae).
+- PBDB species without an authority year left out: *Felis youngi* Pei (curation note).
+
 ## Nightly pass of 2026-12-15
 
 - **Maps.** 23 more removed (JPEG and PNG of the two newest volumes, range maps filed as life restorations). The check used
@@ -690,3 +706,33 @@ Still open:
 - **Still thin in theropoda1-01:** Kurupi, Niebla, Thanos (wrong harvested page), Becklespinax, Pandoravenator, Saurophaganax
   (validity doubtful). Symptosuchus has no further source in the raw data.
 - **Spotlight:** 684 genera still to score (Perissodactyla and Cetacea).
+
+## Artiodactyla volume (2026-12-16, overnight)
+
+- 888 genus entries written **from the data alone** (`draft_genera.py fill`): authority, ages, species, formations, sources, up
+  to six suggested images (unreviewed) and silhouettes; summary, size, holotype, material and biology are PENDING. Next:
+  rewrite the famous and unusual genera first (registry NEXT), and run gbif.yml for the distribution of the 114 living genera.
+- Not written: *Babirusa* (vernacular spelling of *Babyrousa*) and *Blastoceros* (spelling of *Blastocerus*), in
+  `data/census/not_written.yaml`. PBDB junior synonyms whose senior genus has an entry are in `excluded.yaml`.
+- Doubtful (GBIF only; check and add with `"extra"`): Andrewsarchus, Eostyloceros, Harana, Jamous, Lophiochoerus,
+  Nemorhaedus, Scontromeryx. *Andrewsarchus* and six other old backbone genus nodes (Bothriogenys — flagged as a form taxon
+  by PBDB —, Shansitherium, Passalites, Andinocervus, Duboisia, Nilgiritragus) stay as tree-outline nodes in the volume clades.
+- Placement: genera with only a family in PBDB stay at family level (many bovids and cervids); subfamilies of Bovidae
+  follow PBDB's broad Antilopinae (hartebeests, reedbucks, duikers, impala inside it) and Caprinae. Families not used as
+  clades (Homacodontidae, Leptochoeridae, Tapirulidae, Robiacinidae, Gelocidae, Lophiomerycidae, Praetragulidae,
+  Bachitheriidae, Andegamerycidae, Hypisodontidae, Lagomerycidae, Hoplitomerycidae) sit in the nearest clade incertae sedis;
+  anthracotheres sit directly in Whippomorpha. Open question: Protoceratidae and Dromomerycidae kept at their broad level.
+- The Cetacea volume now attaches to the volume clade Whippomorpha (was the backbone node `artiodactyla__whippomorpha`).
+
+## Vernacular and non-taxon names removed (2026-12-16, owner)
+
+- Wikipedia-only names written by the Artiodactyla and Carnivora fills that are not genera: vernacular titles (Camel,
+  Gazelle, Reedbuck, Warthog, Wildebeest, Genet, Marten, Tayra, Weasel), tribe/subtribe names (Tragelaphini, Bubalina),
+  medical or parasite articles (Candidiasis, Thelaziasis, Dictyocaulus), a subgenus (Adenota) and two names with no
+  readable page (Garobunodon, Palaeopanthera): in `data/census/not_written.yaml`.
+- Junior synonyms moved to `excluded.yaml`: Catoblepas (Connochaetes), Lyncus (Lynx), Putorius (Mustela; authority not in
+  the harvested data — to fill), and in Afrotheria Mastodon (Mammut) and Hyrax (Procavia), whose Wikipedia articles are
+  about the vernacular names.
+- Kept after checking: Anthracohyus (synonymy with Anthracotherium rejected by Lihoreau and Ducrocq 2007), Cephalophorus
+  (recognised by Burgin et al. 2025), Pudella and Subulo (recent revisions of the brocket deer and pudus).
+- Check of the other volumes: only Mastodon and Hyrax were vernacular among their Wikipedia-only genera.

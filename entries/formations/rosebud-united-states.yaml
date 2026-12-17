@@ -9,10 +9,15 @@ regions:
 - Colorado
 - Florida
 - Idaho
+- Kansas
+- Louisiana
 - Montana
 - Nebraska
 - Nevada
+- New Mexico
 - North Dakota
+- Oklahoma
+- Oregon
 - South Dakota
 - Texas
 - Washington
@@ -20,18 +25,43 @@ regions:
 location:
   lat: 43.3
   lng: -102.5
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  basis: median of 23 PBDB collections that yielded the atlas genera
 age:
   first_ma: 29.5
   last_ma: 16.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet., coarse channel fill]
 lithology: [conglomerate]
-pbdb_collections: ['17447', '17448', '17460', '17461', '17462', '17706', '17745', '17747', '17748', '17749', '17878',
-  '69921']
+pbdb_collections:
+- '17447'
+- '17448'
+- '17452'
+- '17460'
+- '17461'
+- '17462'
+- '17533'
+- '17706'
+- '17745'
+- '17747'
+- '17748'
+- '17749'
+- '17751'
+- '17752'
+- '17753'
+- '17754'
+- '17755'
+- '17756'
+- '17827'
+- '17830'
+- '17831'
+- '17878'
+- '69921'
 includes:
+- PBDB collection “AMNH Rosebud 16” has no formation but is a locality of the Rosebud.
 - PBDB collection “AMNH Rosebud 1” has no formation but is a locality of the Rosebud.
+- PBDB collection “AMNH Rosebud 23” has no formation but is a locality of the Rosebud.
 - PBDB collection “AMNH Rosebud 2” has no formation but is a locality of the Rosebud.
+- PBDB collection “AMNH Rosebud 31” has no formation but is a locality of the Rosebud.
 - PBDB collection “AMNH Rosebud 32” has no formation but is a locality of the Rosebud.
 summary: ''
 paleoenvironment: ''

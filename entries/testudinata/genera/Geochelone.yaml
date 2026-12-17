@@ -216,8 +216,6 @@ formations:
   id:
   - ogallala-group-united-states
   - unnamed-aucilla-river-united-states
-  - unnamed-catalpa-creek-united-states
-  - unnamed-devil-s-nest-airstrip-united-states
   - unnamed-dry-cave-united-states
   - unnamed-eichelberger-cave-united-states
   - unnamed-friesenhahn-cave-united-states
@@ -225,7 +223,9 @@ formations:
   - unnamed-glad-tidings-united-states
   - unnamed-immense-journey-quarry-united-states
   - unnamed-kinsey-ranch-united-states
+  - unnamed-catalpa-creek-united-states
   - unnamed-quinlan-united-states
+  - unnamed-devil-s-nest-airstrip-united-states
   - unnamed-schulze-cave-layer-c3-united-states
 - formation: Koobi Fora
   group: ''
@@ -293,9 +293,9 @@ formations:
   ma: [2.58, 23.04]
   id:
   - unnamed-aups-bois-de-fabregues-france
-  - unnamed-cavaille-brickyard-france
-  - unnamed-cucuron-france
   - unnamed-mont-luberon-france
+  - unnamed-cucuron-france
+  - unnamed-cavaille-brickyard-france
 - formation: Unnamed unit
   group: ''
   members: []
@@ -457,7 +457,7 @@ formations:
   interval: Pleistocene
   occurrences: 2
   ma: [0.0117, 2.58]
-  id: [unnamed-san-pedro-cave-curacao, unnamed-tafelberg-santa-barbara-curacao]
+  id: [unnamed-tafelberg-santa-barbara-curacao, unnamed-san-pedro-cave-curacao]
 - formation: Olduvai
   group: ''
   members: []
@@ -905,7 +905,7 @@ distribution:
   introduced: []
   records: 477
   gbif_key: 2441849
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-14: human and machine observations; not counted:
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
     records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
     specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
@@ -1019,7 +1019,7 @@ sources:
   text: Wikipedia contributors. “Geochelone”. English Wikipedia, revision 1319561269.
   url: https://en.wikipedia.org/w/index.php?title=Geochelone&oldid=1319561269
 - kind: database
-  text: GBIF.org — occurrence records of Geochelone per country (GBIF occurrence search, downloaded 2026-12-14).
+  text: GBIF.org — occurrence records of Geochelone per country (GBIF occurrence search, downloaded 2026-12-16).
   url: https://www.gbif.org/species/2441849
 curation:
   status: draft

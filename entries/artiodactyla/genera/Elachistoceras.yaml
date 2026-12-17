@@ -1,0 +1,69 @@
+name: Elachistoceras
+rank: genus
+parent: bovinae
+incertae_sedis: false
+placement_note: ''
+authority: Thomas 1977
+type_species: Elachistoceras khauristanensis
+type_species_note: The only valid species.
+summary: Elachistoceras is an extinct genus of Bovidae from the Langhian–Serravallian of Pakistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 11.63
+  early_interval: Langhian
+  late_interval: Serravallian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Elachistoceras khauristanensis
+  authority: Thomas 1977
+  first_ma: 15.98
+  last_ma: 11.63
+  interval: Langhian–Serravallian
+  reference: original description
+formations:
+- formation: Chinji
+  group: Siwalik
+  members: []
+  country: Pakistan
+  regions: [Chakwal]
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: chinji-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/vector.svg
+  png: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/raster/512x360.png
+  page: https://www.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5
+  attribution: '[unknown]'
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Aepyceros melampus
+  matched: Bovidae
+  genus_level: false
+sources:
+- kind: original
+  text: K. Samiullah, R. Yasin, N. Bano, B. Rasool, M. S. Mubarik, R. M. Fazal, S. Mahboob, O. Draz, K. A. Al-Ghanim,
+    T. Raza, Z. Javed, F. Al-Misned, M. Nazish, and H. Sarfraz. 2020. New artiodactyla fossils from Middle Miocene
+    deposits of Chakwal, Punjab, Pakistan. Geological Journal 56(2):1109-1129
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Elachistoceras (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elachistoceras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

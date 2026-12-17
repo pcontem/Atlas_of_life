@@ -1,0 +1,71 @@
+name: Pyctis
+rank: genus
+parent: mustelidae
+incertae_sedis: false
+placement_note: ''
+authority: Babbitt 1999
+type_species: Pyctis inamatus
+type_species_note: The only valid species.
+summary: Pyctis is an extinct genus of Mustelidae from the Rupelian of Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pyctis inamatus
+  authority: Babbitt 1999
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Hsanda Gol
+  group: ''
+  members: [Shand]
+  country: Mongolia
+  regions: []
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: hsanda-gol-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73/vector.svg
+  png: https://images.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73/raster/512x186.png
+  page: https://www.phylopic.org/images/c115da87-641b-413c-aab1-36fb71e70d73
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Chamitataxus avitus
+  matched: Mustelidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. Babbitt. 1999. Pyctis inamatus, gen. et sp. nov., a new mustelid from the Hsanda Gol Formation, Oligocene,
+    Mongolia. Journal of Vertebrate Paleontology 19(4):791-792
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pyctis (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pyctis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Idaea (moth)”. English Wikipedia, revision 1363940169.
+  url: https://en.wikipedia.org/w/index.php?title=Idaea_(moth)&oldid=1363940169
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -60,8 +60,8 @@ formations:
   - unnamed-boegoeberg-1-south-africa
   - unnamed-boomplas-cave-south-africa
   - unnamed-buffelskloof-south-africa
-  - unnamed-byeneskranskop-cave-south-africa
   - unnamed-die-kelders-1-south-africa
+  - unnamed-byeneskranskop-cave-south-africa
   - unnamed-duinefontein-2-south-africa
   - unnamed-duinefontein-north-south-africa
   - unnamed-elandsfontein-south-africa
@@ -352,11 +352,13 @@ formations:
   id: nakali-kenya
 distribution:
   summary: ''
-  countries: []
+  countries: [KE, MW, NA, RW, TZ, US, ZA, ZW]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-14
+  records: 2474
+  gbif_key: 2440872
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
@@ -395,6 +397,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Diceros”. English Wikipedia, revision 1363169693.
   url: https://en.wikipedia.org/w/index.php?title=Diceros&oldid=1363169693
+- kind: database
+  text: GBIF.org — occurrence records of Diceros per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2440872
 curation:
   status: draft
   origin: ai-draft

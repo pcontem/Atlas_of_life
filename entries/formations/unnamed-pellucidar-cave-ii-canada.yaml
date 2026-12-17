@@ -3,18 +3,27 @@ name: Unnamed beds, Pellucidar Cave II
 rank: formation
 group: ''
 country: Canada
-regions: [British Columbia]
+regions:
+- Alberta
+- British Columbia
+- Manitoba
+- Newfoundland
+- Northwest Territories
+- Nunavut
+- Ontario
+- Quebec
+- Yukon
 location:
   lat: 50.417
   lng: -126.983
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [cave]
-lithology: ['"limestone"']
-pbdb_collections: ['74496']
+lithology: [siltstone, '"limestone"']
+pbdb_collections: ['74495', '74496']
 includes: []
 summary: ''
 paleoenvironment: ''

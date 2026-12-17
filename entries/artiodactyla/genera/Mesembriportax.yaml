@@ -1,0 +1,76 @@
+name: Mesembriportax
+rank: genus
+parent: bovidae
+incertae_sedis: false
+placement_note: ''
+authority: Gentry 1974
+type_species: Mesembriportax acrae
+type_species_note: The only valid species.
+summary: Mesembriportax is an extinct genus of Bovidae from the Aquitanian–Piacenzian of Ethiopia, South Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 2.58
+  early_interval: Aquitanian
+  late_interval: Piacenzian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Mesembriportax acrae
+  authority: (Gentry 1974)
+  first_ma: 23.04
+  last_ma: 2.58
+  interval: Aquitanian–Piacenzian
+  reference: original description
+formations:
+- formation: Varswater
+  group: ''
+  members: [PPM]
+  country: South Africa
+  regions: [Cape]
+  interval: Miocene–Pliocene
+  occurrences: 5
+  ma: [2.58, 23.04]
+  id: varswater-south-africa
+- formation: Adu-Asa
+  group: Awash
+  members: [Kuseralee]
+  country: Ethiopia
+  regions: []
+  interval: Tortonian–Zanclean
+  occurrences: 1
+  ma: [3.6, 11.63]
+  id: adu-asa-ethiopia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/vector.svg
+  png: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/raster/512x360.png
+  page: https://www.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5
+  attribution: '[unknown]'
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Aepyceros melampus
+  matched: Bovidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mesembriportax (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesembriportax
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

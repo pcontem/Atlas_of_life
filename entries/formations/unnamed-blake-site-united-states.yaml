@@ -9,6 +9,7 @@ regions:
 - Arizona
 - Arkansas
 - California
+- Colorado
 - Florida
 - Georgia
 - Idaho
@@ -17,8 +18,10 @@ regions:
 - Iowa
 - Kansas
 - Louisiana
+- Maine
 - Maryland
 - Massachusetts
+- Michiagn
 - Michigan
 - Minnesota
 - Mississippi
@@ -42,16 +45,16 @@ regions:
 - Washington
 - West Virginia
 location:
-  lat: 41.97
-  lng: -85.322
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 42.007
+  lng: -85.302
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [glacial]
-lithology: []
-pbdb_collections: ['63267', '63641']
+environment: [glacial, terrestrial indet.]
+lithology: [not reported]
+pbdb_collections: ['63267', '63641', '200632']
 includes: []
 summary: ''
 paleoenvironment: ''

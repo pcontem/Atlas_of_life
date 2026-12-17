@@ -1,0 +1,121 @@
+name: Robiacina
+rank: genus
+parent: artiodactyla
+incertae_sedis: true
+placement_note: PBDB family Robiacinidae, not used as a clade in the atlas; placed in Artiodactyla pending a revision
+  of the family.
+authority: Sudre 1969
+type_species: ''
+type_species_note: ''
+summary: Robiacina is an extinct genus of Robiacinidae from the Bartonian–Priabonian of France, Spain, Switzerland
+  with 4 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 33.9
+  early_interval: Bartonian
+  late_interval: Priabonian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Robiacina lavergnensis
+  authority: Sudre 1977
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Robiacina minuta
+  authority: Sudre 1969
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: ''
+- name: Robiacina quercyi
+  authority: Sudre 1977
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: ''
+- name: Robiacina weidmanni
+  authority: Sudre 1978
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions:
+  - Languedoc-Roussillon Region
+  - Quercy, Midi-Pyrenees Region
+  - Quercy, Midi-Pyrenees region
+  interval: Bartonian–Priabonian
+  occurrences: 3
+  ma: [33.9, 41.03]
+  id:
+  - unnamed-gousnat-france
+  - unnamed-le-bretou-france
+  - unnamed-robiac-nord-france
+- formation: Perriere
+  group: ''
+  members: []
+  country: France
+  regions: ['Quercy, Midi-Pyrenees Region']
+  interval: Priabonian
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: perriere-france
+- formation: Bellmunt
+  group: ''
+  members: []
+  country: Spain
+  regions: [Barcelona]
+  interval: Bartonian
+  occurrences: 2
+  ma: [37.71, 41.03]
+  id: bellmunt-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: unnamed-mormont-eclepens-switzerland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/vector.svg
+  png: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/raster/512x237.png
+  page: https://www.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anoplotherium commune
+  matched: Artiodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: J. Sudre. 1969. Les gisements de Robiac (Eocène supérieur) et leurs faunes de Mammifères. Palaeovertebrata
+    2:95-156
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Robiacina (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Robiacina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

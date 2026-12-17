@@ -19,7 +19,10 @@ regions:
 - Kansas
 - Kentucky
 - Louisiana
+- Maine
 - Maryland
+- Massachusetts
+- Michigan
 - Mississippi
 - Missouri
 - Montana
@@ -44,14 +47,30 @@ regions:
 location:
   lat: 42.4
   lng: -103.8
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 18.5
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet., cave, '"channel"']
-lithology: [sandstone, siltstone, not reported]
-pbdb_collections: ['17969', '18033', '18197', '18222', '18258', '18299', '18301', '18323', '18499', '93291', '230906']
+lithology: [not reported, sandstone, siltstone]
+pbdb_collections:
+- '17969'
+- '18017'
+- '18033'
+- '18197'
+- '18222'
+- '18258'
+- '18273'
+- '18299'
+- '18300'
+- '18301'
+- '18323'
+- '18374'
+- '18398'
+- '18499'
+- '93291'
+- '230906'
 includes:
 - PBDB collection “Snake Creek Burial Cave” has no formation but is a locality of the Snake Creek.
 - PBDB collection “Snake Creek Fauna” has no formation but is a locality of the Snake Creek.

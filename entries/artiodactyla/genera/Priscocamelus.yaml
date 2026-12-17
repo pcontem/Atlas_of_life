@@ -1,0 +1,80 @@
+name: Priscocamelus
+rank: genus
+parent: camelidae
+incertae_sedis: false
+placement_note: ''
+authority: Stevens et al. 1969
+type_species: Priscocamelus wilsoni
+type_species_note: The only valid species.
+summary: Priscocamelus is an extinct genus of Camelidae from the Chattian–Burdigalian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.1
+  last_ma: 18.5
+  early_interval: Chattian
+  late_interval: Burdigalian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Priscocamelus wilsoni
+  authority: Stevens et al. 1969
+  first_ma: 23.1
+  last_ma: 18.5
+  interval: Chattian–Burdigalian
+  reference: original description
+formations:
+- formation: Delaho
+  group: ''
+  members: [Lower]
+  country: United States
+  regions: [Texas]
+  interval: Harrisonian
+  occurrences: 8
+  ma: [18.5, 23.1]
+  id: delaho-united-states
+- formation: Rawls
+  group: ''
+  members: ['9']
+  country: United States
+  regions: [Texas]
+  interval: Harrisonian
+  occurrences: 1
+  ma: [18.5, 23.1]
+  id: rawls-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9/vector.svg
+  png: https://images.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9/raster/512x378.png
+  page: https://www.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Palaeolama weddeli
+  matched: Camelidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. S. Stevens, J. B. Stevens, and M. R. Dawson. 1969. New Early Miocene Formation and Vertebrate Local Fauna,
+    Big Bend National Park, Brewster County, Texas. Pearce-Sellards Series 15:1-15
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Priscocamelus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Priscocamelus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Priscocamelus”. English Wikipedia, revision 1386452859.
+  url: https://en.wikipedia.org/w/index.php?title=Priscocamelus&oldid=1386452859
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

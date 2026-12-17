@@ -3,18 +3,25 @@ name: Unnamed beds, Morgan Bluffs
 rank: formation
 group: ''
 country: Canada
-regions: [Newfoundland, Northwest Territories, Nunavut]
+regions:
+- British Columbia
+- Manitoba
+- Newfoundland
+- Northwest Territories
+- Nunavut
+- Saskatchewan
+- Yukon
 location:
   lat: 72.159
   lng: -120.089
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
-  last_ma: 0.0117
+  last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet.]
+environment: [terrestrial indet., marginal marine indet.]
 lithology: []
-pbdb_collections: ['73699']
+pbdb_collections: ['73699', '73727']
 includes: []
 summary: ''
 paleoenvironment: ''

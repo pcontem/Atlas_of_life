@@ -1,0 +1,91 @@
+name: Haplocyonoides
+rank: genus
+parent: amphicyonidae
+incertae_sedis: false
+placement_note: ''
+authority: Hürzeler 1940
+type_species: Haplocyonoides mordax
+type_species_note: The only valid species.
+summary: Haplocyonoides is an extinct genus of Amphicyonidae from the Bartonian–Tortonian of China, France, Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 7.246
+  early_interval: Bartonian
+  late_interval: Tortonian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Haplocyonoides mordax
+  authority: Hürzeler 1940
+  first_ma: 41.03
+  last_ma: 7.246
+  interval: Bartonian–Tortonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Maine-et-Loire, Region Centre]
+  interval: Bartonian–Tortonian
+  occurrences: 4
+  ma: [7.246, 41.03]
+  id:
+  - unnamed-les-beilleaux-france
+  - unnamed-pontigne-1-france
+  - unnamed-pontigne-2-france
+- formation: Aoerban
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: aoerban-china
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: [Zaragoza]
+  interval: MN 2
+  occurrences: 1
+  ma: [20.0, 22.4]
+  id: unnamed-cetina-de-aragon-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/82cf52c3-adae-4b52-a7c7-647f35078d6a/vector.svg
+  png: https://images.phylopic.org/images/82cf52c3-adae-4b52-a7c7-647f35078d6a/raster/512x191.png
+  page: https://www.phylopic.org/images/82cf52c3-adae-4b52-a7c7-647f35078d6a
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Temnocyon subferox
+  matched: Amphicyonidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Haplocyonoides (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Haplocyonoides
+- kind: encyclopedia
+  text: Wikipedia contributors. “Haplocyonoides”. English Wikipedia, revision 1358229007.
+  url: https://en.wikipedia.org/w/index.php?title=Haplocyonoides&oldid=1358229007
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

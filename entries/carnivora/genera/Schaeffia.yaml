@@ -1,0 +1,115 @@
+name: Schaeffia
+rank: genus
+parent: canidae
+incertae_sedis: false
+placement_note: ''
+authority: Hilzheimer 1906
+type_species: Schaeffia adusta
+type_species_note: The only valid species.
+summary: Schaeffia is a living genus of Canidae known from the species Schaeffia adusta.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 3.6
+  last_ma: 0
+  early_interval: Piacenzian
+  late_interval: Holocene
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Schaeffia adusta
+  authority: (Sundevall 1847)
+  first_ma: 3.6
+  last_ma: 0
+  interval: Piacenzian–Holocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Pleistocene
+  occurrences: 3
+  ma: [0.0117, 2.58]
+  id: unnamed-thomas-quarry-1-level-l-morocco
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Pleistocene–Late Pleistocene
+  occurrences: 2
+  ma: [0.0117, 2.58]
+  id: unnamed-lainyamok-surface-kenya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Tanzania
+  regions: []
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-serengeti-national-park-tanzania
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: South Africa
+  regions: [N. Transraal]
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-nylsrley-provincial-nature-res-south-africa
+- formation: Makapansgat
+  group: ''
+  members: []
+  country: South Africa
+  regions: []
+  interval: Late Pliocene
+  occurrences: 1
+  ma: [2.58, 3.6]
+  id: makapansgat-south-africa
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-16
+  note: 'Not mapped: GBIF treats it as synonym.'
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1e970fe5-61da-4082-b1c6-ff8dc31cd791/vector.svg
+  png: https://images.phylopic.org/images/1e970fe5-61da-4082-b1c6-ff8dc31cd791/raster/512x448.png
+  page: https://www.phylopic.org/images/1e970fe5-61da-4082-b1c6-ff8dc31cd791
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Lupulella mesomelas
+  matched: Schaeffia
+  genus_level: true
+sources:
+- kind: original
+  text: 'A. Valenciano, J. Morales, and R. Govender. 2022. Eucyon khoikhoi sp. nov. (Carnivora: Canidae) from Langebaanweg
+    ‘E’ Quarry (early Pliocene, South Africa): the most complete African canini from the Mio-Pliocene. Zoological
+    Journal of the Linnean Society 194(2):366-394'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Schaeffia (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Schaeffia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Canis Linnaeus, 1758.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -106,9 +106,9 @@ formations:
   - peace-river-united-states
   - unnamed-ash-cave-united-states
   - unnamed-bell-cave-united-states
+  - unnamed-canter-s-caves-united-states
   - unnamed-bradenton-united-states
   - unnamed-burnet-cave-united-states
-  - unnamed-canter-s-caves-united-states
   - unnamed-carpinteria-asphalt-pit-united-states
   - unnamed-cita-canyon-united-states
   - unnamed-cotuit-port-united-states
@@ -118,20 +118,19 @@ formations:
   - unnamed-devil-s-den-united-states
   - unnamed-dry-cave-united-states
   - unnamed-eagle-hill-united-states
+  - unnamed-keyser-farm-united-states
   - unnamed-fossilossa-united-states
   - unnamed-gregg-site-united-states
   - unnamed-haile-21a-united-states
   - unnamed-haile-7c-united-states
   - unnamed-hanover-quarry-no-1-fissure-united-states
   - unnamed-harleyville-united-states
-  - unnamed-holston-vista-cave-united-states
   - unnamed-hot-springs-united-states
   - unnamed-ichetucknee-river-united-states
   - unnamed-ingleside-site-no-1-tedford-caliche-pit-united-states
   - unnamed-inglis-ia-united-states
   - unnamed-irvington-united-states
   - unnamed-kettle-hill-cave-united-states
-  - unnamed-keyser-farm-united-states
   - unnamed-kingston-saltpeter-cave-united-states
   - unnamed-la-mirada-united-states
   - unnamed-ladd-s-quarry-united-states
@@ -150,6 +149,7 @@ formations:
   - unnamed-twinsburg-rock-shelter-united-states
   - unnamed-vero-united-states
   - unnamed-wade-site-united-states
+  - unnamed-holston-vista-cave-united-states
   - unnamed-williams-cave-united-states
 - formation: Okeechobee
   group: ''
@@ -243,11 +243,13 @@ formations:
   id: unnamed-marfells-beach-dune-deposits-new-zealand
 distribution:
   summary: ''
-  countries: []
+  countries: [BZ, CA, GT, MX, NZ, US]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-14
+  records: 2753545
+  gbif_key: 2473548
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -305,6 +307,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Turkey (bird)”. English Wikipedia, revision 1388149296.
   url: https://en.wikipedia.org/w/index.php?title=Turkey_(bird)&oldid=1388149296
+- kind: database
+  text: GBIF.org — occurrence records of Meleagris per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2473548
 curation:
   status: draft
   origin: ai-draft

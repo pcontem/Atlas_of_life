@@ -1,0 +1,103 @@
+name: Simimeryx
+rank: genus
+parent: ruminantia
+incertae_sedis: true
+placement_note: PBDB family Praetragulidae, not used as a clade in the atlas; placed in Ruminantia pending a revision
+  of the family.
+authority: Stock 1934
+type_species: ''
+type_species_note: ''
+summary: Simimeryx is an extinct genus of Praetragulidae from the Lutetian–Priabonian of United States with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 45.9
+  last_ma: 37
+  early_interval: Lutetian
+  late_interval: Priabonian
+  pbdb_occurrences: 17
+  note: ''
+species:
+- name: Simimeryx hudsoni
+  authority: Stock 1934
+  first_ma: 45.9
+  last_ma: 37
+  interval: Lutetian–Priabonian
+  reference: ''
+- name: Simimeryx minutus
+  authority: (Peterson 1934)
+  first_ma: 45.9
+  last_ma: 37
+  interval: Lutetian–Priabonian
+  reference: ''
+formations:
+- formation: Sespe
+  group: ''
+  members: [Bed SS16, Middle]
+  country: United States
+  regions: [California]
+  interval: Uintan–Duchesnean
+  occurrences: 13
+  ma: [37.0, 45.9]
+  id: sespe-united-states
+- formation: Santiago
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Uintan–Duchesnean
+  occurrences: 2
+  ma: [37.0, 45.9]
+  id: santiago-united-states
+- formation: Duchesne River
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Duchesnean
+  occurrences: 1
+  ma: [37.0, 39.7]
+  id: duchesne-river-united-states
+- formation: Uinta
+  group: ''
+  members: [Myton]
+  country: United States
+  regions: [Utah]
+  interval: Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: uinta-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/vector.svg
+  png: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/raster/512x237.png
+  page: https://www.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anoplotherium commune
+  matched: Artiodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: C. Stock. 1934. A hypertragulid from the Sespe Uppermost Eocene, California. Proceedings of the National
+    Academy of Sciences 20(12):625-629
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Simimeryx (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Simimeryx
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

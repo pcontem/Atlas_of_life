@@ -1,0 +1,102 @@
+name: Pithanotaria
+rank: genus
+parent: otariidae
+incertae_sedis: false
+placement_note: ''
+authority: Kellogg 1925
+type_species: Pithanotaria starri
+type_species_note: The only valid species.
+summary: Pithanotaria is an extinct genus of Otariidae from the Langhian–Messinian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 5.333
+  early_interval: Langhian
+  late_interval: Messinian
+  pbdb_occurrences: 17
+  note: ''
+species:
+- name: Pithanotaria starri
+  authority: Kellogg 1925
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: original description
+formations:
+- formation: Monterey
+  group: ''
+  members: [lower, upper]
+  country: United States
+  regions: [California]
+  interval: Langhian–Tortonian
+  occurrences: 11
+  ma: [7.246, 15.98]
+  id: monterey-united-states
+- formation: Santa Margarita
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Tortonian
+  occurrences: 4
+  ma: [7.246, 11.63]
+  id: santa-margarita-united-states
+- formation: Sisquoc
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: sisquoc-united-states
+- formation: Purisima
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: purisima-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b00e49c6-b365-4924-bf57-878e0a35e7e4/vector.svg
+  png: https://images.phylopic.org/images/b00e49c6-b365-4924-bf57-878e0a35e7e4/raster/512x373.png
+  page: https://www.phylopic.org/images/b00e49c6-b365-4924-bf57-878e0a35e7e4
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Callorhinus ursinus
+  matched: Otariidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. Kellogg. 1925. New pinnipeds from the Miocene diatomaceous earth near Lompoc, California. Contributions
+    to Palaeontology from the Carnegie Institution of Washington 348:71-95
+- kind: literature
+  text: Valenzuela-Toro, Ana M.; Pyenson, Nicholas D.; Costa, Daniel P.; Clementz, Mark; Koch, Paul L. 2024. Stable
+    isotope evidence for resource partitioning in extinct marine carnivores. Palaeogeography, Palaeoclimatology,
+    Palaeoecology 649. doi:10.1016/j.palaeo.2024.112302
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pithanotaria (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pithanotaria
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pithanotaria”. English Wikipedia, revision 1314575457.
+  url: https://en.wikipedia.org/w/index.php?title=Pithanotaria&oldid=1314575457
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

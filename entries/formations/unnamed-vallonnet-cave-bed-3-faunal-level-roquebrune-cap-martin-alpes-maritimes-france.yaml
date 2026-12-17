@@ -8,6 +8,7 @@ regions:
 - Allier
 - Alpes Maritimes
 - Alsac
+- Aquitaine
 - Ardeche
 - Auvergne
 - Auvergne Region
@@ -17,11 +18,13 @@ regions:
 - Centre-Val de Loire
 - Charente
 - Corse
+- Corsica
 - Cote d'Azur
 - Cote d'Or
 - Gers
 - Haute-Garonne
 - Haute-Loire
+- Haute-Pyrenees
 - Herault
 - Indre-et-Loire
 - Languedoc-Roussillon
@@ -47,14 +50,27 @@ regions:
 location:
   lat: 43.731
   lng: 7.414
-  basis: median of 8 PBDB collections that yielded the atlas genera
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [cave]
 lithology: ['"siliciclastic"', not reported]
-pbdb_collections: ['50342', '191719', '191720', '191724', '191727', '191728', '191730', '195265']
+pbdb_collections:
+- '50342'
+- '191719'
+- '191720'
+- '191721'
+- '191722'
+- '191723'
+- '191724'
+- '191726'
+- '191727'
+- '191728'
+- '191729'
+- '191730'
+- '195265'
 includes: []
 summary: ''
 paleoenvironment: ''

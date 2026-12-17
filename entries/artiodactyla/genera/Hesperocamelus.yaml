@@ -1,0 +1,89 @@
+name: Hesperocamelus
+rank: genus
+parent: camelidae
+incertae_sedis: false
+placement_note: ''
+authority: Macdonald 1949
+type_species: Hesperocamelus stylodon
+type_species_note: The only valid species.
+summary: Hesperocamelus is an extinct genus of Camelidae from the Aquitanian–Messinian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Hesperocamelus stylodon
+  authority: Macdonald 1949
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: original description
+formations:
+- formation: Raine Ranch
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: raine-ranch-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: unnamed-fossil-hill-united-states
+- formation: Kramer Beds
+  group: ''
+  members: [Arkose]
+  country: United States
+  regions: [California]
+  interval: Early Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: kramer-beds-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9/vector.svg
+  png: https://images.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9/raster/512x378.png
+  page: https://www.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Palaeolama weddeli
+  matched: Camelidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. R. Macdonald. 1949. A New Clarendonian Fauna From Northeastern Nevada. University of California Publications,
+    Bulletin of the Department of Geological Sciences 28(7):173-194
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hesperocamelus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hesperocamelus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Hesperocamelus”. English Wikipedia, revision 1386452839.
+  url: https://en.wikipedia.org/w/index.php?title=Hesperocamelus&oldid=1386452839
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

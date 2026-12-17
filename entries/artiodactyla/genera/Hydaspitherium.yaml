@@ -1,0 +1,89 @@
+name: Hydaspitherium
+rank: genus
+parent: artiodactyla
+incertae_sedis: false
+placement_note: ''
+authority: Lydekker 1878
+type_species: Hydaspitherium megacephalum
+type_species_note: The only valid species.
+summary: Hydaspitherium is an extinct genus from the Tortonian–Zanclean of Pakistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 3.6
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Hydaspitherium megacephalum
+  authority: Lydekker 1878
+  first_ma: 11.63
+  last_ma: 3.6
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Nagri
+  group: Siwalik
+  members: []
+  country: Pakistan
+  regions: [Punjab]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: nagri-pakistan
+- formation: Dhok Pathan
+  group: Siwalik
+  members: []
+  country: Pakistan
+  regions: [Punjab]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: dhok-pathan-pakistan
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [Punjab]
+  interval: Late Miocene–Early Pliocene
+  occurrences: 1
+  ma: [3.6, 11.63]
+  id: unnamed-hasnot-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3a355a9f-f728-45aa-895d-818908c07220/vector.svg
+  png: https://images.phylopic.org/images/3a355a9f-f728-45aa-895d-818908c07220/raster/512x408.png
+  page: https://www.phylopic.org/images/3a355a9f-f728-45aa-895d-818908c07220
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Bramatherium perimense
+  matched: Hydaspitherium
+  genus_level: true
+sources:
+- kind: original
+  text: R. Lydekker. 1878. Crania of ruminants from the Indian Tertiaries. Palaeontologia Indica 10(1):88-171
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hydaspitherium (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hydaspitherium
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bramatherium”. English Wikipedia, revision 1385437107.
+  url: https://en.wikipedia.org/w/index.php?title=Bramatherium&oldid=1385437107
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,102 @@
+name: Pseudotragus
+rank: genus
+parent: bovidae
+incertae_sedis: false
+placement_note: ''
+authority: Schlosser 1904
+type_species: ''
+type_species_note: ''
+summary: Pseudotragus is an extinct genus of Bovidae from the Langhian–Zanclean of Greece, Kenya, Saudi Arabia with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 5.09
+  early_interval: Langhian
+  late_interval: Zanclean
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Pseudotragus gentryi
+  authority: (Thomas 1981)
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: ''
+- name: Pseudotragus parvidens
+  authority: Gaudry 1861
+  first_ma: 8.725
+  last_ma: 5.09
+  interval: Tortonian–Zanclean
+  reference: ''
+formations:
+- formation: Ngorora
+  group: ''
+  members: [B, C, D, E]
+  country: Kenya
+  regions: []
+  interval: Serravallian
+  occurrences: 9
+  ma: [11.63, 13.82]
+  id: ngorora-kenya
+- formation: Mytilinii
+  group: ''
+  members: [Main Bone Beds]
+  country: Greece
+  regions: [Samos]
+  interval: Turolian
+  occurrences: 2
+  ma: [5.09, 8.725]
+  id: mytilinii-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Turkey
+  regions: [Mugla]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: unnamed-mugla-fauna-turkey
+- formation: Hofuf
+  group: ''
+  members: []
+  country: Saudi Arabia
+  regions: []
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: hofuf-saudi-arabia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/vector.svg
+  png: https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/raster/512x360.png
+  page: https://www.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5
+  attribution: '[unknown]'
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Aepyceros melampus
+  matched: Bovidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. Schlosser. 1904. Die fossilen Cavicornier von Samos. Beiträge zur Paläontologie und Geologie Österreich-Ungarns
+    und des Orients 17:21-118
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudotragus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudotragus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

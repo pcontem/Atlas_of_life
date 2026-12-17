@@ -1,0 +1,79 @@
+name: Capricamelus
+rank: genus
+parent: camelidae
+incertae_sedis: false
+placement_note: ''
+authority: Whistler and Webb 2005
+type_species: Capricamelus gettyi
+type_species_note: The only valid species.
+summary: Capricamelus is an extinct genus of Camelidae from the Zanclean–Late Pleistocene of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 0.014
+  early_interval: Zanclean
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Capricamelus gettyi
+  authority: Whistler and Webb 2005
+  first_ma: 4.7
+  last_ma: 0.014
+  interval: Zanclean–Late Pleistocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada, Utah]
+  interval: Pliocene–Rancholabrean
+  occurrences: 2
+  ma: [0.014, 5.333]
+  id:
+  - unnamed-mormon-mesa-united-states
+  - unnamed-smith-creek-cave-united-states
+- formation: Tecopa Lake Beds
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Blancan
+  occurrences: 1
+  ma: [1.4, 4.7]
+  id: tecopa-lake-beds-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9/vector.svg
+  png: https://images.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9/raster/512x378.png
+  page: https://www.phylopic.org/images/1ab69afd-26aa-4a10-824f-7e6aeb0569f9
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Palaeolama weddeli
+  matched: Camelidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. P. Whistler and S. D. Webb. 2005. New goatlike camelid from the Late Pliocene of Tecopa Lake Basin, California.
+    Contributions in Science, Natural History Museum of Los Angeles County 503:1-40
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Capricamelus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Capricamelus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

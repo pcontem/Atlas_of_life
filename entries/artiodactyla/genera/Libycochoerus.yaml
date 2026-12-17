@@ -1,0 +1,89 @@
+name: Libycochoerus
+rank: genus
+parent: suidae
+incertae_sedis: false
+placement_note: ''
+authority: Arambourg 1961
+type_species: Libycochoerus anchidens
+type_species_note: The only valid species.
+summary: Libycochoerus is an extinct genus of Suidae from the Burdigalian–Serravallian of Kenya, Pakistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 11.63
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Libycochoerus anchidens
+  authority: Bishop 2010
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Maboko
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: maboko-kenya
+- formation: Lothidok
+  group: ''
+  members: [Kalodirr]
+  country: Kenya
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: lothidok-kenya
+- formation: Vihowa
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [Baluchistan]
+  interval: Burdigalian–Serravallian
+  occurrences: 1
+  ma: [11.63, 20.45]
+  id: vihowa-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c41cc845-7040-4a7e-aeba-7e6909573501/vector.svg
+  png: https://images.phylopic.org/images/c41cc845-7040-4a7e-aeba-7e6909573501/raster/512x283.png
+  page: https://www.phylopic.org/images/c41cc845-7040-4a7e-aeba-7e6909573501
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Kubanochoerus gigas
+  matched: Libycochoerus
+  genus_level: true
+sources:
+- kind: original
+  text: M. Pickford. 2007. Suidae and hippopotamidae from the Middle Miocene of Kipsaraman, Kenya and other sites
+    in East Africa. Palaeontological Research 11(1):85-105
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Libycochoerus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Libycochoerus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Libycochoerus”. English Wikipedia, revision 1191077310.
+  url: https://en.wikipedia.org/w/index.php?title=Libycochoerus&oldid=1191077310
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -123,11 +123,13 @@ formations:
   id: lothagam-1-kenya
 distribution:
   summary: ''
-  countries: []
+  countries: [CG, GA, MZ, TZ]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-14
+  records: 56
+  gbif_key: 2442552
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
@@ -233,6 +235,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Cycloderma”. English Wikipedia, revision 1354648561.
   url: https://en.wikipedia.org/w/index.php?title=Cycloderma&oldid=1354648561
+- kind: database
+  text: GBIF.org — occurrence records of Cycloderma per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2442552
 curation:
   status: draft
   origin: ai-draft

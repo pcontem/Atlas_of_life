@@ -43,11 +43,13 @@ formations:
   id: unnamed-paso-de-la-amada-mexico
 distribution:
   summary: ''
-  countries: []
+  countries: [BO, BZ, CO, CR, EC, GT, HN, MX, NI, PA, PE, SV, VE]
   introduced: []
-  records: 0
-  gbif_key: null
-  basis: GBIF backbone, searched 2026-12-14
+  records: 185873
+  gbif_key: 2478937
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-16: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: Not given in the sources used.
@@ -81,6 +83,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Green toucanets”. English Wikipedia, revision 1381549144.
   url: https://en.wikipedia.org/w/index.php?title=Green_toucanets&oldid=1381549144
+- kind: database
+  text: GBIF.org — occurrence records of Aulacorhynchus per country (GBIF occurrence search, downloaded 2026-12-16).
+  url: https://www.gbif.org/species/2478937
 curation:
   status: draft
   origin: ai-draft

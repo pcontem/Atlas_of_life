@@ -3,18 +3,26 @@ name: Unnamed beds, Puesto La Florida Upper Section
 rank: formation
 group: ''
 country: Argentina
-regions: [Buenos Aires, Catamarca, Chubut, La Pampa, Santa Cruz, Santiago del Estero]
+regions:
+- Buenos Aires
+- Catamarca
+- Chubut
+- Entre Ríos
+- Jujuy
+- La Pampa
+- Santa Cruz
+- Santiago del Estero
 location:
   lat: -38.583
   lng: -61.75
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.0117
+  first_ma: 0.4
   last_ma: 0.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet.]
 lithology: [siltstone]
-pbdb_collections: ['63342']
+pbdb_collections: ['63341', '63342']
 includes: []
 summary: ''
 paleoenvironment: ''

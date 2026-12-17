@@ -1,0 +1,86 @@
+name: Simpsonodus
+rank: genus
+parent: diacodexeidae
+incertae_sedis: false
+placement_note: ''
+authority: Krishtalka and Stucky 1986
+type_species: Simpsonodus chacensis
+type_species_note: The only valid species.
+summary: Simpsonodus is an extinct genus of Diacodexeidae from the Ypresian of France, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Simpsonodus chacensis
+  authority: (Cope 1875)
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: San Jose
+  group: ''
+  members: [Tapicitos]
+  country: United States
+  regions: [New Mexico]
+  interval: Wasatchian
+  occurrences: 4
+  ma: [51.1, 56.0]
+  id: san-jose-united-states
+- formation: DeBeque
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Wasatchian
+  occurrences: 3
+  ma: [51.1, 56.0]
+  id: debeque-united-states
+- formation: Lignites de Soissonais
+  group: ''
+  members: []
+  country: France
+  regions: [Marne]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: lignites-de-soissonais-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/407f51d5-aa40-4e71-a5a7-7a6d6f328b5d/vector.svg
+  png: https://images.phylopic.org/images/407f51d5-aa40-4e71-a5a7-7a6d6f328b5d/raster/512x267.png
+  page: https://www.phylopic.org/images/407f51d5-aa40-4e71-a5a7-7a6d6f328b5d
+  attribution: T. Michael Keesey (after C. De Muizon)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Diacodexis
+  matched: Diacodexeidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Krishtalka and R. K. Stucky. 1986. Early Eocene artiodactyls from the San Juan Basin, New Mexico, and
+    the Piceance Basin, Colorado. Contributions to Geology, University of Wyoming Special Paper 3:183-196
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Simpsonodus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Simpsonodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

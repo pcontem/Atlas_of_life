@@ -1,0 +1,94 @@
+name: Hexacodus
+rank: genus
+parent: artiodactyla
+incertae_sedis: true
+placement_note: PBDB family Homacodontidae, not used as a clade in the atlas; placed in Artiodactyla pending a revision
+  of the family.
+authority: Gazin 1952
+type_species: ''
+type_species_note: ''
+summary: Hexacodus is an extinct genus of Homacodontidae from the Ypresian–Lutetian of United States with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 45.9
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 22
+  note: ''
+species:
+- name: Hexacodus pelodes
+  authority: (Gazin 1952)
+  first_ma: 56
+  last_ma: 45.9
+  interval: Ypresian–Lutetian
+  reference: ''
+- name: Hexacodus uintensis
+  authority: Gazin 1952
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Wasatch
+  group: ''
+  members: [Cathedral Bluffs Tongue, LaBarge, Main Body, Niland Tongue, main body]
+  country: United States
+  regions: [Colorado, Wyoming]
+  interval: Wasatchian–Bridgerian
+  occurrences: 20
+  ma: [45.9, 56.0]
+  id: wasatch-united-states
+- formation: DeBeque
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: debeque-united-states
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/vector.svg
+  png: https://images.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d/raster/512x237.png
+  page: https://www.phylopic.org/images/a40c4a8c-bdb3-49f9-acf7-a3abd520b97d
+  attribution: Michael Tripoli
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anoplotherium commune
+  matched: Artiodactyla
+  genus_level: false
+sources:
+- kind: original
+  text: C. L. Gazin. 1952. The Lower Eocene Knight Formation Of Western Wyoming and Its Mammalian Faunas. Smithsonian
+    Miscellaneous Collections 117(18):1-82
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hexacodus (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hexacodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

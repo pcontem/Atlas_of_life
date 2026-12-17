@@ -3,17 +3,17 @@ name: Ash Hollow
 rank: formation
 group: Ogallala
 country: United States
-regions: [Nebraska, South Dakota, Wyoming]
+regions: [California, Kansas, Nebraska, Nevada, Oklahoma, South Dakota, Texas, Wyoming]
 location:
   lat: 42.8
   lng: -100.8
-  basis: median of 85 PBDB collections that yielded the atlas genera
+  basis: median of 95 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 12.5
+  first_ma: 23.04
   last_ma: 4.7
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"channel"', fluvial indet., coarse channel fill, pond]
-lithology: [not reported, sandstone, '"siliciclastic"', ash]
+environment: [terrestrial indet., '"channel"', pond, coarse channel fill, fluvial indet.]
+lithology: [not reported, sandstone, '"siliciclastic"', claystone]
 pbdb_collections:
 - '18023'
 - '18028'
@@ -48,6 +48,7 @@ pbdb_collections:
 - '18200'
 - '18202'
 - '18204'
+- '18207'
 - '18214'
 - '18218'
 - '18221'
@@ -65,15 +66,18 @@ pbdb_collections:
 - '18257'
 - '18268'
 - '18288'
+- '18289'
 - '18294'
 - '18295'
 - '18305'
 - '18321'
+- '18322'
 - '18324'
 - '18325'
 - '18326'
 - '18327'
 - '18328'
+- '18329'
 - '18333'
 - '18335'
 - '18336'
@@ -83,13 +87,18 @@ pbdb_collections:
 - '18401'
 - '18404'
 - '18410'
+- '18420'
+- '18421'
 - '18424'
 - '18425'
 - '18426'
+- '18429'
 - '18430'
+- '18433'
 - '18438'
 - '18440'
 - '18447'
+- '18456'
 - '18458'
 - '18460'
 - '18467'
@@ -100,7 +109,9 @@ pbdb_collections:
 - '152238'
 - '159704'
 - '188779'
-includes: []
+- '234756'
+includes:
+- PBDB collection “North of Broadwater (Ash Hollow)” has no formation but is a locality of the Ash Hollow.
 summary: ''
 paleoenvironment: ''
 sources:

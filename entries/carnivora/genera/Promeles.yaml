@@ -1,0 +1,106 @@
+name: Promeles
+rank: genus
+parent: mustelidae
+incertae_sedis: false
+placement_note: ''
+authority: Zittel 1893
+type_species: Promeles palaeattica
+type_species_note: The only valid species.
+summary: Promeles is an extinct genus of Mustelidae from the Tortonian–Zanclean of China, Greece.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5.09
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Promeles palaeattica
+  authority: Weithofer 1888
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: original description
+formations:
+- formation: Lefkon
+  group: ''
+  members: []
+  country: Greece
+  regions: [Central Macedonia]
+  interval: Turolian
+  occurrences: 1
+  ma: [5.09, 8.725]
+  id: lefkon-greece
+- formation: Lithostratigraphic Unit B
+  group: ''
+  members: []
+  country: Greece
+  regions: [Thessaly]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: lithostratigraphic-unit-b-greece
+- formation: Mytilinii
+  group: ''
+  members: [Main Bone Beds]
+  country: Greece
+  regions: [Samos]
+  interval: Turolian
+  occurrences: 1
+  ma: [5.09, 8.725]
+  id: mytilinii-greece
+- formation: Pikermi
+  group: ''
+  members: []
+  country: Greece
+  regions: [Attica]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: pikermi-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Gansu]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: unnamed-houshan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6f77399e-8ced-4d22-8886-9bc437f9774f/vector.svg
+  png: https://images.phylopic.org/images/6f77399e-8ced-4d22-8886-9bc437f9774f/raster/512x170.png
+  page: https://www.phylopic.org/images/6f77399e-8ced-4d22-8886-9bc437f9774f
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Promeles palaeattica
+  matched: Promeles
+  genus_level: true
+  w: 512
+  h: 170
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Promeles (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Promeles
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

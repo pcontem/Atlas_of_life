@@ -1,0 +1,70 @@
+name: Necromites
+rank: genus
+parent: phocidae
+incertae_sedis: false
+placement_note: ''
+authority: Bogachev 1940
+type_species: Necromites nestoris
+type_species_note: The only valid species.
+summary: Necromites is an extinct genus of Phocidae from the Calabrian of Azerbaijan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 1.8
+  last_ma: 0.774
+  early_interval: Calabrian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Necromites nestoris
+  authority: Bogachev 1940
+  first_ma: 1.8
+  last_ma: 0.774
+  interval: Calabrian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Azerbaijan
+  regions: []
+  interval: Calabrian
+  occurrences: 1
+  ma: [0.774, 1.8]
+  id: unnamed-baku-azerbaijan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/64c27f60-ffbf-4ee8-ae1e-726042c477ff/vector.svg
+  png: https://images.phylopic.org/images/64c27f60-ffbf-4ee8-ae1e-726042c477ff/raster/512x222.png
+  page: https://www.phylopic.org/images/64c27f60-ffbf-4ee8-ae1e-726042c477ff
+  attribution: Jakovche
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Phocidae
+  matched: Phocidae
+  genus_level: false
+sources:
+- kind: original
+  text: V. V. Bogachev. 1940. A finding of a new sea mammal in the Apsheron stage near Baku. Priroda 94:94-94
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Necromites (downloaded 2026-12-15).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Necromites
+- kind: encyclopedia
+  text: Wikipedia contributors. “Necromites”. English Wikipedia, revision 1339246664.
+  url: https://en.wikipedia.org/w/index.php?title=Necromites&oldid=1339246664
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
