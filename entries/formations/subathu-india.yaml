@@ -5,9 +5,9 @@ group: ''
 country: India
 regions: [Himachal Pradesh, Jammu & Kashmir, Jammu and Kashmir, Jammu and Kasmir]
 location:
-  lat: 33.233
-  lng: 74.404
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  lat: 33.236
+  lng: 74.39
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
   last_ma: 37.71
@@ -18,9 +18,22 @@ environment:
 - fluvial indet.
 - channel lag
 - carbonate indet.
-lithology: ['"shale"', sandstone, not reported, '"limestone"']
-pbdb_collections: ['13303', '31106', '31160', '31299', '45584', '45588', '93699', '93700', '93702', '180524', '180652',
-  '180653', '278654']
+lithology: ['"shale"', sandstone, '"limestone"', not reported]
+pbdb_collections:
+- '13303'
+- '31106'
+- '31160'
+- '31299'
+- '45584'
+- '45588'
+- '93699'
+- '93700'
+- '93702'
+- '180524'
+- '180572'
+- '180652'
+- '180653'
+- '278654'
 includes: []
 summary: ''
 paleoenvironment: ''

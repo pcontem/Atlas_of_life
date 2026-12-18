@@ -1,0 +1,86 @@
+name: Smutsia
+rank: genus
+parent: manidae
+incertae_sedis: false
+placement_note: ''
+authority: Gray 1865
+type_species: Smutsia gigantea
+type_species_note: The only valid species.
+summary: Smutsia is a living genus known from the species Smutsia gigantea.
+extant: true
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 5.333
+  last_ma: 0
+  early_interval: Zanclean
+  late_interval: Piacenzian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Smutsia gigantea
+  authority: (Illiger 1811)
+  first_ma: 5.333
+  last_ma: 2.58
+  interval: Zanclean–Piacenzian
+  reference: original description
+formations:
+- formation: Warwire
+  group: Albertine
+  members: []
+  country: Uganda
+  regions: []
+  interval: Pliocene
+  occurrences: 1
+  ma: [2.58, 5.333]
+  id: warwire-uganda
+- formation: Varswater
+  group: ''
+  members: [Quartzose Sand]
+  country: South Africa
+  regions: [Western Cape]
+  interval: Early Pliocene
+  occurrences: 1
+  ma: [3.6, 5.333]
+  id: varswater-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/edf21703-0717-4b41-a175-89b55ee7966b/vector.svg
+  png: https://images.phylopic.org/images/edf21703-0717-4b41-a175-89b55ee7966b/raster/512x205.png
+  page: https://www.phylopic.org/images/edf21703-0717-4b41-a175-89b55ee7966b
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Smutsia gigantea
+  matched: Smutsia
+  genus_level: true
+  w: 512
+  h: 205
+sources:
+- kind: original
+  text: U. Rahm. 1956. Notes on pangolins of the Ivory Coast. Journal of Mammalogy 37(4):531-537
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Smutsia (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Smutsia
+- kind: database
+  text: Catalogue of Life, latest release — Smutsia J. E. Gray, 1865 and its accepted living species (downloaded
+    2026-12-18).
+  url: https://www.catalogueoflife.org/data/taxon/KZF4R
+- kind: encyclopedia
+  text: Wikipedia contributors. “Smutsia”. English Wikipedia, revision 1384639889.
+  url: https://en.wikipedia.org/w/index.php?title=Smutsia&oldid=1384639889
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

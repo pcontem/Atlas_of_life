@@ -13,6 +13,7 @@ regions:
 - Crete
 - Cyclades
 - Dodecanese
+- Dodecannese
 - Drama
 - Elis
 - Florina
@@ -23,22 +24,25 @@ regions:
 - Kozani
 - Kythera
 - Larissa
+- Macedonia
 - Naxos
+- Pella
+- Peloponnese
 - Peloponnesus
 - Ptolemais
 - Thessalia
 - Thessaloniki
 location:
-  lat: 35.406
-  lng: 24.839
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 35.412
+  lng: 24.812
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [cave]
-lithology: [claystone]
-pbdb_collections: ['204189']
+lithology: [claystone, not reported]
+pbdb_collections: ['204189', '204300']
 includes: []
 summary: ''
 paleoenvironment: ''

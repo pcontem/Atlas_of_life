@@ -1,0 +1,87 @@
+name: Buhakia
+rank: genus
+parent: teratodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Morlo et al. 2007
+type_species: Buhakia moghraensis
+type_species_note: The only valid species.
+summary: Buhakia is an extinct genus from the Aquitanian–Burdigalian of Egypt, Kenya, Namibia known from the species
+  Buhakia moghraensis.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 23.04
+  last_ma: 15.98
+  early_interval: Aquitanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Buhakia moghraensis
+  authority: Morlo et al. 2007
+  first_ma: 16.9
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Moghara
+  group: ''
+  members: []
+  country: Egypt
+  regions: []
+  interval: MN 4
+  occurrences: 1
+  ma: [15.98, 16.9]
+  id: moghara-egypt
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Early Miocene
+  occurrences: 1
+  ma: [15.98, 23.04]
+  id: unnamed-karungu-kenya
+- formation: Elisabeth Bay
+  group: ''
+  members: []
+  country: Namibia
+  regions: [Karas]
+  interval: Early Miocene
+  occurrences: 1
+  ma: [15.98, 23.04]
+  id: elisabeth-bay-namibia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/edd70224-b8b0-46ca-b57e-204e1ded3be3/vector.svg
+  png: https://images.phylopic.org/images/edd70224-b8b0-46ca-b57e-204e1ded3be3/raster/512x170.png
+  page: https://www.phylopic.org/images/edd70224-b8b0-46ca-b57e-204e1ded3be3
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Limnocyoninae
+  matched: Hyaenodonta
+  genus_level: false
+sources:
+- kind: original
+  text: M. Morlo, E. R. Miller, and A. N. El-Barkooky. 2007. Creodonta and Carnivora from Wadi Moghra, Egypt. Journal
+    of Vertebrate Paleontology 27(1):145-159
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Buhakia (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Buhakia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
