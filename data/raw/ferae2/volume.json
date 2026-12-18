@@ -6,26 +6,27 @@
 "Hyaenodonta",
 "Oxyaenidae",
 "Pantolesta",
-"Pantolestidae"
+"Pantolestidae",
+"Paroxyclaenidae"
 ],
 "exclude": [],
 "census_date": "2026-12-18",
 "built": "2026-12-18",
 "counts": {
-"valid": 158,
-"extinct": 156,
+"valid": 166,
+"extinct": 164,
 "living": 2,
 "with_entry": 0,
 "gaps": {
 "authority": 0,
-"type_species": 43,
-"species": 20,
-"age": 24,
-"formations": 30,
-"wikipedia": 86,
-"literature": 38,
-"images": 84,
-"silhouette": 15,
+"type_species": 46,
+"species": 23,
+"age": 26,
+"formations": 33,
+"wikipedia": 92,
+"literature": 40,
+"images": 89,
+"silhouette": 23,
 "distribution": 0
 }
 },
@@ -1267,6 +1268,24 @@
 "authors": "Shawn P. Zack",
 "title": "The first North American Propterodon (Hyaenodonta: Hyaenodontidae), a new species from the late Uintan of Utah (project)",
 "doi": "10.7934/p3489",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2022,
+"authors": "Zack SP, Poust AW, Wagner H.",
+"title": "<i>Diegoaelurus</i>, a new machaeroidine (Oxyaenidae) from the Santiago Formation (late Uintan) of southern California and the relationships",
+"doi": "10.7717/peerj.13032",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2019,
+"authors": "Zack SP.",
+"title": "The first North American <i>Propterodon</i> (Hyaenodonta: Hyaenodontidae), a new species from the late Uintan of Utah.",
+"doi": "10.7717/peerj.8136",
 "oa": true,
 "in_title": false
 }
@@ -5396,6 +5415,82 @@
 "silhouette"
 ]
 },
+"Euhookeria": {
+"name": "Euhookeria",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Russell and Godinot 1988",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Euhookeria hopwoodi",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Euhookeria hopwoodi",
+"authority": "(Cray 1973)",
+"first_ma": 37.71,
+"last_ma": 33.9
+}
+],
+"age": {
+"first_ma": 37.71,
+"last_ma": 33.9,
+"early": "Priabonian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Upper Headon Beds",
+"country": "United Kingdom",
+"interval": "Late Eocene",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Merialinae",
+"family": "Paroxyclaenidae",
+"order": "Condylarthra",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. E. Russell and M. Godinot. 1988. The Paroxyclaenidae (Mammalia) and a new form from the early Eocene of Palette, France. Palaeontologische Zeitschrift 62(3/4):319-331",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Jerry J. Hooker",
+"title": "The Mammals of the Late Eocene - Early Oligocene Solent Group. Part 2, Euarchonta (Nyctitheriidae and Primates), Lipotyphla, Chiroptera, Pse",
+"doi": "10.1080/02693445.2023.2339592",
+"oa": true,
+"in_title": false,
+"abstract": "In part 2, the description of Nyctitheriidae is completed with newly found postcranial bones. These include pisiform, magnum, unciform, entocuneiform and first metatarsal. The last two demonstrate a degree of hindfoot grasping in subfamily Amphidozotheriinae. Specimens previously attributed to the adapid primate Leptadapis magnus are referred to an undetermined species of the genus Magnadapis. The adapid Leptadapis stintoni is returned to the genus Adapis and its upper dentition described. Postcranial bones of the omomyid primate Pseudoloris are described for the first time. New associated postcranial bones of the omomyid Microchoerus erinaceus are described, with interpretation of hindfoot "
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Euhookeria.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Euromanis": {
 "name": "Euromanis",
 "extant": true,
@@ -5926,6 +6021,15 @@
 "title": "New fossil Hyaenodonta (Mammalia, Placentalia) from the Ypresian and Lutetian of France and the evolution of the Proviverrinae in southern E",
 "doi": "10.1111/pala.12198",
 "oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2025,
+"authors": "Salesa MJ, Siliceo G, Antón M, Martínez I, Ortega F.",
+"title": "New data on the mammalian fauna from the late middle Eocene (MP 15-16) of Mazaterón (Soria, Spain): The youngest presence of the genus Prodi",
+"doi": "10.1002/ar.25223",
+"oa": true,
 "in_title": false
 }
 ],
@@ -6907,6 +7011,15 @@
 "doi": "10.1017/s0022336000025361",
 "oa": false,
 "in_title": false
+},
+{
+"n": 4,
+"year": 2015,
+"authors": "Solé F, Amson E, Borths M, Vidalenc D, Morlo M, Bastl K.",
+"title": "A New Large Hyainailourine from the Bartonian of Europe and Its Bearings on the Evolution and Ecology of Massive Hyaenodonts (Mammalia).",
+"doi": "10.1371/journal.pone.0135698",
+"oa": true,
+"in_title": false
 }
 ],
 "images": {
@@ -7593,6 +7706,51 @@
 "doi": "10.7717/peerj.18435",
 "oa": true,
 "in_title": false
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "Khalid Mahmood, Sayyed Ghyour Abbas, Steven E. Jasinski, Muh",
+"title": "Hyaenodonta from the Middle to Late Miocene deposits of the Siwaliks of Pakistan with a brief account of Indian subcontinent hyaenodonts",
+"doi": "10.1007/s12542-025-00766-5",
+"oa": true,
+"in_title": true
+},
+{
+"n": 5,
+"year": 2025,
+"authors": "Qian Li, Jia Quan Sheng, Alexander Bi, Qi Li",
+"title": "A new small hyaenodon (Hyaenodonta: Hyaenodontinae) from the Eocene Lingbao Basin, Henan Province, China",
+"doi": "10.1002/ar.25668",
+"oa": true,
+"in_title": true
+},
+{
+"n": 6,
+"year": 2019,
+"authors": "Alexander V. Lavrov",
+"title": "New Material on Small Hyenodons (Hyaenodontinae, Creodonta) from the Paleogene of Mongolia",
+"doi": "10.1134/s0031030119040063",
+"oa": false,
+"in_title": true
+},
+{
+"n": 7,
+"year": 2016,
+"authors": "Cathrin Pfaff, Doris Nagel, Gregg F. Gunnell, Gerhard W. Web",
+"title": "Palaeobiology of Hyaenodon exiguus (Hyaenodonta, Mammalia) based on morphometric analysis of the bony labyrinth",
+"doi": "10.1111/joa.12545",
+"oa": true,
+"in_title": true
+},
+{
+"n": 8,
+"year": 2014,
+"authors": "Katharina Bastl, Doris Nagel, Stéphane Peigné",
+"title": "Milk tooth morphology of small-sized Hyaenodon (Hyaenodontidae, Mammalia) from the European Oligocene – evidence of a Hyaenodon lineage in E",
+"doi": "10.1127/pala/303/2014/61",
+"oa": false,
+"in_title": true
 }
 ],
 "images": {
@@ -7639,7 +7797,7 @@
 "Some Oligocene Mammals, H. G. Wells' Outline of History, page 25."
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 4,
 "sheet": "sheets/ferae2: Hyaenodon.jpg"
 },
 "silhouette": {
@@ -7981,7 +8139,7 @@
 "Hyainailouros sulzeri.jpg"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/ferae2: Hyainailouros.jpg"
 },
 "silhouette": {
@@ -8392,7 +8550,7 @@
 "images": {
 "candidates": 1,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/ferae2: Isohyaenodon.jpg"
 },
 "silhouette": {
@@ -8775,6 +8933,169 @@
 "formations",
 "wikipedia",
 "images"
+]
+},
+"Kopidodon": {
+"name": "Kopidodon",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Weitzel 1933",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Kopidodon macrognathus",
+"source": "Wikipedia taxobox, revision 1368535827"
+},
+"species": [],
+"age": {
+"first_ma": 56.0,
+"last_ma": 33.9,
+"early": "Eocene",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{fossil_range|47.8|46.3}} Middle [[Eocene]]\", revision 1368535827"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "Paroxyclaenidae",
+"family": "Paroxyclaenidae",
+"order": "Condylarthra",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
+"wikipedia": {
+"title": "Kopidodon",
+"revid": 1368535827,
+"lead": "Kopidodon is an extinct genus of placental mammals from subfamily Paroxyclaeninae within family Paroxyclaenidae, that lived during the middle Eocene in Germany. Kopidodon was one of the largest tree-dwelling mammals known from Eocene Europe, growing 115 cm (45 in) long, most of which is tail. This squirrel-like mammal sported large canine teeth, probably for defense, since its molars were adapted for chewing plants, not flesh. Its legs and claws allowed Kopidodon to scramble through the trees with the greatest of ease, much like modern-day squirrels. Its fossils were found in the Messel pit, preserving even its fur.",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "McKenna",
+"year": "1997",
+"title": "Classification of Mammals Above the Species Level",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Floréal Solé",
+"year": "2019",
+"title": "New paroxyclaenid mammals from the early Eocene of the Paris Basin (France) shed light on the origin and evolu",
+"doi": "10.1080/14772019.2018.1551248"
+},
+{
+"n": 3,
+"who": "Solé",
+"year": "30 O",
+"title": "An unexpected late paroxyclaenid (Mammalia, Cimolesta) out of Europe: dental evidence from the Oligocene of th",
+"doi": "10.1002/spp2.1599"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 1983,
+"authors": "Wighart von Koenigswald",
+"title": "The skeleton of Kopidodon (Condylarthra, Mammalia) from the middle Eocene oilshale of Messel near Darmstadt (Germany)",
+"doi": "10.1127/njgpa/167/1983/1",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 1992,
+"authors": "Norman MacLeod, Kenneth D. Rose",
+"title": "Functional comparisons among modern and Paleogene mammals based on quantitative analyses of skeletal element outlines",
+"doi": "10.1017/s2475262200007541",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 1992,
+"authors": "Stephan F. K. Schaal, Willi Ziegler",
+"title": "Messel : an insight into the history of life and of the earth",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1966,
+"authors": "Leigh M. Van Valen",
+"title": "Deltatheridia, a new order of mammals. Bulletin of the AMNH ; v. 132, article 1",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+4,
+"fossil",
+"Kopidodon macrognathus 1.jpg"
+],
+[
+5,
+"fossil",
+"Kopidodon macrognathus 3.jpg"
+],
+[
+6,
+"fossil",
+"Kopidodon macrognathus 68.jpg"
+],
+[
+7,
+"fossil",
+"Kopidodon macrognathus skull 54.jpg"
+],
+[
+8,
+"fossil",
+"Kopidodon macrognathus skull.JPG"
+],
+[
+9,
+"life",
+"Kopidodon macrognathus.jpeg"
+],
+[
+10,
+"life",
+"Kopidodon macrognathus.jpg"
+],
+[
+11,
+"life",
+"Kopidodon-restoration.tif"
+],
+[
+12,
+"fossil",
+"Liaoning Palaeontological Museum 20250103 114029.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Kopidodon.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"formations",
+"silhouette"
 ]
 },
 "Kyawdawia": {
@@ -11246,6 +11567,112 @@
 "images"
 ]
 },
+"Merialus": {
+"name": "Merialus",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Russell and Godinot 1988",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Merialus martinae",
+"source": "Wikipedia taxobox, revision 1368546280"
+},
+"species": [
+{
+"name": "Merialus martinae",
+"authority": "Russell and Godinot 1988",
+"first_ma": 56,
+"last_ma": 48.07
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 48.07,
+"early": "Ypresian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Ypresian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Merialinae",
+"family": "Paroxyclaenidae",
+"order": "Condylarthra",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. E. Russell and M. Godinot. 1988. The Paroxyclaenidae (Mammalia) and a new form from the early Eocene of Palette, France. Palaeontologische Zeitschrift 62(3/4):319-331",
+"wikipedia": {
+"title": "Merialus",
+"revid": 1368546280,
+"lead": "Merialus (\"animal from Meyreuil\") is an extinct genus of placental mammals from subfamily Merialinae within family Paroxyclaenidae, that lived during the early Eocene in France. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Floréal Solé",
+"year": "2019",
+"title": "New paroxyclaenid mammals from the early Eocene of the Paris Basin (France) shed light on the origin and evolu",
+"doi": "10.1080/14772019.2018.1551248"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "Floréal Solé, Olivia Plateau, Kévin Le Verger, Alain Phélizo",
+"title": "New paroxyclaenid mammals from the early Eocene of the Paris Basin (France) shed light on the origin and evolution of these endemic European",
+"doi": "10.1080/14772019.2018.1551248",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2019,
+"authors": "Floréal Solé, Olivia Plateau, Kévin Le Verger, Alain Phélizo",
+"title": "New paroxyclaenid mammals from the early Eocene of the Paris Basin (France) shed light on the origin and evolution of these endemic European",
+"doi": "10.6084/m9.figshare.7694456",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 1988,
+"authors": "Donald E. Russell, Marc Godinot",
+"title": "The paroxyclaenidae (Mammalia) and a new form from the early Eocene of Palette, France",
+"doi": "10.1007/bf02989501",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 5,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Merialus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"images",
+"silhouette"
+]
+},
 "Metacheiromys": {
 "name": "Metacheiromys",
 "extant": false,
@@ -11664,7 +12091,7 @@
 "Metapterodon brachycephalus.jpg"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/ferae2: Metapterodon.jpg"
 },
 "silhouette": {
@@ -15064,6 +15491,53 @@
 "images"
 ]
 },
+"Paravulpavoides": {
+"name": "Paravulpavoides",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Harrison 2009",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Paroxyclaeninae",
+"family": "Paroxyclaenidae",
+"order": "Condylarthra",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. L. Harrison. 2009. A new genus of paroxyclaenid (Mammalia: Condylarthra: Paroxyclaenidae: Paravulpavoides) from the Upper Middle Eocene of Creechbarrow, Dorset, S. England. Cainozoic Research 6(1-2):25-35",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Paravulpavoides.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Paroxyaena": {
 "name": "Paroxyaena",
 "extant": false,
@@ -15168,6 +15642,98 @@
 "type_species",
 "wikipedia",
 "images"
+]
+},
+"Paroxyclaenus": {
+"name": "Paroxyclaenus",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Teilhard de Chardin 1922",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Paroxyclaenus lemuroides",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Paroxyclaenus lemuroides",
+"authority": "Teilhard de Chardin 1922",
+"first_ma": 48.07,
+"last_ma": 33.9
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 33.9,
+"early": "Ypresian",
+"late": "Priabonian",
+"source": "PBDB",
+"occurrences": 4
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "MP 13–MP 19",
+"n": 2
+},
+{
+"formation": "Lignites de Soissonais",
+"country": "France",
+"interval": "Ypresian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Paroxyclaenidae",
+"family": "Paroxyclaenidae",
+"order": "Condylarthra",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1993,
+"authors": "Bernard Marandat, Jean‐Yves Crochet, Marc Godinot, Jean‐Loui",
+"title": "Une nouvelle faune à mammifèresd'âge éocène moyen (Lutétien supérieur) dans les phosphorites du Quercy",
+"doi": "10.1016/0016-6995(93)80042-p",
+"oa": true,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+1,
+"fossil",
+"Paroxyclaenus sp skull.jpg"
+],
+[
+2,
+"fossil",
+"Paroxyclaenus sp.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Paroxyclaenus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"silhouette"
 ]
 },
 "Parvagula": {
@@ -18307,6 +18873,82 @@
 "distribution": null,
 "gaps": []
 },
+"Pugiodens": {
+"name": "Pugiodens",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Matthes 1952",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Pugiodens mirus",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Pugiodens mirus",
+"authority": "Matthes 1952",
+"first_ma": 48.07,
+"last_ma": 41.03
+}
+],
+"age": {
+"first_ma": 48.07,
+"last_ma": 41.03,
+"early": "Lutetian",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Germany",
+"interval": "Lutetian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Paroxyclaenidae",
+"family": "Paroxyclaenidae",
+"order": "Condylarthra",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1965,
+"authors": "Leigh M. Van Valen",
+"title": "Paroxyclaenidae, an Extinct Family of Eurasian Mammals",
+"doi": "10.2307/1377623",
+"oa": false,
+"in_title": false,
+"abstract": "Six genera of small, persistently primitive Eocene and Oligocene mammals from Europe and Pakistan are referred to the Paroxyclaenidae. These genera have previously been placed in various families of the Carnivora and Condylarthra. Although adaptively similar to hyopsodont condylarths, the Paroxyclaenidae seem best derivable from early leptictid insectivores. Two new genera, Russellites and Dulcidon, are proposed, and Vulpavoides is made a synonym of Pugiodens."
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Pugiodens.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Pyrocyon": {
 "name": "Pyrocyon",
 "extant": false,
@@ -19036,7 +19678,17 @@
 "doi": "10.1016/j.geobios.2021.02.004"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Shorouq F. Al-Ashqar, Matthew R. Borths, Heba El-Desouky, St",
+"title": "Cranial anatomy of the hypercarnivore Bastetodon syrtos gen. nov. (Hyaenodonta, Hyainailourinae) and a reevaluation of Pterodon in Africa",
+"doi": "10.1080/02724634.2024.2442472",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 9,
 "suggested": [
@@ -19903,6 +20555,53 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Spaniella": {
+"name": "Spaniella",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Crusafont-Pairo and Russell 1968",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Paroxyclaenidae",
+"family": "Paroxyclaenidae",
+"order": "Condylarthra",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Spaniella.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
 },
 "Teratodon": {
 "name": "Teratodon",
@@ -20887,6 +21586,131 @@
 "distribution": null,
 "gaps": [
 "images"
+]
+},
+"Vulpavoides": {
+"name": "Vulpavoides",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Matthes 1952",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Vulpavoides cooperi",
+"authority": "(Hooker 1986)",
+"first_ma": 41.03,
+"last_ma": 37.71
+},
+{
+"name": "Vulpavoides germanica",
+"authority": "Matthes 1952",
+"first_ma": 56,
+"last_ma": 33.9
+},
+{
+"name": "Vulpavoides simplicidens",
+"authority": "(Van Valen 1965)",
+"first_ma": 41.03,
+"last_ma": 37.71
+},
+{
+"name": "Vulpavoides vanvaleni",
+"authority": "Russell and Godinot 1988",
+"first_ma": 48.07,
+"last_ma": 41.03
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 33.9,
+"early": "Ypresian",
+"late": "Priabonian",
+"source": "PBDB",
+"occurrences": 5
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Germany",
+"interval": "Eocene",
+"n": 2
+},
+{
+"formation": "Creechbarrow Limestone",
+"country": "United Kingdom",
+"interval": "Bartonian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Lutetian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Switzerland",
+"interval": "Bartonian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Paroxyclaenidae",
+"family": "Paroxyclaenidae",
+"order": "Condylarthra",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Hooker. 1986. Mammals from the Bartonian (middle/late Eocene) of the Hampshire Basin, southern England. Bulletin of the British Museum (Natural History) 39(4):191-478",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1988,
+"authors": "Donald E. Russell, Marc Godinot",
+"title": "The paroxyclaenidae (Mammalia) and a new form from the early Eocene of Palette, France",
+"doi": "10.1007/bf02989501",
+"oa": false,
+"in_title": false,
+"abstract": ""
+},
+{
+"n": 2,
+"year": 1965,
+"authors": "Leigh M. Van Valen",
+"title": "Paroxyclaenidae, an Extinct Family of Eurasian Mammals",
+"doi": "10.2307/1377623",
+"oa": false,
+"in_title": false,
+"abstract": "Six genera of small, persistently primitive Eocene and Oligocene mammals from Europe and Pakistan are referred to the Paroxyclaenidae. These genera have previously been placed in various families of the Carnivora and Condylarthra. Although adaptively similar to hyopsodont condylarths, the Paroxyclaenidae seem best derivable from early leptictid insectivores. Two new genera, Russellites and Dulcidon, are proposed, and Vulpavoides is made a synonym of Pugiodens."
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [
+[
+1,
+"fossil",
+"Vulpavoides - Geiseltal.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Vulpavoides.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"silhouette"
 ]
 },
 "Xenocranium": {

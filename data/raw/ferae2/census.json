@@ -6,10 +6,11 @@
   "Hyaenodonta",
   "Oxyaenidae",
   "Pantolesta",
-  "Pantolestidae"
+  "Pantolestidae",
+  "Paroxyclaenidae"
  ],
  "exclude": [],
- "pbdb_base": "Pantolestidae,Pantolesta",
+ "pbdb_base": "Paroxyclaenidae",
  "date": "2026-12-18",
  "since": 2023,
  "wikipedia_config": {
@@ -90,7 +91,8 @@
  ],
  "col_bases": [
   "Pholidota",
-  "Pantolestidae"
+  "Pantolestidae",
+  "Paroxyclaenidae"
  ],
  "valid": {
   "Acarictis": {
@@ -1957,6 +1959,105 @@
    "family": "Pantolestidae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
+  },
+  "Euhookeria": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paroxyclaenidae",
+   "order": "Condylarthra",
+   "wikipedia": null
+  },
+  "Kopidodon": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Paroxyclaenidae",
+   "order": "Condylarthra",
+   "wikipedia": null
+  },
+  "Merialus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paroxyclaenidae",
+   "order": "Condylarthra",
+   "wikipedia": null
+  },
+  "Paravulpavoides": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Paroxyclaenidae",
+   "order": "Condylarthra",
+   "wikipedia": null
+  },
+  "Paroxyclaenus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paroxyclaenidae",
+   "order": "Condylarthra",
+   "wikipedia": null
+  },
+  "Pugiodens": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paroxyclaenidae",
+   "order": "Condylarthra",
+   "wikipedia": null
+  },
+  "Spaniella": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Paroxyclaenidae",
+   "order": "Condylarthra",
+   "wikipedia": null
+  },
+  "Vulpavoides": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paroxyclaenidae",
+   "order": "Condylarthra",
+   "wikipedia": null
   }
  },
  "doubtful": {
@@ -1965,6 +2066,12 @@
    "family": "Pantolestidae",
    "authority": "Douglas, 1908",
    "gbif_key": 4831669
+  },
+  "Kiinkerishella": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Paroxyclaenidae",
+   "authority": "Gabunia & Biryukov, 1978",
+   "gbif_key": 4831736
   }
  },
  "rejected": {
@@ -2037,7 +2144,8 @@
   "Triglochinopolis": "GBIF: synonym of Manis Linnaeus, 1758",
   "Uromanis": "GBIF: synonym of Manis Linnaeus, 1758",
   "Zhigdenia": "not_written.yaml: other volume",
-  "Galethylax": "GBIF: doubtful"
+  "Galethylax": "GBIF: doubtful",
+  "Russellites": "PBDB: subjective synonym of Pugiodens; GBIF: doubtful"
  },
  "other_volume": {
   "Amaramnis": "eutheria1",
