@@ -1,0 +1,83 @@
+name: Cebupithecia
+rank: genus
+parent: pitheciidae
+incertae_sedis: false
+placement_note: ''
+authority: Stirton and Savage 1950
+type_species: Cebupithecia sarmientoi
+type_species_note: The only valid species.
+summary: Cebupithecia is an extinct genus of Pitheciidae from the Langhian–Tortonian of Colombia known from the
+  species Cebupithecia sarmientoi.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 15.98
+  last_ma: 11
+  early_interval: Langhian
+  late_interval: Tortonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Cebupithecia sarmientoi
+  authority: Stirton and Savage 1950
+  first_ma: 15.98
+  last_ma: 11
+  interval: Langhian–Tortonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Huila]
+  interval: Middle Miocene–Laventan
+  occurrences: 2
+  ma: [11.0, 15.98]
+  id: [honda-group-colombia, unnamed-ucmp-locality-v-4517-colombia]
+- formation: La Victoria
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 2
+  ma: [11.0, 13.8]
+  id: la-victoria-colombia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/288bd2b4-183a-4134-a736-7df6a46bf979/vector.svg
+  png: https://images.phylopic.org/images/288bd2b4-183a-4134-a736-7df6a46bf979/raster/512x287.png
+  page: https://www.phylopic.org/images/288bd2b4-183a-4134-a736-7df6a46bf979
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Cebupithecia sarmientoi
+  matched: Cebupithecia
+  genus_level: true
+sources:
+- kind: original
+  text: R. A. Stirton and D. E. Savage. 1950. A new Monkey from the La Venta Miocene of Colombia. Compilación de
+    los estudios geológicos oficiales en Colombia 8:345-356
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cebupithecia (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cebupithecia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cebupithecia”. English Wikipedia, revision 1387156084.
+  url: https://en.wikipedia.org/w/index.php?title=Cebupithecia&oldid=1387156084
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PBDB flags it as a form taxon; it is a Miocene pitheciid genus recognised by Wikipedia and the literature (M1:
+    check the flag).'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

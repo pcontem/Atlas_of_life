@@ -1,0 +1,95 @@
+name: Epoicotherium
+rank: genus
+parent: palaeanodonta
+incertae_sedis: false
+placement_note: ''
+authority: Simpson 1927
+type_species: Epoicotherium unicum
+type_species_note: The only valid species.
+summary: Epoicotherium is an extinct genus of Epoicotheriidae from the Lutetian–Priabonian of Canada, United States
+  known from the species Epoicotherium unicum.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 45.9
+  last_ma: 33.9
+  early_interval: Lutetian
+  late_interval: Priabonian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Epoicotherium unicum
+  authority: (Douglass 1905)
+  first_ma: 37
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: White River
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Chadronian
+  occurrences: 4
+  ma: [33.9, 37.0]
+  id: white-river-united-states
+- formation: Chadron
+  group: White River
+  members: [Yoder]
+  country: United States
+  regions: [Montana, Wyoming]
+  interval: Chadronian
+  occurrences: 2
+  ma: [33.9, 37.0]
+  id: chadron-united-states
+- formation: Dell Beds
+  group: ''
+  members: []
+  country: United States
+  regions: [Montana]
+  interval: Late Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: dell-beds-united-states
+- formation: Renova
+  group: ''
+  members: [Climbing Arrow]
+  country: United States
+  regions: [Montana]
+  interval: Duchesnean–Chadronian
+  occurrences: 1
+  ma: [33.9, 39.7]
+  id: renova-united-states
+- formation: Cypress Hills
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Chadronian
+  occurrences: 1
+  ma: [33.9, 37.0]
+  id: cypress-hills-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Epoicotherium (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Epoicotherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

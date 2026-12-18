@@ -4,6 +4,53 @@
 
 
 
+# Euarchonta — primates, plesiadapiforms, colugos and treeshrews (2026-12-18)
+
+Done: atlas.yml runs 1–4 (census PBDB `Primates,Plesiadapiformes,Dermoptera,Scandentia`, COL Primates, Dermoptera and Scandentia,
+Wikipedia; run 3 added Teilhardina, blocked by a perissodactyl homonym in perissodactyla/excluded.yaml that was removed, and
+Nakalipithecus, Junzi and Sawecolobus, which the census had only from GBIF; run 4 added Xanthonycticebus and Cebupithecia, outline
+genera the census missed), 57 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-18_euarchonta.json), 471 genus drafts from the data alone, placed by PBDB family and the
+cited revisions (docs/TREE_REVIEW.md), PBDB junior synonyms and four Wikipedia-only obsolete names (Sinanthropus, Pithecanthropus,
+Anthropopithecus, Urogale) to excluded.yaml. 17 harvested names that are not primate genera (vernacular article titles such as
+Ape, Douc, Tamarin; the parasites Allobosca, Oesophagostomum, Pedicinus, Entopolypoides; the mixodectid Dracontolestes) went to
+not_written.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml; GBIF distribution of the living genera
+from gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Living genera whose Wikipedia article has a vernacular title (Howler monkey, Sifaka, Baboon…) were harvested without a
+  Wikipedia source: add those revisions by hand.
+- Validity (M1): Jacchus (PBDB valid living callitrichine, not in COL or Wikipedia); Praeanthropus, Simonsius and Anomalopithecus
+  (PBDB valid; Wikipedia redirects them to Australopithecus, Parapithecus and the striped hyena); Cebupithecia (PBDB form-taxon
+  flag); Pseudopotto.
+- Placement to check: the Miocene hominids in Hominidae incertae sedis (dryopithecines, Danuvius, Lufengpithecus, Oreopithecus,
+  Pierolapithecus, Buronius, Nakalipithecus); adapiforms without family; Azibiidae and Ekgmowechashalidae; Archicebus;
+  Homunculidae; Krishnapithecus.
+- Left in other volumes by the triage: Mabokopithecus and Microsus (Artiodactyla), Sivatupaia (Eulipotyphla); check each.
+- Mixodectes (outline, Euarchontoglires) and Dracontolestes wait for a volume with the mixodectids.
+
+# Ferae II — pangolins and palaeanodonts, hyaenodonts, oxyaenids, pantolestids and paroxyclaenids (2026-12-18)
+
+Done: atlas.yml runs 1–4 (census PBDB `Pholidota,Palaeanodonta,Hyaenodonta,Oxyaenidae,Pantolesta,Pantolestidae`, COL Pholidota,
+Wikipedia; run 2 merged the 24 pantolestids that the Eulipotyphla volume had parked in not_written.yaml; run 3 failed on a
+rebase conflict and run 4 merged the paroxyclaenids), 19 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-18_ferae2.json, …_ferae2b.json), 166 genus drafts from the data alone, placed by PBDB family
+and the cited revisions (docs/TREE_REVIEW.md), 28 PBDB junior synonyms to excluded.yaml. Three living genera (Manis, Phataginus,
+Smutsia). Images, silhouettes and palaeo-positions come from media-fetch.yml; GBIF distribution of the living genera from gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Validity (M1): English Wikipedia redirects Leptomanis to Necromanis, Neohyaenodon to Hyaenodon and Proviverroides to Sinopa
+  without discussing them; PBDB treats all three as valid. Protopsalis is a GBIF synonym of Patriofelis.
+- Placement to check: the 31 hyaenodonts in Hyaenodonta incertae sedis (PBDB "Hyaenodontidae" without subfamily, Afro-Arabian
+  koholiines and indohyaenodontines, Hyainailouroidea without family, the revision's list of uncertain genera); Bastetodon and
+  Sekhmetops (Wikipedia only; Jebel Qatrani hyaenodonts, likely hyainailourids); Eurotamandua and Euromanis.
+- Pentacodontids: Pentacodon is written here (Pantolesta), but Amaramnis, Aphronorus and Bisonalveus stay in Eutheria I;
+  decide whether to move them into Pantolesta. Welcommoides (Paroxyclaenidae revision) was not found by the census.
+- Coriphagus (Pantolestidae, only GBIF) not collected.
+- Living pangolins: Wikipedia articles under vernacular titles were not used as genus sources; add them by hand.
+
 # Perissodactyla — horses, rhinoceroses, tapirs, brontotheres, chalicotheres and stem relatives (2026-12-13)
 
 Done: atlas.yml runs 1–2 (census PBDB `Perissodactyla,Phenacodontidae,Anthracobunidae,Desmostylia,Didolodontidae`, COL

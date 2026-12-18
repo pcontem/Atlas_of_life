@@ -11,6 +11,8 @@ regions:
 - Languedoc-Roussillon
 - Languedoc-Roussillon Region
 - Languedoc-Roussillon Region Region
+- Midi-Pyrenees Region
+- Midi-Pyrénées
 - Nord-Pas-de-Calais-Picardie
 - Nouvelle-Aquitaine
 - Occitanie
@@ -23,16 +25,16 @@ regions:
 - Rhone-Alpes Region
 - Tarn
 location:
-  lat: 44.392
-  lng: 1.742
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 44.4
+  lng: 1.75
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 37.71
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [karst indet.]
+environment: [karst indet., terrestrial indet.]
 lithology: [phosphorite]
-pbdb_collections: ['31635', '31755']
+pbdb_collections: ['31635', '31755', '87912']
 includes: []
 summary: ''
 paleoenvironment: ''

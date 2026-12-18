@@ -1,0 +1,78 @@
+name: Kohatius
+rank: genus
+parent: omomyidae
+incertae_sedis: false
+placement_note: ''
+authority: Russell and Gingerich 1980
+type_species: Kohatius coppensi
+type_species_note: The only valid species.
+summary: Kohatius is an extinct genus of Omomyidae from the Ypresian–Lutetian of Pakistan known from the species
+  Kohatius coppensi.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Kohatius coppensi
+  authority: Russell and Gingerich 1980
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Kuldana
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [North-West Frontier, Northwest Frontier, Punjab]
+  interval: Lutetian
+  occurrences: 3
+  ma: [41.03, 48.07]
+  id: kuldana-pakistan
+- formation: Ghazij
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [Balochistan]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: ghazij-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fa14af7-e652-49f9-83f5-ed1438670733/vector.svg
+  png: https://images.phylopic.org/images/4fa14af7-e652-49f9-83f5-ed1438670733/raster/520x1024.png
+  page: https://www.phylopic.org/images/4fa14af7-e652-49f9-83f5-ed1438670733
+  attribution: DiBgd
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Teilhardina
+  matched: Omomyidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. E. Russell and P. D. Gingerich. 1980. Un nouveau Primate omomyide dans l'Eocène du Pakistan. Comptes
+    Rendus de l'Académie de Paris, Paris, Série D 291:621-624
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kohatius (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kohatius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

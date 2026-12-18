@@ -1,0 +1,92 @@
+name: Matthodon
+rank: genus
+parent: hyaenodonta
+incertae_sedis: true
+placement_note: PBDB keeps it in Hyaenodontidae without a subfamily, in the wide sense that includes proviverrines
+  and sinopines; the cited Hyaenodonta revision restricts the family, and no source places this genus in one of
+  its clades.
+authority: Lange-Badré and Haubold 1990
+type_species: ''
+type_species_note: ''
+summary: Matthodon is an extinct genus of Hyaenodontidae from the Ypresian–Lutetian of France with 3 species in
+  the sources.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Matthodon menui
+  authority: (Rich 1971)
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Matthodon peignei
+  authority: Solé et al. 2020
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Lutetian
+  reference: ''
+- name: Matthodon tritens
+  authority: Lange-Badré and Haubold 1990
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Champagne-Ardenne, Languedoc-Roussillon Region, Marne]
+  interval: Ypresian–Lutetian
+  occurrences: 4
+  ma: [41.03, 56.0]
+  id: [unnamed-aumelas-1-france, unnamed-mont-bernon-epernay-france]
+- formation: Sables a Unios et Teredines
+  group: ''
+  members: []
+  country: France
+  regions: [Marne]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: sables-a-unios-et-teredines-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/74ab28d8-0c92-4e1a-9c39-4108d58ee75c/vector.svg
+  png: https://images.phylopic.org/images/74ab28d8-0c92-4e1a-9c39-4108d58ee75c/raster/512x211.png
+  page: https://www.phylopic.org/images/74ab28d8-0c92-4e1a-9c39-4108d58ee75c
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cynohyaenodon cayluxi
+  matched: Hyaenodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Solé. 2013. New proviverrine genus from the Early Eocene of Europe and the first phylogeny of Late Palaeocene–Middle
+    Eocene hyaenodontidans (Mammalia). Journal of Systematic Palaeontology 11(4):375-398
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Matthodon (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Matthodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

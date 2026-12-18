@@ -1,0 +1,111 @@
+name: Homunculus
+rank: genus
+parent: platyrrhini
+incertae_sedis: true
+placement_note: 'PBDB: Homunculidae, early Miocene Patagonian platyrrhines of debated affinity (often linked to
+  pitheciids).'
+authority: Ameghino 1891
+type_species: Homunculus patagonicus
+type_species_note: Wikipedia taxobox, revision 1384556925.
+summary: Homunculus is an extinct genus of Homunculidae from the Aquitanian–Tortonian of Argentina, Colombia with
+  4 species in the sources.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 21
+  last_ma: 11
+  early_interval: Aquitanian
+  late_interval: Tortonian
+  pbdb_occurrences: 23
+  note: ''
+species:
+- name: Homunculus ameghinoi
+  authority: Bluntschli 1931
+  first_ma: 17.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: ''
+- name: Homunculus patagonicus
+  authority: Ameghino 1891
+  first_ma: 17.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: original description
+- name: Homunculus tatacoensis
+  authority: Stirton 1951
+  first_ma: 13.8
+  last_ma: 11
+  interval: Serravallian–Tortonian
+  reference: ''
+- name: Homunculus vizcainoi
+  authority: Kay and Perry 2019
+  first_ma: 17.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: ''
+formations:
+- formation: Santa Cruz
+  group: ''
+  members: [Estancia La Costa]
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Santacrucian
+  occurrences: 21
+  ma: [16.3, 17.5]
+  id: santa-cruz-argentina
+- formation: Unnamed unit
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 1
+  ma: [11.0, 13.8]
+  id: honda-group-colombia
+- formation: Sarmiento
+  group: ''
+  members: [Colhué Huapí]
+  country: Argentina
+  regions: [Chubut]
+  interval: Colhuehuapian
+  occurrences: 1
+  ma: [17.5, 21.0]
+  id: sarmiento-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4b205c85-df87-4c60-9a60-37a7682568ff/vector.svg
+  png: https://images.phylopic.org/images/4b205c85-df87-4c60-9a60-37a7682568ff/raster/850x1024.png
+  page: https://www.phylopic.org/images/4b205c85-df87-4c60-9a60-37a7682568ff
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Homunculus patagonicus
+  matched: Homunculus
+  genus_level: true
+sources:
+- kind: original
+  text: F. Ameghino. 1891. Nuevos restos de mamíferos fósiles descubiertos por Carlos Ameghino en el Eoceno inferior
+    de la Patagonia austral. – Especies nuevas, adiciones y correcciones [New remains of fossil mammals discovered
+    by Carlos Ameghino in the lower Eocene of southern Patagonia. – New species, additions, and corrections]. Revista
+    Argentina de Historia Natural 1:289-328
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Homunculus (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Homunculus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Homunculus (genus)”. English Wikipedia, revision 1384556925.
+  url: https://en.wikipedia.org/w/index.php?title=Homunculus_(genus)&oldid=1384556925
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

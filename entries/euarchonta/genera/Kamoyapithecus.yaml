@@ -1,0 +1,81 @@
+name: Kamoyapithecus
+rank: genus
+parent: catarrhini
+incertae_sedis: true
+placement_note: PBDB places it in Catarrhini without a family.
+authority: Leakey et al. 1995
+type_species: Kamoyapithecus hamiltoni
+type_species_note: The only valid species.
+summary: Kamoyapithecus is an extinct genus from the Chattian–Aquitanian of Kenya known from the species Kamoyapithecus
+  hamiltoni.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 27.3
+  last_ma: 20.45
+  early_interval: Chattian
+  late_interval: Aquitanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Kamoyapithecus hamiltoni
+  authority: (Madden 1980)
+  first_ma: 27.3
+  last_ma: 20.45
+  interval: Chattian–Aquitanian
+  reference: original description
+formations:
+- formation: Erageleit
+  group: ''
+  members: []
+  country: Kenya
+  regions: [Turkana]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: erageleit-kenya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kenya
+  regions: [Rift Valley]
+  interval: Aquitanian
+  occurrences: 1
+  ma: [20.45, 23.04]
+  id: unnamed-benson-s-site-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f4419c51-fa19-48ea-8052-4933be5a1c77/vector.svg
+  png: https://images.phylopic.org/images/f4419c51-fa19-48ea-8052-4933be5a1c77/raster/512x418.png
+  page: https://www.phylopic.org/images/f4419c51-fa19-48ea-8052-4933be5a1c77
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Saadanius hijazensis
+  matched: Catarrhini
+  genus_level: false
+sources:
+- kind: original
+  text: M. G. Leakey, P. S. Ungar, and A. Walker. 1995. A new genus of large primate from the late Oligocene of
+    Lothidok, Turkana District, Kenya. Journal of Human Evolution 28(6):519-531
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kamoyapithecus (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kamoyapithecus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kamoyapithecus”. English Wikipedia, revision 1385909539.
+  url: https://en.wikipedia.org/w/index.php?title=Kamoyapithecus&oldid=1385909539
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

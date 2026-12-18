@@ -1251,3 +1251,42 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   and Samathi et al. 2024).
 - All as reported in the Wikipedia revisions cited by each entry.
 
+
+## 2026-12-18 — Euarchonta volume
+
+- The 34 outline clades under Primates and Scandentia are replaced by the volume `euarchonta` (root Euarchonta, attached to
+  Euarchontoglires). Mixodectes moves to Euarchontoglires (Mixodectidae, not a plesiadapiform; for a later volume); the outline
+  genus Moropithecus (no source; probably a misspelling of Morotopithecus) is dropped.
+- Structure from the cited revisions checked against PBDB: Euarchonta > Scandentia (Tupaiidae) and Primatomorpha > Dermoptera and
+  Primates; Primates > Plesiadapiformes (Plesiadapidae, Carpolestidae, Paromomyidae, Micromomyidae), Strepsirrhini (Adapidae,
+  Notharctidae, Sivaladapidae, Djebelemuridae, Lemuriformes > Lemuroidea and Lorisoidea) and Haplorhini (Omomyidae,
+  Tarsiiformes > Tarsiidae, Simiiformes > early families, Platyrrhini and Catarrhini > Cercopithecidae, Hominoidea > Hylobatidae
+  and Hominidae > Ponginae, Homininae > Hominini).
+- Not used as clades: Adapiformes (possibly paraphyletic), Palaechthonidae (possibly paraphyletic), Omomyinae (monophyly
+  questioned), Anaptomorphinae (paraphyletic), Dryopithecini (relationships unclear), Cercopithecoidea, Pliopithecoidea,
+  Parapithecoidea, and families known in the atlas from one genus (Daubentoniidae, Lepilemuridae, Megaladapidae, Saadaniidae,
+  Ptilocercidae, Cynocephalidae).
+- Literature over PBDB: Callitrichidae as a family (PBDB: subfamily of Cebidae); Purgatorius in Primatomorpha *incertae sedis*
+  (Plesiadapiformes revision); the dermopteran Dermoptera beside Primates in Primatomorpha (the outline had it inside Primates);
+  Omomyidae in Haplorhini, close to or within Tarsiiformes; Proconsulidae in Catarrhini, not Hominoidea (Proconsulidae revision);
+  the Caribbean monkeys Xenothrix and Insulacebus in Platyrrhini *incertae sedis* (PBDB: Aotini); Cynocephalus is the colugo
+  genus (Catalogue of Life), not PBDB's baboon homonym.
+
+## 2026-12-18 — Ferae II volume
+
+- The outline nodes Pan-Carnivora, Hyaenodonta, Oxyaenidae, Machaeroidinae, Pholidotamorpha, Palaeanodonta, Pholidota, Manidae
+  and Pantolesta are replaced by the volume `ferae2`: three roots attached to Ferae (Pholidotamorpha, Pan-Carnivora,
+  Pantolesta). Pan-Carnivora is now a volume clade; the Carnivora volume (root Carnivoramorpha) still hangs from it.
+- Structure from the cited revisions checked against PBDB: Pholidotamorpha > Pholidota (Manidae, Patriomanidae) and
+  Palaeanodonta; Pan-Carnivora > Hyaenodonta (Hyaenodontidae, Proviverrinae, Sinopinae, Limnocyoninae, Hyainailouridae >
+  Hyainailourinae, Teratodontidae) and Oxyaenidae (Oxyaeninae, Machaeroidinae); Pantolesta > Paroxyclaenidae.
+- Not used as clades: Metacheiromyidae, Epoicotheriidae, Pantolestidae (paraphyletic in their revisions); the hyaenodont
+  superfamilies Limnocyonoidea, Hyaenodontoidea and Hyainailouroidea (Hyainailouroidea called polyphyletic); Arfiinae,
+  Indohyaenodontinae, Koholiinae, Prionogalidae, Palaeonictinae, Tytthaeninae and Oxyaenodonta (one family only).
+- Literature over PBDB: Pantolesta in Ferae as a close relative of Pholidotamorpha (Pantolesta revision; PBDB: suborder of
+  Cimolesta); Paroxyclaenidae in Pantolesta (Paroxyclaenidae revision; PBDB: Condylarthra); Proviverrinae beside Hyaenodontidae
+  and the hyaenodontids restricted to Hyaenodon and its close relatives (Hyaenodonta revision; PBDB keeps a wide
+  Hyaenodontidae); Ernanodon in Palaeanodonta (Pholidotamorpha revision; PBDB: Xenarthra); Eoproviverra, Galecyon, Gazinocyon,
+  Glibzegdouia, Kyawdawia, Paratritemnodon, Parvavorodon, Pyrocyon, Tinerhodon and Tritemnodon in Hyaenodonta *incertae
+  sedis* (genera of uncertain position in the Hyaenodonta revision); Eurotamandua and Euromanis in Pholidotamorpha *incertae
+  sedis* (a 2026 study puts them closer to the palaeanodonts; PBDB: Pholidota).

@@ -3,17 +3,17 @@ name: Manchar
 rank: formation
 group: ''
 country: Pakistan
-regions: [Sind]
+regions: [Sind, Sindh]
 location:
   lat: 26.333
   lng: 67.833
-  basis: median of 16 PBDB collections that yielded the atlas genera
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
-  last_ma: 5.333
+  last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [fluvial indet., terrestrial indet.]
-lithology: [sandstone, conglomerate]
+lithology: [sandstone, not reported, conglomerate]
 pbdb_collections:
 - '35042'
 - '71439'
@@ -31,7 +31,9 @@ pbdb_collections:
 - '71451'
 - '71452'
 - '71455'
-includes: []
+- '232182'
+includes:
+- PBDB collection “Near Manchar Lake” has no formation but is a locality of the Manchar.
 summary: ''
 paleoenvironment: ''
 sources:

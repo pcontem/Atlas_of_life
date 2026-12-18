@@ -1,0 +1,68 @@
+name: Perupithecus
+rank: genus
+parent: simiiformes
+incertae_sedis: true
+placement_note: PBDB places it in Anthropoidea without a family.
+authority: Bond et al. 2015
+type_species: Perupithecus ucayaliensis
+type_species_note: The only valid species.
+summary: Perupithecus is an extinct genus from the Rupelian of Peru known from the species Perupithecus ucayaliensis.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Perupithecus ucayaliensis
+  authority: Bond et al. 2015
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Yahuarango
+  group: ''
+  members: []
+  country: Peru
+  regions: [Departamento de Ucayali]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: yahuarango-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4b205c85-df87-4c60-9a60-37a7682568ff/vector.svg
+  png: https://images.phylopic.org/images/4b205c85-df87-4c60-9a60-37a7682568ff/raster/850x1024.png
+  page: https://www.phylopic.org/images/4b205c85-df87-4c60-9a60-37a7682568ff
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Homunculus patagonicus
+  matched: Anthropoidea
+  genus_level: false
+sources:
+- kind: original
+  text: M. Bond, M. Tejedor, K. E. Campbell, L. Chornogubsky, N. Novo, and F. Goin. 2015. Eocene primates of South
+    America and the African origins of New World monkeys. Nature 520:538-541
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Perupithecus (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Perupithecus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

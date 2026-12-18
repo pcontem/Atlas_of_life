@@ -3,18 +3,34 @@ name: Unnamed beds, Majolicas
 rank: formation
 group: ''
 country: Spain
-regions: [Asturias, Burgos, Castilla-Leon, Granada, Madrid, Murcia, Segovia, Soria, Valencia]
+regions:
+- Albacete
+- Andalucia
+- Aragon
+- Arrasate
+- Asturias
+- Burgos
+- Castellon
+- Castilla-Leon
+- Catalonia
+- Granada
+- Guipuzcoa, Basque County
+- Madrid
+- Murcia
+- Segovia
+- Soria
+- Valencia
 location:
   lat: 37.183
   lng: -3.6
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.774
-  last_ma: 0.129
+  first_ma: 2.58
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: []
+environment: [terrestrial indet.]
 lithology: []
-pbdb_collections: ['34464']
+pbdb_collections: ['34464', '36760']
 includes: []
 summary: ''
 paleoenvironment: ''

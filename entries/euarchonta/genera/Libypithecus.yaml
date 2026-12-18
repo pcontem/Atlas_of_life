@@ -1,0 +1,98 @@
+name: Libypithecus
+rank: genus
+parent: colobinae
+incertae_sedis: false
+placement_note: ''
+authority: Stromer 1913
+type_species: Libypithecus markgrafi
+type_species_note: The only valid species.
+summary: Libypithecus is an extinct genus of Cercopithecidae from the Tortonian–Piacenzian of Egypt, Ethiopia, Libya
+  known from the species Libypithecus markgrafi.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 11.63
+  last_ma: 2.58
+  early_interval: Tortonian
+  late_interval: Piacenzian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Libypithecus markgrafi
+  authority: Stromer 1913
+  first_ma: 7.246
+  last_ma: 2.58
+  interval: Messinian–Piacenzian
+  reference: original description
+formations:
+- formation: Adu-Asa
+  group: Awash
+  members: [Kuseralee]
+  country: Ethiopia
+  regions: []
+  interval: Tortonian–Zanclean
+  occurrences: 1
+  ma: [3.6, 11.63]
+  id: adu-asa-ethiopia
+- formation: Muluk
+  group: ''
+  members: [Profile C]
+  country: Egypt
+  regions: []
+  interval: Late Pliocene
+  occurrences: 1
+  ma: [2.58, 3.6]
+  id: muluk-egypt
+- formation: Gar El Muluk
+  group: ''
+  members: []
+  country: Egypt
+  regions: [Al Buhayrah]
+  interval: Late Pliocene
+  occurrences: 1
+  ma: [2.58, 3.6]
+  id: gar-el-muluk-egypt
+- formation: Sahabi
+  group: ''
+  members: [U1]
+  country: Libya
+  regions: [Al Wahat]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: sahabi-libya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/eccbb404-c99f-41f9-8785-01a7f57f1269/vector.svg
+  png: https://images.phylopic.org/images/eccbb404-c99f-41f9-8785-01a7f57f1269/raster/512x425.png
+  page: https://www.phylopic.org/images/eccbb404-c99f-41f9-8785-01a7f57f1269
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Papionini
+  matched: Cercopithecidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Libypithecus (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Libypithecus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Libypithecus”. English Wikipedia, revision 1326839992.
+  url: https://en.wikipedia.org/w/index.php?title=Libypithecus&oldid=1326839992
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,21 +1,44 @@
 id: salt-lake-united-states
 name: Salt Lake
 rank: formation
-group: ''
+group: Gila
 country: United States
-regions: [Utah]
+regions:
+- Alabama
+- Alaska
+- California
+- Florida
+- Idaho
+- Indiana
+- Kansas
+- Maryland
+- Mississippi
+- Missouri
+- Montana
+- Nebraska
+- Nevada
+- New Mexico
+- Ohio
+- Oregon
+- Pennsylvania
+- South Dakota
+- Texas
+- Utah
+- Virginia
+- Wyoming
 location:
   lat: 41.5
-  lng: -112.9
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lng: -112.5
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 18.5
-  last_ma: 5.333
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [not reported]
-pbdb_collections: ['18886', '18915']
-includes: []
+environment: [terrestrial indet., lacustrine - large]
+lithology: [sandstone, not reported]
+pbdb_collections: ['18886', '18915', '20430', '74479']
+includes:
+- PBDB collection “Salt Lake County Arctodus” has no formation but is a locality of the Salt Lake.
 summary: ''
 paleoenvironment: ''
 sources:

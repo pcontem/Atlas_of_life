@@ -1,0 +1,86 @@
+name: Ekembo
+rank: genus
+parent: hominoidea
+incertae_sedis: true
+placement_note: PBDB places it in Hominoidea without a family.
+authority: McNulty et al. 2015
+type_species: ''
+type_species_note: ''
+summary: Ekembo is an extinct genus from the Burdigalian–Serravallian of Kenya with 2 species in the sources.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 20.45
+  last_ma: 11.63
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ekembo heseloni
+  authority: (Walker et al. 1933)
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+- name: Ekembo nyanzae
+  authority: (Le Gros Clark and Leakey 1950)
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: ''
+formations:
+- formation: Upper Koru Series
+  group: Kericho Phonolites
+  members: [Fort Ternan "B" Beds]
+  country: Kenya
+  regions: [Central Nyanza]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: upper-koru-series-kenya
+- formation: Kiahera
+  group: Rusinga
+  members: [Okowe]
+  country: Kenya
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: kiahera-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/28ce417f-a31e-4a56-bc11-150fd8b12427/vector.svg
+  png: https://images.phylopic.org/images/28ce417f-a31e-4a56-bc11-150fd8b12427/raster/512x374.png
+  page: https://www.phylopic.org/images/28ce417f-a31e-4a56-bc11-150fd8b12427
+  attribution: Nobu Tamura (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Proconsul
+  matched: Ekembo
+  genus_level: true
+sources:
+- kind: original
+  text: K. P. McNulty, D. R. Begun, J. Kelley, F. K. Manthi, and E. N. Mbua. 2015. A systematic revision of Proconsul
+    with the description of a new genus of early Miocene hominoid. Journal of Human Evolution 84:42-61
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ekembo (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ekembo
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ekembo”. English Wikipedia, revision 1228413569.
+  url: https://en.wikipedia.org/w/index.php?title=Ekembo&oldid=1228413569
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

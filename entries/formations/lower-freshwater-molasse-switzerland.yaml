@@ -5,16 +5,20 @@ group: ''
 country: Switzerland
 regions: [Fribourg]
 location:
-  lat: 46.881
+  lat: 46.882
   lng: 7.107
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 20.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fine channel fill, coarse channel fill]
-lithology: [marl, sandstone]
-pbdb_collections: ['203089', '203091', '203093']
+environment:
+- fine channel fill
+- lacustrine indet.
+- coarse channel fill
+- fluvial-lacustrine indet.
+lithology: [marl, mudstone, sandstone]
+pbdb_collections: ['52566', '66109', '66110', '203089', '203090', '203091', '203093']
 includes: []
 summary: ''
 paleoenvironment: ''
