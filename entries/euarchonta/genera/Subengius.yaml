@@ -1,0 +1,79 @@
+name: Subengius
+rank: genus
+parent: carpolestidae
+incertae_sedis: false
+placement_note: ''
+authority: Smith et al. 2004
+type_species: Subengius mengi
+type_species_note: The only valid species.
+summary: Subengius is an extinct genus of Carpolestidae from the Thanetian of China known from the species Subengius
+  mengi.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 59.24
+  last_ma: 56
+  early_interval: Thanetian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Subengius mengi
+  authority: Smith et al. 2004
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Nomogen
+  group: ''
+  members: [Bayan Ulan Beds]
+  country: China
+  regions: [Nei Mongol]
+  interval: Gashatan
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: nomogen-china
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: unnamed-south-gobi-mammalian-fossil-locality-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/42cc1b52-b95d-49ab-b81c-46b296de6579/vector.svg
+  png: https://images.phylopic.org/images/42cc1b52-b95d-49ab-b81c-46b296de6579/raster/512x287.png
+  page: https://www.phylopic.org/images/42cc1b52-b95d-49ab-b81c-46b296de6579
+  attribution: Mateus Zica
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Carpolestes
+  matched: Carpolestidae
+  genus_level: false
+sources:
+- kind: original
+  text: T. Smith, J. Van Itterbeeck, and P. Missiaen. 2004. Oldest plesiadapiform (Mammalia, Proprimates) from Asia
+    and its palaeobiogeographical implications for faunal interchange with North America. Comptes Rendus Palevol
+    3:43-52
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Subengius (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Subengius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,76 @@
+name: Prolemur
+rank: genus
+parent: lemuridae
+incertae_sedis: false
+placement_note: ''
+authority: Gray 1870
+type_species: Prolemur simus
+type_species_note: The only valid species.
+summary: Prolemur is a living genus of Lemuridae known from the species Prolemur simus.
+extant: true
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Prolemur simus
+  authority: (Gray 1871)
+  first_ma: 0.0117
+  last_ma: 0
+  interval: Holocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Madagascar
+  regions: [Beanka]
+  interval: Holocene
+  occurrences: 2
+  ma: [0.0, 0.0117]
+  id: unnamed-anjohingidrobe-cave-madagascar
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bac25f49-97a4-4aec-beb6-f542158ebd23/vector.svg
+  png: https://images.phylopic.org/images/bac25f49-97a4-4aec-beb6-f542158ebd23/raster/749x1024.png
+  page: https://www.phylopic.org/images/bac25f49-97a4-4aec-beb6-f542158ebd23
+  attribution: Yan Wong
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Eulemur collaris
+  matched: Lemuridae
+  genus_level: false
+sources:
+- kind: original
+  text: E. Schwarz. 1931. A revision of the genera and species of Madagascar Lemuridae. Proceedings of the Zoological
+    Society of London 101(2):399-428
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prolemur (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prolemur
+- kind: database
+  text: Catalogue of Life, latest release — Prolemur Gray, 1870 and its accepted living species (downloaded 2026-12-18).
+  url: https://www.catalogueoflife.org/data/taxon/6WMC
+- kind: encyclopedia
+  text: Wikipedia contributors. “Greater bamboo lemur”. English Wikipedia, revision 1392110757.
+  url: https://en.wikipedia.org/w/index.php?title=Greater_bamboo_lemur&oldid=1392110757
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: PBDB: subjective synonym of Hapalemur.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

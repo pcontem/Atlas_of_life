@@ -1,0 +1,107 @@
+name: Dillerlemur
+rank: genus
+parent: paromomyidae
+incertae_sedis: false
+placement_note: ''
+authority: Robinson and Ivy 1994
+type_species: ''
+type_species_note: ''
+summary: Dillerlemur is an extinct genus of Paromomyidae from the Selandian–Ypresian of United States with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 60.9
+  last_ma: 51.1
+  early_interval: Selandian
+  late_interval: Ypresian
+  pbdb_occurrences: 46
+  note: ''
+species:
+- name: Dillerlemur pagei
+  authority: (Jepsen 1930)
+  first_ma: 60.9
+  last_ma: 56
+  interval: Selandian–Thanetian
+  reference: ''
+- name: Dillerlemur robinettei
+  authority: Robinson and Ivy 1994
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Fort Union
+  group: ''
+  members: [Tongue River]
+  country: United States
+  regions: [Montana, Wyoming]
+  interval: Tiffanian–Clarkforkian
+  occurrences: 21
+  ma: [56.0, 60.9]
+  id: fort-union-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Tiffanian–Clarkforkian
+  occurrences: 21
+  ma: [56.0, 60.9]
+  id:
+  - unnamed-fossil-hollow-united-states
+  - unnamed-rock-bench-quarry-united-states
+  - unnamed-sc-389-united-states
+  - unnamed-titanoides-locality-united-states
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Clarkforkian–Wasatchian
+  occurrences: 3
+  ma: [51.1, 57.5]
+  id: willwood-united-states
+- formation: Lower Variegated Sequence
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Clarkforkian
+  occurrences: 1
+  ma: [56.0, 57.5]
+  id: lower-variegated-sequence-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e25cb313-bd88-404b-a977-1c8aae448a63/vector.svg
+  png: https://images.phylopic.org/images/e25cb313-bd88-404b-a977-1c8aae448a63/raster/512x195.png
+  page: https://www.phylopic.org/images/e25cb313-bd88-404b-a977-1c8aae448a63
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Ignacius
+  matched: Paromomyidae
+  genus_level: false
+sources:
+- kind: original
+  text: P. Robinson and L. D. Ivy. 1994. Paromomyidae (?Dermoptera) from the Powder River Basin, Wyoming and a discussion
+    of microevolution in closely related species. Contributions to Geology, University of Wyoming 30(1):91-116
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dillerlemur (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dillerlemur
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Phenacolemur Matthew, 1915.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

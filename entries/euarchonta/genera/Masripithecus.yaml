@@ -1,0 +1,71 @@
+name: Masripithecus
+rank: genus
+parent: hominoidea
+incertae_sedis: true
+placement_note: PBDB places it in Hominoidea without a family.
+authority: Al-Ashqar et al. 2026
+type_species: Masripithecus moghraensis
+type_species_note: The only valid species.
+summary: Masripithecus is an extinct genus from the Burdigalian of Egypt known from the species Masripithecus moghraensis.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 16.9
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Masripithecus moghraensis
+  authority: Al-Ashqar et al. 2026
+  first_ma: 16.9
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Moghara
+  group: ''
+  members: []
+  country: Egypt
+  regions: []
+  interval: MN 4
+  occurrences: 1
+  ma: [15.98, 16.9]
+  id: moghara-egypt
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/181e0252-d904-4e44-b53d-8b119a4c4e20/vector.svg
+  png: https://images.phylopic.org/images/181e0252-d904-4e44-b53d-8b119a4c4e20/raster/512x461.png
+  page: https://www.phylopic.org/images/181e0252-d904-4e44-b53d-8b119a4c4e20
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Oreopithecus bambolii
+  matched: Hominoidea
+  genus_level: false
+sources:
+- kind: original
+  text: S. F. Al-Ashqar, E. R. Seiffert, S. El-Sayed, B. S. Salem, A. S. Gohar, H. El-Saka, M. Amin, and H. M. Sallam.
+    2026. An Early Miocene ape from the biogeographic crossroads of African and Eurasian Hominoidea. Science 391(6792):1383-1386
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Masripithecus (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Masripithecus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Masripithecus”. English Wikipedia, revision 1386312669.
+  url: https://en.wikipedia.org/w/index.php?title=Masripithecus&oldid=1386312669
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

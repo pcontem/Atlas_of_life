@@ -1,0 +1,84 @@
+name: Bahinia
+rank: genus
+parent: eosimiidae
+incertae_sedis: false
+placement_note: ''
+authority: Jaeger et al. 1999
+type_species: ''
+type_species_note: ''
+summary: Bahinia is an extinct genus of Eosimiidae from the Bartonian–Rupelian of China, Myanmar with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 41.03
+  last_ma: 27.3
+  early_interval: Bartonian
+  late_interval: Rupelian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Bahinia banyueae
+  authority: Ni et al. 2016
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+- name: Bahinia pondaungensis
+  authority: Jaeger et al. 1999
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: ''
+formations:
+- formation: Pondaung
+  group: ''
+  members: [upper]
+  country: Myanmar
+  regions: []
+  interval: Bartonian
+  occurrences: 2
+  ma: [37.71, 41.03]
+  id: pondaung-myanmar
+- formation: Caijiachong
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: caijiachong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a7324e8a-95ca-48ff-9d11-564b0e278a55/vector.svg
+  png: https://images.phylopic.org/images/a7324e8a-95ca-48ff-9d11-564b0e278a55/raster/512x374.png
+  page: https://www.phylopic.org/images/a7324e8a-95ca-48ff-9d11-564b0e278a55
+  attribution: DiBgd
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Eosimias sinensis
+  matched: Eosimiidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Jaeger, T. Thein, M. Benammi, Y. Chaimanee, A. N. Soe, T. Lwin, T. Tun, S. Wai, and S. Ducrocq. 1999.
+    A new primate from the middle Eocene of Myanmar and the Asian early origins of Anthropoids. Science 286:528-530
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bahinia (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bahinia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

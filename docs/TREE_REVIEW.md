@@ -1251,3 +1251,23 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   and Samathi et al. 2024).
 - All as reported in the Wikipedia revisions cited by each entry.
 
+
+## 2026-12-18 — Euarchonta volume
+
+- The 34 outline clades under Primates and Scandentia are replaced by the volume `euarchonta` (root Euarchonta, attached to
+  Euarchontoglires). Mixodectes moves to Euarchontoglires (Mixodectidae, not a plesiadapiform; for a later volume); the outline
+  genus Moropithecus (no source; probably a misspelling of Morotopithecus) is dropped.
+- Structure from the cited revisions checked against PBDB: Euarchonta > Scandentia (Tupaiidae) and Primatomorpha > Dermoptera and
+  Primates; Primates > Plesiadapiformes (Plesiadapidae, Carpolestidae, Paromomyidae, Micromomyidae), Strepsirrhini (Adapidae,
+  Notharctidae, Sivaladapidae, Djebelemuridae, Lemuriformes > Lemuroidea and Lorisoidea) and Haplorhini (Omomyidae,
+  Tarsiiformes > Tarsiidae, Simiiformes > early families, Platyrrhini and Catarrhini > Cercopithecidae, Hominoidea > Hylobatidae
+  and Hominidae > Ponginae, Homininae > Hominini).
+- Not used as clades: Adapiformes (possibly paraphyletic), Palaechthonidae (possibly paraphyletic), Omomyinae (monophyly
+  questioned), Anaptomorphinae (paraphyletic), Dryopithecini (relationships unclear), Cercopithecoidea, Pliopithecoidea,
+  Parapithecoidea, and families known in the atlas from one genus (Daubentoniidae, Lepilemuridae, Megaladapidae, Saadaniidae,
+  Ptilocercidae, Cynocephalidae).
+- Literature over PBDB: Callitrichidae as a family (PBDB: subfamily of Cebidae); Purgatorius in Primatomorpha *incertae sedis*
+  (Plesiadapiformes revision); the dermopteran Dermoptera beside Primates in Primatomorpha (the outline had it inside Primates);
+  Omomyidae in Haplorhini, close to or within Tarsiiformes; Proconsulidae in Catarrhini, not Hominoidea (Proconsulidae revision);
+  the Caribbean monkeys Xenothrix and Insulacebus in Platyrrhini *incertae sedis* (PBDB: Aotini); Cynocephalus is the colugo
+  genus (Catalogue of Life), not PBDB's baboon homonym.

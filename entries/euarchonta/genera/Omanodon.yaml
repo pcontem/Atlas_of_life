@@ -1,0 +1,72 @@
+name: Omanodon
+rank: genus
+parent: strepsirrhini
+incertae_sedis: true
+placement_note: An adapiform without family in PBDB; Adapiformes is not used as a clade (possibly paraphyletic).
+authority: Gheerbrant et al. 1993
+type_species: Omanodon minor
+type_species_note: The only valid species.
+summary: Omanodon is an extinct genus from the Rupelian of Oman known from the species Omanodon minor.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Omanodon minor
+  authority: Gheerbrant et al. 1993
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Ashawq
+  group: ''
+  members: [Shizar]
+  country: Oman
+  regions: [Dhofar]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: ashawq-oman
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2d078b25-e6a0-4beb-a5d3-5d6f16be8ebf/vector.svg
+  png: https://images.phylopic.org/images/2d078b25-e6a0-4beb-a5d3-5d6f16be8ebf/raster/512x433.png
+  page: https://www.phylopic.org/images/2d078b25-e6a0-4beb-a5d3-5d6f16be8ebf
+  attribution: Bogdan Bocianowski
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Darwinius masillae
+  matched: Adapiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'E. Gheerbrant, H. Thomas, J. Roger, S. Sen, and Z. Al-Sulaimani. 1993. Deux nouveaux primates dans l''Oligocène
+    inférieur de Taqah (Sultanat d''Oman) : premiers adapiformes (Anchomomyini) de la Péninsule Arabique. Palaeovertebrata
+    22:141-196'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Omanodon (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Omanodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Omanodon”. English Wikipedia, revision 1255796318.
+  url: https://en.wikipedia.org/w/index.php?title=Omanodon&oldid=1255796318
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

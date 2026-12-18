@@ -1,0 +1,69 @@
+name: Palaeotupaia
+rank: genus
+parent: tupaiidae
+incertae_sedis: false
+placement_note: ''
+authority: Chopra and Vasishat 1979
+type_species: Palaeotupaia sivalicus
+type_species_note: The only valid species.
+summary: Palaeotupaia is an extinct genus of Tupaiidae from the Aquitanian–Messinian of India known from the species
+  Palaeotupaia sivalicus.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Palaeotupaia sivalicus
+  authority: Chopra and Vasishat 1979
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: original description
+formations:
+- formation: Dhokpathan
+  group: Siwalik
+  members: []
+  country: India
+  regions: [Himachal Pradesh]
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: dhokpathan-india
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/674a7696-efb9-444a-92db-ae5bd296fb34/vector.svg
+  png: https://images.phylopic.org/images/674a7696-efb9-444a-92db-ae5bd296fb34/raster/512x410.png
+  page: https://www.phylopic.org/images/674a7696-efb9-444a-92db-ae5bd296fb34
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Tupaia javanica
+  matched: Tupaiidae
+  genus_level: false
+sources:
+- kind: original
+  text: S. R. K. Chopra and R. N. Vasishat. 1979. Sivalik fossil tree shrew from Haritalyangar, India. Nature 281:214-215
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeotupaia (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeotupaia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Tupaia Raffles, 1821.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
