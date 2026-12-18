@@ -3,18 +3,26 @@ name: Unnamed beds, Castlnau
 rank: formation
 group: ''
 country: France
-regions: [Hérault, Maine-et-Loire, Montpellier, Region Centre]
+regions:
+- Gard
+- Hérault
+- Laguedoc-Roussillon Region
+- Languedoc-Roussillon Region
+- Maine-et-Loire
+- Montpellier
+- Region Centre
+- Roussillon
 location:
-  lat: 43.642
-  lng: 3.932
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 43.65
+  lng: 3.967
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 5.333
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
+environment: [marine indet., terrestrial indet.]
 lithology: [sandstone, not reported]
-pbdb_collections: ['88579', '181660']
+pbdb_collections: ['68418', '88579', '181660']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -3,28 +3,40 @@ name: Olduvai
 rank: formation
 group: Vogel River Series (?)
 country: Tanzania
-regions: []
+regions: [Arusha]
 location:
   lat: -2.986
   lng: 35.344
-  basis: median of 27 PBDB collections that yielded the atlas genera
+  basis: median of 41 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 2.58
+  first_ma: 5.333
   last_ma: 0.774
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine indet., fluvial-lacustrine indet., fluvial indet., '"channel"']
+environment:
+- lacustrine indet.
+- fluvial indet.
+- fluvial-lacustrine indet.
+- '"channel"'
+- terrestrial indet.
 lithology: [claystone, not reported, sandstone, gravel]
 pbdb_collections:
+- '21967'
+- '21968'
 - '21969'
 - '21970'
 - '21971'
+- '21972'
 - '21973'
 - '21974'
 - '22041'
 - '22064'
+- '22335'
 - '22336'
 - '22337'
 - '22464'
+- '22465'
+- '22466'
+- '22467'
 - '22468'
 - '22593'
 - '22594'
@@ -32,18 +44,27 @@ pbdb_collections:
 - '22596'
 - '22614'
 - '22615'
+- '22616'
 - '22617'
+- '22618'
+- '22619'
 - '22620'
 - '22621'
+- '22623'
+- '22625'
 - '22626'
 - '22627'
 - '22628'
 - '144173'
 - '144174'
 - '144175'
+- '197250'
 - '213537'
+- '230987'
 includes:
+- PBDB collection “Olduvai - EF - HR” has no formation but is a locality of the Olduvai.
 - PBDB collection “Olduvai - WK” has no formation but is a locality of the Olduvai.
+- PBDB collection “Olduvai Gorge” has no formation but is a locality of the Olduvai.
 summary: ''
 paleoenvironment: ''
 sources:
