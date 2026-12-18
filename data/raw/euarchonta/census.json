@@ -1,0 +1,6998 @@
+{
+ "volume": "euarchonta",
+ "clades": [
+  "Primates",
+  "Plesiadapiformes",
+  "Dermoptera",
+  "Scandentia"
+ ],
+ "exclude": [],
+ "pbdb_base": "Primates,Plesiadapiformes,Dermoptera,Scandentia",
+ "date": "2026-12-17",
+ "since": 2023,
+ "wikipedia_config": {
+  "pbdb": "Primates,Plesiadapiformes,Dermoptera,Scandentia",
+  "wikipedia": {
+   "categories": [
+    "Primates",
+    "Prehistoric primates",
+    "Primate genera",
+    "Plesiadapiformes",
+    "Prehistoric plesiadapiforms",
+    "Plesiadapidae",
+    "Carpolestidae",
+    "Paromomyidae",
+    "Purgatoriidae",
+    "Adapiformes",
+    "Adapidae",
+    "Notharctidae",
+    "Sivaladapidae",
+    "Omomyidae",
+    "Prehistoric strepsirrhines",
+    "Strepsirrhini",
+    "Lemurs",
+    "Subfossil lemurs",
+    "Lemuridae",
+    "Indriidae",
+    "Cheirogaleidae",
+    "Lepilemuridae",
+    "Daubentoniidae",
+    "Archaeolemuridae",
+    "Palaeopropithecidae",
+    "Megaladapidae",
+    "Lorisidae",
+    "Lorises",
+    "Galagidae",
+    "Galagos",
+    "Tarsiers",
+    "Tarsiidae",
+    "Prehistoric haplorhines",
+    "Eosimiidae",
+    "Prehistoric New World monkeys",
+    "New World monkeys",
+    "Callitrichidae",
+    "Cebidae",
+    "Aotidae",
+    "Pitheciidae",
+    "Atelidae",
+    "Prehistoric Old World monkeys",
+    "Old World monkeys",
+    "Cercopithecidae",
+    "Colobinae",
+    "Cercopithecinae",
+    "Parapithecidae",
+    "Propliopithecidae",
+    "Pliopithecidae",
+    "Prehistoric apes",
+    "Apes",
+    "Hylobatidae",
+    "Gibbons",
+    "Hominidae",
+    "Prehistoric hominids",
+    "Dryopithecini",
+    "Ponginae",
+    "Homininae",
+    "Proconsulidae",
+    "Colugos",
+    "Dermoptera",
+    "Treeshrews",
+    "Scandentia"
+   ],
+   "depth": 2,
+   "probe": [
+    "Purgatorius",
+    "Plesiadapis",
+    "Carpolestes",
+    "Notharctus",
+    "Darwinius",
+    "Omomys",
+    "Eosimias",
+    "Lemur",
+    "Megaladapis",
+    "Archaeoindris",
+    "Daubentonia",
+    "Loris",
+    "Galago",
+    "Tarsius",
+    "Aegyptopithecus",
+    "Apidium",
+    "Callithrix",
+    "Cebus",
+    "Ateles",
+    "Macaca",
+    "Papio",
+    "Colobus",
+    "Proconsul",
+    "Pliopithecus",
+    "Hylobates",
+    "Pongo",
+    "Gigantopithecus",
+    "Sivapithecus",
+    "Dryopithecus",
+    "Pan",
+    "Gorilla",
+    "Homo",
+    "Australopithecus",
+    "Cynocephalus",
+    "Tupaia",
+    "Ptilocercus"
+   ]
+  },
+  "literature": [
+   "primate",
+   "plesiadapiform",
+   "adapiform",
+   "omomyid",
+   "lemur",
+   "strepsirrhine",
+   "anthropoid",
+   "platyrrhine",
+   "catarrhine",
+   "cercopithecid",
+   "hominoid",
+   "hominin",
+   "ape",
+   "colugo",
+   "treeshrew"
+  ],
+  "source": "data/census/sources.yaml"
+ },
+ "wikipedia_missing_categories": [
+  "Category:Prehistoric plesiadapiforms",
+  "Category:Plesiadapidae",
+  "Category:Carpolestidae",
+  "Category:Paromomyidae",
+  "Category:Lemuridae",
+  "Category:Indriidae",
+  "Category:Cheirogaleidae",
+  "Category:Lepilemuridae",
+  "Category:Daubentoniidae",
+  "Category:Archaeolemuridae",
+  "Category:Palaeopropithecidae",
+  "Category:Megaladapidae",
+  "Category:Lorisidae",
+  "Category:Tarsiidae",
+  "Category:Prehistoric haplorhines",
+  "Category:Eosimiidae",
+  "Category:Prehistoric New World monkeys",
+  "Category:Prehistoric Old World monkeys",
+  "Category:Parapithecidae",
+  "Category:Propliopithecidae",
+  "Category:Hylobatidae",
+  "Category:Prehistoric hominids",
+  "Category:Dermoptera",
+  "Category:Scandentia"
+ ],
+ "gbif_missing": [
+  "Plesiadapiformes",
+  "Dermoptera"
+ ],
+ "col_bases": [
+  "Primates",
+  "Dermoptera",
+  "Scandentia"
+ ],
+ "valid": {
+  "Absarokius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Abuqatrania": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Qatrania",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Parapithecidae",
+   "order": "Primates",
+   "wikipedia": "Abuqatrania"
+  },
+  "Acidomomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": "Acidomomys"
+  },
+  "Acrecebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Acrecebus"
+  },
+  "Adapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Adapis"
+  },
+  "Adapoides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Adapoides"
+  },
+  "Aegyptopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Propliopithecidae",
+   "order": "Primates",
+   "wikipedia": "Aegyptopithecus"
+  },
+  "Afradapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Afradapis"
+  },
+  "Aframonius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Aframonius"
+  },
+  "Afrasia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Afrotarsiidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Afropithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proconsulidae",
+   "order": "Primates",
+   "wikipedia": "Afropithecus"
+  },
+  "Afrotarsius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Afrotarsiidae",
+   "order": "Primates",
+   "wikipedia": "Afrotarsius"
+  },
+  "Ageitodendron": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Agerinia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Agerinia"
+  },
+  "Algeripithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Azibiidae",
+   "order": "Primates",
+   "wikipedia": "Algeripithecus"
+  },
+  "Allenopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Allenopithecus"
+  },
+  "Allobosca": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Allobosca"
+  },
+  "Allocebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cheirogaleidae",
+   "order": "Primates",
+   "wikipedia": "Allocebus"
+  },
+  "Allochrocebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Allochrocebus"
+  },
+  "Alophia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Alouatta": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Atelidae",
+   "order": "Primates",
+   "wikipedia": "Alouatta"
+  },
+  "Altanius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Altanius"
+  },
+  "Altiatlasius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Altiatlasius"
+  },
+  "Alveojunctus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Picromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Amamria": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Amamria"
+  },
+  "Amphipithecus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Pondaungia",
+    "GBIF: synonym of Pondaungia Pilgrim, 1927"
+   ],
+   "has_entry": false,
+   "family": "Amphipithecidae",
+   "order": "Primates",
+   "wikipedia": "Amphipithecus"
+  },
+  "Anapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pliopithecidae",
+   "order": "Primates",
+   "wikipedia": "Anapithecus"
+  },
+  "Anaptomorphus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Anaptomorphus"
+  },
+  "Anasazia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaechthonidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Anathana": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tupaiidae",
+   "order": "Scandentia",
+   "wikipedia": "Anathana"
+  },
+  "Anchomomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Anchomomys"
+  },
+  "Anemorhysis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Angwantibo": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Angwantibo"
+  },
+  "Ankarapithecus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Sivapithecus",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Ankarapithecus"
+  },
+  "Anoiapithecus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Anoiapithecus"
+  },
+  "Anomalopithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Anthradapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Anthradapis"
+  },
+  "Anthropopithecus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Pan",
+    "GBIF: synonym of Pan Oken, 1816"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Anthropopithecus"
+  },
+  "Antillothrix": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Antillothrix"
+  },
+  "Aotus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Ape": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ape"
+  },
+  "Apidium": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Parapithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Arapahovius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Archaeoindris": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaeopropithecidae",
+   "order": "Primates",
+   "wikipedia": "Archaeoindris"
+  },
+  "Archaeolemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Archaeolemuridae",
+   "order": "Primates",
+   "wikipedia": "Archaeolemur"
+  },
+  "Archicebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Archicebidae",
+   "order": "Primates",
+   "wikipedia": "Archicebus"
+  },
+  "Arcius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": "Arcius"
+  },
+  "Arctocebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": "Arctocebus"
+  },
+  "Arctodontomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Microsyopidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Ardipithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Ardipithecus"
+  },
+  "Arsinoea": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Arsinoea"
+  },
+  "Artimonius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Aseanpithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Aseanpithecus"
+  },
+  "Ashaninkacebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eosimiidae",
+   "order": "Primates",
+   "wikipedia": "Ashaninkacebus"
+  },
+  "Asiadapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Asiadapis"
+  },
+  "Asiomomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Asioplesiadapis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plesiadapidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Ateles": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Atelidae",
+   "order": "Primates",
+   "wikipedia": "Ateles"
+  },
+  "Australopithecine": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Australopithecine"
+  },
+  "Australopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Australopithecus"
+  },
+  "Avahi": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Indriidae",
+   "order": "Primates",
+   "wikipedia": "Avahi (genus)"
+  },
+  "Avenius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Toliapinidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Aycrossia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Azibius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Azibiidae",
+   "order": "Primates",
+   "wikipedia": "Azibius"
+  },
+  "Baataromomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Baataromomys"
+  },
+  "Babakotia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaeopropithecidae",
+   "order": "Primates",
+   "wikipedia": "Babakotia"
+  },
+  "Bahinia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eosimiidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Barberapithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pliopithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Berruvius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Biretia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Parapithecidae",
+   "order": "Primates",
+   "wikipedia": "Biretia"
+  },
+  "Bodvapithecus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Bownomomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Bownomomys"
+  },
+  "Brachyteles": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Atelidae",
+   "order": "Primates",
+   "wikipedia": "Brachyteles"
+  },
+  "Branisella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Branisella"
+  },
+  "Brontomomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Bugtilemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ekgmowechashalidae",
+   "order": "Primates",
+   "wikipedia": "Bugtilemur"
+  },
+  "Bugtipithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphipithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Bunopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Hoolock Mootnick & Groves, 2005"
+   ],
+   "has_entry": false,
+   "family": "Hylobatidae",
+   "order": "Primates",
+   "wikipedia": "Bunopithecus"
+  },
+  "Buronius": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Buronius"
+  },
+  "Buxella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Buxella"
+  },
+  "Cacajao": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Cacajao"
+  },
+  "Caenopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Caenopithecus"
+  },
+  "Caipora": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Atelidae",
+   "order": "Primates",
+   "wikipedia": "Caipora (mammal)"
+  },
+  "Callicebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Callicebus"
+  },
+  "Callimico": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Callimico"
+  },
+  "Callithrix": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Callithrix"
+  },
+  "Canaanimico": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Homunculidae",
+   "order": "Primates",
+   "wikipedia": "Canaanimico"
+  },
+  "Cantius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Cantius"
+  },
+  "Carlito": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tarsiidae",
+   "order": "Primates",
+   "wikipedia": "Carlito (genus)"
+  },
+  "Carlocebus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Carpocristes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Carpolestidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Carpodaptes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Carpolestidae",
+   "order": "Primates",
+   "wikipedia": "Carpodaptes"
+  },
+  "Carpolestes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Carpolestidae",
+   "order": "Primates",
+   "wikipedia": "Carpolestes"
+  },
+  "Cartelles": {
+   "sources": [
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Cartelles"
+  },
+  "Catopithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Oligopithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Cebuella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Cebuella"
+  },
+  "Cebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Cebus"
+  },
+  "Ceciliolemur": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Cephalopachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tarsiidae",
+   "order": "Primates",
+   "wikipedia": "Cephalopachus"
+  },
+  "Cercamonius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Cercamonius"
+  },
+  "Cercocebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Cercocebus"
+  },
+  "Cercopithecoides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Cercopithecoides"
+  },
+  "Cercopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Cercopithecus"
+  },
+  "Chalicomomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Micromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Chasselasia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Cheirogaleus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cheirogaleidae",
+   "order": "Primates",
+   "wikipedia": "Cheirogaleus"
+  },
+  "Cheracebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Cheracebus"
+  },
+  "Chilecebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Chilecebus"
+  },
+  "Chipetaia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Chipetaia"
+  },
+  "Chiromyoides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plesiadapidae",
+   "order": "Primates",
+   "wikipedia": "Chiromyoides"
+  },
+  "Chiropotes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Chiropotes"
+  },
+  "Chlorocebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Chlorocebus"
+  },
+  "Chlororhysis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Choctawius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Microsyopidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Chororapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Chororapithecus"
+  },
+  "Chronolestes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Carpolestidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Chumashius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Colobus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Colobus"
+  },
+  "Colugo": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Cynocephalus"
+   ],
+   "has_entry": false,
+   "family": "Galeopithecidae",
+   "order": "Dermoptera",
+   "wikipedia": "Colugo"
+  },
+  "Copelemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Copelemur"
+  },
+  "Craseops": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Microsyopidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Cryptadapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Cryptadapis"
+  },
+  "Cynocephalus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Papio",
+    "GBIF: synonym of Papio Erxleben, 1777"
+   ],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Cynocephalus"
+  },
+  "Danuvius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Darwinius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Darwinius"
+  },
+  "Daubentonia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Daubentoniidae",
+   "order": "Primates",
+   "wikipedia": "Daubentonia"
+  },
+  "Dendrogale": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tupaiidae",
+   "order": "Scandentia",
+   "wikipedia": "Dendrogale"
+  },
+  "Dendropithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dendropithecidae",
+   "order": "Primates",
+   "wikipedia": "Dendropithecus"
+  },
+  "Dermotherium": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Dermoptera",
+   "wikipedia": "Dermotherium"
+  },
+  "Diablomomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Dianomomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Dillerlemur": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Phenacolemur Matthew, 1915"
+   ],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Dinopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Dinopithecus"
+  },
+  "Dionysopithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pliopithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Djebelemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Djebelemuridae",
+   "order": "Primates",
+   "wikipedia": "Djebelemur"
+  },
+  "Dolichocebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Dolichocebus"
+  },
+  "Dolichopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Dolichopithecus"
+  },
+  "Donrussellia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Donrussellia"
+  },
+  "Douc": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Douc"
+  },
+  "Draconodus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Picrodontidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Dracontolestes": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dracontolestes"
+  },
+  "Drill": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Mandrillus",
+    "GBIF: synonym of Mandrillus Ritgen, 1824"
+   ],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Drill (animal)"
+  },
+  "Dryomomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Micromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Dryopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Dryopithecus"
+  },
+  "Dyseolemur": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Edworthia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": "Edworthia"
+  },
+  "Egarapithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pliopithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Ekembo": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Ekembo"
+  },
+  "Ekgmowechashala": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ekgmowechashalidae",
+   "order": "Primates",
+   "wikipedia": "Ekgmowechashala"
+  },
+  "Ekwiiyemakius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Elphidotarsius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Carpolestidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Elpidophorus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Dermoptera",
+   "wikipedia": null
+  },
+  "Elwynella": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Entopolypoides": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Entopolypoides"
+  },
+  "Eodendrogale": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tupaiidae",
+   "order": "Scandentia",
+   "wikipedia": null
+  },
+  "Eosimias": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eosimiidae",
+   "order": "Primates",
+   "wikipedia": "Eosimias"
+  },
+  "Equatorius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Equatorius"
+  },
+  "Erythrocebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Erythrocebus"
+  },
+  "Eulemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lemuridae",
+   "order": "Primates",
+   "wikipedia": "Eulemur"
+  },
+  "Euoticus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galagidae",
+   "order": "Primates",
+   "wikipedia": "Euoticus"
+  },
+  "Europolemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Europolemur"
+  },
+  "Foxomomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Micromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Galago": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galagidae",
+   "order": "Primates",
+   "wikipedia": "Galago (genus)"
+  },
+  "Galagoides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galagidae",
+   "order": "Primates",
+   "wikipedia": "Galagoides"
+  },
+  "Galeopterus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galeopithecidae",
+   "order": "Dermoptera",
+   "wikipedia": "Galeopterus"
+  },
+  "Ganlea": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphipithecidae",
+   "order": "Primates",
+   "wikipedia": "Ganlea"
+  },
+  "Gatanthropus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ekgmowechashalidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Gazinius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Gelada": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Theropithecus",
+    "GBIF: synonym of Theropithecus I.Geoffroy Saint-Hilaire, 1843"
+   ],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Gelada"
+  },
+  "Gigantopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Gigantopithecus"
+  },
+  "Godinotia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Godinotia"
+  },
+  "Gorgopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Gorgopithecus"
+  },
+  "Gorilla": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Gorilla"
+  },
+  "Graecopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Graecopithecus"
+  },
+  "Griphopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Griphopithecus"
+  },
+  "Guangxilemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Guangxilemur"
+  },
+  "Guenon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Guenon"
+  },
+  "Gunnelltarsius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Hadropithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Archaeolemuridae",
+   "order": "Primates",
+   "wikipedia": "Hadropithecus"
+  },
+  "Hapalemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lemuridae",
+   "order": "Primates",
+   "wikipedia": "Hapalemur"
+  },
+  "Heliopithecus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Afropithecus Leakey & Leakey, 1986"
+   ],
+   "has_entry": false,
+   "family": "Proconsulidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Hemiacodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Hemiacodon"
+  },
+  "Hesperolemur": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Cantius",
+    "GBIF: synonym of Cantius E.L.Simons, 1962"
+   ],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Hesperolemur"
+  },
+  "Hesperotarsius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tarsiidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Hispanopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Hispanopithecus"
+  },
+  "Hoanghonius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Hoanghonius"
+  },
+  "Homo": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Homo"
+  },
+  "Homunculus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Homunculidae",
+   "order": "Primates",
+   "wikipedia": "Homunculus (genus)"
+  },
+  "Hoolock": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hylobatidae",
+   "order": "Primates",
+   "wikipedia": "Hoolock"
+  },
+  "Hylobates": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hylobatidae",
+   "order": "Primates",
+   "wikipedia": "Hylobates"
+  },
+  "Ignacius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": "Ignacius"
+  },
+  "Indopithecus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Dryopithecus",
+    "GBIF: synonym of Dryopithecus Lartet, 1856"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Indopithecus"
+  },
+  "Indraloris": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Indraloris"
+  },
+  "Indri": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Indriidae",
+   "order": "Primates",
+   "wikipedia": "Indri (genus)"
+  },
+  "Indusomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Insulacebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Insulacebus"
+  },
+  "Jacchus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Jattadectes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plesiadapidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Jemezius": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Uintanius Matthew, 1915"
+   ],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Kalepithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Kalepithecus"
+  },
+  "Kamoyapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Kamoyapithecus"
+  },
+  "Kapi": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hylobatidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Karanisia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Karanisia"
+  },
+  "Kenyanthropus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Homo",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Kenyanthropus"
+  },
+  "Kenyapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Kenyapithecus"
+  },
+  "Khoratpithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Khoratpithecus"
+  },
+  "Kogolepithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Kogolepithecus"
+  },
+  "Kohatius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Komba": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galagidae",
+   "order": "Primates",
+   "wikipedia": "Komba (mammal)"
+  },
+  "Krabia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphipithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Krishnapithecus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: nomen dubium Catarrhini",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Krishnapithecidae",
+   "order": "Primates",
+   "wikipedia": "Krishnapithecus"
+  },
+  "Kuseracolobus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Kyitchaungia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Kyitchaungia"
+  },
+  "Laccopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pliopithecidae",
+   "order": "Primates",
+   "wikipedia": "Laccopithecus"
+  },
+  "Laetolia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": "Laetolia"
+  },
+  "Lagonimico": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Lagonimico"
+  },
+  "Lagothrix": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Atelidae",
+   "order": "Primates",
+   "wikipedia": "Lagothrix"
+  },
+  "Langsonia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Laomaki": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Laomaki"
+  },
+  "Lazibadapis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lazibadapis"
+  },
+  "Lemucolobus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lemucolobus"
+  },
+  "Lemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lemuridae",
+   "order": "Primates",
+   "wikipedia": "Lemur"
+  },
+  "Leontocebus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Saguinus"
+   ],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Leontocebus"
+  },
+  "Leontopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Leontopithecus"
+  },
+  "Lepilemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lepilemuridae",
+   "order": "Primates",
+   "wikipedia": "Lepilemur"
+  },
+  "Leptadapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Leptadapis"
+  },
+  "Libypithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Libypithecus"
+  },
+  "Limnopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Limnopithecus"
+  },
+  "Lokonepithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Parapithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Lomorupithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Lophocebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Lophocebus"
+  },
+  "Loris": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": "Loris (genus)"
+  },
+  "Loveina": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Lufengpithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Lufengpithecus"
+  },
+  "Lushius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Lushius"
+  },
+  "Macaca": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Macaca (genus)"
+  },
+  "Macrotarsius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Macrotarsius"
+  },
+  "Magnadapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Magnadapis"
+  },
+  "Mahgarita": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Mahgarita"
+  },
+  "Mandrillus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Mandrillus"
+  },
+  "Marcgodinotius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Marcgodinotius"
+  },
+  "Masradapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Masradapis"
+  },
+  "Masripithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Masripithecus"
+  },
+  "Mazateronodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Mazateronodon"
+  },
+  "Mazzonicebus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Homunculidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Mckennamorphus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Tetonius Matthew, 1915"
+   ],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Megachiromyoides": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plesiadapidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Megadelphus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Microsyopidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Megaladapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Megaladapidae",
+   "order": "Primates",
+   "wikipedia": "Megaladapis"
+  },
+  "Meganthropus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Homo Linnaeus, 1758"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Meganthropus"
+  },
+  "Megatarsius": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Melaneremia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Mescalerolemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Mescalerolemur"
+  },
+  "Mesopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Mesopithecus"
+  },
+  "Mesopropithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaeopropithecidae",
+   "order": "Primates",
+   "wikipedia": "Mesopropithecus"
+  },
+  "Mico": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Mico (genus)"
+  },
+  "Micodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Micodon"
+  },
+  "Microadapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Microadapis"
+  },
+  "Microcebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cheirogaleidae",
+   "order": "Primates",
+   "wikipedia": "Microcebus"
+  },
+  "Microchoerus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Microchoerus"
+  },
+  "Microcolobus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Microcolobus"
+  },
+  "Microloris": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Micromomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Micromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Micropithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dendropithecidae",
+   "order": "Primates",
+   "wikipedia": "Micropithecus"
+  },
+  "Microsyops": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Microsyopidae",
+   "order": "Primates",
+   "wikipedia": "Microsyops"
+  },
+  "Microtarsioides": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Miocallicebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Miocallicebus"
+  },
+  "Mioeuoticus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": "Mioeuoticus"
+  },
+  "Miopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Miopithecus"
+  },
+  "Mirza": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cheirogaleidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Mohanamico": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Mohanamico"
+  },
+  "Morotopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proconsulidae",
+   "order": "Primates",
+   "wikipedia": "Morotopithecus"
+  },
+  "Muangthanhinius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ekgmowechashalidae",
+   "order": "Primates",
+   "wikipedia": "Muangthanhinius"
+  },
+  "Myanmarcolobus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Myanmarcolobus"
+  },
+  "Myanmarpithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphipithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Nacholapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proconsulidae",
+   "order": "Primates",
+   "wikipedia": "Nacholapithecus"
+  },
+  "Namadapis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Namaloris": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Nannodectes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plesiadapidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Nannopithex": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Nannopithex"
+  },
+  "Nanomomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Microsyopidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Nanopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Nanopithecus"
+  },
+  "Nasalis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Nasalis (mammal)"
+  },
+  "Navajovius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Microsyopidae",
+   "order": "Primates",
+   "wikipedia": "Navajovius"
+  },
+  "Necrolemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Necrolemur"
+  },
+  "Nesomomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Nesomomys"
+  },
+  "Nievesia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Niptomomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Microsyopidae",
+   "order": "Primates",
+   "wikipedia": "Niptomomys"
+  },
+  "Nomascus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hylobatidae",
+   "order": "Primates",
+   "wikipedia": "Nomascus"
+  },
+  "Noropithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Victoriapithecidae",
+   "order": "Primates",
+   "wikipedia": "Noropithecus"
+  },
+  "Nosmips": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Nosmips"
+  },
+  "Notharctus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Notharctus"
+  },
+  "Notnamaia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Notnamaia"
+  },
+  "Nsungwepithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Nsungwepithecus"
+  },
+  "Nuciruptor": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Nuciruptor"
+  },
+  "Nyanzapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proconsulidae",
+   "order": "Primates",
+   "wikipedia": "Nyanzapithecus"
+  },
+  "Nycticeboides": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Nycticebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": "Nycticebus"
+  },
+  "Oesophagostomum": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Oesophagostomum"
+  },
+  "Oligopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Propliopithecidae",
+   "order": "Primates",
+   "wikipedia": "Oligopithecus"
+  },
+  "Oligotarsius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tarsiidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Omanodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Omanodon"
+  },
+  "Omomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Omomys"
+  },
+  "Orangutan": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Orangutan"
+  },
+  "Oreopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Oreopithecus"
+  },
+  "Orrorin": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Praeanthropus",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Orrorin"
+  },
+  "Otavipithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Otavipithecus"
+  },
+  "Otolemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galagidae",
+   "order": "Primates",
+   "wikipedia": "Otolemur"
+  },
+  "Ouranopithecus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Graecopithecus",
+    "GBIF: synonym of Graecopithecus von Königswald, 1972"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Ouranopithecus"
+  },
+  "Ourayia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Ourayia"
+  },
+  "Pachylemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lemuridae",
+   "order": "Primates",
+   "wikipedia": "Pachylemur"
+  },
+  "Palaechthon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Palaeohodites": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ekgmowechashalidae",
+   "order": "Primates",
+   "wikipedia": "Palaeohodites"
+  },
+  "Palaeolemur": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Palaeolemur"
+  },
+  "Palaeopropithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaeopropithecidae",
+   "order": "Primates",
+   "wikipedia": "Palaeopropithecus"
+  },
+  "Palaeosimia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Simiidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Palaeotupaia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Tupaia Raffles, 1821"
+   ],
+   "has_entry": false,
+   "family": "Tupaiidae",
+   "order": "Scandentia",
+   "wikipedia": null
+  },
+  "Palenochtha": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaechthonidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Pan": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Pan (genus)"
+  },
+  "Panamacebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Panamacebus"
+  },
+  "Pandemonium": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Panobius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Panobius"
+  },
+  "Papio": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Papio"
+  },
+  "Paracolobus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Paracolobus"
+  },
+  "Paradolichopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Paradolichopithecus"
+  },
+  "Paragalago": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galagidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Paraloris": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Paraloris"
+  },
+  "Paralouatta": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Paralouatta"
+  },
+  "Paranthropus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Paranthropus"
+  },
+  "Parapapio": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Parapapio"
+  },
+  "Parapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Parapithecidae",
+   "order": "Primates",
+   "wikipedia": "Parapithecus"
+  },
+  "Parapresbytis": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Parapresbytis"
+  },
+  "Paromomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Parvimico": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Parvocristes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Carpolestidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Patasola": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Patasola (mammal)"
+  },
+  "Paukkaungia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Paukkaungia"
+  },
+  "Pedicinus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pedicinus"
+  },
+  "Pelycodus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Pelycodus"
+  },
+  "Periconodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Periconodon"
+  },
+  "Perodicticus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": "Perodicticus"
+  },
+  "Perupithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Phaner": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cheirogaleidae",
+   "order": "Primates",
+   "wikipedia": "Phaner"
+  },
+  "Phenacolemur": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Phenacopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eosimiidae",
+   "order": "Primates",
+   "wikipedia": "Phenacopithecus"
+  },
+  "Phileosimias": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eosimiidae",
+   "order": "Primates",
+   "wikipedia": "Phileosimias"
+  },
+  "Phoxomylus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaechthonidae",
+   "order": "Primates",
+   "wikipedia": "Phoxomylus"
+  },
+  "Picrodus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Picrodontidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Picromomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Picromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Pierolapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Pierolapithecus"
+  },
+  "Piliocolobus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Piliocolobus"
+  },
+  "Pithecanthropus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Homo",
+    "GBIF: synonym of Homo Linnaeus, 1758"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Pithecanthropus"
+  },
+  "Pithecia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Pithecia"
+  },
+  "Plagiomene": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Dermoptera",
+   "wikipedia": null
+  },
+  "Planetetherium": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Dermoptera",
+   "wikipedia": null
+  },
+  "Platodontopithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pliopithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Platychoerops": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plesiadapidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Plecturocebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": "Plecturocebus"
+  },
+  "Plesiadapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plesiadapidae",
+   "order": "Primates",
+   "wikipedia": "Plesiadapis"
+  },
+  "Plesiolestes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaechthonidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Plesiopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Plesiopithecus"
+  },
+  "Plesiopliopithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pliopithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Pliobates": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Pliobates"
+  },
+  "Pliopapio": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Pliopapio"
+  },
+  "Pliopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pliopithecidae",
+   "order": "Primates",
+   "wikipedia": "Pliopithecus"
+  },
+  "Pondaungia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphipithecidae",
+   "order": "Primates",
+   "wikipedia": "Pondaungia"
+  },
+  "Pongo": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Pongo (genus)"
+  },
+  "Potto": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Perodicticus",
+    "GBIF: synonym of Perodicticus Bennett, 1831"
+   ],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": "Potto"
+  },
+  "Praeanthropus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Premnoides": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaechthonidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Presbytis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Presbytis"
+  },
+  "Procercocebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Procercocebus"
+  },
+  "Procolobus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Procolobus"
+  },
+  "Proconsul": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proconsulidae",
+   "order": "Primates",
+   "wikipedia": "Proconsul (mammal)"
+  },
+  "Procynocephalus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Prodendrogale": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tupaiidae",
+   "order": "Scandentia",
+   "wikipedia": null
+  },
+  "Progalago": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galagidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Prohylobates": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Victoriapithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Prolemur": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Hapalemur"
+   ],
+   "has_entry": false,
+   "family": "Lemuridae",
+   "order": "Primates",
+   "wikipedia": "Prolemur"
+  },
+  "Pronothodectes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plesiadapidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Pronycticebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Pronycticebus"
+  },
+  "Propithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Indriidae",
+   "order": "Primates",
+   "wikipedia": "Propithecus"
+  },
+  "Propliopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Propliopithecidae",
+   "order": "Primates",
+   "wikipedia": "Propliopithecus"
+  },
+  "Propotto": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Propotto"
+  },
+  "Proteopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proteopithecidae",
+   "order": "Primates",
+   "wikipedia": "Proteopithecus"
+  },
+  "Proteropithecia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pitheciidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Protoadapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Protoadapis"
+  },
+  "Protopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Atelidae",
+   "order": "Primates",
+   "wikipedia": "Protopithecus"
+  },
+  "Pseudoloris": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Pseudoloris"
+  },
+  "Pseudopotto": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Perodicticus Bennett, 1831"
+   ],
+   "has_entry": false,
+   "family": "Lorisidae",
+   "order": "Primates",
+   "wikipedia": "Pseudopotto"
+  },
+  "Ptilocercus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Scandentia",
+   "wikipedia": "Ptilocercus"
+  },
+  "Pulverflumen": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Phenacolemur Matthew, 1915"
+   ],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Purgatorius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Purgatoriidae",
+   "order": "Primates",
+   "wikipedia": "Purgatorius"
+  },
+  "Pygathrix": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Pygathrix"
+  },
+  "Qatrania": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Parapithecidae",
+   "order": "Primates",
+   "wikipedia": "Qatrania"
+  },
+  "Ramadapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Ramadapis"
+  },
+  "Rangwapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proconsulidae",
+   "order": "Primates",
+   "wikipedia": "Rangwapithecus"
+  },
+  "Rencunius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Rencunius"
+  },
+  "Rhinocolobus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Rhinocolobus"
+  },
+  "Rhinopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Rhinopithecus"
+  },
+  "Rooneyia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Rooneyia"
+  },
+  "Rouzilemur": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Rudapithecus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Dryopithecus",
+    "GBIF: synonym of Dryopithecus Lartet, 1856"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Rudapithecus"
+  },
+  "Rukwapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Rukwapithecus"
+  },
+  "Rungwecebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Rungwecebus"
+  },
+  "Russellodon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Picrodontidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Saadanius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Saadaniidae",
+   "order": "Primates",
+   "wikipedia": "Saadanius"
+  },
+  "Saguinus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Saguinus"
+  },
+  "Saharagalago": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galagidae",
+   "order": "Primates",
+   "wikipedia": "Saharagalago"
+  },
+  "Sahelanthropus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Sahelanthropus"
+  },
+  "Saimiri": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Saimiri"
+  },
+  "Samburupithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Samburupithecus"
+  },
+  "Sapajus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Sapajus"
+  },
+  "Sarnacius": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Berruvius Russell, 1964"
+   ],
+   "has_entry": false,
+   "family": "Toliapinidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Saskomomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Saxonella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Saxonellidae",
+   "order": "Primates",
+   "wikipedia": "Saxonella"
+  },
+  "Sciurocheirus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galagidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Semnopithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Semnopithecus"
+  },
+  "Serapia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proteopithecidae",
+   "order": "Primates",
+   "wikipedia": "Serapia (mammal)"
+  },
+  "Shoshonius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Shoshonius"
+  },
+  "Siamoadapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Siamoadapis"
+  },
+  "Siamopithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphipithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Simias": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Simias"
+  },
+  "Simiolus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dendropithecidae",
+   "order": "Primates",
+   "wikipedia": "Simiolus"
+  },
+  "Simonsius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Parapithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Simpsonlemur": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Phenacolemur Matthew, 1915"
+   ],
+   "has_entry": false,
+   "family": "Paromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Sinanthropus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Homo",
+    "GBIF: synonym of Homo Linnaeus, 1758"
+   ],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Sinanthropus"
+  },
+  "Sinoadapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Sinoadapis"
+  },
+  "Sivaladapis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Adapidae",
+   "order": "Primates",
+   "wikipedia": "Sivaladapis"
+  },
+  "Sivapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": "Sivapithecus"
+  },
+  "Smilodectes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notharctidae",
+   "order": "Primates",
+   "wikipedia": "Smilodectes"
+  },
+  "Solimoea": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Atelidae",
+   "order": "Primates",
+   "wikipedia": "Solimoea"
+  },
+  "Soriacebus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Homunculidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Soromandrillus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Soromandrillus"
+  },
+  "Sphacorhysis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Steinius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Stirtonia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Atelidae",
+   "order": "Primates",
+   "wikipedia": "Stirtonia (mammal)"
+  },
+  "Stockia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Strigorhysis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Subengius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Carpolestidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Sulaimanius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Sulaimanius"
+  },
+  "Sungulusimias": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eosimiidae",
+   "order": "Primates",
+   "wikipedia": "Sungulusimias"
+  },
+  "Symphalangus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hylobatidae",
+   "order": "Primates",
+   "wikipedia": "Symphalangus"
+  },
+  "Talahpithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Oligopithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Talapoin": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Talapoin"
+  },
+  "Tamarin": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Saguinus Hoffmannsegg, 1807"
+   ],
+   "has_entry": false,
+   "family": "Callitrichidae",
+   "order": "Primates",
+   "wikipedia": "Tamarin"
+  },
+  "Tarka": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Tarkadectes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Tarkops": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Tarkops"
+  },
+  "Tarsius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tarsiidae",
+   "order": "Primates",
+   "wikipedia": "Tarsius"
+  },
+  "Tatmanius": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Tatmanius"
+  },
+  "Tetonius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Tetonius"
+  },
+  "Theropithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Theropithecus"
+  },
+  "Tinimomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Micromomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Toliapina": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Toliapinidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Torrejonia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Plesiolestes",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Palaechthonidae",
+   "order": "Primates",
+   "wikipedia": "Torrejonia"
+  },
+  "Trachypithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cercopithecidae",
+   "order": "Primates",
+   "wikipedia": "Trachypithecus"
+  },
+  "Tremacebus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cebidae",
+   "order": "Primates",
+   "wikipedia": "Tremacebus"
+  },
+  "Trogolemur": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plesiadapidae",
+   "order": "Primates",
+   "wikipedia": "Trogolemur"
+  },
+  "Tupaia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tupaiidae",
+   "order": "Scandentia",
+   "wikipedia": "Tupaia (mammal)"
+  },
+  "Turkanapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proconsulidae",
+   "order": "Primates",
+   "wikipedia": "Turkanapithecus"
+  },
+  "Uakari": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Uakari"
+  },
+  "Ucayalipithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Parapithecidae",
+   "order": "Primates",
+   "wikipedia": "Ucayalipithecus"
+  },
+  "Udabnopithecus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hominidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Uintanius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Uintanius"
+  },
+  "Uintasorex": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Microsyopidae",
+   "order": "Primates",
+   "wikipedia": "Uintasorex"
+  },
+  "Urogale": {
+   "sources": [
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [
+    "PBDB: subjective synonym of Tupaia"
+   ],
+   "has_entry": false,
+   "family": "Tupaiidae",
+   "order": "Scandentia",
+   "wikipedia": "Urogale"
+  },
+  "Ursolestes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Purgatoriidae",
+   "order": "Primates",
+   "wikipedia": "Ursolestes"
+  },
+  "Utahia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Varecia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lemuridae",
+   "order": "Primates",
+   "wikipedia": "Varecia"
+  },
+  "Vastanomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Vectipithex": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Victoriapithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Victoriapithecidae",
+   "order": "Primates",
+   "wikipedia": "Victoriapithecus"
+  },
+  "Wadilemur": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Galagidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Wailekia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": "Wailekia"
+  },
+  "Walshina": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": "Walshina"
+  },
+  "Washakius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Worlandia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Dermoptera",
+   "wikipedia": null
+  },
+  "Wyomomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Xanthorhysis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tarsiidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Xenopithecus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Proconsulidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Xenothrix": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Primates",
+   "wikipedia": "Xenothrix"
+  },
+  "Yaquius": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Omomyidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Yuanmoupithecus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hylobatidae",
+   "order": "Primates",
+   "wikipedia": "Yuanmoupithecus"
+  },
+  "Yunnanadapis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sivaladapidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Zaltanpithecus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Victoriapithecidae",
+   "order": "Primates",
+   "wikipedia": null
+  },
+  "Zanycteris": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Picrodontidae",
+   "order": "Primates",
+   "wikipedia": null
+  }
+ },
+ "doubtful": {
+  "Chiropoles": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Pitheciidae",
+   "authority": "",
+   "gbif_key": 11623008
+  },
+  "Fendantia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "",
+   "authority": "Schwartz & Tattersall, 1983",
+   "gbif_key": 4827348
+  },
+  "Huerzeleris": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Adapidae",
+   "authority": "Szalay, 1974",
+   "gbif_key": 4827746
+  },
+  "Junzi": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Hylobatidae",
+   "authority": "Turvey, Bruun, Ortiz, Hansford, Hu, Ding, Zhang & Chatterjee, 2018",
+   "gbif_key": 10109015
+  },
+  "Let": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Lemuridae",
+   "authority": "",
+   "gbif_key": 12213104
+  },
+  "Nakalipithecus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Hominidae",
+   "authority": "Kunimatsu, Nakatsukasa, Sawada, Sakai, Hyodo, Hyodo, Itaya, Nakaya, Saegusa, Mazurier, Saneyoshi, Tsujikawa, Yamamoto & Mbua, 2007",
+   "gbif_key": 9300575
+  },
+  "Paradapis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "",
+   "authority": "Tattersall & Schwartz, 1983",
+   "gbif_key": 4827439
+  },
+  "Sawecolobus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Cercopithecidae",
+   "authority": "Gommery, Senut, Pickford, Nishimura & Kipkech, 2022",
+   "gbif_key": 11764331
+  },
+  "Simonsia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "",
+   "authority": "Schwartz & Tattersall, 1982",
+   "gbif_key": 7876295
+  }
+ },
+ "rejected": {
+  "Aedipus": "GBIF: synonym of Saguinus Hoffmannsegg, 1807",
+  "Aelopithecus": "GBIF: doubtful",
+  "Aeolopithecus": "PBDB: subjective synonym of Propliopithecus; GBIF: synonym of Propliopithecus Schlosser, 1910",
+  "Aethiops": "GBIF: synonym of Cercocebus É.Geoffroy Saint-Hilaire, 1812",
+  "Afaranthropus": "GBIF: doubtful",
+  "Africanthropus": "PBDB: subjective synonym of Homo; GBIF: synonym of Homo Linnaeus, 1758",
+  "Afrikanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Agerina": "PBDB: replaced by Agerinia; GBIF: synonym of Agerinia Crusafont-Pairó, 1973",
+  "Agipan": "GBIF: synonym of Cebus Erxleben, 1777",
+  "Alouata": "GBIF: synonym of Alouatta Lacépède, 1799",
+  "Alouate": "GBIF: synonym of Alouatta Lacépède, 1799",
+  "Alsatia": "PBDB: subjective synonym of Europolemur; GBIF: synonym of Europolemur Weigelt, 1933",
+  "Altililemur": "PBDB: subjective synonym of Cheirogaleus; GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812",
+  "Aluata": "GBIF: synonym of Alouatta Lacépède, 1799",
+  "Aluatta": "GBIF: synonym of Alouatta Lacépède, 1799",
+  "Ameranthropoides": "GBIF: synonym of Ateles É.Geoffroy Saint-Hilaire, 1806",
+  "Ancepsoides": "GBIF: doubtful",
+  "Andropithecus": "GBIF: synonym of Pan Oken, 1816",
+  "Anotus": "excluded.yaml: junior synonym",
+  "Anthopithecus": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Anthrasimias": "PBDB: subjective synonym of Marcgodinotius; GBIF: synonym of Marcgodinotius Bajpai, Kapur, Thewissen, Das, Tiwari, Sharma & Saravanan, 2005",
+  "Anthropithecus": "GBIF: synonym of Pan Oken, 1816",
+  "Anthropodus": "GBIF: synonym of Mesopithecus Wagner, 1839",
+  "Anthropoidipes": "GBIF: doubtful",
+  "Anthropops": "PBDB: subjective synonym of Homunculus",
+  "Anthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Antopithecus": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Antropopithecus": "GBIF: synonym of Pan Oken, 1816",
+  "Aotes": "GBIF: synonym of Aotus Illiger, 1811",
+  "Aphanolemur": "PBDB: subjective synonym of Smilodectes; GBIF: synonym of Smilodectes Wortman, 1903",
+  "Archanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Arctopithecus": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Arisella": "PBDB: nomen dubium Adapidae; GBIF: doubtful",
+  "Ateleus": "GBIF: synonym of Ateles É.Geoffroy Saint-Hilaire, 1806",
+  "Atelius": "GBIF: synonym of Ateles É.Geoffroy Saint-Hilaire, 1806",
+  "Atelochirus": "GBIF: synonym of Ateles É.Geoffroy Saint-Hilaire, 1806",
+  "Atheles": "GBIF: synonym of Ateles É.Geoffroy Saint-Hilaire, 1806",
+  "Atlanthropus": "PBDB: subjective synonym of Homo; GBIF: synonym of Homo Linnaeus, 1758",
+  "Aulaxinus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Aulaxinuus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Avahis": "GBIF: synonym of Avahi Jourdan, 1834",
+  "Awahi": "GBIF: synonym of Avahi Jourdan, 1834",
+  "Azema": "PBDB: subjective synonym of Microcebus; GBIF: synonym of Microcebus É.Geoffroy Saint-Hilaire, 1834",
+  "Bartelsia": "GBIF: doubtful",
+  "Bathrodon": "PBDB: subjective synonym of Microsyops; GBIF: synonym of Microsyops Leidy, 1872",
+  "Bazius": "GBIF: doubtful",
+  "Bonobo": "PBDB: subjective synonym of Pan; GBIF: synonym of Pan Oken, 1816",
+  "Brachitanytes": "GBIF: synonym of Hylobates Illiger, 1811",
+  "Brachurus": "GBIF: synonym of Cacajao Lesson, 1840",
+  "Brachypus": "GBIF: synonym of Cacajao Lesson, 1840",
+  "Brachyteres": "GBIF: synonym of Brachyteles Spix, 1823",
+  "Brachyurus": "PBDB: replaced by Cacajao; GBIF: synonym of Cacajao Lesson, 1840",
+  "Bradycebus": "PBDB: subjective synonym of Nycticebus; GBIF: synonym of Nycticebus É.Geoffroy Saint-Hilaire, 1812",
+  "Bradylemur": "GBIF: synonym of Loris É.Geoffroy Saint-Hilaire, 1796",
+  "Bradytherium": "GBIF: synonym of Palaeopropithecus G.Grandidier, 1899",
+  "Bramapithecus": "GBIF: doubtful",
+  "Calibella": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Calithrix": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Calletrix": "GBIF: synonym of Pithecia Desmarest, 1804",
+  "Callibella": "GBIF: synonym of Mico Lesson, 1840; Wikipedia redirects to Roosmalens' dwarf marmoset",
+  "Callimidas": "GBIF: synonym of Callimico Miranda Ribeiro, 1912",
+  "Callitriche": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Callitrix": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Callotus": "GBIF: synonym of Otolemur Coquerel, 1859",
+  "Calyptrocebus": "GBIF: synonym of Cebus Erxleben, 1777",
+  "Carpomegodon": "PBDB: subjective synonym of Carpodaptes; GBIF: synonym of Carpodaptes Matthew & Granger, 1921",
+  "Catta": "PBDB: subjective synonym of Lemur; GBIF: synonym of Lemur Linnaeus, 1758",
+  "Cebogale": "GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812",
+  "Cebugale": "PBDB: subjective synonym of Cheirogaleus; GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812",
+  "Cebupithecia": "form taxon (ichnogenus or oogenus; PBDB flags F)",
+  "Cephalopachys": "GBIF: synonym of Cephalopachus Swainson, 1835",
+  "Cephalophacus": "GBIF: synonym of Cephalopachus Swainson, 1835",
+  "Cephalophaeus": "GBIF: synonym of Cephalopachus Swainson, 1835",
+  "Cercocephalus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Cercocoebus": "GBIF: synonym of Cercocebus É.Geoffroy Saint-Hilaire, 1812",
+  "Cercolophocebus": "GBIF: synonym of Lophocebus Palmer, 1903",
+  "Cercopithecina": "GBIF: doubtful",
+  "Cercoptochus": "PBDB: subjective synonym of Cacajao; GBIF: synonym of Cacajao Lesson, 1840",
+  "Cercopythecus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Cerospithecus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Certophitecus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Chaeropithecus": "PBDB: subjective synonym of Mandrillus; GBIF: synonym of Papio Erxleben, 1777",
+  "Chaeropitheus": "GBIF: synonym of Papio Erxleben, 1777",
+  "Cheirogallus": "GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812",
+  "Cheiromys": "PBDB: subjective synonym of Daubentonia; GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795",
+  "Cheiron": "GBIF: synonym of Hylobates Illiger, 1811",
+  "Cheiropotes": "GBIF: synonym of Chiropotes Lesson, 1840",
+  "Cheirosciurus": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Cheyromis": "PBDB: subjective synonym of Daubentonia; GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795",
+  "Cheyromys": "GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795",
+  "Chimpansee": "PBDB: subjective synonym of Pan",
+  "Chimpanzee": "GBIF: synonym of Pan Oken, 1816",
+  "Chinjipithecus": "GBIF: doubtful",
+  "Chirogaleus": "GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812",
+  "Chiromys": "PBDB: subjective synonym of Daubentonia; GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795",
+  "Chirosciurus": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Chladobates": "GBIF: synonym of Tupaia Raffles, 1821",
+  "Choeropithecus": "GBIF: synonym of Papio Erxleben, 1777",
+  "Chrysothrix": "GBIF: synonym of Saimiri Voigt, 1831",
+  "Cladobates": "PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821",
+  "Claeetes": "GBIF: synonym of Cebus Erxleben, 1777",
+  "Claetes": "GBIF: synonym of Cebus Erxleben, 1777",
+  "Cobugale": "GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812",
+  "Coenopithecus": "GBIF: synonym of Caenopithecus Rütimeyer, 1862",
+  "Colobolus": "GBIF: synonym of Colobus Illiger, 1811",
+  "Colobos": "GBIF: synonym of Colobus Illiger, 1811",
+  "Comopithecus": "GBIF: synonym of Papio Erxleben, 1777",
+  "Corypithecus": "GBIF: synonym of Presbytis Eschscholtz, 1821",
+  "Cothurus": "PBDB: subjective synonym of Cacajao; GBIF: synonym of Cacajao Lesson, 1840",
+  "Crouzelia": "PBDB: subjective synonym of Plesiopliopithecus; GBIF: synonym of Pliopithecus Gervais, 1849",
+  "Cyanocephalus": "excluded.yaml: junior synonym",
+  "Cynamolgus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Cynocebus": "GBIF: synonym of Chlorocebus Gray, 1870",
+  "Cynodontomys": "PBDB: subjective synonym of Microsyops; GBIF: synonym of Microsyops Leidy, 1872",
+  "Cynomacaca": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Cynomolgus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Cynopithecus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Cynopythecus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Cyphanthropus": "PBDB: subjective synonym of Homo; GBIF: synonym of Homo Linnaeus, 1758",
+  "Daunus": "GBIF: synonym of Pygathrix É.Geoffroy Saint-Hilaire, 1812",
+  "Dermopterus": "PBDB: subjective synonym of Cynocephalus",
+  "Diademia": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Diana": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Dianopithecus": "GBIF: doubtful",
+  "Dinanthropoides": "GBIF: doubtful",
+  "Dralestes": "PBDB: subjective synonym of Azibius; GBIF: synonym of Azibius Sudre, 1975",
+  "Ecphantodon": "PBDB: subjective synonym of Homunculus",
+  "Engeco": "PBDB: subjective synonym of Pan; GBIF: synonym of Pan Oken, 1816",
+  "Eoanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Eopithecus": "PBDB: subjective synonym of Macaca",
+  "Epanthropos": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Epipliopithecus": "GBIF: doubtful",
+  "Eriodes": "GBIF: synonym of Brachyteles Spix, 1823",
+  "Erodes": "GBIF: synonym of Brachyteles Spix, 1823",
+  "Eucebus": "GBIF: synonym of Cebus Erxleben, 1777",
+  "Euranthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Europanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Euryacodon": "PBDB: subjective synonym of Omomys; GBIF: synonym of Omomys Leidy, 1869",
+  "Extinct": "GBIF: doubtful",
+  "Faunus": "GBIF: synonym of Pongo Lacépède, 1799",
+  "Fsihego": "PBDB: subjective synonym of Pan; GBIF: synonym of Pan Oken, 1816",
+  "Galagoudes": "GBIF: doubtful",
+  "Galeocebus": "PBDB: subjective synonym of Lepilemur; GBIF: synonym of Lepilemur I.Geoffroy Saint-Hilaire, 1851",
+  "Galeopithecus": "PBDB: objective synonym of Cynocephalus",
+  "Galeopus": "PBDB: subjective synonym of Cynocephalus",
+  "Gastrimargus": "PBDB: subjective synonym of Lagothrix; GBIF: synonym of Lagothrix É.Geoffroy Saint-Hilaire, 1812",
+  "Gebus": "GBIF: synonym of Cebus Erxleben, 1777",
+  "Gibbon": "GBIF: synonym of Hylobates Illiger, 1811",
+  "Giganthropus": "GBIF: doubtful",
+  "Gladobates": "GBIF: synonym of Tupaia Raffles, 1821",
+  "Glicebus": "GBIF: synonym of Microcebus É.Geoffroy Saint-Hilaire, 1834",
+  "Glipora": "PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821",
+  "Glirisorex": "PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821",
+  "Gliscebus": "PBDB: subjective synonym of Microcebus; GBIF: synonym of Microcebus É.Geoffroy Saint-Hilaire, 1834",
+  "Glisorex": "PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821",
+  "Glisosorex": "PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821",
+  "Glissorex": "GBIF: synonym of Tupaia Raffles, 1821",
+  "Grandidieria": "GBIF: synonym of Archaeolemur Filhol, 1895",
+  "Guereza": "GBIF: synonym of Colobus Illiger, 1811",
+  "Gymnopyga": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Habrocebus": "PBDB: subjective synonym of Avahi; GBIF: synonym of Avahi Jourdan, 1834",
+  "Hallelemur": "PBDB: subjective synonym of Periconodon; GBIF: synonym of Periconodon Stehlin, 1916",
+  "Hamadryas": "GBIF: synonym of Papio Erxleben, 1777",
+  "Hanno": "GBIF: synonym of Nasalis É.Geoffroy Saint-Hilaire, 1812",
+  "Hapale": "PBDB: subjective synonym of Callithrix",
+  "Hapales": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Hapaletnur": "GBIF: doubtful",
+  "Hapalolemur": "GBIF: synonym of Hapalemur I.Geoffroy Saint-Hilaire, 1851",
+  "Hapanella": "GBIF: synonym of Saguinus Hoffmannsegg, 1807",
+  "Harpale": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Harpales": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Helacyton": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Hemanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Hemianthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Hemigalago": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Heoanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Hepale": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Hilobates": "GBIF: synonym of Hylobates Illiger, 1811",
+  "Hipposyus": "PBDB: subjective synonym of Notharctus",
+  "Hominipes": "GBIF: doubtful",
+  "Homopithecus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Huerfanius": "PBDB: subjective synonym of Uintanius; GBIF: synonym of Uintanius Matthew, 1915",
+  "Hylanthropus": "PBDB: subjective synonym of Pan; GBIF: synonym of Pan Oken, 1816",
+  "Hylebates": "GBIF: synonym of Hylobates Illiger, 1811",
+  "Hylobatus": "GBIF: synonym of Hylobates Illiger, 1811",
+  "Hylogale": "PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821",
+  "Hylogalea": "PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821",
+  "Hylopithecus": "GBIF: doubtful",
+  "Hypsicebus": "GBIF: synonym of Tarsius Storr, 1780",
+  "Iacchus": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Indoadapis": "GBIF: doubtful",
+  "Indris": "GBIF: synonym of Indri É.Geoffroy Saint-Hilaire & G.Cuvier, 1796",
+  "Indrium": "PBDB: subjective synonym of Indri; GBIF: synonym of Indri É.Geoffroy Saint-Hilaire & G.Cuvier, 1796",
+  "Indusius": "PBDB: replaced by Indusomys; GBIF: doubtful",
+  "Innus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Innuus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Insignicebus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Inuus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Iropocus": "PBDB: subjective synonym of Avahi; GBIF: synonym of Avahi Jourdan, 1834",
+  "Jaccus": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Jachus": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Javanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Jepsenis": "GBIF: synonym of Plesiadapis Gervais, 1877",
+  "Kanagawapithecus": "GBIF: synonym of Dolichopithecus Depéret, 1889",
+  "Kansupithecus": "PBDB: nomen nudum Catarrhini",
+  "Kasi": "PBDB: subjective synonym of Trachypithecus; GBIF: synonym of Trachypithecus Reichenbach, 1862",
+  "Killikaike": "PBDB: subjective synonym of Homunculus; GBIF: doubtful",
+  "Kondous": "PBDB: subjective synonym of Stirtonia; GBIF: synonym of Stirtonia Hershkovitz, 1970",
+  "Kondus": "GBIF: synonym of Stirtonia Hershkovitz, 1970",
+  "Kynokephalos": "GBIF: synonym of Papio Erxleben, 1777",
+  "Lagotrix": "GBIF: synonym of Lagothrix É.Geoffroy Saint-Hilaire, 1812",
+  "Laratus": "GBIF: synonym of Hylobates Illiger, 1811",
+  "Lasiopyga": "PBDB: subjective synonym of Cercopithecus; GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Lasyopyga": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Laurasia": "PBDB: subjective synonym of Anchomomys; GBIF: doubtful",
+  "Laventiana": "PBDB: subjective synonym of Saimiri; GBIF: doubtful",
+  "Lemuridotherium": "GBIF: synonym of Archaeoindris Standing, 1908",
+  "Leontideus": "GBIF: synonym of Leontopithecus Lesson, 1840",
+  "Lepidilemur": "GBIF: synonym of Lepilemur I.Geoffroy Saint-Hilaire, 1851",
+  "Lepidolemur": "GBIF: synonym of Lepilemur I.Geoffroy Saint-Hilaire, 1851",
+  "Leptocebus": "GBIF: synonym of Cercocebus É.Geoffroy Saint-Hilaire, 1812",
+  "Lichanatus": "GBIF: synonym of Indri É.Geoffroy Saint-Hilaire & G.Cuvier, 1796",
+  "Lichanotus": "PBDB: subjective synonym of Indri; GBIF: synonym of Indri É.Geoffroy Saint-Hilaire & G.Cuvier, 1796",
+  "Limnotherium": "PBDB: subjective synonym of Notharctus",
+  "Liocephalus": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Litotherium": "PBDB: subjective synonym of Carpolestes; GBIF: synonym of Carpolestes Simpson, 1928",
+  "Lophocolobus": "GBIF: synonym of Procolobus Rochebrune, 1877",
+  "Lophopitheus": "GBIF: synonym of Presbytis Eschscholtz, 1821",
+  "Lophotus": "GBIF: synonym of Pongo Lacépède, 1799",
+  "Lori": "GBIF: synonym of Loris É.Geoffroy Saint-Hilaire, 1796",
+  "Loridium": "PBDB: objective synonym of Loris; GBIF: synonym of Loris É.Geoffroy Saint-Hilaire, 1796",
+  "Lyonogale": "PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821",
+  "Lyssodes": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Macaco": "GBIF: doubtful",
+  "Macacus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Mackennamorphus": "GBIF: synonym of Tetonius Matthew, 1915",
+  "Macrobates": "GBIF: synonym of Pongo Lacépède, 1799",
+  "Macromerus": "PBDB: subjective synonym of Propithecus; GBIF: synonym of Propithecus Bennett, 1832",
+  "Macrotarsus": "PBDB: objective synonym of Tarsius; GBIF: synonym of Tarsius Storr, 1780",
+  "Madrillus": "GBIF: synonym of Mandrillus Ritgen, 1824",
+  "Magotus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Magus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Maimon": "PBDB: subjective synonym of Mandrillus; GBIF: synonym of Macaca Lacépède, 1799",
+  "Maki": "PBDB: subjective synonym of Lemur; GBIF: synonym of Lemur Linnaeus, 1758",
+  "Mandril": "PBDB: subjective synonym of Mandrillus; GBIF: synonym of Mandrillus Ritgen, 1824",
+  "Mandrill": "GBIF: synonym of Mandrillus Ritgen, 1824",
+  "Margarita": "PBDB: replaced by Mahgarita; GBIF: synonym of Mahgarita Wilson & Szalay, 1977",
+  "Marikina": "GBIF: synonym of Leontopithecus Lesson, 1840",
+  "Maueranthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Megamacaca": "GBIF: doubtful",
+  "Megopterna": "PBDB: subjective synonym of Picrodus",
+  "Meiopithecus": "GBIF: synonym of Miopithecus I.Geoffroy Saint-Hilaire, 1842",
+  "Melanocebus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Menatotherium": "PBDB: subjective synonym of Plesiadapis; GBIF: synonym of Plesiadapis Gervais, 1877",
+  "Mesacodon": "PBDB: subjective synonym of Microsyops",
+  "Metanthropos": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Metanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Micoella": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Microchaerus": "GBIF: synonym of Microchoerus Wood, 1844",
+  "Microrhynchus": "PBDB: replaced by Avahi; GBIF: synonym of Avahi Jourdan, 1834",
+  "Midas": "GBIF: synonym of Saguinus Hoffmannsegg, 1807",
+  "Mimeles": "GBIF: synonym of Pan Oken, 1816",
+  "Mimetes": "PBDB: subjective synonym of Pan; GBIF: synonym of Pan Oken, 1816",
+  "Miolophus": "PBDB: objective synonym of Platychoerops",
+  "Mioxicebus": "PBDB: subjective synonym of Cheirogaleus",
+  "Mioxocebus": "GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812",
+  "Mixocebus": "PBDB: subjective synonym of Lepilemur; GBIF: synonym of Lepilemur I.Geoffroy Saint-Hilaire, 1851",
+  "Mococo": "PBDB: subjective synonym of Lemur; GBIF: synonym of Lemur Linnaeus, 1758",
+  "Moeripithecus": "PBDB: subjective synonym of Propliopithecus; GBIF: doubtful",
+  "Mona": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Monichus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Montaneia": "GBIF: synonym of Ateles É.Geoffroy Saint-Hilaire, 1806",
+  "Mormon": "PBDB: subjective synonym of Mandrillus; GBIF: synonym of Mandrillus Ritgen, 1824",
+  "Murilemur": "PBDB: subjective synonym of Microcebus; GBIF: synonym of Microcebus É.Geoffroy Saint-Hilaire, 1834",
+  "Mycetes": "PBDB: subjective synonym of Alouatta; GBIF: synonym of Alouatta Lacépède, 1799",
+  "Mycetus": "GBIF: synonym of Alouatta Lacépède, 1799",
+  "Mydas": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Myiopithecus": "GBIF: synonym of Miopithecus I.Geoffroy Saint-Hilaire, 1842",
+  "Myocebus": "PBDB: subjective synonym of Microcebus; GBIF: synonym of Microcebus É.Geoffroy Saint-Hilaire, 1834",
+  "Myopithecus": "GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795",
+  "Myoxicebus": "GBIF: synonym of Hapalemur I.Geoffroy Saint-Hilaire, 1851",
+  "Myrmekomomys": "PBDB: subjective synonym of Tinimomys; GBIF: synonym of Tinimomys Szalay, 1974",
+  "Myscebus": "PBDB: subjective synonym of Microcebus; GBIF: synonym of Microcebus É.Geoffroy Saint-Hilaire, 1834",
+  "Myslemur": "PBDB: subjective synonym of Daubentonia; GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795",
+  "Myspithecus": "PBDB: subjective synonym of Daubentonia; GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795",
+  "Mystax": "GBIF: synonym of Saguinus Hoffmannsegg, 1807",
+  "Mytonius": "PBDB: subjective synonym of Ourayia; GBIF: synonym of Ourayia Gazin, 1958",
+  "Myxocebus": "GBIF: synonym of Lepilemur I.Geoffroy Saint-Hilaire, 1851",
+  "Namaia": "PBDB: replaced by Notnamaia; GBIF: doubtful",
+  "Narsalis": "GBIF: synonym of Nasalis É.Geoffroy Saint-Hilaire, 1812",
+  "Nasilis": "GBIF: synonym of Nasalis É.Geoffroy Saint-Hilaire, 1812",
+  "Nemestrinus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Neocantius": "GBIF: synonym of Cantius E.L.Simons, 1962",
+  "Neocebus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Neocothurus": "PBDB: subjective synonym of Cacajao; GBIF: synonym of Cacajao Lesson, 1840",
+  "Neopithecus": "GBIF: synonym of Dryopithecus Lartet, 1856",
+  "Neopropithecus": "GBIF: synonym of Mesopropithecus Standing, 1908",
+  "Neosaimiri": "PBDB: subjective synonym of Saimiri; GBIF: synonym of Saimiri Voigt, 1831",
+  "Nictipithecus": "GBIF: synonym of Aotus Illiger, 1811",
+  "Nipponanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Nocthora": "GBIF: synonym of Aotus Illiger, 1811",
+  "Notanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Nothodectes": "PBDB: subjective synonym of Plesiadapis",
+  "Nyaticebus": "GBIF: synonym of Nycticebus É.Geoffroy Saint-Hilaire, 1812",
+  "Nyctipithecus": "GBIF: synonym of Aotus Illiger, 1811",
+  "Nyctycebus": "GBIF: synonym of Nycticebus É.Geoffroy Saint-Hilaire, 1812",
+  "Odorlemur": "GBIF: synonym of Lemur Linnaeus, 1758",
+  "Oedipomidas": "GBIF: synonym of Saguinus Hoffmannsegg, 1807",
+  "Oedipomidus": "GBIF: synonym of Saguinus Hoffmannsegg, 1807",
+  "Oedipus": "GBIF: synonym of Saguinus Hoffmannsegg, 1807",
+  "Omopithecus": "GBIF: synonym of Theropithecus I.Geoffroy Saint-Hilaire, 1843",
+  "Omotarsius": "GBIF: synonym of Macrotarsius Clark, 1941",
+  "Opolemur": "PBDB: subjective synonym of Cheirogaleus; GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812",
+  "Oreonax": "GBIF: synonym of Lagothrix É.Geoffroy Saint-Hilaire, 1812",
+  "Otaclinus": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Otocebus": "GBIF: synonym of Cebus Erxleben, 1777",
+  "Otoclinus": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Otogale": "GBIF: synonym of Otolemur Coquerel, 1859",
+  "Otoleneus": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Otolenus": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Otolicna": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Otolicnus": "PBDB: subjective synonym of Galago; GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Otolienus": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Otolignus": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Otolincus": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Otopithecus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Ouakaria": "PBDB: subjective synonym of Cacajao; GBIF: synonym of Cacajao Lesson, 1840",
+  "Ouanderou": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Ouistitis": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Paidopithex": "GBIF: doubtful",
+  "Palaeacodon": "PBDB: subjective synonym of Microsyops",
+  "Palaeanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Palaeoanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Palaeopithecus": "PBDB: nomen dubium Sivapithecus; GBIF: synonym of Dryopithecus Lartet, 1856",
+  "Palettia": "GBIF: synonym of Donrussellia Szalay, 1976",
+  "Paloepithecus": "GBIF: synonym of Dryopithecus Lartet, 1856",
+  "Paniscus": "GBIF: synonym of Ateles É.Geoffroy Saint-Hilaire, 1806",
+  "Paphio": "GBIF: synonym of Mandrillus Ritgen, 1824",
+  "Papia": "GBIF: synonym of Mandrillus Ritgen, 1824",
+  "Paratetonius": "PBDB: subjective synonym of Tetonius; GBIF: synonym of Tetonius Matthew, 1915",
+  "Paraustralopithecus": "PBDB: subjective synonym of Australopithecus; GBIF: synonym of Australopithecus R.A.Dart, 1925",
+  "Perodictus": "GBIF: synonym of Perodicticus Bennett, 1831",
+  "Petaurista": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Petterus": "GBIF: synonym of Eulemur Simons & Rumpler, 1988",
+  "Pilicolobus": "GBIF: synonym of Piliocolobus Rochebrune, 1877",
+  "Pithecanthropos": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Pithecosciurus": "GBIF: synonym of Saimiri Voigt, 1831",
+  "Pitheculus": "PBDB: subjective synonym of Homunculus",
+  "Pithecus": "PBDB: nomen nudum Primates; GBIF: doubtful",
+  "Pithelemur": "PBDB: subjective synonym of Indri; GBIF: synonym of Indri É.Geoffroy Saint-Hilaire & G.Cuvier, 1796",
+  "Pithes": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Pithesciureus": "GBIF: synonym of Saimiri Voigt, 1831",
+  "Pithesciurus": "GBIF: synonym of Saimiri Voigt, 1831",
+  "Pivetonia": "PBDB: subjective synonym of Pseudoloris; GBIF: doubtful",
+  "Platychaerops": "GBIF: synonym of Platychoerops Charlesworth, 1855",
+  "Platydontopithecus": "GBIF: doubtful",
+  "Plesianthropus": "PBDB: subjective synonym of Australopithecus; GBIF: synonym of Australopithecus R.A.Dart, 1925",
+  "Pleuropterus": "PBDB: subjective synonym of Cynocephalus",
+  "Pogonocebus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Pongos": "GBIF: synonym of Pongo Lacépède, 1799",
+  "Praanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Praehominipes": "GBIF: doubtful",
+  "Praehomo": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Presbypithecus": "GBIF: doubtful",
+  "Presbypitheus": "GBIF: synonym of Presbytis Eschscholtz, 1821",
+  "Presbytes": "GBIF: synonym of Presbytis Eschscholtz, 1821",
+  "Presbytiscus": "GBIF: synonym of Rhinopithecus A.Milne-Edwards, 1872",
+  "Proanthropus": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Procebus": "PBDB: subjective synonym of Lemur; GBIF: synonym of Lemur Linnaeus, 1758",
+  "Prohapalemur": "GBIF: synonym of Prolemur Gray, 1870",
+  "Propithecia": "GBIF: synonym of Proteropithecia Kay, Johnson & Meldrum, 1999",
+  "Prosimia": "PBDB: subjective synonym of Lemur; GBIF: synonym of Tarsius Storr, 1780",
+  "Protadapis": "GBIF: synonym of Protoadapis Lemoine, 1878",
+  "Protanthropus": "PBDB: subjective synonym of Homo; GBIF: synonym of Homo Linnaeus, 1758",
+  "Protomomys": "PBDB: subjective synonym of Teilhardina; GBIF: synonym of Teilhardina Simpson, 1940",
+  "Pseudanthropos": "PBDB: subjective synonym of Pan; GBIF: synonym of Pan Oken, 1816",
+  "Pseudhomo": "GBIF: synonym of Homo Linnaeus, 1758",
+  "Pseudocebus": "GBIF: synonym of Cebus Erxleben, 1777",
+  "Pseudogorilla": "PBDB: subjective synonym of Gorilla; GBIF: synonym of Gorilla I.Geoffroy Saint-Hilaire, 1852",
+  "Pseudotetonius": "PBDB: subjective synonym of Tetonius; GBIF: doubtful",
+  "Psilodactylus": "PBDB: subjective synonym of Daubentonia; GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795",
+  "Pterycolobus": "GBIF: synonym of Colobus Illiger, 1811",
+  "Pterygocolobus": "GBIF: synonym of Colobus Illiger, 1811",
+  "Ptilocerus": "GBIF: synonym of Ptilocercus Gray, 1848",
+  "Pygatrix": "GBIF: synonym of Pygathrix É.Geoffroy Saint-Hilaire, 1812",
+  "Pythecus": "GBIF: doubtful",
+  "Quercyloris": "GBIF: doubtful",
+  "Rabienus": "GBIF: synonym of Tarsius Storr, 1780",
+  "Rahonapithecus": "GBIF: doubtful",
+  "Ramapithecus": "PBDB: subjective synonym of Sivapithecus",
+  "Rhenopithecus": "GBIF: doubtful",
+  "Rhesus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Rhinolazon": "GBIF: synonym of Nasalis É.Geoffroy Saint-Hilaire, 1812",
+  "Rhinosticteus": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Rhinostigma": "GBIF: synonym of Cercopithecus Linnaeus, 1758",
+  "Rhynchopithecus": "GBIF: synonym of Nasalis É.Geoffroy Saint-Hilaire, 1812",
+  "Rubienus": "GBIF: synonym of Tarsius Storr, 1780",
+  "Sagoin": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Sagoinus": "PBDB: subjective synonym of Callithrix; GBIF: synonym of Callithrix Erxleben, 1777",
+  "Sagouin": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Saguin": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Sagunus": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Saimiris": "GBIF: doubtful",
+  "Saki": "GBIF: synonym of Chiropotes Lesson, 1840",
+  "Sakinus": "GBIF: doubtful",
+  "Salmacis": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Sanguinus": "GBIF: synonym of Callithrix Erxleben, 1777",
+  "Sapajou": "GBIF: synonym of Ateles É.Geoffroy Saint-Hilaire, 1806",
+  "Sapaju": "GBIF: synonym of Cebus Erxleben, 1777",
+  "Satyrus": "GBIF: synonym of Pongo Lacépède, 1799",
+  "Scartes": "PBDB: subjective synonym of Microcebus; GBIF: synonym of Microcebus É.Geoffroy Saint-Hilaire, 1834",
+  "Scoleophagus": "PBDB: subjective synonym of Daubentonia; GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795",
+  "Semnocebus": "PBDB: subjective synonym of Avahi; GBIF: synonym of Lophocebus Palmer, 1903",
+  "Seniocebus": "GBIF: synonym of Saguinus Hoffmannsegg, 1807",
+  "Shizarodon": "form taxon (ichnogenus or oogenus; PBDB flags F)",
+  "Siamanga": "PBDB: subjective synonym of Symphalangus; GBIF: synonym of Symphalangus Gloger, 1841",
+  "Siamangus": "GBIF: synonym of Symphalangus Gloger, 1841",
+  "Silenus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Simia": "PBDB: nomen nudum Primates",
+  "Simopithecus": "PBDB: subjective synonym of Theropithecus; GBIF: synonym of Theropithecus I.Geoffroy Saint-Hilaire, 1843",
+  "Sivasimia": "GBIF: doubtful",
+  "Sorexglis": "PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821",
+  "Sphinx": "GBIF: synonym of Papio Erxleben, 1777",
+  "Stachycolobus": "GBIF: synonym of Colobus Illiger, 1811",
+  "Stenops": "PBDB: objective synonym of Loris; GBIF: synonym of Loris É.Geoffroy Saint-Hilaire, 1796",
+  "Stentor": "GBIF: synonym of Alouatta Lacépède, 1799",
+  "Stolicnus": "GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796",
+  "Sugrivapithecus": "GBIF: doubtful",
+  "Sulaimania": "PBDB: replaced by Sulaimanius; GBIF: doubtful",
+  "Suratius": "PBDB: subjective synonym of Asiadapis; GBIF: synonym of Asiadapis Rose, Kenneth D., Rana, Rajendra S., Sahni, Ashok, Smith & Thierry, 2007",
+  "Sylvanus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Szalatavus": "PBDB: subjective synonym of Branisella; GBIF: synonym of Branisella Hoffstetter, 1969",
+  "Tabelia": "PBDB: subjective synonym of Azibius; GBIF: doubtful",
+  "Talpohenach": "PBDB: subjective synonym of Palaechthon; GBIF: synonym of Plesiolestes Jepsen, 1930",
+  "Tamarinus": "GBIF: synonym of Saguinus Hoffmannsegg, 1807",
+  "Tana": "PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821",
+  "Tapaia": "GBIF: synonym of Tupaia Raffles, 1821",
+  "Tardigradus": "PBDB: nomen nudum Loris; GBIF: synonym of Loris É.Geoffroy Saint-Hilaire, 1796",
+  "Tarsier": "GBIF: synonym of Tarsius Storr, 1780",
+  "Tchadanthropus": "PBDB: subjective synonym of Homo; GBIF: synonym of Homo Linnaeus, 1758",
+  "Teilhardina": "excluded.yaml: junior synonym",
+  "Telanthropus": "PBDB: subjective synonym of Homo; GBIF: synonym of Homo Linnaeus, 1758",
+  "Telmalestes": "PBDB: subjective synonym of Notharctus",
+  "Tetonoides": "PBDB: subjective synonym of Anemorhysis; GBIF: synonym of Tetonius Matthew, 1915",
+  "Theranthropus": "PBDB: subjective synonym of Pan; GBIF: synonym of Pan Oken, 1816",
+  "Thinolestes": "PBDB: subjective synonym of Notharctus",
+  "Tomitherium": "PBDB: subjective synonym of Notharctus",
+  "Torquatus": "GBIF: synonym of Callicebus Thomas, 1903",
+  "Tropicolobus": "GBIF: synonym of Piliocolobus Rochebrune, 1877",
+  "Tupaja": "GBIF: synonym of Tupaia Raffles, 1821",
+  "Tupaya": "GBIF: synonym of Tupaia Raffles, 1821",
+  "Uacaria": "PBDB: subjective synonym of Cacajao; GBIF: synonym of Cacajao Lesson, 1840",
+  "Ugandapithecus": "PBDB: subjective synonym of Proconsul; GBIF: synonym of Proconsul Hopwood, 1933",
+  "Uintalacus": "PBDB: subjective synonym of Anemorhysis; GBIF: doubtful",
+  "Vetulus": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Xanthonycticebus": "GBIF: doubtful; Wikipedia redirects to Pygmy slow loris",
+  "Yarkea": "GBIF: synonym of Pithecia Desmarest, 1804",
+  "Yumanius": "PBDB: subjective synonym of Washakius",
+  "Zati": "GBIF: synonym of Macaca Lacépède, 1799",
+  "Zinjanthropus": "PBDB: subjective synonym of Australopithecus; GBIF: synonym of Paranthropus Broom, 1938"
+ },
+ "other_volume": {
+  "Barnesia": "testudinata",
+  "Mabokopithecus": "artiodactyla",
+  "Macropus": "metatheria2",
+  "Microsus": "artiodactyla",
+  "Nasica": "aves5",
+  "Scolecophagus": "aves8",
+  "Sivatupaia": "eulipotyphla",
+  "Troglodytes": "aves8"
+ },
+ "leads": [
+  {
+   "name": "Extroparvum",
+   "title": "Extroparvum occidentale gen. et sp. nov. and the Cretaceous diversification of Lauraceae",
+   "doi": "10.1002/ajb2.70236",
+   "year": 2026,
+   "journal": "Am J Bot",
+   "via": "europepmc",
+   "term": "ape"
+  },
+  {
+   "name": "Flexibacterium",
+   "title": "Genome-based reclassification of the family Stappiaceae and assessment of environmental forcing with the report of two novel taxa, Flexibacterium corallicola gen. nov., sp. nov., and Nesiotobacter zosterae sp. nov., isolated from coral and seagrass",
+   "doi": "10.1371/journal.pone.0322500",
+   "year": 2025,
+   "journal": "PLoS One",
+   "via": "europepmc",
+   "term": "ape"
+  },
+  {
+   "name": "Fusimicrobium",
+   "title": "Zoothamnium mariella sp. nov., a marine, colonial ciliate with an atypcial growth pattern, and its ectosymbiont Candidatus Fusimicrobium zoothamnicola gen. nov., sp. nov",
+   "doi": "10.1371/journal.pone.0300758",
+   "year": 2024,
+   "journal": "PLoS One",
+   "via": "europepmc",
+   "term": "ape"
+  }
+ ]
+}
