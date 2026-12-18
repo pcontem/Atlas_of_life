@@ -3,24 +3,32 @@ name: Pondaung
 rank: formation
 group: Yaw Series
 country: Myanmar
-regions: [Magway, Magway Division]
+regions: [Magway, Magway Division, Magwe]
 location:
-  lat: 21.767
-  lng: 94.592
-  basis: median of 52 PBDB collections that yielded the atlas genera
+  lat: 21.756
+  lng: 94.637
+  basis: median of 65 PBDB collections that yielded the atlas genera
 age:
   first_ma: 41.03
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lagoonal, fluvial indet.]
-lithology: [sandstone, not reported, mudstone]
+environment:
+- terrestrial indet.
+- lagoonal
+- delta plain
+- fluvial indet.
+- fluvial-deltaic indet.
+lithology: [sandstone, not reported, mudstone, '"siliciclastic"']
 pbdb_collections:
 - '41104'
 - '41108'
 - '41110'
 - '41111'
+- '41143'
+- '41150'
 - '41158'
 - '41163'
+- '41175'
 - '41177'
 - '41178'
 - '41179'
@@ -28,10 +36,12 @@ pbdb_collections:
 - '41195'
 - '41207'
 - '41264'
+- '41280'
 - '41281'
 - '41282'
 - '41283'
 - '41285'
+- '41286'
 - '41287'
 - '41288'
 - '41290'
@@ -50,6 +60,7 @@ pbdb_collections:
 - '41321'
 - '41323'
 - '41331'
+- '41333'
 - '41336'
 - '41393'
 - '41455'
@@ -63,10 +74,17 @@ pbdb_collections:
 - '41466'
 - '75076'
 - '75077'
+- '78056'
+- '78057'
+- '83522'
+- '90035'
 - '91584'
 - '91585'
 - '151676'
+- '177033'
 - '177034'
+- '180397'
+- '180398'
 includes:
 - PBDB collection “Kyawyaw, Pondaung Sandstone” has no formation but is a locality of the Pondaung.
 summary: ''
