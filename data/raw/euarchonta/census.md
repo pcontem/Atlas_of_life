@@ -1,11 +1,10 @@
-## Atlas census: euarchonta — Primates, Plesiadapiformes, Dermoptera, Scandentia (2026-12-17)
+## Atlas census: euarchonta — Primates (2026-12-18)
 
-**487 valid genera** (390 extinct, 97 living; 0 already have an entry), 9 doubtful, 460 rejected, 8 left to other volumes.
+**484 valid genera** (394 extinct, 90 living; 0 already have an entry), 6 doubtful, 438 rejected, 7 left to other volumes.
 
-- Sources: PBDB 610 valid + 9 invalid names; GBIF 906 names (420 accepted); Catalogue of Life 86 living genera; Wikipedia 346 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 22, Wikipedia 41, COL 0.
-- PBDB base: `Primates,Plesiadapiformes,Dermoptera,Scandentia`; COL bases: Primates, Dermoptera, Scandentia.
-- **GBIF has no backbone taxon named** Plesiadapiformes, Dermoptera (give its families or orders as clades).
+- Sources: PBDB 580 valid + 9 invalid names; GBIF 880 names (412 accepted); Catalogue of Life 80 living genera; Wikipedia 348 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 17, Wikipedia 49, COL 0.
+- PBDB base: `Primates`; COL bases: Primates.
 - Wikipedia categories not found: Category:Prehistoric plesiadapiforms, Category:Plesiadapidae, Category:Carpolestidae, Category:Paromomyidae, Category:Lemuridae, Category:Indriidae, Category:Cheirogaleidae, Category:Lepilemuridae, Category:Daubentoniidae, Category:Archaeolemuridae, Category:Palaeopropithecidae, Category:Megaladapidae, Category:Lorisidae, Category:Tarsiidae, Category:Prehistoric haplorhines, Category:Eosimiidae, Category:Prehistoric New World monkeys, Category:Prehistoric Old World monkeys, Category:Parapithecidae, Category:Propliopithecidae, Category:Hylobatidae, Category:Prehistoric hominids, Category:Dermoptera, Category:Scandentia.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
@@ -20,9 +19,8 @@
 - *Bunopithecus* (pbdb, wikipedia): GBIF: synonym of Hoolock Mootnick & Groves, 2005
 - *Caipora* (pbdb, wikipedia): GBIF: doubtful
 - *Ceciliolemur* (pbdb): GBIF: doubtful
-- *Colugo* (wikipedia): PBDB: subjective synonym of Cynocephalus
 - *Cryptadapis* (pbdb, wikipedia): GBIF: doubtful
-- *Cynocephalus* (wikipedia, col): PBDB: subjective synonym of Papio; GBIF: synonym of Papio Erxleben, 1777
+- *Cynocephalus* (wikipedia): PBDB: subjective synonym of Papio; GBIF: synonym of Papio Erxleben, 1777
 - *Dillerlemur* (pbdb): GBIF: synonym of Phenacolemur Matthew, 1915
 - *Drill* (wikipedia): PBDB: subjective synonym of Mandrillus; GBIF: synonym of Mandrillus Ritgen, 1824
 - *Gelada* (wikipedia): PBDB: subjective synonym of Theropithecus; GBIF: synonym of Theropithecus I.Geoffroy Saint-Hilaire, 1843
@@ -43,7 +41,6 @@
 - *Microtarsioides* (pbdb): GBIF: doubtful
 - *Orrorin* (wikipedia): PBDB: subjective synonym of Praeanthropus; GBIF: doubtful
 - *Ouranopithecus* (wikipedia): PBDB: subjective synonym of Graecopithecus; GBIF: synonym of Graecopithecus von Königswald, 1972
-- *Palaeotupaia* (pbdb): GBIF: synonym of Tupaia Raffles, 1821
 - *Parapresbytis* (pbdb, wikipedia): GBIF: doubtful
 - *Pithecanthropus* (wikipedia): PBDB: subjective synonym of Homo; GBIF: synonym of Homo Linnaeus, 1758
 - *Potto* (wikipedia): PBDB: subjective synonym of Perodicticus; GBIF: synonym of Perodicticus Bennett, 1831
@@ -58,7 +55,6 @@
 - *Tamarin* (wikipedia): GBIF: synonym of Saguinus Hoffmannsegg, 1807
 - *Tatmanius* (pbdb, wikipedia): GBIF: doubtful
 - *Torrejonia* (wikipedia): PBDB: subjective synonym of Plesiolestes; GBIF: doubtful
-- *Urogale* (wikipedia, gbif): PBDB: subjective synonym of Tupaia
 - *Xenopithecus* (pbdb): GBIF: doubtful
 - *Zaltanpithecus* (pbdb): GBIF: doubtful
 
@@ -67,11 +63,8 @@
 - *Chiropoles*  (Pitheciidae)
 - *Fendantia* Schwartz & Tattersall, 1983 ()
 - *Huerzeleris* Szalay, 1974 (Adapidae)
-- *Junzi* Turvey, Bruun, Ortiz, Hansford, Hu, Ding, Zhang & Chatterjee, 2018 (Hylobatidae)
 - *Let*  (Lemuridae)
-- *Nakalipithecus* Kunimatsu, Nakatsukasa, Sawada, Sakai, Hyodo, Hyodo, Itaya, Nakaya, Saegusa, Mazurier, Saneyoshi, Tsujikawa, Yamamoto & Mbua, 2007 (Hominidae)
 - *Paradapis* Tattersall & Schwartz, 1983 ()
-- *Sawecolobus* Gommery, Senut, Pickford, Nishimura & Kipkech, 2022 (Cercopithecidae)
 - *Simonsia* Schwartz & Tattersall, 1982 ()
 
 ### Rejected
@@ -174,10 +167,8 @@
 | *Chirogaleus* | GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812 |
 | *Chiromys* | PBDB: subjective synonym of Daubentonia; GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795 |
 | *Chirosciurus* | GBIF: synonym of Galago É.Geoffroy Saint-Hilaire, 1796 |
-| *Chladobates* | GBIF: synonym of Tupaia Raffles, 1821 |
 | *Choeropithecus* | GBIF: synonym of Papio Erxleben, 1777 |
 | *Chrysothrix* | GBIF: synonym of Saimiri Voigt, 1831 |
-| *Cladobates* | PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821 |
 | *Claeetes* | GBIF: synonym of Cebus Erxleben, 1777 |
 | *Claetes* | GBIF: synonym of Cebus Erxleben, 1777 |
 | *Cobugale* | GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812 |
@@ -198,7 +189,6 @@
 | *Cynopythecus* | GBIF: synonym of Macaca Lacépède, 1799 |
 | *Cyphanthropus* | PBDB: subjective synonym of Homo; GBIF: synonym of Homo Linnaeus, 1758 |
 | *Daunus* | GBIF: synonym of Pygathrix É.Geoffroy Saint-Hilaire, 1812 |
-| *Dermopterus* | PBDB: subjective synonym of Cynocephalus |
 | *Diademia* | GBIF: synonym of Cercopithecus Linnaeus, 1758 |
 | *Diana* | GBIF: synonym of Cercopithecus Linnaeus, 1758 |
 | *Dianopithecus* | GBIF: doubtful |
@@ -221,20 +211,12 @@
 | *Fsihego* | PBDB: subjective synonym of Pan; GBIF: synonym of Pan Oken, 1816 |
 | *Galagoudes* | GBIF: doubtful |
 | *Galeocebus* | PBDB: subjective synonym of Lepilemur; GBIF: synonym of Lepilemur I.Geoffroy Saint-Hilaire, 1851 |
-| *Galeopithecus* | PBDB: objective synonym of Cynocephalus |
-| *Galeopus* | PBDB: subjective synonym of Cynocephalus |
 | *Gastrimargus* | PBDB: subjective synonym of Lagothrix; GBIF: synonym of Lagothrix É.Geoffroy Saint-Hilaire, 1812 |
 | *Gebus* | GBIF: synonym of Cebus Erxleben, 1777 |
 | *Gibbon* | GBIF: synonym of Hylobates Illiger, 1811 |
 | *Giganthropus* | GBIF: doubtful |
-| *Gladobates* | GBIF: synonym of Tupaia Raffles, 1821 |
 | *Glicebus* | GBIF: synonym of Microcebus É.Geoffroy Saint-Hilaire, 1834 |
-| *Glipora* | PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821 |
-| *Glirisorex* | PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821 |
 | *Gliscebus* | PBDB: subjective synonym of Microcebus; GBIF: synonym of Microcebus É.Geoffroy Saint-Hilaire, 1834 |
-| *Glisorex* | PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821 |
-| *Glisosorex* | PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821 |
-| *Glissorex* | GBIF: synonym of Tupaia Raffles, 1821 |
 | *Grandidieria* | GBIF: synonym of Archaeolemur Filhol, 1895 |
 | *Guereza* | GBIF: synonym of Colobus Illiger, 1811 |
 | *Gymnopyga* | GBIF: synonym of Macaca Lacépède, 1799 |
@@ -263,8 +245,6 @@
 | *Hylanthropus* | PBDB: subjective synonym of Pan; GBIF: synonym of Pan Oken, 1816 |
 | *Hylebates* | GBIF: synonym of Hylobates Illiger, 1811 |
 | *Hylobatus* | GBIF: synonym of Hylobates Illiger, 1811 |
-| *Hylogale* | PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821 |
-| *Hylogalea* | PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821 |
 | *Hylopithecus* | GBIF: doubtful |
 | *Hypsicebus* | GBIF: synonym of Tarsius Storr, 1780 |
 | *Iacchus* | GBIF: synonym of Callithrix Erxleben, 1777 |
@@ -309,7 +289,6 @@
 | *Lophotus* | GBIF: synonym of Pongo Lacépède, 1799 |
 | *Lori* | GBIF: synonym of Loris É.Geoffroy Saint-Hilaire, 1796 |
 | *Loridium* | PBDB: objective synonym of Loris; GBIF: synonym of Loris É.Geoffroy Saint-Hilaire, 1796 |
-| *Lyonogale* | PBDB: subjective synonym of Tupaia; GBIF: synonym of Tupaia Raffles, 1821 |
 | *Lyssodes* | GBIF: synonym of Macaca Lacépède, 1799 |
 | *Macaco* | GBIF: doubtful |
 | *Macacus* | GBIF: synonym of Macaca Lacépède, 1799 |
@@ -435,7 +414,6 @@
 | *Platychaerops* | GBIF: synonym of Platychoerops Charlesworth, 1855 |
 | *Platydontopithecus* | GBIF: doubtful |
 | *Plesianthropus* | PBDB: subjective synonym of Australopithecus; GBIF: synonym of Australopithecus R.A.Dart, 1925 |
-| *Pleuropterus* | PBDB: subjective synonym of Cynocephalus |
 | *Pogonocebus* | GBIF: synonym of Cercopithecus Linnaeus, 1758 |
 | *Pongos* | GBIF: synonym of Pongo Lacépède, 1799 |
 | *Praanthropus* | GBIF: synonym of Homo Linnaeus, 1758 |
@@ -461,7 +439,6 @@
 | *Psilodactylus* | PBDB: subjective synonym of Daubentonia; GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795 |
 | *Pterycolobus* | GBIF: synonym of Colobus Illiger, 1811 |
 | *Pterygocolobus* | GBIF: synonym of Colobus Illiger, 1811 |
-| *Ptilocerus* | GBIF: synonym of Ptilocercus Gray, 1848 |
 | *Pygatrix* | GBIF: synonym of Pygathrix É.Geoffroy Saint-Hilaire, 1812 |
 | *Pythecus* | GBIF: doubtful |
 | *Quercyloris* | GBIF: doubtful |
@@ -478,10 +455,26 @@
 | *Sagoin* | GBIF: synonym of Callithrix Erxleben, 1777 |
 | *Sagoinus* | PBDB: subjective synonym of Callithrix; GBIF: synonym of Callithrix Erxleben, 1777 |
 | *Sagouin* | GBIF: synonym of Callithrix Erxleben, 1777 |
+| *Saguin* | GBIF: synonym of Callithrix Erxleben, 1777 |
+| *Sagunus* | GBIF: synonym of Callithrix Erxleben, 1777 |
+| *Saimiris* | GBIF: doubtful |
+| *Saki* | GBIF: synonym of Chiropotes Lesson, 1840 |
+| *Sakinus* | GBIF: doubtful |
+| *Salmacis* | GBIF: synonym of Macaca Lacépède, 1799 |
+| *Sanguinus* | GBIF: synonym of Callithrix Erxleben, 1777 |
+| *Sapajou* | GBIF: synonym of Ateles É.Geoffroy Saint-Hilaire, 1806 |
+| *Sapaju* | GBIF: synonym of Cebus Erxleben, 1777 |
+| *Satyrus* | GBIF: synonym of Pongo Lacépède, 1799 |
+| *Scartes* | PBDB: subjective synonym of Microcebus; GBIF: synonym of Microcebus É.Geoffroy Saint-Hilaire, 1834 |
+| *Scoleophagus* | PBDB: subjective synonym of Daubentonia; GBIF: synonym of Daubentonia É.Geoffroy Saint-Hilaire, 1795 |
+| *Semnocebus* | PBDB: subjective synonym of Avahi; GBIF: synonym of Lophocebus Palmer, 1903 |
+| *Seniocebus* | GBIF: synonym of Saguinus Hoffmannsegg, 1807 |
+| *Shizarodon* | form taxon (ichnogenus or oogenus; PBDB flags F) |
+| *Siamanga* | PBDB: subjective synonym of Symphalangus; GBIF: synonym of Symphalangus Gloger, 1841 |
 
 ### Left to the volume that already has them
 
-*Barnesia* (testudinata), *Mabokopithecus* (artiodactyla), *Macropus* (metatheria2), *Microsus* (artiodactyla), *Nasica* (aves5), *Scolecophagus* (aves8), *Sivatupaia* (eulipotyphla), *Troglodytes* (aves8)
+*Barnesia* (testudinata), *Mabokopithecus* (artiodactyla), *Macropus* (metatheria2), *Microsus* (artiodactyla), *Nasica* (aves5), *Scolecophagus* (aves8), *Troglodytes* (aves8)
 
 ### Literature leads (new names in titles; check each, then add with `extra`)
 
