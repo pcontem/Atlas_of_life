@@ -1,6 +1,6 @@
 ## Atlas census: euarchonta — Primates (2026-12-18)
 
-**484 valid genera** (394 extinct, 90 living; 0 already have an entry), 6 doubtful, 438 rejected, 7 left to other volumes.
+**484 valid genera** (394 extinct, 90 living; 0 already have an entry), 8 doubtful, 436 rejected, 7 left to other volumes.
 
 - Sources: PBDB 580 valid + 9 invalid names; GBIF 880 names (412 accepted); Catalogue of Life 80 living genera; Wikipedia 348 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 17, Wikipedia 49, COL 0.
@@ -55,6 +55,7 @@
 - *Tamarin* (wikipedia): GBIF: synonym of Saguinus Hoffmannsegg, 1807
 - *Tatmanius* (pbdb, wikipedia): GBIF: doubtful
 - *Torrejonia* (wikipedia): PBDB: subjective synonym of Plesiolestes; GBIF: doubtful
+- *Xanthonycticebus* (owner): GBIF: doubtful
 - *Xenopithecus* (pbdb): GBIF: doubtful
 - *Zaltanpithecus* (pbdb): GBIF: doubtful
 
@@ -63,7 +64,9 @@
 - *Chiropoles*  (Pitheciidae)
 - *Fendantia* Schwartz & Tattersall, 1983 ()
 - *Huerzeleris* Szalay, 1974 (Adapidae)
+- *Junzi* Turvey, Bruun, Ortiz, Hansford, Hu, Ding, Zhang & Chatterjee, 2018 (Hylobatidae)
 - *Let*  (Lemuridae)
+- *Nakalipithecus* Kunimatsu, Nakatsukasa, Sawada, Sakai, Hyodo, Hyodo, Itaya, Nakaya, Saegusa, Mazurier, Saneyoshi, Tsujikawa, Yamamoto & Mbua, 2007 (Hominidae)
 - *Paradapis* Tattersall & Schwartz, 1983 ()
 - *Simonsia* Schwartz & Tattersall, 1982 ()
 
@@ -140,7 +143,6 @@
 | *Catta* | PBDB: subjective synonym of Lemur; GBIF: synonym of Lemur Linnaeus, 1758 |
 | *Cebogale* | GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812 |
 | *Cebugale* | PBDB: subjective synonym of Cheirogaleus; GBIF: synonym of Cheirogaleus É.Geoffroy Saint-Hilaire, 1812 |
-| *Cebupithecia* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Cephalopachys* | GBIF: synonym of Cephalopachus Swainson, 1835 |
 | *Cephalophacus* | GBIF: synonym of Cephalopachus Swainson, 1835 |
 | *Cephalophaeus* | GBIF: synonym of Cephalopachus Swainson, 1835 |
@@ -471,6 +473,7 @@
 | *Seniocebus* | GBIF: synonym of Saguinus Hoffmannsegg, 1807 |
 | *Shizarodon* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Siamanga* | PBDB: subjective synonym of Symphalangus; GBIF: synonym of Symphalangus Gloger, 1841 |
+| *Siamangus* | GBIF: synonym of Symphalangus Gloger, 1841 |
 
 ### Left to the volume that already has them
 
