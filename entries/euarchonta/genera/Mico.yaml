@@ -110,6 +110,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BO, BR]
+  introduced: []
+  records: 783
+  gbif_key: 7826251
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-17: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -138,6 +148,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Mico (genus)”. English Wikipedia, revision 1387318726.
   url: https://en.wikipedia.org/w/index.php?title=Mico_(genus)&oldid=1387318726
+- kind: database
+  text: GBIF.org — occurrence records of Mico per country (GBIF occurrence search, downloaded 2026-12-17).
+  url: https://www.gbif.org/species/7826251
 curation:
   status: draft
   origin: ai-draft
