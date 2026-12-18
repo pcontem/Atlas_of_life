@@ -3,26 +3,27 @@ name: Varswater
 rank: formation
 group: ''
 country: South Africa
-regions: [Cape, Langebaanweg]
+regions: [Cape, Langebaanweg, Western Cape]
 location:
   lat: -32.976
   lng: 18.15
-  basis: median of 15 PBDB collections that yielded the atlas genera
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - fluvial indet.
-- estuary/bay
 - coastal indet.
+- estuary/bay
+- terrestrial indet.
+- '"floodplain"'
 - cave
 - paralic indet.
 - foreshore
-- marine indet.
 - wet floodplain
-- '"floodplain"'
 - '"channel"'
+- marine indet.
 lithology: [sandstone, not reported, conglomerate]
 pbdb_collections:
 - '21713'
@@ -35,11 +36,13 @@ pbdb_collections:
 - '22229'
 - '22232'
 - '59167'
+- '73552'
 - '100313'
 - '115166'
 - '115221'
 - '176419'
 - '230125'
+- '230934'
 includes: []
 summary: ''
 paleoenvironment: ''

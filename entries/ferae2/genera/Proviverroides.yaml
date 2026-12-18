@@ -1,0 +1,83 @@
+name: Proviverroides
+rank: genus
+parent: sinopinae
+incertae_sedis: false
+placement_note: ''
+authority: Bown 1982
+type_species: Proviverroides piercei
+type_species_note: The only valid species.
+summary: Proviverroides is an extinct genus of Hyaenodontidae from the Ypresian–Lutetian of United States known
+  from the species Proviverroides piercei.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 51.1
+  last_ma: 45.9
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Proviverroides piercei
+  authority: Bown 1982
+  first_ma: 51.1
+  last_ma: 45.9
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Aycross
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: aycross-united-states
+- formation: Green River
+  group: ''
+  members: [Douglas Creek]
+  country: United States
+  regions: [Utah]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: green-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/74ab28d8-0c92-4e1a-9c39-4108d58ee75c/vector.svg
+  png: https://images.phylopic.org/images/74ab28d8-0c92-4e1a-9c39-4108d58ee75c/raster/512x211.png
+  page: https://www.phylopic.org/images/74ab28d8-0c92-4e1a-9c39-4108d58ee75c
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cynohyaenodon cayluxi
+  matched: Hyaenodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: T. M. Bown. 1982. Geology, Paleontology, and Correlation of Eocene Volcaniclastic Rocks, Southeast Absaroka
+    Range, Hot Springs County, Wyoming. United States Geological Survey Professional Paper 1201-A:A1-A75
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proviverroides (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proviverroides
+- kind: encyclopedia
+  text: Wikipedia contributors. “Sinopa”. English Wikipedia, revision 1391402104.
+  url: https://en.wikipedia.org/w/index.php?title=Sinopa&oldid=1391402104
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'M1: English Wikipedia redirects Proviverroides to Sinopa without discussing it; PBDB treats it as valid. Check
+    whether it is a junior synonym.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

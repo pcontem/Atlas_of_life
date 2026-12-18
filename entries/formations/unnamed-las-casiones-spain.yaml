@@ -3,18 +3,29 @@ name: Unnamed beds, Las Casiones
 rank: formation
 group: ''
 country: Spain
-regions: [Aragon, Madrid]
+regions:
+- Andalucia
+- Aragon
+- Burgos
+- Castilla-Leon
+- Catalonia
+- Cuenca
+- Granada
+- Islas Baleares
+- Madrid
+- Mallorca
+- Murcia
 location:
-  lat: 40.436
-  lng: -1.066
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 40.526
+  lng: -1.016
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 8.725
-  last_ma: 5.09
+  last_ma: 3.55
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine - small]
-lithology: [claystone]
-pbdb_collections: ['278779']
+environment: [lacustrine - small, terrestrial indet.]
+lithology: [claystone, lignite]
+pbdb_collections: ['32103', '278779']
 includes: []
 summary: ''
 paleoenvironment: ''
