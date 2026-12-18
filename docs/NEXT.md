@@ -8,7 +8,7 @@
 
 Done: atlas.yml runs 1–4 (census PBDB `Pholidota,Palaeanodonta,Hyaenodonta,Oxyaenidae,Pantolesta,Pantolestidae`, COL Pholidota,
 Wikipedia; run 2 merged the 24 pantolestids that the Eulipotyphla volume had parked in not_written.yaml; run 3 failed on a
-rebase conflict and run 4 merged the paroxyclaenids), 20 clade entries from the cited Wikipedia revisions and PBDB
+rebase conflict and run 4 merged the paroxyclaenids), 19 clade entries from the cited Wikipedia revisions and PBDB
 (data/raw/tree/clade_sources_2026-12-18_ferae2.json, …_ferae2b.json), 166 genus drafts from the data alone, placed by PBDB family
 and the cited revisions (docs/TREE_REVIEW.md), 28 PBDB junior synonyms to excluded.yaml. Three living genera (Manis, Phataginus,
 Smutsia). Images, silhouettes and palaeo-positions come from media-fetch.yml; GBIF distribution of the living genera from gbif.yml.
