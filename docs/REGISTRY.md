@@ -1231,30 +1231,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Mastoptera | `chiroptera` | other group | Picked up from a bat category of English Wikipedia: a genus of bat flies (Streblidae), not a bat. |
 | Steatonyssus | `chiroptera` | other group | Picked up from a bat category of English Wikipedia: a genus of mites (Macronyssidae) that live on bats and birds, not a bat. |
 | Strebla | `chiroptera` | other group | Picked up from a bat category of English Wikipedia: a genus of bat flies (Streblidae), not a bat. |
-| Aatotomus | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Androconus | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Bessoecetor | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Bogdia | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Bouffinomus | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Buxolestes | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Chadronia | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Cryptopithecus | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Dyspterna | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Gobiopithecus | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Kiinkerishella | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Kochictis | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Leptonysson | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Oboia | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Opsiclaenodon | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Pagonomus | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Palaeosinopa | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Pantolestes | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Pantomimus | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Pentacodon | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Premontrelestes | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Propalaeosinopa | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Thelysia | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
-| Zhigdenia | `eulipotyphla` | other volume | A pantolestid (order Pantolesta), listed by PBDB under Eulipotyphla but not a eulipotyphlan; to be written with Pantolesta in a later volume. |
 | Protoungulatum | `eutheria1` | misspelling | Backbone spelling of Protungulatum (Sloan & Van Valen 1965), which has the entry. |
 | Naanchangasaurus | `ichthyosauromorpha` | misspelling | PBDB spelling variant of Nanchangosaurus Wang 1959 (entry), without age or occurrences. |
 | Nanchangasaurus | `ichthyosauromorpha` | misspelling | PBDB spelling variant of Nanchangosaurus Wang 1959 (entry), without age or occurrences. |

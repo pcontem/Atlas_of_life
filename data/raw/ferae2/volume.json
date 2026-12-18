@@ -9,28 +9,108 @@
 "Pantolestidae"
 ],
 "exclude": [],
-"census_date": "2026-12-17",
-"built": "2026-12-17",
+"census_date": "2026-12-18",
+"built": "2026-12-18",
 "counts": {
-"valid": 134,
-"extinct": 127,
-"living": 7,
+"valid": 158,
+"extinct": 156,
+"living": 2,
 "with_entry": 0,
 "gaps": {
 "authority": 0,
-"type_species": 34,
-"species": 15,
-"age": 17,
-"formations": 23,
-"wikipedia": 65,
-"literature": 32,
-"images": 65,
+"type_species": 43,
+"species": 20,
+"age": 24,
+"formations": 30,
+"wikipedia": 86,
+"literature": 38,
+"images": 84,
 "silhouette": 15,
 "distribution": 0
 }
 },
 "rule": "Every genus here is written, whatever its gaps: a gap becomes a pending item of the entry (owner, 2026-12-02).",
 "genera": {
+"Aatotomus": {
+"name": "Aatotomus",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Rankin 2014",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Aatotomus placochton",
+"source": "Wikipedia taxobox, revision 1352143194"
+},
+"species": [
+{
+"name": "Aatotomus placochton",
+"authority": "Rankin 2014",
+"first_ma": 60.9,
+"last_ma": 57.5
+}
+],
+"age": {
+"first_ma": 60.9,
+"last_ma": 57.5,
+"early": "Selandian",
+"late": "Thanetian",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Ravenscrag",
+"country": "Canada",
+"interval": "Ti4",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "B. D. Rankin. 2014. New pantolestids (Mammalia, Eutheria) from the late Paleocene (late middle Tiffanian) Roche Percée local fauna, southeastern Saskatchewan, Canada. Journal of Paleontology 88(6):1199-1211",
+"wikipedia": {
+"title": "Aatotomus",
+"revid": 1352143194,
+"lead": "Aatotomus is an extinct genus of placental mammals from family Pantolestidae, that lived during the late Paleocene. It is known from fossils found in the Ravenscrag Formation of Saskatchewan province (Canada), being a member of the Roche Percée local fauna. == References ==",
+"facts": "",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Rankin",
+"year": "Nove",
+"title": "New pantolestids (Mammalia, Eutheria) from the late Paleocene (late middle Tiffanian) Roche Percée local fauna",
+"doi": "10.1666/13-157"
+}
+],
+"papers": [],
+"images": {
+"candidates": 4,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Aatotomus.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
+]
+},
 "Acarictis": {
 "name": "Acarictis",
 "extant": false,
@@ -214,7 +294,6 @@
 "name": "Akhnatenavus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -259,8 +338,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. A. Holroyd. 1999. New Pterodontinae (Creodonta: Hyaenodontidae) from the late Eocene-early Oligocene Jebel Qatrani Formation, Fayum province, Egypt. PaleoBios 19(2):1-18",
@@ -914,13 +993,70 @@
 "wikipedia"
 ]
 },
+"Androconus": {
+"name": "Androconus",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Quinet 1965",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "L. Van Valen. 1967. New Paleocene insectivores and insectivore classification. Bulletin of the American Museum of Natural History 135(5):217-284",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1977,
+"authors": "Kurt Heißig",
+"title": "Neues Material von Cryptopithecus (Mammalia, Pantolestidae) aus dem Mitteloligozän von \"Möhren 13\" in Mittelfranken",
+"doi": "10.5281/zenodo.16094209",
+"oa": true,
+"in_title": false,
+"abstract": "KurzfassungAus der Spaltenfüllung \"Möhren 13\" werden 24 Gebißreste von Cryptopithecus beschrieben. Sie lassen sich bis auf einen M, zu Cr. sideroolithicus SCHLOSSER 1890 stellen. Damit ist fast das ganze Backenzahngebiß dieser Art bekannt. Eine phylogenetische Betrachtung der obereozänen und oligozänen Pantolestiden zeigt, daß die Gattung Opsiclaenodon BUTLER 1946 zu Cryptopithecus synonym ist. Ihre Typusart OÖ. major (LYDEkKER 1887) kann als Vorläufer von Cr. sideroolithicus gelten. Der Holotypus von Androconus verlindeni QuinEt 1965 wird als M! von Cryptopithecus sideroolithicus erkannt. Dagegen sind die Gattung Dyspterna Horwoop 1927 und ihre beiden Arten valid und stellen eine andere Ent"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Androconus.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Apataelurus": {
 "name": "Apataelurus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -976,8 +1112,8 @@
 ],
 "placement": {
 "pbdb_parent": "Machaeroidinae",
-"family": "Oxyaenidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "W. B. Scott. 1937. A Remarkable Sabretooth-Like Creodont From the Eocene of Utah. Science 85(2210):454-455",
@@ -1173,7 +1309,6 @@
 "name": "Apterodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -1302,8 +1437,8 @@
 ],
 "placement": {
 "pbdb_parent": "Apterodontinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
@@ -1414,6 +1549,15 @@
 "doi": null,
 "oa": true,
 "in_title": false
+},
+{
+"n": 8,
+"year": 2012,
+"authors": "Grohé C, Morlo M, Chaimanee Y, Blondel C, Coster P, Valentin",
+"title": "New Apterodontinae (Hyaenodontida) from the Eocene locality of Dur At-Talah (Libya): systematic, paleoecological and phylogenetical implicat",
+"doi": "10.1371/journal.pone.0049054",
+"oa": true,
+"in_title": true
 }
 ],
 "images": {
@@ -1450,7 +1594,7 @@
 "Apterodon rauenbergensis restoration.jpg"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 4,
 "sheet": "sheets/ferae2: Apterodon.jpg"
 },
 "silhouette": {
@@ -1942,7 +2086,17 @@
 "doi": "10.1111/1475-4983.00182"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Shorouq F. Al-Ashqar, Matthew R. Borths, Heba El-Desouky, St",
+"title": "Cranial anatomy of the hypercarnivore Bastetodon syrtos gen. nov. (Hyaenodonta, Hyainailourinae) and a reevaluation of Pterodon in Africa",
+"doi": "10.1080/02724634.2024.2442472",
+"oa": false,
+"in_title": true
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -1961,11 +2115,276 @@
 "images"
 ]
 },
+"Bessoecetor": {
+"name": "Bessoecetor",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Simpson 1936",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Bessoecetor krausei",
+"authority": "Rankin 2014",
+"first_ma": 60.9,
+"last_ma": 57.5
+},
+{
+"name": "Bessoecetor pilodontus",
+"authority": "Secord 2008",
+"first_ma": 60.9,
+"last_ma": 56
+},
+{
+"name": "Bessoecetor septentrionalis",
+"authority": "(Russell 1929)",
+"first_ma": 63.4,
+"last_ma": 56
+},
+{
+"name": "Bessoecetor thomsoni",
+"authority": "(Simpson 1936)",
+"first_ma": 63.4,
+"last_ma": 56
+}
+],
+"age": {
+"first_ma": 63.4,
+"last_ma": 56,
+"early": "Danian",
+"late": "Thanetian",
+"source": "PBDB",
+"occurrences": 36
+},
+"formations": [
+{
+"formation": "Fort Union",
+"country": "United States",
+"interval": "Torrejonian–Late Paleocene",
+"n": 14
+},
+{
+"formation": "Paskapoo",
+"country": "Canada",
+"interval": "To2–Tiffanian",
+"n": 11
+},
+{
+"formation": "Ravenscrag",
+"country": "Canada",
+"interval": "Tiffanian",
+"n": 3
+},
+{
+"formation": "Unnamed unit",
+"country": "United States",
+"interval": "Tiffanian",
+"n": 2
+},
+{
+"formation": "Porcupine Hills",
+"country": "Canada",
+"interval": "Torrejonian",
+"n": 2
+},
+{
+"formation": "\"Fort Union\" (= Lebo)",
+"country": "United States",
+"interval": "Torrejonian",
+"n": 1
+},
+{
+"formation": "Wasatch",
+"country": "United States",
+"interval": "Tiffanian",
+"n": 1
+},
+{
+"formation": "Melville",
+"country": "United States",
+"interval": "Tiffanian",
+"n": 1
+},
+{
+"formation": "Goler",
+"country": "United States",
+"interval": "Tiffanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "G. G. Simpson. 1936. A new fauna from the Fort Union of Montana. American Museum Novitates 873",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Emily K. Halverson, Jaelyn J. Eberle",
+"title": "A new middle Paleocene (early Tiffanian) mammalian fauna from the Overland Member of the Fort Union Formation, Great Divide Basin, Wyoming, ",
+"doi": "10.24872/rmgjournal.53.2.75",
+"oa": false,
+"in_title": false,
+"abstract": "Over the last two decades, mammalian faunas that bracket the Torrejonian–Tiffanian transition have been reported by others from Wyoming’s Hanna, Carbon, and Bighorn basins and are important for assessing mammalian diversity and evolution during the middle Paleocene. Here, we describe a new early Tiffanian (Ti1) fauna, and the first fossil mammals from the Overland Member of the Fort Union Formation in the Great Divide Basin, south-central Wyoming. The sample of the fauna, which is primarily composed of isolated teeth, includes at least 18 species in 11 families and five mammalian orders. With exception of Pantolambda, the faunal composition is skewed toward smaller-bodied mammalian species, "
+},
+{
+"n": 2,
+"year": 2014,
+"authors": "Brian D. Rankin",
+"title": "New pantolestids (Mammalia, Eutheria) from the late Paleocene (late middle Tiffanian) Roche Percée local fauna, southeastern Saskatchewan, C",
+"doi": "10.1666/13-157",
+"oa": false,
+"in_title": false,
+"abstract": "The Pantolestidae are an extinct family of mammals known principally from the early Paleocene to late Oligocene (from approximately 64 to 30 million years ago) of North America and Europe. Although never particularly abundant, pantolestids are relatively well represented in the Eocene and Oligocene, with several taxa known from exceptionally well-preserved skulls and postcranial material. The early evolutionary history of the group, however, similar to that of many contemporaneous mammals, remains comparatively poorly known. The current study reports on several previously undescribed pantolestids from the early late Paleocene (late middle Tiffanian, Ti4) Roche Percée local fauna, Ravenscrag "
+},
+{
+"n": 3,
+"year": 2014,
+"authors": "Donald L. Lofgren, Malcolm C. McKenna, James G. Honey, Randa",
+"title": "New Records of Eutherian Mammals from the Goler Formation (Tiffanian, Paleocene) of California and Their Biostratigraphic and Paleobiogeogra",
+"doi": "10.1206/3797.1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2014,
+"authors": "Donald L. Lofgren, Malcolm C. McKenna, James G. Honey, Randa",
+"title": "Goler Formation eutherian mammals.",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1994,
+"authors": "Emmanuel Gheerbrant",
+"title": "The Paleocene mammals from the Ouarzazate Basin (Morocco) II. Todralestidae (Proteutheria, Eutheria)",
+"doi": "10.1127/pala/231/1994/133",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1966,
+"authors": "Donald E. Russell, Pierre Louis, Max Poirier",
+"title": "Gisements nouveaux de la faune cernaysienne (mammiferes paleocenes de France)",
+"doi": "10.2113/gssgfbull.s7-viii.6.845",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 3,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Bessoecetor.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"images"
+]
+},
+"Bogdia": {
+"name": "Bogdia",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Dashzeveg and Russell 1985",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Bogdia orientalis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Bogdia orientalis",
+"authority": "Dashzeveg and Russell 1985",
+"first_ma": 48.07,
+"last_ma": 37.71
+}
+],
+"age": {
+"first_ma": 48.07,
+"last_ma": 37.71,
+"early": "Lutetian",
+"late": "Bartonian",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Kholboldchi",
+"country": "Mongolia",
+"interval": "Middle Eocene",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. Dashzeveg and D. E. Russell. 1985. A new middle Eocene insectivore from the Mongolian People's Republic. Geobios 18(6):871-875",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1985,
+"authors": "Demberliyn Dashzeveg, Donald E. Russell",
+"title": "A new middle Eocene insectivore from the Mongolian People's Republic",
+"doi": "10.1016/s0016-6995(85)80040-1",
+"oa": false,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Bogdia.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
+]
+},
 "Boritia": {
 "name": "Boritia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2004,8 +2423,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyaenodontidae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. Solé, J. Falconnet, and L. Yves. 2014. New proviverrines (Hyaenodontida) from the early Eocene of Europe; phylogeny and ecological evolution of the Proviverrinae. Zoological Journal of the Linnean Society 171:878-917",
@@ -2055,7 +2474,6 @@
 "name": "Boualitomus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2094,8 +2512,8 @@
 ],
 "placement": {
 "pbdb_parent": "Koholiinae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. Gheerbrant, M. Iarochene, M. Amaghzaz, and B. Bouya. 2006. Early African hyaenodontid mammals and their bearing on the origin of the Creodonta. Geological Magazine 143(4):475-489",
@@ -2129,7 +2547,17 @@
 "doi": "10.1080/14772019.2012.686927"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2006,
+"authors": "Emmanuel Gheerbrant, Mohamed Iarochène, Mbarek Amaghzaz, Baâ",
+"title": "Early African hyaenodontid mammals and their bearing on the origin of the Creodonta",
+"doi": "10.1017/s0016756806002032",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -2142,6 +2570,55 @@
 },
 "distribution": null,
 "gaps": [
+"images"
+]
+},
+"Bouffinomus": {
+"name": "Bouffinomus",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Mathis 1989",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Pantolestinae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "A. V. Lopatin. 2006. Early Paleogene insectivore mammals of Asia and establishment of the major groups of Insectivora. Paleontological Journal 40(3):S205-S405",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Bouffinomus.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
 "images"
 ]
 },
@@ -2220,7 +2697,6 @@
 "name": "Brychotherium",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2271,8 +2747,8 @@
 ],
 "placement": {
 "pbdb_parent": "Teratodontinae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. R. Borths, P. A. Holroyd, and E. R. Seiffert. 2016. Hyainailourine and teratodontine cranial material from the late Eocene of Egypt and the application of parsimony and Bayesian methods to the phylogeny and biogeography of Hyaenodonta (Placentalia, Mammalia). PeerJ 4:e2639:1-87",
@@ -2502,11 +2978,144 @@
 "images"
 ]
 },
+"Buxolestes": {
+"name": "Buxolestes",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Jaegar 1970",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Buxolestes hammeli",
+"source": "Wikipedia taxobox, revision 1353013818"
+},
+"species": [
+{
+"name": "Buxolestes hammeli",
+"authority": "Jaegar 1970",
+"first_ma": 48.07,
+"last_ma": 41.03
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 41.03,
+"early": "Ypresian",
+"late": "Lutetian",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Wittering",
+"country": "United Kingdom",
+"interval": "Ypresian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Lutetian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J.-J. Jaegar. 1970. Pantolestidae nouveaux (Mammalia, Insectivora) de l'Eocène moyen de Bouxwiller (Alsace). Palaeovertebrata 3:63-82",
+"wikipedia": {
+"title": "Buxolestes",
+"revid": 1353013818,
+"lead": "Buxolestes (\"robber from Bouxwiller\") is an extinct genus of semi-aquatic mammals belonging to the subfamily Pantolestinae within family Pantolestidae. Species in this genus lived during the middle Eocene. They are known from fossils found in the Bracklesham Group and Wittering Formation of England, at the Messel Pit in Germany and in Bouxwiller, France. == Description == Buxolestes were otter-like freshwater fish predators with a body length reaching about 46 centimetres (18 in) and a tail about 35 centimetres (14 in) long. They were significantly smaller than most living species of otters.",
+"facts": "The anatomy of these archaic \"insectivorous\" mammals is known through well-preserved Middle Eocene specimens found at Messel in Germany. The skull is long, with large molars that appear to be adapted to a diet of molluscs with shells (freshwater clams and freshwater snails), but the predilection postulated from the dentition has not been confirmed.",
+"original_guess": null
+},
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2012,
+"authors": "Kenneth D. Rose",
+"title": "The importance of Messel for interpreting Eocene Holarctic mammalian faunas",
+"doi": "10.1007/s12549-012-0090-8",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2005,
+"authors": "Kenneth D. Rose, Wighart von Koenigswald",
+"title": "An Exceptionally Complete Skeleton of Palaeosinopa (Mammalia, Cimolesta, Pantolestidae) from the Green River Formation, and Other Postcrania",
+"doi": "10.1127/pala/273/2005/55",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2001,
+"authors": "Richard W. Smith",
+"title": "Les pantolestidés (Mammalia, Pantolesta) de l'Eocène inférieur de Prémontré (Aisne, France).",
+"doi": "10.18563/pv.30.1-2.11-35",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1970,
+"authors": "Jean‐Jacques Jaeger",
+"title": "Pantolestidae nouveaux (Mammalia, Insectivora) de l'Eocène moyen de Bouxwiller (Alsace).",
+"doi": "10.18563/pv.3.3.63-82",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 11,
+"suggested": [
+[
+1,
+"fossil",
+"Buxolestes - Geiseltal.jpg"
+],
+[
+3,
+"life",
+"Buxolestes.jpg"
+],
+[
+8,
+"fossil",
+"Pantolestidae - Buxolestes minor-1.JPG"
+],
+[
+9,
+"fossil",
+"Pantolestidae - Buxolestes minor.JPG"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Buxolestes.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Cartierodon": {
 "name": "Cartierodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2551,8 +3160,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyaenodontidae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. Solé and B. Mennecart. 2019. A large hyaenodont from the Lutetian of Switzerland expands the body mass range of the European mammalian predators during the Eocene. Acta Palaeontologica Polonica 64(2):275-290",
@@ -2617,6 +3226,99 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Chadronia": {
+"name": "Chadronia",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Cook 1954",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Chadronia margaretae",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Chadronia margaretae",
+"authority": "Cook 1954",
+"first_ma": 37,
+"last_ma": 33.9
+}
+],
+"age": {
+"first_ma": 37,
+"last_ma": 33.9,
+"early": "Priabonian",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Chadron",
+"country": "United States",
+"interval": "Chadronian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestinae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "H. J. Cook. 1954. A remarkable new mammal from the lower Chadron of Nebraska. American Midland Naturalist 52(2):388-391",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2014,
+"authors": "Clint Boyd, Matthew W. Weiler, Mindy L. Householder, Karew K",
+"title": "The Diversity of Cimolestan Mammals Within the White River Group of South Dakota and Nebraska",
+"doi": null,
+"oa": false,
+"in_title": false,
+"abstract": "The synonymization of the cimolestan taxa Cymaprimadon and Chadronia from the Late Eocene Chadron Formation is consistently upheld, despite a lack of supporting evidence. Here we show that the synonymization is unjustified, owing to distinct differences between these taxa in the mandibular tooth count (1-1-3-3 vs. ?-1-4-3), the identity of the enlarged anterior mandibular tooth (incisor versus canine), and the morphology of the crown of m3 (e.g., paraconid on m3 in Cymaprimadon). We also refer a specimen recently collected from the Early Oligocene Brule Formation within the Badlands National Park (BADL 16917) to Chadronia sp., thus making it the youngest occurrence of a pantolestan from Nort"
+},
+{
+"n": 2,
+"year": 1977,
+"authors": "John A. Dorr",
+"title": "Partial Skull of Paleosinopa simpsoni (Mammalia, Insectivora), Latest Paleocene Hoback Formation, Central Western Wyoming, with Some General",
+"doi": null,
+"oa": true,
+"in_title": false,
+"abstract": "A newly discovered, nearly complete skull and upper dentition of latest Paleocene Paleosinopa simpsoni is described. The University of Michigan specimen is the oldest known relatively complete pantolestid skull. It is compared with older pantolestid dentitions and with known skulls and dentitions of younger forms, especially middle Eocene Pantolestes natans and P. longicaudis and early Oligocene Chadronia margaretae. Some primitive features of the upper dentition appear to have been retained from a late Cretaceous or early Paleocene proteutherian ancestry, especially the large upper canines with well developed posterointernal wear facets indicating a relatively large PI and the markedly tran"
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+1,
+"fossil",
+"Chadronia - Boyd et al 2013.png"
+]
+],
+"oa_figures": 1,
+"sheet": "sheets/ferae2: Chadronia.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia"
+]
 },
 "Consobrinus": {
 "name": "Consobrinus",
@@ -2743,9 +3445,7 @@
 "name": "Cryptomanis",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -2783,8 +3483,8 @@
 ],
 "placement": {
 "pbdb_parent": "Patriomanidae",
-"family": "Patriomanidae",
-"order": "Pholidota",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "T. J. Gaudin, R. J. Emry, and B. Pogue. 2006. A new genus and species of pangolin (Mammalia, Pholidota) from the Late Eocene of Inner Mongolia, China. Journal of Vertebrate Paleontology 26(1):146-159",
@@ -2882,11 +3582,77 @@
 "distribution": null,
 "gaps": []
 },
+"Cryptopithecus": {
+"name": "Cryptopithecus",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Schlosser 1890",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 37.71,
+"last_ma": 27.3,
+"early": "Priabonian",
+"late": "Rupelian",
+"source": "PBDB",
+"occurrences": 4
+},
+"formations": [
+{
+"formation": "Bembridge Limestone",
+"country": "United Kingdom",
+"interval": "Late Eocene",
+"n": 3
+},
+{
+"formation": "Borgloon",
+"country": "Belgium",
+"interval": "Early Oligocene",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Dyspterninae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Cryptopithecus.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Cynohyaenodon": {
 "name": "Cynohyaenodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -2973,8 +3739,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyaenodontidae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
@@ -3077,9 +3843,7 @@
 "name": "Diegoaelurus",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -3117,8 +3881,8 @@
 ],
 "placement": {
 "pbdb_parent": "Machaeroidinae",
-"family": "Oxyaenidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S.P. Zach, A.W. Poust, and H. Wagner. 2022. Diegoaelurus, a new machaeroidine (Oxyaenidae) from the Santiago Formation (late Uintan) of southern California and the relationships of Machaeroidinae, the oldest group of sabertooth mammals. PeerJ 10:e13032:1-27",
@@ -3606,7 +4370,6 @@
 "name": "Dissopsalis",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -3669,8 +4432,8 @@
 ],
 "placement": {
 "pbdb_parent": "Teratodontinae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
@@ -3841,11 +4604,71 @@
 "images"
 ]
 },
+"Dyspterna": {
+"name": "Dyspterna",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Hopwood 1927",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Dyspterna woodi",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Dyspterna woodi",
+"authority": "Hopwood 1927",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Dyspterninae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [
+[
+1,
+"fossil",
+"Dyspterna woodi.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Dyspterna.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"age",
+"formations",
+"wikipedia",
+"literature"
+]
+},
 "Ekweeconfractus": {
 "name": "Ekweeconfractus",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -3884,8 +4707,8 @@
 ],
 "placement": {
 "pbdb_parent": "Teratodontinae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "T. Flink, S. Cote, J. B. Rossie, J. M. Kibii, and L. Werdelin. 2021. The neurocranium of Ekweeconfractus amorui gen. et sp. nov. (Hyaenodonta, Mammalia) and the evolution of the brain in some hyaenodontan carnivores. Journal of Vertebrate Paleontology 41(2):e1927748",
@@ -3912,7 +4735,26 @@
 "doi": "10.1080/02724634.2021.1927748"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Therese Flink, Susanne M. Cote, James B. Rossie, Job Munube ",
+"title": "The neurocranium of Ekweeconfractus amorui gen. et sp. nov. (Hyaenodonta, Mammalia) and the evolution of the brain in some hyaenodontan carn",
+"doi": "10.1080/02724634.2021.1927748",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Therese Flink, Susanne M. Cote, James B. Rossie, Job Munube ",
+"title": "The neurocranium of Ekweeconfractus amorui gen. et sp. nov. (Hyaenodonta, Mammalia) and the evolution of the brain in some hyaenodontan carn",
+"doi": "10.6084/m9.figshare.14937956",
+"oa": true,
+"in_title": true
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -3930,11 +4772,9 @@
 },
 "Eomanis": {
 "name": "Eomanis",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -3954,19 +4794,12 @@
 "last_ma": null
 }
 ],
-"age": {
-"first_ma": 0.0117,
-"last_ma": 0.0,
-"early": "Holocene",
-"late": "",
-"source": "living genus without fossil record in PBDB",
-"occurrences": 0
-},
+"age": null,
 "formations": [],
 "placement": {
 "pbdb_parent": "Eupholidota",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Pholidota",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -4089,12 +4922,10 @@
 "matched": "Eomanis",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 4830251,
-"countries": [],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
+"age",
+"formations",
 "wikipedia"
 ]
 },
@@ -4288,7 +5119,6 @@
 "name": "Ernanodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -4333,8 +5163,8 @@
 ],
 "placement": {
 "pbdb_parent": "Palaeanodonta",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. Ding. 1979. A new edentate from the Paleocene of Guandong. Vertebrata PalAsiatica 17:57-64",
@@ -4474,9 +5304,7 @@
 "name": "Escavadodon",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -4514,8 +5342,8 @@
 ],
 "placement": {
 "pbdb_parent": "Escavadodontidae",
-"family": "Escavadodontidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "K. D. Rose and S. G. Lucas. 2000. An early Paleocene palaeanodont (Mammalia, ?Pholidota) from New Mexico, and the origin of Palaeanodonta. Journal of Vertebrate Paleontology 20(1):139-156",
@@ -4938,7 +5766,6 @@
 "name": "Eurotherium",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -5001,8 +5828,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyaenodontidae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. D. Polly and B. Lange-Badré. 1993. A new genus Eurotherium (Mammalia, Creodonta) in reference to taxonomic problems with some hyaenodontids from Eurasia. Comptes Rendus de l'Académie des Sciences, Paris, Série II 317:991-996",
@@ -5125,7 +5952,6 @@
 "name": "Exiguodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -5150,8 +5976,8 @@
 "formations": [],
 "placement": {
 "pbdb_parent": "Hyainailourini",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Morales and M. Pickford. 2017. New Hyaenodonts (Ferae, Mammalia) from the early Miocene of Napak (Uganda), Koru (Kenya) and Grillental (Namibia). Fossil Imprint 73(3-4):332-359",
@@ -5193,7 +6019,6 @@
 "name": "Falcatodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -5218,8 +6043,8 @@
 "formations": [],
 "placement": {
 "pbdb_parent": "Hyainailourini",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Morales and M. Pickford. 2017. New Hyaenodonts (Ferae, Mammalia) from the early Miocene of Napak (Uganda), Koru (Kenya) and Grillental (Namibia). Fossil Imprint 73(3-4):332-359",
@@ -5239,7 +6064,17 @@
 "doi": "10.2478/if-2017-0019"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Shorouq F. Al-Ashqar, Matthew R. Borths, Heba El-Desouky, St",
+"title": "Cranial anatomy of the hypercarnivore Bastetodon syrtos gen. nov. (Hyaenodonta, Hyainailourinae) and a reevaluation of Pterodon in Africa",
+"doi": "10.1080/02724634.2024.2442472",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 3,
 "suggested": [
@@ -5271,7 +6106,6 @@
 "name": "Furodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -5316,8 +6150,8 @@
 ],
 "placement": {
 "pbdb_parent": "Teratodontinae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. Solé, J. Lhuillier, M. Adaci, M. Bensalah, M. Mahboubi, and R. Tabuce. 2014. The hyaenodontidans from the Gour Lazib area (?Early Eocene, Algeria): implications concerning the systematics and the origin of the Hyainailourinae and Teratodontinae. Journal of Systematic Palaeontology 12(3):303-322",
@@ -5387,7 +6221,6 @@
 "name": "Galecyon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -5468,8 +6301,8 @@
 ],
 "placement": {
 "pbdb_parent": "Sinopinae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. D. Gingerich and H. A. Deutsch. 1989. Systematics and Evolution of Early Eocene Hyaenodontidae (Mammalia, Creodonta) in the Clarks Fork Basin, Wyoming. Contributions from the Museum of Paleontology, University of Michigan 27(13):327-391",
@@ -5803,11 +6636,88 @@
 "images"
 ]
 },
+"Gobiopithecus": {
+"name": "Gobiopithecus",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Dashzeveg and Russell 1992",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Gobiopithecus khan",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Gobiopithecus khan",
+"authority": "Dashzeveg and Russell 1992",
+"first_ma": 37.71,
+"last_ma": 33.9
+}
+],
+"age": {
+"first_ma": 37.71,
+"last_ma": 33.9,
+"early": "Priabonian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Ergilin Dzo",
+"country": "Mongolia",
+"interval": "Late Eocene",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Dyspterninae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. Dashzeveg and D. E. Russell. 1992. Extension of Dyspternine Pantolestidae (Mammalia, Cimolesta) in the Early Oligocene of Mongolia. Geobios 25(5):647-650",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2011,
+"authors": "Takehisa Tsubamoto, Khishigjav Tsogtbaatar, Mototaka Saneyos",
+"title": "A new specimen of Gobiopithecus khan (Mammalia; Pantolesta) from the Eocene Ergilin Dzo Formation, Mongolia",
+"doi": null,
+"oa": false,
+"in_title": true,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Gobiopithecus.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
+]
+},
 "Hemipsalodon": {
 "name": "Hemipsalodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -5900,8 +6810,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. D. Cope. 1885. The White River beds of Swift Current River, Northwest Territory. American Naturalist 19(2):163",
@@ -6032,7 +6942,6 @@
 "name": "Hyaenodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -6545,8 +7454,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyaenodontinae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -6744,7 +7653,6 @@
 "name": "Hyainailouros",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -6873,8 +7781,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. Morlo, E. R. Miller, and A. N. El-Barkooky. 2007. Creodonta and Carnivora from Wadi Moghra, Egypt. Journal of Vertebrate Paleontology 27(1):145-159",
@@ -7087,7 +7995,6 @@
 "name": "Indohyaenodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -7126,8 +8033,8 @@
 ],
 "placement": {
 "pbdb_parent": "Indohyaenodontinae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "S. Bajpai, V. V. Kapur, and J. G. M. Thewissen. 2009. Creodont and condylarth from the Cambay Shale (Early Eocene, 55-54MA), Vastan Lignite Mine, Gujarat, Western India. Journal of the Palaeontological Society of India 54(1):103-109",
@@ -7375,7 +8282,6 @@
 "name": "Isohyaenodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -7444,8 +8350,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. J. G. Savage. 1965. Fossil Mammals of Africa: 19 The Miocene Carnivora of East Africa. Bulletin of the British Museum (Natural History) Geology 10(8):241-316",
@@ -7735,11 +8641,146 @@
 "distribution": null,
 "gaps": []
 },
+"Kiinkerishella": {
+"name": "Kiinkerishella",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gabunia and Biryukov 1978",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Kiinkerishella zaisanica",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Kiinkerishella zaisanica",
+"authority": "Gabunia and Biryukov 1978",
+"first_ma": 37.71,
+"last_ma": 33.9
+}
+],
+"age": {
+"first_ma": 37.71,
+"last_ma": 33.9,
+"early": "Priabonian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Kazakhstan",
+"interval": "Ergilian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Dyspterninae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1988,
+"authors": "Donald E. Russell, Marc Godinot",
+"title": "The paroxyclaenidae (Mammalia) and a new form from the early Eocene of Palette, France",
+"doi": "10.1007/bf02989501",
+"oa": false,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Kiinkerishella.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
+]
+},
+"Kochictis": {
+"name": "Kochictis",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Kretzoi 1943",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Dyspterninae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1966,
+"authors": "Leigh M. Van Valen",
+"title": "Deltatheridia, a new order of mammals. Bulletin of the AMNH ; v. 132, article 1",
+"doi": null,
+"oa": false,
+"in_title": false,
+"abstract": "\"A reconsideration of the phylogeny of some early placental mammals, especially the creodonts, has resulted in the removal of all creodonts except the Miacidae from the Carnivora. The Arctocyonidae and their descendants, the Mesonychidae, are placed in the Condylarthra, and a new order, the Deltatheridia, is created for the Oxyaenoidea, the Palaeoryctidae, the Didymoconidae, and Micropternodus. The zalambdodont insectivores may or may not also be referable to the Deltatheridia. A survey of taxonomically significant characters indicates that the Miacidae are apparently closer to the Arctocyonidae than to the Pantolestinae or to the Deltatheridia. The whales were probably derived from mesonych"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Kochictis.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Kyawdawia": {
 "name": "Kyawdawia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -7778,8 +8819,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailouroidea",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "N. Egi, P. A. Holroyd, T. Tsubamoto, A.N. Soe, M. Takai, and R. L. Ciochon. 2005. Proviverrine hyaenodontids(Creodonta: Mammalia) from the Eocene of Myanmar and a phylogenetic analysis of the proviverrines from the Para–Tethys area. Journal of Systematic Palaeontology 3(4):337-358",
@@ -7813,7 +8854,53 @@
 "doi": "10.1017/S1477201905001707"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Louis de Bonis, Floréal Solé, Yaowalak Chaimanee, Aung Naing",
+"title": "New hyaenodonta (Mammalia) from the middle Eocene of Myanmar",
+"doi": "10.1016/j.crpv.2017.12.003",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2013,
+"authors": "Floréal Solé, Julie Lhuillier, Mohammed Adaci, Mustapha Bens",
+"title": "The hyaenodontidans from the Gour Lazib area (?Early Eocene, Algeria): implications concerning the systematics and the origin of the Hyainai",
+"doi": "10.1080/14772019.2013.795196",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2013,
+"authors": "Floréal Solé, Emmanuel Gheerbrant, Marc Godinot",
+"title": "Sinopaninae and Arfianinae (Hyaenodontida, Mammalia) from the Early Eocene of Europe and Asia; evidence for dispersal in Laurasia around the",
+"doi": "10.1016/j.geobios.2013.02.003",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2005,
+"authors": "Naoko Egi, Patricia A. Holroyd, Takehisa Tsubamoto, Aung Nai",
+"title": "Proviverrine hyaenodontids (Creodonta: Mammalia) from the Eocene of Myanmar and a phylogenetic analysis of the proviverrines from the Para‐T",
+"doi": "10.1017/s1477201905001707",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2002,
+"authors": "Daniel Lee Gebo, Gregg F. Gunnell, Russell L. Ciochon, Masan",
+"title": "New eosimiid primate from Myanmar",
+"doi": "10.1006/jhev.2002.0571",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -7833,7 +8920,6 @@
 "name": "Lahimia",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -7872,8 +8958,8 @@
 ],
 "placement": {
 "pbdb_parent": "Koholiinae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. Solé, E. Gheerbrant, M. Amaghzaz, and B. Bouya. 2009. Further evidence of the African antiquity of hyaenodontid (‘Creodonta’, Mammalia) evolution. Zoological Journal of the Linnean Society 156:827-846",
@@ -8184,11 +9270,91 @@
 "images"
 ]
 },
+"Leptonysson": {
+"name": "Leptonysson",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Van Valen 1967",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Leptonysson basiliscus",
+"authority": "Van Valen 1967",
+"first_ma": 63.4,
+"last_ma": 60.9
+},
+{
+"name": "Leptonysson orthius",
+"authority": "Secord 2008",
+"first_ma": 60.9,
+"last_ma": 56
+}
+],
+"age": {
+"first_ma": 63.4,
+"last_ma": 56,
+"early": "Danian",
+"late": "Thanetian",
+"source": "PBDB",
+"occurrences": 3
+},
+"formations": [
+{
+"formation": "Fort Union",
+"country": "United States",
+"interval": "Torrejonian–Late Paleocene",
+"n": 3
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "L. Van Valen. 1967. New Paleocene insectivores and insectivore classification. Bulletin of the American Museum of Natural History 135(5):217-284",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1967,
+"authors": "Leigh M. Van Valen",
+"title": "New Paleocene insectivores and insectivore classification. Bulletin of the AMNH ; v. 135, article 5",
+"doi": null,
+"oa": false,
+"in_title": false,
+"abstract": "\"New genera and species are Pantinomia ambigua and Pantomimus leari, both possible pantolestids from the middle Paleocene; Leptonysson basiliscus, a middle Paleocene leptictid; and the apheliscines Parapheliscus bjorni and P. wapitiensis, the former from the late Paleocene and the latter from the early Eocene. Palaeosinopa senior is made the type of a new genus, Paleotomus, of the Palaeoryctidae, and the formerly referred specimens of this species are made a new species, Palaeosinopa simpsoni, of the Pantolestidae. These new taxa and other evidence indicate that the interrelationships of early Cenozoic insectivores are even more poorly understood than is commonly believed. The Pentacodontina"
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Leptonysson.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"images"
+]
+},
 "Lesmesodon": {
 "name": "Lesmesodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -8226,8 +9392,8 @@
 "formations": [],
 "placement": {
 "pbdb_parent": "Proviverrinae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. Solé. 2013. New proviverrine genus from the Early Eocene of Europe and the first phylogeny of Late Palaeocene–Middle Eocene hyaenodontidans (Mammalia). Journal of Systematic Palaeontology 11(4):375-398",
@@ -8275,7 +9441,26 @@
 "doi": "10.26879/776"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Jannik Weidtke, Julia A. Schultz, Michael Morlo, Andreas Joh",
+"title": "Chewing cycle analysis of Lesmesodon edingeri (Mammalia; Hyaenodonta) and implications for carnivoran feeding adaptions",
+"doi": "10.26879/18",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Floréal Solé, Michael Morlo, Tristan Schaal, Thomas Lehmann",
+"title": "New hyaenodonts (Mammalia) from the late Ypresian locality of Prémontré (France) support a radiation of the hyaenodonts in Europe already at",
+"doi": "10.1016/j.geobios.2021.02.004",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 12,
 "suggested": [
@@ -8301,7 +9486,6 @@
 "name": "Limnocyon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -8412,8 +9596,8 @@
 ],
 "placement": {
 "pbdb_parent": "Limnocyoninae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "O. C. Marsh. 1872. Preliminary description of new Tertiary mammals. Part I. American Journal of Science 4(20):122-128",
@@ -8543,9 +9727,7 @@
 "name": "Machaeroides",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -8595,8 +9777,8 @@
 ],
 "placement": {
 "pbdb_parent": "Oxyaenidae",
-"family": "Oxyaenidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "W. D. Matthew. 1909. The Carnivora and Insectivora of the Bridger Basin, middle Eocene. Memoirs of the American Museum of Natural History 9:289-567",
@@ -8735,9 +9917,7 @@
 "name": "Malfelis",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -8775,8 +9955,8 @@
 ],
 "placement": {
 "pbdb_parent": "Oxyaeninae",
-"family": "Oxyaenidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. K. Stucky and T. G. Hardy. 2007. A new large, hypercarnivorous oxyaenid (Mammalia, Creodonta) from the middle Eocene of the Wind River Formation, Natrona County, Wyoming. Bulletin of Carnegie Museum of Natural History 39:57-65",
@@ -8870,12 +10050,9 @@
 },
 "Manis": {
 "name": "Manis",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -8972,7 +10149,7 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 0,
 "early": "Aquitanian",
 "late": "Holocene",
 "source": "PBDB",
@@ -9024,8 +10201,8 @@
 ],
 "placement": {
 "pbdb_parent": "Manidae",
-"family": "Manidae",
-"order": "Pholidota",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824",
@@ -9155,7 +10332,7 @@
 }
 ],
 "images": {
-"candidates": 17,
+"candidates": 22,
 "suggested": [
 [
 4,
@@ -9170,40 +10347,60 @@
 [
 8,
 "photo",
-"MAC TAV 0040a Tavola parietale Mammiferi Manis macrura sistema ci"
+"Chinese Pangolin area.png"
 ],
 [
 9,
 "photo",
-"Manis (subgenus).jpg"
+"Chinese Pangolin range.png"
 ],
 [
 10,
 "photo",
-"Manis javanica Detail Musée d'Histoire Naturelle Tournai 27122015"
+"MAC TAV 0040a Tavola parietale Mammiferi Manis macrura sistema ci"
 ],
 [
 11,
 "photo",
-"Manis pentadactyla 2zz.jpg"
+"Mammals - Säugetiere, Emil Hochdanz (5).jpg"
 ],
 [
 12,
 "photo",
-"Manis.jpg"
+"Manis (subgenus).jpg"
+],
+[
+13,
+"photo",
+"Manis javanica Detail Musée d'Histoire Naturelle Tournai 27122015"
 ],
 [
 14,
 "photo",
+"Manis pentadactyla 2zz.jpg"
+],
+[
+15,
+"photo",
+"Manis.jpg"
+],
+[
+18,
+"photo",
 "Pangolin Hardwicke (white background).jpg"
 ],
 [
-16,
+19,
+"photo",
+"Philippine Pangolin area.png"
+],
+[
+21,
 "photo",
 "iNaturalist photo 106123655"
 ],
 [
-17,
+22,
 "photo",
 "iNaturalist photo 275438942"
 ]
@@ -9215,45 +10412,7 @@
 "matched": "Manis",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 2437177,
-"countries": [
-"AO",
-"BJ",
-"BW",
-"CD",
-"CF",
-"CG",
-"CI",
-"CM",
-"CN",
-"GA",
-"GH",
-"GQ",
-"ID",
-"IN",
-"KE",
-"KH",
-"LK",
-"LR",
-"MW",
-"MY",
-"MZ",
-"NA",
-"NG",
-"SG",
-"SL",
-"TH",
-"TW",
-"TZ",
-"UG",
-"VN",
-"ZA",
-"ZM",
-"ZW"
-],
-"introduced": []
-},
+"distribution": null,
 "gaps": [
 "type_species"
 ]
@@ -9314,7 +10473,17 @@
 "doi": "10.19800/j.cnki.aps.2024004"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Alexander O. Averianov, Ekaterina Obraztsova, Igor G. Danilo",
+"title": "A new hypercarnivorous hyaenodont from the Eocene of South China",
+"doi": "10.3389/fevo.2023.1076819",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 4,
 "suggested": [
@@ -9354,7 +10523,6 @@
 "name": "Masrasector",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -9423,8 +10591,8 @@
 ],
 "placement": {
 "pbdb_parent": "Teratodontinae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
@@ -9496,6 +10664,15 @@
 "doi": "10.1080/02724634.1988.10011682",
 "oa": false,
 "in_title": false
+},
+{
+"n": 6,
+"year": 2017,
+"authors": "Borths MR, Seiffert ER.",
+"title": "Craniodental and humeral morphology of a new species of Masrasector (Teratodontinae, Hyaenodonta, Placentalia) from the late Eocene of Egypt",
+"doi": "10.1371/journal.pone.0173527",
+"oa": true,
+"in_title": true
 }
 ],
 "images": {
@@ -9740,7 +10917,6 @@
 "name": "Megistotherium",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -9791,8 +10967,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
@@ -10074,7 +11250,6 @@
 "name": "Metacheiromys",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -10143,8 +11318,8 @@
 ],
 "placement": {
 "pbdb_parent": "Metacheiromyidae",
-"family": "Metacheiromyidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. L. Wortman. 1903. Studies of Eocene Mammalia in the Marsh Collection, Peabody Museum. Part II. Primates. Suborder Cheiromyoidea. The American Journal of Science, series 4 16:345-368",
@@ -10321,7 +11496,6 @@
 "name": "Metapterodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -10408,8 +11582,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
@@ -10504,7 +11678,6 @@
 "name": "Metasinopa",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -10561,8 +11734,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailouroidea",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
@@ -10662,7 +11835,6 @@
 "name": "Minimovellentodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -10701,8 +11873,8 @@
 ],
 "placement": {
 "pbdb_parent": "Proviverrinae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. Solé, J. Falconnet, and L. Yves. 2014. New proviverrines (Hyaenodontida) from the early Eocene of Europe; phylogeny and ecological evolution of the Proviverrinae. Zoological Journal of the Linnean Society 171:878-917",
@@ -10752,7 +11924,6 @@
 "name": "Mlanyama",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -10791,8 +11962,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "D. T. Rasmussen and M. Gutierrez. 2009. A Mammalian Fauna from the Late Oligocene of Northwestern Kenya. Palaeontographica Abteilung A 288(1-3):1-52",
@@ -10842,7 +12013,6 @@
 "name": "Morlodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -10887,8 +12057,8 @@
 ],
 "placement": {
 "pbdb_parent": "Proviverrinae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. Solé. 2013. New proviverrine genus from the Early Eocene of Europe and the first phylogeny of Late Palaeocene–Middle Eocene hyaenodontidans (Mammalia). Journal of Systematic Palaeontology 11(4):375-398",
@@ -11107,11 +12277,9 @@
 },
 "Necromanis": {
 "name": "Necromanis",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -11139,9 +12307,9 @@
 ],
 "age": {
 "first_ma": 23.04,
-"last_ma": 0.0,
+"last_ma": 5.333,
 "early": "Aquitanian",
-"late": "Holocene",
+"late": "Messinian",
 "source": "PBDB",
 "occurrences": 3
 },
@@ -11167,8 +12335,8 @@
 ],
 "placement": {
 "pbdb_parent": "Patriomanidae",
-"family": "Patriomanidae",
-"order": "Pholidota",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
@@ -11195,7 +12363,53 @@
 "doi": "10.1007/s12549-025-00686-x"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1998,
+"authors": "Volker Fahlbusch",
+"title": "Die miozäne Fossil-Lagerstätte Sandelzhausen 15 2. Jüngster Nachweis des Schuppentieres Necromanis (Pholidota, Mammalia) in Deutschland",
+"doi": "10.5281/zenodo.15922294",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2016,
+"authors": "Timothy J. Gaudin, Robert J. Emry, Jeremy Morris",
+"title": "Skeletal Anatomy of the North American Pangolin Patriomanis americana (Mammalia, Pholidota) from the Latest Eocene of Wyoming (USA)",
+"doi": "10.5479/si.1943-6688.98",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2015,
+"authors": "Jean‐Yves Crochet, Lionel Hautier, Thomas Lehmann",
+"title": "A pangolin (Manidae, Pholidota, Mammalia) from the French Quercy phosphorites (Pech du Fraysse, Saint-Projet, Tarn-et-Garonne, late Oligocen",
+"doi": "10.18563/pv.39.2.e4",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2014,
+"authors": "Jérémy Gaudin, J Emry, Ryan S. Wible",
+"title": "The phylogeny of living and extinct pangolins (Mammalia, Pholidota) and associated taxa: a morphology based analysis (project)",
+"doi": "10.7934/p291",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2009,
+"authors": "Timothy J. Gaudin, Robert J. Emry, John R. Wible",
+"title": "The Phylogeny of Living and Extinct Pangolins (Mammalia, Pholidota) and Associated Taxa: A Morphology Based Analysis",
+"doi": "10.1007/s10914-009-9119-9",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 5,
 "suggested": [
@@ -11217,11 +12431,7 @@
 "matched": "Pholidota",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 4830249,
-"countries": [],
-"introduced": []
-},
+"distribution": null,
 "gaps": []
 },
 "Neohyaenodon": {
@@ -11349,11 +12559,156 @@
 "images"
 ]
 },
+"Oboia": {
+"name": "Oboia",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gabunia 1989",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Oboia argillaceous",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Oboia argillaceous",
+"authority": "Gabunia 1989",
+"first_ma": 37.71,
+"last_ma": 33.9
+}
+],
+"age": {
+"first_ma": 37.71,
+"last_ma": 33.9,
+"early": "Priabonian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Kazakhstan",
+"interval": "Ergilian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestinae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. Dashzeveg and D. E. Russell. 1992. Extension of Dyspternine Pantolestidae (Mammalia, Cimolesta) in the Early Oligocene of Mongolia. Geobios 25(5):647-650",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Oboia.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images"
+]
+},
+"Opsiclaenodon": {
+"name": "Opsiclaenodon",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Butler 1946",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Opsiclaenodon major",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Opsiclaenodon major",
+"authority": "Lydekker 1887",
+"first_ma": 37.71,
+"last_ma": 33.9
+}
+],
+"age": {
+"first_ma": 37.71,
+"last_ma": 33.9,
+"early": "Priabonian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Headon Beds",
+"country": "United Kingdom",
+"interval": "Late Eocene",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestinae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "P. E. Cray. 1973. Marsupialia, Insectivora, Primates, Creodonta and Carnivora from the Headon Beds (upper Eocene) of southern England. Bulletin of the British Museum (Natural History). Geology Series 23(1):1-102",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1977,
+"authors": "Kurt Heißig",
+"title": "Neues Material von Cryptopithecus (Mammalia, Pantolestidae) aus dem Mitteloligozän von \"Möhren 13\" in Mittelfranken",
+"doi": "10.5281/zenodo.16094209",
+"oa": true,
+"in_title": false,
+"abstract": "KurzfassungAus der Spaltenfüllung \"Möhren 13\" werden 24 Gebißreste von Cryptopithecus beschrieben. Sie lassen sich bis auf einen M, zu Cr. sideroolithicus SCHLOSSER 1890 stellen. Damit ist fast das ganze Backenzahngebiß dieser Art bekannt. Eine phylogenetische Betrachtung der obereozänen und oligozänen Pantolestiden zeigt, daß die Gattung Opsiclaenodon BUTLER 1946 zu Cryptopithecus synonym ist. Ihre Typusart OÖ. major (LYDEkKER 1887) kann als Vorläufer von Cr. sideroolithicus gelten. Der Holotypus von Androconus verlindeni QuinEt 1965 wird als M! von Cryptopithecus sideroolithicus erkannt. Dagegen sind die Gattung Dyspterna Horwoop 1927 und ihre beiden Arten valid und stellen eine andere Ent"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Opsiclaenodon.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
+]
+},
 "Orienspterodon": {
 "name": "Orienspterodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -11410,8 +12765,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "N. Egi, T. Tsubamoto, and M. Takai. 2007. Systematic status of Asian \"Pterodon\" and early evolution of hyaenaelurine hyaenodontid creodonts. Journal of Paleontology 81(4):770-778",
@@ -11509,9 +12864,7 @@
 "name": "Oxyaena",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -11693,8 +13046,8 @@
 ],
 "placement": {
 "pbdb_parent": "Oxyaeninae",
-"family": "Oxyaenidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -11756,7 +13109,80 @@
 "doi": "10.1666/07072.1"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1899,
+"authors": "Jacob Lawson. Wortman",
+"title": "Restoration of Oxyaena lupina Cope, with descriptions of certain new species of Eocene creodonts. Bulletin of the AMNH ; v. 12, article 7.",
+"doi": null,
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Thomas Bown, Kimberly Nichols, Jason Kapernekas",
+"title": "FOSSIL OCCURRENCES OF CREODONTA AND CARNIVORAMORPHA IN THE LOWER EOCENE WILLWOOD FORMATION (~56-53 Ma), BIGHORN BASIN, WYOMING, USA",
+"doi": "10.1130/abs/2026rm-14859",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2012,
+"authors": "Pieter Missiaen, Florence Quesnel, Christian Dupuis, Jean‐Yv",
+"title": "Small is beautiful: the Erquelinnes mammal fauna from the earliest Eocene of the Southern Mons Basin, Belgium",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2012,
+"authors": "Pieter Missiaen, Florence Quesnel, Christian Dupuis, Jean‐Yv",
+"title": "Crossing epoch and international boundaries: The earliest Eocene Erquelinnes mammal fauna from the Mons Basin and its correlation",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1992,
+"authors": "Norman MacLeod, Kenneth D. Rose",
+"title": "Functional comparisons among modern and Paleogene mammals based on quantitative analyses of skeletal element outlines",
+"doi": "10.1017/s2475262200007541",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1991,
+"authors": "Gregg F. Gunnell, Philip D. Gingerich",
+"title": "Systematics and Evolution of Late Paleocene and Early Eocene Oxyaenidae (Mammalia, Creodonta) in the Clarks Fork Basin, Wyoming",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1991,
+"authors": "Larry N. Smith, Spencer G. Lucas",
+"title": "Stratigraphy, sedimentology, and paleontology of the Lower Eocene San Jose Formation in the central portion of the San Juan Basin, northwest",
+"doi": "10.58799/b-126",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1990,
+"authors": "Kenneth D. Rose",
+"title": "Postcranial skeletal remains and adaptations in early Eocene mammals from the Willwood Formation, Bighorn Basin, Wyoming",
+"doi": "10.1130/spe243-p107",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 15,
 "suggested": [
@@ -12141,11 +13567,77 @@
 "images"
 ]
 },
+"Pagonomus": {
+"name": "Pagonomus",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Russell 1964",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 60.9,
+"last_ma": 56,
+"early": "Selandian",
+"late": "Thanetian",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Fort Union",
+"country": "United States",
+"interval": "Tiffanian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Thanetian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Pagonomus.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Pakakali": {
 "name": "Pakakali",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -12184,8 +13676,8 @@
 ],
 "placement": {
 "pbdb_parent": "Teratodontinae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. R. Borths and N. J. Stevens. 2017. The first hyaenodont from the late Oligocene Nsungwe Formation of Tanzania: Paleoecological insights into the Paleogene-Neogene carnivore transition. PLoS ONE 12(10):e0185301:1-30",
@@ -12224,6 +13716,15 @@
 "n": 1,
 "year": 2017,
 "authors": "Matthew R. Borths, Nancy Jeanne Stevens",
+"title": "The first hyaenodont from the late Oligocene Nsungwe Formation of Tanzania: Paleoecological insights into the Paleogene-Neogene carnivore tr",
+"doi": "10.1371/journal.pone.0185301",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2017,
+"authors": "Borths MR, Stevens NJ.",
 "title": "The first hyaenodont from the late Oligocene Nsungwe Formation of Tanzania: Paleoecological insights into the Paleogene-Neogene carnivore tr",
 "doi": "10.1371/journal.pone.0185301",
 "oa": true,
@@ -12384,9 +13885,7 @@
 "name": "Palaeonictis",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -12508,8 +14007,8 @@
 ],
 "placement": {
 "pbdb_parent": "Palaeonictinae",
-"family": "Oxyaenidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -12704,6 +14203,601 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Palaeosinopa": {
+"name": "Palaeosinopa",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Matthew 1901",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Palaeosinopa didelphoides",
+"source": "Wikipedia taxobox, revision 1384658010"
+},
+"species": [
+{
+"name": "Palaeosinopa aestuarium",
+"authority": "Beard and Dawson 2009",
+"first_ma": 56,
+"last_ma": 51.1
+},
+{
+"name": "Palaeosinopa didelphoides",
+"authority": "(Cope 1881)",
+"first_ma": 60.9,
+"last_ma": 45.9
+},
+{
+"name": "Palaeosinopa diluculi",
+"authority": "(Simpson 1935)",
+"first_ma": 63.4,
+"last_ma": 56
+},
+{
+"name": "Palaeosinopa dorri",
+"authority": "Gingerich 1980",
+"first_ma": 60.9,
+"last_ma": 56
+},
+{
+"name": "Palaeosinopa incerta",
+"authority": "Bown and Schankler 1982",
+"first_ma": 56,
+"last_ma": 51.1
+},
+{
+"name": "Palaeosinopa lacus",
+"authority": "Gunnell et al. 2016",
+"first_ma": 56,
+"last_ma": 51.1
+},
+{
+"name": "Palaeosinopa lutreola",
+"authority": "Matthew 1918",
+"first_ma": 56,
+"last_ma": 45.9
+},
+{
+"name": "Palaeosinopa nunavutensis",
+"authority": "Eberle and McKenna 2002",
+"first_ma": 56,
+"last_ma": 51.1
+},
+{
+"name": "Palaeosinopa reclusum",
+"authority": "Rankin 2014",
+"first_ma": 60.9,
+"last_ma": 57.5
+},
+{
+"name": "Palaeosinopa russelli",
+"authority": "Smith 1997",
+"first_ma": 56,
+"last_ma": 48.07
+},
+{
+"name": "Palaeosinopa veterrima",
+"authority": "Matthew 1901",
+"first_ma": 56,
+"last_ma": 51.1
+}
+],
+"age": {
+"first_ma": 60.9,
+"last_ma": 45.9,
+"early": "Selandian",
+"late": "Lutetian",
+"source": "PBDB",
+"occurrences": 130
+},
+"formations": [
+{
+"formation": "Willwood",
+"country": "United States",
+"interval": "Wasatchian–Early Eocene",
+"n": 74
+},
+{
+"formation": "Fort Union",
+"country": "United States",
+"interval": "Tiffanian–Clarkforkian",
+"n": 14
+},
+{
+"formation": "Wasatch",
+"country": "United States",
+"interval": "Wasatchian–Bridgerian",
+"n": 11
+},
+{
+"formation": "Wind River",
+"country": "United States",
+"interval": "Wasatchian–Bridgerian",
+"n": 8
+},
+{
+"formation": "Unnamed unit",
+"country": "United States",
+"interval": "Tiffanian–Clarkforkian",
+"n": 6
+},
+{
+"formation": "\"Wasatch\"",
+"country": "United States",
+"interval": "Wasatchian",
+"n": 4
+},
+{
+"formation": "Lower Variegated Sequence",
+"country": "United States",
+"interval": "Clarkforkian",
+"n": 2
+},
+{
+"formation": "Hoback",
+"country": "United States",
+"interval": "Tiffanian",
+"n": 1
+},
+{
+"formation": "DeBeque",
+"country": "United States",
+"interval": "Wasatchian",
+"n": 1
+},
+{
+"formation": "Margaret",
+"country": "Canada",
+"interval": "Wasatchian",
+"n": 1
+},
+{
+"formation": "Nanjemoy",
+"country": "United States",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Tuscahoma",
+"country": "United States",
+"interval": "Wasatchian",
+"n": 1
+},
+{
+"formation": "Golden Valley",
+"country": "United States",
+"interval": "Wasatchian",
+"n": 1
+},
+{
+"formation": "Argiles d'lignite du Soissonnais",
+"country": "France",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Tienen",
+"country": "Belgium",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Blackheath Beds",
+"country": "United Kingdom",
+"interval": "Ypresian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "MP 10",
+"n": 1
+},
+{
+"formation": "Ravenscrag",
+"country": "Canada",
+"interval": "Ti4",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
+"wikipedia": {
+"title": "Palaeosinopa",
+"revid": 1384658010,
+"lead": "Palaeosinopa (\"ancient Sinopa\") is an extinct genus of semi-aquatic mammals belonging to the subfamily Pantolestinae within family Pantolestidae. Species in this genus lived from the late Paleocene to early Eocene in North America and Europe. Their diet consisted of other aquatic life forms. == Description == Palaeosinopa was a medium-sized, semi-aquatic mammal structurally convergent with modern otters. Based on an exceptionally complete, articulated skeleton discovered in the Eocene-aged Green River Formation of Wyoming, P.didelphoides  measured approximately 1 meter (3.3 ft) in total length from the snout to the tip of the tail and is estimated to have weighed roughly 5 kilograms (11 lbs).",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "K. Christopher Beard",
+"year": "2009",
+"title": "Early Wasatchian Mammals of the Red Hot Local Fauna, Uppermost Tuscahoma Formation, Lauderdale County, Mississ",
+"doi": "10.2992/007.078.0301"
+},
+{
+"n": 2,
+"who": "",
+"year": "1881",
+"title": "On the Vertebrata of the Wind River Eocene beds of Wyoming.",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Gregg F. Gunnell",
+"year": "2016",
+"title": "Stratigraphy, mammalian paleontology, paleoecology, and age correlation of the Wasatch Formation, Fossil Butte",
+"doi": "10.1017/jpa.2016.100"
+},
+{
+"n": 4,
+"who": "",
+"year": "1918",
+"title": "A revision of the Lower Eocene Wasatch and Wind River faunas. Part V. Insectivora (Continued), Glires, Edentat",
+"doi": ""
+},
+{
+"n": 5,
+"who": "Eberle",
+"year": "2002",
+"title": "Early Eocene Leptictida, Pantolesta, Creodonta, Carnivora, and Mesonychidae (Mammalia) from the Eureka Sound G",
+"doi": "10.1139/e02-001"
+},
+{
+"n": 6,
+"who": "Rankin",
+"year": "2014",
+"title": "New pantolestids (Mammalia, Eutheria) from the late Paleocene (late middle Tiffanian) Roche Percée local fauna",
+"doi": "10.1666/13-157"
+}
+],
+"papers": [],
+"images": {
+"candidates": 10,
+"suggested": [
+[
+2,
+"life",
+"Palaeosinopa NT (without background).png"
+],
+[
+3,
+"life",
+"Palaeosinopa NT.jpg"
+],
+[
+5,
+"fossil",
+"Palaeosinopa lutreola.jpg"
+],
+[
+6,
+"fossil",
+"Palaeosinopa skull.jpg"
+],
+[
+7,
+"fossil",
+"Palaeosinopa-mandible.png"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Palaeosinopa.jpg"
+},
+"silhouette": {
+"matched": "Palaeosinopa",
+"genus_level": true
+},
+"distribution": null,
+"gaps": []
+},
+"Pantolestes": {
+"name": "Pantolestes",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Cope 1872",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Pantolestes elegans",
+"authority": "(Marsh 1872)",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Pantolestes intermedius",
+"authority": "Matthew 1909",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Pantolestes longicaudus",
+"authority": "(Cope 1872)",
+"first_ma": 51.1,
+"last_ma": 45.9
+},
+{
+"name": "Pantolestes natans",
+"authority": "Matthew 1909",
+"first_ma": 51.1,
+"last_ma": 33.9
+},
+{
+"name": "Pantolestes phocipes",
+"authority": "Matthew 1909",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Pantolestes sabatieri",
+"authority": "Smith 2001",
+"first_ma": 56,
+"last_ma": 48.07
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 33.9,
+"early": "Ypresian",
+"late": "Priabonian",
+"source": "PBDB",
+"occurrences": 12
+},
+"formations": [
+{
+"formation": "Washakie",
+"country": "United States",
+"interval": "Bridgerian–Early Uintan",
+"n": 4
+},
+{
+"formation": "Bridger",
+"country": "United States",
+"interval": "Bridgerian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "MP 10",
+"n": 2
+},
+{
+"formation": "\"Sheep Pass\"",
+"country": "United States",
+"interval": "Bridgerian",
+"n": 1
+},
+{
+"formation": "Green River",
+"country": "United States",
+"interval": "Bridgerian",
+"n": 1
+},
+{
+"formation": "Wind River",
+"country": "United States",
+"interval": "Bridgerian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "United States",
+"interval": "Priabonian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "E. D. Cope. 1872. Second account of new Vertebrata from the Bridger Eocene. Proceedings of the American Philosophical Society (separate)",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Chao Qin, Hao Gong, Olivier Maridet, Qiang Li, Xijun. Ni",
+"title": "First Asian record of Pantolestes (Mammalia, Pantolesta, Pantolestidae) from the upper Eocene of Xinjiang, China",
+"doi": "10.6084/m9.figshare.31325362",
+"oa": true,
+"in_title": true,
+"abstract": "The intercontinental distribution of closely related mammals provides critical insights into paleogeography and paleoenvironments. During the late Eocene, mammalian faunas between North America and Asia show evidence of exchange, but the instances of the same genera on two continents were rare. This limits our understanding of their dispersal patterns. Here, we describe new pantolestid fossils from Asia. Detailed morphological comparisons identify them as a new species, Pantolestes densus sp. nov., closely related to North American species P. natans. This is the first record of Pantolestes in Asia. We also reidentify a late Eocene North American specimen previously identified as cf. P. natan"
+},
+{
+"n": 2,
+"year": 2025,
+"authors": "Chao Qin, Hao Gong, Olivier Maridet, Qiang Li, Xijun Ni",
+"title": "First Asian record of Pantolestes (Mammalia, Pantolesta, Pantolestidae) from the upper Eocene of Xinjiang, China",
+"doi": "10.1080/02724634.2026.2615027",
+"oa": false,
+"in_title": true,
+"abstract": "The intercontinental distribution of closely related mammals provides critical insights into paleogeography and paleoenvironments. During the late Eocene, mammalian faunas between North America and Asia show evidence of exchange, but the instances of the same genera on two continents were rare. This limits our understanding of their dispersal patterns. Here, we describe new pantolestid fossils from Asia. Detailed morphological comparisons identify them as a new species, Pantolestes densus sp. nov., closely related to North American species P. natans. This is the first record of Pantolestes in Asia. We also reidentify a late Eocene North American specimen previously identified as cf. P. natan"
+},
+{
+"n": 3,
+"year": 2018,
+"authors": "PaleoAERIE, Joseph Daniel",
+"title": "FOSSIL VERTEBRATE DIVERSITY IN ARKANSAS",
+"doi": "10.1130/abs/2018sc-310162",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2007,
+"authors": "Douglas Boyer, Justin A. Georgi",
+"title": "Cranial Morphology of a Pantolestid Eutherian Mammal from the Eocene Bridger Formation, Wyoming, USA: Implications for Relationships and Hab",
+"doi": "10.1007/s10914-007-9055-5",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2001,
+"authors": "Richard W. Smith",
+"title": "Les pantolestidés (Mammalia, Pantolesta) de l'Eocène inférieur de Prémontré (Aisne, France).",
+"doi": "10.18563/pv.30.1-2.11-35",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1990,
+"authors": "Richard Keith Stucky, Leonard Krishtalka",
+"title": "Revision of the Wind River faunas, early Eocene of central Wyoming. Part 10. Bunophorus (Mammalia, Artiodactyla)",
+"doi": "10.5962/p.240769",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1990,
+"authors": "Robert J. Emry",
+"title": "Mammals of the Bridgerian (middle Eocene) Elderberry Canyon Local Fauna of eastern Nevada",
+"doi": "10.1130/spe243-p187",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1984,
+"authors": "Richard Keith Stucky",
+"title": "The Wasatchian-Bridgerian land mammal age boundary (early to middle Eocene) in western North America",
+"doi": "10.5962/p.330485",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+1,
+"fossil",
+"Pantolestes densus.jpg"
+],
+[
+2,
+"fossil",
+"Pantolestes natans.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Pantolestes.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia"
+]
+},
+"Pantomimus": {
+"name": "Pantomimus",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Van Valen 1967",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Pantomimus leari",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Pantomimus leari",
+"authority": "Van Valen 1967",
+"first_ma": 63.4,
+"last_ma": 60.9
+}
+],
+"age": {
+"first_ma": 63.4,
+"last_ma": 60.9,
+"early": "Danian",
+"late": "Selandian",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "\"Fort Union\" (= Lebo)",
+"country": "United States",
+"interval": "Torrejonian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "L. Van Valen. 1967. New Paleocene insectivores and insectivore classification. Bulletin of the American Museum of Natural History 135(5):217-284",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1967,
+"authors": "Leigh M. Van Valen",
+"title": "New Paleocene insectivores and insectivore classification. Bulletin of the AMNH ; v. 135, article 5",
+"doi": null,
+"oa": false,
+"in_title": false,
+"abstract": "\"New genera and species are Pantinomia ambigua and Pantomimus leari, both possible pantolestids from the middle Paleocene; Leptonysson basiliscus, a middle Paleocene leptictid; and the apheliscines Parapheliscus bjorni and P. wapitiensis, the former from the late Paleocene and the latter from the early Eocene. Palaeosinopa senior is made the type of a new genus, Paleotomus, of the Palaeoryctidae, and the formerly referred specimens of this species are made a new species, Palaeosinopa simpsoni, of the Pantolestidae. These new taxa and other evidence indicate that the interrelationships of early Cenozoic insectivores are even more poorly understood than is commonly believed. The Pentacodontina"
+}
+],
+"images": {
+"candidates": 5,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Pantomimus.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
+]
 },
 "Paracynohyaenodon": {
 "name": "Paracynohyaenodon",
@@ -13168,7 +15262,6 @@
 "name": "Parvavorodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -13213,8 +15306,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. Solé, J. Lhuillier, M. Adaci, M. Bensalah, M. Mahboubi, and R. Tabuce. 2014. The hyaenodontidans from the Gour Lazib area (?Early Eocene, Algeria): implications concerning the systematics and the origin of the Hyainailourinae and Teratodontinae. Journal of Systematic Palaeontology 12(3):303-322",
@@ -13273,9 +15366,7 @@
 "name": "Patriofelis",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -13373,8 +15464,8 @@
 ],
 "placement": {
 "pbdb_parent": "Oxyaeninae",
-"family": "Oxyaenidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -13622,9 +15713,7 @@
 "name": "Patriomanis",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -13662,8 +15751,8 @@
 ],
 "placement": {
 "pbdb_parent": "Patriomanidae",
-"family": "Patriomanidae",
-"order": "Pholidota",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "R. J. Emry. 1970. A North American Oligocene pangolin and other additions to the Pholidota. Bulletin of the American Museum of Natural History 142(6)",
@@ -13799,14 +15888,95 @@
 "distribution": null,
 "gaps": []
 },
-"Phataginus": {
-"name": "Phataginus",
-"extant": true,
+"Pentacodon": {
+"name": "Pentacodon",
+"extant": false,
 "sources": [
 "pbdb",
-"wikipedia",
-"col",
 "gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Scott 1892",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Pentacodon inversus",
+"authority": "(Cope 1888)",
+"first_ma": 63.4,
+"last_ma": 60.9
+},
+{
+"name": "Pentacodon occultus",
+"authority": "Matthew 1937",
+"first_ma": 63.4,
+"last_ma": 60.9
+}
+],
+"age": {
+"first_ma": 63.4,
+"last_ma": 57.5,
+"early": "Danian",
+"late": "Thanetian",
+"source": "PBDB",
+"occurrences": 9
+},
+"formations": [
+{
+"formation": "Nacimiento",
+"country": "United States",
+"interval": "Torrejonian",
+"n": 7
+},
+{
+"formation": "Unnamed unit",
+"country": "United States",
+"interval": "Torrejonian",
+"n": 1
+},
+{
+"formation": "Fort Union",
+"country": "United States",
+"interval": "Tiffanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "W. B. Scott. 1892. A revision of the North American Creodonta with notes on some genera which have been referred to that group. Proceedings of the Academy of Natural Sciences, Philadelphia 44:291-323",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Pentacodon.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"literature",
+"images"
+]
+},
+"Phataginus": {
+"name": "Phataginus",
+"extant": false,
+"sources": [
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -13826,19 +15996,12 @@
 "last_ma": null
 }
 ],
-"age": {
-"first_ma": 0.0117,
-"last_ma": 0.0,
-"early": "Holocene",
-"late": "",
-"source": "living genus without fossil record in PBDB",
-"occurrences": 0
-},
+"age": null,
 "formations": [],
 "placement": {
 "pbdb_parent": "Manidae",
-"family": "Manidae",
-"order": "Pholidota",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. Kondrashov and A. K. Agadjanian. 2012. A nearly complete skeleton of Ernanodon (Mammalia, Palaeanodonta) from Mongolia: morphofunctional analysis. Journal of Vertebrate Paleontology 32(5):983-1001",
@@ -13989,7 +16152,7 @@
 }
 ],
 "images": {
-"candidates": 15,
+"candidates": 16,
 "suggested": [
 [
 7,
@@ -14002,17 +16165,17 @@
 "MAC TAV 0040a Tavola parietale Mammiferi Manis macrura sistema ci"
 ],
 [
-13,
+14,
 "photo",
 "Phataginus 2.jpg"
 ],
 [
-14,
+15,
 "photo",
 "Phataginus.jpg"
 ],
 [
-15,
+16,
 "photo",
 "Tree pangolin area.png"
 ],
@@ -14034,18 +16197,11 @@
 "matched": "Manidae",
 "genus_level": false
 },
-"distribution": {
-"gbif_key": 4830254,
-"countries": [
-"CD",
-"CF",
-"CG",
-"CI",
-"GH"
-],
-"introduced": []
-},
-"gaps": []
+"distribution": null,
+"gaps": [
+"age",
+"formations"
+]
 },
 "Praecodens": {
 "name": "Praecodens",
@@ -14094,11 +16250,88 @@
 "images"
 ]
 },
+"Premontrelestes": {
+"name": "Premontrelestes",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Smith 2001",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Premontrelestes duchaussoisi",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Premontrelestes duchaussoisi",
+"authority": "Smith 2001",
+"first_ma": 56,
+"last_ma": 48.07
+}
+],
+"age": {
+"first_ma": 56,
+"last_ma": 48.07,
+"early": "Ypresian",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "MP 10",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. Smith. 2001. Les pantolestides (Mammalia, Pantolesta) de l'Eocene inferieur de Premontre (Aisne, France). Palaeovertebrata 30(1-2):11-35",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2001,
+"authors": "Richard W. Smith",
+"title": "Les pantolestidés (Mammalia, Pantolesta) de l'Eocène inférieur de Prémontré (Aisne, France).",
+"doi": "10.18563/pv.30.1-2.11-35",
+"oa": false,
+"in_title": false,
+"abstract": "Study of pantolestid mammals from the late Ypresian locality of Prémontré (reference level MP 10) allows the recognition of three genera: Palaeosinopa . Pantolestes and Premontrelestes n. gen. Pantolestes , up to now only recorded from North America, is represented by P. sabatieri n. sp. Premontrelestes n. gen., represented by the type species P. duchaussoisi n. sp., is compared with Pantolestes and Buxolestes . The latter, known from middle Eocene sites in Europe, has not been recognized at Prémontré. Two other taxa, the first of which is close to Pantolestes and the second of Premontrelestes n. gen. are left in open nomenclature."
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Premontrelestes.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
+]
+},
 "Preregidens": {
 "name": "Preregidens",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -14143,8 +16376,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyaenodontidae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "F. Solé, J. Falconett, and D. Vidalenc. 2015. New fossil Hyaenodonta (Mammalia, Placentalia) from the Ypresian and Lutetian of France and the evolution of the Proviverrinae in southern Europe. Palaeontology 58(6):1049-1072",
@@ -14286,7 +16519,6 @@
 "name": "Prodissopsalis",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -14337,8 +16569,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyaenodontidae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
@@ -14518,7 +16750,6 @@
 "name": "Prolimnocyon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -14635,8 +16866,8 @@
 ],
 "placement": {
 "pbdb_parent": "Limnocyoninae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "W. D. Matthew and W. Granger. 1915. A revision of the Lower Eocene Wasatch and Wind River faunas. Bulletin of the American Museum of Natural History 34(1):1-103",
@@ -14846,6 +17077,126 @@
 "wikipedia",
 "images",
 "silhouette"
+]
+},
+"Propalaeosinopa": {
+"name": "Propalaeosinopa",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Simpson 1927",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Propalaeosinopa albertensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Propalaeosinopa albertensis",
+"authority": "Simpson 1927",
+"first_ma": 66,
+"last_ma": 57.5
+}
+],
+"age": {
+"first_ma": 66,
+"last_ma": 57.5,
+"early": "Danian",
+"late": "Thanetian",
+"source": "PBDB",
+"occurrences": 17
+},
+"formations": [
+{
+"formation": "Paskapoo",
+"country": "Canada",
+"interval": "To2–Tiffanian",
+"n": 7
+},
+{
+"formation": "Fort Union",
+"country": "United States",
+"interval": "Danian–Tiffanian",
+"n": 4
+},
+{
+"formation": "North Horn",
+"country": "United States",
+"interval": "Puercan",
+"n": 1
+},
+{
+"formation": "Coalspur",
+"country": "Canada",
+"interval": "Torrejonian",
+"n": 1
+},
+{
+"formation": "Slope",
+"country": "United States",
+"interval": "Tiffanian",
+"n": 1
+},
+{
+"formation": "Sentinel Butte",
+"country": "United States",
+"interval": "Tiffanian",
+"n": 1
+},
+{
+"formation": "Ravenscrag",
+"country": "Canada",
+"interval": "Ti4",
+"n": 1
+},
+{
+"formation": "Bullion Creek",
+"country": "United States",
+"interval": "Tiffanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "G. G. Simpson. 1927. Mammalian fauna and correlation of the Paskapoo Formation of Alberta. American Museum Novitates 268:1-10",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1995,
+"authors": "Richard Lawrence Cifelli, Nicholas J. Czaplewski, Kenneth D.",
+"title": "Additions to knowledge of Paleocene mammals from the North Horn Formation, central Utah",
+"doi": null,
+"oa": true,
+"in_title": false,
+"abstract": "The distinctive but inadequately known Paleocene faunas of central Utah are significant in that they sample a time interval not well represented by sequences in other areas. New materials from the Wagon Road (late Puercan) and Dragon (early Torrejonian) local faunas, North Horn Formation, provide additional information on the composition of the assemblages and systematics of included mammal taxa. The proteutherian ?Propalaeosinopa is recorded for the first time, from the Wagon Road fauna, indicating a significant extension for the enigmatic family Pantolestidae, otherwise first known from the Torrejonian. Associated premolars of Aphronorus simpsoni, a pentacodontid proteutherian from the Dra"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Propalaeosinopa.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
 ]
 },
 "Propterodon": {
@@ -15273,7 +17624,6 @@
 "name": "Proviverra",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -15372,8 +17722,8 @@
 ],
 "placement": {
 "pbdb_parent": "Proviverrinae",
-"family": "NO_FAMILY_SPECIFIED",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -15577,7 +17927,6 @@
 "name": "Pterodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -15718,8 +18067,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -15962,7 +18311,6 @@
 "name": "Pyrocyon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -16007,8 +18355,8 @@
 ],
 "placement": {
 "pbdb_parent": "Sinopinae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. D. Gingerich and H. A. Deutsch. 1989. Systematics and Evolution of Early Eocene Hyaenodontidae (Mammalia, Creodonta) in the Clarks Fork Basin, Wyoming. Contributions from the Museum of Paleontology, University of Michigan 27(13):327-391",
@@ -16253,9 +18601,7 @@
 "name": "Sarkastodon",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -16317,8 +18663,8 @@
 ],
 "placement": {
 "pbdb_parent": "Oxyaenidae",
-"family": "Oxyaenidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "W. Granger. 1938. A giant oxyaenid from the Upper Eocene of Mongolia. American Museum Novitates 969:1-5",
@@ -16510,7 +18856,6 @@
 "name": "Sectisodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -16549,8 +18894,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourini",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Morales and M. Pickford. 2017. New Hyaenodonts (Ferae, Mammalia) from the early Miocene of Napak (Uganda), Koru (Kenya) and Grillental (Namibia). Fossil Imprint 73(3-4):332-359",
@@ -16721,7 +19066,6 @@
 "name": "Simbakubwa",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -16760,8 +19104,8 @@
 ],
 "placement": {
 "pbdb_parent": "Hyainailourinae",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. R. Borths and N. J. Stevens. 2019. Simbakubwa kutokaafrika, gen. et sp. nov. (Hyainailourinae, Hyaenodonta, ‘Creodonta,’ Mammalia), a gigantic carnivore from the earliest Miocene of Kenya. Journal of Vertebrate Paleontology 39(1):e1570222",
@@ -16913,7 +19257,6 @@
 "name": "Sinopa",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -17084,8 +19427,8 @@
 ],
 "placement": {
 "pbdb_parent": "Sinopinae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "L. Van Valen. 1965. Some European Proviverrini (Mammalia, Deltatheridia). Palaeontology 8(4):638-665",
@@ -17140,27 +19483,100 @@
 "doi": "10.1017/jpa.2026.10270"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1906,
+"authors": "William Diller Matthew",
+"title": "The osteology of Sinopa, a creodont mammal of the Middle Eocene",
+"doi": "10.5479/si.00963801.30-1449.203",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2025,
+"authors": "Shawn P. Zack, Kenneth D. Rose, Maureen A. O’Leary",
+"title": "New Cranial and Postcranial Remains of the Once Enigmatic Early Eocene Mammal Wyolestes (Mammalia, Ferae, Hyaenodonta) from North America, a",
+"doi": "10.1206/0003-0090.475.1.1",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2015,
+"authors": "Camille Grohé, Gertrud Elisabeth Rössner, Michelle Spaulding",
+"title": "Reality or fantasy? Assessing the condition of fossil specimens with CT data",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2001,
+"authors": "Naoko Egi",
+"title": "Body Mass Estimates in Extinct Mammals from Limb Bone Dimensions: the Case of North American Hyaenodontids",
+"doi": "10.1111/1475-4983.00189",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1990,
+"authors": "Robert J. Emry",
+"title": "Mammals of the Bridgerian (middle Eocene) Elderberry Canyon Local Fauna of eastern Nevada",
+"doi": "10.1130/spe243-p187",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1965,
+"authors": "Leigh M. Van Valen",
+"title": "Some European Proviverrini (Mammalia, Deltatheridia)",
+"doi": "10.5281/zenodo.16304284",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1920,
+"authors": "J. Thornton Carter",
+"title": "The Microscopical Structure of the Enamel of Two Sparassodonts, Cladosictis and Pharsophorus, as evidence of their Marsupial Character: toge",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1902,
+"authors": "",
+"title": "Scientific Serials",
+"doi": "10.1038/066212b0",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
-"candidates": 8,
+"candidates": 10,
 "suggested": [
 [
-4,
+6,
 "fossil",
 "Sinopa lania.jpg"
 ],
 [
-6,
+8,
 "fossil",
 "Sinopa rapax 1.jpg"
 ],
 [
-7,
+9,
 "fossil",
 "Sinopa rapax skull 89349.jpg"
 ],
 [
-8,
+10,
 "fossil",
 "Teeth of Creodonts.png"
 ]
@@ -17179,7 +19595,6 @@
 "name": "Sivapterodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -17197,8 +19612,8 @@
 "formations": [],
 "placement": {
 "pbdb_parent": "Hyainailourini",
-"family": "Hyainailouridae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level",
@@ -17258,12 +19673,9 @@
 },
 "Smutsia": {
 "name": "Smutsia",
-"extant": true,
+"extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"col",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -17285,9 +19697,9 @@
 ],
 "age": {
 "first_ma": 5.333,
-"last_ma": 0.0,
+"last_ma": 2.58,
 "early": "Zanclean",
-"late": "Holocene",
+"late": "Piacenzian",
 "source": "PBDB",
 "occurrences": 2
 },
@@ -17307,8 +19719,8 @@
 ],
 "placement": {
 "pbdb_parent": "Manidae",
-"family": "Manidae",
-"order": "Pholidota",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "U. Rahm. 1956. Notes on pangolins of the Ivory Coast. Journal of Mammalogy 37(4):531-537",
@@ -17459,7 +19871,7 @@
 }
 ],
 "images": {
-"candidates": 15,
+"candidates": 16,
 "suggested": [
 [
 5,
@@ -17472,12 +19884,12 @@
 "Ground Pangolin area.png"
 ],
 [
-14,
+15,
 "photo",
 "Smutsia gigantea 464600306.jpg"
 ],
 [
-15,
+16,
 "photo",
 "Smutsia.jpg"
 ]
@@ -17489,11 +19901,7 @@
 "matched": "Smutsia",
 "genus_level": true
 },
-"distribution": {
-"gbif_key": 4830256,
-"countries": [],
-"introduced": []
-},
+"distribution": null,
 "gaps": []
 },
 "Teratodon": {
@@ -17670,6 +20078,82 @@
 "literature",
 "images",
 "silhouette"
+]
+},
+"Thelysia": {
+"name": "Thelysia",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gingerich 1982",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Thelysia artemia",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Thelysia artemia",
+"authority": "Gingerich 1982",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Pantolestidae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "P. D. Gingerich. 1982. Aaptoryctes (Palaeoryctidae) and Thelysia (Palaeoryctidae?): New Insectivorous Mammals from the Late Paleocene and Early Eocene of Western North America. Contributions from the Museum of Paleontology, University of Michigan 26(3):37-47",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1982,
+"authors": "Philip D. Gingerich",
+"title": "Aaptorcytes new genus palaeoryctidae and thelysia new genus palaeoryctidae new insectivorous mammals from the late paleocene and early eocen",
+"doi": null,
+"oa": false,
+"in_title": true,
+"abstract": ""
+},
+{
+"n": 2,
+"year": 1982,
+"authors": "Philip D. Gingerich",
+"title": "Aaptoryctes (Palaeoryctidae) and Thelysia (Palaeoryctidae?): New Insectivorous Mammals from the Late Paleocene and Early Eocene of Western N",
+"doi": null,
+"oa": true,
+"in_title": true,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Thelysia.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"age",
+"formations",
+"wikipedia",
+"images"
 ]
 },
 "Thereutherium": {
@@ -17960,7 +20444,6 @@
 "name": "Tritemnodon",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -18065,8 +20548,8 @@
 ],
 "placement": {
 "pbdb_parent": "Sinopinae",
-"family": "Hyaenodontidae",
-"order": "Hyaenodonta",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
@@ -18093,7 +20576,62 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1992,
+"authors": "Kishor Kumar Dehradun",
+"title": "Paratritemnodon indicus (Creodonta: Mammalia) from the early Middle Eocene Subathu Formation, NW Himalaya, India, and the Kalakot mammalian ",
+"doi": "10.1007/bf02985825",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Thomas Bown, Kimberly Nichols, Jason Kapernekas",
+"title": "FOSSIL OCCURRENCES OF CREODONTA AND CARNIVORAMORPHA IN THE LOWER EOCENE WILLWOOD FORMATION (~56-53 Ma), BIGHORN BASIN, WYOMING, USA",
+"doi": "10.1130/abs/2026rm-14859",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2019,
+"authors": "Heather E. Ahrens, Marita Passero",
+"title": "Endocast of the Paleocene Carnivore Dipsalidictis krausei (Mammalia, Creodonta)",
+"doi": "10.1096/fasebj.2019.33.1_supplement.614.4",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2001,
+"authors": "Naoko Egi",
+"title": "Body Mass Estimates in Extinct Mammals from Limb Bone Dimensions: the Case of North American Hyaenodontids",
+"doi": "10.1111/1475-4983.00189",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1989,
+"authors": "Philip D. Gingerich",
+"title": "Systematics and Evolution of Early Eocene Hyaenodontidae (Mammalia, Creodonta) in the Clarks Fork Basin, Wyoming",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1924,
+"authors": "William Diller Matthew, Walter Granger, Central Asiatic Expe",
+"title": "New Carnivora from Mongolia",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 10,
 "suggested": [
@@ -18232,9 +20770,7 @@
 "name": "Tytthaena",
 "extant": false,
 "sources": [
-"pbdb",
-"wikipedia",
-"gbif"
+"wikipedia"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -18290,8 +20826,8 @@
 ],
 "placement": {
 "pbdb_parent": "Oxyaenidae",
-"family": "Oxyaenidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "P. D. Gingerich. 1980. Tytthaena parrisi, Oldest Known Oxyaenid (Mammalia, Creodonta) from the Late Paleocene of Western North America. Journal of Paleontology 54(3):570-576",
@@ -18318,7 +20854,26 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1980,
+"authors": "Philip D. Gingerich",
+"title": "Tytthaena parrisi, oldest known oxyaenid (Mammalia, Creodonta) from the late Paleocene of western North America",
+"doi": null,
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 1991,
+"authors": "Gregg F. Gunnell, Philip D. Gingerich",
+"title": "Systematics and Evolution of Late Paleocene and Early Eocene Oxyaenidae (Mammalia, Creodonta) in the Clarks Fork Basin, Wyoming",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [],
@@ -18338,7 +20893,6 @@
 "name": "Xenocranium",
 "extant": false,
 "sources": [
-"pbdb",
 "wikipedia"
 ],
 "conflicts": [],
@@ -18377,8 +20931,8 @@
 ],
 "placement": {
 "pbdb_parent": "Epoicotheriidae",
-"family": "Epoicotheriidae",
-"order": "NO_ORDER_SPECIFIED",
+"family": "",
+"order": "",
 "wikipedia_parent": ""
 },
 "pbdb_reference": "E. H. Colbert. 1942. An Edentate from the oligocene of Wyoming. Notulae Naturae 109:1-16",
@@ -18426,7 +20980,17 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1983,
+"authors": "Kenneth D. Rose, Robert J. Emry",
+"title": "Extraordinary fossorial adaptations in the oligocene palaeanodonts Epoicotherium and Xenocranium (Mammalia)",
+"doi": "10.1002/jmor.1051750105",
+"oa": false,
+"in_title": true
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [
@@ -18509,6 +21073,84 @@
 "gaps": [
 "wikipedia",
 "literature",
+"images"
+]
+},
+"Zhigdenia": {
+"name": "Zhigdenia",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Lopatin 2006",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Zhigdenia nemegetica",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Zhigdenia nemegetica",
+"authority": "Lopatin 2006",
+"first_ma": 59.24,
+"last_ma": 56
+}
+],
+"age": {
+"first_ma": 59.24,
+"last_ma": 56,
+"early": "Thanetian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Naran Bulak",
+"country": "Mongolia",
+"interval": "Gashatan",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantolestinae",
+"family": "Pantolestidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "A. V. Lopatin. 2006. Early Paleogene insectivore mammals of Asia and establishment of the major groups of Insectivora. Paleontological Journal 40(3):S205-S405",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2006,
+"authors": "Alexey V. Lopatin",
+"title": "Early Paleogene insectivore mammals of Asia and establishment of the major groups of Insectivora",
+"doi": "10.1134/s0031030106090012",
+"oa": false,
+"in_title": false,
+"abstract": "Early Paleogene insectivore mammal associations of Asia include true insectivores (superorder Insectivora: order Lipotyphla: suborders Erinaceomorpha and Soricomorpha; orders Didymoconida and Leptictida) and insectivore-like placentals (superorder Ferae: order Cimolesta: suborders Didelphodonta, Palaeoryctida, and Pantolesta). The associations from Mongolia are the most taxonomically diverse. The Late Paleocene association from the Zhigden Member of the Naran-Bulak Formation of the Tsagan-Khushu and Naran-Bulak localities includes the following soricomorph insectivores: the micropternodontid Sarcodon pygmaeus Matthew et Granger and Hyracolestes ermineus Matthew et Granger (Sarcodontinae), th"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/ferae2: Zhigdenia.jpg"
+},
+"silhouette": {
+"matched": "Pantolestidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
 "images"
 ]
 }
