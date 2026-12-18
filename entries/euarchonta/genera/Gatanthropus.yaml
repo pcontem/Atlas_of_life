@@ -1,0 +1,78 @@
+name: Gatanthropus
+rank: genus
+parent: strepsirrhini
+incertae_sedis: true
+placement_note: 'PBDB: Ekgmowechashalidae, a family of debated strepsirrhine affinity, not used as a clade.'
+authority: Ni et al. 2016
+type_species: Gatanthropus micros
+type_species_note: The only valid species.
+summary: Gatanthropus is an extinct genus of Ekgmowechashalidae from the Priabonian–Rupelian of China, Thailand
+  known from the species Gatanthropus micros.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 37.71
+  last_ma: 27.3
+  early_interval: Priabonian
+  late_interval: Rupelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Gatanthropus micros
+  authority: Ni et al. 2016
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Krabi Basin B2
+  group: ''
+  members: []
+  country: Thailand
+  regions: []
+  interval: Late Eocene
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: krabi-basin-b2-thailand
+- formation: Caijiachong
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: caijiachong-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f8d3e593-03b7-445e-aa9d-7cb440aa329f/vector.svg
+  png: https://images.phylopic.org/images/f8d3e593-03b7-445e-aa9d-7cb440aa329f/raster/512x463.png
+  page: https://www.phylopic.org/images/f8d3e593-03b7-445e-aa9d-7cb440aa329f
+  attribution: National Park Service
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Ekgmowechashala philotau
+  matched: Ekgmowechashalidae
+  genus_level: false
+sources:
+- kind: original
+  text: X. Ni, Q. Li, L. Li, and K. C. Beard. 2016. Oligocene primates from China reveal divergence between African
+    and Asian primate evolution. Science 352(6286):673-677
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gatanthropus (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gatanthropus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

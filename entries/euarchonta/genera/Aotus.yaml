@@ -1,0 +1,173 @@
+name: Aotus
+rank: genus
+parent: aotidae
+incertae_sedis: false
+placement_note: ''
+authority: Illiger 1811
+type_species: ''
+type_species_note: ''
+summary: Aotus is a living genus with 12 living species in the sources.
+extant: true
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 13.8
+  last_ma: 0
+  early_interval: Serravallian
+  late_interval: Holocene
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Aotus azarae
+  authority: (Humboldt 1811)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Aotus brumbacki
+  authority: Hershkovitz 1983
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Aotus dindensis
+  authority: Setoguchi and Rosenberger 1987
+  first_ma: 13.8
+  last_ma: 11
+  interval: Serravallian–Tortonian
+  reference: ''
+- name: Aotus griseimembra
+  authority: Elliot 1912
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Aotus jorgehernandezi
+  authority: Defler and Bueno 2007
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Aotus lemurinus
+  authority: (Geoffroy Saint-Hilaire 1843)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Aotus miconax
+  authority: Thomas 1927
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Aotus nancymaae
+  authority: Hershkovitz 1983
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Aotus nigriceps
+  authority: Dollman 1909
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Aotus trivirgatus
+  authority: (Humboldt 1811)
+  first_ma: 0.0117
+  last_ma: 0
+  interval: Holocene
+  reference: ''
+- name: Aotus vociferans
+  authority: Spix 1823
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Aotus zonalis
+  authority: Goldman 1914
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Villavieja
+  group: Honda
+  members: [Baraya]
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 2
+  ma: [11.0, 13.8]
+  id: villavieja-colombia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Peru
+  regions: []
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-cocha-cashu-biological-station-peru
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Panama
+  regions: []
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-barro-colorado-island-panama
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, CO, EC, PA, PE, PY]
+  introduced: []
+  records: 2433
+  gbif_key: 2436667
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-17: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/388fee0f-b5fb-4195-8b05-08c14238ddeb/vector.svg
+  png: https://images.phylopic.org/images/388fee0f-b5fb-4195-8b05-08c14238ddeb/raster/675x1024.png
+  page: https://www.phylopic.org/images/388fee0f-b5fb-4195-8b05-08c14238ddeb
+  attribution: E. Lear, 1819 (vectorization by Yan Wong)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aotus azarae
+  matched: Aotus
+  genus_level: true
+  w: 396
+  h: 600
+sources:
+- kind: original
+  text: C. Illiger. 1811. Prodromus Systematis Mammalium et Avium
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aotus (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aotus
+- kind: database
+  text: Catalogue of Life, latest release — Aotus Illiger, 1811 and its accepted living species (downloaded 2026-12-18).
+  url: https://www.catalogueoflife.org/data/taxon/62D8D
+- kind: encyclopedia
+  text: Wikipedia contributors. “Aotus”. English Wikipedia, revision 738049325.
+  url: https://en.wikipedia.org/w/index.php?title=Aotus&oldid=738049325
+- kind: database
+  text: GBIF.org — occurrence records of Aotus per country (GBIF occurrence search, downloaded 2026-12-17).
+  url: https://www.gbif.org/species/2436667
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

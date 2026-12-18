@@ -4,6 +4,32 @@
 
 
 
+# Euarchonta — primates, plesiadapiforms, colugos and treeshrews (2026-12-18)
+
+Done: atlas.yml runs 1–4 (census PBDB `Primates,Plesiadapiformes,Dermoptera,Scandentia`, COL Primates, Dermoptera and Scandentia,
+Wikipedia; run 3 added Teilhardina, blocked by a perissodactyl homonym in perissodactyla/excluded.yaml that was removed, and
+Nakalipithecus, Junzi and Sawecolobus, which the census had only from GBIF; run 4 added Xanthonycticebus and Cebupithecia, outline
+genera the census missed), 57 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-18_euarchonta.json), 471 genus drafts from the data alone, placed by PBDB family and the
+cited revisions (docs/TREE_REVIEW.md), PBDB junior synonyms and four Wikipedia-only obsolete names (Sinanthropus, Pithecanthropus,
+Anthropopithecus, Urogale) to excluded.yaml. 17 harvested names that are not primate genera (vernacular article titles such as
+Ape, Douc, Tamarin; the parasites Allobosca, Oesophagostomum, Pedicinus, Entopolypoides; the mixodectid Dracontolestes) went to
+not_written.yaml. Images, silhouettes and palaeo-positions come from media-fetch.yml; GBIF distribution of the living genera
+from gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Living genera whose Wikipedia article has a vernacular title (Howler monkey, Sifaka, Baboon…) were harvested without a
+  Wikipedia source: add those revisions by hand.
+- Validity (M1): Jacchus (PBDB valid living callitrichine, not in COL or Wikipedia); Praeanthropus, Simonsius and Anomalopithecus
+  (PBDB valid; Wikipedia redirects them to Australopithecus, Parapithecus and the striped hyena); Cebupithecia (PBDB form-taxon
+  flag); Pseudopotto.
+- Placement to check: the Miocene hominids in Hominidae incertae sedis (dryopithecines, Danuvius, Lufengpithecus, Oreopithecus,
+  Pierolapithecus, Buronius, Nakalipithecus); adapiforms without family; Azibiidae and Ekgmowechashalidae; Archicebus;
+  Homunculidae; Krishnapithecus.
+- Left in other volumes by the triage: Mabokopithecus and Microsus (Artiodactyla), Sivatupaia (Eulipotyphla); check each.
+- Mixodectes (outline, Euarchontoglires) and Dracontolestes wait for a volume with the mixodectids.
+
 # Ferae II — pangolins and palaeanodonts, hyaenodonts, oxyaenids, pantolestids and paroxyclaenids (2026-12-18)
 
 Done: atlas.yml runs 1–4 (census PBDB `Pholidota,Palaeanodonta,Hyaenodonta,Oxyaenidae,Pantolesta,Pantolestidae`, COL Pholidota,

@@ -1,0 +1,83 @@
+name: Acrecebus
+rank: genus
+parent: cebidae
+incertae_sedis: false
+placement_note: ''
+authority: Kay and Cozzuol 2006
+type_species: Acrecebus fraileyi
+type_species_note: The only valid species.
+summary: Acrecebus is an extinct genus of Cebidae from the Tortonian–Zanclean of Bolivia, Brazil known from the
+  species Acrecebus fraileyi.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 11.63
+  last_ma: 5
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Acrecebus fraileyi
+  authority: Kay and Cozzuol 2006
+  first_ma: 11.63
+  last_ma: 5
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Solimoes
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Acre]
+  interval: Tortonian–Late Miocene
+  occurrences: 2
+  ma: [5.333, 11.63]
+  id: solimoes-brazil
+- formation: Solimoes
+  group: ''
+  members: [Acre Conglomerates]
+  country: Bolivia
+  regions: [Pando]
+  interval: Huayquerian
+  occurrences: 1
+  ma: [5.0, 8.0]
+  id: solimoes-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/156b515d-f25c-4497-b15b-5afb832cc70c/vector.svg
+  png: https://images.phylopic.org/images/156b515d-f25c-4497-b15b-5afb832cc70c/raster/512x377.png
+  page: https://www.phylopic.org/images/156b515d-f25c-4497-b15b-5afb832cc70c
+  attribution: Sarah Werning
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Cebus
+  matched: Cebidae
+  genus_level: false
+  w: 512
+  h: 377
+sources:
+- kind: original
+  text: R. F. Kay and M. A. Cozzuol. 2006. New platyrrhine monkeys from the Solimoes Formation (late Miocene, Acre
+    State, Brazil). Journal of Human Evolution 50(6):673-686
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Acrecebus (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acrecebus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Acrecebus”. English Wikipedia, revision 1387386937.
+  url: https://en.wikipedia.org/w/index.php?title=Acrecebus&oldid=1387386937
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

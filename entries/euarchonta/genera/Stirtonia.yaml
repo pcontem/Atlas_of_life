@@ -1,0 +1,105 @@
+name: Stirtonia
+rank: genus
+parent: atelidae
+incertae_sedis: false
+placement_note: ''
+authority: Hershkovitz 1970
+type_species: ''
+type_species_note: ''
+summary: Stirtonia is an extinct genus of Atelidae from the Serravallian–Zanclean of Bolivia, Brazil, Colombia with
+  2 species in the sources.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 13.8
+  last_ma: 5
+  early_interval: Serravallian
+  late_interval: Zanclean
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Stirtonia tatacoensis
+  authority: Hershkovitz 1970
+  first_ma: 13.8
+  last_ma: 11
+  interval: Serravallian–Tortonian
+  reference: ''
+- name: Stirtonia victoriae
+  authority: Kay et al. 1987
+  first_ma: 13.8
+  last_ma: 11
+  interval: Serravallian–Tortonian
+  reference: ''
+formations:
+- formation: La Victoria
+  group: Honda
+  members: [Perico]
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 3
+  ma: [11.0, 13.8]
+  id: la-victoria-colombia
+- formation: Unnamed unit
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 3
+  ma: [11.0, 13.8]
+  id: honda-group-colombia
+- formation: Solimoes
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Acre]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: solimoes-brazil
+- formation: Solimoes
+  group: ''
+  members: [Acre Conglomerates]
+  country: Bolivia
+  regions: [Pando]
+  interval: Huayquerian
+  occurrences: 1
+  ma: [5.0, 8.0]
+  id: solimoes-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c97add16-c237-4f6f-be78-4e0addfc5720/vector.svg
+  png: https://images.phylopic.org/images/c97add16-c237-4f6f-be78-4e0addfc5720/raster/512x345.png
+  page: https://www.phylopic.org/images/c97add16-c237-4f6f-be78-4e0addfc5720
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Lagothrix
+  matched: Atelidae
+  genus_level: false
+sources:
+- kind: original
+  text: P. Hershkovitz. 1970. Notes on Tertiary Platyrrhine monkeys and description of a new genus from the Late
+    Miocene of Colombia. Folia Primatologica 12:1-37
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stirtonia (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stirtonia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Stirtonia (mammal)”. English Wikipedia, revision 1345930731.
+  url: https://en.wikipedia.org/w/index.php?title=Stirtonia_(mammal)&oldid=1345930731
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

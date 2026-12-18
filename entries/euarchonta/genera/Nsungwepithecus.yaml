@@ -1,0 +1,73 @@
+name: Nsungwepithecus
+rank: genus
+parent: catarrhini
+incertae_sedis: true
+placement_note: PBDB places it in Cercopithecoidea without a family; that superfamily is not used as a clade.
+authority: Stevens et al. 2013
+type_species: Nsungwepithecus gunnelli
+type_species_note: The only valid species.
+summary: Nsungwepithecus is an extinct genus from the Chattian of Tanzania known from the species Nsungwepithecus
+  gunnelli.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Nsungwepithecus gunnelli
+  authority: Stevens et al. 2013
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Nsungwe
+  group: Red Sandstone
+  members: [Songwe]
+  country: Tanzania
+  regions: [Mbeya]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: nsungwe-tanzania
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/eccbb404-c99f-41f9-8785-01a7f57f1269/vector.svg
+  png: https://images.phylopic.org/images/eccbb404-c99f-41f9-8785-01a7f57f1269/raster/512x425.png
+  page: https://www.phylopic.org/images/eccbb404-c99f-41f9-8785-01a7f57f1269
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Papionini
+  matched: Cercopithecoidea
+  genus_level: false
+sources:
+- kind: original
+  text: N. J. Stevens, E. R. Seiffert, P. M. O'Connor, E. M. Roberts, M. D. Schmitz, C. Krause, E. Gorscak, S. Ngasala,
+    T. L. Hieronymus, and J. Temu. 2013. Palaeontological evidence for an Oligocene divergence between Old World
+    monkeys and apes. Nature 497:611-614
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nsungwepithecus (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nsungwepithecus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Nsungwepithecus”. English Wikipedia, revision 1388613943.
+  url: https://en.wikipedia.org/w/index.php?title=Nsungwepithecus&oldid=1388613943
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,80 @@
+name: Dinopithecus
+rank: genus
+parent: cercopithecinae
+incertae_sedis: false
+placement_note: ''
+authority: Broom 1936
+type_species: Dinopithecus ingens
+type_species_note: The only valid species.
+summary: Dinopithecus is an extinct genus of Cercopithecidae from the Zanclean–Late Pleistocene of Ethiopia, South
+  Africa known from the species Dinopithecus ingens.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 5.333
+  last_ma: 0.0117
+  early_interval: Zanclean
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Dinopithecus ingens
+  authority: Broom 1937
+  first_ma: 5.333
+  last_ma: 0.0117
+  interval: Zanclean–Late Pleistocene
+  reference: original description
+formations:
+- formation: Swartkrans
+  group: Transvaal
+  members: ['11']
+  country: South Africa
+  regions: []
+  interval: Early Pleistocene
+  occurrences: 1
+  ma: [0.774, 2.58]
+  id: swartkrans-south-africa
+- formation: Matabaietu
+  group: Awash
+  members: []
+  country: Ethiopia
+  regions: []
+  interval: Zanclean–Pleistocene
+  occurrences: 1
+  ma: [0.0117, 5.333]
+  id: matabaietu-ethiopia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/eccbb404-c99f-41f9-8785-01a7f57f1269/vector.svg
+  png: https://images.phylopic.org/images/eccbb404-c99f-41f9-8785-01a7f57f1269/raster/512x425.png
+  page: https://www.phylopic.org/images/eccbb404-c99f-41f9-8785-01a7f57f1269
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Papionini
+  matched: Cercopithecidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dinopithecus (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dinopithecus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dinopithecus”. English Wikipedia, revision 1387348800.
+  url: https://en.wikipedia.org/w/index.php?title=Dinopithecus&oldid=1387348800
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

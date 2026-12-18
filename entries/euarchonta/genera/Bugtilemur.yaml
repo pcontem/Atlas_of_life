@@ -1,0 +1,72 @@
+name: Bugtilemur
+rank: genus
+parent: strepsirrhini
+incertae_sedis: true
+placement_note: 'PBDB: Ekgmowechashalidae, a family of debated strepsirrhine affinity, not used as a clade.'
+authority: Marivaux et al. 2001
+type_species: Bugtilemur mathesoni
+type_species_note: The only valid species.
+summary: Bugtilemur is an extinct genus of Ekgmowechashalidae from the Rupelian–Chattian of Pakistan known from
+  the species Bugtilemur mathesoni.
+size:
+  length_m: null
+  note: ''
+age:
+  first_ma: 33.9
+  last_ma: 23.04
+  early_interval: Rupelian
+  late_interval: Chattian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Bugtilemur mathesoni
+  authority: Marivaux et al. 2001
+  first_ma: 33.9
+  last_ma: 23.04
+  interval: Rupelian–Chattian
+  reference: original description
+formations:
+- formation: Chitarwata
+  group: ''
+  members: [Bugti]
+  country: Pakistan
+  regions: [Balochistan, Baluchistan]
+  interval: Rupelian–Late Oligocene
+  occurrences: 2
+  ma: [23.04, 33.9]
+  id: chitarwata-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f8d3e593-03b7-445e-aa9d-7cb440aa329f/vector.svg
+  png: https://images.phylopic.org/images/f8d3e593-03b7-445e-aa9d-7cb440aa329f/raster/512x463.png
+  page: https://www.phylopic.org/images/f8d3e593-03b7-445e-aa9d-7cb440aa329f
+  attribution: National Park Service
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Ekgmowechashala philotau
+  matched: Ekgmowechashalidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Marivaux, J.-L. Welcomme, P.-O. Antoine, G. Metais, I. M. Baloch, M. Benammi, Y. Chaimanee, S. Ducrocq,
+    and J.-J. Jaeger. 2001. A fossil lemur from the Oligocene of Pakistan. Science 294:587-591
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bugtilemur (downloaded 2026-12-18).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bugtilemur
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bugtilemur”. English Wikipedia, revision 1258214563.
+  url: https://en.wikipedia.org/w/index.php?title=Bugtilemur&oldid=1258214563
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
