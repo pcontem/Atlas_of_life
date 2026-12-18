@@ -167,6 +167,17 @@ formations:
   occurrences: 1
   ma: [2.58, 23.04]
   id: manchar-pakistan
+distribution:
+  summary: ''
+  countries: [AO, BJ, BW, CD, CF, CG, CI, CM, CN, GA, GH, GQ, ID, IN, KE, KH, LK, LR, MW, MY, MZ, NA, NG, SG, SL,
+    TH, TW, TZ, UG, VN, ZA, ZM, ZW]
+  introduced: []
+  records: 1636
+  gbif_key: 2437177
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-17: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -196,6 +207,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Manis”. English Wikipedia, revision 1387272084.
   url: https://en.wikipedia.org/w/index.php?title=Manis&oldid=1387272084
+- kind: database
+  text: GBIF.org — occurrence records of Manis per country (GBIF occurrence search, downloaded 2026-12-17).
+  url: https://www.gbif.org/species/2437177
 curation:
   status: draft
   origin: ai-draft
