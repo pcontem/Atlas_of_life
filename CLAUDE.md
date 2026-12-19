@@ -65,7 +65,7 @@ The word for a page about a taxon is **entry** (never "ficha").
 | `docs/TREE_REVIEW.md` | every change made to the tree backbone in a taxonomy review, and the cases kept against PBDB | yes |
 
 Site code, one file per view: `js/core.js` (state, routing), `sidebar.js`, `entry-genus.js`
-(incl. size diagram), `entry-clade.js`, `timeline.js`, `index-search.js`, `explore.js` (Explore mode), `pages.js`
+(incl. size diagram), `entry-clade.js`, `index-search.js`, `explore.js` (Explore mode), `pages.js`
 (excluded, about), `tree-of-life.js`, `biota.js` (Biota mode), `entry-formation.js` (formation entries), `home.js` (start page), `main.js` (start-up, must load last). Plain scripts sharing
 global scope, no bundler.
 
@@ -205,7 +205,7 @@ curation: {...}          # Q1
   the backbone), otherwise as extinct. While a volume still has backbone genera without entries, its clade pages
   use the tree-outline layout (§4.2b); when a genus entry is written, its backbone node is removed (G1).
 - **C4 E** `taxon_rank` (family, superfamily, suborder, order… or `unranked clade`) with
-  `taxon_rank_source` (PBDB taxonomy or a publication). Used by the Timeline resolution menu.
+  `taxon_rank_source` (PBDB taxonomy or a publication). (The Timeline resolution menu that used it was removed on 2026-12-20.)
 - **M6** Clades are only created when needed to place genera with consensus; no empty ranks.
 - **T1 E (volumes too, owner 2026-12-04)** No informal groupings as clade entries ("X of uncertain position",
   "Basal X", "Early X", "Other X", "X and relatives", working groups): a genus whose place inside the volume's real clade is
@@ -482,7 +482,7 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
 
 - **Look and navigation** (owner, 2026-12-19, "Noturno"): near-black theme, amber accent, ICS colours for time; Spectral
   (titles) and DM Sans (interface); every colour is a variable at the top of `css/atlas.css` (SVG drawn in js uses the same
-  values). **One navigation bar** in the header: Home · Explore · Tree of life · Map (Biota) · Timeline · Formations · Index ·
+  values). **One navigation bar** in the header: Home · Index · Explore · Tree of life · Map (Biota) · Formations ·
   About, with the search box on the right and a thin strip of the ICS periods under the header. About has two parts, switched by
   pills at the top: "About & sources" (`#about`) and "Excluded names" (`#excluded`). Clicking the title returns to the start
   page. The outline of the tree (sidebar) is shown beside entry pages only.
@@ -491,33 +491,26 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   different groups (bacteria to mammals); each card opens that group: its entry, topped by its group page (§4.10) when it has one. Sources and
   picture credits at the bottom. Content from `entries/home.yaml`.
 - **One selection shared by all views** (`cur` in `core.js`): the entry being read is the node
-  highlighted in the Tree of life and the focus of the Timeline, and vice versa. Switching mode keeps it.
-- Tree of life (owner, 2026-12-19): two layouts, same selection and open groups. **Growing tree**: the tree grows from the
-  ground up in levels, from one group (the searched or shown clade; "↑ Parent group" widens it; Root shows the whole tree);
-  every branch is as thick as the number of genera it carries; each first subdivision keeps one colour; genera with an entry
-  are shown by their picture in a round medallion (thumbnail), names slanted above the tips. **Through time**: the rows of the
-  outline on a horizontal ICS time axis fitted to the open groups; every genus is a bar from its first to its last record,
-  every group's node sits just before its oldest member; genera without dates keep their row, marked "undated". Single click =
-  select; double click = open/close a clade; **Search** (ranked suggestions, clades first, arrows + Enter) and **Show** open
-  the clade three levels down (owner 2026-12-04) and draw the tree from it; **Prune** closes everything except the path to the
-  selected node. An entry is opened from the info card ("Open entry", or double-click the card); double-clicking a tree node
-  never opens it. Never call the tree a "cladogram".
-- Timeline: follows the selected entry. Two modes, **Ranges** and **Diversity**, plus a
-  **Resolution** menu by taxonomic rank (Genus by default, then Family, Superfamily, Suborder…,
-  only the ranks present below the selected group; ranks come from `taxon_rank` in the clade
-  entries). Ranges draws one bar per unit of that rank (genera outside any unit of that rank are
-  kept), in a vivid palette, coloured by the direct subdivision it belongs to, with a legend.
-  Diversity draws one spindle for the selected group: thickness = number of units of that
-  resolution known at each moment (range-through), scale on the left; dashed **ghost lineages**
-  only inside the group's own range — stretches between its first and last record with no genus
-  on record (no comparison with sister groups: the classification is not resolved into binary
-  splits). Time units come only from the ICS chart in `D.timescale` (Hadean → Holocene); the main
-  axis is linear with two rows chosen by window length (eon/era, era/period, period/epoch or
-  epoch/age); the "Earth history" strip above is **logarithmic** (log of age + 50 Myr, so the
-  Cenozoic stays smaller than the Mesozoic) with eon/era/period rows and marks where the window
-  lies. "↑ Parent group" goes up; clicking a group row goes down into it. Click a
-  row = select; double-click a genus = open its entry.
-  Entry pages use the same units for their small time bar. Never hard-code period boundaries.
+  highlighted in the Tree of life (both layouts), and vice versa. Switching mode keeps it.
+- Tree of life (owner, 2026-12-19; Timeline view removed and folded into "Through time", owner, 2026-12-20): two
+  layouts, same selection and open groups, both drawn from one group (the searched or shown clade; "↑ Parent group" widens it;
+  Root shows the whole tree). **The root is never lost**: above the view, the path from Life to the group drawn, every step
+  clickable (long paths show Life, "… n more", and the last seven). **Growing tree**: the tree grows from the ground up in
+  levels; every branch is as thick as the number of genera it carries; each first subdivision keeps one colour; genera with an
+  entry are shown by their picture in a round medallion (thumbnail), names slanted above the tips; below the group, its
+  ancestors form the trunk down to Life (click one to widen the view to it). **Through time**: the outline as rows (indented
+  names and genus counts on the left, ▸/▾ to open or close a group) beside a horizontal ICS time axis fitted to the open groups;
+  the axis stays at the top while the rows scroll; every genus is a bar from its first to its last record, every group a
+  thinner bar over its members; genera without dates keep their row, marked "undated"; the end-Cretaceous line when in range.
+  Time units come only from the ICS chart in `D.timescale`; never hard-code period boundaries (entry pages use the same units
+  for their small time bar). `#time` and `#tree-of-life/time` open this layout. Single click = select; double click =
+  open/close a clade; **Search** (ranked suggestions, clades first, arrows + Enter) and **Show** open the clade three levels
+  down (owner 2026-12-04) and draw the tree from it; **Prune** closes everything except the path to the selected node. An
+  entry is opened from the info card ("Open entry", or double-click the card); double-clicking a tree node never opens it.
+  Never call the tree a "cladogram".
+- **One page column** (owner, 2026-12-20): every full-width page (start page body, Explore, Index, Formations, About,
+  formation entries) uses the same column as the header: up to 1560 px wide, centred, 32 px gutters (`--col`, `--gut`,
+  `--edge` in `css/atlas.css`); entry pages beside the outline use the remaining width (up to 1320 px).
 - Clade entries of the tree backbone (§4.2b, `scope: "tree"`): rank and living/extinct status, summary, counts
   of genera in the tree outline, diagnostic features, notes on classification, subgroup and genus chips
   (green when the group has an entry), sources and the review card.
@@ -597,8 +590,8 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
 - **Loading:** `data.json` is a light index (clades, one short record per genus with its
   representative image, formations, timescale); the full genus entry (`g/<Genus>.json`) is fetched
   when its page is opened. Views other than the genus entry must work from the index alone. Lists,
-  cards, the tree and maps use the 240-px thumbnails (`thumbSrc`); only the gallery's main image uses
-  the full file.
+  cards, the tree and maps use the 240-px thumbnails (`thumbSrc`); only the gallery's main image and the group cards of
+  the start page and group pages (owner, 2026-12-20: thumbnails looked blurred there) use the full file.
 - **Taxa of a place** (Biota card, formation entry) are grouped by the **tree of life**, never by the volume that brought
   them in (owner, 2026-12-13; `taxonTree` in `core.js`): the subclades of the clade holding them all, each group of more than
   12 split again the same way (at most 4 levels), named by the least inclusive clade of its members; a subclade with nearly all
