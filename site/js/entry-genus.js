@@ -10,11 +10,11 @@ function lengthDiagram(g){const L=g.len[1],s=g.silhouette;
   const H=170,W=520,unit=Math.max(L,1.8)*1.12,pxm=Math.min((W-150)/unit,H*0.85/1.8),ground=H,human=1.8*pxm,hs=human/195;
   let svg=`<svg viewBox="0 0 ${W} ${H+30}" style="width:100%;max-width:560px"><line x1="0" x2="${W}" y1="${ground}" y2="${ground}" stroke="#bbb1"/>`;
   const step=L>12?5:L>6?2:L>2.5?1:0.5;
-  for(let m=0;20+m*pxm<W;m+=step)svg+=`<line x1="${20+m*pxm}" x2="${20+m*pxm}" y1="${ground}" y2="${ground+5}" stroke="#a99f88"/><text x="${20+m*pxm}" y="${ground+16}" font-size="9" text-anchor="middle" fill="#756f60">${m} m</text>`;
-  svg+=`<g transform="translate(20,${ground-human}) scale(${hs})"><path d="${HUMAN}" fill="#5e5a4f"/></g><text x="${20+50*hs}" y="${ground-human-6}" font-size="10" text-anchor="middle" fill="#5e5a4f">1.8 m</text>`;
+  for(let m=0;20+m*pxm<W;m+=step)svg+=`<line x1="${20+m*pxm}" x2="${20+m*pxm}" y1="${ground}" y2="${ground+5}" stroke="#4a5361"/><text x="${20+m*pxm}" y="${ground+16}" font-size="9" text-anchor="middle" fill="#a3acb7">${m} m</text>`;
+  svg+=`<g transform="translate(20,${ground-human}) scale(${hs})"><path d="${HUMAN}" fill="#a3acb7"/></g><text x="${20+50*hs}" y="${ground-human-6}" font-size="10" text-anchor="middle" fill="#a3acb7">1.8 m</text>`;
   const x0=20+110*hs+20,lpx=L*pxm;
   if(s)svg+=`<image href="${silSrc(s)}" x="${x0}" y="${ground-8-lpx}" width="${lpx}" height="${lpx}" preserveAspectRatio="xMidYMax meet" opacity=".8"/>`;
-  else svg+=`<rect x="${x0}" y="${ground-20}" width="${lpx}" height="10" rx="5" fill="#7a5a44" opacity=".6"/>`;
+  else svg+=`<rect x="${x0}" y="${ground-20}" width="${lpx}" height="10" rx="5" fill="#c9a27a" opacity=".6"/>`;
   svg+=`<line x1="${x0}" x2="${x0+lpx}" y1="${ground-4}" y2="${ground-4}" stroke="var(--accent)" stroke-width="2"/><line x1="${x0}" x2="${x0}" y1="${ground-9}" y2="${ground+1}" stroke="var(--accent)" stroke-width="2"/><line x1="${x0+lpx}" x2="${x0+lpx}" y1="${ground-9}" y2="${ground+1}" stroke="var(--accent)" stroke-width="2"/>`;
   svg+=`</svg><p style="margin:4px 0 0;color:var(--accent)">${esc(sizeLabel(g))}</p>`;
   const cap=s?`Silhouette${s.genus_level?` of <i>${esc(s.depicts||g.name)}</i>`:` of a related form: <i>${esc(s.depicts||"")}</i> (${esc(s.matched)}) — none exists yet for <i>${esc(g.name)}</i>`}, stretched to the maximum length (proportions schematic). By ${esc(s.attribution)}, ${lic(licName(s.license),s.license)}, via <a href="${esc(s.page)}" target="_blank" rel="noopener">PhyloPic</a>. `:"Bar: maximum body length. ";
@@ -28,11 +28,11 @@ function sizeDiagram(g){
   const human=1.8*pxm,hs=human/195;let svg=`<svg viewBox="0 0 ${W} ${H+30}" style="width:100%;max-width:560px">`;
   const ground=H;svg+=`<line x1="0" x2="${W}" y1="${ground}" y2="${ground}" stroke="#bbb1"/>`;
   // grid 1 m
-  for(let m=0;m*pxm<W;m++)svg+=`<line x1="${20+m*pxm}" x2="${20+m*pxm}" y1="${ground}" y2="${ground+5}" stroke="#a99f88"/>${m%(ws>6?2:1)===0?`<text x="${20+m*pxm}" y="${ground+16}" font-size="9" text-anchor="middle" fill="#756f60">${m} m</text>`:""}`;
-  svg+=`<g transform="translate(${20},${ground-human}) scale(${hs})"><path d="${HUMAN}" fill="#5e5a4f"/></g>`;
-  svg+=`<text x="${20+50*hs}" y="${ground-human-6}" font-size="10" text-anchor="middle" fill="#5e5a4f">1.8 m</text>`;
+  for(let m=0;m*pxm<W;m++)svg+=`<line x1="${20+m*pxm}" x2="${20+m*pxm}" y1="${ground}" y2="${ground+5}" stroke="#4a5361"/>${m%(ws>6?2:1)===0?`<text x="${20+m*pxm}" y="${ground+16}" font-size="9" text-anchor="middle" fill="#a3acb7">${m} m</text>`:""}`;
+  svg+=`<g transform="translate(${20},${ground-human}) scale(${hs})"><path d="${HUMAN}" fill="#a3acb7"/></g>`;
+  svg+=`<text x="${20+50*hs}" y="${ground-human-6}" font-size="10" text-anchor="middle" fill="#a3acb7">1.8 m</text>`;
   const x0=20+110*hs+20,wpx=ws*pxm;
-  {const hpx=wpx*0.3,y=ground-human*0.62-hpx/2;svg+=`<g transform="translate(${x0},${y}) scale(${wpx/200},${hpx/60})"><path d="${WING}" fill="#7a5a44" opacity=".85"/></g>`}
+  {const hpx=wpx*0.3,y=ground-human*0.62-hpx/2;svg+=`<g transform="translate(${x0},${y}) scale(${wpx/200},${hpx/60})"><path d="${WING}" fill="#c9a27a" opacity=".85"/></g>`}
   svg+=`<line x1="${x0}" x2="${x0+wpx}" y1="${ground-6}" y2="${ground-6}" stroke="var(--accent)" stroke-width="2"/><line x1="${x0}" x2="${x0}" y1="${ground-11}" y2="${ground-1}" stroke="var(--accent)" stroke-width="2"/><line x1="${x0+wpx}" x2="${x0+wpx}" y1="${ground-11}" y2="${ground-1}" stroke="var(--accent)" stroke-width="2"/>`;
   svg+=`<text x="${x0+wpx/2}" y="${ground-14}" font-size="11" text-anchor="middle" fill="var(--accent)">wingspan ${g.ws[0]!==g.ws[1]?"up to ":""}${ws} m${g.kg?" · mass "+rngTxt(g.kg,"kg"):""}</text></svg>`;
   let note="",side="";
@@ -48,7 +48,7 @@ function distMap(el,d){ // countries with wild GBIF records, drawn from site/wor
   WORLD.then(w=>{if(!el.isConnected)return;
     const W=760,H=400,proj=d3.geoEqualEarth().fitExtent([[4,4],[W-4,H-4]],{type:"Sphere"}),path=d3.geoPath(proj).pointRadius(0);
     const on={};d.countries.forEach(c=>on[c.c]=c);
-    let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Countries with wild GBIF records" style="width:100%;height:auto;display:block"><path d="${path({type:"Sphere"})}" fill="#e4edf0" stroke="var(--line)"/>`;
+    let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Countries with wild GBIF records" style="width:100%;height:auto;display:block"><path d="${path({type:"Sphere"})}" fill="#16262d" stroke="var(--line)"/>`;
     const small=[];
     w.features.forEach(f=>{const c=on[f.properties.c];
       svg+=`<path d="${path(f)||""}" fill="${c?(c.intro?"#d9892b":"var(--accent2)"):"var(--paper2)"}" stroke="${c?"#fff":"var(--line)"}" stroke-width="${c?.4:.3}">${c?`<title>${esc(c.name)}${c.intro?" (introduced)":""}</title>`:""}</path>`;

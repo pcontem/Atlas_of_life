@@ -8,7 +8,7 @@ function renderSide(){const p=path(cur||"vida").filter(n=>n.type==="clade");cons
     go(id)});
   const s=$("#stree .sel");if(s)s.scrollIntoView({block:"nearest"})}
 function nodeHTML(id){const n=byId[id];
-  if(n.type==="genus"){const c=n.ficha?era(n.fad||100)[3]:n.status==="v"?"#2f7350":n.status==="e"?"#a8622f":"#b9b09c";return `<div class="node"><div class="row ${cur===id&&view==="tree"?"sel":""}" data-id="${esc(id)}"><span class="tog"></span><span class="dot" style="background:${c}"></span><i>${n.status==="e"&&!n.ficha?"† ":""}${esc(n.name)}</i></div></div>`}
+  if(n.type==="genus"){const c=n.ficha?era(n.fad||100)[3]:n.status==="v"?"#5fbf86":n.status==="e"?"#d58a4f":"#7d8794";return `<div class="node"><div class="row ${cur===id&&view==="tree"?"sel":""}" data-id="${esc(id)}"><span class="tog"></span><span class="dot" style="background:${c}"></span><i>${n.status==="e"&&!n.ficha?"† ":""}${esc(n.name)}</i></div></div>`}
   const isOpen=open.has(id);const kids=children[id];
   const cl=kids.filter(k=>byId[k].type==="clade"),gs=kids.filter(k=>byId[k].type==="genus").sort();
   const isd=gs.filter(g=>byId[g].isd),reg=gs.filter(g=>!byId[g].isd);
@@ -26,7 +26,7 @@ function timeline(spans,h=58){const W=600,P=12,ok=spans.filter(s=>s[0]!=null);if
   const hi=Math.max(...ok.map(s=>s[0])),lo=Math.min(...ok.map(s=>s[1])),pa=era(hi),pb=era(lo>0?lo+1e-6:lo);
   let A=pa[1]||hi,B=pb[2]!=null&&pb[1]?pb[2]:lo;if(A-B>(hi-lo)*8&&hi-lo>0){A=Math.min(A,hi+(hi-lo)*0.6);B=Math.max(B,lo-(hi-lo)*0.6)}
   const x=v=>P+(A-v)/(A-B)*(W-2*P),top=tsRows(A,B,x,0,20,1.5),H=h+34;let s=`<svg viewBox="0 0 ${W} ${H}" style="max-height:${Math.max(80,H*0.95)}px">`+top.svg;
-  for(const t of top.fine||[])s+=`<line x1="${x(Math.min(t.base,A))}" x2="${x(Math.min(t.base,A))}" y1="40" y2="${H-20}" stroke="#e2d9c6"/>`;
+  for(const t of top.fine||[])s+=`<line x1="${x(Math.min(t.base,A))}" x2="${x(Math.min(t.base,A))}" y1="40" y2="${H-20}" stroke="#2a313b"/>`;
   ok.forEach((sp,i)=>{const a=x(sp[0]),b=Math.max(x(sp[1]),a+3);s+=`<rect x="${a}" y="${46+i*8}" width="${b-a}" height="7" rx="2" fill="${sp[2]||"var(--accent)"}"/>`});
   return s+tsTicks(A,B,x,H-3,40,H-20,1.4)+"</svg>"}
 function sources(list){return `<ol class="src">${list.map(s=>`<li><span class="kind">${esc(s.kind)}</span>${esc(s.text)}${s.url?` <a href="${esc(s.url)}" target="_blank" rel="noopener">link</a>`:""}</li>`).join("")}</ol>`}

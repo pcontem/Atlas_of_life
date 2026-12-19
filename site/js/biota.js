@@ -85,7 +85,7 @@ const BT=(()=>{const ZMAX=96;let T=null,selF=null,openF=null,openC=null,lastK=1,
     l.selectAll(".bpt").attr("transform",function(){return `translate(${this.dataset.x},${this.dataset.y}) scale(${1/zt.k}) translate(${this.dataset.ox||0},${this.dataset.oy||0})`});
     if(zt.k!==lastK)l.selectAll(".bfan").remove();}
   function drawStrip(){const s=$("#bstrip"),W=s.getBoundingClientRect().width||600,A=AMAX(),x=v=>W*pos(Math.min(v,A));
-    s.innerHTML=tsRows(A,0,x,0,16,.85,["era","period"]).svg+`<line id="bmark" y1="0" y2="40" stroke="#26251f" stroke-width="2"/>`;
+    s.innerHTML=tsRows(A,0,x,0,16,.85,["era","period"]).svg+`<line id="bmark" y1="0" y2="40" stroke="#ece7dc" stroke-width="2"/>`;
     s.onclick=e=>{const r=s.getBoundingClientRect();setT(near(ageAt((e.clientX-r.left)/r.width)))}}
   async function setT(t,force){if(t==null)return;T=t;const my=++tok;
     $("#bslider").value=Math.round(pos(T)*1000);
