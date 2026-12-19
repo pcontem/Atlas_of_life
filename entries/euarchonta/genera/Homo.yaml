@@ -10,7 +10,7 @@ summary: Homo is a living genus of Hominidae with 15 living species in the sourc
 extant: true
 size:
   length_m: null
-  note: ''
+  note: No size given in the harvested sources (pending).
 age:
   first_ma: 5.333
   last_ma: 0
@@ -737,7 +737,85 @@ fossil_material:
   completeness: unknown
   exceptional: ''
 biology: ''
-images: []
+images:
+- kind: photo
+  file: Members of Genus Homo 2.png
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Members_of_Genus_Homo_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Members_of_Genus_Homo_2.png
+  artist: Nahleghini
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2026-05-13'
+  caption: Homo
+  width: 765
+  height: 971
+  review: unreviewed
+  local: img/gallery/Homo_001.webp
+- kind: photo
+  file: iNaturalist photo 80550183
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/80550183/large.jpg
+  page: https://www.inaturalist.org/photos/80550183
+  artist: no rights reserved
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  date: ''
+  caption: Homo
+  width: 1024
+  height: 1024
+  review: unreviewed
+  local: img/gallery/Homo_002.webp
+- kind: photo
+  file: iNaturalist photo 80550464
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/80550464/large.jpg
+  page: https://www.inaturalist.org/photos/80550464
+  artist: no rights reserved
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  date: ''
+  caption: Homo
+  width: 1024
+  height: 1024
+  review: unreviewed
+  local: img/gallery/Homo_003.webp
+- kind: fossil
+  file: Antecessor Skull.png
+  url: https://upload.wikimedia.org/wikipedia/commons/9/93/Antecessor_Skull.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Antecessor_Skull.png
+  artist: User:Editor at Large
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2018-01-13'
+  caption: Homo
+  width: 822
+  height: 804
+  review: unreviewed
+  local: img/gallery/Homo_004.webp
+- kind: fossil
+  file: Erectus Skull.png
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Erectus_Skull.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Erectus_Skull.png
+  artist: User:Editor at Large
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2018-01-13'
+  caption: Homo
+  width: 808
+  height: 767
+  review: unreviewed
+  local: img/gallery/Homo_005.webp
+- kind: fossil
+  file: Ergaster Skull.png
+  url: https://upload.wikimedia.org/wikipedia/commons/6/6f/Ergaster_Skull.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Ergaster_Skull.png
+  artist: User:Editor at Large
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2018-01-13'
+  caption: Homo
+  width: 821
+  height: 813
+  review: unreviewed
+  local: img/gallery/Homo_006.webp
 silhouette:
   src: https://images.phylopic.org/images/f4a2eba1-0840-436b-813d-0c5bd1314002/vector.svg
   png: https://images.phylopic.org/images/f4a2eba1-0840-436b-813d-0c5bd1314002/raster/571x1024.png
@@ -747,12 +825,23 @@ silhouette:
   depicts: Homo sediba
   matched: Homo
   genus_level: true
-  w: 335
-  h: 600
 sources:
 - kind: original
   text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
     Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+- kind: literature
+  text: 'Haile-Selassie Y, Gibert L, Melillo SM, Ryan TM, Alene M, Deino A, Levin NE, Scott G, Saylor BZ 2015. New
+    species from Ethiopia further expands Middle Pliocene hominin diversity. [[Nature (journal) 521(7553): 483–8.
+    doi:10.1038/nature14448'
+- kind: literature
+  text: 'Foley, Robert A.; Mirazón Lahr, Marta 2024. Ghosts of extinct apes: genomic insights into African hominid
+    evolution. Trends in Ecology & Evolution 39(5): 456–466. doi:10.1016/j.tree.2023.12.009'
+- kind: literature
+  text: Schrenk, F.; Kullmer, O.; Bromage, T. 2007. Handbook of Paleoanthropology. doi:10.1007/978-3-540-33761-4_52
+- kind: literature
+  text: 'Spoor, F.; Gunz, P.; Neubauer, S.; Stelzer, S.; Scott, N.; Kwekason, A.; Dean, M.C. 2015. Reconstructed
+    Homo habilis type OH 7 suggests deep-rooted species diversity in early Homo. [[Nature (journal) 519(7541): 83–86.
+    doi:10.1038/nature14224'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Homo (downloaded 2026-12-18).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Homo

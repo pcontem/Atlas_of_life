@@ -10,7 +10,7 @@ summary: Nasalis is a living genus of Cercopithecidae with 2 living species in t
 extant: true
 size:
   length_m: null
-  note: ''
+  note: No size given in the harvested sources (pending).
 age:
   first_ma: 0.0117
   last_ma: 0
@@ -48,7 +48,85 @@ fossil_material:
   completeness: unknown
   exceptional: ''
 biology: ''
-images: []
+images:
+- kind: photo
+  file: Nasalis larvatus Paris 150110.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Nasalis_larvatus_Paris_150110.jpg/960px-Nasalis_larvatus_Paris_150110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Nasalis_larvatus_Paris_150110.jpg
+  artist: Vassil
+  license: Public domain
+  license_url: ''
+  date: '2010-01-15'
+  caption: Nasalis
+  width: 2000
+  height: 2667
+  review: unreviewed
+  local: img/gallery/Nasalis_001.webp
+- kind: photo
+  file: Proboscis monkey (Nasalis larvatus) composite.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Proboscis_monkey_%28Nasalis_larvatus%29_composite.jpg/960px-Proboscis_monkey_%28Nasalis_larvatus%29_composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_composite.jpg
+  artist: Charles J. Sharp
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-05-14'
+  caption: Nasalis
+  width: 5416
+  height: 3504
+  review: unreviewed
+  local: img/gallery/Nasalis_002.webp
+- kind: photo
+  file: Proboscis monkey (Nasalis larvatus) female Labuk Bay.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Proboscis_monkey_%28Nasalis_larvatus%29_female_Labuk_Bay.jpg/960px-Proboscis_monkey_%28Nasalis_larvatus%29_female_Labuk_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_female_Labuk_Bay.jpg
+  artist: Charles J. Sharp
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-05-14'
+  caption: Nasalis
+  width: 2368
+  height: 1578
+  review: unreviewed
+  local: img/gallery/Nasalis_003.webp
+- kind: photo
+  file: Proboscis monkey (Nasalis larvatus) juvenile Labuk Bay.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Proboscis_monkey_%28Nasalis_larvatus%29_juvenile_Labuk_Bay.jpg/960px-Proboscis_monkey_%28Nasalis_larvatus%29_juvenile_Labuk_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_juvenile_Labuk_Bay.jpg
+  artist: Charles J. Sharp
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-05-14'
+  caption: Nasalis
+  width: 2192
+  height: 2192
+  review: unreviewed
+  local: img/gallery/Nasalis_004.webp
+- kind: photo
+  file: Proboscis monkey (Nasalis larvatus) male head.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Proboscis_monkey_%28Nasalis_larvatus%29_male_head.jpg/960px-Proboscis_monkey_%28Nasalis_larvatus%29_male_head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_male_head.jpg
+  artist: Charles J. Sharp
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-05-14'
+  caption: Nasalis
+  width: 3510
+  height: 2340
+  review: unreviewed
+  local: img/gallery/Nasalis_005.webp
+- kind: fossil
+  file: Handbook to the Primates Plate 48.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Handbook_to_the_Primates_Plate_48.jpg/960px-Handbook_to_the_Primates_Plate_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Handbook_to_the_Primates_Plate_48.jpg
+  artist: Henry Ogg Forbes (1851-1932).
+  license: Public domain
+  license_url: ''
+  date: '1897'
+  caption: Nasalis
+  width: 2670
+  height: 1390
+  review: unreviewed
+  local: img/gallery/Nasalis_006.webp
 silhouette:
   src: https://images.phylopic.org/images/cfce3721-fd48-448c-b019-82d8808baf48/vector.svg
   png: https://images.phylopic.org/images/cfce3721-fd48-448c-b019-82d8808baf48/raster/512x366.png
@@ -58,13 +136,18 @@ silhouette:
   depicts: Nasalis larvatus
   matched: Nasalis
   genus_level: true
-  w: 512
-  h: 366
 sources:
 - kind: original
   text: J. Xing, H. Wang, K. Han, D. A. Ray, C. H. Huang, L. .G. Chemnick, C.-B. Stewart, T. R. Disotell, O. A.
     Ryder, and M. A. Batzer. 2005. A mobile element based phylogeny of Old World monkeys. Molecular Phylogenetics
     and Evolution 37(3):872-880
+- kind: literature
+  text: 'Bradon-Jones D. 2004. Asian primate classification. International Journal of Primatology 25: 97–164. doi:10.1023/B:IJOP.0000014647.18720.32'
+- kind: literature
+  text: 'Harding, Lee E. 2015. Nasalis larvatus (Primates: Colobini). Mammalian Species 47(926): 84–99. doi:10.1093/mspecies/sev009'
+- kind: literature
+  text: 'Kawabe M. 1972. Ecology and behavior of the wild proboscis monkey, ''''Nasalis larvatus'''' (Wurmb) in
+    Sabah, Malaysia. Primates 13(2): 213–228. doi:10.1007/BF01840882'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nasalis (downloaded 2026-12-18).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nasalis
