@@ -35,7 +35,7 @@ function groupPage(id){const h=D.pages&&D.pages[id],v=$("#view");if(!h||!v)retur
   v.innerHTML=`<div class="home gpage">${crumbs(id)}
     <h2>${esc(h.title)}</h2>${curBadge(h.cur)}<p class="lead">${esc(h.lead)}</p>
     <div class="hgrid"><div>${h.intro.map(t=>`<p>${esc(t)}</p>`).join("")}
-      <div class="hgo"><button onclick="document.getElementById('gentry').scrollIntoView({behavior:'smooth'})">Classification and genera</button><button onclick="location.hash='tree-of-life'">Open in the tree of life</button><button onclick="location.hash='time'">Timeline</button></div>
+      <div class="hgo"><button onclick="document.getElementById('gentry').scrollIntoView({behavior:'smooth'})">Classification and genera</button><button onclick="location.hash='tree-of-life'">Open in the tree of life</button><button onclick="location.hash='tree-of-life/time'">Through time</button></div>
       ${taxa?`<div class="stat hstat"><div><b>${taxa.toLocaleString("en")}</b><span>taxa below it in the tree</span></div><div><b>${gen.toLocaleString("en")}</b><span>genera in the tree</span></div><div><b>${full.toLocaleString("en")}</b><span>genera with full entries</span></div></div>`:""}</div>
       ${hHero(h.hero)}</div>
     ${(h.groups||[]).length?`<h3 class="hsec">Inside ${esc(h.title)}</h3>${hCards(h.groups,count)}`:""}

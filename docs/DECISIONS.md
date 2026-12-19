@@ -916,3 +916,15 @@ an ICS time axis fitted to the open groups; genera without dates keep their row,
 outline/cladogram view as redundant with these two. Start page: hero picture with the title panel over it and picture cards.
 Other pages keep their layout with the new theme; their redesign (entry pages, Explore, Index…) follows in later PRs.
 
+
+## 2026-12-20 — Timeline folded into the tree; one page column (owner)
+
+- The Timeline view and the tree's "Through time" layout were redundant: the owner chose to **remove the Timeline** and keep
+  Through time as a layout of the Tree of life. `site/js/timeline.js` and the "Timeline" tab are gone; `#time` now opens the
+  tree in Through time. Lost with it: the Diversity spindle and the rank-resolution menu (open and close groups instead).
+- Through time rebuilt: outline rows with indented names on the left, the ICS axis fixed at the top while the rows scroll
+  (before, axis and labels scrolled away and text became unreadable in large groups).
+- "The tree loses its root": both layouts now show the path from Life to the group drawn above the view, and the Growing
+  tree draws the ancestors as its trunk down to Life; each step widens the view.
+- Pages were misaligned, with empty space at the edges: every full-width page now uses one centred column aligned with the
+  header (CSS `--col` 1560 px, `--gut` 32 px); About shows its cards in two columns.

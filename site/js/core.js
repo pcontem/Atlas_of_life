@@ -60,7 +60,7 @@ function drawStrat(){const el=$(".strat");if(!el)return;
     .map(([t,w])=>`<span style="flex:${w} 1 0;background:${t.color}" title="${esc(t.name)}"></span>`).join("")}
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));
-  if(["time","excluded","about","index","explore","biota","formations"].includes(h)){view=h}else if(h.startsWith("biota/")){view="biota";BT.focus(h.slice(6))}else if(h.startsWith("formation/")){view="formation";curF=h.slice(10)}else if(h==="tree-of-life"||h==="cladogram"){view="clado"}else{view="tree";cur=byId[h]?h:(cur||"vida");reveal(cur)}
+  if(h==="time"||h==="tree-of-life/time"){view="clado";CL.layout("time")}else if(["excluded","about","index","explore","biota","formations"].includes(h)){view=h}else if(h.startsWith("biota/")){view="biota";BT.focus(h.slice(6))}else if(h.startsWith("formation/")){view="formation";curF=h.slice(10)}else if(h==="tree-of-life"||h==="cladogram"){view="clado"}else{view="tree";cur=byId[h]?h:(cur||"vida");reveal(cur)}
   // entry pages keep the outline of the tree beside them; every other view uses the full width
   const entry=view==="tree"&&cur!=="vida",full=!entry;
   document.querySelector("main").classList.toggle("full",full);
@@ -68,7 +68,7 @@ function route(){
   const tab=view==="tree"?(cur==="vida"?"home":""):{formation:"formations",excluded:"about",clado:"clado"}[view]||view;
   document.querySelectorAll("nav.mainnav button").forEach(b=>b.classList.toggle("on",b.dataset.v===tab));
   if(entry)renderSide();
-  ({tree:()=>renderFicha(cur),clado:()=>CL.render(cur||"vida"),biota:renderBiota,formation:()=>renderFormation(curF),index:renderIndex,explore:renderExplore,formations:renderFormations,time:renderTime,excluded:()=>{renderExcluded();aboutTabs("excluded")},about:()=>{renderAbout();aboutTabs("about")}})[view]();
+  ({tree:()=>renderFicha(cur),clado:()=>CL.render(cur||"vida"),biota:renderBiota,formation:()=>renderFormation(curF),index:renderIndex,explore:renderExplore,formations:renderFormations,excluded:()=>{renderExcluded();aboutTabs("excluded")},about:()=>{renderAbout();aboutTabs("about")}})[view]();
   $("#view").scrollTop=0;
 }
 // full genus entries are loaded on demand (site/g/<Name>.json); the index in data.json has what lists and maps need
@@ -132,6 +132,6 @@ function curCard(c,entry,isGenus){c=c||{};const rv=c.reviews||[];
       ${isGenus?`<a class="rvb" href="${issueUrl("image.yml",entry,"Image: ")}" target="_blank" rel="noopener">▣ Review or suggest an image</a>`:""}
       ${c.src?`<a class="rvb" href="${REPO}/edit/main/${c.src}" target="_blank" rel="noopener" title="Opens this entry's file in GitHub's editor; saving proposes the change as a pull request (needs a GitHub account)">✍ Edit this entry</a>`:""}
       <a class="rvb sub" href="${REPO}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">How reviewing works</a></div></div>`}
-function go(id){if(view==="time"&&byId[id]){cur=id;renderTime()}else if(view==="excluded"&&byId[id]){cur=id;renderExcluded();aboutTabs("excluded");renderSide()}else location.hash=id}
+function go(id){if(view==="excluded"&&byId[id]){cur=id;renderExcluded();aboutTabs("excluded");renderSide()}else location.hash=id}
 function path(id){const p=[];let n=byId[id];while(n){p.unshift(n);n=byId[n.parent]}return p}
 function reveal(id){path(id).forEach(n=>{if(n.type==="clade")open.add(n.id)})}
