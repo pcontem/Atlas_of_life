@@ -480,32 +480,28 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
 
 ## 6. Website conventions (keep them when changing the site)
 
-- Three modes in the header, on the right: **Encyclopedia**, **Tree of life** and **Biota** (the tree
-  is an outline of the classification, not a true cladogram, so never call it "cladogram"). The
-  Encyclopedia's sub-tabs sit **apart from the mode selector**, in their own bar under the header
-  (shown only in Encyclopedia mode): **Index, Entry, Timeline, Formations, About & excluded names**.
-  The last is one tab with two parts, switched by pills at the top: "About & sources" (`#about`)
-  and "Excluded names" (`#excluded`). Clicking the title returns to the start page.
+- **Look and navigation** (owner, 2026-12-19, "Noturno"): near-black theme, amber accent, ICS colours for time; Spectral
+  (titles) and DM Sans (interface); every colour is a variable at the top of `css/atlas.css` (SVG drawn in js uses the same
+  values). **One navigation bar** in the header: Home · Explore · Tree of life · Map (Biota) · Timeline · Formations · Index ·
+  About, with the search box on the right and a thin strip of the ICS periods under the header. About has two parts, switched by
+  pills at the top: "About & sources" (`#about`) and "Excluded names" (`#excluded`). Clicking the title returns to the start
+  page. The outline of the tree (sidebar) is shown beside entry pages only.
 - **Start page** = the root of the tree ("Life", `#vida`): "Life on Earth" — lead, a short sourced
   introduction, a hero picture, links to the three modes, counts, and a grid of pictures of very
   different groups (bacteria to mammals); each card opens that group: its entry, topped by its group page (§4.10) when it has one. Sources and
   picture credits at the bottom. Content from `entries/home.yaml`.
 - **One selection shared by all views** (`cur` in `core.js`): the entry being read is the node
   highlighted in the Tree of life and the focus of the Timeline, and vice versa. Switching mode keeps it.
-- Tree of life: **Linear / Radial** layout switch (same selection and open groups). The radial
-  view is drawn around one group (the selected clade, or the group of a selected genus; Search
-  re-centres it; "↑ Parent group" widens it; Root shows the whole tree). Radial drawing rules (circular tree, as
-  in published circular phylogenies): every internal group sits on the ring of its level (equal
-  spacing, dashed guide rings); all tips (genera and closed groups) sit on the outer circle; each
-  branch leaves its parent along the parent's ring, then runs straight out; coloured sectors behind
-  the tip labels give every tip the colour of the **least inclusive open group** that contains it
-  (open sub-groups are drawn first so each group's own tips are contiguous), named outside;
-  single click = select; double click = open/close a clade; **Search** (ranked
-  suggestions, clades first, arrows + Enter) opens the found clade three levels down (its subgroups, their
-  subgroups and the next level; owner 2026-12-04), collapses the rest, selects it and centres the sub-tree on screen;
-  **Show** does the same for the selected clade; **Prune** closes everything
-  except the path to the selected node. An entry is opened from the top bar (Encyclopedia) or by
-  double-clicking the info card of the selected node; double-clicking a tree node never opens it.
+- Tree of life (owner, 2026-12-19): two layouts, same selection and open groups. **Growing tree**: the tree grows from the
+  ground up in levels, from one group (the searched or shown clade; "↑ Parent group" widens it; Root shows the whole tree);
+  every branch is as thick as the number of genera it carries; each first subdivision keeps one colour; genera with an entry
+  are shown by their picture in a round medallion (thumbnail), names slanted above the tips. **Through time**: the rows of the
+  outline on a horizontal ICS time axis fitted to the open groups; every genus is a bar from its first to its last record,
+  every group's node sits just before its oldest member; genera without dates keep their row, marked "undated". Single click =
+  select; double click = open/close a clade; **Search** (ranked suggestions, clades first, arrows + Enter) and **Show** open
+  the clade three levels down (owner 2026-12-04) and draw the tree from it; **Prune** closes everything except the path to the
+  selected node. An entry is opened from the info card ("Open entry", or double-click the card); double-clicking a tree node
+  never opens it. Never call the tree a "cladogram".
 - Timeline: follows the selected entry. Two modes, **Ranges** and **Diversity**, plus a
   **Resolution** menu by taxonomic rank (Genus by default, then Family, Superfamily, Suborder…,
   only the ranks present below the selected group; ranks come from `taxon_rank` in the clade

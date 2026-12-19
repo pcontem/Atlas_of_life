@@ -36,7 +36,7 @@ function renderFormation(fid){const f=(D.formations||[]).find(x=>x.id===fid);
     svg.append("path").attr("d",gp(d3.geoGraticule10())).attr("class","bgrat");
     svg.append("path").attr("d",gp({type:"MultiPolygon",coordinates:polys.map(p=>p.map(r=>r.map(([x,y])=>[x/10,y/10])))})).attr("class","bland");
     const[x,y]=proj(f.pp[mid]);svg.append("circle").attr("cx",x).attr("cy",y).attr("r",9).attr("fill","none").attr("stroke",e[2]).attr("stroke-width",2);
-    svg.append("circle").attr("cx",x).attr("cy",y).attr("r",4.5).attr("fill",e[2]).attr("stroke","#fffdf8")}).catch(()=>{})}
+    svg.append("circle").attr("cx",x).attr("cy",y).attr("r",4.5).attr("fill",e[2]).attr("stroke","#0f1318")}).catch(()=>{})}
 
 /* Encyclopedia section "Formations" (#formations): every formation entry, filterable by text,
    environment, period and the selected entry; grouped by period when sorted by age. */
@@ -51,7 +51,7 @@ function renderFormations(){const all=D.formations||[],sel=cur&&byId[cur]&&cur!=
       <select id="fper"><option value="all">All periods</option>${pers.map(p=>`<option${FS.per===p?" selected":""}>${esc(p)}</option>`).join("")}</select>
       <select id="fsort"><option value="age">Oldest first</option><option value="young">Youngest first</option><option value="name">Name</option><option value="gen">Most genera</option></select>
       ${sel?`<label class="fmine"><input type="checkbox" id="fmine"${FS.mine?" checked":""}> Only those of <b>${sel.type==="genus"?"<i>"+esc(sel.name)+"</i>":esc(sel.name)}</b></label>`:""}</div>
-    <div class="fenv">${[["all","All environments","#26251f"],...[1,0,2,3].map(i=>BT.ENV[i]).map(e=>[e[0],e[1],e[2]])].map(([k,l,c])=>`<button data-e="${k}" class="${FS.env===k?"on":""}"><i style="background:${c}"></i>${l}</button>`).join("")}</div>
+    <div class="fenv">${[["all","All environments","#ece7dc"],...[1,0,2,3].map(i=>BT.ENV[i]).map(e=>[e[0],e[1],e[2]])].map(([k,l,c])=>`<button data-e="${k}" class="${FS.env===k?"on":""}"><i style="background:${c}"></i>${l}</button>`).join("")}</div>
     <div id="flist"></div></div>`;
   $("#fsort").value=FS.sort;
   const list=()=>{const q=FS.q.trim().toLowerCase();
@@ -67,7 +67,7 @@ function renderFormations(){const all=D.formations||[],sel=cur&&byId[cur]&&cur!=
     const head=`<tr><th>Formation</th><th>Country</th><th>Age</th><th>Atlas taxa</th><th></th></tr>`;
     let h=`<p class="note">${fs.length} of ${all.length} formations</p>`;
     if(FS.sort==="age"||FS.sort==="young"){const groups=[];for(const f of fs){const p=per(f);if(!groups.length||groups[groups.length-1][0]!==p)groups.push([p,[]]);groups[groups.length-1][1].push(f)}
-      h+=groups.map(([p,v])=>{const iv=TS().find(t=>t.type==="period"&&t.name===p);return `<h3 class="fper" style="border-color:${iv?iv.color:"#ccc"}">${esc(p)} <span class="note">(${v.length})</span></h3><table>${head}${v.map(row).join("")}</table>`}).join("")}
+      h+=groups.map(([p,v])=>{const iv=TS().find(t=>t.type==="period"&&t.name===p);return `<h3 class="fper" style="border-color:${iv?iv.color:"#4a5361"}">${esc(p)} <span class="note">(${v.length})</span></h3><table>${head}${v.map(row).join("")}</table>`}).join("")}
     else h+=`<table>${head}${fs.map(row).join("")}</table>`;
     $("#flist").innerHTML=fs.length?h:`<p class="note">No formation matches these filters.</p>`;
     document.querySelectorAll(".frow").forEach(r=>r.onclick=()=>location.hash="formation/"+r.dataset.f)};

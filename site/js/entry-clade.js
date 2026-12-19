@@ -42,7 +42,7 @@ function renderTreeClade(id){const c=byId[id],s=c.stat,{cl}=treeKids(id);
 function renderBasic(id){const n=byId[id],kids=children[id],cl=kids.filter(k=>byId[k].type==="clade"),gs=kids.filter(k=>byId[k].type==="genus");
   const st=n.status==="e"?"Extinct":n.status==="v"?"Living (extant)":"";
   let h=`<div class="ficha">${crumbs(id)}<h2>${n.type==="genus"?"<i>"+esc(n.name)+"</i>":esc(n.name)}</h2><div class="auth">${n.type==="clade"?"Clade":"Genus"}${st?" · "+st:""}</div>`;
-  h+=`<div class="card" style="margin-top:16px;background:#f7f0e0"><p style="margin:0">This ${n.type==="clade"?"group":"genus"} is in the tree of life but does not have an entry yet. ${n.note?`<br><br><b>Note:</b> ${esc(n.note)}`:""}</p></div>`;
+  h+=`<div class="card" style="margin-top:16px;background:#1f252d"><p style="margin:0">This ${n.type==="clade"?"group":"genus"} is in the tree of life but does not have an entry yet. ${n.note?`<br><br><b>Note:</b> ${esc(n.note)}`:""}</p></div>`;
   if(n.type==="clade"){const s=n.stat;
     h+=`<div class="card"><div class="stat"><div><b>${s.g}</b><span>genera listed</span></div><div><b>${s.e}</b><span>extinct</span></div><div><b>${s.g-s.e}</b><span>living or unspecified</span></div><div><b>${cl.length}</b><span>direct subgroups</span></div></div></div>`;
     if(cl.length)h+=`<div class="card"><h3>Subgroups</h3><div class="chips">${cl.map(k=>`<a class="chip" onclick="go('${k}')">${esc(byId[k].name)} <small>${byId[k].stat.g}</small></a>`).join("")}</div></div>`;

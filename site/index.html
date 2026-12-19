@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Atlas of Life</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/atlas.css">
 </head>
 <body>
 <header>
-  <div class="brand" onclick="location.hash='vida'" title="Back to the start: life on Earth"><h1>Atlas of Life</h1><div class="sub">Earth's life, sourced</div></div>
-  <span class="seg"><button data-v="tree" class="on">Encyclopedia</button><button data-v="clado">Tree of life</button><button data-v="biota">Biota</button></span>
+  <div class="brand" onclick="location.hash='vida'" title="Back to the start: life on Earth"><h1>Atlas of Life</h1></div>
+  <nav class="mainnav" aria-label="Main"><button data-v="home">Home</button><button data-v="explore">Explore</button><button data-v="clado">Tree of life</button><button data-v="biota">Map</button><button data-v="time">Timeline</button><button data-v="formations">Formations</button><button data-v="index">Index</button><button data-v="about">About</button></nav>
+  <div id="sbox"><input id="ssearch" type="search" placeholder="Search the atlas…" autocomplete="off" aria-label="Search the atlas"><div id="sres"></div></div>
   <datalist id="names"></datalist>
 </header>
-<nav class="encnav"><button data-v="index">Index</button><button data-v="tree" class="entry">Entry</button><button data-v="time">Timeline</button><button data-v="formations">Formations</button><button data-v="about">About &amp; excluded names</button></nav>
-<main><div id="side"><div id="sbox"><input id="ssearch" type="search" placeholder="Search the encyclopedia…" autocomplete="off"><div id="sres"></div></div><div id="stree"></div></div><div id="view"><div class="empty">Loading…</div></div></main>
+<div class="strat" aria-hidden="true"></div>
+<main><div id="side"><div id="stree"></div></div><div id="view"><div class="empty">Loading…</div></div></main>
 <script src="vendor/d3.min.js"></script>
 <script src="js/core.js"></script>
 <script src="js/sidebar.js"></script>

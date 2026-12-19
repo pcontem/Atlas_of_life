@@ -902,3 +902,17 @@ Owner: every group linked from the start page gets a page in the start page's st
 classification, subgroups and genera stay). Text from the fixed Wikipedia revisions already harvested; pictures are the free
 lead pictures of the cited articles, licence-checked by `scripts/fetch/page_media.py` and captioned after a visual check. Cards
 link a tree node only where the tree has it; others are plain pictures. Rules H1–H3 extended to these pages (CLAUDE.md §4.10).
+
+## 2026-12-19 — Site redesign "Noturno" (owner)
+
+Owner chose, after comparing three visual directions and several tree layouts on a design canvas: a near-black theme
+(ground `#0f1318`, cards `#171c23`, text `#ece7dc`, amber accent `#e8b04b`, ICS chart colours for time), Spectral for titles
+and DM Sans for the interface, instead of the cream-and-rust look. Every colour is a CSS variable in `site/css/atlas.css`.
+Navigation: one bar (Home · Explore · Tree of life · Map · Timeline · Formations · Index · About) with the search in the
+header, and a thin strip of the ICS periods under it; the outline of the tree stays beside entry pages only. Tree of life:
+two layouts replace Linear / Radial — **Growing tree** (grows from the ground up in levels, branches as thick as the number of
+genera they carry, genera with an entry shown by their picture in a medallion) and **Through time** (rows of the outline on
+an ICS time axis fitted to the open groups; genera without dates keep their row, marked undated). The owner dropped the plain
+outline/cladogram view as redundant with these two. Start page: hero picture with the title panel over it and picture cards.
+Other pages keep their layout with the new theme; their redesign (entry pages, Explore, Index…) follows in later PRs.
+

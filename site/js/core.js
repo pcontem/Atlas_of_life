@@ -9,11 +9,11 @@ const tsLevels=span=>span>1500?["eon","era"]:span>400?["era","period"]:span>60?[
 function tsRows(A,B,x,y=0,h=18,fs=1,levels){let s="";const lv=levels||tsLevels(A-B),rows=[];
   lv.forEach((type,r)=>{const units=TS().filter(t=>t.type===type&&t.base>B&&t.top<A);rows.push(units);
     for(const t of units){const a=Math.min(t.base,A),b=Math.max(t.top,B),w=x(b)-x(a),yy=y+r*h,lab=w>t.name.length*6.2*fs+6?t.name:w>22*fs&&t.name.length>3?t.name.slice(0,3)+"…":"";
-      s+=`<rect x="${x(a)}" y="${yy}" width="${w}" height="${h}" fill="${t.color}" stroke="#fffdf8" stroke-width=".6"><title>${esc(t.name)} (${t.type}) ${fmtMa(t.base)}–${fmtMa(t.top)}</title></rect>`+
+      s+=`<rect x="${x(a)}" y="${yy}" width="${w}" height="${h}" fill="${t.color}" stroke="#0f1318" stroke-width=".6"><title>${esc(t.name)} (${t.type}) ${fmtMa(t.base)}–${fmtMa(t.top)}</title></rect>`+
         (lab?`<text x="${x(a)+w/2}" y="${yy+h*0.68}" font-size="${(r?10:11)*fs}" text-anchor="middle" fill="#2b2620" pointer-events="none">${esc(lab)}</text>`:"")}});
   return{svg:s,fine:rows[rows.length-1]}}
 function tsTicks(A,B,x,y,y0,y1,fs=1){const st=TICKS.find(v=>(A-B)/v<=12)||1000;let s="";
-  for(let v=Math.ceil(B/st)*st;v<=A+1e-9;v+=st){const vv=+v.toFixed(3);s+=`<line x1="${x(vv)}" x2="${x(vv)}" y1="${y0}" y2="${y1}" stroke="#000" opacity=".07"/><text x="${x(vv)}" y="${y}" font-size="${9.5*fs}" text-anchor="middle" fill="#7a7266">${vv} Ma</text>`}
+  for(let v=Math.ceil(B/st)*st;v<=A+1e-9;v+=st){const vv=+v.toFixed(3);s+=`<line x1="${x(vv)}" x2="${x(vv)}" y1="${y0}" y2="${y1}" stroke="#fff" opacity=".08"/><text x="${x(vv)}" y="${y}" font-size="${9.5*fs}" text-anchor="middle" fill="#a3acb7">${vv} Ma</text>`}
   return s}
 let D,LIFE,byId={},byName={},children={},open=new Set(["vida"]),cur=null,view="tree";
 const $=s=>document.querySelector(s);
@@ -48,22 +48,26 @@ function init(){
   const names=new Map();Object.values(byId).forEach(n=>{const k=n.name.toLowerCase();if(!byName[k])byName[k]=n.id;names.set(n.name,1)});
   $("#names").innerHTML=[...names.keys()].map(n=>`<option value="${esc(n)}">`).join("");
   initSearch();
-  document.querySelectorAll(".seg button,nav.encnav button").forEach(b=>b.onclick=()=>{const v=b.dataset.v;location.hash=v==="tree"?(cur||"vida"):v==="clado"?"tree-of-life":v});
-  const bt=$('.seg [data-v="biota"]');if(bt&&!(D.formations||[]).length)bt.style.display="none";
+  // one navigation bar (owner, 2026-12-19): Home · Explore · Tree of life · Map · Timeline · Formations · Index · About
+  document.querySelectorAll("nav.mainnav button").forEach(b=>b.onclick=()=>{const v=b.dataset.v;location.hash=v==="home"?"vida":v==="clado"?"tree-of-life":v});
+  const bt=$('nav.mainnav [data-v="biota"]');if(bt&&!(D.formations||[]).length)bt.style.display="none";
+  drawStrat();
   addEventListener("hashchange",route);route();
 }
+function drawStrat(){const el=$(".strat");if(!el)return;
+  const ps=TS().filter(t=>t.type==="period"),pre=TS().filter(t=>t.type==="eon"&&t.base>538.9);
+  el.innerHTML=[...pre.sort((a,b)=>b.base-a.base).map(t=>[t,14]),...ps.sort((a,b)=>b.base-a.base).map(t=>[t,Math.max(3,t.base-t.top)])]
+    .map(([t,w])=>`<span style="flex:${w} 1 0;background:${t.color}" title="${esc(t.name)}"></span>`).join("")}
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));
   if(["time","excluded","about","index","explore","biota","formations"].includes(h)){view=h}else if(h.startsWith("biota/")){view="biota";BT.focus(h.slice(6))}else if(h.startsWith("formation/")){view="formation";curF=h.slice(10)}else if(h==="tree-of-life"||h==="cladogram"){view="clado"}else{view="tree";cur=byId[h]?h:(cur||"vida");reveal(cur)}
-  const full=view==="clado"||view==="biota";
+  // entry pages keep the outline of the tree beside them; every other view uses the full width
+  const entry=view==="tree"&&cur!=="vida",full=!entry;
   document.querySelector("main").classList.toggle("full",full);
-  document.body.classList.toggle("enc",!full);
-  // sub-tabs of the Encyclopedia live in their own bar under the header, apart from the mode selector
-  const tab={formation:"formations",excluded:"about",explore:"index"}[view]||view;
-  document.querySelectorAll("nav.encnav button").forEach(b=>b.classList.toggle("on",b.dataset.v===tab));
-  document.querySelectorAll(".seg button").forEach(b=>b.classList.toggle("on",b.dataset.v==="tree"?!full:b.dataset.v===view));
-  document.querySelector('.seg [data-v="tree"]').classList.toggle("on",!full);
-  if(!full)renderSide();
+  document.querySelector("main").classList.toggle("wide",view==="clado"||view==="biota");
+  const tab=view==="tree"?(cur==="vida"?"home":""):{formation:"formations",excluded:"about",clado:"clado"}[view]||view;
+  document.querySelectorAll("nav.mainnav button").forEach(b=>b.classList.toggle("on",b.dataset.v===tab));
+  if(entry)renderSide();
   ({tree:()=>renderFicha(cur),clado:()=>CL.render(cur||"vida"),biota:renderBiota,formation:()=>renderFormation(curF),index:renderIndex,explore:renderExplore,formations:renderFormations,time:renderTime,excluded:()=>{renderExcluded();aboutTabs("excluded")},about:()=>{renderAbout();aboutTabs("about")}})[view]();
   $("#view").scrollTop=0;
 }
