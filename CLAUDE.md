@@ -482,7 +482,7 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
 
 - **Look and navigation** (owner, 2026-12-19, "Noturno"): near-black theme, amber accent, ICS colours for time; Spectral
   (titles) and DM Sans (interface); every colour is a variable at the top of `css/atlas.css` (SVG drawn in js uses the same
-  values). **One navigation bar** in the header: Home · Explore · Tree of life · Map (Biota) · Formations · Index ·
+  values). **One navigation bar** in the header: Home · Index · Explore · Tree of life · Map (Biota) · Formations ·
   About, with the search box on the right and a thin strip of the ICS periods under the header. About has two parts, switched by
   pills at the top: "About & sources" (`#about`) and "Excluded names" (`#excluded`). Clicking the title returns to the start
   page. The outline of the tree (sidebar) is shown beside entry pages only.
@@ -590,8 +590,8 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
 - **Loading:** `data.json` is a light index (clades, one short record per genus with its
   representative image, formations, timescale); the full genus entry (`g/<Genus>.json`) is fetched
   when its page is opened. Views other than the genus entry must work from the index alone. Lists,
-  cards, the tree and maps use the 240-px thumbnails (`thumbSrc`); only the gallery's main image uses
-  the full file.
+  cards, the tree and maps use the 240-px thumbnails (`thumbSrc`); only the gallery's main image and the group cards of
+  the start page and group pages (owner, 2026-12-20: thumbnails looked blurred there) use the full file.
 - **Taxa of a place** (Biota card, formation entry) are grouped by the **tree of life**, never by the volume that brought
   them in (owner, 2026-12-13; `taxonTree` in `core.js`): the subclades of the clade holding them all, each group of more than
   12 split again the same way (at most 4 levels), named by the least inclusive clade of its members; a subclade with nearly all

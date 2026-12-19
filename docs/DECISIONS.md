@@ -928,3 +928,9 @@ Other pages keep their layout with the new theme; their redesign (entry pages, E
   tree draws the ancestors as its trunk down to Life; each step widens the view.
 - Pages were misaligned, with empty space at the edges: every full-width page now uses one centred column aligned with the
   header (CSS `--col` 1560 px, `--gut` 32 px); About shows its cards in two columns.
+
+## 2026-12-20 — Index second in the menu; full-size pictures on the start page (owner)
+
+- Navigation order: Home · Index · Explore · Tree of life · Map · Formations · About.
+- The group cards of the start page ("Life") and of the group pages load the full image instead of the 240-px thumbnail,
+  which looked blurred at the cards' size. Everything else keeps the thumbnails.
