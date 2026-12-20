@@ -995,3 +995,21 @@ same group stand at the same height, and the sub-groups grow higher than those g
   keeps the block nearest 0.75 times as tall as wide (a small cost per extra tier); a tier with one sub-group puts it on
   alternate sides. The leader's lane is kept free over the whole height of the tiers.
 - Blocks are still packed against each other's outline, so the base branch can tuck under a neighbour.
+
+## 2026-12-21 — Growing tree: deepest lineages on the axis, sub-groups just above the genera
+
+Owner: in a clade, the sub-groups should stand slightly above the genera placed directly there; the deepest branches (the
+longest path to the farthest genus) should stand in the centre of the tree and the shallower ones at the sides.
+- A group's row of genera stands lower (tips 120 units above the node, was 160) and its sub-groups at 240 (was 260), so
+  the sub-groups stand visibly but only a little above the genera (a first try with 160/200 left them at the same height).
+- Sub-groups are ordered by depth (ties: more genera): shallow ones in the lower tiers and furthest from the leader, the
+  deepest in the top tier standing on the leader itself, continuing the axis (Pterosauria → Monofenestrata → Pterodactyloidea;
+  Mammalia → Trechnotheria → Cladotheria; Aves → Neognathae → Neoaves).
+- Same day, owner: still not visible enough; sub-groups raised by twice a medallion (2 × 46 units) to 340 above the node,
+  the row of genera staying at 120.
+- Same day, owner: closed sub-groups (e.g. Azhdarchoidea inside Pterodactyloidea) still stood in the row of genera, at the
+  same level. They now count as sub-groups: only genera form the base row, and the closed sub-groups of a group all stand
+  together in its first tier, above that row; only open sub-groups are spread over tiers.
+- Same day, owner: the genera placed directly in a group are split in two halves, one on each side of its sub-groups,
+  each genus on its own branch from the group's node (no shared base branch), so they do not look like a natural clade.
+  Same height as before (120 above the node).
