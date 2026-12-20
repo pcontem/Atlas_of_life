@@ -501,7 +501,10 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   ancestors form the trunk down to Life (click one to widen the view to it). **Radial** (same scheme as before the redesign): the group drawn at the centre, one dashed ring
   per level of nesting, every branch leaving its parent's ring along an arc and running straight out, tips evenly spaced on
   the outer circle with names pointing outwards (never upside down), coloured sectors behind the tips (one per open group,
-  labelled with its name and genus count). **Through time**: the outline as rows (indented
+  labelled with its name and genus count); names of open inner groups run along their ring. **Readable names** (owner,
+  2026-12-20): in both tree drawings the names grow in tree units when the view is zoomed out, so they stay about 12.5 px on
+  screen, up to what the spacing of the tips allows (CSS variables `--tf`, `--ts`, set by `labelSize` in `tree-of-life.js`).
+  **Through time**: the outline as rows (indented
   names and genus counts on the left, ▸/▾ to open or close a group) beside a horizontal ICS time axis fitted to the open groups;
   the axis stays at the top while the rows scroll; every genus is a bar from its first to its last record, every group a
   thinner bar over its members; genera without dates keep their row, marked "undated"; the end-Cretaceous line when in range.

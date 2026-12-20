@@ -943,3 +943,10 @@ Other pages keep their layout with the new theme; their redesign (entry pages, E
 - It follows the new conventions: drawn from the same group as the other layouts (path from Life above the view,
   ↑ Parent group, Root), colours of the "Noturno" theme (each first subdivision keeps one colour), entry pictures in
   round medallions.
+
+## 2026-12-20 — Readable names in the tree of life (owner)
+
+- Names in the Growing tree and the Radial layout no longer shrink with the zoom below about 12.5 px on screen: when the
+  view is zoomed out they grow in tree units, capped by the spacing of the tips. Slightly heavier type and a wider dark halo.
+- Radial: the coloured band is sized for the longest tip name, the fit leaves room for the sector names, and the names of
+  open inner groups run along their ring instead of across the branches.

@@ -100,7 +100,7 @@ main.full #side{display:none}
 .nd.sel text{fill:var(--accent)}
 .cbox{position:relative}#cres{position:absolute;left:0;top:34px;width:320px;background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.5);overflow:hidden;z-index:5}#cres:empty{display:none}
 .ctools .ronly{display:none}#cwrap.radial .ctools .ronly{display:inline-block}
-#csvg path.sec{opacity:.55;pointer-events:none}#csvg text.secl{font:600 15px var(--sans);fill:var(--ink);pointer-events:none}
+#csvg path.sec{opacity:.55;pointer-events:none}#csvg text.secl{font:600 var(--ts,15px) var(--sans);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:calc(var(--ts,15px)*.3);stroke-linejoin:round;pointer-events:none}
 #csvg circle.ring{fill:none;stroke:#2a313b;stroke-dasharray:2 4;stroke-width:1;pointer-events:none}
 .lay{display:inline-flex;border:1px solid var(--line);border-radius:7px;padding:2px;margin-left:8px;background:var(--field)}.ctools .lay button{border:none;background:none;padding:4px 10px}.ctools .lay button.on{background:var(--accent);color:var(--accent-ink)}
 .ctools{position:absolute;top:12px;left:12px;display:flex;gap:6px;align-items:center}
@@ -335,10 +335,10 @@ input,select,textarea{color:var(--ink);background:var(--field);border-color:var(
 @media (max-width:700px){.hhero2{height:520px}.hpanel{left:12px;right:12px;bottom:16px;padding:20px}.hpanel h2{font-size:40px}.hbody{padding:0 16px}}
 /* ---------- Tree of life: Through time / Growing tree (owner, 2026-12-19) ---------- */
 #cwrap{background:var(--paper)}
-#cg text.tx{font:13px var(--sans);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
-#cg text.tx.gn{font:italic 14px var(--serif)}
+#cg text.tx{font:500 var(--tf,13px) var(--sans);fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:calc(var(--tf,13px)*.34);stroke-linejoin:round;pointer-events:none}
+#cg text.tx.gn{font:italic calc(var(--tf,13px)*1.1) var(--serif)}
 #cg text.tx.cl{font-weight:600}
-#cg text.tx.in{fill:var(--muted);font-size:12.5px}
+#cg text.tx.in{fill:#c3cad3;font-size:calc(var(--tf,13px)*.96)}
 #cg text.tx.on{fill:var(--accent)}
 #cg .nd{cursor:pointer}
 #cg .nd.sel circle.c{stroke:var(--accent);stroke-width:3}
@@ -377,7 +377,7 @@ main:not(.full) .ficha{max-width:1320px;margin:0;padding-left:40px;padding-right
 #cpath b{color:var(--accent);font-weight:600}#cpath span{color:var(--edge)}#cpath small{margin-left:6px}
 #cstage{flex:1;position:relative;min-height:0}
 #cstage #csvg{position:absolute;inset:0}
-#csvg text.anc{fill:#c9a77f;font:500 12.5px var(--sans)}#csvg g.anc:hover text{fill:var(--accent)}
+#csvg text.anc{fill:#c9a77f;font:500 var(--tf,12.5px) var(--sans)}#csvg g.anc:hover text{fill:var(--accent)}
 #ctime{position:absolute;inset:0;overflow:auto}
 .tthwrap{position:sticky;top:0;z-index:2;border-bottom:1px solid var(--line)}
 .tthead,.ttbody{display:block}

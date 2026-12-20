@@ -15,7 +15,7 @@
 const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
   const PAL=["#8fc7b5","#d39a6a","#c9b98a","#9fb4e0","#d78fb0","#a6d84a","#e0c35a","#b9a0e8","#7fc9d9","#e39a8f"];
   const GX=62,GY=200,RH=24,LW=340;      // grow: tip spacing, level height · time: row height, width of the name column
-  const DX=22,RING=150;                  // radial: spacing of the tips on the outer circle, least distance between rings
+  const DX=28,RING=100,RF=22;  // radial: largest name size (tree units), set by the spacing of the tips                  // radial: spacing of the tips on the outer circle, least distance between rings
   // radial order puts open sub-groups first, so the tips that sit directly in each group are contiguous on the circle
   const visTree=id=>{const n=byId[id];if(!(n.type==="clade"&&open.has(id)))return{id,children:null};let ks=children[id];
     if(layout==="radial"){const o=k=>byId[k].type==="clade"&&open.has(k)&&children[k].length;ks=[...ks.filter(o),...ks.filter(k=>!o(k))]}
@@ -77,8 +77,12 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
   // the zoomable SVG shared by the growing tree and the radial tree; true when it had to be (re)made
   function stage(){if($("#csvg"))return false;
     $("#cstage").innerHTML=`<svg id="csvg"><defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs><g id="cg"></g></svg>`;
-    svg=d3.select("#csvg");g=d3.select("#cg");zoom=d3.zoom().scaleExtent([0.05,3]).on("zoom",e=>{t=e.transform;g.attr("transform",t)});
+    svg=d3.select("#csvg");g=d3.select("#cg");zoom=d3.zoom().scaleExtent([0.05,3]).on("zoom",e=>{t=e.transform;g.attr("transform",t);labelSize()});
     svg.call(zoom).on("dblclick.zoom",null);return true}
+  // names stay readable when the view is zoomed out: below the zoom where they would shrink under ~12.5 px on screen they grow
+  // in tree units, up to what the spacing of the tips allows (CSS: --tf for names, --ts for the radial sector labels)
+  function labelSize(){if(!g||!t)return;const k=t.k,[b,c]=layout==="radial"?[14,RF]:[13,26];
+    g.style("--tf",Math.max(b,Math.min(c,12.5/k)).toFixed(1)+"px").style("--ts",Math.max(16,Math.min(24,14/k)).toFixed(1)+"px")}
   function drawGrow(root,refit){
     refit=stage()||refit;g.selectAll("*").remove();pos={};
     d3.tree().nodeSize([GX,GY]).separation((a,b)=>a.parent===b.parent?1:1.4)(root);
@@ -119,13 +123,14 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
   function keep(f,id){const k=id||sel,old=k&&pos[k]?pos[k].slice():null;f();if(layout!=="time"&&old&&pos[k]&&t){svg.call(zoom.translateBy,(old[0]-pos[k][0]),(old[1]-pos[k][1]))}}
   function fit(id){const ids=[];(function r(k){if(!pos[k])return;ids.push(k);if(byId[k].type==="clade"&&open.has(k))children[k].forEach(r)})(id);if(!ids.length)return;
     const xs=ids.map(k=>pos[k][0]),ys=ids.map(k=>pos[k][1]);
-    const rad=layout==="radial",P=380;
+    const rad=layout==="radial",P=radPad;
     const x0=Math.min(...xs)-(rad?P:60),x1=Math.max(...xs)+(rad?P:160),y0=Math.min(...ys)-(rad?P:190),y1=Math.max(...ys)+(rad?P:Math.min(pos.__trunk[1],GY*0.35+2*46)+30);
     const r=$("#csvg").getBoundingClientRect(),W=r.width-40,H=r.height-40;
     const k=Math.max(0.05,Math.min(1.1,Math.min(W/(x1-x0||1),H/(y1-y0||1))));
     svg.call(zoom.transform,d3.zoomIdentity.translate(20+(W-(x1-x0)*k)/2-x0*k,20+(H-(y1-y0)*k)/2-y0*k).scale(k))}
 
   /* ---------- radial tree ---------- */
+  let radPad=400;
   function drawRadial(root,refit){
     refit=stage()||refit;g.selectAll("*").remove();pos={};
     // circular tree: tips evenly spaced on the outer circle, each internal group on the ring of its level
@@ -143,9 +148,12 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
     if(secs.length<2)secs=[];
     const back=g.append("g"),lk=g.append("g"),nd=g.append("g");
     d3.range(1,H+1).forEach(i=>back.append("circle").attr("class","ring").attr("r",i*step));
-    const arc=d3.arc().innerRadius(R-8).outerRadius(R+215);
+    // the coloured band holds the longest tip name at its largest size; sector names sit just outside it
+    const longest=d3.max(root.leaves(),d=>Math.min(28,label(byId[d.data.id]).length))||8,band=longest*0.56*RF+34;
+    const secLong=d3.max(secs,sc=>byId[sc.id].name.length+5)||0;radPad=band+16+secLong*0.6*22+20;
+    const arc=d3.arc().innerRadius(R-8).outerRadius(R+band);
     secs.forEach((sc,i)=>{back.append("path").attr("class","sec").attr("d",arc.startAngle(sc.a0).endAngle(sc.a1)()).attr("fill",PAL[i%PAL.length]).attr("fill-opacity",.3);
-      const a=(sc.a0+sc.a1)/2,deg=a*180/Math.PI-90,flip=a>Math.PI,r=R+228,n=byId[sc.id];
+      const a=(sc.a0+sc.a1)/2,deg=a*180/Math.PI-90,flip=a>Math.PI,r=R+band+16,n=byId[sc.id];
       if((sc.a1-sc.a0)*r>=11)back.append("text").attr("class","secl").attr("transform",`rotate(${deg}) translate(${r},0)${flip?" rotate(180)":""}`)
         .attr("text-anchor",flip?"end":"start").attr("dy","0.35em").text(n.name+" ("+n.stat.g+")")});
     root.links().forEach(l=>lk.append("path").attr("d",elbow(l)).attr("fill","none").attr("stroke",l.target.col).attr("stroke-width",1.6).attr("stroke-opacity",.85));
@@ -156,10 +164,15 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
       else el.append("circle").attr("class","c").attr("r",isC?5:3.5).attr("fill",closed||!isC?d.col:"#0f1318").attr("stroke",d.col).attr("stroke-width",isC?1.8:1.2);
       el.append("title").text(n.name+(isC?` — ${n.stat.g} genera`:"")+(n.ficha?" — entry available":""));
       // labels point outwards, never upside down
-      const deg=d.x*180/Math.PI-90,flip=d.x>Math.PI,off=img?16:9,name=label(n).length>32?label(n).slice(0,30)+"…":label(n);
+      const deg=d.x*180/Math.PI-90,flip=d.x>Math.PI,off=img?16:9,name=label(n).length>28?label(n).slice(0,26)+"…":label(n);
+      if(inner&&d.depth){// open groups: the name runs along the group's ring, just outside it, over the arc of its branches
+        const a=d.x*180/Math.PI,low=d.x>Math.PI/2&&d.x<Math.PI*1.5,span=d.y*(d3.max(d.children,c=>c.x)-d3.min(d.children,c=>c.x))+40,
+          max=Math.floor(span/(0.55*RF)),nm=n.name.length>max?(max>=5?n.name.slice(0,max-1)+"…":""):n.name;
+        el.append("text").attr("class","tx cl in"+(n.id===sel?" on":"")).attr("transform",`rotate(${low?a+180:a})`)
+          .attr("text-anchor","middle").attr("dy",low?"1.15em":"-0.55em").text(nm);return}
       el.append("text").attr("class","tx"+(isC?" cl":" gn")+(n.id===sel?" on":""))
         .attr("transform",d.depth?`rotate(${flip?deg+180:deg})`:null).attr("x",d.depth?(flip?-off:off):-4)
-        .attr("dy",!d.depth?"-0.9em":inner?"-0.45em":"0.32em").attr("text-anchor",d.depth&&flip?"end":"start")
+        .attr("dy",!d.depth?"-0.9em":"0.32em").attr("text-anchor",d.depth&&flip?"end":"start")
         .text(name+(closed?`  (${n.stat.g})`:""))});
     nd.selectAll("g.nd").on("click",(e,d)=>{e.stopPropagation();const id=d.data.id;if(sel===id)return;sel=id;cur=id;keep(()=>draw());info(id)})
       .on("dblclick",(e,d)=>{e.stopPropagation();const id=d.data.id;sel=id;cur=id;
