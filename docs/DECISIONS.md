@@ -973,3 +973,14 @@ genera placed directly in the group: the sub-groups sprout and lead the tree, th
   units above the node, names slanted; more than 10 tips wrap into rows up the fan's stem).
 - Compactness now comes from packing blocks against each other's outline (bands of 20 units): a block's high parts may
   stand over a neighbour's low base branch.
+
+## 2026-12-20 — Growing tree: taller, narrower fans
+
+Owner: make large trees such as Mammalia more vertical while keeping the rules above (same-level groups at one height,
+sub-groups leading, basal genera on a base branch).
+- With every group of a level on one row, the width is set by the fans at the top, so fans now wrap into as many rows as
+  keep them about 0.6 times as wide as tall (at least 3 tips a row), instead of at a fixed 10 tips.
+- A fan of several rows has its stem on the left, every row fanning out to the right and starting above the names of the
+  row below, so names never cross the stem or the branches.
+- Slanted names are outlined along their slant when blocks are packed; a group's own name is measured at the largest name
+  size. Tip spacing 58 units.

@@ -500,9 +500,10 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   starts from a round joint in its parent's node, so no branch thins out or comes loose from the root); each first subdivision
   keeps one colour; **sub-groups lead, basal genera form a base branch** (owner, 2026-12-20): all sub-groups of a
   group stand at the same height, one level up, and lead the tree; the genera (and closed groups) placed directly in the group
-  form a lower side branch at its base, on the left: a fan of tips with names slanted above them (more than 10 wrap into rows,
-  each higher up the fan's stem, which runs through the free middle of the rows below). Blocks are packed side by side
-  against each other's outline, so a tall part of one block can stand over its neighbour's low base branch; genera with an
+  form a lower side branch at its base, on the left: a fan of tips with names slanted above them. A larger fan wraps into
+  rows, as many as keep it about 0.6 times as wide as tall (at least 3 tips a row): its stem then rises on the left and each
+  row fans out to the right, starting above the names of the row below, so slanted names never cross the stem. Blocks are packed side by side
+  against each other's outline (slanted names outlined along their slant), so a tall part of one block can stand over its neighbour's low base branch; genera with an
   entry are shown by their picture in a round medallion (thumbnail); below the group, its
   ancestors form the trunk down to Life (click one to widen the view to it). **Radial** (same scheme as before the redesign): the group drawn at the centre, one dashed ring
   per level of nesting, every branch leaving its parent's ring along an arc and running straight out, tips evenly spaced on
