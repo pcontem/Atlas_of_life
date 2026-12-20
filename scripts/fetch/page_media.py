@@ -8,6 +8,9 @@ For the hero and every group card whose image has no `local` file yet:
      atlas rules (CC0, public domain, CC BY, CC BY-SA) is refused and reported, the card keeps no picture;
   3. download -> site/img/pages/<node>/<slug>.webp (max 960 px), `local` written into the entry.
 A missing caption is filled from the Commons description and gets a curation note to rewrite it after a visual check.
+The start page's hero (entries/home.yaml) fills the whole width of the screen, so it is kept in high definition (owner,
+2026-12-21): when its file is narrower than HERO_MIN px it is downloaded again from Commons at up to HERO_MAX px
+(img/home/<name>-hd.webp) and `local` is pointed to it.
 Needs web access: runs in GitHub Actions (media-fetch.yml), after `scripts/media.py pull`.
 """
 import html
@@ -77,7 +80,7 @@ def info(file):
         ii = (p.get("imageinfo") or [None])[0]
         if ii:
             md = ii.get("extmetadata", {})
-            return dict(file=file, page=ii.get("descriptionurl"), url=ii.get("thumburl") or ii.get("url"),
+            return dict(file=file, page=ii.get("descriptionurl"), url=ii.get("thumburl") or ii.get("url"), orig=ii.get("url"),
                         artist=strip(md.get("Artist", {}).get("value", ""))[:200] or "Unknown (Commons names no author)",
                         license=licence(md), license_url=strip(md.get("LicenseUrl", {}).get("value", "")),
                         width=ii.get("width"), height=ii.get("height"),
@@ -120,13 +123,57 @@ def fill(node, im, title, name, notes):
     (SITE / rel).parent.mkdir(parents=True, exist_ok=True)
     pic.save(SITE / rel, "WEBP", quality=82)
     desc = meta.pop("_desc")
+    meta.pop("orig", None)
     out = {**meta, "caption": im.get("caption") or desc or file.rsplit(".", 1)[0], "local": rel}
     if not im.get("caption"):
         notes.append(f"CAPTION: rewrite the caption of '{name}' after looking at the picture ({file})")
     return out, True
 
 
+HERO_MAX, HERO_MIN = 2560, 1800
+
+
+def home_hero():
+    """The start page's hero in high definition (see the module notes)."""
+    from PIL import Image
+    p = ROOT / "entries/home.yaml"
+    e = yaml.safe_load(p.read_text())
+    h = e.get("hero") or {}
+    loc = h.get("local")
+    if not h.get("file"):
+        return
+    if loc and (SITE / loc).exists():
+        with Image.open(SITE / loc) as cur:
+            if max(cur.size) >= HERO_MIN:
+                return
+    meta = info(h["file"])
+    if not meta or not LICENSE_OK.match(meta["license"]):
+        print(f"home hero: no usable Commons record for '{h['file']}'")
+        return
+    url = meta.get("orig") or meta["url"]
+    b = get(url, raw=True)
+    if not b:
+        print("home hero: download failed")
+        return
+    pic = Image.open(io.BytesIO(b)).convert("RGB")
+    pic.thumbnail((HERO_MAX, HERO_MAX), Image.LANCZOS)
+    stem = Path(loc).stem if loc else slug(h["file"].rsplit(".", 1)[0])
+    rel = f"img/home/{stem.removesuffix('-hd')}-hd.webp"
+    (SITE / rel).parent.mkdir(parents=True, exist_ok=True)
+    pic.save(SITE / rel, "WEBP", quality=86, method=6)
+    if loc and loc != rel and (SITE / loc).exists():
+        (SITE / loc).unlink()
+        t = SITE / ("img/thumb/" + loc[4:])
+        if t.exists():
+            t.unlink()
+    h["local"] = rel
+    p.write_text(yaml.safe_dump(e, allow_unicode=True, sort_keys=False, width=120))
+    print(f"home hero: {rel} ({pic.size[0]}x{pic.size[1]})")
+
+
 def main(only=None):
+    if not only:
+        home_hero()
     done = 0
     for p in sorted((ROOT / "entries/pages").glob("*.yaml")):
         e = yaml.safe_load(p.read_text())

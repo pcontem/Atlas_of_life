@@ -430,7 +430,9 @@ curation: {...}           # Q1
 `title`, `lead`, `intro` (paragraphs in our own words), `hero` and `groups` (each `node` = a tree node
 id, `label`, `image` with `file`, `page`, `artist`, `license`, `license_url`, `caption`, `local`),
 `sources`. **H1 E** title and intro; **H2 E** every image complete, licence allowed (§4.4 I3) and in
-the media store; **H3 E** every group node exists in the tree. Facts in the text follow §3 like any
+the media store; **H3 E** every group node exists in the tree. The hero fills the width of the screen, so it is kept in
+high definition (owner, 2026-12-21): `scripts/fetch/page_media.py` (media-fetch.yml) downloads it again from Commons at up
+to 2560 px (`img/home/<name>-hd.webp`) whenever its file is narrower than 1800 px. Facts in the text follow §3 like any
 entry (sources: fixed Wikipedia revisions or literature).
 
 ### 4.10 Group pages (`entries/pages/<node>.yaml`, owner 2026-12-17)

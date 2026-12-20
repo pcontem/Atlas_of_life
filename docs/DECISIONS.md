@@ -1023,3 +1023,8 @@ large groups (living birds, therians) do not flatten the others. Counting genera
 width equal to the total genus count, since the vertical axis is time.
 - Same day, owner: in Tree + ranges the sub-groups of each group are ordered by age (oldest first record at the top), then
   the genera placed directly in it, also by age; undated ones last.
+
+## 2026-12-21 — Start page hero in high definition (owner)
+The stromatolite picture at the top of the start page now fills the screen and looked soft (960-px Commons thumbnail).
+The hero is kept in high definition: page_media.py downloads the original again at up to 2560 px when the stored file is
+narrower than 1800 px (img/home/<name>-hd.webp). Group cards keep 960 px.
