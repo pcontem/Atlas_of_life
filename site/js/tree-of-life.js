@@ -88,7 +88,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
   // growing tree geometry: level height between nested groups; the tips of a group fan out side by side above it, with
   // slanted names (level height, tip spacing, rise of the fan, largest name size in tree units, height of the base branch,
   // band height of the outlines)
-  const GY=240,GX=58,FAN=100,TCAP=20,FB=20,BH=20;
+  const GY=340,GX=58,FAN=100,TCAP=20,FB=20,BH=20;
   // a branch with a real thickness: the curve from (x0,y0) to (x1,y1), vertical at both ends, widened along its normal
   // (a ribbon widened sideways thins to a hairline where it runs flat and seems cut off from the root)
   function rib(x0,y0,x1,y1,w0,w1){const ym=(y0+y1)/2,N=18,L=[],R=[];

@@ -1005,3 +1005,5 @@ longest path to the farthest genus) should stand in the centre of the tree and t
 - Sub-groups are ordered by depth (ties: more genera): shallow ones in the lower tiers and furthest from the leader, the
   deepest in the top tier standing on the leader itself, continuing the axis (Pterosauria → Monofenestrata → Pterodactyloidea;
   Mammalia → Trechnotheria → Cladotheria; Aves → Neognathae → Neoaves).
+- Same day, owner: still not visible enough; sub-groups raised by twice a medallion (2 × 46 units) to 340 above the node,
+  the row of genera staying at 120.
