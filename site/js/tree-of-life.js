@@ -1,8 +1,10 @@
 /* Atlas of Life — Tree of life view (D3). An outline of the classification, not a cladogram.
    Three layouts (owner, 2026-12-19; Timeline view folded into "time", owner, 2026-12-20), same selection and open groups:
    - "grow": the tree grows from the ground up, in levels (one level per rank of nesting); every branch is as thick as the
-     number of genera it carries; genera with an entry show their picture in a round medallion, names slanted above the
-     tips; each first subdivision keeps one colour. Below the group shown, its ancestors form the trunk down to Life.
+     number of genera it carries; the tips of a group fan out side by side above it with slanted names, and sub-groups are stacked
+     in tiers up the group's central leader so groups at different heights share horizontal space (owner, 2026-12-20);
+     genera with an entry show their picture in a round medallion; each first subdivision keeps one colour. Below the
+     group shown, its ancestors form the trunk down to Life.
    - "time": the outline of the tree as rows (indented names on the left) beside a horizontal ICS time axis fitted to the
      open groups; every genus is a bar from its first to its last record, every group a thinner bar spanning its members;
      the axis stays at the top while the rows scroll; genera without dates keep their row, marked "undated".
@@ -14,7 +16,7 @@
    view, every step clickable, so the root is never lost. */
 const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
   const PAL=["#8fc7b5","#d39a6a","#c9b98a","#9fb4e0","#d78fb0","#a6d84a","#e0c35a","#b9a0e8","#7fc9d9","#e39a8f"];
-  const GX=62,GY=200,RH=24,LW=340;      // grow: tip spacing, level height · time: row height, width of the name column
+  const RH=24,LW=340;      // time: row height, width of the name column
   const DX=28,RING=100,RF=22;  // radial: largest name size (tree units), set by the spacing of the tips                  // radial: spacing of the tips on the outer circle, least distance between rings
   // radial order puts open sub-groups first, so the tips that sit directly in each group are contiguous on the circle
   const visTree=id=>{const n=byId[id];if(!(n.type==="clade"&&open.has(id)))return{id,children:null};let ks=children[id];
@@ -81,12 +83,63 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
     svg.call(zoom).on("dblclick.zoom",null);return true}
   // names stay readable when the view is zoomed out: below the zoom where they would shrink under ~12.5 px on screen they grow
   // in tree units, up to what the spacing of the tips allows (CSS: --tf for names, --ts for the radial sector labels)
-  function labelSize(){if(!g||!t)return;const k=t.k,[b,c]=layout==="radial"?[14,RF]:[13,26];
+  function labelSize(){if(!g||!t)return;const k=t.k,[b,c]=layout==="radial"?[14,RF]:[13,TCAP];
     g.style("--tf",Math.max(b,Math.min(c,12.5/k)).toFixed(1)+"px").style("--ts",Math.max(16,Math.min(24,14/k)).toFixed(1)+"px")}
+  // growing tree geometry: level height between nested groups; the tips of a group fan out side by side above it, with
+  // slanted names (tip spacing, rise of the fan, at most TPR tips per fan row, largest name size in tree units)
+  const GY=170,GX=62,FAN=120,TPR=16,TCAP=20;
+  // a branch with a real thickness: the curve from (x0,y0) to (x1,y1), vertical at both ends, widened along its normal
+  // (a ribbon widened sideways thins to a hairline where it runs flat and seems cut off from the root)
+  function rib(x0,y0,x1,y1,w0,w1){const ym=(y0+y1)/2,N=18,L=[],R=[];
+    for(let i=0;i<=N;i++){const t=i/N,u=1-t,x=(u*u*u+3*u*u*t)*x0+(3*u*t*t+t*t*t)*x1,y=u*u*u*y0+3*u*u*t*ym+3*u*t*t*ym+t*t*t*y1;
+      let dx=6*u*t*(x1-x0),dy=3*u*u*(ym-y0)+3*t*t*(y1-ym);const l=Math.hypot(dx,dy)||1;dx/=l;dy/=l;
+      const w=(w0+(w1-w0)*Math.pow(t,0.8))/2;L.push([x-dy*w,y+dx*w]);R.push([x+dy*w,y-dx*w])}
+    const f=p=>p[0].toFixed(1)+","+p[1].toFixed(1);return"M"+L.map(f).join("L")+"L"+R.reverse().map(f).join("L")+"Z"}
+  const nameOf=n=>{const l=label(n);return l.length>28?l.slice(0,26)+"…":l};
+  const tipText=n=>nameOf(n)+(n.type==="clade"&&!open.has(n.id)&&children[n.id].length?`  (${n.stat.g})`:"");
+  // layout: every open group is a block standing on its node. The tips sitting directly in it fan out side by side above
+  // the group (a long fan wraps into a few rows, each higher up its stem, leaving the middle free for the stem). Its
+  // sub-groups stand one level up, left and right of a central leader, and are stacked in tiers up the leader when that
+  // keeps the block nearer ASP times as tall as wide: groups at different heights share the same horizontal space, so the
+  // tree stays compact instead of spreading sideways.
+  const ASP=0.75,GAP=30,LG=40,TIER=30;   // aimed height/width of a block, gap between blocks, room for the leader, gap between tiers
+  function growLayout(root){
+    const fanOf=d=>{const n=d.lf.length;if(!n)return null;const nr=Math.ceil(n/TPR),per=Math.ceil(n/nr),rows=[];
+      const ch=Math.max(...d.lf.map(c=>tipText(byId[c.data.id]).length)),lh=ch*0.52*TCAP*0.82+40,rst=lh+30;
+      let L=0,R=0;
+      for(let k=0;k<nr;k++){const tips=d.lf.slice(k*per,(k+1)*per),hole=k<nr-1,m=tips.length,slots=m+(hole?1:0),xs=[];
+        for(let i=0,j=0;i<slots;i++){if(hole&&i===Math.floor(slots/2))continue;xs.push((i-(slots-1)/2)*GX);j++}
+        rows.push({tips,xs});L=Math.max(L,-xs[0]+32);R=Math.max(R,xs[xs.length-1]+ch*0.52*TCAP*0.57+36)}
+      return{rows,L,R,h:FAN+(nr-1)*rst+lh,rst}};
+    // one arrangement of a group: rows of sub-groups (bottom first); the fan beside the leader in the top tier, or above all
+    function plan(d,rows,fanTop){const P={rows:[],L:0,R:0,h:0,fanTop};let off=0;const F=d.fan,beside=F&&!fanTop;
+      rows.forEach((cs,r)=>{const top=r===rows.length-1,h=Math.floor(cs.length/2),left=cs.slice(0,h),right=cs.slice(h);
+        const gl=top&&beside?F.L+GAP/2:rows.length>1||(F&&fanTop)?LG/2:0,gr=top&&beside?F.R+GAP/2:rows.length>1||(F&&fanTop)?LG/2:0;
+        const lw=left.reduce((a,c)=>a+c.bw+GAP,0),rw=right.reduce((a,c)=>a+c.bw+GAP,0);
+        P.rows.push({off,left,right,gl,gr});P.L=Math.max(P.L,lw+gl);P.R=Math.max(P.R,rw+gr);
+        const hh=cs.length?GY+Math.max(...cs.map(c=>c.bh)):0;P.h=Math.max(P.h,off+hh);off+=hh+TIER});
+      const last=P.rows[P.rows.length-1];
+      P.cb=!last?0:fanTop?P.h+TIER:last.off+((last.left.length+last.right.length)?GY:0);
+      if(F){P.L=Math.max(P.L,F.L);P.R=Math.max(P.R,F.R);P.h=Math.max(P.h,P.cb+F.h)}
+      P.bw=P.L+P.R;return P}
+    function size(d){const kids=d.children||[];d.br=kids.filter(c=>c.children);d.lf=kids.filter(c=>!c.children);
+      d.br.forEach(size);d.fan=fanOf(d);
+      let best=null;const nb=d.br.length,maxR=nb>=2?Math.min(6,nb):1;
+      for(let k=1;k<=maxR;k++){const tot=d.br.reduce((a,c)=>a+c.bw,0),rows=[[]];let acc=0;
+        d.br.forEach(c=>{if(acc>=tot/k*rows.length&&rows.length<k&&rows[rows.length-1].length){rows.push([])}rows[rows.length-1].push(c);acc+=c.bw});
+        for(const ft of d.fan&&nb?[false,true]:[false]){const P=plan(d,rows,ft),sc=Math.abs(Math.log((P.h/Math.max(1,P.bw))/ASP))+(k-1)*0.04;
+          if(!best||sc<best.sc)best={P,sc}}}
+      d.P=best.P;d.bw=d.P.bw;d.bh=d.P.h;d.lx=d.P.L}
+    function place(d,x,y){d.px=x;d.py=y;const P=d.P;
+      P.rows.forEach(r=>{const by=y-r.off;r.y=by;
+        let xl=x-r.gl;[...r.left].reverse().forEach(c=>{xl-=c.bw+GAP;place(c,xl+GAP/2+c.lx,by-GY)});
+        let xr=x+r.gr;r.right.forEach(c=>{place(c,xr+GAP/2+c.lx,by-GY);xr+=c.bw+GAP})});
+      if(d.fan){const cb=y-P.cb;d.fan.cb=cb;d.fan.rows.forEach((r,k)=>{r.ty=cb-FAN-k*d.fan.rst;r.oy=k?r.ty+FAN*0.7:cb;
+        r.tips.forEach((t,i)=>{t.px=x+r.xs[i];t.py=r.ty})})}}
+    size(root);place(root,0,0)}
   function drawGrow(root,refit){
     refit=stage()||refit;g.selectAll("*").remove();pos={};
-    d3.tree().nodeSize([GX,GY]).separation((a,b)=>a.parent===b.parent?1:1.4)(root);
-    root.each(d=>{d.px=d.x;d.py=-d.depth*GY});
+    growLayout(root);
     const W=n=>Math.max(2,Math.min(30,1.6+Math.sqrt(gcount(byId[n.data.id]))*1.5));
     const lk=g.append("g"),nd=g.append("g"),lb=g.append("g");
     // trunk: the ancestors of the group drawn, down to Life (the last four, then "…", then Life)
@@ -103,8 +156,23 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
       el.append("title").text(`${n.name} — ${n.stat?n.stat.g+" genera · ":""}click to widen the view to this group`);
       el.style("cursor","pointer").on("click",e=>{e.stopPropagation();widen(n.id)})});
     pos.__trunk=[0,tb];
-    root.links().forEach(l=>{const s=l.source,c=l.target,w0=W(c),w1=Math.max(1.6,w0*0.72),ym=(s.py+c.py)/2,ty=c.py+(c.children||!pic(byId[c.data.id])?0:22);
-      lk.append("path").attr("class","gb").attr("fill",c.col).attr("d",`M${s.px-w0/2},${s.py}C${s.px-w0/2},${ym} ${c.px-w1/2},${ym} ${c.px-w1/2},${ty}L${c.px+w1/2},${ty}C${c.px+w1/2},${ym} ${s.px+w0/2},${ym} ${s.px+w0/2},${s.py}Z`)});
+    // branches: from each group to its sub-groups (one level up) and up its twigs to the tips; every branch starts with a
+    // round joint inside its parent's node, so nothing floats free of the root
+    const joint=(x,y,w,col)=>lk.append("circle").attr("cx",x).attr("cy",y).attr("r",w/2).attr("fill",col);
+    const Wg=k=>Math.max(2,Math.min(30,1.6+Math.sqrt(k)*1.5)),gsum=a=>a.reduce((s,t)=>s+gcount(byId[t.data.id]),0);
+    root.each(d=>{if(!d.children)return;const P=d.P,F=d.fan,stemCol=d.col==="#ece7dc"?"#cbb89a":d.col;
+      // the leader: straight up from the node through the tiers of sub-groups to the fan, thinner above each tier
+      const stops=[...P.rows.slice(1).map(r=>[r.y,[...r.left,...r.right]]),...(F&&P.cb>0?[[F.cb,[]]]:[])];
+      let yb=d.py;stops.forEach(([ys],i)=>{const above=gsum([...stops.slice(i).flatMap(s=>s[1]),...d.lf]),w=Wg(above);
+        lk.append("path").attr("class","gb").attr("fill",stemCol).attr("d",rib(d.px,yb,d.px,ys,w,Wg(Math.max(1,above*0.8))));yb=ys});
+      P.rows.forEach(r=>[...r.left,...r.right].forEach(c=>{const w0=W(c),w1=Math.max(1.6,w0*0.72);joint(d.px,r.y,w0,c.col);
+        lk.append("path").attr("class","gb").attr("fill",c.col).attr("d",rib(d.px,r.y,c.px,c.py,w0,w1))}));
+      if(!F)return;
+      // the fan: a stem up through the rows of tips (the middle of the lower rows is left free for it), each row fanning out
+      F.rows.forEach((r,k)=>{if(k){const nx=F.rows[k-1],above=gsum(F.rows.slice(k).flatMap(q=>q.tips));
+          lk.append("path").attr("class","gb").attr("fill",r.tips[0].col).attr("d",rib(d.px,nx.oy,d.px,r.oy,Wg(above),Wg(above)*0.9))}
+        r.tips.forEach(t=>{const w0=W(t),w1=Math.max(1.6,w0*0.72),ty=t.py+(pic(byId[t.data.id])?22:0);joint(d.px,r.oy,w0,t.col);
+          lk.append("path").attr("class","gb").attr("fill",t.col).attr("d",rib(d.px,r.oy,t.px,ty,w0,w1))})})});
     root.each(d=>{const n=byId[d.data.id],isC=n.type==="clade",closed=isC&&!open.has(n.id)&&children[n.id].length,img=!isC?pic(n):null,tip=!d.children;
       pos[n.id]=[d.px,d.py];
       const el=nd.append("g").attr("class","nd"+(n.id===sel?" sel":"")).attr("transform",`translate(${d.px},${d.py})`).datum(d);
@@ -112,9 +180,8 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
         el.append("image").attr("href",img).attr("x",-20).attr("y",-20).attr("width",40).attr("height",40).attr("preserveAspectRatio","xMidYMid slice").attr("clip-path","url(#cc)")}
       else el.append("circle").attr("class","c").attr("r",isC?(closed?8:6):4.5).attr("fill",closed||!isC?d.col:"#0f1318").attr("stroke",d.col).attr("stroke-width",2.5);
       el.append("title").text(n.name+(isC?` — ${n.stat.g} genera`:"")+(n.ficha?" — entry available":""));
-      const name=label(n).length>30?label(n).slice(0,28)+"…":label(n);
-      if(tip){const r=img?28:10;lb.append("text").attr("class","tx"+(isC?" cl":" gn")+(n.id===sel?" on":"")).attr("transform",`translate(${d.px+4},${d.py-r}) rotate(-55)`).text(name+(closed?`  (${n.stat.g})`:""))}
-      else lb.append("text").attr("class","tx cl in"+(n.id===sel?" on":"")).attr("x",d.px-12).attr("y",d.py+22).attr("text-anchor","end").text(name+`  ${n.stat.g}`)});
+      if(tip){const r=img?28:10;lb.append("text").attr("class","tx"+(isC?" cl":" gn")+(n.id===sel?" on":"")).attr("transform",`translate(${d.px+4},${d.py-r}) rotate(-55)`).text(tipText(n))}
+      else lb.append("text").attr("class","tx cl in"+(n.id===sel?" on":"")).attr("x",d.px-12).attr("y",d.py+22).attr("text-anchor","end").text(nameOf(n)+`  ${n.stat.g}`)});
     nd.selectAll("g.nd").on("click",(e,d)=>{e.stopPropagation();const id=d.data.id;if(sel===id)return;sel=id;cur=id;keep(()=>draw());info(id)})
       .on("dblclick",(e,d)=>{e.stopPropagation();const id=d.data.id;sel=id;cur=id;
         if(byId[id].type==="clade"&&children[id].length){open.has(id)?open.delete(id):open.add(id)}keep(()=>draw(),id);info(id)});
@@ -124,7 +191,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
   function fit(id){const ids=[];(function r(k){if(!pos[k])return;ids.push(k);if(byId[k].type==="clade"&&open.has(k))children[k].forEach(r)})(id);if(!ids.length)return;
     const xs=ids.map(k=>pos[k][0]),ys=ids.map(k=>pos[k][1]);
     const rad=layout==="radial",P=radPad;
-    const x0=Math.min(...xs)-(rad?P:60),x1=Math.max(...xs)+(rad?P:160),y0=Math.min(...ys)-(rad?P:190),y1=Math.max(...ys)+(rad?P:Math.min(pos.__trunk[1],GY*0.35+2*46)+30);
+    const x0=Math.min(...xs)-(rad?P:220),x1=Math.max(...xs)+(rad?P:300),y0=Math.min(...ys)-(rad?P:200),y1=Math.max(...ys)+(rad?P:Math.min(pos.__trunk[1],GY*0.35+2*46)+30);
     const r=$("#csvg").getBoundingClientRect(),W=r.width-40,H=r.height-40;
     const k=Math.max(0.05,Math.min(1.1,Math.min(W/(x1-x0||1),H/(y1-y0||1))));
     svg.call(zoom.transform,d3.zoomIdentity.translate(20+(W-(x1-x0)*k)/2-x0*k,20+(H-(y1-y0)*k)/2-y0*k).scale(k))}

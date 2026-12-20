@@ -950,3 +950,16 @@ Other pages keep their layout with the new theme; their redesign (entry pages, E
   view is zoomed out they grow in tree units, capped by the spacing of the tips. Slightly heavier type and a wider dark halo.
 - Radial: the coloured band is sized for the longest tip name, the fit leaves room for the sector names, and the names of
   open inner groups run along their ring instead of across the branches.
+
+## 2026-12-20 — Growing tree: compact and upright
+
+Owner: the Growing tree spread its branches too far sideways and left the vertical space unused, and branches seemed to
+lose their connection with the root; the genera of a group should still fan out horizontally, but the groups should be
+placed more vertically so their spaces overlap and the tree is more compact and readable.
+- The tips of a group still fan out side by side above it with slanted names; a fan of more than 16 tips wraps into rows,
+  each higher up a stem that runs through the free middle of the rows below.
+- Sub-groups stand one level up, left and right of the group's central leader, and are stacked in tiers up the leader (the
+  group's own fan may go above all tiers) whenever that brings the group's block nearer 0.75 times as tall as wide. Groups at
+  different heights share the same horizontal space. (A first try with genera on vertical twigs was dropped the same day.)
+- Branches are drawn with their thickness measured across the branch (before, a ribbon widened sideways thinned to a
+  hairline where it ran flat), and each starts from a round joint in its parent's node.
