@@ -1,11 +1,11 @@
 ## Atlas census: glires1 — Lagomorpha, Mimotonidae, Eurymylidae (2026-12-20)
 
-**102 valid genera** (89 extinct, 13 living; 0 already have an entry), 5 doubtful, 68 rejected, 1 left to other volumes.
+**138 valid genera** (125 extinct, 13 living; 0 already have an entry), 5 doubtful, 68 rejected, 1 left to other volumes.
 
-- Sources: PBDB 104 valid + 0 invalid names; GBIF 164 names (79 accepted); Catalogue of Life 12 living genera; Wikipedia 23 genus articles (categories: clades and families (automatic)).
-- Valid through one source only: PBDB 22, Wikipedia 5, COL 0.
+- Sources: PBDB 104 valid + 0 invalid names; GBIF 164 names (79 accepted); Catalogue of Life 12 living genera; Wikipedia 59 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 22, Wikipedia 41, COL 0.
 - PBDB base: `Lagomorpha,Mimotonidae,Eurymylidae`; COL bases: Lagomorpha.
-- Wikipedia categories not found: Category:Mimotonidae, Category:Eurymylidae, Category:Mimolagidae, Category:Prolagidae, Category:Strenulagidae.
+- Wikipedia categories not found: Category:Lagomorph genera, Category:Prolagidae, Category:Palaeolagidae, Category:Eurymylidae, Category:Mimotonidae.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
@@ -115,4 +115,9 @@
 ### Left to the volume that already has them
 
 *Pica* (aves6)
+
+### Literature leads (new names in titles; check each, then add with `extra`)
+
+- *Acrididae* — A new genus of grasshoppers (Orthoptera: Acrididae: Spathosterninae) from Thailand (Zootaxa, 2025) https://doi.org/10.11646/zootaxa.5633.3.9
+- *Nemacheilidae* — &lt;b&gt;&lt;i&gt;Magnischistura khaokrajom&lt;/i&gt;, a new genus and species of loach (Cypriniformes: Nemacheilidae) from the Pachi River drainage in Western Thailand&lt;/b&gt; (Zootaxa, 2026) https://doi.org/10.11646/zootaxa.5757.6.7
 
