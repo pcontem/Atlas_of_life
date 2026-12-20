@@ -112,10 +112,15 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
     span(c){let l=Infinity,r=-Infinity,t=0;c.forEach(([a,b],k)=>{l=Math.min(l,a);r=Math.max(r,b);t=Math.min(t,k)});return{w:r-l,h:-t*BH}}};
   function growLayout(root){
     // the base branch: one row of tips, centred over its origin; every slanted name outlined along its slant
-    const fanOf=d=>{const n=d.lf.length;if(!n)return null;const o=new Map(),xs=d.lf.map((t,i)=>(i-(n-1)/2)*GX),ty=-FAN;
-      d.lf.forEach((t,i)=>{const L=tipText(byId[t.data.id]).length*0.52*TCAP,x=xs[i];C.add(o,x-24,x+24,ty-24,ty+24);
-        for(let v=0;v<=L*0.82;v+=BH){const x0=x+v/0.82*0.57;C.add(o,x0-6,x0+26,ty-24-v-BH,ty-24-v)}});
-      C.add(o,xs[0]-10,xs[n-1]+10,ty,ty+FAN*0.6);C.add(o,-14,14,-FAN*0.6,0);return{tips:d.lf,xs,o}};
+    // the genera placed directly in a group: one row of tips at one height (FB+FAN above the node), every tip on its own
+    // branch from the group's node; with sub-groups present the row is split in two halves, one on each side of them, so
+    // the genera do not look like a group of their own (owner, 2026-12-21). Slanted names outlined along their slant.
+    const rowOf=(tips,centre)=>{const o=new Map(),xs=tips.map((t,i)=>centre?(i-(tips.length-1)/2)*GX:i*GX);
+      tips.forEach((t,i)=>{const L=tipText(byId[t.data.id]).length*0.52*TCAP,x=xs[i];C.add(o,x-24,x+24,-24,24);
+        for(let v=0;v<=L*0.82;v+=BH){const x0=x+v/0.82*0.57;C.add(o,x0-6,x0+26,-24-v-BH,-24-v)}});return{tips,xs,o}};
+    const fanOf=d=>{const n=d.lf.length;if(!n)return null;
+      if(!d.br.length)return{parts:[{...rowOf(d.lf,true),side:0}]};
+      const h=Math.ceil(n/2),parts=[{...rowOf(d.lf.slice(0,h)),side:-1}];if(n>h)parts.push({...rowOf(d.lf.slice(h)),side:1});return{parts}};
     // one arrangement: the sub-groups split into tiers (bottom first), each tier packed left and right of the leader
     function plan(d,tiers){const acc=new Map(),out=new Map(),T=[];let top=0;
       // the leader's lane is kept free over the whole height the tiers can reach (acc: for packing; out: the real outline)
@@ -135,11 +140,12 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
         let px=LG/2-40;right.forEach(c=>{px=one(c,1,px);ps.push({c,x:px})});
         px=-LG/2+40;[...left].reverse().forEach(c=>{px=one(c,-1,px);ps.unshift({c,x:px})});
         T.push({a,h,kids:ps});top=C.span(out).h});
-      let fx=0;
-      if(d.fan){if(T.length){fx=C.fitL(acc,d.fan.o,-FB/BH);fx=Math.min(isFinite(fx)?fx:-40,-40)}
-        C.put(out,d.fan.o,fx,T.length?-FB/BH:0)}
+      if(d.fan){const db=-(FB+FAN)/BH;d.fan.parts.forEach(p=>{let x=0;
+        if(p.side<0){x=C.fitL(acc,p.o,db);x=Math.min(isFinite(x)?x:-40,-40-p.xs[p.xs.length-1]-30)}
+        else if(p.side>0){x=C.fitR(acc,p.o,db);x=Math.max(isFinite(x)?x:40,40)}
+        p.x=x;C.put(acc,p.o,x,db);C.put(out,p.o,x,db)})}
       if(T.length>1){const t=T[T.length-1];C.add(out,-LG/2,LG/2,-t.a,0)}
-      return{T,fx,acc:out}}
+      return{T,acc:out}}
     // closed sub-groups count as sub-groups (they stand with them, above the genera), only genera go in the base row
     const isClade=c=>byId[c.data.id].type==="clade";
     function size(d){const kids=d.children||[];d.br=kids.filter(c=>c.children||isClade(c));d.lf=kids.filter(c=>!c.children&&!isClade(c));
@@ -163,7 +169,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
       const sp=C.span(d.o);d.w=sp.w;d.h=sp.h}
     function place(d,x,y){d.px=x;d.py=y;
       d.L.T.forEach(t=>{t.y=y-t.a;t.kids.forEach(k=>place(k.c,x+k.x,y-t.h))});
-      if(d.fan){const F=d.fan;F.ox=x+d.L.fx;F.oy=d.L.T.length?y-FB:y;F.tips.forEach((t,i)=>{t.px=F.ox+F.xs[i];t.py=F.oy-FAN})}}
+      if(d.fan)d.fan.parts.forEach(p=>p.tips.forEach((t,i)=>{t.px=x+p.x+p.xs[i];t.py=y-FB-FAN}))}
     size(root);place(root,0,0)}
   function drawGrow(root,refit){
     refit=stage()||refit;g.selectAll("*").remove();pos={};
@@ -195,11 +201,9 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
       T.forEach(t=>t.kids.forEach(({c})=>{const w0=W(c),w1=Math.max(1.6,w0*0.72);joint(d.px,t.y,w0,c.col);
         lk.append("path").attr("class","gb").attr("fill",c.col).attr("d",rib(d.px,t.y,c.px,c.py,w0,w1))}));
       if(!F)return;
-      // the base branch: from the node out to the row of genera placed directly in the group
-      const col=F.tips[0].col,wf=Wg(gsum(d.lf));joint(d.px,d.py,wf,col);
-      if(Math.abs(F.ox-d.px)>1||F.oy!==d.py)lk.append("path").attr("class","gb").attr("fill",col).attr("d",rib(d.px,d.py,F.ox,F.oy,wf,wf*0.85));
-      F.tips.forEach(t=>{const w0=W(t),w1=Math.max(1.6,w0*0.72),ty=t.py+(pic(byId[t.data.id])?22:0);joint(F.ox,F.oy,w0,t.col);
-        lk.append("path").attr("class","gb").attr("fill",t.col).attr("d",rib(F.ox,F.oy,t.px,ty,w0,w1))})});
+      // the genera placed directly here: each on its own branch from the node, half on each side of the sub-groups
+      F.parts.forEach(p=>p.tips.forEach(t=>{const w0=W(t),w1=Math.max(1.6,w0*0.72),ty=t.py+(pic(byId[t.data.id])?22:0);joint(d.px,d.py,w0,t.col);
+        lk.append("path").attr("class","gb").attr("fill",t.col).attr("d",rib(d.px,d.py,t.px,ty,w0,w1))}))});
     root.each(d=>{const n=byId[d.data.id],isC=n.type==="clade",closed=isC&&!open.has(n.id)&&children[n.id].length,img=!isC?pic(n):null,tip=!d.children;
       pos[n.id]=[d.px,d.py];
       const el=nd.append("g").attr("class","nd"+(n.id===sel?" sel":"")).attr("transform",`translate(${d.px},${d.py})`).datum(d);

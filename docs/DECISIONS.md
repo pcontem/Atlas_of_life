@@ -1010,3 +1010,6 @@ longest path to the farthest genus) should stand in the centre of the tree and t
 - Same day, owner: closed sub-groups (e.g. Azhdarchoidea inside Pterodactyloidea) still stood in the row of genera, at the
   same level. They now count as sub-groups: only genera form the base row, and the closed sub-groups of a group all stand
   together in its first tier, above that row; only open sub-groups are spread over tiers.
+- Same day, owner: the genera placed directly in a group are split in two halves, one on each side of its sub-groups,
+  each genus on its own branch from the group's node (no shared base branch), so they do not look like a natural clade.
+  Same height as before (120 above the node).
