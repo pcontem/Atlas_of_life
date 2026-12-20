@@ -1007,3 +1007,6 @@ longest path to the farthest genus) should stand in the centre of the tree and t
   Mammalia → Trechnotheria → Cladotheria; Aves → Neognathae → Neoaves).
 - Same day, owner: still not visible enough; sub-groups raised by twice a medallion (2 × 46 units) to 340 above the node,
   the row of genera staying at 120.
+- Same day, owner: closed sub-groups (e.g. Azhdarchoidea inside Pterodactyloidea) still stood in the row of genera, at the
+  same level. They now count as sub-groups: only genera form the base row, and the closed sub-groups of a group all stand
+  together in its first tier, above that row; only open sub-groups are spread over tiers.

@@ -498,9 +498,9 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   clickable (long paths show Life, "… n more", and the last seven). **Growing tree**: the tree grows from the ground up in
   levels; every branch is as thick as the number of genera it carries (thickness measured across the branch, and every branch
   starts from a round joint in its parent's node, so no branch thins out or comes loose from the root); each first subdivision
-  keeps one colour; **genera of a group in one row, sub-groups above them** (owner, 2026-12-20): all genera (and
-  closed groups) placed directly in a group stand in one row, at one height: a fan with names slanted above the tips, on a low
-  side branch at the group's base, on the left. Its sub-groups stand slightly higher than that row (owner, 2026-12-21: the row of
+  keeps one colour; **genera of a group in one row, sub-groups above them** (owner, 2026-12-20): all genera placed
+  directly in a group stand in one row, at one height: a fan with names slanted above the tips, on a low
+  side branch at the group's base, on the left. Its sub-groups, open or closed (owner, 2026-12-21: closed sub-groups are not put in the genera's row; they stand together in the first tier), stand higher than that row (owner, 2026-12-21: the row of
   genera at 120 units above the group's node, its sub-groups at 340, two medallions higher than at first) and lead the tree, but may stand at different heights: they are stacked in tiers up
   the group's central leader, choosing the number of tiers that keeps the block nearest 0.75 times as tall as wide. **Deepest
   lineages in the centre** (owner, 2026-12-21): sub-groups are ordered by depth (longest path to a genus; ties: more genera):

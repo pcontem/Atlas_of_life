@@ -140,19 +140,26 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
         C.put(out,d.fan.o,fx,T.length?-FB/BH:0)}
       if(T.length>1){const t=T[T.length-1];C.add(out,-LG/2,LG/2,-t.a,0)}
       return{T,fx,acc:out}}
-    function size(d){const kids=d.children||[];d.br=kids.filter(c=>c.children);d.lf=kids.filter(c=>!c.children);
+    // closed sub-groups count as sub-groups (they stand with them, above the genera), only genera go in the base row
+    const isClade=c=>byId[c.data.id].type==="clade";
+    function size(d){const kids=d.children||[];d.br=kids.filter(c=>c.children||isClade(c));d.lf=kids.filter(c=>!c.children&&!isClade(c));
       d.br.forEach(size);d.fan=fanOf(d);
       d.dp=Math.max(d.lf.length?1:0,...d.br.map(c=>c.dp+1));
       // shallow sub-groups in the lower tiers, the deepest at the top, on the axis
       d.ng=gcount(byId[d.data.id]);d.br.sort((p,q)=>p.dp-q.dp||p.ng-q.ng);
-      const nb=d.br.length,maxK=nb>=2?Math.min(6,nb):1;let best=null;
-      for(let k=1;k<=maxK;k++){if(!nb&&k>1)break;
-        const tot=d.br.reduce((a,c)=>a+c.w,0),tiers=nb?[[]]:[];let acc=0;
-        d.br.forEach(c=>{if(acc>=tot/k*tiers.length&&tiers.length<k&&tiers[tiers.length-1].length)tiers.push([]);tiers[tiers.length-1].push(c);acc+=c.w});
+      let best=null;
+      // closed sub-groups all stand together in the first tier; only open ones are spread over tiers
+      const shut=d.br.filter(c=>!c.children),opn=d.br.filter(c=>c.children),no=opn.length,maxT=no>=2?Math.min(6,no):1;
+      for(let k=1;k<=maxT;k++){if(!no&&k>1)break;
+        const tot=opn.reduce((a,c)=>a+c.w,0),tiers=no?[[]]:[];let acc=0;
+        opn.forEach(c=>{if(acc>=tot/k*tiers.length&&tiers.length<k&&tiers[tiers.length-1].length)tiers.push([]);tiers[tiers.length-1].push(c);acc+=c.w});
+        if(shut.length){if(tiers.length)tiers[0]=[...shut,...tiers[0]];else tiers.push([...shut])}
         const P=plan(d,tiers),sp=C.span(P.acc),sc=Math.abs(Math.log((sp.h/Math.max(1,sp.w))/ASP))+(k-1)*0.08;
         if(!best||sc<best.sc)best={P,sc,sp}}
       d.L=best.P;d.o=best.P.acc;
-      const L=(nameOf(byId[d.data.id]).length+6)*0.55*TCAP;C.add(d.o,-12-L,4,0,40);C.add(d.o,-12,12,-12,12);
+      if(d.children){const L=(nameOf(byId[d.data.id]).length+6)*0.55*TCAP;C.add(d.o,-12-L,4,0,40)}
+      else{const L=tipText(byId[d.data.id]).length*0.55*TCAP;for(let v=0;v<=L*0.82;v+=BH){const x0=v/0.82*0.57;C.add(d.o,x0-6,x0+26,-10-v-BH,-10-v)}}
+      C.add(d.o,-12,12,-12,12);
       const sp=C.span(d.o);d.w=sp.w;d.h=sp.h}
     function place(d,x,y){d.px=x;d.py=y;
       d.L.T.forEach(t=>{t.y=y-t.a;t.kids.forEach(k=>place(k.c,x+k.x,y-t.h))});
