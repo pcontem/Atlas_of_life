@@ -498,11 +498,11 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   clickable (long paths show Life, "… n more", and the last seven). **Growing tree**: the tree grows from the ground up in
   levels; every branch is as thick as the number of genera it carries (thickness measured across the branch, and every branch
   starts from a round joint in its parent's node, so no branch thins out or comes loose from the root); each first subdivision
-  keeps one colour; **compact and upright** (owner, 2026-12-20): the tips sitting directly in a group fan out side by side
-  above it, names slanted above the tips (a fan of more than 16 wraps into rows, each higher up a stem that runs through the
-  free middle of the rows below); sub-groups stand one level up, left and right of the group's central leader, and are stacked
-  in tiers up the leader (and a group's fan may sit above all its tiers) whenever that keeps the group's block nearer 0.75
-  times as tall as wide, so groups at different heights share the same horizontal space; genera with an
+  keeps one colour; **sub-groups lead, basal genera form a base branch** (owner, 2026-12-20): all sub-groups of a
+  group stand at the same height, one level up, and lead the tree; the genera (and closed groups) placed directly in the group
+  form a lower side branch at its base, on the left: a fan of tips with names slanted above them (more than 10 wrap into rows,
+  each higher up the fan's stem, which runs through the free middle of the rows below). Blocks are packed side by side
+  against each other's outline, so a tall part of one block can stand over its neighbour's low base branch; genera with an
   entry are shown by their picture in a round medallion (thumbnail); below the group, its
   ancestors form the trunk down to Life (click one to widen the view to it). **Radial** (same scheme as before the redesign): the group drawn at the centre, one dashed ring
   per level of nesting, every branch leaving its parent's ring along an arc and running straight out, tips evenly spaced on

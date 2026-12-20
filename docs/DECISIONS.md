@@ -963,3 +963,13 @@ placed more vertically so their spaces overlap and the tree is more compact and 
   different heights share the same horizontal space. (A first try with genera on vertical twigs was dropped the same day.)
 - Branches are drawn with their thickness measured across the branch (before, a ribbon widened sideways thinned to a
   hairline where it ran flat), and each starts from a round joint in its parent's node.
+
+## 2026-12-20 — Growing tree: sub-groups lead, basal genera form a base branch
+
+Owner: taxa of the same level (in the same group) should stand at the same height; included clades should be higher than the
+genera placed directly in the group: the sub-groups sprout and lead the tree, the basal forms make a base branch.
+- The tiers of sub-groups are gone: all sub-groups of a group stand one level up, at the same height (level height 300 units).
+- The genera and closed groups placed directly in a group form a side branch at its base, on the left (a fan rising from 40
+  units above the node, names slanted; more than 10 tips wrap into rows up the fan's stem).
+- Compactness now comes from packing blocks against each other's outline (bands of 20 units): a block's high parts may
+  stand over a neighbour's low base branch.
