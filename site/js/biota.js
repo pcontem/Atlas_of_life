@@ -14,13 +14,16 @@ const BT=(()=>{const ZMAX=96;let T=null,selF=null,openF=null,openC=null,lastK=1,
   const near=t=>times().reduce((a,b)=>Math.abs(b-t)<Math.abs(a-t)?b:a,times()[0]);
   const visible=()=>D.formations.filter(f=>f.pp&&f.pp[T]);
   const F=id=>D.formations.find(f=>f.id===id);
-  const curForms=()=>{const n=cur&&byId[cur];if(!n)return new Set();
-    const gs=n.type==="genus"?[n]:D.genera.filter(g=>path(g.name).some(p=>p.id===cur));
-    return new Set(gs.flatMap(g=>(g.formations||[]).flatMap(f=>f.ids||[])))};
+  // formations of the selected entry (its genus, or every genus under its clade). Computed once per selection:
+  // walking the subtree is linear, and the root ("vida", the home page) rings nothing, since it would ring every point
+  let cfKey=null,cfSet=new Set();
+  const curForms=()=>{if(cur===cfKey)return cfSet;cfKey=cur;cfSet=new Set();const n=cur&&byId[cur];if(!n||cur==="vida")return cfSet;
+    const gs=[],st=[cur];while(st.length){const id=st.pop(),m=byId[id];if(!m)continue;if(m.type==="genus")gs.push(m);(children[id]||[]).forEach(c=>st.push(c))}
+    gs.forEach(g=>(g.formations||[]).forEach(f=>(f.ids||[]).forEach(i=>cfSet.add(i))));return cfSet};
   // a sensible starting time: the middle of the selected entry's range, else the first time with formations
   function startTime(){const n=cur&&byId[cur];
     if(n&&n.type==="genus"&&n.fad)return near((n.fad+n.lad)/2);
-    if(n&&n.stat&&n.stat.fad){const fs=D.formations.filter(f=>curForms().has(f.id));if(fs.length)return near(fs[0].fad/2+fs[0].lad/2)}
+    if(n&&n.stat&&n.stat.fad){const mine=curForms(),fs=D.formations.filter(f=>mine.has(f.id));if(fs.length)return near(fs[0].fad/2+fs[0].lad/2)}
     const t=times().find(t=>D.formations.some(f=>f.pp&&f.pp[t]));return t??0}
   function render(){
     if(!D.paleo){$("#view").innerHTML='<div class="empty">No palaeogeographic maps in this build.</div>';return}
