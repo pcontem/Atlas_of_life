@@ -498,11 +498,13 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   clickable (long paths show Life, "… n more", and the last seven). **Growing tree**: the tree grows from the ground up in
   levels; every branch is as thick as the number of genera it carries (thickness measured across the branch, and every branch
   starts from a round joint in its parent's node, so no branch thins out or comes loose from the root); each first subdivision
-  keeps one colour; **compact and upright** (owner, 2026-12-20): the tips sitting directly in a group fan out side by side
-  above it, names slanted above the tips (a fan of more than 16 wraps into rows, each higher up a stem that runs through the
-  free middle of the rows below); sub-groups stand one level up, left and right of the group's central leader, and are stacked
-  in tiers up the leader (and a group's fan may sit above all its tiers) whenever that keeps the group's block nearer 0.75
-  times as tall as wide, so groups at different heights share the same horizontal space; genera with an
+  keeps one colour; **genera of a group in one row, sub-groups above them** (owner, 2026-12-20): all genera (and
+  closed groups) placed directly in a group stand in one row, at one height: a fan with names slanted above the tips, on a low
+  side branch at the group's base, on the left. Its sub-groups always stand higher than that row and lead the tree, but may
+  stand at different heights: they are stacked in tiers up the group's central leader (single sub-groups of a tier alternate
+  left and right), choosing the number of tiers that keeps the block nearest 0.75 times as tall as wide. Blocks are packed
+  against each other's outline (slanted names outlined along their slant; the leader's lane kept free), so the low base
+  branch can tuck under a neighbour; genera with an
   entry are shown by their picture in a round medallion (thumbnail); below the group, its
   ancestors form the trunk down to Life (click one to widen the view to it). **Radial** (same scheme as before the redesign): the group drawn at the centre, one dashed ring
   per level of nesting, every branch leaving its parent's ring along an arc and running straight out, tips evenly spaced on

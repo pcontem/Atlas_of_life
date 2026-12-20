@@ -963,3 +963,35 @@ placed more vertically so their spaces overlap and the tree is more compact and 
   different heights share the same horizontal space. (A first try with genera on vertical twigs was dropped the same day.)
 - Branches are drawn with their thickness measured across the branch (before, a ribbon widened sideways thinned to a
   hairline where it ran flat), and each starts from a round joint in its parent's node.
+
+## 2026-12-20 — Growing tree: sub-groups lead, basal genera form a base branch
+
+Owner: taxa of the same level (in the same group) should stand at the same height; included clades should be higher than the
+genera placed directly in the group: the sub-groups sprout and lead the tree, the basal forms make a base branch.
+- The tiers of sub-groups are gone: all sub-groups of a group stand one level up, at the same height (level height 300 units).
+- The genera and closed groups placed directly in a group form a side branch at its base, on the left (a fan rising from 40
+  units above the node, names slanted; more than 10 tips wrap into rows up the fan's stem).
+- Compactness now comes from packing blocks against each other's outline (bands of 20 units): a block's high parts may
+  stand over a neighbour's low base branch.
+
+## 2026-12-20 — Growing tree: taller, narrower fans
+
+Owner: make large trees such as Mammalia more vertical while keeping the rules above (same-level groups at one height,
+sub-groups leading, basal genera on a base branch).
+- With every group of a level on one row, the width is set by the fans at the top, so fans now wrap into as many rows as
+  keep them about 0.6 times as wide as tall (at least 3 tips a row), instead of at a fixed 10 tips.
+- A fan of several rows has its stem on the left, every row fanning out to the right and starting above the names of the
+  row below, so names never cross the stem or the branches.
+- Slanted names are outlined along their slant when blocks are packed; a group's own name is measured at the largest name
+  size. Tip spacing 58 units.
+
+## 2026-12-20 — Growing tree: genera of a group in one row, sub-groups above in tiers
+
+Owner (replacing the two entries above): sub-groups may stand at different heights, but all genera placed directly in the
+same group stand at the same height, and the sub-groups grow higher than those genera.
+- A group's genera (and closed groups) form one row only (no wrapping), a fan with slanted names on a low side branch at the
+  group's base, on the left.
+- Its sub-groups are stacked in tiers up a central leader, always above that row; the number of tiers is the one that
+  keeps the block nearest 0.75 times as tall as wide (a small cost per extra tier); a tier with one sub-group puts it on
+  alternate sides. The leader's lane is kept free over the whole height of the tiers.
+- Blocks are still packed against each other's outline, so the base branch can tuck under a neighbour.
