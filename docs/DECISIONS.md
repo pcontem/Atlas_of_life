@@ -1021,3 +1021,5 @@ vertical time axis (oldest at the bottom), each as wide at each time as the numb
 parent group at its oldest record (a Romer-style spindle diagram). Width is linear by default, with a square-root option so very
 large groups (living birds, therians) do not flatten the others. Counting genera alive per time step was chosen over a constant
 width equal to the total genus count, since the vertical axis is time.
+- Same day, owner: in Tree + ranges the sub-groups of each group are ordered by age (oldest first record at the top), then
+  the genera placed directly in it, also by age; undated ones last.

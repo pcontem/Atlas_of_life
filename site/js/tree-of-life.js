@@ -24,6 +24,10 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida",tmode="
   // radial order puts open sub-groups first, so the tips that sit directly in each group are contiguous on the circle
   const visTree=id=>{const n=byId[id];if(!(n.type==="clade"&&open.has(id)))return{id,children:null};let ks=children[id];
     if(layout==="radial"){const o=k=>byId[k].type==="clade"&&open.has(k)&&children[k].length;ks=[...ks.filter(o),...ks.filter(k=>!o(k))]}
+    // Tree + ranges (owner, 2026-12-21): sub-groups ordered by age, oldest first record at the top, then the genera placed
+    // directly in the group, also by age; undated ones last
+    if(layout==="time"&&tmode==="tree"){const f=k=>ages(byId[k])[0],l=k=>ages(byId[k])[1],c=k=>byId[k].type==="clade"?0:1;
+      ks=[...ks].sort((a,b)=>c(a)-c(b)||(f(a)==null)-(f(b)==null)||(f(b)??0)-(f(a)??0)||(l(b)??0)-(l(a)??0))}
     return{id,children:ks.map(visTree)}};
   const pic=n=>{if(!n.ficha||!n.images||!n.images.length)return null;const im=typeof repImg==="function"?repImg(n):n.images[0];return im?thumbSrc(n.name,im):null};
   const gcount=n=>n.type==="genus"?1:(n.stat&&n.stat.g)||1;

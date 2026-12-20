@@ -522,7 +522,8 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   thinner bar over its members; genera without dates keep their row, marked "undated"; the end-Cretaceous line when in range.
   **Two modes** (owner, 2026-12-21), switched by pills beside the layouts: **Tree + ranges** (the rows above, plus the tree
   scaled to time: every open group is a node at its oldest record, a vertical line runs from it past its members' rows and a thin
-  branch leads to each member's first record, before its bar) and **Diversity** (groups only, no genera: every group shown is a
+  branch leads to each member's first record, before its bar; within each group the sub-groups come first, ordered by age —
+  oldest first record at the top — then the genera placed directly in it, also by age, undated ones last) and **Diversity** (groups only, no genera: every group shown is a
   spindle on a vertical time axis — oldest at the bottom, the present at the top, ICS strips sticky on the left — as wide at each
   time as the number of its genera alive then (a genus counts from its first to its last record, 160 equal time steps); an open
   group keeps only the genera placed directly in it and its sub-groups branch off it, a horizontal branch at each one's oldest
