@@ -1000,7 +1000,8 @@ same group stand at the same height, and the sub-groups grow higher than those g
 
 Owner: in a clade, the sub-groups should stand slightly above the genera placed directly there; the deepest branches (the
 longest path to the farthest genus) should stand in the centre of the tree and the shallower ones at the sides.
-- Level step 200 units (was 260), so a group's sub-groups stand just above its row of genera (tips at 160).
+- A group's row of genera stands lower (tips 120 units above the node, was 160) and its sub-groups at 240 (was 260), so
+  the sub-groups stand visibly but only a little above the genera (a first try with 160/200 left them at the same height).
 - Sub-groups are ordered by depth (ties: more genera): shallow ones in the lower tiers and furthest from the leader, the
   deepest in the top tier standing on the leader itself, continuing the axis (Pterosauria → Monofenestrata → Pterodactyloidea;
   Mammalia → Trechnotheria → Cladotheria; Aves → Neognathae → Neoaves).
