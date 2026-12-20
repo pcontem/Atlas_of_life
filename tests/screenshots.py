@@ -18,6 +18,7 @@ VIEWS = {
     "index": "#index",
     "explore": "#explore",
     "timeline": "#time",
+    "time-diversity": "#tree-of-life/diversity",
     "tree-of-life": "#tree-of-life",
     "excluded": "#excluded",
     "home": "#vida",
