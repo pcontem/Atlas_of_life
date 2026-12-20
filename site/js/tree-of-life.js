@@ -1,17 +1,25 @@
 /* Atlas of Life — Tree of life view (D3). An outline of the classification, not a cladogram.
-   Two layouts (owner, 2026-12-19; Timeline view folded into "time", owner, 2026-12-20), same selection and open groups:
+   Three layouts (owner, 2026-12-19; Timeline view folded into "time", owner, 2026-12-20), same selection and open groups:
    - "grow": the tree grows from the ground up, in levels (one level per rank of nesting); every branch is as thick as the
      number of genera it carries; genera with an entry show their picture in a round medallion, names slanted above the
      tips; each first subdivision keeps one colour. Below the group shown, its ancestors form the trunk down to Life.
    - "time": the outline of the tree as rows (indented names on the left) beside a horizontal ICS time axis fitted to the
      open groups; every genus is a bar from its first to its last record, every group a thinner bar spanning its members;
      the axis stays at the top while the rows scroll; genera without dates keep their row, marked "undated".
-   Both layouts draw from one group (vroot): the searched or shown clade. The path from Life to it is shown above the
+   - "radial" (back by owner's request, 2026-12-20, same scheme as before the redesign): the group drawn sits at the
+     centre, one dashed ring per level of nesting, every branch leaves its parent's ring along an arc and runs straight out;
+     the tips lie evenly on the outer circle with their names pointing outwards, over coloured sectors, one per open group,
+     labelled with the group's name and its number of genera.
+   All layouts draw from one group (vroot): the searched or shown clade. The path from Life to it is shown above the
    view, every step clickable, so the root is never lost. */
 const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
   const PAL=["#8fc7b5","#d39a6a","#c9b98a","#9fb4e0","#d78fb0","#a6d84a","#e0c35a","#b9a0e8","#7fc9d9","#e39a8f"];
   const GX=62,GY=200,RH=24,LW=340;      // grow: tip spacing, level height · time: row height, width of the name column
-  const visTree=id=>{const n=byId[id];if(!(n.type==="clade"&&open.has(id)))return{id,children:null};return{id,children:children[id].map(visTree)}};
+  const DX=22,RING=150;                  // radial: spacing of the tips on the outer circle, least distance between rings
+  // radial order puts open sub-groups first, so the tips that sit directly in each group are contiguous on the circle
+  const visTree=id=>{const n=byId[id];if(!(n.type==="clade"&&open.has(id)))return{id,children:null};let ks=children[id];
+    if(layout==="radial"){const o=k=>byId[k].type==="clade"&&open.has(k)&&children[k].length;ks=[...ks.filter(o),...ks.filter(k=>!o(k))]}
+    return{id,children:ks.map(visTree)}};
   const pic=n=>{if(!n.ficha||!n.images||!n.images.length)return null;const im=typeof repImg==="function"?repImg(n):n.images[0];return im?thumbSrc(n.name,im):null};
   const gcount=n=>n.type==="genus"?1:(n.stat&&n.stat.g)||1;
   const ages=n=>n.type==="genus"?[n.fad??null,n.lad??null]:n.stat?[n.stat.fad??null,n.stat.lad??null]:[null,null];
@@ -19,7 +27,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
   function render(focusId){
     $("#view").innerHTML=`<div id="cwrap">
       <div class="ctools"><span class="cbox"><input id="csearch" type="search" placeholder="Search a clade or genus…" autocomplete="off" aria-label="Search the tree"><div id="cres"></div></span>
-        <span class="lay" role="group" aria-label="Layout"><button data-l="grow">Growing tree</button><button data-l="time">Through time</button></span>
+        <span class="lay" role="group" aria-label="Layout"><button data-l="grow">Growing tree</button><button data-l="radial">Radial</button><button data-l="time">Through time</button></span>
         <button data-a="show" title="Open the selected clade three levels down and collapse the rest">Show</button><button data-a="prune" title="Close every node except the path to the selected one">Prune</button><button data-a="up" title="Widen the view to the parent group">↑ Parent group</button><button data-a="root" title="Show the whole tree from Life">Root</button><button data-a="collapse">Collapse all</button></div>
       <div id="cpath" aria-label="Path from the root"></div>
       <div id="cstage"></div>
@@ -57,19 +65,22 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
     $("#cwrap").classList.toggle("timemode",layout==="time");
     document.querySelectorAll(".lay button").forEach(b=>b.classList.toggle("on",b.dataset.l===layout));
     $(".chint").textContent=layout==="grow"?"Click: select · Double-click: open / close a group · Drag and scroll to move and zoom · The trunk below leads back to Life"
+      :layout==="radial"?"Centred on the group shown · Click: select · Double-click: open / close a group · ↑ Parent group widens the view · Drag and scroll to move and zoom"
       :"Click: select · Double-click a group (or click its ▸) to open / close it · Scroll to move along the rows";
     const root=d3.hierarchy(visTree(vroot));
     // colour: the first subdivision below the group drawn carries one colour down to its tips
     root.children&&root.children.forEach((c,i)=>c.each(d=>d.col=PAL[i%PAL.length]));root.col="#ece7dc";
-    layout==="grow"?drawGrow(root,refit):drawTime(root,refit)}
+    layout==="grow"?drawGrow(root,refit):layout==="radial"?drawRadial(root,refit):drawTime(root,refit)}
 
   /* ---------- growing tree ---------- */
   let pos={};
+  // the zoomable SVG shared by the growing tree and the radial tree; true when it had to be (re)made
+  function stage(){if($("#csvg"))return false;
+    $("#cstage").innerHTML=`<svg id="csvg"><defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs><g id="cg"></g></svg>`;
+    svg=d3.select("#csvg");g=d3.select("#cg");zoom=d3.zoom().scaleExtent([0.05,3]).on("zoom",e=>{t=e.transform;g.attr("transform",t)});
+    svg.call(zoom).on("dblclick.zoom",null);return true}
   function drawGrow(root,refit){
-    if(!$("#csvg")){$("#cstage").innerHTML=`<svg id="csvg"><defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath></defs><g id="cg"></g></svg>`;
-      svg=d3.select("#csvg");g=d3.select("#cg");zoom=d3.zoom().scaleExtent([0.05,3]).on("zoom",e=>{t=e.transform;g.attr("transform",t)});
-      svg.call(zoom).on("dblclick.zoom",null);refit=true}
-    g.selectAll("*").remove();pos={};
+    refit=stage()||refit;g.selectAll("*").remove();pos={};
     d3.tree().nodeSize([GX,GY]).separation((a,b)=>a.parent===b.parent?1:1.4)(root);
     root.each(d=>{d.px=d.x;d.py=-d.depth*GY});
     const W=n=>Math.max(2,Math.min(30,1.6+Math.sqrt(gcount(byId[n.data.id]))*1.5));
@@ -105,13 +116,55 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
         if(byId[id].type==="clade"&&children[id].length){open.has(id)?open.delete(id):open.add(id)}keep(()=>draw(),id);info(id)});
     if(refit||!t)fit(vroot);else svg.call(zoom.transform,t)}
   // redraw without the view jumping: the clicked node stays where it was on screen
-  function keep(f,id){const k=id||sel,old=k&&pos[k]?pos[k].slice():null;f();if(layout==="grow"&&old&&pos[k]&&t){svg.call(zoom.translateBy,(old[0]-pos[k][0]),(old[1]-pos[k][1]))}}
+  function keep(f,id){const k=id||sel,old=k&&pos[k]?pos[k].slice():null;f();if(layout!=="time"&&old&&pos[k]&&t){svg.call(zoom.translateBy,(old[0]-pos[k][0]),(old[1]-pos[k][1]))}}
   function fit(id){const ids=[];(function r(k){if(!pos[k])return;ids.push(k);if(byId[k].type==="clade"&&open.has(k))children[k].forEach(r)})(id);if(!ids.length)return;
     const xs=ids.map(k=>pos[k][0]),ys=ids.map(k=>pos[k][1]);
-    const x0=Math.min(...xs)-60,x1=Math.max(...xs)+160,y0=Math.min(...ys)-190,y1=Math.max(...ys)+Math.min(pos.__trunk[1],GY*0.35+2*46)+30;
+    const rad=layout==="radial",P=380;
+    const x0=Math.min(...xs)-(rad?P:60),x1=Math.max(...xs)+(rad?P:160),y0=Math.min(...ys)-(rad?P:190),y1=Math.max(...ys)+(rad?P:Math.min(pos.__trunk[1],GY*0.35+2*46)+30);
     const r=$("#csvg").getBoundingClientRect(),W=r.width-40,H=r.height-40;
     const k=Math.max(0.05,Math.min(1.1,Math.min(W/(x1-x0||1),H/(y1-y0||1))));
     svg.call(zoom.transform,d3.zoomIdentity.translate(20+(W-(x1-x0)*k)/2-x0*k,20+(H-(y1-y0)*k)/2-y0*k).scale(k))}
+
+  /* ---------- radial tree ---------- */
+  function drawRadial(root,refit){
+    refit=stage()||refit;g.selectAll("*").remove();pos={};
+    // circular tree: tips evenly spaced on the outer circle, each internal group on the ring of its level
+    const H=Math.max(1,root.height),nl=root.leaves().length,step=Math.max(RING*0.6,nl*DX*1.1/(2*Math.PI)/H),R=H*step;
+    d3.cluster().size([2*Math.PI*(nl>1?1-1/nl:1),1]).separation((a,b)=>a.parent===b.parent?1:1.6)(root);
+    root.each(d=>{d.y=d.children?d.depth*step:R;d.px=d.y*Math.sin(d.x);d.py=-d.y*Math.cos(d.x);pos[d.data.id]=[d.px,d.py]});
+    const P=(a,r)=>`${(r*Math.sin(a)).toFixed(1)},${(-r*Math.cos(a)).toFixed(1)}`;
+    // each child's branch leaves its parent's ring along an arc, then runs straight out to its own ring;
+    // SVG arcs need the large-arc flag when parent and child are more than half a turn apart
+    const elbow=l=>{const s=l.source,c=l.target,da=c.x-s.x;return `M${P(s.x,s.y)}A${s.y},${s.y} 0 ${Math.abs(da)>Math.PI?1:0} ${da>0?1:0} ${P(c.x,s.y)}L${P(c.x,c.y)}`};
+    // coloured sectors behind the tip labels: every tip takes the colour of the least inclusive open group that holds it
+    const half=Math.PI/Math.max(1,nl);
+    let secs=root.descendants().filter(d=>d.children).map(d=>{const tp=d.children.filter(c=>!c.children);if(!tp.length)return null;
+      return{id:d.data.id,a0:Math.min(...tp.map(c=>c.x))-half,a1:Math.max(...tp.map(c=>c.x))+half}}).filter(Boolean).sort((a,b)=>a.a0-b.a0);
+    if(secs.length<2)secs=[];
+    const back=g.append("g"),lk=g.append("g"),nd=g.append("g");
+    d3.range(1,H+1).forEach(i=>back.append("circle").attr("class","ring").attr("r",i*step));
+    const arc=d3.arc().innerRadius(R-8).outerRadius(R+215);
+    secs.forEach((sc,i)=>{back.append("path").attr("class","sec").attr("d",arc.startAngle(sc.a0).endAngle(sc.a1)()).attr("fill",PAL[i%PAL.length]).attr("fill-opacity",.3);
+      const a=(sc.a0+sc.a1)/2,deg=a*180/Math.PI-90,flip=a>Math.PI,r=R+228,n=byId[sc.id];
+      if((sc.a1-sc.a0)*r>=11)back.append("text").attr("class","secl").attr("transform",`rotate(${deg}) translate(${r},0)${flip?" rotate(180)":""}`)
+        .attr("text-anchor",flip?"end":"start").attr("dy","0.35em").text(n.name+" ("+n.stat.g+")")});
+    root.links().forEach(l=>lk.append("path").attr("d",elbow(l)).attr("fill","none").attr("stroke",l.target.col).attr("stroke-width",1.6).attr("stroke-opacity",.85));
+    root.each(d=>{const n=byId[d.data.id],isC=n.type==="clade",closed=isC&&!open.has(n.id)&&children[n.id].length,img=!isC?pic(n):null,inner=isC&&open.has(n.id)&&children[n.id].length;
+      const el=nd.append("g").attr("class","nd"+(n.id===sel?" sel":"")).attr("transform",`translate(${d.px},${d.py})`).datum(d);
+      if(img){el.append("circle").attr("class","c").attr("r",12).attr("fill",d.col);
+        el.append("image").attr("href",img).attr("x",-10).attr("y",-10).attr("width",20).attr("height",20).attr("preserveAspectRatio","xMidYMid slice").attr("clip-path","url(#cc)")}
+      else el.append("circle").attr("class","c").attr("r",isC?5:3.5).attr("fill",closed||!isC?d.col:"#0f1318").attr("stroke",d.col).attr("stroke-width",isC?1.8:1.2);
+      el.append("title").text(n.name+(isC?` — ${n.stat.g} genera`:"")+(n.ficha?" — entry available":""));
+      // labels point outwards, never upside down
+      const deg=d.x*180/Math.PI-90,flip=d.x>Math.PI,off=img?16:9,name=label(n).length>32?label(n).slice(0,30)+"…":label(n);
+      el.append("text").attr("class","tx"+(isC?" cl":" gn")+(n.id===sel?" on":""))
+        .attr("transform",d.depth?`rotate(${flip?deg+180:deg})`:null).attr("x",d.depth?(flip?-off:off):-4)
+        .attr("dy",!d.depth?"-0.9em":inner?"-0.45em":"0.32em").attr("text-anchor",d.depth&&flip?"end":"start")
+        .text(name+(closed?`  (${n.stat.g})`:""))});
+    nd.selectAll("g.nd").on("click",(e,d)=>{e.stopPropagation();const id=d.data.id;if(sel===id)return;sel=id;cur=id;keep(()=>draw());info(id)})
+      .on("dblclick",(e,d)=>{e.stopPropagation();const id=d.data.id;sel=id;cur=id;
+        if(byId[id].type==="clade"&&children[id].length){open.has(id)?open.delete(id):open.add(id)}keep(()=>draw(),id);info(id)});
+    if(refit||!t)fit(vroot);else svg.call(zoom.transform,t)}
 
   /* ---------- through time ---------- */
   let tscroll=0;

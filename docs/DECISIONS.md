@@ -934,3 +934,12 @@ Other pages keep their layout with the new theme; their redesign (entry pages, E
 - Navigation order: Home · Index · Explore · Tree of life · Map · Formations · About.
 - The group cards of the start page ("Life") and of the group pages load the full image instead of the 240-px thumbnail,
   which looked blurred at the cards' size. Everything else keeps the thumbnails.
+
+## 2026-12-20 — Radial layout back in the tree of life (owner)
+
+- The radial layout removed with the 2026-12-19 redesign returns as a third layout of the tree of life, between
+  "Growing tree" and "Through time", in the same scheme as before: centred on the group drawn, one ring per level,
+  arc-then-straight branches, tip names pointing outwards, coloured sectors with group names and genus counts.
+- It follows the new conventions: drawn from the same group as the other layouts (path from Life above the view,
+  ↑ Parent group, Root), colours of the "Noturno" theme (each first subdivision keeps one colour), entry pictures in
+  round medallions.
