@@ -498,12 +498,13 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   clickable (long paths show Life, "… n more", and the last seven). **Growing tree**: the tree grows from the ground up in
   levels; every branch is as thick as the number of genera it carries (thickness measured across the branch, and every branch
   starts from a round joint in its parent's node, so no branch thins out or comes loose from the root); each first subdivision
-  keeps one colour; **sub-groups lead, basal genera form a base branch** (owner, 2026-12-20): all sub-groups of a
-  group stand at the same height, one level up, and lead the tree; the genera (and closed groups) placed directly in the group
-  form a lower side branch at its base, on the left: a fan of tips with names slanted above them. A larger fan wraps into
-  rows, as many as keep it about 0.6 times as wide as tall (at least 3 tips a row): its stem then rises on the left and each
-  row fans out to the right, starting above the names of the row below, so slanted names never cross the stem. Blocks are packed side by side
-  against each other's outline (slanted names outlined along their slant), so a tall part of one block can stand over its neighbour's low base branch; genera with an
+  keeps one colour; **genera of a group in one row, sub-groups above them** (owner, 2026-12-20): all genera (and
+  closed groups) placed directly in a group stand in one row, at one height: a fan with names slanted above the tips, on a low
+  side branch at the group's base, on the left. Its sub-groups always stand higher than that row and lead the tree, but may
+  stand at different heights: they are stacked in tiers up the group's central leader (single sub-groups of a tier alternate
+  left and right), choosing the number of tiers that keeps the block nearest 0.75 times as tall as wide. Blocks are packed
+  against each other's outline (slanted names outlined along their slant; the leader's lane kept free), so the low base
+  branch can tuck under a neighbour; genera with an
   entry are shown by their picture in a round medallion (thumbnail); below the group, its
   ancestors form the trunk down to Life (click one to widen the view to it). **Radial** (same scheme as before the redesign): the group drawn at the centre, one dashed ring
   per level of nesting, every branch leaving its parent's ring along an arc and running straight out, tips evenly spaced on

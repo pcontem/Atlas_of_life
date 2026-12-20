@@ -984,3 +984,14 @@ sub-groups leading, basal genera on a base branch).
   row below, so names never cross the stem or the branches.
 - Slanted names are outlined along their slant when blocks are packed; a group's own name is measured at the largest name
   size. Tip spacing 58 units.
+
+## 2026-12-20 — Growing tree: genera of a group in one row, sub-groups above in tiers
+
+Owner (replacing the two entries above): sub-groups may stand at different heights, but all genera placed directly in the
+same group stand at the same height, and the sub-groups grow higher than those genera.
+- A group's genera (and closed groups) form one row only (no wrapping), a fan with slanted names on a low side branch at the
+  group's base, on the left.
+- Its sub-groups are stacked in tiers up a central leader, always above that row; the number of tiers is the one that
+  keeps the block nearest 0.75 times as tall as wide (a small cost per extra tier); a tier with one sub-group puts it on
+  alternate sides. The leader's lane is kept free over the whole height of the tiers.
+- Blocks are still packed against each other's outline, so the base branch can tuck under a neighbour.

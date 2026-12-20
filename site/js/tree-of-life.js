@@ -1,8 +1,8 @@
 /* Atlas of Life — Tree of life view (D3). An outline of the classification, not a cladogram.
    Three layouts (owner, 2026-12-19; Timeline view folded into "time", owner, 2026-12-20), same selection and open groups:
    - "grow": the tree grows from the ground up, in levels (one level per rank of nesting); every branch is as thick as the
-     number of genera it carries; the sub-groups of a group stand at one height and lead the tree, while the genera placed
-     directly in it form a low base branch (a fan, slanted names) on its left (owner, 2026-12-20);
+     number of genera it carries; the genera placed directly in a group stand in one row on a low base branch (a fan,
+     slanted names) on its left, and its sub-groups stand higher, stacked in tiers up a central leader (owner, 2026-12-20);
      genera with an entry show their picture in a round medallion; each first subdivision keeps one colour. Below the
      group shown, its ancestors form the trunk down to Life.
    - "time": the outline of the tree as rows (indented names on the left) beside a horizontal ICS time axis fitted to the
@@ -86,8 +86,9 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
   function labelSize(){if(!g||!t)return;const k=t.k,[b,c]=layout==="radial"?[14,RF]:[13,TCAP];
     g.style("--tf",Math.max(b,Math.min(c,12.5/k)).toFixed(1)+"px").style("--ts",Math.max(16,Math.min(24,14/k)).toFixed(1)+"px")}
   // growing tree geometry: level height between nested groups; the tips of a group fan out side by side above it, with
-  // slanted names (tip spacing, rise of the fan, aimed width/height of a fan, largest name size in tree units)
-  const GY=300,GX=58,FAN=120,FASP=0.6,TCAP=20,FB=40,BH=20;
+  // slanted names (level height, tip spacing, rise of the fan, largest name size in tree units, height of the base branch,
+  // band height of the outlines)
+  const GY=260,GX=58,FAN=120,TCAP=20,FB=40,BH=20;
   // a branch with a real thickness: the curve from (x0,y0) to (x1,y1), vertical at both ends, widened along its normal
   // (a ribbon widened sideways thins to a hairline where it runs flat and seems cut off from the root)
   function rib(x0,y0,x1,y1,w0,w1){const ym=(y0+y1)/2,N=18,L=[],R=[];
@@ -97,52 +98,58 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
     const f=p=>p[0].toFixed(1)+","+p[1].toFixed(1);return"M"+L.map(f).join("L")+"L"+R.reverse().map(f).join("L")+"Z"}
   const nameOf=n=>{const l=label(n);return l.length>28?l.slice(0,26)+"…":l};
   const tipText=n=>nameOf(n)+(n.type==="clade"&&!open.has(n.id)&&children[n.id].length?`  (${n.stat.g})`:"");
-  // layout (owner, 2026-12-20): the sub-groups of a group all stand at the same height, one level up, and lead the tree;
-  // the genera placed directly in the group form a lower side branch at its base (a fan of tips with slanted names; a fan
-  // wraps into rows up its own stem, chosen by its size). Blocks are packed side by side against each other's outline
-  // (bands of BH units), so a tall part of one block can stand over the low base branch of its neighbour and the tree
-  // stays compact. Coordinates: y grows downwards, a block's node at (0,0).
-  const GAP=26;
+  // layout (owner, 2026-12-20): all genera placed directly in a group stand in ONE row, at one height: a fan with slanted
+  // names on a low side branch at the group's base (on the left). Its sub-groups always stand higher than that row and lead
+  // the tree; they may stand at different heights: they are stacked in tiers up the group's central leader, choosing the
+  // number of tiers that keeps the block nearest ASP times as tall as it is wide. Blocks are packed against each other's
+  // outline (bands of BH units), so the low base branch can tuck under a neighbour. y grows downwards, a block's node at (0,0).
+  const GAP=26,LG=36,TIER=40,ASP=0.75;
   const C={add(c,x0,x1,y0,y1){for(let b=Math.floor(y0/BH);b<=Math.floor(y1/BH);b++){const e=c.get(b);if(e){if(x0<e[0])e[0]=x0;if(x1>e[1])e[1]=x1}else c.set(b,[x0,x1])}},
     put(c,o,dx,db){o.forEach(([l,r],b)=>{const k=b+db,e=c.get(k);if(e){if(l+dx<e[0])e[0]=l+dx;if(r+dx>e[1])e[1]=r+dx}else c.set(k,[l+dx,r+dx])})},
-    // smallest shift that puts outline o (moved db bands) clear to the right of c
-    fit(c,o,db){let dx=-Infinity;o.forEach(([l],b)=>{const e=c.get(b+db);if(e)dx=Math.max(dx,e[1]+GAP-l)});return dx}};
+    // smallest shift that puts outline o (moved db bands) clear to the right of c, or (left) the largest that puts it to the left
+    fitR(c,o,db){let dx=-Infinity;o.forEach(([l],b)=>{const e=c.get(b+db);if(e)dx=Math.max(dx,e[1]+GAP-l)});return dx},
+    fitL(c,o,db){let dx=Infinity;o.forEach(([,r],b)=>{const e=c.get(b+db);if(e)dx=Math.min(dx,e[0]-GAP-r)});return dx},
+    span(c){let l=Infinity,r=-Infinity,t=0;c.forEach(([a,b],k)=>{l=Math.min(l,a);r=Math.max(r,b);t=Math.min(t,k)});return{w:r-l,h:-t*BH}}};
   function growLayout(root){
-    // a fan's rows: about as many as make it roughly FASP times as wide as tall (at least 3 tips a row), so a large basket
-    // climbs its stem instead of running sideways; every slanted name is outlined along its slant, so neighbours fit close
-    const fanOf=d=>{const n=d.lf.length;if(!n)return null;
-      const ch=Math.max(...d.lf.map(c=>tipText(byId[c.data.id]).length)),ll=ch*0.52*TCAP,lh=ll*0.82+40,rst=lh+30,o=new Map();
-      const nr=Math.max(1,Math.min(Math.ceil(n/3),Math.round(Math.sqrt(n*GX/(rst*FASP))))),per=Math.ceil(n/nr),rows=[];
-      // one row: centred over its origin; several rows: the stem rises on the left and every row fans out to its right, so
-      // the slanted names lean away from the stem, and each row's fan starts above the names of the row below
-      const step=nr>1?lh+FAN*0.7+20:rst;
-      for(let k=0;k<nr;k++){const tips=d.lf.slice(k*per,(k+1)*per),m=tips.length,xs=[],ty=-FAN-k*step;
-        if(!m)continue;
-        for(let i=0;i<m;i++)xs.push(nr>1?GX*0.8+i*GX:(i-(m-1)/2)*GX)
-        rows.push({tips,xs,dy:ty});
-        tips.forEach((t,i)=>{const L=tipText(byId[t.data.id]).length*0.52*TCAP,x=xs[i];C.add(o,x-24,x+24,ty-24,ty+24);
-          for(let v=0;v<=L*0.82;v+=BH){const xs0=x+v/0.82*0.57;C.add(o,xs0-6,xs0+26,ty-24-v-BH,ty-24-v)}});
-        C.add(o,xs[0]-10,xs[xs.length-1]+10,ty,ty+FAN*0.6)}
-      C.add(o,-14,14,nr>1?-FAN-(nr-1)*step:-FAN*0.6,0);return{rows,o,rst:step}};
+    // the base branch: one row of tips, centred over its origin; every slanted name outlined along its slant
+    const fanOf=d=>{const n=d.lf.length;if(!n)return null;const o=new Map(),xs=d.lf.map((t,i)=>(i-(n-1)/2)*GX),ty=-FAN;
+      d.lf.forEach((t,i)=>{const L=tipText(byId[t.data.id]).length*0.52*TCAP,x=xs[i];C.add(o,x-24,x+24,ty-24,ty+24);
+        for(let v=0;v<=L*0.82;v+=BH){const x0=x+v/0.82*0.57;C.add(o,x0-6,x0+26,ty-24-v-BH,ty-24-v)}});
+      C.add(o,xs[0]-10,xs[n-1]+10,ty,ty+FAN*0.6);C.add(o,-14,14,-FAN*0.6,0);return{tips:d.lf,xs,o}};
+    // one arrangement: the sub-groups split into tiers (bottom first), each tier packed left and right of the leader
+    function plan(d,tiers){const acc=new Map(),out=new Map(),T=[];let top=0;
+      // the leader's lane is kept free over the whole height the tiers can reach (acc: for packing; out: the real outline)
+      const H=tiers.length>1?tiers.reduce((a,cs)=>a+GY+TIER+Math.max(...cs.map(c=>c.h)),0):GY;
+      C.add(acc,-LG/2,LG/2,-H,0);
+      tiers.forEach((cs,r)=>{const a=r?top+TIER:0,h=a+GY;let left,right;
+        if(cs.length===1){(r%2?(left=cs,right=[]):(left=[],right=cs))}
+        else{const half=Math.ceil(cs.length/2);left=cs.slice(0,cs.length-half);right=cs.slice(cs.length-half)}
+        const ps=[],db=-h/BH;
+        const one=(c,side,px)=>{const o=new Map();C.put(o,c.o,0,0);C.add(o,-12,12,0,GY);
+          let x=side>0?C.fitR(acc,o,db):C.fitL(acc,o,db);if(!isFinite(x))x=px+40*side;x=side>0?Math.max(x,px+40):Math.min(x,px-40);
+          C.put(acc,o,x,db);C.put(out,o,x,db);return x};
+        let px=LG/2-40;right.forEach(c=>{px=one(c,1,px);ps.push({c,x:px})});
+        px=-LG/2+40;[...left].reverse().forEach(c=>{px=one(c,-1,px);ps.unshift({c,x:px})});
+        T.push({a,h,kids:ps});top=C.span(out).h});
+      let fx=0;
+      if(d.fan){if(T.length){fx=C.fitL(acc,d.fan.o,-FB/BH);fx=Math.min(isFinite(fx)?fx:-40,-40)}
+        C.put(out,d.fan.o,fx,T.length?-FB/BH:0)}
+      if(T.length>1){const t=T[T.length-1];C.add(out,-LG/2,LG/2,-t.a,0)}
+      return{T,fx,acc:out}}
     function size(d){const kids=d.children||[];d.br=kids.filter(c=>c.children);d.lf=kids.filter(c=>!c.children);
       d.br.forEach(size);d.fan=fanOf(d);
-      const items=[];
-      if(d.fan)items.push({fan:true,o:d.fan.o,db:d.br.length?-FB/BH:0});
-      d.br.forEach(c=>{const o=new Map();C.put(o,c.o,0,0);C.add(o,-12,12,0,GY);items.push({c,o,db:-GY/BH})});
-      const acc=new Map();let prev=null;
-      items.forEach(it=>{let x=0;if(prev){x=C.fit(acc,it.o,it.db);if(!isFinite(x))x=prev.x+GAP;x=Math.max(x,prev.x+40)}
-        it.x=x;C.put(acc,it.o,x,it.db);prev=it});
-      const cs=items.filter(i=>i.c),f=items.find(i=>i.fan);
-      const nx=cs.length?(cs[0].x+cs[cs.length-1].x)/2:0;
-      d.items=items.map(i=>({...i,x:i.x-nx}));
-      // the outline of the whole block, the node's own name (left, below the node) included
-      d.o=new Map();d.items.forEach(i=>C.put(d.o,i.o,i.x,i.db));
-      if(d.items.length){const L=(nameOf(byId[d.data.id]).length+6)*0.55*TCAP;C.add(d.o,-12-L,4,0,40)}
-      C.add(d.o,-12,12,-12,12)}
+      const nb=d.br.length,maxK=nb>=2?Math.min(6,nb):1;let best=null;
+      for(let k=1;k<=maxK;k++){if(!nb&&k>1)break;
+        const tot=d.br.reduce((a,c)=>a+c.w,0),tiers=nb?[[]]:[];let acc=0;
+        d.br.forEach(c=>{if(acc>=tot/k*tiers.length&&tiers.length<k&&tiers[tiers.length-1].length)tiers.push([]);tiers[tiers.length-1].push(c);acc+=c.w});
+        const P=plan(d,tiers),sp=C.span(P.acc),sc=Math.abs(Math.log((sp.h/Math.max(1,sp.w))/ASP))+(k-1)*0.08;
+        if(!best||sc<best.sc)best={P,sc,sp}}
+      d.L=best.P;d.o=best.P.acc;
+      const L=(nameOf(byId[d.data.id]).length+6)*0.55*TCAP;C.add(d.o,-12-L,4,0,40);C.add(d.o,-12,12,-12,12);
+      const sp=C.span(d.o);d.w=sp.w;d.h=sp.h}
     function place(d,x,y){d.px=x;d.py=y;
-      d.items.forEach(i=>{if(i.c)place(i.c,x+i.x,y-GY);
-        else{const ox=x+i.x,oy=y+i.db*BH;d.fan.ox=ox;d.fan.oy=oy;
-          d.fan.rows.forEach((r,k)=>{r.ty=oy+r.dy;r.oy=k?r.ty+FAN*0.7:oy;r.tips.forEach((t,j)=>{t.px=ox+r.xs[j];t.py=r.ty})})}})}
+      d.L.T.forEach(t=>{t.y=y-t.a;t.kids.forEach(k=>place(k.c,x+k.x,y-t.h))});
+      if(d.fan){const F=d.fan;F.ox=x+d.L.fx;F.oy=d.L.T.length?y-FB:y;F.tips.forEach((t,i)=>{t.px=F.ox+F.xs[i];t.py=F.oy-FAN})}}
     size(root);place(root,0,0)}
   function drawGrow(root,refit){
     refit=stage()||refit;g.selectAll("*").remove();pos={};
@@ -167,18 +174,18 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
     // round joint inside its parent's node, so nothing floats free of the root
     const joint=(x,y,w,col)=>lk.append("circle").attr("cx",x).attr("cy",y).attr("r",w/2).attr("fill",col);
     const Wg=k=>Math.max(2,Math.min(30,1.6+Math.sqrt(k)*1.5)),gsum=a=>a.reduce((s,t)=>s+gcount(byId[t.data.id]),0);
-    root.each(d=>{if(!d.children)return;const F=d.fan;
-      // sub-groups: from the node up to each of them, all at the same height
-      d.br.forEach(c=>{const w0=W(c),w1=Math.max(1.6,w0*0.72);joint(d.px,d.py,w0,c.col);
-        lk.append("path").attr("class","gb").attr("fill",c.col).attr("d",rib(d.px,d.py,c.px,c.py,w0,w1))});
+    root.each(d=>{if(!d.children)return;const F=d.fan,T=d.L.T,stemCol=d.col==="#ece7dc"?"#cbb89a":d.col;
+      // the leader: straight up from the node to each higher tier of sub-groups, thinner above each tier
+      T.forEach((t,r)=>{if(!r)return;const above=gsum(T.slice(r).flatMap(q=>q.kids.map(k=>k.c)));
+        lk.append("path").attr("class","gb").attr("fill",stemCol).attr("d",rib(d.px,T[r-1].y,d.px,t.y,Wg(above),Wg(above)*0.9))});
+      T.forEach(t=>t.kids.forEach(({c})=>{const w0=W(c),w1=Math.max(1.6,w0*0.72);joint(d.px,t.y,w0,c.col);
+        lk.append("path").attr("class","gb").attr("fill",c.col).attr("d",rib(d.px,t.y,c.px,c.py,w0,w1))}));
       if(!F)return;
-      // the base branch: from the node out to the fan of genera placed directly in the group
-      const col=F.rows[0].tips[0].col,wf=Wg(gsum(d.lf));joint(d.px,d.py,wf,col);
+      // the base branch: from the node out to the row of genera placed directly in the group
+      const col=F.tips[0].col,wf=Wg(gsum(d.lf));joint(d.px,d.py,wf,col);
       if(Math.abs(F.ox-d.px)>1||F.oy!==d.py)lk.append("path").attr("class","gb").attr("fill",col).attr("d",rib(d.px,d.py,F.ox,F.oy,wf,wf*0.85));
-      F.rows.forEach((r,k)=>{if(k){const nx=F.rows[k-1],above=gsum(F.rows.slice(k).flatMap(q=>q.tips));
-          lk.append("path").attr("class","gb").attr("fill",col).attr("d",rib(F.ox,nx.oy,F.ox,r.oy,Wg(above),Wg(above)*0.9))}
-        r.tips.forEach(t=>{const w0=W(t),w1=Math.max(1.6,w0*0.72),ty=t.py+(pic(byId[t.data.id])?22:0);joint(F.ox,r.oy,w0,t.col);
-          lk.append("path").attr("class","gb").attr("fill",t.col).attr("d",rib(F.ox,r.oy,t.px,ty,w0,w1))})})});
+      F.tips.forEach(t=>{const w0=W(t),w1=Math.max(1.6,w0*0.72),ty=t.py+(pic(byId[t.data.id])?22:0);joint(F.ox,F.oy,w0,t.col);
+        lk.append("path").attr("class","gb").attr("fill",t.col).attr("d",rib(F.ox,F.oy,t.px,ty,w0,w1))})});
     root.each(d=>{const n=byId[d.data.id],isC=n.type==="clade",closed=isC&&!open.has(n.id)&&children[n.id].length,img=!isC?pic(n):null,tip=!d.children;
       pos[n.id]=[d.px,d.py];
       const el=nd.append("g").attr("class","nd"+(n.id===sel?" sel":"")).attr("transform",`translate(${d.px},${d.py})`).datum(d);
