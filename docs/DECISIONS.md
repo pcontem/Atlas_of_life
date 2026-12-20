@@ -1013,3 +1013,8 @@ longest path to the farthest genus) should stand in the centre of the tree and t
 - Same day, owner: the genera placed directly in a group are split in two halves, one on each side of its sub-groups,
   each genus on its own branch from the group's node (no shared base branch), so they do not look like a natural clade.
   Same height as before (120 above the node).
+
+## 2026-12-21 — Start page hero in high definition (owner)
+The stromatolite picture at the top of the start page now fills the screen and looked soft (960-px Commons thumbnail).
+The hero is kept in high definition: page_media.py downloads the original again at up to 2560 px when the stored file is
+narrower than 1800 px (img/home/<name>-hd.webp). Group cards keep 960 px.
