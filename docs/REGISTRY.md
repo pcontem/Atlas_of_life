@@ -66,7 +66,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 443 | 11237 |
 | Partial entries to complete | 31 | 575 |
 | Images | 45 | 6267 |
-| Scope checks | 19 | 210 |
+| Scope checks | 19 | 202 |
 
 ### 1. Genera to write
 
@@ -1170,8 +1170,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
-- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (44)
-  Alilepus, Anatolomys, Anictops, Aztlanolagus, Baranomys, Carolodarwinia, Dawsonicyon, Desmatolagus, Eionaletherium, Gobiocylindrodon, Gomphos, Goniacodon, Hapalorestes, Honanodon, Huayqueriana, Hukoutherium, Hyaenodictis, Hypolagus, Kharmerungulatum, Lamugaulus, Lazibemys, Lohoodon, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Mondegodon, Mongolestes, Otronia, Oxyclaenus, Proacrodon, Protozetamys, Serengetilagus, Shamolagus, Shecenia, Stelocyon, Stephanomys, Talquinodus, Tonomochota, Uruguayodon, Veratalpa, Wushanomys, Yantanglestes
+- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (36)
+  Anatolomys, Anictops, Baranomys, Carolodarwinia, Dawsonicyon, Eionaletherium, Gobiocylindrodon, Goniacodon, Hapalorestes, Honanodon, Huayqueriana, Hukoutherium, Hyaenodictis, Kharmerungulatum, Lamugaulus, Lazibemys, Lohoodon, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Mondegodon, Mongolestes, Otronia, Oxyclaenus, Proacrodon, Protozetamys, Shecenia, Stelocyon, Stephanomys, Talquinodus, Uruguayodon, Veratalpa, Wushanomys, Yantanglestes
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
 
