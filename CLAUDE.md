@@ -496,8 +496,14 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   owner, 2026-12-20): three layouts, same selection and open groups, both drawn from one group (the searched or shown clade; "↑ Parent group" widens it;
   Root shows the whole tree). **The root is never lost**: above the view, the path from Life to the group drawn, every step
   clickable (long paths show Life, "… n more", and the last seven). **Growing tree**: the tree grows from the ground up in
-  levels; every branch is as thick as the number of genera it carries; each first subdivision keeps one colour; genera with an
-  entry are shown by their picture in a round medallion (thumbnail), names slanted above the tips; below the group, its
+  levels; every branch is as thick as the number of genera it carries (thickness measured across the branch, and every branch
+  starts from a round joint in its parent's node, so no branch thins out or comes loose from the root); each first subdivision
+  keeps one colour; **compact and upright** (owner, 2026-12-20): the tips sitting directly in a group fan out side by side
+  above it, names slanted above the tips (a fan of more than 16 wraps into rows, each higher up a stem that runs through the
+  free middle of the rows below); sub-groups stand one level up, left and right of the group's central leader, and are stacked
+  in tiers up the leader (and a group's fan may sit above all its tiers) whenever that keeps the group's block nearer 0.75
+  times as tall as wide, so groups at different heights share the same horizontal space; genera with an
+  entry are shown by their picture in a round medallion (thumbnail); below the group, its
   ancestors form the trunk down to Life (click one to widen the view to it). **Radial** (same scheme as before the redesign): the group drawn at the centre, one dashed ring
   per level of nesting, every branch leaving its parent's ring along an arc and running straight out, tips evenly spaced on
   the outer circle with names pointing outwards (never upside down), coloured sectors behind the tips (one per open group,
