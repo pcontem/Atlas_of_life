@@ -88,7 +88,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
   // growing tree geometry: level height between nested groups; the tips of a group fan out side by side above it, with
   // slanted names (level height, tip spacing, rise of the fan, largest name size in tree units, height of the base branch,
   // band height of the outlines)
-  const GY=260,GX=58,FAN=120,TCAP=20,FB=40,BH=20;
+  const GY=200,GX=58,FAN=120,TCAP=20,FB=40,BH=20;
   // a branch with a real thickness: the curve from (x0,y0) to (x1,y1), vertical at both ends, widened along its normal
   // (a ribbon widened sideways thins to a hairline where it runs flat and seems cut off from the root)
   function rib(x0,y0,x1,y1,w0,w1){const ym=(y0+y1)/2,N=18,L=[],R=[];
@@ -121,13 +121,17 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
       // the leader's lane is kept free over the whole height the tiers can reach (acc: for packing; out: the real outline)
       const H=tiers.length>1?tiers.reduce((a,cs)=>a+GY+TIER+Math.max(...cs.map(c=>c.h)),0):GY;
       C.add(acc,-LG/2,LG/2,-H,0);
-      tiers.forEach((cs,r)=>{const a=r?top+TIER:0,h=a+GY;let left,right;
-        if(cs.length===1){(r%2?(left=cs,right=[]):(left=[],right=cs))}
-        else{const half=Math.ceil(cs.length/2);left=cs.slice(0,cs.length-half);right=cs.slice(cs.length-half)}
+      tiers.forEach((cs,r)=>{const a=r?top+TIER:0,h=a+GY,last=r===tiers.length-1;
+        // deepest sub-groups (ties: more genera) nearest the leader, shallower ones further out; in the top tier the deepest one stands on the
+        // leader itself, continuing the tree's axis
+        const byDp=[...cs].sort((p,q)=>q.dp-p.dp||q.ng-p.ng),axis=last?byDp.shift():null,nearR=[],nearL=[];
+        if(!axis&&byDp.length===1)(r%2?nearL:nearR).push(byDp[0]);else byDp.forEach((c,i)=>(i%2?nearL:nearR).push(c));
+        const right=nearR,left=[...nearL].reverse();
         const ps=[],db=-h/BH;
         const one=(c,side,px)=>{const o=new Map();C.put(o,c.o,0,0);C.add(o,-12,12,0,GY);
           let x=side>0?C.fitR(acc,o,db):C.fitL(acc,o,db);if(!isFinite(x))x=px+40*side;x=side>0?Math.max(x,px+40):Math.min(x,px-40);
           C.put(acc,o,x,db);C.put(out,o,x,db);return x};
+        if(axis){const o=new Map();C.put(o,axis.o,0,0);C.add(o,-12,12,0,GY);C.put(acc,o,0,db);C.put(out,o,0,db);ps.push({c:axis,x:0})}
         let px=LG/2-40;right.forEach(c=>{px=one(c,1,px);ps.push({c,x:px})});
         px=-LG/2+40;[...left].reverse().forEach(c=>{px=one(c,-1,px);ps.unshift({c,x:px})});
         T.push({a,h,kids:ps});top=C.span(out).h});
@@ -138,6 +142,9 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
       return{T,fx,acc:out}}
     function size(d){const kids=d.children||[];d.br=kids.filter(c=>c.children);d.lf=kids.filter(c=>!c.children);
       d.br.forEach(size);d.fan=fanOf(d);
+      d.dp=Math.max(d.lf.length?1:0,...d.br.map(c=>c.dp+1));
+      // shallow sub-groups in the lower tiers, the deepest at the top, on the axis
+      d.ng=gcount(byId[d.data.id]);d.br.sort((p,q)=>p.dp-q.dp||p.ng-q.ng);
       const nb=d.br.length,maxK=nb>=2?Math.min(6,nb):1;let best=null;
       for(let k=1;k<=maxK;k++){if(!nb&&k>1)break;
         const tot=d.br.reduce((a,c)=>a+c.w,0),tiers=nb?[[]]:[];let acc=0;

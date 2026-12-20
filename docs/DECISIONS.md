@@ -995,3 +995,12 @@ same group stand at the same height, and the sub-groups grow higher than those g
   keeps the block nearest 0.75 times as tall as wide (a small cost per extra tier); a tier with one sub-group puts it on
   alternate sides. The leader's lane is kept free over the whole height of the tiers.
 - Blocks are still packed against each other's outline, so the base branch can tuck under a neighbour.
+
+## 2026-12-21 — Growing tree: deepest lineages on the axis, sub-groups just above the genera
+
+Owner: in a clade, the sub-groups should stand slightly above the genera placed directly there; the deepest branches (the
+longest path to the farthest genus) should stand in the centre of the tree and the shallower ones at the sides.
+- Level step 200 units (was 260), so a group's sub-groups stand just above its row of genera (tips at 160).
+- Sub-groups are ordered by depth (ties: more genera): shallow ones in the lower tiers and furthest from the leader, the
+  deepest in the top tier standing on the leader itself, continuing the axis (Pterosauria → Monofenestrata → Pterodactyloidea;
+  Mammalia → Trechnotheria → Cladotheria; Aves → Neognathae → Neoaves).
