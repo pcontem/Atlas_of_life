@@ -7,14 +7,17 @@
      group shown, its ancestors form the trunk down to Life.
    - "time": the outline of the tree as rows (indented names on the left) beside a horizontal ICS time axis fitted to the
      open groups; every genus is a bar from its first to its last record, every group a thinner bar spanning its members;
-     the axis stays at the top while the rows scroll; genera without dates keep their row, marked "undated".
+     the axis stays at the top while the rows scroll; genera without dates keep their row, marked "undated". Two modes
+     (owner, 2026-12-21): "Tree + ranges" adds the tree scaled to time (each open group a node at its oldest record, branches
+     to its members' first records); "Diversity" shows groups only, as spindles on a vertical time axis, as wide as the number
+     of their genera alive at each time, branching from their parent group at their oldest record.
    - "radial" (back by owner's request, 2026-12-20, same scheme as before the redesign): the group drawn sits at the
      centre, one dashed ring per level of nesting, every branch leaves its parent's ring along an arc and runs straight out;
      the tips lie evenly on the outer circle with their names pointing outwards, over coloured sectors, one per open group,
      labelled with the group's name and its number of genera.
    All layouts draw from one group (vroot): the searched or shown clade. The path from Life to it is shown above the
    view, every step clickable, so the root is never lost. */
-const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
+const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida",tmode="tree";
   const PAL=["#8fc7b5","#d39a6a","#c9b98a","#9fb4e0","#d78fb0","#a6d84a","#e0c35a","#b9a0e8","#7fc9d9","#e39a8f"];
   const RH=24,LW=340;      // time: row height, width of the name column
   const DX=28,RING=100,RF=22;  // radial: largest name size (tree units), set by the spacing of the tips                  // radial: spacing of the tips on the outer circle, least distance between rings
@@ -30,6 +33,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
     $("#view").innerHTML=`<div id="cwrap">
       <div class="ctools"><span class="cbox"><input id="csearch" type="search" placeholder="Search a clade or genus…" autocomplete="off" aria-label="Search the tree"><div id="cres"></div></span>
         <span class="lay" role="group" aria-label="Layout"><button data-l="grow">Growing tree</button><button data-l="radial">Radial</button><button data-l="time">Through time</button></span>
+        <span class="lay tmodes" role="group" aria-label="Through time mode"><button data-t="tree" title="The outline as rows, each genus a bar from its first to its last record, joined to its group by time-scaled branches">Tree + ranges</button><button data-t="div" title="Groups only: each a spindle as wide as the number of its genera alive at each time, time running upwards">Diversity</button></span>
         <button data-a="show" title="Open the selected clade three levels down and collapse the rest">Show</button><button data-a="prune" title="Close every node except the path to the selected one">Prune</button><button data-a="up" title="Widen the view to the parent group">↑ Parent group</button><button data-a="root" title="Show the whole tree from Life">Root</button><button data-a="collapse">Collapse all</button></div>
       <div id="cpath" aria-label="Path from the root"></div>
       <div id="cstage"></div>
@@ -46,7 +50,8 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
       if(e.key==="Escape"){res.innerHTML="";return}if(!hits.length)return;
       if(e.key==="ArrowDown")hi=Math.min(hi+1,hits.length-1);else if(e.key==="ArrowUp")hi=Math.max(hi-1,0);else return;
       e.preventDefault();res.querySelectorAll(".sr[data-id]").forEach((d,i)=>d.classList.toggle("on",i===hi))});
-    document.querySelectorAll(".lay button").forEach(b=>b.onclick=()=>{if(layout===b.dataset.l)return;layout=b.dataset.l;t=null;draw(true)});
+    document.querySelectorAll(".lay button[data-l]").forEach(b=>b.onclick=()=>{if(layout===b.dataset.l)return;layout=b.dataset.l;t=null;draw(true)});
+    document.querySelectorAll(".tmodes button").forEach(b=>b.onclick=()=>{if(tmode===b.dataset.t)return;tmode=b.dataset.t;draw(true)});
     document.querySelectorAll(".ctools button[data-a]").forEach(b=>b.onclick=()=>{const a=b.dataset.a,id=sel||cur||"vida";
       if(a==="collapse"){open=new Set(["vida"]);vroot="vida";draw(true)}else if(a==="root"){vroot="vida";draw(true)}
       else if(a==="prune")prune();else if(a==="show"){if(byId[id])isolate(id)}
@@ -64,15 +69,17 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
     $("#cpath").querySelectorAll("a[data-id]").forEach(a=>a.onclick=()=>widen(a.dataset.id));
     const m=$("#cpath a.more");if(m)m.onclick=()=>{crumbAll=true;crumbs()}}
   function draw(refit){viewRoot();crumbs();
-    $("#cwrap").classList.toggle("timemode",layout==="time");
-    document.querySelectorAll(".lay button").forEach(b=>b.classList.toggle("on",b.dataset.l===layout));
+    $("#cwrap").classList.toggle("timemode",layout==="time");$("#cwrap").classList.toggle("divmode",layout==="time"&&tmode==="div");
+    document.querySelectorAll(".lay button[data-l]").forEach(b=>b.classList.toggle("on",b.dataset.l===layout));
+    $(".tmodes").style.display=layout==="time"?"":"none";document.querySelectorAll(".tmodes button").forEach(b=>b.classList.toggle("on",b.dataset.t===tmode));
     $(".chint").textContent=layout==="grow"?"Click: select · Double-click: open / close a group · Drag and scroll to move and zoom · The trunk below leads back to Life"
       :layout==="radial"?"Centred on the group shown · Click: select · Double-click: open / close a group · ↑ Parent group widens the view · Drag and scroll to move and zoom"
+      :tmode==="div"?"Groups only, time running upwards · Width = genera alive at each time · Click: select · Double-click: open / close a group"
       :"Click: select · Double-click a group (or click its ▸) to open / close it · Scroll to move along the rows";
     const root=d3.hierarchy(visTree(vroot));
     // colour: the first subdivision below the group drawn carries one colour down to its tips
     root.children&&root.children.forEach((c,i)=>c.each(d=>d.col=PAL[i%PAL.length]));root.col="#ece7dc";
-    layout==="grow"?drawGrow(root,refit):layout==="radial"?drawRadial(root,refit):drawTime(root,refit)}
+    layout==="grow"?drawGrow(root,refit):layout==="radial"?drawRadial(root,refit):tmode==="div"?drawDiv(root,refit):drawTime(root,refit)}
 
   /* ---------- growing tree ---------- */
   let pos={};
@@ -295,6 +302,16 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
     (top.fine||[]).forEach((u,k)=>{const a=x(Math.min(u.base,A)),b=x(Math.max(u.top,B));s+=`<rect x="${a}" y="0" width="${b-a}" height="${H}" fill="${u.color}" opacity="${k%2?0.07:0.12}"/>`});
     s+=tsTicks(A,B,x,-100,0,H,1).replace(/<text[^>]*>[^<]*<\/text>/g,"");
     if(A>66&&B<66)s+=`<line x1="${x(66)}" x2="${x(66)}" y1="0" y2="${H}" stroke="#ff8a7a" stroke-dasharray="4 3" opacity=".7"><title>End-Cretaceous extinction, 66 Ma</title></line>`;
+    // the tree, scaled to time (owner, 2026-12-21): every open group is a node at its oldest record, on its own row; a vertical
+    // line runs from it down past its members' rows and a thin branch leads from it to the first record of each member
+    const ri=new Map(rows.map((d,i)=>[d,i])),cyOf=i=>i*RH+4+RH/2;
+    rows.forEach(d=>{if(!d.children||!d.children.length)return;const fp=ages(byId[d.data.id])[0];if(fp==null)return;
+      const kids=d.children.filter(c=>ages(byId[c.data.id])[0]!=null);if(!kids.length)return;
+      const xp=x(fp),y0=cyOf(ri.get(d)),y1=cyOf(ri.get(kids[kids.length-1])),pc=d.col||"#ece7dc";
+      s+=`<line x1="${xp}" x2="${xp}" y1="${y0}" y2="${y1}" stroke="${pc}" stroke-width="1.4" opacity=".6"/>`;
+      kids.forEach(c=>{const yc=cyOf(ri.get(c)),xc=x(ages(byId[c.data.id])[0]);
+        s+=`<line x1="${xp}" x2="${xc}" y1="${yc}" y2="${yc}" stroke="${c.col||pc}" stroke-width="1.4" opacity=".75"/>`});
+      s+=`<circle cx="${xp}" cy="${y0}" r="3.5" fill="${pc}"/>`});
     rows.forEach((d,i)=>{const n=byId[d.data.id],isC=n.type==="clade",kids=isC&&children[n.id].length,isOpen=isC&&open.has(n.id),[f,la]=ages(n),y=i*RH+4,cy=y+RH/2;
       const on=n.id===sel,col=d.col||"#ece7dc",ind=Math.min(d.depth,10)*13+10;
       s+=`<g class="trow${on?" on":""}" data-id="${n.id}"><rect class="hit" x="0" y="${y}" width="${W}" height="${RH}"/>`;
@@ -302,8 +319,8 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
       const nm=label(n),max=Math.max(8,Math.floor((LW-ind-20-(isC?44:0))/7));
       s+=`<text class="tx ${isC?"cl":"gn"}${on?" on":""}" x="${ind+14}" y="${cy+4}">${esc(nm.length>max?nm.slice(0,max-1)+"…":nm)}</text>`;
       if(isC)s+=`<text class="tcount" x="${LW}" y="${cy+4}" text-anchor="end">${n.stat.g}</text>`;
-      if(f!=null&&la!=null){const a=x(f),b=Math.max(x(la),a+4),hgt=isC?(isOpen?4:9):10;
-        s+=`<rect x="${a}" y="${cy-hgt/2}" width="${b-a}" height="${hgt}" rx="${hgt/2}" fill="${on?"#e8b04b":isC?col:"#ece7dc"}" opacity="${isC&&isOpen?0.55:0.9}"/>`;
+      if(f!=null&&la!=null){const a=x(f),b=Math.max(x(la),a+4),hgt=isC?(isOpen?3:9):10;
+        s+=`<rect x="${a}" y="${cy-hgt/2}" width="${b-a}" height="${hgt}" rx="${hgt/2}" fill="${on?"#e8b04b":isC?col:"#ece7dc"}" opacity="${isC&&isOpen?0.4:0.9}"/>`;
         if(!isC&&d.parent)s+=`<rect x="${a}" y="${cy-5}" width="3" height="10" fill="${col}"/>`}
       else s+=`<text x="${X0+4}" y="${cy+4}" class="tund">undated</text>`;
       s+=`<title>${esc(n.name)}${isC?` — ${n.stat.g} genera`:""}${f!=null?` · ${fmtMa(f)}–${fmtMa(la)}`:" · undated"}</title></g>`});
@@ -316,6 +333,100 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
         if(sel===id)return;sel=id;cur=id;box_.querySelectorAll("g.trow.on").forEach(o=>o.classList.remove("on"));r.classList.add("on");info(id)});
       r.addEventListener("dblclick",e=>{e.preventDefault();if(e.target.classList.contains("tog"))return;tog();sel=id;cur=id;draw();info(id)})});
     if(refit){const i=rows.findIndex(d=>d.data.id===sel);box_.scrollTop=i>8?(i-6)*RH:0}else box_.scrollTop=tscroll}
+
+  /* ---------- through time: diversity ---------- */
+  // groups only (owner, 2026-12-21): every group shown is a spindle on a vertical time axis (oldest at the bottom, the present
+  // at the top), as wide at each time as the number of its genera alive then (a genus counts from its first to its last
+  // record). An open group keeps only the genera placed directly in it; its sub-groups branch off it, a horizontal branch at
+  // the age of each one's oldest record, joined by a thin stem from the group's own oldest record.
+  const gcache=new Map();
+  function gens(id){let r=gcache.get(id);if(r)return r;const n=byId[id];
+    if(n.type==="genus")r=n.fad!=null&&n.lad!=null?[[n.fad,n.lad]]:[];else{r=[];for(const k of children[id])for(const v of gens(k))r.push(v)}
+    gcache.set(id,r);return r}
+  let dscroll=null,dscale="lin";
+  function drawDiv(root,refit){
+    const old=$("#ctime");if(old&&!refit)dscroll=[old.scrollLeft,old.scrollTop];
+    svg=null;t=null;
+    const isC=d=>byId[d.data.id].type==="clade";
+    const units=root.descendants().filter(isC);
+    units.forEach(d=>{const n=byId[d.data.id],gk=(d.children||[]).filter(c=>!isC(c));
+      d.own=d.children?gk.flatMap(c=>gens(c.data.id)):gens(n.id);d.nown=d.children?gk.length:n.stat.g;
+      d.sub=(d.children||[]).filter(isC)});
+    // a group is drawn when something under it is dated
+    const dated=d=>byId[d.data.id].stat.fad!=null,U=units.filter(dated),skipped=units.length-U.length;
+    const box=$("#cstage").getBoundingClientRect();
+    if(!U.length){$("#cstage").innerHTML=`<div id="ctime"><p class="note" style="padding:24px">No genus of ${esc(byId[vroot].name)} has a dated record.</p></div>`;return}
+    let A=Math.max(...U.map(d=>byId[d.data.id].stat.fad)),B=Math.min(...U.map(d=>byId[d.data.id].stat.lad));
+    const pad=(A-B||10)*0.02;A+=pad;B=Math.max(0,B-pad);
+    // genera alive per time step (uniform steps, a genus counts in every step its range touches)
+    const N=160,st=(A-B)/N;
+    U.forEach(d=>{const c=new Float64Array(N+1);for(const [f,l] of d.own){const i0=Math.max(0,Math.min(N-1,Math.floor((l-B)/st))),i1=Math.max(i0,Math.min(N-1,Math.ceil((f-B)/st)-1));c[i0]++;c[i1+1]--}
+      let a=0;d.cnt=[];for(let i=0;i<N;i++){a+=c[i];d.cnt.push(a)}d.peak=Math.max(0,...d.cnt);
+      d.ofad=d.own.length?Math.max(...d.own.map(v=>v[0])):null;d.olad=d.own.length?Math.min(...d.own.map(v=>v[1])):null});
+    // horizontal scale: genera → px, so the widest arrangement fits the view when it can
+    // width: linear in genera (default), or by the square root, so a very large group does not flatten the rest
+    const fw=dscale==="sqrt"?Math.sqrt:v=>v;
+    const AX=96,LBL=18,GAPX=8,availW=Math.max(600,box.width-AX-30),tot=U.reduce((a,d)=>a+fw(d.peak),0);
+    const kx=Math.max(0.02,Math.min(dscale==="sqrt"?14:6,(availW-U.length*(LBL+GAPX))/Math.max(1,tot)));
+    U.forEach(d=>d.cw=Math.max(LBL,fw(d.peak)*kx+6));
+    // arrangement: a group's own spindle in the middle, its sub-groups beside it, the larger ones nearest to it
+    const inU=new Set(U);
+    function lay(d){const subs=d.sub.filter(c=>inU.has(c)).sort((p,q)=>gcount(byId[q.data.id])-gcount(byId[p.data.id]));subs.forEach(lay);
+      const L=[],R=[];subs.forEach((c,i)=>(i%2?L:R).push(c));
+      const parts=[...L.reverse(),null,...R];let x=0;d.cols=[];
+      parts.forEach(c=>{if(c===null){d.cx=x+d.cw/2;x+=d.cw+GAPX}else{c.cols.forEach(q=>d.cols.push({u:q.u,x:q.x+x}));x+=c.bw+GAPX}});
+      d.cols.push({u:d,x:d.cx});d.bw=x-GAPX}
+    lay(root);
+    const xOf=new Map();root.cols.forEach(c=>xOf.set(c.u,c.x));
+    const TOP=168,BOT=26,Hh=Math.max(520,box.height-4),y=v=>TOP+(v-B)/(A-B)*(Hh-TOP-BOT),W=Math.max(availW,root.bw)+24;
+    const X=v=>12+v;
+    // time axis (sticky on the left): coarse and fine ICS units as two vertical strips, then Ma ticks
+    const lv=tsLevels(A-B);let ax=`<svg width="${AX}" height="${Hh}" class="dvaxis"><rect width="${AX}" height="${Hh}" fill="#0f1318"/>`;
+    let fine=[];
+    lv.forEach((type,r)=>{const us=TS().filter(u=>u.type===type&&u.base>B&&u.top<A);if(r===lv.length-1)fine=us;
+      us.forEach(u=>{const a=y(Math.min(u.base,A)),b=y(Math.max(u.top,B)),hh=a-b,cx_=4+r*22,lab=hh>u.name.length*6.4+6?u.name:hh>26&&u.name.length>3?u.name.slice(0,3)+"…":"";
+        ax+=`<rect x="${cx_}" y="${b}" width="20" height="${hh}" fill="${u.color}" stroke="#0f1318" stroke-width=".6"><title>${esc(u.name)} (${u.type}) ${fmtMa(u.base)}–${fmtMa(u.top)}</title></rect>`
+          +(lab?`<text transform="translate(${cx_+14},${b+hh/2}) rotate(-90)" font-size="${r?9.5:10.5}" text-anchor="middle" fill="#2b2620" pointer-events="none">${esc(lab)}</text>`:"")})});
+    const stp=TICKS.find(v=>(A-B)/v<=14)||1000,ticks=[];for(let v=Math.ceil(B/stp)*stp;v<=A+1e-9;v+=stp)ticks.push(+v.toFixed(3));
+    ticks.forEach(v=>ax+=`<text x="${AX-4}" y="${y(v)+3.5}" font-size="10" text-anchor="end" fill="#a3acb7">${v?v+" Ma":"Present"}</text>`);
+    ax+=`</svg>`;
+    let s=`<svg width="${W}" height="${Hh}" class="dvbody">`;
+    fine.forEach((u,k)=>{const a=y(Math.min(u.base,A)),b=y(Math.max(u.top,B));s+=`<rect x="0" y="${b}" width="${W}" height="${a-b}" fill="${u.color}" opacity="${k%2?0.06:0.1}"/>`});
+    ticks.forEach(v=>s+=`<line x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="#fff" opacity=".07"/>`);
+    if(A>66&&B<66)s+=`<line x1="0" x2="${W}" y1="${y(66)}" y2="${y(66)}" stroke="#ff8a7a" stroke-dasharray="4 3" opacity=".7"><title>End-Cretaceous extinction, 66 Ma</title></line>`;
+    // scale: a bar as wide as a round number of genera
+    const gs=[1,2,5,10,20,50,100,200,500,1000,2000,5000].find(v=>fw(v)*kx>=36)||5000;
+    s+=`<g class="dvscale"><rect x="14" y="14" width="${fw(gs)*kx}" height="8" fill="#ece7dc" opacity=".8"/><text x="${20+fw(gs)*kx}" y="22" font-size="11" fill="#a3acb7">= ${gs} genera alive at once${dscale==="sqrt"?" (width by the square root)":""}</text>`
+      +`<text x="14" y="40" font-size="11" fill="#a3acb7">${esc(byId[vroot].name)} · ${U.length} groups${skipped?` · ${skipped} without dated genera not shown`:""}</text></g>`;
+    // stems and branches under the spindles
+    let br="",sp="",lb="";
+    U.forEach(d=>{const n=byId[d.data.id],cx=X(xOf.get(d)),f=n.stat.fad,col=d.col||"#ece7dc";
+      const subs=d.sub.filter(c=>inU.has(c)),tops=[...subs.map(c=>byId[c.data.id].stat.fad),...(d.ofad!=null?[d.ofad]:[])],stemTop=Math.min(...tops);
+      if(tops.length&&stemTop<f)br+=`<line x1="${cx}" x2="${cx}" y1="${y(f)}" y2="${y(stemTop)}" stroke="${col}" stroke-width="1.6" opacity=".7"/>`;
+      subs.forEach(c=>{const cf=byId[c.data.id].stat.fad,xc=X(xOf.get(c));br+=`<path d="M${cx},${y(cf)}H${xc}" fill="none" stroke="${c.col||col}" stroke-width="1.6" opacity=".8"/><circle cx="${cx}" cy="${y(cf)}" r="2.6" fill="${col}"/>`});
+      // the spindle: a step outline, symmetric about the column's centre
+      // one outline per run of time steps with genera alive; a thin line spans the own genera's whole range, across gaps
+      let path="";for(let i=0;i<N;){if(!d.cnt[i]){i++;continue}const Lp=[],Rp=[];
+        for(;i<N&&d.cnt[i];i++){const w=fw(d.cnt[i])*kx/2,ya=y(B+i*st),yb=y(B+(i+1)*st);Rp.push(`${(cx+w).toFixed(1)},${ya.toFixed(1)}`,`${(cx+w).toFixed(1)},${yb.toFixed(1)}`);Lp.push(`${(cx-w).toFixed(1)},${yb.toFixed(1)}`,`${(cx-w).toFixed(1)},${ya.toFixed(1)}`)}
+        path+=`M${Rp.join("L")}L${Lp.reverse().join("L")}Z`}
+      if(d.ofad!=null)br+=`<line x1="${cx}" x2="${cx}" y1="${y(d.ofad)}" y2="${y(d.olad)}" stroke="${col}" stroke-width="1.6" opacity=".7"/>`;
+      const on=n.id===sel,pi=d.cnt.indexOf(d.peak),closed=!open.has(n.id)&&children[n.id].length;
+      const tip=`${n.name} — ${n.stat.g} genera${d.children&&d.sub.length?` (${d.nown} placed directly here)`:""} · ${fmtMa(n.stat.fad)}–${fmtMa(n.stat.lad)}${d.peak?` · most: ${d.peak} genera at once, about ${fmtMa(B+(pi+0.5)*st)}`:""}${d.nown-d.own.length>0?` · ${d.nown-d.own.length} undated`:""}`;
+      const topAge=d.olad!=null?Math.min(d.olad,tops.length?stemTop:d.olad):stemTop,ty=y(topAge)-6;
+      sp+=`<g class="dvu${on?" on":""}" data-id="${n.id}"><rect class="hit" x="${cx-d.cw/2}" y="${y(f)-2}" width="${d.cw}" height="${Math.max(6,y(f)-ty+4)}"/>`
+        +(path?`<path d="${path}" fill="${on?"#e8b04b":col}" fill-opacity="${on?0.95:0.78}" stroke="${on?"#e8b04b":col}" stroke-width=".8"/>`:"")+`<title>${esc(tip)}</title></g>`;
+      const nm=n.name.length>24?n.name.slice(0,23)+"…":n.name;
+      lb+=`<text class="dvl${on?" on":""}${closed?"":" op"}" data-id="${n.id}" transform="translate(${cx+4},${ty}) rotate(-90)">${esc(nm)}${!closed&&d.sub.length&&!d.nown?"":`<tspan class="dvn"> ${closed?n.stat.g:d.sub.length?d.nown+" here":n.stat.g}</tspan>`}</text>`});
+    s+=br+sp+lb+`</svg>`;
+    $("#cstage").innerHTML=`<div id="ctime" class="dvmode"><div class="dvwrap">${ax}${s}</div></div>`
+      +`<div class="dvopt" role="group" aria-label="Width"><span>Width</span><button data-s="lin" class="${dscale==="lin"?"on":""}" title="Width proportional to the number of genera">Linear</button><button data-s="sqrt" class="${dscale==="sqrt"?"on":""}" title="Width by the square root of the number of genera: small groups stay visible beside very large ones">√ Square root</button></div>`;
+    document.querySelectorAll(".dvopt button").forEach(b=>b.onclick=()=>{if(dscale===b.dataset.s)return;dscale=b.dataset.s;draw(true)});
+    const box_=$("#ctime");
+    box_.querySelectorAll(".dvu,.dvl").forEach(el=>{const id=el.dataset.id;
+      el.addEventListener("click",()=>{if(sel===id)return;sel=id;cur=id;draw();info(id)});
+      el.addEventListener("dblclick",e=>{e.preventDefault();if(children[id].length){open.has(id)?open.delete(id):open.add(id)}sel=id;cur=id;draw();info(id)})});
+    if(!refit&&dscroll){box_.scrollLeft=dscroll[0];box_.scrollTop=dscroll[1]}
+    else{const u=U.find(d=>d.data.id===sel);box_.scrollLeft=u?Math.max(0,X(xOf.get(u))-box_.clientWidth/2+AX):Math.max(0,(W+AX-box_.clientWidth)/2)}}
 
   const SHOW_DEPTH=3;
   function isolate(id){const n=byId[id];open=new Set(["vida"]);let p=byId[n.parent];while(p){open.add(p.id);p=byId[p.parent]}
@@ -332,5 +443,5 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida";
       <button class="cbtn" onclick="location.hash='${esc(id)}'">Open ${n.ficha?"entry":"page"}</button></div></div>`;
     const card=$("#cinfo .ci");card.title="Double-click to open in the encyclopedia";card.ondblclick=()=>{location.hash=id}}
   function show(id,lay){if(lay)layout=lay;location.hash="tree-of-life";setTimeout(()=>isolate(id),30)}
-  return{render,focus:isolate,show,isolate,layout:l=>{layout=l}};
+  return{render,focus:isolate,show,isolate,layout:l=>{layout=l},tmode:m=>{tmode=m}};
 })();

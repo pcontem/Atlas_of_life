@@ -1013,3 +1013,11 @@ longest path to the farthest genus) should stand in the centre of the tree and t
 - Same day, owner: the genera placed directly in a group are split in two halves, one on each side of its sub-groups,
   each genus on its own branch from the group's node (no shared base branch), so they do not look like a natural clade.
   Same height as before (120 above the node).
+
+## 2026-12-21 — Tree of life, Through time: two modes (owner)
+"Through time" gets two modes. **Tree + ranges** keeps the rows and range bars and adds the tree scaled to time (each open
+group a node at its oldest record, branches to its members' first records). **Diversity** shows only groups, as spindles on a
+vertical time axis (oldest at the bottom), each as wide at each time as the number of its genera alive then, branching from its
+parent group at its oldest record (a Romer-style spindle diagram). Width is linear by default, with a square-root option so very
+large groups (living birds, therians) do not flatten the others. Counting genera alive per time step was chosen over a constant
+width equal to the total genus count, since the vertical axis is time.
