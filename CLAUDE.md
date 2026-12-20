@@ -491,14 +491,20 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   different groups (bacteria to mammals); each card opens that group: its entry, topped by its group page (§4.10) when it has one. Sources and
   picture credits at the bottom. Content from `entries/home.yaml`.
 - **One selection shared by all views** (`cur` in `core.js`): the entry being read is the node
-  highlighted in the Tree of life (both layouts), and vice versa. Switching mode keeps it.
-- Tree of life (owner, 2026-12-19; Timeline view removed and folded into "Through time", owner, 2026-12-20): two
-  layouts, same selection and open groups, both drawn from one group (the searched or shown clade; "↑ Parent group" widens it;
+  highlighted in the Tree of life (every layout), and vice versa. Switching mode keeps it.
+- Tree of life (owner, 2026-12-19; Timeline view removed and folded into "Through time", owner, 2026-12-20; Radial back,
+  owner, 2026-12-20): three layouts, same selection and open groups, both drawn from one group (the searched or shown clade; "↑ Parent group" widens it;
   Root shows the whole tree). **The root is never lost**: above the view, the path from Life to the group drawn, every step
   clickable (long paths show Life, "… n more", and the last seven). **Growing tree**: the tree grows from the ground up in
   levels; every branch is as thick as the number of genera it carries; each first subdivision keeps one colour; genera with an
   entry are shown by their picture in a round medallion (thumbnail), names slanted above the tips; below the group, its
-  ancestors form the trunk down to Life (click one to widen the view to it). **Through time**: the outline as rows (indented
+  ancestors form the trunk down to Life (click one to widen the view to it). **Radial** (same scheme as before the redesign): the group drawn at the centre, one dashed ring
+  per level of nesting, every branch leaving its parent's ring along an arc and running straight out, tips evenly spaced on
+  the outer circle with names pointing outwards (never upside down), coloured sectors behind the tips (one per open group,
+  labelled with its name and genus count); names of open inner groups run along their ring. **Readable names** (owner,
+  2026-12-20): in both tree drawings the names grow in tree units when the view is zoomed out, so they stay about 12.5 px on
+  screen, up to what the spacing of the tips allows (CSS variables `--tf`, `--ts`, set by `labelSize` in `tree-of-life.js`).
+  **Through time**: the outline as rows (indented
   names and genus counts on the left, ▸/▾ to open or close a group) beside a horizontal ICS time axis fitted to the open groups;
   the axis stays at the top while the rows scroll; every genus is a bar from its first to its last record, every group a
   thinner bar over its members; genera without dates keep their row, marked "undated"; the end-Cretaceous line when in range.
