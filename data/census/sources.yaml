@@ -207,16 +207,18 @@ euarchonta:
 placentalia1:
   # Archaic placentals (2026-12-21, overnight request "prepare two more volumes"): the placental lineages still in the tree
   # outline — arctocyonids, mesonychians, triisodontids, periptychids, hyopsodontids, mioclaenids, apheliscids,
-  # louisinids, pleuraspidotheriids, dinoceratans, anagalids, pseudictopids and mixodectids — one volume.
-  pbdb: Arctocyonidae,Mesonychia,Triisodontidae,Periptychidae,Hyopsodontidae,Mioclaenidae,Apheliscidae,Louisinidae,Pleuraspidotheriidae,Dinocerata,Anagalidae,Pseudictopidae,Mixodectidae
-  wikipedia: { categories: [Condylarths, Prehistoric condylarths, Mesonychia, Mesonychids, Mesonychidae, Dinocerata, Uintatheriidae, Dinoceratans, Anagalida, Anagalidae, Mixodectidae, Arctocyonidae, Periptychidae, Hyopsodontidae, Triisodontidae], depth: 2, probe: [Arctocyon, Chriacus, Mesonyx, Dissacus, Ankalagon, Sinonyx, Hapalodectes, Andrewsarchus, Triisodon, Eoconodon, Periptychus, Ectoconus, Hyopsodus, Mioclaenus, Apheliscus, Louisina, Pleuraspidotherium, Uintatherium, Eobasileus, Gobiatherium, Prodinoceras, Anagale, Pseudictops, Mixodectes] }
-  literature: [condylarth, arctocyonid, mesonychid, mesonychian, triisodontid, periptychid, hyopsodontid, mioclaenid, apheliscid, louisinid, dinoceratan, uintathere, anagalid, mixodectid]
+  # louisinids, pleuraspidotheriids and dinoceratans — one volume. Anagaloids go to Glires I (related to Glires in the cited
+  # revisions); mixodectids (euarchontans) wait for the Euarchonta volume.
+  pbdb: Arctocyonidae,Mesonychia,Triisodontidae,Periptychidae,Hyopsodontidae,Mioclaenidae,Apheliscidae,Louisinidae,Pleuraspidotheriidae,Dinocerata
+  wikipedia: { categories: [Condylarths, Prehistoric condylarths, Mesonychia, Mesonychids, Mesonychidae, Dinocerata, Uintatheriidae, Dinoceratans, Arctocyonidae, Periptychidae, Hyopsodontidae, Triisodontidae], depth: 2, probe: [Arctocyon, Chriacus, Mesonyx, Dissacus, Ankalagon, Sinonyx, Hapalodectes, Andrewsarchus, Triisodon, Eoconodon, Periptychus, Ectoconus, Hyopsodus, Mioclaenus, Apheliscus, Louisina, Pleuraspidotherium, Uintatherium, Eobasileus, Gobiatherium, Prodinoceras] }
+  literature: [condylarth, arctocyonid, mesonychid, mesonychian, triisodontid, periptychid, hyopsodontid, mioclaenid, apheliscid, louisinid, dinoceratan, uintathere]
 glires1:
   # Glires I (2026-12-21, overnight request "prepare two more volumes"): lagomorphs, fossil and living, with the stem
-  # duplicidentates and simplicidentates (mimotonids, eurymylids), one volume. First Glires volume; rodents follow.
-  pbdb: Lagomorpha,Mimotonidae,Eurymylidae
-  wikipedia: { categories: [Lagomorphs, Prehistoric lagomorphs, Lagomorph genera, Leporidae, Hares, Rabbits, Ochotonidae, Pikas, Prolagidae, Palaeolagidae, Eurymylidae, Mimotonidae, Glires], depth: 2, probe: [Lepus, Oryctolagus, Sylvilagus, Brachylagus, Pentalagus, Caprolagus, Nesolagus, Romerolagus, Bunolagus, Poelagus, Pronolagus, Ochotona, Prolagus, Nuralagus, Palaeolagus, Megalagus, Hypolagus, Gymnesicolagus, Hispanolagus, Mimotona, Gomphos, Eurymylus, Rhombomylus, Heomys] }
-  literature: [lagomorph, leporid, ochotonid, pika, hare, rabbit, prolagid, palaeolagid, mimotonid, eurymylid, Glires]
+  # duplicidentates and simplicidentates (mimotonids, eurymylids) and the anagaloids (anagalids, pseudictopids), one
+  # volume. First Glires volume; rodents follow. The category Glires is not used: it holds the rodents and their parasites.
+  pbdb: Lagomorpha,Mimotonidae,Eurymylidae,Anagalidae,Pseudictopidae
+  wikipedia: { categories: [Lagomorphs, Prehistoric lagomorphs, Lagomorph genera, Leporidae, Ochotonidae, Pikas, Prolagidae, Palaeolagidae, Eurymylidae, Mimotonidae, Anagalidae, Pseudictopidae, Anagalida], depth: 2, probe: [Lepus, Oryctolagus, Sylvilagus, Brachylagus, Pentalagus, Caprolagus, Nesolagus, Romerolagus, Bunolagus, Poelagus, Pronolagus, Ochotona, Prolagus, Nuralagus, Palaeolagus, Megalagus, Hypolagus, Gymnesicolagus, Hispanolagus, Mimotona, Gomphos, Eurymylus, Rhombomylus, Heomys, Anagale, Pseudictops, Anictops] }
+  literature: [lagomorph, leporid, ochotonid, pika, hare, rabbit, prolagid, palaeolagid, mimotonid, eurymylid, anagalid, pseudictopid]
 ferae2:
   # Ferae II (2026-12-18, overnight request "prepare the two volumes of the night"): the rest of Ferae outside Carnivoramorpha —
   # pangolins (Pholidota) and palaeanodonts (Pholidotamorpha), hyaenodonts and oxyaenids ("creodonts"), and the pantolestids
