@@ -1,0 +1,89 @@
+name: Phenacodaptes
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB places Apheliscidae in Macroscelidea; the cited Hyopsodontidae revision (1388234749) treats
+  apheliscids as small "condylarths", sometimes a subgroup of the hyopsodontids. Incertae sedis within Eutheria.
+authority: Jepsen 1930
+type_species: Phenacodaptes sabulosus
+type_species_note: The only valid species.
+summary: Phenacodaptes is an extinct genus of Apheliscidae from the Selandian–Thanetian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 60.9
+  last_ma: 56
+  early_interval: Selandian
+  late_interval: Thanetian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Phenacodaptes sabulosus
+  authority: (Jepsen 1930)
+  first_ma: 60.9
+  last_ma: 56
+  interval: Selandian–Thanetian
+  reference: original description
+formations:
+- formation: Fort Union
+  group: ''
+  members: [Atwell Gulch, Shotgun]
+  country: United States
+  regions: [Colorado, Montana, Wyoming]
+  interval: Tiffanian–Clarkforkian
+  occurrences: 11
+  ma: [56.0, 60.9]
+  id: fort-union-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Tiffanian–Clarkforkian
+  occurrences: 2
+  ma: [56.0, 60.9]
+  id:
+  - unnamed-fossil-hollow-united-states
+  - unnamed-rock-bench-quarry-united-states
+- formation: Lower Variegated Sequence
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Tiffanian–Clarkforkian
+  occurrences: 1
+  ma: [56.0, 60.9]
+  id: lower-variegated-sequence-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409/vector.svg
+  png: https://images.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409/raster/512x311.png
+  page: https://www.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409
+  attribution: Kai Caspar
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhynchocyon petersi
+  matched: Macroscelidea
+  genus_level: false
+sources:
+- kind: original
+  text: G. L. Jepsen. 1930. New Vertebrate Fossils from the Lower Eocene of the Bighorn Basin, Wyoming. Proceedings
+    of the American Philosophical Society 69(1):117-131
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Phenacodaptes (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phenacodaptes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

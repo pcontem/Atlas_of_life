@@ -1,0 +1,76 @@
+name: Heomys
+rank: genus
+parent: eurymylidae
+incertae_sedis: false
+placement_note: ''
+authority: Li 1977
+type_species: Heomys orientalis
+type_species_note: The only valid species.
+summary: Heomys is an extinct genus of Eurymylidae from the Danian–Selandian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 59.24
+  early_interval: Danian
+  late_interval: Selandian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Heomys orientalis
+  authority: Li 1977
+  first_ma: 61.66
+  last_ma: 59.24
+  interval: Selandian
+  reference: original description
+formations:
+- formation: Doumu
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Anhui]
+  interval: Middle Paleocene
+  occurrences: 1
+  ma: [59.24, 61.66]
+  id: doumu-china
+- formation: Wanghudun
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Anhui]
+  interval: Early Paleocene
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: wanghudun-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cd9faafb-7fd7-483a-94d0-67aaf9b43a41/vector.svg
+  png: https://images.phylopic.org/images/cd9faafb-7fd7-483a-94d0-67aaf9b43a41/raster/512x393.png
+  page: https://www.phylopic.org/images/cd9faafb-7fd7-483a-94d0-67aaf9b43a41
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Gomphos
+  matched: Glires
+  genus_level: false
+sources:
+- kind: original
+  text: C. Li. 1977. Paleocene eurymyloids (Anagalida, Mammalia) of Qianshan Anhui. Vertebrata PalAsiatica 15:103-118
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

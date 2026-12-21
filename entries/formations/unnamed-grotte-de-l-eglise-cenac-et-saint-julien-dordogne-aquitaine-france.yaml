@@ -6,7 +6,9 @@ country: France
 regions:
 - Alpes Maritimes
 - Aquitaine
+- Aquitaine Region
 - Auvergne
+- Auvergne Region
 - Auvergne-Rhône-Alps
 - Corse
 - Corsica
@@ -17,21 +19,23 @@ regions:
 - Languedoc-Roussillon
 - Languedoc-Roussillon Region
 - Lot
+- Midi-Pyrenees
 - Pas de Calais
 - Poitou-Charentes
 - Provence
+- Pyrénées-Orientales
 - Rhone-Alpes
 location:
   lat: 44.8
   lng: 1.2
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.774
   last_ma: 0.129
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: []
+environment: [cave]
 lithology: []
-pbdb_collections: ['49093']
+pbdb_collections: ['36757', '36758', '49093']
 includes: []
 summary: ''
 paleoenvironment: ''

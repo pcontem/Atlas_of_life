@@ -4,6 +4,63 @@
 
 
 
+
+# Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (2026-12-21)
+
+Done: atlas.yml runs 1–4 (census PBDB `Lagomorpha,Mimotonidae,Eurymylidae,Anagalidae,Pseudictopidae`, COL Lagomorpha,
+Wikipedia categories of `sources.yaml`; run 2 replaced the automatic categories, run 3 added the anagaloids and dropped the
+category Glires, which brought in rodents, parasites and viruses; run 4 added Decipomys, Eomylus, Hanomys and Kazygurtia,
+listed as eurymylids by the cited Eurymylidae revision but found by the census only in GBIF), 8 clade entries from the cited
+Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-21_glires1.json), 122 genus drafts from the data alone
+(12 living), PBDB junior synonyms to excluded.yaml. Rodentia (tree outline) now hangs from the volume clade Simplicidentata.
+Images, silhouettes and palaeo-positions come from media-fetch.yml; GBIF distribution of the living genera from gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Images were chosen automatically by draft_genera.py fill and are unreviewed: check them in the triage page.
+- Families not used as clades: Palaeolagidae (PBDB puts palaeolagines in Leporidae), Prolagidae (kept in Ochotonidae, as most
+  taxonomists do), Strenulagidae, Mimolagidae, Anagalidae and Pseudictopidae (no defining features in the cited revisions),
+  "Rhombomylidae".
+- Placement to check: Anagaloidea beside Glires in Euarchontoglires (inside or outside Glires?); the five mimolagids (Amar,
+  Anatolimys, Gomphos, Mimolagus, Mina) in Glires incertae sedis (Amar is a eurymylid in the cited Eurymylidae revision);
+  eight lagomorphs without a PBDB family and Aktashmys (Strenulagidae) in Lagomorpha incertae sedis.
+- Names: Mina is reported preoccupied (replacement name Chowa, 2026): check and rename. Cuniculus was kept out of excluded.yaml
+  although PBDB lists a lagomorph Cuniculus as a synonym of Oryctolagus: the name belongs to the pacas (a valid rodent genus).
+  Coelogenys (Illiger's name for the pacas, misfiled by PBDB under Leporidae) went to not_written.yaml for the rodent volumes;
+  Hare, Pika and Lagovirus (Wikipedia titles, not genera) too.
+- Doubtful, not collected: Asiaparamys (GBIF only, not in the cited Eurymylidae list), Erenlagus.
+- Living genera: Wikipedia articles under vernacular titles (rabbits, hares, pikas) were not used as genus sources; add them by
+  hand.
+
+# Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates (2026-12-21)
+
+Done: atlas.yml runs 1–3 (census PBDB `Arctocyonidae,Mesonychia,Triisodontidae,Periptychidae,Hyopsodontidae,Mioclaenidae,
+Apheliscidae,Louisinidae,Pleuraspidotheriidae,Dinocerata`, GBIF through the mesonychian and dinoceratan families, Wikipedia
+categories of `sources.yaml`; run 2 released the 44 genera that Afrotheria, Perissodactyla, Mammalia I and Euarchonta had
+parked in not_written.yaml for a later placental volume; run 3 moved the anagaloids to Glires I), 6 clade entries from the cited
+Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-21_placentalia1.json), 135 genus drafts from the data alone,
+42 PBDB junior synonyms to excluded.yaml. All genera are extinct. Images, silhouettes and palaeo-positions come from
+media-fetch.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Images were chosen automatically by draft_genera.py fill and are unreviewed: check them in the triage page (an 1886
+  restoration of Uintatherium was already removed, §4.4).
+- Families not used as clades (cited revisions: polyphyletic, paraphyletic or possibly a wastebasket): Arctocyonidae,
+  Triisodontidae, Hyopsodontidae (with "Mioclaenidae"), Apheliscidae, Louisinidae, Pleuraspidotheriidae, "Prodinoceratidae".
+  Their 82 genera sit in Eutheria incertae sedis, with the PBDB family in the placement note. The volume attaches to Eutheria
+  because the cited studies disagree on whether these lineages are placentals near the ungulates (Pan-Euungulata,
+  Laurasiatheria) or outside the crown; revisit with a recent phylogeny (Halliday et al. 2017; Solé et al. 2023).
+- Apheliscids and louisinids: PBDB puts them in Macroscelidea; the cited Hyopsodontidae revision keeps them with the
+  "condylarths". Decide with a recent analysis.
+- Validity (M1): Hyaenodictis (PBDB and GBIF synonym of Dissacus; revived by Solé et al. 2023); Anisonchanus, Carsioptychus,
+  Mondegodon and Shimenotherium come from Wikipedia only. Prothryptacodon (GBIF only) not collected.
+- Placement to check: Yuodon (PBDB Hyopsodontidae; listed with a query among the anagalids by Wikipedia); Probathyopsis
+  (Prodinoceratidae or Uintatheriidae); Shimenotherium and Wyolestes (mesonychians without family); Mondegodon
+  (intermediate between triisodontids and mesonychians).
+- Left out: the mixodectids (Mixodectes in the tree outline, Dracontolestes in not_written.yaml) are euarchontans in the cited
+  Mixodectidae revision and wait for a merge into the Euarchonta volume. Tingamarra stays in not_written.yaml.
+
 # Euarchonta — primates, plesiadapiforms, colugos and treeshrews (2026-12-18)
 
 Done: atlas.yml runs 1–4 (census PBDB `Primates,Plesiadapiformes,Dermoptera,Scandentia`, COL Primates, Dermoptera and Scandentia,

@@ -1,0 +1,77 @@
+name: Paranotolagus
+rank: genus
+parent: leporidae
+incertae_sedis: false
+placement_note: ''
+authority: Miller and Carranza-Castaneda 1982
+type_species: Paranotolagus complicatus
+type_species_note: The only valid species.
+summary: Paranotolagus is an extinct genus of Leporidae from the Zanclean–Calabrian of Mexico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 4.7
+  last_ma: 1.4
+  early_interval: Zanclean
+  late_interval: Calabrian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Paranotolagus complicatus
+  authority: Miller and Carranza-Castaneda 1982
+  first_ma: 4.7
+  last_ma: 1.4
+  interval: Zanclean–Calabrian
+  reference: original description
+formations:
+- formation: Rancho Viejo Beds
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Guanajuato]
+  interval: Blancan
+  occurrences: 2
+  ma: [1.4, 4.7]
+  id: rancho-viejo-beds-mexico
+- formation: Goleta
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Michoacan]
+  interval: Blancan
+  occurrences: 1
+  ma: [1.4, 4.7]
+  id: goleta-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/93d43a63-5ec2-436f-8cb4-80b6165f495d/vector.svg
+  png: https://images.phylopic.org/images/93d43a63-5ec2-436f-8cb4-80b6165f495d/raster/768x1024.png
+  page: https://www.phylopic.org/images/93d43a63-5ec2-436f-8cb4-80b6165f495d
+  attribution: Bongopete (photograph)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Nesolagus netscheri
+  matched: Leporidae
+  genus_level: false
+sources:
+- kind: original
+  text: W. E. Miller and O. Carranza-Castaneda. 1982. New Lagomorphs from the Pliocene of Central Mexico. Journal
+    of Vertebrate Paleontology 2(1):95-107
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paranotolagus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paranotolagus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

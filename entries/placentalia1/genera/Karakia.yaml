@@ -1,0 +1,73 @@
+name: Karakia
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: 'PBDB family Arctocyonidae, which the cited Arctocyonidae revision (1389242656) treats as polyphyletic:
+  an artificial grouping of extinct ungulates or of unrelated placentals possibly near pangolins, pantodonts and
+  periptychids. Incertae sedis within Eutheria.'
+authority: Thewissen et al. 2001
+type_species: Karakia longidens
+type_species_note: The only valid species.
+summary: Karakia is an extinct genus of Arctocyonidae from the Ypresian of Pakistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Karakia longidens
+  authority: Thewissen et al. 2001
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Mami Khel
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [North-West Frontier]
+  interval: Early Eocene
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: mami-khel-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/61e52048-57eb-45b9-92f3-b903044dee64/vector.svg
+  png: https://images.phylopic.org/images/61e52048-57eb-45b9-92f3-b903044dee64/raster/512x359.png
+  page: https://www.phylopic.org/images/61e52048-57eb-45b9-92f3-b903044dee64
+  attribution: Dmitry Bogdanov (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Arctocyon
+  matched: Arctocyonidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. G. M. Thewissen, E. M. Williams, and S.T. Hussain. 2001. Eocene mammal faunas from northern Indo-Pakistan.
+    Journal of Vertebrate Paleontology 21(2):347-366
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Karakia (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Karakia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Karakia”. English Wikipedia, revision 1299755023.
+  url: https://en.wikipedia.org/w/index.php?title=Karakia&oldid=1299755023
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

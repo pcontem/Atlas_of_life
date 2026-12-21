@@ -1,0 +1,77 @@
+name: Eurymylus
+rank: genus
+parent: eurymylidae
+incertae_sedis: false
+placement_note: ''
+authority: Matthew and Granger 1925
+type_species: Eurymylus laticeps
+type_species_note: The only valid species.
+summary: Eurymylus is an extinct genus of Eurymylidae from the Thanetian of Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 56
+  early_interval: Thanetian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Eurymylus laticeps
+  authority: Matthew and Granger 1925
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Khashat
+  group: ''
+  members: ['1']
+  country: Mongolia
+  regions: [Omngov]
+  interval: Late Paleocene
+  occurrences: 3
+  ma: [56.0, 59.24]
+  id: khashat-mongolia
+- formation: Naran Bulak
+  group: ''
+  members: [Naran]
+  country: Mongolia
+  regions: []
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: naran-bulak-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cd9faafb-7fd7-483a-94d0-67aaf9b43a41/vector.svg
+  png: https://images.phylopic.org/images/cd9faafb-7fd7-483a-94d0-67aaf9b43a41/raster/512x393.png
+  page: https://www.phylopic.org/images/cd9faafb-7fd7-483a-94d0-67aaf9b43a41
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Gomphos
+  matched: Glires
+  genus_level: false
+sources:
+- kind: original
+  text: W. D. Matthew and W. Granger. 1925. Fauna and correlation of the Gashato Formation of Mongolia. American
+    Museum Novitates 189:1-12
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eurymylus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eurymylus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
