@@ -1,0 +1,78 @@
+name: Plesieomys
+rank: genus
+parent: eomyidae
+incertae_sedis: false
+placement_note: ''
+authority: Qiu 2006
+type_species: Plesieomys mirabilis
+type_species_note: The only valid species.
+summary: Plesieomys is an extinct genus of Eomyidae from the Tortonian–Messinian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5.333
+  early_interval: Tortonian
+  late_interval: Messinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Plesieomys mirabilis
+  authority: Qiu 2006
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: original description
+formations:
+- formation: Shihuiba
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: shihuiba-china
+- formation: Xiaohe
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: xiaohe-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: 'Z. Qiu. 2006. Eomyids (Mammalia: Rodentia) from the Late Miocene Lufeng and Yuanmou hominoid localities,
+    Yunnan. Vertebrata PalAsiatica 44(4):307-319'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plesieomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plesieomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

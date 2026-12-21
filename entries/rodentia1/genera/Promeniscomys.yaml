@@ -1,0 +1,86 @@
+name: Promeniscomys
+rank: genus
+parent: aplodontiidae
+incertae_sedis: false
+placement_note: ''
+authority: Wang 1987
+type_species: Promeniscomys sinensis
+type_species_note: The only valid species.
+summary: Promeniscomys is an extinct genus of Aplodontiidae from the Rupelian–Chattian of China, Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 23.04
+  early_interval: Rupelian
+  late_interval: Chattian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Promeniscomys sinensis
+  authority: Wang 1987
+  first_ma: 33.9
+  last_ma: 23.04
+  interval: Rupelian–Chattian
+  reference: original description
+formations:
+- formation: Hsanda Gol
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Övörkhangai]
+  interval: Early Oligocene
+  occurrences: 5
+  ma: [27.3, 33.9]
+  id: hsanda-gol-mongolia
+- formation: Wulanbulage
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: wulanbulage-china
+- formation: Ulantatal
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: ulantatal-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df/vector.svg
+  png: https://images.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df/raster/512x270.png
+  page: https://www.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df
+  attribution: Daderot
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aplodontia rufa
+  matched: Aplodontiidae
+  genus_level: false
+sources:
+- kind: original
+  text: B. Wang. 1987. Discovery of Aplodontidae (Rodentia, Mammalia) from Middle Oligocene of Nei Mongol, China.
+    Vertebrata PalAsiatica 25(1):32-45
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Promeniscomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Promeniscomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

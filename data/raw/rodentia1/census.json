@@ -1,0 +1,5416 @@
+{
+ "volume": "rodentia1",
+ "clades": [
+  "Sciuridae",
+  "Gliridae",
+  "Aplodontiidae",
+  "Mylagaulidae",
+  "Castoridae",
+  "Geomyidae",
+  "Heteromyidae",
+  "Eomyidae",
+  "Heliscomyidae",
+  "Florentiamyidae",
+  "Eutypomyidae",
+  "Anomaluridae",
+  "Zenkerellidae",
+  "Pedetidae"
+ ],
+ "exclude": [],
+ "pbdb_base": "Sciuromorpha,Sciuridae,Gliridae,Aplodontiidae,Mylagaulidae,Castorimorpha,Castoridae,Geomyoidea,Eomyidae,Anomaluromorpha",
+ "date": "2026-12-21",
+ "since": 2023,
+ "wikipedia_config": {
+  "pbdb": "Sciuromorpha,Sciuridae,Gliridae,Aplodontiidae,Mylagaulidae,Castorimorpha,Castoridae,Geomyoidea,Eomyidae,Anomaluromorpha",
+  "wikipedia": {
+   "categories": [
+    "Sciuromorpha",
+    "Sciuridae",
+    "Squirrels",
+    "Prehistoric squirrels",
+    "Ground squirrels",
+    "Tree squirrels",
+    "Flying squirrels",
+    "Chipmunks",
+    "Marmots",
+    "Prairie dogs",
+    "Gliridae",
+    "Dormice",
+    "Prehistoric dormice",
+    "Aplodontiidae",
+    "Mountain beavers",
+    "Mylagaulidae",
+    "Castorimorpha",
+    "Castoridae",
+    "Beavers",
+    "Prehistoric beavers",
+    "Geomyoidea",
+    "Geomyidae",
+    "Pocket gophers",
+    "Heteromyidae",
+    "Kangaroo rats",
+    "Pocket mice",
+    "Eomyidae",
+    "Anomaluromorpha",
+    "Anomaluridae",
+    "Anomalures",
+    "Pedetidae",
+    "Springhares"
+   ],
+   "depth": 2,
+   "probe": [
+    "Sciurus",
+    "Tamias",
+    "Marmota",
+    "Cynomys",
+    "Spermophilus",
+    "Petaurista",
+    "Ratufa",
+    "Protosciurus",
+    "Douglassciurus",
+    "Glis",
+    "Muscardinus",
+    "Eliomys",
+    "Leithia",
+    "Aplodontia",
+    "Mylagaulus",
+    "Ceratogaulus",
+    "Castor",
+    "Castoroides",
+    "Trogontherium",
+    "Palaeocastor",
+    "Steneofiber",
+    "Thomomys",
+    "Geomys",
+    "Dipodomys",
+    "Perognathus",
+    "Eomys",
+    "Anomalurus",
+    "Zenkerella",
+    "Pedetes",
+    "Megapedetes"
+   ]
+  },
+  "literature": [
+   "sciurid",
+   "squirrel",
+   "glirid",
+   "dormouse",
+   "aplodontid",
+   "mylagaulid",
+   "castorid",
+   "beaver",
+   "geomyid",
+   "pocket gopher",
+   "heteromyid",
+   "eomyid",
+   "anomalurid",
+   "pedetid",
+   "springhare"
+  ],
+  "source": "data/census/sources.yaml"
+ },
+ "wikipedia_missing_categories": [
+  "Category:Prehistoric squirrels",
+  "Category:Prehistoric dormice",
+  "Category:Mountain beavers",
+  "Category:Mylagaulidae",
+  "Category:Geomyidae",
+  "Category:Kangaroo rats",
+  "Category:Pocket mice",
+  "Category:Eomyidae",
+  "Category:Springhares"
+ ],
+ "gbif_missing": [
+  "Zenkerellidae"
+ ],
+ "col_bases": [
+  "Sciuridae",
+  "Gliridae",
+  "Aplodontiidae",
+  "Castoridae",
+  "Geomyidae",
+  "Heteromyidae",
+  "Anomaluridae",
+  "Zenkerellidae",
+  "Pedetidae"
+ ],
+ "valid": {
+  "Adjidaumo": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Eomys Schlosser, 1884"
+   ],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Aeretes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Aeretes"
+  },
+  "Aeromys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Aeromys"
+  },
+  "Agnotocastor": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Agnotocastor"
+  },
+  "Aguafriamys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Albanensia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Aliveria": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Allomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Allotypomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eutypomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Alphagaulus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Altasciurus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Altomiramys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Alwoodia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Ameniscomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Ammospermophilus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Ammospermophilus"
+  },
+  "Anchitheriomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Anchitheriomys"
+  },
+  "Anomalurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anomaluridae",
+   "order": "Rodentia",
+   "wikipedia": "Anomalurus"
+  },
+  "Ansomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Anthracoglis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Apeomyoides": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": "Apeomyoides"
+  },
+  "Apeomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Apletotomeus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heliscomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Aplodontia": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Arctomyoides": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Argaleogaulus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Argouburus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anomaluridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Arikareeomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Armantomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Asiacastor": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Asianeomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Asiomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Asiomys"
+  },
+  "Atlantoxerus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Aulolithomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Aurimys": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": "Aurimys"
+  },
+  "Balantiomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Beaver": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Beaver"
+  },
+  "Belomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Belomys"
+  },
+  "Biswamoyopterus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Biswamoyopterus"
+  },
+  "Blackia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Boreofiber": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Brachygaulus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Bransatoglis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Bursagnathus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": "Bursagnathus"
+  },
+  "Butseloglis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Callosciurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Callosciurus"
+  },
+  "Callospermophilus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Callospermophilus"
+  },
+  "Campestrallomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Capacikala": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Capatanka": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Carbomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Caribeomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Castor": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Castor (genus)"
+  },
+  "Castoroides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Castoroides"
+  },
+  "Cedromus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Cedromus"
+  },
+  "Centimanomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Ceratogaulus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": "Ceratogaulus"
+  },
+  "Chaetocauda": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Chaetocauda"
+  },
+  "Chaetodipus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": "Chaetodipus"
+  },
+  "Chalicomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Chalicomys"
+  },
+  "Citellus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Spermophilus F.Cuvier, 1825"
+   ],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Comtia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Costepeiromys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Cratogeomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": "Cratogeomys"
+  },
+  "Cristadjidaumo": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Crucimys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Cupidinimus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Cupressimus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Cynomyoides": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Cynomys": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Dakotallomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Dikkomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Dipodomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": "Dipodomys"
+  },
+  "Dipoides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Dipoides"
+  },
+  "Diprionomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": "Diprionomys"
+  },
+  "Disallomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Douglassciurus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Downsimus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Dremomys": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Dryomimus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Dryomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Dryomys"
+  },
+  "Ecclesimus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Florentiamyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Eivissia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Eliomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Eliomys"
+  },
+  "Eliwourus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anomaluridae",
+   "order": "Rodentia",
+   "wikipedia": "Eliwourus"
+  },
+  "Eocastoroides": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Eodipodomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Eoglaucomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Eoglaucomys"
+  },
+  "Eogliravus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Eogliravus"
+  },
+  "Eomyodon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Eomyops": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Eomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": "Eomys"
+  },
+  "Eopetes": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Eopetes"
+  },
+  "Ephemeromys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Epigaulus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Epixerus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Estramomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Eucastor": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Eucastor"
+  },
+  "Euhapsis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Eupetaurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Eupetaurus"
+  },
+  "Euroxenomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Euroxenomys"
+  },
+  "Eutamias": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Eutamias"
+  },
+  "Eutypomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eutypomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Exilisciurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Exilisciurus"
+  },
+  "Fanimus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Florentiamyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Farangimys": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Rodentia",
+   "wikipedia": "Farangimys"
+  },
+  "Florentiamys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Florentiamyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Forsythia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Fossorcastor": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Funambulus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Funambulus"
+  },
+  "Funisciurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Galbreathia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Geomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": "Geomys"
+  },
+  "Glamys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Glaucomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Glaucomys"
+  },
+  "Gliravus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Glirudinus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Gliruloides": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Glirulus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Glirulus"
+  },
+  "Glirurus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Glirulus Thomas, 1906"
+   ],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Glis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Glis (genus)"
+  },
+  "Glyphotes": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Graphiurops": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Graphiurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Graphiurus"
+  },
+  "Griphomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Haplomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Harrymys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Heissigia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Heliosciurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Heliscomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heliscomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Hesperogaulus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Hesperopetes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Heteroeomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Heterogeomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": "Heterogeomys"
+  },
+  "Heteromyoxus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Heteromys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": "Heteromys"
+  },
+  "Heteroxerus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Hitonkala": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Florentiamyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Hydentomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Hylopetes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Hylopetes"
+  },
+  "Hyosciurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Hyosciurus"
+  },
+  "Hypnomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Hypnomys"
+  },
+  "Hystricops": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Ictidomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Ictidomys"
+  },
+  "Idiurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anomaluridae",
+   "order": "Rodentia",
+   "wikipedia": "Idiurus"
+  },
+  "Iomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Iomys"
+  },
+  "Irtyshogaulus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Janimus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eutypomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Japaneomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Japaneomys"
+  },
+  "Junggarisciurus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Junggarisciurus"
+  },
+  "Kansasimys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Keramidomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Kherem": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Kirkomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Florentiamyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Korthomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Kubwaxerus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Lagrivea": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Lagrivea"
+  },
+  "Lamugaulus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Lariscus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Lariscus"
+  },
+  "Leithia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Leithia"
+  },
+  "Leptodontomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Leptoromys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Ligerimys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Liodontia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Liomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Litoyoderimys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Lophallomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Lophiparamys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lophiparamys"
+  },
+  "Maltamys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Margaritamys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Marmot": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Marmot"
+  },
+  "Marmota": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Marmota"
+  },
+  "Megaheliscomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heliscomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Megapedetes": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Pedetidae",
+   "order": "Rodentia",
+   "wikipedia": "Megapedetes"
+  },
+  "Megapeomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Megascapheus": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Thomomys Wied-Neuwied, 1839"
+   ],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Menetes": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Meniscomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Mesogaulus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": "Mesogaulus"
+  },
+  "Metadjidaumo": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Metaliomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": "Metaliomys"
+  },
+  "Metanoiamys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Microdipodops": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": "Microdipodops"
+  },
+  "Microdipoides": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Microdyromys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Microeutypomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eutypomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Microsciurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Microsciurus"
+  },
+  "Microtheriomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Migmacastor": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Migmacastor"
+  },
+  "Miodyromys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Mioglis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Mioheteromys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Miopetaurista": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Miopetaurista"
+  },
+  "Miosciurus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Miospermophilus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Mojavemys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Monosaulax": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Monosaulax"
+  },
+  "Montanacastor": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Montanacastor"
+  },
+  "Montanamus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Mookomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Muscardinus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Muscardinus"
+  },
+  "Mylagaulodon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Mylagaulus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": "Mylagaulus"
+  },
+  "Myoglis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Myomimus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Myomimus"
+  },
+  "Myosciurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Namatomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Nannosciurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Neatocastor": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Nebraskocitellus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Nebraskocitellus"
+  },
+  "Nementchamys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anomaluridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Neoadjidaumo": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Neotamias": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Neotamias"
+  },
+  "Nerterogeomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Nievella": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Niglarodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": "Niglarodon"
+  },
+  "Ninamys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": "Ninamys"
+  },
+  "Nothodipoides": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Notocitellus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Notocitellus"
+  },
+  "Notogaulus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Nototamias": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Nototamias"
+  },
+  "Oligopetes": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": "Oligopetes"
+  },
+  "Oligosciurus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Oligospermophilus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Oligotheriomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Omboomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Oregonomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Orelladjidaumo": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Oromys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Zenkerellidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Oropyctis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Orthogeomys": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Otospermophilus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Otospermophilus"
+  },
+  "Paenemarmota": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Paenemarmota"
+  },
+  "Palaearctomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Palaeocastor": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Palaeocastor"
+  },
+  "Palaeomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Palaeosciurus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pappogeomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": "Pappogeomys"
+  },
+  "Paracitellus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Paradjidaumo": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Parageomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Geomys Rafinesque, 1817"
+   ],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Paraglirulus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Paraglis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Paraktioeomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Parallomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Paranamatomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Paranomalurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anomaluridae",
+   "order": "Rodentia",
+   "wikipedia": "Paranomalurus"
+  },
+  "Parapaenemarmota": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Parapedetes": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pedetidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Parapliosaccomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Paratamias": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Paratrogomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Paraxerus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Passaliscomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heliscomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pedetes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pedetidae",
+   "order": "Rodentia",
+   "wikipedia": "Pedetes"
+  },
+  "Pelycomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pentabuneomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Perasciuravus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Peridiomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Peridyromys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Perodipus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Dipodomys Gray, 1841"
+   ],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Perognathoides": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Perognathus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": "Perognathus"
+  },
+  "Petauria": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Petaurillus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Petaurillus"
+  },
+  "Petaurista": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Petaurista"
+  },
+  "Petauristodon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Petinomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Petinomys"
+  },
+  "Phelosaccomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Plesieomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Plesiodyromys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Plesiosciurus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Plesispermophilus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pleurolicus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pliogeomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pliopetaurista": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pliopetes": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pliosaccomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pliosciuropterus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Poliocitellus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pondaungimys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anomaluridae",
+   "order": "Rodentia",
+   "wikipedia": "Pondaungimys"
+  },
+  "Praearmantomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Priusaulax": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Proansomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Proapeomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Procastoroides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Procastoroides"
+  },
+  "Prodipodomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Prodipoides": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Prodryomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Progeomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Geomys Rafinesque, 1817"
+   ],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Proharrymys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Proheteromys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Promeniscomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Promylagaulus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Propalaeocastor": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Propalaeocastor"
+  },
+  "Prosciurillus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Prosciurillus"
+  },
+  "Prosciurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": "Prosciurus"
+  },
+  "Prospermophilus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Protadjidaumo": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Protansomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Prothomomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": "Prothomomys"
+  },
+  "Protosciurus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Protospermophilus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Protoxerus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Prozenkerella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Zenkerellidae",
+   "order": "Rodentia",
+   "wikipedia": "Prozenkerella"
+  },
+  "Pseudallomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pseudaplodon": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pseudodryomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pseudopalaeocastor": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pseudotheridomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Pterogaulus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": "Pterogaulus"
+  },
+  "Pteromys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Pteromys"
+  },
+  "Pteromyscus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Pteromyscus"
+  },
+  "Ramys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Ratufa": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Reynoldsomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Rheithrosciurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Rhinosciurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Rhizospalax": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhizospalax"
+  },
+  "Rhodanomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Ritteneria": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Romanocastor": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Rubrisciurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Rudiomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Rusingapedetes": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Pedetidae",
+   "order": "Rodentia",
+   "wikipedia": "Rusingapedetes"
+  },
+  "Sanctimus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Florentiamyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Schizodontomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Schizogliravus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Sciurillus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Sciurion": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Sciurodon": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Sciuropterus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Pteromys G.Cuvier, 1800"
+   ],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Sciurotamias": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Sciurotamias"
+  },
+  "Sciurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Sciurus"
+  },
+  "Selevinia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Selevinia"
+  },
+  "Seorsumuscardinus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": "Seorsumuscardinus"
+  },
+  "Sewelleladon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Shazurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anomaluridae",
+   "order": "Rodentia",
+   "wikipedia": "Shazurus"
+  },
+  "Similisciurus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Simpligaulus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": "Simpligaulus"
+  },
+  "Sinocastor": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Spermophilinus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Spermophilinus"
+  },
+  "Spermophilopsis": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Spermophilus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Spermophilus"
+  },
+  "Spurimus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Steneofiber": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Steneofiber"
+  },
+  "Stertomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Storchipedetes": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Storchipedetes"
+  },
+  "Stratimus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Suevoglis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Sundasciurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Sundasciurus"
+  },
+  "Symplokeomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Syntheosciurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Tamias": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Tamias"
+  },
+  "Tamiasciurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Tamiops": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Tamiops"
+  },
+  "Tardontia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Temperocastor": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Tempestia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Tenuiglis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Thomomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": "Thomomys"
+  },
+  "Trigonomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aplodontiidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Trigontherium": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Trilaccogaulus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Trogomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteromyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Trogontherium": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Trogontherium"
+  },
+  "Trogopterus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Trogopterus"
+  },
+  "Tschalimys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Tylionomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heliscomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Tyrrhenoglis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Umbogaulus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mylagaulidae",
+   "order": "Rodentia",
+   "wikipedia": "Umbogaulus"
+  },
+  "Urocitellus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Urocitellus"
+  },
+  "Vasseuromys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Viejadjidaumo": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Vulcanisciurus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Xerospermophilus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": "Xerospermophilus"
+  },
+  "Xerus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Yoderimys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Youngofiber": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": "Youngofiber"
+  },
+  "Yuneomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Zamolxifiber": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Castoridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Zemiodontomys": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Zenkerella": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Zenkerellidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Zophoapeomys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Zygogeomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": "Zygogeomys"
+  },
+  "Diplolophus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Geomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Floresomys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Florentiamyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Jimomys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Florentiamyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Kabirmys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anomaluridae",
+   "order": "Rodentia",
+   "wikipedia": "Kabirmys"
+  },
+  "Moissenetia": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Simplomys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gliridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Texomys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Florentiamyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Zetamys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Geosciurus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sciuridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  }
+ },
+ "doubtful": {
+  "Alezichnos": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Mylagaulidae",
+   "authority": "Gobetz, 2006",
+   "gbif_key": 9444335
+  },
+  "Daimonelix": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Castoridae",
+   "authority": "Barbour, 1892",
+   "gbif_key": 3240579
+  },
+  "Diplolophus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Geomyidae",
+   "authority": "Troxell, 1923",
+   "gbif_key": 4827872
+  },
+  "Drenwmys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Sciuridae",
+   "authority": "",
+   "gbif_key": 12202131
+  },
+  "Entoptychus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Geomyidae",
+   "authority": "Cope, 1878",
+   "gbif_key": 4827889
+  },
+  "Floresomys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Florentiamyidae",
+   "authority": "Fries, Hibbard & Dunkle, 1955",
+   "gbif_key": 3240705
+  },
+  "Glaucomas": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Sciuridae",
+   "authority": "",
+   "gbif_key": 12174111
+  },
+  "Gregorymys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Geomyidae",
+   "authority": "Wood, 1936",
+   "gbif_key": 4827849
+  },
+  "Jimomys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Florentiamyidae",
+   "authority": "Wahlert, 1976",
+   "gbif_key": 4829428
+  },
+  "Kabirmys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anomaluridae",
+   "authority": "Sallam, Seiffert, Simons & Brindley, 2010",
+   "gbif_key": 8443802
+  },
+  "Lignimus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Geomyidae",
+   "authority": "Storer, 1970",
+   "gbif_key": 4827857
+  },
+  "Mattimys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Eutypomyidae",
+   "authority": "Korth, 1984",
+   "gbif_key": 4829447
+  },
+  "Moissenetia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Gliridae",
+   "authority": "Hugueney & Adrover, 1995",
+   "gbif_key": 4827813
+  },
+  "Notosciurus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Sciuridae",
+   "authority": "Allen, 1914",
+   "gbif_key": 4830224
+  },
+  "Penognathus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Heteromyidae",
+   "authority": "",
+   "gbif_key": 11559350
+  },
+  "Sabara": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Sciuridae",
+   "authority": "Viriot, Peláez-Campomanes, Vignaud, Andossa, Makaye & Brunet, 2011",
+   "gbif_key": 9204943
+  },
+  "Simplomys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Gliridae",
+   "authority": "García-Paredes, 2009",
+   "gbif_key": 9397795
+  },
+  "Tenudomys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Geomyidae",
+   "authority": "Rensberger, 1973",
+   "gbif_key": 4827870
+  },
+  "Texomys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Florentiamyidae",
+   "authority": "Slaughter, 1981",
+   "gbif_key": 4829435
+  },
+  "Zetamys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Eomyidae",
+   "authority": "L.D.Martin, 1974",
+   "gbif_key": 4829370
+  },
+  "Ziamys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Geomyidae",
+   "authority": "Gawne, 1975",
+   "gbif_key": 4827842
+  }
+ },
+ "rejected": {
+  "Abromys": "GBIF: synonym of Perognathus Wied-Neuwied, 1839",
+  "Actomys": "GBIF: synonym of Marmota Blumenbach, 1779",
+  "Adjidaumus": "GBIF: synonym of Eomys Schlosser, 1884",
+  "Aeosciurus": "GBIF: synonym of Ratufa Gray, 1867",
+  "Aepyosciurus": "GBIF: doubtful",
+  "Aethoglis": "GBIF: synonym of Graphiurus Smuts, 1832",
+  "Aethosciurus": "GBIF: synonym of Paraxerus Forsyth Major, 1893",
+  "Aethurus": "GBIF: synonym of Zenkerella Matschie, 1898",
+  "Afrodryomys": "PBDB: subjective synonym of Dryomys; GBIF: synonym of Dryomys Thomas, 1906",
+  "Akmaiomys": "GBIF: synonym of Proheteromys Wood, 1933",
+  "Aletesciurus": "GBIF: synonym of Sundasciurus Moore, 1958",
+  "Allosciurus": "GBIF: synonym of Protoxerus Forsyth Major, 1893",
+  "Amblycastor": "PBDB: subjective synonym of Anchitheriomys; GBIF: synonym of Anchitheriomys Roger, 1898",
+  "Amphidyromys": "PBDB: subjective synonym of Glirulus; GBIF: synonym of Glirulus Thomas, 1906",
+  "Anisonyx": "PBDB: replaced by Urocitellus; GBIF: synonym of Urocitellus Obolenskij, 1927",
+  "Anomalurella": "GBIF: synonym of Anomalurus Waterhouse, 1843",
+  "Anomalurodon": "GBIF: synonym of Anomalurus Waterhouse, 1843",
+  "Anomalurops": "GBIF: synonym of Anomalurus Waterhouse, 1843",
+  "Aphrontis": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Aploudontia": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Apludontia": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Apluodontia": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Araeosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Aragoxerus": "GBIF: doubtful",
+  "Arctomis": "GBIF: synonym of Marmota Blumenbach, 1779",
+  "Arctomys": "PBDB: subjective synonym of Marmota; GBIF: synonym of Cynomys Rafinesque, 1817",
+  "Arctomyx": "GBIF: synonym of Marmota Blumenbach, 1779",
+  "Aretomys": "GBIF: synonym of Marmota Blumenbach, 1779",
+  "Arictomys": "GBIF: synonym of Marmota Blumenbach, 1779",
+  "Aroaethrus": "GBIF: synonym of Anomalurus Waterhouse, 1843",
+  "Ascomys": "GBIF: synonym of Geomys Rafinesque, 1817",
+  "Asteneofiber": "PBDB: subjective synonym of Propalaeocastor",
+  "Aulacodon": "GBIF: synonym of Castor Linnaeus, 1758",
+  "Baginia": "GBIF: synonym of Callosciurus Gray, 1867",
+  "Baiosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Bifa": "GBIF: synonym of Eliomys Wagner, 1840",
+  "Brachymys": "GBIF: doubtful",
+  "Branssatoglis": "GBIF: synonym of Bransatoglis Hugueney, 1967",
+  "Burosor": "PBDB: subjective synonym of Castoroides",
+  "Burtognathus": "GBIF: synonym of Chaetodipus Merriam, 1889",
+  "Caenomys": "GBIF: doubtful",
+  "Calosciurus": "GBIF: synonym of Callosciurus Gray, 1867",
+  "Chacetodipus": "GBIF: doubtful",
+  "Chaibulakomys": "GBIF: doubtful",
+  "Chloromys": "GBIF: doubtful",
+  "Citillus": "GBIF: synonym of Spermophilus F.Cuvier, 1825",
+  "Claviglis": "GBIF: synonym of Graphiurus Smuts, 1832",
+  "Collosciurus": "GBIF: synonym of Callosciurus Gray, 1867",
+  "Colobates": "GBIF: synonym of Spermophilus F.Cuvier, 1825",
+  "Colobotis": "GBIF: synonym of Spermophilus F.Cuvier, 1825",
+  "Comancheomys": "PBDB: subjective synonym of Kansasimys; GBIF: doubtful",
+  "Conodontes": "PBDB: subjective synonym of Trogontherium; GBIF: synonym of Trogontherium Fischer de Waldheim, 1809",
+  "Conodus": "GBIF: synonym of Trogontherium Fischer de Waldheim, 1809",
+  "Craterogeomys": "GBIF: synonym of Cratogeomys Merriam, 1895",
+  "Cricetodipus": "PBDB: subjective synonym of Perognathus; GBIF: synonym of Perognathus Maximillian, 1839",
+  "Cryptopterus": "PBDB: subjective synonym of Miopetaurista",
+  "Cynomis": "GBIF: synonym of Cynomys Rafinesque, 1817",
+  "Cynomomus": "GBIF: synonym of Cynomys Rafinesque, 1817",
+  "Daemonelix": "GBIF: synonym of Daimonelix Barbour, 1892",
+  "Daimonhelix": "GBIF: synonym of Daimonelix Barbour, 1892",
+  "Decticus": "GBIF: synonym of Eomys Schlosser, 1884",
+  "Diplostoma": "GBIF: synonym of Geomys Rafinesque, 1817",
+  "Dipodoides": "GBIF: synonym of Dipoides Jaeger, 1835",
+  "Dipodops": "GBIF: synonym of Dipodomys Gray, 1841",
+  "Douglassia": "PBDB: subjective synonym of Douglassciurus",
+  "Dynomys": "GBIF: synonym of Cynomys Rafinesque, 1817",
+  "Dyromys": "GBIF: synonym of Dryomys Thomas, 1906",
+  "Ebromys": "PBDB: subjective synonym of Vasseuromys",
+  "Echinosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Elius": "GBIF: synonym of Dryomys Thomas, 1906",
+  "Endoptychus": "GBIF: synonym of Entoptychus Cope, 1878",
+  "Eochaetodipus": "GBIF: doubtful",
+  "Eomuscardinus": "PBDB: subjective synonym of Muscardinus; GBIF: synonym of Muscardinus Kaup, 1829",
+  "Eomyidarum": "GBIF: doubtful",
+  "Eosciurus": "GBIF: synonym of Ratufa Gray, 1867",
+  "Erythosciurus": "GBIF: synonym of Callosciurus Gray, 1867",
+  "Erythrosciurus": "GBIF: synonym of Callosciurus Gray, 1867",
+  "Etadonomys": "PBDB: subjective synonym of Prodipodomys",
+  "Euxerus": "GBIF: doubtful",
+  "Farunculus": "GBIF: synonym of Funambulus Lesson, 1835",
+  "Fiber": "GBIF: synonym of Castor Linnaeus, 1758",
+  "Freudenthalia": "GBIF: doubtful",
+  "Funanbulus": "GBIF: synonym of Funambulus Lesson, 1835",
+  "Geosciurus": "GBIF: doubtful",
+  "Gerbua": "GBIF: synonym of Pedetes Illiger, 1811",
+  "Getuloxerus": "PBDB: replaced by Atlantoxerus; GBIF: doubtful",
+  "Gliridarum": "GBIF: doubtful",
+  "Gliriscus": "GBIF: synonym of Graphiurus Smuts, 1832",
+  "Grangerimus": "PBDB: subjective synonym of Pleurolicus; GBIF: synonym of Pleurolicus Cope, 1878",
+  "Graphidurus": "GBIF: synonym of Graphiurus Smuts, 1832",
+  "Graphiglis": "GBIF: doubtful",
+  "Graphyurus": "GBIF: synonym of Graphiurus Smuts, 1832",
+  "Guerlinguetus": "GBIF: doubtful",
+  "Gygogeomys": "GBIF: synonym of Zygogeomys Merriam, 1895",
+  "Hadrosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Haplodon": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Haplodontia": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Haplodus": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Haploodon": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Haploodus": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Haploudon": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Haploudontia": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Haploudus": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Hapludon": "GBIF: synonym of Aplodontia Richardson, 1829",
+  "Helamis": "GBIF: synonym of Pedetes Illiger, 1811",
+  "Helamys": "GBIF: synonym of Pedetes Illiger, 1811",
+  "Helomys": "GBIF: synonym of Pedetes Illiger, 1811",
+  "Hesperosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Hessonoglyphotes": "GBIF: synonym of Callosciurus Gray, 1867",
+  "Heterosciurus": "GBIF: synonym of Callosciurus Gray, 1867",
+  "Histriosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Horatiomys": "PBDB: subjective synonym of Dikkomys",
+  "Hylopetodon": "GBIF: doubtful",
+  "Lagomys": "PBDB: subjective synonym of Marmota; GBIF: synonym of Marmota Blumenbach, 1779",
+  "Lagotis": "GBIF: doubtful",
+  "Laria": "GBIF: synonym of Lariscus Thomas & Wroughton, 1909",
+  "Lartetidion": "GBIF: synonym of Myoglis Baudelot, 1966",
+  "Leptosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Leucocrossuromys": "GBIF: synonym of Cynomys Rafinesque, 1817",
+  "Lipura": "PBDB: subjective synonym of Marmota; GBIF: synonym of Marmota Blumenbach, 1779",
+  "Macroadjidaumo": "GBIF: synonym of Paradjidaumo Burke, 1934",
+  "Macrocolus": "GBIF: synonym of Dipodomys Gray, 1841",
+  "Macrogeomys": "GBIF: synonym of Orthogeomys Merriam, 1895",
+  "Macroschus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Macroxus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Macroxys": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Mamcastorus": "GBIF: synonym of Castor Linnaeus, 1758",
+  "Mamcynomiscus": "GBIF: synonym of Cynomys Rafinesque, 1817",
+  "Mamgeomyscus": "GBIF: synonym of Geomys Rafinesque, 1817",
+  "Marmotops": "PBDB: subjective synonym of Marmota; GBIF: synonym of Marmota Blumenbach, 1779",
+  "Meinia": "GBIF: doubtful",
+  "Meinipterus": "GBIF: synonym of Miopetaurista Kretzoi, 1962",
+  "Mesosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Meteomys": "GBIF: doubtful",
+  "Micromys": "GBIF: synonym of Brachymys Meyer, 1847",
+  "Miniglis": "GBIF: doubtful",
+  "Mioperognathus": "GBIF: doubtful",
+  "Miotheriomys": "GBIF: doubtful",
+  "Monax": "PBDB: subjective synonym of Cynomys; GBIF: synonym of Cynomys Rafinesque, 1817",
+  "Montisciurus": "GBIF: synonym of Paraxerus Forsyth Major, 1893",
+  "Muscardinulus": "PBDB: subjective synonym of Glirudinus",
+  "Myolidus": "PBDB: subjective synonym of Microdyromys; GBIF: doubtful",
+  "Myorus": "GBIF: synonym of Glis Brisson, 1762",
+  "Myoxus": "PBDB: objective synonym of Myoxus (Glis); GBIF: synonym of Glis Brisson, 1762",
+  "Myoxys": "GBIF: synonym of Glis Brisson, 1762",
+  "Myrsilus": "GBIF: synonym of Protoxerus Forsyth Major, 1893",
+  "Nannasfiber": "PBDB: subjective synonym of Pseudopalaeocastor; GBIF: synonym of Pseudopalaeocastor Martin, 1987",
+  "Neopetes": "GBIF: doubtful",
+  "Neosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Neterogeomys": "GBIF: synonym of Geomys Rafinesque, 1817",
+  "Oldrichpedetes": "GBIF: doubtful",
+  "Oligodyromys": "PBDB: subjective synonym of Bransatoglis",
+  "Olisthomys": "GBIF: synonym of Petinomys Thomas, 1908",
+  "Oreosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Oriensciurus": "GBIF: doubtful",
+  "Otaviglis": "GBIF: doubtful",
+  "Otognosis": "GBIF: synonym of Perognathus Wied-Neuwied, 1839",
+  "Otosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Palmista": "GBIF: synonym of Funambulus Lesson, 1835",
+  "Paradipoides": "PBDB: subjective synonym of Dipoides; GBIF: doubtful",
+  "Paralariscus": "GBIF: synonym of Lariscus Thomas & Wroughton, 1909",
+  "Paransomys": "GBIF: doubtful",
+  "Parapetaurista": "GBIF: doubtful",
+  "Parasciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Pedestes": "GBIF: synonym of Pedetes Illiger, 1811",
+  "Pentaglis": "PBDB: subjective synonym of Muscardinus; GBIF: synonym of Muscardinus Kaup, 1829",
+  "Petauristus": "GBIF: synonym of Petaurista Link, 1795",
+  "Petromarmota": "GBIF: synonym of Marmota Blumenbach, 1779",
+  "Philistomys": "PBDB: subjective synonym of Myomimus; GBIF: synonym of Myomimus Ognev, 1924",
+  "Platygeomys": "PBDB: subjective synonym of Cratogeomys; GBIF: synonym of Cratogeomys Merriam, 1895",
+  "Plesiothomomys": "GBIF: synonym of Thomomys Wied-Neuwied, 1839",
+  "Plioselevinia": "GBIF: doubtful",
+  "Prasadsciurus": "GBIF: synonym of Funambulus Lesson, 1835",
+  "Propedetes": "GBIF: doubtful",
+  "Protogaulus": "PBDB: subjective synonym of Meniscomys",
+  "Pseudadjidaumo": "PBDB: subjective synonym of Leptodontomys; GBIF: doubtful",
+  "Pseudostoma": "GBIF: synonym of Geomys Rafinesque, 1817",
+  "Pseudotoma": "GBIF: synonym of Geomys Rafinesque, 1817",
+  "Ptermoys": "GBIF: synonym of Pteromys G.Cuvier, 1800",
+  "Pteromijs": "GBIF: synonym of Pteromys G.Cuvier, 1800",
+  "Quercomys": "PBDB: subjective synonym of Armantomys",
+  "Rhithrosciurus": "GBIF: synonym of Rheithrosciurus Gray, 1867",
+  "Ronquillomys": "PBDB: subjective synonym of Kansasimys; GBIF: doubtful",
+  "Rukaia": "GBIF: synonym of Ratufa Gray, 1867",
+  "Rupestes": "GBIF: synonym of Sciurotamias Miller, 1901",
+  "Saccomys": "GBIF: synonym of Heteromys Desmarest, 1817",
+  "Saccophilus": "GBIF: synonym of Geomys Rafinesque, 1817",
+  "Saccophorus": "GBIF: synonym of Geomys Rafinesque, 1817",
+  "Sacomys": "GBIF: synonym of Heteromys Desmarest, 1817",
+  "Salevinia": "GBIF: synonym of Selevinia Belosludov & Bazhanov, 1939",
+  "Sarybulakia": "GBIF: doubtful",
+  "Schreuderia": "GBIF: doubtful",
+  "Sciuras": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Sciurophera": "GBIF: synonym of Pteromys G.Cuvier, 1800",
+  "Sciuroptera": "GBIF: synonym of Pteromys G.Cuvier, 1800",
+  "Sciurur": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Shuanggouia": "GBIF: doubtful",
+  "Sigmogomphius": "PBDB: subjective synonym of Eucastor",
+  "Simosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Sinomylagaulus": "GBIF: synonym of Tschalimys Shevyreva, 1971",
+  "Sinotamias": "GBIF: doubtful",
+  "Spermatophilus": "GBIF: synonym of Spermophilus F.Cuvier, 1825",
+  "Stereodectes": "PBDB: subjective synonym of Marmota",
+  "Syphyriomys": "GBIF: synonym of Heliscomys Cope, 1873",
+  "Szechenyia": "PBDB: subjective synonym of Vasseuromys; GBIF: doubtful",
+  "Tamia": "GBIF: synonym of Tamias Illiger, 1811",
+  "Tamiodes": "GBIF: synonym of Funambulus Lesson, 1835",
+  "Tamiscus": "GBIF: synonym of Paraxerus Forsyth Major, 1893",
+  "Tamius": "GBIF: synonym of Tamias Illiger, 1811",
+  "Tenes": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Tomeutes": "GBIF: synonym of Callosciurus Gray, 1867",
+  "Tomomys": "GBIF: synonym of Thomomys Wied-Neuwied, 1839",
+  "Trogotherium": "GBIF: synonym of Trogontherium Fischer de Waldheim, 1809",
+  "Trongotherium": "GBIF: synonym of Trogontherium Fischer de Waldheim, 1809",
+  "Urosciurus": "GBIF: synonym of Sciurus Linnaeus, 1758",
+  "Xylomys": "GBIF: synonym of Heteromys Desmarest, 1817",
+  "Zaisaneomys": "GBIF: doubtful",
+  "Zebua": "GBIF: synonym of Pedetes Illiger, 1811",
+  "Zetis": "GBIF: synonym of Dremomys Heude, 1898",
+  "Zygogeonys": "GBIF: synonym of Zygogeomys Merriam, 1895"
+ },
+ "other_volume": {
+  "Dakotamys": "mammalia1",
+  "Otocolobus": "carnivora"
+ },
+ "leads": [
+  {
+   "name": "Anoplura",
+   "title": "A new genus and new species of sucking louse (Phthiraptera: Anoplura: Enderleinellidae) from the particoloured flying squirrel (Hylopetes alboniger) in Laos, and an updated identification key to enderleinellid genera",
+   "doi": "10.11646/zootaxa.5405.4.4",
+   "year": 2024,
+   "journal": "Zootaxa",
+   "via": "europepmc",
+   "term": "squirrel"
+  }
+ ]
+}

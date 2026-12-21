@@ -1,0 +1,121 @@
+name: Pelycomys
+rank: genus
+parent: aplodontiidae
+incertae_sedis: false
+placement_note: ''
+authority: Galbreath 1953
+type_species: ''
+type_species_note: ''
+summary: Pelycomys is an extinct genus of Aplodontiidae from the Priabonian–Rupelian of United States with 3 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37
+  last_ma: 29.5
+  early_interval: Priabonian
+  late_interval: Rupelian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Pelycomys brulanus
+  authority: Korth 1986
+  first_ma: 37
+  last_ma: 31.8
+  interval: Priabonian–Rupelian
+  reference: ''
+- name: Pelycomys placidus
+  authority: Galbreath 1953
+  first_ma: 33.9
+  last_ma: 31.8
+  interval: Rupelian
+  reference: ''
+- name: Pelycomys rugosus
+  authority: Galbreath 1953
+  first_ma: 37
+  last_ma: 33.9
+  interval: Priabonian
+  reference: ''
+formations:
+- formation: Brule
+  group: White River
+  members: [Cedar Creek, Orella D, lower Orella]
+  country: United States
+  regions: [Colorado, Nebraska]
+  interval: Orellan
+  occurrences: 4
+  ma: [31.8, 33.9]
+  id: brule-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota, Wyoming]
+  interval: Orellan–Whitneyan
+  occurrences: 4
+  ma: [29.5, 33.9]
+  id:
+  - slim-buttes-united-states
+  - unnamed-blue-ash-local-fauna-united-states
+  - unnamed-casey-united-states
+  - unnamed-cedar-ridge-united-states
+- formation: White River
+  group: ''
+  members: [Horsetail Creek]
+  country: United States
+  regions: [Colorado]
+  interval: Chadronian
+  occurrences: 2
+  ma: [33.9, 37.0]
+  id: white-river-united-states
+- formation: Florissant
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Late Chadronian
+  occurrences: 2
+  ma: [33.9, 37.0]
+  id: florissant-united-states
+- formation: Chadron
+  group: ''
+  members: [Big Cottonwood Creek]
+  country: United States
+  regions: [Nebraska]
+  interval: Late Chadronian–Orellan
+  occurrences: 1
+  ma: [31.8, 37.0]
+  id: chadron-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df/vector.svg
+  png: https://images.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df/raster/512x270.png
+  page: https://www.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df
+  attribution: Daderot
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aplodontia rufa
+  matched: Aplodontiidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. C. Galbreath. 1953. A contribution to the Tertiary geology and paleontology of northeastern Colorado.
+    University of Kansas Paleontological Contributions Vertebrata 4:1-120
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pelycomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pelycomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

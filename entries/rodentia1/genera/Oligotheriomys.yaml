@@ -1,0 +1,99 @@
+name: Oligotheriomys
+rank: genus
+parent: castoridae
+incertae_sedis: false
+placement_note: ''
+authority: Korth 1998
+type_species: ''
+type_species_note: ''
+summary: Oligotheriomys is an extinct genus of Castoridae from the Rupelian–Serravallian of Canada, United States
+  with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 11.63
+  early_interval: Rupelian
+  late_interval: Serravallian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Oligotheriomys magnus
+  authority: (Wood 1937)
+  first_ma: 33.9
+  last_ma: 31.8
+  interval: Rupelian
+  reference: ''
+- name: Oligotheriomys primus
+  authority: Korth 1998
+  first_ma: 33.9
+  last_ma: 31.8
+  interval: Rupelian
+  reference: ''
+- name: Oligotheriomys senrudi
+  authority: (Wood 2nd 1945)
+  first_ma: 15.98
+  last_ma: 11.63
+  interval: Langhian–Serravallian
+  reference: ''
+formations:
+- formation: Brule
+  group: ''
+  members: [Scenic, lower]
+  country: United States
+  regions: [North Dakota, South Dakota]
+  interval: Orellan
+  occurrences: 3
+  ma: [31.8, 33.9]
+  id: brule-united-states
+- formation: Cypress Hills
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Orellan
+  occurrences: 1
+  ma: [31.8, 33.9]
+  id: cypress-hills-canada
+- formation: Arikaree
+  group: ''
+  members: []
+  country: United States
+  regions: [Montana]
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: arikaree-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0b9b783b-b537-4fa6-b387-a9ca2d3f7a12/vector.svg
+  png: https://images.phylopic.org/images/0b9b783b-b537-4fa6-b387-a9ca2d3f7a12/raster/512x160.png
+  page: https://www.phylopic.org/images/0b9b783b-b537-4fa6-b387-a9ca2d3f7a12
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Castor fiber
+  matched: Castoridae
+  genus_level: false
+sources:
+- kind: original
+  text: W. W. Korth. 1998. A new beaver (Rodentia, Castoridae) from the Orellan (Oligocene) of North Dakota. Paludicola
+    1(4):127-131
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oligotheriomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oligotheriomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

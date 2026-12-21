@@ -12,6 +12,7 @@ regions:
 - Centre
 - Corse
 - Corsica
+- Cote d'Or
 - Gers
 - Haute-Garonne
 - Haute-Pyrenees
@@ -19,6 +20,7 @@ regions:
 - Laguedoc-Roussillon Region
 - Languedoc Roussillon Region
 - Languedoc-Roussillon Region
+- Limousin region
 - Lot
 - Maine-et-Loire
 - Midi-Pyrenees
@@ -28,17 +30,19 @@ regions:
 - Provence
 - Pyrénées-Orientales
 - Region Centre
+- Rhone-Alpes
+- Roussillon
 location:
-  lat: 42.781
-  lng: 2.805
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 42.75
+  lng: 2.817
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 5.333
   last_ma: 2.245
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill, terrestrial indet.]
+environment: [karst indet., fissure fill, marine indet., terrestrial indet.]
 lithology: [claystone, not reported]
-pbdb_collections: ['37049', '231014']
+pbdb_collections: ['32109', '32110', '32112', '36104', '37049', '231014']
 includes: []
 summary: ''
 paleoenvironment: ''

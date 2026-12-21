@@ -1,0 +1,81 @@
+name: Petauria
+rank: genus
+parent: sciuridae
+incertae_sedis: false
+placement_note: ''
+authority: Dehm 1962
+type_species: Petauria helleri
+type_species_note: The only valid species.
+summary: Petauria is an extinct genus of Sciuridae from the Gelasian–Late Pleistocene of Germany, Poland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 2.58
+  last_ma: 0.0117
+  early_interval: Gelasian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Petauria helleri
+  authority: Dehm 1962
+  first_ma: 0.774
+  last_ma: 0.129
+  interval: Chibanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Wuerttemberg, Bayern, Sachsen-Anhalt]
+  interval: Middle Pleistocene
+  occurrences: 3
+  ma: [0.129, 0.774]
+  id:
+  - unnamed-husarenhof-4-bei-bietigheim-germany
+  - unnamed-schernfeld-fissure-filling-germany
+  - unnamed-voigtstedt-bei-sangerhausen-unteren-kiesen-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Pleistocene
+  occurrences: 1
+  ma: [0.0117, 2.58]
+  id: unnamed-kozi-grzbiet-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
+  png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
+  page: https://www.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f
+  attribution: Joseph Smit
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Sciurillus pusillus
+  matched: Sciuridae
+  genus_level: false
+sources:
+- kind: original
+  text: R. Dehm. 1962. Altpleistocäne Säuger von Schernfeld bei Eichstätt in Bayern. Mitteilungen der Bayerischen
+    Staatssammlung für Paläontologie und historische Geologie 2:17-61
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Petauria (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Petauria
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

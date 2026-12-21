@@ -3,18 +3,26 @@ name: Unnamed beds, Goldinger Tobel 1, Eschenbach, Sankt Gallen
 rank: formation
 group: Upper Freshwater Molasse
 country: Switzerland
-regions: [Aargau, Baselland, Canton Solothurn, Sankt Gallen, Schaffhausen, Thurgau, Zürich]
+regions:
+- Aargau
+- Baselland
+- Canton Solothurn
+- Sankt Gallen
+- Schaffhausen
+- Solothurn
+- Thurgau
+- Zürich
 location:
-  lat: 47.27
-  lng: 9.005
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 47.25
+  lng: 8.983
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 20.0
-  last_ma: 16.9
+  last_ma: 15.98
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., coarse channel fill, fluvial-lacustrine indet.]
-lithology: [sandstone, marl]
-pbdb_collections: ['46215', '46280', '46282', '46283']
+environment: [fluvial-lacustrine indet., terrestrial indet., coarse channel fill]
+lithology: [marl, sandstone]
+pbdb_collections: ['46214', '46215', '46216', '46280', '46281', '46282', '46283']
 includes: []
 summary: ''
 paleoenvironment: ''

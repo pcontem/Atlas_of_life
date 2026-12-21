@@ -114,16 +114,10 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Mato Grosso do Sul
-  - Minas Gerais
-  - Sao Paulo
-  - São Paulo
+  regions: [Mato Grosso do Sul, Minas Gerais, Sao Paulo, São Paulo]
   interval: Pleistocene
   occurrences: 7
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
   id:
   - unnamed-abismo-iguatemi-brazil
   - unnamed-bonito-brazil
@@ -133,15 +127,10 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
-  - Entre Ríos
-  - Tucuman
+  regions: [Buenos Aires, Entre Ríos, Tucuman]
   interval: Late Pleistocene–Holocene
   occurrences: 4
-  ma:
-  - 0.0
-  - 0.129
+  ma: [0.0, 0.129]
   id:
   - tafi-del-valle-argentina
   - unnamed-arroyo-naposta-grande-argentina
@@ -151,25 +140,19 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Holocene
   occurrences: 4
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
   id: botucatu-brazil
 - formation: Sopas
   group: ''
   members: []
   country: Uruguay
-  regions:
-  - Salto
+  regions: [Salto]
   interval: Lujanian
   occurrences: 3
-  ma:
-  - 0.0117
-  - 0.4
+  ma: [0.0117, 0.4]
   id: sopas-uruguay
 - formation: Unnamed unit
   group: ''
@@ -178,33 +161,25 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 2
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
   id: unnamed-guitarrero-cave-complex-4-peru
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Vicenza
+  regions: [Vicenza]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
   id: unnamed-monte-tenda-brecce-di-soave-verona-northern-italy-italy
 - formation: Tafí del Valle
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Tucuman
+  regions: [Tucuman]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
   id: tafi-del-valle-argentina
 - formation: Unnamed unit
   group: ''
@@ -213,9 +188,7 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
   id: unnamed-extant-collection-taiwan
 - formation: Unnamed unit
   group: ''
@@ -224,9 +197,7 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
   id: unnamed-extant-collection-somalia
 - formation: Unnamed unit
   group: ''
@@ -235,81 +206,61 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
   id: unnamed-extant-collection-myanmar
 - formation: Andahuala
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Belén
+  regions: [Belén]
   interval: Zanclean
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
   id: andahuala-argentina
 - formation: San Andres
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Late Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
   id: san-andres-argentina
 - formation: Monte Hermoso
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Montehermosan
   occurrences: 1
-  ma:
-  - 3.8
-  - 5.0
+  ma: [3.8, 5.0]
   id: monte-hermoso-argentina
 - formation: Chacra La Blanqueada
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
   id: chacra-la-blanqueada-argentina
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Rancholabrean
   occurrences: 1
-  ma:
-  - 0.014
-  - 0.21
+  ma: [0.014, 0.21]
   id: unnamed-la-angostura-mexico
 - formation: Tezanos Pinto
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Entre Ríos
+  regions: [Entre Ríos]
   interval: Lujanian
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.4
+  ma: [0.0117, 0.4]
   id: tezanos-pinto-argentina
 fossil_material:
   holotype: ''
@@ -382,11 +333,11 @@ sources:
 - kind: original
   text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
 - kind: literature
-  text: 'Donnum, J.L. 2010. Molecular systematics, taxonomy and biogeography of the genus ''''Cavia'''' (Rodentia: Caviidae).
-    Journal of Zoological Systematics and Evolutionary Research 48(4): 376–388. doi:10.1111/j.1439-0469.2009.00561.x'
+  text: 'Donnum, J.L. 2010. Molecular systematics, taxonomy and biogeography of the genus ''''Cavia'''' (Rodentia:
+    Caviidae). Journal of Zoological Systematics and Evolutionary Research 48(4): 376–388. doi:10.1111/j.1439-0469.2009.00561.x'
 - kind: literature
-  text: 'Candela, A.M. 2017. A new guinea pig (Rodentia, Caviomorpha) from northwestern Argentina: implications for the origin
-    of the genus ''''Cavia''''. Journal of Vertebrate Paleontology 37(4). doi:10.1080/02724634.2017.1352591'
+  text: 'Candela, A.M. 2017. A new guinea pig (Rodentia, Caviomorpha) from northwestern Argentina: implications
+    for the origin of the genus ''''Cavia''''. Journal of Vertebrate Paleontology 37(4). doi:10.1080/02724634.2017.1352591'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cavia (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cavia
@@ -402,6 +353,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

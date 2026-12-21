@@ -1,0 +1,94 @@
+name: Pliogeomys
+rank: genus
+parent: geomyidae
+incertae_sedis: false
+placement_note: ''
+authority: Hibbard 1954
+type_species: ''
+type_species_note: ''
+summary: Pliogeomys is an extinct genus of Geomyidae from the Tortonian–Calabrian of United States with 3 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 9.4
+  last_ma: 1.4
+  early_interval: Tortonian
+  late_interval: Calabrian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Pliogeomys buisi
+  authority: Hibbard 1954
+  first_ma: 9.4
+  last_ma: 4.7
+  interval: Tortonian–Zanclean
+  reference: ''
+- name: Pliogeomys parvus
+  authority: Zakrzewski 1969
+  first_ma: 4.7
+  last_ma: 1.4
+  interval: Zanclean–Calabrian
+  reference: ''
+- name: Pliogeomys russelli
+  authority: Korth 1995
+  first_ma: 9.4
+  last_ma: 4.7
+  interval: Tortonian–Zanclean
+  reference: ''
+formations:
+- formation: Glenns Ferry
+  group: ''
+  members: []
+  country: United States
+  regions: [Idaho]
+  interval: Blancan
+  occurrences: 6
+  ma: [1.4, 4.7]
+  id: glenns-ferry-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Idaho, Nebraska, Oklahoma]
+  interval: Late Hemphillian–Blancan
+  occurrences: 5
+  ma: [1.4, 9.4]
+  id:
+  - hagerman-united-states
+  - unnamed-buis-ranch-united-states
+  - unnamed-honey-creek-united-states
+  - unnamed-santee-united-states
+- formation: Snake Creek
+  group: ''
+  members: [Johnson]
+  country: United States
+  regions: [Nebraska]
+  interval: Late Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: snake-creek-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: C. W. Hibbard. 1954. A New Pliocene Vertebrate Fauna From Oklahoma. Papers of the Michigan Academy of Science,
+    Arts, and Letters 39:339-359
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pliogeomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pliogeomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
