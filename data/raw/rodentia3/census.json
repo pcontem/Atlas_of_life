@@ -20,105 +20,95 @@
  "date": "2026-12-21",
  "since": 2023,
  "wikipedia_config": {
+  "pbdb": "Rodentia^Muridae^Cricetidae^Hystricomorpha^Hystricognathi^Sciuromorpha^Castorimorpha^Anomaluromorpha",
   "wikipedia": {
    "categories": [
+    "Myomorpha",
     "Dipodidae",
+    "Jerboas",
+    "Dipodoidea",
     "Zapodidae",
-    "Sminthidae",
+    "Sicista",
+    "Birch mice",
+    "Jumping mice",
+    "Muroidea",
     "Spalacidae",
+    "Zokors",
+    "Rhizomyinae",
+    "Bamboo rats",
     "Nesomyidae",
-    "Calomyscidae",
+    "Nesomyinae",
+    "Dendromurinae",
+    "Cricetomyinae",
     "Platacanthomyidae",
+    "Calomyscidae",
+    "Mouse-like hamsters",
     "Ischyromyidae",
-    "Sciuravidae",
-    "Cylindrodontidae",
+    "Ischyromyids",
     "Theridomyidae",
-    "Alagomyidae",
-    "Paramyidae",
-    "Anomalomyidae",
-    "Aplodontiidae",
-    "Archetypomyidae",
-    "Armintomyidae",
-    "Chapattimyidae",
-    "Diamantomyidae",
-    "Distylomyidae",
-    "Echinomyidae",
-    "Entoptychidae",
-    "Gobiomyidae",
-    "Hesperomyidae",
-    "Kenyamyidae",
-    "Laredomyidae",
-    "Mylagaulidae",
-    "Myophiomyidae",
-    "Nementchamyidae",
-    "Nonanomaluridae",
-    "Pipestoneomyidae",
-    "Protoptychidae",
-    "Pseudosciuridae",
-    "Reithroparamyidae",
-    "Remyidae",
-    "Seleviniidae",
-    "Simimyidae",
-    "Siphneidae",
-    "Tamquammyidae",
-    "Yuomyidae",
-    "Zegdoumyidae",
-    "Zelomyidae"
+    "Sciuravidae",
+    "Prehistoric rodents",
+    "Prehistoric rodent genera",
+    "Eocene rodents",
+    "Oligocene rodents",
+    "Paleocene rodents"
    ],
-   "depth": 2
+   "depth": 1,
+   "probe": [
+    "Allactaga",
+    "Jaculus",
+    "Sicista",
+    "Zapus",
+    "Spalax",
+    "Rhizomys",
+    "Myospalax",
+    "Nesomys",
+    "Cricetomys",
+    "Platacanthomys",
+    "Calomyscus",
+    "Ischyromys",
+    "Paramys",
+    "Theridomys",
+    "Sciuravus",
+    "Cylindrodon",
+    "Alagomys",
+    "Simimys"
+   ]
   },
   "literature": [
-   "Dipodidae",
-   "Zapodidae",
-   "Sminthidae",
-   "Spalacidae",
-   "Nesomyidae",
-   "Calomyscidae",
-   "Platacanthomyidae",
-   "Ischyromyidae",
-   "Sciuravidae",
-   "Cylindrodontidae",
-   "Theridomyidae",
-   "Alagomyidae",
-   "Paramyidae"
+   "ischyromyid",
+   "paramyid",
+   "sciuravid",
+   "cylindrodontid",
+   "theridomyid",
+   "alagomyid",
+   "dipodid",
+   "dipodoid",
+   "jerboa",
+   "zapodid",
+   "birch mouse",
+   "spalacid",
+   "rhizomyine",
+   "zokor",
+   "nesomyid",
+   "platacanthomyid",
+   "calomyscid",
+   "stem rodent"
   ],
-  "source": "clades and families (automatic)"
+  "source": "data/census/sources.yaml"
  },
  "wikipedia_missing_categories": [
+  "Category:Jerboas",
+  "Category:Birch mice",
+  "Category:Jumping mice",
+  "Category:Zokors",
+  "Category:Rhizomyinae",
+  "Category:Bamboo rats",
   "Category:Calomyscidae",
   "Category:Ischyromyidae",
-  "Category:Sciuravidae",
-  "Category:Cylindrodontidae",
+  "Category:Ischyromyids",
   "Category:Theridomyidae",
-  "Category:Alagomyidae",
-  "Category:Paramyidae",
-  "Category:Anomalomyidae",
-  "Category:Archetypomyidae",
-  "Category:Armintomyidae",
-  "Category:Chapattimyidae",
-  "Category:Diamantomyidae",
-  "Category:Distylomyidae",
-  "Category:Echinomyidae",
-  "Category:Entoptychidae",
-  "Category:Gobiomyidae",
-  "Category:Hesperomyidae",
-  "Category:Kenyamyidae",
-  "Category:Laredomyidae",
-  "Category:Mylagaulidae",
-  "Category:Nementchamyidae",
-  "Category:Nonanomaluridae",
-  "Category:Pipestoneomyidae",
-  "Category:Protoptychidae",
-  "Category:Pseudosciuridae",
-  "Category:Reithroparamyidae",
-  "Category:Remyidae",
-  "Category:Seleviniidae",
-  "Category:Simimyidae",
-  "Category:Siphneidae",
-  "Category:Tamquammyidae",
-  "Category:Yuomyidae",
-  "Category:Zegdoumyidae",
-  "Category:Zelomyidae"
+  "Category:Sciuravidae"
  ],
  "gbif_missing": [
   "Zapodidae"
@@ -191,9 +181,55 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Adelomyarion": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Adelomyarion"
+  },
+  "Adelomys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Theridomyidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Aepyocricetus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Aepyocricetus"
+  },
+  "Agathaeromys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Agathaeromys"
+  },
   "Ailuravus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -201,7 +237,7 @@
    "has_entry": false,
    "family": "Ischyromyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Ailuravus"
   },
   "Akmaiomys": {
    "sources": [
@@ -265,6 +301,17 @@
    "order": "Rodentia",
    "wikipedia": "Allactodipus"
   },
+  "Alloeumyarion": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Alloeumyarion"
+  },
   "Allosminthus": {
    "sources": [
     "pbdb",
@@ -276,6 +323,39 @@
    "family": "Dipodidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Alormys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Alormys"
+  },
+  "Ameuromys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ameuromys"
+  },
+  "Anatolomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Anatolomys"
   },
   "Andersomys": {
    "sources": [
@@ -302,6 +382,7 @@
   "Anomoemys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -309,7 +390,18 @@
    "has_entry": false,
    "family": "Cylindrodontidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Anomoemys"
+  },
+  "Antemus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Antemus"
   },
   "Apatosciuravus": {
    "sources": [
@@ -337,14 +429,15 @@
   },
   "Archetypomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Archetypomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Archetypomys"
   },
   "Ardynomys": {
    "sources": [
@@ -360,25 +453,27 @@
   },
   "Argorheomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Pipestoneomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Argorheomys"
   },
   "Armintomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Armintomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Armintomys"
   },
   "Asiaparamys": {
    "sources": [
@@ -390,6 +485,31 @@
    "family": "Paramyidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Asiomys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Paramyidae",
+   "order": "Rodentia",
+   "wikipedia": "Asiomys"
+  },
+  "Auroremys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Auroremys"
   },
   "Banyuesminthus": {
    "sources": [
@@ -403,6 +523,28 @@
    "family": "Zapodidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Baranomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Baranomys"
+  },
+  "Basirepomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Basirepomys"
   },
   "Beamys": {
    "sources": [
@@ -421,6 +563,7 @@
   "Blainvillimys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -428,7 +571,7 @@
    "has_entry": false,
    "family": "Theridomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Blainvillimys"
   },
   "Bohlinosminthus": {
    "sources": [
@@ -506,6 +649,39 @@
    "order": "Rodentia",
    "wikipedia": "Brachyuromys"
   },
+  "Burgia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Burgia"
+  },
+  "Bustrania": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Bustrania"
+  },
+  "Caecocricetodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Caecocricetodon"
+  },
   "Callodontomys": {
    "sources": [
     "pbdb"
@@ -520,6 +696,7 @@
   "Calomyscus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "col",
     "gbif"
    ],
@@ -528,7 +705,18 @@
    "has_entry": false,
    "family": "Calomyscidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Calomyscus"
+  },
+  "Canariomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Canariomys"
   },
   "Cannomys": {
    "sources": [
@@ -618,6 +806,17 @@
    "family": "Nesomyidae",
    "order": "Rodentia",
    "wikipedia": "Cricetomys"
+  },
+  "Cricetulodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Cricetulodon"
   },
   "Cylindrodon": {
    "sources": [
@@ -718,6 +917,17 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Diplothrix": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Diplothrix"
+  },
   "Dipus": {
    "sources": [
     "pbdb",
@@ -803,6 +1013,17 @@
    "family": "Nesomyidae",
    "order": "Rodentia",
    "wikipedia": "Eliurus"
+  },
+  "Ellesmereomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ellesmereomys"
   },
   "Elymys": {
    "sources": [
@@ -904,14 +1125,15 @@
   },
   "Erlianomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Erlianomys"
   },
   "Estellomys": {
    "sources": [
@@ -949,6 +1171,17 @@
    "family": "Ischyromyidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Faraframys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Faraframys"
   },
   "Franimys": {
    "sources": [
@@ -999,6 +1232,7 @@
   "Gobiocylindrodon": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1006,7 +1240,7 @@
    "has_entry": false,
    "family": "Cylindrodontidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Gobiocylindrodon"
   },
   "Gobiosminthus": {
    "sources": [
@@ -1020,6 +1254,17 @@
    "family": "Zapodidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Golunda": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Golunda"
   },
   "Graphimys": {
    "sources": [
@@ -1187,9 +1432,32 @@
    "order": "Rodentia",
    "wikipedia": "Hypogeomys"
   },
+  "Idicia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Idicia"
+  },
+  "Incanomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Incanomys"
+  },
   "Ischyromys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1197,7 +1465,7 @@
    "has_entry": false,
    "family": "Ischyromyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Ischyromys"
   },
   "Isoptychus": {
    "sources": [
@@ -1215,6 +1483,7 @@
   "Issiodoromys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1222,18 +1491,19 @@
    "has_entry": false,
    "family": "Theridomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Issiodoromys"
   },
   "Ivanantonia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Ivanantonia"
   },
   "Jaculus": {
    "sources": [
@@ -1274,14 +1544,26 @@
   },
   "Kahawamys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Kahawamys"
+  },
+  "Karydomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Karydomys"
   },
   "Kenyamys": {
    "sources": [
@@ -1330,14 +1612,26 @@
   },
   "Lazibemys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Zegdoumyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Lazibemys"
+  },
+  "Lenomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lenomys"
   },
   "Lignimus": {
    "sources": [
@@ -1375,14 +1669,29 @@
   },
   "Lophicylindrodon": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Cylindrodontidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Lophicylindrodon"
+  },
+  "Lophiparamys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ischyromyidae",
+   "order": "Rodentia",
+   "wikipedia": "Lophiparamys"
   },
   "Lophocricetus": {
    "sources": [
@@ -1461,6 +1770,7 @@
   "Masillamys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1468,7 +1778,7 @@
    "has_entry": false,
    "family": "Ischyromyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Masillamys"
   },
   "Mattimys": {
    "sources": [
@@ -1577,6 +1887,39 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Microtodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Microtodon"
+  },
+  "Milimonggamys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Milimonggamys"
+  },
+  "Mimomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mimomys"
+  },
   "Miosicista": {
    "sources": [
     "pbdb",
@@ -1638,6 +1981,18 @@
    "order": "Rodentia",
    "wikipedia": "Myospalax"
   },
+  "Mysops": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cylindrodontidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
   "Mystromys": {
    "sources": [
     "pbdb",
@@ -1695,6 +2050,7 @@
   "Neimengomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1702,7 +2058,7 @@
    "has_entry": false,
    "family": "Alagomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Neimengomys"
   },
   "Neocometes": {
    "sources": [
@@ -1754,6 +2110,7 @@
   "Notoparamys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1761,7 +2118,7 @@
    "has_entry": false,
    "family": "Ischyromyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Notoparamys"
   },
   "Oltinomys": {
    "sources": [
@@ -1791,6 +2148,29 @@
    "sources": [
     "pbdb",
     "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dipodidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Orcemys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Orcemys"
+  },
+  "Orientallactaga": {
+   "sources": [
+    "gbif",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
@@ -1849,6 +2229,17 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Paracricetops": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Paracricetops"
+  },
   "Paradelomys": {
    "sources": [
     "pbdb",
@@ -1890,6 +2281,7 @@
   "Paramys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -1897,7 +2289,18 @@
    "has_entry": false,
    "family": "Ischyromyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Paramys"
+  },
+  "Parapelomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Parapelomys"
   },
   "Pararhizomys": {
    "sources": [
@@ -1934,6 +2337,17 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Pardinamys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pardinamys"
+  },
   "Pareumys": {
    "sources": [
     "pbdb",
@@ -1945,6 +2359,17 @@
    "family": "Cylindrodontidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Paronychomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Paronychomys"
   },
   "Patriarchamys": {
    "sources": [
@@ -2057,6 +2482,17 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Pliomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pliomys"
+  },
   "Plioselevinia": {
    "sources": [
     "pbdb"
@@ -2091,6 +2527,17 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Potwarmus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Potwarmus"
+  },
   "Prepomonomys": {
    "sources": [
     "pbdb"
@@ -2124,6 +2571,17 @@
    "family": "Zapodidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Primoprismus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Primoprismus"
   },
   "Prionomys": {
    "sources": [
@@ -2162,6 +2620,17 @@
    "family": "Cylindrodontidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Progonomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Progonomys"
   },
   "Proischyromys": {
    "sources": [
@@ -2272,6 +2741,7 @@
   "Pseudoltinomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2279,7 +2749,7 @@
    "has_entry": false,
    "family": "Theridomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Pseudoltinomys"
   },
   "Pseudomys": {
    "sources": [
@@ -2320,6 +2790,7 @@
   "Pseudotomus": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2327,7 +2798,7 @@
    "has_entry": false,
    "family": "Ischyromyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Pseudotomus"
   },
   "Pygeretmus": {
    "sources": [
@@ -2342,6 +2813,17 @@
    "family": "Dipodidae",
    "order": "Rodentia",
    "wikipedia": "Pygeretmus"
+  },
+  "Qaidamomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Qaidamomys"
   },
   "Quadratomus": {
    "sources": [
@@ -2366,6 +2848,17 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Raksasamys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Raksasamys"
+  },
   "Rapamys": {
    "sources": [
     "pbdb",
@@ -2377,6 +2870,17 @@
    "family": "Ischyromyidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Reinomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Reinomys"
   },
   "Reithroparamys": {
    "sources": [
@@ -2400,6 +2904,28 @@
    "family": "Theridomyidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Repomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Repomys"
+  },
+  "Rhagapodemus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhagapodemus"
   },
   "Rhizomyoides": {
    "sources": [
@@ -2440,6 +2966,17 @@
    "family": "Nesomyidae",
    "order": "Rodentia",
    "wikipedia": "Saccostomus"
+  },
+  "Saidomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Saidomys"
   },
   "Salpingotulus": {
    "sources": [
@@ -2725,6 +3262,17 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Stephanomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Stephanomys"
+  },
   "Strathcona": {
    "sources": [
     "pbdb",
@@ -2871,6 +3419,17 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Tenuicricetodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tenuicricetodon"
+  },
   "Thalerimys": {
    "sources": [
     "pbdb"
@@ -2958,6 +3517,7 @@
   "Tribosphenomys": {
    "sources": [
     "pbdb",
+    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -2965,7 +3525,7 @@
    "has_entry": false,
    "family": "Alagomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Tribosphenomys"
   },
   "Tuscahomys": {
    "sources": [
@@ -3054,6 +3614,17 @@
    "order": "Rodentia",
    "wikipedia": "Voalavo"
   },
+  "Wushanomys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Wushanomys"
+  },
   "Zamoramys": {
    "sources": [
     "pbdb"
@@ -3111,32 +3682,25 @@
    "family": "Entoptychidae",
    "order": "Rodentia",
    "wikipedia": null
+  },
+  "Zorania": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Zorania"
   }
  },
  "doubtful": {
-  "Adelomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Theridomyidae",
-   "authority": "Gervais, 1853",
-   "gbif_key": 4828765
-  },
   "Fuchoreutes": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Dipodidae",
    "authority": "",
    "gbif_key": 11504535
-  },
-  "Mysops": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Cylindrodontidae",
-   "authority": "Leidy, 1871",
-   "gbif_key": 4571795
-  },
-  "Orientallactaga": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Dipodidae",
-   "authority": "",
-   "gbif_key": 4829221
   }
  },
  "rejected": {
@@ -3151,7 +3715,6 @@
   "Anotis": "GBIF: synonym of Spalax Guldenstaedt, 1770",
   "Arabosminthus": "GBIF: doubtful",
   "Asiazapus": "GBIF: doubtful",
-  "Asiomys": "not_written.yaml: other volume",
   "Aspalax": "excluded.yaml: junior synonym",
   "Aspalomys": "GBIF: synonym of Myospalax Laxmann, 1769",
   "Beloprymnus": "GBIF: synonym of Allactaga F.Cuvier, 1837",
@@ -3185,7 +3748,6 @@
   "Issidioromys": "GBIF: doubtful",
   "Jaculodipus": "GBIF: doubtful",
   "Leptotomus": "PBDB: replaced by Uintaparamys; GBIF: synonym of Tapomys Wood, 1962",
-  "Lophiparamys": "not_written.yaml: other volume",
   "Lophosminthus": "GBIF: doubtful",
   "Macrospalax": "GBIF: synonym of Spalax Guldenstaedt, 1770",
   "Maurimontia": "PBDB: subjective synonym of Ailuravus",
@@ -3200,7 +3762,7 @@
   "Myotalpa": "GBIF: synonym of Myospalax Laxmann, 1769",
   "Mysyops": "GBIF: synonym of Mysops Leidy, 1871",
   "Napeozapus": "GBIF: synonym of Napaeozapus Preble, 1899",
-  "Natrona": "GBIF: doubtful",
+  "Natrona": "GBIF: doubtful; Wikipedia redirects to Natrona natronensis",
   "Nesokerodon": "GBIF: doubtful",
   "Nyctocleptes": "GBIF: synonym of Rhizomys Gray, 1831",
   "Ommatostergus": "GBIF: synonym of Spalax Guldenstaedt, 1770",
@@ -3256,33 +3818,54 @@
   "Zokor": "GBIF: synonym of Eospalax G.M.Allen, 1940"
  },
  "other_volume": {
+  "Acarechimys": "rodentia2",
+  "Acritophiomys": "rodentia2",
   "Adolomys": "rodentia2",
   "Advenimus": "rodentia2",
   "Ageitonomys": "rodentia2",
+  "Agnotocastor": "rodentia1",
   "Alaymys": "rodentia2",
   "Allomys": "rodentia1",
+  "Allotypomys": "rodentia1",
   "Alphagaulus": "rodentia1",
   "Altasciurus": "rodentia1",
   "Alwoodia": "rodentia1",
   "Ameniscomys": "rodentia1",
   "Anadianomys": "rodentia2",
+  "Anchitheriomys": "rodentia1",
   "Ansomys": "rodentia1",
   "Aplodontia": "rodentia1",
+  "Arazamys": "rodentia2",
   "Argaleogaulus": "rodentia1",
   "Asterattus": "rodentia2",
+  "Atalayamys": "rodentia2",
+  "Aurimys": "rodentia1",
+  "Australoprocta": "rodentia2",
   "Baluchimys": "rodentia2",
   "Bandaomys": "rodentia2",
   "Basalomys": "rodentia2",
+  "Bathyergoides": "rodentia2",
   "Birbalomys": "rodentia2",
+  "Birkamys": "rodentia2",
   "Blentosomys": "rodentia2",
   "Bolosomys": "rodentia2",
+  "Bondesiomys": "rodentia2",
+  "Borikenomys": "rodentia2",
   "Borisomys": "rodentia2",
   "Boromys": "rodentia2",
   "Brachygaulus": "rodentia1",
   "Bumbanomys": "rodentia2",
+  "Bursagnathus": "rodentia1",
   "Butomys": "rodentia2",
+  "Cachiyacuy": "rodentia2",
   "Campestrallomys": "rodentia1",
+  "Canaanimys": "rodentia2",
+  "Castoroides": "rodentia1",
+  "Cedromus": "rodentia1",
+  "Cephalomys": "rodentia2",
   "Ceratogaulus": "rodentia1",
+  "Chalicomys": "rodentia1",
+  "Changquin": "rodentia2",
   "Chapattimys": "rodentia2",
   "Chenomys": "rodentia2",
   "Chkhikvadzomys": "rodentia2",
@@ -3293,17 +3876,32 @@
   "Dakotallomys": "rodentia1",
   "Dakotamys": "mammalia1",
   "Dianomys": "rodentia2",
+  "Diatomys": "rodentia2",
   "Diplolophus": "rodentia1",
+  "Dipoides": "rodentia1",
   "Disallomys": "rodentia1",
   "Distylomys": "rodentia2",
+  "Doryperimys": "rodentia2",
   "Douglassciurus": "rodentia1",
   "Downsimus": "rodentia1",
+  "Dudumus": "rodentia2",
+  "Eliwourus": "rodentia1",
   "Elmerimys": "rodentia2",
+  "Eocardia": "rodentia2",
+  "Eogliravus": "rodentia1",
+  "Eomys": "rodentia1",
+  "Eopetes": "rodentia1",
+  "Eoviscaccia": "rodentia2",
   "Ephemeromys": "rodentia1",
   "Epigaulus": "rodentia1",
   "Esesempomys": "rodentia2",
   "Euboromys": "rodentia2",
+  "Eucastor": "rodentia1",
+  "Eucelophorus": "rodentia2",
+  "Eumegamys": "rodentia2",
   "Exmus": "rodentia2",
+  "Farangimys": "rodentia1",
+  "Ferigolomys": "rodentia2",
   "Floresomys": "rodentia1",
   "Galbreathia": "rodentia1",
   "Geitonomys": "rodentia2",
@@ -3312,76 +3910,142 @@
   "Gumbatomys": "rodentia2",
   "Hannanomys": "rodentia2",
   "Haplomys": "rodentia1",
+  "Helanshania": "rodentia2",
   "Hesperogaulus": "rodentia1",
   "Hohomys": "rodentia2",
+  "Incamys": "rodentia2",
+  "Inopinatia": "rodentia2",
   "Irtyshogaulus": "rodentia1",
+  "Isostylomys": "rodentia2",
+  "Japaneomys": "rodentia1",
   "Jimomys": "rodentia1",
+  "Josephoartigasia": "rodentia2",
+  "Junggarisciurus": "rodentia1",
   "Kabirmys": "rodentia1",
   "Kazygurtia": "glires1",
   "Kharomys": "rodentia2",
   "Khodzhentia": "rodentia2",
+  "Lagrivea": "rodentia1",
   "Lamugaulus": "rodentia1",
+  "Lapazomys": "rodentia2",
+  "Leithia": "rodentia1",
   "Leptoromys": "rodentia1",
   "Lindsaya": "rodentia2",
   "Liodontia": "rodentia1",
   "Lophallomys": "rodentia1",
   "Lophibaluchia": "rodentia2",
+  "Luantus": "rodentia2",
+  "Manumys": "rodentia2",
+  "Marianamys": "rodentia2",
+  "Matsigenkamys": "rodentia2",
+  "Mayomys": "rodentia2",
   "Megachiromyoides": "euarchonta",
+  "Megapedetes": "rodentia1",
   "Meniscomys": "rodentia1",
   "Mergenomys": "rodentia2",
   "Mesogaulus": "rodentia1",
+  "Mesoprocta": "rodentia2",
+  "Metaliomys": "rodentia1",
+  "Microtheriomys": "rodentia1",
+  "Miopetaurista": "rodentia1",
+  "Monosaulax": "rodentia1",
+  "Montanacastor": "rodentia1",
+  "Mubhammys": "rodentia2",
   "Mylagaulodon": "rodentia1",
   "Mylagaulus": "rodentia1",
+  "Nebraskocitellus": "rodentia1",
+  "Neochoerus": "rodentia2",
   "Neomys": "eulipotyphla",
+  "Neophiomys": "rodentia2",
+  "Neoreomys": "rodentia2",
   "Niglarodon": "rodentia1",
   "Ninamys": "rodentia1",
   "Notogaulus": "rodentia1",
+  "Nototamias": "rodentia1",
   "Oligopetes": "rodentia1",
   "Orogomys": "rodentia2",
   "Oropyctis": "rodentia1",
+  "Paenemarmota": "rodentia1",
+  "Palaeocastor": "rodentia1",
   "Palaeomys": "rodentia1",
   "Paracitellus": "rodentia1",
   "Parallomys": "rodentia1",
+  "Paranomalurus": "rodentia1",
   "Pelycomys": "rodentia1",
+  "Perasciuravus": "rodentia1",
+  "Perimys": "rodentia2",
+  "Peruchinchilla": "rodentia2",
   "Petrokozlovia": "rodentia2",
+  "Phenacophiomys": "rodentia2",
   "Phiocricetomys": "rodentia2",
+  "Phoberomys": "rodentia2",
   "Plesispermophilus": "rodentia1",
+  "Pondaungimys": "rodentia1",
+  "Pozomys": "rodentia2",
+  "Proafricanomys": "rodentia2",
   "Proansomys": "rodentia1",
+  "Procastoroides": "rodentia1",
   "Prodistylomys": "rodentia2",
   "Promeniscomys": "rodentia1",
   "Promylagaulus": "rodentia1",
+  "Propalaeocastor": "rodentia1",
   "Prosciurus": "rodentia1",
   "Protansomys": "rodentia1",
+  "Prothomomys": "rodentia1",
+  "Protohummus": "rodentia2",
+  "Protozetamys": "rodentia2",
+  "Prozenkerella": "rodentia1",
   "Pseudallomys": "rodentia1",
   "Pseudaplodon": "rodentia1",
+  "Pseudoacaremys": "rodentia2",
   "Pterogaulus": "rodentia1",
   "Qatranimys": "rodentia2",
+  "Quebradahondomys": "rodentia2",
+  "Rhizospalax": "rodentia1",
+  "Ricardomys": "rodentia2",
   "Rudiomys": "rodentia1",
+  "Rusingapedetes": "rodentia1",
+  "Saremmys": "rodentia2",
   "Saykanomys": "rodentia2",
   "Sciurodon": "rodentia1",
+  "Scleromys": "rodentia2",
+  "Selvamys": "rodentia2",
   "Sewelleladon": "rodentia1",
+  "Shapajamys": "rodentia2",
   "Sharomys": "rodentia2",
+  "Shazurus": "rodentia1",
   "Simplicimys": "rodentia2",
   "Simpligaulus": "rodentia1",
+  "Sivacanthion": "rodentia2",
+  "Spermophilinus": "rodentia1",
   "Spurimus": "rodentia1",
+  "Steiromys": "rodentia2",
   "Stelmomys": "rodentia2",
+  "Steneofiber": "rodentia1",
+  "Storchipedetes": "rodentia1",
   "Subathumys": "rodentia2",
   "Tamquammys": "rodentia2",
   "Tardontia": "rodentia1",
+  "Telicomys": "rodentia2",
   "Terrarboreus": "rodentia2",
+  "Tetrastylus": "rodentia2",
   "Texomys": "rodentia1",
   "Trigonomys": "rodentia1",
   "Trilaccogaulus": "rodentia1",
+  "Trogontherium": "rodentia1",
   "Tsagamys": "rodentia2",
   "Tsagankhushumys": "rodentia2",
   "Tschalimys": "rodentia1",
   "Tsinlingomys": "rodentia2",
+  "Turkanamys": "rodentia2",
   "Ulanomys": "rodentia2",
   "Umbogaulus": "rodentia1",
   "Viriosomys": "rodentia2",
+  "Vucetichimys": "rodentia2",
   "Wakkamys": "rodentia2",
   "Xueshimys": "rodentia2",
   "Yongshengomys": "rodentia2",
+  "Youngofiber": "rodentia1",
   "Youngomys": "rodentia2",
   "Yuanomys": "rodentia2",
   "Yuomys": "rodentia2",

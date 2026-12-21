@@ -70,7 +70,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 484 | 12294 |
 | Partial entries to complete | 31 | 575 |
 | Images | 49 | 7096 |
-| Scope checks | 19 | 188 |
+| Scope checks | 20 | 190 |
 
 ### 1. Genera to write
 
@@ -1268,6 +1268,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Anatolomys, Baranomys, Carolodarwinia, Dawsonicyon, Eionaletherium, Gobiocylindrodon, Huayqueriana, Kharmerungulatum, Lazibemys, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Otronia, Proacrodon, Shecenia, Stephanomys, Talquinodus, Uruguayodon, Veratalpa, Wushanomys
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
+- [ ] **`scope-rodentia1-01`** — Check scope: harvested with Rodentia I — squirrels, dormice, beavers, pocket gophers and anomalures, family outside its clades (2)
+  Asiomys, Lophiparamys
 
 ## Left out on purpose
 
@@ -1566,8 +1568,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Rileyasuchus | `pseudosuchia` | other volume | A phytosaur (outside Pseudosuchia in the atlas tree), best regarded as a nomen dubium because its type material is a chimera of a phytosaur humerus and Thecodontosaurus vertebrae (Benton et al. 2000); for the phytosaurs' excluded names. |
 | Beaver | `rodentia1` | not a genus | Title of the English Wikipedia article on beavers (genus Castor, which has its own entry), found through the beaver categories. |
 | Marmot | `rodentia1` | not a genus | Title of the English Wikipedia article on marmots (genus Marmota, which has its own entry), found through the squirrel categories. |
-| Asiomys | `rodentia1` | other volume | An ischyromyid rodent (cited revision); ischyromyids and other stem rodents are left for a later rodent volume. |
-| Lophiparamys | `rodentia1` | other volume | A microparamyine ischyromyid (cited revision); ischyromyids are left for a later rodent volume. |
 | Guiara | `rodentia2` | no source | Counted as a Wikipedia genus by the census, but no article revision about a rodent genus was retrieved. |
 | Acouchi | `rodentia2` | not a genus | Title of the English Wikipedia article on the acouchis (genus Myoprocta, which has its own entry). |
 | Paca | `rodentia2` | not a genus | Title of the English Wikipedia article on the pacas (genus Cuniculus, which has its own entry). |

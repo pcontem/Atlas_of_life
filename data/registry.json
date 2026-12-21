@@ -639,7 +639,8 @@
 {"id": "scope-aves8-01", "kind": "scope", "volume": "aves8", "title": "Check scope: harvested with Aves VIII (Certhioidea and Passeroidea: wrens, sunbirds, finches, tanagers and allies), family outside its clades", "items": ["Accentor", "Antpecker", "Baywing", "Bluebill", "Crimsonwing", "Crossbill", "Firefinch", "Flowerpiercer", "Fody", "Greenfinch", "Honeycreeper", "Longclaw", "Longspur", "Nuthatch", "Parrotfinch", "Pipit", "Rosefinch", "Seedcracker", "Spiderhunter", "Wagtail", "Waterthrush", "Whitestart", "Yellowthroat"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"},
 {"id": "scope-sauropsida-01", "kind": "scope", "volume": "sauropsida", "title": "Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades", "items": ["Brasileosaurus", "Brazilosaurus", "Stereosternum"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"},
 {"id": "scope-eutheria1-01", "kind": "scope", "volume": "eutheria1", "title": "Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades", "items": ["Anatolomys", "Baranomys", "Carolodarwinia", "Dawsonicyon", "Eionaletherium", "Gobiocylindrodon", "Huayqueriana", "Kharmerungulatum", "Lazibemys", "Lophicylindrodon", "Maizotemnus", "Megadolodus", "Microtodon", "Mimomys", "Otronia", "Proacrodon", "Shecenia", "Stephanomys", "Talquinodus", "Uruguayodon", "Veratalpa", "Wushanomys"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"},
-{"id": "scope-euarchonta-01", "kind": "scope", "volume": "euarchonta", "title": "Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades", "items": ["Muriqui", "Pliogalago", "Proparabosca", "Sifaka"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"}
+{"id": "scope-euarchonta-01", "kind": "scope", "volume": "euarchonta", "title": "Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades", "items": ["Muriqui", "Pliogalago", "Proparabosca", "Sifaka"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"},
+{"id": "scope-rodentia1-01", "kind": "scope", "volume": "rodentia1", "title": "Check scope: harvested with Rodentia I — squirrels, dormice, beavers, pocket gophers and anomalures, family outside its clades", "items": ["Asiomys", "Lophiparamys"], "how": "decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pages)"}
 ],
 "pending": [
 {"name": "Accentor", "volume": "aves8", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
@@ -650,6 +651,7 @@
 {"name": "Antpecker", "volume": "aves8", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
 {"name": "Antpipit", "volume": "aves5", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
 {"name": "Aracari", "volume": "aves4", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
+{"name": "Asiomys", "volume": "rodentia1", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
 {"name": "Auk", "volume": "aves2", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
 {"name": "Austrosaurus", "volume": "sauropodomorpha", "source": "pbdb", "in_scope": false, "pbdb_family": "Somphospondyli"},
 {"name": "Balochisaurus", "volume": "sauropodomorpha", "source": "pbdb", "in_scope": false, "pbdb_family": "Balochisauridae"},
@@ -732,6 +734,7 @@
 {"name": "Longspur", "volume": "aves8", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
 {"name": "Loon", "volume": "aves2", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
 {"name": "Lophicylindrodon", "volume": "eutheria1", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
+{"name": "Lophiparamys", "volume": "rodentia1", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
 {"name": "Lyrebird", "volume": "aves6", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
 {"name": "Lythrosuchus", "volume": "pseudosuchia", "source": "pbdb, no occurrences (no age)", "in_scope": false, "pbdb_family": "Poposauridae"},
 {"name": "Macrodipteryx", "volume": "aves3", "source": "wikipedia-only", "in_scope": false, "pbdb_family": ""},
@@ -1189,8 +1192,6 @@
 {"name": "Guiara", "volume": "rodentia2", "reason": "no source", "note": "Counted as a Wikipedia genus by the census, but no article revision about a rodent genus was retrieved."},
 {"name": "Zetamys", "volume": "rodentia2", "reason": "other volume", "note": "PBDB puts it in Zetamyidae within Hystricomorpha, but the English Wikipedia Eomyidae revision lists it among the eomyids; written in Rodentia I."},
 {"name": "Paca", "volume": "rodentia2", "reason": "not a genus", "note": "Title of the English Wikipedia article on the pacas (genus Cuniculus, which has its own entry)."},
-{"name": "Asiomys", "volume": "rodentia1", "reason": "other volume", "note": "An ischyromyid rodent (cited revision); ischyromyids and other stem rodents are left for a later rodent volume."},
-{"name": "Lophiparamys", "volume": "rodentia1", "reason": "other volume", "note": "A microparamyine ischyromyid (cited revision); ischyromyids are left for a later rodent volume."},
 {"name": "Beaver", "volume": "rodentia1", "reason": "not a genus", "note": "Title of the English Wikipedia article on beavers (genus Castor, which has its own entry), found through the beaver categories."},
 {"name": "Marmot", "volume": "rodentia1", "reason": "not a genus", "note": "Title of the English Wikipedia article on marmots (genus Marmota, which has its own entry), found through the squirrel categories."}
 ],
