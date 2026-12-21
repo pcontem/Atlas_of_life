@@ -40,6 +40,16 @@ formations:
   occurrences: 3
   ma: [2.58, 5.333]
   id: makapansgat-south-africa
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 3
+  gbif_key: 2435916
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -115,6 +125,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Diplomesodon”. English Wikipedia, revision 1387311962.
   url: https://en.wikipedia.org/w/index.php?title=Diplomesodon&oldid=1387311962
+- kind: database
+  text: GBIF.org — occurrence records of Diplomesodon per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2435916
 curation:
   status: draft
   origin: ai-draft

@@ -49,6 +49,16 @@ formations:
   occurrences: 1
   ma: [5.333, 7.246]
   id: colombacci-italy
+distribution:
+  summary: ''
+  countries: [DZ, EG, IL, JO, MA, OM, PS, SA, TN]
+  introduced: []
+  records: 547
+  gbif_key: 2432600
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -146,6 +156,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Asellia”. English Wikipedia, revision 1341228873.
   url: https://en.wikipedia.org/w/index.php?title=Asellia&oldid=1341228873
+- kind: database
+  text: GBIF.org — occurrence records of Asellia per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2432600
 curation:
   status: draft
   origin: ai-draft

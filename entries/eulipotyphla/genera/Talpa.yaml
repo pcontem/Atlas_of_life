@@ -519,6 +519,16 @@ formations:
   occurrences: 1
   ma: [8.725, 11.63]
   id: olesa-les-fonts-alluvial-system-spain
+distribution:
+  summary: ''
+  countries: [AT, BE, CH, CZ, DE, DK, EE, ES, FR, GB, IT, LT, NL, PL, PT, RU, SE, UA]
+  introduced: []
+  records: 425182
+  gbif_key: 2436127
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -599,6 +609,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Talpa (mammal)”. English Wikipedia, revision 1387272220.
   url: https://en.wikipedia.org/w/index.php?title=Talpa_(mammal)&oldid=1387272220
+- kind: database
+  text: GBIF.org — occurrence records of Talpa per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2436127
 curation:
   status: draft
   origin: ai-draft

@@ -351,6 +351,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-atapuerca-td6-as-spain
+distribution:
+  summary: ''
+  countries: [AT, BE, BR, CA, CH, CO, DE, DK, EE, ES, FI, FR, GB, LU, MX, NL, 'NO', PL, PT, RU, SE, UA, US]
+  introduced: []
+  records: 345297
+  gbif_key: 2432345
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -453,6 +463,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Eptesicus”. English Wikipedia, revision 1377447492.
   url: https://en.wikipedia.org/w/index.php?title=Eptesicus&oldid=1377447492
+- kind: database
+  text: GBIF.org — occurrence records of Eptesicus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2432345
 curation:
   status: draft
   origin: ai-draft
