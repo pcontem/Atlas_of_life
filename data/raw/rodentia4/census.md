@@ -1,16 +1,19 @@
 ## Atlas census: rodentia4 — Cricetidae (2026-12-21)
 
-**324 valid genera** (178 extinct, 146 living; 0 already have an entry), 10 doubtful, 199 rejected, 3 left to other volumes.
+**333 valid genera** (186 extinct, 147 living; 0 already have an entry), 4 doubtful, 196 rejected, 3 left to other volumes.
 
-- Sources: PBDB 303 valid + 0 invalid names; GBIF 401 names (186 accepted); Catalogue of Life 140 living genera; Wikipedia 77 genus articles (categories: clades and families (automatic)).
-- Valid through one source only: PBDB 127, Wikipedia 8, COL 0.
+- Sources: PBDB 303 valid + 0 invalid names; GBIF 401 names (186 accepted); Catalogue of Life 140 living genera; Wikipedia 142 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 127, Wikipedia 11, COL 0.
 - PBDB base: `Cricetidae`; COL bases: Cricetidae.
+- Wikipedia categories not found: Category:Voles, Category:Voles and lemmings, Category:Lemmings, Category:Cricetinae, Category:Pack rats, Category:Prehistoric cricetids, Category:Fossil cricetids.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
 - *Allocricetus* (pbdb): GBIF: synonym of Cricetulus Milne-Edwards, 1867
 - *Blanfordimys* (col, gbif): PBDB: subjective synonym of Microtus
 - *Bramus* (wikipedia): GBIF: doubtful
+- *Clethrionomys* (wikipedia): PBDB: subjective synonym of Myodes; GBIF: synonym of Myodes Pallas, 1811
+- *Craseomys* (wikipedia): GBIF: synonym of Myodes Pallas, 1811
 - *Cricetinus* (pbdb): GBIF: synonym of Cricetulus Milne-Edwards, 1867
 - *Daptomys* (wikipedia): PBDB: subjective synonym of Neusticomys; GBIF: synonym of Neusticomys Anthony, 1921
 - *Fiber* (pbdb): GBIF: synonym of Ondatra Link, 1795
@@ -23,7 +26,7 @@
 - *Leukaristomys* (pbdb): GBIF: doubtful
 - *Microcricetus* (pbdb): GBIF: doubtful
 - *Mictomys* (pbdb): GBIF: synonym of Synaptomys Baird, 1857
-- *Neodon* (col, gbif): PBDB: subjective synonym of Microtus
+- *Neodon* (wikipedia, col, gbif): PBDB: subjective synonym of Microtus
 - *Neondatra* (pbdb): GBIF: synonym of Ondatra Link, 1795
 - *Paracricetodon* (pbdb): GBIF: doubtful
 - *Paratarsomys* (pbdb): GBIF: doubtful
@@ -36,22 +39,17 @@
 - *Promimomys* (pbdb): GBIF: doubtful
 - *Propliomys* (pbdb): GBIF: doubtful
 - *Propliophenacomys* (pbdb): GBIF: synonym of Phenacomys Merriam, 1889
+- *Stenocranius* (wikipedia): GBIF: synonym of Microtus Schrank, 1798
 - *Sycium* (pbdb): GBIF: doubtful
 - *Tregomys* (pbdb): GBIF: doubtful
 - *Urocricetus* (wikipedia): GBIF: synonym of Cricetulus Milne-Edwards, 1867
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
-- *Alexandromys* Ognev, 1914 (Cricetidae)
-- *Antillomys* Brace, Turvey, Weksler, Hoogland & Barnes, 2015 (Cricetidae)
 - *Castoria*  (Cricetidae)
 - *Nemausia* Chaline & Laborier, 1981 (Cricetidae)
 - *Neototna*  (Cricetidae)
-- *Pennatomys* Turvey, Weksler, Morris & Nokkert, 2010 (Cricetidae)
 - *Rhidomys*  (Cricetidae)
-- *Rhinocerodon* Zazhigan, 2004 (Cricetidae)
-- *Tanyuromys* Pine, Timm & Weksler, 2012 (Cricetidae)
-- *Tyrrhenicola* (Forsyth Major, 1905) (Cricetidae)
 
 ### Rejected
 
@@ -96,11 +94,9 @@
 | *Chroeomys* | PBDB: subjective synonym of Abrothrix; GBIF: synonym of Abrothrix Waterhouse, 1837 |
 | *Chthonergus* | GBIF: synonym of Ellobius Fischer, 1814 |
 | *Cimmaronomys* | PBDB: subjective synonym of Calomys |
-| *Clethrionomys* | PBDB: subjective synonym of Myodes; GBIF: synonym of Myodes Pallas, 1811 |
 | *Coloradoeumys* | PBDB: subjective synonym of Eumys |
 | *Copemyodon* | GBIF: synonym of Reithrodontomys Giglioli, 1874 |
 | *Cotimus* | PBDB: subjective synonym of Leidymys |
-| *Craseomys* | GBIF: synonym of Myodes Pallas, 1811 |
 | *Cricetiscus* | GBIF: synonym of Phodopus Miller, 1910 |
 | *Cseria* | PBDB: subjective synonym of Mimomys; GBIF: doubtful |
 | *Cudahyomys* | PBDB: subjective synonym of Reithrodontomys; GBIF: synonym of Reithrodontomys Giglioli, 1874 |
@@ -234,7 +230,6 @@
 | *Simotes* | GBIF: synonym of Ondatra Link, 1795 |
 | *Sitomys* | GBIF: synonym of Peromyscus Gloger, 1841 |
 | *Steneocranius* | GBIF: synonym of Microtus Schrank, 1798 |
-| *Stenocranius* | GBIF: synonym of Microtus Schrank, 1798 |
 | *Stylocricetus* | GBIF: doubtful |
 | *Sumeriomys* | GBIF: synonym of Microtus Schrank, 1798 |
 | *Suranomys* | GBIF: synonym of Microtus Schrank, 1798 |

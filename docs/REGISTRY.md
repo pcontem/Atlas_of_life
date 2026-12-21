@@ -70,7 +70,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 484 | 12294 |
 | Partial entries to complete | 31 | 575 |
 | Images | 49 | 7096 |
-| Scope checks | 19 | 188 |
+| Scope checks | 19 | 184 |
 
 ### 1. Genera to write
 
@@ -1264,8 +1264,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
-- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (22)
-  Anatolomys, Baranomys, Carolodarwinia, Dawsonicyon, Eionaletherium, Gobiocylindrodon, Huayqueriana, Kharmerungulatum, Lazibemys, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Otronia, Proacrodon, Shecenia, Stephanomys, Talquinodus, Uruguayodon, Veratalpa, Wushanomys
+- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (18)
+  Carolodarwinia, Dawsonicyon, Eionaletherium, Gobiocylindrodon, Huayqueriana, Kharmerungulatum, Lazibemys, Lophicylindrodon, Maizotemnus, Megadolodus, Otronia, Proacrodon, Shecenia, Stephanomys, Talquinodus, Uruguayodon, Veratalpa, Wushanomys
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
 
