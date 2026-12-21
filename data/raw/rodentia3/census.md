@@ -1,6 +1,6 @@
 ## Atlas census: rodentia3 — Dipodidae, Zapodidae, Sminthidae, Spalacidae, Nesomyidae, Calomyscidae, Platacanthomyidae, Ischyromyidae, Sciuravidae, Cylindrodontidae, Theridomyidae, Alagomyidae, Paramyidae (2026-12-21)
 
-**294 valid genera** (244 extinct, 50 living; 0 already have an entry), 1 doubtful, 112 rejected, 234 left to other volumes.
+**298 valid genera** (248 extinct, 50 living; 0 already have an entry), 4 doubtful, 110 rejected, 234 left to other volumes.
 
 - Sources: PBDB 370 valid + 0 invalid names; GBIF 289 names (158 accepted); Catalogue of Life 47 living genera; Wikipedia 237 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 80, Wikipedia 48, COL 0.
@@ -14,6 +14,7 @@
 - *Brachyrhizomys* (pbdb, wikipedia): GBIF: synonym of Rhizomys Gray, 1831
 - *Columbomys* (pbdb): GBIF: doubtful
 - *Decticadapis* (pbdb): GBIF: doubtful
+- *Episiphneus* (owner): GBIF: synonym of Myospalax Laxmann, 1769
 - *Gobiosminthus* (pbdb): GBIF: synonym of Plesiosminthus Viret, 1926
 - *Hartenbergeromys* (pbdb): GBIF: doubtful
 - *Isoptychus* (pbdb): GBIF: doubtful
@@ -22,6 +23,7 @@
 - *Oltinomys* (pbdb): GBIF: doubtful
 - *Pairomys* (pbdb): GBIF: doubtful
 - *Paralactaga* (pbdb): GBIF: synonym of Allactaga F.Cuvier, 1837
+- *Pliosiphneus* (owner): GBIF: doubtful
 - *Proalactaga* (pbdb): GBIF: synonym of Allactaga F.Cuvier, 1837
 - *Pseudomys* (pbdb): GBIF: synonym of Pseudotomus Cope, 1872
 - *Rhizomyoides* (pbdb): GBIF: doubtful
@@ -37,7 +39,10 @@
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
+- *Adelomys* Gervais, 1853 (Theridomyidae)
 - *Fuchoreutes*  (Dipodidae)
+- *Mysops* Leidy, 1871 (Cylindrodontidae)
+- *Orientallactaga*  (Dipodidae)
 
 ### Rejected
 
@@ -73,7 +78,6 @@
 | *Dipsus* | GBIF: synonym of Dipus Zimmermann, 1780 |
 | *Dypus* | GBIF: synonym of Dipus Zimmermann, 1780 |
 | *Eosaccomys* | GBIF: synonym of Saccostomus Peters, 1846 |
-| *Episiphneus* | GBIF: synonym of Myospalax Laxmann, 1769 |
 | *Euchoretes* | GBIF: synonym of Euchoreutes Sclater, 1891 |
 | *Gidleumys* | PBDB: subjective synonym of Diplolophus |
 | *Gymnoptychus* | PBDB: subjective synonym of Ischyromys |
@@ -115,7 +119,6 @@
 | *Platycercomys* | GBIF: synonym of Pygeretmus Gloger, 1841 |
 | *Pliopygerethmus* | GBIF: synonym of Pygeretmus Gloger, 1841 |
 | *Plioscirtopoda* | GBIF: doubtful |
-| *Pliosiphneus* | GBIF: doubtful |
 | *Poemys* | GBIF: synonym of Dendromus A.Smith, 1829 |
 | *Polinaomys* | GBIF: doubtful |
 | *Prosalpingotus* | GBIF: synonym of Salpingotus Vinogradov, 1922 |

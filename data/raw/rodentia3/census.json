@@ -2958,7 +2958,8 @@
    "sources": [
     "wikipedia",
     "col",
-    "gbif"
+    "gbif",
+    "owner"
    ],
    "extant": true,
    "conflicts": [],
@@ -3229,7 +3230,8 @@
    "sources": [
     "wikipedia",
     "col",
-    "gbif"
+    "gbif",
+    "owner"
    ],
    "extant": true,
    "conflicts": [],
@@ -3253,7 +3255,8 @@
   "Steatomys": {
    "sources": [
     "col",
-    "gbif"
+    "gbif",
+    "owner"
    ],
    "extant": true,
    "conflicts": [],
@@ -3693,6 +3696,87 @@
    "family": "",
    "order": "",
    "wikipedia": "Zorania"
+  },
+  "Breviforamen": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Dekamyarion": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Episiphneus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Myospalax Laxmann, 1769"
+   ],
+   "has_entry": false,
+   "family": "Spalacidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Namaparamys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Pliosiphneus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Spalacidae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Siberosiphneus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Yakamys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Yakamys"
   }
  },
  "doubtful": {
@@ -3701,6 +3785,24 @@
    "family": "Dipodidae",
    "authority": "",
    "gbif_key": 11504535
+  },
+  "Adelomys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Theridomyidae",
+   "authority": "Gervais, 1853",
+   "gbif_key": 4828765
+  },
+  "Mysops": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Cylindrodontidae",
+   "authority": "Leidy, 1871",
+   "gbif_key": 4571795
+  },
+  "Orientallactaga": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Dipodidae",
+   "authority": "",
+   "gbif_key": 4829221
   }
  },
  "rejected": {
