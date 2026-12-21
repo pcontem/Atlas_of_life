@@ -3,6 +3,8 @@
  "clades": [
   "Arctocyonidae",
   "Mesonychia",
+  "Mesonychidae",
+  "Hapalodectidae",
   "Triisodontidae",
   "Periptychidae",
   "Hyopsodontidae",
@@ -11,6 +13,9 @@
   "Louisinidae",
   "Pleuraspidotheriidae",
   "Dinocerata",
+  "Uintatheriidae",
+  "Prodinoceratidae",
+  "Gobiatheriidae",
   "Anagalidae",
   "Pseudictopidae",
   "Mixodectidae"
@@ -20,60 +25,81 @@
  "date": "2026-12-20",
  "since": 2023,
  "wikipedia_config": {
+  "pbdb": "Arctocyonidae,Mesonychia,Triisodontidae,Periptychidae,Hyopsodontidae,Mioclaenidae,Apheliscidae,Louisinidae,Pleuraspidotheriidae,Dinocerata,Anagalidae,Pseudictopidae,Mixodectidae",
   "wikipedia": {
    "categories": [
-    "Arctocyonidae",
+    "Condylarths",
+    "Prehistoric condylarths",
     "Mesonychia",
-    "Triisodontidae",
+    "Mesonychids",
+    "Mesonychidae",
+    "Dinocerata",
+    "Uintatheriidae",
+    "Dinoceratans",
+    "Anagalida",
+    "Anagalidae",
+    "Mixodectidae",
+    "Arctocyonidae",
     "Periptychidae",
     "Hyopsodontidae",
-    "Mioclaenidae",
-    "Apheliscidae",
-    "Louisinidae",
-    "Pleuraspidotheriidae",
-    "Dinocerata",
-    "Anagalidae",
-    "Pseudictopidae",
-    "Mixodectidae",
-    "Hapalodectidae",
-    "Mesonychidae",
-    "Prodinoceratidae",
-    "Uintatheriidae"
+    "Triisodontidae"
    ],
-   "depth": 2
+   "depth": 2,
+   "probe": [
+    "Arctocyon",
+    "Chriacus",
+    "Mesonyx",
+    "Dissacus",
+    "Ankalagon",
+    "Sinonyx",
+    "Hapalodectes",
+    "Andrewsarchus",
+    "Triisodon",
+    "Eoconodon",
+    "Periptychus",
+    "Ectoconus",
+    "Hyopsodus",
+    "Mioclaenus",
+    "Apheliscus",
+    "Louisina",
+    "Pleuraspidotherium",
+    "Uintatherium",
+    "Eobasileus",
+    "Gobiatherium",
+    "Prodinoceras",
+    "Anagale",
+    "Pseudictops",
+    "Mixodectes"
+   ]
   },
   "literature": [
-   "Arctocyonidae",
-   "Mesonychia",
-   "Triisodontidae",
-   "Periptychidae",
-   "Hyopsodontidae",
-   "Mioclaenidae",
-   "Apheliscidae",
-   "Louisinidae",
-   "Pleuraspidotheriidae",
-   "Dinocerata",
-   "Anagalidae",
-   "Pseudictopidae",
-   "Mixodectidae"
+   "condylarth",
+   "arctocyonid",
+   "mesonychid",
+   "mesonychian",
+   "triisodontid",
+   "periptychid",
+   "hyopsodontid",
+   "mioclaenid",
+   "apheliscid",
+   "louisinid",
+   "dinoceratan",
+   "uintathere",
+   "anagalid",
+   "mixodectid"
   ],
-  "source": "clades and families (automatic)"
+  "source": "data/census/sources.yaml"
  },
  "wikipedia_missing_categories": [
-  "Category:Arctocyonidae",
-  "Category:Triisodontidae",
-  "Category:Mioclaenidae",
-  "Category:Apheliscidae",
-  "Category:Louisinidae",
-  "Category:Pleuraspidotheriidae",
-  "Category:Dinocerata",
-  "Category:Anagalidae",
-  "Category:Pseudictopidae",
-  "Category:Mixodectidae",
-  "Category:Hapalodectidae",
+  "Category:Prehistoric condylarths",
   "Category:Mesonychidae",
-  "Category:Prodinoceratidae",
-  "Category:Uintatheriidae"
+  "Category:Dinocerata",
+  "Category:Uintatheriidae",
+  "Category:Anagalida",
+  "Category:Anagalidae",
+  "Category:Mixodectidae",
+  "Category:Arctocyonidae",
+  "Category:Triisodontidae"
  ],
  "gbif_missing": [
   "Mesonychia",
@@ -97,6 +123,19 @@
   "Uintatheriidae"
  ],
  "valid": {
+  "Aletodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Apheliscidae",
+   "order": "Macroscelidea",
+   "wikipedia": "Aletodon"
+  },
   "Allictops": {
    "sources": [
     "pbdb"
@@ -133,6 +172,19 @@
    "family": "Periptychidae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
+  },
+  "Anacodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arctocyonidae",
+   "order": "Procreodi",
+   "wikipedia": "Anacodon"
   },
   "Anagale": {
    "sources": [
@@ -194,6 +246,19 @@
    "order": "Anagalida",
    "wikipedia": null
   },
+  "Anisonchanus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Periptychidae",
+   "order": "",
+   "wikipedia": "Anisonchanus"
+  },
   "Anisonchus": {
    "sources": [
     "pbdb",
@@ -209,7 +274,8 @@
   "Ankalagon": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -229,6 +295,31 @@
    "family": "Arctocyonidae",
    "order": "Procreodi",
    "wikipedia": null
+  },
+  "Apheliscus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Apheliscidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
+  "Arctocyon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arctocyonidae",
+   "order": "Procreodi",
+   "wikipedia": "Arctocyon"
   },
   "Arctocyonides": {
    "sources": [
@@ -277,6 +368,44 @@
    "order": "Procreodi",
    "wikipedia": null
   },
+  "Bathyopsis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Uintatheriidae",
+   "order": "Dinocerata",
+   "wikipedia": "Bathyopsis"
+  },
+  "Beornus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Periptychidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Beornus"
+  },
+  "Berrulestes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Louisinidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
   "Bomburodon": {
    "sources": [
     "pbdb",
@@ -313,6 +442,20 @@
    "order": "Procreodi",
    "wikipedia": null
   },
+  "Carsioptychus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Periptychus",
+    "GBIF: synonym of Periptychus Cope, 1881"
+   ],
+   "has_entry": false,
+   "family": "Periptychidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Carsioptychus"
+  },
   "Cartictops": {
    "sources": [
     "pbdb"
@@ -348,6 +491,30 @@
    "has_entry": false,
    "family": "Hyopsodontidae",
    "order": "Condylarthra",
+   "wikipedia": null
+  },
+  "Chriacus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arctocyonidae",
+   "order": "Procreodi",
+   "wikipedia": "Chriacus"
+  },
+  "Cingulodon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Louisinidae",
+   "order": "Macroscelidea",
    "wikipedia": null
   },
   "Claenodon": {
@@ -435,10 +602,23 @@
    "order": "Anagalida",
    "wikipedia": null
   },
+  "Dipavali": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Louisinidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
   "Dissacus": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -452,11 +632,50 @@
     "pbdb"
    ],
    "extant": false,
-   "conflicts": [],
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
    "has_entry": false,
    "family": "Mesonychidae",
    "order": "Acreodi",
    "wikipedia": null
+  },
+  "Dorraletes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Apheliscidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
+  "Dracontolestes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mixodectidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Ectoconus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Periptychidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Ectoconus"
   },
   "Ellipsodon": {
    "sources": [
@@ -469,6 +688,19 @@
    "family": "Hyopsodontidae",
    "order": "Condylarthra",
    "wikipedia": null
+  },
+  "Eobasileus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Uintatheriidae",
+   "order": "Dinocerata",
+   "wikipedia": "Eobasileus"
   },
   "Eoconodon": {
    "sources": [
@@ -518,6 +750,43 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
+  "Gigarton": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Louisinidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
+  "Gingerichia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Apheliscidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
+  "Gobiatherium": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Uintatheriidae",
+   "order": "Dinocerata",
+   "wikipedia": "Gobiatherium"
+  },
   "Goleroconus": {
    "sources": [
     "pbdb",
@@ -546,7 +815,8 @@
   "Guilestes": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -570,7 +840,8 @@
   "Hapalodectes": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -582,7 +853,8 @@
   "Hapalorestes": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -590,6 +862,18 @@
    "family": "Hapalodectidae",
    "order": "Acreodi",
    "wikipedia": "Hapalorestes"
+  },
+  "Haplaletes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Apheliscidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
   },
   "Haploconus": {
    "sources": [
@@ -603,10 +887,23 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
+  "Haplomylus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Apheliscidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
   "Harpagolestes": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -629,7 +926,8 @@
   },
   "Hessolestes": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -665,7 +963,8 @@
   "Honanodon": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -701,7 +1000,8 @@
   "Hukoutherium": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -716,7 +1016,8 @@
    ],
    "extant": false,
    "conflicts": [
-    "PBDB: subjective synonym of Dissacus"
+    "PBDB: subjective synonym of Dissacus",
+    "GBIF: synonym of Dissacus Cope, 1881"
    ],
    "has_entry": false,
    "family": "Mesonychidae",
@@ -735,6 +1036,19 @@
    "order": "Procreodi",
    "wikipedia": null
   },
+  "Hyopsodus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hyopsodontidae",
+   "order": "Condylarthra",
+   "wikipedia": "Hyopsodus"
+  },
   "Interogale": {
    "sources": [
     "pbdb"
@@ -749,7 +1063,8 @@
   "Jiangxia": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -769,6 +1084,19 @@
    "family": "Arctocyonidae",
    "order": "Procreodi",
    "wikipedia": null
+  },
+  "Lambertocyon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arctocyonidae",
+   "order": "Procreodi",
+   "wikipedia": "Lambertocyon"
   },
   "Landenodon": {
    "sources": [
@@ -818,17 +1146,56 @@
    "order": "Condylarthra",
    "wikipedia": null
   },
+  "Litomylus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Apheliscidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
   "Lohoodon": {
    "sources": [
     "pbdb",
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [],
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
    "has_entry": false,
    "family": "Mesonychidae",
    "order": "Acreodi",
    "wikipedia": "Lohoodon"
+  },
+  "Louisina": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Louisinidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
+  "Loxolophus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Arctocyonidae",
+   "order": "Procreodi",
+   "wikipedia": "Loxolophus"
   },
   "Maiorana": {
    "sources": [
@@ -842,10 +1209,25 @@
    "order": "Procreodi",
    "wikipedia": null
   },
-  "Mesonyx": {
+  "Mentoclaenodon": {
    "sources": [
     "pbdb",
     "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Arctocyonidae",
+   "order": "Procreodi",
+   "wikipedia": "Mentoclaenodon"
+  },
+  "Mesonyx": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -860,7 +1242,9 @@
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [],
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
    "has_entry": false,
    "family": "Mesonychidae",
    "order": "Acreodi",
@@ -877,6 +1261,18 @@
    "family": "Hyopsodontidae",
    "order": "Condylarthra",
    "wikipedia": null
+  },
+  "Militocodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Periptychidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Militocodon"
   },
   "Mimatuta": {
    "sources": [
@@ -950,6 +1346,19 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
+  "Molinodus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hyopsodontidae",
+   "order": "Condylarthra",
+   "wikipedia": "Molinodus"
+  },
   "Mondegodon": {
    "sources": [
     "wikipedia"
@@ -964,7 +1373,8 @@
   "Mongolestes": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -976,7 +1386,8 @@
   "Mongolonyx": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -984,6 +1395,18 @@
    "family": "Mesonychidae",
    "order": "Acreodi",
    "wikipedia": "Mongolonyx"
+  },
+  "Monshyus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Louisinidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
   },
   "Obtususdon": {
    "sources": [
@@ -999,7 +1422,8 @@
   },
   "Olsenia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -1007,6 +1431,32 @@
    "family": "Mesonychidae",
    "order": "Acreodi",
    "wikipedia": null
+  },
+  "Orthaspidotherium": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pleuraspidotheriidae",
+   "order": "Condylarthra",
+   "wikipedia": "Orthaspidotherium"
+  },
+  "Oxyacodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Periptychidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Oxyacodon"
   },
   "Oxyclaenus": {
    "sources": [
@@ -1046,7 +1496,8 @@
   "Pachyaena": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -1103,6 +1554,19 @@
    "order": "Anagalida",
    "wikipedia": null
   },
+  "Parapheliscus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Apheliscidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
   "Paratricuspiodon": {
    "sources": [
     "pbdb",
@@ -1138,16 +1602,56 @@
    "order": "Condylarthra",
    "wikipedia": null
   },
+  "Periptychus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Periptychidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Periptychus"
+  },
+  "Phenacodaptes": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Apheliscidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
   "Plagiocristodon": {
    "sources": [
     "pbdb"
    ],
    "extant": false,
-   "conflicts": [],
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
    "has_entry": false,
    "family": "Mesonychidae",
    "order": "Acreodi",
    "wikipedia": null
+  },
+  "Pleuraspidotherium": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pleuraspidotheriidae",
+   "order": "Condylarthra",
+   "wikipedia": "Pleuraspidotherium"
   },
   "Princetonia": {
    "sources": [
@@ -1159,6 +1663,44 @@
    "has_entry": false,
    "family": "Arctocyonidae",
    "order": "Procreodi",
+   "wikipedia": null
+  },
+  "Probathyopsis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Prodinoceratidae",
+   "order": "Dinocerata",
+   "wikipedia": "Probathyopsis"
+  },
+  "Prodinoceras": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Prodinoceratidae",
+   "order": "Dinocerata",
+   "wikipedia": "Prodinoceras"
+  },
+  "Prolouisina": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Louisinidae",
+   "order": "Macroscelidea",
    "wikipedia": null
   },
   "Promioclaenus": {
@@ -1284,7 +1826,8 @@
   "Sinonyx": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -1333,7 +1876,8 @@
   "Synoplotherium": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -1341,6 +1885,19 @@
    "family": "Mesonychidae",
    "order": "Acreodi",
    "wikipedia": "Synoplotherium"
+  },
+  "Tetheopsis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Uintatheriidae",
+   "order": "Dinocerata",
+   "wikipedia": "Tetheopsis"
   },
   "Thryptacodon": {
    "sources": [
@@ -1352,6 +1909,18 @@
    "has_entry": false,
    "family": "Arctocyonidae",
    "order": "Procreodi",
+   "wikipedia": null
+  },
+  "Thryptodon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Louisinidae",
+   "order": "Macroscelidea",
    "wikipedia": null
   },
   "Tinuviel": {
@@ -1414,6 +1983,31 @@
    "order": "Acreodi",
    "wikipedia": "Triisodon"
   },
+  "Uintatherium": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Uintatheriidae",
+   "order": "Dinocerata",
+   "wikipedia": "Uintatherium"
+  },
+  "Utemylus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Apheliscidae",
+   "order": "Macroscelidea",
+   "wikipedia": null
+  },
   "Valenia": {
    "sources": [
     "pbdb",
@@ -1424,6 +2018,18 @@
    "has_entry": false,
    "family": "Hyopsodontidae",
    "order": "Condylarthra",
+   "wikipedia": null
+  },
+  "Walbeckodon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Louisinidae",
+   "order": "Macroscelidea",
    "wikipedia": null
   },
   "Wanogale": {
@@ -1452,7 +2058,8 @@
   "Yantanglestes": {
    "sources": [
     "pbdb",
-    "wikipedia"
+    "wikipedia",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
@@ -1495,112 +2102,89 @@
   }
  },
  "rejected": {
-  "Aletodon": "not_written.yaml: other volume",
-  "Anacodon": "not_written.yaml: other volume",
-  "Ancalagon": "PBDB: subjective synonym of Ankalagon",
-  "Anisonchanus": "not_written.yaml: other volume",
-  "Apheliscus": "not_written.yaml: other volume",
-  "Arctocyon": "not_written.yaml: other volume",
-  "Bathyopsis": "not_written.yaml: other volume",
-  "Bathyopsoides": "PBDB: subjective synonym of Probathyopsis",
-  "Beornus": "not_written.yaml: other volume",
-  "Berrulestes": "not_written.yaml: other volume",
+  "Ancalagon": "PBDB: subjective synonym of Ankalagon; GBIF: synonym of Ankalagon van Valen, 1980",
+  "Bathyopsoides": "PBDB: subjective synonym of Probathyopsis; GBIF: doubtful",
   "Bomburia": "PBDB: replaced by Bomburodon; GBIF: doubtful",
-  "Carsioptychus": "not_written.yaml: other volume",
   "Catathlaeus": "PBDB: subjective synonym of Periptychus",
-  "Chriacus": "not_written.yaml: other volume",
-  "Cingulodon": "not_written.yaml: other volume",
-  "Dinoceras": "PBDB: subjective synonym of Uintatherium",
-  "Dipavali": "not_written.yaml: other volume",
+  "Dinoceras": "PBDB: subjective synonym of Uintatherium; GBIF: doubtful",
   "Ditetrodon": "PBDB: subjective synonym of Uintatherium",
-  "Dorraletes": "not_written.yaml: other volume",
   "Dracoclaenus": "PBDB: subjective synonym of Protoselene",
-  "Dracontolestes": "not_written.yaml: other volume",
-  "Dromocyon": "PBDB: subjective synonym of Synoplotherium",
+  "Dromocyon": "PBDB: subjective synonym of Synoplotherium; GBIF: doubtful",
   "Earendil": "PBDB: subjective synonym of Mimatuta",
-  "Ectoconus": "not_written.yaml: other volume",
   "Ectogonus": "GBIF: synonym of Ectoconus Cope, 1884",
   "Elachoceras": "PBDB: subjective synonym of Uintatherium",
-  "Eobasileus": "not_written.yaml: other volume",
   "Fimbrethil": "PBDB: subjective synonym of Oxyacodon",
-  "Ganatherium": "PBDB: subjective synonym of Prodinoceras",
-  "Gigarton": "not_written.yaml: other volume",
+  "Ganatherium": "PBDB: subjective synonym of Prodinoceras; GBIF: synonym of Prodinoceras Matthew, Granger & Simpson, 1929",
   "Gillisonchus": "PBDB: subjective synonym of Mithrandir",
-  "Gingerichia": "not_written.yaml: other volume",
-  "Gobiatherium": "not_written.yaml: other volume",
-  "Haplaletes": "not_written.yaml: other volume",
-  "Haplomylus": "not_written.yaml: other volume",
-  "Houyanotherium": "PBDB: subjective synonym of Prodinoceras",
+  "Houyanotherium": "PBDB: subjective synonym of Prodinoceras; GBIF: doubtful",
   "Hyoenodictis": "PBDB: subjective synonym of Dissacus",
-  "Hyopsodus": "not_written.yaml: other volume",
   "Hypsodus": "GBIF: doubtful",
   "Indrodon": "PBDB: subjective synonym of Mixodectes; GBIF: synonym of Mixodectes Cope, 1883",
   "Jepsenia": "PBDB: subjective synonym of Promioclaenus",
-  "Jiaoluotherium": "PBDB: subjective synonym of Prodinoceras",
-  "Lambertocyon": "not_written.yaml: other volume",
+  "Jiaoluotherium": "PBDB: subjective synonym of Prodinoceras; GBIF: doubtful",
   "Landenoden": "GBIF: synonym of Landenodon Quinet, 1966",
   "Lemuravus": "PBDB: subjective synonym of Hyopsodus; GBIF: doubtful",
-  "Lestes": "PBDB: replaced by Yantanglestes",
-  "Litomylus": "not_written.yaml: other volume",
-  "Louisina": "not_written.yaml: other volume",
-  "Loxolophus": "not_written.yaml: other volume",
-  "Mentoclaenodon": "not_written.yaml: other volume",
+  "Lestes": "PBDB: replaced by Yantanglestes; GBIF: synonym of Yantanglestes Ideker & Yan, 1980",
+  "Lophogonodon": "GBIF: doubtful",
+  "Mesonychilestes": "GBIF: synonym of Yantanglestes Ideker & Yan, 1980",
   "Metachriacus": "PBDB: subjective synonym of Chriacus",
   "Microclaenodon": "PBDB: subjective synonym of Oxyclaenus",
-  "Militocodon": "not_written.yaml: other volume",
-  "Molinodus": "not_written.yaml: other volume",
-  "Mongolotherium": "PBDB: subjective synonym of Prodinoceras",
-  "Monshyus": "not_written.yaml: other volume",
+  "Mongolotherium": "PBDB: subjective synonym of Prodinoceras; GBIF: doubtful",
   "Neoclaenodon": "PBDB: subjective synonym of Claenodon; GBIF: synonym of Claenodon Scott, 1892",
+  "Notodissacus": "GBIF: synonym of Yantanglestes Ideker & Yan, 1980",
   "Octotomus": "PBDB: subjective synonym of Uintatherium",
   "Olbodotes": "PBDB: subjective synonym of Mixodectes; GBIF: synonym of Mixodectes Cope, 1883",
-  "Orthaspidotherium": "not_written.yaml: other volume",
   "Orthaspitherium": "GBIF: synonym of Orthaspidotherium Lemoine, 1885",
-  "Oxyacodon": "not_written.yaml: other volume",
+  "Pachyoena": "GBIF: synonym of Pachyaena Cope, 1874",
   "Paradoxodonta": "PBDB: subjective synonym of Loxolophus",
-  "Parapheliscus": "not_written.yaml: other volume",
   "Paroceras": "PBDB: subjective synonym of Uintatherium",
-  "Periptychus": "not_written.yaml: other volume",
-  "Phenaceras": "PBDB: subjective synonym of Prodinoceras",
-  "Phenacodaptes": "not_written.yaml: other volume",
+  "Phenaceras": "PBDB: subjective synonym of Prodinoceras; GBIF: synonym of Prodinoceras Matthew, Granger & Simpson, 1929",
   "Plagioptychus": "PBDB: subjective synonym of Periptychus; GBIF: synonym of Periptychus Cope, 1881",
   "Platymastus": "PBDB: subjective synonym of Bomburodon; GBIF: synonym of Bomburia van Valen, 1978",
   "Plesidissacus": "PBDB: subjective synonym of Dissacus",
-  "Pleuraspidotherium": "not_written.yaml: other volume",
-  "Probathyopsis": "not_written.yaml: other volume",
-  "Prodinoceras": "not_written.yaml: other volume",
-  "Prolouisina": "not_written.yaml: other volume",
   "Protochriacus": "PBDB: subjective synonym of Loxolophus",
   "Protogonodon": "PBDB: subjective synonym of Loxolophus; GBIF: doubtful",
   "Prouintatherium": "PBDB: subjective synonym of Probathyopsis",
   "Pteryptichus": "GBIF: synonym of Periptychus Cope, 1881",
-  "Pyrodon": "PBDB: subjective synonym of Prodinoceras",
+  "Pyrodon": "PBDB: subjective synonym of Prodinoceras; GBIF: synonym of Prodinoceras Matthew, Granger & Simpson, 1929",
   "Ragnarok": "PBDB: subjective synonym of Baioconodon",
   "Sarcothraustes": "PBDB: subjective synonym of Triisodon",
   "Spanoxyodon": "PBDB: subjective synonym of Chriacus",
   "Stenacodon": "PBDB: subjective synonym of Hyopsodus",
-  "Tetheopsis": "not_written.yaml: other volume",
+  "Tethyopsis": "GBIF: synonym of Tetheopsis Cope, 1885",
   "Thangorodrim": "PBDB: subjective synonym of Oxyclaenus",
-  "Thryptodon": "not_written.yaml: other volume",
+  "Tingamarra": "not_written.yaml: other volume",
   "Tinoceras": "PBDB: subjective synonym of Uintatherium",
   "Tricentes": "PBDB: subjective synonym of Chriacus; GBIF: doubtful",
   "Uintacolotherium": "PBDB: subjective synonym of Eobasileus",
   "Uintamastix": "PBDB: subjective synonym of Uintatherium",
-  "Uintatherium": "not_written.yaml: other volume",
-  "Utemylus": "not_written.yaml: other volume",
-  "Walbeckodon": "not_written.yaml: other volume",
-  "Zetodon": "PBDB: subjective synonym of Anisonchus"
+  "Victorlemoinea": "not_written.yaml: other volume",
+  "Zetodon": "PBDB: subjective synonym of Anisonchus",
+  "Zhaia": "GBIF: synonym of Prodinoceras Matthew, Granger & Simpson, 1929"
  },
  "other_volume": {
   "Abdounodus": "afrotheria",
+  "Almogaver": "perissodactyla",
   "Arctotherium": "carnivora",
+  "Asmithwoodwardia": "sanu",
   "Chacomylus": "perissodactyla",
+  "Copecion": "perissodactyla",
+  "Didolodus": "perissodactyla",
+  "Ectocion": "perissodactyla",
+  "Ernestokokenia": "perissodactyla",
   "Escribania": "perissodactyla",
   "Khamsaconus": "afrotheria",
+  "Lamegoia": "perissodactyla",
+  "Meniscotherium": "perissodactyla",
   "Mingotherium": "eutheria1",
   "Paschatherium": "perissodactyla",
+  "Paulogervaisia": "perissodactyla",
+  "Protolipterna": "sanu",
   "Protungulatum": "eutheria1",
-  "Raulvaccia": "perissodactyla"
+  "Raulvaccia": "perissodactyla",
+  "Saltaodus": "perissodactyla",
+  "Tetraclaenodon": "perissodactyla",
+  "Umayodus": "perissodactyla"
  },
  "leads": []
 }
