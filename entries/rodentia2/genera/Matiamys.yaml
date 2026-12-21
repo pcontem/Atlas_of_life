@@ -1,0 +1,69 @@
+name: Matiamys
+rank: genus
+parent: cavioidea
+incertae_sedis: false
+placement_note: ''
+authority: Vucetich 1984
+type_species: Matiamys elegans
+type_species_note: The only valid species.
+summary: Matiamys is an extinct genus of Eocardiidae from the Langhian–Serravallian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.5
+  last_ma: 13.8
+  early_interval: Langhian
+  late_interval: Serravallian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Matiamys elegans
+  authority: Vucetich 1984
+  first_ma: 15.5
+  last_ma: 13.8
+  interval: Langhian–Serravallian
+  reference: original description
+formations:
+- formation: Collón Cura
+  group: ''
+  members: [Pilcaniyeu]
+  country: Argentina
+  regions: [Rio Negro]
+  interval: Colloncuran
+  occurrences: 1
+  ma: [13.8, 15.5]
+  id: collon-cura-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cbef35b0-6874-483a-96cc-1440ac0672a5/vector.svg
+  png: https://images.phylopic.org/images/cbef35b0-6874-483a-96cc-1440ac0672a5/raster/512x281.png
+  page: https://www.phylopic.org/images/cbef35b0-6874-483a-96cc-1440ac0672a5
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Eocardia excavata
+  matched: Eocardiidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. G. Vucetich. 1984. Los roedores de la Edad Friasense (Mioceno medio) de Patagonia. Revista del Museo
+    de la Plata (Nuova serie) Paleontologia 50(8):47-126
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Matiamys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Matiamys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - PBDB family Eocardiidae, listed in Cavioidea by the cited revisions; not used as a clade.
+  reviews: []

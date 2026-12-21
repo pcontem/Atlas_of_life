@@ -1,0 +1,69 @@
+name: Matyoscor
+rank: genus
+parent: echimyidae
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1902
+type_species: Matyoscor perditus
+type_species_note: The only valid species.
+summary: Matyoscor is an extinct genus of Echimyidae from the Gelasian–Calabrian of Bolivia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 2.58
+  last_ma: 0.774
+  early_interval: Gelasian
+  late_interval: Calabrian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Matyoscor perditus
+  authority: Ameghino 1902
+  first_ma: 2.58
+  last_ma: 0.774
+  interval: Gelasian–Calabrian
+  reference: original description
+formations:
+- formation: Tarija
+  group: ''
+  members: []
+  country: Bolivia
+  regions: ['Tarija ']
+  interval: Early Pleistocene
+  occurrences: 1
+  ma: [0.774, 2.58]
+  id: tarija-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Echimyidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1902. Notas sobre algunos mamíferos fósiles nuevos ó poco conocidos del Valle de Tarija. Anales
+    del Museo Nacional de Buenos Aires 3(1):225-261
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Matyoscor (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Matyoscor
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

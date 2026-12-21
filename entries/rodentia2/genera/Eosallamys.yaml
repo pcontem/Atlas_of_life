@@ -1,0 +1,83 @@
+name: Eosallamys
+rank: genus
+parent: octodontoidea
+incertae_sedis: false
+placement_note: ''
+authority: Frailey and Campbell 2004
+type_species: ''
+type_species_note: ''
+summary: Eosallamys is an extinct genus from the Rupelian–Chattian of Peru with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 23.04
+  early_interval: Rupelian
+  late_interval: Chattian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Eosallamys paulacoutoi
+  authority: Frailey and Campbell 2004
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+- name: Eosallamys simpsoni
+  authority: Frailey and Campbell 2004
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+formations:
+- formation: Yahuarango
+  group: ''
+  members: []
+  country: Peru
+  regions: [Departamento de Ucayali]
+  interval: Rupelian
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: yahuarango-peru
+- formation: Chambira
+  group: ''
+  members: []
+  country: Peru
+  regions: [Loreto]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: chambira-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Octodontoidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'C. D. Frailey and K. E. Campbell, Jr. 2004. Paleogene Rodents from Amazonian Peru: The Santa Rosa Local
+    Fauna. Natural History Museum of Los Angeles County Science Series 40:71-130'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eosallamys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eosallamys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

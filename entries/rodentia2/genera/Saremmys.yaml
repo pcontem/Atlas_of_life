@@ -1,0 +1,71 @@
+name: Saremmys
+rank: genus
+parent: chinchilloidea
+incertae_sedis: false
+placement_note: ''
+authority: Busker et al. 2019
+type_species: Saremmys ligcura
+type_species_note: The only valid species.
+summary: Saremmys is an extinct genus from the Aquitanian–Burdigalian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 21
+  last_ma: 17.5
+  early_interval: Aquitanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Saremmys ligcura
+  authority: Busker et al. 2019
+  first_ma: 21
+  last_ma: 17.5
+  interval: Aquitanian–Burdigalian
+  reference: original description
+formations:
+- formation: Sarmiento
+  group: ''
+  members: [Colhué Huapí, Trelew]
+  country: Argentina
+  regions: [Chubut]
+  interval: Colhuehuapian
+  occurrences: 3
+  ma: [17.5, 21.0]
+  id: sarmiento-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ecbd216e-d31e-45f6-b4f5-ba7b9f68fe2a/vector.svg
+  png: https://images.phylopic.org/images/ecbd216e-d31e-45f6-b4f5-ba7b9f68fe2a/raster/512x366.png
+  page: https://www.phylopic.org/images/ecbd216e-d31e-45f6-b4f5-ba7b9f68fe2a
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chinchilla chinchilla
+  matched: Chinchilloidea
+  genus_level: false
+sources:
+- kind: original
+  text: F. Busker, M. E. Pérez, and M. T. Dozo. 2019. A new chinchilloid (Rodentia, Hystricognathi) from the early
+    Miocene of the localities of Bryn Gwyn and Gran Barranca (Patagonia, Argentina). Comptes Rendus Palevol 18(5):525-540
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Saremmys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Saremmys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Saremmys”. English Wikipedia, revision 1371822695.
+  url: https://en.wikipedia.org/w/index.php?title=Saremmys&oldid=1371822695
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

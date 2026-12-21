@@ -1,0 +1,80 @@
+name: Cercomys
+rank: genus
+parent: echimyidae
+incertae_sedis: false
+placement_note: ''
+authority: Cuvier 1829
+type_species: ''
+type_species_note: ''
+summary: Cercomys is a living genus of Echimyidae with 3 living species in the sources.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 8
+  last_ma: 0
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Cercomys cunicularius
+  authority: Cuvier 1829
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Cercomys parvidens
+  authority: Kraglievich 1965
+  first_ma: 8
+  last_ma: 3
+  interval: Tortonian–Piacenzian
+  reference: ''
+- name: Cercomys primitiva
+  authority: Pascual 1967
+  first_ma: 10
+  last_ma: 5
+  interval: Tortonian–Zanclean
+  reference: ''
+formations:
+- formation: Cerro Azul
+  group: ''
+  members: []
+  country: Argentina
+  regions: [La Pampa]
+  interval: Huayquerian
+  occurrences: 1
+  ma: [5.0, 8.0]
+  id: cerro-azul-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Echimyidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cercomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cercomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,104 @@
+name: Petrokozlovia
+rank: genus
+parent: ctenodactylomorphi
+incertae_sedis: false
+placement_note: ''
+authority: Shevyreva 1972
+type_species: Petrokozlovia notos
+type_species_note: The only valid species.
+summary: Petrokozlovia is an extinct genus from the Ypresian–Bartonian of India, Kazakhstan, Kyrgyzstan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 37.71
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Petrokozlovia notos
+  authority: Shevyreva 1972
+  first_ma: 56
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: original description
+formations:
+- formation: Kuldana
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [North-West Frontier, Punjab]
+  interval: Lutetian
+  occurrences: 3
+  ma: [41.03, 48.07]
+  id: kuldana-pakistan
+- formation: Subathu
+  group: ''
+  members: []
+  country: India
+  regions: [Jammu and Kashmir]
+  interval: Lutetian
+  occurrences: 2
+  ma: [41.03, 48.07]
+  id: subathu-india
+- formation: Alai Beds
+  group: ''
+  members: []
+  country: Kyrgyzstan
+  regions: [Osh]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: alai-beds-kyrgyzstan
+- formation: Khaychin
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Ovorhangai]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: khaychin-mongolia
+- formation: Obayla
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: obayla-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Ctenodactyloidea
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Petrokozlovia (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Petrokozlovia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - PBDB places it in Ctenodactyloidea without a family.
+  reviews: []

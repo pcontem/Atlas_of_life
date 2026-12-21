@@ -1,0 +1,126 @@
+name: Gobiomys
+rank: genus
+parent: hystricomorpha
+incertae_sedis: true
+placement_note: PBDB places it in Gobiomyidae; the family is not in the cited revisions.
+authority: Wang 2001
+type_species: ''
+type_species_note: ''
+summary: Gobiomys is an extinct genus of Gobiomyidae from the Ypresian–Rupelian of China, Mongolia with 3 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 27.3
+  early_interval: Ypresian
+  late_interval: Rupelian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Gobiomys asiaticus
+  authority: Wang 2001
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: ''
+- name: Gobiomys exiguus
+  authority: Wang 2001
+  first_ma: 56
+  last_ma: 33.9
+  interval: Ypresian–Priabonian
+  reference: ''
+- name: Gobiomys neimongolensis
+  authority: (Meng et al. 1999)
+  first_ma: 48.07
+  last_ma: 27.3
+  interval: Lutetian–Rupelian
+  reference: ''
+formations:
+- formation: Houldjin
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Late Eocene
+  occurrences: 5
+  ma: [33.9, 37.71]
+  id: houldjin-china
+- formation: Ulan Gocho
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Late Eocene
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: ulan-gocho-china
+- formation: Irdin Manha
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: irdin-manha-china
+- formation: Shara Murun
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: shara-murun-china
+- formation: Chaganbulage
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: chaganbulage-china
+- formation: Ulan Shireh
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Sharamurunian
+  occurrences: 1
+  ma: [37.71, 56.0]
+  id: ulan-shireh-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: B.-Y. Wang. 2001. Eocene ctenodactyloids (Rodentia, Mammalia) from Nei Mongol, China. Vertebrata PalAsiatica
+    39(2):98-114
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gobiomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gobiomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

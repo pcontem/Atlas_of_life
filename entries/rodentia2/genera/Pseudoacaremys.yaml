@@ -1,0 +1,73 @@
+name: Pseudoacaremys
+rank: genus
+parent: octodontoidea
+incertae_sedis: false
+placement_note: ''
+authority: Arnal and Vucetich 2015
+type_species: Pseudoacaremys kramarzi
+type_species_note: The only valid species.
+summary: Pseudoacaremys is an extinct genus of Acaremyidae from the Burdigalian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 17.5
+  last_ma: 16.3
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Pseudoacaremys kramarzi
+  authority: Arnal and Vucetich 2015
+  first_ma: 17.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Santa Cruz
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Santacrucian
+  occurrences: 3
+  ma: [16.3, 17.5]
+  id: santa-cruz-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: M. Arnal and M. Vucetich. 2015. Revision of the fossil rodent Acaremys Ameghino, 1887 (Hystricognathi, Octodontoidea,
+    Acaremyidae) from the Miocene of Patagonia (Argentina) and the description of a new acaremyid. Historical Biology
+    27(1):42-59
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudoacaremys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudoacaremys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pseudoacaremys”. English Wikipedia, revision 1367096778.
+  url: https://en.wikipedia.org/w/index.php?title=Pseudoacaremys&oldid=1367096778
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - PBDB family Acaremyidae (not used as a clade); acaremyids are octodontoids in PBDB.
+  reviews: []

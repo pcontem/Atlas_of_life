@@ -1,0 +1,77 @@
+name: Theridomysops
+rank: genus
+parent: echimyidae
+incertae_sedis: false
+placement_note: ''
+authority: Vucetich 1995
+type_species: Theridomysops parvulus
+type_species_note: The only valid species.
+summary: Theridomysops is an extinct genus of Echimyidae from the Tortonian–Zanclean of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 8
+  last_ma: 3.6
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Theridomysops parvulus
+  authority: (Rovereto 1914)
+  first_ma: 8
+  last_ma: 3.6
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Cerro Azul
+  group: ''
+  members: []
+  country: Argentina
+  regions: [La Pampa]
+  interval: Huayquerian
+  occurrences: 1
+  ma: [5.0, 8.0]
+  id: cerro-azul-argentina
+- formation: Andalhuala
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Catamarca]
+  interval: Messinian–Zanclean
+  occurrences: 1
+  ma: [3.6, 7.246]
+  id: andalhuala-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Echimyidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. H. Verzi, C. I. Montalvo, and M. G. Vucetich. 1999. Afinidades y significado evolutivo de Neophanomys
+    biplicatus (Rodentia, Octodontidae) del Mioceno tardio-Plioceno temprano de Argentina. Ameghiniana 36(1):83-90
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Theridomysops (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Theridomysops
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

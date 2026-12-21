@@ -1,0 +1,77 @@
+name: Prodistylomys
+rank: genus
+parent: hystricomorpha
+incertae_sedis: true
+placement_note: PBDB places it in Distylomyidae; the family is not in the cited revisions.
+authority: Wang and Qi 1989
+type_species: Prodistylomys xinjiangensis
+type_species_note: The only valid species.
+summary: Prodistylomys is an extinct genus of Distylomyidae from the Aquitanian–Burdigalian of China, Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 15.98
+  early_interval: Aquitanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Prodistylomys xinjiangensis
+  authority: Wang and Qi 1989
+  first_ma: 23.04
+  last_ma: 15.98
+  interval: Aquitanian–Burdigalian
+  reference: original description
+formations:
+- formation: Loh
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Early Miocene
+  occurrences: 6
+  ma: [15.98, 23.04]
+  id: loh-mongolia
+- formation: Suosuoquan
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Early Miocene
+  occurrences: 1
+  ma: [15.98, 23.04]
+  id: suosuoquan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: B. Wang and T. Qi. 1989. Prodistylomys gen. nov. (Distylomyidae, ?Ctenodactyloidea, Rodentia) from Xinjiang,
+    China. Vertebrata PalAsiatica 27(1):28-36
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prodistylomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prodistylomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
