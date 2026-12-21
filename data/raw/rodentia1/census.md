@@ -1,6 +1,6 @@
 ## Atlas census: rodentia1 — Sciuridae, Gliridae, Aplodontiidae, Mylagaulidae, Castoridae, Geomyidae, Heteromyidae, Eomyidae, Heliscomyidae, Florentiamyidae, Eutypomyidae, Anomaluridae, Zenkerellidae, Pedetidae (2026-12-21)
 
-**392 valid genera** (301 extinct, 91 living; 0 already have an entry), 13 doubtful, 220 rejected, 2 left to other volumes.
+**385 valid genera** (294 extinct, 91 living; 0 already have an entry), 21 doubtful, 219 rejected, 2 left to other volumes.
 
 - Sources: PBDB 408 valid + 0 invalid names; GBIF 570 names (316 accepted); Catalogue of Life 86 living genera; Wikipedia 123 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 66, Wikipedia 12, COL 0.
@@ -23,6 +23,7 @@
 - *Epigaulus* (pbdb): GBIF: doubtful
 - *Estramomys* (pbdb): GBIF: doubtful
 - *Forsythia* (pbdb): GBIF: doubtful
+- *Geosciurus* (owner): GBIF: doubtful
 - *Glirurus* (pbdb): GBIF: synonym of Glirulus Thomas, 1906
 - *Heteroeomys* (pbdb): GBIF: doubtful
 - *Korthomys* (pbdb): GBIF: doubtful
@@ -60,16 +61,24 @@
 
 - *Alezichnos* Gobetz, 2006 (Mylagaulidae)
 - *Daimonelix* Barbour, 1892 (Castoridae)
+- *Diplolophus* Troxell, 1923 (Geomyidae)
 - *Drenwmys*  (Sciuridae)
 - *Entoptychus* Cope, 1878 (Geomyidae)
+- *Floresomys* Fries, Hibbard & Dunkle, 1955 (Florentiamyidae)
 - *Glaucomas*  (Sciuridae)
 - *Gregorymys* Wood, 1936 (Geomyidae)
+- *Jimomys* Wahlert, 1976 (Florentiamyidae)
+- *Kabirmys* Sallam, Seiffert, Simons & Brindley, 2010 (Anomaluridae)
 - *Lignimus* Storer, 1970 (Geomyidae)
 - *Mattimys* Korth, 1984 (Eutypomyidae)
+- *Moissenetia* Hugueney & Adrover, 1995 (Gliridae)
 - *Notosciurus* Allen, 1914 (Sciuridae)
 - *Penognathus*  (Heteromyidae)
 - *Sabara* Viriot, Peláez-Campomanes, Vignaud, Andossa, Makaye & Brunet, 2011 (Sciuridae)
+- *Simplomys* García-Paredes, 2009 (Gliridae)
 - *Tenudomys* Rensberger, 1973 (Geomyidae)
+- *Texomys* Slaughter, 1981 (Florentiamyidae)
+- *Zetamys* L.D.Martin, 1974 (Eomyidae)
 - *Ziamys* Gawne, 1975 (Geomyidae)
 
 ### Rejected
@@ -159,7 +168,6 @@
 | *Fiber* | GBIF: synonym of Castor Linnaeus, 1758 |
 | *Freudenthalia* | GBIF: doubtful |
 | *Funanbulus* | GBIF: synonym of Funambulus Lesson, 1835 |
-| *Geosciurus* | GBIF: doubtful |
 | *Gerbua* | GBIF: synonym of Pedetes Illiger, 1811 |
 | *Getuloxerus* | PBDB: replaced by Atlantoxerus; GBIF: doubtful |
 | *Gliridarum* | GBIF: doubtful |
