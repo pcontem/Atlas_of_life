@@ -11,17 +11,23 @@ regions:
 - Auvergne Region
 - Auvergne-Rhône-Alpes
 - Bouches-du-Rhone
+- Dordogne
 - Gard
 - Gers
 - Languedoc-Roussillon Region
 - Languedoc-Roussillon Region Region
+- Languedoc-Roussillon-Midi-Pyrénées
+- Limousin
 - Loire
 - Lot-et-Garonne
 - Midi-Pyrenées
 - Nord-Pas-de-Calais-Picardie
+- 'Nouvelle-Aquitaine '
 - Occitanie
 - Provence-Alpes-Cote d'Azur Region
 - Provence-Alpes-Côte d'Azur
+- Provence-Alpes-Côte d?Azur
+- Puy-de-Dome
 - Puy-de-Dôme
 - Quercy
 - Quercy, Midi-Pyrenees Region
@@ -31,14 +37,14 @@ regions:
 location:
   lat: 43.998
   lng: 5.841
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 33.9
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: [lignite, not reported, mudstone]
-pbdb_collections: ['183685', '200413', '200416', '200417']
+environment: [terrestrial indet., lacustrine indet.]
+lithology: [lignite, mudstone, not reported]
+pbdb_collections: ['183685', '200413', '200415', '200416', '200417', '200436']
 includes: []
 summary: ''
 paleoenvironment: ''

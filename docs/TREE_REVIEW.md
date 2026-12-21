@@ -1331,3 +1331,24 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Caviidae); Diatomyidae directly in Hystricomorpha (molecular results put it with the gundis, morphology at the base of the
   hystricognaths); Boromys is the Cuban echimyid, not PBDB's Eocene homonym (Euboromys); Zetamys left to Rodentia I (an eomyid
   in the cited Eomyidae revision; PBDB: Zetamyidae).
+
+## 2026-12-21 — Rodentia III volume
+
+- The outline subtrees Myomorpha (without Cricetidae and Muridae) and Ischyromyidae are replaced by the volume `rodentia3`, attached to
+  the volume clade Rodentia of Rodentia I with five root clades: Myomorpha, Ischyromyidae, Cylindrodontidae, Theridomorpha and
+  Alagomyidae. The outline groups Cricetidae and Muridae now hang from the volume clade Eumuroida.
+- Structure from the cited revisions checked against PBDB: Myomorpha > Dipodoidea (Dipodidae, Zapodidae, Sminthidae) and Muroidea >
+  Platacanthomyidae, Spalacidae (Spalacinae, Rhizomyinae, Myospalacinae) and Eumuroida > Calomyscidae, Nesomyidae
+  (Cricetomyinae, Dendromurinae, Nesomyinae), Cricetidae, Muridae; Ischyromyidae > Ischyromyinae, Ailuravinae, Microparamyinae,
+  Paramyinae, Reithroparamyinae.
+- Literature over PBDB: Eumuroida (Norris et al. 2004, Jansa & Weksler 2004) instead of all families side by side in Muroidea;
+  Spalacinae in Spalacidae (PBDB: Muridae) and Myospalacinae in Spalacidae (PBDB: Muroidea; Prosiphneus in Siphneidae); the
+  sminthids of the cited revision (Allosminthus, Heosminthus, Heterosminthus, Lophocricetus, Parasminthus, Plesiosminthus and
+  others; PBDB: Dipodidae or Zapodidae) and Sicista in Sminthidae; Sinozapus in Zapodidae (PBDB: Dipodidae); Asiomys and Franimys in
+  Paramyinae (PBDB: Reithroparamyinae).
+- Not used as clades, for lack of defining features or as paraphyletic: Simimyidae and Armintomyidae (genera in Dipodoidea *incertae
+  sedis*), Anomalomyidae (Muroidea), Theridomyidae, Pseudosciuridae and Remyidae (Theridomorpha), and Sciuravidae, Zelomyidae,
+  Pipestoneomyidae, Archetypomyidae, Laredomyidae, Protoptychidae and Ivanantoniidae (Rodentia *incertae sedis*).
+- Added to published volumes: Entoptychidae (in Geomyoidea), Zegdoumyidae and Nonanomaluridae (in Anomaluromorpha *incertae sedis*),
+  Plioselevinia (Leithiinae); African thryonomyoids (Phiomorpha *incertae sedis*), Dolosimus (Diatomyidae), Zorania
+  (Chapattimyidae) and PBDB's Echinomyidae (Octodontoidea *incertae sedis*).

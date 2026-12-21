@@ -1,0 +1,97 @@
+name: Ectropomys
+rank: genus
+parent: rodentia
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Rodentia, without a family.
+authority: Bosma and Schmidt-Kittler 1972
+type_species: Ectropomys exiguus
+type_species_note: The only valid species.
+summary: Ectropomys is an extinct genus from the Bartonian–Rupelian of Spain, United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 27.3
+  early_interval: Bartonian
+  late_interval: Rupelian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Ectropomys exiguus
+  authority: Bosma and Schmidt-Kittler 1972
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: original description
+formations:
+- formation: Bembridge Limestone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Eocene
+  occurrences: 5
+  ma: [33.9, 37.71]
+  id: bembridge-limestone-united-kingdom
+- formation: Bembridge Marls
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Eocene
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: bembridge-marls-united-kingdom
+- formation: Bellmunt
+  group: ''
+  members: []
+  country: Spain
+  regions: [Barcelona]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: bellmunt-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: [Cataluña]
+  interval: MP 21
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-fonollosa-13-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. A. Bosma and N. Schmidt-Kittler. 1972. Ectropomys exiguus n. gen., n. sp., member of the Oltinomyinae
+    n. subfam. (Theridomyidae, Rodentia), from Paleogene deposits of the Isle of Wight (England) and southern Germany.
+    Proceedings of the Koninklijke Nederlandse Akademie van Wetenschappen, Series B: Palaeontology, Geology, Physics
+    and Chemistry 75(3):181-192'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ectropomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ectropomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

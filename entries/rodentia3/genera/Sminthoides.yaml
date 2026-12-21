@@ -1,0 +1,72 @@
+name: Sminthoides
+rank: genus
+parent: dipodidae
+incertae_sedis: false
+placement_note: ''
+authority: Schlosser 1924
+type_species: Sminthoides fraudator
+type_species_note: The only valid species.
+summary: Sminthoides is an extinct genus of Dipodidae from the Zanclean–Gelasian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 1.8
+  early_interval: Zanclean
+  late_interval: Gelasian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Sminthoides fraudator
+  authority: Schlosser 1924
+  first_ma: 5.333
+  last_ma: 2.58
+  interval: Zanclean–Piacenzian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Nihewan Beds
+  members: []
+  country: China
+  regions: [Hebei, Nei Mongol]
+  interval: Pliocene–Villafranchian
+  occurrences: 10
+  ma: [1.8, 5.333]
+  id:
+  - nihewan-beds-group-china
+  - unnamed-bilike-china
+  - unnamed-daodi-micromammals-china
+  - yuxian-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1a4af42d-8a13-41f1-af7f-8e6b0cc5e67c/vector.svg
+  png: https://images.phylopic.org/images/1a4af42d-8a13-41f1-af7f-8e6b0cc5e67c/raster/512x218.png
+  page: https://www.phylopic.org/images/1a4af42d-8a13-41f1-af7f-8e6b0cc5e67c
+  attribution: Matthew Speight
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Salpingotulus michaelis
+  matched: Dipodidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sminthoides (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sminthoides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Dipus Zimmermann, 1780.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,90 @@
+name: Pliozapus
+rank: genus
+parent: zapodidae
+incertae_sedis: false
+placement_note: ''
+authority: Wilson 1936
+type_species: Pliozapus solus
+type_species_note: The only valid species.
+summary: Pliozapus is an extinct genus of Zapodidae from the Serravallian–Calabrian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 12.5
+  last_ma: 1.4
+  early_interval: Serravallian
+  late_interval: Calabrian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Pliozapus solus
+  authority: Wilson 1936
+  first_ma: 12.5
+  last_ma: 4.7
+  interval: Serravallian–Zanclean
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska, Oregon]
+  interval: Late Clarendonian–Blancan
+  occurrences: 4
+  ma: [1.4, 12.5]
+  id:
+  - unnamed-broadwater-locality-a-united-states
+  - unnamed-honey-creek-united-states
+  - unnamed-mailbox-united-states
+  - unnamed-rome-united-states
+- formation: McKay
+  group: ''
+  members: []
+  country: United States
+  regions: [Oregon]
+  interval: Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: mckay-united-states
+- formation: Coal Valley
+  group: ''
+  members: []
+  country: United States
+  regions: [Nevada]
+  interval: Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: coal-valley-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/08fb7b68-6477-44ce-84ed-2b5d5dac2734/vector.svg
+  png: https://images.phylopic.org/images/08fb7b68-6477-44ce-84ed-2b5d5dac2734/raster/512x363.png
+  page: https://www.phylopic.org/images/08fb7b68-6477-44ce-84ed-2b5d5dac2734
+  attribution: Emilyn Gilmore
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Zapus hudsonius
+  matched: Zapodidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. W. Wilson. 1936. A Pliocene Rodent Fauna from Smiths Valley, Nevada. Carnegie Institution of Washington
+    Publication 473(2):15-34
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pliozapus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pliozapus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
