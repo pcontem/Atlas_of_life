@@ -135,6 +135,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.129]
   id: riverbank-united-states
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 77482
+  gbif_key: 4827939
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -154,6 +164,7 @@ images:
   width: 640
   height: 197
   review: unreviewed
+  local: img/gallery/Otospermophilus_001.webp
 - kind: photo
   file: Otospermophilus beecheyi atricapillus 253193847.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Otospermophilus_beecheyi_atricapillus_253193847.jpg/960px-Otospermophilus_beecheyi_atricapillus_253193847.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -166,6 +177,7 @@ images:
   width: 2048
   height: 1365
   review: unreviewed
+  local: img/gallery/Otospermophilus_002.webp
 - kind: photo
   file: Otospermophilus beecheyi atricapillus 261794196.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Otospermophilus_beecheyi_atricapillus_261794196.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -178,6 +190,7 @@ images:
   width: 1588
   height: 2048
   review: unreviewed
+  local: img/gallery/Otospermophilus_003.webp
 - kind: photo
   file: OtospermophilusVariegatusGrandCanyon.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/8/82/OtospermophilusVariegatusGrandCanyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -190,6 +203,7 @@ images:
   width: 1220
   height: 974
   review: unreviewed
+  local: img/gallery/Otospermophilus_004.webp
 silhouette:
   src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
   png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
@@ -223,6 +237,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Otospermophilus”. English Wikipedia, revision 1392660775.
   url: https://en.wikipedia.org/w/index.php?title=Otospermophilus&oldid=1392660775
+- kind: database
+  text: GBIF.org — occurrence records of Otospermophilus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/4827939
 curation:
   status: draft
   origin: ai-draft

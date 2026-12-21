@@ -68,6 +68,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [ID, IN, MY]
+  introduced: []
+  records: 91
+  gbif_key: 2437248
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -88,6 +98,7 @@ images:
   width: 3380
   height: 1901
   review: unreviewed
+  local: img/gallery/Petinomys_001.webp
 - kind: photo
   file: iNaturalist photo 13306977
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/13306977/large.jpg
@@ -100,6 +111,7 @@ images:
   width: 1024
   height: 523
   review: unreviewed
+  local: img/gallery/Petinomys_002.webp
 - kind: fossil
   file: Petinomys crinitus.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/9/93/Petinomys_crinitus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -112,6 +124,7 @@ images:
   width: 640
   height: 290
   review: unreviewed
+  local: img/gallery/Petinomys_003.webp
 silhouette:
   src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
   png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
@@ -133,6 +146,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Petinomys”. English Wikipedia, revision 1264642757.
   url: https://en.wikipedia.org/w/index.php?title=Petinomys&oldid=1264642757
+- kind: database
+  text: GBIF.org — occurrence records of Petinomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437248
 curation:
   status: draft
   origin: ai-draft

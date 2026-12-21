@@ -118,6 +118,16 @@ formations:
   occurrences: 1
   ma: [5.333, 7.246]
   id: colombacci-italy
+distribution:
+  summary: ''
+  countries: [BD, CN, ID, IN, MM, MY, PH, TH, VN]
+  introduced: []
+  records: 96
+  gbif_key: 2437527
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -137,6 +147,7 @@ images:
   width: 3264
   height: 2448
   review: unreviewed
+  local: img/gallery/Hylopetes_001.webp
 - kind: photo
   file: Hylopetes alboniger 175799822.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hylopetes_alboniger_175799822.jpg/960px-Hylopetes_alboniger_175799822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -149,6 +160,7 @@ images:
   width: 2048
   height: 1680
   review: unreviewed
+  local: img/gallery/Hylopetes_002.webp
 - kind: photo
   file: Hylopetes alboniger 32203773.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Hylopetes_alboniger_32203773.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -161,6 +173,7 @@ images:
   width: 850
   height: 685
   review: unreviewed
+  local: img/gallery/Hylopetes_003.webp
 - kind: photo
   file: Hylopetes nigripes.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Hylopetes_nigripes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -173,6 +186,7 @@ images:
   width: 1359
   height: 2272
   review: unreviewed
+  local: img/gallery/Hylopetes_004.webp
 - kind: photo
   file: Hylopetes phayrei 279626464.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Hylopetes_phayrei_279626464.jpg/960px-Hylopetes_phayrei_279626464.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -185,6 +199,7 @@ images:
   width: 2048
   height: 1365
   review: unreviewed
+  local: img/gallery/Hylopetes_005.webp
 - kind: photo
   file: Hylopetes phayrei 85959270.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Hylopetes_phayrei_85959270.jpg/960px-Hylopetes_phayrei_85959270.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -197,6 +212,7 @@ images:
   width: 2048
   height: 1365
   review: unreviewed
+  local: img/gallery/Hylopetes_006.webp
 silhouette:
   src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
   png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
@@ -219,6 +235,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Hylopetes”. English Wikipedia, revision 1387340944.
   url: https://en.wikipedia.org/w/index.php?title=Hylopetes&oldid=1387340944
+- kind: database
+  text: GBIF.org — occurrence records of Hylopetes per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437527
 curation:
   status: draft
   origin: ai-draft

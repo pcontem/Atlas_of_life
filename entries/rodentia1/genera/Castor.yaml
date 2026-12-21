@@ -697,6 +697,16 @@ formations:
   occurrences: 1
   ma: [0.129, 0.774]
   id: unnamed-galeria-da-cisterna-portugal
+distribution:
+  summary: ''
+  countries: [AT, BE, CA, CH, CL, CZ, DE, DK, EE, ES, FI, FR, GB, LI, LU, NL, 'NO', PL, RU, SE, UA, US]
+  introduced: []
+  records: 517525
+  gbif_key: 3240758
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -716,6 +726,7 @@ images:
   width: 498
   height: 500
   review: unreviewed
+  local: img/gallery/Castor_001.webp
 - kind: photo
   file: iNaturalist photo 6360
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/6360/large.jpg
@@ -728,6 +739,7 @@ images:
   width: 1024
   height: 768
   review: unreviewed
+  local: img/gallery/Castor_002.webp
 - kind: photo
   file: iNaturalist photo 6363
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/6363/large.jpg
@@ -740,6 +752,7 @@ images:
   width: 1024
   height: 768
   review: unreviewed
+  local: img/gallery/Castor_003.webp
 - kind: fossil
   file: American Beaver, tree cutting.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/American_Beaver%2C_tree_cutting.jpg/960px-American_Beaver%2C_tree_cutting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -752,6 +765,7 @@ images:
   width: 2331
   height: 1798
   review: unreviewed
+  local: img/gallery/Castor_004.webp
 - kind: fossil
   file: Castor canadensis1.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Castor_canadensis1.jpg/960px-Castor_canadensis1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -764,6 +778,7 @@ images:
   width: 3050
   height: 2184
   review: unreviewed
+  local: img/gallery/Castor_005.webp
 - kind: fossil
   file: Castor fiber eating in Eskilstuna, Sweden.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Castor_fiber_eating_in_Eskilstuna%2C_Sweden.jpg/960px-Castor_fiber_eating_in_Eskilstuna%2C_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -776,6 +791,7 @@ images:
   width: 5671
   height: 3888
   review: unreviewed
+  local: img/gallery/Castor_006.webp
 silhouette:
   src: https://images.phylopic.org/images/0b9b783b-b537-4fa6-b387-a9ca2d3f7a12/vector.svg
   png: https://images.phylopic.org/images/0b9b783b-b537-4fa6-b387-a9ca2d3f7a12/raster/512x160.png
@@ -810,6 +826,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Beaver”. English Wikipedia, revision 1387274345.
   url: https://en.wikipedia.org/w/index.php?title=Beaver&oldid=1387274345
+- kind: database
+  text: GBIF.org — occurrence records of Castor per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/3240758
 curation:
   status: draft
   origin: ai-draft

@@ -196,6 +196,16 @@ formations:
   occurrences: 1
   ma: [11.1, 12.75]
   id: unnamed-subpiatra-2-2-romania
+distribution:
+  summary: ''
+  countries: [JP]
+  introduced: []
+  records: 8
+  gbif_key: 2439680
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -215,6 +225,7 @@ images:
   width: 595
   height: 360
   review: unreviewed
+  local: img/gallery/Glirulus_001.webp
 - kind: photo
   file: ヤマネGlirulus japonicus.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/4/4f/%E3%83%A4%E3%83%9E%E3%83%8DGlirulus_japonicus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -227,6 +238,7 @@ images:
   width: 480
   height: 360
   review: unreviewed
+  local: img/gallery/Glirulus_002.webp
 - kind: photo
   file: iNaturalist photo 28094192
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/28094192/large.jpeg
@@ -239,6 +251,7 @@ images:
   width: 1024
   height: 768
   review: unreviewed
+  local: img/gallery/Glirulus_003.webp
 silhouette:
   src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
   png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
@@ -263,6 +276,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Glirulus”. English Wikipedia, revision 1388801046.
   url: https://en.wikipedia.org/w/index.php?title=Glirulus&oldid=1388801046
+- kind: database
+  text: GBIF.org — occurrence records of Glirulus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439680
 curation:
   status: draft
   origin: ai-draft

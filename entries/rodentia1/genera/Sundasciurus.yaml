@@ -131,6 +131,16 @@ formations:
   occurrences: 1
   ma: [0.0117, 0.129]
   id: unnamed-tarung-tung-cave-philippines
+distribution:
+  summary: ''
+  countries: [ID, MY, PH, SG, TH]
+  introduced: []
+  records: 1903
+  gbif_key: 2437471
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -150,6 +160,7 @@ images:
   width: 2048
   height: 1365
   review: unreviewed
+  local: img/gallery/Sundasciurus_001.webp
 - kind: photo
   file: Sundasciurus jentinki - Jiro Iguchi - 53877832.jpeg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sundasciurus_jentinki_-_Jiro_Iguchi_-_53877832.jpeg/960px-Sundasciurus_jentinki_-_Jiro_Iguchi_-_53877832.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -162,6 +173,7 @@ images:
   width: 2048
   height: 1365
   review: unreviewed
+  local: img/gallery/Sundasciurus_002.webp
 silhouette:
   src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
   png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
@@ -185,6 +197,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Sundasciurus”. English Wikipedia, revision 1264635674.
   url: https://en.wikipedia.org/w/index.php?title=Sundasciurus&oldid=1264635674
+- kind: database
+  text: GBIF.org — occurrence records of Sundasciurus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437471
 curation:
   status: draft
   origin: ai-draft

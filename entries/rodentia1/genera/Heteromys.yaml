@@ -52,6 +52,16 @@ formations:
   occurrences: 1
   ma: [0.0, 0.0117]
   id: unnamed-barro-colorado-island-panama
+distribution:
+  summary: ''
+  countries: [CO, CR, EC, MX]
+  introduced: []
+  records: 698
+  gbif_key: 2439567
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -73,6 +83,7 @@ images:
   width: 4736
   height: 3752
   review: unreviewed
+  local: img/gallery/Heteromys_001.webp
 - kind: photo
   file: Biologia Centrali-Americana (Tab 17) BHL570902.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Biologia_Centrali-Americana_%28Tab_17%29_BHL570902.jpg/960px-Biologia_Centrali-Americana_%28Tab_17%29_BHL570902.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -87,6 +98,7 @@ images:
   width: 5936
   height: 3776
   review: unreviewed
+  local: img/gallery/Heteromys_002.webp
 - kind: photo
   file: Heteromys desmarestianus 2080141 (cropped).jpg
   url: https://upload.wikimedia.org/wikipedia/commons/7/71/Heteromys_desmarestianus_2080141_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -99,6 +111,7 @@ images:
   width: 1490
   height: 1025
   review: unreviewed
+  local: img/gallery/Heteromys_003.webp
 - kind: photo
   file: Heteromys gaumeri 137776509.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Heteromys_gaumeri_137776509.jpg/960px-Heteromys_gaumeri_137776509.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -111,6 +124,7 @@ images:
   width: 2048
   height: 1365
   review: unreviewed
+  local: img/gallery/Heteromys_004.webp
 - kind: photo
   file: Southern Spiny Pocket Mouse, Villa Claret, Departamento de Risaralda, Colombia imported from iNaturalist
     photo 355328118.jpg
@@ -124,6 +138,7 @@ images:
   width: 2048
   height: 1152
   review: unreviewed
+  local: img/gallery/Heteromys_005.webp
 - kind: photo
   file: iNaturalist photo 2016299
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/2016299/large.JPG
@@ -136,6 +151,7 @@ images:
   width: 826
   height: 624
   review: unreviewed
+  local: img/gallery/Heteromys_006.webp
 silhouette:
   src: https://images.phylopic.org/images/9746129e-2caf-40a1-bb4e-ae496341e9d2/vector.svg
   png: https://images.phylopic.org/images/9746129e-2caf-40a1-bb4e-ae496341e9d2/raster/512x256.png
@@ -168,6 +184,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Heteromys”. English Wikipedia, revision 1392648331.
   url: https://en.wikipedia.org/w/index.php?title=Heteromys&oldid=1392648331
+- kind: database
+  text: GBIF.org — occurrence records of Heteromys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439567
 curation:
   status: draft
   origin: ai-draft

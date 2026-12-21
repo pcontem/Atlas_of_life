@@ -866,6 +866,16 @@ formations:
   occurrences: 1
   ma: [4.7, 9.4]
   id: ellensburg-united-states
+distribution:
+  summary: ''
+  countries: [AM, AT, BG, BY, CN, CZ, GR, HU, IR, KG, KZ, MN, MX, PL, RO, RS, RU, SK, TR, UA, US, UZ]
+  introduced: []
+  records: 9424
+  gbif_key: 2437289
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -885,6 +895,7 @@ images:
   width: 3463
   height: 2313
   review: unreviewed
+  local: img/gallery/Spermophilus_001.webp
 - kind: photo
   file: European souslik (Spermophilus citellus) Obrovisko 3.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/European_souslik_%28Spermophilus_citellus%29_Obrovisko_3.jpg/960px-European_souslik_%28Spermophilus_citellus%29_Obrovisko_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -897,6 +908,7 @@ images:
   width: 5543
   height: 3812
   review: unreviewed
+  local: img/gallery/Spermophilus_002.webp
 - kind: photo
   file: European souslik (Spermophilus citellus) Obrovisko.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/European_souslik_%28Spermophilus_citellus%29_Obrovisko.jpg/960px-European_souslik_%28Spermophilus_citellus%29_Obrovisko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -909,6 +921,7 @@ images:
   width: 5580
   height: 3720
   review: unreviewed
+  local: img/gallery/Spermophilus_003.webp
 - kind: photo
   file: Pannonian Basin early-mid Holocene.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Pannonian_Basin_early-mid_Holocene.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -921,6 +934,7 @@ images:
   width: 1280
   height: 748
   review: unreviewed
+  local: img/gallery/Spermophilus_004.webp
 - kind: photo
   file: Spermophilus alashanicus 381342585.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/1/12/Spermophilus_alashanicus_381342585.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -933,6 +947,7 @@ images:
   width: 890
   height: 751
   review: unreviewed
+  local: img/gallery/Spermophilus_005.webp
 - kind: photo
   file: Spermophilus alashanicus 381342639.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/fc/Spermophilus_alashanicus_381342639.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -945,6 +960,7 @@ images:
   width: 488
   height: 749
   review: unreviewed
+  local: img/gallery/Spermophilus_006.webp
 silhouette:
   src: https://images.phylopic.org/images/8de61ee7-89eb-49c0-85b7-bc25956544bc/vector.svg
   png: https://images.phylopic.org/images/8de61ee7-89eb-49c0-85b7-bc25956544bc/raster/909x1024.png
@@ -982,6 +998,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Spermophilus”. English Wikipedia, revision 1389957238.
   url: https://en.wikipedia.org/w/index.php?title=Spermophilus&oldid=1389957238
+- kind: database
+  text: GBIF.org — occurrence records of Spermophilus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437289
 curation:
   status: draft
   origin: ai-draft

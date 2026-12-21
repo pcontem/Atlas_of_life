@@ -405,6 +405,16 @@ formations:
   occurrences: 1
   ma: [3.6, 5.333]
   id: unnamed-ericek-turkey
+distribution:
+  summary: ''
+  countries: [AT, BE, CH, DE, DK, FR, GB, IT, LU, NL, PL, SE]
+  introduced: []
+  records: 86645
+  gbif_key: 2439657
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -424,6 +434,7 @@ images:
   width: 4000
   height: 2248
   review: unreviewed
+  local: img/gallery/Muscardinus_001.webp
 - kind: photo
   file: Gliridae - Muscardinus avellanarius (Dormouse)-001.JPG
   url: https://upload.wikimedia.org/wikipedia/commons/5/53/Gliridae_-_Muscardinus_avellanarius_%28Dormouse%29-001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -436,6 +447,7 @@ images:
   width: 572
   height: 430
   review: unreviewed
+  local: img/gallery/Muscardinus_002.webp
 - kind: photo
   file: Haselmaus.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Haselmaus.jpg/960px-Haselmaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -448,6 +460,7 @@ images:
   width: 2816
   height: 2112
   review: unreviewed
+  local: img/gallery/Muscardinus_003.webp
 - kind: photo
   file: Hazel dormouse (Muscardinus avellanarius), Skole, Lviv Oblast, Ukraine (50540055351) (cropped).jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Hazel_dormouse_%28Muscardinus_avellanarius%29%2C_Skole%2C_Lviv_Oblast%2C_Ukraine_%2850540055351%29_%28cropped%29.jpg/960px-Hazel_dormouse_%28Muscardinus_avellanarius%29%2C_Skole%2C_Lviv_Oblast%2C_Ukraine_%2850540055351%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -460,6 +473,7 @@ images:
   width: 3685
   height: 2761
   review: unreviewed
+  local: img/gallery/Muscardinus_004.webp
 - kind: photo
   file: Muscardinus avellanarius con piccolo 2.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/c/cf/Muscardinus_avellanarius_con_piccolo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -472,6 +486,7 @@ images:
   width: 734
   height: 546
   review: unreviewed
+  local: img/gallery/Muscardinus_005.webp
 - kind: photo
   file: iNaturalist photo 573807
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/573807/large.jpg
@@ -484,6 +499,7 @@ images:
   width: 788
   height: 591
   review: unreviewed
+  local: img/gallery/Muscardinus_006.webp
 silhouette:
   src: https://images.phylopic.org/images/ef52bfa8-5495-469b-83f1-5e291dbdc5c2/vector.svg
   png: https://images.phylopic.org/images/ef52bfa8-5495-469b-83f1-5e291dbdc5c2/raster/512x177.png
@@ -493,6 +509,8 @@ silhouette:
   depicts: Muscardinus avellanarius
   matched: Muscardinus
   genus_level: true
+  w: 512
+  h: 177
 sources:
 - kind: original
   text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
@@ -520,6 +538,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Hazel dormouse”. English Wikipedia, revision 1391232546.
   url: https://en.wikipedia.org/w/index.php?title=Hazel_dormouse&oldid=1391232546
+- kind: database
+  text: GBIF.org — occurrence records of Muscardinus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439657
 curation:
   status: draft
   origin: ai-draft

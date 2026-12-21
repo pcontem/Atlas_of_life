@@ -330,6 +330,16 @@ formations:
   occurrences: 1
   ma: [0.129, 0.774]
   id: black-group-tunisia
+distribution:
+  summary: ''
+  countries: [AD, AT, BE, CH, DE, ES, FR, IL, IT, LU, NL, PT]
+  introduced: []
+  records: 25734
+  gbif_key: 2439682
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -349,6 +359,7 @@ images:
   width: 2833
   height: 4247
   review: unreviewed
+  local: img/gallery/Eliomys_001.webp
 - kind: photo
   file: Eliomys gbif D.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Eliomys_gbif_D.jpg/960px-Eliomys_gbif_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -361,6 +372,7 @@ images:
   width: 2197
   height: 2747
   review: unreviewed
+  local: img/gallery/Eliomys_002.webp
 - kind: photo
   file: Eliomys quercinus 168698377.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Eliomys_quercinus_168698377.jpg/960px-Eliomys_quercinus_168698377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -373,6 +385,7 @@ images:
   width: 2048
   height: 1589
   review: unreviewed
+  local: img/gallery/Eliomys_003.webp
 - kind: photo
   file: Eliomys quercinus 273354167.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/a/a4/Eliomys_quercinus_273354167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -385,6 +398,7 @@ images:
   width: 1496
   height: 1121
   review: unreviewed
+  local: img/gallery/Eliomys_004.webp
 - kind: photo
   file: Eliomys quercinus University of Pisa Natural History Museum.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Eliomys_quercinus_University_of_Pisa_Natural_History_Museum.jpg/960px-Eliomys_quercinus_University_of_Pisa_Natural_History_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -397,6 +411,7 @@ images:
   width: 3539
   height: 2654
   review: unreviewed
+  local: img/gallery/Eliomys_005.webp
 - kind: photo
   file: Eliomys quercinus taxidermied.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Eliomys_quercinus_taxidermied.jpg/960px-Eliomys_quercinus_taxidermied.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -409,6 +424,7 @@ images:
   width: 2977
   height: 2304
   review: unreviewed
+  local: img/gallery/Eliomys_006.webp
 silhouette:
   src: https://images.phylopic.org/images/477e2496-9df7-4e60-b66d-8d7d3d295b2f/vector.svg
   png: https://images.phylopic.org/images/477e2496-9df7-4e60-b66d-8d7d3d295b2f/raster/512x263.png
@@ -418,6 +434,8 @@ silhouette:
   depicts: Eliomys quercinus
   matched: Eliomys
   genus_level: true
+  w: 512
+  h: 263
 sources:
 - kind: original
   text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
@@ -433,6 +451,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Eliomys”. English Wikipedia, revision 1337884501.
   url: https://en.wikipedia.org/w/index.php?title=Eliomys&oldid=1337884501
+- kind: database
+  text: GBIF.org — occurrence records of Eliomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439682
 curation:
   status: draft
   origin: ai-draft

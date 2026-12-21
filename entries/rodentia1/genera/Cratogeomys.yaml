@@ -165,6 +165,16 @@ formations:
   occurrences: 1
   ma: [0.21, 1.4]
   id: tacubaya-mexico
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 963
+  gbif_key: 7261365
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -184,6 +194,7 @@ images:
   width: 2048
   height: 1365
   review: unreviewed
+  local: img/gallery/Cratogeomys_001.webp
 - kind: photo
   file: Cratogeomys fulvescens 8802027.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Cratogeomys_fulvescens_8802027.jpg/960px-Cratogeomys_fulvescens_8802027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -196,6 +207,7 @@ images:
   width: 2048
   height: 1536
   review: unreviewed
+  local: img/gallery/Cratogeomys_002.webp
 - kind: photo
   file: Cratogeomys goldmani 12671204.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/7/78/Cratogeomys_goldmani_12671204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -208,6 +220,7 @@ images:
   width: 1440
   height: 1080
   review: unreviewed
+  local: img/gallery/Cratogeomys_003.webp
 - kind: photo
   file: iNaturalist photo 297039
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/297039/large.jpg
@@ -220,6 +233,7 @@ images:
   width: 1024
   height: 684
   review: unreviewed
+  local: img/gallery/Cratogeomys_004.webp
 - kind: photo
   file: iNaturalist photo 4691097
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/4691097/large.jpeg
@@ -232,6 +246,7 @@ images:
   width: 1024
   height: 682
   review: unreviewed
+  local: img/gallery/Cratogeomys_005.webp
 - kind: photo
   file: iNaturalist photo 8802027
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/8802027/large.jpeg
@@ -244,6 +259,7 @@ images:
   width: 1024
   height: 768
   review: unreviewed
+  local: img/gallery/Cratogeomys_006.webp
 sources:
 - kind: original
   text: E. R. Hall. 1981. The Mammals of North America
@@ -257,6 +273,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Cratogeomys”. English Wikipedia, revision 1369606770.
   url: https://en.wikipedia.org/w/index.php?title=Cratogeomys&oldid=1369606770
+- kind: database
+  text: GBIF.org — occurrence records of Cratogeomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/7261365
 curation:
   status: draft
   origin: ai-draft

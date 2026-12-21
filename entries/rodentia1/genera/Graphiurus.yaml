@@ -125,6 +125,16 @@ formations:
   occurrences: 1
   ma: [2.58, 7.246]
   id: varswater-south-africa
+distribution:
+  summary: ''
+  countries: [BW, CI, GH, KE, MW, NG, SZ, TZ, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 404
+  gbif_key: 5219902
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -144,6 +154,7 @@ images:
   width: 2048
   height: 1536
   review: unreviewed
+  local: img/gallery/Graphiurus_001.webp
 - kind: photo
   file: Graphiurus microtis 15884556.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/e/e3/Graphiurus_microtis_15884556.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -156,6 +167,7 @@ images:
   width: 939
   height: 768
   review: unreviewed
+  local: img/gallery/Graphiurus_002.webp
 - kind: photo
   file: Graphiurus microtis 15884559.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/4/42/Graphiurus_microtis_15884559.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -168,6 +180,7 @@ images:
   width: 1024
   height: 768
   review: unreviewed
+  local: img/gallery/Graphiurus_003.webp
 - kind: photo
   file: Graphiurus murinus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
     - UBA01 IZ20400197.tif
@@ -181,6 +194,7 @@ images:
   width: 3256
   height: 2393
   review: unreviewed
+  local: img/gallery/Graphiurus_004.webp
 - kind: photo
   file: Graphiurus spec -murinus-2.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/4/40/Graphiurus_spec_-murinus-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -193,6 +207,7 @@ images:
   width: 800
   height: 533
   review: unreviewed
+  local: img/gallery/Graphiurus_005.webp
 - kind: photo
   file: Graphiurus spec -murinus-3.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/8/87/Graphiurus_spec_-murinus-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -205,6 +220,7 @@ images:
   width: 800
   height: 533
   review: unreviewed
+  local: img/gallery/Graphiurus_006.webp
 silhouette:
   src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
   png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
@@ -228,6 +244,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Graphiurus”. English Wikipedia, revision 1346598488.
   url: https://en.wikipedia.org/w/index.php?title=Graphiurus&oldid=1346598488
+- kind: database
+  text: GBIF.org — occurrence records of Graphiurus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/5219902
 curation:
   status: draft
   origin: ai-draft

@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [ID, MY]
+  introduced: []
+  records: 80
+  gbif_key: 2437267
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -45,6 +55,7 @@ images:
   width: 4480
   height: 2986
   review: unreviewed
+  local: img/gallery/Nannosciurus_001.webp
 - kind: photo
   file: iNaturalist photo 249490130
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/249490130/large.jpeg
@@ -57,6 +68,7 @@ images:
   width: 1024
   height: 1024
   review: unreviewed
+  local: img/gallery/Nannosciurus_002.webp
 silhouette:
   src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
   png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
@@ -80,6 +92,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Black-eared squirrel”. English Wikipedia, revision 1347277102.
   url: https://en.wikipedia.org/w/index.php?title=Black-eared_squirrel&oldid=1347277102
+- kind: database
+  text: GBIF.org — occurrence records of Nannosciurus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437267
 curation:
   status: draft
   origin: ai-draft

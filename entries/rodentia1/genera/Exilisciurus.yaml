@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BN, ID, MY, PH]
+  introduced: []
+  records: 855
+  gbif_key: 2437385
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -57,6 +67,7 @@ images:
   width: 558
   height: 591
   review: unreviewed
+  local: img/gallery/Exilisciurus_001.webp
 - kind: photo
   file: Exilisciurus exilis 12268118.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/a/a5/Exilisciurus_exilis_12268118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -69,6 +80,7 @@ images:
   width: 1536
   height: 2048
   review: unreviewed
+  local: img/gallery/Exilisciurus_002.webp
 - kind: photo
   file: Exilisciurus exilis 73056825.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Exilisciurus_exilis_73056825.jpg/960px-Exilisciurus_exilis_73056825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -81,6 +93,7 @@ images:
   width: 2048
   height: 1356
   review: unreviewed
+  local: img/gallery/Exilisciurus_003.webp
 - kind: photo
   file: Exilisciurus exilis 79611191.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Exilisciurus_exilis_79611191.jpg/960px-Exilisciurus_exilis_79611191.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -93,6 +106,7 @@ images:
   width: 2048
   height: 1431
   review: unreviewed
+  local: img/gallery/Exilisciurus_004.webp
 - kind: photo
   file: Exilisciurus whiteheadi 230884530.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Exilisciurus_whiteheadi_230884530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -105,6 +119,7 @@ images:
   width: 926
   height: 1357
   review: unreviewed
+  local: img/gallery/Exilisciurus_005.webp
 - kind: photo
   file: Exilisciurus whiteheadi 354219122.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Exilisciurus_whiteheadi_354219122.jpg/960px-Exilisciurus_whiteheadi_354219122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -117,6 +132,7 @@ images:
   width: 1901
   height: 1268
   review: unreviewed
+  local: img/gallery/Exilisciurus_006.webp
 silhouette:
   src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
   png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
@@ -140,6 +156,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Exilisciurus”. English Wikipedia, revision 1333364879.
   url: https://en.wikipedia.org/w/index.php?title=Exilisciurus&oldid=1333364879
+- kind: database
+  text: GBIF.org — occurrence records of Exilisciurus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437385
 curation:
   status: draft
   origin: ai-draft

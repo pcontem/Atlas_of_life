@@ -104,6 +104,16 @@ formations:
   occurrences: 1
   ma: [4.7, 9.4]
   id: mckay-united-states
+distribution:
+  summary: ''
+  countries: [CA, US]
+  introduced: []
+  records: 470
+  gbif_key: 2439689
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -123,6 +133,7 @@ images:
   width: 2206
   height: 1154
   review: unreviewed
+  local: img/gallery/Aplodontia_001.webp
 - kind: photo
   file: Aplodontia rufa (Harvard University) (cropped, removed bg).png
   url: https://upload.wikimedia.org/wikipedia/commons/7/7b/Aplodontia_rufa_%28Harvard_University%29_%28cropped%2C_removed_bg%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -135,6 +146,7 @@ images:
   width: 1280
   height: 670
   review: unreviewed
+  local: img/gallery/Aplodontia_002.webp
 - kind: photo
   file: Aplodontia rufa (Harvard University) 2.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Aplodontia_rufa_%28Harvard_University%29_2.jpg/960px-Aplodontia_rufa_%28Harvard_University%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -147,6 +159,7 @@ images:
   width: 2223
   height: 1250
   review: unreviewed
+  local: img/gallery/Aplodontia_003.webp
 - kind: photo
   file: Aplodontia rufa (Harvard University).JPG
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Aplodontia_rufa_%28Harvard_University%29.JPG/960px-Aplodontia_rufa_%28Harvard_University%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -159,6 +172,7 @@ images:
   width: 2560
   height: 1920
   review: unreviewed
+  local: img/gallery/Aplodontia_004.webp
 - kind: fossil
   file: Aplodontia rufa 31386830.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Aplodontia_rufa_31386830.jpg/960px-Aplodontia_rufa_31386830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -171,6 +185,7 @@ images:
   width: 2048
   height: 1536
   review: unreviewed
+  local: img/gallery/Aplodontia_005.webp
 - kind: fossil
   file: Aplodontia rufa 31386833.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Aplodontia_rufa_31386833.jpg/960px-Aplodontia_rufa_31386833.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -183,6 +198,7 @@ images:
   width: 2048
   height: 1536
   review: unreviewed
+  local: img/gallery/Aplodontia_006.webp
 silhouette:
   src: https://images.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df/vector.svg
   png: https://images.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df/raster/512x270.png
@@ -206,6 +222,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Mountain beaver”. English Wikipedia, revision 1386661562.
   url: https://en.wikipedia.org/w/index.php?title=Mountain_beaver&oldid=1386661562
+- kind: database
+  text: GBIF.org — occurrence records of Aplodontia per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439689
 curation:
   status: draft
   origin: ai-draft

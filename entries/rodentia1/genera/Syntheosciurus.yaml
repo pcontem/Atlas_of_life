@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [CO, CR, EC]
+  introduced: []
+  records: 3935
+  gbif_key: 2437451
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -45,6 +55,7 @@ images:
   width: 1024
   height: 683
   review: unreviewed
+  local: img/gallery/Syntheosciurus_001.webp
 silhouette:
   src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
   png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
@@ -68,6 +79,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Bangs's mountain squirrel”. English Wikipedia, revision 1380484073.
   url: https://en.wikipedia.org/w/index.php?title=Bangs's_mountain_squirrel&oldid=1380484073
+- kind: database
+  text: GBIF.org — occurrence records of Syntheosciurus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437451
 curation:
   status: draft
   origin: ai-draft

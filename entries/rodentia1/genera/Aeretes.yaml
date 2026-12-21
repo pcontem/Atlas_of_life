@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [CN]
+  introduced: []
+  records: 8
+  gbif_key: 2437547
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -45,6 +55,7 @@ images:
   width: 1241
   height: 1655
   review: unreviewed
+  local: img/gallery/Aeretes_001.webp
 - kind: fossil
   file: Aeretes melanopterus I.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Aeretes_melanopterus_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -57,6 +68,7 @@ images:
   width: 640
   height: 182
   review: unreviewed
+  local: img/gallery/Aeretes_002.webp
 silhouette:
   src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
   png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
@@ -66,6 +78,8 @@ silhouette:
   depicts: Sciurillus pusillus
   matched: Sciuridae
   genus_level: false
+  w: 485
+  h: 600
 sources:
 - kind: original
   text: J. M. Mercer and V. L. Roth. 2003. The effects of Cenozoic global change on squirrel phylogeny. Science
@@ -86,6 +100,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Aeretes”. English Wikipedia, revision 1388709184.
   url: https://en.wikipedia.org/w/index.php?title=Aeretes&oldid=1388709184
+- kind: database
+  text: GBIF.org — occurrence records of Aeretes per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437547
 curation:
   status: draft
   origin: ai-draft

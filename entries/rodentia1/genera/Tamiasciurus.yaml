@@ -90,6 +90,16 @@ formations:
   occurrences: 1
   ma: [3.6, 5.333]
   id: unnamed-bilike-china
+distribution:
+  summary: ''
+  countries: [CA, MX, NL, US]
+  introduced: []
+  records: 100157
+  gbif_key: 2437279
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -109,6 +119,7 @@ images:
   width: 3000
   height: 4000
   review: unreviewed
+  local: img/gallery/Tamiasciurus_001.webp
 - kind: photo
   file: Tamiasciurus douglasii 000.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/0/06/Tamiasciurus_douglasii_000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -121,6 +132,7 @@ images:
   width: 800
   height: 600
   review: unreviewed
+  local: img/gallery/Tamiasciurus_002.webp
 - kind: photo
   file: Tamiasciurus hudsonicus 001.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/c/ce/Tamiasciurus_hudsonicus_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -133,6 +145,7 @@ images:
   width: 1000
   height: 1000
   review: unreviewed
+  local: img/gallery/Tamiasciurus_003.webp
 - kind: photo
   file: Tamiasciurus hudsonicus, Collegeville MN, 2026-11-07 (iNaturalist photo 760849444).jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tamiasciurus_hudsonicus%2C_Collegeville_MN%2C_2026-11-07_%28iNaturalist_photo_760849444%29.jpg/960px-Tamiasciurus_hudsonicus%2C_Collegeville_MN%2C_2026-11-07_%28iNaturalist_photo_760849444%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -145,6 +158,7 @@ images:
   width: 4000
   height: 3000
   review: unreviewed
+  local: img/gallery/Tamiasciurus_004.webp
 - kind: fossil
   file: Mount Graham red squirrel tamiasciurus hudsonicus grahamensis.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Mount_Graham_red_squirrel_tamiasciurus_hudsonicus_grahamensis.jpg/960px-Mount_Graham_red_squirrel_tamiasciurus_hudsonicus_grahamensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -157,6 +171,7 @@ images:
   width: 2080
   height: 1560
   review: unreviewed
+  local: img/gallery/Tamiasciurus_005.webp
 silhouette:
   src: https://images.phylopic.org/images/dad08fea-5263-4f57-a37b-c27cbe0eb9a5/vector.svg
   png: https://images.phylopic.org/images/dad08fea-5263-4f57-a37b-c27cbe0eb9a5/raster/512x495.png
@@ -166,6 +181,8 @@ silhouette:
   depicts: Tamiasciurus hudsonicus
   matched: Tamiasciurus
   genus_level: true
+  w: 512
+  h: 495
 sources:
 - kind: original
   text: J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.
@@ -179,6 +196,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Pine squirrel”. English Wikipedia, revision 1354820260.
   url: https://en.wikipedia.org/w/index.php?title=Pine_squirrel&oldid=1354820260
+- kind: database
+  text: GBIF.org — occurrence records of Tamiasciurus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437279
 curation:
   status: draft
   origin: ai-draft

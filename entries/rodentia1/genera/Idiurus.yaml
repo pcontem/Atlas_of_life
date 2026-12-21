@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 11
+  gbif_key: 2439361
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -51,6 +61,7 @@ images:
   width: 667
   height: 500
   review: unreviewed
+  local: img/gallery/Idiurus_001.webp
 - kind: photo
   file: Idiurus zenkeri Museum B.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/9/95/Idiurus_zenkeri_Museum_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -63,6 +74,7 @@ images:
   width: 384
   height: 512
   review: unreviewed
+  local: img/gallery/Idiurus_002.webp
 - kind: photo
   file: Idiurus zenkeri Museum de Genève retuschiert.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/4/47/Idiurus_zenkeri_Museum_de_Gen%C3%A8ve_retuschiert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -75,6 +87,7 @@ images:
   width: 379
   height: 473
   review: unreviewed
+  local: img/gallery/Idiurus_003.webp
 - kind: photo
   file: Idiurus zenkeri Museum de Genève.JPG
   url: https://upload.wikimedia.org/wikipedia/commons/5/5b/Idiurus_zenkeri_Museum_de_Gen%C3%A8ve.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -87,6 +100,7 @@ images:
   width: 512
   height: 482
   review: unreviewed
+  local: img/gallery/Idiurus_004.webp
 - kind: photo
   file: iNaturalist photo 32471981
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/32471981/large.jpg
@@ -99,6 +113,7 @@ images:
   width: 379
   height: 473
   review: unreviewed
+  local: img/gallery/Idiurus_005.webp
 - kind: life
   file: Britannica Flying-squirrel Pigmy African Flying-Squirrel.png
   url: https://upload.wikimedia.org/wikipedia/commons/8/8a/Britannica_Flying-squirrel_Pigmy_African_Flying-Squirrel.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -111,6 +126,7 @@ images:
   width: 587
   height: 1084
   review: unreviewed
+  local: img/gallery/Idiurus_006.webp
 silhouette:
   src: https://images.phylopic.org/images/3ffc396a-1ad7-463f-b017-8979ff1d3fde/vector.svg
   png: https://images.phylopic.org/images/3ffc396a-1ad7-463f-b017-8979ff1d3fde/raster/636x1024.png
@@ -133,6 +149,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Flying mouse”. English Wikipedia, revision 1384669950.
   url: https://en.wikipedia.org/w/index.php?title=Flying_mouse&oldid=1384669950
+- kind: database
+  text: GBIF.org — occurrence records of Idiurus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439361
 curation:
   status: draft
   origin: ai-draft

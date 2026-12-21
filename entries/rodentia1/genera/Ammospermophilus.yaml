@@ -142,6 +142,16 @@ formations:
   occurrences: 1
   ma: [1.4, 4.7]
   id: ringold-united-states
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 9863
+  gbif_key: 2437567
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -161,6 +171,7 @@ images:
   width: 2048
   height: 1367
   review: unreviewed
+  local: img/gallery/Ammospermophilus_001.webp
 - kind: photo
   file: Ammospermophilus harrisii 133180416.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/4/44/Ammospermophilus_harrisii_133180416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -173,6 +184,7 @@ images:
   width: 1200
   height: 900
   review: unreviewed
+  local: img/gallery/Ammospermophilus_002.webp
 - kind: photo
   file: Ammospermophilus harrisii2.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/6/60/Ammospermophilus_harrisii2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -185,6 +197,7 @@ images:
   width: 1024
   height: 683
   review: unreviewed
+  local: img/gallery/Ammospermophilus_003.webp
 - kind: photo
   file: Ammospermophilus leucurus - 1a.JPG
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Ammospermophilus_leucurus_-_1a.JPG/960px-Ammospermophilus_leucurus_-_1a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -197,6 +210,7 @@ images:
   width: 1935
   height: 1354
   review: unreviewed
+  local: img/gallery/Ammospermophilus_004.webp
 - kind: photo
   file: Ammospermophilus.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/1/1a/Ammospermophilus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -209,6 +223,7 @@ images:
   width: 986
   height: 1062
   review: unreviewed
+  local: img/gallery/Ammospermophilus_005.webp
 - kind: photo
   file: Antelope ground squirrel sitting on rock - DPLA - 48db3a6bf56e3e1d3217a714452ab2e9.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Antelope_ground_squirrel_sitting_on_rock_-_DPLA_-_48db3a6bf56e3e1d3217a714452ab2e9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -221,6 +236,7 @@ images:
   width: 1583
   height: 1073
   review: unreviewed
+  local: img/gallery/Ammospermophilus_006.webp
 silhouette:
   src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
   png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
@@ -243,6 +259,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Antelope squirrel”. English Wikipedia, revision 1383963428.
   url: https://en.wikipedia.org/w/index.php?title=Antelope_squirrel&oldid=1383963428
+- kind: database
+  text: GBIF.org — occurrence records of Ammospermophilus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437567
 curation:
   status: draft
   origin: ai-draft
