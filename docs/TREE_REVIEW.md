@@ -1352,3 +1352,19 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
 - Added to published volumes: Entoptychidae (in Geomyoidea), Zegdoumyidae and Nonanomaluridae (in Anomaluromorpha *incertae sedis*),
   Plioselevinia (Leithiinae); African thryonomyoids (Phiomorpha *incertae sedis*), Dolosimus (Diatomyidae), Zorania
   (Chapattimyidae) and PBDB's Echinomyidae (Octodontoidea *incertae sedis*).
+
+## 2026-12-21 — Rodentia IV volume (Cricetidae)
+
+- The outline subtree Cricetidae is replaced by the volume `rodentia4` (root Cricetidae, attached to the volume clade Eumuroida of
+  Rodentia III).
+- Structure from the cited revisions checked against PBDB: Cricetidae > Arvicolinae (Lemmini, Dicrostonychini, Ondatrini, Lagurini,
+  Ellobiusini, Clethrionomyini, Microtini), Cricetinae, Neotominae (Baiomyini), Tylomyinae and Sigmodontinae > Sigmodontini,
+  Ichthyomyini and Oryzomyalia (Oryzomyini, Akodontini, Abrotrichini, Phyllotini, Thomasomyini).
+- Literature over PBDB: Microtini separate from Arvicolini, with Arvicola directly in Arvicolinae (sister to Lagurini in the 2021
+  phylogeny reported by the cited revisions); Phenacomyini united with Dicrostonychini (same study); Clethrionomyini for PBDB's
+  Myodini; Copemys outside Neotominae; Scapteromyini within Akodontini.
+- Atlantic Forest genera listed as thomasomyines (Delomys, Phaenomys, Wilfredomys, Abrawayaomys) and Irenomys, Punomys, Euneomys,
+  Reithrodon and Juliomys are *incertae sedis* in Oryzomyalia; Megaoryzomys, Cordimus and Tretomys in Sigmodontinae.
+- To excluded.yaml: Myodes and Evotomys (Clethrionomys); Blanfordimys, Pedomys and Tyrrhenicola (subgenera of Microtus); Phaiomys
+  (Neodon); Pearsonomys (Geoxus); Fiber (Ondatra); Hesperomys (Calomys); Bothriomys (Graomys); PBDB junior synonyms.
+- PBDB's fossil subfamilies are not used as clades (no defining features in the cited revisions); their genera sit directly in Cricetidae.

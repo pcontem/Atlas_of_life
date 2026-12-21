@@ -1,0 +1,60 @@
+name: Neondatra
+rank: genus
+parent: ondatrini
+incertae_sedis: true
+placement_note: PBDB gives no subfamily; GBIF treats the name as a synonym of Ondatra.
+authority: Hibbard 1937
+type_species: Neondatra kansasensis
+type_species_note: The only valid species.
+summary: Neondatra is an extinct genus of Cricetidae.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: null
+  last_ma: null
+  early_interval: ''
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: 'Age not yet established: no harvested source (PBDB, Catalogue of Life, Wikipedia) gives one (pending).'
+species:
+- name: Neondatra kansasensis
+  authority: Hibbard 1937
+  first_ma: 4.7
+  last_ma: 1.4
+  interval: Zanclean–Calabrian
+  reference: original description
+formations: []
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7bc9ecc1-4857-455f-8453-724565c37fdb/vector.svg
+  png: https://images.phylopic.org/images/7bc9ecc1-4857-455f-8453-724565c37fdb/raster/512x341.png
+  page: https://www.phylopic.org/images/7bc9ecc1-4857-455f-8453-724565c37fdb
+  attribution: xgirouxb
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Ondatra zibethicus
+  matched: Neondatra
+  genus_level: true
+sources:
+- kind: original
+  text: C. W. Hibbard. 1937. An Upper Pliocene Fauna from Meade County, Kansas. Transactions of the Kansas Academy of Sciences
+    40:239-265
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neondatra (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neondatra
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Ondatra Link, 1795.'
+  - 'PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

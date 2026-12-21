@@ -1,0 +1,118 @@
+name: Pliopotamys
+rank: genus
+parent: ondatrini
+incertae_sedis: true
+placement_note: PBDB gives no subfamily; GBIF treats the name as a synonym of Ondatra.
+authority: Hibbard 1937
+type_species: Pliopotamys meadensis
+type_species_note: The only valid species.
+summary: Pliopotamys is an extinct genus of Cricetidae from the Zanclean–Calabrian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 4.7
+  last_ma: 1.4
+  early_interval: Zanclean
+  late_interval: Calabrian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Pliopotamys meadensis
+  authority: (Hibbard 1937)
+  first_ma: 4.7
+  last_ma: 1.4
+  interval: Zanclean–Calabrian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Kansas
+  - Nebraska
+  interval: Blancan
+  occurrences: 3
+  ma:
+  - 1.4
+  - 4.7
+- formation: Verde
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Arizona
+  interval: Blancan
+  occurrences: 1
+  ma:
+  - 1.4
+  - 4.7
+- formation: Ballard
+  group: ''
+  members:
+  - Missler
+  country: United States
+  regions:
+  - Kansas
+  interval: Blancan
+  occurrences: 1
+  ma:
+  - 1.4
+  - 4.7
+- formation: Shooting Iron
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Wyoming
+  interval: Blancan
+  occurrences: 1
+  ma:
+  - 1.4
+  - 4.7
+- formation: Rexroad
+  group: ''
+  members:
+  - upper
+  country: United States
+  regions:
+  - Kansas
+  interval: Blancan
+  occurrences: 1
+  ma:
+  - 1.4
+  - 4.7
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7bc9ecc1-4857-455f-8453-724565c37fdb/vector.svg
+  png: https://images.phylopic.org/images/7bc9ecc1-4857-455f-8453-724565c37fdb/raster/512x341.png
+  page: https://www.phylopic.org/images/7bc9ecc1-4857-455f-8453-724565c37fdb
+  attribution: xgirouxb
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Ondatra zibethicus
+  matched: Pliopotamys
+  genus_level: true
+sources:
+- kind: original
+  text: C. W. Hibbard. 1937. An Upper Pliocene Fauna from Meade County, Kansas. Transactions of the Kansas Academy of Sciences
+    40:239-265
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pliopotamys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pliopotamys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Ondatra Link, 1795.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
+    holotype; material; biology; completeness.'
+  reviews: []

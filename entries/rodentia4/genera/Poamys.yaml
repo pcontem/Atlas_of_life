@@ -1,0 +1,62 @@
+name: Poamys
+rank: genus
+parent: cricetidae
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Cricetidae, without a subfamily.
+authority: Matthew 1924
+type_species: Poamys rivicola
+type_species_note: The only valid species.
+summary: Poamys is an extinct genus of Cricetidae from the Burdigalian–Serravallian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 16.3
+  last_ma: 12.5
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Poamys rivicola
+  authority: Matthew 1924
+  first_ma: 16.3
+  last_ma: 12.5
+  interval: Burdigalian–Serravallian
+  reference: original description
+formations:
+- formation: Olcott
+  group: ''
+  members:
+  - subcycle 3
+  country: United States
+  regions:
+  - Nebraska
+  interval: Early Barstovian
+  occurrences: 1
+  ma:
+  - 12.5
+  - 16.3
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: W. D. Matthew. 1924. Third contribution to the Snake Creek Fauna. Bulletin of the American Museum of Natural History
+    50:59-210
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Poamys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Poamys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
+    holotype; material; biology; completeness.'
+  reviews: []

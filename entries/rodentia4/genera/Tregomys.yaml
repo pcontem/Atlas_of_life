@@ -1,0 +1,108 @@
+name: Tregomys
+rank: genus
+parent: neotominae
+incertae_sedis: false
+placement_note: Placed in Neotominae by PBDB.
+authority: Wilson 1968
+type_species: Tregomys shotwelli
+type_species_note: The only valid species.
+summary: Tregomys is an extinct genus of Cricetidae from the Burdigalian–Tortonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 16.3
+  last_ma: 9.4
+  early_interval: Burdigalian
+  late_interval: Tortonian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Tregomys shotwelli
+  authority: (Wilson 1968)
+  first_ma: 12.5
+  last_ma: 9.4
+  interval: Serravallian–Tortonian
+  reference: original description
+formations:
+- formation: Valentine
+  group: Ogallala
+  members:
+  - Cornell Dam
+  country: United States
+  regions:
+  - Nebraska
+  interval: Barstovian
+  occurrences: 4
+  ma:
+  - 12.5
+  - 16.3
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Nebraska
+  interval: Barstovian
+  occurrences: 1
+  ma:
+  - 12.5
+  - 16.3
+- formation: Ash Hollow
+  group: ''
+  members:
+  - Merritt Dam
+  country: United States
+  regions:
+  - Nebraska
+  interval: Late Clarendonian
+  occurrences: 1
+  ma:
+  - 9.4
+  - 12.5
+- formation: Ogallala
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Kansas
+  interval: Clarendonian
+  occurrences: 1
+  ma:
+  - 9.4
+  - 12.5
+- formation: Laverne
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Oklahoma
+  interval: Clarendonian
+  occurrences: 1
+  ma:
+  - 9.4
+  - 12.5
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: E. H. Lindsay. 1972. Small mammal fossils from the Barstow Formation, California. University of California Publications
+    in Geological Sciences 93:1-104
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tregomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tregomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
+    holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,102 @@
+name: Neotomys
+rank: genus
+parent: phyllotini
+incertae_sedis: false
+placement_note: ''
+authority: Thomas 1894
+type_species: Neotomys ebriosus
+type_species_note: The only valid species.
+summary: Neotomys is a living genus of Cricetidae known from the species Neotomys ebriosus.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 0.4
+  last_ma: 0
+  early_interval: Chibanian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Neotomys ebriosus
+  authority: Thomas 1894
+  first_ma: 0.4
+  last_ma: 0.0117
+  interval: Chibanian–Late Pleistocene
+  reference: original description
+formations:
+- formation: Tafí del Valle
+  group: ''
+  members: []
+  country: Argentina
+  regions:
+  - Tucuman
+  interval: Late Pleistocene
+  occurrences: 1
+  ma:
+  - 0.0117
+  - 0.129
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Peru
+  regions:
+  - Puno
+  interval: Lujanian
+  occurrences: 1
+  ma:
+  - 0.0117
+  - 0.4
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Mexico
+  regions:
+  - Sonora
+  interval: Rancholabrean
+  occurrences: 1
+  ma:
+  - 0.014
+  - 0.21
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Neotomys ebriosus.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Neotomys_ebriosus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Neotomys_ebriosus.jpg
+  artist: Unknown author Unknown author
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2017'
+  caption: Neotomys
+  width: 1024
+  height: 910
+  review: unreviewed
+sources:
+- kind: original
+  text: 'P. E. Ortiz and U. F. J. Pardiñas. 2001. Sigmodontinos (Mammalia: Rodentia) del Pleistoceno tardío del valle de Tafí
+    (Tucumán, Argentina): taxonomía, tafonomía y reconstrucción paleoambiental. Ameghiniana 38(1):3-26'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neotomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neotomys
+- kind: database
+  text: Catalogue of Life, latest release — Neotomys Thomas, 1894 and its accepted living species (downloaded 2026-12-21).
+  url: https://www.catalogueoflife.org/data/taxon/62WQ
+- kind: encyclopedia
+  text: Wikipedia contributors. “Andean swamp rat”. English Wikipedia, revision 1382798288.
+  url: https://en.wikipedia.org/w/index.php?title=Andean_swamp_rat&oldid=1382798288
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
+    holotype; material; biology; completeness.'
+  reviews: []
