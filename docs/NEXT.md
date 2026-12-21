@@ -4,6 +4,36 @@
 
 
 
+
+# Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates (2026-12-21)
+
+Done: atlas.yml runs 1–3 (census PBDB `Arctocyonidae,Mesonychia,Triisodontidae,Periptychidae,Hyopsodontidae,Mioclaenidae,
+Apheliscidae,Louisinidae,Pleuraspidotheriidae,Dinocerata`, GBIF through the mesonychian and dinoceratan families, Wikipedia
+categories of `sources.yaml`; run 2 released the 44 genera that Afrotheria, Perissodactyla, Mammalia I and Euarchonta had
+parked in not_written.yaml for a later placental volume; run 3 moved the anagaloids to Glires I), 6 clade entries from the cited
+Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-21_placentalia1.json), 135 genus drafts from the data alone,
+42 PBDB junior synonyms to excluded.yaml. All genera are extinct. Images, silhouettes and palaeo-positions come from
+media-fetch.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Images were chosen automatically by draft_genera.py fill and are unreviewed: check them in the triage page (an 1886
+  restoration of Uintatherium was already removed, §4.4).
+- Families not used as clades (cited revisions: polyphyletic, paraphyletic or possibly a wastebasket): Arctocyonidae,
+  Triisodontidae, Hyopsodontidae (with "Mioclaenidae"), Apheliscidae, Louisinidae, Pleuraspidotheriidae, "Prodinoceratidae".
+  Their 82 genera sit in Eutheria incertae sedis, with the PBDB family in the placement note. The volume attaches to Eutheria
+  because the cited studies disagree on whether these lineages are placentals near the ungulates (Pan-Euungulata,
+  Laurasiatheria) or outside the crown; revisit with a recent phylogeny (Halliday et al. 2017; Solé et al. 2023).
+- Apheliscids and louisinids: PBDB puts them in Macroscelidea; the cited Hyopsodontidae revision keeps them with the
+  "condylarths". Decide with a recent analysis.
+- Validity (M1): Hyaenodictis (PBDB and GBIF synonym of Dissacus; revived by Solé et al. 2023); Anisonchanus, Carsioptychus,
+  Mondegodon and Shimenotherium come from Wikipedia only. Prothryptacodon (GBIF only) not collected.
+- Placement to check: Yuodon (PBDB Hyopsodontidae; listed with a query among the anagalids by Wikipedia); Probathyopsis
+  (Prodinoceratidae or Uintatheriidae); Shimenotherium and Wyolestes (mesonychians without family); Mondegodon
+  (intermediate between triisodontids and mesonychians).
+- Left out: the mixodectids (Mixodectes in the tree outline, Dracontolestes in not_written.yaml) are euarchontans in the cited
+  Mixodectidae revision and wait for a merge into the Euarchonta volume. Tingamarra stays in not_written.yaml.
+
 # Euarchonta — primates, plesiadapiforms, colugos and treeshrews (2026-12-18)
 
 Done: atlas.yml runs 1–4 (census PBDB `Primates,Plesiadapiformes,Dermoptera,Scandentia`, COL Primates, Dermoptera and Scandentia,
