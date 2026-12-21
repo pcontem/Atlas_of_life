@@ -1,0 +1,98 @@
+name: Wyolestes
+rank: genus
+parent: mesonychia
+incertae_sedis: true
+placement_note: PBDB places it in Acreodi without a family; kept in Mesonychia without a family.
+authority: Gingerich 1981
+type_species: ''
+type_species_note: ''
+summary: Wyolestes is an extinct genus from the Ypresian of Mexico, United States with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 51.1
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 15
+  note: ''
+species:
+- name: Wyolestes apheles
+  authority: Gingerich 1981
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+- name: Wyolestes dioctes
+  authority: Gingerich 1982
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+- name: Wyolestes iglesius
+  authority: Novacek et al. 1991
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 13
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+- formation: Wasatch
+  group: ''
+  members: [LaBarge]
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: wasatch-united-states
+- formation: Las Tetas de Cabra
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Baja California]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: las-tetas-de-cabra-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/54cc53da-93bc-4149-959a-d3ae944ebc99/vector.svg
+  png: https://images.phylopic.org/images/54cc53da-93bc-4149-959a-d3ae944ebc99/raster/512x221.png
+  page: https://www.phylopic.org/images/54cc53da-93bc-4149-959a-d3ae944ebc99
+  attribution: Will Toosey
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Triisodon quivirensis
+  matched: Mesonychia
+  genus_level: false
+sources:
+- kind: original
+  text: P. D. Gingerich. 1981. Radiation of Early Cenozoic Didymoconidae (Condylarthra, Mesonychia) in Asia, with
+    a New Genus from the Early Eocene of Western North America. Journal of Mammalogy 62(3):526-538
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Wyolestes (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wyolestes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

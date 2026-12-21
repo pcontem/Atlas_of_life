@@ -54,8 +54,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Euarchonta — primates, plesiadapiforms, colugos and treeshrews (`euarchonta`) | 2026-12-18 | 471 | 0 | 0 | 471 | 0 | 57 | 296 | 43 | 0 |
 | Ferae II — pangolins and palaeanodonts, hyaenodonts, oxyaenids and pantolestids (`ferae2`) | 2026-12-18 | 166 | 0 | 0 | 166 | 0 | 19 | 89 | 48 | 0 |
 | Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (`glires1`) | 2026-12-21 | 122 | 0 | 0 | 122 | 0 | 8 | 99 | 4 | 0 |
+| Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates (`placentalia1`) | 2026-12-21 | 135 | 0 | 0 | 135 | 0 | 6 | 105 | 30 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **13423** | **1489** | **575** | **11359** | **0** | **1210** | **6366** | **3443** | **11** |
+| **Total** | | **13558** | **1489** | **575** | **11494** | **0** | **1216** | **6471** | **3473** | **11** |
 
 ## NEXT
 
@@ -64,10 +65,10 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 4 | 11 |
-| Thin drafts to rewrite | 449 | 11359 |
+| Thin drafts to rewrite | 454 | 11494 |
 | Partial entries to complete | 31 | 575 |
-| Images | 46 | 6366 |
-| Scope checks | 19 | 201 |
+| Images | 47 | 6471 |
+| Scope checks | 19 | 190 |
 
 ### 1. Genera to write
 
@@ -984,6 +985,16 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Decipomys, Eomylus, Eurymylus, Hanomys, Heomys, Kazygurtia, Matutinia, Rhombomylus, Taizimylus, Zagmys
 - [ ] **`thin-glires1-06`** — Rewrite thin drafts — Glires I — lagomorphs, eurymylids, mimotonids and anagaloids: Anagaloidea (21)
   Allictops, Anagale, Anagalopsis, Anaptogale, Anictops, Cartictops, Chianshania, Diacronus, Eosigale, Haltictops, Hsiuannania, Huaiyangale, Interogale, Linnania, Paranictops, Pseudictops, Qipania, Stenanagale, Suyinia, Wanogale, Zofiagale
+- [ ] **`thin-placentalia1-01`** — Rewrite thin drafts — Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates: Mesonychia, Hapalodectidae, Mesonychidae (25)
+  Shimenotherium, Wyolestes, Hapalodectes, Hapalorestes, Ankalagon, Dissacus, Dissacusium, Guilestes, Harpagolestes, Hessolestes, Honanodon, Hukoutherium, Hyaenodictis, Jiangxia, Lohoodon, Mesonyx, Metahapalodectes, Mongolestes, Mongolonyx, Olsenia, Pachyaena, Plagiocristodon, Sinonyx, Synoplotherium, Yantanglestes
+- [ ] **`thin-placentalia1-02`** — Rewrite thin drafts — Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates: Periptychidae, Dinocerata, Uintatheriidae, Eutheria (30)
+  Alticonus, Ampliconus, Anisonchanus, Anisonchus, Auraria, Beornus, Carsioptychus, Conacodon, Ectoconus, Escatepos, Goleroconus, Haploconus, Hemithlaeus, Militocodon, Miniconus, Mithrandir, Oxyacodon, Paleoungulatum, Periptychus, Pseudanisonchus, Tinuviel, Probathyopsis, Prodinoceras, Bathyopsis, Eobasileus, Gobiatherium, Tetheopsis, Uintatherium, Aletodon, Anacodon
+- [ ] **`thin-placentalia1-03`** — Rewrite thin drafts — Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates: Eutheria (30)
+  Andinodus, Aphanocyon, Apheliscus, Arctocyon, Arctocyonides, Asiohyopsodus, Baioconodon, Berrulestes, Bomburodon, Bubogonia, Carcinodon, Choeroclaenus, Chriacus, Cingulodon, Claenodon, Colpoclaenus, Decoredon, Desmatoclaenus, Deuterogonodon, Dipavali, Dorraletes, Ellipsodon, Eoconodon, Gigarton, Gingerichia, Goniacodon, Haplaletes, Haplomylus, Heteroborus, Hilalia
+- [ ] **`thin-placentalia1-04`** — Rewrite thin drafts — Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates: Eutheria (30)
+  Hyodectes, Hyopsodus, Karakia, Lambertocyon, Landenodon, Lessnessina, Litaletes, Litomylus, Louisina, Loxolophus, Maiorana, Mentoclaenodon, Midiagnus, Mimatuta, Mimotricentes, Mioclaenus, Molinodus, Mondegodon, Monshyus, Obtususdon, Orthaspidotherium, Oxyclaenus, Oxyprimus, Oxytomodon, Palasiodon, Parabunodon, Parapheliscus, Paratricuspiodon, Paratriisodon, Pascualodus
+- [ ] **`thin-placentalia1-05`** — Rewrite thin drafts — Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates: Eutheria (20)
+  Phenacodaptes, Pleuraspidotherium, Princetonia, Prolouisina, Promioclaenus, Protoselene, Pucanodus, Sigynorum, Simoclaenus, Stelocyon, Thryptacodon, Thryptodon, Tiuclaenus, Tiznatzinia, Tricuspiodon, Triisodon, Utemylus, Valenia, Walbeckodon, Yuodon
 
 ### 3. Partial entries to complete
 
@@ -1146,6 +1157,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Aatotomus, Acarictis, Acrohyaenodon, Ahknatenavus, Alienetherium, Alocodontulum, Amelotabes, Androconus, Arcticanodon, Auroratherium, Bastetodon, Bessoecetor, Bogdia, Boritia, Boualitomus, Bouffinomus, Brachianodon, Buhakia, Consobrinus, Cryptopithecus, Dipassalus, Dormaalodon, Ekweeconfractus, Eoproviverra, Escavadodon, Euhookeria, Exiguodon, Gazinocyon, Glibzegdouia, Gobiopithecus, Indohyaenodon, Iridodon, Ischnognathus, Isohyaenodon, Isphanatherium, Kiinkerishella, Kochictis, Kyawdawia, Lahimia, Leakitherium, Leonhardtina, Leptomanis, Leptonysson, Megalopterodon, Melaniella, Merialus, Minimovellentodon, Mlanyama, Morlodon, Mylanodon, Namasector, Neoparapterodon, Oboia, Opsiclaenodon, Orienspterodon, Oxyaenodon, Paenoxyaenoides, Pagonomus, Pantomimus, Paracynohyaenodon, Parapterodon, Paratritemnodon, Paravulpavoides, Paroxyaena, Parvavorodon, Pentacodon, Praecodens, Premontrelestes, Preregidens, Prodissopsalis, Prolaena, Propalaeanodon, Propalaeosinopa, Protopsalis, Prototomus, Proviverroides, Pugiodens, Pyrocyon, Quasiapterodon, Schizophagus, Sectisodon, Spaniella, Teratodon, Tetrapassalus, Thelysia, Tinerhodon, Tytthaena, Yarshea, Zhigdenia
 - [ ] **`images-glires1-01`** — Images of Glires I — lagomorphs, eurymylids, mimotonids and anagaloids: 99 genera without image, 4 life restorations not yet accepted (I4) (99)
   Afrolagus, Aktashmys, Albertona, Alilepus, Allictops, Alloptox, Aluralagus, Amar, Amphilagus, Anagalopsis, Anaptogale, Anatolimys, Anictops, Annalagus, Archaeolagus, Austrolagomys, Bellatona, Bellatonoides, Bohlinotona, Cartictops, Chadrolagus, Chianshania, Cuyamalagus, Dawsonolagus, Decipomys, Desmatolagus, Diacronus, Dituberolagus, Eomylus, Eosigale, Ephemerolagus, Eurolagus, Eurymylus, Gobiolagus, Gripholagomys, Haltictops, Hanomys, Heomys, Hesperolagomys, Heterolagus, Hsiuannania, Huaiyangale, Hypsimylus, Interogale, Kazygurtia, Kenyalagomys, Lagopsis, Lagotherium, Lepoides, Linnania, Litolagus, Lushilagus, Marcuinomys, Matutinia, Megalagus, Mimolagus, Mytonolagus, Nekrolagus, Notolagus, Ochotonoides, Ochotonolagus, Ochotonoma, Oklahomalagus, Oligolagus, Ordolagus, Oreolagus, Paludotona, Panolax, Paranictops, Paranotolagus, Pewelagus, Piezodus, Pliolagomys, Pliolagus, Pliopentalagus, Pliosiwalagus, Pratilepus, Pronotolagus, Proochotona, Pseudictops, Qipania, Rhombomylus, Russellagus, Sardolagus, Sinolagomys, Stenanagale, Strenulagus, Suyinia, Tachylagus, Taizimylus, Titanomys, Tonomochota, Trischizolagus, Tsaganolagus, Veterilepus, Wanogale, Zagmys, Zaissanolagus, Zofiagale
+- [ ] **`images-placentalia1-01`** — Images of Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates: 105 genera without image, 30 life restorations not yet accepted (I4) (105)
+  Aletodon, Alticonus, Ampliconus, Anacodon, Andinodus, Anisonchanus, Anisonchus, Aphanocyon, Apheliscus, Arctocyonides, Asiohyopsodus, Auraria, Baioconodon, Beornus, Berrulestes, Bomburodon, Bubogonia, Carcinodon, Carsioptychus, Choeroclaenus, Cingulodon, Claenodon, Colpoclaenus, Conacodon, Decoredon, Desmatoclaenus, Deuterogonodon, Dissacusium, Dorraletes, Ectoconus, Ellipsodon, Escatepos, Gigarton, Gingerichia, Goleroconus, Goniacodon, Guilestes, Hapalorestes, Haplaletes, Haploconus, Haplomylus, Hemithlaeus, Hessolestes, Heteroborus, Hilalia, Honanodon, Hukoutherium, Hyaenodictis, Hyodectes, Karakia, Lambertocyon, Landenodon, Lessnessina, Litaletes, Litomylus, Lohoodon, Louisina, Loxolophus, Maiorana, Mentoclaenodon, Midiagnus, Militocodon, Mimatuta, Mimotricentes, Miniconus, Mioclaenus, Mithrandir, Molinodus, Mongolonyx, Monshyus, Obtususdon, Olsenia, Orthaspidotherium, Oxyprimus, Oxytomodon, Palasiodon, Paleoungulatum, Parabunodon, Parapheliscus, Paratricuspiodon, Pascualodus, Phenacodaptes, Plagiocristodon, Princetonia, Probathyopsis, Prolouisina, Promioclaenus, Protoselene, Pseudanisonchus, Pucanodus, Sigynorum, Simoclaenus, Stelocyon, Tetheopsis, Thryptacodon, Thryptodon, Tinuviel, Tiuclaenus, Tiznatzinia, Tricuspiodon, Utemylus, Valenia, Walbeckodon, Wyolestes, Yuodon
 
 ### 5. Scope checks
 
@@ -1185,8 +1198,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
-- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (35)
-  Anatolomys, Baranomys, Carolodarwinia, Dawsonicyon, Eionaletherium, Gobiocylindrodon, Goniacodon, Hapalorestes, Honanodon, Huayqueriana, Hukoutherium, Hyaenodictis, Kharmerungulatum, Lamugaulus, Lazibemys, Lohoodon, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Mondegodon, Mongolestes, Otronia, Oxyclaenus, Proacrodon, Protozetamys, Shecenia, Stelocyon, Stephanomys, Talquinodus, Uruguayodon, Veratalpa, Wushanomys, Yantanglestes
+- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (24)
+  Anatolomys, Baranomys, Carolodarwinia, Dawsonicyon, Eionaletherium, Gobiocylindrodon, Huayqueriana, Kharmerungulatum, Lamugaulus, Lazibemys, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Otronia, Proacrodon, Protozetamys, Shecenia, Stephanomys, Talquinodus, Uruguayodon, Veratalpa, Wushanomys
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
 
@@ -1204,26 +1217,7 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Manatee | `afrotheria` | not a genus | Wikipedia article on a common name (Manatee); its genus has an entry (Trichechus). |
 | Adapisorex | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Adapisoricidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
 | Adunator | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Macroscelidea); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Aletodon | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Apheliscidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Apheliscus | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Apheliscidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Berrulestes | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Louisinidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Cingulodon | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Louisinidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Dipavali | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Louisinidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Dorraletes | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Apheliscidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Gigarton | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Louisinidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Gingerichia | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Apheliscidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Haplaletes | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Apheliscidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Haplomylus | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Apheliscidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
 | Litocherus | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Macroscelidea); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Litomylus | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Apheliscidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Louisina | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Louisinidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Monshyus | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Louisinidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Parapheliscus | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Apheliscidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Phenacodaptes | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Apheliscidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Prolouisina | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Louisinidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Thryptodon | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Louisinidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Utemylus | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Apheliscidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Walbeckodon | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Louisinidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
 | Iguanodonichnus | `archosauromorpha` | ichnotaxon | Footprint genus (PBDB: nomen dubium, Dinosauria) in the harvest of the Archosauromorpha volumes; trace-fossil names get no entry. |
 | Babirusa | `artiodactyla` | misspelling | Vernacular spelling of the babirusa genus Babyrousa Perry 1811, which has an entry (GBIF treats the name as a synonym of Babyrousa). |
 | Blastoceros | `artiodactyla` | misspelling | Spelling variant of the marsh deer genus Blastocerus Wagner 1844, which has an entry (GBIF treats it as a synonym of Blastocerus). |
@@ -1312,7 +1306,7 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Strebla | `chiroptera` | other group | Picked up from a bat category of English Wikipedia: a genus of bat flies (Streblidae), not a bat. |
 | Entopolypoides | `euarchonta` | not an animal genus | An apicomplexan parasite genus. |
 | Allobosca | `euarchonta` | other volume | A louse-fly genus (Hippoboscidae) that parasitises lemurs, not a primate. |
-| Dracontolestes | `euarchonta` | other volume | A mixodectid (Mixodectidae), not a primate; for a later placental volume. |
+| Dracontolestes | `euarchonta` | other volume | A mixodectid (Mixodectidae), not a primate; mixodectids are euarchontans (Mixodectidae revision); for a later merge into the Euarchonta volume. |
 | Oesophagostomum | `euarchonta` | other volume | A nematode genus, parasite of primates. |
 | Pedicinus | `euarchonta` | other volume | A sucking-louse genus, parasite of primates. |
 | Angwantibo | `euarchonta` | vernacular name | Vernacular name (Arctocebus). |
@@ -1339,18 +1333,15 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Echidna | `mammalia1` | homonym | The census matched the English Wikipedia page Echidna (the monotremes, family Tachyglossidae); the genus Echidna is a moray eel. |
 | Volaticotherini | `mammalia1` | misspelling | A clade name (eutriconodont gliders), not a genus; it entered the census through a Wikipedia category. |
 | Arrhinolemur | `mammalia1` | other volume | PBDB superfamily Arrhinolemuroidea, a Cenozoic therian grouping; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Bathyopsis | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Brancatherulum | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Eupantotheria) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
 | Butlerigale | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Eupantotheria) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
 | Chronoperates | `mammalia1` | other volume | A disputed late-surviving cynodont (PBDB Chronoperatidae), written in Synapsida II. |
 | Dicrocynodon | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Pantotheria, Dicrocynodontidae) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
 | Ennacodon | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Pantotheria, Dicrocynodontidae) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
 | Entelops | `mammalia1` | other volume | PBDB order Bruta (an old grouping of xenarthrans and pangolins); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Eobasileus | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Erythrotherium | `mammalia1` | other volume | A morganucodont mammaliaform, written in Synapsida II. |
 | Eutrochodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Florentinoameghinia | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Gobiatherium | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Guimarota | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Eupantotheria) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
 | Haramiyavia | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
 | Helioseus | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
@@ -1361,17 +1352,13 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Macropristis | `mammalia1` | other volume | PBDB order Prensiculantia (an old grouping of therians); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Plagiocoelus | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Pleurodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Probathyopsis | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Prodinoceras | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Pseudotribos | `mammalia1` | other volume | A shuotheriid, written in Synapsida II (Mammaliaformes incertae sedis). |
 | Shuotherium | `mammalia1` | other volume | A shuotheriid, written in Synapsida II (Mammaliaformes incertae sedis). |
-| Tetheopsis | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Theroteinus | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
 | Thomasia | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
 | Tikitherium | `mammalia1` | other volume | A Late Triassic mammaliaform (cited Wikipedia revision), outside Mammalia; to be added to Synapsida II. |
 | Tribactonodon | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Aegialodontia) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
 | Trilobodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Uintatherium | `mammalia1` | other volume | Dinocerata (placental), PBDB places it outside Theria; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Wanotherium | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Woutersia | `mammalia1` | other volume | A Triassic 'symmetrodont' possibly related to Docodonta, written in Synapsida II. |
 | Eutemodus | `metatheria1` | misspelling | PBDB variant spelling of Eutemnodus (Borhyaenidae), which has the entry. |
@@ -1498,24 +1485,7 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Asinus | `perissodactyla` | not a genus | Used for asses as a subgenus of Equus; the asses are listed in the Equus entry. |
 | Dolichohippus | `perissodactyla` | not a genus | The Wikipedia page redirects to Grévy's zebra (Equus grevyi), a species listed in the Equus entry. |
 | Tapir | `perissodactyla` | not a genus | The vernacular page for tapirs (genus Tapirus, which has an entry). |
-| Anacodon | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: an arctocyonid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Anisonchanus | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a periptychid-grade Paleocene mammal, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Arctocyon | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: an arctocyonid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Beornus | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a periptychid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Carsioptychus | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a periptychid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Chriacus | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: an arctocyonid-grade placental, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Ectoconus | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a periptychid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
 | Gyrostigma | `perissodactyla` | other volume | A botfly genus whose larvae parasitise rhinoceroses, found through a rhinoceros category; not a mammal. |
-| Hyopsodus | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a hyopsodontid (Hyopsodontidae stays in the tree outline under Panperissodactyla), not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Lambertocyon | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: an arctocyonid-grade ungulate, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Loxolophus | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: an arctocyonid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Mentoclaenodon | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: an arctocyonid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Militocodon | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a periptychid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Molinodus | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a Paleocene mammal of uncertain affinities from Tiupampa, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Orthaspidotherium | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a pleuraspidotheriid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Oxyacodon | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a periptychid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Periptychus | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a periptychid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Pleuraspidotherium | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: a pleuraspidotheriid, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
 | Tingamarra | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: an Australian mammal whose age and relationships are controversial, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
 | Victorlemoinea | `perissodactyla` | other volume | A litoptern of the family Sparnotheriodontidae: belongs to the South American native ungulates volume. |
 | Mehliella | `pseudosuchia` | ichnotaxon | Named for the first crocodylian trace reported from the Cretaceous Dakota Group of Colorado (Lockley 2010, PBDB reference); PBDB does not flag it as an ichnogenus. |
@@ -2904,6 +2874,16 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Simplicidentata**
 - **Eurymylidae**: ○Decipomys ⌀, ○Eomylus ⌀, ○Eurymylus ⌀, ○Hanomys ⌀, ○Heomys ⌀, ○Kazygurtia ⌀, ○Matutinia ⌀, ○Rhombomylus ⌀, ○Taizimylus ⌀, ○Zagmys ⌀
 - **Anagaloidea**: ○Allictops ⌀, ○Anagale, ○Anagalopsis ⌀, ○Anaptogale ⌀, ○Anictops ⌀, ○Cartictops ⌀, ○Chianshania ⌀, ○Diacronus ⌀, ○Eosigale ⌀, ○Haltictops ⌀, ○Hsiuannania ⌀, ○Huaiyangale ⌀, ○Interogale ⌀, ○Linnania ⌀, ○Paranictops ⌀, ○Pseudictops ⌀, ○Qipania ⌀, ○Stenanagale ⌀, ○Suyinia ⌀, ○Wanogale ⌀, ○Zofiagale ⌀
+
+### Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates (`placentalia1`) — 135 genera, 6 clades
+
+- **Mesonychia**: ○Shimenotherium, ○Wyolestes ⌀
+- **Hapalodectidae**: ○Hapalodectes, ○Hapalorestes ⌀
+- **Mesonychidae**: ○Ankalagon, ○Dissacus, ○Dissacusium ⌀, ○Guilestes ⌀, ○Harpagolestes, ○Hessolestes ⌀, ○Honanodon ⌀, ○Hukoutherium ⌀, ○Hyaenodictis ⌀, ○Jiangxia, ○Lohoodon ⌀, ○Mesonyx, ○Metahapalodectes, ○Mongolestes, ○Mongolonyx ⌀, ○Olsenia ⌀, ○Pachyaena, ○Plagiocristodon ⌀, ○Sinonyx, ○Synoplotherium, ○Yantanglestes
+- **Periptychidae**: ○Alticonus ⌀, ○Ampliconus ⌀, ○Anisonchanus ⌀, ○Anisonchus ⌀, ○Auraria ⌀, ○Beornus ⌀, ○Carsioptychus ⌀, ○Conacodon ⌀, ○Ectoconus ⌀, ○Escatepos ⌀, ○Goleroconus ⌀, ○Haploconus ⌀, ○Hemithlaeus ⌀, ○Militocodon ⌀, ○Miniconus ⌀, ○Mithrandir ⌀, ○Oxyacodon, ○Paleoungulatum ⌀, ○Periptychus, ○Pseudanisonchus ⌀, ○Tinuviel ⌀
+- **Dinocerata**: ○Probathyopsis ⌀, ○Prodinoceras
+- **Uintatheriidae**: ○Bathyopsis, ○Eobasileus, ○Gobiatherium, ○Tetheopsis ⌀, ○Uintatherium
+- **Eutheria**: ○Aletodon ⌀, ○Anacodon ⌀, ○Andinodus ⌀, ○Aphanocyon ⌀, ○Apheliscus ⌀, ○Arctocyon, ○Arctocyonides ⌀, ○Asiohyopsodus ⌀, ○Baioconodon ⌀, ○Berrulestes ⌀, ○Bomburodon ⌀, ○Bubogonia ⌀, ○Carcinodon ⌀, ○Choeroclaenus ⌀, ○Chriacus, ○Cingulodon ⌀, ○Claenodon ⌀, ○Colpoclaenus ⌀, ○Decoredon ⌀, ○Desmatoclaenus ⌀, ○Deuterogonodon ⌀, ○Dipavali, ○Dorraletes ⌀, ○Ellipsodon ⌀, ○Eoconodon, ○Gigarton ⌀, ○Gingerichia ⌀, ○Goniacodon ⌀, ○Haplaletes ⌀, ○Haplomylus ⌀, ○Heteroborus ⌀, ○Hilalia ⌀, ○Hyodectes ⌀, ○Hyopsodus, ○Karakia ⌀, ○Lambertocyon ⌀, ○Landenodon ⌀, ○Lessnessina ⌀, ○Litaletes ⌀, ○Litomylus ⌀, ○Louisina ⌀, ○Loxolophus ⌀, ○Maiorana ⌀, ○Mentoclaenodon ⌀, ○Midiagnus ⌀, ○Mimatuta ⌀, ○Mimotricentes ⌀, ○Mioclaenus ⌀, ○Molinodus ⌀, ○Mondegodon, ○Monshyus ⌀, ○Obtususdon ⌀, ○Orthaspidotherium ⌀, ○Oxyclaenus, ○Oxyprimus ⌀, ○Oxytomodon ⌀, ○Palasiodon ⌀, ○Parabunodon ⌀, ○Parapheliscus ⌀, ○Paratricuspiodon ⌀, ○Paratriisodon, ○Pascualodus ⌀, ○Phenacodaptes ⌀, ○Pleuraspidotherium, ○Princetonia ⌀, ○Prolouisina ⌀, ○Promioclaenus ⌀, ○Protoselene ⌀, ○Pucanodus ⌀, ○Sigynorum ⌀, ○Simoclaenus ⌀, ○Stelocyon ⌀, ○Thryptacodon ⌀, ○Thryptodon ⌀, ○Tiuclaenus ⌀, ○Tiznatzinia ⌀, ○Tricuspiodon ⌀, ○Triisodon, ○Utemylus ⌀, ○Valenia ⌀, ○Walbeckodon ⌀, ○Yuodon ⌀
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 35 clades
 
