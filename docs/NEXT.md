@@ -5,6 +5,34 @@
 
 
 
+# Rodentia I — squirrels, dormice, beavers, pocket gophers and anomalures (2026-12-21)
+
+Done: census-only runs sized the rodent suborders (Sciuromorpha 214 valid genera, Castorimorpha + Anomaluromorpha about 170,
+Hystricomorpha 372); atlas.yml runs 2–4 (census PBDB `Sciuromorpha,…,Castorimorpha,Geomyoidea,Eomyidae,Anomaluromorpha`, GBIF
+and COL through the families, Wikipedia categories of `sources.yaml`; run 3 added eight genera that only GBIF accepts but the
+cited revisions list — Diplolophus, Floresomys, Jimomys, Texomys, Kabirmys, Moissenetia, Simplomys, Zetamys; run 4 added
+Geosciurus, an outline genus listed in the cited Xerinae revision), 29 clade entries from the cited Wikipedia revisions and
+PBDB (data/raw/tree/clade_sources_2026-12-21_rodentia1.json), 388 genus drafts from the data alone (90 living), placed by PBDB
+tribe or family and the cited revisions (docs/TREE_REVIEW.md), PBDB junior synonyms and Liomys (absorbed into Heteromys) to
+excluded.yaml. Rodentia is now a volume clade: Myomorpha, Hystricomorpha and Ischyromyidae hang from it. Range maps and
+pictures named after other genera were taken out of the automatic image choice. Images, silhouettes and palaeo-positions come
+from media-fetch.yml; GBIF distribution of the living genera from gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Images were chosen automatically by draft_genera.py fill and are unreviewed: check them in the triage page (old engravings
+  and lithographs were kept as `photo` by the automatic choice and need re-typing or removal).
+- Validity (M1): Citellus, Sciuropterus, Glirurus and Uintaparamys are valid in PBDB but synonyms in GBIF (Spermophilus,
+  Pteromys, Glirulus, Tapomys); kept, with the conflict in their notes. The eight GBIF-only genera above rest on a GBIF record
+  and a list in a Wikipedia revision: check their original descriptions.
+- Placement to check: fossil squirrels without subfamily sit directly in Sciuridae (Eopetes and Junggarisciurus are called
+  "sciurine" by Wikipedia); PBDB's Glirinae and Dryomyinae fossils sit directly in Gliridae; Mojavemys and Phelosaccomys
+  (Mojavemyinae) in Geomyoidea *incertae sedis*; Rhizospalax (Rhizospalacidae) directly in Castorimorpha.
+- Doubtful, not collected: Entoptychus, Gregorymys, Ziamys, Lignimus, Tenudomys (entoptychine pocket gophers, GBIF only; the
+  Castorimorpha revision lists a family Entoptychidae), Mattimys, Sabara, Notosciurus, Daimonelix, Alezichnos,
+  Drenwmys, Glaucomas, Penognathus.
+- Left for later rodent volumes: the ischyromyids and other stem rodents (Asiomys, Lophiparamys in not_written.yaml), Myomorpha.
+
 # Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (2026-12-21)
 
 Done: atlas.yml runs 1–4 (census PBDB `Lagomorpha,Mimotonidae,Eurymylidae,Anagalidae,Pseudictopidae`, COL Lagomorpha,

@@ -1,0 +1,117 @@
+name: Parageomys
+rank: genus
+parent: geomyidae
+incertae_sedis: false
+placement_note: ''
+authority: Hibbard 1944
+type_species: Parageomys tobinensis
+type_species_note: The only valid species.
+summary: Parageomys is an extinct genus of Geomyidae from the Zanclean–Chibanian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 4.7
+  last_ma: 0.21
+  early_interval: Zanclean
+  late_interval: Chibanian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Parageomys tobinensis
+  authority: (Hibbard 1944)
+  first_ma: 4.7
+  last_ma: 0.21
+  interval: Zanclean–Chibanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Kansas, Texas]
+  interval: Irvingtonian
+  occurrences: 4
+  ma: [0.21, 1.4]
+  id:
+  - unnamed-bull-draw-united-states
+  - unnamed-holzinger-united-states
+  - unnamed-vera-united-states
+- formation: Crooked Creek
+  group: ''
+  members: [Pearlette Ash O, Stump Arroyo]
+  country: United States
+  regions: [Kansas]
+  interval: Blancan–Irvingtonian
+  occurrences: 4
+  ma: [0.21, 4.7]
+  id: crooked-creek-united-states
+- formation: Tule
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Irvingtonian
+  occurrences: 2
+  ma: [0.21, 1.4]
+  id: tule-united-states
+- formation: Ballard
+  group: ''
+  members: [Missler]
+  country: United States
+  regions: [Kansas]
+  interval: Blancan
+  occurrences: 1
+  ma: [1.4, 4.7]
+  id: ballard-united-states
+- formation: Seymour
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Irvingtonian
+  occurrences: 1
+  ma: [0.21, 1.4]
+  id: seymour-united-states
+- formation: Sappa
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Irvingtonian
+  occurrences: 1
+  ma: [0.21, 1.4]
+  id: sappa-united-states
+- formation: '"Meade"'
+  group: ''
+  members: []
+  country: United States
+  regions: [Kansas]
+  interval: Irvingtonian
+  occurrences: 1
+  ma: [0.21, 1.4]
+  id: meade-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: C. W. Hibbard. 1944. Stratigraphy and vertebrate paleontology of Pleistocene deposits of southwestern Kansas.
+    Geological Society America Bulletin 55
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parageomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parageomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Geomys Rafinesque, 1817.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -6,8 +6,8 @@ country: Chile
 regions: [Atacama, Copiapó]
 location:
   lat: -27.139
-  lng: -70.868
-  basis: median of 15 PBDB collections that yielded the atlas genera
+  lng: -70.876
+  basis: median of 17 PBDB collections that yielded the atlas genera
 age:
   first_ma: 11.63
   last_ma: 2.58
@@ -16,12 +16,15 @@ environment:
 - coastal indet.
 - marine indet.
 - lagoonal/restricted shallow subtidal
+- shoreface
 - transition zone/lower shoreface
-lithology: [sandstone, '"siliciclastic"', phosphorite, conglomerate]
+lithology: [sandstone, conglomerate, phosphorite, '"siliciclastic"']
 pbdb_collections:
 - '55535'
+- '68782'
 - '69730'
 - '69731'
+- '80365'
 - '84454'
 - '99451'
 - '100137'
