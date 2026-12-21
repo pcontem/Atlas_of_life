@@ -5,8 +5,14 @@ group: ''
 country: Italy
 regions:
 - Basilicata
+- Capri Island
+- Cuneo
 - Foggia
+- Lazio Region
+- Nuoro
 - Piedmont
+- Puglia
+- Roma
 - Sardi
 - Sardinia
 - Sicily
@@ -20,15 +26,29 @@ regions:
 location:
   lat: 40.381
   lng: 9.694
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
-lithology: ['"siliciclastic"']
-pbdb_collections: ['51481', '51482', '51483', '51502', '51503', '51504', '51505', '51548', '51549', '51550', '51551',
-  '51552', '51553']
+environment: [fissure fill, terrestrial indet.]
+lithology: [not reported, '"siliciclastic"']
+pbdb_collections:
+- '51480'
+- '51481'
+- '51482'
+- '51483'
+- '51502'
+- '51503'
+- '51504'
+- '51505'
+- '51548'
+- '51549'
+- '51550'
+- '51551'
+- '51552'
+- '51553'
+- '196361'
 includes: []
 summary: ''
 paleoenvironment: ''

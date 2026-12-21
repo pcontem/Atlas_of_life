@@ -14,8 +14,8 @@ regions:
 - Zürich
 location:
   lat: 47.25
-  lng: 8.808
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lng: 8.85
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 5.333
@@ -26,8 +26,22 @@ environment:
 - lacustrine indet.
 - terrestrial indet.
 lithology: [marl, sandstone, coal]
-pbdb_collections: ['46219', '46225', '46228', '46229', '46231', '46234', '46236', '46237', '46284', '46285', '46286',
-  '46287']
+pbdb_collections:
+- '46218'
+- '46219'
+- '46220'
+- '46225'
+- '46228'
+- '46229'
+- '46231'
+- '46234'
+- '46236'
+- '46237'
+- '46241'
+- '46284'
+- '46285'
+- '46286'
+- '46287'
 includes: []
 summary: ''
 paleoenvironment: ''

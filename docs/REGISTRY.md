@@ -53,9 +53,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Eulipotyphla — hedgehogs and gymnures, shrews, moles and desmans, solenodons and their fossil relatives (`eulipotyphla`) | 2026-12-17 | 324 | 0 | 0 | 324 | 0 | 27 | 268 | 12 | 0 |
 | Euarchonta — primates, plesiadapiforms, colugos and treeshrews (`euarchonta`) | 2026-12-18 | 471 | 0 | 0 | 471 | 0 | 57 | 296 | 43 | 0 |
 | Ferae II — pangolins and palaeanodonts, hyaenodonts, oxyaenids and pantolestids (`ferae2`) | 2026-12-18 | 166 | 0 | 0 | 166 | 0 | 19 | 89 | 48 | 0 |
-| Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (`glires1`) | 2026-12-21 | 0 | 0 | 0 | 0 | 0 | 8 | 0 | 0 | 81 |
+| Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (`glires1`) | 2026-12-21 | 122 | 0 | 0 | 122 | 0 | 8 | 99 | 4 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **13301** | **1489** | **575** | **11237** | **0** | **1210** | **6267** | **3439** | **92** |
+| **Total** | | **13423** | **1489** | **575** | **11359** | **0** | **1210** | **6366** | **3443** | **11** |
 
 ## NEXT
 
@@ -63,11 +63,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 7 | 92 |
-| Thin drafts to rewrite | 443 | 11237 |
+| Genera to write | 4 | 11 |
+| Thin drafts to rewrite | 449 | 11359 |
 | Partial entries to complete | 31 | 575 |
-| Images | 45 | 6267 |
-| Scope checks | 20 | 227 |
+| Images | 46 | 6366 |
+| Scope checks | 19 | 201 |
 
 ### 1. Genera to write
 
@@ -81,12 +81,6 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
   Dormaalocyon
 - [ ] **`write-chiroptera-01`** — Write missing genera of Chiroptera — bats, from the Eocene stem bats to fruit bats, horseshoe bats, leaf-nosed, vesper and free-tailed bats (1)
   Baerus
-- [ ] **`write-glires1-01`** — Write missing genera of Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (30)
-  Aktashmys, Albertona, Alilepus, Alloptox, Aluralagus, Amar, Amphilagus, Anatolimys, Annalagus, Archaeolagus, Austrolagomys, Aztlanolagus, Bellatona, Bellatonoides, Bohlinotona, Chadrolagus, Coelogenys, Cuyamalagus, Dawsonolagus, Desmatolagus, Dituberolagus, Ephemerolagus, Eurolagus, Eurymylus, Gobiolagus, Gomphos, Gripholagomys, Heomys, Hesperolagomys, Heterolagus
-- [ ] **`write-glires1-02`** — Write missing genera of Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (30)
-  Hypolagus, Hypsimylus, Kenyalagomys, Lagopsis, Lagotherium, Lepoides, Litolagus, Lushilagus, Marcuinomys, Matutinia, Megalagus, Mimolagus, Mimotona, Mina, Mytonolagus, Nekrolagus, Notolagus, Ochotonoides, Ochotonolagus, Ochotonoma, Oklahomalagus, Oligolagus, Ordolagus, Oreolagus, Paludotona, Panolax, Paranotolagus, Pewelagus, Piezodus, Pliolagomys
-- [ ] **`write-glires1-03`** — Write missing genera of Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (21)
-  Pliolagus, Pliopentalagus, Pliosiwalagus, Pratilepus, Pronotolagus, Proochotona, Rhombomylus, Russellagus, Sardolagus, Serengetilagus, Shamolagus, Sinolagomys, Strenulagus, Tachylagus, Taizimylus, Titanomys, Trischizolagus, Tsaganolagus, Veterilepus, Zagmys, Zaissanolagus
 
 ### 2. Thin drafts to rewrite
 
@@ -978,6 +972,18 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Aatotomus, Androconus, Bessoecetor, Bogdia, Bouffinomus, Buxolestes, Chadronia, Cryptopithecus, Dyspterna, Gobiopithecus, Kiinkerishella, Kochictis, Leptonysson, Oboia, Opsiclaenodon, Pagonomus, Palaeosinopa, Pantolestes, Pantomimus, Pentacodon, Premontrelestes, Propalaeosinopa, Thelysia, Zhigdenia
 - [ ] **`thin-ferae2-08`** — Rewrite thin drafts — Ferae II — pangolins and palaeanodonts, hyaenodonts, oxyaenids and pantolestids: Paroxyclaenidae (8)
   Euhookeria, Kopidodon, Merialus, Paravulpavoides, Paroxyclaenus, Pugiodens, Spaniella, Vulpavoides
+- [ ] **`thin-glires1-01`** — Rewrite thin drafts — Glires I — lagomorphs, eurymylids, mimotonids and anagaloids: Glires, Duplicidentata, Lagomorpha, Leporidae (30)
+  Amar, Anatolimys, Gomphos, Mimolagus, Mina, Mimotona, Aktashmys, Annalagus, Dawsonolagus, Ephemerolagus, Eurolagus, Ochotonolagus, Oligolagus, Strenulagus, Tsaganolagus, Afrolagus, Alilepus, Aluralagus, Archaeolagus, Aztlanolagus, Brachylagus, Bunolagus, Caprolagus, Chadrolagus, Desmatolagus, Dituberolagus, Gobiolagus, Hypolagus, Hypsimylus, Lagotherium
+- [ ] **`thin-glires1-02`** — Rewrite thin drafts — Glires I — lagomorphs, eurymylids, mimotonids and anagaloids: Leporidae (30)
+  Lepoides, Lepus, Litolagus, Lushilagus, Megalagus, Mytonolagus, Nekrolagus, Nesolagus, Notolagus, Nuralagus, Ordolagus, Oryctolagus, Palaeolagus, Panolax, Paranotolagus, Pentalagus, Pewelagus, Pliolagus, Pliopentalagus, Pliosiwalagus, Poelagus, Pratilepus, Pronolagus, Pronotolagus, Romerolagus, Sardolagus, Serengetilagus, Shamolagus, Sylvilagus, Tachylagus
+- [ ] **`thin-glires1-03`** — Rewrite thin drafts — Glires I — lagomorphs, eurymylids, mimotonids and anagaloids: Leporidae (3)
+  Trischizolagus, Veterilepus, Zaissanolagus
+- [ ] **`thin-glires1-04`** — Rewrite thin drafts — Glires I — lagomorphs, eurymylids, mimotonids and anagaloids: Ochotonidae (28)
+  Albertona, Alloptox, Amphilagus, Austrolagomys, Bellatona, Bellatonoides, Bohlinotona, Cuyamalagus, Gripholagomys, Hesperolagomys, Heterolagus, Kenyalagomys, Lagopsis, Marcuinomys, Ochotona, Ochotonoides, Ochotonoma, Oklahomalagus, Oreolagus, Paludotona, Piezodus, Pliolagomys, Prolagus, Proochotona, Russellagus, Sinolagomys, Titanomys, Tonomochota
+- [ ] **`thin-glires1-05`** — Rewrite thin drafts — Glires I — lagomorphs, eurymylids, mimotonids and anagaloids: Eurymylidae (10)
+  Decipomys, Eomylus, Eurymylus, Hanomys, Heomys, Kazygurtia, Matutinia, Rhombomylus, Taizimylus, Zagmys
+- [ ] **`thin-glires1-06`** — Rewrite thin drafts — Glires I — lagomorphs, eurymylids, mimotonids and anagaloids: Anagaloidea (21)
+  Allictops, Anagale, Anagalopsis, Anaptogale, Anictops, Cartictops, Chianshania, Diacronus, Eosigale, Haltictops, Hsiuannania, Huaiyangale, Interogale, Linnania, Paranictops, Pseudictops, Qipania, Stenanagale, Suyinia, Wanogale, Zofiagale
 
 ### 3. Partial entries to complete
 
@@ -1138,6 +1144,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Absarokius, Abuqatrania, Acidomomys, Acrecebus, Adapoides, Afradapis, Aframonius, Afrasia, Afrotarsius, Ageitodendron, Agerinia, Alophia, Altiatlasius, Alveojunctus, Amamria, Anasazia, Anchomomys, Anemorhysis, Anoiapithecus, Anomalopithecus, Antillothrix, Aotus, Arapahovius, Arctodontomys, Arsinoea, Artimonius, Aseanpithecus, Ashaninkacebus, Asiadapis, Asiomomys, Asioplesiadapis, Avenius, Aycrossia, Azibius, Baataromomys, Bahinia, Barberapithecus, Berruvius, Biretia, Bodvapithecus, Bownomomys, Branisella, Brontomomys, Bugtilemur, Bugtipithecus, Buxella, Caipora, Canaanimico, Carlocebus, Carpocristes, Carpodaptes, Carpolestes, Cartelles, Ceciliolemur, Cercamonius, Chalicomomys, Chasselasia, Chilecebus, Chipetaia, Chiromyoides, Chlororhysis, Choctawius, Chororapithecus, Chronolestes, Chumashius, Copelemur, Craseops, Cryptadapis, Dendropithecus, Dermotherium, Diablomomys, Dianomomys, Dillerlemur, Dionysopithecus, Djebelemur, Draconodus, Dryomomys, Dyseolemur, Edworthia, Egarapithecus, Ekwiiyemakius, Elphidotarsius, Elpidophorus, Elwynella, Eodendrogale, Equatorius, Foxomomys, Ganlea, Gatanthropus, Gazinius, Gorgopithecus, Griphopithecus, Guangxilemur, Gunnelltarsius, Heliopithecus, Hemiacodon, Hesperolemur, Hesperotarsius, Hispanopithecus, Indopithecus, Indraloris, Indusomys, Insulacebus, Jacchus, Jattadectes, Jemezius, Junzi, Kalepithecus, Kamoyapithecus, Kapi, Karanisia, Kogolepithecus, Kohatius, Komba, Krabia, Krishnapithecus, Kuseracolobus, Kyitchaungia, Laccopithecus, Laetolia, Lagonimico, Langsonia, Laomaki, Lazibadapis, Lemucolobus, Libypithecus, Limnopithecus, Lokonepithecus, Lomorupithecus, Loveina, Lufengpithecus, Lushius, Macrotarsius, Magnadapis, Mahgarita, Marcgodinotius, Masradapis, Masripithecus, Mazateronodon, Mazzonicebus, Mckennamorphus, Megachiromyoides, Megadelphus, Megatarsius, Melaneremia, Mescalerolemur, Micodon, Microadapis, Microchoerus, Microcolobus, Microloris, Micromomys, Micropithecus, Microsyops, Microtarsioides, Miocallicebus, Mioeuoticus, Mohanamico, Muangthanhinius, Myanmarcolobus, Myanmarpithecus, Nacholapithecus, Namadapis, Namaloris, Nannodectes, Nanomomys, Nanopithecus, Navajovius, Nesomomys, Nievesia, Niptomomys, Noropithecus, Nosmips, Notnamaia, Nsungwepithecus, Nuciruptor, Nycticeboides, Oligopithecus, Oligotarsius, Omanodon, Ourayia, Palaechthon, Palaeohodites, Palaeolemur, Palaeosimia, Palaeotupaia, Palenochtha, Panamacebus, Pandemonium, Panobius, Paraloris, Parapapio, Parapithecus, Parapresbytis, Paromomys, Parvimico, Parvocristes, Patasola, Paukkaungia, Pelycodus, Periconodon, Perupithecus, Phenacolemur, Phenacopithecus, Phileosimias, Phoxomylus, Picrodus, Picromomys, Pierolapithecus, Plagiomene, Planetetherium, Platodontopithecus, Platychoerops, Plesiolestes, Plesiopliopithecus, Pliopapio, Pondaungia, Praeanthropus, Premnoides, Procercocebus, Procynocephalus, Prodendrogale, Progalago, Prohylobates, Pronothodectes, Pronycticebus, Propotto, Proteopithecus, Proteropithecia, Protopithecus, Pseudoloris, Pseudopotto, Pulverflumen, Qatrania, Ramadapis, Rencunius, Rhinocolobus, Rooneyia, Rouzilemur, Rukwapithecus, Russellodon, Saharagalago, Sarnacius, Saskomomys, Sawecolobus, Saxonella, Serapia, Shoshonius, Siamoadapis, Siamopithecus, Simiolus, Simonsius, Simpsonlemur, Sivaladapis, Solimoea, Soriacebus, Soromandrillus, Sphacorhysis, Steinius, Stirtonia, Stockia, Strigorhysis, Subengius, Sulaimanius, Sungulusimias, Talahpithecus, Tarka, Tarkadectes, Tarkops, Tatmanius, Tinimomys, Toliapina, Torrejonia, Trogolemur, Ucayalipithecus, Udabnopithecus, Uintanius, Uintasorex, Ursolestes, Utahia, Vastanomys, Vectipithex, Wadilemur, Wailekia, Washakius, Worlandia, Wyomomys, Xanthonycticebus, Xanthorhysis, Xenopithecus, Xenothrix, Yaquius, Yuanmoupithecus, Yunnanadapis, Zaltanpithecus, Zanycteris
 - [ ] **`images-ferae2-01`** — Images of Ferae II — pangolins and palaeanodonts, hyaenodonts, oxyaenids and pantolestids: 89 genera without image, 48 life restorations not yet accepted (I4) (89)
   Aatotomus, Acarictis, Acrohyaenodon, Ahknatenavus, Alienetherium, Alocodontulum, Amelotabes, Androconus, Arcticanodon, Auroratherium, Bastetodon, Bessoecetor, Bogdia, Boritia, Boualitomus, Bouffinomus, Brachianodon, Buhakia, Consobrinus, Cryptopithecus, Dipassalus, Dormaalodon, Ekweeconfractus, Eoproviverra, Escavadodon, Euhookeria, Exiguodon, Gazinocyon, Glibzegdouia, Gobiopithecus, Indohyaenodon, Iridodon, Ischnognathus, Isohyaenodon, Isphanatherium, Kiinkerishella, Kochictis, Kyawdawia, Lahimia, Leakitherium, Leonhardtina, Leptomanis, Leptonysson, Megalopterodon, Melaniella, Merialus, Minimovellentodon, Mlanyama, Morlodon, Mylanodon, Namasector, Neoparapterodon, Oboia, Opsiclaenodon, Orienspterodon, Oxyaenodon, Paenoxyaenoides, Pagonomus, Pantomimus, Paracynohyaenodon, Parapterodon, Paratritemnodon, Paravulpavoides, Paroxyaena, Parvavorodon, Pentacodon, Praecodens, Premontrelestes, Preregidens, Prodissopsalis, Prolaena, Propalaeanodon, Propalaeosinopa, Protopsalis, Prototomus, Proviverroides, Pugiodens, Pyrocyon, Quasiapterodon, Schizophagus, Sectisodon, Spaniella, Teratodon, Tetrapassalus, Thelysia, Tinerhodon, Tytthaena, Yarshea, Zhigdenia
+- [ ] **`images-glires1-01`** — Images of Glires I — lagomorphs, eurymylids, mimotonids and anagaloids: 99 genera without image, 4 life restorations not yet accepted (I4) (99)
+  Afrolagus, Aktashmys, Albertona, Alilepus, Allictops, Alloptox, Aluralagus, Amar, Amphilagus, Anagalopsis, Anaptogale, Anatolimys, Anictops, Annalagus, Archaeolagus, Austrolagomys, Bellatona, Bellatonoides, Bohlinotona, Cartictops, Chadrolagus, Chianshania, Cuyamalagus, Dawsonolagus, Decipomys, Desmatolagus, Diacronus, Dituberolagus, Eomylus, Eosigale, Ephemerolagus, Eurolagus, Eurymylus, Gobiolagus, Gripholagomys, Haltictops, Hanomys, Heomys, Hesperolagomys, Heterolagus, Hsiuannania, Huaiyangale, Hypsimylus, Interogale, Kazygurtia, Kenyalagomys, Lagopsis, Lagotherium, Lepoides, Linnania, Litolagus, Lushilagus, Marcuinomys, Matutinia, Megalagus, Mimolagus, Mytonolagus, Nekrolagus, Notolagus, Ochotonoides, Ochotonolagus, Ochotonoma, Oklahomalagus, Oligolagus, Ordolagus, Oreolagus, Paludotona, Panolax, Paranictops, Paranotolagus, Pewelagus, Piezodus, Pliolagomys, Pliolagus, Pliopentalagus, Pliosiwalagus, Pratilepus, Pronotolagus, Proochotona, Pseudictops, Qipania, Rhombomylus, Russellagus, Sardolagus, Sinolagomys, Stenanagale, Strenulagus, Suyinia, Tachylagus, Taizimylus, Titanomys, Tonomochota, Trischizolagus, Tsaganolagus, Veterilepus, Wanogale, Zagmys, Zaissanolagus, Zofiagale
 
 ### 5. Scope checks
 
@@ -1181,8 +1189,6 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Anatolomys, Baranomys, Carolodarwinia, Dawsonicyon, Eionaletherium, Gobiocylindrodon, Goniacodon, Hapalorestes, Honanodon, Huayqueriana, Hukoutherium, Hyaenodictis, Kharmerungulatum, Lamugaulus, Lazibemys, Lohoodon, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Mondegodon, Mongolestes, Otronia, Oxyclaenus, Proacrodon, Protozetamys, Shecenia, Stelocyon, Stephanomys, Talquinodus, Uruguayodon, Veratalpa, Wushanomys, Yantanglestes
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
-- [ ] **`scope-glires1-01`** — Check scope: harvested with Glires I — lagomorphs, eurymylids, mimotonids and anagaloids, family outside its clades (26)
-  Afrolagus, Allictops, Anagalopsis, Anaptogale, Anictops, Cartictops, Chianshania, Diacronus, Eosigale, Haltictops, Hare, Hsiuannania, Huaiyangale, Interogale, Lagovirus, Linnania, Paranictops, Pika, Poelagus, Pseudictops, Qipania, Stenanagale, Suyinia, Tonomochota, Wanogale, Zofiagale
 
 ## Left out on purpose
 
@@ -1322,6 +1328,11 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Tamarin | `euarchonta` | vernacular name | Vernacular name (Saguinus and relatives). |
 | Uakari | `euarchonta` | vernacular name | Vernacular name (Cacajao). |
 | Protoungulatum | `eutheria1` | misspelling | Backbone spelling of Protungulatum (Sloan & Van Valen 1965), which has the entry. |
+| Hare | `glires1` | not a genus | Title of the English Wikipedia article on hares (genus Lepus, which has its own entry), found through the lagomorph categories. |
+| Lagovirus | `glires1` | not a genus | A genus of viruses (rabbit haemorrhagic disease and its relatives), found through the lagomorph categories; not an animal. |
+| Pika | `glires1` | not a genus | Title of the English Wikipedia article on pikas (genus Ochotona, which has its own entry), found through the lagomorph categories. |
+| Coelogenys | `glires1` | other volume | Illiger's 1811 name for the pacas, a rodent genus (now Cuniculus); the PBDB record under Leporidae (parent "Dasyporcina") is misfiled. For the rodent volume that holds the pacas. |
+| Yuodon | `glires1` | other volume | Listed with a query among the anagalids in the English Wikipedia Anagalidae revision 1376871293; PBDB places it in Hyopsodontidae, and its entry is written in Placentalia I. |
 | Naanchangasaurus | `ichthyosauromorpha` | misspelling | PBDB spelling variant of Nanchangosaurus Wang 1959 (entry), without age or occurrences. |
 | Nanchangasaurus | `ichthyosauromorpha` | misspelling | PBDB spelling variant of Nanchangosaurus Wang 1959 (entry), without age or occurrences. |
 | Svalbardosaurus | `ichthyosauromorpha` | other volume | Its Wikipedia article (harvested 2026-12-04) says it was first identified as an ichthyosaur but later reinterpreted as an amphibian. |
@@ -2883,16 +2894,16 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Pantolesta**: ○Aatotomus ⌀, ○Androconus ⌀, ○Bessoecetor ⌀, ○Bogdia ⌀, ○Bouffinomus ⌀, ○Buxolestes, ○Chadronia, ○Cryptopithecus ⌀, ○Dyspterna, ○Gobiopithecus ⌀, ○Kiinkerishella ⌀, ○Kochictis ⌀, ○Leptonysson ⌀, ○Oboia ⌀, ○Opsiclaenodon ⌀, ○Pagonomus ⌀, ○Palaeosinopa, ○Pantolestes, ○Pantomimus ⌀, ○Pentacodon ⌀, ○Premontrelestes ⌀, ○Propalaeosinopa ⌀, ○Thelysia ⌀, ○Zhigdenia ⌀
 - **Paroxyclaenidae**: ○Euhookeria ⌀, ○Kopidodon, ○Merialus ⌀, ○Paravulpavoides ⌀, ○Paroxyclaenus, ○Pugiodens ⌀, ○Spaniella ⌀, ○Vulpavoides
 
-### Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (`glires1`) — 0 genera, 8 clades
+### Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (`glires1`) — 122 genera, 8 clades
 
-- **Glires**
-- **Duplicidentata**
-- **Lagomorpha**
-- **Leporidae**
-- **Ochotonidae**
+- **Glires**: ○Amar ⌀, ○Anatolimys ⌀, ○Gomphos, ○Mimolagus ⌀, ○Mina
+- **Duplicidentata**: ○Mimotona
+- **Lagomorpha**: ○Aktashmys ⌀, ○Annalagus ⌀, ○Dawsonolagus ⌀, ○Ephemerolagus ⌀, ○Eurolagus ⌀, ○Ochotonolagus ⌀, ○Oligolagus ⌀, ○Strenulagus ⌀, ○Tsaganolagus ⌀
+- **Leporidae**: ○Afrolagus ⌀, ○Alilepus ⌀, ○Aluralagus ⌀, ○Archaeolagus ⌀, ○Aztlanolagus, ○Brachylagus, ○Bunolagus, ○Caprolagus, ○Chadrolagus ⌀, ○Desmatolagus ⌀, ○Dituberolagus ⌀, ○Gobiolagus ⌀, ○Hypolagus, ○Hypsimylus ⌀, ○Lagotherium ⌀, ○Lepoides ⌀, ○Lepus, ○Litolagus ⌀, ○Lushilagus ⌀, ○Megalagus ⌀, ○Mytonolagus ⌀, ○Nekrolagus ⌀, ○Nesolagus, ○Notolagus ⌀, ○Nuralagus, ○Ordolagus ⌀, ○Oryctolagus, ○Palaeolagus, ○Panolax ⌀, ○Paranotolagus ⌀, ○Pentalagus, ○Pewelagus ⌀, ○Pliolagus ⌀, ○Pliopentalagus ⌀, ○Pliosiwalagus ⌀, ○Poelagus, ○Pratilepus ⌀, ○Pronolagus, ○Pronotolagus ⌀, ○Romerolagus, ○Sardolagus ⌀, ○Serengetilagus, ○Shamolagus, ○Sylvilagus, ○Tachylagus ⌀, ○Trischizolagus ⌀, ○Veterilepus ⌀, ○Zaissanolagus ⌀
+- **Ochotonidae**: ○Albertona ⌀, ○Alloptox ⌀, ○Amphilagus ⌀, ○Austrolagomys ⌀, ○Bellatona ⌀, ○Bellatonoides ⌀, ○Bohlinotona ⌀, ○Cuyamalagus ⌀, ○Gripholagomys ⌀, ○Hesperolagomys ⌀, ○Heterolagus ⌀, ○Kenyalagomys ⌀, ○Lagopsis ⌀, ○Marcuinomys ⌀, ○Ochotona, ○Ochotonoides ⌀, ○Ochotonoma ⌀, ○Oklahomalagus ⌀, ○Oreolagus ⌀, ○Paludotona ⌀, ○Piezodus ⌀, ○Pliolagomys ⌀, ○Prolagus, ○Proochotona ⌀, ○Russellagus ⌀, ○Sinolagomys ⌀, ○Titanomys ⌀, ○Tonomochota ⌀
 - **Simplicidentata**
-- **Eurymylidae**
-- **Anagaloidea**
+- **Eurymylidae**: ○Decipomys ⌀, ○Eomylus ⌀, ○Eurymylus ⌀, ○Hanomys ⌀, ○Heomys ⌀, ○Kazygurtia ⌀, ○Matutinia ⌀, ○Rhombomylus ⌀, ○Taizimylus ⌀, ○Zagmys ⌀
+- **Anagaloidea**: ○Allictops ⌀, ○Anagale, ○Anagalopsis ⌀, ○Anaptogale ⌀, ○Anictops ⌀, ○Cartictops ⌀, ○Chianshania ⌀, ○Diacronus ⌀, ○Eosigale ⌀, ○Haltictops ⌀, ○Hsiuannania ⌀, ○Huaiyangale ⌀, ○Interogale ⌀, ○Linnania ⌀, ○Paranictops ⌀, ○Pseudictops ⌀, ○Qipania ⌀, ○Stenanagale ⌀, ○Suyinia ⌀, ○Wanogale ⌀, ○Zofiagale ⌀
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 35 clades
 

@@ -1,0 +1,93 @@
+name: Mimolagus
+rank: genus
+parent: glires
+incertae_sedis: true
+placement_note: PBDB family Mimolagidae (Glires); mimolagids are usually counted among the duplicidentates (stem
+  lagomorphs), but the cited revisions do not place the family; incertae sedis within Glires.
+authority: Bohlin 1951
+type_species: ''
+type_species_note: ''
+summary: Mimolagus is an extinct genus of Mimolagidae from the Ypresian–Bartonian of China, Mongolia with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 37.71
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Mimolagus aurorae
+  authority: Fostowicz-Frelik et al. 2015
+  first_ma: 56
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: ''
+- name: Mimolagus rodens
+  authority: Bohlin 1951
+  first_ma: 48.07
+  last_ma: 37.71
+  interval: Lutetian–Bartonian
+  reference: ''
+formations:
+- formation: Irdin Manha
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Middle Eocene
+  occurrences: 3
+  ma: [37.71, 48.07]
+  id: irdin-manha-china
+- formation: Huoshaogou
+  group: ''
+  members: [Shanmacheng]
+  country: China
+  regions: [Gansu]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: huoshaogou-china
+- formation: Ulan Shireh
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Irdinmanhan
+  occurrences: 1
+  ma: [37.71, 56.0]
+  id: ulan-shireh-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cd9faafb-7fd7-483a-94d0-67aaf9b43a41/vector.svg
+  png: https://images.phylopic.org/images/cd9faafb-7fd7-483a-94d0-67aaf9b43a41/raster/512x393.png
+  page: https://www.phylopic.org/images/cd9faafb-7fd7-483a-94d0-67aaf9b43a41
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Gomphos
+  matched: Mimolagidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mimolagus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mimolagus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

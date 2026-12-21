@@ -1,0 +1,77 @@
+name: Tsaganolagus
+rank: genus
+parent: lagomorpha
+incertae_sedis: true
+placement_note: PBDB gives no family; a lagomorph whose family is not established in the cited sources.
+authority: Li 1978
+type_species: Tsaganolagus wangi
+type_species_note: The only valid species.
+summary: Tsaganolagus is an extinct genus from the Burdigalian–Serravallian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 11.63
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Tsaganolagus wangi
+  authority: Li 1978
+  first_ma: 20.45
+  last_ma: 11.63
+  interval: Burdigalian–Serravallian
+  reference: original description
+formations:
+- formation: Shanwang
+  group: ''
+  members: []
+  country: China
+  regions: [Shaanxi]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: shanwang-china
+- formation: Lengshuigou
+  group: ''
+  members: []
+  country: China
+  regions: [shaanxi]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: lengshuigou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9c4f95fb-8bf0-49c8-ac63-d16746bb5e1d/vector.svg
+  png: https://images.phylopic.org/images/9c4f95fb-8bf0-49c8-ac63-d16746bb5e1d/raster/512x257.png
+  page: https://www.phylopic.org/images/9c4f95fb-8bf0-49c8-ac63-d16746bb5e1d
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Prolagus sardus
+  matched: Lagomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: C.-k. Li. 1978. [Two new lagomorphs from the Miocene of Lantian, Shensi]. Professional Papers of Stratigraphy
+    and Palaeontology 7:143-148
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tsaganolagus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tsaganolagus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

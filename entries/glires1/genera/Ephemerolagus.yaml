@@ -1,0 +1,68 @@
+name: Ephemerolagus
+rank: genus
+parent: lagomorpha
+incertae_sedis: true
+placement_note: PBDB gives no family; a lagomorph whose family is not established in the cited sources.
+authority: Vianey-Liaud and Lebrun 2013
+type_species: Ephemerolagus nievae
+type_species_note: The only valid species.
+summary: Ephemerolagus is an extinct genus from the Rupelian of France.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ephemerolagus nievae
+  authority: Vianey-Liaud and Lebrun 2013
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Quercy]
+  interval: MP 21
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-moissac-iv-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9c4f95fb-8bf0-49c8-ac63-d16746bb5e1d/vector.svg
+  png: https://images.phylopic.org/images/9c4f95fb-8bf0-49c8-ac63-d16746bb5e1d/raster/512x257.png
+  page: https://www.phylopic.org/images/9c4f95fb-8bf0-49c8-ac63-d16746bb5e1d
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Prolagus sardus
+  matched: Lagomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. Vianey-Liaud and R. Lebrun. 2013. New data about the oldest European Lagomorpha: Description of the
+    new genus Ephemerolagus nievae gen. nov. et sp. nov. Spanish Journal of Palaeontology 28(1):3-16'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ephemerolagus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ephemerolagus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

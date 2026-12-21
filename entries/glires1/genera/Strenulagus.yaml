@@ -1,0 +1,110 @@
+name: Strenulagus
+rank: genus
+parent: lagomorpha
+incertae_sedis: true
+placement_note: PBDB gives no family; a lagomorph whose family is not established in the cited sources.
+authority: Tong and Lei 1987
+type_species: ''
+type_species_note: ''
+summary: Strenulagus is an extinct genus from the Ypresian–Rupelian of China, Mongolia with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 27.3
+  early_interval: Ypresian
+  late_interval: Rupelian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Strenulagus shipigouensis
+  authority: Tong and Lei 1987
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: ''
+- name: Strenulagus solaris
+  authority: Lopatin and Averianov 2006
+  first_ma: 56
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: ''
+formations:
+- formation: Irdin Manha
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Middle Eocene
+  occurrences: 2
+  ma: [37.71, 48.07]
+  id: irdin-manha-china
+- formation: Khaychin
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Ovorhangai]
+  interval: Middle Eocene
+  occurrences: 2
+  ma: [37.71, 48.07]
+  id: khaychin-mongolia
+- formation: Hetaoyuan
+  group: ''
+  members: []
+  country: China
+  regions: [Henan]
+  interval: Late Eocene–Early Oligocene
+  occurrences: 1
+  ma: [27.3, 37.71]
+  id: hetaoyuan-china
+- formation: Ulan Shireh
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Irdinmanhan
+  occurrences: 1
+  ma: [37.71, 56.0]
+  id: ulan-shireh-mongolia
+- formation: Hedi
+  group: ''
+  members: [Rencun]
+  country: China
+  regions: [Henan]
+  interval: Sharamurunian
+  occurrences: 1
+  ma: [37.71, 56.0]
+  id: hedi-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9c4f95fb-8bf0-49c8-ac63-d16746bb5e1d/vector.svg
+  png: https://images.phylopic.org/images/9c4f95fb-8bf0-49c8-ac63-d16746bb5e1d/raster/512x257.png
+  page: https://www.phylopic.org/images/9c4f95fb-8bf0-49c8-ac63-d16746bb5e1d
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Prolagus sardus
+  matched: Lagomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Tong and Y. Lei. 1987. Fossil Lagomorphs (Mammalia) From the Hetaoyuan Eocene of Xichuan, Henan. Vertebrata
+    PalAsiatica 25(3):208-221
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Strenulagus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Strenulagus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
