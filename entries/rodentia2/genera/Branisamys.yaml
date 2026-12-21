@@ -1,0 +1,78 @@
+name: Branisamys
+rank: genus
+parent: cavioidea
+incertae_sedis: false
+placement_note: ''
+authority: Hoffstetter and Lavocat 1970
+type_species: Branisamys luribayensis
+type_species_note: The only valid species.
+summary: Branisamys is an extinct genus from the Rupelian–Aquitanian of Bolivia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29
+  last_ma: 21
+  early_interval: Rupelian
+  late_interval: Aquitanian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Branisamys luribayensis
+  authority: Hoffstetter and Lavocat 1970
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Bolivia
+  regions: [La Paz]
+  interval: Deseadan
+  occurrences: 2
+  ma: [21.0, 29.0]
+  id: salla-beds-bolivia
+- formation: Salla
+  group: ''
+  members: []
+  country: Bolivia
+  regions: []
+  interval: Deseadan
+  occurrences: 2
+  ma: [21.0, 29.0]
+  id: salla-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6577e43e-b838-4289-a4a4-33eff157d93c/vector.svg
+  png: https://images.phylopic.org/images/6577e43e-b838-4289-a4a4-33eff157d93c/raster/512x276.png
+  page: https://www.phylopic.org/images/6577e43e-b838-4289-a4a4-33eff157d93c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Neoreomys australis
+  matched: Cavioidea
+  genus_level: false
+sources:
+- kind: original
+  text: R. Hoffstetter and R. Lavocat. 1970. Découverte dans le Déséadien de Bolivia de genres pentalophodontes
+    appuyant les affinités africaines des Rongeurs Caviomorphes. Comptes Rendus de l'Académie des Sciences de Paris
+    271:172-175
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Branisamys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Branisamys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,95 @@
+name: Prostichomys
+rank: genus
+parent: echimyidae
+incertae_sedis: false
+placement_note: ''
+authority: Kramarz 2001
+type_species: Prostichomys bowni
+type_species_note: The only valid species.
+summary: Prostichomys is an extinct genus of Echimyidae from the Burdigalian–Langhian of Argentina, Chile.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 15.5
+  early_interval: Burdigalian
+  late_interval: Langhian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Prostichomys bowni
+  authority: Kramarz 2001
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Pinturas
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Burdigalian
+  occurrences: 8
+  ma: [15.98, 20.45]
+  id: pinturas-argentina
+- formation: Sarmiento
+  group: ''
+  members: [Colhue-Huapi]
+  country: Argentina
+  regions: [Chubut]
+  interval: Burdigalian
+  occurrences: 2
+  ma: [15.98, 20.45]
+  id: sarmiento-argentina
+- formation: Cura-Mallín
+  group: ''
+  members: []
+  country: Chile
+  regions: [Bío Bío]
+  interval: Santacrucian–Friasian
+  occurrences: 1
+  ma: [15.5, 17.5]
+  id: cura-mallin-chile
+- formation: Galera
+  group: ''
+  members: []
+  country: Chile
+  regions: [Aisén]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: galera-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Echimyidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. G. Kramarz. 2001. Un nuevo roedor Adelphomyinae (Hystricognathi, Echimyidae) del Mioceno Medio-Inferior
+    de Patagonia, Argentina. Ameghiniana 38(2):163-168
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prostichomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prostichomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

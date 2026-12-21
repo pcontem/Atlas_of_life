@@ -5,6 +5,33 @@
 
 
 
+# Rodentia II — gundis, porcupines, mole-rats, cavies, chinchillas and spiny rats (2026-12-21)
+
+Done: atlas.yml runs 2–3 (census PBDB `Hystricomorpha,Hystricognathi,Ctenodactyloidea,Ctenodactylidae,Diatomyidae,
+Chapattimyidae,Yuomyidae,Tamquammyidae,Tsaganomyidae,Cocomyidae`, GBIF and COL through the families; run 2 ran without the
+Wikipedia categories of `sources.yaml`, which were then added, and run 3 collected the ten genera the sizing census had found
+through Wikipedia and COL but the full run missed), 33 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-21_rodentia2.json), 420 genus drafts from the data alone (73 living), placed by PBDB family
+and the cited revisions (docs/TREE_REVIEW.md), PBDB junior synonyms and four living names that GBIF treats as synonyms
+(Agouti, Viscaccia, Coelogenus, Spygurus) to excluded.yaml. Built on top of Rodentia I: Hystricomorpha hangs from its volume
+clade Rodentia, so Rodentia I must be merged first. Images, silhouettes and palaeo-positions come from media-fetch.yml; GBIF
+distribution of the living genera from gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending).
+- Images were chosen automatically by draft_genera.py fill and are unreviewed: check them in the triage page.
+- Boromys: rewritten by hand as the Cuban spiny rat (PBDB merges it with the Eocene ctenodactyloid now called Euboromys); its
+  original description is still to cite.
+- Validity (M1): Acritophiomys is a Wikipedia genus that PBDB sinks into Phiomys (kept); Thrinacodus, Isostylomys, Carlesia,
+  Diaphoromys, Protomegamys, Rusconia and Pseudoplataeomys are valid in PBDB but synonyms in GBIF (kept, conflict in their notes).
+- Placement to check: 19 genera *incertae sedis* (Elmerimys, Phiocricetomys and Qatranimys without a family; Protophiomys;
+  Gaudeamus; the stem erethizontoids; Distylomyidae, Gobiomyidae and Zetamyidae genera; Atalayamys; Pseudoneoreomys); the arboreal
+  spiny rats of tribe Echimyini not named in the cited Echimyinae revision sit directly in Echimyidae; Zazamys (PBDB
+  Isolobodontinae) in Echimyidae, not in the hutia list.
+- Doubtful, not collected: Dolosimus (diatomyid, 2010), Paralonchothrix (echimyid, 2021), Talahphiomys (phiomyid, 2010), Lomomys,
+  Hydrochoeris, Coendow; Pediolagus (Chacoan mara, resurrected in 2020) was not collected either and should be added.
+- Not written: Acouchi and Paca (Wikipedia titles of Myoprocta and Cuniculus), Guiara (no source), Zetamys (Rodentia I).
+
 # Rodentia I — squirrels, dormice, beavers, pocket gophers and anomalures (2026-12-21)
 
 Done: census-only runs sized the rodent suborders (Sciuromorpha 214 valid genera, Castorimorpha + Anomaluromorpha about 170,

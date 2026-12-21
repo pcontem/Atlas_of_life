@@ -1,0 +1,99 @@
+name: Bathyergoides
+rank: genus
+parent: bathyergidae
+incertae_sedis: false
+placement_note: ''
+authority: Stromer 1923
+type_species: Bathyergoides neotertiarius
+type_species_note: The only valid species.
+summary: Bathyergoides is an extinct genus of Bathyergidae from the Bartonian–Burdigalian of Kenya, Namibia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 15.98
+  early_interval: Bartonian
+  late_interval: Burdigalian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Bathyergoides neotertiarius
+  authority: Stromer 1926
+  first_ma: 23.04
+  last_ma: 15.98
+  interval: Aquitanian–Burdigalian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Namibia
+  regions: [Sperrgebiet]
+  interval: Bartonian–Early Miocene
+  occurrences: 2
+  ma: [15.98, 41.03]
+  id: [unnamed-elizabethfield-namibia, unnamed-eocliff-namibia]
+- formation: Muhroni Agglomerates
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: muhroni-agglomerates-kenya
+- formation: Legetet
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: legetet-kenya
+- formation: Unnamed unit
+  group: ''
+  members: [Redbeds]
+  country: Kenya
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: unnamed-songhor-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b3c21511-0cf2-4092-8f56-902dab98a184/vector.svg
+  png: https://images.phylopic.org/images/b3c21511-0cf2-4092-8f56-902dab98a184/raster/512x240.png
+  page: https://www.phylopic.org/images/b3c21511-0cf2-4092-8f56-902dab98a184
+  attribution: Nix Illustration
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Bathyergoides neotertiarius
+  matched: Bathyergoides
+  genus_level: true
+  w: 512
+  h: 240
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bathyergoides (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bathyergoides
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bathyergoides”. English Wikipedia, revision 1293052510.
+  url: https://en.wikipedia.org/w/index.php?title=Bathyergoides&oldid=1293052510
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

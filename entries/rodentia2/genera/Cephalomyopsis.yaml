@@ -1,0 +1,97 @@
+name: Cephalomyopsis
+rank: genus
+parent: cavioidea
+incertae_sedis: false
+placement_note: ''
+authority: Vucetich 1985
+type_species: Cephalomyopsis hipselodontus
+type_species_note: The only valid species.
+summary: Cephalomyopsis is an extinct genus of Cephalomyidae from the Rupelian–Burdigalian of Argentina, Bolivia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29
+  last_ma: 16.3
+  early_interval: Rupelian
+  late_interval: Burdigalian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Cephalomyopsis hipselodontus
+  authority: Vucetich 1985
+  first_ma: 21
+  last_ma: 17.5
+  interval: Aquitanian–Burdigalian
+  reference: original description
+formations:
+- formation: Sarmiento
+  group: ''
+  members: [Trelew]
+  country: Argentina
+  regions: [Chubut]
+  interval: Deseadan–Colhuehuapian
+  occurrences: 3
+  ma: [17.5, 29.0]
+  id: sarmiento-argentina
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Bolivia
+  regions: [None]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: unnamed-lacayani-fauna-bolivia
+- formation: Fray Bentos
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Corrientes]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: fray-bentos-argentina
+- formation: Chinches
+  group: ''
+  members: [TC3]
+  country: Argentina
+  regions: [San Juan]
+  interval: Santacrucian
+  occurrences: 1
+  ma: [16.3, 17.5]
+  id: chinches-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. G. Vucetich, A. G. Kramarz, and A. M. Candela. 2010. Colhuehuapian rodents from Gran Barranca and other
+    Patagonian localities: the state of the art.  In R. H. Madden, A. A. Carlini, M. G. Vucetich, R. F. Kay (eds.),
+    The Paleontology of Gran Barranca: Evolution and Environmental Change through the Middle Cenozoic of Patagonia'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cephalomyopsis (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cephalomyopsis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - PBDB family Cephalomyidae, listed in Cavioidea by the cited Hystricomorpha revision; not used as a clade.
+  reviews: []

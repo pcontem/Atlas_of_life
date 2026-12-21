@@ -1,0 +1,89 @@
+name: Dicolpomys
+rank: genus
+parent: echimyidae
+incertae_sedis: false
+placement_note: ''
+authority: Winge 1887
+type_species: Dicolpomys fossor
+type_species_note: The only valid species.
+summary: Dicolpomys is an extinct genus of Echimyidae from the Gelasian–Holocene of Argentina, Brazil.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 2.58
+  last_ma: 0
+  early_interval: Gelasian
+  late_interval: Holocene
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Dicolpomys fossor
+  authority: Winge 1887
+  first_ma: 2.58
+  last_ma: 0
+  interval: Gelasian–Holocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Minas Gerais, Rio Grande do Sul, Sao Paulo]
+  interval: Pleistocene
+  occurrences: 3
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-cuvieri-cave-brazil
+  - unnamed-deobaldino-marques-brazil
+  - unnamed-megafauna-upper-ribeira-brazil
+- formation: Botucatu
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Rio Grande do Sul]
+  interval: Holocene
+  occurrences: 3
+  ma: [0.0, 0.0117]
+  id: botucatu-brazil
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Entre Ríos]
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-sambaqui-de-puerto-landa-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Echimyidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. Ameghino. 1907. Notas sobre una pequeña coleccion de huesos de mamiferos procedentes de las grutas calcareas
+    de Iporanga en el Estado de Sao Paulo-Brazil. Rev. Mus. Paulista 7:59-124
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dicolpomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dicolpomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,74 @@
+name: Clidomys
+rank: genus
+parent: chinchilloidea
+incertae_sedis: false
+placement_note: ''
+authority: Anthony 1920
+type_species: Clidomys osborni
+type_species_note: The only valid species.
+summary: Clidomys is an extinct genus of Heptaxodontidae from the Chibanian of Jamaica.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 0.774
+  last_ma: 0.129
+  early_interval: Chibanian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Clidomys osborni
+  authority: Anthony 1920
+  first_ma: 0.774
+  last_ma: 0.129
+  interval: Chibanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Jamaica
+  regions: [Saint Catherine]
+  interval: Middle Pleistocene
+  occurrences: 2
+  ma: [0.129, 0.774]
+  id: unnamed-slue-s-cave-jamaica
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: R. Borroto-Páez, C. A. Mancina, C. A. Woods, and C. W. Kilpatrick. 2012. Updated checklist of endemic terrestrial
+    Mammals of the West Indies.  In R. Borroto-Páez, C. A. Woods, F. E. Sergile (eds.), Terrestrial Mammals of the
+    West Indies
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Clidomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Clidomys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Osborn's key mouse”. English Wikipedia, revision 1387334199.
+  url: https://en.wikipedia.org/w/index.php?title=Osborn's_key_mouse&oldid=1387334199
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - Heptaxodontidae (giant hutias) is placed near the chinchillas but judged paraphyletic in the cited revision;
+    not used as a clade.
+  reviews: []

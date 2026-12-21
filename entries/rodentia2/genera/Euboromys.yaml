@@ -1,0 +1,78 @@
+name: Euboromys
+rank: genus
+parent: ctenodactylomorphi
+incertae_sedis: false
+placement_note: ''
+authority: Dashzeveg and McKenna 1991
+type_species: Euboromys grandis
+type_species_note: The only valid species.
+summary: Euboromys is an extinct genus from the Ypresian–Bartonian of Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 37.71
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Euboromys grandis
+  authority: (Dashzeveg 1990)
+  first_ma: 56
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: original description
+formations:
+- formation: Naran Bulak
+  group: ''
+  members: [Bumban]
+  country: Mongolia
+  regions: [Southern Mongolia]
+  interval: Bumbanian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: naran-bulak-mongolia
+- formation: Khaychin
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Ovorhangai]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: khaychin-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Ctenodactyloidea
+  genus_level: false
+sources:
+- kind: original
+  text: D. Dashzeveg and M. C. McKenna. 1991. Euboromys, a new name for the Eocene rodent Boromys Dashzeveg, 1990,
+    not Boromys Miller, 1916. Journal of Vertebrate Paleontology 11(4):527
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Euboromys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Euboromys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - PBDB places it in Ctenodactyloidea without a family.
+  reviews: []

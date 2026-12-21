@@ -1,0 +1,109 @@
+name: Eosteiromys
+rank: genus
+parent: caviomorpha
+incertae_sedis: true
+placement_note: PBDB places it in Erethizontoidea outside Erethizontidae; the superfamily is not used as a clade.
+authority: Ameghino 1902
+type_species: ''
+type_species_note: ''
+summary: Eosteiromys is an extinct genus from the Aquitanian–Burdigalian of Argentina, Chile with 3 species in the
+  sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 21
+  last_ma: 15.98
+  early_interval: Aquitanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 23
+  note: ''
+species:
+- name: Eosteiromys annectens
+  authority: (Ameghino 1901)
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+- name: Eosteiromys homogenidens
+  authority: Ameghino 1902
+  first_ma: 21
+  last_ma: 15.98
+  interval: Aquitanian–Burdigalian
+  reference: ''
+- name: Eosteiromys segregatus
+  authority: Ameghino 1902
+  first_ma: 21
+  last_ma: 17.5
+  interval: Aquitanian–Burdigalian
+  reference: ''
+formations:
+- formation: Pinturas
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Burdigalian
+  occurrences: 10
+  ma: [15.98, 20.45]
+  id: pinturas-argentina
+- formation: Sarmiento
+  group: ''
+  members: [Colhue-Huapi, Colhué Huapí, Trelew]
+  country: Argentina
+  regions: [Chubut]
+  interval: Colhuehuapian–Burdigalian
+  occurrences: 10
+  ma: [15.98, 21.0]
+  id: sarmiento-argentina
+- formation: Cerro Bandera
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Neuquén]
+  interval: Colhuehuapian
+  occurrences: 2
+  ma: [17.5, 21.0]
+  id: cerro-bandera-argentina
+- formation: Galera
+  group: ''
+  members: []
+  country: Chile
+  regions: [Aisén]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: galera-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1902. Première contribution à la connaissance de la fauna mammalogique des couches à Colpodon
+    [First contribution to the knowledge of the mammalian fauna of the Colopdon Beds]. Boletin de la Academia Nacional
+    de Ciencias de Córdoba 17:71-141
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eosteiromys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eosteiromys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

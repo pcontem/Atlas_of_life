@@ -1308,3 +1308,26 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Leithiinae revision, after Petrova et al. 2024; PBDB: Glirinae or Dryomyinae); Microdipodops in Dipodomyinae (PBDB:
   Perognathinae); Eomyidae beside Geomyoidea in Castorimorpha (Castorimorpha revision; PBDB: inside Geomyoidea); Liomys a
   synonym of Heteromys (Heteromyinae revision); the diplolophids Diplolophus, Floresomys, Jimomys and Texomys in Geomyoidea.
+
+## 2026-12-21 — Rodentia II volume
+
+- The outline subtree Hystricomorpha (27 clades) is replaced by the volume `rodentia2` (root Hystricomorpha, attached to the
+  volume clade Rodentia of Rodentia I). The outline genera Loncheres (PBDB synonym of Echimys) and Neoctodon (GBIF synonym of
+  Octodontomys) go to excluded.yaml.
+- Hystricomorpha is taken in its modern sense (Ctenohystrica). Structure from the cited revisions checked against PBDB:
+  Hystricomorpha > Ctenodactylomorphi (Ctenodactylidae, Chapattimyidae), Diatomyidae, Tsaganomyidae and Hystricognathi >
+  Hystricidae, Phiomorpha (Bathyergidae, Heterocephalidae, Petromuridae, Thryonomyidae) and Caviomorpha > Cavioidea (Caviidae >
+  Caviinae, Dolichotinae, Hydrochoerinae; Dasyproctidae; Cuniculidae), Chinchilloidea (Chinchillidae, Dinomyidae,
+  Neoepiblemidae), Erethizontidae and Octodontoidea (Octodontidae, Ctenomyidae, Abrocomidae, Echimyidae > Capromyinae,
+  Echimyinae).
+- Not used as clades: Heptaxodontidae (paraphyletic and arbitrary in its revision; genera in Chinchilloidea), Eocardiidae and
+  Cephalomyidae (genera in Cavioidea), Acaremyidae (Octodontoidea), Phiomyidae and Gaudeamuridae (Phiomorpha), Tamquammyidae and
+  Yuomyidae (Ctenodactylomorphi), Distylomyidae, Gobiomyidae and Zetamyidae (Hystricomorpha *incertae sedis*), Erethizontoidea
+  (one family), PBDB's Coendidae, Agoutidae, Viscacidae and Hydrochoeridae (folded into Erethizontidae, Dasyproctidae,
+  Chinchillidae and Hydrochoerinae).
+- Literature over PBDB: Old World porcupines outside Phiomorpha (Phiomorpha revision; PBDB treats Phiomorpha as a synonym of
+  Hystricognathi); Heterocephalus in Heterocephalidae (PBDB: Bathyergidae); the tsaganomyids (Tsaganomys, Coelodontomys,
+  Cyclomylus) in their own family (PBDB: Bathyergidae, Tsaganomyinae); Kerodon in Hydrochoerinae with the capybaras (PBDB:
+  Caviidae); Diatomyidae directly in Hystricomorpha (molecular results put it with the gundis, morphology at the base of the
+  hystricognaths); Boromys is the Cuban echimyid, not PBDB's Eocene homonym (Euboromys); Zetamys left to Rodentia I (an eomyid
+  in the cited Eomyidae revision; PBDB: Zetamyidae).

@@ -1,0 +1,135 @@
+name: Heterocephalus
+rank: genus
+parent: heterocephalidae
+incertae_sedis: false
+placement_note: ''
+authority: Rüppell 1842
+type_species: Heterocephalus glaber
+type_species_note: The only valid species.
+summary: Heterocephalus is a living genus of Bathyergidae known from the species Heterocephalus glaber.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 0
+  early_interval: Zanclean
+  late_interval: Calabrian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Heterocephalus glaber
+  authority: Rüppell 1842
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Vogel River Series
+  group: ''
+  members: [Laetoli Beds (upper)]
+  country: Tanzania
+  regions: [Eastern Drift Valley]
+  interval: Pliocene–Piacenzian
+  occurrences: 8
+  ma: [2.58, 5.333]
+  id: vogel-river-series-tanzania
+- formation: Olduvai
+  group: ''
+  members: []
+  country: Tanzania
+  regions: []
+  interval: Calabrian
+  occurrences: 3
+  ma: [0.774, 1.8]
+  id: olduvai-tanzania
+- formation: Shungura
+  group: Omo
+  members: [F, G]
+  country: Ethiopia
+  regions: []
+  interval: Gelasian
+  occurrences: 3
+  ma: [1.8, 2.58]
+  id: shungura-ethiopia
+distribution:
+  summary: ''
+  countries: [KE]
+  introduced: []
+  records: 44
+  gbif_key: 2437209
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Heterocephalus glaber dis.png
+  url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Heterocephalus_glaber_dis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Heterocephalus_glaber_dis.png
+  artist: No machine-readable author provided. Achim Raschka assumed (based on copyright claims).
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  date: 1 November
+  caption: Heterocephalus
+  width: 205
+  height: 205
+  review: unreviewed
+  local: img/gallery/Heterocephalus_001.webp
+- kind: photo
+  file: Naked Mole Rat Eating.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/c/cf/Naked_Mole_Rat_Eating.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Naked_Mole_Rat_Eating.jpg
+  artist: Ltshears - Trisha M Shears
+  license: Public domain
+  license_url: ''
+  date: '2007-03-01'
+  caption: Heterocephalus
+  width: 1131
+  height: 951
+  review: unreviewed
+  local: img/gallery/Heterocephalus_002.webp
+silhouette:
+  src: https://images.phylopic.org/images/7a7d8226-aa19-4f6f-8afa-f039cc860d7e/vector.svg
+  png: https://images.phylopic.org/images/7a7d8226-aa19-4f6f-8afa-f039cc860d7e/raster/512x196.png
+  page: https://www.phylopic.org/images/7a7d8226-aa19-4f6f-8afa-f039cc860d7e
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Heterocephalus glaber
+  matched: Heterocephalus
+  genus_level: true
+  w: 512
+  h: 196
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heterocephalus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heterocephalus
+- kind: database
+  text: Catalogue of Life, latest release — Heterocephalus Rüppell, 1842 and its accepted living species (downloaded
+    2026-12-21).
+  url: https://www.catalogueoflife.org/data/taxon/6372X
+- kind: encyclopedia
+  text: Wikipedia contributors. “Naked mole-rat”. English Wikipedia, revision 1392050262.
+  url: https://en.wikipedia.org/w/index.php?title=Naked_mole-rat&oldid=1392050262
+- kind: database
+  text: GBIF.org — occurrence records of Heterocephalus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437209
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - PBDB keeps it in Bathyergidae; recent studies give it a family of its own (cited revision).
+  reviews: []

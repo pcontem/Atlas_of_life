@@ -1,0 +1,86 @@
+name: Eoespina
+rank: genus
+parent: octodontoidea
+incertae_sedis: false
+placement_note: ''
+authority: Frailey and Campbell 2004
+type_species: Eoespina woodi
+type_species_note: The only valid species.
+summary: Eoespina is an extinct genus from the Lutetian–Rupelian of Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 27.3
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Eoespina woodi
+  authority: Frailey and Campbell 2004
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Peru
+  regions: []
+  interval: Middle Eocene–Late Eocene
+  occurrences: 3
+  ma: [33.9, 48.07]
+  id: [unnamed-balsayacu-peru, unnamed-juanjui-peru]
+- formation: Pozo
+  group: ''
+  members: [Gran Barranca, lower]
+  country: Peru
+  regions: [Loreto]
+  interval: Middle Eocene–Rupelian
+  occurrences: 2
+  ma: [27.3, 48.07]
+  id: pozo-peru
+- formation: Yahuarango
+  group: ''
+  members: []
+  country: Peru
+  regions: [Departamento de Ucayali]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: yahuarango-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Octodontoidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'C. D. Frailey and K. E. Campbell, Jr. 2004. Paleogene Rodents from Amazonian Peru: The Santa Rosa Local
+    Fauna. Natural History Museum of Los Angeles County Science Series 40:71-130'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eoespina (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eoespina
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

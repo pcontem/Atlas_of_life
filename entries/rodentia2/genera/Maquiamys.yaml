@@ -1,0 +1,69 @@
+name: Maquiamys
+rank: genus
+parent: chinchilloidea
+incertae_sedis: false
+placement_note: ''
+authority: Boivin et al. 2019
+type_species: Maquiamys praecursor
+type_species_note: The only valid species.
+summary: Maquiamys is an extinct genus from the Chattian of Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Maquiamys praecursor
+  authority: Boivin et al. 2019
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Chambira
+  group: ''
+  members: []
+  country: Peru
+  regions: [Loreto]
+  interval: Chattian
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: chambira-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ecbd216e-d31e-45f6-b4f5-ba7b9f68fe2a/vector.svg
+  png: https://images.phylopic.org/images/ecbd216e-d31e-45f6-b4f5-ba7b9f68fe2a/raster/512x366.png
+  page: https://www.phylopic.org/images/ecbd216e-d31e-45f6-b4f5-ba7b9f68fe2a
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chinchilla chinchilla
+  matched: Chinchilloidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. Boivin, L. Marivaux, and P. O. Antoine. 2019. L''apport du registre paléogène d''Amazonie sur la diversification
+    initiale des Caviomorpha (Hystricognathi, Rodentia): implications phylogénétiques, macroévolutives et paléobiogéographiques.
+    Geodiversitas 41(1):143-245'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Maquiamys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Maquiamys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

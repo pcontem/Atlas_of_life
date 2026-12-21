@@ -1,0 +1,73 @@
+name: Elasmodontomys
+rank: genus
+parent: chinchilloidea
+incertae_sedis: false
+placement_note: ''
+authority: Anthony 1916
+type_species: Elasmodontomys obliquus
+type_species_note: The only valid species.
+summary: Elasmodontomys is an extinct genus of Heptaxodontidae from the Gelasian–Late Pleistocene of Puerto Rico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 2.58
+  last_ma: 0.0117
+  early_interval: Gelasian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Elasmodontomys obliquus
+  authority: Anthony 1916
+  first_ma: 2.58
+  last_ma: 0.0117
+  interval: Gelasian–Late Pleistocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Puerto Rico
+  regions: [Morovis]
+  interval: Pleistocene
+  occurrences: 2
+  ma: [0.0117, 2.58]
+  id: unnamed-cueva-clara-puerto-rico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: H. E. Anthony. 1916. Preliminary report on fossil mammals from Porto Rico, with descriptions of a new genus
+    of ground sloth and two new genera of hystricomorph rodents. Annals of the New York Academy of Sciences 27:183-189
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Elasmodontomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elasmodontomys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Plate-toothed giant hutia”. English Wikipedia, revision 1380855004.
+  url: https://en.wikipedia.org/w/index.php?title=Plate-toothed_giant_hutia&oldid=1380855004
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - Heptaxodontidae (giant hutias) is placed near the chinchillas but judged paraphyletic in the cited revision;
+    not used as a clade.
+  reviews: []

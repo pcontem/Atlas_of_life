@@ -1,0 +1,77 @@
+name: Litodontomys
+rank: genus
+parent: cavioidea
+incertae_sedis: false
+placement_note: ''
+authority: Loomis 1914
+type_species: Litodontomys chubutensis
+type_species_note: The only valid species.
+summary: Litodontomys is an extinct genus of Cephalomyidae from the Rupelian–Aquitanian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29
+  last_ma: 21
+  early_interval: Rupelian
+  late_interval: Aquitanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Litodontomys chubutensis
+  authority: Loomis 1914
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: original description
+formations:
+- formation: Sarmiento
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: sarmiento-argentina
+- formation: Deseado
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: deseado-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Litodontomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Litodontomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - PBDB family Cephalomyidae, listed in Cavioidea by the cited Hystricomorpha revision; not used as a clade.
+  reviews: []

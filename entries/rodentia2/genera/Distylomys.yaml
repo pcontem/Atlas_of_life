@@ -1,0 +1,93 @@
+name: Distylomys
+rank: genus
+parent: hystricomorpha
+incertae_sedis: true
+placement_note: PBDB places it in Distylomyidae; the family is not in the cited revisions.
+authority: Wang 1988
+type_species: ''
+type_species_note: ''
+summary: Distylomys is an extinct genus of Distylomyidae from the Chattian–Serravallian of China, Mongolia with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 11.63
+  early_interval: Chattian
+  late_interval: Serravallian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Distylomys qianlishanensis
+  authority: Wang 1988
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+- name: Distylomys tedfordi
+  authority: Wang 1988
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: ''
+formations:
+- formation: Loh
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Early Miocene
+  occurrences: 2
+  ma: [15.98, 23.04]
+  id: loh-mongolia
+- formation: Yikebulage
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: yikebulage-china
+- formation: Tunggur
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: tunggur-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: B. Wang. 1988. Distylomyidae Fam. Nov. (Ctenodactyloidea, Rodentia) from Nei Mongol, China. Vertebrata PalAsiatica
+    26(1):35-49
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Distylomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Distylomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
