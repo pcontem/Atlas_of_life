@@ -15,28 +15,25 @@
 "Dinocerata",
 "Uintatheriidae",
 "Prodinoceratidae",
-"Gobiatheriidae",
-"Anagalidae",
-"Pseudictopidae",
-"Mixodectidae"
+"Gobiatheriidae"
 ],
 "exclude": [],
-"census_date": "2026-12-20",
-"built": "2026-12-20",
+"census_date": "2026-12-21",
+"built": "2026-12-21",
 "counts": {
-"valid": 160,
-"extinct": 160,
+"valid": 135,
+"extinct": 135,
 "living": 0,
 "with_entry": 0,
 "gaps": {
 "authority": 0,
-"type_species": 72,
-"species": 14,
-"age": 7,
-"formations": 14,
-"wikipedia": 107,
-"literature": 56,
-"images": 128,
+"type_species": 62,
+"species": 12,
+"age": 6,
+"formations": 13,
+"wikipedia": 86,
+"literature": 41,
+"images": 105,
 "silhouette": 27,
 "distribution": 0
 }
@@ -198,67 +195,6 @@
 "images"
 ]
 },
-"Allictops": {
-"name": "Allictops",
-"extant": false,
-"sources": [
-"pbdb"
-],
-"conflicts": [
-"GBIF: doubtful"
-],
-"has_entry": false,
-"authority": {
-"value": "Qiu 1977",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [],
-"age": {
-"first_ma": 61.66,
-"last_ma": 59.24,
-"early": "Selandian",
-"late": "",
-"source": "PBDB",
-"occurrences": 2
-},
-"formations": [
-{
-"formation": "Doumu",
-"country": "China",
-"interval": "Middle Paleocene",
-"n": 2
-}
-],
-"placement": {
-"pbdb_parent": "Pseudictopidae",
-"family": "Pseudictopidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
-"wikipedia": null,
-"citations": [],
-"papers": [],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Allictops.jpg"
-},
-"silhouette": {
-"matched": "Anagalida",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"species",
-"type_species",
-"wikipedia",
-"literature",
-"images"
-]
-},
 "Alticonus": {
 "name": "Alticonus",
 "extant": false,
@@ -321,46 +257,7 @@
 "pbdb_reference": "J. J. Eberle and J. A. Lillegraven. 1998. A new important record of earliest Cenozoic mammalian history. Rocky Mountain Geology 33(1):49-117",
 "wikipedia": null,
 "citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2018,
-"authors": "Sarah L. Shelley",
-"title": "Rise of placental mammals: the anatomy, palaeobiology and phylogeny of Periptychus and the Periptychidae",
-"doi": null,
-"oa": false,
-"in_title": false,
-"abstract": "The diversification of eutherian mammals following the end-Cretaceous mass extinction was a critical period in evolutionary history. The Palaeocene is marked by the proliferation of archaic mammals which exhibit a mosaic of primitive and derived anatomies and whose phylogenetic affinities with extant mammals remain contentious. Consequently, macroevolutionary studies assessing the timing and recovery of eutherian mammals following the end-Cretaceous mass extinction are inhibited by our relatively poor knowledge of the mammals which thrived during the Palaeocene. One group of Palaeocene mammals in particular, the ‘Condylarthra’ have proven especially enigmatic and, as historically conceived, "
-},
-{
-"n": 2,
-"year": 2018,
-"authors": "Madelaine R. Atteberry, Jaelyn J. Eberle",
-"title": "PHYLOGENY OF NEW EARLIEST PALEOCENE (PUERCAN) PERIPTYCHID ‘CONDYLARTHS’ FROM THE GREAT DIVIDE BASIN, WY",
-"doi": "10.1130/abs/2018rm-313733",
-"oa": true,
-"in_title": false,
-"abstract": "An earliest Paleocene (Puercan) fauna discovered by the late James Honey and Malcolm McKenna in the lower China Butte Member of the Fort Union Formation in Wyoming’s Great Divide Basin contains a diverse mammalian faunal assemblage, including a number of ‘condylarth’ taxa. Preliminary studies by others have suggested that this faunal assemblage may be correlative with the early Puercan Littleton fauna in the Denver Formation, due to multiple shared taxa. The fauna from UCM locality 2011035 includes a new periptychid ‘condylarth’ genus as well as a new species of Conacodon. The new genus, which is based on a left dentary containing p3-m3, is 10-12% larger than Conacodon delphae, the largest d"
-},
-{
-"n": 3,
-"year": 2015,
-"authors": "Katie M. McComas, Jaelyn J. Eberle",
-"title": "A new earliest Paleocene (Puercan) arctocyonid mammal from the Fort Union Formation, Great Divide Basin, Wyoming, and its phylogenetic posit",
-"doi": "10.1080/14772019.2015.1066886",
-"oa": false,
-"in_title": false
-},
-{
-"n": 4,
-"year": 2015,
-"authors": "Katie M. McComas, Jaelyn J. Eberle",
-"title": "A new earliest Paleocene (Puercan) arctocyonid mammal from the Fort Union Formation, Great Divide Basin, Wyoming, and its phylogenetic posit",
-"doi": "10.6084/m9.figshare.1568445",
-"oa": true,
-"in_title": false
-}
-],
+"papers": [],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -371,6 +268,7 @@
 "distribution": null,
 "gaps": [
 "wikipedia",
+"literature",
 "images",
 "silhouette"
 ]
@@ -662,39 +560,11 @@
 "doi": "10.1007/s10914-012-9198-x"
 }
 ],
-"papers": [
-{
-"n": 1,
-"year": 2014,
-"authors": "François D. H. Gould, Kenneth D. Rose",
-"title": "Gnathic and postcranial skeleton of the largest known arctocyonid ‘condylarth’Arctocyon mumak(Mammalia, Procreodi) and ecomorphological dive",
-"doi": "10.1080/02724634.2014.841707",
-"oa": false,
-"in_title": false
-},
-{
-"n": 2,
-"year": 1990,
-"authors": "Kenneth D. Rose",
-"title": "Postcranial skeletal remains and adaptations in early Eocene mammals from the Willwood Formation, Bighorn Basin, Wyoming",
-"doi": "10.1130/spe243-p107",
-"oa": false,
-"in_title": false
-},
-{
-"n": 3,
-"year": 1954,
-"authors": "D.R. Kelley, Albert Elmer Wood",
-"title": "The Eocene mammals from the Lysite member, Wind River Formation of Wyoming",
-"doi": null,
-"oa": false,
-"in_title": false
-}
-],
+"papers": [],
 "images": {
 "candidates": 0,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/placentalia1: Anacodon.jpg"
 },
 "silhouette": {
@@ -703,253 +573,6 @@
 },
 "distribution": null,
 "gaps": [
-"images"
-]
-},
-"Anagale": {
-"name": "Anagale",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Simpson 1931",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Anagale gobiensis",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Anagale gobiensis",
-"authority": "Simpson 1931",
-"first_ma": 33.9,
-"last_ma": 27.3
-}
-],
-"age": {
-"first_ma": 33.9,
-"last_ma": 27.3,
-"early": "Rupelian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Ulan Gochu",
-"country": "China",
-"interval": "Early Oligocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "G. G. Simpson. 1931. A new insectivore from the Oligocene, Ulan Gochu horizon, of Mongolia. American Museum Novitates 505:1-22",
-"wikipedia": {
-"title": "Anagale",
-"revid": 1384660433,
-"lead": "Anagale is an extinct genus of mammal from the Early Oligocene of Mongolia. Its closest living relatives are the rodents and lagomorphs. == Description == Anagale was 30 cm (1 ft) long and resembled a rabbit, but with a longer tail. Anagale gobiensis had the lowest neocortical ratio ever recorded in a euarchontogliran. Along with its small neocortex, it also possessed small petrosal lobules; both of these traits are typically associated with fossorial mammals.",
-"facts": "Anagale fossils have strongly worn teeth from eating soil, further indicating it ate subterranean invertebrates.",
-"original_guess": null
-},
-"citations": [
-{
-"n": 1,
-"who": "López-Torres",
-"year": "1 Ju",
-"title": "Cranial endocast of Anagale gobiensis (Anagalidae) and its implications for early brain evolution in Euarchont",
-"doi": "10.1111/pala.12650"
-},
-{
-"n": 2,
-"who": "",
-"year": "1999",
-"title": "The Marshall Illustrated Encyclopedia of Dinosaurs and Prehistoric Animals",
-"doi": ""
-}
-],
-"papers": [
-{
-"n": 1,
-"year": 2018,
-"authors": "López-Torres S, Fostowicz-Frelik Ł.",
-"title": "A new Eocene anagalid (Mammalia: Euarchontoglires) from Mongolia and its implications for the group's phylogeny and dispersal.",
-"doi": "10.1038/s41598-018-32086-x",
-"oa": true,
-"in_title": false
-}
-],
-"images": {
-"candidates": 6,
-"suggested": [
-[
-1,
-"life",
-"Anagale gobiensis NT.jpg"
-]
-],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Anagale.jpg"
-},
-"silhouette": {
-"matched": "Anagale",
-"genus_level": true
-},
-"distribution": null,
-"gaps": []
-},
-"Anagalopsis": {
-"name": "Anagalopsis",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Bohlin 1951",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Anagalopsis kansuensis",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Anagalopsis kansuensis",
-"authority": "Bohlin 1951",
-"first_ma": 41.03,
-"last_ma": 37.71
-}
-],
-"age": {
-"first_ma": 41.03,
-"last_ma": 37.71,
-"early": "Bartonian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Huoshaogou",
-"country": "China",
-"interval": "Bartonian",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
-"wikipedia": null,
-"citations": [],
-"papers": [],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Anagalopsis.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
-"literature",
-"images"
-]
-},
-"Anaptogale": {
-"name": "Anaptogale",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Xu 1976",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Anaptogale wanghoensis",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Anaptogale wanghoensis",
-"authority": "Xu 1976",
-"first_ma": 66,
-"last_ma": 61.66
-}
-],
-"age": {
-"first_ma": 66,
-"last_ma": 61.66,
-"early": "Danian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Wanghudun",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "Q. Xu. 1976. New Materials of Anagalidae from the Palaeocene of Anhui (B). Vertebrata PalAsiatica 14(3):242-251",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2018,
-"authors": "López-Torres S, Fostowicz-Frelik Ł.",
-"title": "A new Eocene anagalid (Mammalia: Euarchontoglires) from Mongolia and its implications for the group's phylogeny and dispersal.",
-"doi": "10.1038/s41598-018-32086-x",
-"oa": true,
-"in_title": false,
-"abstract": "Anagalidae are extinct primitive Euarchontoglires from Asia, regarded as relatively closely related to basal Glires. So far, the group has been reported only from China and stratigraphically spans from the early Paleocene to the latest Eocene/earliest Oligocene. Anagalids are characterized by a relatively full dental formula featuring slightly enlarged semi-procumbent incisors, prominent canines, and tall cheek teeth with usually heavily worn crowns, indicative of an abrasive diet. Here we report a new genus and species from the late Eocene Ergilin Dzo Formation in southern Mongolia. The first non-Chinese anagalid is also the northernmost record of the family. Zofiagale ergilinensis gen. and"
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Anaptogale.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
 "images"
 ]
 },
@@ -1038,101 +661,6 @@
 "distribution": null,
 "gaps": [
 "wikipedia",
-"images"
-]
-},
-"Anictops": {
-"name": "Anictops",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Qiu 1977",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [
-{
-"name": "Anictops tabiepedis",
-"authority": "Qiu 1977",
-"first_ma": 66,
-"last_ma": 61.66
-},
-{
-"name": "Anictops wanghudunensis",
-"authority": "Zheng et al. 1999",
-"first_ma": 66,
-"last_ma": 61.66
-}
-],
-"age": {
-"first_ma": 66,
-"last_ma": 61.66,
-"early": "Danian",
-"late": "",
-"source": "PBDB",
-"occurrences": 17
-},
-"formations": [
-{
-"formation": "Wanghudun",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 17
-}
-],
-"placement": {
-"pbdb_parent": "Pseudictopidae",
-"family": "Pseudictopidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
-"wikipedia": {
-"title": "Anictops",
-"revid": 1258118489,
-"lead": "Anictops is an extinct genus of Anagalida that lived during Early to Late Paleocene. This type of species is A. tabiepedis whose fossils are well-preserved at Palaeozoological Museum of China. == References == Anictops at Fossilworks Anictops at Palaeozoological Museum of China official website (Chinese)",
-"facts": "",
-"original_guess": null
-},
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 1999,
-"authors": "Zheng Jiajian, Longting Zheng, Huang Xueshi",
-"title": "NEW MATERIALS OF PSEUDICTOPIDAE (ANAGALIDA, MAMMALIA) FROM THE EARLY～MIDDLE PALEOCENE OF QIANSHAN BASIN, ANHUI",
-"doi": null,
-"oa": false,
-"in_title": false
-},
-{
-"n": 2,
-"year": 1999,
-"authors": "Zheng Jiajian, Zheng Longting, Huang Xueshi.",
-"title": "New materials of Pseudictopidae (Anagalida, Mammalia) from the Early-Middle Paleocene of Qianshan Basin, Anhui",
-"doi": null,
-"oa": false,
-"in_title": false
-}
-],
-"images": {
-"candidates": 5,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Anictops.jpg"
-},
-"silhouette": {
-"matched": "Anagalida",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"type_species",
 "images"
 ]
 },
@@ -2103,17 +1631,71 @@
 {
 "n": 1,
 "year": 2014,
-"authors": "Smith T, Quesnel F, De Plöeg G, De Franceschi D, Métais G, D",
-"title": "First Clarkforkian equivalent Land Mammal Age in the latest Paleocene basal Sparnacian facies of Europe: fauna, flora, paleoenvironment and ",
+"authors": "François D. H. Gould, Kenneth D. Rose",
+"title": "Gnathic and postcranial skeleton of the largest known arctocyonid ‘condylarth’Arctocyon mumak(Mammalia, Procreodi) and ecomorphological dive",
+"doi": "10.1080/02724634.2014.841707",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2013,
+"authors": "Eric De Bast, Thierry Smith",
+"title": "Reassessment of the small ‘arctocyonid’Prolatidens waudruae from the early Paleocene of Belgium, and its phylogenetic relationships with ung",
+"doi": "10.1080/02724634.2013.747531",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2012,
+"authors": "Christine Argot",
+"title": "Postcranial Analysis of a Carnivoran-Like Archaic Ungulate: The Case of Arctocyon primaevus (Arctocyonidae, Mammalia) from the Late Paleocen",
+"doi": "10.1007/s10914-012-9198-x",
+"oa": false,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2017,
+"authors": "d Muizon, B Billet, A Argot, L Ladevèze, G Goussard",
+"title": "Pantodont project (project)",
+"doi": "10.7934/p1070",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2015,
+"authors": "Christian de MUIZON, Guillaume Billet, Christine Argot, Sand",
+"title": "Alcidedorbignya inopinata, a basal pantodont (Placentalia, Mammalia) from the early Palaeocene of Bolivia: anatomy, phylogeny and palaeobiol",
+"doi": "10.5252/g2015n4a1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2015,
+"authors": "Eric De Bast",
+"title": "Endemic evolution and faunal turnover of the European Paleocene mammals",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2014,
+"authors": "Thierry Smith, Florence Quesnel, Gaėl De Ploëg, Dario De Fra",
+"title": "First Clarkforkian Equivalent Land Mammal Age in the Latest Paleocene Basal Sparnacian Facies of Europe: Fauna, Flora, Paleoenvironment and ",
 "doi": "10.1371/journal.pone.0086229",
 "oa": true,
 "in_title": false
 },
 {
-"n": 2,
+"n": 8,
 "year": 2012,
-"authors": "Orliac MJ, Argot C, Gilissen E.",
-"title": "Digital cranial endocast of Hyopsodus (Mammalia, \"Condylarthra\"): a case of paleogene terrestrial echolocation?",
+"authors": "Maëva J. Orliac, Christine Argot, Emmanuel Gilissen",
+"title": "Digital Cranial Endocast of Hyopsodus (Mammalia, “Condylarthra”): A Case of Paleogene Terrestrial Echolocation?",
 "doi": "10.1371/journal.pone.0030000",
 "oa": true,
 "in_title": false
@@ -2148,7 +1730,7 @@
 "Arctocyon primaevus.png"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/placentalia1: Arctocyon.jpg"
 },
 "silhouette": {
@@ -2539,7 +2121,7 @@
 "images": {
 "candidates": 0,
 "suggested": [],
-"oa_figures": 0,
+"oa_figures": 6,
 "sheet": "sheets/placentalia1: Auraria.jpg"
 },
 "silhouette": null,
@@ -2914,7 +2496,26 @@
 "doi": "10.1007/BF02988166"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1987,
+"authors": "J. G. M. Thewissen, Philip D. Gingerich",
+"title": "Systematics and Evolution of Probathyopsi (Mammalia, Dinocerata) from the Late Paleocene and Early Eocene of Western North America",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1914,
+"authors": "R. L.",
+"title": "Papers on Vertebrate Palontology",
+"doi": "10.1038/092514a0",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 5,
 "suggested": [
@@ -3399,18 +3000,7 @@
 "pbdb_reference": "W. B. Scott. 1892. A revision of the North American Creodonta with notes on some genera which have been referred to that group. Proceedings of the Academy of Natural Sciences, Philadelphia 44:291-323",
 "wikipedia": null,
 "citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2007,
-"authors": "Thomas E. Williamson, Thomas D. Carr",
-"title": "Revision of the problematic early Paleocene genus Oxyclaenus(Mammalia: Oxyclaenidae) and a new species of Carcinodon",
-"doi": "10.1671/0272-4634(2007)27[973:rotpep]2.0.co;2",
-"oa": false,
-"in_title": true,
-"abstract": "A long-standing taxonomic error is corrected by recognizing that the previously enigmatic early Paleocene (Torrejonian) mammal Microclaenodon assurgens (Cope, 1884) from western North America is a subjective junior synonym of Oxyclaenus cuspidatus (Cope, 1884). Carcinodon simplex (Cope, 1884) (= C. filholianus) is suggested as a new combination. Specimens previously incorrectly referred to O. cuspidatus are tentatively referred to the genus Carcinodon as a new species, “C.” olearyi. A phylogenetic analysis that reconstructed the relationships of Oxyclaenus, “Carcinodon,” selected “triisodontids,” selected basal ungulates, and basal mesonychians incorporates 30 taxa and 66 dental characters a"
-}
-],
+"papers": [],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -3425,6 +3015,7 @@
 "gaps": [
 "type_species",
 "wikipedia",
+"literature",
 "images"
 ]
 },
@@ -3518,21 +3109,12 @@
 "papers": [
 {
 "n": 1,
-"year": 2018,
-"authors": "Joe Cameron, Sarah L. Shelley, Thomas E. Williamson, Stephen",
-"title": "The Brain and Inner Ear of the Early Paleocene “Condylarth” Carsioptychus coarctatus: Implications for Early Placental Mammal Neurosensory B",
+"year": 2019,
+"authors": "Cameron J, Shelley SL, Williamson TE, Brusatte SL.",
+"title": "The Brain and Inner Ear of the Early Paleocene \"Condylarth\" Carsioptychus coarctatus: Implications for Early Placental Mammal Neurosensory B",
 "doi": "10.1002/ar.23903",
-"oa": true,
-"in_title": true
-},
-{
-"n": 2,
-"year": 2018,
-"authors": "Sarah L. Shelley",
-"title": "Rise of placental mammals: the anatomy, palaeobiology and phylogeny of Periptychus and the Periptychidae",
-"doi": null,
 "oa": false,
-"in_title": false
+"in_title": true
 }
 ],
 "images": {
@@ -3546,135 +3128,6 @@
 "gaps": [
 "images",
 "silhouette"
-]
-},
-"Cartictops": {
-"name": "Cartictops",
-"extant": false,
-"sources": [
-"pbdb"
-],
-"conflicts": [
-"GBIF: doubtful"
-],
-"has_entry": false,
-"authority": {
-"value": "Ding and Tong 1979",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [],
-"age": {
-"first_ma": 66,
-"last_ma": 61.66,
-"early": "Danian",
-"late": "",
-"source": "PBDB",
-"occurrences": 2
-},
-"formations": [
-{
-"formation": "Wanghudun",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 2
-}
-],
-"placement": {
-"pbdb_parent": "Pseudictopidae",
-"family": "Pseudictopidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
-"wikipedia": null,
-"citations": [],
-"papers": [],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Cartictops.jpg"
-},
-"silhouette": {
-"matched": "Anagalida",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"species",
-"type_species",
-"wikipedia",
-"literature",
-"images"
-]
-},
-"Chianshania": {
-"name": "Chianshania",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Xu 1976",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Chianshania gianghuaiensis",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Chianshania gianghuaiensis",
-"authority": "Xu 1976",
-"first_ma": 66,
-"last_ma": 61.66
-}
-],
-"age": {
-"first_ma": 66,
-"last_ma": 61.66,
-"early": "Danian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Wanghudun",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "Q. Xu. 1976. New Materials of Anagalidae from the Palaeocene of Anhui (B). Vertebrata PalAsiatica 14(3):242-251",
-"wikipedia": null,
-"citations": [],
-"papers": [],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Chianshania.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
-"literature",
-"images"
 ]
 },
 "Choeroclaenus": {
@@ -4271,7 +3724,17 @@
 "doi": "10.1080/14772019.2016.1237582"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2016,
+"authors": "Eric De Bast, Thierry Smith",
+"title": "The oldest Cenozoic mammal fauna of Europe: implication of the Hainin reference fauna for mammalian evolution and dispersals during the Pale",
+"doi": "10.1080/14772019.2016.1237582",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 1,
 "suggested": [],
@@ -4358,7 +3821,37 @@
 "pbdb_reference": "W. B. Scott. 1892. A revision of the North American Creodonta with notes on some genera which have been referred to that group. Proceedings of the Academy of Natural Sciences, Philadelphia 44:291-323",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1963,
+"authors": "Leigh M. Van Valen",
+"title": "The Origin and Status of the Mammalian Order Tillodontia",
+"doi": "10.2307/1377206",
+"oa": false,
+"in_title": false,
+"abstract": "The early Tertiary group Tillodontia is shown to have been derived from or near the middle Paleocene arctocyonid “Claenodon” procyonoides, which may be related also to the Tricuspiodontidae. The nature of mammalian orders is discussed, with the conclusion that the Tillodontia are best placed as a suborder of the Condylarthra."
+},
+{
+"n": 2,
+"year": 1958,
+"authors": "D. Dwight Davis",
+"title": "Tarsal ligaments of the spectacled bear, Tremarctos ornatus",
+"doi": "10.5962/bhl.title.2701",
+"oa": true,
+"in_title": false,
+"abstract": "Among the Carnivora the tarsal ligaments have been described for the domestic dog (Baum and Zietzschmann, 1936) and the domestic cat (Reighard and Jennings, 1901). In both these forms the limbs are greatly modified for cursorial locomotion; the tarsus and metatarsus are elongated and immobilized, and the tarsal ligaments are reduced to little more than collateral ligaments. The structure and mechanics of the ankle and foot differ greatly from those of the generalized ferungulates, such as the Paleocene Claenodon, that were supposedly ancestral to the modern Carnivora. The bears, in contrast, are plantigrade walkers and the bones of the tarsus do not differ significantly from those of Claenod"
+},
+{
+"n": 3,
+"year": 1947,
+"authors": "Bobb Schaeffer",
+"title": "Notes on the origin and function of the artiodactyl tarsus. American Museum novitates ; no. 1356",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -4373,7 +3866,6 @@
 "gaps": [
 "type_species",
 "wikipedia",
-"literature",
 "images"
 ]
 },
@@ -4707,18 +4199,8 @@
 "value": "Xu 1977",
 "source": "PBDB"
 },
-"type_species": {
-"value": "Decoredon elongetus",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Decoredon elongetus",
-"authority": "Xu 1977",
-"first_ma": 66,
-"last_ma": 61.66
-}
-],
+"type_species": null,
+"species": [],
 "age": null,
 "formations": [],
 "placement": {
@@ -4764,6 +4246,8 @@
 },
 "distribution": null,
 "gaps": [
+"species",
+"type_species",
 "age",
 "formations",
 "wikipedia",
@@ -4985,88 +4469,6 @@
 "type_species",
 "wikipedia",
 "literature",
-"images"
-]
-},
-"Diacronus": {
-"name": "Diacronus",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Xu 1976",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [
-{
-"name": "Diacronus anhuiensis",
-"authority": "Xu 1976",
-"first_ma": 66,
-"last_ma": 61.66
-},
-{
-"name": "Diacronus wanghuensis",
-"authority": "Xu 1976",
-"first_ma": 66,
-"last_ma": 61.66
-}
-],
-"age": {
-"first_ma": 66,
-"last_ma": 61.66,
-"early": "Danian",
-"late": "",
-"source": "PBDB",
-"occurrences": 3
-},
-"formations": [
-{
-"formation": "Wanghudun",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 3
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "Q. Xu. 1976. New Materials of Anagalidae from the Palaeocene of Anhui (B). Vertebrata PalAsiatica 14(3):242-251",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 1986,
-"authors": "Frederick S. Szalay, Chuan-Kuei. Li",
-"title": "Middle paleocene euprimate from Southern China and the distribution of primates in the paleogene",
-"doi": "10.1016/s0047-2484(86)80018-5",
-"oa": false,
-"in_title": false,
-"abstract": ""
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Diacronus.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"type_species",
-"wikipedia",
 "images"
 ]
 },
@@ -5599,7 +5001,80 @@
 "doi": "10.1016/S0016-6995(06)80249-4"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Andrew Schwartz, Larisa R.G. DeSantis, Rob S. Scott",
+"title": "Dietary change across the Paleocene-Eocene Thermal Maximum in the mesonychid Dissacus praenuntius",
+"doi": "10.1016/j.palaeo.2025.113089",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Floréal Solé, Paul E. Morse, Jonathan I. Bloch, Philip D. Gi",
+"title": "New specimens of the mesonychid Dissacus praenuntius from the early Eocene of Wyoming and evaluation of body size through the PETM in North ",
+"doi": "10.1016/j.geobios.2021.02.005",
+"oa": false,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2023,
+"authors": "Floréal Solé, Morgane Fournier, Sandrine Ladevèze, Kévin Le ",
+"title": "New postcranial elements of mesonychid mammals from the Ypresian of France: New hypotheses for the radiation and evolution of the mesonychid",
+"doi": "10.1007/s10914-023-09651-x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2017,
+"authors": "Floréal Solé, Marc Godinot, Laurent Yves, Alain Galoyer, Thi",
+"title": "The European Mesonychid Mammals: Phylogeny, Ecology, Biogeography, and Biochronology",
+"doi": "10.1007/s10914-016-9371-8",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2014,
+"authors": "Donald L. Lofgren, Malcolm C. McKenna, James G. Honey, Randa",
+"title": "New Records of Eutherian Mammals from the Goler Formation (Tiffanian, Paleocene) of California and Their Biostratigraphic and Paleobiogeogra",
+"doi": "10.1206/3797.1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2014,
+"authors": "Donald L. Lofgren, Malcolm C. McKenna, James G. Honey, Randa",
+"title": "Goler Formation eutherian mammals.",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2013,
+"authors": "Pieter Missiaen, Florence Quesnel, Christian Dupuis, Jean‐Yv",
+"title": "The earliest Eocene mammal fauna of the Erquelinnes Sand Member near the French-Belgian border",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2004,
+"authors": "Suyin Ting, YUANQING WANG, Judith A. Schiebout, Paul L. Koch",
+"title": "NEW EARLY EOCENE MAMMALIAN FOSSILS FROM THE HENGYANG BASIN, HUNAN CHINA",
+"doi": "10.2992/0145-9058(2004)36[291:neemff]2.0.co;2",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 9,
 "suggested": [
@@ -5766,18 +5241,7 @@
 "pbdb_reference": "P. D. Gingerich. 1983. New Adapisoricidae, Pentacodontidae, and Hyopsodontidae (Mammalia, Insectivora and Condylarthra) from the late Paleocene ofWyoming and Colorado. Contributions from the Museum of Paleontology, University of Michigan 26(11):227-255",
 "wikipedia": null,
 "citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2004,
-"authors": "Allen J. Kihm, Joseph H. Hartman",
-"title": "A REEVALUATION OF THE BIOCHRONOLOGY OF THE BRISBANE AND JUDSON LOCAL FAUNAS (LATE PALEOCENE) OF NORTH DAKOTA",
-"doi": "10.2992/0145-9058(2004)36[97:arotbo]2.0.co;2",
-"oa": false,
-"in_title": false,
-"abstract": "The best-known and most diverse mammalian faunas from the Fort Union Group of North Dakota are the Brisbane and Judson local faunas, both historically considered as mid Tiffanian (Ti3, mid-late Paleocene). Our review of the stratigraphic context of the localities provides no lithologic reasons for continued use of the terms Slope and Bullion Creek Formations, and we propose abandoning these terms in favor of the Tongue River Formation. Revised faunal lists were completed for this paper using taxonomic revisions published after the original 1978 study. The chronostratigraphic ranges of Brisbane and Judson taxa were then used to determine the biochronology of the faunas. The Brisbane local fau"
-}
-],
+"papers": [],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -5791,103 +5255,7 @@
 "distribution": null,
 "gaps": [
 "wikipedia",
-"images"
-]
-},
-"Dracontolestes": {
-"name": "Dracontolestes",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Gazin 1941",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Dracontolestes aphantus",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Dracontolestes aphantus",
-"authority": "Gazin 1941",
-"first_ma": 63.4,
-"last_ma": 60.9
-}
-],
-"age": {
-"first_ma": 63.4,
-"last_ma": 60.9,
-"early": "Danian",
-"late": "Selandian",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "North Horn",
-"country": "United States",
-"interval": "Torrejonian",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Mixodectidae",
-"family": "Mixodectidae",
-"order": "NO_ORDER_SPECIFIED",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "C. L. Gazin. 1941. The mammalian faunas of the Paleocene of central Utah, with notes on the geology. Proceedings of the United States National Museum 91(3121):1-53",
-"wikipedia": {
-"title": "Dracontolestes",
-"revid": 1258124134,
-"lead": "Dracontolestes is a genus of extinct insectivorous mammals in the family Mixodectidae. It is known only from a fragment of fossilized mandible found in Dragon Canyon, Utah. == Species == There is only one known species in the genus, Dracontolestes aphantus. == References ==",
-"facts": "",
-"original_guess": null
-},
-"citations": [
-{
-"n": 1,
-"who": "",
-"year": "",
-"title": "Fossilworks: Dracontolestes",
-"doi": ""
-},
-{
-"n": 2,
-"who": "",
-"year": "",
-"title": "Dracontolestes aphantus Gazin, 1941",
-"doi": ""
-}
-],
-"papers": [
-{
-"n": 1,
-"year": 1969,
-"authors": "Frederick S. Szalay",
-"title": "Mixodectidae, Microsyopidae, and the insectivore-primate transition",
-"doi": null,
-"oa": false,
-"in_title": false
-}
-],
-"images": {
-"candidates": 5,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Dracontolestes.jpg"
-},
-"silhouette": {
-"matched": "Mixodectidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
+"literature",
 "images"
 ]
 },
@@ -6160,7 +5528,28 @@
 "pbdb_reference": "W. B. Scott. 1892. A revision of the North American Creodonta with notes on some genera which have been referred to that group. Proceedings of the Academy of Natural Sciences, Philadelphia 44:291-323",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2007,
+"authors": "Thomas E. Williamson, Thomas D. Carr",
+"title": "BOMBURIA AND ELLIPSODON (MAMMALIA: MIOCLAENIDAE) FROM THE EARLY PALEOCENE OF NEW MEXICO",
+"doi": "10.1666/pleo05-116.1",
+"oa": false,
+"in_title": true,
+"abstract": "Bomburia and Ellipsodon are poorly known taxa from the early Paleocene of western North America. New fossil material from New Mexico expands morphological information and allows taxonomic revision of these taxa. Bomburia is a valid genus, whereas Platymastus palantir, previously considered to be a loxolophine arctocyonid, is probably a junior synonym of B. prisca and as such reveals the upper molar morphology of this taxon. Ellipsodon is highly derived relative to other mioclaenid condylarths. It has a reduced mesial dentition, with the probable loss of the P1/p1. P2–3/p2–3 are reduced and show a simple incisor-like morphology. M1/m1 and especially M2/m2 are simple with highly inflated proto"
+},
+{
+"n": 2,
+"year": 2012,
+"authors": "Thomas E. Williamson, Thomas D. Carr",
+"title": "Bomburodon, a new name for the Paleocene mammal Bomburia Van Valen, 1978",
+"doi": "10.1666/12-013.1",
+"oa": false,
+"in_title": false,
+"abstract": "Van Valen (1978) provided the name Bomburia for an early Paleocene mammal (mioclaenid) from New Mexico. Christian F. Kammerer has kindly informed us that the name Bomburia Van Valen, 1978 (December), is the name of an extant hymenopteran, Bomburia Hedqvist, 1978 (July). We propose the new name Bomburodon (type species Ellipsodon priscus Matthew, 1937) as a replacement name for Bomburia. Bomburodon is named for Bombur, a fat dwarf in J. R. R. Tolkien's “The Hobbit” (1937) and “The Fellowship of the Ring” (1954–1955) and odon, tooth (Greek)."
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -6175,7 +5564,6 @@
 "gaps": [
 "type_species",
 "wikipedia",
-"literature",
 "images"
 ]
 },
@@ -6573,7 +5961,26 @@
 "doi": "10.1098/rsbl.2016.0051"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2005,
+"authors": "William Alvin Clemens, Thomas E. Williamson",
+"title": "A new species of Eoconodon(Triisodontidae, Mammalia) from the San Juan Basin, New Mexico",
+"doi": "10.1671/0272-4634(2005)025[0208:ansoet]2.0.co;2",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2013,
+"authors": "William Alvin Clemens",
+"title": "Cf.Wortmania from the early Paleocene of Montana and an evaluation of the fossil record of the initial diversification of the Taeniodonta (M",
+"doi": "10.1139/e2012-055",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 5,
 "suggested": [
@@ -6597,74 +6004,6 @@
 },
 "distribution": null,
 "gaps": []
-},
-"Eosigale": {
-"name": "Eosigale",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Hu 1993",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Eosigale gujingensis",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Eosigale gujingensis",
-"authority": "Hu 1993",
-"first_ma": 61.66,
-"last_ma": 59.24
-}
-],
-"age": {
-"first_ma": 61.66,
-"last_ma": 59.24,
-"early": "Selandian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Wanghudun",
-"country": "China",
-"interval": "Middle Paleocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "Y. Hu. 1993. Two new genera of Anagalidae (Anagalida, Mammalia) from the Paleocene of Qianshan, Anhui and the phylogeny of anagalids. Vertebrata PalAsiatica 31(3):153-182",
-"wikipedia": null,
-"citations": [],
-"papers": [],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Eosigale.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
-"literature",
-"images"
-]
 },
 "Escatepos": {
 "name": "Escatepos",
@@ -6730,136 +6069,6 @@
 "literature",
 "images",
 "silhouette"
-]
-},
-"Eudaemonema": {
-"name": "Eudaemonema",
-"extant": false,
-"sources": [
-"pbdb"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Simpson 1935",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [
-{
-"name": "Eudaemonema bohachae",
-"authority": "Scott et al. 2013",
-"first_ma": 63.4,
-"last_ma": 60.9
-},
-{
-"name": "Eudaemonema cuspidata",
-"authority": "Simpson 1935",
-"first_ma": 63.4,
-"last_ma": 57.5
-},
-{
-"name": "Eudaemonema webbi",
-"authority": "Scott 2010",
-"first_ma": 60.9,
-"last_ma": 57.5
-}
-],
-"age": {
-"first_ma": 63.4,
-"last_ma": 57.5,
-"early": "Danian",
-"late": "Thanetian",
-"source": "PBDB",
-"occurrences": 13
-},
-"formations": [
-{
-"formation": "Paskapoo",
-"country": "Canada",
-"interval": "Ti3",
-"n": 4
-},
-{
-"formation": "Porcupine Hills",
-"country": "Canada",
-"interval": "Torrejonian",
-"n": 4
-},
-{
-"formation": "Fort Union",
-"country": "United States",
-"interval": "Torrejonian",
-"n": 3
-},
-{
-"formation": "Unnamed unit",
-"country": "United States",
-"interval": "Torrejonian",
-"n": 1
-},
-{
-"formation": "\"Fort Union\" (= Lebo)",
-"country": "United States",
-"interval": "Torrejonian",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Mixodectidae",
-"family": "Mixodectidae",
-"order": "NO_ORDER_SPECIFIED",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "G. G. Simpson. 1935. New Paleocene mammals from the Fort Union of Montana. Proceedings of the United States National Museum 83:221-244",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2010,
-"authors": "Craig S. Scott",
-"title": "Eudaemonema webbi sp. nov. (Mammalia, Mixodectidae) from the late Paleocene of western Canada: the youngest known mixodectid",
-"doi": "10.1139/e10-074",
-"oa": false,
-"in_title": true,
-"abstract": "Mixodectidae (Mammalia, Archonta) are an unusual, poorly known family of dermopteran-like mammals that have been discovered at several North American localities of primarily early Paleocene age. Among the three or four recognized mixodectid genera, Eudaemonema Simpson is perhaps one of the least understood, being known from only a few localities of late Torrejonian and earliest Tiffanian age. This paper reports on a new species of Eudaemonema from the late Paleocene of Alberta, Canada, that significantly extends the geographic and stratigraphic ranges of the genus. Eudaemonema webbi sp. nov. is known from middle and late Tiffanian localities in central and south central Alberta, and it repre"
-},
-{
-"n": 2,
-"year": 2013,
-"authors": "Craig S. Scott, Daniel N. Spivak, Arthur R. Sweet",
-"title": "First mammals from the Paleocene Porcupine Hills Formation of southwestern Alberta, Canada",
-"doi": "10.1139/e2012-044",
-"oa": false,
-"in_title": false,
-"abstract": "Although mammals of Paleocene age are well known from Alberta, their record is largely restricted to one lithological unit, the Paskapoo Formation (a record that includes mammals from the Cochrane area erroneously attributed to the Porcupine Hills Formation). We report here the first occurrence of Paleocene mammals from the Porcupine Hills Formation at exposures near the western edge of the city of Calgary. The assemblage, termed the Bearspaw local fauna, documents a diversity of multituberculate and eutherian mammals, including new species of the pentacodontid Aphronorus bearspawensis sp. nov., the mixodectid Eudaemonema bohachae sp. nov., the hyopsodontid Promioclaenus thnetus sp. nov., an"
-},
-{
-"n": 3,
-"year": 1969,
-"authors": "Frederick S. Szalay",
-"title": "Mixodectidae, Microsyopidae, and the insectivore-primate transition",
-"doi": null,
-"oa": false,
-"in_title": false
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Eudaemonema.jpg"
-},
-"silhouette": {
-"matched": "Mixodectidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"type_species",
-"wikipedia",
-"images"
 ]
 },
 "Gigarton": {
@@ -7017,37 +6226,7 @@
 "pbdb_reference": "S. P. Zack, T. A. Penkrot, D. W. Krause, and M. C. Maas. 2005. A new apheliscine \"condylarth\" mammal from the late Paleocene of Montana and Alberta and the phylogeny of \"hyopsodontids\". Acta Palaeontologica Polonica 50(4):809-830",
 "wikipedia": null,
 "citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2014,
-"authors": "Philip Zack, A Penkrot, W Krause, C Maas",
-"title": "A new apheliscine \"condylarth\" mammal from the late Paleocene of Montana and Alberta and the phylogeny of hyopsodontids (project)",
-"doi": "10.7934/p676",
-"oa": true,
-"in_title": false,
-"abstract": "We describe a new genus, including at least two species, of apheliscine 'condylarth,' Gingerichia geoteretes from Douglass and Glennie quarries in the eastern Crazy Mountains Basin, south-central Montana, and Gingerichia hystrix from Cochrane 2, in Alberta, Canada, both late Paleocene (early Tiffanian; Ti1) sites. Gingerichia geoteretes is based on a nearly complete lower cheek dentition and is distinctive among apheliscines in lacking paraconid, metaconid, and anterior cingulid on p4 and possessing lower molars with less reduced paraconids (particularly m2 and m3) and relatively elevated trigonids. Gingerichia hystrix appears to represent a slightly older species and its morphology is sligh"
-},
-{
-"n": 2,
-"year": 2014,
-"authors": "Philip Zack, A Penkrot, W Krause, C Maas",
-"title": "A new apheliscine \"condylarth\" mammal from the late Paleocene of Montana and Alberta and the phylogeny of hyopsodontids [X1547] (matrix)",
-"doi": "10.7934/x1547",
-"oa": true,
-"in_title": false,
-"abstract": "We describe a new genus, including at least two species, of apheliscine “condylarth,” Gingerichia geoteretes from Douglass and Glennie quarries in the eastern Crazy Mountains Basin, south−central Montana, and Gingerichia hystrix from Cochrane 2, in Alberta, Canada, both late Paleocene (early Tiffanian; Ti1) sites. Gingerichia geoteretes is based on a nearly complete lower cheek dentition and is distinctive among apheliscines in lacking paraconid, metaconid, and ante− rior cingulid on p4 and possessing lower molars with less reduced paraconids (particularly m2 and m3) and relatively ele− vated trigonids. Gingerichia hystrix appears to represent a slightly older species and its morphology is s"
-},
-{
-"n": 3,
-"year": 2010,
-"authors": "Thomas E. Williamson, Anne Weil",
-"title": "A New Puercan (Early Paleocene) Hyopsodontid “Condylarth” from New Mexico",
-"doi": "10.4202/app.2009.0147",
-"oa": true,
-"in_title": false
-}
-],
+"papers": [],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -7062,6 +6241,7 @@
 "gaps": [
 "type_species",
 "wikipedia",
+"literature",
 "images"
 ]
 },
@@ -7514,78 +6694,6 @@
 },
 "distribution": null,
 "gaps": [
-"wikipedia",
-"literature",
-"images"
-]
-},
-"Haltictops": {
-"name": "Haltictops",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Ding and Tong 1979",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [
-{
-"name": "Haltictops meilingensis",
-"authority": "Ding and Tong 1979",
-"first_ma": 61.66,
-"last_ma": 59.24
-},
-{
-"name": "Haltictops mirabilis",
-"authority": "Ding and Tong 1979",
-"first_ma": 61.66,
-"last_ma": 59.24
-}
-],
-"age": {
-"first_ma": 61.66,
-"last_ma": 59.24,
-"early": "Selandian",
-"late": "",
-"source": "PBDB",
-"occurrences": 4
-},
-"formations": [
-{
-"formation": "Nongshan",
-"country": "China",
-"interval": "Middle Paleocene",
-"n": 4
-}
-],
-"placement": {
-"pbdb_parent": "Pseudictopidae",
-"family": "Pseudictopidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "S.-Y. Ding and Y.-S. Tong. 1979. Some Paleocene anagalids from Nanxiong, Guangdong. Vertebrata PalAsiatica 17(2):137-145",
-"wikipedia": null,
-"citations": [],
-"papers": [],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Haltictops.jpg"
-},
-"silhouette": {
-"matched": "Anagalida",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"type_species",
 "wikipedia",
 "literature",
 "images"
@@ -9470,200 +8578,6 @@
 "images"
 ]
 },
-"Hsiuannania": {
-"name": "Hsiuannania",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Xu 1976",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [
-{
-"name": "Hsiuannania maguensis",
-"authority": "Xu 1976",
-"first_ma": 61.66,
-"last_ma": 56
-},
-{
-"name": "Hsiuannania minor",
-"authority": "Ding and Zhang 1979",
-"first_ma": 61.66,
-"last_ma": 59.24
-},
-{
-"name": "Hsiuannania tabiensis",
-"authority": "Xu 1976",
-"first_ma": 61.66,
-"last_ma": 59.24
-}
-],
-"age": {
-"first_ma": 61.66,
-"last_ma": 56,
-"early": "Selandian",
-"late": "Thanetian",
-"source": "PBDB",
-"occurrences": 7
-},
-"formations": [
-{
-"formation": "Doumu",
-"country": "China",
-"interval": "Middle Paleocene",
-"n": 3
-},
-{
-"formation": "Shuangtasi",
-"country": "China",
-"interval": "Late Paleocene",
-"n": 2
-},
-{
-"formation": "Tujinshan",
-"country": "China",
-"interval": "Late Paleocene",
-"n": 1
-},
-{
-"formation": "Chijiang",
-"country": "China",
-"interval": "Middle Paleocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "Q. Xu. 1976. New Materials of Anagalidae from the Palaeocene of Anhui (A). Vertebrata PalAsiatica 14(3):174-184",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2018,
-"authors": "Sergi López‐Torres, Łucja Fostowicz‐Frelik",
-"title": "A new Eocene anagalid (Mammalia: Euarchontoglires) from Mongolia and its implications for the group’s phylogeny and dispersal",
-"doi": "10.1038/s41598-018-32086-x",
-"oa": true,
-"in_title": false,
-"abstract": "Anagalidae are extinct primitive Euarchontoglires from Asia, regarded as relatively closely related to basal Glires. So far, the group has been reported only from China and stratigraphically spans from the early Paleocene to the latest Eocene/earliest Oligocene. Anagalids are characterized by a relatively full dental formula featuring slightly enlarged semi-procumbent incisors, prominent canines, and tall cheek teeth with usually heavily worn crowns, indicative of an abrasive diet. Here we report a new genus and species from the late Eocene Ergilin Dzo Formation in southern Mongolia. The first non-Chinese anagalid is also the northernmost record of the family. Zofiagale ergilinensis gen. and"
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Hsiuannania.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"type_species",
-"wikipedia",
-"images"
-]
-},
-"Huaiyangale": {
-"name": "Huaiyangale",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Xu 1976",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [
-{
-"name": "Huaiyangale chianshanensis",
-"authority": "Xu 1976",
-"first_ma": 66,
-"last_ma": 61.66
-},
-{
-"name": "Huaiyangale leura",
-"authority": "Ding and Tong 1979",
-"first_ma": 61.66,
-"last_ma": 59.24
-}
-],
-"age": {
-"first_ma": 66,
-"last_ma": 59.24,
-"early": "Danian",
-"late": "Selandian",
-"source": "PBDB",
-"occurrences": 5
-},
-"formations": [
-{
-"formation": "Wanghudun",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 3
-},
-{
-"formation": "Nongshan",
-"country": "China",
-"interval": "Middle Paleocene",
-"n": 2
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "Q. Xu. 1976. New Materials of Anagalidae from the Palaeocene of Anhui (A). Vertebrata PalAsiatica 14(3):174-184",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2018,
-"authors": "Sergi López‐Torres, Łucja Fostowicz‐Frelik",
-"title": "A new Eocene anagalid (Mammalia: Euarchontoglires) from Mongolia and its implications for the group’s phylogeny and dispersal",
-"doi": "10.1038/s41598-018-32086-x",
-"oa": true,
-"in_title": false,
-"abstract": "Anagalidae are extinct primitive Euarchontoglires from Asia, regarded as relatively closely related to basal Glires. So far, the group has been reported only from China and stratigraphically spans from the early Paleocene to the latest Eocene/earliest Oligocene. Anagalids are characterized by a relatively full dental formula featuring slightly enlarged semi-procumbent incisors, prominent canines, and tall cheek teeth with usually heavily worn crowns, indicative of an abrasive diet. Here we report a new genus and species from the late Eocene Ergilin Dzo Formation in southern Mongolia. The first non-Chinese anagalid is also the northernmost record of the family. Zofiagale ergilinensis gen. and"
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Huaiyangale.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"type_species",
-"wikipedia",
-"images"
-]
-},
 "Hukoutherium": {
 "name": "Hukoutherium",
 "extant": false,
@@ -9730,17 +8644,7 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [
-{
-"n": 1,
-"year": 1995,
-"authors": "Xiaoyuan Zhou",
-"title": "Evolution of Paleocene-Eocene Mesonychidae (Mammalia: Mesonychia).",
-"doi": null,
-"oa": false,
-"in_title": false
-}
-],
+"papers": [],
 "images": {
 "candidates": 2,
 "suggested": [],
@@ -9754,6 +8658,7 @@
 "distribution": null,
 "gaps": [
 "type_species",
+"literature",
 "images"
 ]
 },
@@ -10676,102 +9581,6 @@
 "distribution": null,
 "gaps": []
 },
-"Interogale": {
-"name": "Interogale",
-"extant": false,
-"sources": [
-"pbdb"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Huang and Zheng 1983",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Interogale datangensis",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Interogale datangensis",
-"authority": "Huang and Zheng 1983",
-"first_ma": 61.66,
-"last_ma": 59.24
-}
-],
-"age": {
-"first_ma": 61.66,
-"last_ma": 59.24,
-"early": "Selandian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Nongshan",
-"country": "China",
-"interval": "Middle Paleocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "X. Huang and J. Zheng. 1983. A New Anagalid from Upper Paleocene of Nanxiong Basin, Guangdong. Vertebrata PalAsiatica 21(1):59-63",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2004,
-"authors": "Wang Yuan",
-"title": "A NEW PALEOCENE TILLODONT (TILLODONTIA, MAMMALIA) FROM QIANSHAN,ANHUI, WITH A REVIEW OF PALEOCENE TILLODONTS FROM CHINA",
-"doi": null,
-"oa": false,
-"in_title": false,
-"abstract": "A left lower jaw from the Paleocene Wanghudun Formation of the Qianshan Basin, Anhui Province, southern China is described. It represents a new genus and species of tillodont, named Benaius qianshuiensis gen. et sp. nov. The new species is characterized by the following features: size small, dental formula 2+?·1·4·3, i2 not greatly enlarged, p1 present but reduced and laterally compressed, no metaconid on p3, and p4 submolarized without entoconid. Reexamination of dental features of the Chinese Paleocene tillodonts, including the originally assigned taxa and the reallocated forms of the order, suggests that Lofochaius, Meiostylodon, Interogale, Plethorodon and Simplodon have affinities to th"
-},
-{
-"n": 2,
-"year": 2004,
-"authors": "Wang Yuanqing, Jin Xun.",
-"title": "A new Paleocene tillodont (Tillodontia, Mammalia) from Qianshan, Anhui, with a review of Paleocene tillodonts from China",
-"doi": null,
-"oa": false,
-"in_title": false,
-"abstract": "A left lower jaw from the Paleocene Wanghudun Formation of the Qianshan Basin, Anhui Province, southern China is described. It represents a new genus and species of tillodont, named Benaius qianshuiensis gen. et sp. nov. The new species is characterized by the following features: size small, dental formula 2+?·1·4·3, i2 not greatly enlarged, p1 present but reduced and laterally compressed, no metaconid on p3, and p4 submolarized without entoconid. Reexamination of dental features of the Chinese Paleocene tillodonts, including the originally assigned taxa and the reallocated forms of the order, suggests that Lofochaius, Meiostylodon, Interogale, Plethorodon and Simplodon have affinities to th"
-},
-{
-"n": 3,
-"year": 1999,
-"authors": "Huang Xue, Zheng Jiajian",
-"title": "A NEW TILLODONT FROM THE PALEOCENE OF NANXIONG BASIN,GUANGDONG",
-"doi": null,
-"oa": false,
-"in_title": false
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Interogale.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
-"images"
-]
-},
 "Jiangxia": {
 "name": "Jiangxia",
 "extant": false,
@@ -11369,100 +10178,6 @@
 "images"
 ]
 },
-"Linnania": {
-"name": "Linnania",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Chow et al. 1973",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [
-{
-"name": "Linnania lofoensis",
-"authority": "Chow et al. 1973",
-"first_ma": 66,
-"last_ma": 61.66
-},
-{
-"name": "Linnania progressus",
-"authority": "Huang 2006",
-"first_ma": 66,
-"last_ma": 61.66
-},
-{
-"name": "Linnania qinglingensis",
-"authority": "Xue 1986",
-"first_ma": null,
-"last_ma": null
-}
-],
-"age": {
-"first_ma": 66,
-"last_ma": 61.66,
-"early": "Danian",
-"late": "",
-"source": "PBDB",
-"occurrences": 4
-},
-"formations": [
-{
-"formation": "Shanghu",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 3
-},
-{
-"formation": "Fangou",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "M. M. Chow, Y.-P. Chang, B.-Y. Wang, and S.-Y. Ting. 1973. New mammalian genera and species from the Paleocene of Nanhsiung, N. Kwangtung. Vertebrata PalAsiatica 11(1):31-35",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2006,
-"authors": "黄学诗",
-"title": "A NEW ANAGALID (ANAGALIDA,MAMMALIA) FROM THE PALEOCENE OF NANXIONG BASIN,GUANGDONG PROVINCE",
-"doi": null,
-"oa": false,
-"in_title": false,
-"abstract": "记述了在广东南雄盆地中古新世地层中发现的岭南[犭亚]兽一新种——进步岭南[犭亚]兽（Linnania progressus sp．nov．）。新种比属型种罗佛诬兽（L国lofoensi）下齿下前尖退化、跟座增长。"
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Linnania.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"type_species",
-"wikipedia",
-"images"
-]
-},
 "Litaletes": {
 "name": "Litaletes",
 "extant": false,
@@ -11950,37 +10665,7 @@
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
 "wikipedia": null,
 "citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2004,
-"authors": "",
-"title": "Top slot for Cloyes in quality management",
-"doi": "10.1016/s0026-0657(04)00288-7",
-"oa": false,
-"in_title": false,
-"abstract": ""
-},
-{
-"n": 2,
-"year": 1982,
-"authors": "Jean Sudre, Donald E. Russell",
-"title": "Les mammifères Montiens de Hainin (Paléocène moyen de Belgique) Part II : Les Condylarthres",
-"doi": "10.18563/pv.12.6.173-184",
-"oa": true,
-"in_title": false,
-"abstract": "The Condylarths from Hainin (Hainault, Belgium) show no affinity at the generic level to those known in other Paleocene localities of Europe and North America ; they are described as new forms : Monshyus praevius n. gen., n. sp. and Prolatidens waudruae n. gen., n. sp. Monshyus praevius , discovered in only one of the levels in the excavation at Hainin, is similar to the genera Microhyus TEILHARD and Louisina RUSSELL ; with them it is included in the subfamily Louisininae (Hyopsodontidae). With respect to Microhyus and Louisina , Monshyus is distinguished by the precociously modern aspect of its upper molars, the only teeth that are referable. Prolatidens waudruae , known only by lower molar"
-},
-{
-"n": 3,
-"year": 1977,
-"authors": "Louis Thaler",
-"title": "État des recherchessur la faune de Mammifères du Montien de Hainin (Belgique)",
-"doi": "10.1016/s0016-6995(77)80007-7",
-"oa": false,
-"in_title": false
-}
-],
+"papers": [],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -11995,6 +10680,7 @@
 "gaps": [
 "type_species",
 "wikipedia",
+"literature",
 "images"
 ]
 },
@@ -12213,26 +10899,7 @@
 "doi": "10.1111/brv.12242"
 }
 ],
-"papers": [
-{
-"n": 1,
-"year": 2003,
-"authors": "Jaelyn J. Eberle",
-"title": "Puercan mammalian systematics and biostratigraphy in the Denver Formation, Denver Basin, Colorado",
-"doi": "10.2113/gsrocky.38.1.143",
-"oa": false,
-"in_title": false
-},
-{
-"n": 2,
-"year": 1995,
-"authors": "Richard Lawrence Cifelli, Nicholas J. Czaplewski, Kenneth D.",
-"title": "Additions to knowledge of Paleocene mammals from the North Horn Formation, central Utah",
-"doi": null,
-"oa": true,
-"in_title": false
-}
-],
+"papers": [],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -12313,7 +10980,82 @@
 "pbdb_reference": "L. M. Van Valen. 1978. The beginning of the Age of Mammals. Evolutionary Theory 4:45-80",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Lucas N. Weaver, Jordan W. Crowell, Stephen G. B. Chester, T",
+"title": "Skull of a new periptychid mammal from the lower Paleocene Denver Formation of Colorado (Corral Bluffs, El Paso County)",
+"doi": "10.1007/s10914-024-09716-5",
+"oa": true,
+"in_title": false,
+"abstract": "The Periptychidae, an extinct group of archaic ungulates (‘condylarths’), were the most speciose eutherian mammals in the earliest Paleocene of North America, epitomizing mammalian ascendency after the Cretaceous–Paleogene (K–Pg) mass extinction. Although periptychids are mostly known from fragmentary gnathic remains, the Corral Bluffs area within the Denver Basin, Colorado, has yielded numerous exceptionally well-preserved mammalian fossils, including periptychids, from the earliest Paleocene. Here we describe a partial cranium and articulated dentaries plus an additional unassociated dentary fragment of a small-bodied (~273–455 g) periptychid from ca. 610 thousand years after the K–Pg mass"
+},
+{
+"n": 2,
+"year": 2022,
+"authors": "Lucas N. Weaver, Stephen G. B. Chester, Jordan W. Crowell, T",
+"title": "A SMALL ARCHAIC UNGULATE MAMMAL SKULL FROM THE EARLY PALEOCENE DENVER FORMATION OF COLORADO (CORRAL BLUFFS, EL PASO COUNTY)",
+"doi": "10.1130/abs/2022am-383209",
+"oa": false,
+"in_title": false,
+"abstract": "The western North American fossil record documents the rise of mammals in the early aftermath of the Cretaceous–Paleogene (K–Pg) mass extinction, yet that record mostly consists of isolated teeth and jaw fragments. Recently, exceptionally preserved mammal skulls have been discovered in phosphatic concretions at Corral Bluffs—earliest Paleocene exposures of the Denver Formation just east of Colorado Springs, CO—which may help clarify the obscured phylogenetic relationships and ecologies of many early Paleocene mammals. Here we report the discovery of a well-preserved partial skull (DMNH EPV.136181) of a small-bodied archaic ungulate from ca. 600 ka after the K–Pg boundary at Corral Bluffs. Th"
+},
+{
+"n": 3,
+"year": 2021,
+"authors": "Madelaine R. Atteberry, Jaelyn J. Eberle",
+"title": "New earliest Paleocene (Puercan) periptychid ‘condylarths’ from the Great Divide Basin, Wyoming, USA",
+"doi": "10.1080/14772019.2021.1924301",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2020,
+"authors": "Robert M. Timm, Suzanne B McLaren, Hugh H. Genoways",
+"title": "Innovations that changed Mammalogy: dermestid beetles—the better way to clean skulls",
+"doi": "10.1093/jmammal/gyaa067",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2019,
+"authors": "Madelaine R. Atteberry",
+"title": "A Description and Phylogenetic Analysis of Three New Earliest Paleocene (Puercan) Periptychid 'Condylarths' from the Great Divide Basin, WY",
+"doi": "10.13140/rg.2.2.35631.28323",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2017,
+"authors": "d Muizon, B Billet, A Argot, L Ladevèze, G Goussard",
+"title": "Pantodont project (project)",
+"doi": "10.7934/p1070",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2016,
+"authors": "Elisa Lynn Dahlberg, Jaelyn J. Eberle, Joseph J. W. Sertich,",
+"title": "A new earliest Paleocene (Puercan) mammalian fauna from Colorado's Denver Basin, U.S.A.",
+"doi": "10.2113/gsrocky.51.1.1",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2015,
+"authors": "Christian de MUIZON, Guillaume Billet, Christine Argot, Sand",
+"title": "Alcidedorbignya inopinata, a basal pantodont (Placentalia, Mammalia) from the early Palaeocene of Bolivia: anatomy, phylogeny and palaeobiol",
+"doi": "10.5252/g2015n4a1",
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -12328,7 +11070,6 @@
 "gaps": [
 "type_species",
 "wikipedia",
-"literature",
 "images"
 ]
 },
@@ -12791,18 +11532,7 @@
 "pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
 "wikipedia": null,
 "citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2012,
-"authors": "Takehisa Tsubamoto, Khishigjav Tsogtbaatar, Mototaka Saneyos",
-"title": "Fossil Evidence of a Mesonychid Mammal from the Upper Eocene Ergilin Dzo Formation, Mongolia",
-"doi": "10.2517/1342-8144-16.2.171",
-"oa": false,
-"in_title": false,
-"abstract": "The upper Eocene Ergilin Dzo Formation of southeastern Mongolia yields many terrestrial vertebrate fossils (e.g. Yanovskaya et al., 1977; Russell and Zhai, 1987; Dashzeveg, 1993). Its mammalian fauna is the type fauna of the Ergilian Asian land mammal ‘age’ (ALMA) (Russell and Zhai, 1987). In the Ergilin Dzo Formation, the Mesonychia (= Acreodi), which are archaic Paleogene carnivorous mammals, were cited in the faunal lists by previous researchers: as Mesonychidae indeterminate by Russell and Zhai (1987); and as Mongolestes hadrodens (Mesonychidae) and Metahapalodectes sp. (Hapalodectidae) by Dashzeveg (1993). However, the existence of the mesonychians in the formation has not been document"
-}
-],
+"papers": [],
 "images": {
 "candidates": 3,
 "suggested": [
@@ -12823,7 +11553,8 @@
 "gaps": [
 "species",
 "type_species",
-"wikipedia"
+"wikipedia",
+"literature"
 ]
 },
 "Midiagnus": {
@@ -13275,7 +12006,82 @@
 "pbdb_reference": "G. G. Simpson. 1937. The Fort Union of the Crazy Mountain field, Montana and its mammalian faunas. Bulletin of the United States National Museum 169:1-287",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2003,
+"authors": "Malcolm C. McKenna, Donald L. Lofgren",
+"title": "Chapter 25: Mimotricentes tedfordi, a New Arctocyonid from the Late Paleocene of California",
+"doi": "10.1206/0003-0090(2003)279<0632:c>2.0.co;2",
+"oa": true,
+"in_title": true,
+"abstract": "Mimotricentes tedfordi, new species, is a small arctocyonid mammal whose type specimen is from the Tiffanian (late Paleocene) Laudate local fauna, found at the base of informal member 4b of the Goler Formation, southwesternmost Great Basin, Kern County, California. The type specimen is a fragmentary maxilla with P4–M3. Smaller than morphologically similar taxa based on upper teeth, M. tedfordi is characterized by a large, projecting parastyle on M1 and M2, by a proliferation of mesostyle-like cusps on the molars, by lack of complete cingula around the lingual bases of the molar protocones, and by somewhat crenulated enamel surfaces on the posterior slope of P4 and possibly the molars when un"
+},
+{
+"n": 2,
+"year": 2025,
+"authors": "Rory E. Sweedler, Kathleen L. Rust, K. Christopher Beard",
+"title": "Late Paleocene (Tiffanian) Mammalia from the Titanoides Locality, Bison Basin, Wyoming: Revised Biostratigraphic Age and Paleobiogeographic ",
+"doi": "10.2992/007.091.0303",
+"oa": false,
+"in_title": false,
+"abstract": "The Titanoides locality in the Bison Basin, Fremont County, south-central Wyoming is an understudied site of late Paleocene age, corresponding to the Tiffanian North American Land Mammal ‘age’ (NALMA). Since its discovery, a moderately diverse mammalian fauna has been reported from the Titanoides locality, which is the type locality for the erinaceid Litocherus lacunatus (Gazin, 1956) and the apheliscid Utemylus serior (Gazin, 1956). Plesiadapids have traditionally played an important role in biostratigraphic correlation of terrestrial Paleocene strata in western North America and western Europe, and the presence of Plesiadapis fodinatus Jepsen, 1930, at the Titanoides locality has been cite"
+},
+{
+"n": 3,
+"year": 2018,
+"authors": "Emily K. Halverson, Jaelyn J. Eberle",
+"title": "A new middle Paleocene (early Tiffanian) mammalian fauna from the Overland Member of the Fort Union Formation, Great Divide Basin, Wyoming, ",
+"doi": "10.24872/rmgjournal.53.2.75",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2014,
+"authors": "Donald L. Lofgren, Malcolm C. McKenna, James G. Honey, Randa",
+"title": "New Records of Eutherian Mammals from the Goler Formation (Tiffanian, Paleocene) of California and Their Biostratigraphic and Paleobiogeogra",
+"doi": "10.1206/3797.1",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2014,
+"authors": "Donald L. Lofgren, Malcolm C. McKenna, James G. Honey, Randa",
+"title": "Goler Formation eutherian mammals.",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2007,
+"authors": "Benjamin John Burger",
+"title": "A New Late Paleocene Vertebrate Fauna from the Ohio Creek Formation of Western Colorado",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1997,
+"authors": "Thomas E. Williamson, Spencer G. Lucas",
+"title": "The Chico Springs locality, Nacimiento Formation, San Juan Basin",
+"doi": "10.56577/ffc-48.259",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1978,
+"authors": "Philip D. Gingerich",
+"title": "New Condylarthra (Mammalia) from the Paleocene and Early Eocene of North America",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -13290,7 +12096,6 @@
 "gaps": [
 "type_species",
 "wikipedia",
-"literature",
 "images"
 ]
 },
@@ -13636,174 +12441,6 @@
 "silhouette"
 ]
 },
-"Mixodectes": {
-"name": "Mixodectes",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Cope 1883",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [
-{
-"name": "Mixodectes crassiusculus",
-"authority": "Cope 1883",
-"first_ma": 63.4,
-"last_ma": 60.9
-},
-{
-"name": "Mixodectes malaris",
-"authority": "(Cope 1884)",
-"first_ma": 63.4,
-"last_ma": 60.9
-},
-{
-"name": "Mixodectes pungens",
-"authority": "Cope 1883",
-"first_ma": 63.4,
-"last_ma": 60.9
-}
-],
-"age": {
-"first_ma": 63.4,
-"last_ma": 57.5,
-"early": "Danian",
-"late": "Thanetian",
-"source": "PBDB",
-"occurrences": 18
-},
-"formations": [
-{
-"formation": "Nacimiento",
-"country": "United States",
-"interval": "Torrejonian",
-"n": 12
-},
-{
-"formation": "Unnamed unit",
-"country": "United States",
-"interval": "Torrejonian–Tiffanian",
-"n": 2
-},
-{
-"formation": "Fort Union",
-"country": "United States",
-"interval": "Torrejonian",
-"n": 2
-},
-{
-"formation": "Black Peaks",
-"country": "United States",
-"interval": "Torrejonian",
-"n": 2
-}
-],
-"placement": {
-"pbdb_parent": "Mixodectidae",
-"family": "Mixodectidae",
-"order": "NO_ORDER_SPECIFIED",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "E. D. Cope. 1883. First addition to the fauna of the Puerco Epoch. Paleontological Bulletin 36:545-563",
-"wikipedia": {
-"title": "Mixodectes",
-"revid": 1384655174,
-"lead": "Mixodectes is an extinct genus of mixodectid mammal that lived in North America during the Paleocene epoch. == Palaeobiology == M. pungens lived an arboreal lifestyle, and its teeth suggest that it was an omnivore whose diet included leaves despite lacking the specialist adaptations for folivory seen in colugos. == References ==",
-"facts": "",
-"original_guess": null
-},
-"citations": [
-{
-"n": 1,
-"who": "Chester",
-"year": "11 M",
-"title": "New remarkably complete skeleton of Mixodectes reveals arboreality in a large Paleocene primatomorphan mammal ",
-"doi": "10.1038/s41598-025-90203-z"
-}
-],
-"papers": [
-{
-"n": 1,
-"year": 2025,
-"authors": "Stephen G. B. Chester, Thomas E. Williamson, Jordan W. Crowe",
-"title": "New remarkably complete skeleton of Mixodectes reveals arboreality in a large Paleocene primatomorphan mammal following the Cretaceous-Paleo",
-"doi": "10.1038/s41598-025-90203-z",
-"oa": true,
-"in_title": true
-},
-{
-"n": 2,
-"year": 2018,
-"authors": "Neu-Yagle, Nicole Marie",
-"title": "Analysis of a Mammalian Fauna from the Fort Union Formation, Great Divide and Washakie Basins, Wyoming",
-"doi": null,
-"oa": false,
-"in_title": false
-},
-{
-"n": 3,
-"year": 2016,
-"authors": "Ross Secord, Caitlin E. Leslie, Thomas E. Williamson, Daniel",
-"title": "FIRST RECOGNITION OF CLIMATE HYPERTHERMALS IN THE LOWER PALEOCENE RECORD OF THE SAN JUAN BASIN, NEW MEXICO, USA",
-"doi": "10.1130/abs/2016am-278979",
-"oa": false,
-"in_title": false
-},
-{
-"n": 4,
-"year": 2011,
-"authors": "Tyller Williamson, U. L. Denetclaw",
-"title": "Early Paleocene (Torrejonian) ant-hill vertebrate assemblages from the Nacimiento Formation, New Mexico",
-"doi": "10.56577/sm-2011.599",
-"oa": true,
-"in_title": false
-},
-{
-"n": 5,
-"year": 1986,
-"authors": "Barbara R. Standhardt",
-"title": "Vertebrate Paleontology of the Cretaceous/Tertiary Transition of Big Bend National Park, Texas (Lancian, Puercan, Mammalia, Dinosauria, Pale",
-"doi": "10.31390/gradschool_disstheses.4209",
-"oa": true,
-"in_title": false
-},
-{
-"n": 6,
-"year": 1969,
-"authors": "Frederick S. Szalay",
-"title": "Mixodectidae, Microsyopidae, and the insectivore-primate transition",
-"doi": null,
-"oa": false,
-"in_title": false
-}
-],
-"images": {
-"candidates": 7,
-"suggested": [
-[
-4,
-"life",
-"Mixodectes restoration by Andrey Atuchin.png"
-]
-],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Mixodectes.jpg"
-},
-"silhouette": {
-"matched": "Mixodectes",
-"genus_level": true
-},
-"distribution": null,
-"gaps": [
-"type_species"
-]
-},
 "Molinodus": {
 "name": "Molinodus",
 "extant": false,
@@ -13861,7 +12498,26 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Christian de MUIZON, Richard Lawrence Cifelli",
+"title": "The \"condylarths\" (archaic Ungulata, Mammalia) from the early Palaeocene of Tiupampa (Bolivia): implications on the origin of the South Amer",
+"doi": "10.7934/p3400",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2000,
+"authors": "Christian de MUIZON, Richard Lawrence Cifelli",
+"title": "The \"condylarths\" (archaic Ungulata, Mammalia) from the early Palaeocene of Tiupampa (Bolivia): implications on the origin of the South Amer",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 8,
 "suggested": [],
@@ -13874,7 +12530,6 @@
 },
 "distribution": null,
 "gaps": [
-"literature",
 "images"
 ]
 },
@@ -14071,9 +12726,36 @@
 "papers": [
 {
 "n": 1,
+"year": 2012,
+"authors": "Takehisa Tsubamoto, Khishigjav Tsogtbaatar, Mototaka Saneyos",
+"title": "Fossil Evidence of a Mesonychid Mammal from the Upper Eocene Ergilin Dzo Formation, Mongolia",
+"doi": "10.2517/1342-8144-16.2.171",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2005,
+"authors": "Xun Jin",
+"title": "Mesonychids from Lushi Basin, Henan Province, China",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
 "year": 2005,
 "authors": "Jin Xun.",
 "title": "Mesonychids from Lushi Basin, Henan Province, China",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1966,
+"authors": "Frederick S. Szalay, Stephen Jay Gould, Central Asiatic Expe",
+"title": "Asiatic Mesonychidae (Mammalia, Condylarthra). Bulletin of the AMNH ; v. 132, article 2",
 "doi": null,
 "oa": false,
 "in_title": false
@@ -14633,12 +13315,6 @@
 "authority": "Matthew 1937",
 "first_ma": 66,
 "last_ma": 63.4
-},
-{
-"name": "Oxyacodon tecumsae",
-"authority": "Van Valen 1978",
-"first_ma": 63.4,
-"last_ma": 60.9
 }
 ],
 "age": {
@@ -15022,10 +13698,28 @@
 "papers": [
 {
 "n": 1,
-"year": 2011,
-"authors": "Tabuce R, Clavel J, Antunes MT.",
-"title": "A structural intermediate between triisodontids and mesonychians (Mammalia, Acreodi) from the earliest Eocene of Portugal.",
+"year": 2007,
+"authors": "Thomas E. Williamson, Thomas D. Carr",
+"title": "Revision of the problematic early Paleocene genus Oxyclaenus(Mammalia: Oxyclaenidae) and a new species of Carcinodon",
+"doi": "10.1671/0272-4634(2007)27[973:rotpep]2.0.co;2",
+"oa": false,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2010,
+"authors": "Rodolphe Tabuce, Julien Clavel, Miguel Telles Antunes",
+"title": "A structural intermediate between triisodontids and mesonychians (Mammalia, Acreodi) from the earliest Eocene of Portugal",
 "doi": "10.1007/s00114-010-0747-y",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2003,
+"authors": "Jaelyn J. Eberle",
+"title": "Puercan mammalian systematics and biostratigraphy in the Denver Formation, Denver Basin, Colorado",
+"doi": "10.2113/gsrocky.38.1.143",
 "oa": false,
 "in_title": false
 }
@@ -15566,73 +14260,10 @@
 "papers": [
 {
 "n": 1,
-"year": 1995,
-"authors": "Maureen A. O’Leary, Kenneth D. Rose",
-"title": "Postcranial Skeleton of the Early Eocene Mesonychid Pachyaena(Mammalia: Mesonychia)",
-"doi": "10.1080/02724634.1995.10011238",
-"oa": false,
-"in_title": true
-},
-{
-"n": 2,
-"year": 1992,
-"authors": "Xian Yan Zhou, William J. Sanders, Philip D. Gingerich",
-"title": "Functional and Behavioral Implications of Vertebral Structure in Pachyaena ossifraga (Mammalia, Mesonychia)",
-"doi": null,
-"oa": true,
-"in_title": true
-},
-{
-"n": 3,
-"year": 2023,
-"authors": "Floréal Solé, Morgane Fournier, Sandrine Ladevèze, Kévin Le ",
-"title": "New postcranial elements of mesonychid mammals from the Ypresian of France: New hypotheses for the radiation and evolution of the mesonychid",
-"doi": "10.1007/s10914-023-09651-x",
-"oa": false,
-"in_title": false
-},
-{
-"n": 4,
-"year": 2017,
-"authors": "Floréal Solé, Marc Godinot, Laurent Yves, Alain Galoyer, Thi",
-"title": "The European Mesonychid Mammals: Phylogeny, Ecology, Biogeography, and Biochronology",
-"doi": "10.1007/s10914-016-9371-8",
-"oa": false,
-"in_title": false
-},
-{
-"n": 5,
-"year": 2010,
-"authors": "Jerry J. Hooker",
-"title": "The Mammal Fauna of the Early Eocene Blackheath Formation of Abbey Wood, London",
-"doi": "10.1080/25761900.2022.12131814",
-"oa": false,
-"in_title": false
-},
-{
-"n": 6,
-"year": 2005,
-"authors": "Xun Jin",
-"title": "Mesonychids from Lushi Basin, Henan Province, China",
-"doi": null,
-"oa": false,
-"in_title": false
-},
-{
-"n": 7,
 "year": 2005,
 "authors": "Jin Xun.",
 "title": "Mesonychids from Lushi Basin, Henan Province, China",
 "doi": null,
-"oa": false,
-"in_title": false
-},
-{
-"n": 8,
-"year": 2002,
-"authors": "Jaelyn J. Eberle, Malcolm C. McKenna",
-"title": "Early Eocene Leptictida, Pantolesta, Creodonta, Carnivora, and Mesonychidae (Mammalia) from the Eureka Sound Group, Ellesmere Island, Nunavu",
-"doi": "10.1139/e02-001",
 "oa": false,
 "in_title": false
 }
@@ -15651,7 +14282,7 @@
 "Pachyaena gigantea.JPG"
 ]
 ],
-"oa_figures": 0,
+"oa_figures": 1,
 "sheet": "sheets/placentalia1: Pachyaena.jpg"
 },
 "silhouette": {
@@ -15855,7 +14486,28 @@
 "pbdb_reference": "S. Ducrocq and S. Sen. 1991. A new Haplobunodontidae (Mammalia, Artiodactyla) from the Eocene of Turkey. Neues Jahrbuch für Geologie und Paläontologie Monatshefte 1:12-20",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2012,
+"authors": "Grégoire Métais, Emmanuel Gheerbrant, Şevket Şen",
+"title": "Re-interpretation of the genus Parabunodon (Ypresian, Turkey): implications for the evolution and distribution of pleuraspidotheriid mammals",
+"doi": "10.1007/s12549-012-0095-3",
+"oa": true,
+"in_title": true,
+"abstract": ""
+},
+{
+"n": 2,
+"year": 1991,
+"authors": "Stéphane Ducrocq, Şevket Şen",
+"title": "A new Haplobunodontidae (Mammalia, Artiodactyla) from the Eocene of Turkey",
+"doi": "10.1127/njgpm/1991/1991/12",
+"oa": false,
+"in_title": false,
+"abstract": "This paper provides the description of a new Haplobunodontidae, Parabunodon anatolicum n. g. n. sp. from middle Eocene deposits of Eski Celtek, Turkey. The tooth morphology of this taxon displays rather primitive characters when compared with other genera of the family. The Haplobunodontidae being hitherto considered as strictly European, the occurrence of this new animal in Turkey supports the hypothesis that faunal exchanges between western Europe and western Asia were possible during the Eocene."
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -15866,87 +14518,8 @@
 "distribution": null,
 "gaps": [
 "wikipedia",
-"literature",
 "images",
 "silhouette"
-]
-},
-"Paranictops": {
-"name": "Paranictops",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Qiu 1977",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Paranictops majuscula",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Paranictops majuscula",
-"authority": "Qiu 1977",
-"first_ma": 66,
-"last_ma": 61.66
-}
-],
-"age": {
-"first_ma": 66,
-"last_ma": 61.66,
-"early": "Danian",
-"late": "",
-"source": "PBDB",
-"occurrences": 4
-},
-"formations": [
-{
-"formation": "Wanghudun",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 4
-}
-],
-"placement": {
-"pbdb_parent": "Pseudictopidae",
-"family": "Pseudictopidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 1999,
-"authors": "Zheng Jiajian, Zheng Longting, Huang Xueshi.",
-"title": "New materials of Pseudictopidae (Anagalida, Mammalia) from the Early-Middle Paleocene of Qianshan Basin, Anhui",
-"doi": null,
-"oa": false,
-"in_title": false,
-"abstract": "The new materials of Pseudictopidae from Early to Middle Paleocene Wanghudun Formation of Qianshan Basin, Anhui are described in the present paper. They represent two genera and three species: Anictops tabiepedis Qiu, 1977, Anictops wanghudunensis sp. nov. and Paranictops aff. P. majuscula Qiu, 1977. The new species differs from type species of the genus mainly in having relatively robust mandible and transversely wide cheek teeth, more reduced paraconid which is very near to the metaconid on lower cheek teeth, no notch in the middle of metalophid on p4 and no hypoconulid on the first two lower molars, m3 with short hypoconulid and round talonid, and relatively wide upper cheek teeth without"
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Paranictops.jpg"
-},
-"silhouette": {
-"matched": "Anagalida",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
-"images"
 ]
 },
 "Parapheliscus": {
@@ -16716,7 +15289,28 @@
 "pbdb_reference": "P. D. Gingerich. 1989. New earliest Wasatchian mammalian fauna from the Eocene of northwestern Wyoming: composition and diversity in a rarely sampled high-floodplain assemblage. University of Michigan Papers on Paleontology 28:1-97",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1991,
+"authors": "Ruth A. Stockey, Kathleen B. Pigg",
+"title": "Flowers and fruits of Princetonia allenbyensis (Magnoliopsida; family indet.) from the Middle Eocene Princeton chert of British Columbia",
+"doi": "10.1016/0034-6667(91)90084-g",
+"oa": false,
+"in_title": true,
+"abstract": ""
+},
+{
+"n": 2,
+"year": 1987,
+"authors": "Ruth A. Stockey",
+"title": "A PERMINERALIZED FLOWER FROM THE MIDDLE EOCENE OF BRITISH COLUMBIA",
+"doi": "10.1002/j.1537-2197.1987.tb08790.x",
+"oa": true,
+"in_title": false,
+"abstract": "A permineralized flower bud, two stamen clusters and one isolated stamen of similar morphology have been found in the black cherts of the Middle Eocene Allenby Formation of Princeton, British Columbia. Specimens were studied using a modified cellulose acetate peel technique and hydrofluoric acid. The single flower specimen, 4.5 mm long and 4.0 mm in diameter, represents half of a relatively mature bud of a bisexual flower with a superior ovary. The two-loculate pistil is 2.5 mm long with a solid style and a lobed stigmatic surface. No ovules have been observed in attachment. Twenty-two to 24 stamens are borne in three whorls or a tight helix. Pollen sacs of the anther are elongate with a thi"
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -16730,7 +15324,6 @@
 "distribution": null,
 "gaps": [
 "wikipedia",
-"literature",
 "images"
 ]
 },
@@ -16890,7 +15483,71 @@
 "doi": "10.2307/3515344"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Rory E. Sweedler, Kathleen L. Rust, K. Christopher Beard",
+"title": "Late Paleocene (Tiffanian) Mammalia from the Titanoides Locality, Bison Basin, Wyoming: Revised Biostratigraphic Age and Paleobiogeographic ",
+"doi": "10.2992/007.091.0303",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2006,
+"authors": "Ross Secord, Philip D. Gingerich, Michael Elliot Smith, Will",
+"title": "Geochronology and Mammalian Biostratigraphy of Middle and Upper Paleocene Continental Strata, Bighorn Basin, Wyoming",
+"doi": "10.2475/ajs.306.4.211",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2004,
+"authors": "Ross Secord",
+"title": "Late Paleocene biostratigraphy, isotope stratigraphy, and mammalian systematics of the northern Bighorn Basin, Wyoming.",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 1987,
+"authors": "J. G. M. Thewissen, Philip D. Gingerich",
+"title": "Systematics and Evolution of Probathyopsi (Mammalia, Dinocerata) from the Late Paleocene and Early Eocene of Western North America",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 1963,
+"authors": "Y Chang",
+"title": "ON THE AGE OF THE REDBEDS OF YUANSHUI BASIN, KIANGSI",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1954,
+"authors": "D.R. Kelley, Albert Elmer Wood",
+"title": "The Eocene mammals from the Lysite member, Wind River Formation of Wyoming",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1952,
+"authors": "John A. Dorr",
+"title": "EARLY CENOZOIC STRATIGRAPHY AND VERTEBRATE PALEONTOLOGY OF THE HOBACK BASIN, WYOMING",
+"doi": "10.1130/0016-7606(1952)63[59:ecsavp]2.0.co;2",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [],
@@ -16988,7 +15645,37 @@
 "pbdb_reference": "W. D. Matthew, W. Granger, and G. G. Simpson. 1929. Additions to the fauna of the Gashato Formation of Mongolia. American Museum Novitates 376:1-12",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1987,
+"authors": "J. G. M. Thewissen, Philip D. Gingerich",
+"title": "Systematics and Evolution of Probathyopsi (Mammalia, Dinocerata) from the Late Paleocene and Early Eocene of Western North America",
+"doi": null,
+"oa": true,
+"in_title": false,
+"abstract": "-Probathyopsis is the only genus of Dinocerata known from the late Paleocene and earliest Eocene of North America. Bathyopsoides and Prouintatherium are junior synonyms. North American Probathyopsis and Asian Prodinoceras are included in Prodinoceratidae Flerov 1957, a primitive fami!y differing from Uintatheriidae in retaining three upper incisors in each premaxilla, in lacking cranial horns, and in retaining a distinct neck on the astragalus. Two (possibly three) species of Probathyopsis are known. P. harrisorum Patterson is a species of larger individuals from the late Tiffanian and early Clarkforkian land-mammal age. P. praecursor Simpson is a species of smaller individuals from the midd"
+},
+{
+"n": 2,
+"year": 1960,
+"authors": "M Chow",
+"title": "DISCOVERY OF THE PALAEOCENE MAMMAL IN TURFAN BASIN AND A SUMMARY OF CENOZOIC MAMMALIAN HORIZONS OF SINKIANG",
+"doi": null,
+"oa": false,
+"in_title": false,
+"abstract": "A new species of Dinocerata,Prodinoceras turfanensis sp.nov.,discovered recently from the Turfan Basin is here described. It is the first indication of the presence of Paleocene mammalin Sinkiang as well as in China as a whole. All the Cenozoic horizons with mammalian fossils known in the territories of Sinkiang arealso briefly summarized. For detailed description and discussion references may be made to theEnglish version of this paper published in Vertebrata Palasiatica,Vol.Ⅳ,No.3."
+},
+{
+"n": 3,
+"year": 1929,
+"authors": "George Gaylord Simpson",
+"title": "A new Paleocene uintathere and molar evolution in the Amblypoda. American Museum novitates ; no. 387",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 11,
 "suggested": [
@@ -17017,8 +15704,7 @@
 },
 "distribution": null,
 "gaps": [
-"wikipedia",
-"literature"
+"wikipedia"
 ]
 },
 "Prolouisina": {
@@ -17071,7 +15757,18 @@
 "pbdb_reference": "J. J. Hooker and D. E. Russell. 2012. Early Palaeogene Louisinidae (Macroscelidea, Mammalia), their relationships and north European diversity. Zoological Journal of the Linnean Society 164:856-936",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2013,
+"authors": "Kenneth D. Rose, Gerhard Storch, Katrin Krohmann",
+"title": "Small-mammal postcrania from the middle Paleocene of Walbeck, Germany",
+"doi": "10.1007/s12542-013-0211-3",
+"oa": false,
+"in_title": false,
+"abstract": ""
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -17085,7 +15782,6 @@
 "distribution": null,
 "gaps": [
 "wikipedia",
-"literature",
 "images"
 ]
 },
@@ -17238,7 +15934,82 @@
 "pbdb_reference": "J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Emily K. Halverson, Jaelyn J. Eberle",
+"title": "A new middle Paleocene (early Tiffanian) mammalian fauna from the Overland Member of the Fort Union Formation, Great Divide Basin, Wyoming, ",
+"doi": "10.24872/rmgjournal.53.2.75",
+"oa": false,
+"in_title": false,
+"abstract": "Over the last two decades, mammalian faunas that bracket the Torrejonian–Tiffanian transition have been reported by others from Wyoming’s Hanna, Carbon, and Bighorn basins and are important for assessing mammalian diversity and evolution during the middle Paleocene. Here, we describe a new early Tiffanian (Ti1) fauna, and the first fossil mammals from the Overland Member of the Fort Union Formation in the Great Divide Basin, south-central Wyoming. The sample of the fauna, which is primarily composed of isolated teeth, includes at least 18 species in 11 families and five mammalian orders. With exception of Pantolambda, the faunal composition is skewed toward smaller-bodied mammalian species, "
+},
+{
+"n": 2,
+"year": 2014,
+"authors": "Donald L. Lofgren, Malcolm C. McKenna, James G. Honey, Randa",
+"title": "New Records of Eutherian Mammals from the Goler Formation (Tiffanian, Paleocene) of California and Their Biostratigraphic and Paleobiogeogra",
+"doi": "10.1206/3797.1",
+"oa": true,
+"in_title": false,
+"abstract": "The Goler Formation is the only rock unit on the West Coast of North America that has yielded a diverse assemblage of Paleocene vertebrates. Intense prospecting of strata representing member 4 of the formation over the past two decades has resulted in recovery of over 70 specimens of eutherian mammals, representing 18 species. All specimens were recovered from member 4a and the lower part of member 4b, except an isolated tooth referred to Phenacodus cf. P. vortmani from member 4d in the uppermost part of the formation. Three taxa are new, the plesiadapid, Nannodectes lynasi, and two hyopsodontid condylarths, Promioclaenus walshi and Protoselene ashtoni. Also present are four species of Phena"
+},
+{
+"n": 3,
+"year": 2014,
+"authors": "Donald L. Lofgren, Malcolm C. McKenna, James G. Honey, Randa",
+"title": "Goler Formation eutherian mammals.",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2013,
+"authors": "Craig S. Scott, Daniel N. Spivak, Arthur R. Sweet",
+"title": "First mammals from the Paleocene Porcupine Hills Formation of southwestern Alberta, Canada",
+"doi": "10.1139/e2012-044",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2011,
+"authors": "Tyller Williamson, U. L. Denetclaw",
+"title": "Early Paleocene (Torrejonian) ant-hill vertebrate assemblages from the Nacimiento Formation, New Mexico",
+"doi": "10.56577/sm-2011.599",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2007,
+"authors": "Benjamin John Burger",
+"title": "A New Late Paleocene Vertebrate Fauna from the Ohio Creek Formation of Western Colorado",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1997,
+"authors": "Thomas E. Williamson, Spencer G. Lucas",
+"title": "The Chico Springs locality, Nacimiento Formation, San Juan Basin",
+"doi": "10.56577/ffc-48.259",
+"oa": false,
+"in_title": false
+},
+{
+"n": 8,
+"year": 1977,
+"authors": "Philip D. Gingerich",
+"title": "Aletodon gunnelli, A New Clarkforkian Hyopsodontid (Mammalia, Condylarthra) from the Early Eocene of Wyoming",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -17253,56 +16024,6 @@
 "gaps": [
 "type_species",
 "wikipedia",
-"literature",
-"images"
-]
-},
-"Prosinopa": {
-"name": "Prosinopa",
-"extant": false,
-"sources": [
-"pbdb"
-],
-"conflicts": [
-"GBIF: doubtful"
-],
-"has_entry": false,
-"authority": {
-"value": "Trouessart 1897",
-"source": "PBDB"
-},
-"type_species": null,
-"species": [],
-"age": null,
-"formations": [],
-"placement": {
-"pbdb_parent": "Mixodectidae",
-"family": "Mixodectidae",
-"order": "NO_ORDER_SPECIFIED",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "O. P. Hay. 1902. Bibliography and Catalogue of the Fossil Vertebrata of North America. Bulletin of the United States Geological Survey 179:1-868",
-"wikipedia": null,
-"citations": [],
-"papers": [],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Prosinopa.jpg"
-},
-"silhouette": {
-"matched": "Mixodectidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"species",
-"type_species",
-"age",
-"formations",
-"wikipedia",
-"literature",
 "images"
 ]
 },
@@ -17407,7 +16128,37 @@
 "pbdb_reference": "W. D. Matthew. 1897. A revision of the Puerco fauna. Bulletin of the American Museum of Natural History 9(22):259-323",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2014,
+"authors": "Donald L. Lofgren, Malcolm C. McKenna, James G. Honey, Randa",
+"title": "New Records of Eutherian Mammals from the Goler Formation (Tiffanian, Paleocene) of California and Their Biostratigraphic and Paleobiogeogra",
+"doi": "10.1206/3797.1",
+"oa": true,
+"in_title": false,
+"abstract": "The Goler Formation is the only rock unit on the West Coast of North America that has yielded a diverse assemblage of Paleocene vertebrates. Intense prospecting of strata representing member 4 of the formation over the past two decades has resulted in recovery of over 70 specimens of eutherian mammals, representing 18 species. All specimens were recovered from member 4a and the lower part of member 4b, except an isolated tooth referred to Phenacodus cf. P. vortmani from member 4d in the uppermost part of the formation. Three taxa are new, the plesiadapid, Nannodectes lynasi, and two hyopsodontid condylarths, Promioclaenus walshi and Protoselene ashtoni. Also present are four species of Phena"
+},
+{
+"n": 2,
+"year": 2014,
+"authors": "Donald L. Lofgren, Malcolm C. McKenna, James G. Honey, Randa",
+"title": "Goler Formation eutherian mammals.",
+"doi": null,
+"oa": true,
+"in_title": false,
+"abstract": "The Goler Formation is the only rock unit on the West Coast of North America that has yielded a diverse assemblage of Paleocene vertebrates. Intense prospecting of strata representing member 4 of the formation over the past two decades has resulted in recovery of over 70 specimens of eutherian mammals, representing 18 species. All specimens were recovered from member 4a and the lower part of member 4b, except an isolated tooth referred to Phenacodus cf. P. vortmani from member 4d in the uppermost part of the formation. Three taxa are new, the plesiadapid, Nannodectes lynasi, and two hyopsodontid condylarths, Promioclaenus walshi and Protoselene ashtoni. Also present are four species of Phena"
+},
+{
+"n": 3,
+"year": 1997,
+"authors": "Thomas E. Williamson, Spencer G. Lucas",
+"title": "The Chico Springs locality, Nacimiento Formation, San Juan Basin",
+"doi": "10.56577/ffc-48.259",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -17422,7 +16173,6 @@
 "gaps": [
 "type_species",
 "wikipedia",
-"literature",
 "images"
 ]
 },
@@ -17492,108 +16242,6 @@
 "silhouette"
 ]
 },
-"Pseudictops": {
-"name": "Pseudictops",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Matthew et al. 1929",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Pseudictops lophiodon",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Pseudictops lophiodon",
-"authority": "Matthew et al. 1929",
-"first_ma": 59.24,
-"last_ma": 56
-}
-],
-"age": {
-"first_ma": 61.66,
-"last_ma": 56,
-"early": "Selandian",
-"late": "Thanetian",
-"source": "PBDB",
-"occurrences": 7
-},
-"formations": [
-{
-"formation": "Nomogen",
-"country": "China",
-"interval": "Gashatan",
-"n": 3
-},
-{
-"formation": "Naran Bulak",
-"country": "Mongolia",
-"interval": "Late Paleocene",
-"n": 1
-},
-{
-"formation": "Khashat",
-"country": "Mongolia",
-"interval": "Late Paleocene",
-"n": 1
-},
-{
-"formation": "Chijiang",
-"country": "China",
-"interval": "Middle Paleocene",
-"n": 1
-},
-{
-"formation": "Unnamed unit",
-"country": "China",
-"interval": "Late Paleocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "W. D. Matthew, W. Granger, and G. G. Simpson. 1929. Additions to the fauna of the Gashato Formation of Mongolia. American Museum Novitates 376:1-12",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2006,
-"authors": "Missiaen P, Smith T, Guo DY, Bloch JI, Gingerich PD.",
-"title": "Asian gliriform origin for arctostylopid mammals.",
-"doi": "10.1007/s00114-006-0122-1",
-"oa": false,
-"in_title": false,
-"abstract": "Arctostylopids are common in Late Palaeocene and Early Eocene mammal faunas of Asia, but they are rare in North America. From the time of their first discovery, arctostylopids were grouped with the strictly endemic South American Notoungulata based on their strikingly similar dental morphology. This relationship was challenged based on dental morphology of more recently discovered arctostylopids and on supposed tarsal morphology (based on unassociated material) of the Asian arctostylopid Palaeostylops. Therefore, Arctostylopidae were placed in a separate order, Arctostylopida, of enigmatic affinities. Many authors, however, continue to unite Arctostylopidae and Notoungulata based on dental s"
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Pseudictops.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
-"images"
-]
-},
 "Pucanodus": {
 "name": "Pucanodus",
 "extant": false,
@@ -17659,84 +16307,6 @@
 "gaps": [
 "wikipedia",
 "literature",
-"images"
-]
-},
-"Qipania": {
-"name": "Qipania",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Hu 1993",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Qipania yui",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Qipania yui",
-"authority": "Hu 1993",
-"first_ma": 61.66,
-"last_ma": 59.24
-}
-],
-"age": {
-"first_ma": 61.66,
-"last_ma": 59.24,
-"early": "Selandian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Wanghudun",
-"country": "China",
-"interval": "Middle Paleocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "Y. Hu. 1993. Two new genera of Anagalidae (Anagalida, Mammalia) from the Paleocene of Qianshan, Anhui and the phylogeny of anagalids. Vertebrata PalAsiatica 31(3):153-182",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2018,
-"authors": "López-Torres S, Fostowicz-Frelik Ł.",
-"title": "A new Eocene anagalid (Mammalia: Euarchontoglires) from Mongolia and its implications for the group's phylogeny and dispersal.",
-"doi": "10.1038/s41598-018-32086-x",
-"oa": true,
-"in_title": false,
-"abstract": "Anagalidae are extinct primitive Euarchontoglires from Asia, regarded as relatively closely related to basal Glires. So far, the group has been reported only from China and stratigraphically spans from the early Paleocene to the latest Eocene/earliest Oligocene. Anagalids are characterized by a relatively full dental formula featuring slightly enlarged semi-procumbent incisors, prominent canines, and tall cheek teeth with usually heavily worn crowns, indicative of an abrasive diet. Here we report a new genus and species from the late Eocene Ergilin Dzo Formation in southern Mongolia. The first non-Chinese anagalid is also the northernmost record of the family. Zofiagale ergilinensis gen. and"
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Qipania.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
 "images"
 ]
 },
@@ -17872,7 +16442,35 @@
 "doi": "10.1080/14772019.2015.1066886"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2015,
+"authors": "Katie M. McComas, Jaelyn J. Eberle",
+"title": "A new earliest Paleocene (Puercan) arctocyonid mammal from the Fort Union Formation, Great Divide Basin, Wyoming, and its phylogenetic posit",
+"doi": "10.1080/14772019.2015.1066886",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2015,
+"authors": "Katie M. McComas, Jaelyn J. Eberle",
+"title": "A new earliest Paleocene (Puercan) arctocyonid mammal from the Fort Union Formation, Great Divide Basin, Wyoming, and its phylogenetic posit",
+"doi": "10.6084/m9.figshare.1568445",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2014,
+"authors": "Katie M. McComas",
+"title": "A New Puercan Arctocyonid Genus From the Great Divide Basin, Wyoming",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -17938,7 +16536,28 @@
 "pbdb_reference": "C. de Muizon and R. L. Cifelli. 2000. The \"condylarths\" (archaic Ungulata, Mammalia) from the early Palaeocene of Tiupampa (Bolivia): implications on the origin of the South American ungulates. Geodiversitas 22(1):47-150",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Christian de MUIZON, Richard Lawrence Cifelli",
+"title": "The \"condylarths\" (archaic Ungulata, Mammalia) from the early Palaeocene of Tiupampa (Bolivia): implications on the origin of the South Amer",
+"doi": "10.7934/p3400",
+"oa": true,
+"in_title": false,
+"abstract": "The oldest known “condylarth” fauna of the Tertiary of South America comes from basal Palaeocene strata of the Santa Lucía Formation at Tiupampa (Bolivia). It includes five genera and seven species: Molinodus suarezi, Tiuclaenus minutus, T. cotasi n. sp., T. robustus n. sp., Pucanodus gagnieri, Andinodus boliviensis, and Simoclaenus sylvaticus, n. gen., n. sp. This work presents a thorough revision of all the fossils previously described, which are interpreted in the light of recently discovered specimens including materials belonging to three new taxa. The sample contains 33 jaws and 43 isolated teeth. The Tiupampa “condylarths” are included in the Kollpaniinae Marshall, Case & Woodburne, 1"
+},
+{
+"n": 2,
+"year": 2000,
+"authors": "Christian de MUIZON, Richard Lawrence Cifelli",
+"title": "The \"condylarths\" (archaic Ungulata, Mammalia) from the early Palaeocene of Tiupampa (Bolivia): implications on the origin of the South Amer",
+"doi": null,
+"oa": true,
+"in_title": false,
+"abstract": "The oldest known condylarth fauna of the Tertiary of South America comes from basal Palaeocene strata of the Santa Lucia Formation at Tiupampa (Bolivia). It includes five genera and seven species: Molinodus suarezi, Tiuclaenus minutus, T. cotasi n. sp., T. robustus n. sp., Pucanodus gagnieri, Andinodus boliviensis, and Simoclaenus sylvaticus, n. gen., n. sp. This work presents a thorough revision of all the fossils previously described, which are interpreted in the light of recently discovered specimens including materials belonging to three new taxa. The sample contains 33 jaws and 43 isolated teeth. The Tiupampa condylarths are included in the Kollpaniinae Marshall, Case & Woodburne, 1990 "
+}
+],
 "images": {
 "candidates": 0,
 "suggested": [],
@@ -17952,7 +16571,6 @@
 "distribution": null,
 "gaps": [
 "wikipedia",
-"literature",
 "images"
 ]
 },
@@ -18083,7 +16701,35 @@
 "doi": "10.1080/02724634.1995.10011237"
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2003,
+"authors": "Huang Xue",
+"title": "MAMMALIAN REMAINS FROM THE LATE PALEOCENE OF JIASHAN,ANHUI",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1995,
+"authors": "Xiaoyuan Zhou, Renjie Zhai, Philip D. Gingerich, Liezu Chen",
+"title": "Skull of a New Mesonychid (Mammalia, Mesonychia) from the Late Paleocene of China",
+"doi": "10.1080/02724634.1995.10011237",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 1995,
+"authors": "Xiaoyuan Zhou",
+"title": "Evolution of Paleocene-Eocene Mesonychidae (Mammalia: Mesonychia).",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 11,
 "suggested": [
@@ -18190,7 +16836,17 @@
 "original_guess": null
 },
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1978,
+"authors": "Philip D. Gingerich",
+"title": "New Condylarthra (Mammalia) from the Paleocene and Early Eocene of North America",
+"doi": null,
+"oa": true,
+"in_title": false
+}
+],
 "images": {
 "candidates": 2,
 "suggested": [],
@@ -18203,153 +16859,6 @@
 },
 "distribution": null,
 "gaps": [
-"literature",
-"images"
-]
-},
-"Stenanagale": {
-"name": "Stenanagale",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Wang 1975",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Stenanagale xiangensis",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Stenanagale xiangensis",
-"authority": "Wang 1975",
-"first_ma": 66,
-"last_ma": 61.66
-}
-],
-"age": {
-"first_ma": 66,
-"last_ma": 61.66,
-"early": "Danian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Zaoshi",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "B.-Y. Wang. 1975. Paleocene mammals of Chaling Basin, Hunan. Vertebrata PalAsiatica 13(3):154-162",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2018,
-"authors": "López-Torres S, Fostowicz-Frelik Ł.",
-"title": "A new Eocene anagalid (Mammalia: Euarchontoglires) from Mongolia and its implications for the group's phylogeny and dispersal.",
-"doi": "10.1038/s41598-018-32086-x",
-"oa": true,
-"in_title": false,
-"abstract": "Anagalidae are extinct primitive Euarchontoglires from Asia, regarded as relatively closely related to basal Glires. So far, the group has been reported only from China and stratigraphically spans from the early Paleocene to the latest Eocene/earliest Oligocene. Anagalids are characterized by a relatively full dental formula featuring slightly enlarged semi-procumbent incisors, prominent canines, and tall cheek teeth with usually heavily worn crowns, indicative of an abrasive diet. Here we report a new genus and species from the late Eocene Ergilin Dzo Formation in southern Mongolia. The first non-Chinese anagalid is also the northernmost record of the family. Zofiagale ergilinensis gen. and"
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Stenanagale.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
-"images"
-]
-},
-"Suyinia": {
-"name": "Suyinia",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Tong and Wang 2006",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Suyinia changleensis",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Suyinia changleensis",
-"authority": "Tong and Wang 2006",
-"first_ma": 56,
-"last_ma": 48.07
-}
-],
-"age": {
-"first_ma": 56,
-"last_ma": 48.07,
-"early": "Ypresian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Wutu",
-"country": "China",
-"interval": "Early Eocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Pseudictopidae",
-"family": "Pseudictopidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "Y. Tong and J. Wang. 2006. Fossil Mammals from the Early Eocene Wutu Formation of Shandong Province. Palaeontologica Sinica, New Series C 192(28):1-195",
-"wikipedia": null,
-"citations": [],
-"papers": [],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Suyinia.jpg"
-},
-"silhouette": {
-"matched": "Anagalida",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
-"literature",
 "images"
 ]
 },
@@ -18436,7 +16945,26 @@
 "doi": ""
 }
 ],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 1925,
+"authors": "William Diller Matthew, Walter Granger, Central Asiatic Expe",
+"title": "New mammals from the Irdin Manha Eocene of Mongolia",
+"doi": null,
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1876,
+"authors": "",
+"title": "Prof. Flower's Hunterian Lectures on the Relation of Extinct to Existing Mammalia 1",
+"doi": "10.1038/013513b0",
+"oa": false,
+"in_title": false
+}
+],
 "images": {
 "candidates": 14,
 "suggested": [
@@ -18902,7 +17430,18 @@
 "pbdb_reference": "L. M. Van Valen. 1978. The beginning of the Age of Mammals. Evolutionary Theory 4:45-80",
 "wikipedia": null,
 "citations": [],
-"papers": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Sarah L. Shelley",
+"title": "Rise of placental mammals: the anatomy, palaeobiology and phylogeny of Periptychus and the Periptychidae",
+"doi": null,
+"oa": false,
+"in_title": false,
+"abstract": "The diversification of eutherian mammals following the end-Cretaceous mass extinction was a critical period in evolutionary history. The Palaeocene is marked by the proliferation of archaic mammals which exhibit a mosaic of primitive and derived anatomies and whose phylogenetic affinities with extant mammals remain contentious. Consequently, macroevolutionary studies assessing the timing and recovery of eutherian mammals following the end-Cretaceous mass extinction are inhibited by our relatively poor knowledge of the mammals which thrived during the Palaeocene. One group of Palaeocene mammals in particular, the ‘Condylarthra’ have proven especially enigmatic and, as historically conceived, "
+}
+],
 "images": {
 "candidates": 5,
 "suggested": [],
@@ -18913,7 +17452,6 @@
 "distribution": null,
 "gaps": [
 "wikipedia",
-"literature",
 "images",
 "silhouette"
 ]
@@ -19967,84 +18505,6 @@
 "images"
 ]
 },
-"Wanogale": {
-"name": "Wanogale",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "Xu 1976",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Wanogale hodungensis",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Wanogale hodungensis",
-"authority": "Xu 1976",
-"first_ma": 66,
-"last_ma": 61.66
-}
-],
-"age": {
-"first_ma": 66,
-"last_ma": 61.66,
-"early": "Danian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Wanghudun",
-"country": "China",
-"interval": "Early Paleocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "Q. Xu. 1976. New Materials of Anagalidae from the Palaeocene of Anhui (B). Vertebrata PalAsiatica 14(3):242-251",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2018,
-"authors": "López-Torres S, Fostowicz-Frelik Ł.",
-"title": "A new Eocene anagalid (Mammalia: Euarchontoglires) from Mongolia and its implications for the group's phylogeny and dispersal.",
-"doi": "10.1038/s41598-018-32086-x",
-"oa": true,
-"in_title": false,
-"abstract": "Anagalidae are extinct primitive Euarchontoglires from Asia, regarded as relatively closely related to basal Glires. So far, the group has been reported only from China and stratigraphically spans from the early Paleocene to the latest Eocene/earliest Oligocene. Anagalids are characterized by a relatively full dental formula featuring slightly enlarged semi-procumbent incisors, prominent canines, and tall cheek teeth with usually heavily worn crowns, indicative of an abrasive diet. Here we report a new genus and species from the late Eocene Ergilin Dzo Formation in southern Mongolia. The first non-Chinese anagalid is also the northernmost record of the family. Zofiagale ergilinensis gen. and"
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Wanogale.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
-"images"
-]
-},
 "Wyolestes": {
 "name": "Wyolestes",
 "extant": false,
@@ -20222,8 +18682,7 @@
 "name": "Yuodon",
 "extant": false,
 "sources": [
-"pbdb",
-"gbif"
+"pbdb"
 ],
 "conflicts": [],
 "has_entry": false,
@@ -20283,84 +18742,6 @@
 "gaps": [
 "wikipedia",
 "literature",
-"images"
-]
-},
-"Zofiagale": {
-"name": "Zofiagale",
-"extant": false,
-"sources": [
-"pbdb",
-"gbif"
-],
-"conflicts": [],
-"has_entry": false,
-"authority": {
-"value": "López-Torres and Fostowicz-Frelik 2018",
-"source": "PBDB"
-},
-"type_species": {
-"value": "Zofiagale ergilinensis",
-"source": "the only valid species"
-},
-"species": [
-{
-"name": "Zofiagale ergilinensis",
-"authority": "López-Torres and Fostowicz-Frelik 2018",
-"first_ma": 37.71,
-"last_ma": 33.9
-}
-],
-"age": {
-"first_ma": 37.71,
-"last_ma": 33.9,
-"early": "Priabonian",
-"late": "",
-"source": "PBDB",
-"occurrences": 1
-},
-"formations": [
-{
-"formation": "Ergilin Dzo",
-"country": "Mongolia",
-"interval": "Late Eocene",
-"n": 1
-}
-],
-"placement": {
-"pbdb_parent": "Anagalidae",
-"family": "Anagalidae",
-"order": "Anagalida",
-"wikipedia_parent": ""
-},
-"pbdb_reference": "S. López-Torres and Ł. Fostowicz-Frelik. 2018. A new Eocene anagalid (Mammalia: Euarchontoglires) from Mongolia and its implications for the group’s phylogeny and dispersal. Scientific Reports 8:13955:1-9",
-"wikipedia": null,
-"citations": [],
-"papers": [
-{
-"n": 1,
-"year": 2018,
-"authors": "López-Torres S, Fostowicz-Frelik Ł.",
-"title": "A new Eocene anagalid (Mammalia: Euarchontoglires) from Mongolia and its implications for the group's phylogeny and dispersal.",
-"doi": "10.1038/s41598-018-32086-x",
-"oa": true,
-"in_title": false,
-"abstract": "Anagalidae are extinct primitive Euarchontoglires from Asia, regarded as relatively closely related to basal Glires. So far, the group has been reported only from China and stratigraphically spans from the early Paleocene to the latest Eocene/earliest Oligocene. Anagalids are characterized by a relatively full dental formula featuring slightly enlarged semi-procumbent incisors, prominent canines, and tall cheek teeth with usually heavily worn crowns, indicative of an abrasive diet. Here we report a new genus and species from the late Eocene Ergilin Dzo Formation in southern Mongolia. The first non-Chinese anagalid is also the northernmost record of the family. Zofiagale ergilinensis gen. and"
-}
-],
-"images": {
-"candidates": 0,
-"suggested": [],
-"oa_figures": 0,
-"sheet": "sheets/placentalia1: Zofiagale.jpg"
-},
-"silhouette": {
-"matched": "Anagalidae",
-"genus_level": false
-},
-"distribution": null,
-"gaps": [
-"wikipedia",
 "images"
 ]
 }

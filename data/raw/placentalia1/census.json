@@ -15,17 +15,14 @@
   "Dinocerata",
   "Uintatheriidae",
   "Prodinoceratidae",
-  "Gobiatheriidae",
-  "Anagalidae",
-  "Pseudictopidae",
-  "Mixodectidae"
+  "Gobiatheriidae"
  ],
  "exclude": [],
- "pbdb_base": "Arctocyonidae,Mesonychia,Triisodontidae,Periptychidae,Hyopsodontidae,Mioclaenidae,Apheliscidae,Louisinidae,Pleuraspidotheriidae,Dinocerata,Anagalidae,Pseudictopidae,Mixodectidae",
- "date": "2026-12-20",
+ "pbdb_base": "Arctocyonidae,Mesonychia,Triisodontidae,Periptychidae,Hyopsodontidae,Mioclaenidae,Apheliscidae,Louisinidae,Pleuraspidotheriidae,Dinocerata",
+ "date": "2026-12-21",
  "since": 2023,
  "wikipedia_config": {
-  "pbdb": "Arctocyonidae,Mesonychia,Triisodontidae,Periptychidae,Hyopsodontidae,Mioclaenidae,Apheliscidae,Louisinidae,Pleuraspidotheriidae,Dinocerata,Anagalidae,Pseudictopidae,Mixodectidae",
+  "pbdb": "Arctocyonidae,Mesonychia,Triisodontidae,Periptychidae,Hyopsodontidae,Mioclaenidae,Apheliscidae,Louisinidae,Pleuraspidotheriidae,Dinocerata",
   "wikipedia": {
    "categories": [
     "Condylarths",
@@ -36,9 +33,6 @@
     "Dinocerata",
     "Uintatheriidae",
     "Dinoceratans",
-    "Anagalida",
-    "Anagalidae",
-    "Mixodectidae",
     "Arctocyonidae",
     "Periptychidae",
     "Hyopsodontidae",
@@ -66,10 +60,7 @@
     "Uintatherium",
     "Eobasileus",
     "Gobiatherium",
-    "Prodinoceras",
-    "Anagale",
-    "Pseudictops",
-    "Mixodectes"
+    "Prodinoceras"
    ]
   },
   "literature": [
@@ -84,9 +75,7 @@
    "apheliscid",
    "louisinid",
    "dinoceratan",
-   "uintathere",
-   "anagalid",
-   "mixodectid"
+   "uintathere"
   ],
   "source": "data/census/sources.yaml"
  },
@@ -95,9 +84,6 @@
   "Category:Mesonychidae",
   "Category:Dinocerata",
   "Category:Uintatheriidae",
-  "Category:Anagalida",
-  "Category:Anagalidae",
-  "Category:Mixodectidae",
   "Category:Arctocyonidae",
   "Category:Triisodontidae"
  ],
@@ -106,7 +92,6 @@
   "Dinocerata"
  ],
  "col_bases": [
-  "Anagalidae",
   "Apheliscidae",
   "Arctocyonidae",
   "Hapalodectidae",
@@ -114,11 +99,9 @@
   "Louisinidae",
   "Mesonychidae",
   "Mioclaenidae",
-  "Mixodectidae",
   "Periptychidae",
   "Pleuraspidotheriidae",
   "Prodinoceratidae",
-  "Pseudictopidae",
   "Triisodontidae",
   "Uintatheriidae"
  ],
@@ -135,19 +118,6 @@
    "family": "Apheliscidae",
    "order": "Macroscelidea",
    "wikipedia": "Aletodon"
-  },
-  "Allictops": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Pseudictopidae",
-   "order": "Anagalida",
-   "wikipedia": null
   },
   "Alticonus": {
    "sources": [
@@ -186,42 +156,6 @@
    "order": "Procreodi",
    "wikipedia": "Anacodon"
   },
-  "Anagale": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
-  "Anagalopsis": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
-  "Anaptogale": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
   "Andinodus": {
    "sources": [
     "pbdb",
@@ -232,18 +166,6 @@
    "has_entry": false,
    "family": "Hyopsodontidae",
    "order": "Condylarthra",
-   "wikipedia": null
-  },
-  "Anictops": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Pseudictopidae",
-   "order": "Anagalida",
    "wikipedia": null
   },
   "Anisonchanus": {
@@ -456,31 +378,6 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Carsioptychus"
   },
-  "Cartictops": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Pseudictopidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
-  "Chianshania": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
   "Choeroclaenus": {
    "sources": [
     "pbdb",
@@ -590,18 +487,6 @@
    "order": "Procreodi",
    "wikipedia": null
   },
-  "Diacronus": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
   "Dipavali": {
    "sources": [
     "pbdb",
@@ -650,18 +535,6 @@
    "has_entry": false,
    "family": "Apheliscidae",
    "order": "Macroscelidea",
-   "wikipedia": null
-  },
-  "Dracontolestes": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Mixodectidae",
-   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
   "Ectoconus": {
@@ -715,18 +588,6 @@
    "order": "Acreodi",
    "wikipedia": "Eoconodon"
   },
-  "Eosigale": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
   "Escatepos": {
    "sources": [
     "pbdb",
@@ -736,17 +597,6 @@
    "conflicts": [],
    "has_entry": false,
    "family": "Periptychidae",
-   "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
-  "Eudaemonema": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Mixodectidae",
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
@@ -824,18 +674,6 @@
    "family": "Mesonychidae",
    "order": "Acreodi",
    "wikipedia": "Guilestes"
-  },
-  "Haltictops": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Pseudictopidae",
-   "order": "Anagalida",
-   "wikipedia": null
   },
   "Hapalodectes": {
    "sources": [
@@ -973,30 +811,6 @@
    "order": "Acreodi",
    "wikipedia": "Honanodon"
   },
-  "Hsiuannania": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
-  "Huaiyangale": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
   "Hukoutherium": {
    "sources": [
     "pbdb",
@@ -1048,17 +862,6 @@
    "family": "Hyopsodontidae",
    "order": "Condylarthra",
    "wikipedia": "Hyopsodus"
-  },
-  "Interogale": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
   },
   "Jiangxia": {
    "sources": [
@@ -1120,18 +923,6 @@
    "has_entry": false,
    "family": "Hyopsodontidae",
    "order": "Condylarthra",
-   "wikipedia": null
-  },
-  "Linnania": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
    "wikipedia": null
   },
   "Litaletes": {
@@ -1334,18 +1125,6 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Mixodectes": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Mixodectidae",
-   "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
   "Molinodus": {
    "sources": [
     "pbdb",
@@ -1542,18 +1321,6 @@
    "order": "Condylarthra",
    "wikipedia": null
   },
-  "Paranictops": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Pseudictopidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
   "Parapheliscus": {
    "sources": [
     "pbdb"
@@ -1715,19 +1482,6 @@
    "order": "Condylarthra",
    "wikipedia": null
   },
-  "Prosinopa": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [
-    "GBIF: doubtful"
-   ],
-   "has_entry": false,
-   "family": "Mixodectidae",
-   "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
   "Protoselene": {
    "sources": [
     "pbdb",
@@ -1752,18 +1506,6 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
-  "Pseudictops": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
   "Pucanodus": {
    "sources": [
     "pbdb",
@@ -1774,18 +1516,6 @@
    "has_entry": false,
    "family": "Hyopsodontidae",
    "order": "Condylarthra",
-   "wikipedia": null
-  },
-  "Qipania": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
    "wikipedia": null
   },
   "Shimenotherium": {
@@ -1848,30 +1578,6 @@
    "family": "Triisodontidae",
    "order": "Acreodi",
    "wikipedia": "Stelocyon"
-  },
-  "Stenanagale": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
-  "Suyinia": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Pseudictopidae",
-   "order": "Anagalida",
-   "wikipedia": null
   },
   "Synoplotherium": {
    "sources": [
@@ -2032,18 +1738,6 @@
    "order": "Macroscelidea",
    "wikipedia": null
   },
-  "Wanogale": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
-   "wikipedia": null
-  },
   "Wyolestes": {
    "sources": [
     "pbdb"
@@ -2070,26 +1764,13 @@
   },
   "Yuodon": {
    "sources": [
-    "pbdb",
-    "gbif"
+    "pbdb"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Hyopsodontidae",
    "order": "Condylarthra",
-   "wikipedia": null
-  },
-  "Zofiagale": {
-   "sources": [
-    "pbdb",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Anagalidae",
-   "order": "Anagalida",
    "wikipedia": null
   }
  },
@@ -2119,7 +1800,6 @@
   "Houyanotherium": "PBDB: subjective synonym of Prodinoceras; GBIF: doubtful",
   "Hyoenodictis": "PBDB: subjective synonym of Dissacus",
   "Hypsodus": "GBIF: doubtful",
-  "Indrodon": "PBDB: subjective synonym of Mixodectes; GBIF: synonym of Mixodectes Cope, 1883",
   "Jepsenia": "PBDB: subjective synonym of Promioclaenus",
   "Jiaoluotherium": "PBDB: subjective synonym of Prodinoceras; GBIF: doubtful",
   "Landenoden": "GBIF: synonym of Landenodon Quinet, 1966",
@@ -2133,7 +1813,6 @@
   "Neoclaenodon": "PBDB: subjective synonym of Claenodon; GBIF: synonym of Claenodon Scott, 1892",
   "Notodissacus": "GBIF: synonym of Yantanglestes Ideker & Yan, 1980",
   "Octotomus": "PBDB: subjective synonym of Uintatherium",
-  "Olbodotes": "PBDB: subjective synonym of Mixodectes; GBIF: synonym of Mixodectes Cope, 1883",
   "Orthaspitherium": "GBIF: synonym of Orthaspidotherium Lemoine, 1885",
   "Pachyoena": "GBIF: synonym of Pachyaena Cope, 1874",
   "Paradoxodonta": "PBDB: subjective synonym of Loxolophus",
@@ -2176,7 +1855,6 @@
   "Khamsaconus": "afrotheria",
   "Lamegoia": "perissodactyla",
   "Meniscotherium": "perissodactyla",
-  "Mingotherium": "eutheria1",
   "Paschatherium": "perissodactyla",
   "Paulogervaisia": "perissodactyla",
   "Protolipterna": "sanu",

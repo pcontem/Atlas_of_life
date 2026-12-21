@@ -66,7 +66,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 443 | 11237 |
 | Partial entries to complete | 31 | 575 |
 | Images | 45 | 6267 |
-| Scope checks | 19 | 199 |
+| Scope checks | 19 | 200 |
 
 ### 1. Genera to write
 
@@ -1170,8 +1170,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
-- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (33)
-  Alilepus, Anatolomys, Aztlanolagus, Baranomys, Carolodarwinia, Dawsonicyon, Desmatolagus, Eionaletherium, Gobiocylindrodon, Gomphos, Huayqueriana, Hyaenodictis, Hypolagus, Kharmerungulatum, Lamugaulus, Lazibemys, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Otronia, Proacrodon, Protozetamys, Serengetilagus, Shamolagus, Shecenia, Stephanomys, Talquinodus, Tonomochota, Uruguayodon, Veratalpa, Wushanomys
+- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (34)
+  Alilepus, Anatolomys, Anictops, Aztlanolagus, Baranomys, Carolodarwinia, Dawsonicyon, Desmatolagus, Eionaletherium, Gobiocylindrodon, Gomphos, Huayqueriana, Hyaenodictis, Hypolagus, Kharmerungulatum, Lamugaulus, Lazibemys, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Otronia, Proacrodon, Protozetamys, Serengetilagus, Shamolagus, Shecenia, Stephanomys, Talquinodus, Tonomochota, Uruguayodon, Veratalpa, Wushanomys
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
 
@@ -1278,6 +1278,7 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Strebla | `chiroptera` | other group | Picked up from a bat category of English Wikipedia: a genus of bat flies (Streblidae), not a bat. |
 | Entopolypoides | `euarchonta` | not an animal genus | An apicomplexan parasite genus. |
 | Allobosca | `euarchonta` | other volume | A louse-fly genus (Hippoboscidae) that parasitises lemurs, not a primate. |
+| Dracontolestes | `euarchonta` | other volume | A mixodectid (Mixodectidae), not a primate; mixodectids are euarchontans (Mixodectidae revision); for a later merge into the Euarchonta volume. |
 | Oesophagostomum | `euarchonta` | other volume | A nematode genus, parasite of primates. |
 | Pedicinus | `euarchonta` | other volume | A sucking-louse genus, parasite of primates. |
 | Angwantibo | `euarchonta` | vernacular name | Vernacular name (Arctocebus). |
