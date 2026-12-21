@@ -7,21 +7,21 @@
 "census_date": "2026-12-21",
 "built": "2026-12-21",
 "counts": {
-"valid": 333,
-"extinct": 186,
-"living": 147,
+"valid": 343,
+"extinct": 195,
+"living": 148,
 "with_entry": 0,
 "gaps": {
-"authority": 8,
-"type_species": 191,
-"species": 56,
-"age": 27,
-"formations": 32,
-"wikipedia": 215,
-"literature": 114,
-"images": 213,
-"silhouette": 3,
-"distribution": 5
+"authority": 15,
+"type_species": 200,
+"species": 64,
+"age": 35,
+"formations": 39,
+"wikipedia": 224,
+"literature": 121,
+"images": 223,
+"silhouette": 8,
+"distribution": 6
 }
 },
 "rule": "Every genus here is written, whatever its gaps: a gap becomes a pending item of the entry (owner, 2026-12-02).",
@@ -2677,6 +2677,49 @@
 "wikipedia",
 "literature",
 "images"
+]
+},
+"Altaiomys": {
+"name": "Altaiomys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia4: Altaiomys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Alticola": {
@@ -6883,6 +6926,49 @@
 "wikipedia"
 ]
 },
+"Borsodia": {
+"name": "Borsodia",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia4: Borsodia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Bramus": {
 "name": "Bramus",
 "extant": false,
@@ -10770,6 +10856,49 @@
 "images"
 ]
 },
+"Cosomys": {
+"name": "Cosomys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia4: Cosomys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Craseomys": {
 "name": "Craseomys",
 "extant": false,
@@ -13142,6 +13271,342 @@
 },
 "gaps": [
 "wikipedia"
+]
+},
+"Democricetodon": {
+"name": "Democricetodon",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"PBDB: subjective synonym of Copemys"
+],
+"has_entry": false,
+"authority": {
+"value": "Fahlbusch 1964",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Democricetodon affinis",
+"authority": "Schaub 1925",
+"first_ma": 15.98,
+"last_ma": 7.246
+},
+{
+"name": "Democricetodon brevis",
+"authority": "(Schaub 1925)",
+"first_ma": 23.04,
+"last_ma": 2.58
+},
+{
+"name": "Democricetodon crassus",
+"authority": "Freudenthal 1967",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Democricetodon fejfari",
+"authority": "Lindsay 2017",
+"first_ma": 11.63,
+"last_ma": 5.333
+},
+{
+"name": "Democricetodon franconicus",
+"authority": "Fahlbusch 1966",
+"first_ma": 20.45,
+"last_ma": 13.82
+},
+{
+"name": "Democricetodon freisingensis",
+"authority": "(Fahlbusch 1964)",
+"first_ma": 23.04,
+"last_ma": 5.333
+},
+{
+"name": "Democricetodon gaillardi",
+"authority": "Schaub 1925",
+"first_ma": 23.04,
+"last_ma": 5.333
+},
+{
+"name": "Democricetodon haltmari",
+"authority": "Joniak et al. 2017",
+"first_ma": 23.04,
+"last_ma": 15.98
+},
+{
+"name": "Democricetodon hispanicus",
+"authority": "Freudenthal 1967",
+"first_ma": 23.04,
+"last_ma": 5.333
+},
+{
+"name": "Democricetodon kaonou",
+"authority": "Mein and Ginsburg 1997",
+"first_ma": 20.45,
+"last_ma": 13.82
+},
+{
+"name": "Democricetodon khani",
+"authority": "de Bruijn et al. 1981",
+"first_ma": 23.04,
+"last_ma": 11.63
+},
+{
+"name": "Democricetodon minor",
+"authority": "(Lartet 1851)",
+"first_ma": 23.04,
+"last_ma": 5.333
+},
+{
+"name": "Democricetodon mutilus",
+"authority": "(Fahlbusch 1964)",
+"first_ma": 23.04,
+"last_ma": 5.333
+},
+{
+"name": "Democricetodon romieviensis",
+"authority": "Freudenthal 1963",
+"first_ma": 20.45,
+"last_ma": 13.82
+},
+{
+"name": "Democricetodon similis",
+"authority": "Fahlbusch 1964",
+"first_ma": 23.04,
+"last_ma": 2.58
+},
+{
+"name": "Democricetodon sulcatus",
+"authority": "Freudenthal 1967",
+"first_ma": 12.75,
+"last_ma": 7.246
+},
+{
+"name": "Democricetodon vindoboniensis",
+"authority": "Schaub and Zapfe 1953",
+"first_ma": 13.82,
+"last_ma": 11.63
+}
+],
+"age": {
+"first_ma": 27.3,
+"last_ma": 1.4,
+"early": "Chattian",
+"late": "Calabrian",
+"source": "PBDB",
+"occurrences": 428
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Germany",
+"interval": "Miocene–Pliocene",
+"n": 52
+},
+{
+"formation": "Unnamed unit",
+"country": "Switzerland",
+"interval": "MN 4–MN 7 + 8",
+"n": 31
+},
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Miocene",
+"n": 24
+},
+{
+"formation": "Upper Freshwater Molasse",
+"country": "Germany",
+"interval": "Burdigalian–Tortonian",
+"n": 10
+},
+{
+"formation": "Unnamed unit",
+"country": "Spain",
+"interval": "Miocene",
+"n": 9
+},
+{
+"formation": "Unnamed unit",
+"country": "Serbia",
+"interval": "Burdigalian",
+"n": 5
+},
+{
+"formation": "Unnamed unit",
+"country": "Greece",
+"interval": "Burdigalian",
+"n": 5
+},
+{
+"formation": "Vihowa",
+"country": "Pakistan",
+"interval": "Burdigalian–Serravallian",
+"n": 3
+},
+{
+"formation": "Châteauredon",
+"country": "France",
+"interval": "Burdigalian–Langhian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Poland",
+"interval": "Langhian–Serravallian",
+"n": 2
+},
+{
+"formation": "Xiacaowan",
+"country": "China",
+"interval": "Burdigalian",
+"n": 2
+},
+{
+"formation": "Brackwater Molasse",
+"country": "Germany",
+"interval": "Burdigalian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "Romania",
+"interval": "MN 6–MN 7 + 8",
+"n": 2
+},
+{
+"formation": "Detritic-Carbonated Unit of Subirats",
+"country": "Spain",
+"interval": "Langhian",
+"n": 2
+},
+{
+"formation": "Unnamed unit",
+"country": "China",
+"interval": "Early Miocene–Middle Miocene",
+"n": 1
+},
+{
+"formation": "Ville",
+"country": "Germany",
+"interval": "MN 5",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Russia",
+"interval": "MN 6",
+"n": 1
+},
+{
+"formation": "Studienka",
+"country": "Slovakia",
+"interval": "Serravallian",
+"n": 1
+},
+{
+"formation": "Antonios",
+"country": "Greece",
+"interval": "MN 4–MN 5",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Thailand",
+"interval": "Burdigalian–Langhian",
+"n": 1
+},
+{
+"formation": "Chitarwata",
+"country": "Pakistan",
+"interval": "Early Miocene",
+"n": 1
+},
+{
+"formation": "Keramaria",
+"country": "Greece",
+"interval": "Middle Miocene",
+"n": 1
+},
+{
+"formation": "Tudela",
+"country": "Spain",
+"interval": "Aquitanian–Burdigalian",
+"n": 1
+},
+{
+"formation": "Unnamed unit",
+"country": "Turkey",
+"interval": "Early Miocene",
+"n": 1
+},
+{
+"formation": "Siwalik",
+"country": "India",
+"interval": "Late Miocene",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Neotominae",
+"family": "Cricetidae",
+"order": "Rodentia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "V. Fahlbusch. 1964. Die Cricetiden (Mamm.) der Oberen Süßwasser-Molasse Bayerns (Cricetids of the Upper Freshwater Molasse of Bavaria). Bayerische Akademie der Wissenschaften; mathematisch-naturwissenschaftliche Klasse; Abhandlungen, neue Folge 118:1-136",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Patnaik R, Srivastava S, Sharma KM, Hossain A, Jukar AM, Cho",
+"title": "The Piram Island fossil mammals revisited: Implications for age and palaeoecology.",
+"doi": "10.1002/ar.70346",
+"oa": false,
+"in_title": false,
+"abstract": "Piram (Perim) Island of Kathiawar (Gujarat) is well known for its preserved wealth of fossil vertebrates since the early 18th century. Broadly, these vertebrates have been considered to be equivalent to the Dhok Pathan stage of the Middle Siwaliks (~9.8-3.5 Ma). Based on earlier finds and recent field work, we describe additional fossil mammals, including the first report of a rodent from these sediments. Also, we discuss the biostratigraphy and palaeoecology of Piram in the light of the latest available Siwalik mammalian biochronology and stable carbon and oxygen isotope analyses. We can now place these highly fossiliferous sediments at ~8.7 Ma based on the first occurrence (FO) of the hipp"
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Bilgin M, Mayda S, Cailleux F, Göktaş F, Joniak P.",
+"title": "Early Miocene small mammals from Harta 2 (western Anatolia) and their implications for systematics and biostratigraphy",
+"doi": "10.21203/rs.3.rs-10551190/v1",
+"oa": false,
+"in_title": false,
+"abstract": "Abstract    The new Early Miocene small mammal locality of Harta 2 provides important data for the systematics and biochronology of western Anatolia. The assemblage yielded rodents, eulipotyphlans and a chiropteran, however no lagomorph remains were recovered. Rodents dominate the fauna and are represented by murids  Eumyarion aegeaniensis, Eumyarion intercentralis  and  Democricetodon doukasi  , the glirid  Vasseuromys duplex  and the sciurid  Palaeosciurus feignouxi  . The insectivore component consists of  Galerix uenayae  ,  Theratiskos  sp. and  Oligosorex reumeri  , whereas the bat material is referred to  Hanakia  cf.  agadjaniani. Eumyarion aegeaniensis  is the most abundant species "
+},
+{
+"n": 3,
+"year": 2013,
+"authors": "Li Q, Wang X, Xie G, Yin A.",
+"title": "Oligocene-miocene mammalian fossils from Hongyazi Basin and its bearing on tectonics of Danghe Nanshan in northern Tibetan plateau.",
+"doi": "10.1371/journal.pone.0082816",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia4: Democricetodon.jpg"
+},
+"silhouette": {
+"matched": "Cricetidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia",
+"images"
 ]
 },
 "Deperetomys": {
@@ -24035,6 +24500,53 @@
 "wikipedia"
 ]
 },
+"Manchenomys": {
+"name": "Manchenomys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Cricetidae",
+"order": "Rodentia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia4: Manchenomys.jpg"
+},
+"silhouette": {
+"matched": "Cricetidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Megacricetodon": {
 "name": "Megacricetodon",
 "extant": false,
@@ -26962,6 +27474,63 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Mictomicrotus": {
+"name": "Mictomicrotus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Liu Sun Zeng & Zhao 2007)<ref name=LSZZ>{{cite journal |last1=Liu |first1=S. |first2=Z. |last2=Sun |first3=Z. |last3=Zeng |first4=E. |last4=Zhao |year=2007 |title=A new vole (Cricetidae: Arvicolinae: Proedromys) from the Liangshan Mountains of Sichuan Province China |journal=Journal of Mammalogy |volume=88 |issue=5 |pages=1170–1178 |doi=10.1644/06-MAMM-A-141R2.1|s2cid=59409584 |doi-access=free }}</ref>",
+"source": "Wikipedia taxobox, revision 1383612393"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Liangshan vole",
+"revid": 1383612393,
+"lead": "The Liangshan vole (Mictomicrotus liangshanensis) is a species of rodent in the family Cricetidae. It used to be placed in Proedromys, but has been moved to Mictomicrotus, where it is the sole member of its genus. It is found only in mountainous parts of central China. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Liu",
+"year": "2007",
+"title": "A new vole (Cricetidae: Arvicolinae: Proedromys) from the Liangshan Mountains of Sichuan Province, China",
+"doi": "10.1644/06-MAMM-A-141R2.1"
+}
+],
+"papers": [],
+"images": {
+"candidates": 8,
+"suggested": [],
+"oa_figures": 1,
+"sheet": "sheets/rodentia4: Mictomicrotus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"images",
+"silhouette"
 ]
 },
 "Mictomys": {
@@ -32139,6 +32708,63 @@
 "images"
 ]
 },
+"Nothocricetulus": {
+"name": "Nothocricetulus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Cricetidae",
+"order": "Rodentia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Bujalska B, Golubiński M, Popović D, Berto C, Conard NJ, Lem",
+"title": "Biogeographic history of the Late Pleistocene and Holocene European small hamsters (subfamily Cricetinae).",
+"doi": "10.1038/s41598-025-34298-4",
+"oa": true,
+"in_title": false,
+"abstract": "The prevailing paleobiogeographic hypothesis suggests that many steppe and tundra-steppe taxa currently found in Central Asia expanded into Europe during Pleistocene glacial periods, when open habitats dominated. However, previous studies have shown that one such species, the European narrow-headed vole (Stenocranius anglicus), diverged from its Asiatic counterparts over 200 thousand years ago, implying its prolonged isolation and survival in European refugia through the Eemian interglacial period. To test whether this was an exception or part of a broader pattern, we analysed the mitochondrial genomes from 33 Late Pleistocene and Holocene small hamster (Cricetinae) remains from Central and "
+}
+],
+"images": {
+"candidates": 8,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia4: Nothocricetulus.jpg"
+},
+"silhouette": {
+"matched": "Cricetidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Notiomys": {
 "name": "Notiomys",
 "extant": true,
@@ -32844,6 +33470,63 @@
 "introduced": []
 },
 "gaps": []
+},
+"Ogmodontomys": {
+"name": "Ogmodontomys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": {
+"value": "Ogmodontomys pipecreekensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Ogmodontomys pipecreekensis",
+"authority": "Martin et al. 2002",
+"first_ma": 9.4,
+"last_ma": 1.4
+}
+],
+"age": null,
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "United States",
+"interval": "Late Hemphillian–Blancan",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia4: Ogmodontomys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"age",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
 },
 "Oligoryzomys": {
 "name": "Oligoryzomys",
@@ -36274,6 +36957,62 @@
 "images"
 ]
 },
+"Paraphenacomys": {
+"name": "Paraphenacomys",
+"extant": true,
+"sources": [
+"owner"
+],
+"conflicts": [
+"PBDB: subjective synonym of Phenacomys (Arborimus)",
+"GBIF: synonym of Arborimus Taylor, 1915"
+],
+"has_entry": false,
+"authority": {
+"value": "Repenning and Grady 1988",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 2.58,
+"last_ma": 0.0,
+"early": "Gelasian",
+"late": "Holocene",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "Phenacomys",
+"family": "Cricetidae",
+"order": "Rodentia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. E. Wilson and D. M. Reeder. 2005. Mammal species of the world : a taxonomic and geographic reference",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia4: Paraphenacomys.jpg"
+},
+"silhouette": {
+"matched": "Cricetidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"wikipedia",
+"literature",
+"images",
+"distribution"
+]
+},
 "Paratarsomys": {
 "name": "Paratarsomys",
 "extant": false,
@@ -38457,6 +39196,53 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Pitymimomys": {
+"name": "Pitymimomys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Cricetidae",
+"order": "Rodentia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia4: Pitymimomys.jpg"
+},
+"silhouette": {
+"matched": "Cricetidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
 ]
 },
 "Plesiocricetodon": {

@@ -1,6 +1,6 @@
 ## Atlas census: rodentia4 — Cricetidae (2026-12-21)
 
-**333 valid genera** (186 extinct, 147 living; 0 already have an entry), 4 doubtful, 196 rejected, 3 left to other volumes.
+**339 valid genera** (191 extinct, 148 living; 0 already have an entry), 8 doubtful, 191 rejected, 3 left to other volumes.
 
 - Sources: PBDB 303 valid + 0 invalid names; GBIF 401 names (186 accepted); Catalogue of Life 140 living genera; Wikipedia 142 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 127, Wikipedia 11, COL 0.
@@ -16,6 +16,7 @@
 - *Craseomys* (wikipedia): GBIF: synonym of Myodes Pallas, 1811
 - *Cricetinus* (pbdb): GBIF: synonym of Cricetulus Milne-Edwards, 1867
 - *Daptomys* (wikipedia): PBDB: subjective synonym of Neusticomys; GBIF: synonym of Neusticomys Anthony, 1921
+- *Democricetodon* (owner): PBDB: subjective synonym of Copemys
 - *Fiber* (pbdb): GBIF: synonym of Ondatra Link, 1795
 - *Ganocricetodon* (pbdb): GBIF: doubtful
 - *Germanomys* (pbdb): GBIF: doubtful
@@ -24,14 +25,18 @@
 - *Latocricetodon* (pbdb): GBIF: doubtful
 - *Laugaritiomys* (pbdb): GBIF: doubtful
 - *Leukaristomys* (pbdb): GBIF: doubtful
+- *Manchenomys* (owner): GBIF: doubtful
 - *Microcricetus* (pbdb): GBIF: doubtful
 - *Mictomys* (pbdb): GBIF: synonym of Synaptomys Baird, 1857
 - *Neodon* (wikipedia, col, gbif): PBDB: subjective synonym of Microtus
 - *Neondatra* (pbdb): GBIF: synonym of Ondatra Link, 1795
+- *Nothocricetulus* (owner): GBIF: doubtful
 - *Paracricetodon* (pbdb): GBIF: doubtful
+- *Paraphenacomys* (owner): PBDB: subjective synonym of Phenacomys (Arborimus); GBIF: synonym of Arborimus Taylor, 1915
 - *Paratarsomys* (pbdb): GBIF: doubtful
 - *Pedomys* (wikipedia): PBDB: subjective synonym of Microtus; GBIF: synonym of Microtus Schrank, 1798
 - *Phaiomys* (wikipedia): PBDB: subjective synonym of Microtus; GBIF: synonym of Neodon Hodgson, 1849
+- *Pitymimomys* (owner): GBIF: doubtful
 - *Plesiocricetodon* (pbdb): GBIF: doubtful
 - *Pliopotamys* (pbdb): GBIF: synonym of Ondatra Link, 1795
 - *Praesynaptomys* (pbdb): GBIF: synonym of Synaptomys Baird, 1857
@@ -46,10 +51,14 @@
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
+- *Antillomys* Brace, Turvey, Weksler, Hoogland & Barnes, 2015 (Cricetidae)
 - *Castoria*  (Cricetidae)
 - *Nemausia* Chaline & Laborier, 1981 (Cricetidae)
 - *Neototna*  (Cricetidae)
+- *Pennatomys* Turvey, Weksler, Morris & Nokkert, 2010 (Cricetidae)
 - *Rhidomys*  (Cricetidae)
+- *Rhinocerodon* Zazhigan, 2004 (Cricetidae)
+- *Tyrrhenicola* (Forsyth Major, 1905) (Cricetidae)
 
 ### Rejected
 
@@ -101,7 +110,6 @@
 | *Cseria* | PBDB: subjective synonym of Mimomys; GBIF: doubtful |
 | *Cudahyomys* | PBDB: subjective synonym of Reithrodontomys; GBIF: synonym of Reithrodontomys Giglioli, 1874 |
 | *Deilemys* | GBIF: synonym of Sigmodon Say & Ord, 1825 |
-| *Democricetodon* | PBDB: subjective synonym of Copemys |
 | *Digonodonta* | GBIF: synonym of Neotoma Say & Ord, 1825 |
 | *Dilomys* | GBIF: synonym of Sigmodon Say & Ord, 1825 |
 | *Eligmodon* | GBIF: synonym of Eligmodontia F.Cuvier, 1837 |
@@ -152,7 +160,6 @@
 | *Lypudaeus* | GBIF: synonym of Lemmus Link, 1795 |
 | *Macroakodon* | GBIF: doubtful |
 | *Macruroryzomys* | GBIF: synonym of Oryzomys Baird, 1857 |
-| *Manchenomys* | GBIF: doubtful |
 | *Maresomys* | GBIF: synonym of Auliscomys Osgood, 1915 |
 | *Mediocricetus* | GBIF: synonym of Mesocricetus Nehring, 1898 |
 | *Megasryzomys* | GBIF: synonym of Megaoryzomys Lenglet & Coppois, 1979 |
@@ -179,7 +186,6 @@
 | *Myxomes* | GBIF: synonym of Microtus Schrank, 1798 |
 | *Neoaschizomys* | GBIF: synonym of Myodes Pallas, 1811 |
 | *Neorheomys* | GBIF: synonym of Rheomys Thomas, 1906 |
-| *Nothocricetulus* | GBIF: doubtful; Wikipedia redirects to Grey dwarf hamster |
 | *Ochetodon* | GBIF: synonym of Reithrodontomys Giglioli, 1874 |
 | *Ochetomys* | GBIF: synonym of Arvicola Lacépède, 1799 |
 | *Odessamys* | GBIF: doubtful |
@@ -193,7 +199,6 @@
 | *Parahodomys* | GBIF: synonym of Neotoma Say & Ord, 1825 |
 | *Paramicrotoscoptes* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Paraneotoma* | GBIF: doubtful |
-| *Paraphenacomys* | PBDB: subjective synonym of Phenacomys (Arborimus); GBIF: synonym of Arborimus Taylor, 1915 |
 | *Parapitymys* | GBIF: synonym of Microtus Schrank, 1798 |
 | *Pararuscinomys* | PBDB: subjective synonym of Cricetodon |
 | *Parneotoma* | GBIF: synonym of Neotoma Say & Ord, 1825 |
@@ -202,7 +207,6 @@
 | *Phractomys* | GBIF: synonym of Lophiomys Milne-Edwards, 1867 |
 | *Phragmomys* | GBIF: synonym of Lophiomys Milne-Edwards, 1867 |
 | *Pinemys* | GBIF: synonym of Microtus Schrank, 1798 |
-| *Pitymimomys* | GBIF: doubtful |
 | *Pitymys* | PBDB: subjective synonym of Microtus; GBIF: synonym of Microtus Schrank, 1798 |
 | *Pityomys* | GBIF: synonym of Microtus Schrank, 1798 |
 | *Platycranius* | GBIF: synonym of Alticola Blanford, 1881 |
