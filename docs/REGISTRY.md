@@ -55,10 +55,10 @@ Content level: **full** = holotype, material and biology written from the source
 | Ferae II — pangolins and palaeanodonts, hyaenodonts, oxyaenids and pantolestids (`ferae2`) | 2026-12-18 | 166 | 0 | 0 | 166 | 0 | 19 | 89 | 48 | 0 |
 | Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (`glires1`) | 2026-12-21 | 122 | 0 | 0 | 122 | 0 | 8 | 99 | 4 | 0 |
 | Placentalia I — mesonychians, periptychids, dinoceratans and other archaic ungulates (`placentalia1`) | 2026-12-21 | 135 | 0 | 0 | 135 | 0 | 6 | 105 | 30 | 0 |
-| Rodentia I — squirrels, dormice, beavers, pocket gophers and anomalures (`rodentia1`) | 2026-12-21 | 388 | 0 | 0 | 388 | 0 | 27 | 283 | 8 | 0 |
+| Rodentia I — squirrels, dormice, beavers, pocket gophers and anomalures (`rodentia1`) | 2026-12-21 | 388 | 0 | 0 | 388 | 0 | 27 | 283 | 8 | 2 |
 | Rodentia II — gundis, porcupines, mole-rats, cavies, chinchillas and spiny rats (`rodentia2`) | 2026-12-21 | 420 | 0 | 0 | 420 | 0 | 33 | 341 | 10 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **14366** | **1497** | **575** | **12294** | **0** | **1276** | **7096** | **3491** | **11** |
+| **Total** | | **14366** | **1497** | **575** | **12294** | **0** | **1276** | **7096** | **3491** | **13** |
 
 ## NEXT
 
@@ -66,11 +66,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 4 | 11 |
+| Genera to write | 5 | 13 |
 | Thin drafts to rewrite | 484 | 12294 |
 | Partial entries to complete | 31 | 575 |
 | Images | 49 | 7096 |
-| Scope checks | 20 | 190 |
+| Scope checks | 19 | 179 |
 
 ### 1. Genera to write
 
@@ -84,6 +84,8 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
   Dormaalocyon
 - [ ] **`write-chiroptera-01`** — Write missing genera of Chiroptera — bats, from the Eocene stem bats to fruit bats, horseshoe bats, leaf-nosed, vesper and free-tailed bats (1)
   Baerus
+- [ ] **`write-rodentia1-01`** — Write missing genera of Rodentia I — squirrels, dormice, beavers, pocket gophers and anomalures (2)
+  Asiomys, Lophiparamys
 
 ### 2. Thin drafts to rewrite
 
@@ -1264,12 +1266,10 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
-- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (22)
-  Anatolomys, Baranomys, Carolodarwinia, Dawsonicyon, Eionaletherium, Gobiocylindrodon, Huayqueriana, Kharmerungulatum, Lazibemys, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Otronia, Proacrodon, Shecenia, Stephanomys, Talquinodus, Uruguayodon, Veratalpa, Wushanomys
+- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (13)
+  Carolodarwinia, Dawsonicyon, Eionaletherium, Huayqueriana, Kharmerungulatum, Maizotemnus, Megadolodus, Otronia, Proacrodon, Shecenia, Talquinodus, Uruguayodon, Veratalpa
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
-- [ ] **`scope-rodentia1-01`** — Check scope: harvested with Rodentia I — squirrels, dormice, beavers, pocket gophers and anomalures, family outside its clades (2)
-  Asiomys, Lophiparamys
 
 ## Left out on purpose
 
