@@ -330,6 +330,16 @@ formations:
   occurrences: 1
   ma: [0.129, 0.774]
   id: black-group-tunisia
+distribution:
+  summary: ''
+  countries: [AD, AT, BE, CH, DE, ES, FR, IL, IT, LU, NL, PT]
+  introduced: []
+  records: 25734
+  gbif_key: 2439682
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -441,6 +451,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Eliomys”. English Wikipedia, revision 1337884501.
   url: https://en.wikipedia.org/w/index.php?title=Eliomys&oldid=1337884501
+- kind: database
+  text: GBIF.org — occurrence records of Eliomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439682
 curation:
   status: draft
   origin: ai-draft

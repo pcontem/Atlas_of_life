@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AE, BD, IL, IN, LK, NP, OM, PK]
+  introduced: []
+  records: 12773
+  gbif_key: 2437242
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -140,6 +150,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Funambulus”. English Wikipedia, revision 1387319036.
   url: https://en.wikipedia.org/w/index.php?title=Funambulus&oldid=1387319036
+- kind: database
+  text: GBIF.org — occurrence records of Funambulus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437242
 curation:
   status: draft
   origin: ai-draft
