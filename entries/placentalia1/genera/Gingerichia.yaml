@@ -1,0 +1,95 @@
+name: Gingerichia
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB places Apheliscidae in Macroscelidea; the cited Hyopsodontidae revision (1388234749) treats
+  apheliscids as small "condylarths", sometimes a subgroup of the hyopsodontids. Incertae sedis within Eutheria.
+authority: Zack et al. 2005
+type_species: ''
+type_species_note: ''
+summary: Gingerichia is an extinct genus of Apheliscidae from the Selandian–Thanetian of Canada, United States with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 60.9
+  last_ma: 57.5
+  early_interval: Selandian
+  late_interval: Thanetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Gingerichia geoteretes
+  authority: Zack et al. 2005
+  first_ma: 60.9
+  last_ma: 57.5
+  interval: Selandian–Thanetian
+  reference: ''
+- name: Gingerichia hystrix
+  authority: Zack et al. 2005
+  first_ma: 60.9
+  last_ma: 57.5
+  interval: Selandian–Thanetian
+  reference: ''
+formations:
+- formation: Melville
+  group: ''
+  members: [lower]
+  country: United States
+  regions: [Montana]
+  interval: Tiffanian
+  occurrences: 2
+  ma: [57.5, 60.9]
+  id: melville-united-states
+- formation: Paskapoo
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Ti1
+  occurrences: 1
+  ma: [57.5, 60.9]
+  id: paskapoo-canada
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Montana]
+  interval: Tiffanian
+  occurrences: 1
+  ma: [57.5, 60.9]
+  id: unnamed-douglass-quarry-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409/vector.svg
+  png: https://images.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409/raster/512x311.png
+  page: https://www.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409
+  attribution: Kai Caspar
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhynchocyon petersi
+  matched: Macroscelidea
+  genus_level: false
+sources:
+- kind: original
+  text: S. P. Zack, T. A. Penkrot, D. W. Krause, and M. C. Maas. 2005. A new apheliscine "condylarth" mammal from
+    the late Paleocene of Montana and Alberta and the phylogeny of "hyopsodontids". Acta Palaeontologica Polonica
+    50(4):809-830
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gingerichia (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gingerichia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; type species; summary written from the data alone;
+    to be rewritten from the sources; holotype; material; biology; completeness.'
+  reviews: []

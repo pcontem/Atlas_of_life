@@ -1,0 +1,77 @@
+name: Olsenia
+rank: genus
+parent: mesonychidae
+incertae_sedis: false
+placement_note: ''
+authority: Matthew and Granger 1925
+type_species: Olsenia mira
+type_species_note: The only valid species.
+summary: Olsenia is an extinct genus of Mesonychidae from the Lutetian–Bartonian of China, Kyrgyzstan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 37.71
+  early_interval: Lutetian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Olsenia mira
+  authority: Matthew and Granger 1925
+  first_ma: 48.07
+  last_ma: 37.71
+  interval: Lutetian–Bartonian
+  reference: original description
+formations:
+- formation: Chonkurchak
+  group: ''
+  members: []
+  country: Kyrgyzstan
+  regions: []
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: chonkurchak-kyrgyzstan
+- formation: Shara Murum
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: shara-murum-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/49256739-2f65-483d-a3fa-e376c2ef8345/vector.svg
+  png: https://images.phylopic.org/images/49256739-2f65-483d-a3fa-e376c2ef8345/raster/512x256.png
+  page: https://www.phylopic.org/images/49256739-2f65-483d-a3fa-e376c2ef8345
+  attribution: Andrew Schwartz
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Dissacus
+  matched: Mesonychidae
+  genus_level: false
+sources:
+- kind: original
+  text: W. D. Matthew and W. Granger. 1925. New mammals from the Shara Murun Eocene of Mongolia. American Museum
+    Novitates 196:1-11
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Olsenia (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Olsenia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

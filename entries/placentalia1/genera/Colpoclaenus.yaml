@@ -1,0 +1,130 @@
+name: Colpoclaenus
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: 'PBDB family Arctocyonidae, which the cited Arctocyonidae revision (1389242656) treats as polyphyletic:
+  an artificial grouping of extinct ungulates or of unrelated placentals possibly near pangolins, pantodonts and
+  periptychids. Incertae sedis within Eutheria.'
+authority: Patterson and McGrew 1962
+type_species: ''
+type_species_note: ''
+summary: Colpoclaenus is an extinct genus of Arctocyonidae from the Danian–Thanetian of Canada, United States with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 63.4
+  last_ma: 57.5
+  early_interval: Danian
+  late_interval: Thanetian
+  pbdb_occurrences: 17
+  note: ''
+species:
+- name: Colpoclaenus keeferi
+  authority: Patterson and McGrew 1962
+  first_ma: 60.9
+  last_ma: 57.5
+  interval: Selandian–Thanetian
+  reference: ''
+- name: Colpoclaenus procyonoides
+  authority: (Matthew 1937)
+  first_ma: 63.4
+  last_ma: 57.5
+  interval: Danian–Thanetian
+  reference: ''
+formations:
+- formation: Paskapoo
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: To2–Tiffanian
+  occurrences: 6
+  ma: [57.5, 63.4]
+  id: paskapoo-canada
+- formation: Nacimiento
+  group: ''
+  members: [Ojo Encino]
+  country: United States
+  regions: [New Mexico]
+  interval: Torrejonian
+  occurrences: 3
+  ma: [60.9, 63.4]
+  id: nacimiento-united-states
+- formation: Fort Union
+  group: ''
+  members: [Shotgun, Tongue River]
+  country: United States
+  regions: [Montana, Wyoming]
+  interval: Tiffanian
+  occurrences: 3
+  ma: [57.5, 60.9]
+  id: fort-union-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Montana, Wyoming]
+  interval: Tiffanian
+  occurrences: 2
+  ma: [57.5, 60.9]
+  id: [unnamed-douglass-quarry-united-states, unnamed-saddle-united-states]
+- formation: Coalspur
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Torrejonian
+  occurrences: 1
+  ma: [60.9, 63.4]
+  id: coalspur-canada
+- formation: Ohio Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Ti3
+  occurrences: 1
+  ma: [57.5, 60.9]
+  id: ohio-creek-united-states
+- formation: Black Peaks
+  group: Tornillo
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Torrejonian
+  occurrences: 1
+  ma: [60.9, 63.4]
+  id: black-peaks-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/61e52048-57eb-45b9-92f3-b903044dee64/vector.svg
+  png: https://images.phylopic.org/images/61e52048-57eb-45b9-92f3-b903044dee64/raster/512x359.png
+  page: https://www.phylopic.org/images/61e52048-57eb-45b9-92f3-b903044dee64
+  attribution: Dmitry Bogdanov (modified by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Arctocyon
+  matched: Arctocyonidae
+  genus_level: false
+sources:
+- kind: original
+  text: B. Patterson and P. O. McGrew. 1962. A new arctocyonid from the Paleocene of Wyoming. Breviora 174
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Colpoclaenus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Colpoclaenus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): placement; type species; summary written from the data alone;
+    to be rewritten from the sources; holotype; material; biology; completeness.'
+  reviews: []
