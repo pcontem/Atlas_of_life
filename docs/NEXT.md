@@ -5,6 +5,35 @@
 
 
 
+# Rodentia III — early rodents, jerboas, birch mice, mole-rats and nesomyids (2026-12-21)
+
+Done: three census-only runs sized what was left of the rodents (stem rodents and small myomorph families 243 valid genera,
+Cricetidae 324, Muridae 215); atlas.yml runs 11–13 (PBDB `Rodentia` minus Muridae, Cricetidae and the clades of Rodentia I and II;
+GBIF and COL through the families; Wikipedia categories of `sources.yaml`; run 13 added Saccostomus, Spalax and Steatomys, which
+PBDB files under Muridae), 26 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-21_rodentia3.json), 224 genus drafts (48 living) from the data alone, placed by the cited
+revisions, else by PBDB family (docs/TREE_REVIEW.md). Seven of them rest only on a list in a cited revision (Breviforamen,
+Yakamys, Namaparamys, Dekamyarion, Siberosiphneus, Episiphneus, Pliosiphneus). The same census found 30 genera that belong to clades of
+the published volumes: 12 were written into Rodentia I (entoptychids, zegdoumyids, Nonanomalurus, Plioselevinia) and 18 into
+Rodentia II (African thryonomyoids, Dolosimus, Zorania, three Echinomyidae). Images, silhouettes and palaeo-positions come from
+media-fetch.yml; GBIF distribution from the harvest.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending); images were chosen automatically (maps, old
+  engravings and pictures named after other genera taken out) and are unreviewed: check them in the triage page.
+- Clades left out for lack of defining features in the cited sources: the jerboa subfamilies (Allactaginae, Cardiocraniinae,
+  Dipodinae, Euchoreutinae), Theridomyidae and Pseudosciuridae, Sciuravidae, Zelomyidae, Anomalomyidae, Simimyidae,
+  Pipestoneomyidae, Protoptychidae, Laredomyidae, Zegdoumyidae. Add them once a primary diagnosis is read.
+- Placement to check: 54 genera *incertae sedis*; Masillamys, Hartenbergeromys, Pantrogna and Sparnacomys (ischyromyids or
+  theridomorphs); Bohlinosminthus, Litodonomys, Onjosminthus, Omoiosicista and Sinodonomys (which dipodoid family); Dakhlamys and
+  the other zegdoumyids (anomalure relatives).
+- Validity (M1): Taeniodus and Toeniodus look like one name; Schaubeumys, Shamosminthus and Gobiosminthus are synonyms of
+  Plesiosminthus in GBIF; Paralactaga and Proalactaga of Allactaga; Brachyrhizomys of Rhizomys; Episiphneus of Myospalax.
+- Adelomys and Mysops rest on GBIF (Mysops also on the cited Cylindrodontidae list): find the original descriptions.
+- Not written: Orientallactaga (subgenus of Allactaga). Conilurus and Pseudomys, listed by PBDB without a family, are Australian
+  murids and wait for the Muridae volume; Hesperomys, Bothriomys and Tretomys are handled in Rodentia IV.
+- Next rodent volume: **Muridae** (215 valid genera, 167 living), already sized on the branch data/rodentia5.
+
 # Rodentia II — gundis, porcupines, mole-rats, cavies, chinchillas and spiny rats (2026-12-21)
 
 Done: atlas.yml runs 2–3 (census PBDB `Hystricomorpha,Hystricognathi,Ctenodactyloidea,Ctenodactylidae,Diatomyidae,

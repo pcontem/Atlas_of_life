@@ -1,0 +1,88 @@
+name: Sciuromys
+rank: genus
+parent: theridomorpha
+incertae_sedis: false
+placement_note: ''
+authority: Schlosser 1884
+type_species: Sciuromys cayluxi
+type_species_note: The only valid species.
+summary: Sciuromys is an extinct genus of Theridomyidae from the Rupelian of France, Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 20
+  note: ''
+species:
+- name: Sciuromys cayluxi
+  authority: Schlosser 1884
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Auvergne-Rhône-Alpes, Midi-Pyrenées, Quercy]
+  interval: MP 22
+  occurrences: 17
+  ma: [27.3, 33.9]
+  id:
+  - unnamed-aubrelong-1-france
+  - unnamed-itardies-france
+  - unnamed-lovagny-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: [Aragon]
+  interval: Early Oligocene
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: [unnamed-montalban-1d-spain, unnamed-olalla-4a-spain]
+- formation: Quercy Phosphorites
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: quercy-phosphorites-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sciuromys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sciuromys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

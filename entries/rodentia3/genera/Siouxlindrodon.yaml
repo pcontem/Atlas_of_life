@@ -1,0 +1,70 @@
+name: Siouxlindrodon
+rank: genus
+parent: cylindrodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Korth et al. 2022
+type_species: Siouxlindrodon sullivani
+type_species_note: The only valid species.
+summary: Siouxlindrodon is an extinct genus of Cylindrodontidae from the Priabonian–Rupelian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37
+  last_ma: 31.8
+  early_interval: Priabonian
+  late_interval: Rupelian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Siouxlindrodon sullivani
+  authority: Korth et al. 2022
+  first_ma: 37
+  last_ma: 31.8
+  interval: Priabonian–Rupelian
+  reference: original description
+formations:
+- formation: Chadron
+  group: ''
+  members: [Big Cottonwood Creek]
+  country: United States
+  regions: [Nebraska]
+  interval: Late Chadronian–Orellan
+  occurrences: 1
+  ma: [31.8, 37.0]
+  id: chadron-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: W. W. Korth, C. A. Boyd, J. J. Person, and D. Anderson. 2022. Fossil mammals from ant mounds situated on
+    exposures of the Big Cottonwood Creek Member of the Chadron Formation (latest Eocene - Early Oligocene), Sioux
+    County, Nebraska. Paludicola 13(4):191-344
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Siouxlindrodon (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Siouxlindrodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

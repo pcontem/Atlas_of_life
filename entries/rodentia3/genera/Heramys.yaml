@@ -1,0 +1,87 @@
+name: Heramys
+rank: genus
+parent: spalacidae
+incertae_sedis: false
+placement_note: ''
+authority: Klein Hofmeijer and de Bruijn 1985
+type_species: Heramys eviensis
+type_species_note: The only valid species.
+summary: Heramys is an extinct genus of Spalacidae from the Burdigalian–Serravallian of Greece, Serbia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 11.63
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Heramys eviensis
+  authority: Klein Hofmeijer and de Bruijn 1985
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Serbia
+  regions: [Serbia]
+  interval: Burdigalian
+  occurrences: 4
+  ma: [15.98, 20.45]
+  id: unnamed-sibnica-serbia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: unnamed-kalimeriani-greece
+- formation: Keramaria
+  group: ''
+  members: []
+  country: Greece
+  regions: [Aegean]
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: keramaria-greece
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/941a5139-6654-45ce-80f7-42ef81189312/vector.svg
+  png: https://images.phylopic.org/images/941a5139-6654-45ce-80f7-42ef81189312/raster/512x177.png
+  page: https://www.phylopic.org/images/941a5139-6654-45ce-80f7-42ef81189312
+  attribution: Xavier A. Jenkins
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhizomys
+  matched: Spalacidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'G. Klein Hofmeijer and H. de Bruijn. 1985. The mammals from the Lower Miocene of Aliveri (Island of Evia,
+    Greece). Part 4: The Spalacidae and Anomalomyidae. Proceedings van de Koninklijke Nederlandse Akademie van Wetenschappen,
+    Series B 88(2):185-198'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heramys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heramys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,18 +3,27 @@ name: Unnamed beds, Morena Boulevard
 rank: formation
 group: Arikaree
 country: United States
-regions: [California, Colorado, Florida, Montana, Nebraska, New Mexico, South Dakota, Wyoming]
+regions:
+- California
+- Colorado
+- Florida
+- Montana
+- Nebraska
+- New Mexico
+- South Dakota
+- Texas
+- Wyoming
 location:
   lat: 32.819
   lng: -117.222
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
   last_ma: 51.1
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
-lithology: ['"siliciclastic"']
-pbdb_collections: ['15676', '15677']
+environment: [terrestrial indet., estuary/bay]
+lithology: ['"siliciclastic"', sandstone]
+pbdb_collections: ['15674', '15676', '15677', '15678']
 includes: []
 summary: ''
 paleoenvironment: ''
