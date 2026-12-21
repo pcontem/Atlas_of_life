@@ -6,8 +6,8 @@ placement_note: PBDB lists the genus directly in Cricetidae, without a subfamily
 authority: Mein and Freudenthal 1971
 type_species: ''
 type_species_note: ''
-summary: Lartetomys is an extinct genus of Cricetidae from the Langhian–Serravallian of France, Germany, Slovakia with 2 species
-  in the sources.
+summary: Lartetomys is an extinct genus of Cricetidae from the Langhian–Serravallian of France, Germany, Slovakia
+  with 2 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -36,35 +36,29 @@ formations:
   group: ''
   members: []
   country: France
-  regions:
-  - Midi-Pyrenees Region
+  regions: [Midi-Pyrenees Region]
   interval: MN 5
   occurrences: 3
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: unnamed-birosse-a-castelnau-d-arbieu-france
 - formation: Ville
   group: ''
-  members:
-  - Frimmersdorf
+  members: [Frimmersdorf]
   country: Germany
   regions: []
   interval: MN 5
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: ville-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Slovakia
-  regions:
-  - Bratislava
+  regions: [Bratislava]
   interval: MN 6
   occurrences: 1
-  ma:
-  - 12.75
-  - 13.82
+  ma: [12.75, 13.82]
+  id: unnamed-devinska-nova-ves-sandberg-slovakia
 fossil_material:
   holotype: ''
   material: ''
@@ -74,8 +68,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: P. Mein and M. Freudenthal. 1971. Une nouvelle classification des Cricetidae (Mammalia, Rodentia) du Tertiair de l'Europe.
-    Scripta Geologica 2:1-37
+  text: P. Mein and M. Freudenthal. 1971. Une nouvelle classification des Cricetidae (Mammalia, Rodentia) du Tertiair
+    de l'Europe. Scripta Geologica 2:1-37
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lartetomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lartetomys
@@ -85,6 +79,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

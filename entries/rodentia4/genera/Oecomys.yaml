@@ -33,20 +33,27 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 2
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-cocha-cashu-biological-station-peru
 - formation: Unnamed unit
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Pleistocene–Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 2.58
+  ma: [0.0, 2.58]
+  id: unnamed-igrejinha-brazil
+distribution:
+  summary: ''
+  countries: [BO, BR, CO, EC, GF, PE]
+  introduced: []
+  records: 1227
+  gbif_key: 2439306
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -128,13 +135,13 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference to the akodont
-    group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
+  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference
+    to the akodont group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
 - kind: literature
-  text: 'Saldanha, Juliane; Semedo, Thiago Borges Fernandes; de Mendonça, Ravena Fernanda Braga; Lima-Silva, Luan Gabriel;
-    Messias, Mariluce Rezende; Sampaio, Iracilda; Brandão, Marcus Vinicius; Rossi, Rogério Vieira 2023. Unveiling hidden diversity
-    of ''''Oecomys'''' (Rodentia: Cricetidae) from Brazilian Central Amazonia: description of a new species and new lineages.
-    Systematics and Biodiversity 21(1). doi:10.1080/14772000.2023.2259037'
+  text: 'Saldanha, Juliane; Semedo, Thiago Borges Fernandes; de Mendonça, Ravena Fernanda Braga; Lima-Silva, Luan
+    Gabriel; Messias, Mariluce Rezende; Sampaio, Iracilda; Brandão, Marcus Vinicius; Rossi, Rogério Vieira 2023.
+    Unveiling hidden diversity of ''''Oecomys'''' (Rodentia: Cricetidae) from Brazilian Central Amazonia: description
+    of a new species and new lineages. Systematics and Biodiversity 21(1). doi:10.1080/14772000.2023.2259037'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Oecomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oecomys
@@ -144,12 +151,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Oecomys”. English Wikipedia, revision 1340840275.
   url: https://en.wikipedia.org/w/index.php?title=Oecomys&oldid=1340840275
+- kind: database
+  text: GBIF.org — occurrence records of Oecomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439306
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

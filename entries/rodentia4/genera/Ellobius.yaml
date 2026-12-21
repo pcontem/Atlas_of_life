@@ -33,9 +33,8 @@ formations:
   regions: []
   interval: Pleistocene
   occurrences: 5
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-tighenif-general-algeria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -43,31 +42,26 @@ formations:
   regions: []
   interval: Pleistocene
   occurrences: 3
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-thomas-quarry-1-level-l-morocco
 - formation: Unnamed unit
   group: ''
-  members:
-  - Kayrubak
+  members: [Kayrubak]
   country: Tajikistan
   regions: []
   interval: Pliocene–Early Pleistocene
   occurrences: 2
-  ma:
-  - 0.774
-  - 5.333
+  ma: [0.774, 5.333]
+  id: [unnamed-lakhuti-2-main-collection-tajikistan, unnamed-tutak-tajikistan]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Israel
-  regions:
-  - Mount Carmel
+  regions: [Mount Carmel]
   interval: Pleistocene–Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-tabun-cave-level-e-israel
 - formation: Unnamed unit
   group: ''
   members: []
@@ -75,20 +69,17 @@ formations:
   regions: []
   interval: Early Pleistocene–Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: [unnamed-eltigen-layer-ib-c-ukraine, unnamed-ushkalka-ukraine]
 - formation: Ili
   group: ''
   members: []
   country: Kazakhstan
-  regions:
-  - Alma-Ata
+  regions: [Alma-Ata]
   interval: Late Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: ili-kazakhstan
 - formation: Kuruksai suite
   group: ''
   members: []
@@ -96,31 +87,36 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: kuruksai-suite-tajikistan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Transbaikalia
+  regions: [Transbaikalia]
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-tologoi-mountain-western-transbaikalia-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Venetia
+  regions: [Venetia]
   interval: Villafranchian
   occurrences: 1
-  ma:
-  - 1.8
-  - 3.55
+  ma: [1.8, 3.55]
+  id: unnamed-rivoli-veronese-adige-valley-near-verona-northeastern-italy-italy
+distribution:
+  summary: ''
+  countries: [KG, KZ, RU, UA]
+  introduced: []
+  records: 177
+  gbif_key: 2438757
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -180,12 +176,12 @@ sources:
 - kind: original
   text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
 - kind: literature
-  text: 'Bagheri-Fam, S 2012. Sox9 gene regulation and the loss of the XY/XX sex-determining mechanism in the mole vole ''''Ellobius
-    lutescens''''. Chromosome Research 20(1): 191–9. doi:10.1007/s10577-011-9269-5'
+  text: 'Bagheri-Fam, S 2012. Sox9 gene regulation and the loss of the XY/XX sex-determining mechanism in the mole
+    vole ''''Ellobius lutescens''''. Chromosome Research 20(1): 191–9. doi:10.1007/s10577-011-9269-5'
 - kind: literature
-  text: 'Kolomiets, O.; Matveevsky, Sergey; Bakloushinskaya, Irina 2010. Sexual dimorphism in prophase I of meiosis in the
-    Northern mole vole (Ellobius talpinus Pallas, 1770) with isomorphic (XX) chromosomes in males and females. Comparative
-    Cytogenetics 4(1): 55–66. doi:10.3897/compcytogen.v4i1.25'
+  text: 'Kolomiets, O.; Matveevsky, Sergey; Bakloushinskaya, Irina 2010. Sexual dimorphism in prophase I of meiosis
+    in the Northern mole vole (Ellobius talpinus Pallas, 1770) with isomorphic (XX) chromosomes in males and females.
+    Comparative Cytogenetics 4(1): 55–66. doi:10.3897/compcytogen.v4i1.25'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ellobius (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ellobius
@@ -195,12 +191,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Ellobius”. English Wikipedia, revision 1273227652.
   url: https://en.wikipedia.org/w/index.php?title=Ellobius&oldid=1273227652
+- kind: database
+  text: GBIF.org — occurrence records of Ellobius per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438757
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

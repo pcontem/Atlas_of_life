@@ -36,62 +36,51 @@ formations:
   group: ''
   members: []
   country: Romania
-  regions:
-  - Central Dobrogea
+  regions: [Central Dobrogea]
   interval: Early Pleistocene–Middle Pleistocene
   occurrences: 16
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id: unnamed-gura-dobrogei-4-rock-shelter-romania
 - formation: Unnamed unit
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Barany
-  - Borsodabaujzemplen
-  - Fejer
+  regions: [Barany, Borsodabaujzemplen, Fejer]
   interval: Villafranchian–Middle Pleistocene
   occurrences: 11
-  ma:
-  - 0.129
-  - 3.55
+  ma: [0.129, 3.55]
+  id:
+  - unnamed-kislang-hungary
+  - unnamed-kovesvarad-hungary
+  - unnamed-osztramos-locality-2-hungary
+  - unnamed-somssich-hill-no-2-hungary
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
-  - Pella
-  - Thessaly
+  regions: [Chios, Pella, Thessaly]
   interval: Early Pleistocene–Late Pleistocene
   occurrences: 3
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: [unnamed-alikes-greece, unnamed-latomi-1-greece, unnamed-sotiras-greece]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Central Anatolia
-  - Isparta
+  regions: [Central Anatolia, Isparta]
   interval: Middle Pleistocene
   occurrences: 2
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: [unnamed-emirkaya-2-turkey, unnamed-yenisarbademli-turkey]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Transbaikalia
+  regions: [Transbaikalia]
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-tologoi-mountain-western-transbaikalia-russia
 - formation: Dursunlu
   group: ''
   members: []
@@ -99,32 +88,26 @@ formations:
   regions: []
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: dursunlu-turkey
 - formation: Khapry
   group: ''
   members: []
   country: Russia
-  regions:
-  - Rostovskaya Oblast'
+  regions: [Rostovskaya Oblast']
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: khapry-russia
 - formation: Unnamed unit
   group: ''
-  members:
-  - '4'
+  members: ['4']
   country: France
-  regions:
-  - Poitou-Charentes
+  regions: [Poitou-Charentes]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-artenac-bed-10-commune-de-saint-mary-charente-france
 - formation: Unnamed unit
   group: ''
   members: []
@@ -132,20 +115,17 @@ formations:
   regions: []
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-eltigen-layer-ib-c-ukraine
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-dry-cave-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -153,9 +133,18 @@ formations:
   regions: []
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-tornewton-cave-united-kingdom
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 10
+  gbif_key: 2439130
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -247,12 +236,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Lagurus”. English Wikipedia, revision 541427303.
   url: https://en.wikipedia.org/w/index.php?title=Lagurus&oldid=541427303
+- kind: database
+  text: GBIF.org — occurrence records of Lagurus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439130
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

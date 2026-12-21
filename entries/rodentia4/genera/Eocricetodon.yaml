@@ -6,8 +6,8 @@ placement_note: PBDB lists the genus directly in Cricetidae, without a subfamily
 authority: Wang 2007
 type_species: ''
 type_species_note: ''
-summary: Eocricetodon is an extinct genus of Cricetidae from the Priabonian–Chattian of China, Mongolia, Spain with 2 species
-  in the sources.
+summary: Eocricetodon is an extinct genus of Cricetidae from the Priabonian–Chattian of China, Mongolia, Spain with
+  2 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -36,58 +36,47 @@ formations:
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Övörkhangai
+  regions: [Övörkhangai]
   interval: Early Oligocene–Late Oligocene
   occurrences: 18
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: hsanda-gol-mongolia
 - formation: Alcorisa
   group: ''
-  members:
-  - noir?
+  members: ['noir?']
   country: Spain
-  regions:
-  - Teruel
+  regions: [Teruel]
   interval: Late Oligocene
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: alcorisa-spain
 - formation: Caijiachong
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Late Eocene
   occurrences: 2
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: caijiachong-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Övörkhangai
+  regions: [Övörkhangai]
   interval: Late Oligocene
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-abzag-ovoo-abo-083-mongolia
 - formation: Houldjin
   group: ''
   members: []
   country: China
-  regions:
-  - Nei Mongol
+  regions: [Nei Mongol]
   interval: Late Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: houldjin-china
 fossil_material:
   holotype: ''
   material: ''
@@ -97,7 +86,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: B.-Y. Wang. 2007. Late Eocene cricetids (Rodentia, Mammalia) from Nei Mongol, China. Vertebrata PalAsiatica 45(3):195-212
+  text: B.-Y. Wang. 2007. Late Eocene cricetids (Rodentia, Mammalia) from Nei Mongol, China. Vertebrata PalAsiatica
+    45(3):195-212
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eocricetodon (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eocricetodon
@@ -107,6 +97,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

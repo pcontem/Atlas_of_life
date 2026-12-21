@@ -36,13 +36,21 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Late Pliocene
   occurrences: 2
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: san-andres-argentina
+distribution:
+  summary: ''
+  countries: [CL, PE]
+  introduced: []
+  records: 62
+  gbif_key: 2438831
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -100,22 +108,27 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: W. H. Osgood. 1915. New Mammals from Brazil and Peru. Field Museum of Natural History, Zoological Series X(13):187-198
+  text: W. H. Osgood. 1915. New Mammals from Brazil and Peru. Field Museum of Natural History, Zoological Series
+    X(13):187-198
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Auliscomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Auliscomys
 - kind: database
-  text: Catalogue of Life, latest release — Auliscomys Osgood, 1915 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Auliscomys Osgood, 1915 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/35RK
 - kind: encyclopedia
   text: Wikipedia contributors. “Auliscomys”. English Wikipedia, revision 1387292622.
   url: https://en.wikipedia.org/w/index.php?title=Auliscomys&oldid=1387292622
+- kind: database
+  text: GBIF.org — occurrence records of Auliscomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438831
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

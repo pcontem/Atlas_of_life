@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Districto Agropecura
+  regions: [Districto Agropecura]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-manaus-brazil
 - formation: Unnamed unit
   group: ''
   members: []
@@ -44,9 +42,18 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-cocha-cashu-biological-station-peru
+distribution:
+  summary: ''
+  countries: [AR, BR, CO, EC, GF]
+  introduced: []
+  records: 880
+  gbif_key: 2438572
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -128,29 +135,34 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: L. W. van den Hoek Ostende. 2003. Gliridae (Rodentia, Mammalia) from the Upper Pliocene of Tegelen (province of Limburg,
-    The Netherlands). Scripta Geologica 126:203-215
+  text: L. W. van den Hoek Ostende. 2003. Gliridae (Rodentia, Mammalia) from the Upper Pliocene of Tegelen (province
+    of Limburg, The Netherlands). Scripta Geologica 126:203-215
 - kind: literature
-  text: 'Lanes, R. D. O.; Bonvicino, C. R. 2023. Reevaluation of ''''Rhipidomys emiliae'''' (JA Allen 1916) and description
-    of a new ''''Rhipidomys'''' (Rodentia: Cricetidae) species from Amazonia and Cerrado. Zootaxa 5346(5). doi:10.11646/zootaxa.5346.5.5'
+  text: 'Lanes, R. D. O.; Bonvicino, C. R. 2023. Reevaluation of ''''Rhipidomys emiliae'''' (JA Allen 1916) and
+    description of a new ''''Rhipidomys'''' (Rodentia: Cricetidae) species from Amazonia and Cerrado. Zootaxa 5346(5).
+    doi:10.11646/zootaxa.5346.5.5'
 - kind: literature
-  text: 'Costa, B.M.A. 2011. Phylogeography of ''''Rhipidomys'''' (Rodentia: Cricetidae: Sigmodontinae) and description of
-    two new species from southeastern Brazil. Journal of Mammalogy 92(5): 945–962. doi:10.1644/10-MAMM-A-249.1'
+  text: 'Costa, B.M.A. 2011. Phylogeography of ''''Rhipidomys'''' (Rodentia: Cricetidae: Sigmodontinae) and description
+    of two new species from southeastern Brazil. Journal of Mammalogy 92(5): 945–962. doi:10.1644/10-MAMM-A-249.1'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rhipidomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhipidomys
 - kind: database
-  text: Catalogue of Life, latest release — Rhipidomys Tschudi, 1845 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Rhipidomys Tschudi, 1845 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/63QBS
 - kind: encyclopedia
   text: Wikipedia contributors. “Rhipidomys”. English Wikipedia, revision 1271000642.
   url: https://en.wikipedia.org/w/index.php?title=Rhipidomys&oldid=1271000642
+- kind: database
+  text: GBIF.org — occurrence records of Rhipidomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438572
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

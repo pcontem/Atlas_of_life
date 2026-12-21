@@ -42,46 +42,48 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Mato Grosso do Sul
+  regions: [Mato Grosso do Sul]
   interval: Pleistocene–Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 2.58
+  ma: [0.0, 2.58]
+  id: unnamed-bonito-brazil
 - formation: Unnamed unit
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Chapadmalalan
   occurrences: 1
-  ma:
-  - 3.0
-  - 3.8
+  ma: [3.0, 3.8]
+  id: unnamed-sw-of-punta-hermengo-argentina
 - formation: Botucatu
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: botucatu-brazil
 - formation: San Andres
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Uquian
   occurrences: 1
-  ma:
-  - 1.75
-  - 3.0
+  ma: [1.75, 3.0]
+  id: san-andres-argentina
+distribution:
+  summary: ''
+  countries: [AR, BR]
+  introduced: []
+  records: 67
+  gbif_key: 2439324
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -90,8 +92,9 @@ fossil_material:
 biology: ''
 images:
 - kind: photo
-  file: Argentine swamp rat, Área Natural protegida Monte Blanco, Delta de Tigre, Arroyo Rama Negra Chico, a 500 metros del
-    arroyo Espera, B1608 Tigre, Provincia de Buenos Aires, Argentina imported from iNaturalist photo 380728235.jpg
+  file: Argentine swamp rat, Área Natural protegida Monte Blanco, Delta de Tigre, Arroyo Rama Negra Chico, a 500
+    metros del arroyo Espera, B1608 Tigre, Provincia de Buenos Aires, Argentina imported from iNaturalist photo
+    380728235.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Argentine_swamp_rat%2C_%C3%81rea_Natural_protegida_Monte_Blanco%2C_Delta_de_Tigre%2C_Arroyo_Rama_Negra_Chico%2C_a_500_metros_del_arroyo_Espera%2C_B1608_Tigre%2C_Provincia_de_Buenos_Aires%2C_Argentina_imported_from_iNaturalist_photo_380728235.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Argentine_swamp_rat,_%C3%81rea_Natural_protegida_Monte_Blanco,_Delta_de_Tigre,_Arroyo_Rama_Negra_Chico,_a_500_metros_del_arroyo_Espera,_B1608_Tigre,_Provincia_de_Buenos_Aires,_Argentina_imported_from_iNaturalist_photo_380728235.jpg
   artist: (c) Clara (Clari), some rights reserved (CC BY-SA)
@@ -140,26 +143,31 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference to the akodont
-    group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
+  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference
+    to the akodont group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
 - kind: literature
-  text: 'Quintela, F.M. 2014. A new species of swamp rat of the genus ''''Scapteromys'''' Waterhouse, 1837 (Rodentia: Sigmodontinae)
-    endemic to ''''Araucaria angustifolia'''' forest in southern Brazil. Zootaxa 3811(2): 207–225. doi:10.11646/zootaxa.3811.2.3'
+  text: 'Quintela, F.M. 2014. A new species of swamp rat of the genus ''''Scapteromys'''' Waterhouse, 1837 (Rodentia:
+    Sigmodontinae) endemic to ''''Araucaria angustifolia'''' forest in southern Brazil. Zootaxa 3811(2): 207–225.
+    doi:10.11646/zootaxa.3811.2.3'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Scapteromys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scapteromys
 - kind: database
-  text: Catalogue of Life, latest release — Scapteromys Waterhouse, 1837 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Scapteromys Waterhouse, 1837 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/7D58
 - kind: encyclopedia
   text: Wikipedia contributors. “Scapteromys”. English Wikipedia, revision 1387145537.
   url: https://en.wikipedia.org/w/index.php?title=Scapteromys&oldid=1387145537
+- kind: database
+  text: GBIF.org — occurrence records of Scapteromys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439324
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

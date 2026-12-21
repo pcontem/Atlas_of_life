@@ -29,60 +29,50 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Kansas
-  - Nebraska
+  regions: [Kansas, Nebraska]
   interval: Blancan
   occurrences: 3
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id:
+  - unnamed-broadwater-locality-a-united-states
+  - unnamed-dixon-united-states
+  - unnamed-sand-draw-quarry-united-states
 - formation: Verde
   group: ''
   members: []
   country: United States
-  regions:
-  - Arizona
+  regions: [Arizona]
   interval: Blancan
   occurrences: 1
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id: verde-united-states
 - formation: Ballard
   group: ''
-  members:
-  - Missler
+  members: [Missler]
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Blancan
   occurrences: 1
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id: ballard-united-states
 - formation: Shooting Iron
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Blancan
   occurrences: 1
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id: shooting-iron-united-states
 - formation: Rexroad
   group: ''
-  members:
-  - upper
+  members: [upper]
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Blancan
   occurrences: 1
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id: rexroad-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -101,8 +91,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: C. W. Hibbard. 1937. An Upper Pliocene Fauna from Meade County, Kansas. Transactions of the Kansas Academy of Sciences
-    40:239-265
+  text: C. W. Hibbard. 1937. An Upper Pliocene Fauna from Meade County, Kansas. Transactions of the Kansas Academy
+    of Sciences 40:239-265
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pliopotamys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pliopotamys
@@ -113,6 +103,6 @@ curation:
   checked_on: ''
   notes:
   - 'Sources disagree on validity: GBIF: synonym of Ondatra Link, 1795.'
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

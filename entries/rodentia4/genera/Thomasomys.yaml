@@ -236,6 +236,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CO, EC, PE]
+  introduced: []
+  records: 878
+  gbif_key: 2439159
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -317,17 +327,17 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: L. W. van den Hoek Ostende. 2003. Gliridae (Rodentia, Mammalia) from the Upper Pliocene of Tegelen (province of Limburg,
-    The Netherlands). Scripta Geologica 126:203-215
+  text: L. W. van den Hoek Ostende. 2003. Gliridae (Rodentia, Mammalia) from the Upper Pliocene of Tegelen (province
+    of Limburg, The Netherlands). Scripta Geologica 126:203-215
 - kind: literature
-  text: 'D''Elía, G. 2006. On the Sigmodontinae radiation (Rodentia, Cricetidae): An appraisal of the phylogenetic position
-    of ''''Rhagomys''''. Molecular Phylogenetics and Evolution 38(2): 558–564. doi:10.1016/j.ympev.2005.08.011'
+  text: 'D''Elía, G. 2006. On the Sigmodontinae radiation (Rodentia, Cricetidae): An appraisal of the phylogenetic
+    position of ''''Rhagomys''''. Molecular Phylogenetics and Evolution 38(2): 558–564. doi:10.1016/j.ympev.2005.08.011'
 - kind: literature
   text: Thomas E. Lacher, Jr 2017. Thomasomys australis. Handbook of the Mammals of the World. doi:10.5281/zenodo.6727585
 - kind: literature
-  text: 'Pacheco, Víctor Raul; Ruelas, Dennisse 2023. Systematic revision of ''''Thomasomys cinereus'''' (Rodentia: Cricetidae:
-    Sigmodontinae) from northern Peru and southern Ecuador, with descriptions of three new species. Bulletin of the American
-    Museum of Natural History 461: 1–72. doi:10.1206/0003-0090.461.1.1'
+  text: 'Pacheco, Víctor Raul; Ruelas, Dennisse 2023. Systematic revision of ''''Thomasomys cinereus'''' (Rodentia:
+    Cricetidae: Sigmodontinae) from northern Peru and southern Ecuador, with descriptions of three new species.
+    Bulletin of the American Museum of Natural History 461: 1–72. doi:10.1206/0003-0090.461.1.1'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thomasomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thomasomys
@@ -337,12 +347,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Thomasomys”. English Wikipedia, revision 1351646308.
   url: https://en.wikipedia.org/w/index.php?title=Thomasomys&oldid=1351646308
+- kind: database
+  text: GBIF.org — occurrence records of Thomasomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439159
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

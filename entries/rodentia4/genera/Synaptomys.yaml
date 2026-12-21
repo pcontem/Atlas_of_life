@@ -140,21 +140,54 @@ formations:
   - West Virginia
   interval: Pleistocene–Late Pleistocene
   occurrences: 64
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-albert-ahrens-locality-united-states
+  - unnamed-avenue-area-a-united-states
+  - unnamed-bradenton-united-states
+  - unnamed-brunswick-canal-united-states
+  - unnamed-coppel-united-states
+  - unnamed-cumberland-cave-united-states
+  - unnamed-darty-cave-united-states
+  - unnamed-devil-s-den-united-states
+  - unnamed-edom-united-states
+  - unnamed-eggleston-fissure-united-states
+  - unnamed-fossilossa-united-states
+  - unnamed-fyllan-cave-united-states
+  - unnamed-haile-21a-united-states
+  - unnamed-haile-7c-united-states
+  - unnamed-hanover-quarry-no-1-fissure-united-states
+  - unnamed-harrodsburg-crevice-united-states
+  - unnamed-hot-springs-united-states
+  - unnamed-island-ford-cave-united-states
+  - unnamed-jasper-saltpeter-cave-united-states
+  - unnamed-kimmswick-united-states
+  - unnamed-ladd-s-quarry-united-states
+  - unnamed-little-beaver-cave-mvc-collection-united-states
+  - unnamed-little-kettle-creek-united-states
+  - unnamed-loop-creek-quarry-cave-united-states
+  - unnamed-melbourne-no-2-bed-united-states
+  - unnamed-natural-chimneys-united-states
+  - unnamed-new-trout-cave-united-states
+  - unnamed-nye-sink-united-states
+  - unnamed-prince-albert-cave-united-states
+  - unnamed-reddick-ia-united-states
+  - unnamed-sabertooth-cave-united-states
+  - unnamed-saltville-united-states
+  - unnamed-seminole-field-united-states
+  - unnamed-strait-canyon-united-states
+  - unnamed-trout-cave-no-2-united-states
+  - unnamed-west-palm-beach-site-united-states
+  - unnamed-will-farleys-cave-united-states
 - formation: Kingsdown
   group: ''
-  members:
-  - lower
+  members: [lower]
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Irvingtonian–Late Pleistocene
   occurrences: 4
-  ma:
-  - 0.0117
-  - 1.4
+  ma: [0.0117, 1.4]
+  id: kingsdown-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -162,65 +195,63 @@ formations:
   regions: []
   interval: MN 16
   occurrences: 2
-  ma:
-  - 2.245
-  - 3.55
+  ma: [2.245, 3.55]
+  id: [unnamed-rebielice-krolewskie-ii-poland, unnamed-weze-poland]
 - formation: Shooting Iron
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Blancan
   occurrences: 1
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id: shooting-iron-united-states
 - formation: Good Creek
   group: ''
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Irvingtonian
   occurrences: 1
-  ma:
-  - 0.21
-  - 1.4
+  ma: [0.21, 1.4]
+  id: good-creek-united-states
 - formation: Bermont
   group: ''
   members: []
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Calabrian
   occurrences: 1
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: bermont-united-states
 - formation: Wicomico
   group: ''
-  members:
-  - Arredondo
+  members: [Arredondo]
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: wicomico-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Nuevo Leon
+  regions: [Nuevo Leon]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-san-josecito-cave-mexico
+distribution:
+  summary: ''
+  countries: [CA, US]
+  introduced: []
+  records: 258
+  gbif_key: 2438952
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -290,12 +321,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Bog lemming”. English Wikipedia, revision 1265443731.
   url: https://en.wikipedia.org/w/index.php?title=Bog_lemming&oldid=1265443731
+- kind: database
+  text: GBIF.org — occurrence records of Synaptomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438952
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

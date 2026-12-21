@@ -30,37 +30,29 @@ formations:
   group: ''
   members: []
   country: Greece
-  regions:
-  - Peloponnesus
+  regions: [Peloponnesus]
   interval: Late Pleistocene
   occurrences: 3
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-kalamakia-greece
 - formation: Unnamed unit
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Central Anatolia
-  - Isparta
+  regions: [Central Anatolia, Isparta]
   interval: Middle Pleistocene
   occurrences: 2
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: [unnamed-emirkaya-2-turkey, unnamed-yenisarbademli-turkey]
 - formation: Unnamed unit
   group: ''
-  members:
-  - '5'
+  members: ['5']
   country: France
-  regions:
-  - Poitou-Charentes
+  regions: [Poitou-Charentes]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-artenac-bed-10-commune-de-saint-mary-charente-france
 - formation: Unnamed unit
   group: ''
   members: []
@@ -68,9 +60,18 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-b-8-cave-spain
+distribution:
+  summary: ''
+  countries: [AD, AM, AT, BG, CH, DE, ES, FR, GE, IT, LI, SY]
+  introduced: []
+  records: 4238
+  gbif_key: 2438159
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -116,15 +117,15 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: 'T. Galewski, M. Tilak, S. Sanchez, P. Chevret, E. Paradis, and E. J. P. Douzery. 2006. The evolutionary radiation
-    of Arvicolinae rodents (voles and lemmings): relative contribution of nuclear and mitochondrial DNA phylogenies. BMC Evolutionary
-    Biology 6(80)'
+  text: 'T. Galewski, M. Tilak, S. Sanchez, P. Chevret, E. Paradis, and E. J. P. Douzery. 2006. The evolutionary
+    radiation of Arvicolinae rodents (voles and lemmings): relative contribution of nuclear and mitochondrial DNA
+    phylogenies. BMC Evolutionary Biology 6(80)'
 - kind: literature
   text: Mammal Diversity Database 2023. Mammal Diversity Database (Version 1.11) [Data set]. Zenodo. doi:10.5281/zenodo.7830771
 - kind: literature
-  text: 'Golenishchev, F. N.; Malikov, V. G.; Bannikova, A. A.; Zykov, A. E.; Yiğit, N.; Çolak, E. 2022. Diversity of snow
-    voles of the "nivalis" group (''''Chionomys'''', Arvicolinae, Rodentia) in the eastern part of the range with a description
-    of a new species. Russian Journal of Theriology 21(1): 1–12. doi:10.15298/rusjtheriol.21.1.01'
+  text: 'Golenishchev, F. N.; Malikov, V. G.; Bannikova, A. A.; Zykov, A. E.; Yiğit, N.; Çolak, E. 2022. Diversity
+    of snow voles of the "nivalis" group (''''Chionomys'''', Arvicolinae, Rodentia) in the eastern part of the range
+    with a description of a new species. Russian Journal of Theriology 21(1): 1–12. doi:10.15298/rusjtheriol.21.1.01'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Chionomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chionomys
@@ -134,12 +135,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Chionomys”. English Wikipedia, revision 1271003788.
   url: https://en.wikipedia.org/w/index.php?title=Chionomys&oldid=1271003788
+- kind: database
+  text: GBIF.org — occurrence records of Chionomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438159
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -2,13 +2,13 @@ name: Ruscinomys
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Cricetodontini by PBDB; the group has no defining features in the cited revisions and is not used
-  as a clade.
+placement_note: Placed in Cricetodontini by PBDB; the group has no defining features in the cited revisions and
+  is not used as a clade.
 authority: Depéret 1890
 type_species: ''
 type_species_note: ''
-summary: Ruscinomys is an extinct genus of Cricetidae from the Aquitanian–Gelasian of France, Italy, Portugal with 2 species
-  in the sources.
+summary: Ruscinomys is an extinct genus of Cricetidae from the Aquitanian–Gelasian of France, Italy, Portugal with
+  2 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -37,63 +37,52 @@ formations:
   group: ''
   members: []
   country: Spain
-  regions:
-  - Aragon
+  regions: [Aragon]
   interval: Turolian
   occurrences: 12
-  ma:
-  - 5.09
-  - 8.725
+  ma: [5.09, 8.725]
+  id: alfambra-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions:
-  - Aragon
-  - Castellon
-  - Murcia
-  - Soria
+  regions: [Aragon, Castellon, Murcia, Soria]
   interval: Miocene–Ruscinian
   occurrences: 6
-  ma:
-  - 3.55
-  - 23.04
+  ma: [3.55, 23.04]
+  id:
+  - unnamed-algezares-de-teruel-spain
+  - unnamed-casa-del-acero-spain
+  - unnamed-casablanca-m-spain
+  - unnamed-las-casiones-spain
+  - unnamed-layna-cerro-pelado-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Languedoc Roussillon Region
-  - Languedoc-Roussillon Region
+  regions: [Languedoc Roussillon Region, Languedoc-Roussillon Region]
   interval: Piacenzian–MN 16
   occurrences: 2
-  ma:
-  - 2.245
-  - 3.6
+  ma: [2.245, 3.6]
+  id: unnamed-saint-esteve-france
 - formation: Ravin de Ratavoux
   group: ''
   members: []
   country: France
-  regions:
-  - Provence-Alpes-Cote d'Azur Region
-  - Vaucluse
+  regions: [Provence-Alpes-Cote d'Azur Region, Vaucluse]
   interval: Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: ravin-de-ratavoux-france
 - formation: Venta del Moro-Villatoya
   group: ''
-  members:
-  - Los Isidros
+  members: [Los Isidros]
   country: Spain
-  regions:
-  - Valencia
+  regions: [Valencia]
   interval: Turolian
   occurrences: 1
-  ma:
-  - 5.09
-  - 8.725
+  ma: [5.09, 8.725]
+  id: venta-del-moro-villatoya-spain
 - formation: Alhambra
   group: ''
   members: []
@@ -101,43 +90,35 @@ formations:
   regions: []
   interval: MN 13
   occurrences: 1
-  ma:
-  - 5.09
-  - 6.965
+  ma: [5.09, 6.965]
+  id: alhambra-spain
 - formation: Cigarron
   group: ''
-  members:
-  - CI-10
+  members: [CI-10]
   country: Spain
-  regions:
-  - Murcia
+  regions: [Murcia]
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: cigarron-spain
 - formation: Esbarrondadoiro
   group: ''
   members: []
   country: Portugal
-  regions:
-  - Alvalade
+  regions: [Alvalade]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: esbarrondadoiro-portugal
 - formation: Colombacci
   group: ''
   members: []
   country: Italy
-  regions:
-  - Ravenna
+  regions: [Ravenna]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: colombacci-italy
 fossil_material:
   holotype: ''
   material: ''
@@ -157,6 +138,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

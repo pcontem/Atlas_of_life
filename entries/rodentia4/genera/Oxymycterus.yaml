@@ -78,58 +78,57 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
-  - Tucuman
+  regions: [Buenos Aires, Tucuman]
   interval: Middle Pleistocene
   occurrences: 2
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: [buenos-aires-argentina, tafi-del-valle-argentina]
 - formation: Tarija
   group: ''
   members: []
   country: Bolivia
-  regions:
-  - 'Tarija '
+  regions: ['Tarija ']
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: tarija-bolivia
 - formation: Tafí del Valle
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Tucuman
+  regions: [Tucuman]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: tafi-del-valle-argentina
 - formation: Botucatu
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: botucatu-brazil
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Rancholabrean
   occurrences: 1
-  ma:
-  - 0.014
-  - 0.21
+  ma: [0.014, 0.21]
+  id: unnamed-la-angostura-mexico
+distribution:
+  summary: ''
+  countries: [AR, BR]
+  introduced: []
+  records: 428
+  gbif_key: 2438931
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -138,7 +137,8 @@ fossil_material:
 biology: ''
 images:
 - kind: photo
-  file: Atlantic Forest hocicudo, Queluz - State of São Paulo, 12800-000, Brazil imported from iNaturalist photo 164570277.jpg
+  file: Atlantic Forest hocicudo, Queluz - State of São Paulo, 12800-000, Brazil imported from iNaturalist photo
+    164570277.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/fa/Atlantic_Forest_hocicudo%2C_Queluz_-_State_of_S%C3%A3o_Paulo%2C_12800-000%2C_Brazil_imported_from_iNaturalist_photo_164570277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Atlantic_Forest_hocicudo,_Queluz_-_State_of_S%C3%A3o_Paulo,_12800-000,_Brazil_imported_from_iNaturalist_photo_164570277.jpg
   artist: (c) Fábio Olmos, some rights reserved (CC BY)
@@ -211,35 +211,39 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: C. M. Deschamps. 2005. Late Cenozoic mammal bio-chronostratigraphy in southwestern Buenos Aires Province, Argentina.
-    Ameghiniana 42(4):733-750
+  text: C. M. Deschamps. 2005. Late Cenozoic mammal bio-chronostratigraphy in southwestern Buenos Aires Province,
+    Argentina. Ameghiniana 42(4):733-750
 - kind: literature
   text: 'Peçanha, W.T. 2019. A new species of ''''Oxymycterus'''' (Rodentia: Cricetidae: Sigmodontinae) from a transitional
     area of Cerrado – Atlantic Forest in southeastern Brazil. Journal of Mammalogy 100(2): 578–598. doi:10.1093/jmammal/gyz060'
 - kind: literature
-  text: 'Hershkovitz, Philip 1994. The Description of a New Species of South American Hocicudo, or Long-Nose Mouth, Genus
-    ''''Oxymycterus'''' (Sigmodontinae, Muroidea), with a Critical Review of Generic Content. Fieldiana: Zoology 79: 1–43.
-    doi:10.5962/bhl.title.3351'
+  text: 'Hershkovitz, Philip 1994. The Description of a New Species of South American Hocicudo, or Long-Nose Mouth,
+    Genus ''''Oxymycterus'''' (Sigmodontinae, Muroidea), with a Critical Review of Generic Content. Fieldiana: Zoology
+    79: 1–43. doi:10.5962/bhl.title.3351'
 - kind: literature
-  text: 'Hoffmann, Federico G.; Lessa, Enrique P.; Smith, Margaret F. 2002. Systematics of ''''Oxymycterus'''' with Description
-    of a New Species from Uruguay. Journal of Mammalogy 83(2): 408–420. doi:10.1644/1545-1542(2002)083<0408:SOOWDO>2.0.CO;2'
+  text: 'Hoffmann, Federico G.; Lessa, Enrique P.; Smith, Margaret F. 2002. Systematics of ''''Oxymycterus'''' with
+    Description of a New Species from Uruguay. Journal of Mammalogy 83(2): 408–420. doi:10.1644/1545-1542(2002)083<0408:SOOWDO>2.0.CO;2'
 - kind: literature
   text: de Oliveira, João; Gonçalves, Pablo R. 2015. Rodents. The University of Chicago Press. doi:10.7208/chicago/9780226169606.001.0001
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Oxymycterus (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oxymycterus
 - kind: database
-  text: Catalogue of Life, latest release — Oxymycterus Waterhouse, 1837 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Oxymycterus Waterhouse, 1837 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/6BDL
 - kind: encyclopedia
   text: Wikipedia contributors. “Oxymycterus”. English Wikipedia, revision 1387145502.
   url: https://en.wikipedia.org/w/index.php?title=Oxymycterus&oldid=1387145502
+- kind: database
+  text: GBIF.org — occurrence records of Oxymycterus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438931
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

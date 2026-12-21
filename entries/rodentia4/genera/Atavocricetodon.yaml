@@ -2,13 +2,13 @@ name: Atavocricetodon
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Eucricetodontinae by PBDB; the group has no defining features in the cited revisions and is not
-  used as a clade.
+placement_note: Placed in Eucricetodontinae by PBDB; the group has no defining features in the cited revisions and
+  is not used as a clade.
 authority: Freudenthal 1996
 type_species: ''
 type_species_note: ''
-summary: Atavocricetodon is an extinct genus of Cricetidae from the Priabonian–Chattian of Belgium, France, Pakistan with
-  10 species in the sources.
+summary: Atavocricetodon is an extinct genus of Cricetidae from the Priabonian–Chattian of Belgium, France, Pakistan
+  with 10 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -93,68 +93,61 @@ formations:
   - Vaucluse
   interval: Early Oligocene
   occurrences: 20
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id:
+  - unnamed-aubrelong-1-france
+  - unnamed-itardies-france
+  - unnamed-murs-france
+  - unnamed-ronzon-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions:
-  - Andalucía
-  - Aragon
-  - Cataluña
+  regions: [Andalucía, Aragon, Cataluña]
   interval: Early Oligocene
   occurrences: 7
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id:
+  - unnamed-ciruelos-1a-spain
+  - unnamed-fonollosa-13-spain
+  - unnamed-montalban-1d-spain
+  - unnamed-olalla-4a-spain
 - formation: Chitarwata
   group: ''
-  members:
-  - Bugti
+  members: [Bugti]
   country: Pakistan
-  regions:
-  - Balochistan
-  - Baluchistan
+  regions: [Balochistan, Baluchistan]
   interval: Rupelian–Late Oligocene
   occurrences: 2
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: chitarwata-pakistan
 - formation: Lower Hamstead Beds
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Late Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: lower-hamstead-beds-united-kingdom
 - formation: Unidad Detritica Inferior
   group: ''
   members: []
   country: Spain
-  regions:
-  - Cuenca
+  regions: [Cuenca]
   interval: Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unidad-detritica-inferior-spain
 - formation: Borgloon
   group: Tongeren
-  members:
-  - Boutersem Sand
+  members: [Boutersem Sand]
   country: Belgium
   regions: []
   interval: Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: borgloon-belgium
 - formation: Unnamed unit
   group: ''
   members: []
@@ -162,20 +155,17 @@ formations:
   regions: []
   interval: MP 26
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-bumbach-1-switzerland
 - formation: Lower Detrital
   group: ''
   members: []
   country: Spain
-  regions:
-  - Guadalajara
+  regions: [Guadalajara]
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: lower-detrital-spain
 fossil_material:
   holotype: ''
   material: ''
@@ -195,6 +185,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

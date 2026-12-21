@@ -36,41 +36,37 @@ formations:
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chios
-  - Kalymnos island
-  - Pella
-  - Rhodes
-  - Xanthi
+  regions: [Chios, Kalymnos island, Pella, Rhodes, Xanthi]
   interval: Turolian–Late Pleistocene
   occurrences: 8
-  ma:
-  - 0.0117
-  - 8.725
+  ma: [0.0117, 8.725]
+  id:
+  - unnamed-kalymnos-greece
+  - unnamed-kessani-1-greece
+  - unnamed-latomi-1-greece
+  - unnamed-maritsa-greece
+  - unnamed-sotiras-greece
 - formation: Unnamed unit
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Ankara
-  - Central Anatolia
-  - Isparta
+  regions: [Ankara, Central Anatolia, Isparta]
   interval: Ruscinian–Middle Pleistocene
   occurrences: 3
-  ma:
-  - 0.129
-  - 5.09
+  ma: [0.129, 5.09]
+  id:
+  - unnamed-calta-turkey
+  - unnamed-emirkaya-2-turkey
+  - unnamed-yenisarbademli-turkey
 - formation: Unnamed unit
   group: ''
   members: []
   country: Armenia
-  regions:
-  - Shirak
+  regions: [Shirak]
   interval: Early Pliocene
   occurrences: 2
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: unnamed-jradzor-jz-3-fossil-horizon-armenia
 - formation: Dursunlu
   group: ''
   members: []
@@ -78,21 +74,17 @@ formations:
   regions: []
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: dursunlu-turkey
 - formation: Gonia
   group: ''
-  members:
-  - Silata
+  members: [Silata]
   country: Greece
-  regions:
-  - Chalkidiki
+  regions: [Chalkidiki]
   interval: Late Miocene–Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 11.63
+  ma: [3.6, 11.63]
+  id: gonia-greece
 - formation: Unnamed unit
   group: ''
   members: []
@@ -100,9 +92,18 @@ formations:
   regions: []
   interval: Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-tabun-cave-level-e-israel
+distribution:
+  summary: ''
+  countries: [BG, GE, KE, RO]
+  introduced: []
+  records: 130
+  gbif_key: 2438480
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -192,17 +193,21 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Mesocricetus (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mesocricetus
 - kind: database
-  text: Catalogue of Life, latest release — Mesocricetus Nehring, 1898 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Mesocricetus Nehring, 1898 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/5PQ9
 - kind: encyclopedia
   text: Wikipedia contributors. “Mesocricetus”. English Wikipedia, revision 1363201111.
   url: https://en.wikipedia.org/w/index.php?title=Mesocricetus&oldid=1363201111
+- kind: database
+  text: GBIF.org — occurrence records of Mesocricetus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438480
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

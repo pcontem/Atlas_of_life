@@ -2,8 +2,8 @@ name: Bagacricetodon
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Eucricetodontinae by PBDB; the group has no defining features in the cited revisions and is not
-  used as a clade.
+placement_note: Placed in Eucricetodontinae by PBDB; the group has no defining features in the cited revisions and
+  is not used as a clade.
 authority: Gomes Rodrigues et al. 2012
 type_species: Bagacricetodon tongi
 type_species_note: The only valid species.
@@ -33,31 +33,26 @@ formations:
   regions: []
   interval: Late Oligocene
   occurrences: 4
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: hsanda-gol-mongolia
 - formation: Ulantatal
   group: ''
   members: []
   country: China
-  regions:
-  - Nei Mongol
+  regions: [Nei Mongol]
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: ulantatal-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Övörkhangai
+  regions: [Övörkhangai]
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-abzag-ovoo-abo-083-mongolia
 fossil_material:
   holotype: ''
   material: ''
@@ -67,9 +62,9 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: 'H. Gomes Rodrigues, L. Marivaux, and M. Vianey-Liaud. 2012. The Cricetidae (Rodentia, Mammalia) from the Ulantatal
-    area (Inner Mongolia, China): New data concerning the evolution of Asian cricetids during the Oligocene. Journal of Asian
-    Earth Sciences 56:160-179'
+  text: 'H. Gomes Rodrigues, L. Marivaux, and M. Vianey-Liaud. 2012. The Cricetidae (Rodentia, Mammalia) from the
+    Ulantatal area (Inner Mongolia, China): New data concerning the evolution of Asian cricetids during the Oligocene.
+    Journal of Asian Earth Sciences 56:160-179'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bagacricetodon (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bagacricetodon
@@ -79,6 +74,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

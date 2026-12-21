@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 52
+  gbif_key: 2439094
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -47,23 +57,27 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference to the akodont
-    group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
+  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference
+    to the akodont group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Blarinomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Blarinomys
 - kind: database
-  text: Catalogue of Life, latest release — Blarinomys Thomas, 1896 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Blarinomys Thomas, 1896 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/62FSZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Brazilian shrew mouse”. English Wikipedia, revision 1389266797.
   url: https://en.wikipedia.org/w/index.php?title=Brazilian_shrew_mouse&oldid=1389266797
+- kind: database
+  text: GBIF.org — occurrence records of Blarinomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439094
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

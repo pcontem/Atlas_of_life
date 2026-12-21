@@ -2,8 +2,8 @@ name: Adelomyarion
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Pseudocricetodontinae by PBDB; the group has no defining features in the cited revisions and is
-  not used as a clade.
+placement_note: Placed in Pseudocricetodontinae by PBDB; the group has no defining features in the cited revisions
+  and is not used as a clade.
 authority: Hugueney 1969
 type_species: Adelomyarion vireti
 type_species_note: Wikipedia taxobox, revision 1382109766.
@@ -30,63 +30,56 @@ formations:
   group: ''
   members: []
   country: Spain
-  regions:
-  - Aragon
-  - Cuenca
+  regions: [Aragon, Cuenca]
   interval: MP 29
   occurrences: 4
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id:
+  - unnamed-carrascosa-del-campo-spain
+  - unnamed-hinojosa-de-jarque-2-spain
+  - unnamed-parrales-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Alpes-de-haute Provence
-  - Aquitaine
-  - Languedoc-Roussillon Region
+  regions: [Alpes-de-haute Provence, Aquitaine, Languedoc-Roussillon Region]
   interval: Chattian
   occurrences: 3
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id:
+  - unnamed-la-ferme-pavoux-france
+  - unnamed-la-milloque-france
+  - unnamed-mas-de-las-fons-baixas-area-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
-  - Bavaria
-  - North Rhine-Westfalia
+  regions: [Baden-Württemberg, Bavaria, North Rhine-Westfalia]
   interval: MP 30
   occurrences: 3
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id:
+  - unnamed-oberleichtersbach-germany
+  - unnamed-rott-germany
+  - unnamed-tomerdingen-2-germany
 - formation: Lower Freshwater Molasse
   group: Molasse
-  members:
-  - Ulmer Schichten
+  members: [Ulmer Schichten]
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: MP 30
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: lower-freshwater-molasse-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Switzerland
-  regions:
-  - Canton Solothurn
+  regions: [Canton Solothurn]
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-rickenbach-switzerland
 fossil_material:
   holotype: ''
   material: ''
@@ -98,11 +91,11 @@ sources:
 - kind: original
   text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
 - kind: literature
-  text: 'Bolliger, Thomas 2013. Late Oligocene micromammal teeth (MP28/29) from the Lower Freshwater Molasse (USM) of Chrummorge
-    (Lägern, N-Switzerland). Swiss Journal of Geosciences 106(2): 147–159. doi:10.1007/s00015-013-0148-2'
+  text: 'Bolliger, Thomas 2013. Late Oligocene micromammal teeth (MP28/29) from the Lower Freshwater Molasse (USM)
+    of Chrummorge (Lägern, N-Switzerland). Swiss Journal of Geosciences 106(2): 147–159. doi:10.1007/s00015-013-0148-2'
 - kind: literature
-  text: 'Cuenca, G.; Canudo, J.I. 1994. Les micromammifères de l''Oligocène supérieur des calcaires de Hinojosa de Jarque
-    (Montalban-Aliaga, Teruel, Espagne). Geobios 27(3): 353–384. doi:10.1016/S0016-6995(94)80183-5'
+  text: 'Cuenca, G.; Canudo, J.I. 1994. Les micromammifères de l''Oligocène supérieur des calcaires de Hinojosa
+    de Jarque (Montalban-Aliaga, Teruel, Espagne). Geobios 27(3): 353–384. doi:10.1016/S0016-6995(94)80183-5'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Adelomyarion (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Adelomyarion
@@ -115,6 +108,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

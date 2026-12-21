@@ -6,8 +6,8 @@ placement_note: ''
 authority: Freudenthal et al. 1998
 type_species: ''
 type_species_note: ''
-summary: Apocricetus is an extinct genus of Cricetidae from the Tortonian–Piacenzian of France, Italy, Spain with 4 species
-  in the sources.
+summary: Apocricetus is an extinct genus of Cricetidae from the Tortonian–Piacenzian of France, Italy, Spain with
+  4 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -55,46 +55,44 @@ formations:
   - Roussillon
   interval: Pliocene–Piacenzian
   occurrences: 9
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id:
+  - unnamed-castlnau-france
+  - unnamed-grotte-de-sete-france
+  - unnamed-la-jasse-cliff-near-terrats-canterrane-valley-roussillon-france
+  - unnamed-saint-esteve-france
+  - unnamed-villeneuve-de-la-raho-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions:
-  - Alicante
-  - Aragon
-  - Balearic Islands
-  - Granada
+  regions: [Alicante, Aragon, Balearic Islands, Granada]
   interval: MN 12–Late Pliocene
   occurrences: 6
-  ma:
-  - 2.58
-  - 7.9
+  ma: [2.58, 7.9]
+  id:
+  - unnamed-algezares-de-teruel-spain
+  - unnamed-crevillente-6-spain
+  - unnamed-gorafe-5-spain
+  - unnamed-son-morello-spain
 - formation: Venta del Moro-Villatoya
   group: ''
-  members:
-  - Los Isidros
+  members: [Los Isidros]
   country: Spain
-  regions:
-  - Valencia
+  regions: [Valencia]
   interval: Turolian
   occurrences: 1
-  ma:
-  - 5.09
-  - 8.725
+  ma: [5.09, 8.725]
+  id: venta-del-moro-villatoya-spain
 - formation: Alcala
   group: ''
   members: []
   country: Spain
-  regions:
-  - Albacete
+  regions: [Albacete]
   interval: Ruscinian
   occurrences: 1
-  ma:
-  - 3.55
-  - 5.09
+  ma: [3.55, 5.09]
+  id: alcala-spain
 - formation: Alhambra
   group: ''
   members: []
@@ -102,43 +100,35 @@ formations:
   regions: []
   interval: MN 13
   occurrences: 1
-  ma:
-  - 5.09
-  - 6.965
+  ma: [5.09, 6.965]
+  id: alhambra-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Cuneo
+  regions: [Cuneo]
   interval: Late Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: unnamed-verduno-tanaro-river-italy
 - formation: Cigarron
   group: ''
-  members:
-  - CI-10
+  members: [CI-10]
   country: Spain
-  regions:
-  - Murcia
+  regions: [Murcia]
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: cigarron-spain
 - formation: Colombacci
   group: ''
   members: []
   country: Italy
-  regions:
-  - Ravenna
+  regions: [Ravenna]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: colombacci-italy
 fossil_material:
   holotype: ''
   material: ''
@@ -148,8 +138,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: M. Freudenthal, P. Mein, and E. Martín-Suárez. 1998. Revision of Late Miocene and Pliocene Cricetinae (Rodentia, Mammalia)
-    from Spain and France. Treballs del Museu de Geologia de Barcelona 7:11-93
+  text: M. Freudenthal, P. Mein, and E. Martín-Suárez. 1998. Revision of Late Miocene and Pliocene Cricetinae (Rodentia,
+    Mammalia) from Spain and France. Treballs del Museu de Geologia de Barcelona 7:11-93
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Apocricetus (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Apocricetus
@@ -159,6 +149,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

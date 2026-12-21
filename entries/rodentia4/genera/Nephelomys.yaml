@@ -98,6 +98,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CO, EC]
+  introduced: []
+  records: 676
+  gbif_key: 4828952
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -169,8 +179,9 @@ images:
   file: Occlusal views (10.3897-evolsyst.6.76879) Figure 1.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Occlusal_views_%2810.3897-evolsyst.6.76879%29_Figure_1.jpg/960px-Occlusal_views_%2810.3897-evolsyst.6.76879%29_Figure_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Occlusal_views_(10.3897-evolsyst.6.76879)_Figure_1.jpg
-  artist: "Brito J, Koch C, Tinoco N, Pardiñas UFJ (2022) \uFEFFA new species of Mindomys (Rodentia, Cricetidae) with remarks\
-    \ on external traits as indicators of arboreality in sigmodontine rodents. Evolutionary Systematics 6(1): 35-55."
+  artist: "Brito J, Koch C, Tinoco N, Pardiñas UFJ (2022) \uFEFFA new species of Mindomys (Rodentia, Cricetidae)\
+    \ with remarks on external traits as indicators of arboreality in sigmodontine rodents. Evolutionary Systematics\
+    \ 6(1): 35-55."
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2022-02-28'
@@ -180,18 +191,21 @@ images:
   review: unreviewed
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Nephelomys Weksler, Percequillo & Voss, 2006 and its accepted living species (downloaded
-    2026-12-21).
+  text: Catalogue of Life, latest release — Nephelomys Weksler, Percequillo & Voss, 2006 and its accepted living
+    species (downloaded 2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/636L
 - kind: encyclopedia
   text: Wikipedia contributors. “Nephelomys”. English Wikipedia, revision 1248777891.
   url: https://en.wikipedia.org/w/index.php?title=Nephelomys&oldid=1248777891
+- kind: database
+  text: GBIF.org — occurrence records of Nephelomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/4828952
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

@@ -6,7 +6,9 @@ country: Switzerland
 regions:
 - Aargau
 - Baselland
+- Canton Jura
 - Canton Solothurn
+- Neuchâtel
 - Sankt Gallen
 - Schaffhausen
 - Solothurn
@@ -15,14 +17,18 @@ regions:
 location:
   lat: 47.25
   lng: 8.983
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 20.0
   last_ma: 15.98
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., fluvial-lacustrine indet., coarse channel fill]
+environment:
+- fluvial-lacustrine indet.
+- terrestrial indet.
+- coarse channel fill
+- '"floodplain"'
 lithology: [marl, sandstone]
-pbdb_collections: ['46214', '46215', '46216', '46280', '46281', '46282', '46283']
+pbdb_collections: ['46213', '46214', '46215', '46216', '46280', '46281', '46282', '46283']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -30,41 +30,54 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Arizona
-  - Colorado
-  - Montana
-  - Nevada
-  - New Mexico
-  - Utah
+  regions: [Arizona, Colorado, Montana, Nevada, New Mexico, Utah]
   interval: Irvingtonian–Late Pleistocene
   occurrences: 26
-  ma:
-  - 0.0117
-  - 1.4
+  ma: [0.0117, 1.4]
+  id:
+  - snake-creek-united-states
+  - unnamed-cathedral-cave-united-states
+  - unnamed-crystal-ball-cave-united-states
+  - unnamed-hardman-gravel-quarries-united-states
+  - unnamed-haystack-cave-united-states
+  - unnamed-isleta-caves-united-states
+  - unnamed-merrell-united-states
+  - unnamed-morse-creek-number-1-united-states
+  - unnamed-pit-stop-quarry-united-states
+  - unnamed-sam-cave-united-states
+  - unnamed-smith-creek-cave-united-states
+  - unnamed-springerville-united-states
+  - unnamed-the-pit-united-states
+  - unnamed-u-bar-cave-united-states
+  - unnamed-warm-springs-number-1-united-states
 - formation: Floral
   group: ''
-  members:
-  - Riddell
+  members: [Riddell]
   country: Canada
-  regions:
-  - Saskatchewan
+  regions: [Saskatchewan]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: floral-canada
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-january-cave-canada
+distribution:
+  summary: ''
+  countries: [US]
+  introduced: []
+  records: 55
+  gbif_key: 2438224
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -108,12 +121,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Sagebrush vole”. English Wikipedia, revision 1315397680.
   url: https://en.wikipedia.org/w/index.php?title=Sagebrush_vole&oldid=1315397680
+- kind: database
+  text: GBIF.org — occurrence records of Lemmiscus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438224
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

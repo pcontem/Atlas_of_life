@@ -23,24 +23,24 @@ formations:
   group: Nihewan Beds
   members: []
   country: China
-  regions:
-  - Hebei
+  regions: [Hebei]
   interval: Ruscinian–Villafranchian
   occurrences: 12
-  ma:
-  - 1.8
-  - 5.09
+  ma: [1.8, 5.09]
+  id:
+  - nihewan-beds-group-china
+  - unnamed-daodi-micromammals-china
+  - unnamed-dongyaozitou-yu-county-hebei-province-china
+  - yuxian-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Borsodabaujzemplen
+  regions: [Borsodabaujzemplen]
   interval: Villafranchian–Early Pleistocene
   occurrences: 3
-  ma:
-  - 0.774
-  - 3.55
+  ma: [0.774, 3.55]
+  id: unnamed-osztramos-locality-7-hungary
 - formation: Unnamed unit
   group: ''
   members: []
@@ -48,43 +48,37 @@ formations:
   regions: []
   interval: Villafranchian
   occurrences: 2
-  ma:
-  - 1.8
-  - 3.55
+  ma: [1.8, 3.55]
+  id: unnamed-hajnacka-i-1-slovakia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Hessen
-  - Rheinland-Pfalz
+  regions: [Hessen, Rheinland-Pfalz]
   interval: Ruscinian
   occurrences: 2
-  ma:
-  - 3.55
-  - 5.09
+  ma: [3.55, 5.09]
+  id:
+  - unnamed-gundersheim-findling-rheinland-pfalz-germany
+  - unnamed-wolfersheim-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Midi-Pyrenees
+  regions: [Midi-Pyrenees]
   interval: Pliocene–Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 5.333
+  ma: [0.0117, 5.333]
+  id: unnamed-montousse-5-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Piedmont
+  regions: [Piedmont]
   interval: MN 16
   occurrences: 1
-  ma:
-  - 2.245
-  - 3.55
+  ma: [2.245, 3.55]
+  id: unnamed-cascina-arondelli-triversa-valley-southern-piedmont-italy
 fossil_material:
   holotype: ''
   material: ''
@@ -105,6 +99,6 @@ curation:
   checked_on: ''
   notes:
   - 'Sources disagree on validity: GBIF: doubtful.'
-  - 'PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be
-    rewritten from the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; species list; summary written from the data alone;
+    to be rewritten from the sources; holotype; material; biology; completeness.'
   reviews: []

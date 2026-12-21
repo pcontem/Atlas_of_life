@@ -60,44 +60,58 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Kansas
-  - Maryland
-  - Michigan
-  - Nebraska
-  - Ohio
-  - Tennessee
-  - Virginia
-  - West Virginia
+  regions: [Kansas, Maryland, Michigan, Nebraska, Ohio, Tennessee, Virginia, West Virginia]
   interval: Pleistocene–Late Pleistocene
   occurrences: 35
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-albert-ahrens-locality-united-states
+  - unnamed-cheek-bend-cave-united-states
+  - unnamed-cumberland-cave-united-states
+  - unnamed-darty-cave-united-states
+  - unnamed-duck-creek-locality-5-united-states
+  - unnamed-early-s-cave-united-states
+  - unnamed-edom-united-states
+  - unnamed-eggleston-fissure-united-states
+  - unnamed-hot-springs-united-states
+  - unnamed-island-ford-cave-united-states
+  - unnamed-jasper-saltpeter-cave-united-states
+  - unnamed-loop-creek-quarry-cave-united-states
+  - unnamed-natural-chimneys-united-states
+  - unnamed-new-trout-cave-united-states
+  - unnamed-prince-albert-cave-united-states
+  - unnamed-scout-hollow-united-states
+  - unnamed-sheriden-cave-united-states
+  - unnamed-sleeping-bear-dune-united-states
+  - unnamed-strait-canyon-united-states
+  - unnamed-trout-cave-no-2-united-states
+  - unnamed-will-farleys-cave-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Alberta
-  - British Columbia
+  regions: [Alberta, British Columbia]
   interval: Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: [unnamed-bear-flat-canada, unnamed-january-cave-canada]
 - formation: Floral
   group: ''
-  members:
-  - Riddell
+  members: [Riddell]
   country: Canada
-  regions:
-  - Saskatchewan
+  regions: [Saskatchewan]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: floral-canada
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-21
+  note: 'Not mapped: GBIF treats it as synonym.'
 fossil_material:
   holotype: ''
   material: ''
@@ -154,8 +168,8 @@ sources:
 - kind: original
   text: J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.
 - kind: literature
-  text: 'Krystufek, B. 2019. Back to the future: the proper name for red-backed voles is ''''Clethrionomys'''' Tilesius and
-    not ''''Myodes'''' Pallas. Mammalia 84(2): 214–217. doi:10.1515/mammalia-2019-0067'
+  text: 'Krystufek, B. 2019. Back to the future: the proper name for red-backed voles is ''''Clethrionomys'''' Tilesius
+    and not ''''Myodes'''' Pallas. Mammalia 84(2): 214–217. doi:10.1515/mammalia-2019-0067'
 - kind: literature
   text: Mammal Diversity Database 2023. Mammal Diversity Database (Version 1.11) [Data set]. Zenodo. doi:10.5281/zenodo.7830771
 - kind: database
@@ -175,8 +189,8 @@ curation:
   notes:
   - 'Sources disagree on validity: PBDB: subjective synonym of Myodes.'
   - 'Sources disagree on validity: GBIF: synonym of Myodes Pallas, 1811.'
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
-  - Species added from the list of the cited Arvicolinae revision; PBDB keeps some of them under Myodes, so ages and occurrences
-    are incomplete.
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  - Species added from the list of the cited Arvicolinae revision; PBDB keeps some of them under Myodes, so ages
+    and occurrences are incomplete.
   reviews: []

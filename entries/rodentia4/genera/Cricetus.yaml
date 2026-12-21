@@ -54,15 +54,16 @@ formations:
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Barany
-  - Borsodabaujzemplen
-  - Budapest
+  regions: [Barany, Borsodabaujzemplen, Budapest]
   interval: Pliocene–Pleistocene
   occurrences: 24
-  ma:
-  - 0.0117
-  - 5.333
+  ma: [0.0117, 5.333]
+  id:
+  - unnamed-kovesvarad-hungary
+  - unnamed-osztramos-locality-2-hungary
+  - unnamed-somssich-hill-no-2-hungary
+  - unnamed-uromhegy-hungary
+  - unnamed-villany-locality-3-hungary
 - formation: Unnamed unit
   group: ''
   members: []
@@ -70,37 +71,41 @@ formations:
   regions: []
   interval: Early Pleistocene–Middle Pleistocene
   occurrences: 13
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id:
+  - unnamed-betfia-5-romania
+  - unnamed-rotbav-dealul-tiganilor-upper-level-1-clay-a-romania
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Trieste
-  - Verona
-  - Vicenza
+  regions: [Trieste, Verona, Vicenza]
   interval: Middle Pleistocene–Late Pleistocene
   occurrences: 12
-  ma:
-  - 0.0117
-  - 0.774
+  ma: [0.0117, 0.774]
+  id:
+  - unnamed-grotta-maggiore-do-s-bernardino-colli-berici-northern-italy-italy
+  - unnamed-monte-tenda-brecce-di-soave-verona-northern-italy-italy
+  - unnamed-quinzano-verona-northern-italy-italy
+  - unnamed-slivia-trieste-northern-italy-italy
+  - unnamed-spessa-2-colli-berici-vincenza-northern-italy-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Wuerttemberg
-  - Bayern
-  - Rheinland-Pfalz
-  - Sachsen
-  - Sachsen-Anhalt
+  regions: [Baden-Wuerttemberg, Bayern, Rheinland-Pfalz, Sachsen, Sachsen-Anhalt]
   interval: Early Pleistocene–Pleistocene
   occurrences: 10
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-erpfingen-1-bei-reutlingen-germany
+  - unnamed-heppenloch-bei-urach-germany
+  - unnamed-hohensulzen-bei-worms-germany
+  - unnamed-karlich-level-b-im-neuwieder-becken-germany
+  - unnamed-mahlis-bei-oschatz-germany
+  - unnamed-mosbach-1-bei-wiesbaden-germany
+  - unnamed-petersbuch-1-bei-eichstaett-germany
+  - unnamed-voigtstedt-bei-sangerhausen-unteren-kiesen-germany
 - formation: Unnamed unit
   group: ''
   members: []
@@ -108,33 +113,31 @@ formations:
   regions: []
   interval: MN 14–MN 17
   occurrences: 5
-  ma:
-  - 1.8
-  - 5.09
+  ma: [1.8, 5.09]
+  id: [unnamed-kadzielnia-poland, unnamed-podlesice-poland, unnamed-weze-poland]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions:
-  - Alicante
-  - Castellon
-  - Granada
+  regions: [Alicante, Castellon, Granada]
   interval: Miocene–Ruscinian
   occurrences: 5
-  ma:
-  - 3.55
-  - 23.04
+  ma: [3.55, 23.04]
+  id:
+  - unnamed-barranco-de-quebradas-1-spain
+  - unnamed-casablanca-m-spain
+  - unnamed-crevillente-6-spain
+  - unnamed-huescar-3-spain
+  - unnamed-salobrena-spain
 - formation: Lefkon
   group: ''
   members: []
   country: Greece
-  regions:
-  - Central Macedonia
+  regions: [Central Macedonia]
   interval: Turolian
   occurrences: 4
-  ma:
-  - 5.09
-  - 8.725
+  ma: [5.09, 8.725]
+  id: lefkon-greece
 - formation: Unnamed unit
   group: ''
   members: []
@@ -142,9 +145,11 @@ formations:
   regions: []
   interval: Early Pleistocene–Middle Pleistocene
   occurrences: 3
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id:
+  - unnamed-chlum-6-bei-holstejn-czech-republic
+  - unnamed-koneprusy-c718-bei-karlstejn-czech-republic
+  - unnamed-prezletice-bei-prag-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -152,33 +157,31 @@ formations:
   regions: []
   interval: Early Pleistocene
   occurrences: 3
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id:
+  - unnamed-karai-dubina-ukraine
+  - unnamed-ushkalka-ukraine
+  - unnamed-zapadnye-kairy-ukraine
 - formation: Unnamed unit
   group: ''
-  members:
-  - '5'
+  members: ['5']
   country: France
-  regions:
-  - Cote d'Or
-  - Poitou-Charentes
+  regions: [Cote d'Or, Poitou-Charentes]
   interval: Pleistocene–Late Pleistocene
   occurrences: 3
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-artenac-bed-10-commune-de-saint-mary-charente-france
+  - unnamed-les-valerots-bed-2-cote-d-or-france
 - formation: Alfambra
   group: ''
   members: []
   country: Spain
-  regions:
-  - Aragon
+  regions: [Aragon]
   interval: Turolian
   occurrences: 2
-  ma:
-  - 5.09
-  - 8.725
+  ma: [5.09, 8.725]
+  id: alfambra-spain
 - formation: Unnamed unit
   group: ''
   members: []
@@ -186,9 +189,8 @@ formations:
   regions: []
   interval: Early Pliocene–Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 5.333
+  ma: [0.0117, 5.333]
+  id: [unnamed-selim-dzhevar-kazakhstan, unnamed-zyryanovsk-kazakhstan]
 - formation: Unnamed unit
   group: ''
   members: []
@@ -196,54 +198,44 @@ formations:
   regions: []
   interval: Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-la-belle-roche-belgium
 - formation: Unterer Travertin
   group: ''
   members: []
   country: Germany
-  regions:
-  - Thüringen
+  regions: [Thüringen]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unterer-travertin-germany
 - formation: Cromer Forest Bed
   group: ''
-  members:
-  - West Runton
+  members: [West Runton]
   country: United Kingdom
-  regions:
-  - Norfolk
+  regions: [Norfolk]
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: cromer-forest-bed-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Austria
-  regions:
-  - Niederoesterreich
+  regions: [Niederoesterreich]
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-hundsheim-bei-hainburg-austria
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Rhodes
+  regions: [Rhodes]
   interval: MN 13
   occurrences: 1
-  ma:
-  - 5.09
-  - 6.965
+  ma: [5.09, 6.965]
+  id: unnamed-maritsa-greece
 - formation: Unnamed unit
   group: ''
   members: []
@@ -251,9 +243,8 @@ formations:
   regions: []
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-dmanisi-georgia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -261,20 +252,27 @@ formations:
   regions: []
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-tornewton-cave-united-kingdom
 - formation: Esbarrondadoiro
   group: ''
   members: []
   country: Portugal
-  regions:
-  - Alvalade
+  regions: [Alvalade]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: esbarrondadoiro-portugal
+distribution:
+  summary: ''
+  countries: [AT, BE, BG, CZ, DE, FR, HR, HU, KZ, NL, PL, RO, RU, SK, UA]
+  introduced: []
+  records: 5979
+  gbif_key: 2438703
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -346,19 +344,19 @@ sources:
 - kind: original
   text: B. Kurten and E. Anderson. 1980. Pleistocene mammals of North America
 - kind: literature
-  text: 'Kryštufek, Boris; Hoffmann, Ilse E; Nedyalkov, Nedko; Pozdnyakov, Alexandr; Vohralík, Vladimir 2020. Cricetus cricetus
-    (Rodentia: Cricetidae). Mammalian Species 52(988): 10–26. doi:10.1093/mspecies/seaa001'
+  text: 'Kryštufek, Boris; Hoffmann, Ilse E; Nedyalkov, Nedko; Pozdnyakov, Alexandr; Vohralík, Vladimir 2020. Cricetus
+    cricetus (Rodentia: Cricetidae). Mammalian Species 52(988): 10–26. doi:10.1093/mspecies/seaa001'
 - kind: literature
-  text: 'Flamand, Anna; Rebout, Nancy; Bordes, Camille; Guinnefollau, Lauréline; Bergès, Matthieu; Ajak, Fanny; Siutz, Carina;
-    Millesi, Eva; Weber, Christiane; Petit, Odile 2019. Hamsters in the city: A study on the behaviour of a population of
-    common hamsters (Cricetus cricetus) in urban environment. PLOS ONE 14(11). doi:10.1371/journal.pone.0225347'
+  text: 'Flamand, Anna; Rebout, Nancy; Bordes, Camille; Guinnefollau, Lauréline; Bergès, Matthieu; Ajak, Fanny;
+    Siutz, Carina; Millesi, Eva; Weber, Christiane; Petit, Odile 2019. Hamsters in the city: A study on the behaviour
+    of a population of common hamsters (Cricetus cricetus) in urban environment. PLOS ONE 14(11). doi:10.1371/journal.pone.0225347'
 - kind: literature
-  text: 'Chernova, O. F.; Khatsaeva, R. M.; Kupriyanov, V. P.; Feoktistova, N. Yu.; Surov, A. V. 2022. Structural Features
-    of the Skin, Hair, and Specific Skin Glands of the Common Hamster (Cricetus cricetus, Cricetidae, Rodentia). Biology Bulletin
-    49(9): 1352–1365. doi:10.1134/S1062359022090096'
+  text: 'Chernova, O. F.; Khatsaeva, R. M.; Kupriyanov, V. P.; Feoktistova, N. Yu.; Surov, A. V. 2022. Structural
+    Features of the Skin, Hair, and Specific Skin Glands of the Common Hamster (Cricetus cricetus, Cricetidae, Rodentia).
+    Biology Bulletin 49(9): 1352–1365. doi:10.1134/S1062359022090096'
 - kind: literature
-  text: Dirnberger, Moritz; Peláez-Campomanes, Pablo; Simões, Tiago R.; López-Antoñanzas, Raquel 2026. Total-evidence phylogeny
-    reveals recent crown group radiation and biogeographical history of hamsters. BMC Biology 24(1). doi:10.1186/s12915-026-02581-z
+  text: Dirnberger, Moritz; Peláez-Campomanes, Pablo; Simões, Tiago R.; López-Antoñanzas, Raquel 2026. Total-evidence
+    phylogeny reveals recent crown group radiation and biogeographical history of hamsters. BMC Biology 24(1). doi:10.1186/s12915-026-02581-z
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cricetus (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cricetus
@@ -368,12 +366,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “European hamster”. English Wikipedia, revision 1389667717.
   url: https://en.wikipedia.org/w/index.php?title=European_hamster&oldid=1389667717
+- kind: database
+  text: GBIF.org — occurrence records of Cricetus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438703
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

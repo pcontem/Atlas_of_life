@@ -29,24 +29,20 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Late Pliocene–Uquian
   occurrences: 2
-  ma:
-  - 1.75
-  - 3.6
+  ma: [1.75, 3.6]
+  id: san-andres-argentina
 - formation: Vorohué
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Vorohuean
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.0
+  ma: [2.58, 3.0]
+  id: vorohue-argentina
 fossil_material:
   holotype: ''
   material: ''
@@ -56,8 +52,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: L. W. van den Hoek Ostende. 2003. Gliridae (Rodentia, Mammalia) from the Upper Pliocene of Tegelen (province of Limburg,
-    The Netherlands). Scripta Geologica 126:203-215
+  text: L. W. van den Hoek Ostende. 2003. Gliridae (Rodentia, Mammalia) from the Upper Pliocene of Tegelen (province
+    of Limburg, The Netherlands). Scripta Geologica 126:203-215
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cholomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cholomys
@@ -67,6 +63,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

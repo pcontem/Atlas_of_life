@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 28
+  gbif_key: 2438857
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -89,8 +99,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: O. Thomas. 1916. On the South-American Muridae commonly referred to Akodon. Annals and magazine of Natural History,
-    including Zoology, Botany and Geology XVIII:334-340
+  text: O. Thomas. 1916. On the South-American Muridae commonly referred to Akodon. Annals and magazine of Natural
+    History, including Zoology, Botany and Geology XVIII:334-340
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thalpomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thalpomys
@@ -100,12 +110,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Thalpomys”. English Wikipedia, revision 1369815603.
   url: https://en.wikipedia.org/w/index.php?title=Thalpomys&oldid=1369815603
+- kind: database
+  text: GBIF.org — occurrence records of Thalpomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438857
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

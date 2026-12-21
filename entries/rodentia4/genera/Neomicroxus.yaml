@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CO]
+  introduced: []
+  records: 20
+  gbif_key: 8333990
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -41,18 +51,21 @@ biology: ''
 images: []
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Neomicroxus Alvarado-Serrano & D'Elís, 2013 and its accepted living species (downloaded
-    2026-12-21).
+  text: Catalogue of Life, latest release — Neomicroxus Alvarado-Serrano & D'Elís, 2013 and its accepted living
+    species (downloaded 2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/5ZZ5
 - kind: encyclopedia
   text: Wikipedia contributors. “Neomicroxus”. English Wikipedia, revision 1321425181.
   url: https://en.wikipedia.org/w/index.php?title=Neomicroxus&oldid=1321425181
+- kind: database
+  text: GBIF.org — occurrence records of Neomicroxus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/8333990
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

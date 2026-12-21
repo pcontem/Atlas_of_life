@@ -29,36 +29,29 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Catamarca
-  - Tucuman
+  regions: [Catamarca, Tucuman]
   interval: Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: [tafi-del-valle-argentina, unnamed-las-junitas-argentina]
 - formation: Tafí del Valle
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Tucuman
+  regions: [Tucuman]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: tafi-del-valle-argentina
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Rancholabrean
   occurrences: 1
-  ma:
-  - 0.014
-  - 0.21
+  ma: [0.014, 0.21]
+  id: unnamed-la-angostura-mexico
 fossil_material:
   holotype: ''
   material: ''
@@ -68,8 +61,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: 'P. E. Ortiz, U. F. J. Pardiñas, and S. J. Steppan. 2000. A New Fossil Phyllotine (Rodentia: Muridae) from Northwestern
-    Argentina and Relationships of Reithrodon Group. Journal of Mammalogy 81(1):37-51'
+  text: 'P. E. Ortiz, U. F. J. Pardiñas, and S. J. Steppan. 2000. A New Fossil Phyllotine (Rodentia: Muridae) from
+    Northwestern Argentina and Relationships of Reithrodon Group. Journal of Mammalogy 81(1):37-51'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tafimys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tafimys
@@ -79,6 +72,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

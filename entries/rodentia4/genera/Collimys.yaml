@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Austria
-  regions:
-  - Niederoesterreich
+  regions: [Niederoesterreich]
   interval: MN 11
   occurrences: 1
-  ma:
-  - 7.9
-  - 8.725
+  ma: [7.9, 8.725]
+  id: unnamed-richardhof-golfplatz-austria
 - formation: Chersonian
   group: Balta
   members: []
@@ -43,20 +41,17 @@ formations:
   regions: []
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: chersonian-moldova
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bavaria
+  regions: [Bavaria]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: unnamed-hammerschmiede-5-channel-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -66,8 +61,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: G. Daxner-Höck. 1972. Cricetinae aus dem Alt-Pliozän vom Eichkogel bei Mödling (Niederösterreich) und von Vösendorf
-    bei Wien. Paläontologische Zeitschrift 46(3-4):133-150
+  text: G. Daxner-Höck. 1972. Cricetinae aus dem Alt-Pliozän vom Eichkogel bei Mödling (Niederösterreich) und von
+    Vösendorf bei Wien. Paläontologische Zeitschrift 46(3-4):133-150
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Collimys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Collimys
@@ -77,6 +72,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

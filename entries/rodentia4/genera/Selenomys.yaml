@@ -2,8 +2,8 @@ name: Selenomys
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Cricetopinae by PBDB; the group has no defining features in the cited revisions and is not used
-  as a clade.
+placement_note: Placed in Cricetopinae by PBDB; the group has no defining features in the cited revisions and is
+  not used as a clade.
 authority: Matthew and Granger 1923
 type_species: Selenomys mimicus
 type_species_note: The only valid species.
@@ -28,38 +28,31 @@ species:
 formations:
 - formation: Hsanda Gol
   group: ''
-  members:
-  - Tatal
+  members: [Tatal]
   country: Mongolia
-  regions:
-  - Övörkhangai
+  regions: [Övörkhangai]
   interval: Early Oligocene
   occurrences: 5
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: hsanda-gol-mongolia
 - formation: Wulanbulage
   group: ''
   members: []
   country: China
-  regions:
-  - Nei Mongol
+  regions: [Nei Mongol]
   interval: Early Oligocene
   occurrences: 5
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: wulanbulage-china
 - formation: Ulantatal
   group: ''
   members: []
   country: China
-  regions:
-  - Nei Mongol
+  regions: [Nei Mongol]
   interval: Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: ulantatal-china
 fossil_material:
   holotype: ''
   material: ''
@@ -69,7 +62,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: W. D. Matthew and W. Granger. 1923. Nine new rodents from the Oligocene of Mongolia. American Museum Novitates 102:1-10
+  text: W. D. Matthew and W. Granger. 1923. Nine new rodents from the Oligocene of Mongolia. American Museum Novitates
+    102:1-10
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Selenomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Selenomys
@@ -79,6 +73,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -60,39 +60,35 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
-  - Mendoza
+  regions: [Buenos Aires, Mendoza]
   interval: Late Pleistocene–Holocene
   occurrences: 4
-  ma:
-  - 0.0
-  - 0.129
+  ma: [0.0, 0.129]
+  id:
+  - unnamed-arroyo-naposta-grande-argentina
+  - unnamed-gruta-del-indio-argentina
+  - unnamed-la-moderna-lower-component-argentina
 - formation: Unnamed unit
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Bahia
-  - Mato Grosso do Sul
-  - Piaui
+  regions: [Bahia, Mato Grosso do Sul, Piaui]
   interval: Pleistocene–Late Pleistocene
   occurrences: 4
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-bonito-brazil
+  - unnamed-gruta-do-ioio-brazil
+  - unnamed-toca-da-janela-da-barra-do-antoniao-brazil
 - formation: Nuapua
   group: ''
-  members:
-  - middle
+  members: [middle]
   country: Bolivia
-  regions:
-  - Chuquisaca
+  regions: [Chuquisaca]
   interval: Holocene
   occurrences: 2
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: nuapua-bolivia
 - formation: Sopas
   group: ''
   members: []
@@ -100,65 +96,63 @@ formations:
   regions: []
   interval: Lujanian
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.4
+  ma: [0.0117, 0.4]
+  id: sopas-uruguay
 - formation: Lujan
   group: ''
-  members:
-  - Guerrero
+  members: [Guerrero]
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Lujanian
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.4
+  ma: [0.0117, 0.4]
+  id: lujan-argentina
 - formation: Unnamed unit
   group: ''
   members: []
   country: Venezuela
-  regions:
-  - Zulia
+  regions: [Zulia]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-mene-de-inciarte-tar-seep-venezuela
 - formation: Unnamed unit
   group: ''
   members: []
   country: Uruguay
-  regions:
-  - Soriano
+  regions: [Soriano]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-arroyo-perico-flaco-uruguay
 - formation: Tarija
   group: ''
   members: []
   country: Bolivia
-  regions:
-  - Tarija
+  regions: [Tarija]
   interval: Ensenadan
   occurrences: 1
-  ma:
-  - 0.4
-  - 1.75
+  ma: [0.4, 1.75]
+  id: tarija-bolivia
 - formation: Botucatu
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: botucatu-brazil
+distribution:
+  summary: ''
+  countries: [AR, BR, CO, UY]
+  introduced: []
+  records: 191
+  gbif_key: 2437679
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -245,17 +239,21 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Holochilus (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Holochilus
 - kind: database
-  text: Catalogue of Life, latest release — Holochilus Brandt, 1835 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Holochilus Brandt, 1835 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/4XXZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Holochilus”. English Wikipedia, revision 1248777675.
   url: https://en.wikipedia.org/w/index.php?title=Holochilus&oldid=1248777675
+- kind: database
+  text: GBIF.org — occurrence records of Holochilus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437679
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

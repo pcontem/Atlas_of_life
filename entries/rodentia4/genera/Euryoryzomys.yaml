@@ -56,6 +56,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BR, EC]
+  introduced: []
+  records: 510
+  gbif_key: 4828921
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -140,22 +150,25 @@ sources:
   text: 'Weksler, M.; Percequillo, A. R.; Voss, R. S. 2006. Ten new genera of oryzomyine rodents (Cricetidae: Sigmodontinae).
     American Museum Novitates(3537): 1–29. doi:10.1206/0003-0082(2006)3537[1:TNGOOR]2.0.CO;2'
 - kind: literature
-  text: 'Percequillo, A. R.; Weksler, M. 2023. Systematics of the genus ''''Euryoryzomys'''' Weksler et al., 2006 (Rodentia:
-    Cricetidae): integrative analysis reveals a new species from north-eastern Brazil. Zoological Journal of the Linnean Society
-    199(3): 594–632. doi:10.1093/zoolinnean/zlad048'
+  text: 'Percequillo, A. R.; Weksler, M. 2023. Systematics of the genus ''''Euryoryzomys'''' Weksler et al., 2006
+    (Rodentia: Cricetidae): integrative analysis reveals a new species from north-eastern Brazil. Zoological Journal
+    of the Linnean Society 199(3): 594–632. doi:10.1093/zoolinnean/zlad048'
 - kind: database
-  text: Catalogue of Life, latest release — Euryoryzomys Weksler, Percequillo & Voss, 2006 and its accepted living species
-    (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Euryoryzomys Weksler, Percequillo & Voss, 2006 and its accepted living
+    species (downloaded 2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/4GVS
 - kind: encyclopedia
   text: Wikipedia contributors. “Euryoryzomys”. English Wikipedia, revision 1292758800.
   url: https://en.wikipedia.org/w/index.php?title=Euryoryzomys&oldid=1292758800
+- kind: database
+  text: GBIF.org — occurrence records of Euryoryzomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/4828921
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

@@ -66,101 +66,93 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Tucuman
+  regions: [Tucuman]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: tafi-del-valle-argentina
 - formation: Brochero
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Cordoba
+  regions: [Cordoba]
   interval: Late Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: brochero-argentina
 - formation: Uquía
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Jujuy
+  regions: [Jujuy]
   interval: Late Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: uquia-argentina
 - formation: Barranca de los Lobos
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Late Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: barranca-de-los-lobos-argentina
 - formation: Cura Brochero
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Cordoba
+  regions: [Cordoba]
   interval: Late Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: cura-brochero-argentina
 - formation: Laguna de Tagua Tagua
   group: ''
   members: []
   country: Chile
-  regions:
-  - O'Higgins
+  regions: [O'Higgins]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: laguna-de-tagua-tagua-chile
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Rancholabrean
   occurrences: 1
-  ma:
-  - 0.014
-  - 0.21
+  ma: [0.014, 0.21]
+  id: unnamed-la-angostura-mexico
 - formation: Unnamed unit
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Tucuman
+  regions: [Tucuman]
   interval: Late Pleistocene–Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.129
+  ma: [0.0, 0.129]
+  id: tafi-del-valle-argentina
 - formation: San Andres
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Uquian
   occurrences: 1
-  ma:
-  - 1.75
-  - 3.0
+  ma: [1.75, 3.0]
+  id: san-andres-argentina
+distribution:
+  summary: ''
+  countries: [AR, CL, PE]
+  introduced: []
+  records: 581
+  gbif_key: 4265090
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -242,23 +234,27 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference to the akodont
-    group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
+  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference
+    to the akodont group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Abrothrix (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Abrothrix
 - kind: database
-  text: Catalogue of Life, latest release — Abrothrix Waterhouse, 1837 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Abrothrix Waterhouse, 1837 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/LS9
 - kind: encyclopedia
   text: Wikipedia contributors. “Abrothrix”. English Wikipedia, revision 1387145467.
   url: https://en.wikipedia.org/w/index.php?title=Abrothrix&oldid=1387145467
+- kind: database
+  text: GBIF.org — occurrence records of Abrothrix per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/4265090
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

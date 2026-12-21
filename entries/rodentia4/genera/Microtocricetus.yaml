@@ -32,42 +32,35 @@ formations:
   regions: []
   interval: MN 9
   occurrences: 1
-  ma:
-  - 9.67
-  - 11.1
+  ma: [9.67, 11.1]
+  id: unnamed-belchatow-a-poland
 - formation: Upper Freshwater Molasse
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bavaria
+  regions: [Bavaria]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: upper-freshwater-molasse-germany
 - formation: Edelény
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Borsod-Abaúj-Zemplén
+  regions: [Borsod-Abaúj-Zemplén]
   interval: MN 9
   occurrences: 1
-  ma:
-  - 9.67
-  - 11.1
+  ma: [9.67, 11.1]
+  id: edeleny-hungary
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bavaria
+  regions: [Bavaria]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: unnamed-hammerschmiede-5-channel-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -77,8 +70,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: K. Kowalski. 1993. Microtocricetus molassicus Fahlbusch and Mayr, 1975 (Rodentia, Mammalia) from the Miocene of Belchatow
-    (Poland). Acta Zoologica Cracoviensia 36(2):251-258
+  text: K. Kowalski. 1993. Microtocricetus molassicus Fahlbusch and Mayr, 1975 (Rodentia, Mammalia) from the Miocene
+    of Belchatow (Poland). Acta Zoologica Cracoviensia 36(2):251-258
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Microtocricetus (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microtocricetus
@@ -88,6 +81,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

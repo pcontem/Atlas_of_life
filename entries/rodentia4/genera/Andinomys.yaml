@@ -30,47 +30,48 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Catamarca
-  - Tucuman
+  regions: [Catamarca, Tucuman]
   interval: Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: [tafi-del-valle-argentina, unnamed-las-junitas-argentina]
 - formation: Tarija
   group: ''
   members: []
   country: Bolivia
-  regions:
-  - 'Tarija '
+  regions: ['Tarija ']
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: tarija-bolivia
 - formation: Tafí del Valle
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Tucuman
+  regions: [Tucuman]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: tafi-del-valle-argentina
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Rancholabrean
   occurrences: 1
-  ma:
-  - 0.014
-  - 0.21
+  ma: [0.014, 0.21]
+  id: unnamed-la-angostura-mexico
+distribution:
+  summary: ''
+  countries: [AR]
+  introduced: []
+  records: 21
+  gbif_key: 2438955
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -80,8 +81,9 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: 'L. G. Marshall and T. Sempere. 1991. The Eocene to Pleistocene vertebrates of Bolivia and their stratigraphic context:
-    a review.  In R. Suárez-Soruco (ed.), Fósiles y Facies de Bolivia - Vol. 1 Vertebrados (Revista Ténica de YPFB) 12(3-4):631-652'
+  text: 'L. G. Marshall and T. Sempere. 1991. The Eocene to Pleistocene vertebrates of Bolivia and their stratigraphic
+    context: a review.  In R. Suárez-Soruco (ed.), Fósiles y Facies de Bolivia - Vol. 1 Vertebrados (Revista Ténica
+    de YPFB) 12(3-4):631-652'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Andinomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Andinomys
@@ -91,12 +93,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Andean mouse”. English Wikipedia, revision 1382798285.
   url: https://en.wikipedia.org/w/index.php?title=Andean_mouse&oldid=1382798285
+- kind: database
+  text: GBIF.org — occurrence records of Andinomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438955
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

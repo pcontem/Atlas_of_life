@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BR]
+  introduced: []
+  records: 17
+  gbif_key: 4265100
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -83,8 +93,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference to the akodont
-    group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
+  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference
+    to the akodont group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Deltamys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Deltamys
@@ -94,12 +104,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Kemp's grass mouse”. English Wikipedia, revision 1369814174.
   url: https://en.wikipedia.org/w/index.php?title=Kemp's_grass_mouse&oldid=1369814174
+- kind: database
+  text: GBIF.org — occurrence records of Deltamys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/4265100
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -23,29 +23,32 @@ formations:
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Barany
-  - Borsodabaujzemplen
-  - Fejer
+  regions: [Barany, Borsodabaujzemplen, Fejer]
   interval: Villafranchian–Middle Pleistocene
   occurrences: 19
-  ma:
-  - 0.129
-  - 3.55
+  ma: [0.129, 3.55]
+  id:
+  - unnamed-kislang-hungary
+  - unnamed-kovesvarad-hungary
+  - unnamed-osztramos-locality-2-hungary
+  - unnamed-osztramos-locality-7-hungary
+  - unnamed-somssich-hill-no-2-hungary
+  - unnamed-villany-locality-3-hungary
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Basilicata
-  - Trieste
-  - Verona
-  - Vicenza
+  regions: [Basilicata, Trieste, Verona, Vicenza]
   interval: Early Pleistocene–Middle Pleistocene
   occurrences: 12
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id:
+  - unnamed-grotta-maggiore-do-s-bernardino-colli-berici-northern-italy-italy
+  - unnamed-monte-tenda-brecce-di-soave-verona-northern-italy-italy
+  - unnamed-rifreddo-sant-arcangelo-basin-basilicata-italy
+  - unnamed-selva-vecchia-sant-ambrogio-di-valpolicella-verona-northern-italy-italy
+  - unnamed-slivia-trieste-northern-italy-italy
+  - unnamed-spessa-2-colli-berici-vincenza-northern-italy-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -53,35 +56,35 @@ formations:
   regions: []
   interval: Early Pleistocene–Middle Pleistocene
   occurrences: 11
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id: unnamed-betfia-5-romania
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions:
-  - Castellon
-  - Castilla-Leon
-  - Granada
-  - Guipuzcoa, Basque County
+  regions: [Castellon, Castilla-Leon, Granada, 'Guipuzcoa, Basque County']
   interval: Pleistocene
   occurrences: 11
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-atapuerca-td6-as-spain
+  - unnamed-casablanca-3-spain
+  - unnamed-cueva-del-agua-spain
+  - unnamed-cullar-baza-1-spain
+  - unnamed-lezetxiki-ii-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Herault
-  - Provence
+  regions: [Herault, Provence]
   interval: Early Pleistocene–Middle Pleistocene
   occurrences: 6
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id:
+  - unnamed-bourgade-herault-france
+  - unnamed-la-colombiere-2-herault-france
+  - unnamed-la-grotte-de-l-escale-first-faunal-list-saint-esteve-janson-bouches-du-rhone-france
+  - unnamed-mas-rambault-herault-france
 - formation: Unnamed unit
   group: ''
   members: []
@@ -89,21 +92,20 @@ formations:
   regions: []
   interval: MN 16–Early Pleistocene
   occurrences: 4
-  ma:
-  - 0.774
-  - 3.55
+  ma: [0.774, 3.55]
+  id: [unnamed-kadzielnia-poland, unnamed-kamyk-poland, unnamed-weze-poland]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bayern
-  - Rheinland-Pfalz
+  regions: [Bayern, Rheinland-Pfalz]
   interval: Early Pleistocene–Middle Pleistocene
   occurrences: 4
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id:
+  - unnamed-hohensulzen-bei-worms-germany
+  - unnamed-karlich-level-b-im-neuwieder-becken-germany
+  - unnamed-petersbuch-1-bei-eichstaett-germany
 - formation: Unnamed unit
   group: ''
   members: []
@@ -111,20 +113,20 @@ formations:
   regions: []
   interval: Early Pleistocene–Middle Pleistocene
   occurrences: 3
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id:
+  - unnamed-chlum-6-bei-holstejn-czech-republic
+  - unnamed-koneprusy-c718-bei-karlstejn-czech-republic
+  - unnamed-prezletice-bei-prag-czech-republic
 - formation: Prolemais
   group: ''
   members: []
   country: Greece
-  regions:
-  - Kozani
+  regions: [Kozani]
   interval: Ruscinian
   occurrences: 2
-  ma:
-  - 3.55
-  - 5.09
+  ma: [3.55, 5.09]
+  id: prolemais-greece
 - formation: Unnamed unit
   group: ''
   members: []
@@ -132,9 +134,8 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: unnamed-antipovka-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -142,42 +143,35 @@ formations:
   regions: []
   interval: Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-la-belle-roche-belgium
 - formation: Unnamed unit
   group: ''
   members: []
   country: Croatia
-  regions:
-  - Istria
+  regions: [Istria]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-sandalja-1-bei-pula-croatia
 - formation: Khapry
   group: ''
   members: []
   country: Russia
-  regions:
-  - Rostovskaya Oblast'
+  regions: [Rostovskaya Oblast']
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: khapry-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: China
-  regions:
-  - Anhui
+  regions: [Anhui]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-renzidong-china
 - formation: Unnamed unit
   group: ''
   members: []
@@ -185,20 +179,17 @@ formations:
   regions: []
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-dmanisi-georgia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chalkidiki
+  regions: [Chalkidiki]
   interval: Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-petralona-cave-greece
 fossil_material:
   holotype: ''
   material: ''
@@ -219,6 +210,6 @@ curation:
   checked_on: ''
   notes:
   - 'Sources disagree on validity: GBIF: synonym of Cricetulus Milne-Edwards, 1867.'
-  - 'PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be
-    rewritten from the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; species list; summary written from the data alone;
+    to be rewritten from the sources; holotype; material; biology; completeness.'
   reviews: []

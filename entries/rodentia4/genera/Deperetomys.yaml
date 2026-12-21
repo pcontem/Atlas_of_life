@@ -2,13 +2,13 @@ name: Deperetomys
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Cricetodontinae by PBDB; the group has no defining features in the cited revisions and is not used
-  as a clade.
+placement_note: Placed in Cricetodontinae by PBDB; the group has no defining features in the cited revisions and
+  is not used as a clade.
 authority: Mein and Freudenthal 1971
 type_species: ''
 type_species_note: ''
-summary: Deperetomys is an extinct genus of Cricetidae from the Rupelian–Messinian of Bosnia and Herzegovina, Germany, Greece
-  with 7 species in the sources.
+summary: Deperetomys is an extinct genus of Cricetidae from the Rupelian–Messinian of Bosnia and Herzegovina, Germany,
+  Greece with 7 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -67,48 +67,38 @@ formations:
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Ankara
-  - Manisa
+  regions: [Ankara, Manisa]
   interval: Early Miocene
   occurrences: 7
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: [unnamed-gordes-turkey, unnamed-kilcak-0-turkey, unnamed-kilcak-3b-turkey]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Serbia
-  regions:
-  - 'Pirotska oblast '
+  regions: ['Pirotska oblast ']
   interval: Early Oligocene–Late Oligocene
   occurrences: 3
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: unnamed-strelac-2-serbia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bavaria
-  - Bayern
+  regions: [Bavaria, Bayern]
   interval: Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: [unnamed-giggenhausen-germany, unnamed-kleineisenbach-germany]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Switzerland
-  regions:
-  - Baselland
+  regions: [Baselland]
   interval: MN 7 + 8
   occurrences: 2
-  ma:
-  - 11.1
-  - 12.75
+  ma: [11.1, 12.75]
+  id: unnamed-anwil-baselland-switzerland
 - formation: Unnamed unit
   group: ''
   members: []
@@ -116,42 +106,37 @@ formations:
   regions: []
   interval: MP 30
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id:
+  - unnamed-turija-open-pit-mine-bosnia-and-herzegovina
+  - unnamed-ugljevik-bosnia-and-herzegovina
 - formation: John Day
   group: ''
   members: []
   country: United States
-  regions:
-  - Oregon
+  regions: [Oregon]
   interval: Arikareean
   occurrences: 2
-  ma:
-  - 18.5
-  - 29.5
+  ma: [18.5, 29.5]
+  id: john-day-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Stavropol
+  regions: [Stavropol]
   interval: MN 6
   occurrences: 1
-  ma:
-  - 12.75
-  - 13.82
+  ma: [12.75, 13.82]
+  id: unnamed-belomechetskaia-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Thrace
+  regions: [Thrace]
   interval: MN 4
   occurrences: 1
-  ma:
-  - 15.98
-  - 16.9
+  ma: [15.98, 16.9]
+  id: unnamed-karyidia-greece
 - formation: Harmangazi
   group: ''
   members: []
@@ -159,9 +144,8 @@ formations:
   regions: []
   interval: Early Miocene
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: harmangazi-turkey
 fossil_material:
   holotype: ''
   material: ''
@@ -171,8 +155,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: P. Mein and M. Freudenthal. 1971. Une nouvelle classification des Cricetidae (Mammalia, Rodentia) du Tertiair de l'Europe.
-    Scripta Geologica 2:1-37
+  text: P. Mein and M. Freudenthal. 1971. Une nouvelle classification des Cricetidae (Mammalia, Rodentia) du Tertiair
+    de l'Europe. Scripta Geologica 2:1-37
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Deperetomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Deperetomys
@@ -182,6 +166,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

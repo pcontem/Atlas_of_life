@@ -36,24 +36,30 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: botucatu-brazil
 - formation: Unnamed unit
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Entre Ríos
+  regions: [Entre Ríos]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-doll-creek-argentina
+distribution:
+  summary: ''
+  countries: [AR, BR]
+  introduced: []
+  records: 71
+  gbif_key: 2439027
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -87,11 +93,11 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference to the akodont
-    group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
+  text: G. D'Elía. 2003. Phylogenetics of Sigmodontinae (Rodentia, Muroidea, Cricetidae), with special reference
+    to the akodont group, and with additional comments on historical biogeography. Cladistics 19(4):307-323
 - kind: literature
-  text: 'Simone B. das Neves 2020. A new fossil cricetid (Rodentia, Sigmodontinae) from northeastern Brazil with remarks on
-    small mammal extinctions in the tropical Quaternary. Journal of Mammalogy 101(4): 1133–1147. doi:10.1093/jmammal/gyaa066'
+  text: 'Simone B. das Neves 2020. A new fossil cricetid (Rodentia, Sigmodontinae) from northeastern Brazil with
+    remarks on small mammal extinctions in the tropical Quaternary. Journal of Mammalogy 101(4): 1133–1147. doi:10.1093/jmammal/gyaa066'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bibimys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bibimys
@@ -101,12 +107,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Bibimys”. English Wikipedia, revision 1383338358.
   url: https://en.wikipedia.org/w/index.php?title=Bibimys&oldid=1383338358
+- kind: database
+  text: GBIF.org — occurrence records of Bibimys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439027
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

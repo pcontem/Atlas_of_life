@@ -36,63 +36,58 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
-  - Catamarca
-  - La Pampa
-  - Mendoza
-  - Santa Cruz
-  - Tucuman
+  regions: [Buenos Aires, Catamarca, La Pampa, Mendoza, Santa Cruz, Tucuman]
   interval: Middle Pleistocene–Late Pleistocene
   occurrences: 13
-  ma:
-  - 0.0117
-  - 0.774
+  ma: [0.0117, 0.774]
+  id:
+  - buenos-aires-argentina
+  - tafi-del-valle-argentina
+  - unnamed-arroyo-naposta-grande-argentina
+  - unnamed-centinela-del-mar-argentina
+  - unnamed-cueva-las-buitreras-argentina
+  - unnamed-cueva-tixi-first-occupation-argentina
+  - unnamed-cueva-tixi-holocene-argentina
+  - unnamed-gruta-del-indio-argentina
+  - unnamed-las-junitas-argentina
+  - unnamed-punta-hermengo-sector-d-argentina
+  - unnamed-quehue-valley-argentina
 - formation: Lujan
   group: ''
-  members:
-  - Guerrero
+  members: [Guerrero]
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Lujanian
   occurrences: 3
-  ma:
-  - 0.0117
-  - 0.4
+  ma: [0.0117, 0.4]
+  id: lujan-argentina
 - formation: Santa Clara
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: santa-clara-argentina
 - formation: Tafí del Valle
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Tucuman
+  regions: [Tucuman]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: tafi-del-valle-argentina
 - formation: Monte Hermoso
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Montehermosan
   occurrences: 1
-  ma:
-  - 3.8
-  - 5.0
+  ma: [3.8, 5.0]
+  id: monte-hermoso-argentina
 - formation: Sopas
   group: ''
   members: []
@@ -100,31 +95,36 @@ formations:
   regions: []
   interval: Lujanian
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.4
+  ma: [0.0117, 0.4]
+  id: sopas-uruguay
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Rancholabrean
   occurrences: 1
-  ma:
-  - 0.014
-  - 0.21
+  ma: [0.014, 0.21]
+  id: unnamed-la-angostura-mexico
 - formation: San Andres
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Uquian
   occurrences: 1
-  ma:
-  - 1.75
-  - 3.0
+  ma: [1.75, 3.0]
+  id: san-andres-argentina
+distribution:
+  summary: ''
+  countries: [AR, CL]
+  introduced: []
+  records: 66
+  gbif_key: 2438373
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -133,7 +133,8 @@ fossil_material:
 biology: ''
 images:
 - kind: photo
-  file: Naked-soled Conyrat, Arbolito, 37000 Departamento de Cerro Largo, Uruguay imported from iNaturalist photo 161810036.jpg
+  file: Naked-soled Conyrat, Arbolito, 37000 Departamento de Cerro Largo, Uruguay imported from iNaturalist photo
+    161810036.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/6/67/Naked-soled_Conyrat%2C_Arbolito%2C_37000_Departamento_de_Cerro_Largo%2C_Uruguay_imported_from_iNaturalist_photo_161810036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Naked-soled_Conyrat,_Arbolito,_37000_Departamento_de_Cerro_Largo,_Uruguay_imported_from_iNaturalist_photo_161810036.jpg
   artist: (c) Pablo G. Fernández, some rights reserved (CC BY)
@@ -208,23 +209,27 @@ sources:
 - kind: original
   text: B. Kurten and E. Anderson. 1980. Pleistocene mammals of North America
 - kind: literature
-  text: 'Ortiz, P.E. 2000. A new fossil phyllotine (Rodentia: Muridae) from northwestern Argentina and relationships of the
-    ''''Reithrodon'''' group. Journal of Mammalogy 81(1): 37–51. doi:10.1093/jmammal/81.1.37'
+  text: 'Ortiz, P.E. 2000. A new fossil phyllotine (Rodentia: Muridae) from northwestern Argentina and relationships
+    of the ''''Reithrodon'''' group. Journal of Mammalogy 81(1): 37–51. doi:10.1093/jmammal/81.1.37'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Reithrodon (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Reithrodon
 - kind: database
-  text: Catalogue of Life, latest release — Reithrodon Waterhouse, 1837 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Reithrodon Waterhouse, 1837 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/77M9
 - kind: encyclopedia
   text: Wikipedia contributors. “Reithrodon”. English Wikipedia, revision 1387145531.
   url: https://en.wikipedia.org/w/index.php?title=Reithrodon&oldid=1387145531
+- kind: database
+  text: GBIF.org — occurrence records of Reithrodon per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438373
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

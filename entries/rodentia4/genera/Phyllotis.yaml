@@ -36,28 +36,26 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
-  - Catamarca
-  - Mendoza
+  regions: [Buenos Aires, Catamarca, Mendoza]
   interval: Middle Pleistocene–Late Pleistocene
   occurrences: 5
-  ma:
-  - 0.0117
-  - 0.774
+  ma: [0.0117, 0.774]
+  id:
+  - buenos-aires-argentina
+  - unnamed-gruta-del-indio-argentina
+  - unnamed-las-junitas-argentina
 - formation: Unnamed unit
   group: ''
   members: []
   country: Peru
-  regions:
-  - Ayacucho
-  - Piura
-  - Puno
+  regions: [Ayacucho, Piura, Puno]
   interval: Pleistocene–Late Pleistocene
   occurrences: 4
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-ayacucho-valley-peru
+  - unnamed-casa-del-diablo-cave-peru
+  - unnamed-la-brea-peru
 - formation: Unnamed unit
   group: ''
   members: []
@@ -65,20 +63,17 @@ formations:
   regions: []
   interval: Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-quereo-i-chile
 - formation: Tarija
   group: ''
   members: []
   country: Bolivia
-  regions:
-  - 'Tarija '
+  regions: ['Tarija ']
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: tarija-bolivia
 - formation: Nuapua
   group: ''
   members: []
@@ -86,31 +81,36 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: nuapua-bolivia
 - formation: Tafí del Valle
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Tucuman
+  regions: [Tucuman]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: tafi-del-valle-argentina
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Rancholabrean
   occurrences: 1
-  ma:
-  - 0.014
-  - 0.21
+  ma: [0.014, 0.21]
+  id: unnamed-la-angostura-mexico
+distribution:
+  summary: ''
+  countries: [AR, BO, CL, PE]
+  introduced: []
+  records: 868
+  gbif_key: 2438117
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -192,26 +192,30 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: C. M. Deschamps. 2005. Late Cenozoic mammal bio-chronostratigraphy in southwestern Buenos Aires Province, Argentina.
-    Ameghiniana 42(4):733-750
+  text: C. M. Deschamps. 2005. Late Cenozoic mammal bio-chronostratigraphy in southwestern Buenos Aires Province,
+    Argentina. Ameghiniana 42(4):733-750
 - kind: literature
-  text: 'Kramer, Kristin M.; Monjeau, J. Adrian; Birney, Elmer C.; Sikes, Robert S. 1999. Phyllotis xanthopygus. Mammalian
-    Species(617): 1–7. doi:10.2307/3504375'
+  text: 'Kramer, Kristin M.; Monjeau, J. Adrian; Birney, Elmer C.; Sikes, Robert S. 1999. Phyllotis xanthopygus.
+    Mammalian Species(617): 1–7. doi:10.2307/3504375'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Phyllotis (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phyllotis
 - kind: database
-  text: Catalogue of Life, latest release — Phyllotis Waterhouse, 1837 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Phyllotis Waterhouse, 1837 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/6PSQ
 - kind: encyclopedia
   text: Wikipedia contributors. “Phyllotis”. English Wikipedia, revision 1387145514.
   url: https://en.wikipedia.org/w/index.php?title=Phyllotis&oldid=1387145514
+- kind: database
+  text: GBIF.org — occurrence records of Phyllotis per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438117
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

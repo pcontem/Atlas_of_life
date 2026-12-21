@@ -8,6 +8,7 @@ regions:
 - Almería
 - Andalucia
 - Aragon
+- Arrasate
 - Asturias
 - Burgos
 - Castellon
@@ -18,6 +19,7 @@ regions:
 - Granada
 - Guadelejara
 - Guadix
+- Guipuzcoa, Basque County
 - Huesca
 - Islas Baleares
 - La Rioja
@@ -34,14 +36,14 @@ regions:
 location:
   lat: 37.817
   lng: -2.533
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
-  last_ma: 0.129
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [fluvial-lacustrine indet., lacustrine - large]
-lithology: [mudstone, not reported]
-pbdb_collections: ['34898', '35078', '35180']
+lithology: [not reported, mudstone]
+pbdb_collections: ['34898', '35078', '35169', '35175', '35180']
 includes: []
 summary: ''
 paleoenvironment: ''

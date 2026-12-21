@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CN, MN]
+  introduced: []
+  records: 43
+  gbif_key: 2437844
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -107,8 +117,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: L. W. van den Hoek Ostende. 2003. Gliridae (Rodentia, Mammalia) from the Upper Pliocene of Tegelen (province of Limburg,
-    The Netherlands). Scripta Geologica 126:203-215
+  text: L. W. van den Hoek Ostende. 2003. Gliridae (Rodentia, Mammalia) from the Upper Pliocene of Tegelen (province
+    of Limburg, The Netherlands). Scripta Geologica 126:203-215
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Phodopus (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phodopus
@@ -118,12 +128,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Phodopus”. English Wikipedia, revision 1371655907.
   url: https://en.wikipedia.org/w/index.php?title=Phodopus&oldid=1371655907
+- kind: database
+  text: GBIF.org — occurrence records of Phodopus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2437844
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

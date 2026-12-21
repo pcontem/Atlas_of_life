@@ -2,13 +2,13 @@ name: Geringia
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Eucricetodontinae by PBDB; the group has no defining features in the cited revisions and is not
-  used as a clade.
+placement_note: Placed in Eucricetodontinae by PBDB; the group has no defining features in the cited revisions and
+  is not used as a clade.
 authority: Martin 1980
 type_species: ''
 type_species_note: ''
-summary: Geringia is an extinct genus of Cricetidae from the Rupelian–Burdigalian of Canada, United States with 3 species
-  in the sources.
+summary: Geringia is an extinct genus of Cricetidae from the Rupelian–Burdigalian of Canada, United States with
+  3 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -41,87 +41,71 @@ species:
 formations:
 - formation: Gering
   group: ''
-  members:
-  - Gering A
-  - Unit B
-  - Unit C
+  members: [Gering A, Unit B, Unit C]
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Geringian
   occurrences: 8
-  ma:
-  - 24.7
-  - 29.5
+  ma: [24.7, 29.5]
+  id: gering-united-states
 - formation: Unnamed unit
   group: lower Arikaree
   members: []
   country: United States
-  regions:
-  - Nebraska
-  - South Dakota
+  regions: [Nebraska, South Dakota]
   interval: Whitneyan–Arikareean
   occurrences: 5
-  ma:
-  - 18.5
-  - 31.8
+  ma: [18.5, 31.8]
+  id:
+  - arikaree-group-united-states
+  - chadron-united-states
+  - unnamed-black-hank-s-canyon-united-states
+  - unnamed-blue-ash-local-fauna-united-states
 - formation: Brule
   group: ''
-  members:
-  - Brown Siltstone
+  members: [Brown Siltstone]
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Arikareean
   occurrences: 2
-  ma:
-  - 18.5
-  - 29.5
+  ma: [18.5, 29.5]
+  id: brule-united-states
 - formation: Sharps
   group: ''
-  members:
-  - middle
+  members: [middle]
   country: United States
-  regions:
-  - South Dakota
+  regions: [South Dakota]
   interval: Geringian
   occurrences: 2
-  ma:
-  - 24.7
-  - 29.5
+  ma: [24.7, 29.5]
+  id: sharps-united-states
 - formation: Cypress Hills
   group: ''
   members: []
   country: Canada
-  regions:
-  - Saskatchewan
+  regions: [Saskatchewan]
   interval: Monroecreekian
   occurrences: 1
-  ma:
-  - 23.1
-  - 24.7
+  ma: [23.1, 24.7]
+  id: cypress-hills-canada
 - formation: Arikaree
   group: ''
   members: []
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Arikareean
   occurrences: 1
-  ma:
-  - 18.5
-  - 29.5
+  ma: [18.5, 29.5]
+  id: arikaree-united-states
 - formation: Monroe Creek
   group: ''
   members: []
   country: United States
-  regions:
-  - South Dakota
+  regions: [South Dakota]
   interval: Monroecreekian
   occurrences: 1
-  ma:
-  - 23.1
-  - 24.7
+  ma: [23.1, 24.7]
+  id: monroe-creek-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -131,8 +115,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: L. D. Martin. 1980. The early evolution of the Cricetidae in North America. University of Kansas Paleontological Contributions
-    Vertebrata 102:1-42
+  text: L. D. Martin. 1980. The early evolution of the Cricetidae in North America. University of Kansas Paleontological
+    Contributions Vertebrata 102:1-42
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Geringia (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Geringia
@@ -142,6 +126,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

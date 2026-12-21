@@ -6,7 +6,8 @@ placement_note: PBDB lists the genus directly in Cricetidae, without a subfamily
 authority: Wahlert 2009
 type_species: ''
 type_species_note: ''
-summary: Willeumys is an extinct genus of Cricetidae from the Priabonian–Rupelian of United States with 3 species in the sources.
+summary: Willeumys is an extinct genus of Cricetidae from the Priabonian–Rupelian of United States with 3 species
+  in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -39,52 +40,40 @@ species:
 formations:
 - formation: Brule
   group: ''
-  members:
-  - Orella
+  members: [Orella]
   country: United States
-  regions:
-  - Nebraska
-  - Wyoming
+  regions: [Nebraska, Wyoming]
   interval: Orellan
   occurrences: 5
-  ma:
-  - 31.8
-  - 33.9
+  ma: [31.8, 33.9]
+  id: brule-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Chadronian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.0
+  ma: [33.9, 37.0]
+  id: unnamed-pilgrim-creek-united-states
 - formation: Sage Creek
   group: ''
-  members:
-  - upper
+  members: [upper]
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Orellan
   occurrences: 1
-  ma:
-  - 31.8
-  - 33.9
+  ma: [31.8, 33.9]
+  id: sage-creek-united-states
 - formation: Chadron
   group: ''
-  members:
-  - Big Cottonwood Creek
+  members: [Big Cottonwood Creek]
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Late Chadronian–Orellan
   occurrences: 1
-  ma:
-  - 31.8
-  - 37.0
+  ma: [31.8, 37.0]
+  id: chadron-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -94,8 +83,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: J. H. Wahlert. 2009. Skull and dentition of Willeumys korthi, nov. gen. et sp., a cricetid rodent from the Oligocene
-    (Orellan) of Wyoming. Bulletin of the American Museum of Natural History 331:434-450
+  text: J. H. Wahlert. 2009. Skull and dentition of Willeumys korthi, nov. gen. et sp., a cricetid rodent from the
+    Oligocene (Orellan) of Wyoming. Bulletin of the American Museum of Natural History 331:434-450
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Willeumys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Willeumys
@@ -105,6 +94,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

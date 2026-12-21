@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 2438694
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -119,23 +129,27 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: J. van Dam. 1998. The Gliridae from the Upper Eocene of Sossís, Roc de Santa and Claverol (Lleida, Spain). Geología
-    y Paleontología del Eoceno de la Pobla de Segur (Lleida).
+  text: J. van Dam. 1998. The Gliridae from the Upper Eocene of Sossís, Roc de Santa and Claverol (Lleida, Spain).
+    Geología y Paleontología del Eoceno de la Pobla de Segur (Lleida).
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Megadontomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megadontomys
 - kind: database
-  text: Catalogue of Life, latest release — Megadontomys Merriam, 1898 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Megadontomys Merriam, 1898 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/5MNN
 - kind: encyclopedia
   text: Wikipedia contributors. “Megadontomys”. English Wikipedia, revision 1325879992.
   url: https://en.wikipedia.org/w/index.php?title=Megadontomys&oldid=1325879992
+- kind: database
+  text: GBIF.org — occurrence records of Megadontomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438694
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

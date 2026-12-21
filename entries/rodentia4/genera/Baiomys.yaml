@@ -66,121 +66,110 @@ formations:
   group: Gila
   members: []
   country: United States
-  regions:
-  - Arizona
-  - Florida
-  - Idaho
-  - Nebraska
-  - New Mexico
-  - Texas
+  regions: [Arizona, Florida, Idaho, Nebraska, New Mexico, Texas]
   interval: Late Hemphillian–Irvingtonian
   occurrences: 15
-  ma:
-  - 0.21
-  - 9.4
+  ma: [0.21, 9.4]
+  id:
+  - gila-group-united-states
+  - hagerman-united-states
+  - unnamed-111-ranch-united-states
+  - unnamed-beck-ranch-united-states
+  - unnamed-green-saddle-united-states
+  - unnamed-haile-21a-united-states
+  - unnamed-inglis-ia-united-states
+  - unnamed-santee-united-states
 - formation: St. David
   group: ''
   members: []
   country: United States
-  regions:
-  - Arizona
+  regions: [Arizona]
   interval: Blancan–Irvingtonian
   occurrences: 6
-  ma:
-  - 0.21
-  - 4.7
+  ma: [0.21, 4.7]
+  id: st-david-united-states
 - formation: Gila Conglomerate
   group: ''
   members: []
   country: United States
-  regions:
-  - Arizona
+  regions: [Arizona]
   interval: Blancan
   occurrences: 3
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id: gila-conglomerate-united-states
 - formation: Rexroad
   group: ''
-  members:
-  - XI
-  - upper
+  members: [XI, upper]
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Blancan
   occurrences: 3
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id: rexroad-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Chihuahua
+  regions: [Chihuahua]
   interval: Late Hemphillian–Blancan
   occurrences: 2
-  ma:
-  - 1.4
-  - 9.4
+  ma: [1.4, 9.4]
+  id: [unnamed-concha-mexico, unnamed-yepomera-mexico]
 - formation: Glenns Ferry
   group: ''
   members: []
   country: United States
-  regions:
-  - Idaho
+  regions: [Idaho]
   interval: Blancan
   occurrences: 2
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id: glenns-ferry-united-states
 - formation: San Timoteo
   group: ''
-  members:
-  - Unit 4
+  members: [Unit 4]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Blancan
   occurrences: 1
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id: san-timoteo-united-states
 - formation: Blanco
   group: ''
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Blancan
   occurrences: 1
-  ma:
-  - 1.4
-  - 4.7
+  ma: [1.4, 4.7]
+  id: blanco-united-states
 - formation: Palm Spring
   group: ''
-  members:
-  - Huesos/Tapiado
+  members: [Huesos/Tapiado]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Irvingtonian
   occurrences: 1
-  ma:
-  - 0.21
-  - 1.4
+  ma: [0.21, 1.4]
+  id: palm-spring-united-states
 - formation: Rancho Viejo Beds
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Guanajuato
+  regions: [Guanajuato]
   interval: Late Hemphillian
   occurrences: 1
-  ma:
-  - 4.7
-  - 9.4
+  ma: [4.7, 9.4]
+  id: rancho-viejo-beds-mexico
+distribution:
+  summary: ''
+  countries: [MX, US]
+  introduced: []
+  records: 372
+  gbif_key: 2438864
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -262,8 +251,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: F. W. True. 1894. On the relationships of Taylor's mouse, Sitomys taylori. Proceedings of the United States National
-    Museum XVI:757-758
+  text: F. W. True. 1894. On the relationships of Taylor's mouse, Sitomys taylori. Proceedings of the United States
+    National Museum XVI:757-758
 - kind: literature
   text: 'Eshelman, Bruce D.; Cameron, Guy N. 1987. Baiomys taylori. Mammalian Species(285): 1–7. doi:10.2307/3503776'
 - kind: database
@@ -275,12 +264,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Baiomys”. English Wikipedia, revision 1384002323.
   url: https://en.wikipedia.org/w/index.php?title=Baiomys&oldid=1384002323
+- kind: database
+  text: GBIF.org — occurrence records of Baiomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438864
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

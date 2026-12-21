@@ -33,42 +33,45 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-cocha-cashu-biological-station-peru
 - formation: Tarija
   group: ''
   members: []
   country: Bolivia
-  regions:
-  - 'Tarija '
+  regions: ['Tarija ']
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: tarija-bolivia
 - formation: Miramar
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Ensenadan
   occurrences: 1
-  ma:
-  - 0.4
-  - 1.75
+  ma: [0.4, 1.75]
+  id: miramar-argentina
 - formation: Unnamed unit
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Goiás
+  regions: [Goiás]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-carneiro-cave-brazil
+distribution:
+  summary: ''
+  countries: [AR, BR, CO, EC, GF, PE]
+  introduced: []
+  records: 664
+  gbif_key: 5219853
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -150,8 +153,9 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: 'L. G. Marshall and T. Sempere. 1991. The Eocene to Pleistocene vertebrates of Bolivia and their stratigraphic context:
-    a review.  In R. Suárez-Soruco (ed.), Fósiles y Facies de Bolivia - Vol. 1 Vertebrados (Revista Ténica de YPFB) 12(3-4):631-652'
+  text: 'L. G. Marshall and T. Sempere. 1991. The Eocene to Pleistocene vertebrates of Bolivia and their stratigraphic
+    context: a review.  In R. Suárez-Soruco (ed.), Fósiles y Facies de Bolivia - Vol. 1 Vertebrados (Revista Ténica
+    de YPFB) 12(3-4):631-652'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nectomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nectomys
@@ -161,12 +165,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Nectomys”. English Wikipedia, revision 1248777881.
   url: https://en.wikipedia.org/w/index.php?title=Nectomys&oldid=1248777881
+- kind: database
+  text: GBIF.org — occurrence records of Nectomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/5219853
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

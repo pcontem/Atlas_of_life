@@ -2,7 +2,8 @@ name: Prolagurus
 rank: genus
 parent: arvicolinae
 incertae_sedis: true
-placement_note: Listed under Clethrionomyini by the cited Arvicolinae revision; GBIF treats it as a synonym of Lagurus (Lagurini).
+placement_note: Listed under Clethrionomyini by the cited Arvicolinae revision; GBIF treats it as a synonym of Lagurus
+  (Lagurini).
 authority: Kormos 1938
 type_species: Prolagurus pannonicus
 type_species_note: The only valid species.
@@ -27,37 +28,31 @@ species:
 formations:
 - formation: Unnamed unit
   group: ''
-  members:
-  - Coconi Beds
+  members: [Coconi Beds]
   country: Romania
   regions: []
   interval: Early Pleistocene
   occurrences: 7
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: [unnamed-betfia-5-romania, unnamed-fierbinti-targ-247-247-5m-romania]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Ukraine
-  regions:
-  - Rostovskaya Oblast'
+  regions: [Rostovskaya Oblast']
   interval: Early Pleistocene
   occurrences: 7
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-shamin-ukraine
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Krasnodar. Kray
+  regions: [Krasnodar. Kray]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-port-katon-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -67,8 +62,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: A. A. Krukover and V. P. Chekha. 1999. Small fossil mammals from the Kurtak Archaeological Region (Krasnoyarsk District).
-    Sbornik Geologickych Ved - Antropozoikum 23:111-118
+  text: A. A. Krukover and V. P. Chekha. 1999. Small fossil mammals from the Kurtak Archaeological Region (Krasnoyarsk
+    District). Sbornik Geologickych Ved - Antropozoikum 23:111-118
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Prolagurus (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prolagurus
@@ -79,6 +74,6 @@ curation:
   checked_on: ''
   notes:
   - 'Sources disagree on validity: GBIF: synonym of Lagurus Gloger, 1841.'
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -6,7 +6,8 @@ placement_note: PBDB gives no subfamily; GBIF treats the name as a synonym of La
 authority: Kretzoi 1956
 type_species: ''
 type_species_note: ''
-summary: Lagurodon is an extinct genus of Cricetidae from the Zanclean–Late Pleistocene of Czech Republic, Greece, Hungary.
+summary: Lagurodon is an extinct genus of Cricetidae from the Zanclean–Late Pleistocene of Czech Republic, Greece,
+  Hungary.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -23,37 +24,29 @@ formations:
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Barany
+  regions: [Barany]
   interval: Pliocene–Pleistocene
   occurrences: 9
-  ma:
-  - 0.0117
-  - 5.333
+  ma: [0.0117, 5.333]
+  id: [unnamed-somssich-hill-no-2-hungary, unnamed-villany-locality-3-hungary]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Macedonia
-  - Peloponnisos
-  - Thessaly
+  regions: [Macedonia, Peloponnisos, Thessaly]
   interval: Pleistocene
   occurrences: 6
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: [unnamed-alikes-greece, unnamed-kaiafas-greece, unnamed-krimni-greece]
 - formation: Platanochori
   group: ''
   members: []
   country: Greece
-  regions:
-  - Macedonia
+  regions: [Macedonia]
   interval: Early Pleistocene
   occurrences: 2
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: platanochori-greece
 - formation: Latamne
   group: ''
   members: []
@@ -61,9 +54,8 @@ formations:
   regions: []
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: latamne-syria
 - formation: Unnamed unit
   group: ''
   members: []
@@ -71,9 +63,8 @@ formations:
   regions: []
   interval: Early Pleistocene–Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id: unnamed-chlum-6-bei-holstejn-czech-republic
 fossil_material:
   holotype: ''
   material: ''
@@ -94,6 +85,6 @@ curation:
   checked_on: ''
   notes:
   - 'Sources disagree on validity: GBIF: synonym of Lagurus Gloger, 1841.'
-  - 'PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be
-    rewritten from the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; species list; summary written from the data alone;
+    to be rewritten from the sources; holotype; material; biology; completeness.'
   reviews: []

@@ -30,13 +30,21 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: botucatu-brazil
+distribution:
+  summary: ''
+  countries: [AR, BR]
+  introduced: []
+  records: 114
+  gbif_key: 4828998
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -94,25 +102,28 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: 'P. Hadler, J. J. Cherem, R. Turbay, A. Alberti, and U. F. J. Pardiñas. 2016. Diversidade de pequenos mamíferos (Didelphimorphia
-    e Rodentia) do Holoceno do nordeste do estado do Rio Grande do Sul, Brasil: implicações taxonômicas e paleo ambientais.
-    Revista Brasileira de Paleontologia 19(1):127-144'
+  text: 'P. Hadler, J. J. Cherem, R. Turbay, A. Alberti, and U. F. J. Pardiñas. 2016. Diversidade de pequenos mamíferos
+    (Didelphimorphia e Rodentia) do Holoceno do nordeste do estado do Rio Grande do Sul, Brasil: implicações taxonômicas
+    e paleo ambientais. Revista Brasileira de Paleontologia 19(1):127-144'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sooretamys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sooretamys
 - kind: database
-  text: Catalogue of Life, latest release — Sooretamys Weksler, Percequillo & Voss, 2006 and its accepted living species (downloaded
-    2026-12-21).
+  text: Catalogue of Life, latest release — Sooretamys Weksler, Percequillo & Voss, 2006 and its accepted living
+    species (downloaded 2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/644F2
 - kind: encyclopedia
   text: Wikipedia contributors. “Sooretamys”. English Wikipedia, revision 1391927826.
   url: https://en.wikipedia.org/w/index.php?title=Sooretamys&oldid=1391927826
+- kind: database
+  text: GBIF.org — occurrence records of Sooretamys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/4828998
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

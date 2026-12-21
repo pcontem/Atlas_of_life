@@ -2,13 +2,13 @@ name: Wilsoneumys
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Eumyini by PBDB; the group has no defining features in the cited revisions and is not used as a
-  clade.
+placement_note: Placed in Eumyini by PBDB; the group has no defining features in the cited revisions and is not
+  used as a clade.
 authority: Martin 1980
 type_species: ''
 type_species_note: ''
-summary: Wilsoneumys is an extinct genus of Cricetidae from the Priabonian–Rupelian of United States with 2 species in the
-  sources.
+summary: Wilsoneumys is an extinct genus of Cricetidae from the Priabonian–Rupelian of United States with 2 species
+  in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -35,55 +35,40 @@ species:
 formations:
 - formation: Brule
   group: White River
-  members:
-  - Cedar Creek
-  - Orella
-  - Whitney
+  members: [Cedar Creek, Orella, Whitney]
   country: United States
-  regions:
-  - Colorado
-  - Nebraska
-  - South Dakota
+  regions: [Colorado, Nebraska, South Dakota]
   interval: Orellan–Whitneyan
   occurrences: 3
-  ma:
-  - 29.5
-  - 33.9
+  ma: [29.5, 33.9]
+  id: brule-united-states
 - formation: Sage Creek
   group: ''
-  members:
-  - upper
+  members: [upper]
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Orellan
   occurrences: 1
-  ma:
-  - 31.8
-  - 33.9
+  ma: [31.8, 33.9]
+  id: sage-creek-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Orellan
   occurrences: 1
-  ma:
-  - 31.8
-  - 33.9
+  ma: [31.8, 33.9]
+  id: unnamed-cedar-ridge-united-states
 - formation: Chadron
   group: ''
-  members:
-  - Big Cottonwood Creek
+  members: [Big Cottonwood Creek]
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Late Chadronian–Orellan
   occurrences: 1
-  ma:
-  - 31.8
-  - 37.0
+  ma: [31.8, 37.0]
+  id: chadron-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -103,6 +88,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

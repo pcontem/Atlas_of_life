@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 11
+  gbif_key: 2439150
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -53,23 +63,27 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: 'D''Elía, G. 2006. On the Sigmodontinae radiation (Rodentia, Cricetidae): An appraisal of the phylogenetic position
-    of ''''Rhagomys''''. Molecular Phylogenetics and Evolution 38(2): 558–564. doi:10.1016/j.ympev.2005.08.011'
+  text: 'D''Elía, G. 2006. On the Sigmodontinae radiation (Rodentia, Cricetidae): An appraisal of the phylogenetic
+    position of ''''Rhagomys''''. Molecular Phylogenetics and Evolution 38(2): 558–564. doi:10.1016/j.ympev.2005.08.011'
 - kind: literature
-  text: 'Percequillo, A. R. 2011. The genus ''''Rhagomys'''' (Thomas 1917) (Rodentia, Cricetidae, Sigmodontinae) in South
-    America: morphological considerations, geographic distribution and zoogeographic comments. Mammalia 75(2): 195–199. doi:10.1515/MAMM.2011.007'
+  text: 'Percequillo, A. R. 2011. The genus ''''Rhagomys'''' (Thomas 1917) (Rodentia, Cricetidae, Sigmodontinae)
+    in South America: morphological considerations, geographic distribution and zoogeographic comments. Mammalia
+    75(2): 195–199. doi:10.1515/MAMM.2011.007'
 - kind: database
   text: Catalogue of Life, latest release — Rhagomys Thomas, 1917 and its accepted living species (downloaded 2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/78BH
 - kind: encyclopedia
   text: Wikipedia contributors. “Rhagomys”. English Wikipedia, revision 1369721694.
   url: https://en.wikipedia.org/w/index.php?title=Rhagomys&oldid=1369721694
+- kind: database
+  text: GBIF.org — occurrence records of Rhagomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439150
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

@@ -2,8 +2,8 @@ name: Delomys
 rank: genus
 parent: oryzomyalia
 incertae_sedis: true
-placement_note: Atlantic Forest genus listed under Thomasomyini by the cited Sigmodontinae revision, which adds that these
-  genera are generally thought not to be close to the Andean thomasomyines.
+placement_note: Atlantic Forest genus listed under Thomasomyini by the cited Sigmodontinae revision, which adds
+  that these genera are generally thought not to be close to the Andean thomasomyines.
 authority: Thomas 1917
 type_species: ''
 type_species_note: ''
@@ -43,13 +43,21 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: botucatu-brazil
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 352
+  gbif_key: 2438530
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -131,8 +139,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: L. W. van den Hoek Ostende. 2003. Gliridae (Rodentia, Mammalia) from the Upper Pliocene of Tegelen (province of Limburg,
-    The Netherlands). Scripta Geologica 126:203-215
+  text: L. W. van den Hoek Ostende. 2003. Gliridae (Rodentia, Mammalia) from the Upper Pliocene of Tegelen (province
+    of Limburg, The Netherlands). Scripta Geologica 126:203-215
 - kind: literature
   text: 'Gonçalves, P.R. 2014. An integrative appraisal of the diversification in the Atlantic forest genus ''''Delomys''''
     (Rodentia: Cricetidae: Sigmodontinae) with the description of a new species. Zootaxa 3760(1): 001–038. doi:10.11646/zootaxa.3760.1.1'
@@ -145,12 +153,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Delomys”. English Wikipedia, revision 1271008296.
   url: https://en.wikipedia.org/w/index.php?title=Delomys&oldid=1271008296
+- kind: database
+  text: GBIF.org — occurrence records of Delomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438530
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

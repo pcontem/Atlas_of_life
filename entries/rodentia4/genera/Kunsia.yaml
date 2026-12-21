@@ -36,35 +36,39 @@ formations:
   group: ''
   members: []
   country: Bolivia
-  regions:
-  - 'Tarija '
+  regions: ['Tarija ']
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: tarija-bolivia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Mato Grosso do Sul
+  regions: [Mato Grosso do Sul]
   interval: Pleistocene–Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 2.58
+  ma: [0.0, 2.58]
+  id: unnamed-bonito-brazil
 - formation: Botucatu
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: botucatu-brazil
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 3
+  gbif_key: 2438944
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -134,23 +138,28 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: 'L. G. Marshall and T. Sempere. 1991. The Eocene to Pleistocene vertebrates of Bolivia and their stratigraphic context:
-    a review.  In R. Suárez-Soruco (ed.), Fósiles y Facies de Bolivia - Vol. 1 Vertebrados (Revista Ténica de YPFB) 12(3-4):631-652'
+  text: 'L. G. Marshall and T. Sempere. 1991. The Eocene to Pleistocene vertebrates of Bolivia and their stratigraphic
+    context: a review.  In R. Suárez-Soruco (ed.), Fósiles y Facies de Bolivia - Vol. 1 Vertebrados (Revista Ténica
+    de YPFB) 12(3-4):631-652'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Kunsia (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kunsia
 - kind: database
-  text: Catalogue of Life, latest release — Kunsia Hershkovitz, 1966 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Kunsia Hershkovitz, 1966 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/59DC
 - kind: encyclopedia
   text: Wikipedia contributors. “Woolly giant rat”. English Wikipedia, revision 1385434815.
   url: https://en.wikipedia.org/w/index.php?title=Woolly_giant_rat&oldid=1385434815
+- kind: database
+  text: GBIF.org — occurrence records of Kunsia per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438944
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

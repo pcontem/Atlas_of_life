@@ -42,38 +42,32 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Goiás
-  - Mato Grosso do Sul
-  - Rio Grande do Sul
+  regions: [Goiás, Mato Grosso do Sul, Rio Grande do Sul]
   interval: Pleistocene–Late Pleistocene
   occurrences: 3
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-bonito-brazil
+  - unnamed-carneiro-cave-brazil
+  - unnamed-igrejinha-brazil
 - formation: Unnamed unit
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Mendoza
-  - Tucuman
+  regions: [Mendoza, Tucuman]
   interval: Late Pleistocene–Holocene
   occurrences: 3
-  ma:
-  - 0.0
-  - 0.129
+  ma: [0.0, 0.129]
+  id: [tafi-del-valle-argentina, unnamed-gruta-del-indio-argentina]
 - formation: Tafí del Valle
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Tucuman
+  regions: [Tucuman]
   interval: Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: tafi-del-valle-argentina
 - formation: Unnamed unit
   group: ''
   members: []
@@ -81,9 +75,8 @@ formations:
   regions: []
   interval: Late Pleistocene–Holocene
   occurrences: 2
-  ma:
-  - 0.0
-  - 0.129
+  ma: [0.0, 0.129]
+  id: unnamed-saint-vincent-fossil-rodents-vc
 - formation: Unnamed unit
   group: ''
   members: []
@@ -91,43 +84,45 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-cocha-cashu-biological-station-peru
 - formation: Botucatu
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: botucatu-brazil
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Sonora
+  regions: [Sonora]
   interval: Rancholabrean
   occurrences: 1
-  ma:
-  - 0.014
-  - 0.21
+  ma: [0.014, 0.21]
+  id: unnamed-la-angostura-mexico
 - formation: San Gregorio
   group: ''
-  members:
-  - Vergel
+  members: [Vergel]
   country: Venezuela
-  regions:
-  - Falcon
+  regions: [Falcon]
   interval: Late Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: san-gregorio-venezuela
+distribution:
+  summary: ''
+  countries: [AR, BR, CL, CO, EC, GF, MX, PE, UY]
+  introduced: []
+  records: 3142
+  gbif_key: 2438270
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -218,30 +213,35 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: 'T. S. Palmer. 1904. Index generum mammalium: a list of the genera and families of mammals. North American Fauna 23:1-984'
+  text: 'T. S. Palmer. 1904. Index generum mammalium: a list of the genera and families of mammals. North American
+    Fauna 23:1-984'
 - kind: literature
-  text: 'Andrades-Miranda, Jaqueline; Oliveira, Luiz F. B.; Lima-Rosa, C. André V.; Nunes, Andrea P.; Zanchin, Nilson I. T.;
-    Mattevi, Margarete S. 2001. Chromosome Studies of Seven Species Ofoligoryzomys(Rodentia: Sigmodontinae) from Brazil. Journal
-    of Mammalogy 82(4): 1080–1091. doi:10.1644/1545-1542(2001)082<1080:csosso>2.0.co;2'
+  text: 'Andrades-Miranda, Jaqueline; Oliveira, Luiz F. B.; Lima-Rosa, C. André V.; Nunes, Andrea P.; Zanchin, Nilson
+    I. T.; Mattevi, Margarete S. 2001. Chromosome Studies of Seven Species Ofoligoryzomys(Rodentia: Sigmodontinae)
+    from Brazil. Journal of Mammalogy 82(4): 1080–1091. doi:10.1644/1545-1542(2001)082<1080:csosso>2.0.co;2'
 - kind: literature
-  text: 'Medina, Rafael A.; Torres-Perez, Fernando; Galeno, Hector; Navarrete, Maritza; Vial, Pablo A.; Palma, R. Eduardo;
-    Ferres, Marcela; Cook, Joseph A.; Hjelle, Brian 2008. Ecology, Genetic Diversity, and Phylogeographic Structure of Andes
-    Virus in Humans and Rodents in Chile. Journal of Virology 83(6): 2446–59. doi:10.1128/JVI.01057-08'
+  text: 'Medina, Rafael A.; Torres-Perez, Fernando; Galeno, Hector; Navarrete, Maritza; Vial, Pablo A.; Palma, R.
+    Eduardo; Ferres, Marcela; Cook, Joseph A.; Hjelle, Brian 2008. Ecology, Genetic Diversity, and Phylogeographic
+    Structure of Andes Virus in Humans and Rodents in Chile. Journal of Virology 83(6): 2446–59. doi:10.1128/JVI.01057-08'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Oligoryzomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oligoryzomys
 - kind: database
-  text: Catalogue of Life, latest release — Oligoryzomys Bangs, 1900 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Oligoryzomys Bangs, 1900 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/67QV
 - kind: encyclopedia
   text: Wikipedia contributors. “Oligoryzomys”. English Wikipedia, revision 1311641233.
   url: https://en.wikipedia.org/w/index.php?title=Oligoryzomys&oldid=1311641233
+- kind: database
+  text: GBIF.org — occurrence records of Oligoryzomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438270
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

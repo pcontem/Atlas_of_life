@@ -2,8 +2,8 @@ name: Kanisamys
 rank: genus
 parent: rhizomyinae
 incertae_sedis: true
-placement_note: 'PBDB lists the genus directly in Cricetidae; usually regarded as an early rhizomyine from the Miocene of
-  South Asia: check against a recent revision.'
+placement_note: 'PBDB lists the genus directly in Cricetidae; usually regarded as an early rhizomyine from the Miocene
+  of South Asia: check against a recent revision.'
 authority: Wood 1937
 type_species: Kanisamys benjavuni
 type_species_note: The only valid species.
@@ -30,57 +30,49 @@ formations:
   group: ''
   members: []
   country: Pakistan
-  regions:
-  - Sindh
+  regions: [Sindh]
   interval: Miocene
   occurrences: 11
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: lower-manchar-pakistan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Pakistan
-  regions:
-  - Balochistan
+  regions: [Balochistan]
   interval: MN 3–MN 4
   occurrences: 2
-  ma:
-  - 15.98
-  - 20.0
+  ma: [15.98, 20.0]
+  id:
+  - unnamed-dera-bugti-level-5-pakistan
+  - unnamed-dera-bugti-level-6-pakistan
 - formation: Unnamed unit
   group: ''
   members: []
   country: India
-  regions:
-  - Himachal Pradesh
+  regions: [Himachal Pradesh]
   interval: Late Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: unnamed-haritalyangar-india
 - formation: Chinji
   group: Siwalik
   members: []
   country: Pakistan
-  regions:
-  - Minanwali
+  regions: [Minanwali]
   interval: Middle Miocene–Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 15.98
+  ma: [7.246, 15.98]
+  id: chinji-pakistan
 - formation: Chinji
   group: Siwalik
   members: []
   country: India
-  regions:
-  - Jammu and Kashmir
+  regions: [Jammu and Kashmir]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: chinji-india
 - formation: Unnamed unit
   group: ''
   members: []
@@ -88,9 +80,8 @@ formations:
   regions: []
   interval: Burdigalian–Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 20.45
+  ma: [13.82, 20.45]
+  id: unnamed-li-mae-long-thailand
 fossil_material:
   holotype: ''
   material: ''
@@ -110,6 +101,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -23,24 +23,20 @@ formations:
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Manisa
+  regions: [Manisa]
   interval: MN 3
   occurrences: 1
-  ma:
-  - 16.9
-  - 20.0
+  ma: [16.9, 20.0]
+  id: soma-turkey
 - formation: Cincevat
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Anatolia
+  regions: [Anatolia]
   interval: Early Miocene–Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 23.04
+  ma: [11.63, 23.04]
+  id: cincevat-turkey
 fossil_material:
   holotype: ''
   material: ''
@@ -59,8 +55,9 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: S. Sen, P.-O. Antoine, B. Varol, T. Ayyildiz, and K. Sözeri. 2011. Giant rhinoceros Paraceratherium and other vertebrates
-    from Oligocene and middle Miocene deposits of the Kağızman-Tuzluca Basin, Eastern Turkey. Naturwissenschaften 98:407-423
+  text: S. Sen, P.-O. Antoine, B. Varol, T. Ayyildiz, and K. Sözeri. 2011. Giant rhinoceros Paraceratherium and
+    other vertebrates from Oligocene and middle Miocene deposits of the Kağızman-Tuzluca Basin, Eastern Turkey.
+    Naturwissenschaften 98:407-423
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Vallaris (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vallaris
@@ -70,7 +67,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be
-    rewritten from the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; species list; summary written from the data alone;
+    to be rewritten from the sources; holotype; material; biology; completeness.'
   - English Wikipedia has only the plant genus Vallaris; its article is not used.
   reviews: []

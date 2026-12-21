@@ -2,13 +2,13 @@ name: Paracricetodon
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Paracricetodontinae by PBDB; the group has no defining features in the cited revisions and is not
-  used as a clade.
+placement_note: Placed in Paracricetodontinae by PBDB; the group has no defining features in the cited revisions
+  and is not used as a clade.
 authority: Young 1925
 type_species: ''
 type_species_note: ''
-summary: Paracricetodon is an extinct genus of Cricetidae from the Priabonian–Chattian of Czech Republic, France, Germany
-  with 9 species in the sources.
+summary: Paracricetodon is an extinct genus of Cricetidae from the Priabonian–Chattian of Czech Republic, France,
+  Germany with 9 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -79,25 +79,20 @@ formations:
   group: ''
   members: []
   country: Serbia
-  regions:
-  - 'Pirotska oblast '
-  - Pčinja
+  regions: ['Pirotska oblast ', Pčinja]
   interval: Late Eocene–Early Oligocene
   occurrences: 13
-  ma:
-  - 27.3
-  - 37.71
+  ma: [27.3, 37.71]
+  id: [unnamed-rusce-serbia, unnamed-strelac-2-serbia]
 - formation: Lignite-Sandstone
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Tekirdağ
+  regions: [Tekirdağ]
   interval: Early Oligocene
   occurrences: 4
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: lignite-sandstone-turkey
 - formation: Unnamed unit
   group: ''
   members: []
@@ -108,53 +103,44 @@ formations:
   - Quercy, Midi-Pyrenees Region
   interval: MP 24–MP 25
   occurrences: 3
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: [unnamed-aubrelong-1-france, unnamed-terrenoire-france]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Rupelian
   occurrences: 3
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-wolfsbuhl-bernloch-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Switzerland
-  regions:
-  - Canton Jura
+  regions: [Canton Jura]
   interval: Rupelian
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-1-km-nw-of-soulce-switzerland
 - formation: Calcaires de Vacheres
   group: ''
   members: []
   country: France
-  regions:
-  - Region Provence-Alpes-Cote d'Azur
+  regions: [Region Provence-Alpes-Cote d'Azur]
   interval: MP 24
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: calcaires-de-vacheres-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Ardahan
+  regions: [Ardahan]
   interval: Late Eocene–Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 37.71
+  ma: [27.3, 37.71]
+  id: unnamed-sungulu-turkey
 - formation: Unnamed unit
   group: ''
   members: []
@@ -162,42 +148,35 @@ formations:
   regions: []
   interval: MP 21
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-detan-czech-republic
 - formation: Cyrena Beds
   group: ''
   members: []
   country: Germany
-  regions:
-  - Hesse
+  regions: [Hesse]
   interval: MP 23–MP 25
   occurrences: 1
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: cyrena-beds-germany
 - formation: Hsanda Gol
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Övörkhangai
+  regions: [Övörkhangai]
   interval: Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: hsanda-gol-mongolia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - 'Evros '
+  regions: ['Evros ']
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-chandras-greece
 fossil_material:
   holotype: ''
   material: ''
@@ -207,7 +186,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: J. Alker. 1968. The Occurrence of Paracricetodon Schaub (Cricetidae) in North America. Journal of Mammalogy 49
+  text: J. Alker. 1968. The Occurrence of Paracricetodon Schaub (Cricetidae) in North America. Journal of Mammalogy
+    49
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Paracricetodon (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paracricetodon
@@ -218,6 +198,6 @@ curation:
   checked_on: ''
   notes:
   - 'Sources disagree on validity: GBIF: doubtful.'
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

@@ -27,61 +27,49 @@ species:
 formations:
 - formation: Valentine
   group: Ogallala
-  members:
-  - Cornell Dam
+  members: [Cornell Dam]
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Barstovian
   occurrences: 4
-  ma:
-  - 12.5
-  - 16.3
+  ma: [12.5, 16.3]
+  id: valentine-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Barstovian
   occurrences: 1
-  ma:
-  - 12.5
-  - 16.3
+  ma: [12.5, 16.3]
+  id: unnamed-jerry-quarry-united-states
 - formation: Ash Hollow
   group: ''
-  members:
-  - Merritt Dam
+  members: [Merritt Dam]
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Late Clarendonian
   occurrences: 1
-  ma:
-  - 9.4
-  - 12.5
+  ma: [9.4, 12.5]
+  id: ash-hollow-united-states
 - formation: Ogallala
   group: ''
   members: []
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Clarendonian
   occurrences: 1
-  ma:
-  - 9.4
-  - 12.5
+  ma: [9.4, 12.5]
+  id: ogallala-united-states
 - formation: Laverne
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Clarendonian
   occurrences: 1
-  ma:
-  - 9.4
-  - 12.5
+  ma: [9.4, 12.5]
+  id: laverne-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -91,8 +79,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: E. H. Lindsay. 1972. Small mammal fossils from the Barstow Formation, California. University of California Publications
-    in Geological Sciences 93:1-104
+  text: E. H. Lindsay. 1972. Small mammal fossils from the Barstow Formation, California. University of California
+    Publications in Geological Sciences 93:1-104
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tregomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tregomys
@@ -103,6 +91,6 @@ curation:
   checked_on: ''
   notes:
   - 'Sources disagree on validity: GBIF: doubtful.'
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

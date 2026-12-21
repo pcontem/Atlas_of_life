@@ -6,15 +6,20 @@ country: Germany
 regions: [Baden-Württemberg]
 location:
   lat: 48.351
-  lng: 9.861
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  lng: 9.858
+  basis: median of 11 PBDB collections that yielded the atlas genera
 age:
   first_ma: 27.3
   last_ma: 20.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial-lacustrine indet., lacustrine indet., fine channel fill]
-lithology: [marl, mudstone]
-pbdb_collections: ['52566', '66109', '66110', '66111', '66139', '66143', '203089', '203090', '203092']
+environment:
+- fine channel fill
+- fluvial-lacustrine indet.
+- lacustrine indet.
+- coarse channel fill
+lithology: [marl, mudstone, sandstone]
+pbdb_collections: ['52566', '66109', '66110', '66111', '66139', '66143', '203089', '203090', '203091', '203092',
+  '203093']
 includes: []
 summary: ''
 paleoenvironment: ''

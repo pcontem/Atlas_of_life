@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CO]
+  introduced: []
+  records: 133
+  gbif_key: 4265179
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -118,24 +128,27 @@ sources:
   text: 'Weksler, M.; Percequillo, A. R.; Voss, R. S. 2006. Ten new genera of oryzomyine rodents (Cricetidae: Sigmodontinae).
     American Museum Novitates(3537): 1–29. doi:10.1206/0003-0082(2006)3537[1:TNGOOR]2.0.CO;2'
 - kind: literature
-  text: 'Voss, Robert S. 2024. A New Genus for the "Alfaroi Group" of ''''Oryzomys'''' Sensu Lato (Rodentia: Cricetidae: Sigmodontinae).
-    American Museum Novitates 2024(4030): 1-12. doi:10.1206/4030.1'
+  text: 'Voss, Robert S. 2024. A New Genus for the "Alfaroi Group" of ''''Oryzomys'''' Sensu Lato (Rodentia: Cricetidae:
+    Sigmodontinae). American Museum Novitates 2024(4030): 1-12. doi:10.1206/4030.1'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Handleyomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Handleyomys
 - kind: database
-  text: Catalogue of Life, latest release — Handleyomys Voss, Gómez-Laverde & Pacheco, 2002 and its accepted living species
-    (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Handleyomys Voss, Gómez-Laverde & Pacheco, 2002 and its accepted living
+    species (downloaded 2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/4T7Z
 - kind: encyclopedia
   text: Wikipedia contributors. “Handleyomys”. English Wikipedia, revision 1387343956.
   url: https://en.wikipedia.org/w/index.php?title=Handleyomys&oldid=1387343956
+- kind: database
+  text: GBIF.org — occurrence records of Handleyomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/4265179
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

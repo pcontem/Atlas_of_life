@@ -30,25 +30,32 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Piaui
-  - Rio Grande do Sul
+  regions: [Piaui, Rio Grande do Sul]
   interval: Pleistocene–Late Pleistocene
   occurrences: 3
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-igrejinha-brazil
+  - unnamed-toca-da-janela-da-barra-do-antoniao-brazil
 - formation: Botucatu
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Rio Grande do Sul
+  regions: [Rio Grande do Sul]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: botucatu-brazil
+distribution:
+  summary: ''
+  countries: [AR, BR]
+  introduced: []
+  records: 49
+  gbif_key: 2438677
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -70,23 +77,27 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: 'U. F. J. Pardiñas, G. D''Elia, and P. E. Ortiz. 2002. Sigmodontinos fosiles (Rodentia, Muroidea, Sigmodontinae) de
-    America del Sud: estado actual de su conocimiento y prospectiva. Journal of Neotropical Mammalogy 9(2):209-252'
+  text: 'U. F. J. Pardiñas, G. D''Elia, and P. E. Ortiz. 2002. Sigmodontinos fosiles (Rodentia, Muroidea, Sigmodontinae)
+    de America del Sud: estado actual de su conocimiento y prospectiva. Journal of Neotropical Mammalogy 9(2):209-252'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pseudoryzomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudoryzomys
 - kind: database
-  text: Catalogue of Life, latest release — Pseudoryzomys Hershkovitz, 1959 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Pseudoryzomys Hershkovitz, 1959 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/73F2
 - kind: encyclopedia
   text: Wikipedia contributors. “Pseudoryzomys”. English Wikipedia, revision 1371775755.
   url: https://en.wikipedia.org/w/index.php?title=Pseudoryzomys&oldid=1371775755
+- kind: database
+  text: GBIF.org — occurrence records of Pseudoryzomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438677
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

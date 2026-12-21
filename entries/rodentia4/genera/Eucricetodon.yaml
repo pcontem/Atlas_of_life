@@ -2,8 +2,8 @@ name: Eucricetodon
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Eucricetodontinae by PBDB; the group has no defining features in the cited revisions and is not
-  used as a clade.
+placement_note: Placed in Eucricetodontinae by PBDB; the group has no defining features in the cited revisions and
+  is not used as a clade.
 authority: Thaler 1966
 type_species: ''
 type_species_note: ''
@@ -185,27 +185,22 @@ species:
 formations:
 - formation: Hsanda Gol
   group: ''
-  members:
-  - Tatal
+  members: [Tatal]
   country: Mongolia
-  regions:
-  - Övörkhangai
+  regions: [Övörkhangai]
   interval: Early Oligocene–Late Oligocene
   occurrences: 81
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: hsanda-gol-mongolia
 - formation: Ulantatal
   group: ''
   members: []
   country: China
-  regions:
-  - Nei Mongol
+  regions: [Nei Mongol]
   interval: Early Oligocene–Late Oligocene
   occurrences: 27
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: ulantatal-china
 - formation: Unnamed unit
   group: ''
   members: []
@@ -226,278 +221,247 @@ formations:
   - Vaucluse
   interval: Rupelian–Miocene
   occurrences: 23
-  ma:
-  - 5.333
-  - 33.9
+  ma: [5.333, 33.9]
+  id:
+  - unnamed-aubrelong-1-france
+  - unnamed-coderet-france
+  - unnamed-cournon-france
+  - unnamed-crechy-france
+  - unnamed-itardies-france
+  - unnamed-la-ferme-pavoux-france
+  - unnamed-la-milloque-france
+  - unnamed-les-beilleaux-france
+  - unnamed-mas-de-las-fons-baixas-area-france
+  - unnamed-paulhiac-france
+  - unnamed-pech-desse-france
+  - unnamed-pech-du-fraysse-france
+  - unnamed-pelmer-france
+  - unnamed-rougier-france
+  - unnamed-saint-privat-des-vieux-france
+  - unnamed-saint-victor-la-coste-france
+  - unnamed-terrenoire-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Switzerland
-  regions:
-  - Canton Jura
-  - Canton Solothurn
-  - Sankt Gallen
-  - Solothurn
+  regions: [Canton Jura, Canton Solothurn, Sankt Gallen, Solothurn]
   interval: Rupelian–MN 3
   occurrences: 9
-  ma:
-  - 16.9
-  - 33.9
+  ma: [16.9, 33.9]
+  id:
+  - unnamed-1-km-nw-of-soulce-switzerland
+  - unnamed-goldinger-tobel-1-eschenbach-sankt-gallen-switzerland
+  - unnamed-rickenbach-switzerland
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
-  - Bavaria
-  - Bayern
-  - Hessen
-  - North Rhine-Westfalia
+  regions: [Baden-Württemberg, Bavaria, Bayern, Hessen, North Rhine-Westfalia]
   interval: MP 30–MN 2
   occurrences: 9
-  ma:
-  - 20.0
-  - 27.3
+  ma: [20.0, 27.3]
+  id:
+  - unnamed-jungingen-germany
+  - unnamed-oberleichtersbach-germany
+  - unnamed-rott-germany
+  - unnamed-stubersheim-3-germany
+  - unnamed-tomerdingen-2-germany
+  - unnamed-weisenau-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions:
-  - Aragon
-  - Cuenca
-  - Huesca
-  - La Rioja
-  - Zaragoza
+  regions: [Aragon, Cuenca, Huesca, La Rioja, Zaragoza]
   interval: Early Oligocene–MN 2
   occurrences: 8
-  ma:
-  - 20.0
-  - 33.9
+  ma: [20.0, 33.9]
+  id:
+  - unnamed-bergasa-spain
+  - unnamed-cetina-de-aragon-spain
+  - unnamed-hinojosa-de-jarque-2-spain
+  - unnamed-la-galocha-5-spain
+  - unnamed-montalban-1d-spain
+  - unnamed-parrales-spain
 - formation: Aral
   group: ''
   members: []
   country: Kazakhstan
-  regions:
-  - Aktyubinsk
+  regions: [Aktyubinsk]
   interval: Chattian
   occurrences: 8
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: aral-kazakhstan
 - formation: Alcorisa
   group: ''
-  members:
-  - noir?
+  members: ['noir?']
   country: Spain
-  regions:
-  - Teruel
+  regions: [Teruel]
   interval: Late Oligocene
   occurrences: 5
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: alcorisa-spain
 - formation: Tieersihabahe
   group: ''
   members: []
   country: China
-  regions:
-  - Xinjiang
+  regions: [Xinjiang]
   interval: Late Oligocene
   occurrences: 5
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: tieersihabahe-china
 - formation: Lower Freshwater Molasse
   group: ''
   members: []
   country: Switzerland
-  regions:
-  - Fribourg
+  regions: [Fribourg]
   interval: Agenian
   occurrences: 5
-  ma:
-  - 20.0
-  - 23.04
+  ma: [20.0, 23.04]
+  id: lower-freshwater-molasse-switzerland
 - formation: Lower Freshwater Molasse
   group: Molasse
-  members:
-  - Ulmer Schichten
+  members: [Ulmer Schichten]
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: MP 30–Aquitanian
   occurrences: 4
-  ma:
-  - 20.45
-  - 27.3
+  ma: [20.45, 27.3]
+  id: lower-freshwater-molasse-germany
 - formation: Keziletuogayi
   group: ''
   members: []
   country: China
-  regions:
-  - Xinjiang
+  regions: [Xinjiang]
   interval: Early Oligocene
   occurrences: 4
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: keziletuogayi-china
 - formation: Loh
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Bayankhongor
-  - Övörkhangai
+  regions: [Bayankhongor, Övörkhangai]
   interval: Late Oligocene
   occurrences: 4
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: loh-mongolia
 - formation: Lignite-Sandstone
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Tekirdağ
+  regions: [Tekirdağ]
   interval: Early Oligocene
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: lignite-sandstone-turkey
 - formation: Unnamed unit
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Ardahan
+  regions: [Ardahan]
   interval: Late Eocene–Early Oligocene
   occurrences: 2
-  ma:
-  - 27.3
-  - 37.71
+  ma: [27.3, 37.71]
+  id: unnamed-sungulu-turkey
 - formation: Calcaires de Vacheres
   group: ''
   members: []
   country: France
-  regions:
-  - Region Provence-Alpes-Cote d'Azur
+  regions: [Region Provence-Alpes-Cote d'Azur]
   interval: MP 24
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: calcaires-de-vacheres-france
 - formation: Wulanbulage
   group: ''
   members: []
   country: China
-  regions:
-  - Nei Mongol
+  regions: [Nei Mongol]
   interval: Early Oligocene
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: wulanbulage-china
 - formation: Xianshuihe
   group: ''
-  members:
-  - lower
+  members: [lower]
   country: China
-  regions:
-  - Gansu
+  regions: [Gansu]
   interval: Late Oligocene
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: xianshuihe-china
 - formation: Ulan Gocho
   group: ''
   members: []
   country: China
-  regions:
-  - Nei Mongol
+  regions: [Nei Mongol]
   interval: Ulangochuian
   occurrences: 2
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: ulan-gocho-china
 - formation: Kizilirmak
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Turkey
-  regions:
-  - Anatolia
+  regions: [Anatolia]
   interval: Late Oligocene
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: kizilirmak-turkey
 - formation: Qingshuiying
   group: ''
   members: []
   country: China
-  regions:
-  - Ningxia
+  regions: [Ningxia]
   interval: Early Oligocene
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: qingshuiying-china
 - formation: Borgloon
   group: Tongeren
-  members:
-  - Boutersem Sand
+  members: [Boutersem Sand]
   country: Belgium
   regions: []
   interval: Early Oligocene
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: borgloon-belgium
 - formation: Unnamed unit
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Övörkhangai
+  regions: [Övörkhangai]
   interval: Late Oligocene
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-abzag-ovoo-abo-083-mongolia
 - formation: Lower Detrital
   group: ''
   members: []
   country: Spain
-  regions:
-  - Guadalajara
+  regions: [Guadalajara]
   interval: Late Oligocene
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: lower-detrital-spain
 - formation: Xiejia
   group: ''
   members: []
   country: China
-  regions:
-  - Qinghai
+  regions: [Qinghai]
   interval: Early Miocene
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: xiejia-china
 - formation: Chetougou
   group: ''
   members: []
   country: China
-  regions:
-  - Qinghai
+  regions: [Qinghai]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: chetougou-china
 - formation: Unnamed unit
   group: ''
   members: []
@@ -505,42 +469,35 @@ formations:
   regions: []
   interval: MP 21
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-detan-czech-republic
 - formation: Caijiachong
   group: ''
   members: []
   country: China
-  regions:
-  - Yunnan
+  regions: [Yunnan]
   interval: Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: caijiachong-china
 - formation: Viens Marl
   group: ''
   members: []
   country: France
-  regions:
-  - Alpes-de-Haute Provence
+  regions: [Alpes-de-Haute Provence]
   interval: MP 25
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: viens-marl-france
 - formation: Hanjiajing
   group: ''
   members: []
   country: China
-  regions:
-  - Gansu
+  regions: [Gansu]
   interval: Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: hanjiajing-china
 - formation: Aksyir
   group: ''
   members: []
@@ -548,9 +505,8 @@ formations:
   regions: []
   interval: Late Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: aksyir-kazakhstan
 - formation: Unnamed unit
   group: ''
   members: []
@@ -558,9 +514,8 @@ formations:
   regions: []
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-ugljevik-bosnia-and-herzegovina
 fossil_material:
   holotype: ''
   material: ''
@@ -580,6 +535,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

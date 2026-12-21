@@ -2,13 +2,13 @@ name: Pseudocricetodon
 rank: genus
 parent: cricetidae
 incertae_sedis: false
-placement_note: Placed in Pseudocricetodontinae by PBDB; the group has no defining features in the cited revisions and is
-  not used as a clade.
+placement_note: Placed in Pseudocricetodontinae by PBDB; the group has no defining features in the cited revisions
+  and is not used as a clade.
 authority: Thaler 1969
 type_species: ''
 type_species_note: ''
-summary: Pseudocricetodon is an extinct genus of Cricetidae from the Priabonian–Serravallian of Czech Republic, France, Germany
-  with 10 species in the sources.
+summary: Pseudocricetodon is an extinct genus of Cricetidae from the Priabonian–Serravallian of Czech Republic,
+  France, Germany with 10 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -95,115 +95,108 @@ formations:
   - Quercy
   interval: MP 23–Chattian
   occurrences: 16
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id:
+  - unnamed-aubrelong-1-france
+  - unnamed-itardies-france
+  - unnamed-la-ferme-pavoux-france
+  - unnamed-la-milloque-france
+  - unnamed-mas-de-las-fons-baixas-area-france
+  - unnamed-pech-desse-france
+  - unnamed-pech-du-fraysse-france
+  - unnamed-saint-andre-france
+  - unnamed-saint-privat-des-vieux-france
+  - unnamed-saint-victor-la-coste-france
+  - unnamed-terrenoire-france
 - formation: Alcorisa
   group: ''
-  members:
-  - noir?
+  members: ['noir?']
   country: Spain
-  regions:
-  - Teruel
+  regions: [Teruel]
   interval: Late Oligocene
   occurrences: 9
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: alcorisa-spain
 - formation: Lignite-Sandstone
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Tekirdağ
+  regions: [Tekirdağ]
   interval: Early Oligocene
   occurrences: 9
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: lignite-sandstone-turkey
 - formation: Unnamed unit
   group: ''
   members: []
   country: Serbia
-  regions:
-  - 'Pirotska oblast '
-  - Pčinja
+  regions: ['Pirotska oblast ', Pčinja]
   interval: Late Eocene–Early Oligocene
   occurrences: 9
-  ma:
-  - 27.3
-  - 37.71
+  ma: [27.3, 37.71]
+  id: [unnamed-rusce-serbia, unnamed-strelac-2-serbia]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
-  - Bavaria
-  - North Rhine-Westfalia
+  regions: [Baden-Württemberg, Bavaria, North Rhine-Westfalia]
   interval: Rupelian–MN 2
   occurrences: 6
-  ma:
-  - 20.0
-  - 33.9
+  ma: [20.0, 33.9]
+  id:
+  - unnamed-oberleichtersbach-germany
+  - unnamed-rott-germany
+  - unnamed-stubersheim-3-germany
+  - unnamed-tomerdingen-2-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions:
-  - Aragon
-  - Cataluña
-  - Cuenca
+  regions: [Aragon, Cataluña, Cuenca]
   interval: Early Oligocene–MP 29
   occurrences: 5
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id:
+  - unnamed-carrascosa-del-campo-spain
+  - unnamed-fonollosa-13-spain
+  - unnamed-hinojosa-de-jarque-2-spain
+  - unnamed-montalban-1d-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: Switzerland
-  regions:
-  - Canton Jura
+  regions: [Canton Jura]
   interval: Rupelian
   occurrences: 4
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: [unnamed-1-km-nw-of-soulce-switzerland, unnamed-durrenberg-switzerland]
 - formation: Lower Freshwater Molasse
   group: Molasse
-  members:
-  - Ulmer Schichten
+  members: [Ulmer Schichten]
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: MP 30–MN 1
   occurrences: 3
-  ma:
-  - 22.4
-  - 27.3
+  ma: [22.4, 27.3]
+  id: lower-freshwater-molasse-germany
 - formation: Calcaires de Vacheres
   group: ''
   members: []
   country: France
-  regions:
-  - Region Provence-Alpes-Cote d'Azur
+  regions: [Region Provence-Alpes-Cote d'Azur]
   interval: MP 24
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: calcaires-de-vacheres-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Ardahan
+  regions: [Ardahan]
   interval: Late Eocene–Early Oligocene
   occurrences: 2
-  ma:
-  - 27.3
-  - 37.71
+  ma: [27.3, 37.71]
+  id: unnamed-sungulu-turkey
 - formation: Unnamed unit
   group: ''
   members: []
@@ -211,9 +204,8 @@ formations:
   regions: []
   interval: Early Miocene–Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 23.04
+  ma: [11.63, 23.04]
+  id: unnamed-moroto-ii-uganda
 - formation: Unnamed unit
   group: ''
   members: []
@@ -221,65 +213,53 @@ formations:
   regions: []
   interval: MP 21
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unnamed-detan-czech-republic
 - formation: Chitarwata
   group: ''
-  members:
-  - Bugti
+  members: [Bugti]
   country: Pakistan
-  regions:
-  - Balochistan
+  regions: [Balochistan]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: chitarwata-pakistan
 - formation: Unidad Detritica Inferior
   group: ''
   members: []
   country: Spain
-  regions:
-  - Cuenca
+  regions: [Cuenca]
   interval: Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: unidad-detritica-inferior-spain
 - formation: Viens Marl
   group: ''
   members: []
   country: France
-  regions:
-  - Alpes-de-Haute Provence
+  regions: [Alpes-de-Haute Provence]
   interval: MP 25
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: viens-marl-france
 - formation: Cyrena Beds
   group: ''
   members: []
   country: Germany
-  regions:
-  - Hesse
+  regions: [Hesse]
   interval: MP 23–MP 25
   occurrences: 1
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: cyrena-beds-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - 'Evros '
+  regions: ['Evros ']
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-chandras-greece
 fossil_material:
   holotype: ''
   material: ''
@@ -299,6 +279,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

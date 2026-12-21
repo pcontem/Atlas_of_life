@@ -29,24 +29,20 @@ formations:
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Late Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: vorohue-argentina
 - formation: San Andres
   group: ''
   members: []
   country: Argentina
-  regions:
-  - Buenos Aires
+  regions: [Buenos Aires]
   interval: Uquian
   occurrences: 1
-  ma:
-  - 1.75
-  - 3.0
+  ma: [1.75, 3.0]
+  id: san-andres-argentina
 fossil_material:
   holotype: ''
   material: ''
@@ -56,8 +52,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: 'U. F. J. Pardiñas. 1997. Un nuevo sigmodontino (Mammalia: Rodentia) del Plioceno de Argentina y consideraciones sobre.
-    Revista Chilena de Historia Natural 70:543-555'
+  text: 'U. F. J. Pardiñas. 1997. Un nuevo sigmodontino (Mammalia: Rodentia) del Plioceno de Argentina y consideraciones
+    sobre. Revista Chilena de Historia Natural 70:543-555'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Panchomys (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Panchomys
@@ -67,6 +63,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

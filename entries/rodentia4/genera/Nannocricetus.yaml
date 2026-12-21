@@ -29,25 +29,24 @@ formations:
   group: Nihewan Beds
   members: []
   country: China
-  regions:
-  - Hebei
-  - Nei Mongol
+  regions: [Hebei, Nei Mongol]
   interval: Early Pliocene–Villafranchian
   occurrences: 11
-  ma:
-  - 1.8
-  - 5.333
+  ma: [1.8, 5.333]
+  id:
+  - nihewan-beds-group-china
+  - unnamed-bilike-china
+  - unnamed-daodi-micromammals-china
+  - yuxian-china
 - formation: Zanda
   group: ''
   members: []
   country: China
-  regions:
-  - Tibet
+  regions: [Tibet]
   interval: MN 13–MN 14
   occurrences: 2
-  ma:
-  - 4.16
-  - 6.965
+  ma: [4.16, 6.965]
+  id: zanda-china
 fossil_material:
   holotype: ''
   material: ''
@@ -57,8 +56,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: 'Z. Qiu and G. Storch. 2000. The early Pliocene Micromammalian Fauna of Bilike, Inner Mongolia, China (Mammalia: Lipotyphla,
-    Chiroptera, Rodentia, Lagomorpha). Senckenbergiana lethaea 80(1):173-229'
+  text: 'Z. Qiu and G. Storch. 2000. The early Pliocene Micromammalian Fauna of Bilike, Inner Mongolia, China (Mammalia:
+    Lipotyphla, Chiroptera, Rodentia, Lagomorpha). Senckenbergiana lethaea 80(1):173-229'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nannocricetus (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nannocricetus
@@ -68,6 +67,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

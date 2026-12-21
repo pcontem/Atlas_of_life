@@ -29,35 +29,29 @@ formations:
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Övörkhangai
+  regions: [Övörkhangai]
   interval: Late Oligocene
   occurrences: 7
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: hsanda-gol-mongolia
 - formation: Aral
   group: ''
   members: []
   country: Kazakhstan
-  regions:
-  - Aktyubinsk
+  regions: [Aktyubinsk]
   interval: Late Oligocene
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: aral-kazakhstan
 - formation: Loh
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Övörkhangai
+  regions: [Övörkhangai]
   interval: Late Oligocene
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: loh-mongolia
 fossil_material:
   holotype: ''
   material: ''
@@ -67,8 +61,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: J. van Dam. 1998. The Gliridae from the Upper Eocene of Sossís, Roc de Santa and Claverol (Lleida, Spain). Geología
-    y Paleontología del Eoceno de la Pobla de Segur (Lleida).
+  text: J. van Dam. 1998. The Gliridae from the Upper Eocene of Sossís, Roc de Santa and Claverol (Lleida, Spain).
+    Geología y Paleontología del Eoceno de la Pobla de Segur (Lleida).
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aralocricetodon (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aralocricetodon
@@ -78,6 +72,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

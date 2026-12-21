@@ -48,32 +48,41 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Alberta
-  - Northwest Territories
-  - Nunavut
-  - Quebec
-  - Yukon
+  regions: [Alberta, Northwest Territories, Nunavut, Quebec, Yukon]
   interval: Irvingtonian–Late Pleistocene
   occurrences: 18
-  ma:
-  - 0.0117
-  - 1.4
+  ma: [0.0117, 1.4]
+  id:
+  - unnamed-agvik-canada
+  - unnamed-alert-near-canada
+  - unnamed-cape-garry-canada
+  - unnamed-hazard-inlet-group-canada
+  - unnamed-hudson-strait-canada
+  - unnamed-january-cave-canada
+  - unnamed-jesse-bay-canada
+  - unnamed-kuukpak-canada
+  - unnamed-old-crow-river-locality-44-canada
+  - unnamed-old-crow-river-site-14n-canada
+  - unnamed-pauline-cove-herschell-island-canada
+  - unnamed-pingiqqalik-canada
+  - unnamed-skraeling-island-canada
+  - unnamed-thistle-creek-canada
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Alaska
-  - Michigan
-  - Nebraska
-  - West Virginia
-  - Wyoming
+  regions: [Alaska, Michigan, Nebraska, West Virginia, Wyoming]
   interval: Irvingtonian–Late Pleistocene
   occurrences: 7
-  ma:
-  - 0.0117
-  - 1.4
+  ma: [0.0117, 1.4]
+  id:
+  - unnamed-cripple-creek-sump-united-states
+  - unnamed-kotzebue-sound-area-united-states
+  - unnamed-little-box-elder-cave-united-states
+  - unnamed-new-trout-cave-united-states
+  - unnamed-ravine-south-of-fairfield-creek-united-states
+  - unnamed-st-claire-north-of-united-states
+  - unnamed-trout-cave-no-2-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -81,42 +90,43 @@ formations:
   regions: []
   interval: Pleistocene
   occurrences: 7
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-adam-c-knuth-site-greenland
+  - unnamed-deltaterrasserne-greenland
+  - unnamed-independence-i-greenland
+  - unnamed-skalhjene-greenland
+  - unnamed-skurens-greenland
+  - unnamed-vandafeldsnaes-west-greenland
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Rheinland-Pfalz
+  regions: [Rheinland-Pfalz]
   interval: Middle Pleistocene
   occurrences: 2
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-karlich-level-b-im-neuwieder-becken-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Limousin region
+  regions: [Limousin region]
   interval: Middle Pleistocene
   occurrences: 2
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-couche-5-aven-i-des-abimes-de-la-fage-a-noailles-mourer-chauvire-1963-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Respublika Saha (Jakutija)
+  regions: [Respublika Saha (Jakutija)]
   interval: Middle Pleistocene–Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 0.774
+  ma: [0.0117, 0.774]
+  id:
+  - unnamed-kolyma-river-between-the-mouth-of-omolon-and-anjuj-jedoma-suite-russia
+  - unnamed-maly-anjuj-utka-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -124,9 +134,8 @@ formations:
   regions: []
   interval: Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-la-belle-roche-belgium
 - formation: Unnamed unit
   group: ''
   members: []
@@ -134,9 +143,8 @@ formations:
   regions: []
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-koneprusy-c718-bei-karlstejn-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -144,31 +152,36 @@ formations:
   regions: []
   interval: Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-kozi-grzbiet-poland
 - formation: Unnamed unit
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Worcestershire
+  regions: [Worcestershire]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-upton-warren-band-3-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Barany
+  regions: [Barany]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-tokod-nagyberek-hungary
+distribution:
+  summary: ''
+  countries: [CA, GL, RU, US]
+  introduced: []
+  records: 1063
+  gbif_key: 2438382
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -228,17 +241,21 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Dicrostonyx (downloaded 2026-12-21).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dicrostonyx
 - kind: database
-  text: Catalogue of Life, latest release — Dicrostonyx Gloger, 1841 and its accepted living species (downloaded 2026-12-21).
+  text: Catalogue of Life, latest release — Dicrostonyx Gloger, 1841 and its accepted living species (downloaded
+    2026-12-21).
   url: https://www.catalogueoflife.org/data/taxon/44WN
 - kind: encyclopedia
   text: Wikipedia contributors. “Collared lemming”. English Wikipedia, revision 1383609736.
   url: https://en.wikipedia.org/w/index.php?title=Collared_lemming&oldid=1383609736
+- kind: database
+  text: GBIF.org — occurrence records of Dicrostonyx per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438382
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []
