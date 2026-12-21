@@ -38,7 +38,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida",tmode="
       <div class="ctools"><span class="cbox"><input id="csearch" type="search" placeholder="Search a clade or genus…" autocomplete="off" aria-label="Search the tree"><div id="cres"></div></span>
         <span class="lay" role="group" aria-label="Layout"><button data-l="grow">Growing tree</button><button data-l="radial">Radial</button><button data-l="time">Through time</button></span>
         <span class="lay tmodes" role="group" aria-label="Through time mode"><button data-t="tree" title="The outline as rows, each genus a bar from its first to its last record, joined to its group by time-scaled branches">Tree + ranges</button><button data-t="div" title="Groups only: each a spindle as wide as the number of its genera alive at each time, time running upwards">Diversity</button></span>
-        <button data-a="show" title="Open the selected clade three levels down and collapse the rest">Show</button><button data-a="prune" title="Close every node except the path to the selected one">Prune</button><button data-a="up" title="Widen the view to the parent group">↑ Parent group</button><button data-a="root" title="Show the whole tree from Life">Root</button><button data-a="collapse">Collapse all</button></div>
+        <button data-a="show" title="Open the selected clade three levels down; everything already open stays open">Show</button><button data-a="prune" title="Close every node except the path to the selected one">Prune</button><button data-a="up" title="Widen the view to the parent group">↑ Parent group</button><button data-a="root" title="Show the whole tree from Life">Root</button><button data-a="collapse">Collapse all</button></div>
       <div id="cpath" aria-label="Path from the root"></div>
       <div id="cstage"></div>
       <div class="chint"></div><div id="cinfo"></div></div>`;
@@ -57,13 +57,14 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida",tmode="
     document.querySelectorAll(".lay button[data-l]").forEach(b=>b.onclick=()=>{if(layout===b.dataset.l)return;layout=b.dataset.l;t=null;draw(true)});
     document.querySelectorAll(".tmodes button").forEach(b=>b.onclick=()=>{if(tmode===b.dataset.t)return;tmode=b.dataset.t;draw(true)});
     document.querySelectorAll(".ctools button[data-a]").forEach(b=>b.onclick=()=>{const a=b.dataset.a,id=sel||cur||"vida";
-      if(a==="collapse"){open=new Set(["vida"]);vroot="vida";draw(true)}else if(a==="root"){vroot="vida";draw(true)}
+      if(a==="collapse"){open=new Set(["vida"]);vroot="vida";grown=false;draw(true)}else if(a==="root"){vroot="vida";grown=true;draw(true)}
       else if(a==="prune")prune();else if(a==="show"){if(byId[id])isolate(id)}
       else if(a==="up"){const p=byId[vroot]&&byId[vroot].parent;if(p)widen(p)}});
-    if(focusId&&byId[focusId]&&(focusId!=="vida"||open.size<=1)){isolate(focusId)}else{draw(!t);if(sel)info(sel)}
+    // back from a page with the same selection: the tree as it was left; another selection is added to it
+    if(focusId&&byId[focusId]&&!(grown&&(focusId===sel||focusId==="vida"))&&(focusId!=="vida"||open.size<=1)){isolate(focusId)}else{draw(!t);if(sel)info(sel)}
   }
   function viewRoot(){if(!byId[vroot])vroot="vida";open.add(vroot);return vroot}
-  function widen(id){crumbAll=false;vroot=id;open.add(id);sel=id;cur=id;draw(true);info(id)}
+  function widen(id){crumbAll=false;grown=true;vroot=id;open.add(id);sel=id;cur=id;draw(true);info(id)}
   // path from Life to the group drawn, every step clickable
   let crumbAll=false;
   function crumbs(){const full=path(vroot),cut=!crumbAll&&full.length>10;
@@ -226,7 +227,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida",tmode="
       else lb.append("text").attr("class","tx cl in"+(n.id===sel?" on":"")).attr("x",d.px-12).attr("y",d.py+22).attr("text-anchor","end").text(nameOf(n)+`  ${n.stat.g}`)});
     nd.selectAll("g.nd").on("click",(e,d)=>{e.stopPropagation();const id=d.data.id;if(sel===id)return;sel=id;cur=id;keep(()=>draw());info(id)})
       .on("dblclick",(e,d)=>{e.stopPropagation();const id=d.data.id;sel=id;cur=id;
-        if(byId[id].type==="clade"&&children[id].length){open.has(id)?open.delete(id):open.add(id)}keep(()=>draw(),id);info(id)});
+        if(byId[id].type==="clade"&&children[id].length){toggle(id)}keep(()=>draw(),id);info(id)});
     if(refit||!t)fit(vroot);else svg.call(zoom.transform,t)}
   // redraw without the view jumping: the clicked node stays where it was on screen
   function keep(f,id){const k=id||sel,old=k&&pos[k]?pos[k].slice():null;f();if(layout!=="time"&&old&&pos[k]&&t){svg.call(zoom.translateBy,(old[0]-pos[k][0]),(old[1]-pos[k][1]))}}
@@ -285,7 +286,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida",tmode="
         .text(name+(closed?`  (${n.stat.g})`:""))});
     nd.selectAll("g.nd").on("click",(e,d)=>{e.stopPropagation();const id=d.data.id;if(sel===id)return;sel=id;cur=id;keep(()=>draw());info(id)})
       .on("dblclick",(e,d)=>{e.stopPropagation();const id=d.data.id;sel=id;cur=id;
-        if(byId[id].type==="clade"&&children[id].length){open.has(id)?open.delete(id):open.add(id)}keep(()=>draw(),id);info(id)});
+        if(byId[id].type==="clade"&&children[id].length){toggle(id)}keep(()=>draw(),id);info(id)});
     if(refit||!t)fit(vroot);else svg.call(zoom.transform,t)}
 
   /* ---------- through time ---------- */
@@ -332,7 +333,7 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida",tmode="
     $("#cstage").innerHTML=`<div id="ctime"><div class="tthwrap">${head}</div>${s}</div>`;
     const box_=$("#ctime");
     box_.querySelectorAll("g.trow").forEach(r=>{const id=r.dataset.id;
-      const tog=()=>{if(byId[id].type==="clade"&&children[id].length){open.has(id)?open.delete(id):open.add(id)}};
+      const tog=()=>{if(byId[id].type==="clade"&&children[id].length){toggle(id)}};
       r.addEventListener("click",e=>{if(e.target.classList.contains("tog")){tog();sel=id;cur=id;draw();info(id);return}
         if(sel===id)return;sel=id;cur=id;box_.querySelectorAll("g.trow.on").forEach(o=>o.classList.remove("on"));r.classList.add("on");info(id)});
       r.addEventListener("dblclick",e=>{e.preventDefault();if(e.target.classList.contains("tog"))return;tog();sel=id;cur=id;draw();info(id)})});
@@ -428,15 +429,25 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida",tmode="
     const box_=$("#ctime");
     box_.querySelectorAll(".dvu,.dvl").forEach(el=>{const id=el.dataset.id;
       el.addEventListener("click",()=>{if(sel===id)return;sel=id;cur=id;draw();info(id)});
-      el.addEventListener("dblclick",e=>{e.preventDefault();if(children[id].length){open.has(id)?open.delete(id):open.add(id)}sel=id;cur=id;draw();info(id)})});
+      el.addEventListener("dblclick",e=>{e.preventDefault();if(children[id].length){toggle(id)}sel=id;cur=id;draw();info(id)})});
     if(!refit&&dscroll){box_.scrollLeft=dscroll[0];box_.scrollTop=dscroll[1]}
     else{const u=U.find(d=>d.data.id===sel);box_.scrollLeft=u?Math.max(0,X(xOf.get(u))-box_.clientWidth/2+AX):Math.max(0,(W+AX-box_.clientWidth)/2)}}
 
   const SHOW_DEPTH=3;
-  function isolate(id){const n=byId[id];open=new Set(["vida"]);let p=byId[n.parent];while(p){open.add(p.id);p=byId[p.parent]}
-    // open the clade and its subgroups down to SHOW_DEPTH levels below it (owner, 2026-12-04), the rest stays closed
+  // opening a clade never closes another one: the tree only grows (owner, 2026-12-21); only Prune, Collapse all and closing a
+  // group by hand make it smaller. grown: something has been opened since the start or the last "Collapse all"
+  let grown=false;
+  function toggle(id){grown=true;open.has(id)?open.delete(id):open.add(id)}
+  function isolate(id){const n=byId[id],top=n.type==="clade"?id:(n.parent||"vida");
+    if(!grown){open=new Set(["vida"]);vroot=top}
+    // a clade outside the group drawn: widen the view to the least inclusive group that holds both
+    else{const a=path(vroot),b=path(top);let i=0;while(i+1<a.length&&i+1<b.length&&a[i+1].id===b[i+1].id)i++;
+      // the groups between the new root and the old one are opened too, so what was drawn stays drawn
+      a.slice(i).forEach(m=>open.add(m.id));vroot=a[i].id}
+    grown=true;crumbAll=false;path(top).forEach(m=>open.add(m.id));
+    // open the clade and its subgroups down to SHOW_DEPTH levels below it (owner, 2026-12-04)
     if(n.type==="clade")(function r(k,d){if(byId[k].type!=="clade"||d>=SHOW_DEPTH)return;open.add(k);children[k].forEach(c=>r(c,d+1))})(id,0);
-    vroot=n.type==="clade"?id:(n.parent||"vida");sel=id;cur=id;draw(true);info(id)}
+    sel=id;cur=id;draw(true);if(layout!=="time"&&top!==vroot)fit(top);info(id)}
   function prune(){const id=sel||cur||"vida";const keep_=new Set(["vida"]);let p=byId[byId[id].parent];while(p){keep_.add(p.id);p=byId[p.parent]}
     if(open.has(id))keep_.add(id);open=keep_;if(!path(id).some(m=>m.id===vroot))vroot="vida";sel=id;cur=id;draw(true);info(id)}
   function info(id){const n=byId[id];if(!n)return;const path_=(()=>{const p=[];let m=byId[n.parent];while(m&&p.length<4){p.unshift(m.name);m=byId[m.parent]}return p.join(" › ")})();
@@ -447,5 +458,5 @@ const CL=(()=>{let svg,g,zoom,t=null,sel=null,layout="grow",vroot="vida",tmode="
       <button class="cbtn" onclick="location.hash='${esc(id)}'">Open ${n.ficha?"entry":"page"}</button></div></div>`;
     const card=$("#cinfo .ci");card.title="Double-click to open in the encyclopedia";card.ondblclick=()=>{location.hash=id}}
   function show(id,lay){if(lay)layout=lay;location.hash="tree-of-life";setTimeout(()=>isolate(id),30)}
-  return{render,focus:isolate,show,isolate,layout:l=>{layout=l},tmode:m=>{tmode=m}};
+  return{render,focus:isolate,show,isolate,layout:l=>{if(layout!==l)t=null;layout=l},tmode:m=>{tmode=m}};
 })();
