@@ -5,30 +5,51 @@ group: Cooper
 country: United States
 regions: [Nebraska, Nevada, Oregon, South Carolina, South Dakota, Texas, Wyoming]
 location:
-  lat: 32.908
-  lng: -80.077
-  basis: median of 14 PBDB collections that yielded the atlas genera
+  lat: 32.924
+  lng: -80.096
+  basis: median of 29 PBDB collections that yielded the atlas genera
 age:
   first_ma: 33.9
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., terrestrial indet., coastal indet., offshore shelf]
-lithology: [not reported, marl, sandstone, '"limestone"']
+environment:
+- marine indet.
+- coastal indet.
+- terrestrial indet.
+- lagoonal/restricted shallow subtidal
+- offshore shelf
+- marginal marine indet.
+lithology: [not reported, marl, '"limestone"', sandstone]
 pbdb_collections:
 - '45500'
+- '45761'
+- '45777'
+- '45778'
+- '55520'
 - '60444'
 - '60445'
 - '60447'
+- '91482'
+- '135687'
 - '144261'
 - '154345'
 - '154579'
+- '165736'
 - '182155'
+- '186670'
 - '188100'
 - '188994'
 - '189779'
+- '197060'
 - '200275'
 - '204942'
+- '206951'
 - '214901'
+- '229944'
+- '229945'
+- '232432'
+- '232433'
+- '281361'
 includes:
 - PBDB collection “Ashley River phosphate beds” has no formation but is a locality of the Ashley.
 summary: ''

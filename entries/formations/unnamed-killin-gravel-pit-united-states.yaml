@@ -46,19 +46,33 @@ regions:
 - Virginia
 - Washington
 - West Virginia
+- Wisconsin
 - Wyoming
 location:
-  lat: 42.223
+  lat: 42.221
   lng: -83.786
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 0.129
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [glacial, terrestrial indet., mire/swamp]
-lithology: [not reported, peat, sandstone]
-pbdb_collections: ['63271', '63274', '63387', '63400', '63464', '63661', '63662', '63663', '63664', '63665', '63705',
-  '200636', '200637']
+environment: [glacial, mire/swamp, terrestrial indet., pond]
+lithology: [not reported, peat, sandstone, marl]
+pbdb_collections:
+- '63271'
+- '63274'
+- '63387'
+- '63400'
+- '63464'
+- '63661'
+- '63662'
+- '63663'
+- '63664'
+- '63665'
+- '63705'
+- '200626'
+- '200636'
+- '200637'
 includes: []
 summary: ''
 paleoenvironment: ''

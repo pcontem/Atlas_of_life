@@ -1,0 +1,126 @@
+name: Orthogeomys
+rank: genus
+parent: geomyidae
+incertae_sedis: false
+placement_note: ''
+authority: Merriam 1895
+type_species: ''
+type_species_note: ''
+summary: Orthogeomys is a living genus of Geomyidae with 3 living species in the sources.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 4.7
+  last_ma: 0
+  early_interval: Zanclean
+  late_interval: Chibanian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Orthogeomys grandis
+  authority: (Thomas 1893)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Orthogeomys onerosus
+  authority: (Russell 1960)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Orthogeomys propinetis
+  authority: (Wilkins 1984)
+  first_ma: 4.7
+  last_ma: 0.21
+  interval: Zanclean–Chibanian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida]
+  interval: Blancan–Irvingtonian
+  occurrences: 4
+  ma: [0.21, 4.7]
+  id:
+  - unnamed-haile-21a-united-states
+  - unnamed-haile-7c-united-states
+  - unnamed-inglis-ia-united-states
+  - unnamed-tyner-farm-united-states
+- formation: Tamiami
+  group: ''
+  members: [Pinecrest Beds]
+  country: United States
+  regions: [Florida]
+  interval: Blancan
+  occurrences: 1
+  ma: [1.4, 4.7]
+  id: tamiami-united-states
+- formation: Caloosahatchee
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida]
+  interval: Irvingtonian
+  occurrences: 1
+  ma: [0.21, 1.4]
+  id: caloosahatchee-united-states
+distribution:
+  summary: ''
+  countries: [CR, MX]
+  introduced: []
+  records: 189
+  gbif_key: 2439401
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Orthogeomys grandis.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Orthogeomys_grandis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Orthogeomys_grandis.jpg
+  artist: Unknown author Unknown author
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: Unknown da
+  caption: Orthogeomys
+  width: 913
+  height: 513
+  review: unreviewed
+  local: img/gallery/Orthogeomys_001.webp
+sources:
+- kind: original
+  text: J. Alroy. 2002. Synonymies and reidentifications of North American fossil mammals.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Orthogeomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Orthogeomys
+- kind: database
+  text: Catalogue of Life, latest release — Orthogeomys Merriam, 1895 and its accepted living species (downloaded
+    2026-12-21).
+  url: https://www.catalogueoflife.org/data/taxon/63H65
+- kind: encyclopedia
+  text: Wikipedia contributors. “Giant pocket gopher”. English Wikipedia, revision 1366145148.
+  url: https://en.wikipedia.org/w/index.php?title=Giant_pocket_gopher&oldid=1366145148
+- kind: database
+  text: GBIF.org — occurrence records of Orthogeomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439401
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,95 @@
+name: Vulcanisciurus
+rank: genus
+parent: sciuridae
+incertae_sedis: false
+placement_note: ''
+authority: Lavocat 1973
+type_species: Vulcanisciurus africanus
+type_species_note: The only valid species.
+summary: Vulcanisciurus is an extinct genus of Sciuridae from the Burdigalian–Tortonian of Kenya, Namibia, Uganda.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 7.246
+  early_interval: Burdigalian
+  late_interval: Tortonian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Vulcanisciurus africanus
+  authority: Lavocat 1973
+  first_ma: 20.45
+  last_ma: 7.246
+  interval: Burdigalian–Tortonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: [Iriri, Napak]
+  country: Uganda
+  regions: [Karamoja]
+  interval: Burdigalian
+  occurrences: 4
+  ma: [15.98, 20.45]
+  id: unnamed-napak-uganda
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Namibia
+  regions: []
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: unnamed-arrisdrift-namibia
+- formation: Unnamed unit
+  group: ''
+  members: [Redbeds]
+  country: Kenya
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: unnamed-songhor-kenya
+- formation: Nakali
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: nakali-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
+  png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
+  page: https://www.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f
+  attribution: Joseph Smit
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Sciurillus pusillus
+  matched: Sciuridae
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vulcanisciurus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vulcanisciurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

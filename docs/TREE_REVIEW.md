@@ -1290,3 +1290,21 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Glibzegdouia, Kyawdawia, Paratritemnodon, Parvavorodon, Pyrocyon, Tinerhodon and Tritemnodon in Hyaenodonta *incertae
   sedis* (genera of uncertain position in the Hyaenodonta revision); Eurotamandua and Euromanis in Pholidotamorpha *incertae
   sedis* (a 2026 study puts them closer to the palaeanodonts; PBDB: Pholidota).
+
+## 2026-12-21 — Rodentia I volume
+
+- The outline node Rodentia and its subtrees Sciuromorpha, Castorimorpha and Anomaluromorpha (15 clades, 65 genus nodes) are
+  replaced by the volume `rodentia1` (root Rodentia, attached to Simplicidentata of Glires I). Myomorpha, Hystricomorpha and
+  Ischyromyidae stay in the outline, now hanging from the volume clade Rodentia.
+- Structure from the cited revisions checked against PBDB: Rodentia > Sciuromorpha (Sciuridae > Sciurinae, Callosciurinae,
+  Xerinae; Gliridae > Glirinae, Leithiinae; Aplodontiidae; Mylagaulidae), Castorimorpha (Castoridae, Eutypomyidae, Eomyidae,
+  Geomyoidea > Geomyidae, Heteromyidae > Dipodomyinae, Perognathinae, Heteromyinae, Heliscomyidae, Florentiamyidae) and
+  Anomaluromorpha (Anomaluridae, Zenkerellidae, Pedetidae).
+- Not used as clades: Sciurillinae and Ratufinae (one genus each in the atlas), Graphiurinae (one genus), Castoroidea and
+  Aplodontioidea (one family beside Eutypomyidae / Mylagaulidae), Allomyidae (PBDB: subfamily of Aplodontiidae), Diplolophidae,
+  Rhizospalacidae, Mojavemyinae, and PBDB's Dryomyinae, Myomiminae, Gliravinae, Bransatoglirinae and Cedromurinae.
+- Literature over PBDB: squirrel subfamilies after the molecular classification of the cited revisions (PBDB treats Sciurinae as
+  a synonym of Sciuridae); Muscardinus, Eliomys, Dryomys, Myomimus, Chaetocauda, Selevinia and Hypnomys in Leithiinae (cited
+  Leithiinae revision, after Petrova et al. 2024; PBDB: Glirinae or Dryomyinae); Microdipodops in Dipodomyinae (PBDB:
+  Perognathinae); Eomyidae beside Geomyoidea in Castorimorpha (Castorimorpha revision; PBDB: inside Geomyoidea); Liomys a
+  synonym of Heteromys (Heteromyinae revision); the diplolophids Diplolophus, Floresomys, Jimomys and Texomys in Geomyoidea.

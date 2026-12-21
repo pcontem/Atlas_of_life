@@ -1,0 +1,77 @@
+name: Temperocastor
+rank: genus
+parent: castoridae
+incertae_sedis: false
+placement_note: ''
+authority: Korth 2008
+type_species: Temperocastor valentinensis
+type_species_note: The only valid species.
+summary: Temperocastor is an extinct genus of Castoridae from the Burdigalian–Serravallian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 16.3
+  last_ma: 12.5
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Temperocastor valentinensis
+  authority: (Stout 1999)
+  first_ma: 16.3
+  last_ma: 12.5
+  interval: Burdigalian–Serravallian
+  reference: original description
+formations:
+- formation: Valentine
+  group: Ogallala
+  members: [Cornell Dam, Crookston Bridge]
+  country: United States
+  regions: [Nebraska]
+  interval: Barstovian
+  occurrences: 3
+  ma: [12.5, 16.3]
+  id: valentine-united-states
+- formation: Fort Randall
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: fort-randall-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0b9b783b-b537-4fa6-b387-a9ca2d3f7a12/vector.svg
+  png: https://images.phylopic.org/images/0b9b783b-b537-4fa6-b387-a9ca2d3f7a12/raster/512x160.png
+  page: https://www.phylopic.org/images/0b9b783b-b537-4fa6-b387-a9ca2d3f7a12
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Castor fiber
+  matched: Castoridae
+  genus_level: false
+sources:
+- kind: original
+  text: W. W. Korth. 2008. Cranial morphology, systematics and succession of beavers from the middle Miocene Valentine
+    Formation of Nebraska, USA. Acta Palaeontologica Polonica 53(2):169-182
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Temperocastor (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Temperocastor
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

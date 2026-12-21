@@ -1,0 +1,87 @@
+name: Lophallomys
+rank: genus
+parent: aplodontiidae
+incertae_sedis: false
+placement_note: ''
+authority: Vianey-Liaud and Schmid 2009
+type_species: Lophallomys atavus
+type_species_note: The only valid species.
+summary: Lophallomys is an extinct genus of Aplodontiidae from the Rupelian of Czech Republic, France, Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Lophallomys atavus
+  authority: (Schmidt-Kittler and Vianey-Liaud 1979)
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bayern]
+  interval: MP 21
+  occurrences: 6
+  ma: [27.3, 33.9]
+  id: unnamed-grafenmuhle-6-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Quercy, 'Quercy, Midi-Pyrenees Region']
+  interval: MP 22
+  occurrences: 3
+  ma: [27.3, 33.9]
+  id: [unnamed-aubrelong-1-france, unnamed-moissac-iv-france]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: MP 21
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-detan-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df/vector.svg
+  png: https://images.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df/raster/512x270.png
+  page: https://www.phylopic.org/images/9cc306ea-6b25-4722-bb3b-11ef5687b2df
+  attribution: Daderot
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Aplodontia rufa
+  matched: Aplodontiidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. Vianey-Liaud and B. Schmid. 2009. Diversité, datation et paléoenvironnement de la faune de mammifères
+    oligocène de Cavalé (Quercy, SO France) : contribution de l’analyse morphométrique des Theridomyinae (Mammalia,
+    Rodentia). Geodiversitas 31(4):909-941'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lophallomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lophallomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

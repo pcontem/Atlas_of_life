@@ -1,0 +1,86 @@
+name: Stratimus
+rank: genus
+parent: heteromyidae
+incertae_sedis: false
+placement_note: ''
+authority: Korth et al. 1990
+type_species: Stratimus strobeli
+type_species_note: The only valid species.
+summary: Stratimus is an extinct genus of Heteromyidae from the Burdigalian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 18.5
+  last_ma: 16.3
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Stratimus strobeli
+  authority: Korth et al. 1990
+  first_ma: 18.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Runningwater
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Early Hemingfordian
+  occurrences: 4
+  ma: [16.3, 18.5]
+  id: runningwater-united-states
+- formation: Pawnee Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: pawnee-creek-united-states
+- formation: Cypress Hills
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: cypress-hills-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9746129e-2caf-40a1-bb4e-ae496341e9d2/vector.svg
+  png: https://images.phylopic.org/images/9746129e-2caf-40a1-bb4e-ae496341e9d2/raster/512x256.png
+  page: https://www.phylopic.org/images/9746129e-2caf-40a1-bb4e-ae496341e9d2
+  attribution: Will Coultley
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Dipodomys
+  matched: Heteromyidae
+  genus_level: false
+sources:
+- kind: original
+  text: W. W. Korth, B. E. Bailey, and R. M. Hunt Jr. 1990. Geomyoid rodents from the early Hemingfordian (Miocene)
+    of Nebraska. Annals of Carnegie Museum 59(1):25-47
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stratimus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stratimus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
