@@ -29,20 +29,20 @@
 "census_date": "2026-12-21",
 "built": "2026-12-21",
 "counts": {
-"valid": 417,
-"extinct": 341,
+"valid": 427,
+"extinct": 351,
 "living": 76,
 "with_entry": 0,
 "gaps": {
 "authority": 3,
-"type_species": 200,
-"species": 49,
-"age": 27,
-"formations": 30,
+"type_species": 210,
+"species": 59,
+"age": 29,
+"formations": 40,
 "wikipedia": 310,
-"literature": 213,
-"images": 337,
-"silhouette": 4,
+"literature": 215,
+"images": 347,
+"silhouette": 12,
 "distribution": 6
 }
 },
@@ -932,6 +932,75 @@
 "literature",
 "images",
 "silhouette"
+]
+},
+"Acritophiomys": {
+"name": "Acritophiomys",
+"extant": false,
+"sources": [
+"wikipedia",
+"owner"
+],
+"conflicts": [
+"PBDB: subjective synonym of Phiomys",
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Sallam et al. 2012",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 48.07,
+"last_ma": 15.98,
+"early": "Lutetian",
+"late": "Burdigalian",
+"source": "PBDB",
+"occurrences": 12
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "Hystricognathi",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Rodentia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "H. M. Sallam, E. R. Seiffert, and E. L. Simons. 2012. A basal phiomorph (Rodentia, Hystricognathi) from the late Eocene of the Fayum Depression, Egypt. Swiss Journal of Palaeontology 131(2):283-301",
+"wikipedia": {
+"title": "Acritophiomys",
+"revid": 1371820366,
+"lead": "Acritophiomys is an extinct genus of phiomorph rodent that inhabited Egypt during the Late Eocene. It contains a single species, A. bowni. == References ==",
+"facts": "",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Sallam",
+"year": "30 M",
+"title": "A basal phiomorph (Rodentia, Hystricognathi) from the late Eocene of the Fayum Depression, Egypt",
+"doi": "10.1007/s13358-012-0039-6"
+}
+],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [],
+"oa_figures": 2,
+"sheet": "sheets/rodentia2: Acritophiomys.jpg"
+},
+"silhouette": {
+"matched": "Hystricognathi",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images"
 ]
 },
 "Actenomys": {
@@ -3026,6 +3095,74 @@
 "type_species",
 "wikipedia",
 "images"
+]
+},
+"Atalayamys": {
+"name": "Atalayamys",
+"extant": false,
+"sources": [
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Arnal et al. 2026",
+"source": "Wikipedia taxobox, revision 1386053079"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Atalayamys",
+"revid": 1386053079,
+"lead": "Atalayamys is an extinct genus of caviomorph rodent with uncertain affinities. The genus contains only a single species, A. incertum, lived during the Miocene epoch in the Amazonian region of Peru. Its dental morphology consists of brachydonts and generalized molars. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Arnal",
+"year": "Marc",
+"title": "New Early Miocene hystricognath rodents (Caviomorpha) from the Madre de Dios River in the southeastern Peruvia",
+"doi": "10.1002/spp2.70064"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Michelle Arnal, Richard F. Kay, Luis Angel Valdivia, Wout Sa",
+"title": "New Early Miocene hystricognath rodents (Caviomorpha) from the Madre de Dios River in the southeastern Peruvian Amazon",
+"doi": "10.1002/spp2.70064",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia2: Atalayamys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"images",
+"silhouette"
 ]
 },
 "Atherurus": {
@@ -15101,6 +15238,63 @@
 "images"
 ]
 },
+"Elmerimys": {
+"name": "Elmerimys",
+"extant": false,
+"sources": [
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Lavocat 1973",
+"source": "Wikipedia taxobox, revision 1250059322"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 23.04,
+"last_ma": 5.333,
+"early": "Miocene",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"Early - Middle [[Miocene]]\", revision 1250059322"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Elmerimys",
+"revid": 1250059322,
+"lead": "Elmerimys is an extinct genus of rodent known from Miocene fossils found in Africa. == References == Lavocat, R. 1973. Les rongeurs du Miocčne d’Afrique Orientale. Memoires et travaux Ecole Pratique des Hautes Etudes, Institut Montpellier, 1:1-284.",
+"facts": "",
+"original_guess": null
+},
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 15,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia2: Elmerimys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Eobranisamys": {
 "name": "Eobranisamys",
 "extant": false,
@@ -26669,6 +26863,70 @@
 "type_species"
 ]
 },
+"Manumys": {
+"name": "Manumys",
+"extant": false,
+"sources": [
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Arnal et al. 2026",
+"source": "Wikipedia taxobox, revision 1373024024"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 20.45,
+"last_ma": 15.98,
+"early": "Burdigalian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{Fossil range|Burdigalian}}\", revision 1373024024"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Manumys",
+"revid": 1373024024,
+"lead": "Manumys is an extinct monotypic genus of chinchilloid rodent that lived in South America during the Burdigalian stage of the Early Miocene subepoch. == Etymology == The generic name Manumys references Manu National Park in Peru. The specific epithet of the type species, Manumys materdei, means \"mother of God\" in Latin and references the Madre de Dios River that runs through the area where the holotype of the species was discovered. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Arnal",
+"year": "23 M",
+"title": "New Early Miocene hystricognath rodents (Caviomorpha) from the Madre de Dios River in the southeastern Peruvia",
+"doi": "10.1002/spp2.70064"
+}
+],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia2: Manumys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images",
+"silhouette"
+]
+},
 "Maquiamys": {
 "name": "Maquiamys",
 "extant": false,
@@ -26734,6 +26992,80 @@
 "wikipedia",
 "literature",
 "images"
+]
+},
+"Marianamys": {
+"name": "Marianamys",
+"extant": false,
+"sources": [
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Arnal et al. 2026",
+"source": "Wikipedia taxobox, revision 1373166117"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 20.45,
+"last_ma": 15.98,
+"early": "Burdigalian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{Fossil range|Burdigalian}}\", revision 1373166117"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Marianamys",
+"revid": 1373166117,
+"lead": "Marianamys is an extinct monotypic genus of chinchilloid rodent that lived in South America during the Burdigalian stage of the Early Miocene subepoch. == Etymology == The generic name Marianamys honours Marianne Van Vlaardingan, who for decades helped facilitate research in Manu National Park and along the Madre de Dios River in Peru. The specific epithet of the type species, Marianamys altadens, means \"tall tooth\" in Latin. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Arnal",
+"year": "23 M",
+"title": "New Early Miocene hystricognath rodents (Caviomorpha) from the Madre de Dios River in the southeastern Peruvia",
+"doi": "10.1002/spp2.70064"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Michelle Arnal, Richard F. Kay, Luis Angel Valdivia, Wout Sa",
+"title": "New Early Miocene hystricognath rodents (Caviomorpha) from the Madre de Dios River in the southeastern Peruvian Amazon",
+"doi": "10.1002/spp2.70064",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia2: Marianamys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images",
+"silhouette"
 ]
 },
 "Marisela": {
@@ -34630,6 +34962,80 @@
 "distribution": null,
 "gaps": []
 },
+"Peruchinchilla": {
+"name": "Peruchinchilla",
+"extant": false,
+"sources": [
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Arnal et al. 2026",
+"source": "Wikipedia taxobox, revision 1373164852"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 20.45,
+"last_ma": 15.98,
+"early": "Burdigalian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{Fossil range|Burdigalian}}\", revision 1373164852"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Peruchinchilla",
+"revid": 1373164852,
+"lead": "Peruchinchilla is an extinct monotypic genus of chinchilline rodent that lived in South America during the Burdigalian stage of the Early Miocene subepoch. == Etymology == The generic name Peruchinchilla references the fossil organism's provenance from Peru and its taxonomic identity as a chinchilline. The generic name and specific epithet of the type species, Peruchinchilla prima, taken together mean \"the most ancient chinchilla from Peru\". == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Arnal",
+"year": "23 M",
+"title": "New Early Miocene hystricognath rodents (Caviomorpha) from the Madre de Dios River in the southeastern Peruvia",
+"doi": "10.1002/spp2.70064"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Michelle Arnal, Richard F. Kay, Luis Angel Valdivia, Wout Sa",
+"title": "New Early Miocene hystricognath rodents (Caviomorpha) from the Madre de Dios River in the southeastern Peruvian Amazon",
+"doi": "10.1002/spp2.70064",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia2: Peruchinchilla.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images",
+"silhouette"
+]
+},
 "Petrokozlovia": {
 "name": "Petrokozlovia",
 "extant": false,
@@ -35005,6 +35411,63 @@
 "distribution": null,
 "gaps": [
 "images"
+]
+},
+"Phiocricetomys": {
+"name": "Phiocricetomys",
+"extant": false,
+"sources": [
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Wood 1968",
+"source": "Wikipedia taxobox, revision 1255489831"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 33.9,
+"last_ma": 23.04,
+"early": "Oligocene",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"Early [[Oligocene]]\", revision 1255489831"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Phiocricetomys",
+"revid": 1255489831,
+"lead": "Phiocricetomys is an extinct genus of rodent from Africa. It is the only genus in the subfamily Phiocricetomyinae. == References == Lavocat, R. 1973. Les rongeurs du Miocčne d’Afrique Orientale.",
+"facts": "",
+"original_guess": null
+},
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 15,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia2: Phiocricetomys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Phiomys": {
@@ -37216,6 +37679,80 @@
 "wikipedia",
 "literature",
 "images"
+]
+},
+"Proafricanomys": {
+"name": "Proafricanomys",
+"extant": false,
+"sources": [
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "López-Antoñanzas et al. 2015",
+"source": "Wikipedia taxobox, revision 1371822541"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 11.63,
+"last_ma": 7.246,
+"early": "Tortonian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"Tortonian\", revision 1371822541"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Proafricanomys",
+"revid": 1371822541,
+"lead": "Proafricanomys is an extinct genus of ctenodactylid that lived during the Tortonian stage of the Miocene epoch. == Distribution == Pproafricanomys libanensis is known from Lebanon. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "López-Antoñanzas",
+"year": "7 Au",
+"title": "First Miocene rodent from Lebanon provides the 'missing link' between Asian and African gundis (Rodentia: Cten",
+"doi": "10.1038/srep12871"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2015,
+"authors": "Raquel López‐Antoñanzas, Fabien Knoll, Sibelle Maksoud, Dany",
+"title": "First Miocene rodent from Lebanon provides the 'missing link' between Asian and African gundis (Rodentia: Ctenodactylidae)",
+"doi": "10.1038/srep12871",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"oa_figures": 5,
+"sheet": "sheets/rodentia2: Proafricanomys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images",
+"silhouette"
 ]
 },
 "Proatherura": {
@@ -39826,6 +40363,80 @@
 "images"
 ]
 },
+"Qatranimys": {
+"name": "Qatranimys",
+"extant": false,
+"sources": [
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Al-Ashqar et al. 2021",
+"source": "Wikipedia taxobox, revision 1365164006"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 37.71,
+"last_ma": 33.9,
+"early": "Priabonian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"Priabonian\", revision 1365164006"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Qatranimys",
+"revid": 1365164006,
+"lead": "Qatranimys is an extinct genus of phiocricetomyine rodent that inhabited Egypt during the Priabonian stage of the Eocene epoch. It is a monotypic genus containing the species Q. safroutus. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Al-Ashqar",
+"year": "19 O",
+"title": "New phiocricetomyine rodents (Hystricognathi) from the Jebel Qatrani Formation, Fayum Depression, Egypt",
+"doi": "10.7717/peerj.12074"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Shorouq F. Al-Ashqar, Erik R. Seiffert, Dorien de Vries, San",
+"title": "New phiocricetomyine rodents (Hystricognathi) from the Jebel Qatrani Formation, Fayum Depression, Egypt",
+"doi": "10.7717/peerj.12074",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"oa_figures": 4,
+"sheet": "sheets/rodentia2: Qatranimys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images",
+"silhouette"
+]
+},
 "Quebradahondomys": {
 "name": "Quebradahondomys",
 "extant": false,
@@ -40657,6 +41268,158 @@
 "type_species",
 "wikipedia",
 "literature",
+"images"
+]
+},
+"Santamartamys": {
+"name": "Santamartamys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "J. A. Allen 1899",
+"source": "Wikipedia taxobox, revision 1383731223"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Echimyidae",
+"order": "Rodentia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Red-crested tree-rat",
+"revid": 1383731223,
+"lead": "The red-crested tree-rat or Santa Marta toro (Santamartamys rufodorsalis) is a species of tree-rat found in the monotypic genus Santamartamys in the family Echimyidae. It is nocturnal and is believed to feed on plant matter, and is mainly rufous, with young specimens having a grey coat. IUCN list the species as critically endangered: it is affected by feral cats, climate change, and the clearing of forest in its potential range in coastal Colombia. It is known only from three specimens, a specimen collected in 1898 in Sierra Nevada de Santa Marta and identified by Herbert Huntingdon Smith, a specimen identified by the American ornithologist and entomologist Melbourne Armstrong Carriker  in 1913 at the same location, and a further specimen observed in the same location in 2011. Found at altitudes of 700 to 2,000 meters, the species is endemic to Colombia in an isolated area with high leve",
+"facts": "The species was initially identified as Isothrix rufodorsalis in 1899, re-classified as Diplomys rufodorsalis in 1935, and the monotypic genus Santamartamys was created in 2005 for the species. == Discovery == On 24 December 1898, Herbert Huntingdon Smith identified the first specimen of Santamartamys in Ocana, Santa Marta, Magdalena, Colombia. The specimen was of undetermined sex, and as all specimens of Smith's collections were collected by local hunters, there is no specific information regarding the location where the specimen was discovered. A second specimen, also of undetermined sex, was discovered in around 1913 in the Sierra Nevada de Santa Marta by Carriker, but there is not much information regarding its location either, or the date of discovery. It is assumed that the specimen was obtained through a gift or was purchased. It was recorded as a Santamartamys specimen in 1913 at the American Museum of Natural History in New York. Despite several organized searches, no other specimens were discovered. However, on 4 May 2011, two volunteers from Fundación ProAves photographed one individual at 1,958 m (6,424 ft) above sea level in El Dorado ProAves Reserve (11°06′02.93″N 74°04′19.36″W) that was subsequently identified by Paul Salaman. == Description == Santamartamys specimens measure between 51 cm (20 in) from head to the tip of their tail, with their tails measuring bet",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Noble",
+"year": "31 O",
+"title": "Rediscovery of Santamartamys rufodorsalis (Rodent: Echimyidae)",
+"doi": ""
+},
+{
+"n": 2,
+"who": "",
+"year": "19 M",
+"title": "Spectacular mammal rediscovered after 113 years!",
+"doi": ""
+},
+{
+"n": 3,
+"who": "",
+"year": "19 M",
+"title": "Presumed Extinct, The Red-Crested Tree Rat Returns",
+"doi": ""
+},
+{
+"n": 4,
+"who": "",
+"year": "19 M",
+"title": "Espectacular mamífero redescubierto después de 113 años en la Sierra Nevada de Santa Marta",
+"doi": ""
+},
+{
+"n": 5,
+"who": "Nowak",
+"year": "1999",
+"title": "Walker's Mammals of the World",
+"doi": ""
+},
+{
+"n": 6,
+"who": "",
+"year": "18 M",
+"title": "Rediscovered in Santa Marta - rodent that has not been seen since 1898",
+"doi": ""
+},
+{
+"n": 7,
+"who": "Allen",
+"year": "1899",
+"title": "New Rodents from Colombia and Venezuela",
+"doi": ""
+},
+{
+"n": 8,
+"who": "Emmons",
+"year": "2005",
+"title": "Mammalian Diversification: From Chromosomes to phylogeography (A Celebration of the Career of James L. Patton)",
+"doi": ""
+},
+{
+"n": 9,
+"who": "Fabre",
+"year": "2016",
+"title": "Handbook of the Mammals of the World. Vol 6. Lagomorphs and Rodents I",
+"doi": ""
+},
+{
+"n": 10,
+"who": "Fabre",
+"year": "2017",
+"title": "Mitogenomic Phylogeny, Diversification, and Biogeography of South American Spiny Rats",
+"doi": "10.1093/molbev/msw261"
+},
+{
+"n": 11,
+"who": "Lara",
+"year": "1996",
+"title": "The Simultaneous Diversification of South American Echimyid Rodents (Hystricognathi) Based on Complete Cytochr",
+"doi": "10.1006/mpev.1996.0035"
+},
+{
+"n": 12,
+"who": "Leite",
+"year": "2002",
+"title": "Evolution of South American spiny rats (Rodentia, Echimyidae): the star-phylogeny hypothesis revisited",
+"doi": "10.1016/s1055-7903(02)00279-8"
+},
+{
+"n": 13,
+"who": "Galewski",
+"year": "2005",
+"title": "Ecomorphological diversification among South American spiny rats (Rodentia; Echimyidae): a phylogenetic and ch",
+"doi": "10.1016/j.ympev.2004.11.015"
+},
+{
+"n": 14,
+"who": "Upham",
+"year": "2012",
+"title": "Diversification and biogeography of the Neotropical caviomorph lineage Octodontoidea (Rodentia: Hystricognathi",
+"doi": "10.1016/j.ympev.2012.01.020"
+}
+],
+"papers": [],
+"images": {
+"candidates": 5,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia2: Santamartamys.jpg"
+},
+"silhouette": {
+"matched": "Echimyidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
 "images"
 ]
 },

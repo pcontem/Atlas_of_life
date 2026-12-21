@@ -68,9 +68,71 @@
     "Tufamyidae",
     "Viscacidae",
     "Yuomyidae",
-    "Zetamyidae"
+    "Zetamyidae",
+    "Hystricomorpha",
+    "Hystricognathi",
+    "Caviomorpha",
+    "Prehistoric caviomorphs",
+    "Cavies",
+    "Capybaras",
+    "Hydrochoerinae",
+    "Chinchillas",
+    "Viscachas",
+    "Agoutis",
+    "Pacas",
+    "New World porcupines",
+    "Octodontoidea",
+    "Spiny rats",
+    "Hutias",
+    "Tuco-tucos",
+    "Chinchilloidea",
+    "Cavioidea",
+    "Erethizontoidea",
+    "Phiomorpha",
+    "Old World porcupines",
+    "Blesmols",
+    "Gundis",
+    "Ctenodactyloidea"
    ],
-   "depth": 2
+   "depth": 2,
+   "probe": [
+    "Cavia",
+    "Hydrochoerus",
+    "Dolichotis",
+    "Kerodon",
+    "Chinchilla",
+    "Lagostomus",
+    "Dinomys",
+    "Josephoartigasia",
+    "Phoberomys",
+    "Telicomys",
+    "Dasyprocta",
+    "Cuniculus",
+    "Erethizon",
+    "Coendou",
+    "Echimys",
+    "Capromys",
+    "Myocastor",
+    "Octodon",
+    "Ctenomys",
+    "Abrocoma",
+    "Neoepiblema",
+    "Amblyrhiza",
+    "Elasmodontomys",
+    "Hystrix",
+    "Atherurus",
+    "Bathyergus",
+    "Heterocephalus",
+    "Thryonomys",
+    "Petromus",
+    "Phiomys",
+    "Ctenodactylus",
+    "Laonastes",
+    "Diatomys",
+    "Tataromys",
+    "Yuomys",
+    "Chapattimys"
+   ]
   },
   "literature": [
    "Hystricidae",
@@ -95,9 +157,29 @@
    "Heptaxodontidae",
    "Phiomyidae",
    "Chapattimyidae",
-   "Tsaganomyidae"
+   "Tsaganomyidae",
+   "hystricognath",
+   "caviomorph",
+   "caviid",
+   "capybara",
+   "chinchillid",
+   "dinomyid",
+   "dasyproctid",
+   "erethizontid",
+   "porcupine",
+   "echimyid",
+   "octodontid",
+   "ctenomyid",
+   "bathyergid",
+   "mole-rat",
+   "phiomorph",
+   "ctenodactylid",
+   "gundi",
+   "diatomyid",
+   "ctenodactyloid"
   ],
-  "source": "clades and families (automatic)"
+  "source": "data/census/sources.yaml",
+  "pbdb": "Hystricomorpha,Hystricognathi,Ctenodactyloidea,Ctenodactylidae,Diatomyidae,Chapattimyidae,Yuomyidae,Tamquammyidae,Tsaganomyidae,Cocomyidae"
  },
  "wikipedia_missing_categories": [
   "Category:Heterocephalidae",
@@ -123,7 +205,21 @@
   "Category:Tufamyidae",
   "Category:Viscacidae",
   "Category:Yuomyidae",
-  "Category:Zetamyidae"
+  "Category:Zetamyidae",
+  "Category:Prehistoric caviomorphs",
+  "Category:Capybaras",
+  "Category:Hydrochoerinae",
+  "Category:Chinchillas",
+  "Category:Viscachas",
+  "Category:Agoutis",
+  "Category:Pacas",
+  "Category:New World porcupines",
+  "Category:Octodontoidea",
+  "Category:Chinchilloidea",
+  "Category:Cavioidea",
+  "Category:Erethizontoidea",
+  "Category:Old World porcupines",
+  "Category:Ctenodactyloidea"
  ],
  "gbif_missing": [
   "Heterocephalidae"
@@ -165,26 +261,28 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Abrocomidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Abrocoma"
   },
   "Acarechimys": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Acarechimys"
   },
   "Acaremys": {
    "sources": [
@@ -557,50 +655,54 @@
   },
   "Bathyergoides": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Bathyergidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Bathyergoides"
   },
   "Bathyergus": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Bathyergidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Bathyergus"
   },
   "Birbalomys": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Chapattimyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Birbalomys"
   },
   "Birkamys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Birkamys"
   },
   "Blentosomys": {
    "sources": [
@@ -638,14 +740,15 @@
   },
   "Borikenomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Borikenomys"
   },
   "Borisomys": {
    "sources": [
@@ -756,14 +859,15 @@
   },
   "Cachiyacuy": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Cachiyacuy"
   },
   "Callistomys": {
    "sources": [
@@ -781,14 +885,15 @@
   },
   "Canaanimys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Canaanimys"
   },
   "Cantracavia": {
    "sources": [
@@ -872,14 +977,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Caviidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Cavia"
   },
   "Caviocricetus": {
    "sources": [
@@ -896,14 +1002,15 @@
   "Caviodon": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Caviidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Caviodon"
   },
   "Caviops": {
    "sources": [
@@ -930,14 +1037,15 @@
   },
   "Cephalomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Cephalomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Cephalomys"
   },
   "Cercomys": {
    "sources": [
@@ -988,14 +1096,15 @@
   },
   "Changquin": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Changquin"
   },
   "Chapattimys": {
    "sources": [
@@ -1209,14 +1318,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Bathyergidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Cryptomys"
   },
   "Ctemys": {
    "sources": [
@@ -1235,27 +1345,29 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Ctenodactylidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Ctenodactylus"
   },
   "Ctenomys": {
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Ctenomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Ctenomys"
   },
   "Cuniculus": {
    "sources": [
@@ -1273,14 +1385,15 @@
   "Cuscomys": {
    "sources": [
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Abrocomidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Cuscomys"
   },
   "Cyclomylus": {
    "sources": [
@@ -1360,14 +1473,15 @@
   "Diatomys": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Diatomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Diatomys"
   },
   "Dicardia": {
    "sources": [
@@ -1484,14 +1598,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Caviidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Dolichotis"
   },
   "Doryperimys": {
    "sources": [
@@ -1544,14 +1659,15 @@
   },
   "Dudumus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Dudumus"
   },
   "Echimys": {
    "sources": [
@@ -1606,14 +1722,15 @@
   },
   "Eocardia": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Eocardia"
   },
   "Eoctodon": {
    "sources": [
@@ -1824,14 +1941,15 @@
   "Eucelophorus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ctenomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Eucelophorus"
   },
   "Eucoelophorus": {
    "sources": [
@@ -1959,14 +2077,15 @@
   "Fukomys": {
    "sources": [
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Bathyergidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Fukomys"
   },
   "Gaimanomys": {
    "sources": [
@@ -1985,14 +2104,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Caviidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Galea (genus)"
   },
   "Galileomys": {
    "sources": [
@@ -2102,14 +2222,15 @@
   },
   "Guiomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Guiomys"
   },
   "Gumbatomys": {
    "sources": [
@@ -2186,14 +2307,15 @@
   "Helanshania": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Ctenodactylidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Helanshania"
   },
   "Heliophobius": {
    "sources": [
@@ -2312,14 +2434,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Caviidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Hydrochoerus"
   },
   "Hyperplagiodontia": {
    "sources": [
@@ -2389,14 +2512,15 @@
   "Inopinatia": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Diatomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Inopinatia"
   },
   "Irhoudia": {
    "sources": [
@@ -2495,14 +2619,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Caviidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Kerodon"
   },
   "Kharomys": {
    "sources": [
@@ -2595,14 +2720,15 @@
   },
   "Lapazomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Lapazomys"
   },
   "Leiuromys": {
    "sources": [
@@ -2723,14 +2849,15 @@
   },
   "Luantus": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Luantus"
   },
   "Makalata": {
    "sources": [
@@ -2854,14 +2981,15 @@
   },
   "Mayomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Mayomys"
   },
   "Megactenomys": {
    "sources": [
@@ -2980,14 +3108,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Caviidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Microcavia"
   },
   "Microscleromys": {
    "sources": [
@@ -3039,14 +3168,15 @@
   },
   "Mubhammys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Mubhammys"
   },
   "Myocastor": {
    "sources": [
@@ -3114,14 +3244,15 @@
   "Neochoerus": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Caviidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Neochoerus"
   },
   "Neoepiblema": {
    "sources": [
@@ -3162,14 +3293,15 @@
   "Neoreomys": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Neoreomys"
   },
   "Neosciuromys": {
    "sources": [
@@ -3633,14 +3765,15 @@
   "Phenacophiomys": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Phiomyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Phenacophiomys"
   },
   "Phiomys": {
    "sources": [
@@ -3843,14 +3976,15 @@
   },
   "Pozomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Pozomys"
   },
   "Praectenomys": {
    "sources": [
@@ -4123,14 +4257,15 @@
   },
   "Pseudoacaremys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Acaremyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Pseudoacaremys"
   },
   "Pseudoneoreomys": {
    "sources": [
@@ -4257,14 +4392,15 @@
   },
   "Ricardomys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Echimyidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Ricardomys"
   },
   "Rupestromys": {
    "sources": [
@@ -4330,14 +4466,15 @@
   },
   "Saremmys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Saremmys"
   },
   "Sayimys": {
    "sources": [
@@ -4413,25 +4550,27 @@
   },
   "Selvamys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Selvamys"
   },
   "Shapajamys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Shapajamys"
   },
   "Sharomys": {
    "sources": [
@@ -4548,14 +4687,15 @@
   "Steiromys": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Steiromys"
   },
   "Stelmomys": {
    "sources": [
@@ -4797,14 +4937,15 @@
    "sources": [
     "pbdb",
     "col",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": true,
    "conflicts": [],
    "has_entry": false,
    "family": "Hystricidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Trichys"
   },
   "Trinomys": {
    "sources": [
@@ -4846,14 +4987,15 @@
   "Tsaganomys": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "Bathyergidae",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Tsaganomys"
   },
   "Tsinlingomys": {
    "sources": [
@@ -4882,14 +5024,15 @@
   "Turkanamys": {
    "sources": [
     "pbdb",
-    "gbif"
+    "gbif",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Turkanamys"
   },
   "Tympanoctomys": {
    "sources": [
@@ -4989,14 +5132,15 @@
   },
   "Vucetichimys": {
    "sources": [
-    "pbdb"
+    "pbdb",
+    "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Rodentia",
-   "wikipedia": null
+   "wikipedia": "Vucetichimys"
   },
   "Wakkamys": {
    "sources": [
@@ -5229,6 +5373,143 @@
    "conflicts": [],
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Acritophiomys": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Phiomys",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Rodentia",
+   "wikipedia": "Acritophiomys"
+  },
+  "Atalayamys": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Atalayamys"
+  },
+  "Elmerimys": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Elmerimys"
+  },
+  "Manumys": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Manumys"
+  },
+  "Marianamys": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Marianamys"
+  },
+  "Paca": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Cuniculus Brisson, 1762"
+   ],
+   "has_entry": false,
+   "family": "Cuniculidae",
+   "order": "Rodentia",
+   "wikipedia": "Paca"
+  },
+  "Peruchinchilla": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Peruchinchilla"
+  },
+  "Phiocricetomys": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Phiocricetomys"
+  },
+  "Proafricanomys": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Proafricanomys"
+  },
+  "Qatranimys": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Qatranimys"
+  },
+  "Santamartamys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Echimyidae",
    "order": "Rodentia",
    "wikipedia": null
   }

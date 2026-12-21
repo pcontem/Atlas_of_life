@@ -1,15 +1,16 @@
 ## Atlas census: rodentia2 — Hystricidae, Bathyergidae, Heterocephalidae, Petromuridae, Thryonomyidae, Ctenodactylidae, Diatomyidae, Caviidae, Chinchillidae, Dinomyidae, Cuniculidae, Dasyproctidae, Erethizontidae, Abrocomidae, Ctenomyidae, Octodontidae, Echimyidae, Capromyidae, Neoepiblemidae, Heptaxodontidae, Phiomyidae, Chapattimyidae, Tsaganomyidae (2026-12-21)
 
-**417 valid genera** (341 extinct, 76 living; 0 already have an entry), 6 doubtful, 252 rejected, 4 left to other volumes.
+**428 valid genera** (352 extinct, 76 living; 0 already have an entry), 6 doubtful, 249 rejected, 4 left to other volumes.
 
-- Sources: PBDB 460 valid + 3 invalid names; GBIF 557 names (276 accepted); Catalogue of Life 71 living genera; Wikipedia 71 genus articles (categories: clades and families (automatic)).
-- Valid through one source only: PBDB 141, Wikipedia 6, COL 1.
+- Sources: PBDB 460 valid + 3 invalid names; GBIF 557 names (276 accepted); Catalogue of Life 71 living genera; Wikipedia 130 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 120, Wikipedia 7, COL 1.
 - PBDB base: `Hystricomorpha,Hystricognathi,Ctenodactyloidea,Ctenodactylidae,Diatomyidae,Chapattimyidae,Yuomyidae,Tamquammyidae,Tsaganomyidae,Cocomyidae`; COL bases: Hystricidae, Bathyergidae, Heterocephalidae, Petromuridae, Thryonomyidae, Ctenodactylidae, Diatomyidae, Caviidae, Chinchillidae, Dinomyidae, Cuniculidae, Dasyproctidae, Erethizontidae, Abrocomidae, Ctenomyidae, Octodontidae, Echimyidae, Capromyidae.
 - **GBIF has no backbone taxon named** Heterocephalidae (give its families or orders as clades).
-- Wikipedia categories not found: Category:Heterocephalidae, Category:Diatomyidae, Category:Caviidae, Category:Cuniculidae, Category:Abrocomidae, Category:Ctenomyidae, Category:Capromyidae, Category:Phiomyidae, Category:Chapattimyidae, Category:Tsaganomyidae, Category:Acaremyidae, Category:Agoutidae, Category:Cephalomyidae, Category:Coendidae, Category:Distylomyidae, Category:Eocardiidae, Category:Gaudeamuridae, Category:Gobiomyidae, Category:Hydrochoeridae, Category:Tamquammyidae, Category:Tufamyidae, Category:Viscacidae, Category:Yuomyidae, Category:Zetamyidae.
+- Wikipedia categories not found: Category:Prehistoric caviomorphs, Category:Caviidae, Category:Capybaras, Category:Hydrochoerinae, Category:Chinchillas, Category:Viscachas, Category:Agoutis, Category:Pacas, Category:Cuniculidae, Category:New World porcupines, Category:Octodontoidea, Category:Capromyidae, Category:Ctenomyidae, Category:Abrocomidae, Category:Chinchilloidea, Category:Cavioidea, Category:Erethizontoidea, Category:Old World porcupines, Category:Heterocephalidae, Category:Ctenodactyloidea, Category:Diatomyidae.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
+- *Acritophiomys* (wikipedia, owner): PBDB: subjective synonym of Phiomys; GBIF: doubtful
 - *Agouti* (wikipedia): PBDB: objective synonym of Cuniculus; GBIF: synonym of Cuniculus Brisson, 1762
 - *Andrewsimys* (pbdb): GBIF: doubtful
 - *Boromys* (wikipedia, gbif): PBDB: replaced by Euboromys
@@ -37,6 +38,7 @@
 - *Megactenomys* (pbdb): GBIF: doubtful
 - *Metasayimys* (pbdb): GBIF: doubtful
 - *Neosciuromys* (pbdb): GBIF: doubtful
+- *Paca* (wikipedia): GBIF: synonym of Cuniculus Brisson, 1762
 - *Palaeoechimys* (pbdb): GBIF: doubtful
 - *Paracryptomys* (pbdb): GBIF: doubtful
 - *Paraulacodus* (pbdb): GBIF: doubtful
@@ -52,6 +54,7 @@
 - *Pseudosigmomys* (pbdb): GBIF: doubtful
 - *Rusconia* (pbdb): GBIF: synonym of Eumegamys Kraglievich, 1926
 - *Sacaresia* (pbdb): GBIF: doubtful
+- *Santamartamys* (owner): GBIF: doubtful
 - *Sivacanthion* (pbdb, wikipedia): GBIF: doubtful
 - *Sphodromys* (pbdb): GBIF: doubtful
 - *Spygurus* (pbdb): GBIF: synonym of Sphiggurus F.Cuvier, 1825
@@ -82,7 +85,6 @@
 | *Acanthium* | GBIF: synonym of Hystrix Linnaeus, 1758 |
 | *Acanthochoerus* | GBIF: synonym of Hystrix Linnaeus, 1758 |
 | *Acondemys* | GBIF: synonym of Aconaemys Ameghino, 1891 |
-| *Acritophiomys* | PBDB: subjective synonym of Phiomys; GBIF: doubtful |
 | *Adolosomys* | GBIF: synonym of Adolomys Shevyreva, 1989 |
 | *Agnomys* | GBIF: doubtful |
 | *Agoutis* | GBIF: synonym of Cuniculus Brisson, 1762 |
@@ -244,7 +246,6 @@
 | *Orthomys* | GBIF: doubtful |
 | *Orycterus* | GBIF: synonym of Bathyergus Illiger, 1811 |
 | *Osteopera* | PBDB: subjective synonym of Cuniculus; GBIF: synonym of Cuniculus Brisson, 1762 |
-| *Paca* | GBIF: synonym of Cuniculus Brisson, 1762 |
 | *Paephagomys* | GBIF: synonym of Spalacopus Wagler, 1832 |
 | *Palaeocardia* | PBDB: subjective synonym of Protacaremys |
 | *Palmiramys* | PBDB: nomen vanum Caviomorpha; GBIF: doubtful |
@@ -279,7 +280,6 @@
 | *Renefossor* | GBIF: doubtful |
 | *Richardus* | GBIF: doubtful |
 | *Roborovskia* | GBIF: doubtful |
-| *Santamartamys* | GBIF: doubtful |
 | *Sardomys* | GBIF: doubtful |
 | *Savia* | GBIF: synonym of Cavia Pallas, 1766 |
 | *Scavia* | GBIF: synonym of Cavia Pallas, 1766 |
