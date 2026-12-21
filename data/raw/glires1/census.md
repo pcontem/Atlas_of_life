@@ -1,18 +1,20 @@
-## Atlas census: glires1 — Lagomorpha, Mimotonidae, Eurymylidae (2026-12-20)
+## Atlas census: glires1 — Lagomorpha, Mimotonidae, Eurymylidae, Anagalidae, Pseudictopidae (2026-12-21)
 
-**138 valid genera** (125 extinct, 13 living; 0 already have an entry), 5 doubtful, 68 rejected, 1 left to other volumes.
+**122 valid genera** (109 extinct, 13 living; 0 already have an entry), 7 doubtful, 69 rejected, 2 left to other volumes.
 
-- Sources: PBDB 104 valid + 0 invalid names; GBIF 164 names (79 accepted); Catalogue of Life 12 living genera; Wikipedia 59 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 22, Wikipedia 41, COL 0.
-- PBDB base: `Lagomorpha,Mimotonidae,Eurymylidae`; COL bases: Lagomorpha.
-- Wikipedia categories not found: Category:Lagomorph genera, Category:Prolagidae, Category:Palaeolagidae, Category:Eurymylidae, Category:Mimotonidae.
+- Sources: PBDB 125 valid + 0 invalid names; GBIF 187 names (99 accepted); Catalogue of Life 12 living genera; Wikipedia 20 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 26, Wikipedia 5, COL 0.
+- PBDB base: `Lagomorpha,Mimotonidae,Eurymylidae,Anagalidae,Pseudictopidae`; COL bases: Lagomorpha.
+- Wikipedia categories not found: Category:Lagomorph genera, Category:Prolagidae, Category:Palaeolagidae, Category:Eurymylidae, Category:Mimotonidae, Category:Anagalidae, Category:Pseudictopidae, Category:Anagalida.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
 - *Albertona* (pbdb): GBIF: doubtful
+- *Allictops* (pbdb): GBIF: doubtful
 - *Austrolagomys* (pbdb): GBIF: doubtful
 - *Bellatonoides* (pbdb): GBIF: doubtful
-- *Eurolagus* (pbdb, wikipedia): GBIF: doubtful
+- *Cartictops* (pbdb): GBIF: doubtful
+- *Eurolagus* (pbdb): GBIF: doubtful
 - *Heterolagus* (pbdb): GBIF: doubtful
 - *Kenyalagomys* (pbdb): GBIF: doubtful
 - *Lagotherium* (pbdb): GBIF: doubtful
@@ -36,8 +38,10 @@
 - *Asiaparamys* Nessov, 1987 (Eurymylidae)
 - *Decipomys* Dashzeveg, Hartenberger, Martin & Legendre, 1998 (Eurymylidae)
 - *Eomylus* Dashzeveg & Russell, 1988 (Eurymylidae)
+- *Erenlagus* Fostowicz-Frelik & Li, 2014 ()
 - *Hanomys* Huang, Li, Dawson & Liu, 2004 (Eurymylidae)
 - *Kazygurtia* Nessov, 1987 (Eurymylidae)
+- *Yuodon* Chow, Chang, Wang & Ting, 1973 (Anagalidae)
 
 ### Rejected
 
@@ -89,6 +93,7 @@
 | *Opsolagus* | GBIF: doubtful |
 | *Oryctalagus* | GBIF: synonym of Oryctolagus Lilljeborg, 1873 |
 | *Palaeotapeti* | GBIF: doubtful |
+| *Palasiodon* | GBIF: doubtful |
 | *Paleolagus* | GBIF: synonym of Palaeolagus Leidy, 1856 |
 | *Paludilagus* | GBIF: synonym of Sylvilagus Gray, 1867 |
 | *Pediolagus* | PBDB: subjective synonym of Nekrolagus |
@@ -114,7 +119,7 @@
 
 ### Left to the volume that already has them
 
-*Pica* (aves6)
+*Mingotherium* (eutheria1), *Pica* (aves6)
 
 ### Literature leads (new names in titles; check each, then add with `extra`)
 

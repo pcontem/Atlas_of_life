@@ -3,29 +3,31 @@
  "clades": [
   "Lagomorpha",
   "Mimotonidae",
-  "Eurymylidae"
+  "Eurymylidae",
+  "Anagalidae",
+  "Pseudictopidae"
  ],
  "exclude": [],
- "pbdb_base": "Lagomorpha,Mimotonidae,Eurymylidae",
- "date": "2026-12-20",
+ "pbdb_base": "Lagomorpha,Mimotonidae,Eurymylidae,Anagalidae,Pseudictopidae",
+ "date": "2026-12-21",
  "since": 2023,
  "wikipedia_config": {
-  "pbdb": "Lagomorpha,Mimotonidae,Eurymylidae",
+  "pbdb": "Lagomorpha,Mimotonidae,Eurymylidae,Anagalidae,Pseudictopidae",
   "wikipedia": {
    "categories": [
     "Lagomorphs",
     "Prehistoric lagomorphs",
     "Lagomorph genera",
     "Leporidae",
-    "Hares",
-    "Rabbits",
     "Ochotonidae",
     "Pikas",
     "Prolagidae",
     "Palaeolagidae",
     "Eurymylidae",
     "Mimotonidae",
-    "Glires"
+    "Anagalidae",
+    "Pseudictopidae",
+    "Anagalida"
    ],
    "depth": 2,
    "probe": [
@@ -52,7 +54,10 @@
     "Gomphos",
     "Eurymylus",
     "Rhombomylus",
-    "Heomys"
+    "Heomys",
+    "Anagale",
+    "Pseudictops",
+    "Anictops"
    ]
   },
   "literature": [
@@ -66,7 +71,8 @@
    "palaeolagid",
    "mimotonid",
    "eurymylid",
-   "Glires"
+   "anagalid",
+   "pseudictopid"
   ],
   "source": "data/census/sources.yaml"
  },
@@ -75,7 +81,10 @@
   "Category:Prolagidae",
   "Category:Palaeolagidae",
   "Category:Eurymylidae",
-  "Category:Mimotonidae"
+  "Category:Mimotonidae",
+  "Category:Anagalidae",
+  "Category:Pseudictopidae",
+  "Category:Anagalida"
  ],
  "gbif_missing": [],
  "col_bases": [
@@ -92,17 +101,6 @@
    "family": "",
    "order": "",
    "wikipedia": "Afrolagus"
-  },
-  "Agouti": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Agouti"
   },
   "Aktashmys": {
    "sources": [
@@ -141,6 +139,19 @@
    "family": "Leporidae",
    "order": "Lagomorpha",
    "wikipedia": "Alilepus"
+  },
+  "Allictops": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Pseudictopidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Alloptox": {
    "sources": [
@@ -192,14 +203,39 @@
   },
   "Anagale": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Anagale"
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
+  },
+  "Anagalopsis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
+  },
+  "Anaptogale": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Anatolimys": {
    "sources": [
@@ -213,27 +249,17 @@
    "order": "Glires",
    "wikipedia": null
   },
-  "Anatolomys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Anatolomys"
-  },
   "Anictops": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Anictops"
+   "family": "Pseudictopidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Annalagus": {
    "sources": [
@@ -246,17 +272,6 @@
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Lagomorpha",
    "wikipedia": null
-  },
-  "Anomoemys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Anomoemys"
   },
   "Archaeolagus": {
    "sources": [
@@ -295,17 +310,6 @@
    "family": "Leporidae",
    "order": "Lagomorpha",
    "wikipedia": "Aztlanolagus"
-  },
-  "Baranomys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Baranomys"
   },
   "Bellatona": {
    "sources": [
@@ -370,17 +374,6 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Canariomys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Canariomys"
-  },
   "Caprolagus": {
    "sources": [
     "pbdb",
@@ -392,6 +385,19 @@
    "has_entry": false,
    "family": "Leporidae",
    "order": "Lagomorpha",
+   "wikipedia": null
+  },
+  "Cartictops": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Pseudictopidae",
+   "order": "Anagalida",
    "wikipedia": null
   },
   "Chadrolagus": {
@@ -406,6 +412,18 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
+  "Chianshania": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
+  },
   "Coelogenys": {
    "sources": [
     "pbdb"
@@ -416,28 +434,6 @@
    "family": "Leporidae",
    "order": "Lagomorpha",
    "wikipedia": null
-  },
-  "Coryphomys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Coryphomys"
-  },
-  "Cuterebra": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Cuterebra"
   },
   "Cuyamalagus": {
    "sources": [
@@ -476,16 +472,17 @@
    "order": "Lagomorpha",
    "wikipedia": "Desmatolagus"
   },
-  "Diandrya": {
+  "Diacronus": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Diandrya"
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Dituberolagus": {
    "sources": [
@@ -497,6 +494,18 @@
    "has_entry": false,
    "family": "Leporidae",
    "order": "Lagomorpha",
+   "wikipedia": null
+  },
+  "Eosigale": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anagalidae",
+   "order": "Anagalida",
    "wikipedia": null
   },
   "Ephemerolagus": {
@@ -511,22 +520,9 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Erenlagus": {
-   "sources": [
-    "wikipedia",
-    "gbif"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "Lagomorpha",
-   "wikipedia": "Erenlagus"
-  },
   "Eurolagus": {
    "sources": [
-    "pbdb",
-    "wikipedia"
+    "pbdb"
    ],
    "extant": false,
    "conflicts": [
@@ -535,18 +531,7 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Lagomorpha",
-   "wikipedia": "Eurolagus"
-  },
-  "Euroxenomys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Euroxenomys"
+   "wikipedia": null
   },
   "Eurymylus": {
    "sources": [
@@ -559,39 +544,6 @@
    "family": "Eurymylidae",
    "order": "Glires",
    "wikipedia": null
-  },
-  "Geomydoecus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Geomydoecus"
-  },
-  "Gigantolaelaps": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Gigantolaelaps"
-  },
-  "Gobiocylindrodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Gobiocylindrodon"
   },
   "Gobiolagus": {
    "sources": [
@@ -629,16 +581,17 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Guerrerostrongylus": {
+  "Haltictops": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Guerrerostrongylus"
+   "family": "Pseudictopidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Hare": {
    "sources": [
@@ -650,17 +603,6 @@
    "family": "",
    "order": "",
    "wikipedia": "Hare"
-  },
-  "Hassalstrongylus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Hassalstrongylus"
   },
   "Heomys": {
    "sources": [
@@ -699,16 +641,29 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Heteropsomys": {
+  "Hsiuannania": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Heteropsomys"
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
+  },
+  "Huaiyangale": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Hypolagus": {
    "sources": [
@@ -735,16 +690,16 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Isolobodon": {
+  "Interogale": {
    "sources": [
-    "wikipedia"
+    "pbdb"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Isolobodon"
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Kenyalagomys": {
    "sources": [
@@ -795,28 +750,6 @@
    "order": "",
    "wikipedia": "Lagovirus"
   },
-  "Lamugaulus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Lamugaulus"
-  },
-  "Lazibemys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Lazibemys"
-  },
   "Lepoides": {
    "sources": [
     "pbdb",
@@ -842,16 +775,17 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Listrophorus": {
+  "Linnania": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Listrophorus"
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Litolagus": {
    "sources": [
@@ -864,17 +798,6 @@
    "family": "Leporidae",
    "order": "Lagomorpha",
    "wikipedia": null
-  },
-  "Lophicylindrodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Lophicylindrodon"
   },
   "Lushilagus": {
    "sources": [
@@ -926,17 +849,6 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Microtodon": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Microtodon"
-  },
   "Mimolagus": {
    "sources": [
     "pbdb",
@@ -949,21 +861,9 @@
    "order": "Glires",
    "wikipedia": null
   },
-  "Mimomys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Mimomys"
-  },
   "Mimotona": {
    "sources": [
     "pbdb",
-    "wikipedia",
     "gbif"
    ],
    "extant": false,
@@ -971,7 +871,7 @@
    "has_entry": false,
    "family": "Mimotonidae",
    "order": "Glires",
-   "wikipedia": "Mimotona"
+   "wikipedia": null
   },
   "Mina": {
    "sources": [
@@ -983,28 +883,6 @@
    "family": "Mimolagidae",
    "order": "Glires",
    "wikipedia": null
-  },
-  "Monodontus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Monodontus"
-  },
-  "Muromegalovirus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Muromegalovirus"
   },
   "Mytonolagus": {
    "sources": [
@@ -1043,17 +921,6 @@
    "family": "Leporidae",
    "order": "Lagomorpha",
    "wikipedia": "Nesolagus"
-  },
-  "Ninamys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Ninamys"
   },
   "Notolagus": {
    "sources": [
@@ -1154,17 +1021,6 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Oligopetes": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Oligopetes"
-  },
   "Ordolagus": {
    "sources": [
     "pbdb",
@@ -1242,6 +1098,18 @@
    "order": "Lagomorpha",
    "wikipedia": "Panolax"
   },
+  "Paranictops": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudictopidae",
+   "order": "Anagalida",
+   "wikipedia": null
+  },
   "Paranotolagus": {
    "sources": [
     "pbdb",
@@ -1266,17 +1134,6 @@
    "family": "Leporidae",
    "order": "Lagomorpha",
    "wikipedia": null
-  },
-  "Perasciuravus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Perasciuravus"
   },
   "Pewelagus": {
    "sources": [
@@ -1442,38 +1299,29 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Protozetamys": {
+  "Pseudictops": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Protozetamys"
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
-  "Rayella": {
+  "Qipania": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Rayella"
-  },
-  "Rhagamys": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Rhagamys"
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Rhombomylus": {
    "sources": [
@@ -1525,17 +1373,6 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Schistocephalus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Schistocephalus"
-  },
   "Serengetilagus": {
    "sources": [
     "pbdb",
@@ -1574,16 +1411,17 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Stephanomys": {
+  "Stenanagale": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Stephanomys"
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Strenulagus": {
    "sources": [
@@ -1595,6 +1433,18 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Lagomorpha",
+   "wikipedia": null
+  },
+  "Suyinia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudictopidae",
+   "order": "Anagalida",
    "wikipedia": null
   },
   "Sylvilagus": {
@@ -1696,27 +1546,17 @@
    "order": "Lagomorpha",
    "wikipedia": null
   },
-  "Wushanomys": {
+  "Wanogale": {
    "sources": [
-    "wikipedia"
+    "pbdb",
+    "gbif"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Wushanomys"
-  },
-  "Yunkeracarus": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Yunkeracarus"
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
   },
   "Zagmys": {
    "sources": [
@@ -1742,6 +1582,18 @@
    "family": "Leporidae",
    "order": "Lagomorpha",
    "wikipedia": null
+  },
+  "Zofiagale": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anagalidae",
+   "order": "Anagalida",
+   "wikipedia": null
   }
  },
  "doubtful": {
@@ -1763,6 +1615,12 @@
    "authority": "Dashzeveg & Russell, 1988",
    "gbif_key": 4825652
   },
+  "Erenlagus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "",
+   "authority": "Fostowicz-Frelik & Li, 2014",
+   "gbif_key": 8968628
+  },
   "Hanomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Eurymylidae",
@@ -1774,6 +1632,12 @@
    "family": "Eurymylidae",
    "authority": "Nessov, 1987",
    "gbif_key": 4825657
+  },
+  "Yuodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anagalidae",
+   "authority": "Chow, Chang, Wang & Ting, 1973",
+   "gbif_key": 4834403
   }
  },
  "rejected": {
@@ -1823,6 +1687,7 @@
   "Opsolagus": "GBIF: doubtful",
   "Oryctalagus": "GBIF: synonym of Oryctolagus Lilljeborg, 1873",
   "Palaeotapeti": "GBIF: doubtful",
+  "Palasiodon": "GBIF: doubtful",
   "Paleolagus": "GBIF: synonym of Palaeolagus Leidy, 1856",
   "Paludilagus": "GBIF: synonym of Sylvilagus Gray, 1867",
   "Pediolagus": "PBDB: subjective synonym of Nekrolagus",
@@ -1847,6 +1712,7 @@
   "Valerilagus": "GBIF: synonym of Aktashmys Averianov, 1994"
  },
  "other_volume": {
+  "Mingotherium": "eutheria1",
   "Pica": "aves6"
  },
  "leads": [
