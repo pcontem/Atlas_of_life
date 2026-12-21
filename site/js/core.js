@@ -60,7 +60,7 @@ function drawStrat(){const el=$(".strat");if(!el)return;
     .map(([t,w])=>`<span style="flex:${w} 1 0;background:${t.color}" title="${esc(t.name)}"></span>`).join("")}
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));
-  if(h==="time"||h==="tree-of-life/time"){view="clado";CL.layout("time")}else if(["excluded","about","index","explore","biota","formations"].includes(h)){view=h}else if(h.startsWith("biota/")){view="biota";BT.focus(h.slice(6))}else if(h.startsWith("formation/")){view="formation";curF=h.slice(10)}else if(h==="tree-of-life"||h==="cladogram"){view="clado"}else{view="tree";cur=byId[h]?h:(cur||"vida");reveal(cur)}
+  if(h==="time"||h==="tree-of-life/time"){view="clado";CL.layout("time");CL.tmode("tree")}else if(h==="tree-of-life/diversity"){view="clado";CL.layout("time");CL.tmode("div")}else if(["excluded","about","index","explore","biota","formations"].includes(h)){view=h}else if(h.startsWith("biota/")){view="biota";BT.focus(h.slice(6))}else if(h.startsWith("formation/")){view="formation";curF=h.slice(10)}else if(h==="tree-of-life"||h==="cladogram"){view="clado"}else{view="tree";cur=byId[h]?h:(cur||"vida");reveal(cur)}
   // entry pages keep the outline of the tree beside them; every other view uses the full width
   const entry=view==="tree"&&cur!=="vida",full=!entry;
   document.querySelector("main").classList.toggle("full",full);

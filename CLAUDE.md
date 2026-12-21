@@ -430,7 +430,9 @@ curation: {...}           # Q1
 `title`, `lead`, `intro` (paragraphs in our own words), `hero` and `groups` (each `node` = a tree node
 id, `label`, `image` with `file`, `page`, `artist`, `license`, `license_url`, `caption`, `local`),
 `sources`. **H1 E** title and intro; **H2 E** every image complete, licence allowed (§4.4 I3) and in
-the media store; **H3 E** every group node exists in the tree. Facts in the text follow §3 like any
+the media store; **H3 E** every group node exists in the tree. The hero fills the width of the screen, so it is kept in
+high definition (owner, 2026-12-21): `scripts/fetch/page_media.py` (media-fetch.yml) downloads it again from Commons at up
+to 2560 px (`img/home/<name>-hd.webp`) whenever its file is narrower than 1800 px. Facts in the text follow §3 like any
 entry (sources: fixed Wikipedia revisions or literature).
 
 ### 4.10 Group pages (`entries/pages/<node>.yaml`, owner 2026-12-17)
@@ -520,8 +522,19 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   names and genus counts on the left, ▸/▾ to open or close a group) beside a horizontal ICS time axis fitted to the open groups;
   the axis stays at the top while the rows scroll; every genus is a bar from its first to its last record, every group a
   thinner bar over its members; genera without dates keep their row, marked "undated"; the end-Cretaceous line when in range.
+  **Two modes** (owner, 2026-12-21), switched by pills beside the layouts: **Tree + ranges** (the rows above, plus the tree
+  scaled to time: every open group is a node at its oldest record, a vertical line runs from it past its members' rows and a thin
+  branch leads to each member's first record, before its bar; within each group the sub-groups come first, ordered by age —
+  oldest first record at the top — then the genera placed directly in it, also by age, undated ones last) and **Diversity** (groups only, no genera: every group shown is a
+  spindle on a vertical time axis — oldest at the bottom, the present at the top, ICS strips sticky on the left — as wide at each
+  time as the number of its genera alive then (a genus counts from its first to its last record, 160 equal time steps); an open
+  group keeps only the genera placed directly in it and its sub-groups branch off it, a horizontal branch at each one's oldest
+  record, joined by a thin stem; larger sub-groups stand nearest their parent; names run upwards from the top of each spindle;
+  a scale bar gives the width of a round number of genera; width **Linear** by default or **√ Square root** so a huge group,
+  such as living birds, does not flatten the rest; groups with no dated genus are counted, not drawn).
   Time units come only from the ICS chart in `D.timescale`; never hard-code period boundaries (entry pages use the same units
-  for their small time bar). `#time` and `#tree-of-life/time` open this layout. Single click = select; double click =
+  for their small time bar). `#time` and `#tree-of-life/time` open this layout (Tree + ranges), `#tree-of-life/diversity` the
+  Diversity mode. Single click = select; double click =
   open/close a clade; **Search** (ranked suggestions, clades first, arrows + Enter) and **Show** open the clade three levels
   down (owner 2026-12-04) and draw the tree from it; **Prune** closes everything except the path to the selected node. An
   entry is opened from the info card ("Open entry", or double-click the card); double-clicking a tree node never opens it.
