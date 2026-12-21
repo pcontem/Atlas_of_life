@@ -1028,3 +1028,9 @@ width equal to the total genus count, since the vertical axis is time.
 The stromatolite picture at the top of the start page now fills the screen and looked soft (960-px Commons thumbnail).
 The hero is kept in high definition: page_media.py downloads the original again at up to 2560 px when the stored file is
 narrower than 1800 px (img/home/<name>-hd.webp). Group cards keep 960 px.
+
+## 2026-12-21 — Tree of life: opening a clade never prunes the tree (owner)
+Search, Show and coming back to the tree from another entry closed every other group and redrew the tree from the clade
+opened. Now opening a clade only adds to the tree, in every layout: what is open stays open, and a clade outside the group drawn
+widens the view to the least inclusive group that holds both. Coming back with the same selection finds the tree as it was left.
+Only closing a group by hand, Prune and Collapse all make it smaller; after Collapse all the next clade opened is the root again.
