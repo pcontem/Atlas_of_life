@@ -536,7 +536,10 @@ New project decisions (a rule changed, a licence policy, a UI convention) are ap
   for their small time bar). `#time` and `#tree-of-life/time` open this layout (Tree + ranges), `#tree-of-life/diversity` the
   Diversity mode. Single click = select; double click =
   open/close a clade; **Search** (ranked suggestions, clades first, arrows + Enter) and **Show** open the clade three levels
-  down (owner 2026-12-04) and draw the tree from it; **Prune** closes everything except the path to the selected node. An
+  down (owner 2026-12-04). **The tree only grows** (owner, 2026-12-21): opening a clade in any way (double click, Search, Show,
+  coming back from another entry) never closes another one; a clade outside the group drawn widens the view to the least
+  inclusive group that holds both, and the view moves to the clade opened. The first clade opened, also after Collapse all, is
+  drawn as the root. Only closing a group by hand, Prune and Collapse all make the tree smaller; **Prune** closes everything except the path to the selected node. An
   entry is opened from the info card ("Open entry", or double-click the card); double-clicking a tree node never opens it.
   Never call the tree a "cladogram".
 - **One page column** (owner, 2026-12-20): every full-width page (start page body, Explore, Index, Formations, About,
