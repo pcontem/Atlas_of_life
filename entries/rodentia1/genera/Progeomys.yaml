@@ -1,0 +1,60 @@
+name: Progeomys
+rank: genus
+parent: geomyidae
+incertae_sedis: false
+placement_note: ''
+authority: Dalquest 1983
+type_species: Progeomys sulcatus
+type_species_note: The only valid species.
+summary: Progeomys is an extinct genus of Geomyidae from the Tortonian–Zanclean of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 9.4
+  last_ma: 4.7
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Progeomys sulcatus
+  authority: Dalquest 1983
+  first_ma: 9.4
+  last_ma: 4.7
+  interval: Tortonian–Zanclean
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Hemphillian
+  occurrences: 1
+  ma: [4.7, 9.4]
+  id: unnamed-coffee-ranch-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: W. W. Dalquest. 1983. Mammals of the Coffee Ranch Local Fauna Hemphillian of Texas. Pearce-Sellards Series
+    38:1-41
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Progeomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Progeomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Geomys Rafinesque, 1817.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

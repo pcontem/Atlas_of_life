@@ -1,0 +1,76 @@
+name: Scotamys
+rank: genus
+parent: chinchillidae
+incertae_sedis: false
+placement_note: ''
+authority: Loomis 1914
+type_species: Scotamys antiquus
+type_species_note: The only valid species.
+summary: Scotamys is an extinct genus of Chinchillidae from the Rupelian–Aquitanian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29
+  last_ma: 21
+  early_interval: Rupelian
+  late_interval: Aquitanian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Scotamys antiquus
+  authority: Loomis 1914
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: original description
+formations:
+- formation: Sarmiento
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: sarmiento-argentina
+- formation: Deseado
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: deseado-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ecbd216e-d31e-45f6-b4f5-ba7b9f68fe2a/vector.svg
+  png: https://images.phylopic.org/images/ecbd216e-d31e-45f6-b4f5-ba7b9f68fe2a/raster/512x366.png
+  page: https://www.phylopic.org/images/ecbd216e-d31e-45f6-b4f5-ba7b9f68fe2a
+  attribution: Margot Michaud
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chinchilla chinchilla
+  matched: Chinchillidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Scotamys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scotamys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,87 @@
+name: Plesiosciurus
+rank: genus
+parent: sciurinae
+incertae_sedis: false
+placement_note: ''
+authority: Qiu and Liu 1986
+type_species: Plesiosciurus sinensis
+type_species_note: The only valid species.
+summary: Plesiosciurus is an extinct genus of Sciuridae from the Chattian–Serravallian of China, Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 11.63
+  early_interval: Chattian
+  late_interval: Serravallian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Plesiosciurus sinensis
+  authority: Qiu and Liu 1986
+  first_ma: 27.3
+  last_ma: 11.63
+  interval: Chattian–Serravallian
+  reference: original description
+formations:
+- formation: Loh
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Early Miocene
+  occurrences: 5
+  ma: [15.98, 23.04]
+  id: loh-mongolia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Jiangsu]
+  interval: Early Miocene–Middle Miocene
+  occurrences: 1
+  ma: [11.63, 23.04]
+  id: xiacaowan-china
+- formation: Hsanda Gol
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: hsanda-gol-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/vector.svg
+  png: https://images.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f/raster/827x1024.png
+  page: https://www.phylopic.org/images/bf4c4b44-44b1-461e-b8b6-837e4c5def9f
+  attribution: Joseph Smit
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Sciurillus pusillus
+  matched: Sciuridae
+  genus_level: false
+sources:
+- kind: original
+  text: O. Maridet, G. Daxner-Höck, D. Badamgarav, and U. B. Göhlich. 2014. New discoveries of Sciurids (Rodentia,
+    Mammalia) from the Valley of Lakes (Central Mongolia). Annalen des Naturhistorischen Museums in Wien, Serie
+    A 116:271-291
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plesiosciurus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plesiosciurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

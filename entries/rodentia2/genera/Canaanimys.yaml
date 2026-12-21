@@ -1,0 +1,94 @@
+name: Canaanimys
+rank: genus
+parent: caviomorpha
+incertae_sedis: false
+placement_note: ''
+authority: Antoine et al. 2011
+type_species: Canaanimys maquiensis
+type_species_note: The only valid species.
+summary: Canaanimys is an extinct genus from the Lutetian–Rupelian of Peru.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 27.3
+  early_interval: Lutetian
+  late_interval: Rupelian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Canaanimys maquiensis
+  authority: Antoine et al. 2011
+  first_ma: 37.71
+  last_ma: 27.3
+  interval: Priabonian–Rupelian
+  reference: original description
+formations:
+- formation: Pozo
+  group: ''
+  members: [Gran Barranca, lower]
+  country: Peru
+  regions: [Loreto]
+  interval: Middle Eocene–Rupelian
+  occurrences: 2
+  ma: [27.3, 48.07]
+  id: pozo-peru
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Peru
+  regions: []
+  interval: Late Eocene
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: unnamed-balsayacu-peru
+- formation: Yahuarango
+  group: ''
+  members: []
+  country: Peru
+  regions: [Departamento de Ucayali]
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: yahuarango-peru
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Caviomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: P. O. Antoine, L. Marivaux, D. A. Croft, G. Billet, M. Ganerod, C. Jaramillo, T. Martin, M. Orliac, J. Tejada,
+    A. J. Altamirano, F. Duranthon, G. Fanjat, S. Rousse, and R. Salas-Gismondi. 2011. Middle Eocene rodents from
+    Peruvian Amazonia reveal the pattern and timing of caviomorph origins and biogeography. Proceedings of The Royal
+    Society B 279:1319-1326
+- kind: literature
+  text: 'Pierre-Olivier Antoine 2012. Middle Eocene rodents from Peruvian Amazonia reveal the pattern and timing
+    of caviomorph origins and biogeography. Proceedings of the Royal Society B 279(1732): 1319–1326. doi:10.1098/rspb.2011.1732'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Canaanimys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Canaanimys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Canaanimys”. English Wikipedia, revision 1369574711.
+  url: https://en.wikipedia.org/w/index.php?title=Canaanimys&oldid=1369574711
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,95 @@
+name: Alloiomys
+rank: genus
+parent: dasyproctidae
+incertae_sedis: false
+placement_note: ''
+authority: Vucetich 1977
+type_species: ''
+type_species_note: ''
+summary: Alloiomys is an extinct genus of Dasyproctidae from the Burdigalian–Serravallian of Argentina, Chile with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 16.3
+  last_ma: 11.63
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Alloiomys friasensis
+  authority: (Kraglievich 1930)
+  first_ma: 16.3
+  last_ma: 13.8
+  interval: Burdigalian–Serravallian
+  reference: ''
+- name: Alloiomys pattersoni
+  authority: Vucetich 1979
+  first_ma: 16.3
+  last_ma: 13.8
+  interval: Burdigalian–Serravallian
+  reference: ''
+formations:
+- formation: Collón Cura
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut, Neuquén]
+  interval: Langhian–Serravallian
+  occurrences: 4
+  ma: [11.63, 15.98]
+  id: collon-cura-argentina
+- formation: Río Frías
+  group: ''
+  members: []
+  country: Chile
+  regions: []
+  interval: Friasian
+  occurrences: 1
+  ma: [15.5, 16.3]
+  id: rio-frias-chile
+- formation: Collón Curá
+  group: ''
+  members: [La Pava]
+  country: Argentina
+  regions: [Río Negro]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: collon-cura-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6577e43e-b838-4289-a4a4-33eff157d93c/vector.svg
+  png: https://images.phylopic.org/images/6577e43e-b838-4289-a4a4-33eff157d93c/raster/512x276.png
+  page: https://www.phylopic.org/images/6577e43e-b838-4289-a4a4-33eff157d93c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Neoreomys australis
+  matched: Dasyproctidae
+  genus_level: false
+  w: 512
+  h: 276
+sources:
+- kind: original
+  text: L. G. Marshall. 1990. Fossil Marsupialia from the type Friasian Land Mammal Age (Miocene), Alto Rio Cisnes,
+    Aisen, Chile. Revista Geológica de Chile 17(1):19-55
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Alloiomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Alloiomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

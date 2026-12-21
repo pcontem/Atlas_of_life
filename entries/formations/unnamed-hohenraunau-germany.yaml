@@ -3,18 +3,24 @@ name: Unnamed beds, Hohenraunau
 rank: formation
 group: ''
 country: Germany
-regions: [Baden-Wurttemberg, Bavaria, Bayern]
+regions:
+- Baden-Wurttemberg
+- Baden-Württemberg
+- Bavaria
+- Bayern
+- North Rhine-Westfalia
+- Rheinland-Pfalz
 location:
-  lat: 48.217
-  lng: 10.367
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 48.335
+  lng: 10.3
+  basis: median of 4 PBDB collections that yielded the atlas genera
 age:
   first_ma: 15.98
   last_ma: 13.82
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet.]
+environment: [terrestrial indet., fluvial-lacustrine indet.]
 lithology: [sandstone]
-pbdb_collections: ['45602']
+pbdb_collections: ['44972', '44975', '44976', '45602']
 includes: []
 summary: ''
 paleoenvironment: ''

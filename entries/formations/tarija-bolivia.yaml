@@ -3,20 +3,26 @@ name: Tarija
 rank: formation
 group: ''
 country: Bolivia
-regions: [Tarija, 'Tarija ']
+regions: [Santa Cruz, Tarija, 'Tarija ']
 location:
-  lat: -21.516
+  lat: -21.532
   lng: -64.75
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., '"floodplain"', fine channel fill, lacustrine - large]
-lithology: [siltstone, not reported]
-pbdb_collections: ['70673', '142016', '142327', '142544', '143054', '144731']
+environment:
+- fluvial indet.
+- terrestrial indet.
+- '"floodplain"'
+- fine channel fill
+- lacustrine - large
+lithology: [siltstone, not reported, sandstone]
+pbdb_collections: ['70673', '142016', '142327', '142544', '143054', '143061', '144731']
 includes:
 - PBDB collection “Pueblo Viejo (Tarija)” has no formation but is a locality of the Tarija.
+- PBDB collection “San Blas (Tarija)” has no formation but is a locality of the Tarija.
 - PBDB collection “Tarija-3” has no formation but is a locality of the Tarija.
 summary: ''
 paleoenvironment: ''

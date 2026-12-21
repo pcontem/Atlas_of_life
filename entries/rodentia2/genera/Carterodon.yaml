@@ -1,0 +1,92 @@
+name: Carterodon
+rank: genus
+parent: echimyidae
+incertae_sedis: false
+placement_note: ''
+authority: Waterhouse 1848
+type_species: Carterodon sulcidens
+type_species_note: The only valid species.
+summary: Carterodon is a living genus of Echimyidae known from the species Carterodon sulcidens.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 2.58
+  last_ma: 0
+  early_interval: Gelasian
+  late_interval: Holocene
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Carterodon sulcidens
+  authority: Lund 1841
+  first_ma: 2.58
+  last_ma: 0
+  interval: Gelasian–Holocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Mato Grosso do Sul, Minas Gerais, Rio Grande do Sul]
+  interval: Pleistocene
+  occurrences: 4
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-bonito-brazil
+  - unnamed-cuvieri-cave-brazil
+  - unnamed-igrejinha-brazil
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2439734
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Echimyidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. O. Salles, C. Cartelle, P. G. Guedes, P. C. Boggiani, A. Janoo, and C. A. M. Russo. 2006. Quaternary
+    mammals from Serra do Bodoquena, Mato Grosso do Sul, Brazil. Boletim do Museu Nacional 521:1-12
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Carterodon (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Carterodon
+- kind: database
+  text: Catalogue of Life, latest release — Carterodon Waterhouse, 1848 and its accepted living species (downloaded
+    2026-12-21).
+  url: https://www.catalogueoflife.org/data/taxon/3HWH
+- kind: encyclopedia
+  text: Wikipedia contributors. “Owl's spiny rat”. English Wikipedia, revision 1366039749.
+  url: https://en.wikipedia.org/w/index.php?title=Owl's_spiny_rat&oldid=1366039749
+- kind: database
+  text: GBIF.org — occurrence records of Carterodon per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439734
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

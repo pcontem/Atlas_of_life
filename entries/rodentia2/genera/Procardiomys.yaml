@@ -1,0 +1,77 @@
+name: Procardiomys
+rank: genus
+parent: caviidae
+incertae_sedis: false
+placement_note: ''
+authority: Pascual 1961
+type_species: Procardiomys martinoi
+type_species_note: The only valid species.
+summary: Procardiomys is an extinct genus of Caviidae from the Tortonian–Zanclean of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Procardiomys martinoi
+  authority: Pascual 1961
+  first_ma: 10
+  last_ma: 8
+  interval: Tortonian
+  reference: original description
+formations:
+- formation: Cerro Azul
+  group: ''
+  members: []
+  country: Argentina
+  regions: [La Pampa]
+  interval: Huayquerian
+  occurrences: 2
+  ma: [5.0, 8.0]
+  id: cerro-azul-argentina
+- formation: Palo Pintado
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Salta]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: palo-pintado-argentina
+- formation: Arroyo Chasicó
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Chasicoan
+  occurrences: 1
+  ma: [8.0, 10.0]
+  id: arroyo-chasico-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: R. Pascual. 1961. Un nuevo Cardiomyinae (Rodentia, Caviidae) de la formacion Arroyo Chasico (Plioceno inferior)
+    de la provincia de Buenos Aires. Ameghiniana 2(4):61-71
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Procardiomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Procardiomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

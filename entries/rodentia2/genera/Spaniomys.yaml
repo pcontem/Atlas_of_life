@@ -1,0 +1,97 @@
+name: Spaniomys
+rank: genus
+parent: octodontoidea
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1877
+type_species: ''
+type_species_note: ''
+summary: Spaniomys is an extinct genus from the Burdigalian of Argentina, Chile with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 26
+  note: ''
+species:
+- name: Spaniomys biplicatus
+  authority: Ameghino 1894
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Spaniomys modestus
+  authority: Ameghino 1887
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+- name: Spaniomys riparius
+  authority: Ameghino 1887
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+formations:
+- formation: Santa Cruz
+  group: ''
+  members: [Estancia La Costa]
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Santacrucian
+  occurrences: 21
+  ma: [16.3, 17.5]
+  id: santa-cruz-argentina
+- formation: Pinturas
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Burdigalian
+  occurrences: 4
+  ma: [15.98, 20.45]
+  id: pinturas-argentina
+- formation: Galera
+  group: ''
+  members: []
+  country: Chile
+  regions: [Aisén]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: galera-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/vector.svg
+  png: https://images.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c/raster/512x310.png
+  page: https://www.phylopic.org/images/8d4497e7-a1b4-49e8-9e02-23db5f9aa37c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ricardomys longidens
+  matched: Octodontoidea
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Spaniomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spaniomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

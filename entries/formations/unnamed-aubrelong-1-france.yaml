@@ -5,6 +5,7 @@ group: Urgonian
 country: France
 regions:
 - Allier
+- Alpes Maritimes
 - Alpes-de-Haute Provence
 - Alpes-de-haute Provence
 - Alsace Region
@@ -30,6 +31,7 @@ regions:
 - Limousin
 - Loir-et-Cher
 - Lot-et-Garonne
+- Midi-Pyrenees
 - Midi-Pyrenees Region
 - Midi-Pyrenées
 - Midi-Pyrénées
@@ -37,6 +39,7 @@ regions:
 - Nouvelle-Aquitaine
 - 'Nouvelle-Aquitaine '
 - Occitanie
+- Provence
 - Provence-Alpes-Cote d'Azur Region
 - Provence-Alpes-Côte d'Azur
 - Provence-Alpes-Côte d?Azur
@@ -45,21 +48,35 @@ regions:
 - Quercy
 - Quercy, Midi-Pyrenees Region
 - Quercy, Midi-Pyrenees region
+- Region Centre
 - Rhone-Alpes Region
 - Tarn
 - Tarn-et-Garonne
+- Vaucluse
 - Île-de-France
 location:
-  lat: 44.333
+  lat: 44.342
   lng: 1.672
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 33.9
   last_ma: 27.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., sinkhole, fissure fill]
+environment: [sinkhole, terrestrial indet., karst indet., fissure fill]
 lithology: [phosphorite, mudstone]
-pbdb_collections: ['31583', '36709', '167513', '167537', '179147', '183377', '183378', '183381', '183656']
+pbdb_collections:
+- '31583'
+- '36709'
+- '167513'
+- '167533'
+- '167537'
+- '179147'
+- '183377'
+- '183378'
+- '183381'
+- '183514'
+- '183655'
+- '183656'
 includes: []
 summary: ''
 paleoenvironment: ''

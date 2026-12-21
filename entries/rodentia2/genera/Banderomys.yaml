@@ -1,0 +1,77 @@
+name: Banderomys
+rank: genus
+parent: cavioidea
+incertae_sedis: false
+placement_note: ''
+authority: Kramarz 2005
+type_species: Banderomys leanzai
+type_species_note: The only valid species.
+summary: Banderomys is an extinct genus from the Aquitanian–Burdigalian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 21
+  last_ma: 17.5
+  early_interval: Aquitanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Banderomys leanzai
+  authority: Kramarz 2005
+  first_ma: 21
+  last_ma: 17.5
+  interval: Aquitanian–Burdigalian
+  reference: original description
+formations:
+- formation: Cerro Bandera
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Neuquén]
+  interval: Colhuehuapian
+  occurrences: 2
+  ma: [17.5, 21.0]
+  id: cerro-bandera-argentina
+- formation: Sarmiento
+  group: ''
+  members: [Colhue-Huapi]
+  country: Argentina
+  regions: [Chubut]
+  interval: Colhuehuapian
+  occurrences: 1
+  ma: [17.5, 21.0]
+  id: sarmiento-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6577e43e-b838-4289-a4a4-33eff157d93c/vector.svg
+  png: https://images.phylopic.org/images/6577e43e-b838-4289-a4a4-33eff157d93c/raster/512x276.png
+  page: https://www.phylopic.org/images/6577e43e-b838-4289-a4a4-33eff157d93c
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Neoreomys australis
+  matched: Cavioidea
+  genus_level: false
+sources:
+- kind: original
+  text: A. G. Kramarz. 2005. A primitive cephalomyid hystricognath rodent from the early Miocene of northern Patagonia,
+    Argentina. Acta Palaeontologica Polonica 50(2):249-258
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Banderomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Banderomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

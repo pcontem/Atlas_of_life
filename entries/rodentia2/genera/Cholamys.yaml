@@ -1,0 +1,69 @@
+name: Cholamys
+rank: genus
+parent: erethizontidae
+incertae_sedis: false
+placement_note: ''
+authority: Pérez et al. 2018
+type_species: Cholamys tetralophodonta
+type_species_note: The only valid species.
+summary: Cholamys is an extinct genus of Erethizontidae from the Rupelian–Aquitanian of Bolivia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29
+  last_ma: 21
+  early_interval: Rupelian
+  late_interval: Aquitanian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Cholamys tetralophodonta
+  authority: Pérez et al. 2018
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: original description
+formations:
+- formation: Salla Beds
+  group: ''
+  members: []
+  country: Bolivia
+  regions: [La Paz]
+  interval: Deseadan
+  occurrences: 1
+  ma: [21.0, 29.0]
+  id: salla-beds-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/68a4fdd6-9cfe-4bad-bab8-7b3c5c86cb25/vector.svg
+  png: https://images.phylopic.org/images/68a4fdd6-9cfe-4bad-bab8-7b3c5c86cb25/raster/512x244.png
+  page: https://www.phylopic.org/images/68a4fdd6-9cfe-4bad-bab8-7b3c5c86cb25
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chaetomys subspinosus
+  matched: Erethizontidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. A. Pérez, M. Arnal, M. Boivin, M. G. Vucetich, A. Candela, F. Busker, and B. Mamani Quispe. 2018. New
+    caviomorph rodents from the late Oligocene of Salla, Bolivia: taxonomic, chronological, and biogeographic implications
+    for the Deseadan faunas of South America. Journal of Systematic Palaeontology'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cholamys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cholamys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

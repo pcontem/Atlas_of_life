@@ -1,0 +1,78 @@
+name: Pentabuneomys
+rank: genus
+parent: eomyidae
+incertae_sedis: false
+placement_note: ''
+authority: Engesser 1990
+type_species: Pentabuneomys engesseri
+type_species_note: The only valid species.
+summary: Pentabuneomys is an extinct genus of Eomyidae from the Rupelian–Burdigalian of Switzerland, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29.5
+  last_ma: 16.9
+  early_interval: Rupelian
+  late_interval: Burdigalian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Pentabuneomys engesseri
+  authority: Korth 2008
+  first_ma: 29.5
+  last_ma: 24.7
+  interval: Rupelian–Chattian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Switzerland
+  regions: [Sankt Gallen]
+  interval: MN 3
+  occurrences: 2
+  ma: [16.9, 20.0]
+  id: unnamed-goldinger-tobel-1-eschenbach-sankt-gallen-switzerland
+- formation: Unnamed unit
+  group: Arikaree
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Geringian
+  occurrences: 1
+  ma: [24.7, 29.5]
+  id: arikaree-group-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: W. W. Korth. 2008. Early Arikareean (Late Oligocene) Eomyidae (Mammalia, Rodentia) from Nebraska. Paludicola
+    6(4):144-154
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pentabuneomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pentabuneomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

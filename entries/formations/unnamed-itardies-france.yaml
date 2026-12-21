@@ -7,6 +7,7 @@ regions:
 - Allier
 - Alpes-de-Haute Provence
 - Alpes-de-Haute-Provence
+- Alpes-de-haute Provence
 - Aquitaine
 - Aquitaine Region
 - Auvergne
@@ -19,11 +20,13 @@ regions:
 - Gers
 - Ile-de-France Region
 - Languedoc-Roussillon Region
+- Languedoc-Roussillon Region Region
 - Languedoc-Roussillon-Midi-Pyrénées
 - Loir-et-Cher
 - Lot-et-Garonne
 - Midi-Pyrenées
 - Midi-Pyrénées
+- Nord-Pas-de-Calais-Picardie
 - 'Nouvelle-Aquitaine '
 - Occitanie
 - Provence-Alpes-Cote d'Azur Region
@@ -33,18 +36,22 @@ regions:
 - Puy-de-Dôme
 - Quercy
 - Quercy, Midi-Pyrenees Region
+- Quercy, Midi-Pyrenees region
+- Region Centre
+- Rhone-Alpes Region
 - Tarn-et-Garonne
+- Vaucluse
 location:
   lat: 44.5
   lng: 1.5
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 33.9
   last_ma: 27.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet., karst indet.]
 lithology: [phosphorite]
-pbdb_collections: ['36711', '179140', '179142', '181092', '183452']
+pbdb_collections: ['36711', '179140', '179141', '179142', '181092', '183452']
 includes: []
 summary: ''
 paleoenvironment: ''

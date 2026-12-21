@@ -20,6 +20,7 @@ regions:
 - Kentucky
 - Louisiana
 - Maryland
+- Michigan
 - Mississippi
 - Missouri
 - Montana
@@ -27,6 +28,7 @@ regions:
 - Nevada
 - New Jersey
 - New Mexico
+- New York
 - Ohio
 - Oklahoma
 - Oregon
@@ -42,16 +44,16 @@ regions:
 - West Virginia
 - Wyoming
 location:
-  lat: 29.7
-  lng: -82.6
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lat: 29.695
+  lng: -82.583
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
   first_ma: 9.4
   last_ma: 1.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [terrestrial indet., marginal marine indet., fluvial indet.]
-lithology: [claystone, not reported, '"limestone"']
-pbdb_collections: ['18525', '18539', '19760', '19762', '154221']
+lithology: ['"limestone"', claystone, not reported]
+pbdb_collections: ['18525', '18539', '19760', '19762', '154221', '203947']
 includes: []
 summary: ''
 paleoenvironment: ''

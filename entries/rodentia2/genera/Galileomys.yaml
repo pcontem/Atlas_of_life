@@ -1,0 +1,106 @@
+name: Galileomys
+rank: genus
+parent: octodontoidea
+incertae_sedis: false
+placement_note: ''
+authority: Vucetich and Kramarz 2003
+type_species: ''
+type_species_note: ''
+summary: Galileomys is an extinct genus of Acaremyidae from the Rupelian–Serravallian of Argentina with 4 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29
+  last_ma: 13.8
+  early_interval: Rupelian
+  late_interval: Serravallian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Galileomys antelucanus
+  authority: Vucetich and Kramarz 2003
+  first_ma: 21
+  last_ma: 17.5
+  interval: Aquitanian–Burdigalian
+  reference: ''
+- name: Galileomys baios
+  authority: Vucetich et al. 2015
+  first_ma: 29
+  last_ma: 21
+  interval: Rupelian–Aquitanian
+  reference: ''
+- name: Galileomys colloncurensis
+  authority: Vucetich and Kramarz 2003
+  first_ma: 15.5
+  last_ma: 13.8
+  interval: Langhian–Serravallian
+  reference: ''
+- name: Galileomys eurygnathus
+  authority: Kramarz 2004
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+formations:
+- formation: Pinturas
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Burdigalian
+  occurrences: 7
+  ma: [15.98, 20.45]
+  id: pinturas-argentina
+- formation: Sarmiento
+  group: ''
+  members: [Colhué Huapí, Trelew]
+  country: Argentina
+  regions: [Chubut]
+  interval: Deseadan–Colhuehuapian
+  occurrences: 4
+  ma: [17.5, 29.0]
+  id: sarmiento-argentina
+- formation: Collón Cura
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Neuquén]
+  interval: Colloncuran
+  occurrences: 1
+  ma: [13.8, 15.5]
+  id: collon-cura-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: M. G. Vucetich and A. G. Kramarz. 2003. New Miocene rodents from Patagonia (Argentina) and their bearing
+    on the early radiation of the Octodontoids (Hystricognathi). Journal of Vertebrate Paleontology 23(2):435-444
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Galileomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Galileomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  - PBDB family Acaremyidae (not used as a clade); acaremyids are octodontoids in PBDB.
+  reviews: []

@@ -3,26 +3,30 @@ name: Honda Group (beds not assigned to a formation)
 rank: formation
 group: Honda
 country: Colombia
-regions: [Cesar, Huila, Tolima]
+regions: [Cesar, Huila, Putumayo, Tolima]
 location:
-  lat: 3.285
+  lat: 3.287
   lng: -75.183
-  basis: median of 19 PBDB collections that yielded the atlas genera
+  basis: median of 24 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., marine indet.]
-lithology: [sandstone, claystone, not reported, mudstone]
+environment: [terrestrial indet., marine indet., mire/swamp]
+lithology: [sandstone, not reported, claystone, mudstone]
 pbdb_collections:
 - '13683'
 - '64781'
 - '132559'
+- '132580'
 - '133648'
 - '133688'
 - '133693'
+- '133780'
 - '136211'
 - '140007'
+- '140012'
+- '140046'
 - '143779'
 - '143780'
 - '143781'
@@ -32,6 +36,7 @@ pbdb_collections:
 - '143785'
 - '143786'
 - '143790'
+- '186281'
 - '187594'
 - '187952'
 includes:

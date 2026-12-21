@@ -1,0 +1,114 @@
+name: Simplimus
+rank: genus
+parent: dinomyidae
+incertae_sedis: false
+placement_note: ''
+authority: Ameghino 1904
+type_species: Simplimus indivisus
+type_species_note: The only valid species.
+summary: Simplimus is an extinct genus of Dinomyidae from the Burdigalian–Messinian of Argentina, Brazil, Chile.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 16.3
+  last_ma: 5.333
+  early_interval: Burdigalian
+  late_interval: Messinian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Simplimus indivisus
+  authority: Ameghino 1904
+  first_ma: 15.98
+  last_ma: 11.63
+  interval: Langhian–Serravallian
+  reference: original description
+formations:
+- formation: Solimoes
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Acre]
+  interval: Tortonian–Late Miocene
+  occurrences: 2
+  ma: [5.333, 11.63]
+  id: solimoes-brazil
+- formation: Rio Frias
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Friasian
+  occurrences: 2
+  ma: [15.5, 16.3]
+  id: rio-frias-argentina
+- formation: Collón Cura
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Langhian–Serravallian
+  occurrences: 2
+  ma: [11.63, 15.98]
+  id: collon-cura-argentina
+- formation: Pebas
+  group: ''
+  members: []
+  country: Peru
+  regions: []
+  interval: Serravallian–Tortonian
+  occurrences: 1
+  ma: [7.246, 13.82]
+  id: pebas-peru
+- formation: Unnamed unit
+  group: Honda
+  members: []
+  country: Colombia
+  regions: [Huila]
+  interval: Laventan
+  occurrences: 1
+  ma: [11.0, 13.8]
+  id: honda-group-colombia
+- formation: Río Frias
+  group: ''
+  members: []
+  country: Chile
+  regions: [Aisén]
+  interval: Friasian
+  occurrences: 1
+  ma: [15.5, 16.3]
+  id: rio-frias-chile
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8cb79ba2-ba60-4b06-8833-6e8908c11743/vector.svg
+  png: https://images.phylopic.org/images/8cb79ba2-ba60-4b06-8833-6e8908c11743/raster/512x223.png
+  page: https://www.phylopic.org/images/8cb79ba2-ba60-4b06-8833-6e8908c11743
+  attribution: Juan Camilo Cepeda Duque
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Dinomys branickii
+  matched: Dinomyidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Ameghino. 1904. Nuevas especies de mamíferos, cretáceos y terciarios de la República Argentina [New species
+    of mammals, Cretaceous and Tertiarty, from the Argentine Republic]. Anales de la Sociedad Cientifica Argentina
+    56–58:1-142
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Simplimus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Simplimus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
