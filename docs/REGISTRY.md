@@ -53,8 +53,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Eulipotyphla — hedgehogs and gymnures, shrews, moles and desmans, solenodons and their fossil relatives (`eulipotyphla`) | 2026-12-17 | 324 | 0 | 0 | 324 | 0 | 27 | 268 | 12 | 0 |
 | Euarchonta — primates, plesiadapiforms, colugos and treeshrews (`euarchonta`) | 2026-12-18 | 471 | 0 | 0 | 471 | 0 | 57 | 296 | 43 | 0 |
 | Ferae II — pangolins and palaeanodonts, hyaenodonts, oxyaenids and pantolestids (`ferae2`) | 2026-12-18 | 166 | 0 | 0 | 166 | 0 | 19 | 89 | 48 | 0 |
+| Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (`glires1`) | 2026-12-21 | 0 | 0 | 0 | 0 | 0 | 8 | 0 | 0 | 81 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **13301** | **1489** | **575** | **11237** | **0** | **1202** | **6267** | **3439** | **11** |
+| **Total** | | **13301** | **1489** | **575** | **11237** | **0** | **1210** | **6267** | **3439** | **92** |
 
 ## NEXT
 
@@ -62,11 +63,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 4 | 11 |
+| Genera to write | 7 | 92 |
 | Thin drafts to rewrite | 443 | 11237 |
 | Partial entries to complete | 31 | 575 |
 | Images | 45 | 6267 |
-| Scope checks | 19 | 201 |
+| Scope checks | 20 | 227 |
 
 ### 1. Genera to write
 
@@ -80,6 +81,12 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
   Dormaalocyon
 - [ ] **`write-chiroptera-01`** — Write missing genera of Chiroptera — bats, from the Eocene stem bats to fruit bats, horseshoe bats, leaf-nosed, vesper and free-tailed bats (1)
   Baerus
+- [ ] **`write-glires1-01`** — Write missing genera of Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (30)
+  Aktashmys, Albertona, Alilepus, Alloptox, Aluralagus, Amar, Amphilagus, Anatolimys, Annalagus, Archaeolagus, Austrolagomys, Aztlanolagus, Bellatona, Bellatonoides, Bohlinotona, Chadrolagus, Coelogenys, Cuyamalagus, Dawsonolagus, Desmatolagus, Dituberolagus, Ephemerolagus, Eurolagus, Eurymylus, Gobiolagus, Gomphos, Gripholagomys, Heomys, Hesperolagomys, Heterolagus
+- [ ] **`write-glires1-02`** — Write missing genera of Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (30)
+  Hypolagus, Hypsimylus, Kenyalagomys, Lagopsis, Lagotherium, Lepoides, Litolagus, Lushilagus, Marcuinomys, Matutinia, Megalagus, Mimolagus, Mimotona, Mina, Mytonolagus, Nekrolagus, Notolagus, Ochotonoides, Ochotonolagus, Ochotonoma, Oklahomalagus, Oligolagus, Ordolagus, Oreolagus, Paludotona, Panolax, Paranotolagus, Pewelagus, Piezodus, Pliolagomys
+- [ ] **`write-glires1-03`** — Write missing genera of Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (21)
+  Pliolagus, Pliopentalagus, Pliosiwalagus, Pratilepus, Pronotolagus, Proochotona, Rhombomylus, Russellagus, Sardolagus, Serengetilagus, Shamolagus, Sinolagomys, Strenulagus, Tachylagus, Taizimylus, Titanomys, Trischizolagus, Tsaganolagus, Veterilepus, Zagmys, Zaissanolagus
 
 ### 2. Thin drafts to rewrite
 
@@ -1174,6 +1181,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Anatolomys, Baranomys, Carolodarwinia, Dawsonicyon, Eionaletherium, Gobiocylindrodon, Goniacodon, Hapalorestes, Honanodon, Huayqueriana, Hukoutherium, Hyaenodictis, Kharmerungulatum, Lamugaulus, Lazibemys, Lohoodon, Lophicylindrodon, Maizotemnus, Megadolodus, Microtodon, Mimomys, Mondegodon, Mongolestes, Otronia, Oxyclaenus, Proacrodon, Protozetamys, Shecenia, Stelocyon, Stephanomys, Talquinodus, Uruguayodon, Veratalpa, Wushanomys, Yantanglestes
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
+- [ ] **`scope-glires1-01`** — Check scope: harvested with Glires I — lagomorphs, eurymylids, mimotonids and anagaloids, family outside its clades (26)
+  Afrolagus, Allictops, Anagalopsis, Anaptogale, Anictops, Cartictops, Chianshania, Diacronus, Eosigale, Haltictops, Hare, Hsiuannania, Huaiyangale, Interogale, Lagovirus, Linnania, Paranictops, Pika, Poelagus, Pseudictops, Qipania, Stenanagale, Suyinia, Tonomochota, Wanogale, Zofiagale
 
 ## Left out on purpose
 
@@ -2873,6 +2882,17 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Oxyaeninae**: ○Malfelis, ○Oxyaena, ○Patriofelis, ○Sarkastodon
 - **Pantolesta**: ○Aatotomus ⌀, ○Androconus ⌀, ○Bessoecetor ⌀, ○Bogdia ⌀, ○Bouffinomus ⌀, ○Buxolestes, ○Chadronia, ○Cryptopithecus ⌀, ○Dyspterna, ○Gobiopithecus ⌀, ○Kiinkerishella ⌀, ○Kochictis ⌀, ○Leptonysson ⌀, ○Oboia ⌀, ○Opsiclaenodon ⌀, ○Pagonomus ⌀, ○Palaeosinopa, ○Pantolestes, ○Pantomimus ⌀, ○Pentacodon ⌀, ○Premontrelestes ⌀, ○Propalaeosinopa ⌀, ○Thelysia ⌀, ○Zhigdenia ⌀
 - **Paroxyclaenidae**: ○Euhookeria ⌀, ○Kopidodon, ○Merialus ⌀, ○Paravulpavoides ⌀, ○Paroxyclaenus, ○Pugiodens ⌀, ○Spaniella ⌀, ○Vulpavoides
+
+### Glires I — lagomorphs, eurymylids, mimotonids and anagaloids (`glires1`) — 0 genera, 8 clades
+
+- **Glires**
+- **Duplicidentata**
+- **Lagomorpha**
+- **Leporidae**
+- **Ochotonidae**
+- **Simplicidentata**
+- **Eurymylidae**
+- **Anagaloidea**
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 35 clades
 
