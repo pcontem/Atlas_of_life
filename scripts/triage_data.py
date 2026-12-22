@@ -10,7 +10,8 @@ always as current as site/data.json (check.yml fails when it is stale), and agai
 Decisions made in the tool are kept apart, in data/triage/<volume>_decisions/.
 """
 import html, json, pathlib, re, sys
-import yaml
+
+import entries_io
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 LICENSE_OK = re.compile(r"^(CC0|CC BY(?:-SA)? \d\.\d(?: [A-Za-z]{2,3})?)")
@@ -47,7 +48,7 @@ def name_index(vol, raw, genera, entries):
         if a and a != r["taxon_name"] and a in own:
             own[a].add(r["taxon_name"])
     exp = ROOT / "entries" / vol / "excluded.yaml"
-    for x in (yaml.safe_load(exp.read_text()) if exp.exists() else None) or []:
+    for x in (entries_io.load(exp) if exp.exists() else None) or []:
         allnames.add(x["name"])
         if x.get("status") == "junior synonym" and x.get("parent") in own:
             own[x["parent"]].add(x["name"])
@@ -86,7 +87,7 @@ def build(vol):
     oa = j("oa_figures.json")["figures"] if (raw / "oa_figures.json").exists() else {}
     entries = {}
     for p in (ROOT / "entries" / vol / "genera").glob("*.yaml"):
-        e = yaml.safe_load(p.read_text())
+        e = entries_io.load(p)
         entries[e["name"]] = e
     own, epithets, allnames = name_index(vol, raw, genera, entries)
     by_genus = {}

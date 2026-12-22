@@ -32,6 +32,7 @@ The word for a page about a taxon is **entry** (never "ficha").
 | `scripts/build.py` | entries → `site/data.json` + `site/life.json` | code |
 | `scripts/validate.py` | checks the rules in §4 | code |
 | `scripts/fmt.py` | canonical YAML layout | code |
+| `scripts/entries_io.py`, `tests/test_entries_io.py` | fast reader of the entry files, with a cache keyed by content (`.cache/`, not in git; safe to delete): **every script that reads all the entries uses its `load`**, never `yaml.safe_load` | code |
 | `scripts/paleo_points.py` | keeps the reconstructed formation positions in step with the entries | code |
 | `scripts/make_formations.py` | creates/refreshes formation entries from genus entries + PBDB collections; links genera to them | code |
 | `data/raw/paleomaps/` | Merdith et al. 2021 coastlines per time step + reconstructed formation positions (GPlates Web Service) | **never** |
@@ -473,7 +474,8 @@ Every request follows these steps. Do not skip validation or the visual check.
 9. **Report.** Tell the owner what changed, what was checked, and anything left open
    (add it to `curation.notes` or `docs/DECISIONS.md`).
 10. **Merge / publish.** After the owner is happy: push the branch, open a pull request, merge into
-    `main`. GitHub Actions re-runs fmt/validate/build on every push (`.github/workflows/check.yml`)
+    `main`. GitHub Actions re-runs fmt/validate/build on every push (`.github/workflows/check.yml`; it parses and
+    formats only the entries that changed, "Run workflow" repeats everything without the cache)
     and publishes `site/` to GitHub Pages from `main` (`pages.yml`).
     `python3 scripts/validate.py --report` refreshes `docs/CONSOLIDATION.md` (commit it).
 

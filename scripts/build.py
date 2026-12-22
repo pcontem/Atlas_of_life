@@ -15,14 +15,15 @@ Writes  site/data.json  (the index every view needs: clades, light genus records
 Never edit site/data.json or site/life.json by hand: they are overwritten here.
 """
 import json, os, pathlib, sys
-import yaml
+
+import entries_io
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ENTRIES = ROOT / "entries"
 
 
 def load(p):
-    e = yaml.safe_load(p.read_text())
+    e = entries_io.load(p)
     if isinstance(e, dict) and "curation" in e:
         e["_src"] = p.resolve().relative_to(ROOT).as_posix()   # shown as "Edit this entry" on the site
     return e
