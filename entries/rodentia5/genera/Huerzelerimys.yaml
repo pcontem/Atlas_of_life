@@ -1,0 +1,108 @@
+name: Huerzelerimys
+rank: genus
+parent: muridae
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Muridae, without a subfamily.
+authority: Mein et al. 1993
+type_species: ''
+type_species_note: ''
+summary: Huerzelerimys is an extinct genus of Muridae from the Tortonian–Zanclean of France, Italy, Spain with 4
+  species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 5.09
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 21
+  note: ''
+species:
+- name: Huerzelerimys minor
+  authority: Mein et al. 1993
+  first_ma: 9.67
+  last_ma: 8.725
+  interval: Tortonian
+  reference: ''
+- name: Huerzelerimys oreopitheci
+  authority: (Engesser 1989)
+  first_ma: 11.63
+  last_ma: 7.246
+  interval: Tortonian
+  reference: ''
+- name: Huerzelerimys turoliensis
+  authority: (Michaux 1969)
+  first_ma: 8.725
+  last_ma: 5.09
+  interval: Tortonian–Zanclean
+  reference: ''
+- name: Huerzelerimys vireti
+  authority: (Schaub 1938)
+  first_ma: 8.725
+  last_ma: 7.9
+  interval: Tortonian
+  reference: ''
+formations:
+- formation: Alfambra
+  group: ''
+  members: []
+  country: Spain
+  regions: [Aragon, Teruel]
+  interval: MN 10–Turolian
+  occurrences: 13
+  ma: [5.09, 9.67]
+  id: alfambra-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: [Alicante, Aragon]
+  interval: MN 11–MN 13
+  occurrences: 5
+  ma: [5.09, 8.725]
+  id:
+  - unnamed-algezares-de-teruel-spain
+  - unnamed-crevillente-2-spain
+  - unnamed-crevillente-6-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Ain]
+  interval: MN 10–MN 11
+  occurrences: 2
+  ma: [7.9, 9.67]
+  id: [unnamed-amberieu-france, unnamed-la-grive-m-france]
+- formation: Synthem CB1
+  group: ''
+  members: [Unit CB1a]
+  country: Italy
+  regions: [Tuscany]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: synthem-cb1-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: P. Mein, E. Martín Suárez, and J. Agustí. 1993. Progonomys Schaub, 1938 and Huerzelerimys gen. nov. (Rodentia);
+    their evolution in Western Europe. Scripta Geologica 103:41-64
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Huerzelerimys (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Huerzelerimys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

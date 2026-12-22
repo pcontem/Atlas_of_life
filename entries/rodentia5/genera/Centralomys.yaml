@@ -1,0 +1,102 @@
+name: Centralomys
+rank: genus
+parent: muridae
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Muridae, without a subfamily.
+authority: de Guili 1989
+type_species: ''
+type_species_note: ''
+summary: Centralomys is an extinct genus of Muridae from the Tortonian–Piacenzian of Greece, Italy, Turkey with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 3.55
+  early_interval: Tortonian
+  late_interval: Piacenzian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Centralomys benericettii
+  authority: (de Guili 1989)
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: ''
+- name: Centralomys magnus
+  authority: (Sen 1977)
+  first_ma: 8.725
+  last_ma: 3.55
+  interval: Tortonian–Piacenzian
+  reference: ''
+formations:
+- formation: facies à Congeria
+  group: ''
+  members: []
+  country: Italy
+  regions: [Piedmont]
+  interval: Messinian
+  occurrences: 7
+  ma: [5.333, 7.246]
+  id: facies-a-congeria-italy
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Turkey
+  regions: [Ankara]
+  interval: Ruscinian
+  occurrences: 1
+  ma: [3.55, 5.09]
+  id: unnamed-calta-turkey
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Cuneo]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: unnamed-verduno-tanaro-river-italy
+- formation: Colombacci
+  group: ''
+  members: []
+  country: Italy
+  regions: [Ravenna]
+  interval: Messinian
+  occurrences: 1
+  ma: [5.333, 7.246]
+  id: colombacci-italy
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: [Xanthi]
+  interval: Turolian–Ruscinian
+  occurrences: 1
+  ma: [3.55, 8.725]
+  id: unnamed-kessani-1-greece
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: S. Sen. 1998. Pliocene vertebrate locality of Calta, Ankara, Turkey. 4. Rodentia and Lagomorpha. Geodiversitas
+    20(3):359-378
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Centralomys (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Centralomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
