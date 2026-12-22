@@ -1,0 +1,85 @@
+name: Utahgenys
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: The database lists it under family Contogeniidae; no harvested phylogeny places it more precisely
+  within this group.
+authority: Nydam and Fitzpatrick 2009
+type_species: ''
+type_species_note: ''
+summary: Utahgenys is an extinct genus of Contogeniidae from the Cenomanian–Turonian of United States with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 89.8
+  early_interval: Cenomanian
+  late_interval: Turonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Utahgenys antongai
+  authority: Nydam 2013
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+- name: Utahgenys evansi
+  authority: Nydam and Fitzpatrick 2009
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: ''
+formations:
+- formation: Straight Cliffs
+  group: ''
+  members: [Smoky Hollow]
+  country: United States
+  regions: [Utah]
+  interval: Middle Turonian–Late Turonian
+  occurrences: 2
+  ma: [89.8, 93.9]
+  id: straight-cliffs-united-states
+- formation: Naturita
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Middle Cenomanian–Late Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id: naturita-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Nydam and B. M. Fitzpatrick. 2009. The occurrence of Contogenys-like lizards in the Late Cretaceous
+    and Early Tertiary of the Western Interior of the U.S.A. Journal of Vertebrate Paleontology 29(3):677-701
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Utahgenys (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Utahgenys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,78 @@
+name: Eoxanta
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: The database lists it under parent Scincoidea; no harvested phylogeny places it more precisely within
+  this group.
+authority: Borsuk-Bialynicka 1988
+type_species: Eoxanta lacertifrons
+type_species_note: The only valid species.
+summary: Eoxanta is an extinct genus from the Campanian of Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Eoxanta lacertifrons
+  authority: Borsuk-Bialynicka 1988
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Baruungoyot
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Middle Campanian–Late Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: baruungoyot-mongolia
+- formation: Djadokhta
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: djadokhta-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincoidea
+  genus_level: false
+sources:
+- kind: original
+  text: M. Borsuk-Bialynicka. 1988. Globaura venusta gen. et sp. n. and Eoxanta lacertifrons gen. et sp. n. - non-teiid
+    lacertoids from the Late Cretaceous of Mongolia. Acta Palaeontologica Polonica 33(3):211-248
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eoxanta (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eoxanta
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

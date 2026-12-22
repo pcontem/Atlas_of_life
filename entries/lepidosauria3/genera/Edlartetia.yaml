@@ -1,0 +1,87 @@
+name: Edlartetia
+rank: genus
+parent: lacertidae
+incertae_sedis: true
+placement_note: The database lists it under family Lacertidae; no harvested phylogeny places it more precisely within
+  this group.
+authority: Augé and Rage 2000
+type_species: Edlartetia sansaniensis
+type_species_note: The only valid species.
+summary: Edlartetia is an extinct genus of Lacertidae from the Langhian–Tortonian of Austria, France, Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 7.9
+  early_interval: Langhian
+  late_interval: Tortonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Edlartetia sansaniensis
+  authority: Augé and Rage 2000
+  first_ma: 15.98
+  last_ma: 7.9
+  interval: Langhian–Tortonian
+  reference: original description
+formations:
+- formation: Upper Freshwater Molasse
+  group: Molasse
+  members: [Fluviatile Untere Serie]
+  country: Germany
+  regions: [Bavaria]
+  interval: Langhian
+  occurrences: 2
+  ma: [13.82, 15.98]
+  id: upper-freshwater-molasse-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Austria
+  regions: [Burgenland]
+  interval: Sarmatian–MN 11
+  occurrences: 2
+  ma: [7.9, 12.8]
+  id: unnamed-kohfidisch-austria
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Midi-Pyrenees]
+  interval: Langhian–Serravallian
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: unnamed-sansan-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f/vector.svg
+  png: https://images.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f/raster/512x139.png
+  page: https://www.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f
+  attribution: Gustav Mützel
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Lacerta agilis
+  matched: Lacertidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. Augé and J.-C. Rage. 2000. Les squamates (Reptilia) du Miocène moyen de Sansan. Mémoires du Muséum National
+    d'Histoire Naturelle 183:263-313
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Edlartetia (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Edlartetia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

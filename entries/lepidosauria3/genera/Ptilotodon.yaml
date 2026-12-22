@@ -1,0 +1,81 @@
+name: Ptilotodon
+rank: genus
+parent: teiioidea
+incertae_sedis: true
+placement_note: 'PBDB: Teiidae. The cited Teiidae revision counts the Eocene Lumbrerasaurus as the oldest member
+  of the living group, so this Cretaceous genus sits in the superfamily.'
+authority: Nydam and Cifelli 2002
+type_species: Ptilotodon wilsoni
+type_species_note: Wikipedia taxobox, revision 1150702179.
+summary: Ptilotodon is an extinct genus of Teiidae from the Aptian–Albian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 121.4
+  last_ma: 100.5
+  early_interval: Aptian
+  late_interval: Albian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Ptilotodon wilsoni
+  authority: Nydam and Cifelli 2002
+  first_ma: 121.4
+  last_ma: 100.5
+  interval: Aptian–Albian
+  reference: original description
+formations:
+- formation: Cloverly
+  group: ''
+  members: [Little Sheep Mudstone]
+  country: United States
+  regions: [Wyoming]
+  interval: Aptian–Albian
+  occurrences: 2
+  ma: [100.5, 121.4]
+  id: cloverly-united-states
+- formation: Antlers
+  group: Trinity
+  members: [middle]
+  country: United States
+  regions: [Oklahoma]
+  interval: Late Aptian–Early Albian
+  occurrences: 1
+  ma: [110.1, 119.57]
+  id: antlers-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/97fd34d9-c361-4cb5-b282-254eed08de5f/vector.svg
+  png: https://images.phylopic.org/images/97fd34d9-c361-4cb5-b282-254eed08de5f/raster/512x187.png
+  page: https://www.phylopic.org/images/97fd34d9-c361-4cb5-b282-254eed08de5f
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aspidoscelis gularis
+  matched: Teiidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Nydam and R. L. Cifelli. 2002. Lizards from the Lower Cretaceous (Aptian-Albian) Antlers and Clovery
+    formations. Journal of Vertebrate Paleontology 22(2):286-298
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ptilotodon (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ptilotodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ptilotodon”. English Wikipedia, revision 1150702179.
+  url: https://en.wikipedia.org/w/index.php?title=Ptilotodon&oldid=1150702179
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

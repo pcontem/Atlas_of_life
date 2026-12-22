@@ -1,0 +1,104 @@
+name: Pachygenys
+rank: genus
+parent: squamata
+incertae_sedis: true
+placement_note: A scincomorph in the cited revision, a lacertoid in PBDB.
+authority: Gao and Cheng 1999
+type_species: Pachygenys thlastesa
+type_species_note: Wikipedia taxobox, revision 1315508084.
+summary: Pachygenys is an extinct genus from the Barremian–Albian of China, Japan with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 110.1
+  early_interval: Barremian
+  late_interval: Albian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pachygenys adachii
+  authority: Ikeda et al. 2015
+  first_ma: 113.2
+  last_ma: 110.1
+  interval: Albian
+  reference: ''
+- name: Pachygenys thlastesa
+  authority: Gao and Cheng 1999
+  first_ma: 125.77
+  last_ma: 121.4
+  interval: Barremian
+  reference: original description
+formations:
+- formation: Doushan
+  group: Qingshan
+  members: []
+  country: China
+  regions: [Shandong]
+  interval: Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: doushan-china
+- formation: Ohyamashimo
+  group: Sasayama
+  members: []
+  country: Japan
+  regions: [Hyogo]
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: ohyamashimo-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Pachygenys adachii holotypeJH.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pachygenys_adachii_holotypeJH.jpg/960px-Pachygenys_adachii_holotypeJH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Pachygenys_adachii_holotypeJH.jpg
+  artist: Palaeotaku
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2025-09-30'
+  caption: Pachygenys
+  width: 2626
+  height: 2356
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f/vector.svg
+  png: https://images.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f/raster/512x139.png
+  page: https://www.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f
+  attribution: Gustav Mützel
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Lacerta agilis
+  matched: Lacertoidea
+  genus_level: false
+sources:
+- kind: original
+  text: K. Gao and Z. Cheng. 1999. A new lizard from the Lower Cretaceous of Shandong, China. Journal of Vertebrate
+    Paleontology 19:456-465
+- kind: literature
+  text: 'Keqin, Gao; Zhengwu, Cheng 1999. A new lizard from the Lower Cretaceous of Shandong, China. Journal of
+    Vertebrate Paleontology 19(3): 456–465. doi:10.1080/02724634.1999.10011158'
+- kind: literature
+  text: Ikeda, Tadahiro; Oti, Hidetoshi 2014. A new fossil lizard from the Lower Cretaceous Sasayama Group of Hyogo
+    prefecture, western Honshu, Japan. Journal of Vertebrate Paleontology 35. doi:10.1080/02724634.2014.885032
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pachygenys (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pachygenys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pachygenys”. English Wikipedia, revision 1315508084.
+  url: https://en.wikipedia.org/w/index.php?title=Pachygenys&oldid=1315508084
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

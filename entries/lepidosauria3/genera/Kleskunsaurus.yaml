@@ -1,0 +1,72 @@
+name: Kleskunsaurus
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: The database lists it under parent Scincomorpha; no harvested phylogeny places it more precisely
+  within this group.
+authority: Nydam et al. 2010
+type_species: Kleskunsaurus grandeprairiensis
+type_species_note: The only valid species.
+summary: Kleskunsaurus is an extinct genus from the Campanian of Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kleskunsaurus grandeprairiensis
+  authority: Nydam et al. 2010
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Wapiti
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: wapiti-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Nydam, M. W. Caldwell, and F. Fanti. 2010. Borioteiioidean lizard skulls from Kleskun Hil (Wapiti
+    Formation; upper Campanian), west-central Alberta, Canada. Journal of Vertebrate Paleontology 30(4):1090-1099
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kleskunsaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kleskunsaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kleskunsaurus”. English Wikipedia, revision 1270979197.
+  url: https://en.wikipedia.org/w/index.php?title=Kleskunsaurus&oldid=1270979197
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

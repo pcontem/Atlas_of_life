@@ -1,0 +1,94 @@
+name: Scincoideus
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: The database lists it under parent Scincoidea; no harvested phylogeny places it more precisely within
+  this group.
+authority: Folie et al. 2005
+type_species: ''
+type_species_note: ''
+summary: Scincoideus is an extinct genus from the Danian–Ypresian of Belgium, United States with 2 species in the
+  sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 51.1
+  early_interval: Danian
+  late_interval: Ypresian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Scincoideus grassator
+  authority: Smith and Gauthier 2013
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+- name: Scincoideus haininensis
+  authority: Folie et al. 2005
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: ''
+formations:
+- formation: Wasatch
+  group: ''
+  members: [Main Body]
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 2
+  ma: [51.1, 56.0]
+  id: wasatch-united-states
+- formation: Hainin
+  group: ''
+  members: []
+  country: Belgium
+  regions: [Hainaut]
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: hainin-belgium
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincoidea
+  genus_level: false
+sources:
+- kind: original
+  text: A. Folie, B. Sigé, and T. Smith. 2005. A new scincomorph lizard from the Palaeocene of Belgium and the origin
+    of Scincoidea in Europe. Naturwissenschaften 92:542-546
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Scincoideus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scincoideus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

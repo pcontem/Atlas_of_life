@@ -1,0 +1,75 @@
+name: Chromatogenys
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: The database lists it under parent Scincomorpha; no harvested phylogeny places it more precisely
+  within this group.
+authority: Makadi and Nydam 2015
+type_species: Chromatogenys tiliquoides
+type_species_note: The only valid species.
+summary: Chromatogenys is an extinct genus from the Santonian of Hungary.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 83.6
+  early_interval: Santonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Chromatogenys tiliquoides
+  authority: Makadi and Nydam 2015
+  first_ma: 85.7
+  last_ma: 83.6
+  interval: Santonian
+  reference: original description
+formations:
+- formation: Csehbánya
+  group: ''
+  members: []
+  country: Hungary
+  regions: [Veszprém]
+  interval: Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: csehbanya-hungary
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: L. Makadi and R. L. Nydam. 2015. A new durophagous scincomorphan lizard genus from the Late Cretaceous Iharkut
+    locality (Hungary, Bakony Mts). Palaeontologische Zeitschrift 89(4):925-941
+- kind: literature
+  text: 'Makádi, László; Nydam, Randall L. 2014. A new durophagous scincomorphan lizard genus from the Late Cretaceous
+    Iharkút locality (Hungary, Bakony Mts). Paläontologische Zeitschrift 89(4): 925–941. doi:10.1007/s12542-014-0253-1'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chromatogenys (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chromatogenys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Chromatogenys”. English Wikipedia, revision 1009946772.
+  url: https://en.wikipedia.org/w/index.php?title=Chromatogenys&oldid=1009946772
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

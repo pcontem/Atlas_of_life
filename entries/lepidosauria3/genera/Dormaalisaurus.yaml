@@ -1,0 +1,124 @@
+name: Dormaalisaurus
+rank: genus
+parent: lacertidae
+incertae_sedis: true
+placement_note: The database lists it under family Lacertidae; no harvested phylogeny places it more precisely within
+  this group.
+authority: Augé and Smith 2002
+type_species: ''
+type_species_note: ''
+summary: Dormaalisaurus is an extinct genus of Lacertidae from the Ypresian–Priabonian of Belgium, France, Spain
+  with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Dormaalisaurus girardoti
+  authority: Augé and Smith 2002
+  first_ma: 56
+  last_ma: 33.9
+  interval: Ypresian–Priabonian
+  reference: ''
+- name: Dormaalisaurus rossmanni
+  authority: Augé and Smith 2002
+  first_ma: 56
+  last_ma: 33.9
+  interval: Ypresian–Priabonian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Bourgogne-Franche-Comté, Nord-Pas-de-Calais-Picardie, Picardie]
+  interval: MP 10–Bartonian
+  occurrences: 5
+  ma: [37.71, 56.0]
+  id:
+  - unnamed-chery-chartreuve-france
+  - unnamed-gland-france
+  - unnamed-premontre-level-2-france
+- formation: Tienen
+  group: Landen
+  members: [Dormaal]
+  country: Belgium
+  regions: [Brabant]
+  interval: Ypresian
+  occurrences: 3
+  ma: [48.07, 56.0]
+  id: tienen-belgium
+- formation: Collegats
+  group: ''
+  members: [Sossís]
+  country: Spain
+  regions: [Catalonia]
+  interval: Priabonian
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: collegats-spain
+- formation: Vaugirard
+  group: ''
+  members: []
+  country: France
+  regions: [Île-de-France]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: vaugirard-france
+- formation: Lignites de Soissonais
+  group: ''
+  members: []
+  country: France
+  regions: [Marne]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: lignites-de-soissonais-france
+- formation: Calcaire de Saint-Ouen
+  group: ''
+  members: []
+  country: France
+  regions: [Picardie Region]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: calcaire-de-saint-ouen-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f/vector.svg
+  png: https://images.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f/raster/512x139.png
+  page: https://www.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f
+  attribution: Gustav Mützel
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Lacerta agilis
+  matched: Lacertidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. Augé and R. Smith. 2002. Nouveaux Lacertidae (Reptilia, Squamata) de l’Eocène inférieur européen. Belgian
+    Journal of Zoology 131(1):3-15
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dormaalisaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dormaalisaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,72 @@
+name: Deccansaurus
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: Possibly a stem cordyliform (Čerňanský et al. 2023, cited revision).
+authority: Yadav et al. 2023
+type_species: Deccansaurus palaeoindicus
+type_species_note: The only valid species.
+summary: Deccansaurus is an extinct genus from the Maastrichtian–Danian of India.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 61.66
+  early_interval: Maastrichtian
+  late_interval: Danian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Deccansaurus palaeoindicus
+  authority: Yadav et al. 2023
+  first_ma: 72.2
+  last_ma: 61.66
+  interval: Maastrichtian–Danian
+  reference: original description
+formations:
+- formation: Kalisindh
+  group: Malwa
+  members: []
+  country: India
+  regions: [Madhya Pradesh]
+  interval: Late Maastrichtian–Early Paleocene
+  occurrences: 1
+  ma: [61.66, 72.2]
+  id: kalisindh-india
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/fc768954-9065-4197-aa7c-28d91807327c/vector.svg
+  png: https://images.phylopic.org/images/fc768954-9065-4197-aa7c-28d91807327c/raster/512x369.png
+  page: https://www.phylopic.org/images/fc768954-9065-4197-aa7c-28d91807327c
+  attribution: Beth Reinke
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gerrhosaurus typicus
+  matched: Cordyliformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. Yadav, S. Bajpai, A. S. Maurya, and A. Cerňanský. 2023. The first potential cordyliform (Squamata, Scincoidea)
+    from India (uppermost Cretaceous – lowermost Paleocene): An African lizard clade brings possible implications
+    for Indo-Madagascar biogeographic links. Cretaceous Research 150:105606'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Deccansaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Deccansaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Deccansaurus”. English Wikipedia, revision 1314468421.
+  url: https://en.wikipedia.org/w/index.php?title=Deccansaurus&oldid=1314468421
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,18 +3,25 @@ name: Unnamed beds, Osztramos locality 7
 rank: formation
 group: ''
 country: Hungary
-regions: [Barany, Borsodabaujzemplen, Budapest, Fejer, Komaromesztergom, North Hungary]
+regions:
+- Barany
+- Borsodabaujzemplen
+- Budapest
+- Fejer
+- Heves
+- Komaromesztergom
+- North Hungary
 location:
   lat: 48.517
-  lng: 20.75
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lng: 20.751
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
   first_ma: 5.333
   last_ma: 1.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [fissure fill, terrestrial indet.]
 lithology: [breccia, not reported]
-pbdb_collections: ['35358', '35370', '136067', '231339', '231340', '231341']
+pbdb_collections: ['35358', '35370', '136066', '136067', '136068', '231339', '231340', '231341']
 includes: []
 summary: ''
 paleoenvironment: ''

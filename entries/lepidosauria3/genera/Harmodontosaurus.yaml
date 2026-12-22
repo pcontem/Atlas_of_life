@@ -1,0 +1,69 @@
+name: Harmodontosaurus
+rank: genus
+parent: teiioidea
+incertae_sedis: true
+placement_note: 'PBDB: Teiidae. The cited Teiidae revision counts the Eocene Lumbrerasaurus as the oldest member
+  of the living group, so this Cretaceous genus sits in the superfamily.'
+authority: Nydam 2002
+type_species: Harmodontosaurus emeryensis
+type_species_note: The only valid species.
+summary: Harmodontosaurus is an extinct genus of Teiidae from the Cenomanian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Harmodontosaurus emeryensis
+  authority: Nydam 2002
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Cedar Mountain
+  group: Dakota
+  members: [Mussentuchit]
+  country: United States
+  regions: [Utah]
+  interval: Early Cenomanian
+  occurrences: 3
+  ma: [93.9, 100.5]
+  id: cedar-mountain-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/97fd34d9-c361-4cb5-b282-254eed08de5f/vector.svg
+  png: https://images.phylopic.org/images/97fd34d9-c361-4cb5-b282-254eed08de5f/raster/512x187.png
+  page: https://www.phylopic.org/images/97fd34d9-c361-4cb5-b282-254eed08de5f
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aspidoscelis gularis
+  matched: Teiidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Nydam. 2002. Lizards of the Mussentuchit Local Fauna (Albian-Cenomanian boundary) and comments on
+    the evolution of the Cretaceous lizard fauna of North America. Journal of Vertebrate Paleontology 22(3):645-660
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Harmodontosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Harmodontosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

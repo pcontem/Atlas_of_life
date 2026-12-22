@@ -1,0 +1,85 @@
+name: Palaeoscincosaurus
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: The database lists it under family Contogeniidae; no harvested phylogeny places it more precisely
+  within this group.
+authority: Sullivan and Lucas 1996
+type_species: ''
+type_species_note: ''
+summary: Palaeoscincosaurus is an extinct genus of Contogeniidae from the Campanian–Danian of United States with
+  2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 63.4
+  early_interval: Campanian
+  late_interval: Danian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Palaeoscincosaurus middletoni
+  authority: Sullivan and Lucas 1996
+  first_ma: 66
+  last_ma: 63.4
+  interval: Danian
+  reference: ''
+- name: Palaeoscincosaurus pharkidodon
+  authority: Nydam and Fitzpatrick 2009
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: ''
+formations:
+- formation: Kaiparowits
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Late Campanian
+  occurrences: 3
+  ma: [72.2, 83.6]
+  id: kaiparowits-united-states
+- formation: Denver
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Puercan
+  occurrences: 2
+  ma: [63.4, 66.0]
+  id: denver-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. M. Sullivan and S. G. Lucas. 1996. Palaeoscincosaurus middletoni, new genus and species (Squamata: ?Scincidae)
+    from the early Paleocene (Puercan) Denver Formation, Colorado. Journal of Vertebrate Paleontology 16(4):666-672'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeoscincosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeoscincosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

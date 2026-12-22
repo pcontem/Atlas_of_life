@@ -1419,3 +1419,18 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   are Anolidae and Leiocephalidae.
 - Added to a published volume (Lepidosauria I): thirteen polyglyphanodontians that PBDB files in Mongolochamopinae, Macrocephalosauroidea,
   Piramicephalosauridae and Cherminsauridae or that only Wikipedia lists, Paleochelco and Breugnathair (Squamata *incertae sedis*) and the mosasaur Thoraxion (Mosasaurini).
+
+## 2026-12-22 — Lepidosauria III volume (Scincoidea, Lacertoidea)
+
+- New volume `lepidosauria3` with two top clades, Scincoidea and Lacertoidea, attached to the volume clade Squamata of Lepidosauria I. With
+  Lepidosauria II it holds every living lizard family except those of Anguimorpha.
+- Scincoidea > Scincidae and Cordylomorpha (Xantusiidae + Cordyloidea), after the molecular phylogenies of the cited Scincomorpha and Cordylomorpha
+  revisions, against PBDB (Scincoidea and Scincomorpha side by side). Scincidae in the seven subfamilies of the cited revisions, with their genus lists;
+  PBDB keeps the wide Lygosominae.
+- Lacertoidea > Teiioidea and Lacertibaenia (Lacertidae, Eolacertidae, Amphisbaenia), against PBDB, which hangs Amphisbaenia from Squamata.
+- Amphisbaenia: Rhineuridae, Bipedidae, Blanidae, Trogonophidae and Amphisbaenidae side by side, because the cited phylogenies disagree on their order;
+  Chthonophis, Oligodontosaurus, Cadea, Crythiosaurus and the polyodontobaenids sit directly in it.
+- Literature over PBDB: Konkasaurus in Gerrhosauridae; the Cretaceous "teiids" (Ptilotodon, Gerontoseps, Harmodontosaurus, Conicodontosaurus,
+  Sphenosiagon, Meyasaurus) in Teiioidea *incertae sedis*; Slavoia, Hodzhakulia and Pachygenys in Squamata *incertae sedis*, since the studies place them
+  either with the scincoids or with the lacertoids.
+- Added to a published volume: Glyptogenys (Polyglyphanodontia, Lepidosauria I), which PBDB files in Teiidae.

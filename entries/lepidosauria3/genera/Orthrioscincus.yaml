@@ -1,0 +1,69 @@
+name: Orthrioscincus
+rank: genus
+parent: scincidae
+incertae_sedis: true
+placement_note: The database lists it under family Scincidae; no harvested phylogeny places it more precisely within
+  this group.
+authority: Gao and Fox 1996
+type_species: Orthrioscincus mixtus
+type_species_note: The only valid species.
+summary: Orthrioscincus is an extinct genus of Scincidae from the Campanian of Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Orthrioscincus mixtus
+  authority: Gao and Fox 1996
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Dinosaur Park
+  group: Belly River
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Judithian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: dinosaur-park-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'K. -Q. Gao and R. C. Fox. 1996. Taxonomy and evolution of Late Cretaceous lizards (Reptilia: Squamata)
+    from western Canada. Bulletin of the Carnegie Museum of natural History 33:1-107'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Orthrioscincus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Orthrioscincus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

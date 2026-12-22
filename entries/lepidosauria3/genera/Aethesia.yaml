@@ -1,0 +1,72 @@
+name: Aethesia
+rank: genus
+parent: scincidae
+incertae_sedis: true
+placement_note: The database lists it under family Scincidae; no harvested phylogeny places it more precisely within
+  this group.
+authority: Hutchinson and Scanlon 2009
+type_species: Aethesia frangens
+type_species_note: The only valid species.
+summary: Aethesia is an extinct genus of Scincidae from the Zanclean–Late Pleistocene of Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 0.0117
+  early_interval: Zanclean
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aethesia frangens
+  authority: Hutchinson and Scanlon 2009
+  first_ma: 5.333
+  last_ma: 0.0117
+  interval: Zanclean–Late Pleistocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Early Pliocene–Pleistocene
+  occurrences: 1
+  ma: [0.0117, 5.333]
+  id: unnamed-big-sink-wellington-caves-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. N. Hutchinson and J. D. Scanlon. 2009. New and unusual plio-pleistocene lizard (Reptilia: Scincidae)
+    from Wellington Caves, New South Wales, Australia. Journal of Herpetology 43(1):139-147'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aethesia (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aethesia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tiliqua frangens”. English Wikipedia, revision 1388225893.
+  url: https://en.wikipedia.org/w/index.php?title=Tiliqua_frangens&oldid=1388225893
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

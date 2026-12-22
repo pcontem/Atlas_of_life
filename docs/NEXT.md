@@ -5,6 +5,23 @@
 
 
 
+# Lepidosauria III — skinks, girdled lizards, wall lizards, tegus and worm lizards (2026-12-22)
+
+Done: genus list from the census of Lepidosauria, atlas.yml run 22 (448 names) and run 25 (genera only the second census showed), 35 clade entries from the
+cited Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-22_lepidosauria3.json), 440 genus drafts from the data alone, placed by the genus
+lists of the cited revisions, else by PBDB family (docs/TREE_REVIEW.md). Built on top of Lepidosauria II, which must be merged first.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending). Images were chosen automatically and looked at once on a contact sheet
+  (maps, drawings, coats of arms, restaurant dishes and other pictures of namesakes taken out): check them in the triage page.
+- The skink subfamilies, Teiinae, Tupinambinae and the lacertid tribes are marked DEF: the harvested sources give their content but no
+  defining features. Hedges 2014 (skinks) and Arnold et al. 2007 (lacertids) are cited but were not read: use them for the diagnoses.
+- Left out for lack of defining features or of a source: the subfamilies of Gymnophthalmidae, Cordylidae, Gerrhosauridae and Xantusiidae, Contogeniidae,
+  Eoxantidae, Slavoiidae, Oligodontosauridae, Polyodontobaenidae and Crythiosauridae.
+- Placement to check: living skinks without a subfamily in the harvested sources (Neopalaia, Protoblepharus, Suppressascincus), fossils that PBDB files directly
+  in Scincidae, Lacertidae or Scincoidea.
+- Validity (M1): the shovel-snouted rhineurids revised by Hembree (2007), who sinks many names; Cernaycerta.
+
 # Lepidosauria II — geckos, blind skinks, iguanas, agamas and chameleons (2026-12-22)
 
 Done: genus list from the census of Lepidosauria, atlas.yml run 21 (394 names; Wikipedia categories of `sources.yaml`) and run 23 (genera only

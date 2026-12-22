@@ -1,0 +1,69 @@
+name: Palaeoxanta
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: The database lists it under family Eoxantidae; no harvested phylogeny places it more precisely within
+  this group.
+authority: Alifanov 2019
+type_species: Palaeoxanta conicodentata
+type_species_note: The only valid species.
+summary: Palaeoxanta is an extinct genus of Eoxantidae from the Aptian–Albian of Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 119.57
+  last_ma: 110.1
+  early_interval: Aptian
+  late_interval: Albian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Palaeoxanta conicodentata
+  authority: Alifanov 2019
+  first_ma: 119.57
+  last_ma: 110.1
+  interval: Aptian–Albian
+  reference: original description
+formations:
+- formation: Dzunbain
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Övörkhangai]
+  interval: Late Aptian–Early Albian
+  occurrences: 1
+  ma: [110.1, 119.57]
+  id: dzunbain-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: V. R. Alifanov. 2019. Lizards of the Families Eoxantidae, Ardeosauridae, Globauridae, and Paramacellodidae
+    (Scincomorpha) from the Aptian–Albian of Mongolia. Paleontological Journal 53(1):74-88
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeoxanta (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeoxanta
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
