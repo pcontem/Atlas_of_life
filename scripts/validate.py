@@ -9,7 +9,8 @@ ERROR  = breaks the atlas; fix before committing.
 STRICT = allowed while an entry is a draft; must be fixed before the volume is "consolidated".
 """
 import json, pathlib, re, sys, collections
-import yaml
+
+from entries_io import load
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -341,7 +342,7 @@ def check_tree_clades(backbone):
     """Clade entries for groups of the tree backbone (entries/tree/clades/<id>.yaml). The tree structure stays
     in data/tree/backbone.json: the entry's id must be a clade node there and its parent that node's parent."""
     for p in sorted((ROOT / "entries/tree/clades").glob("*.yaml")):
-        e = yaml.safe_load(p.read_text()) or {}
+        e = load(p) or {}
         w = f"clade {e.get('id')}"
         node = backbone.get(e.get("id"))
         if p.stem != e.get("id"):
@@ -367,18 +368,41 @@ def check_tree_clades(backbone):
         check_curation(w, e.get("curation"))
 
 
-def check_volume(vdir, backbone, all_names):
-    v = yaml.safe_load((vdir / "_volume.yaml").read_text())
-    clades = {p: yaml.safe_load(p.read_text()) for p in sorted((vdir / "clades").glob("*.yaml"))}
-    genera = {p: yaml.safe_load(p.read_text()) for p in sorted((vdir / "genera").glob("*.yaml"))}
-    excluded = yaml.safe_load((vdir / "excluded.yaml").read_text()) or []
+def check_backbone(backbone):
+    """L1, T1, T2: the names, notes and parents of the tree backbone (once per run, not once per volume)."""
+    # English names everywhere in the tree backbone (names and notes)
+    pt = re.compile(r"[ãõç]|ção\b|\b(da|das|do|dos|com|linhagem|animais|répteis|basais|afins|posição|incerta|planilha|parentes|não)\b", re.I)
+    for node in backbone.values():
+        for text in (node[1], node[4] if len(node) > 4 else ""):
+            if text and pt.search(text):
+                strict("L1", f"tree node {node[0]}", f"text is not in English: '{text}'")
+    # T1: the tree holds only real taxa — no informal groupings ("Basal X", "Uncertain position") and no
+    # nodes that pool several families ("X and Y", "X and relatives"); their members sit in the real clade
+    grouping = re.compile(r"\b(basal|uncertain|unidentified|various|other|relatives)\b| and ", re.I)
+    for node in backbone.values():
+        if node[5] == "c" and (node[4].startswith(("Informal grouping", "Provisional grouping"))
+                               or grouping.search(re.sub(r"\s*\(.*?\)", "", node[1]))):
+            err("T1", f"tree node {node[0]}", f"'{node[1]}' is a grouping, not a taxon: place its members in the real clade")
+    # T2: every backbone node's parent exists (in the backbone, or as a clade entry that replaced a node)
+    known = set(backbone) | {f.stem for f in (ROOT / "entries").glob("*/clades/*.yaml")}
+    for node in backbone.values():
+        if node[2] and node[2] not in known:
+            err("T2", f"tree node {node[0]}", f"parent '{node[2]}' is not a node of the tree (renamed or removed?)")
+
+
+def check_volume(vdir, backbone, all_names, clade_vols):
+    """`clade_vols`: clade id -> the volumes that hold it (collected once in main; a volume may attach to another's clade)."""
+    v = load(vdir / "_volume.yaml")
+    clades = {p: load(p) for p in sorted((vdir / "clades").glob("*.yaml"))}
+    genera = {p: load(p) for p in sorted((vdir / "genera").glob("*.yaml"))}
+    excluded = load(vdir / "excluded.yaml") or []
     clade_ids = {c["id"] for c in clades.values()}
     roots = v["root"] if isinstance(v["root"], list) else [v["root"]]  # several top clades when no single clade unites them
     for r in roots:
         if r not in clade_ids:
             err("V1", vdir.name, f"root '{r}' has no clade file")
-    other_roots = {yaml.safe_load(q.read_text())["id"] for q in vdir.parent.glob("*/clades/*.yaml") if q.parts[-3] not in ("tree", vdir.name)}
-    if v["attach_to"] not in backbone and v["attach_to"] not in other_roots:  # a volume may attach to a clade of another volume
+    in_other_volume = clade_vols.get(v["attach_to"], set()) - {vdir.name}
+    if v["attach_to"] not in backbone and not in_other_volume:  # a volume may attach to a clade of another volume
         err("V1", vdir.name, f"attach_to '{v['attach_to']}' is not in data/tree/backbone.json")
     ex_names = set()
     for x in excluded:
@@ -438,31 +462,13 @@ def check_volume(vdir, backbone, all_names):
                     if c["id"] not in _anc(gpar[g]):
                         strict("T2", f"clade {c['id']}", f"type genus {g} sits in '{gpar[g]}', outside the family-group clade it names")
                 break
-    # English names everywhere in the tree backbone (names and notes)
-    pt = re.compile(r"[ãõç]|ção\b|\b(da|das|do|dos|com|linhagem|animais|répteis|basais|afins|posição|incerta|planilha|parentes|não)\b", re.I)
-    for node in backbone.values():
-        for text in (node[1], node[4] if len(node) > 4 else ""):
-            if text and pt.search(text):
-                strict("L1", f"tree node {node[0]}", f"text is not in English: '{text}'")
-    # T1: the tree holds only real taxa — no informal groupings ("Basal X", "Uncertain position") and no
-    # nodes that pool several families ("X and Y", "X and relatives"); their members sit in the real clade
-    grouping = re.compile(r"\b(basal|uncertain|unidentified|various|other|relatives)\b| and ", re.I)
-    for node in backbone.values():
-        if node[5] == "c" and (node[4].startswith(("Informal grouping", "Provisional grouping"))
-                               or grouping.search(re.sub(r"\s*\(.*?\)", "", node[1]))):
-            err("T1", f"tree node {node[0]}", f"'{node[1]}' is a grouping, not a taxon: place its members in the real clade")
-    # T2: every backbone node's parent exists (in the backbone, or as a clade entry that replaced a node)
-    known = set(backbone) | {f.stem for f in (ROOT / "entries").glob("*/clades/*.yaml")}
-    for node in backbone.values():
-        if node[2] and node[2] not in known:
-            err("T2", f"tree node {node[0]}", f"parent '{node[2]}' is not a node of the tree (renamed or removed?)")
     return clades, genera
 
 
 def check_formations(genus_forms):
     """F rules: formation entries (entries/formations) and the links from genus entries to them."""
     fdir = ROOT / "entries/formations"
-    forms = {p: yaml.safe_load(p.read_text()) for p in sorted(fdir.glob("*.yaml"))} if fdir.is_dir() else {}
+    forms = {p: load(p) for p in sorted(fdir.glob("*.yaml"))} if fdir.is_dir() else {}
     ids = {e.get("id") for e in forms.values()}
     pts_file = ROOT / "data/raw/paleomaps/formation_points.json"
     pts = json.loads(pts_file.read_text())["points"] if pts_file.exists() else {}
@@ -511,7 +517,7 @@ def check_home():
     p = ROOT / "entries/home.yaml"
     if not p.exists():
         return
-    h = yaml.safe_load(p.read_text())
+    h = load(p)
     if not h.get("title") or not h.get("intro"):
         err("H1", "home", "needs title and intro")
     check_sources("home", h.get("sources"), need_original=False)
@@ -537,7 +543,7 @@ def check_pages():
     known = {n[0] for n in json.loads((ROOT / "data/tree/backbone.json").read_text())}
     known |= {p.stem for p in (ROOT / "entries").glob("*/clades/*.yaml")} | {p.stem for p in (ROOT / "entries").glob("*/genera/*.yaml")}
     for p in sorted((ROOT / "entries/pages").glob("*.yaml")):
-        h = yaml.safe_load(p.read_text())
+        h = load(p)
         w = f"page {p.stem}"
         if h.get("node") != p.stem:
             err("H1", w, "node must equal the file name")
@@ -572,8 +578,13 @@ def main():
     vols = sorted(p.parent for p in (ROOT / "entries").glob("*/_volume.yaml"))
     genus_forms = []
     check_tree_clades(backbone)
+    check_backbone(backbone)
+    clade_vols = collections.defaultdict(set)
+    for p in (ROOT / "entries").glob("*/clades/*.yaml"):
+        if p.parts[-3] != "tree":
+            clade_vols[load(p)["id"]].add(p.parts[-3])
     for vd in vols:
-        _, genera = check_volume(vd, backbone, all_names)
+        _, genera = check_volume(vd, backbone, all_names, clade_vols)
         genus_forms += [(g["name"], g.get("formations") or []) for g in genera.values()]
     check_formations(genus_forms)
     check_home()

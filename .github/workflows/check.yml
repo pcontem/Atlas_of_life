@@ -1,22 +1,56 @@
 name: check
-# Runs on every push and pull request: entries must be formatted, valid,
-# and site/data.json must match what build.py produces from them.
-on: [push, pull_request]
+# Runs on every push and pull request: entries must be formatted and valid, and the generated files must match
+# what build.py produces from them.
+# Its time must not grow with the whole atlas (owner, 2026-12-22): .cache/ (scripts/entries_io.py) is kept between
+# runs, so only the entries that changed are parsed and formatted again. Every rule still looks at every entry. The
+# cache is keyed by the content of each file: a missing or old one only makes the run slower.
+# "Run workflow" by hand checks everything without the cache.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+# a new push to a branch replaces the check of the previous one; on main every commit is checked
+concurrency:
+  group: check-${{ github.event_name }}-${{ github.ref == 'refs/heads/main' && github.sha || github.ref }}
+  cancel-in-progress: true
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ATLAS_NO_CACHE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+      GENERATED: site/data.json site/life.json site/g site/paleo data/triage/*.json docs/REGISTRY.md docs/QUEUE.md docs/QUEUE_GENERA.md data/registry.json
+    defaults:
+      run: { shell: bash }  # with pipefail
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install pyyaml
-      - run: python3 tests/test_census.py
-      - run: python3 tests/test_living.py
-      - run: python3 tests/test_gbif.py
-      - run: python3 tests/test_atlas.py
-      - run: python3 tests/test_coverage.py
-      - run: python3 tests/test_fame.py
-      - run: python3 scripts/fmt.py --check
-      - run: python3 scripts/validate.py
-      - run: python3 scripts/build.py && git diff --exit-code site/data.json site/life.json site/g site/paleo data/triage/*.json docs/REGISTRY.md docs/QUEUE.md docs/QUEUE_GENERA.md data/registry.json
-      - run: python3 scripts/validate.py --strict || echo "::notice::consolidation not finished (see docs/CONSOLIDATION.md)"
+      - name: Offline tests of the scripts
+        run: for t in tests/test_*.py; do echo "== $t"; python3 "$t" || exit 1; done
+      - id: tree
+        run: echo "entries=$(git rev-parse HEAD:entries)" >> "$GITHUB_OUTPUT"
+      - id: cache
+        if: github.event_name != 'workflow_dispatch'
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: entries-${{ steps.tree.outputs.entries }}
+          restore-keys: entries-
+      - name: Entries are in the canonical layout (scripts/fmt.py)
+        run: python3 scripts/fmt.py --check
+      - name: Entries follow the rules (scripts/validate.py)
+        run: python3 scripts/validate.py | tee /tmp/validate.txt; tail -1 /tmp/validate.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Generated files are up to date (scripts/build.py)
+        run: |
+          python3 scripts/build.py
+          git add --intent-to-add -- $GENERATED   # so that a new file nobody committed counts as a difference
+          git diff --stat --exit-code -- $GENERATED || { echo "::error::generated files are out of date: run scripts/build.py and commit the files listed above"; exit 1; }
+      - name: Keep the parsed entries for the next run
+        if: always() && steps.cache.outcome == 'success' && steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .cache
+          key: entries-${{ steps.tree.outputs.entries }}

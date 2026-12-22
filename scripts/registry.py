@@ -30,17 +30,16 @@ import collections, json, pathlib, re
 
 import yaml
 
+import entries_io
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 BATCH = 30          # genera per rewrite batch (one conversation = one branch/PR)
 NG = ("Not given", "Not read")
 FORM_FLAGS = set("IF")
 
 
-LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
-
-
 def load(p):
-    return yaml.load(p.read_text(), Loader=LOADER) or {}
+    return entries_io.load(p) or {}
 
 
 def level(e):
@@ -125,13 +124,13 @@ def main(quiet=False):
                            parent=e.get("parent"), status=cur.get("status", "draft"), origin=cur.get("origin", ""),
                            notes=len(cur.get("notes") or [])))
     for f in sorted((ROOT / "entries").glob("*/excluded.yaml")):
-        for x in yaml.safe_load(f.read_text()) or []:
+        for x in entries_io.load(f) or []:
             excluded.add(x["name"])
     entry_names = {g["name"] for g in genera}
     clade_vol = {c["id"]: c["volume"] for c in clades}
     clade_name = {c["id"]: c["name"] for c in clades}
 
-    nw = yaml.load((ROOT / "data/census/not_written.yaml").read_text(), Loader=LOADER) or [] \
+    nw = yaml.load((ROOT / "data/census/not_written.yaml").read_text(), Loader=entries_io.LOADER) or [] \
         if (ROOT / "data/census/not_written.yaml").exists() else []
     not_written = [dict(name=x["name"], volume=x.get("volume", ""), reason=x.get("reason", ""), note=x.get("note", ""))
                    for x in nw]

@@ -1034,3 +1034,15 @@ Search, Show and coming back to the tree from another entry closed every other g
 opened. Now opening a clade only adds to the tree, in every layout: what is open stays open, and a clade outside the group drawn
 widens the view to the least inclusive group that holds both. Coming back with the same selection finds the tree as it was left.
 Only closing a group by hand, Prune and Collapse all make it smaller; after Collapse all the next clade opened is the root again.
+
+## 2026-12-22 — The check scales with the change, not with the atlas (owner)
+With 25,500 entry files `check.yml` took 11 to 21 minutes. Nearly all of it was reading YAML: the slow Python parser, the
+whole atlas read again by each step, `validate.py` run twice, and, inside it, the clades of every volume read again for each
+volume (a cost that grew with the square of the number of volumes). Now:
+- `scripts/entries_io.py` reads entries with the C parser (same result on every file of the atlas) and keeps them parsed
+  in `.cache/`, under the hash of each file's text; `fmt.py` keeps the same way which texts are already canonical.
+  `check.yml` carries `.cache/` from run to run. No rule was dropped: each one still looks at every entry.
+- `validate.py` runs once (its last line already counts the consolidation issues) and reads the backbone and the other
+  volumes' clades once.
+- A new push to a branch cancels the check of the previous push. New generated files that were not committed (for example
+  `site/g/<Genus>.json`) now fail the check; before, only changed files did.
