@@ -9,8 +9,10 @@ regions:
 - Argolida
 - Askion
 - Attica
+- Attiki
 - Chalkidiki
 - Chalkidona
+- Chios
 - Corinthus
 - Crete
 - Crete Island
@@ -49,13 +51,13 @@ regions:
 location:
   lat: 35.399
   lng: 24.262
-  basis: median of 17 PBDB collections that yielded the atlas genera
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
   first_ma: 2.58
   last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [cave, terrestrial indet.]
-lithology: [not reported, claystone, sandstone]
+environment: [cave, terrestrial indet., fissure fill]
+lithology: [not reported, sandstone, claystone]
 pbdb_collections:
 - '92902'
 - '192948'
@@ -73,6 +75,8 @@ pbdb_collections:
 - '202421'
 - '204036'
 - '204294'
+- '204302'
+- '204303'
 - '204325'
 includes: []
 summary: ''

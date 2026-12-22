@@ -1,0 +1,152 @@
+name: Dasymys
+rank: genus
+parent: arvicanthini
+incertae_sedis: false
+placement_note: Tribe Arvicanthini in the cited Murinae and tribe revisions.
+authority: Peters 1875
+type_species: Dasymys bentleyae
+type_species_note: The only valid species.
+summary: Dasymys is a living genus of Muridae known from the species Dasymys bentleyae.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 0
+  early_interval: Zanclean
+  late_interval: Holocene
+  pbdb_occurrences: 16
+  note: ''
+species:
+- name: Dasymys bentleyae
+  authority: Thomas 1892
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Zambia
+  regions: []
+  interval: Middle Pleistocene
+  occurrences: 3
+  ma: [0.129, 0.774]
+  id:
+  - unnamed-makwe-rock-shelter-zambia
+  - unnamed-twin-rivers-subunit-jk23-3-zambia
+- formation: Makapansgat
+  group: ''
+  members: ['12', '?']
+  country: South Africa
+  regions: []
+  interval: Pliocene
+  occurrences: 3
+  ma: [2.58, 5.333]
+  id: makapansgat-south-africa
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: South Africa
+  regions: []
+  interval: Pleistocene
+  occurrences: 2
+  ma: [0.0117, 2.58]
+  id: [unnamed-border-cave-south-africa, unnamed-wonderwerk-cave-south-africa]
+- formation: Olduvai
+  group: ''
+  members: []
+  country: Tanzania
+  regions: []
+  interval: Calabrian
+  occurrences: 2
+  ma: [0.774, 1.8]
+  id: olduvai-tanzania
+- formation: Kromdraai
+  group: ''
+  members: []
+  country: South Africa
+  regions: []
+  interval: Late Pliocene–Pleistocene
+  occurrences: 2
+  ma: [0.0117, 3.6]
+  id: kromdraai-south-africa
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Ivory Coast
+  regions: []
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-lamto-station-ivory-coast
+- formation: Swartkrans
+  group: Transvaal
+  members: ['11']
+  country: South Africa
+  regions: []
+  interval: Early Pleistocene
+  occurrences: 1
+  ma: [0.774, 2.58]
+  id: swartkrans-south-africa
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Kenya
+  regions: []
+  interval: Holocene
+  occurrences: 1
+  ma: [0.0, 0.0117]
+  id: unnamed-enkapune-ya-muto-rockshelter-kenya
+- formation: Unnamed unit
+  group: ''
+  members: [Unit Matupi II]
+  country: DR Congo
+  regions: []
+  interval: Pleistocene–Holocene
+  occurrences: 1
+  ma: [0.0, 2.58]
+  id: unnamed-matupi-cave-unit-matupi-i-dr-congo
+distribution:
+  summary: ''
+  countries: [CI, NG]
+  introduced: []
+  records: 642
+  gbif_key: 2438415
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-22: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dasymys (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dasymys
+- kind: database
+  text: Catalogue of Life, latest release — Dasymys Peters, 1875 and its accepted living species (downloaded 2026-12-22).
+  url: https://www.catalogueoflife.org/data/taxon/422W
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dasymys”. English Wikipedia, revision 1370417139.
+  url: https://en.wikipedia.org/w/index.php?title=Dasymys&oldid=1370417139
+- kind: database
+  text: GBIF.org — occurrence records of Dasymys per country (GBIF occurrence search, downloaded 2026-12-22).
+  url: https://www.gbif.org/species/2438415
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

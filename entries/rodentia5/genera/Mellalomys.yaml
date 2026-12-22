@@ -1,0 +1,79 @@
+name: Mellalomys
+rank: genus
+parent: muridae
+incertae_sedis: true
+placement_note: PBDB places the genus in Myocricetodontinae, an extinct subfamily it files under Muridae; other
+  sources file myocricetodontines with the gerbils or the cricetids, and the harvested sources give no defining
+  features.
+authority: Jaeger 1977
+type_species: Mellalomys rhassoulensis
+type_species_note: The only valid species.
+summary: Mellalomys is an extinct genus of Muridae from the Aquitanian–Messinian of Libya, Morocco, Pakistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Mellalomys rhassoulensis
+  authority: Benammi 1997
+  first_ma: 15.98
+  last_ma: 11.63
+  interval: Langhian–Serravallian
+  reference: original description
+formations:
+- formation: Lower Manchar
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [Sindh]
+  interval: Miocene
+  occurrences: 8
+  ma: [5.333, 23.04]
+  id: lower-manchar-pakistan
+- formation: Maradah
+  group: ''
+  members: [Qárat Jahannam]
+  country: Libya
+  regions: []
+  interval: Early Miocene–Middle Miocene
+  occurrences: 3
+  ma: [11.63, 23.04]
+  id: maradah-libya
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Middle Miocene
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: unnamed-jebel-rhassoul-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. van Dam. 1998. The Gliridae from the Upper Eocene of Sossís, Roc de Santa and Claverol (Lleida, Spain).
+    Geología y Paleontología del Eoceno de la Pobla de Segur (Lleida).
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mellalomys (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mellalomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

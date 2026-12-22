@@ -3,18 +3,25 @@ name: Unnamed beds, La Grive M
 rank: formation
 group: ''
 country: France
-regions: [Gers, Midi-Pyrenees, Midi-Pyrenees Region, Midi-Pyrénées, Rhône-Alpes]
+regions:
+- Ain
+- Gers
+- Languedoc-Roussillon Region
+- Midi-Pyrenees
+- Midi-Pyrenees Region
+- Midi-Pyrénées
+- Rhône-Alpes
 location:
   lat: 45.6
   lng: 5.232
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 12.75
-  last_ma: 11.1
+  last_ma: 7.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fissure fill]
+environment: [fissure fill, terrestrial indet.]
 lithology: [not reported]
-pbdb_collections: ['79360', '79361']
+pbdb_collections: ['75245', '79360', '79361']
 includes: []
 summary: ''
 paleoenvironment: ''
