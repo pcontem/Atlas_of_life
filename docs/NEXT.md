@@ -30,6 +30,32 @@ Open:
   node Ophidia), Iguania, Gekkota, Scincoidea, Lacertoidea with amphisbaenians, Anguimorpha. Seventeen fossil lizards collected here
   wait for them in not_written.yaml ("other volume").
 
+# Rodentia V — Muridae: Old World rats and mice, gerbils, spiny mice, crested rat (2026-12-22)
+
+Done: a census-only run (215 valid genera), atlas.yml run 13 (PBDB, GBIF and COL `Muridae`, Wikipedia categories of `sources.yaml`;
+it also released Desmodillus, Protatera and Lophiomys, parked by Rodentia IV) and run 16 (Chingawaemys, Montemys, Serengetimys,
+Baletemys, Hooijeromys and Saharamys, which only the cited revisions list), 12 clade entries from the cited Wikipedia revisions
+and PBDB (data/raw/tree/clade_sources_2026-12-22_rodentia5.json), 212 genus drafts from the data alone, placed by the tribe lists of
+the cited revisions, else by PBDB subfamily (docs/TREE_REVIEW.md). Six fossil genera that PBDB files under Muridae are spalacids and
+were written into Rodentia III (Debruijnia, Pliospalax, Vetusspalax, Ayakozomys, Eumysodon, Tachyoryctoides). Every rodent family of
+the census now has its volume.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending). Images were chosen automatically and looked at
+  once on a contact sheet (maps, drawings, a karyotype and pictures of other animals taken out): check them in the triage page.
+- Clades left out for lack of defining features in the harvested sources: Millardini (Cremnomys, Diomys, Madromys, Millardia,
+  Pithecheir, Pithecheirops sit in Murinae) and the gerbil tribes. The tribe diagnoses of Denys et al. 2017 and Lecompte et al. 2008
+  are cited but were not read: use them to rewrite the diagnoses of the murine tribes.
+- Placement to check: 14 fossil genera that PBDB lists directly in Muridae (Castillomys, Occitanomys, Paraethomys, Mikrotia…), most
+  of them probably murines; the myocricetodontines Boltimys, Dakkamys and Mellalomys, while Myocricetodon itself sits in Cricetidae
+  (Rodentia IV): decide on one place; Afrocricetodon; Karnimata and Progonomys; Tachyoryctoidinae in Spalacidae.
+- Validity (M1): Myotomys (now in Otomys according to the cited Murinae revision); Mastacomys and Pseudomys; Typomys (a genus in the cited
+  revision, a synonym of Hybomys in GBIF) was not collected.
+- Coryphomys, Malpaisomys, Milimonggamys and Spelaeomys are extinct in the cited revision but living in the Catalogue of Life:
+  written as extinct in the Holocene, dates pending.
+- Hansdebruijnia, Yunomys and Protatera rest on GBIF, Hooijeromys and Saharamys on a list in a cited revision: find the original papers.
+- Only in GBIF, not collected: Hattomys, Pseudoberylmys, Brachymelis (and Paramicrotoscoptes, an arvicoline relative).
+
 # Rodentia IV — Cricetidae: voles, lemmings, hamsters, New World rats and mice (2026-12-21)
 
 Done: a census-only run (324 valid genera) and atlas.yml runs 11–12 (PBDB, GBIF and COL `Cricetidae`, Wikipedia categories of

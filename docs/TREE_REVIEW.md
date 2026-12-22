@@ -1383,3 +1383,16 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Tylosaurinae and Mosasaurinae (Globidensini, Mosasaurini). Yaguarasaurus is a yaguarasaurine against PBDB (Plioplatecarpinae); Prognathodon is
   outside Globidensini against PBDB; PBDB's Plotosaurini is part of Mosasaurini.
 - Eifelosaurus (Rhynchosauria) and Elachistosuchus (Archosauromorpha *incertae sedis*) added to the volume `archosauromorpha`, against PBDB.
+
+## 2026-12-22 — Rodentia V volume (Muridae)
+
+- The outline subtree Muridae is replaced by the volume `rodentia5` (root Muridae, attached to the volume clade Eumuroida of
+  Rodentia III).
+- Structure from the cited revisions checked against PBDB: Muridae > Murinae (Phloeomyini, Rattini, Hydromyini, Apodemini,
+  Arvicanthini, Praomyini, Otomyini), Gerbillinae, Deomyinae and Lophiomyinae. Tribes with one genus (Hapalomyini, Malacomyini,
+  Murini, Vandeleurini) and Leimacomyinae are not entries (M6).
+- Literature over PBDB: Otomyini inside Murinae, not a subfamily; Lophiomys and Desmodillus in Muridae, not Cricetidae; Micromys in
+  Rattini and Chiropodomys in Hydromyini (American Society of Mammalogists, after Rowe et al. 2019, as reported by the cited revisions);
+  Karnimata in Praomyini *incertae sedis*.
+- Added to a published volume: the spalacids Debruijnia, Pliospalax and Vetusspalax (Spalacinae) and the tachyoryctoidines Ayakozomys,
+  Eumysodon and Tachyoryctoides (Spalacidae *incertae sedis*), which PBDB files under Muridae.

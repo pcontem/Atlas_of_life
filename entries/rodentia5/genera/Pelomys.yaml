@@ -1,0 +1,143 @@
+name: Pelomys
+rank: genus
+parent: arvicanthini
+incertae_sedis: false
+placement_note: Tribe Arvicanthini in the cited Murinae and tribe revisions.
+authority: Peters 1852
+type_species: Pelomys europeus
+type_species_note: The only valid species.
+summary: Pelomys is a living genus of Muridae known from the species Pelomys europeus.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 6.965
+  last_ma: 0
+  early_interval: Messinian
+  late_interval: Holocene
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Pelomys europeus
+  authority: de Bruijn et al. 1970
+  first_ma: 6.965
+  last_ma: 5.09
+  interval: Messinian–Zanclean
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Zambia
+  regions: []
+  interval: Early Pleistocene–Middle Pleistocene
+  occurrences: 5
+  ma: [0.129, 2.58]
+  id:
+  - unnamed-kabwe-micromammals-zambia
+  - unnamed-makwe-rock-shelter-zambia
+  - unnamed-twin-rivers-subunit-jk23-3-zambia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: South Africa
+  regions: []
+  interval: Pleistocene–Holocene
+  occurrences: 1
+  ma: [0.0, 2.58]
+  id: unnamed-border-cave-south-africa
+- formation: Shungura
+  group: Omo
+  members: [F]
+  country: Ethiopia
+  regions: []
+  interval: Gelasian
+  occurrences: 1
+  ma: [1.8, 2.58]
+  id: shungura-ethiopia
+- formation: Olduvai
+  group: ''
+  members: []
+  country: Tanzania
+  regions: []
+  interval: Calabrian
+  occurrences: 1
+  ma: [0.774, 1.8]
+  id: olduvai-tanzania
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: [Rhodes]
+  interval: MN 13
+  occurrences: 1
+  ma: [5.09, 6.965]
+  id: unnamed-maritsa-greece
+distribution:
+  summary: ''
+  countries: [CD]
+  introduced: []
+  records: 28
+  gbif_key: 2438684
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-22: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: iNaturalist photo 295240658
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/295240658/large.jpeg
+  page: https://www.inaturalist.org/photos/295240658
+  artist: Mahomed Desai
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: Pelomys
+  width: 1024
+  height: 768
+  review: unreviewed
+  local: img/gallery/Pelomys_001.webp
+- kind: photo
+  file: iNaturalist photo 295242610
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/295242610/large.jpg
+  page: https://www.inaturalist.org/photos/295242610
+  artist: Mahomed Desai
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: Pelomys
+  width: 957
+  height: 720
+  review: unreviewed
+  local: img/gallery/Pelomys_002.webp
+sources:
+- kind: literature
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pelomys (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pelomys
+- kind: database
+  text: Catalogue of Life, latest release — Pelomys Peters, 1852 and its accepted living species (downloaded 2026-12-22).
+  url: https://www.catalogueoflife.org/data/taxon/6KCZ
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pelomys”. English Wikipedia, revision 1248785169.
+  url: https://en.wikipedia.org/w/index.php?title=Pelomys&oldid=1248785169
+- kind: database
+  text: GBIF.org — occurrence records of Pelomys per country (GBIF occurrence search, downloaded 2026-12-22).
+  url: https://www.gbif.org/species/2438684
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
