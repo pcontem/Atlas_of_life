@@ -250,6 +250,8 @@ vernacular forms are simply corrected in the entries and **not** listed.
 Each genus has a **gallery**: any number of images per kind up to 15, or up to the number of its species when that is larger, so every species can have a picture (I1 E, owner 2026-11-28), never the same
 Commons file twice. Kinds: `photo` (photograph of a living animal — living genera only), `life` (life restoration), `fossil` (photo of the actual fossil, a
 cast or a mount, or a scientific figure of the specimen), `skeletal` (skeletal reconstruction).
+A drawing, engraving or labelled figure of bones is `fossil` (`skeletal` when it reconstructs the skeleton or skull), never
+`life`: `life` shows the animal with its body covering (owner, 2026-12-23; `img_kind` only guesses, check the picture).
 The site shows one tab per kind with thumbnails. Not accepted at all: museum models and
 sculptures, theme-park statues, stamps, posters, pre-1950 restorations, maps, faunal or size
 comparison charts, AI-generated images, and photos of other taxa.
