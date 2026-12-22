@@ -1056,3 +1056,8 @@ Mosasauria, or when no recent study in the harvested sources ties it to a living
 ## 2026-12-22 — How the living lizards are cut into volumes
 The owner asked for the next two volumes without choosing. Following the queue of Lepidosauria, they are Lepidosauria II = Gekkota, Dibamidae and
 Iguania, and Lepidosauria III = Scincoidea and Lacertoidea (with the amphisbaenians). Anguimorpha (about 110 genera) and the snakes (about 725) follow.
+
+## 2026-12-23 — Species lists of living genera join PBDB and the Catalogue of Life
+`draft_genera.py` took the species of a living genus from PBDB alone when PBDB listed any, so *Gekko* had one species instead of about a hundred.
+It now adds the accepted living species of the Catalogue of Life to the PBDB ones. Applied to Lepidosauria II and III; the older volumes with
+living genera (mammals, birds, turtles, crocodiles) still have the short lists.

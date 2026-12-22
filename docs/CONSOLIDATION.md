@@ -13,8 +13,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 | G11 | 23307 |
 | G12 | 11650 |
 | G4 | 192 |
-| G5 | 5558 |
-| G6 | 1548 |
+| G5 | 5586 |
+| G6 | 1555 |
 | G7 | 26 |
 | G8 | 2342 |
 | G9 | 991 |
@@ -52104,10 +52104,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Agama**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Agamia**
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Agamimus**
@@ -56571,10 +56572,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Aprasia**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Apriculus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
@@ -57931,10 +57933,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aristelliger**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aristonectes**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
@@ -62924,10 +62927,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Named in 2025 (Woodruff et al.); check against the original paper.
 - **genus Brookesia**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Broomia**
   - G10 no geological formation recorded yet (needs one for consolidation)
   - G11 holotype or material not yet described (pending)
@@ -64246,10 +64250,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Wikipedia revision text is partly not about the genus; verify.
 - **genus Calumma**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Caluromys**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
@@ -66489,10 +66494,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Age: PBDB gives Albian; the Wikipedia article calls the unit Early Cretaceous although the formation is often dated to the Cenomanian. Check.
 - **genus Chalarodon**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Chalawan**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -71326,10 +71332,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ctenosaura**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ctenosauriscus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Nature and completeness of the holotype to be checked against Butler et al. 2011.
@@ -71730,10 +71737,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Cyclura**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cyclurasia**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
@@ -72127,10 +72135,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cyrtodactylus**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cyrtonyx**
   - G5 type species not verified against a source
   - G8 no length: give one, or say in size.note why it is unknown
@@ -73794,10 +73803,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dibamus**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dibothrosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Second species D. xingsuensis (Wu 1986) is listed by PBDB; Wu and Chatterjee re-examined the holotype of D. xingsuensis - check its status.; Holotype number to be added from Simmons 1965.
@@ -74686,10 +74696,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dipsosaurus**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dipus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
@@ -79689,10 +79700,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eublepharis**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Euboictis**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
@@ -82733,10 +82745,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PBDB family Yuomyidae, in Ctenodactyloidea (cited Hystricomorpha revision); not used as a clade.
 - **genus Gekko**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gelastops**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
@@ -84068,10 +84081,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gonatodes**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gondtherium**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
@@ -86626,10 +86640,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hemidactylus**
+  - G5 type species not yet established (pending)
+  - G6 species 'Hemidactylus almakhwah' has no authority yet (pending)
+  - G6 species 'Hemidactylus awashensis' has no authority yet (pending)
+  - G6 species 'Hemidactylus mandebensis' has no authority yet (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hemiechinus**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
   - G11 holotype or material not yet described (pending)
@@ -86697,10 +86715,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Hemiphyllodactylus**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hemiprocne**
   - G5 type species not yet established (pending)
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -87961,10 +87980,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: not yet checked
 - **genus Holbrookia**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hollanda**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -88102,10 +88122,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Homonota**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Homopholis**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
@@ -113088,10 +113109,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pachydactylus**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pachydectes**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
@@ -120084,6 +120106,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Phymaturus**
   - G5 type species not yet established (pending)
+  - G6 species 'Phymaturus katenke' has no authority yet (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
@@ -121646,10 +121669,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Prionailurus Severtzov, 1858.; PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pletholax**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Plethorodon**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
@@ -129968,10 +129992,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Rhampholeon**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rhamphorhynchus**
   - G5 type species not verified against a source
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -132978,6 +133003,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Sceloporus**
   - G5 type species not yet established (pending)
+  - G6 species 'Sceloporus adleri' has no authority yet (pending)
+  - G6 species 'Sceloporus mendezdelacruzi' has no authority yet (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
@@ -137283,10 +137310,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stenocercus**
+  - G5 type species not yet established (pending)
+  - G6 species 'Stenocercus albolineatus' has no authority yet (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stenocranius**
   - G5 type species not yet established (pending)
   - G6 species 'Stenocranius gregalis' has no authority yet (pending)
@@ -141210,10 +141239,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Weems (2018) accepts three species, T. sericodon, T. antiquus and T. carolinensis; the validity and spelling of species are disputed.; PBDB lists seven species.
 - **genus Thecadactylus**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thecodontosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB lists T. hermannianus and T. minimus; the Wikipedia revision regards the genus as having one valid species. The Bristol fossils also come from several fissure-fill sites; check age and formations (PBDB gives unnamed units).
@@ -144153,10 +144183,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tympanocryptis**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tympanoctomys**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
@@ -144745,10 +144776,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Uranoscodon**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Uratelornis**
   - G8 no length: give one, or say in size.note why it is unknown
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -144904,10 +144936,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Uroplatus**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Uropsalis**
   - G8 no length: give one, or say in size.note why it is unknown
   - S2 no 'original' source (the publication that named the taxon)
@@ -144958,10 +144991,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Urostrophus**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Urotherium**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
@@ -145095,10 +145129,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Uta**
+  - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
+  - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Utaetus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
