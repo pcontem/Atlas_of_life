@@ -1368,3 +1368,18 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
 - To excluded.yaml: Myodes and Evotomys (Clethrionomys); Blanfordimys, Pedomys and Tyrrhenicola (subgenera of Microtus); Phaiomys
   (Neodon); Pearsonomys (Geoxus); Fiber (Ondatra); Hesperomys (Calomys); Bothriomys (Graomys); PBDB junior synonyms.
 - PBDB's fossil subfamilies are not used as clades (no defining features in the cited revisions); their genera sit directly in Cricetidae.
+
+## 2026-12-22 — Lepidosauria I volume (Rhynchocephalia, early squamates, Mosasauria)
+
+- The outline nodes Lepidosauria, Rhynchocephalia, Squamata and Mosasauridae become clades of the volume `lepidosauria1` (root
+  Lepidosauria, attached to the volume clade Lepidosauromorpha of Sauropsida). The outline subtree Ophidia now hangs from the volume
+  clade Squamata.
+- Rhynchocephalia after the genus list and cladograms (DeMar et al. 2022, Simões et al. 2022) of the cited revision: Sphenodontia >
+  Acrosphenodontia > Eusphenodontia > Neosphenodontia > Leptorhynchia (Pleurosauridae, Sapheosauridae) and Sphenodontidae
+  (Eilenodontinae, Sphenodontinae). PBDB hangs Sphenodontia from Lepidosauria and keeps a wide Sphenodontidae.
+- Squamata: Paramacellodidae, Polyglyphanodontia (Polyglyphanodontidae, Chamopsiidae) and Mosasauria hang directly from it, because the cited
+  studies disagree on their relatives. Eichstaettisaurus, Ardeosaurus and other early squamates sit there *incertae sedis*.
+- Mosasauria > Dolichosauridae and Mosasauroidea > Mosasauridae > Halisaurinae, Tethysaurinae, Yaguarasaurinae, Plioplatecarpinae,
+  Tylosaurinae and Mosasaurinae (Globidensini, Mosasaurini). Yaguarasaurus is a yaguarasaurine against PBDB (Plioplatecarpinae); Prognathodon is
+  outside Globidensini against PBDB; PBDB's Plotosaurini is part of Mosasaurini.
+- Eifelosaurus (Rhynchosauria) and Elachistosuchus (Archosauromorpha *incertae sedis*) added to the volume `archosauromorpha`, against PBDB.

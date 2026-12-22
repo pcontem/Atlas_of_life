@@ -1,0 +1,81 @@
+name: Tripennaculus
+rank: genus
+parent: chamopsiidae
+incertae_sedis: false
+placement_note: PBDB places the genus in Chamopsiidae.
+authority: Nydam and Voci 2007
+type_species: Tripennaculus eatoni
+type_species_note: The only valid species.
+summary: Tripennaculus is an extinct genus of Chamopsiidae from the Campanian–Maastrichtian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Tripennaculus eatoni
+  authority: Nydam and Voci 2007
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Frenchman
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - Saskatchewan
+  interval: Lancian
+  occurrences: 2
+  ma:
+  - 66.0
+  - 72.2
+- formation: Kaiparowits
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Utah
+  interval: Late Campanian
+  occurrences: 1
+  ma:
+  - 72.2
+  - 83.6
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Nydam and G. E. Voci. 2007. Teiid-like scincomorphan lizards from the Late Cretaceous (Campanian) of southern
+    Utah. Journal of Herpetology 41(2):211-219
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tripennaculus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tripennaculus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
+    holotype; material; biology; completeness.'
+  reviews: []

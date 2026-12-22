@@ -1,0 +1,70 @@
+name: Lamiasaura
+rank: genus
+parent: squamata
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Squamata.
+authority: Longrich et al. 2013
+type_species: Lamiasaura ferox
+type_species_note: The only valid species.
+summary: Lamiasaura is an extinct genus from the Maastrichtian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Lamiasaura ferox
+  authority: Longrich et al. 2013
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Wyoming
+  interval: Lancian
+  occurrences: 1
+  ma:
+  - 66.0
+  - 72.2
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: N. R. Longrich, B.-A. S. Bhullar, and J. A. Gauthier. 2013. Correction for Longrich et al, Mass extinction of lizards
+    and snakes at the Cretaceous–Paleogene boundary. Proceedings of the National Academy of Sciences 110(16):6608-6608
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lamiasaura (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lamiasaura
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
+    holotype; material; biology; completeness.'
+  reviews: []

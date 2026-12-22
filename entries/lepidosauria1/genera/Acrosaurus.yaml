@@ -1,0 +1,74 @@
+name: Acrosaurus
+rank: genus
+parent: pleurosauridae
+incertae_sedis: true
+placement_note: PBDB lists the genus in Pleurosauridae; the cited Pleurosaurus revision gives it, with a query, as a synonym
+  of Pleurosaurus.
+authority: Meyer 1854
+type_species: Acrosaurus frischmanni
+type_species_note: The only valid species.
+summary: Acrosaurus is an extinct genus of Pleurosauridae from the Tithonian of Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 149.2
+  last_ma: 145.06
+  early_interval: Tithonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Acrosaurus frischmanni
+  authority: Meyer 1854
+  first_ma: 149.2
+  last_ma: 145.06
+  interval: Tithonian
+  reference: original description
+formations:
+- formation: Altmühltal
+  group: Weißjura
+  members: []
+  country: Germany
+  regions:
+  - Bayern
+  interval: Early Tithonian
+  occurrences: 1
+  ma:
+  - 145.06
+  - 149.2
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7bab34de-31f0-47ad-869a-bc3cdd33d655/vector.svg
+  png: https://images.phylopic.org/images/7bab34de-31f0-47ad-869a-bc3cdd33d655/raster/512x286.png
+  page: https://www.phylopic.org/images/7bab34de-31f0-47ad-869a-bc3cdd33d655
+  attribution: JaimeLG
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Pleurosaurus goldfussi
+  matched: Pleurosauridae
+  genus_level: false
+sources:
+- kind: literature
+  text: M. Cocude-Michel. 1963. Les Rhynchocéphales et les Sauriens des Calcaires lithographiques (Jurassique supérieur) d’Europe
+    occidentale. Nouvelles Archives du Muséum d’Histoire Naturelle de Lyon 7:1-187
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Acrosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acrosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pleurosaurus”. English Wikipedia, revision 1386029789.
+  url: https://en.wikipedia.org/w/index.php?title=Pleurosaurus&oldid=1386029789
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
+    holotype; material; biology; completeness.'
+  reviews: []

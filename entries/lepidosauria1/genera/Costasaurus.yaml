@@ -1,0 +1,70 @@
+name: Costasaurus
+rank: genus
+parent: squamata
+incertae_sedis: true
+placement_note: PBDB places the genus in Lacertilia, a group of early lizards that genetic trees do not recover or that is
+  used in a wide sense.
+authority: Estes 1983
+type_species: Costasaurus rusconi
+type_species_note: The only valid species.
+summary: Costasaurus is an extinct genus from the Albian of Italy.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 110.1
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Costasaurus rusconi
+  authority: (Costa 1851)
+  first_ma: 113.2
+  last_ma: 110.1
+  interval: Albian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions:
+  - Campania
+  interval: Early Albian
+  occurrences: 1
+  ma:
+  - 110.1
+  - 113.2
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/83053aee-0f56-4cf3-bbfa-9207e6f13f46/vector.svg
+  png: https://images.phylopic.org/images/83053aee-0f56-4cf3-bbfa-9207e6f13f46/raster/512x327.png
+  page: https://www.phylopic.org/images/83053aee-0f56-4cf3-bbfa-9207e6f13f46
+  attribution: Ghedo and T. Michael Keesey
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ardeosaurus brevipes
+  matched: Lacertilia
+  genus_level: false
+sources:
+- kind: original
+  text: R. Estes. 1983. Sauria terrestria, Amphisbaenia. Handbuch der Paläoherpetologie 10A:1-249
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Costasaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Costasaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
+    holotype; material; biology; completeness.'
+  reviews: []

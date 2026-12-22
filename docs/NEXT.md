@@ -5,6 +5,31 @@
 
 
 
+# Lepidosauria I — tuatara relatives, early squamates, mosasaurs (2026-12-22)
+
+Done: a census-only run sized all of Lepidosauria (1,919 valid genera, 1,211 living; 1,907 in the full run), atlas.yml run 15 (PBDB
+`Rhynchocephalia,Sphenodontia,Squamata`, since PBDB hangs Sphenodontia beside Rhynchocephalia; Wikipedia categories of
+`sources.yaml`; only the genera of this volume collected) and run 17 (Garamaudo, Harranasaurus, Capelliniosuchus, Acrosaurus and
+Ischnosaurus, missed by the first list), 29 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-22_lepidosauria1.json), 224 genus drafts from the data alone, placed by the genus lists and
+cladograms of the cited revisions, else by PBDB (docs/TREE_REVIEW.md). Eifelosaurus and Elachistosuchus, which PBDB files under
+Rhynchocephalia, are archosauromorphs in the cited revisions and were written into that volume. Built on top of Rodentia V.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending). Images were chosen automatically and looked at
+  once on a contact sheet (maps, charts, an engraving and a museum model taken out): review the life restorations in the triage page.
+- Placement to check: about forty early squamates sit directly in Squamata (ardeosaurids, Eichstaettisaurus, Yabeinosaurus,
+  Huehuecuetzpalli…); Megachirella and Bharatagama in Lepidosauria; Cryptovaranoides (squamate or archosauromorph); Tetrapodophis
+  (snake or dolichosaurid); Colobops; Scharschengia (too old for its PBDB family).
+- Clades left out: Clevosauridae and Aigialosauridae (contents unstable), Russellosaurina, Opisthodontia, Gilmoreteiidae, Ardeosauridae
+  and Gekkonomorpha (no defining features in the harvested sources, or disputed).
+- Validity (M1): Acrosaurus (perhaps Pleurosaurus), Ischnosaurus, Glevosaurus (perhaps Clevosaurus), Kaikaifilusaurus and Priosphenodon, Leiodon,
+  Polygonodon and Compressidens (old mosasaur names), Hainosaurus (perhaps Tylosaurus), Capelliniosuchus.
+- Leiodon: the English Wikipedia article is about a pufferfish and was not used.
+- Next volumes of Lepidosauria, still to be sized one by one: snakes (their fossils and many living genera already stand in the outline
+  node Ophidia), Iguania, Gekkota, Scincoidea, Lacertoidea with amphisbaenians, Anguimorpha. Seventeen fossil lizards collected here
+  wait for them in not_written.yaml ("other volume").
+
 # Rodentia IV — Cricetidae: voles, lemmings, hamsters, New World rats and mice (2026-12-21)
 
 Done: a census-only run (324 valid genera) and atlas.yml runs 11–12 (PBDB, GBIF and COL `Cricetidae`, Wikipedia categories of
