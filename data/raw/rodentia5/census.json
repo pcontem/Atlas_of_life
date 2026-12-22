@@ -5,23 +5,75 @@
  ],
  "exclude": [],
  "pbdb_base": "Muridae",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "since": 2023,
  "wikipedia_config": {
+  "pbdb": "Muridae",
   "wikipedia": {
    "categories": [
     "Muridae",
-    "Murina"
+    "Murinae",
+    "Old World rats and mice",
+    "Rats",
+    "Mus (rodent)",
+    "Rattus",
+    "Apodemus",
+    "Gerbils",
+    "Gerbillinae",
+    "Gerbillus",
+    "Meriones (rodent)",
+    "Deomyinae",
+    "Acomys",
+    "Lophuromys",
+    "Otomys",
+    "Prehistoric murids",
+    "Fossil murids",
+    "Prehistoric Murinae"
    ],
-   "depth": 2
+   "depth": 2,
+   "probe": [
+    "Mus",
+    "Rattus",
+    "Apodemus",
+    "Hydromys",
+    "Pseudomys",
+    "Conilurus",
+    "Gerbillus",
+    "Meriones",
+    "Desmodillus",
+    "Acomys",
+    "Deomys",
+    "Lophuromys",
+    "Uranomys",
+    "Lophiomys",
+    "Leimacomys",
+    "Otomys",
+    "Progonomys",
+    "Antemus",
+    "Potwarmus",
+    "Canariomys",
+    "Mikrotia",
+    "Gracilimus",
+    "Hyorhinomys"
+   ]
   },
   "literature": [
-   "Muridae"
+   "murid",
+   "murine rodent",
+   "gerbil",
+   "gerbilline",
+   "deomyine",
+   "hydromyine",
+   "spiny mouse",
+   "shrew rat"
   ],
-  "source": "clades and families (automatic)"
+  "source": "data/census/sources.yaml"
  },
  "wikipedia_missing_categories": [
-  "Category:Murina"
+  "Category:Mus (rodent)",
+  "Category:Gerbils",
+  "Category:Fossil murids",
+  "Category:Prehistoric Murinae"
  ],
  "gbif_missing": [],
  "col_bases": [
@@ -48,6 +100,19 @@
    ],
    "extant": true,
    "conflicts": [],
+   "has_entry": false,
+   "family": "Muridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
+  "Abudhabia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
    "has_entry": false,
    "family": "Muridae",
    "order": "Rodentia",
@@ -372,17 +437,6 @@
    "order": "Rodentia",
    "wikipedia": "Bunomys"
   },
-  "Bustrania": {
-   "sources": [
-    "wikipedia"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Bustrania"
-  },
   "Canariomys": {
    "sources": [
     "wikipedia",
@@ -702,7 +756,8 @@
   "Desmodillus": {
    "sources": [
     "col",
-    "gbif"
+    "gbif",
+    "owner"
    ],
    "extant": true,
    "conflicts": [],
@@ -901,6 +956,18 @@
    "order": "Rodentia",
    "wikipedia": "Golunda"
   },
+  "Gracilimus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Muridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
   "Grammomys": {
    "sources": [
     "pbdb",
@@ -953,6 +1020,18 @@
    "family": "Muridae",
    "order": "Rodentia",
    "wikipedia": "Halmaheramys"
+  },
+  "Hansdebruijnia": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Muridae",
+   "order": "Rodentia",
+   "wikipedia": null
   },
   "Hapalomys": {
    "sources": [
@@ -1057,6 +1136,18 @@
    "family": "Muridae",
    "order": "Rodentia",
    "wikipedia": "Hyomys"
+  },
+  "Hyorhinomys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Muridae",
+   "order": "Rodentia",
+   "wikipedia": "Hyorhinomys"
   },
   "Kadarsanomys": {
    "sources": [
@@ -1664,17 +1755,6 @@
    "order": "Rodentia",
    "wikipedia": "Myotomys"
   },
-  "Mysops": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Muridae",
-   "order": "Rodentia",
-   "wikipedia": null
-  },
   "Nesokia": {
    "sources": [
     "pbdb",
@@ -2109,6 +2189,18 @@
    "order": "Rodentia",
    "wikipedia": "Progonomys"
   },
+  "Protatera": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Muridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
   "Protochromys": {
    "sources": [
     "col",
@@ -2250,17 +2342,6 @@
    "order": "Rodentia",
    "wikipedia": "Rhagapodemus"
   },
-  "Rhagomys": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Muridae",
-   "order": "Rodentia",
-   "wikipedia": null
-  },
   "Rhombomys": {
    "sources": [
     "col",
@@ -2277,17 +2358,6 @@
    "sources": [
     "col",
     "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Muridae",
-   "order": "Rodentia",
-   "wikipedia": null
-  },
-  "Saccostomus": {
-   "sources": [
-    "pbdb"
    ],
    "extant": true,
    "conflicts": [],
@@ -2374,17 +2444,6 @@
    "order": "Rodentia",
    "wikipedia": "Soricomys"
   },
-  "Spalax": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Muridae",
-   "order": "Rodentia",
-   "wikipedia": null
-  },
   "Spelaeomys": {
    "sources": [
     "wikipedia",
@@ -2402,17 +2461,6 @@
    "sources": [
     "col",
     "gbif"
-   ],
-   "extant": true,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Muridae",
-   "order": "Rodentia",
-   "wikipedia": null
-  },
-  "Steatomys": {
-   "sources": [
-    "pbdb"
    ],
    "extant": true,
    "conflicts": [],
@@ -2745,6 +2793,18 @@
    "order": "Rodentia",
    "wikipedia": null
   },
+  "Yunomys": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Muridae",
+   "order": "Rodentia",
+   "wikipedia": null
+  },
   "Zelotomys": {
    "sources": [
     "pbdb",
@@ -2774,221 +2834,11 @@
   }
  },
  "doubtful": {
-  "Abelmoschomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Baskin, 1986",
-   "gbif_key": 4828239
-  },
-  "Adelomyarion": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Hugueney, 1969",
-   "gbif_key": 4828264
-  },
-  "Anatolomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Schaub, 1934",
-   "gbif_key": 4828613
-  },
-  "Aralocricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Bendukidze, 1993",
-   "gbif_key": 4828577
-  },
-  "Aratomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Zazhigin, 1977",
-   "gbif_key": 4828427
-  },
-  "Argyromys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Schaub, 1958",
-   "gbif_key": 4828520
-  },
-  "Atavocricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Freudenthal, 1996",
-   "gbif_key": 4828646
-  },
-  "Atopomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Patton, 1965",
-   "gbif_key": 4575012
-  },
-  "Bagacricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Gomes Rodrigues, Marivaux & Vianey-Liaud, 2012",
-   "gbif_key": 8641210
-  },
-  "Bensonomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Gazin, 1942",
-   "gbif_key": 4828293
-  },
   "Brachymelis": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Muridae",
    "authority": "Miklouho-Maclay, 1884",
    "gbif_key": 4833019
-  },
-  "Byzantinia": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "de Bruijn, 1976",
-   "gbif_key": 4828347
-  },
-  "Chardinomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Jacobs & Chuan-Kuei, 1982",
-   "gbif_key": 4828421
-  },
-  "Cholomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Reig, 1980",
-   "gbif_key": 4828266
-  },
-  "Cimarronomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Hibbard, 1953",
-   "gbif_key": 4828458
-  },
-  "Collimys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Daxner-Hock, 1972",
-   "gbif_key": 4828575
-  },
-  "Copemys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Wood, 1936",
-   "gbif_key": 4828286
-  },
-  "Cordimus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Zijlstra, McFarlane, Van den Hoek Ostende & Lundberg, 2014",
-   "gbif_key": 8458718
-  },
-  "Cricetops": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Matthew & Granger, 1923",
-   "gbif_key": 4828472
-  },
-  "Dankomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Reig, 1978",
-   "gbif_key": 4828486
-  },
-  "Democricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Fahlbusch, 1964",
-   "gbif_key": 4828566
-  },
-  "Deperetomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Mein & Freudenthal, 1971",
-   "gbif_key": 4828579
-  },
-  "Dushimys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Zijlstra, 2012",
-   "gbif_key": 8636678
-  },
-  "Edirnella": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Unay-Bayraktar, 1989",
-   "gbif_key": 4828277
-  },
-  "Enginia": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "de Bruijn & von Königswald, 1994",
-   "gbif_key": 4828413
-  },
-  "Eoeumys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Martin, 1980",
-   "gbif_key": 4828496
-  },
-  "Eucricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Thaler, 1966",
-   "gbif_key": 4828284
-  },
-  "Eumyarion": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Thaler, 1966",
-   "gbif_key": 4828341
-  },
-  "Eumys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Leidy, 1856",
-   "gbif_key": 4828299
-  },
-  "Fahlbuschia": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Mein & Freudenthal, 1971",
-   "gbif_key": 4828483
-  },
-  "Galushamys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Jacobs, 1977",
-   "gbif_key": 4828521
-  },
-  "Geringia": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Martin, 1980",
-   "gbif_key": 4828354
-  },
-  "Goniodontomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Wilson, 1937",
-   "gbif_key": 4828443
-  },
-  "Gracilimus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Rowe, Achmadi & Esselstyn, 2016",
-   "gbif_key": 8901810
-  },
-  "Guildayomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Zakrzewski, 1984",
-   "gbif_key": 4828237
-  },
-  "Hansdebruijnia": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Storch & Dahlmann, 1995",
-   "gbif_key": 4829533
   },
   "Hattomys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
@@ -3002,192 +2852,6 @@
    "authority": "Smales, 2020",
    "gbif_key": 10852211
   },
-  "Heramys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Hofmeijer & de Bruijn, 1985",
-   "gbif_key": 4828232
-  },
-  "Heterocricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Schaub, 1925",
-   "gbif_key": 4828283
-  },
-  "Hibbardomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Zakrzewski, 1984",
-   "gbif_key": 4828348
-  },
-  "Hispanomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Mein & Freudenthal, 1971",
-   "gbif_key": 4828425
-  },
-  "Hyorhinomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "",
-   "gbif_key": 10819266
-  },
-  "Jacobsomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Czaplewski, 1987",
-   "gbif_key": 4828581
-  },
-  "Kanisamys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Wood, 1937",
-   "gbif_key": 4828398
-  },
-  "Kerosinia": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Unay-Bayraktar, 1989",
-   "gbif_key": 4828612
-  },
-  "Lartetomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Mein & Freudenthal, 1971",
-   "gbif_key": 4828543
-  },
-  "Leidymys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Wood, 1936",
-   "gbif_key": 4828542
-  },
-  "Lignitella": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Unay-Bayraktar, 1989",
-   "gbif_key": 4828580
-  },
-  "Loupomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Königswald & Martin, 1984",
-   "gbif_key": 4828583
-  },
-  "Megacricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Fahlbusch, 1964",
-   "gbif_key": 4828532
-  },
-  "Melissiodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Schaub, 1920",
-   "gbif_key": 4828526
-  },
-  "Meteamys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "de Bruijn, Unay, van den Hoek Ostende & Sarac, 1992",
-   "gbif_key": 4828660
-  },
-  "Microtocricetus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Fahlbusch & Mayr, 1975",
-   "gbif_key": 4828228
-  },
-  "Microtodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Miller, 1928",
-   "gbif_key": 4828260
-  },
-  "Mimomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Forstyth Mayor, 1902",
-   "gbif_key": 4828489
-  },
-  "Miotomodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Korth, 2011",
-   "gbif_key": 8526496
-  },
-  "Muhsinia": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "de Bruijn, Unay, van den Hoek Ostende & Sarac, 1992",
-   "gbif_key": 4828585
-  },
-  "Myocricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Lavocat, 1952",
-   "gbif_key": 4578222
-  },
-  "Nannocricetus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Schaub, 1934",
-   "gbif_key": 4828328
-  },
-  "Nannospalax": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Nordmann, 1840",
-   "gbif_key": 9173317
-  },
-  "Nebraskomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Hibbard, 1957",
-   "gbif_key": 4828231
-  },
-  "Neocometes": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Schaub & Zapfe, 1953",
-   "gbif_key": 4828471
-  },
-  "Neocricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Schaub, 1934",
-   "gbif_key": 4828363
-  },
-  "Ogmodontomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Hibbard, 1941",
-   "gbif_key": 4828406
-  },
-  "Paciculus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Cope, 1879",
-   "gbif_key": 4828240
-  },
-  "Pappocricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Tong, 1992",
-   "gbif_key": 4828524
-  },
-  "Paracricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Schaub, 1925",
-   "gbif_key": 4828265
-  },
-  "Paracricetops": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Maridet & Ni, 2013",
-   "gbif_key": 8474497
-  },
   "Paramelomystrongylus": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Muridae",
@@ -3200,236 +2864,21 @@
    "authority": "Martin, 1975",
    "gbif_key": 4828656
   },
-  "Pararhizomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Teilhard & Young, 1931",
-   "gbif_key": 4828280
-  },
-  "Pardinamys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Ortiz, Jayat & Steppan, 2012",
-   "gbif_key": 9480364
-  },
-  "Paronychomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Jacobs, 1977",
-   "gbif_key": 4828573
-  },
-  "Plesiodipus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Young, 1929",
-   "gbif_key": 4828374
-  },
-  "Pliolemmus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Hibbard, 1937",
-   "gbif_key": 4828424
-  },
-  "Pliomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Méhely, 1914",
-   "gbif_key": 4828343
-  },
-  "Pliophenacomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Hibbard, 1938",
-   "gbif_key": 4828223
-  },
-  "Pliotomodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Hoffmeister, 1945",
-   "gbif_key": 4828301
-  },
-  "Poamys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Matthew, 1924",
-   "gbif_key": 4828278
-  },
-  "Postcopemys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Lindsay & Czaplewski, 2011",
-   "gbif_key": 9542315
-  },
-  "Predicrostonyx": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Guthrie & Matthews, 1971",
-   "gbif_key": 4828659
-  },
-  "Primoprismus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Maridet, Wu, Ye, Meng, Bi & Ni, 2014",
-   "gbif_key": 9235771
-  },
-  "Primus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "De Bruijn, Hussain & Leinders, 1981",
-   "gbif_key": 4828550
-  },
-  "Prokanisamys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "de Bruijn, Hussain & Leinders, 1981",
-   "gbif_key": 4828546
-  },
-  "Proneofiber": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Hibbard & Dalquest, 1973",
-   "gbif_key": 4828452
-  },
-  "Prosigmodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Jacobs & Lindsay, 1981",
-   "gbif_key": 4828490
-  },
-  "Prosiphneus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Teilhard de Chardin, 1926",
-   "gbif_key": 4828568
-  },
-  "Prosomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Shotwell, 1956",
-   "gbif_key": 4828261
-  },
-  "Protarsomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Lavocat, 1973",
-   "gbif_key": 4828399
-  },
-  "Protatera": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Jaeger, 1977",
-   "gbif_key": 4828236
-  },
   "Pseudoberylmys": {
    "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
    "family": "Muridae",
    "authority": "",
    "gbif_key": 10747349
-  },
-  "Pseudocricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Thaler, 1969",
-   "gbif_key": 4828364
-  },
-  "Pseudocricetops": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Gomes Rodrigues, Marivaux & Vianey-Liaud, 2012",
-   "gbif_key": 8484064
-  },
-  "Repomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "May, 1981",
-   "gbif_key": 4828353
-  },
-  "Rotundomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Mein, 1965",
-   "gbif_key": 4828397
-  },
-  "Ruscinomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Depéret, 1890",
-   "gbif_key": 4828365
-  },
-  "Scottimus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Wood, 1937",
-   "gbif_key": 4828484
-  },
-  "Selenomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Matthew & Granger, 1923",
-   "gbif_key": 4828549
-  },
-  "Sinocricetus": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Schaub, 1930",
-   "gbif_key": 4828545
-  },
-  "Spanocricetodon": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Li, 1977",
-   "gbif_key": 4828242
-  },
-  "Symmetrodontomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Hibbard, 1941",
-   "gbif_key": 4828648
-  },
-  "Trakymys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Unay-Bayraktar, 1989",
-   "gbif_key": 4828485
-  },
-  "Trilophomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Depéret, 1892",
-   "gbif_key": 4828368
-  },
-  "Wilsoneumys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Martin, 1980",
-   "gbif_key": 4828268
-  },
-  "Yatkolamys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Martin & Corner, 1980",
-   "gbif_key": 4828210
-  },
-  "Yunomys": {
-   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
-   "family": "Muridae",
-   "authority": "Qui & Storch, 1990",
-   "gbif_key": 4828528
   }
  },
  "rejected": {
-  "Abudhabia": "GBIF: doubtful",
   "Acanthomys": "GBIF: synonym of Acomys I.Geoffroy, 1838",
   "Acosminthus": "GBIF: synonym of Acomys I.Geoffroy, 1838",
-  "Acrolophomys": "GBIF: doubtful",
   "Acromys": "GBIF: synonym of Mus Linnaeus, 1758",
   "Aenomys": "GBIF: synonym of Oenomys Thomas, 1904",
   "Akomys": "GBIF: synonym of Acomys I.Geoffroy, 1838",
-  "Allocricetodon": "GBIF: doubtful",
-  "Allocricetulus": "GBIF: doubtful",
-  "Alloeumyarion": "GBIF: doubtful",
+  "Allocricetodon": "excluded.yaml: junior synonym",
   "Alsomys": "GBIF: synonym of Apodemus Kaup, 1829",
-  "Altaiomys": "GBIF: doubtful",
   "Amblycricetus": "GBIF: doubtful",
   "Ammomys": "GBIF: synonym of Mesembriomys Palmer, 1906",
   "Amphiaulacomys": "GBIF: synonym of Rhombomys Wagner, 1841",
@@ -3440,44 +2889,37 @@
   "Arrujaomys": "GBIF: doubtful",
   "Arviacanthis": "GBIF: synonym of Arvicanthis Lesson, 1842",
   "Ascopharynx": "GBIF: synonym of Notomys Lesson, 1842",
-  "Baranomys": "GBIF: doubtful",
   "Berberomys": "GBIF: synonym of Praomys Thomas, 1915",
   "Beremendimys": "GBIF: doubtful",
   "Bihorimys": "GBIF: synonym of Parapodemus Schaub, 1938",
-  "Blancomys": "GBIF: doubtful",
   "Budamys": "GBIF: synonym of Mus Linnaeus, 1758",
   "Carletonomys": "GBIF: doubtful",
   "Celaenomys": "GBIF: synonym of Chrotomys Thomas, 1895",
   "Chardina": "GBIF: synonym of Prosiphneus Teilhard de Chardin, 1926",
   "Cheliones": "GBIF: synonym of Meriones Illiger, 1811",
-  "Chionomys": "GBIF: doubtful",
   "Christomys": "GBIF: synonym of Rattus Fischer, 1803",
   "Chuanocricetus": "GBIF: doubtful",
-  "Cincamyarion": "GBIF: doubtful",
   "Cironomys": "GBIF: synonym of Rattus Fischer, 1803",
   "Cocrymys": "GBIF: synonym of Coccymys Menzies, 1990",
   "Coelomys": "GBIF: synonym of Mus Linnaeus, 1758",
-  "Coloradoeumys": "GBIF: doubtful",
+  "Coloradoeumys": "excluded.yaml: junior synonym",
   "Conylurus": "GBIF: synonym of Conilurus Ogilby, 1838",
-  "Cosomys": "GBIF: doubtful",
   "Craurothrix": "GBIF: synonym of Echiothrix Gray, 1867",
   "Cremnontys": "GBIF: doubtful",
-  "Cricetodon": "GBIF: doubtful",
   "Cromeromys": "GBIF: doubtful",
-  "Cseria": "GBIF: synonym of Mimomys Forstyth Mayor, 1902",
+  "Cseria": "excluded.yaml: junior synonym",
   "Cyromys": "GBIF: synonym of Uromys Peters, 1867",
   "Dakkamyoides": "GBIF: doubtful",
   "Dasmomys": "GBIF: synonym of Desmomys Thomas, 1910",
   "Debruijnimys": "GBIF: doubtful",
   "Dendrosminthus": "GBIF: synonym of Mallomys Thomas, 1898",
   "Dilatomys": "GBIF: doubtful",
-  "Dolomys": "GBIF: doubtful",
   "Drosomys": "GBIF: synonym of Parahydromys Poche, 1906",
   "Drymomys": "GBIF: synonym of Mus Linnaeus, 1758",
   "Echinothrix": "GBIF: synonym of Echiothrix Gray, 1867",
   "Eicooryctes": "GBIF: doubtful",
   "Endecapleura": "GBIF: synonym of Gerbillus Desmarest, 1804",
-  "Epicricetodon": "GBIF: doubtful",
+  "Epicricetodon": "excluded.yaml: junior synonym",
   "Epimys": "PBDB: subjective synonym of Rattus; GBIF: synonym of Rattus Fischer, 1803",
   "Erythronesokia": "GBIF: synonym of Nesokia Gray, 1842",
   "Eulmus": "GBIF: doubtful",
@@ -3510,29 +2952,26 @@
   "Hypsocricetus": "GBIF: doubtful",
   "Idomeneus": "GBIF: synonym of Meriones Illiger, 1811",
   "Insulaemus": "GBIF: synonym of Chiropodomys Peters, 1868",
-  "Ischymomys": "GBIF: doubtful",
   "Isomys": "GBIF: synonym of Arvicanthis Lesson, 1842",
   "Jebelus": "GBIF: doubtful",
   "Jordanomys": "GBIF: doubtful",
   "Kalymnomys": "GBIF: doubtful",
-  "Karstocricetus": "GBIF: doubtful",
+  "Karstocricetus": "excluded.yaml: junior synonym",
   "Karstomys": "GBIF: synonym of Apodemus Kaup, 1829",
   "Kilarcola": "GBIF: doubtful",
   "Kivumys": "GBIF: synonym of Lophuromys Peters, 1874",
   "Komemys": "GBIF: synonym of Pelomys Peters, 1852",
-  "Kowalskia": "GBIF: doubtful",
+  "Kowalskia": "excluded.yaml: junior synonym",
   "Krishnasamyos": "GBIF: doubtful",
   "Laggade": "GBIF: synonym of Mus Linnaeus, 1758",
   "Lamotomys": "GBIF: synonym of Otomys F.Cuvier, 1824",
   "Laomys": "GBIF: synonym of Zyzomys Thomas, 1909",
   "Lasiomys": "GBIF: synonym of Lophuromys Peters, 1874",
-  "Leakeymys": "GBIF: doubtful",
   "Leggada": "PBDB: subjective synonym of Mus; GBIF: synonym of Mus Linnaeus, 1758",
   "Leggadilla": "GBIF: synonym of Mus Linnaeus, 1758",
   "Leggadinas": "GBIF: synonym of Leggadina Thomas, 1910",
   "Leilaomys": "GBIF: doubtful",
   "Limacomys": "GBIF: synonym of Leimacomys Matschie, 1893",
-  "Lindsaymys": "GBIF: doubtful",
   "Linomys": "GBIF: doubtful",
   "Liotomys": "GBIF: synonym of Parotomys Thomas, 1918",
   "Lophyromys": "GBIF: synonym of Lophuromys Peters, 1874",
@@ -3540,18 +2979,15 @@
   "Mabokomys": "GBIF: doubtful",
   "Mascaramys": "GBIF: doubtful",
   "Mayermys": "GBIF: synonym of Pseudohydromys Rümmler, 1934",
-  "Melanomys": "GBIF: synonym of Uromys Peters, 1867",
   "Meraeus": "GBIF: synonym of Meriones Illiger, 1811",
   "Meriaeus": "GBIF: synonym of Meriones Illiger, 1811",
   "Metotomys": "GBIF: synonym of Myotomys Thomas, 1918",
   "Microlophiomys": "GBIF: doubtful",
   "Microtia": "PBDB: replaced by Mikrotia; GBIF: synonym of Mikrotia Freudenthal, 2006",
-  "Microtoscoptes": "GBIF: doubtful",
   "Millardomys": "GBIF: synonym of Millardia Thomas, 1911",
   "Mindanaomys": "GBIF: synonym of Batomys Thomas, 1895",
   "Mioharimys": "GBIF: doubtful",
   "Miorhizomys": "GBIF: doubtful",
-  "Mirabella": "GBIF: doubtful",
   "Mollicomys": "GBIF: synonym of Rattus Fischer, 1803",
   "Monodia": "GBIF: synonym of Gerbillus Desmarest, 1804",
   "Musculus": "GBIF: synonym of Mus Linnaeus, 1758",
@@ -3564,7 +3000,6 @@
   "Neohydromys": "GBIF: synonym of Pseudohydromys Rümmler, 1934",
   "Nesocia": "GBIF: synonym of Nesokia Gray, 1842",
   "Nevadomys": "GBIF: doubtful",
-  "Notocricetodon": "GBIF: doubtful",
   "Ochromys": "GBIF: synonym of Zelotomys Osgood, 1910",
   "Octopodomys": "GBIF: synonym of Vernaya Anthony, 1941",
   "Ophiomys": "GBIF: doubtful",
@@ -3576,7 +3011,6 @@
   "Palaeotomys": "GBIF: synonym of Otomys F.Cuvier, 1824",
   "Pallasiomys": "GBIF: synonym of Meriones Illiger, 1811",
   "Pannonicola": "GBIF: doubtful",
-  "Paracricetulus": "GBIF: doubtful",
   "Paradakkamys": "GBIF: doubtful",
   "Paraleporillus": "GBIF: synonym of Pseudomys Gray, 1832",
   "Parameriones": "GBIF: synonym of Psammomys Cretzschmar, 1828",
@@ -3587,7 +3021,6 @@
   "Petteromys": "GBIF: synonym of Dipodillus Lataste, 1881",
   "Phlaeomys": "GBIF: synonym of Phloeomys Waterhouse, 1839",
   "Pithechir": "GBIF: synonym of Pithecheir Lesson, 1840",
-  "Pliopotamys": "GBIF: doubtful",
   "Pliorhombomys": "GBIF: synonym of Rhombomys Wagner, 1841",
   "Ploeomys": "GBIF: synonym of Phloeomys Waterhouse, 1839",
   "Podanomalus": "GBIF: synonym of Notomys Lesson, 1842",
@@ -3601,7 +3034,6 @@
   "Proodontomys": "GBIF: doubtful",
   "Protachyoryctes": "GBIF: doubtful",
   "Protolophiomys": "GBIF: doubtful",
-  "Prototomys": "GBIF: synonym of Otomys F.Cuvier, 1824",
   "Pseudoconomys": "GBIF: synonym of Mus Linnaeus, 1758",
   "Pseudofahlbuschia": "GBIF: doubtful",
   "Pullomys": "GBIF: synonym of Rattus Fischer, 1803",
@@ -3612,17 +3044,15 @@
   "Reigomys": "GBIF: doubtful",
   "Renzimys": "GBIF: doubtful",
   "Rhahdomys": "GBIF: synonym of Rhabdomys Thomas, 1916",
-  "Rhinocricetus": "GBIF: doubtful",
   "Rhipodomys": "GBIF: doubtful",
   "Rhizomyides": "GBIF: doubtful",
   "Rhodomys": "GBIF: synonym of Occitanomys Michaux, 1969",
   "Saharamys": "GBIF: doubtful",
-  "Sarmatomys": "GBIF: synonym of Microtocricetus Fahlbusch & Mayr, 1975",
+  "Sarmatomys": "excluded.yaml: junior synonym",
   "Senoussimys": "GBIF: doubtful",
   "Shamalina": "GBIF: doubtful",
   "Sinapodemus": "GBIF: synonym of Progonomys Schaub, 1938",
   "Spalacomys": "GBIF: synonym of Nesokia Gray, 1842",
-  "Stachomys": "GBIF: doubtful",
   "Stenodontomys": "GBIF: doubtful",
   "Stenomys": "GBIF: synonym of Rattus Fischer, 1803",
   "Subacomys": "GBIF: synonym of Acomys I.Geoffroy, 1838",
@@ -3643,21 +3073,146 @@
   "Tragomys": "GBIF: doubtful",
   "Tsaganocricetus": "GBIF: doubtful",
   "Typomys": "GBIF: synonym of Hybomys Thomas, 1910",
-  "Ungaromys": "GBIF: doubtful",
   "Unicomys": "GBIF: synonym of Solomys Thomas, 1922",
   "Valerymys": "PBDB: subjective synonym of Occitanomys",
-  "Vallaris": "GBIF: doubtful",
-  "Villanyia": "GBIF: doubtful",
-  "Visternomys": "GBIF: doubtful",
-  "Zramys": "GBIF: doubtful"
+  "Visternomys": "GBIF: doubtful"
  },
  "other_volume": {
+  "Abelmoschomys": "rodentia4",
+  "Acrolophomys": "rodentia4",
+  "Adelomyarion": "rodentia4",
+  "Allocricetulus": "rodentia4",
+  "Alloeumyarion": "rodentia4",
+  "Altaiomys": "rodentia4",
+  "Anatolomys": "rodentia4",
+  "Aralocricetodon": "rodentia4",
+  "Aratomys": "rodentia4",
+  "Argyromys": "rodentia4",
+  "Atavocricetodon": "rodentia4",
+  "Atopomys": "rodentia4",
+  "Bagacricetodon": "rodentia4",
+  "Baranomys": "rodentia4",
+  "Bensonomys": "rodentia4",
+  "Blancomys": "rodentia4",
+  "Bustrania": "rodentia4",
+  "Byzantinia": "rodentia4",
+  "Chardinomys": "rodentia4",
+  "Chionomys": "rodentia4",
+  "Cholomys": "rodentia4",
+  "Cimarronomys": "rodentia4",
+  "Cincamyarion": "rodentia4",
+  "Collimys": "rodentia4",
+  "Copemys": "rodentia4",
+  "Cordimus": "rodentia4",
+  "Cosomys": "rodentia4",
+  "Cricetodon": "rodentia4",
+  "Cricetops": "rodentia4",
+  "Dankomys": "rodentia4",
+  "Democricetodon": "rodentia4",
+  "Deperetomys": "rodentia4",
+  "Dolomys": "rodentia4",
+  "Dushimys": "rodentia4",
+  "Edirnella": "rodentia4",
+  "Enginia": "rodentia4",
+  "Eoeumys": "rodentia4",
+  "Eucricetodon": "rodentia4",
+  "Eumyarion": "rodentia4",
+  "Eumys": "rodentia4",
+  "Fahlbuschia": "rodentia4",
   "Floresomys": "rodentia1",
+  "Galushamys": "rodentia4",
   "Georychus": "rodentia2",
+  "Geringia": "rodentia4",
   "Glis": "rodentia1",
+  "Goniodontomys": "rodentia4",
+  "Guildayomys": "rodentia4",
+  "Heramys": "rodentia3",
+  "Heterocricetodon": "rodentia4",
+  "Hibbardomys": "rodentia4",
+  "Hispanomys": "rodentia4",
+  "Ischymomys": "rodentia4",
+  "Jacobsomys": "rodentia4",
+  "Kanisamys": "rodentia3",
+  "Kerosinia": "rodentia4",
+  "Lartetomys": "rodentia4",
+  "Leakeymys": "rodentia4",
+  "Leidymys": "rodentia4",
+  "Lignitella": "rodentia4",
+  "Lindsaymys": "rodentia4",
+  "Loupomys": "rodentia4",
+  "Megacricetodon": "rodentia4",
+  "Melanomys": "rodentia4",
+  "Melissiodon": "rodentia4",
+  "Meteamys": "rodentia4",
+  "Microtocricetus": "rodentia4",
+  "Microtodon": "rodentia4",
+  "Microtoscoptes": "rodentia4",
+  "Mimomys": "rodentia4",
+  "Miotomodon": "rodentia4",
+  "Mirabella": "rodentia4",
+  "Muhsinia": "rodentia4",
+  "Myocricetodon": "rodentia4",
+  "Mysops": "rodentia3",
+  "Nannocricetus": "rodentia4",
+  "Nannospalax": "rodentia3",
+  "Nebraskomys": "rodentia4",
+  "Neocometes": "rodentia3",
+  "Neocricetodon": "rodentia4",
   "Neomys": "eulipotyphla",
+  "Notocricetodon": "rodentia4",
   "Octomys": "rodentia2",
-  "Oromys": "rodentia1"
+  "Ogmodontomys": "rodentia4",
+  "Oromys": "rodentia1",
+  "Paciculus": "rodentia4",
+  "Pappocricetodon": "rodentia4",
+  "Paracricetodon": "rodentia4",
+  "Paracricetops": "rodentia4",
+  "Paracricetulus": "rodentia4",
+  "Pararhizomys": "rodentia3",
+  "Pardinamys": "rodentia4",
+  "Paronychomys": "rodentia4",
+  "Plesiodipus": "rodentia4",
+  "Pliolemmus": "rodentia4",
+  "Pliomys": "rodentia4",
+  "Pliophenacomys": "rodentia4",
+  "Pliopotamys": "rodentia4",
+  "Pliotomodon": "rodentia4",
+  "Poamys": "rodentia4",
+  "Postcopemys": "rodentia4",
+  "Predicrostonyx": "rodentia4",
+  "Primoprismus": "rodentia4",
+  "Primus": "rodentia4",
+  "Prokanisamys": "rodentia3",
+  "Proneofiber": "rodentia4",
+  "Prosigmodon": "rodentia4",
+  "Prosiphneus": "rodentia3",
+  "Prosomys": "rodentia4",
+  "Protarsomys": "rodentia4",
+  "Prototomys": "rodentia4",
+  "Pseudocricetodon": "rodentia4",
+  "Pseudocricetops": "rodentia4",
+  "Repomys": "rodentia4",
+  "Rhagomys": "rodentia4",
+  "Rhinocricetus": "rodentia4",
+  "Rotundomys": "rodentia4",
+  "Ruscinomys": "rodentia4",
+  "Saccostomus": "rodentia3",
+  "Scottimus": "rodentia4",
+  "Selenomys": "rodentia4",
+  "Sinocricetus": "rodentia4",
+  "Spalax": "rodentia3",
+  "Spanocricetodon": "rodentia4",
+  "Stachomys": "rodentia4",
+  "Steatomys": "rodentia3",
+  "Symmetrodontomys": "rodentia4",
+  "Trakymys": "rodentia4",
+  "Trilophomys": "rodentia4",
+  "Ungaromys": "rodentia4",
+  "Vallaris": "rodentia4",
+  "Villanyia": "rodentia4",
+  "Wilsoneumys": "rodentia4",
+  "Yatkolamys": "rodentia4",
+  "Zramys": "rodentia4"
  },
  "leads": []
 }

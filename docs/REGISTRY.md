@@ -58,9 +58,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Rodentia I — squirrels, dormice, beavers, pocket gophers and anomalures (`rodentia1`) | 2026-12-21 | 400 | 0 | 0 | 400 | 0 | 27 | 295 | 8 | 0 |
 | Rodentia II — gundis, porcupines, mole-rats, cavies, chinchillas and spiny rats (`rodentia2`) | 2026-12-21 | 438 | 0 | 0 | 438 | 0 | 33 | 359 | 10 | 0 |
 | Rodentia III — early rodents, jerboas, birch mice, mole-rats and nesomyids (`rodentia3`) | 2026-12-21 | 225 | 0 | 1 | 224 | 0 | 26 | 185 | 2 | 0 |
-| Rodentia IV — voles, lemmings, hamsters and New World rats and mice (Cricetidae) (`rodentia4`) | 2026-12-21 | 333 | 0 | 0 | 333 | 0 | 22 | 222 | 0 | 0 |
+| Rodentia IV — voles, lemmings, hamsters and New World rats and mice (Cricetidae) (`rodentia4`) | 2026-12-21 | 333 | 0 | 0 | 333 | 0 | 22 | 222 | 0 | 1 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **14954** | **1497** | **576** | **12881** | **0** | **1324** | **7522** | **3498** | **11** |
+| **Total** | | **14954** | **1497** | **576** | **12881** | **0** | **1324** | **7522** | **3498** | **12** |
 
 ## NEXT
 
@@ -68,11 +68,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 4 | 11 |
+| Genera to write | 5 | 12 |
 | Thin drafts to rewrite | 508 | 12881 |
 | Partial entries to complete | 32 | 576 |
 | Images | 51 | 7522 |
-| Scope checks | 20 | 199 |
+| Scope checks | 19 | 179 |
 
 ### 1. Genera to write
 
@@ -86,6 +86,8 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
   Dormaalocyon
 - [ ] **`write-chiroptera-01`** — Write missing genera of Chiroptera — bats, from the Eocene stem bats to fruit bats, horseshoe bats, leaf-nosed, vesper and free-tailed bats (1)
   Baerus
+- [ ] **`write-rodentia4-01`** — Write missing genera of Rodentia IV — voles, lemmings, hamsters and New World rats and mice (Cricetidae) (1)
+  Protatera
 
 ### 2. Thin drafts to rewrite
 
@@ -1324,8 +1326,6 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Carolodarwinia, Dawsonicyon, Eionaletherium, Huayqueriana, Kharmerungulatum, Maizotemnus, Megadolodus, Otronia, Proacrodon, Shecenia, Talquinodus, Uruguayodon, Veratalpa
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
-- [ ] **`scope-rodentia3-01`** — Check scope: harvested with Rodentia III — early rodents, jerboas, birch mice, mole-rats and nesomyids, family outside its clades (20)
-  Alormys, Ameuromys, Antemus, Canariomys, Conilurus, Diplothrix, Faraframys, Golunda, Lenomys, Milimonggamys, Parapelomys, Potwarmus, Progonomys, Pseudomys, Qaidamomys, Raksasamys, Rhagapodemus, Saidomys, Stephanomys, Wushanomys
 
 ## Left out on purpose
 
@@ -1629,9 +1629,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Paca | `rodentia2` | not a genus | Title of the English Wikipedia article on the pacas (genus Cuniculus, which has its own entry). |
 | Zetamys | `rodentia2` | other volume | PBDB puts it in Zetamyidae within Hystricomorpha, but the English Wikipedia Eomyidae revision lists it among the eomyids; written in Rodentia I. |
 | Orientallactaga | `rodentia3` | subgenus | A subgenus of Allactaga in the cited Allactaginae and Dipodoidea revisions (GBIF accepts it as a genus). |
-| Desmodillus | `rodentia4` | other volume | A gerbil (Gerbillinae, Muridae), filed under Cricetidae by PBDB; release it when the Muridae volume is made. |
-| Lophiomys | `rodentia4` | other volume | The crested rat (Lophiomyinae, Muridae; cited Cricetidae and Muroidea revisions), filed under Cricetidae by PBDB; release it when the Muridae volume is made. |
-| Protatera | `rodentia4` | other volume | A fossil gerbil (Gerbillinae, Muridae), filed under Cricetidae by PBDB; release it when the Muridae volume is made. |
 | Hulatherium | `sanu` | no source | A genus node of the tree outline (Toxodontia) with no PBDB record and no English Wikipedia article found by the South American ungulates harvest (atlas.yml run 2, 2026-12-13); back to NEXT once a source is found. |
 | Galveosaurus | `sauropodomorpha` | misspelling | Variant spelling of Galvesaurus (both published for the same Spanish brachiosaurid); the entry is Galvesaurus. |
 | Jichuanlong | `sauropodomorpha` | no source | Genus node of the tree outline (Mamenchisauridae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. Its backbone node was removed on 2026-11-29 (no source, golden rule 1); add it back with an entry when a source is read. |
