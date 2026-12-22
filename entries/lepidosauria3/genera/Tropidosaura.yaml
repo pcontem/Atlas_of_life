@@ -4,9 +4,9 @@ parent: eremiadini
 incertae_sedis: false
 placement_note: ''
 authority: Fitzinger 1826
-type_species: Tropidosaura montana
-type_species_note: The only valid species.
-summary: Tropidosaura is a living genus of Lacertidae known from the species Tropidosaura montana.
+type_species: ''
+type_species_note: ''
+summary: Tropidosaura is a living genus of Lacertidae with 4 living species in the sources.
 extant: true
 size:
   length_m: null
@@ -19,12 +19,30 @@ age:
   pbdb_occurrences: 0
   note: Age from living genus without fossil record in PBDB.
 species:
+- name: Tropidosaura cottrelli
+  authority: (Hewitt 1925)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Tropidosaura essexi
+  authority: Hewitt 1927
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Tropidosaura gularis
+  authority: Hewitt 1927
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
 - name: Tropidosaura montana
   authority: Gray 1831
   first_ma: null
   last_ma: null
   interval: ''
-  reference: original description
+  reference: ''
 formations: []
 fossil_material:
   holotype: ''
@@ -133,6 +151,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
-    sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

@@ -4,9 +4,9 @@ parent: tupinambinae
 incertae_sedis: false
 placement_note: ''
 authority: Daudin 1802
-type_species: Crocodilurus lacertinus
-type_species_note: The only valid species.
-summary: Crocodilurus is a living genus of Teiidae known from the species Crocodilurus lacertinus.
+type_species: ''
+type_species_note: ''
+summary: Crocodilurus is a living genus of Teiidae with 2 living species in the sources.
 extant: true
 size:
   length_m: null
@@ -19,12 +19,18 @@ age:
   pbdb_occurrences: 0
   note: Age from living genus without fossil record in PBDB.
 species:
+- name: Crocodilurus amazonicus
+  authority: Spix 1825
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
 - name: Crocodilurus lacertinus
   authority: Daudin 1802
   first_ma: null
   last_ma: null
   interval: ''
-  reference: original description
+  reference: ''
 formations: []
 fossil_material:
   holotype: ''
@@ -99,6 +105,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
-    sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []
