@@ -161,7 +161,14 @@ def species(R, g, keep=None):
         out.append(dict(name=s["taxon_name"], authority=authority(s.get("taxon_attr")), first_ma=fa, last_ma=la,
                         interval=interval(s.get("early_interval", ""), s.get("late_interval", "")) if fa else "",
                         reference=""))
-    return out
+    have = {x["name"].split()[-1] for x in out}  # PBDB knows only the species with a fossil record: add the other living ones
+    for x in (R.get("col", {}).get(g) or {}).get("species", []):
+        ep = x["name"].split()[-1]
+        if ep not in have and (keep is None or ep in keep):
+            au = col_authority(x.get("authority"))
+            out.append(dict(name=x["name"], authority=au if re.search(r"\b(1[7-9]\d\d|20\d\d)\b", au) else "", first_ma=None,
+                            last_ma=None, interval="", reference=""))
+    return sorted(out, key=lambda s: s["name"])
 
 
 def dossier(R, g):

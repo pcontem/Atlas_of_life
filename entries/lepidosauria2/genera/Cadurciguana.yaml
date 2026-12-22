@@ -1,0 +1,90 @@
+name: Cadurciguana
+rank: genus
+parent: pleurodonta
+incertae_sedis: true
+placement_note: The database lists it under family Iguanidae; no harvested phylogeny places it more precisely within
+  this group.
+authority: Auge 1987
+type_species: Cadurciguana hoffstetteri
+type_species_note: The only valid species.
+summary: Cadurciguana is an extinct genus of Pleurodonta from the Bartonian–Priabonian of France.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 33.9
+  early_interval: Bartonian
+  late_interval: Priabonian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Cadurciguana hoffstetteri
+  authority: Auge 1987
+  first_ma: 41.03
+  last_ma: 33.9
+  interval: Bartonian–Priabonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: ['Quercy, Midi-Pyrenees Region', 'Quercy, Midi-Pyrenees region']
+  interval: Bartonian–MP 19
+  occurrences: 6
+  ma: [33.9, 41.03]
+  id:
+  - unnamed-escamps-x-france
+  - unnamed-gousnat-france
+  - unnamed-le-bretou-france
+- formation: Perrière
+  group: ''
+  members: []
+  country: France
+  regions: ['Quercy, Midi-Pyrenees Region']
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: perriere-france
+- formation: Perriere
+  group: ''
+  members: []
+  country: France
+  regions: ['Quercy, Midi-Pyrenees Region']
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: perriere-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/99e98767-3788-41a8-80ac-2394a7e51315/vector.svg
+  png: https://images.phylopic.org/images/99e98767-3788-41a8-80ac-2394a7e51315/raster/512x298.png
+  page: https://www.phylopic.org/images/99e98767-3788-41a8-80ac-2394a7e51315
+  attribution: Amy Beauvois
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Iguana iguana
+  matched: Iguanidae
+  genus_level: false
+sources:
+- kind: original
+  text: A. Bolet and M. Auge. 2014. A new miniaturized lizard from the late Eocene of France and Spain. The Anatomical
+    Record 297(3):505-515
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cadurciguana (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cadurciguana
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

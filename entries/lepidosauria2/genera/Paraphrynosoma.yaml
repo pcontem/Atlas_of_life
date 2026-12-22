@@ -1,0 +1,69 @@
+name: Paraphrynosoma
+rank: genus
+parent: iguania
+incertae_sedis: true
+placement_note: The database lists it under parent Iguania; no harvested phylogeny places it more precisely within
+  this group.
+authority: Sullivan and Holman 1996
+type_species: Paraphrynosoma greeni
+type_species_note: The only valid species.
+summary: Paraphrynosoma is an extinct genus from the Rupelian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 31.8
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Paraphrynosoma greeni
+  authority: (Holman 1989)
+  first_ma: 33.9
+  last_ma: 31.8
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Brule
+  group: White River
+  members: [Scenic]
+  country: United States
+  regions: [Colorado]
+  interval: Orellan
+  occurrences: 1
+  ma: [31.8, 33.9]
+  id: brule-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cbedf474-165f-42e7-95f3-701644355409/vector.svg
+  png: https://images.phylopic.org/images/cbedf474-165f-42e7-95f3-701644355409/raster/978x1024.png
+  page: https://www.phylopic.org/images/cbedf474-165f-42e7-95f3-701644355409
+  attribution: Natalie Claunch
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Agama agama
+  matched: Iguania
+  genus_level: false
+sources:
+- kind: original
+  text: R. M. Sullivan and J. A. Holman. 1996. Squamata.  In D. R. Prothero and R. J. Emry (eds.), The Terrestrial
+    Eocene-Oligocene Transition in North America
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paraphrynosoma (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paraphrynosoma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

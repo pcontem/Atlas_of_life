@@ -1,0 +1,78 @@
+name: Quercygama
+rank: genus
+parent: agamidae
+incertae_sedis: true
+placement_note: The database lists it under family Agamidae; no harvested phylogeny places it more precisely within
+  this group.
+authority: Auge and Smith 1997
+type_species: Quercygama galliae
+type_species_note: The only valid species.
+summary: Quercygama is an extinct genus of Agamidae from the Priabonian–Burdigalian of France.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 15.98
+  early_interval: Priabonian
+  late_interval: Burdigalian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Quercygama galliae
+  authority: (Filhol 1877)
+  first_ma: 37.71
+  last_ma: 15.98
+  interval: Priabonian–Burdigalian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Quercy]
+  interval: MP 23–Chattian
+  occurrences: 2
+  ma: [23.04, 33.9]
+  id: unnamed-aubrelong-1-france
+- formation: Quercy Phosphorites
+  group: ''
+  members: []
+  country: France
+  regions: [Languedoc-Roussillon-Midi-Pyrénées]
+  interval: Late Eocene–Early Miocene
+  occurrences: 1
+  ma: [15.98, 37.71]
+  id: quercy-phosphorites-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/169b14e8-c89a-400b-8aa8-81b18fca7f99/vector.svg
+  png: https://images.phylopic.org/images/169b14e8-c89a-400b-8aa8-81b18fca7f99/raster/512x357.png
+  page: https://www.phylopic.org/images/169b14e8-c89a-400b-8aa8-81b18fca7f99
+  attribution: Michael Scroggie
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Amphibolurus muricatus
+  matched: Agamidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. L. Augé. 2005. Evolution des lézards du Paléogène en Europe. Mémoires du Muséum national d'histoire naturelle
+    192:1-369
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Quercygama (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Quercygama
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,122 @@
+name: Parasauromalus
+rank: genus
+parent: pleurodonta
+incertae_sedis: true
+placement_note: The database lists it under family Iguanidae; no harvested phylogeny places it more precisely within
+  this group.
+authority: Gilmore 1928
+type_species: Parasauromalus olseni
+type_species_note: The only valid species.
+summary: Parasauromalus is an extinct genus of Pleurodonta from the Ypresian–Priabonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 37
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 18
+  note: ''
+species:
+- name: Parasauromalus olseni
+  authority: Gilmore 1928
+  first_ma: 51.1
+  last_ma: 37
+  interval: Ypresian–Priabonian
+  reference: original description
+formations:
+- formation: Friars
+  group: La Jolla
+  members: [Upper Tongue]
+  country: United States
+  regions: [California]
+  interval: Early Uintan
+  occurrences: 8
+  ma: [39.7, 45.9]
+  id: friars-united-states
+- formation: Wasatch
+  group: ''
+  members: [Main Body]
+  country: United States
+  regions: [Wyoming]
+  interval: Lysitean–Bridgerian
+  occurrences: 3
+  ma: [45.9, 56.0]
+  id: wasatch-united-states
+- formation: Green River
+  group: ''
+  members: [Douglas Creek]
+  country: United States
+  regions: [Utah]
+  interval: Bridgerian
+  occurrences: 2
+  ma: [45.9, 51.1]
+  id: green-river-united-states
+- formation: Wind River
+  group: ''
+  members: [Lost Cabin]
+  country: United States
+  regions: [Wyoming]
+  interval: Lostcabinian–Middle Eocene
+  occurrences: 2
+  ma: [37.71, 56.0]
+  id: wind-river-united-states
+- formation: Santiago
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Uintan–Duchesnean
+  occurrences: 1
+  ma: [37.0, 45.9]
+  id: santiago-united-states
+- formation: Mission Valley
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Early Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: mission-valley-united-states
+- formation: Sespe
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Late Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: sespe-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/99e98767-3788-41a8-80ac-2394a7e51315/vector.svg
+  png: https://images.phylopic.org/images/99e98767-3788-41a8-80ac-2394a7e51315/raster/512x298.png
+  page: https://www.phylopic.org/images/99e98767-3788-41a8-80ac-2394a7e51315
+  attribution: Amy Beauvois
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Iguana iguana
+  matched: Iguanidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. W. Gilmore. 1928. Fossil lizards of North America. Memoirs of the National Academy of Sciences 22(3):1-201
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parasauromalus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parasauromalus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

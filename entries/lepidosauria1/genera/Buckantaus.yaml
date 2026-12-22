@@ -1,0 +1,70 @@
+name: Buckantaus
+rank: genus
+parent: polyglyphanodontia
+incertae_sedis: true
+placement_note: PBDB places the genus in Mongolochamopini, a group of Late Cretaceous teiid-like lizards of the
+  Gobi; its place within Polyglyphanodontia is not given in the harvested sources.
+authority: Nessov 1985
+type_species: Buckantaus crassidens
+type_species_note: The only valid species.
+summary: Buckantaus is an extinct genus from the Turonian of Uzbekistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 93.9
+  last_ma: 89.8
+  early_interval: Turonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Buckantaus crassidens
+  authority: Nessov 1985
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: original description
+formations:
+- formation: Bissekty
+  group: ''
+  members: []
+  country: Uzbekistan
+  regions: [Navoi]
+  interval: Middle Turonian–Late Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: bissekty-uzbekistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: L. A. Nessov. 1985. Redkie kostnye ryby, nazemiye yashcheritsy i mlekopitayushchie zony limanov i primorskikh
+    nizmennostey mela Kyzylkumov [Rare bony fishes, terrestrial lizards, and mammals in the estuarine and coastal
+    lowland zone of the Kyzyl-Kum Cretaceous]. Yearbook of the All-Union Paleontological Association 28:199-219
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Buckantaus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Buckantaus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

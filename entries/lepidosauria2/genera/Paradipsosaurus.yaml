@@ -1,0 +1,68 @@
+name: Paradipsosaurus
+rank: genus
+parent: pleurodonta
+incertae_sedis: true
+placement_note: The database lists it under family Iguanidae; no harvested phylogeny places it more precisely within
+  this group.
+authority: Fries et al. 1955
+type_species: Paradipsosaurus mexicanus
+type_species_note: The only valid species.
+summary: Paradipsosaurus is an extinct genus of Pleurodonta from the Ypresian–Lutetian of Mexico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 51.1
+  last_ma: 45.9
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Paradipsosaurus mexicanus
+  authority: Fries 1955
+  first_ma: 51.1
+  last_ma: 45.9
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Guanjuato Red Conglomerate
+  group: ''
+  members: [lower]
+  country: Mexico
+  regions: [Guanajuato]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: guanjuato-red-conglomerate-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/99e98767-3788-41a8-80ac-2394a7e51315/vector.svg
+  png: https://images.phylopic.org/images/99e98767-3788-41a8-80ac-2394a7e51315/raster/512x298.png
+  page: https://www.phylopic.org/images/99e98767-3788-41a8-80ac-2394a7e51315
+  attribution: Amy Beauvois
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Iguana iguana
+  matched: Iguanidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paradipsosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paradipsosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,76 @@
+name: Indrasaurus
+rank: genus
+parent: squamata
+incertae_sedis: true
+placement_note: The database lists it under parent Scleroglossa; no harvested phylogeny places it more precisely
+  within this group.
+authority: O'Connor et al. 2019
+type_species: Indrasaurus wangi
+type_species_note: The only valid species.
+summary: Indrasaurus is an extinct genus from the Aptian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 121.4
+  last_ma: 113.2
+  early_interval: Aptian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Indrasaurus wangi
+  authority: O'Connor et al. 2019
+  first_ma: 121.4
+  last_ma: 113.2
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Jiufotang
+  group: Jehol
+  members: []
+  country: China
+  regions: [Liaoning]
+  interval: Aptian
+  occurrences: 1
+  ma: [113.2, 121.4]
+  id: jiufotang-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/83053aee-0f56-4cf3-bbfa-9207e6f13f46/vector.svg
+  png: https://images.phylopic.org/images/83053aee-0f56-4cf3-bbfa-9207e6f13f46/raster/512x327.png
+  page: https://www.phylopic.org/images/83053aee-0f56-4cf3-bbfa-9207e6f13f46
+  attribution: Ghedo and T. Michael Keesey
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ardeosaurus brevipes
+  matched: Scleroglossa
+  genus_level: false
+sources:
+- kind: original
+  text: J. O'Connor, X. Zheng, L. Dong, X. Wang, Y. Wang, X. Zhang, and Z. Zhou. 2019. Microraptor with ingested
+    lizard suggests non-specialized digestive function. Current Biology 29:1-7
+- kind: literature
+  text: 'Zhou, Zhonghe; Zhang, Xiaomei; Wang, Yan; Wang, Xiaoli; Dong, Liping; Zheng, Xiaoting; O’Connor, Jingmai
+    2019. Microraptor with Ingested Lizard Suggests Non-specialized Digestive Function. Current Biology 29(14):
+    2423–2429.e2. doi:10.1016/j.cub.2019.06.020'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Indrasaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Indrasaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Indrasaurus”. English Wikipedia, revision 1387597731.
+  url: https://en.wikipedia.org/w/index.php?title=Indrasaurus&oldid=1387597731
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
