@@ -20,6 +20,7 @@ Open:
   Eoxantidae, Slavoiidae, Oligodontosauridae, Polyodontobaenidae and Crythiosauridae.
 - Placement to check: living skinks without a subfamily in the harvested sources (Neopalaia, Protoblepharus, Suppressascincus), fossils that PBDB files directly
   in Scincidae, Lacertidae or Scincoidea.
+- Missing: Electroscincus (mid-Cretaceous amber of Myanmar), called the oldest skink by the cited Skink revision; no source of the census lists it. Harvest it with `extra`.
 - Validity (M1): the shovel-snouted rhineurids revised by Hembree (2007), who sinks many names; Cernaycerta.
 
 # Lepidosauria II — geckos, blind skinks, iguanas, agamas and chameleons (2026-12-22)
