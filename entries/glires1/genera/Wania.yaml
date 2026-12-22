@@ -1,0 +1,72 @@
+name: Wania
+rank: genus
+parent: euarchontoglires
+incertae_sedis: true
+placement_note: PBDB places the genus in Anagalida, an order that genetic studies have broken up (cited Anagaloidea
+  revision).
+authority: Wang 1995
+type_species: Wania chowi
+type_species_note: The only valid species.
+summary: Wania is an extinct genus from the Danian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 61.66
+  early_interval: Danian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Wania chowi
+  authority: Wang 1995
+  first_ma: 66
+  last_ma: 61.66
+  interval: Danian
+  reference: original description
+formations:
+- formation: Wanghudun
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Anhui]
+  interval: Early Paleocene
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: wanghudun-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8501abd8-e0d1-4943-a419-4e0db0cfe648/vector.svg
+  png: https://images.phylopic.org/images/8501abd8-e0d1-4943-a419-4e0db0cfe648/raster/512x221.png
+  page: https://www.phylopic.org/images/8501abd8-e0d1-4943-a419-4e0db0cfe648
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Anagale
+  matched: Anagalida
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Wang. 1995. A new zhelestid (Mixotheridia, Mammalia) from the Paleocene of Qianshan, Anhui. Vertebrata
+    PalAsiatica 33(2):114-137
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Wania (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wania
+- kind: encyclopedia
+  text: Wikipedia contributors. “Anagaloidea”. English Wikipedia, revision 1343685770.
+  url: https://en.wikipedia.org/w/index.php?title=Anagaloidea&oldid=1343685770
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

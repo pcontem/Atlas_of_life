@@ -1,0 +1,68 @@
+name: Megacauda
+rank: genus
+parent: docodonta
+incertae_sedis: false
+placement_note: PBDB places the genus in Megacaudidae, a docodontan family.
+authority: Li et al. 2026
+type_species: Megacauda sungei
+type_species_note: The only valid species.
+summary: Megacauda is an extinct genus of Megacaudidae from the Callovian–Oxfordian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 165.3
+  last_ma: 154.8
+  early_interval: Callovian
+  late_interval: Oxfordian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Megacauda sungei
+  authority: Li et al. 2026
+  first_ma: 165.3
+  last_ma: 154.8
+  interval: Callovian–Oxfordian
+  reference: original description
+formations:
+- formation: Haifanggou
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Callovian–Oxfordian
+  occurrences: 1
+  ma: [154.8, 165.3]
+  id: haifanggou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/62a8a623-e0bd-4165-a275-a54537f160c3/vector.svg
+  png: https://images.phylopic.org/images/62a8a623-e0bd-4165-a275-a54537f160c3/raster/512x178.png
+  page: https://www.phylopic.org/images/62a8a623-e0bd-4165-a275-a54537f160c3
+  attribution: Zoe Kulik
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Borealestes serendipitus
+  matched: Docodonta
+  genus_level: false
+sources:
+- kind: original
+  text: Y. Li, P. Li, A. I. Neander, H. Zhang, C. F. Zhou, T. Martin, and Z. X. Luo. 2026. A Jurassic mammaliaform
+    swimmer and transformation of the mammalian pharynx. Nature 658(8138):1208-1217
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Megacauda (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megacauda
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

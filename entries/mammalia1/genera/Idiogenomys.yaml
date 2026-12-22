@@ -1,0 +1,68 @@
+name: Idiogenomys
+rank: genus
+parent: mammalia
+incertae_sedis: true
+placement_note: PBDB lists the genus in Tribosphenida, without a family.
+authority: Ostrander 1983
+type_species: Idiogenomys ozziei
+type_species_note: The only valid species.
+summary: Idiogenomys is an extinct genus from the Priabonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Idiogenomys ozziei
+  authority: Ostrander 1983
+  first_ma: 37
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Chadron
+  group: ''
+  members: [Big Cottonwood Creek]
+  country: United States
+  regions: [Nebraska]
+  interval: Chadronian
+  occurrences: 1
+  ma: [33.9, 37.0]
+  id: chadron-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ec161f6b-f156-4a60-a321-b056c17a88b2/vector.svg
+  png: https://images.phylopic.org/images/ec161f6b-f156-4a60-a321-b056c17a88b2/raster/512x142.png
+  page: https://www.phylopic.org/images/ec161f6b-f156-4a60-a321-b056c17a88b2
+  attribution: Nobu Tamura (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Eomaia scansoria
+  matched: Tribosphenida
+  genus_level: false
+sources:
+- kind: original
+  text: G. E. Ostrander. 1983. New early Oligocene (Chadronian) mammals from the Raben Ranch Local Fauna, northwest
+    Nebraska. Journal of Paleontology 57(1):128-139
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Idiogenomys (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Idiogenomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

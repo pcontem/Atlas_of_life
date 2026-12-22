@@ -1,0 +1,89 @@
+name: Palaeostylops
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: 'PBDB places the genus in Arctostylopidae: once linked to the South American notoungulates, now
+  by some authors to the relatives of rodents and rabbits (cited Arctostylopidae revision). The family has no defining
+  features in the harvested sources.'
+authority: Matthew and Granger 1925
+type_species: ''
+type_species_note: ''
+summary: Palaeostylops is an extinct genus of Arctostylopidae from the Thanetian of China, Mongolia with 2 species
+  in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 56
+  early_interval: Thanetian
+  late_interval: ''
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Palaeostylops iturus
+  authority: Matthew and Granger 1925
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: ''
+- name: Palaeostylops macrodon
+  authority: (Matthew et al. 1929)
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: ''
+formations:
+- formation: Nomogen
+  group: ''
+  members: [Bayan Ulan Beds]
+  country: China
+  regions: [Nei Mongol]
+  interval: Gashatan
+  occurrences: 5
+  ma: [56.0, 59.24]
+  id: nomogen-china
+- formation: Khashat
+  group: ''
+  members: ['1']
+  country: Mongolia
+  regions: [Omngov]
+  interval: Late Paleocene
+  occurrences: 5
+  ma: [56.0, 59.24]
+  id: khashat-mongolia
+- formation: Shuangtasi
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui (Anhui)]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: shuangtasi-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: W. D. Matthew and W. Granger. 1925. Fauna and correlation of the Gashato Formation of Mongolia. American
+    Museum Novitates 189:1-12
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeostylops (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeostylops
+- kind: encyclopedia
+  text: Wikipedia contributors. “Arctostylopidae”. English Wikipedia, revision 1387306440.
+  url: https://en.wikipedia.org/w/index.php?title=Arctostylopidae&oldid=1387306440
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

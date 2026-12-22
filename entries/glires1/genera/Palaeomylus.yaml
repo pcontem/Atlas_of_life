@@ -1,0 +1,68 @@
+name: Palaeomylus
+rank: genus
+parent: simplicidentata
+incertae_sedis: true
+placement_note: PBDB places the genus in Simplicidentata, without a family.
+authority: Meng et al. 2005
+type_species: Palaeomylus lii
+type_species_note: The only valid species.
+summary: Palaeomylus is an extinct genus from the Thanetian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 56
+  early_interval: Thanetian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Palaeomylus lii
+  authority: Meng et al. 2005
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Nomogen
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Late Paleocene
+  occurrences: 2
+  ma: [56.0, 59.24]
+  id: nomogen-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/13ddd312-92ad-4873-9d65-4732b86cfbbd/vector.svg
+  png: https://images.phylopic.org/images/13ddd312-92ad-4873-9d65-4732b86cfbbd/raster/512x276.png
+  page: https://www.phylopic.org/images/13ddd312-92ad-4873-9d65-4732b86cfbbd
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Paramys delicatus
+  matched: Simplicidentata
+  genus_level: false
+sources:
+- kind: original
+  text: J. Meng, A. R. Wyss, Y. Hu, Y. Wang, G. J. Bowen, and P. L. Koch. 2005. Glires (Mammalia) from the Late
+    Paleocene Bayan Ulan Locality of Inner Mongolia. American Museum Novitates 3473:1-25
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeomylus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeomylus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

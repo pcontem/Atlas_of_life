@@ -1,0 +1,60 @@
+name: Tribactonodon
+rank: genus
+parent: cladotheria
+incertae_sedis: true
+placement_note: PBDB places the genus in Aegialodontia, close to the origin of the therians.
+authority: Sigogneau-Russell et al. 2001
+type_species: Tribactonodon bonfieldi
+type_species_note: The only valid species.
+summary: Tribactonodon is an extinct genus from the Berriasian of United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 139.1
+  last_ma: 137.05
+  early_interval: Berriasian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tribactonodon bonfieldi
+  authority: Sigogneau-Russell et al. 2001
+  first_ma: 139.1
+  last_ma: 137.05
+  interval: Berriasian
+  reference: original description
+formations:
+- formation: Durlston
+  group: Purbeck
+  members: [Intermarine]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Berriasian
+  occurrences: 1
+  ma: [137.05, 139.1]
+  id: durlston-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: D. Sigogneau-Russell, J. J. Hooker, and P. C. Ensom. 2001. The oldest tribosphenic mammal from Laurasia
+    (Purbeck Limestone Group, Berriasian, Cretaceous, UK) and its bearing on the 'dual origin' of Tribosphenida.
+    Comptes-Rendus de l'Academie des Sciences, Paris, Sciences de la Terres et des planetes 333:141-147
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tribactonodon (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tribactonodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

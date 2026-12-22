@@ -1,0 +1,69 @@
+name: Plagiocoelus
+rank: genus
+parent: mammalia
+incertae_sedis: true
+placement_note: PBDB lists the genus in Mammalia without an order or family; its Cenozoic age makes a therian likely,
+  but no harvested source says so.
+authority: Ameghino 1894
+type_species: Plagiocoelus obliquus
+type_species_note: The only valid species.
+summary: Plagiocoelus is an extinct genus from the Burdigalian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 17.5
+  last_ma: 16.3
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Plagiocoelus obliquus
+  authority: Ameghino 1894
+  first_ma: 17.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Santa Cruz
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Santacrucian
+  occurrences: 1
+  ma: [16.3, 17.5]
+  id: santa-cruz-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/vector.svg
+  png: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/raster/512x126.png
+  page: https://www.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Mammalia
+  matched: Mammalia
+  genus_level: false
+sources:
+- kind: literature
+  text: H. G. McDonald, S. F. Vizcaíno, and M. S. Bargo. 2008. Skeletal anatomy and the fossil history of the Vermilingua.  In
+    S. F. Vizcaíno, W. J. Loughry (eds.), The Biology of the Xenarthra
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plagiocoelus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plagiocoelus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

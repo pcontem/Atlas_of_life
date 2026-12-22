@@ -1,0 +1,69 @@
+name: Eutrochodon
+rank: genus
+parent: mammalia
+incertae_sedis: true
+placement_note: PBDB lists the genus in Mammalia without an order or family; its Cenozoic age makes a therian likely,
+  but no harvested source says so.
+authority: Roth 1904
+type_species: Eutrochodon inceptus
+type_species_note: The only valid species.
+summary: Eutrochodon is an extinct genus from the Lutetian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48
+  last_ma: 42
+  early_interval: Lutetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eutrochodon inceptus
+  authority: Roth 1904
+  first_ma: 48
+  last_ma: 42
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Mustersan
+  occurrences: 1
+  ma: [42.0, 48.0]
+  id: unnamed-lago-musters-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/vector.svg
+  png: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/raster/512x126.png
+  page: https://www.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Mammalia
+  matched: Mammalia
+  genus_level: false
+sources:
+- kind: literature
+  text: G. G. Simpson. 1967. The beginning of the age of mammals in South America. Part II. Bulletin of the American
+    Museum of Natural History 137:1-260
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eutrochodon (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eutrochodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

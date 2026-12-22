@@ -1,0 +1,68 @@
+name: Helioseus
+rank: genus
+parent: mammalia
+incertae_sedis: true
+placement_note: PBDB lists the genus in Mammalia without an order or family; its Cenozoic age makes a therian likely,
+  but no harvested source says so.
+authority: Sudre 1979
+type_species: Helioseus insolitus
+type_species_note: The only valid species.
+summary: Helioseus is an extinct genus from the Ypresian–Bartonian of Algeria.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 37.71
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Helioseus insolitus
+  authority: Sudre 1979
+  first_ma: 56
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: original description
+formations:
+- formation: Glib Zegdou
+  group: ''
+  members: [Intermediate, middle]
+  country: Algeria
+  regions: [Bechar, Bechar region]
+  interval: Early Eocene–Middle Eocene
+  occurrences: 5
+  ma: [37.71, 56.0]
+  id: glib-zegdou-algeria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/vector.svg
+  png: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/raster/512x126.png
+  page: https://www.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Mammalia
+  matched: Mammalia
+  genus_level: false
+sources:
+- kind: original
+  text: J. Sudre. 1979. Nouveaux Mammifères Eocènes du Sahara Occidental. Palaeovertebrata 9(3):83-115
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Helioseus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Helioseus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

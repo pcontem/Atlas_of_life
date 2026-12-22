@@ -1,0 +1,78 @@
+name: Florentinoameghinia
+rank: genus
+parent: mammalia
+incertae_sedis: true
+placement_note: PBDB lists the genus in Mammalia without an order or family; its Cenozoic age makes a therian likely,
+  but no harvested source says so.
+authority: Simpson 1932
+type_species: Florentinoameghinia mystica
+type_species_note: The only valid species.
+summary: Florentinoameghinia is an extinct genus from the Ypresian–Lutetian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Florentinoameghinia mystica
+  authority: Simpson 1932
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Sarmiento
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Lutetian
+  occurrences: 1
+  ma: [41.03, 48.07]
+  id: sarmiento-argentina
+- formation: Casamayor
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Casamayoran
+  occurrences: 1
+  ma: [48.0, 56.0]
+  id: casamayor-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/vector.svg
+  png: https://images.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e/raster/512x126.png
+  page: https://www.phylopic.org/images/f4b6df56-f216-4a4c-9940-4105da8b462e
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Mammalia
+  matched: Mammalia
+  genus_level: false
+sources:
+- kind: original
+  text: G. G. Simpson. 1932. The supposed association of dinosaurs with mammals of Tertiary type in Patagonia. American
+    Museum Novitates 566:1-21
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Florentinoameghinia (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Florentinoameghinia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
