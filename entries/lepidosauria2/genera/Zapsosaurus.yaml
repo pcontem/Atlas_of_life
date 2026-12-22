@@ -1,0 +1,69 @@
+name: Zapsosaurus
+rank: genus
+parent: gobiguania
+incertae_sedis: false
+placement_note: ''
+authority: Gao and Norell 2000
+type_species: Zapsosaurus sceliphros
+type_species_note: The only valid species.
+summary: Zapsosaurus is an extinct genus from the Campanian of Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Zapsosaurus sceliphros
+  authority: Gao and Norell 2000
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Djadokhta
+  group: ''
+  members: [Tugrugyin]
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: djadokhta-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cbedf474-165f-42e7-95f3-701644355409/vector.svg
+  png: https://images.phylopic.org/images/cbedf474-165f-42e7-95f3-701644355409/raster/978x1024.png
+  page: https://www.phylopic.org/images/cbedf474-165f-42e7-95f3-701644355409
+  attribution: Natalie Claunch
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Agama agama
+  matched: Iguanomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: K. Gao and M. A. Norell. 2000. Taxonomic composition and systematics of Late Cretaceous lizard assemblages
+    from Ukhaa Tolgod and adjacent localities, Mongolian Gobi Desert. Bulletin of the American Museum of Natural
+    History 249:1-118
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Zapsosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Zapsosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

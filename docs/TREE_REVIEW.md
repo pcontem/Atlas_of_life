@@ -1404,3 +1404,18 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
 - Arctostylopidae, Plagiomenidae, Phenacolophidae, Astigalidae, Petrolemuridae and Quettacyonidae get no clade entry (no defining features in the
   harvested sources, or position disputed): their genera sit in the deepest agreed clade, with the family in the placement note.
 - Literature over PBDB: Andrewsarchus in Artiodactyla, not Acreodi; Victorlemoinea in Litopterna.
+
+## 2026-12-22 — Lepidosauria II volume (Gekkota, Dibamidae, Iguania)
+
+- New volume `lepidosauria2` with three top clades, Gekkota, Dibamidae and Iguanomorpha, attached to the volume clade Squamata of
+  Lepidosauria I. None of them had an outline node. Toxicofera is not a clade here yet: it needs the volumes of Anguimorpha and the snakes.
+- Gekkota > Pygopodoidea (Diplodactylidae, Carphodactylidae, Pygopodidae), Eublepharidae, Sphaerodactylidae, Phyllodactylidae and
+  Gekkonidae, after the cladogram of the cited Gecko revision. PBDB ranks Diplodactylinae and Sphaerodactylidae inside Gekkonidae.
+- Iguanomorpha > Priscagamidae, Gobiguania and Iguania (Acrodonta, Pleurodonta, Arretosauridae), because Daza et al. (2012) place the
+  first two inside Iguania and Conrad (2015) outside. Arretosauridae sits directly in Iguania (Acrodonta or beside Crotaphytidae).
+- Literature over PBDB: Pristiguana and Pariguana outside Iguanidae; the fossils PBDB files in a wide Iguanidae sit in Pleurodonta
+  *incertae sedis*; Uromastyx in Agamidae (Uromastycinae); Isodontosaurus, Gladidenagama and Pleurodontagama in Iguanomorpha *incertae sedis*.
+- Agamid subfamilies from the genus lists of the cited revisions; Hydrosaurinae and Leiolepidinae (one genus each) are not entries (M6), nor
+  are Anolidae and Leiocephalidae.
+- Added to a published volume (Lepidosauria I): thirteen polyglyphanodontians that PBDB files in Mongolochamopinae, Macrocephalosauroidea,
+  Piramicephalosauridae and Cherminsauridae or that only Wikipedia lists, Paleochelco and Breugnathair (Squamata *incertae sedis*) and the mosasaur Thoraxion (Mosasaurini).

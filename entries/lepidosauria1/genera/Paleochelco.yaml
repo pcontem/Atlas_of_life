@@ -1,0 +1,72 @@
+name: Paleochelco
+rank: genus
+parent: squamata
+incertae_sedis: true
+placement_note: Possibly a polyglyphanodontian (cited revision); PBDB leaves it in Squamata.
+authority: Martinelli et al. 2021
+type_species: Paleochelco occultato
+type_species_note: The only valid species.
+summary: Paleochelco is an extinct genus from the Santonian of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 83.6
+  early_interval: Santonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Paleochelco occultato
+  authority: Martinelli et al. 2021
+  first_ma: 85.7
+  last_ma: 83.6
+  interval: Santonian
+  reference: original description
+formations:
+- formation: Bajo de la Carpa
+  group: Neuquén
+  members: []
+  country: Argentina
+  regions: [Neuquén]
+  interval: Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: bajo-de-la-carpa-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: A. G. Martinelli, F. L. Agnolín, and M. D. Ezcurra. 2021. Unexpected new lizard from the Late Cretaceous
+    of southern South America sheds light on Gondwanan squamate diversity. Revista del Museo Argentino de Ciencias
+    Naturales, nueva serie 23(1):57-80
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paleochelco (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paleochelco
+- kind: encyclopedia
+  text: Wikipedia contributors. “Paleochelco”. English Wikipedia, revision 1227038357.
+  url: https://en.wikipedia.org/w/index.php?title=Paleochelco&oldid=1227038357
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

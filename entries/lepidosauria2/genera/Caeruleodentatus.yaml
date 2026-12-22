@@ -1,0 +1,72 @@
+name: Caeruleodentatus
+rank: genus
+parent: pleurodonta
+incertae_sedis: true
+placement_note: The database lists it under parent Pleurodonta; no harvested phylogeny places it more precisely
+  within this group.
+authority: Scarpetta 2021
+type_species: Caeruleodentatus lovei
+type_species_note: The only valid species.
+summary: Caeruleodentatus is an extinct genus from the Burdigalian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 18.5
+  last_ma: 16.3
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Caeruleodentatus lovei
+  authority: Scarpetta 2021
+  first_ma: 18.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Arikaree
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: arikaree-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/79bd067a-6219-4396-9908-7f1a03d0ee83/vector.svg
+  png: https://images.phylopic.org/images/79bd067a-6219-4396-9908-7f1a03d0ee83/raster/512x104.png
+  page: https://www.phylopic.org/images/79bd067a-6219-4396-9908-7f1a03d0ee83
+  attribution: Diana Pomeroy
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Sceloporus occidentalis
+  matched: Pleurodonta
+  genus_level: false
+sources:
+- kind: original
+  text: 'S. G. Scarpetta. 2021.  Iguanian lizards from the Split Rock Formation, Wyoming: exploring the modernization
+    of the North American lizard fauna. Journal of Systematic Palaeontology'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Caeruleodentatus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Caeruleodentatus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Caeruleodentatus”. English Wikipedia, revision 1377491326.
+  url: https://en.wikipedia.org/w/index.php?title=Caeruleodentatus&oldid=1377491326
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
