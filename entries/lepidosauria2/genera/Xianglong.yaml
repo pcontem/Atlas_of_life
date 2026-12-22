@@ -1,0 +1,84 @@
+name: Xianglong
+rank: genus
+parent: acrodonta
+incertae_sedis: true
+placement_note: The database lists it under parent Acrodonta; no harvested phylogeny places it more precisely within
+  this group.
+authority: Li et al. 2007
+type_species: Xianglong zhaoi
+type_species_note: The only valid species.
+summary: Xianglong is an extinct genus from the Barremian–Aptian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 119.57
+  early_interval: Barremian
+  late_interval: Aptian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Xianglong zhaoi
+  authority: Li et al. 2007
+  first_ma: 125.77
+  last_ma: 119.57
+  interval: Barremian–Aptian
+  reference: original description
+formations:
+- formation: Yixian
+  group: Jehol
+  members: [Zhuanchengzi]
+  country: China
+  regions: [Liaoning]
+  interval: Late Barremian–Early Aptian
+  occurrences: 1
+  ma: [119.57, 125.77]
+  id: yixian-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Xianglong BW.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/6/65/Xianglong_BW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Xianglong_BW.jpg
+  artist: Nobu Tamura
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  date: '2008-01-09'
+  caption: Xianglong
+  width: 800
+  height: 565
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/169b14e8-c89a-400b-8aa8-81b18fca7f99/vector.svg
+  png: https://images.phylopic.org/images/169b14e8-c89a-400b-8aa8-81b18fca7f99/raster/512x357.png
+  page: https://www.phylopic.org/images/169b14e8-c89a-400b-8aa8-81b18fca7f99
+  attribution: Michael Scroggie
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Amphibolurus muricatus
+  matched: Acrodonta
+  genus_level: false
+sources:
+- kind: original
+  text: P. -P. Li, K. -Q. Gao, L. -H. Hou, and X. Xu. 2007. A gliding lizard from the Early Cretaceous of China.
+    Proceedings of the National Academy of Sciences 104(13):5507-5509
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Xianglong (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Xianglong
+- kind: encyclopedia
+  text: Wikipedia contributors. “Xianglong”. English Wikipedia, revision 1375017698.
+  url: https://en.wikipedia.org/w/index.php?title=Xianglong&oldid=1375017698
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

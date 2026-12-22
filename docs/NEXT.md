@@ -5,6 +5,25 @@
 
 
 
+# Lepidosauria II — geckos, blind skinks, iguanas, agamas and chameleons (2026-12-22)
+
+Done: genus list from the census of Lepidosauria, atlas.yml run 21 (394 names; Wikipedia categories of `sources.yaml`) and run 23 (genera only
+the second census showed), 35 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-22_lepidosauria2.json), 359 genus drafts from the data alone, placed by the genus lists and cladograms of
+the cited revisions, else by PBDB family (docs/TREE_REVIEW.md). Sixteen fossils of the groups of Lepidosauria I were written into that volume.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending). Images were chosen automatically and looked at once on
+  a contact sheet (maps, drawings, coins, mushrooms and other pictures of namesakes taken out): check them in the triage page.
+- Clades marked DEF rest on content, range or definition: Pygopodoidea, Sphaerodactylidae, Iguanomorpha, Priscagamidae, Gobiguania, Agaminae, Amphibolurinae,
+  Draconinae, Uromastycinae, Chamaeleoninae, Arretosauridae, Hoplocercidae, Leiosauridae and Polychrotidae need a primary diagnosis.
+- Left out for lack of defining features: Gekkoninae, Uroplatinae, Lialisinae, Pygopodinae, Changjiangosauridae (its genera sit in Acrodonta).
+- Placement to check: the fossils of PBDB's wide Iguanidae (Pleurodonta *incertae sedis*), Hoplocercidae in Mongolia, and the fossil lizards directly in
+  Squamata (Araeosaurus, Oxia, Teilhardosaurus, Moqisaurus, Anqingosaurus, Cuencasaurus, Indrasaurus…).
+- Validity (M1): Uquiasaurus (contested in 2023); Anisolepis (absent from the Catalogue of Life); Anolis is kept whole, not split into eight genera;
+  Tinosaurus, a tooth-based genus with many species.
+- Left for the volume of Anguimorpha (about 110 genera, listed by the census): Anguidae, Varanidae, Helodermatidae, Xenosauridae, Shinisauridae, Dorsetisauridae and kin.
+
 # Synapsida: the genera left between volumes (2026-12-22)
 
 Done: the coverage check of the whole clade (data/raw/coverage/synapsida/coverage_2026-12-22.md) found 8,092 of 8,169 valid genera with an

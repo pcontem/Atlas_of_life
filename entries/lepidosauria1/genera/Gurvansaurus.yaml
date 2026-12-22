@@ -1,0 +1,84 @@
+name: Gurvansaurus
+rank: genus
+parent: polyglyphanodontia
+incertae_sedis: true
+placement_note: PBDB places the genus in Mongolochamopinae, a group of Late Cretaceous teiid-like lizards of the
+  Gobi; its place within Polyglyphanodontia is not given in the harvested sources.
+authority: Alifanov 1993
+type_species: ''
+type_species_note: ''
+summary: Gurvansaurus is an extinct genus from the Campanian of Mongolia with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Gurvansaurus canaliculatus
+  authority: Alifanov 1993
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: ''
+- name: Gurvansaurus potissimus
+  authority: Alifanov 1993
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: ''
+formations:
+- formation: Djadokhta
+  group: ''
+  members: [Tugrugyin]
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: djadokhta-mongolia
+- formation: Baruungoyot
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Middle Campanian–Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: baruungoyot-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: V. R. Alifanov. 1993. New lizards of the family Macrocephalosauridae (Sauria) from the Upper Cretaceous
+    of Mongolia, critical remarks on the systematics of the Teiidae. Paleontological Journal 27(1):70-90
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gurvansaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gurvansaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

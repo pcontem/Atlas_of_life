@@ -1,0 +1,72 @@
+name: Brasiliguana
+rank: genus
+parent: iguania
+incertae_sedis: true
+placement_note: The database lists it under parent Iguania; no harvested phylogeny places it more precisely within
+  this group.
+authority: Nava and Martinelli 2011
+type_species: Brasiliguana prudentis
+type_species_note: The only valid species.
+summary: Brasiliguana is an extinct genus from the Campanian–Maastrichtian of Brazil.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Brasiliguana prudentis
+  authority: Nava and Martinelli 2011
+  first_ma: 83.6
+  last_ma: 66
+  interval: Campanian–Maastrichtian
+  reference: original description
+formations:
+- formation: Adamantina
+  group: Bauru
+  members: []
+  country: Brazil
+  regions: [São Paulo]
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: adamantina-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cbedf474-165f-42e7-95f3-701644355409/vector.svg
+  png: https://images.phylopic.org/images/cbedf474-165f-42e7-95f3-701644355409/raster/978x1024.png
+  page: https://www.phylopic.org/images/cbedf474-165f-42e7-95f3-701644355409
+  attribution: Natalie Claunch
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Agama agama
+  matched: Iguania
+  genus_level: false
+sources:
+- kind: original
+  text: W. R. Nava and A. G. Martinelli. 2011. A new squamate lizard from the Upper Cretaceous Adamantina Formation
+    (Bauru Group), São Paulo State, Brazil. Anais da Academia Brasileira de Ciências 83(1):291-299
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Brasiliguana (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brasiliguana
+- kind: encyclopedia
+  text: Wikipedia contributors. “Brasiliguana”. English Wikipedia, revision 1021910617.
+  url: https://en.wikipedia.org/w/index.php?title=Brasiliguana&oldid=1021910617
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

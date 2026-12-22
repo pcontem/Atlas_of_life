@@ -1,0 +1,69 @@
+name: Palaeogekko
+rank: genus
+parent: gekkota
+incertae_sedis: true
+placement_note: The database lists it under parent Gekkonoidea; no harvested phylogeny places it more precisely
+  within this group.
+authority: Schleich 1987
+type_species: Palaeogekko risgoviensis
+type_species_note: The only valid species.
+summary: Palaeogekko is an extinct genus from the Serravallian of Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 12.75
+  early_interval: Serravallian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Palaeogekko risgoviensis
+  authority: Schleich 1987
+  first_ma: 13.82
+  last_ma: 12.75
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bayern]
+  interval: MN 6
+  occurrences: 1
+  ma: [12.75, 13.82]
+  id: unnamed-goldberg-close-to-nordlingen-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/29091ecf-c860-4083-b092-b0abfeb28f2f/vector.svg
+  png: https://images.phylopic.org/images/29091ecf-c860-4083-b092-b0abfeb28f2f/raster/512x242.png
+  page: https://www.phylopic.org/images/29091ecf-c860-4083-b092-b0abfeb28f2f
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Saurodactylus brosseti
+  matched: Gekkonoidea
+  genus_level: false
+sources:
+- kind: original
+  text: J. D. Daza, A. M. Bauer, and E. D. Snively. 2014. On the fossil record of the Gekkota. The Anatomical Record
+    297:433-462
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeogekko (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeogekko
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
