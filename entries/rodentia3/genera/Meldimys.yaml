@@ -1,0 +1,103 @@
+name: Meldimys
+rank: genus
+parent: ailuravinae
+incertae_sedis: false
+placement_note: ''
+authority: Michaux 1968
+type_species: Meldimys musak
+type_species_note: The only valid species.
+summary: Meldimys is an extinct genus of Ischyromyidae from the Ypresian–Lutetian of Belgium, France, India.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 41.03
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Meldimys musak
+  authority: Rana et al. 2008
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Cambay Shale
+  group: ''
+  members: []
+  country: India
+  regions: [Gujarat]
+  interval: Ypresian
+  occurrences: 3
+  ma: [48.07, 56.0]
+  id: cambay-shale-india
+- formation: Suffolk Pebble Beds
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: suffolk-pebble-beds-united-kingdom
+- formation: Tienen
+  group: Landen
+  members: [Dormaal]
+  country: Belgium
+  regions: [Brabant]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: tienen-belgium
+- formation: Blackheath Beds
+  group: ''
+  members: [Abbey Wood]
+  country: United Kingdom
+  regions: [England]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: blackheath-beds-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: MP 10–MP 11
+  occurrences: 1
+  ma: [41.03, 56.0]
+  id: unnamed-vielase-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Ischyromyidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Meldimys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Meldimys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

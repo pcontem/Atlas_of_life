@@ -1,0 +1,68 @@
+name: Miosicista
+rank: genus
+parent: sminthidae
+incertae_sedis: false
+placement_note: Sminthidae as listed in the cited Sminthidae revision; PBDB uses Dipodidae or Zapodidae.
+authority: Korth 1993
+type_species: Miosicista angulus
+type_species_note: The only valid species.
+summary: Miosicista is an extinct genus of Zapodidae from the Burdigalian–Serravallian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 16.3
+  last_ma: 12.5
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Miosicista angulus
+  authority: Korth 1993
+  first_ma: 16.3
+  last_ma: 12.5
+  interval: Burdigalian–Serravallian
+  reference: original description
+formations:
+- formation: Valentine
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: valentine-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/08fb7b68-6477-44ce-84ed-2b5d5dac2734/vector.svg
+  png: https://images.phylopic.org/images/08fb7b68-6477-44ce-84ed-2b5d5dac2734/raster/512x363.png
+  page: https://www.phylopic.org/images/08fb7b68-6477-44ce-84ed-2b5d5dac2734
+  attribution: Emilyn Gilmore
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Zapus hudsonius
+  matched: Zapodidae
+  genus_level: false
+sources:
+- kind: original
+  text: W. W. Korth. 1993. Miosicista angulus, a New Sicistine Rodent (Zapodidae, Rodentia) from the Barstovian
+    (Miocene) of Nebraska. Transactions of the Nebraska Academy of Sciences 20:97-101
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Miosicista (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miosicista
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

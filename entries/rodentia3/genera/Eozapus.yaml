@@ -1,0 +1,102 @@
+name: Eozapus
+rank: genus
+parent: zapodidae
+incertae_sedis: false
+placement_note: ''
+authority: Preble 1899
+type_species: ''
+type_species_note: ''
+summary: Eozapus is a living genus of Zapodidae with 2 living species in the sources.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 11.63
+  last_ma: 0
+  early_interval: Tortonian
+  late_interval: Zanclean
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Eozapus setchuanus
+  authority: Pousargues 1986
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Eozapus similis
+  authority: Fahlbusch 1992
+  first_ma: 11.63
+  last_ma: 3.6
+  interval: Tortonian–Zanclean
+  reference: ''
+formations:
+- formation: Alfambra
+  group: ''
+  members: []
+  country: Spain
+  regions: [Aragon]
+  interval: Vallesian–Turolian
+  occurrences: 4
+  ma: [5.09, 11.63]
+  id: alfambra-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Late Miocene–Early Pliocene
+  occurrences: 2
+  ma: [3.6, 11.63]
+  id: [unnamed-ertemte-2-china, unnamed-harr-obo-2-china]
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 3
+  gbif_key: 2439430
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/08fb7b68-6477-44ce-84ed-2b5d5dac2734/vector.svg
+  png: https://images.phylopic.org/images/08fb7b68-6477-44ce-84ed-2b5d5dac2734/raster/512x363.png
+  page: https://www.phylopic.org/images/08fb7b68-6477-44ce-84ed-2b5d5dac2734
+  attribution: Emilyn Gilmore
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Zapus hudsonius
+  matched: Zapodidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. C. McKenna and S. K. Bell. 1997. Classification of Mammals Above the Species Level
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eozapus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eozapus
+- kind: database
+  text: Catalogue of Life, latest release — Eozapus Preble, 1899 and its accepted living species (downloaded 2026-12-21).
+  url: https://www.catalogueoflife.org/data/taxon/4CNS
+- kind: encyclopedia
+  text: Wikipedia contributors. “Chinese jumping mouse”. English Wikipedia, revision 1374841786.
+  url: https://en.wikipedia.org/w/index.php?title=Chinese_jumping_mouse&oldid=1374841786
+- kind: database
+  text: GBIF.org — occurrence records of Eozapus per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439430
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

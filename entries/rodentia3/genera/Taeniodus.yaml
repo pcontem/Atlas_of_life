@@ -1,0 +1,74 @@
+name: Taeniodus
+rank: genus
+parent: rodentia
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Rodentia, without a family.
+authority: Gervais 1859
+type_species: ''
+type_species_note: ''
+summary: Taeniodus is an extinct genus from the Rupelian of France, Switzerland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species: []
+formations:
+- formation: Calcaires de Vacheres
+  group: ''
+  members: []
+  country: France
+  regions: [Region Provence-Alpes-Cote d'Azur]
+  interval: MP 24
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: calcaires-de-vacheres-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-durrenberg-switzerland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: C. R. Eastman. 1903. Carboniferous fishes from the central western States. Bulletin of the Museum of Comparative
+    Zoology 39:163-226
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Taeniodus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Taeniodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): type species; species list; summary written from the data alone;
+    to be rewritten from the sources; holotype; material; biology; completeness.'
+  - 'Taeniodus (Gervais 1859) and Toeniodus (Pomel 1853) are both valid in PBDB but look like spellings of one name:
+    check (M1).'
+  reviews: []

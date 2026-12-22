@@ -1,0 +1,95 @@
+name: Prokanisamys
+rank: genus
+parent: rhizomyinae
+incertae_sedis: false
+placement_note: ''
+authority: de Bruijn et al. 1981
+type_species: Prokanisamys kowalskii
+type_species_note: The only valid species.
+summary: Prokanisamys is an extinct genus of Spalacidae from the Chattian–Messinian of Libya, Pakistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 5.333
+  early_interval: Chattian
+  late_interval: Messinian
+  pbdb_occurrences: 36
+  note: ''
+species:
+- name: Prokanisamys kowalskii
+  authority: Lindsay 1996
+  first_ma: 27.3
+  last_ma: 15.98
+  interval: Chattian–Burdigalian
+  reference: original description
+formations:
+- formation: Lower Manchar
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [Sindh]
+  interval: Miocene
+  occurrences: 18
+  ma: [5.333, 23.04]
+  id: lower-manchar-pakistan
+- formation: Vihowa
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [Baluchistan]
+  interval: Burdigalian–Serravallian
+  occurrences: 8
+  ma: [11.63, 20.45]
+  id: vihowa-pakistan
+- formation: Chitarwata
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [Baluchistan]
+  interval: Late Oligocene–Early Miocene
+  occurrences: 7
+  ma: [15.98, 27.3]
+  id: chitarwata-pakistan
+- formation: Maradah
+  group: ''
+  members: [Qárat Jahannam]
+  country: Libya
+  regions: []
+  interval: Early Miocene
+  occurrences: 3
+  ma: [15.98, 23.04]
+  id: maradah-libya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/941a5139-6654-45ce-80f7-42ef81189312/vector.svg
+  png: https://images.phylopic.org/images/941a5139-6654-45ce-80f7-42ef81189312/raster/512x177.png
+  page: https://www.phylopic.org/images/941a5139-6654-45ce-80f7-42ef81189312
+  attribution: Xavier A. Jenkins
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhizomys
+  matched: Spalacidae
+  genus_level: false
+sources:
+- kind: original
+  text: W. Wessels, O. Fejfar, P. Peláez-Campomanes, A.J. van der Meulen, and H. de Bruijn. 2003. Miocene small
+    mammals from Jebel Zelten, Libya. Coloquios de Paleontología, Volumen extraordinario 1:619-715
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prokanisamys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prokanisamys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

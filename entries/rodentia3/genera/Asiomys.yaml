@@ -1,0 +1,101 @@
+name: Asiomys
+rank: genus
+parent: paramyinae
+incertae_sedis: false
+placement_note: 'Paramyinae as listed in the cited Ischyromyidae revision; PBDB: Reithroparamyinae.'
+authority: Qi 1987
+type_species: Asiomys dawsoni
+type_species_note: The only valid species.
+summary: Asiomys is an extinct genus of Paramyidae from the Ypresian–Priabonian of China, Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Asiomys dawsoni
+  authority: (Qi 1987)
+  first_ma: 56
+  last_ma: 33.9
+  interval: Ypresian–Priabonian
+  reference: original description
+formations:
+- formation: Arshanto
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Early Eocene
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: arshanto-china
+- formation: Irdin Manha
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: irdin-manha-china
+- formation: Ulan Shireh
+  group: ''
+  members: []
+  country: Mongolia
+  regions: []
+  interval: Irdinmanhan
+  occurrences: 1
+  ma: [37.71, 56.0]
+  id: ulan-shireh-mongolia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Early Eocene–Late Eocene
+  occurrences: 1
+  ma: [33.9, 56.0]
+  id: unnamed-east-mesa-mudstones-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/13ddd312-92ad-4873-9d65-4732b86cfbbd/vector.svg
+  png: https://images.phylopic.org/images/13ddd312-92ad-4873-9d65-4732b86cfbbd/raster/512x276.png
+  page: https://www.phylopic.org/images/13ddd312-92ad-4873-9d65-4732b86cfbbd
+  attribution: Zimices
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Paramys delicatus
+  matched: Paramyidae
+  genus_level: false
+sources:
+- kind: original
+  text: T. Qi. 1987. The middle Eocene Arshanto fauna (Mammalia) of Inner Mongolia. Annals of Carnegie Museum 56:1-73
+- kind: literature
+  text: Fostowicz-Frelik, Łucja; López-Torres, Sergi; Li, Qian 2021. Tarsal morphology of ischyromyid rodents from
+    the middle Eocene of China gives an insight into the group's diversity in Central Asia. Scientific Reports 11(1).
+    doi:10.1038/s41598-021-90796-1
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Asiomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Asiomys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Asiomys”. English Wikipedia, revision 1369380262.
+  url: https://en.wikipedia.org/w/index.php?title=Asiomys&oldid=1369380262
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

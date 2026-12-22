@@ -1,0 +1,87 @@
+name: Paratheridomys
+rank: genus
+parent: theridomorpha
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Paratheridomys margaritae
+type_species_note: The only valid species.
+summary: Paratheridomys is an extinct genus of Theridomyidae from the Rupelian of Belgium, France, Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Paratheridomys margaritae
+  authority: (Vianey-Liaud 1989)
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Quercy]
+  interval: MP 22
+  occurrences: 3
+  ma: [27.3, 33.9]
+  id: [unnamed-aubrelong-1-france, unnamed-itardies-france]
+- formation: Borgloon
+  group: Tongeren
+  members: [Boutersem Sand]
+  country: Belgium
+  regions: []
+  interval: Early Oligocene
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: borgloon-belgium
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Spain
+  regions: [Cataluña]
+  interval: MP 21
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: unnamed-fonollosa-13-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: M. Vianey-Liaud, R. Minwer-Barakat, and L. Marivaux. 2019. The rodents from Santpedor-2 (Ebro Basin, NE
+    Spain) confirm the Oligocene age of the latest primates from the Paleogene of Europe. Geobios 55:77-88
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paratheridomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paratheridomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): authority year (the sources give only ''Vianey-Liaud and Marivaux'');
+    authority; summary written from the data alone; to be rewritten from the sources; holotype; material; biology;
+    completeness.'
+  reviews: []

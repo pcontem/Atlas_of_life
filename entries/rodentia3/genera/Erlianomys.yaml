@@ -1,0 +1,74 @@
+name: Erlianomys
+rank: genus
+parent: myomorpha
+incertae_sedis: true
+placement_note: PBDB gives no family (Nonomyinae, Myomorphi and Myodonta respectively for Nonomys, Ulkenulastomys
+  and Erlianomys); position within Myomorpha not established.
+authority: Li and Meng 2010
+type_species: Erlianomys combinatus
+type_species_note: The only valid species.
+summary: Erlianomys is an extinct genus from the Ypresian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Erlianomys combinatus
+  authority: Li and Meng 2010
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Arshanto
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Early Eocene
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: arshanto-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b191ca64-3a13-4550-babb-a5aa280c96ad/vector.svg
+  png: https://images.phylopic.org/images/b191ca64-3a13-4550-babb-a5aa280c96ad/raster/723x1024.png
+  page: https://www.phylopic.org/images/b191ca64-3a13-4550-babb-a5aa280c96ad
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Platacanthomys lasiurus
+  matched: Myodonta
+  genus_level: false
+  w: 424
+  h: 600
+sources:
+- kind: original
+  text: Q. Li and J. Meng. 2010. Erlianomys combinatus, a primitive myodont rodent from the Eocene Arshanto Formation,
+    Nuhetingboerhe, Nei Mongol, China. Vertebrata PalAsiatica 48(2):133-144
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Erlianomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Erlianomys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Erlianomys”. English Wikipedia, revision 1233336945.
+  url: https://en.wikipedia.org/w/index.php?title=Erlianomys&oldid=1233336945
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

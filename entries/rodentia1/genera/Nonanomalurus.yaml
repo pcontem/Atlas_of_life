@@ -1,0 +1,94 @@
+name: Nonanomalurus
+rank: genus
+parent: anomaluromorpha
+incertae_sedis: true
+placement_note: Nonanomaluridae in PBDB; an early relative of the anomalures of uncertain position.
+authority: Pickford et al. 2013
+type_species: ''
+type_species_note: ''
+summary: Nonanomalurus is an extinct genus of Nonanomaluridae from the Rupelian–Burdigalian of Kenya, Morocco, Uganda
+  with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 15.98
+  early_interval: Rupelian
+  late_interval: Burdigalian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Nonanomalurus parvus
+  authority: Marivaux et al. 2017
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: ''
+- name: Nonanomalurus soniae
+  authority: (Lavocat 1973)
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+formations:
+- formation: Samlat
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Early Oligocene
+  occurrences: 2
+  ma: [27.3, 33.9]
+  id: samlat-morocco
+- formation: Unnamed unit
+  group: ''
+  members: [Napak]
+  country: Uganda
+  regions: [Karamoja]
+  interval: Burdigalian
+  occurrences: 2
+  ma: [15.98, 20.45]
+  id: unnamed-napak-uganda
+- formation: Unnamed unit
+  group: ''
+  members: [Redbeds]
+  country: Kenya
+  regions: []
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: unnamed-songhor-kenya
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: L. Marivaux, S. Adnet, M. Benammi, R. Tabuce, and M. Benammi. 2017. Anomaluroid rodents from the earliest
+    Oligocene of Dakhla, Morocco, reveal the long-lived and morphologically conservative pattern of the Anomaluridae
+    and Nonanomaluridae during the Tertiary in Africa. Journal of Systematic Palaeontology 15(7):539-569
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nonanomalurus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nonanomalurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

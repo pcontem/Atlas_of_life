@@ -1,0 +1,77 @@
+name: Sespemys
+rank: genus
+parent: cylindrodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Wilson 1934
+type_species: Sespemys thurstoni
+type_species_note: The only valid species.
+summary: Sespemys is an extinct genus of Cylindrodontidae from the Rupelian–Burdigalian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 18.5
+  early_interval: Rupelian
+  late_interval: Burdigalian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Sespemys thurstoni
+  authority: Wilson 1934
+  first_ma: 31.8
+  last_ma: 18.5
+  interval: Rupelian–Burdigalian
+  reference: original description
+formations:
+- formation: Sage Creek
+  group: ''
+  members: [upper]
+  country: United States
+  regions: [Montana]
+  interval: Orellan
+  occurrences: 1
+  ma: [31.8, 33.9]
+  id: sage-creek-united-states
+- formation: Sespe
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Whitneyan–late Early Arikareean
+  occurrences: 1
+  ma: [18.5, 31.8]
+  id: sespe-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/vector.svg
+  png: https://images.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656/raster/512x441.png
+  page: https://www.phylopic.org/images/1701c916-c68a-4807-8666-c4b8b4bc6656
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Leithiinae
+  matched: Rodentia
+  genus_level: false
+sources:
+- kind: original
+  text: R. W. Wilson. 1934. Two Rodents and a Lagomorph from the Sespe of the Las Posas Hills, California. Carnegie
+    Institution of Washington Publication 453(2):11-17
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sespemys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sespemys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
