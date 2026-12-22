@@ -74,7 +74,7 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Thin drafts to rewrite | 525 | 13325 |
 | Partial entries to complete | 32 | 576 |
 | Images | 53 | 7765 |
-| Scope checks | 20 | 784 |
+| Scope checks | 22 | 785 |
 
 ### 1. Genera to write
 
@@ -1412,8 +1412,12 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Accentor, Antpecker, Baywing, Bluebill, Crimsonwing, Crossbill, Firefinch, Flowerpiercer, Fody, Greenfinch, Honeycreeper, Longclaw, Longspur, Nuthatch, Parrotfinch, Pipit, Rosefinch, Seedcracker, Spiderhunter, Wagtail, Waterthrush, Whitestart, Yellowthroat
 - [ ] **`scope-sauropsida-01`** — Check scope: harvested with Early reptiles — Sauropsida outside Lepidosauria, Archelosauria and the marine reptiles, family outside its clades (3)
   Brasileosaurus, Brazilosaurus, Stereosternum
-- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (13)
-  Carolodarwinia, Dawsonicyon, Eionaletherium, Huayqueriana, Kharmerungulatum, Maizotemnus, Megadolodus, Otronia, Proacrodon, Shecenia, Talquinodus, Uruguayodon, Veratalpa
+- [ ] **`scope-mammalia1-01`** — Check scope: harvested with Mammalia I — crown mammals outside Theria, family outside its clades (2)
+  Kalaallitkigun, Pleurodon
+- [ ] **`scope-eutheria1-01`** — Check scope: harvested with Eutheria I — eutherians outside Placentalia, family outside its clades (11)
+  Carolodarwinia, Eionaletherium, Huayqueriana, Maizotemnus, Megadolodus, Otronia, Proacrodon, Shecenia, Talquinodus, Uruguayodon, Veratalpa
+- [ ] **`scope-perissodactyla-01`** — Check scope: harvested with Perissodactyla — horses, rhinoceroses, tapirs, brontotheres, chalicotheres and their stem relatives, family outside its clades (1)
+  Victorlemoinea
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
 - [ ] **`scope-lepidosauria1-01`** — Check scope: harvested with Lepidosauria I — the tuatara and its relatives, early squamates and mosasaurs, family outside its clades (605)
@@ -1431,9 +1435,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Soqdohyrax | `afrotheria` | misspelling | PBDB spelling variant of Sogdohyrax (Dubrovo 1978), which has the entry. |
 | Mammoth | `afrotheria` | not a genus | Wikipedia article on a common name (Mammoth); its genus has an entry (Mammuthus). |
 | Manatee | `afrotheria` | not a genus | Wikipedia article on a common name (Manatee); its genus has an entry (Trichechus). |
-| Adapisorex | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Adapisoricidae); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Adunator | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Macroscelidea); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
-| Litocherus | `afrotheria` | other volume | PBDB puts it in Macroscelidea (Macroscelidea); the cited Wikipedia revisions place apheliscids with Hyopsodontidae and amphilemurids and adapisoricids with the erinaceomorphs, so its place among placentals is disputed. Waits for a later placental volume. |
 | Iguanodonichnus | `archosauromorpha` | ichnotaxon | Footprint genus (PBDB: nomen dubium, Dinosauria) in the harvest of the Archosauromorpha volumes; trace-fossil names get no entry. |
 | Babirusa | `artiodactyla` | misspelling | Vernacular spelling of the babirusa genus Babyrousa Perry 1811, which has an entry (GBIF treats the name as a synonym of Babyrousa). |
 | Blastoceros | `artiodactyla` | misspelling | Spelling variant of the marsh deer genus Blastocerus Wagner 1844, which has an entry (GBIF treats it as a synonym of Blastocerus). |
@@ -1522,7 +1523,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Strebla | `chiroptera` | other group | Picked up from a bat category of English Wikipedia: a genus of bat flies (Streblidae), not a bat. |
 | Entopolypoides | `euarchonta` | not an animal genus | An apicomplexan parasite genus. |
 | Allobosca | `euarchonta` | other volume | A louse-fly genus (Hippoboscidae) that parasitises lemurs, not a primate. |
-| Dracontolestes | `euarchonta` | other volume | A mixodectid (Mixodectidae), not a primate; mixodectids are euarchontans (Mixodectidae revision); for a later merge into the Euarchonta volume. |
 | Oesophagostomum | `euarchonta` | other volume | A nematode genus, parasite of primates. |
 | Pedicinus | `euarchonta` | other volume | A sucking-louse genus, parasite of primates. |
 | Angwantibo | `euarchonta` | vernacular name | Vernacular name (Arctocebus). |
@@ -1567,34 +1567,14 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Zhongyuanxi | `lepidosauria1` | other volume | An anguimorph lizard; for the later volumes of lizards, not for Lepidosauria I (early squamates, rhynchocephalians, mosasaurs). |
 | Echidna | `mammalia1` | homonym | The census matched the English Wikipedia page Echidna (the monotremes, family Tachyglossidae); the genus Echidna is a moray eel. |
 | Volaticotherini | `mammalia1` | misspelling | A clade name (eutriconodont gliders), not a genus; it entered the census through a Wikipedia category. |
-| Arrhinolemur | `mammalia1` | other volume | PBDB superfamily Arrhinolemuroidea, a Cenozoic therian grouping; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Brancatherulum | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Eupantotheria) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
-| Butlerigale | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Eupantotheria) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
 | Chronoperates | `mammalia1` | other volume | A disputed late-surviving cynodont (PBDB Chronoperatidae), written in Synapsida II. |
-| Dicrocynodon | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Pantotheria, Dicrocynodontidae) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
-| Ennacodon | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Pantotheria, Dicrocynodontidae) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
-| Entelops | `mammalia1` | other volume | PBDB order Bruta (an old grouping of xenarthrans and pangolins); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Erythrotherium | `mammalia1` | other volume | A morganucodont mammaliaform, written in Synapsida II. |
-| Eutrochodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Florentinoameghinia | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Guimarota | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Eupantotheria) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
 | Haramiyavia | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
-| Helioseus | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Hypudaeus | `mammalia1` | other volume | PBDB order Prensiculantia (rodents); GBIF synonym of Lemmus; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Idiogenomys | `mammalia1` | other volume | A Priabonian (Eocene) tribosphenic mammal of unresolved position, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Kalaallitkigun | `mammalia1` | other volume | A Late Triassic haramiyidan mammaliaform (cited Wikipedia revision); to be added to Synapsida II (Haramiyida). |
-| Kumlestes | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Tribotheria) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
-| Macropristis | `mammalia1` | other volume | PBDB order Prensiculantia (an old grouping of therians); it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Plagiocoelus | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Pleurodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Pseudotribos | `mammalia1` | other volume | A shuotheriid, written in Synapsida II (Mammaliaformes incertae sedis). |
 | Shuotherium | `mammalia1` | other volume | A shuotheriid, written in Synapsida II (Mammaliaformes incertae sedis). |
 | Theroteinus | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
 | Thomasia | `mammalia1` | other volume | A Late Triassic haramiyidan, written in Synapsida II (Haramiyida). |
-| Tikitherium | `mammalia1` | other volume | A Late Triassic mammaliaform (cited Wikipedia revision), outside Mammalia; to be added to Synapsida II. |
-| Tribactonodon | `mammalia1` | other volume | A Jurassic or Early Cretaceous cladothere (PBDB Aegialodontia) that PBDB places inside its Theria; it entered the Eutheria I census (Theria minus Metatheria and Placentalia) but is not a eutherian. Add it to Mammalia I with a merge run. |
-| Trilobodon | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
-| Wanotherium | `mammalia1` | other volume | A Cenozoic genus PBDB leaves in Mammalia without a family, almost certainly a therian; it entered the Mammalia I census (Mammalia minus Theria) through PBDB and waits for the Theria volumes. |
 | Woutersia | `mammalia1` | other volume | A Triassic 'symmetrodont' possibly related to Docodonta, written in Synapsida II. |
 | Eutemodus | `metatheria1` | misspelling | PBDB variant spelling of Eutemnodus (Borhyaenidae), which has the entry. |
 | Pithiculites | `metatheria1` | misspelling | PBDB variant spelling of Pitheculites Ameghino 1901 (Abderitidae), which has the entry. |
@@ -1623,7 +1603,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Ganguroo | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
 | Glaucodon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
 | Hadronomas | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
-| Holoclemensia | `metatheria1` | other volume | Early Cretaceous therian of uncertain placement (cited Wikipedia revision); it waits for the Theria volumes rather than being forced into Metatheria. |
 | Ilaria | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
 | Invictokoala | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
 | Joculusium | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
@@ -1656,7 +1635,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Nototherium | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
 | Palaeopotorous | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
 | Palorchestes | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
-| Paranyctoides | `metatheria1` | other volume | An early eutherian (cited Wikipedia revision), not a metatherian; it waits for the Eutheria volumes. |
 | Phantasmodon | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
 | Phascolonus | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
 | Pildra | `metatheria1` | other volume | An Australidelphian marsupial (English Wikipedia category "Prehistoric metatherians"); written in Metatheria II. |
@@ -1721,8 +1699,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Dolichohippus | `perissodactyla` | not a genus | The Wikipedia page redirects to Grévy's zebra (Equus grevyi), a species listed in the Equus entry. |
 | Tapir | `perissodactyla` | not a genus | The vernacular page for tapirs (genus Tapirus, which has an entry). |
 | Gyrostigma | `perissodactyla` | other volume | A botfly genus whose larvae parasitise rhinoceroses, found through a rhinoceros category; not a mammal. |
-| Tingamarra | `perissodactyla` | other volume | Found through the Wikipedia 'Condylarths' category: an Australian mammal whose age and relationships are controversial, not a perissodactyl or one of the groups attached to Panperissodactyla in this volume; waits for a later placental volume. |
-| Victorlemoinea | `perissodactyla` | other volume | A litoptern of the family Sparnotheriodontidae: belongs to the South American native ungulates volume. |
 | Mehliella | `pseudosuchia` | ichnotaxon | Named for the first crocodylian trace reported from the Cretaceous Dakota Group of Colorado (Lockley 2010, PBDB reference); PBDB does not flag it as an ichnogenus. |
 | Capellineosuchus | `pseudosuchia` | misspelling | Romer's misspelling of Capelliniosuchus, a mosasaur first thought to be a metriorhynchid; not a pseudosuchian. |
 | Crocodileimus | `pseudosuchia` | no source | Genus node of the tree outline (Atoposauridae) from the first prototype; the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. Its backbone node was removed on 2026-11-29 (no source, golden rule 1); add it back with an entry when a source is read. |
@@ -1769,7 +1745,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Silphoictidoides | `synapsida` | misspelling | PBDB spelling of Silphictidoides Huene 1950 (entry under the English Wikipedia spelling); its single PBDB occurrence (Tanzania) still has to be added to that entry. |
 | Stereorhachis | `synapsida` | misspelling | PBDB spelling of Stereorachis Gaudry 1880 (entry under the English Wikipedia spelling); its single PBDB occurrence (France) still has to be added to that entry. |
 | Akidolestes | `synapsida2` | other volume | A spalacotheriid mammal (cited Wikipedia revision), outside Synapsida II; written in the Mammalia I volume (non-therian mammals). |
-| Sanshuilophus | `synapsida2` | other volume | A phenacolophid placental mammal from the Eocene of China (cited Wikipedia revision); it entered the Synapsida II census through a Wikipedia category and belongs to a future Mammalia (Theria) volume. |
 | Amblypus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Ancyropus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |
 | Chelonipus | `testudinata` | ichnotaxon | PBDB flags this name as a form taxon (ichnogenus or oogenus); volumes leave trace and egg genera out. |

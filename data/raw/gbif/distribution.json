@@ -87325,6 +87325,14 @@
     "order": "Carnivora"
    }
   },
+  "Lycarion": {
+   "matched": false,
+   "reason": "GBIF treats it as synonym",
+   "hints": {
+    "family": "NO_FAMILY_SPECIFIED",
+    "order": "NO_ORDER_SPECIFIED"
+   }
+  },
   "Lymnocryptes": {
    "matched": true,
    "key": 2481834,
@@ -127538,7 +127546,10 @@
   "Pleurodon": {
    "matched": false,
    "reason": "no exact genus match (HIGHERRANK)",
-   "hints": {}
+   "hints": {
+    "family": "Nucinellidae",
+    "order": "Solemyida"
+   }
   },
   "Pluvialis": {
    "matched": true,
