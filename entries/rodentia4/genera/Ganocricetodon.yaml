@@ -1,0 +1,60 @@
+name: Ganocricetodon
+rank: genus
+parent: cricetidae
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Cricetidae, without a subfamily.
+authority: Qiu 2001
+type_species: Ganocricetodon cheni
+type_species_note: The only valid species.
+summary: Ganocricetodon is an extinct genus of Cricetidae from the Serravallian–Tortonian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 11.1
+  early_interval: Serravallian
+  late_interval: Tortonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ganocricetodon cheni
+  authority: Qiu 2001
+  first_ma: 13.82
+  last_ma: 11.1
+  interval: Serravallian–Tortonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Gansu]
+  interval: Tunggurian
+  occurrences: 1
+  ma: [11.1, 13.82]
+  id: unnamed-quantougou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Z. Qiu. 2001. Cricetid rodents from the middle Miocene Quantougou fauna of Lanzhou, Gansu. Vertebrata PalAsiatica
+    39(3):204-214
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ganocricetodon (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ganocricetodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

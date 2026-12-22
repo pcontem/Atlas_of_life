@@ -1,0 +1,80 @@
+name: Mirrabella
+rank: genus
+parent: cricetidae
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Cricetidae, without a subfamily.
+authority: de Bruijn et al. 2007
+type_species: Mirrabella tuberosa
+type_species_note: The only valid species.
+summary: Mirrabella is an extinct genus of Cricetidae from the Aquitanian–Burdigalian of Germany, Greece, Turkey.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 15.98
+  early_interval: Aquitanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Mirrabella tuberosa
+  authority: (de Bruijn et al. 1987)
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: [Thrace]
+  interval: Burdigalian
+  occurrences: 2
+  ma: [15.98, 20.45]
+  id: unnamed-karyidia-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bavaria]
+  interval: MN 4
+  occurrences: 1
+  ma: [15.98, 16.9]
+  id: unnamed-rembach-germany
+- formation: Harmangazi
+  group: ''
+  members: []
+  country: Turkey
+  regions: []
+  interval: Early Miocene
+  occurrences: 1
+  ma: [15.98, 23.04]
+  id: harmangazi-turkey
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: H. de Bruijn, L. W. van den Hoek Ostende, and S. K. Donovan. 2007. Mirrabella, a new name for the genus
+    Mirabella De Bruijn et al, 1987 (Mammalia), preoccupied by Mirabella Emeljanov, 1982 (Insecta). Contributions
+    to Zoology 76(4):279-280
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mirrabella (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mirrabella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  - 'Mirabella and Mirrabella are both valid in PBDB but look like a preoccupied name and its replacement: check
+    (M1).'
+  reviews: []

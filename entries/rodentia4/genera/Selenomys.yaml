@@ -1,0 +1,78 @@
+name: Selenomys
+rank: genus
+parent: cricetidae
+incertae_sedis: false
+placement_note: Placed in Cricetopinae by PBDB; the group has no defining features in the cited revisions and is
+  not used as a clade.
+authority: Matthew and Granger 1923
+type_species: Selenomys mimicus
+type_species_note: The only valid species.
+summary: Selenomys is an extinct genus of Cricetidae from the Rupelian of China, Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Selenomys mimicus
+  authority: Matthew and Granger 1923
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Hsanda Gol
+  group: ''
+  members: [Tatal]
+  country: Mongolia
+  regions: [Övörkhangai]
+  interval: Early Oligocene
+  occurrences: 5
+  ma: [27.3, 33.9]
+  id: hsanda-gol-mongolia
+- formation: Wulanbulage
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Early Oligocene
+  occurrences: 5
+  ma: [27.3, 33.9]
+  id: wulanbulage-china
+- formation: Ulantatal
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Early Oligocene
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: ulantatal-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: W. D. Matthew and W. Granger. 1923. Nine new rodents from the Oligocene of Mongolia. American Museum Novitates
+    102:1-10
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Selenomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Selenomys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

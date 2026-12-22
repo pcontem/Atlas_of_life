@@ -1,0 +1,93 @@
+name: Chinchillula
+rank: genus
+parent: phyllotini
+incertae_sedis: false
+placement_note: ''
+authority: Thomas 1898
+type_species: Chinchillula sahamae
+type_species_note: The only valid species.
+summary: Chinchillula is a living genus of Cricetidae known from the species Chinchillula sahamae.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 0.4
+  last_ma: 0
+  early_interval: Chibanian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Chinchillula sahamae
+  authority: Thomas 1898
+  first_ma: 0.4
+  last_ma: 0.0117
+  interval: Chibanian–Late Pleistocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Peru
+  regions: [Puno]
+  interval: Lujanian
+  occurrences: 1
+  ma: [0.0117, 0.4]
+  id: unnamed-casa-del-diablo-cave-peru
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2439066
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: iNaturalist photo 584267139
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/584267139/large.jpg
+  page: https://www.inaturalist.org/photos/584267139
+  artist: Unknown author
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: Chinchillula
+  width: 1024
+  height: 790
+  review: unreviewed
+  local: img/gallery/Chinchillula_001.webp
+sources:
+- kind: original
+  text: "N. A. Villavicencio and L. Werdelin. 2018. The Casa del Diablo cave (Puno, Peru) and the late Pleistocene\
+    \ demise\r\nof megafauna in the Andean Altiplano. Quaternary Science Reviews 195:21-31"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chinchillula (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chinchillula
+- kind: database
+  text: Catalogue of Life, latest release — Chinchillula Thomas, 1898 and its accepted living species (downloaded
+    2026-12-21).
+  url: https://www.catalogueoflife.org/data/taxon/3N7J
+- kind: encyclopedia
+  text: Wikipedia contributors. “Altiplano chinchilla mouse”. English Wikipedia, revision 1382798264.
+  url: https://en.wikipedia.org/w/index.php?title=Altiplano_chinchilla_mouse&oldid=1382798264
+- kind: database
+  text: GBIF.org — occurrence records of Chinchillula per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2439066
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

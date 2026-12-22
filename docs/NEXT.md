@@ -5,6 +5,35 @@
 
 
 
+# Rodentia IV — Cricetidae: voles, lemmings, hamsters, New World rats and mice (2026-12-21)
+
+Done: a census-only run (324 valid genera) and atlas.yml runs 11–12 (PBDB, GBIF and COL `Cricetidae`, Wikipedia categories of
+`sources.yaml`; run 12 added ten genera that the cited revisions list, such as Nothocricetulus, Mictomicrotus and Democricetodon),
+22 clade entries from the cited Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-21_rodentia4.json), 333 genus
+drafts (149 living) from the data alone, placed by the genus lists of the cited revisions, else by PBDB subfamily or tribe
+(docs/TREE_REVIEW.md). Kanisamys (PBDB: Cricetidae) was written into Rodentia III. Built on top of Rodentia III: Cricetidae hangs
+from its clade Eumuroida, so Rodentia III must be merged first. Images, silhouettes and palaeo-positions come from
+media-fetch.yml; GBIF distribution from the harvest and gbif.yml.
+
+Open:
+- Every genus is a thin draft (summary, size, holotype, material, biology pending); images were chosen automatically (maps, old
+  engravings and pictures named after other genera taken out) and are unreviewed: check them in the triage page.
+- About 110 fossil genera sit directly in Cricetidae, with the PBDB subfamily in their placement note: Cricetodontinae,
+  Eucricetodontinae, Pseudocricetodontinae, Paracricetodontinae, Pappocricetodontinae, Cricetopinae, Democricetodontinae,
+  Eumyarioninae, Melissiodontinae and Baranomyinae need a primary diagnosis before they become clades. The same holds for the tribes
+  Neotomini, Reithrodontomyini, Pliomyini, Prometheomyini and Wiedomyini.
+- Myodes: the cited revision replaces it by Clethrionomys and Craseomys, PBDB and COL keep it. It went to excluded.yaml, so the fossil
+  occurrences PBDB files under Myodes are not in Clethrionomys yet.
+- Democricetodon is kept as valid, against PBDB, which sinks it into Copemys: the cited revision names a subfamily after it.
+- Validity (M1): Mirabella / Mirrabella; Allocricetus and Cricetinus (synonyms of Cricetulus in GBIF); Pliopotamys and Neondatra (of
+  Ondatra); Lagurodon and Prolagurus (of Lagurus); Daptomys (of Neusticomys in PBDB and GBIF, a genus in the cited revision);
+  Ogmodontomys (PBDB lists one species under it, probably not the type).
+- Placement to check: 70 genera *incertae sedis*; Prospalax, Pterospalax and Allospalax may be anomalomyids (Muroidea) rather than
+  cricetids; Paralomys, Antillomys and Tretomys have no tribe in the harvested sources.
+- Antillomys, Pennatomys and Rhinocerodon rest on GBIF (Pennatomys also on the cited Oryzomyini revision): cite the original papers.
+- Vallaris: the English Wikipedia article is about a plant and was not used.
+- Not written (Muridae, next rodent volume): Desmodillus, Protatera, Lophiomys.
+
 # Rodentia III — early rodents, jerboas, birch mice, mole-rats and nesomyids (2026-12-21)
 
 Done: three census-only runs sized what was left of the rodents (stem rodents and small myomorph families 243 valid genera,

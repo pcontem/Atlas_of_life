@@ -1,0 +1,128 @@
+name: Lundomys
+rank: genus
+parent: oryzomyini
+incertae_sedis: false
+placement_note: ''
+authority: Voss and Carleton 1993
+type_species: Lundomys molitor
+type_species_note: The only valid species.
+summary: Lundomys is a living genus of Cricetidae known from the species Lundomys molitor.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 0.774
+  last_ma: 0
+  early_interval: Chibanian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Lundomys molitor
+  authority: Winge 1887
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Sopas
+  group: ''
+  members: []
+  country: Uruguay
+  regions: []
+  interval: Lujanian
+  occurrences: 2
+  ma: [0.0117, 0.4]
+  id: sopas-uruguay
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Buenos Aires]
+  interval: Middle Pleistocene
+  occurrences: 1
+  ma: [0.129, 0.774]
+  id: buenos-aires-argentina
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 8
+  gbif_key: 4265126
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: iNaturalist photo 231290519
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/231290519/large.jpg
+  page: https://www.inaturalist.org/photos/231290519
+  artist: Pablo G. Fernández-Santiago
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: Lundomys
+  width: 1024
+  height: 678
+  review: unreviewed
+  local: img/gallery/Lundomys_001.webp
+- kind: fossil
+  file: Lundomys molitor type 2.png
+  url: https://upload.wikimedia.org/wikipedia/commons/9/91/Lundomys_molitor_type_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Lundomys_molitor_type_2.png
+  artist: Herluf Winge (d. 1923)
+  license: Public domain
+  license_url: ''
+  date: '1887'
+  caption: Lundomys
+  width: 610
+  height: 800
+  review: unreviewed
+  local: img/gallery/Lundomys_002.webp
+- kind: fossil
+  file: Lundomys molitor type.png
+  url: https://upload.wikimedia.org/wikipedia/commons/6/68/Lundomys_molitor_type.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Lundomys_molitor_type.png
+  artist: Herluf Winge (d. 1923)
+  license: Public domain
+  license_url: ''
+  date: '1887'
+  caption: Lundomys
+  width: 468
+  height: 614
+  review: unreviewed
+  local: img/gallery/Lundomys_003.webp
+sources:
+- kind: original
+  text: C. M. Deschamps. 2005. Late Cenozoic mammal bio-chronostratigraphy in southwestern Buenos Aires Province,
+    Argentina. Ameghiniana 42(4):733-750
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lundomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lundomys
+- kind: database
+  text: Catalogue of Life, latest release — Lundomys Voss & Carleton, 1993 and its accepted living species (downloaded
+    2026-12-21).
+  url: https://www.catalogueoflife.org/data/taxon/639QY
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lundomys”. English Wikipedia, revision 1382801651.
+  url: https://en.wikipedia.org/w/index.php?title=Lundomys&oldid=1382801651
+- kind: database
+  text: GBIF.org — occurrence records of Lundomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/4265126
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

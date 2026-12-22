@@ -1,0 +1,132 @@
+name: Podomys
+rank: genus
+parent: neotominae
+incertae_sedis: false
+placement_note: Reithrodontomyini in the cited Neotominae revision; the tribe is not used as a clade.
+authority: Osgood 1909
+type_species: ''
+type_species_note: ''
+summary: Podomys is a living genus of Cricetidae with 2 living species in the sources.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 1.8
+  last_ma: 0
+  early_interval: Calabrian
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Podomys floridanus
+  authority: (Chapman 1889)
+  first_ma: 1.4
+  last_ma: 0.0117
+  interval: Calabrian–Late Pleistocene
+  reference: ''
+- name: Podomys oklahomensis
+  authority: (Stephens 1960)
+  first_ma: 1.4
+  last_ma: 0.21
+  interval: Calabrian–Chibanian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida, Oklahoma]
+  interval: Irvingtonian–Late Pleistocene
+  occurrences: 9
+  ma: [0.0117, 1.4]
+  id:
+  - unnamed-coleman-iia-united-states
+  - unnamed-cutler-hammock-united-states
+  - unnamed-devil-s-den-united-states
+  - unnamed-doby-springs-united-states
+  - unnamed-haile-21a-united-states
+  - unnamed-haile-7c-united-states
+  - unnamed-monkey-jungle-hammock-local-fauna-united-states
+  - unnamed-reddick-ia-united-states
+- formation: Good Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Irvingtonian
+  occurrences: 1
+  ma: [0.21, 1.4]
+  id: good-creek-united-states
+- formation: Bermont
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida]
+  interval: Calabrian
+  occurrences: 1
+  ma: [0.774, 1.8]
+  id: bermont-united-states
+- formation: Wicomico
+  group: ''
+  members: [Arredondo]
+  country: United States
+  regions: [Florida]
+  interval: Late Pleistocene
+  occurrences: 1
+  ma: [0.0117, 0.129]
+  id: wicomico-united-states
+distribution:
+  summary: ''
+  countries: [US]
+  introduced: []
+  records: 158
+  gbif_key: 2438244
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-21: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: photo
+  file: Podomys floridanus.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Podomys_floridanus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Podomys_floridanus.jpg
+  artist: Scott Ward
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: 'September '
+  caption: Podomys
+  width: 1536
+  height: 2048
+  review: unreviewed
+  local: img/gallery/Podomys_001.webp
+sources:
+- kind: original
+  text: B. Kurten and E. Anderson. 1980. Pleistocene mammals of North America
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Podomys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Podomys
+- kind: database
+  text: Catalogue of Life, latest release — Podomys Osgood, 1909 and its accepted living species (downloaded 2026-12-21).
+  url: https://www.catalogueoflife.org/data/taxon/6TDS
+- kind: encyclopedia
+  text: Wikipedia contributors. “Florida mouse”. English Wikipedia, revision 1385877233.
+  url: https://en.wikipedia.org/w/index.php?title=Florida_mouse&oldid=1385877233
+- kind: database
+  text: GBIF.org — occurrence records of Podomys per country (GBIF occurrence search, downloaded 2026-12-21).
+  url: https://www.gbif.org/species/2438244
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

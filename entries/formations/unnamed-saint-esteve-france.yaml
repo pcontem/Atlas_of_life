@@ -15,8 +15,10 @@ regions:
 - Cote d'Or
 - Gers
 - Haute-Garonne
+- Haute-Loire
 - Haute-Pyrenees
 - Herault
+- Hérault
 - Laguedoc-Roussillon Region
 - Languedoc Roussillon Region
 - Languedoc-Roussillon Region
@@ -35,14 +37,14 @@ regions:
 location:
   lat: 42.75
   lng: 2.817
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 5.333
   last_ma: 2.245
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [karst indet., fissure fill, marine indet., terrestrial indet.]
+environment: [karst indet., terrestrial indet., marine indet., fissure fill]
 lithology: [claystone, not reported]
-pbdb_collections: ['32109', '32110', '32112', '36104', '37049', '231014']
+pbdb_collections: ['32109', '32110', '32112', '36104', '36105', '37049', '231014']
 includes: []
 summary: ''
 paleoenvironment: ''

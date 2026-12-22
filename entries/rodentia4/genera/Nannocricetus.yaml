@@ -1,0 +1,72 @@
+name: Nannocricetus
+rank: genus
+parent: cricetidae
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Cricetidae, without a subfamily.
+authority: Schaub 1934
+type_species: Nannocricetus mongolicus
+type_species_note: The only valid species.
+summary: Nannocricetus is an extinct genus of Cricetidae from the Messinian–Gelasian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 6.965
+  last_ma: 1.8
+  early_interval: Messinian
+  late_interval: Gelasian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Nannocricetus mongolicus
+  authority: Schaub 1934
+  first_ma: 5.333
+  last_ma: 3.6
+  interval: Zanclean
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Nihewan Beds
+  members: []
+  country: China
+  regions: [Hebei, Nei Mongol]
+  interval: Early Pliocene–Villafranchian
+  occurrences: 11
+  ma: [1.8, 5.333]
+  id:
+  - nihewan-beds-group-china
+  - unnamed-bilike-china
+  - unnamed-daodi-micromammals-china
+  - yuxian-china
+- formation: Zanda
+  group: ''
+  members: []
+  country: China
+  regions: [Tibet]
+  interval: MN 13–MN 14
+  occurrences: 2
+  ma: [4.16, 6.965]
+  id: zanda-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'Z. Qiu and G. Storch. 2000. The early Pliocene Micromammalian Fauna of Bilike, Inner Mongolia, China (Mammalia:
+    Lipotyphla, Chiroptera, Rodentia, Lagomorpha). Senckenbergiana lethaea 80(1):173-229'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nannocricetus (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nannocricetus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

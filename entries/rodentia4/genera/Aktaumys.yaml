@@ -1,0 +1,59 @@
+name: Aktaumys
+rank: genus
+parent: cricetidae
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Cricetidae, without a subfamily.
+authority: Kordikova and de Bruijn 2001
+type_species: Aktaumys dzhungaricus
+type_species_note: The only valid species.
+summary: Aktaumys is an extinct genus of Cricetidae from the Burdigalian of Kazakhstan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 16.9
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aktaumys dzhungaricus
+  authority: Kordikova and de Bruijn 2001
+  first_ma: 16.9
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Chul'adyr
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: []
+  interval: MN 4
+  occurrences: 1
+  ma: [15.98, 16.9]
+  id: chul-adyr-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: E.G. Kordikova and H. de Bruijn. 2001. Early Miocene rodents from the Aktau Mountains (South-Eastern Kazakhstan).
+    Seckenbergiana lethaea 81(2):391-405
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aktaumys (downloaded 2026-12-21).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aktaumys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
