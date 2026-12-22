@@ -1,12 +1,12 @@
 ## Atlas census: lepidosauria1 — Rhynchocephalia, Squamata (2026-12-22)
 
-**1919 valid genera** (708 extinct, 1211 living; 0 already have an entry), 50 doubtful, 1747 rejected, 18 left to other volumes.
+**1907 valid genera** (699 extinct, 1208 living; 0 already have an entry), 59 doubtful, 1762 rejected, 18 left to other volumes.
 
-- Sources: PBDB 1171 valid + 25 invalid names; GBIF 3185 names (1409 accepted); Catalogue of Life 1138 living genera; Wikipedia 1072 genus articles (categories: clades and families (automatic)).
-- Valid through one source only: PBDB 375, Wikipedia 59, COL 9.
-- PBDB base: `Rhynchocephalia,Squamata`; COL bases: Squamata, Acrochordidae, Agamidae, Aigialosauridae, Alopoglossidae, Amphisbaenidae, Anguidae, Aniliidae, Anomalepididae, Anomalophiidae, Anomochilidae, Ardeosauridae, Arretosauridae, Atractaspididae, Barbatteiidae, Bipedidae, Blanidae, Boidae, Bolyeriidae, Cadeidae, Carphodactylidae, Carusiidae, Chamaeleonidae, Chamopsiidae, Changjiangosauridae, Cherminsauridae, Chthonophidae, Colubridae, Contogeniidae, Cordylidae, Corytophanidae, Crotalidae, Crotaphytidae, Crythiosauridae, Cyclocoridae, Cylindrophiidae, Dactyloidae, Dibamidae, Diplodactylidae, Diploglossidae, Dipsadidae, Dolichosauridae, Dorsetisauridae, Eichstaettisauridae, Elapidae, Eolacertidae, Eoxantidae, Eublepharidae, Feyliniidae, Gekkonidae, Gekkoolithidae, Gephyrosauridae, Gerrhopilidae, Gerrhosauridae, Gilmoreteiidae, Globauridae, Gymnophthalmidae, Helodermatidae, Homalopsidae, Hoplocercidae, Hyporhinidae, Iguanidae, Lacertidae, Lamprophiidae, Lanthanotidae, Lapparentopheidae, Leiocephalidae, Leiosauridae, Leptotyphlopidae, Liolaemidae, Loxocemidae, Macrocnemidae, Madtsoiidae, Mosasauridae, Natricidae, Necrosauridae, Nigeropheidae, Nigerophiidae, Oligodontosauridae, Opluridae, Pachyophidae, Pachyvaranidae, Palaeophiidae, Palaeovaranidae, Paramacellodidae, Paravaranidae, Pareidae, Phrynosomatidae, Phyllodactylidae, Piramicephalosauridae, Polychrotidae, Polyglyphanodontidae, Polyodontobaenidae, Priscagamidae, Prosymnidae, Psammophiidae, Pseudaspididae, Pseudoxyrhophiidae, Pygopodidae, Pythonidae, Rhineuridae, Russellophiidae, Scincidae, Shinisauridae, Simoliophiidae, Slavoiidae, Sphaerodactylidae, Sphenodontidae, Teiidae, Temujiniidae, Trachelosauridae, Trogonophidae, Tropidophiidae, Tropiduridae, Typhlopidae, Uropeltidae, Varanidae, Viperidae, Xantusiidae, Xenodermidae, Xenopeltidae, Xenophidiidae, Xenosauridae, Xenotyphlopidae.
+- Sources: PBDB 1204 valid + 25 invalid names; GBIF 3185 names (1409 accepted); Catalogue of Life 1134 living genera; Wikipedia 280 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 298, Wikipedia 28, COL 23.
+- PBDB base: `Rhynchocephalia,Sphenodontia,Squamata`; COL bases: Acrochordidae, Agamidae, Aigialosauridae, Alopoglossidae, Amphisbaenidae, Anguidae, Aniliidae, Anomalepididae, Anomalophiidae, Anomochilidae, Ardeosauridae, Arretosauridae, Atractaspididae, Barbatteiidae, Bipedidae, Blanidae, Boidae, Bolyeriidae, Cadeidae, Carphodactylidae, Carusiidae, Chamaeleonidae, Chamopsiidae, Changjiangosauridae, Cherminsauridae, Chthonophidae, Clevosauridae, Colubridae, Contogeniidae, Cordylidae, Corytophanidae, Crotalidae, Crotaphytidae, Crythiosauridae, Cyclocoridae, Cylindrophiidae, Dactyloidae, Dibamidae, Diplodactylidae, Diploglossidae, Dipsadidae, Dolichosauridae, Dorsetisauridae, Eichstaettisauridae, Elapidae, Eolacertidae, Eoxantidae, Eublepharidae, Feyliniidae, Gekkonidae, Gekkoolithidae, Gephyrosauridae, Gerrhopilidae, Gerrhosauridae, Gilmoreteiidae, Globauridae, Gymnophthalmidae, Helodermatidae, Homalopsidae, Homoeosauridae, Hoplocercidae, Hyporhinidae, Iguanidae, Lacertidae, Lamprophiidae, Lanthanotidae, Lapparentopheidae, Leiocephalidae, Leiosauridae, Leptotyphlopidae, Liolaemidae, Loxocemidae, Macrocnemidae, Madtsoiidae, Mosasauridae, Natricidae, Necrosauridae, Nigeropheidae, Nigerophiidae, Oligodontosauridae, Opluridae, Pachyophidae, Pachyvaranidae, Palaeophiidae, Palaeovaranidae, Paramacellodidae, Paravaranidae, Pareidae, Phrynosomatidae, Phyllodactylidae, Piramicephalosauridae, Pleurosauridae, Polychrotidae, Polyglyphanodontidae, Polyodontobaenidae, Priscagamidae, Prosymnidae, Psammophiidae, Pseudaspididae, Pseudoxyrhophiidae, Pygopodidae, Pythonidae, Rhineuridae, Russellophiidae, Saphaeosauridae, Scincidae, Shinisauridae, Simoliophiidae, Slavoiidae, Sphaerodactylidae, Sphenodontidae, Teiidae, Temujiniidae, Trachelosauridae, Trogonophidae, Tropidophiidae, Tropiduridae, Typhlopidae, Uropeltidae, Varanidae, Viperidae, Xantusiidae, Xenodermidae, Xenopeltidae, Xenophidiidae, Xenosauridae, Xenotyphlopidae.
 - **GBIF has no backbone taxon named** Rhynchocephalia (give its families or orders as clades).
-- Wikipedia categories not found: Category:Alopoglossidae, Category:Anomalophiidae, Category:Anomochilidae, Category:Ardeosauridae, Category:Arretosauridae, Category:Barbatteiidae, Category:Bipedidae, Category:Blanidae, Category:Cadeidae, Category:Carusiidae, Category:Chamopsiidae, Category:Changjiangosauridae, Category:Cherminsauridae, Category:Chthonophidae, Category:Contogeniidae, Category:Crotalidae, Category:Crythiosauridae, Category:Dorsetisauridae, Category:Eichstaettisauridae, Category:Eolacertidae, Category:Eoxantidae, Category:Feyliniidae, Category:Gekkoolithidae, Category:Gephyrosauridae, Category:Gilmoreteiidae, Category:Globauridae.
+- Wikipedia categories not found: Category:Sphenodontia, Category:Prehistoric sphenodontians, Category:Plioplatecarpines, Category:Tylosaurines, Category:Halisaurines, Category:Dolichosaurs, Category:Polyglyphanodontidae, Category:Chamopsiidae, Category:Paramacellodidae.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
@@ -14,19 +14,20 @@
 - *Abastor* (pbdb): GBIF: doubtful
 - *Acalyptophis* (pbdb): GBIF: doubtful
 - *Acanthosura* (pbdb): GBIF: doubtful
+- *Amphekepubis* (wikipedia): PBDB: subjective synonym of Mosasaurus
+- *Amphorosteus* (wikipedia): PBDB: nomen vanum Mosasauridae
 - *Ancyclocranium* (pbdb): GBIF: doubtful
 - *Anops* (pbdb): GBIF: doubtful
-- *Archaeovaranus* (pbdb): GBIF: doubtful
+- *Archaeovaranus* (pbdb, wikipedia): GBIF: doubtful
 - *Astrotia* (pbdb): GBIF: doubtful
 - *Aulura* (pbdb): GBIF: doubtful
 - *Barissia* (pbdb): GBIF: synonym of Barisia Gray, 1838
 - *Bascanium* (pbdb): GBIF: doubtful
 - *Bogertia* (pbdb): GBIF: doubtful
 - *Brachyophidium* (pbdb): GBIF: doubtful
-- *Brachysaura* (pbdb, wikipedia): GBIF: doubtful
+- *Brachysaura* (pbdb): GBIF: doubtful
 - *Briba* (pbdb): GBIF: doubtful
 - *Bronia* (pbdb): GBIF: doubtful
-- *Caribicus* (wikipedia): GBIF: doubtful
 - *Chamaeleolis* (pbdb): GBIF: synonym of Anolis Daudin, 1802
 - *Chamaelinorops* (pbdb): GBIF: synonym of Anolis Daudin, 1802
 - *Chilingosaurus* (pbdb): GBIF: doubtful
@@ -34,24 +35,20 @@
 - *Chitulia* (pbdb): GBIF: doubtful
 - *Clamydosaurus* (pbdb): GBIF: synonym of Chlamydosaurus Gray, 1825
 - *Coloptychon* (pbdb): GBIF: doubtful
-- *Comptus* (wikipedia): GBIF: doubtful
-- *Ctenophorus* (pbdb, wikipedia, col): GBIF: doubtful
+- *Coniophis* (wikipedia): PBDB: nomen dubium Serpentes; GBIF: doubtful
+- *Ctenophorus* (pbdb, col): GBIF: doubtful
 - *Cyclophiops* (pbdb): GBIF: doubtful
 - *Cyclophis* (pbdb): GBIF: doubtful
-- *Cynisca* (wikipedia): GBIF: doubtful
 - *Dakotaophis* (pbdb): GBIF: doubtful
 - *Daunophis* (pbdb): GBIF: doubtful
 - *Dawsonophis* (pbdb): GBIF: doubtful
 - *Disteira* (pbdb): GBIF: doubtful
 - *Disteiramecdup* (pbdb): GBIF: doubtful
 - *Dromicus* (pbdb): GBIF: doubtful
-- *Dromophis* (wikipedia): GBIF: doubtful
-- *Dryophylax* (wikipedia): GBIF: doubtful
 - *Elaps* (pbdb): GBIF: doubtful
 - *Enhydrina* (pbdb): GBIF: doubtful
-- *Epileolis* (wikipedia): GBIF: doubtful
-- *Erichosaurus* (pbdb): GBIF: doubtful
-- *Euprepis* (pbdb, wikipedia): GBIF: doubtful
+- *Erichosaurus* (pbdb, wikipedia): GBIF: doubtful
+- *Euprepis* (pbdb): GBIF: doubtful
 - *Eutaenia* (pbdb): GBIF: doubtful
 - *Gongylophis* (pbdb): GBIF: synonym of Eryx Daudin, 1803
 - *Hadrorhineura* (pbdb): GBIF: doubtful
@@ -64,23 +61,20 @@
 - *Lapitiguana* (pbdb): GBIF: doubtful
 - *Leiolpisma* (pbdb): GBIF: doubtful
 - *Leioselasma* (pbdb): GBIF: doubtful
-- *Limnophis* (wikipedia, col, gbif): PBDB: replaced by Lestophis
+- *Limnophis* (col, gbif): PBDB: replaced by Lestophis
 - *Liochlorophis* (pbdb): GBIF: synonym of Opheodrys Fitzinger, 1843
-- *Liodytes* (wikipedia, col, gbif): PBDB: subjective synonym of Regina
+- *Liodytes* (col, gbif): PBDB: subjective synonym of Regina
 - *Lodia* (pbdb): GBIF: doubtful
-- *Lystrophis* (wikipedia): GBIF: synonym of Xenodon Boie, 1826
-- *Mesotes* (wikipedia): GBIF: doubtful
 - *Mictopholis* (pbdb): GBIF: doubtful
-- *Mionatrix* (pbdb, wikipedia): GBIF: doubtful
+- *Mionatrix* (pbdb): GBIF: doubtful
 - *Ophibolus* (pbdb): GBIF: doubtful
 - *Ophipseudopus* (pbdb): GBIF: doubtful
 - *Oriocalotes* (pbdb): GBIF: doubtful
 - *Osceola* (pbdb): GBIF: doubtful
-- *Pachyophis* (pbdb): GBIF: doubtful
+- *Pachyophis* (pbdb, wikipedia): GBIF: doubtful
 - *Palaeomalpolon* (pbdb): GBIF: doubtful
 - *Paleofarancia* (pbdb): GBIF: doubtful
 - *Paleonatrix* (pbdb): GBIF: doubtful
-- *Panolopus* (wikipedia): GBIF: doubtful
 - *Pantodactylus* (pbdb): GBIF: synonym of Cercosaura Wagler, 1830
 - *Paradracaena* (pbdb): GBIF: doubtful
 - *Paraoxybelis* (pbdb): GBIF: doubtful
@@ -91,20 +85,17 @@
 - *Platydactylus* (pbdb): GBIF: doubtful
 - *Platyplecturus* (pbdb): GBIF: synonym of Platyplectrurus Günther, 1868
 - *Podophis* (pbdb): GBIF: doubtful
-- *Prionodactylus* (wikipedia): GBIF: synonym of Cercosaura Wagler, 1830
 - *Proglyptosaurus* (pbdb): GBIF: doubtful
 - *Proiguana* (pbdb): GBIF: doubtful
 - *Protorhineura* (pbdb): GBIF: doubtful
 - *Pseudocemophora* (pbdb): GBIF: doubtful
 - *Pseudotinosaurus* (pbdb): GBIF: doubtful
 - *Pseudotyphlops* (pbdb): GBIF: synonym of Ramphotyphlops Fitzinger, 1843
-- *Pseustes* (wikipedia): GBIF: synonym of Spilotes Wagler, 1830
 - *Retinosaurus* (wikipedia): GBIF: doubtful
 - *Rhinechis* (pbdb): GBIF: doubtful
 - *Sauriscus* (pbdb): GBIF: doubtful
 - *Sauropithecoides* (pbdb): GBIF: doubtful
 - *Seminatrix* (pbdb, col): GBIF: synonym of Liodytes Cope, 1885
-- *Siderolamprus* (wikipedia): GBIF: doubtful
 - *Stilosoma* (pbdb): GBIF: synonym of Lampropeltis Fitzinger, 1843
 - *Sulcatidens* (wikipedia): GBIF: doubtful
 - *Thalassophina* (pbdb): GBIF: doubtful
@@ -112,7 +103,6 @@
 - *Trachydosaurus* (pbdb): GBIF: doubtful
 - *Tropidoclonium* (pbdb): GBIF: synonym of Tropidoclonion Cope, 1860
 - *Verticaria* (pbdb): GBIF: doubtful
-- *Wetmorena* (wikipedia): GBIF: synonym of Celestus Gray, 1838
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
@@ -125,6 +115,8 @@
 - *Asymblepharus* Eremchenko & Szcerbak, 1980 (Scincidae)
 - *Australiasis* Wells & Wellington, 1983 (Boidae)
 - *Biancia* Gray, 1853 (Agamidae)
+- *Blythia* Theobold, 1868 (Colubridae)
+- *Brachyophis* Mocquard, 1888 (Atractaspididae)
 - *Brygophis* Domergue & Bour, 1988 (Pseudoxyrhophiidae)
 - *Cannia* Wells & Wellington, 1983,2001 (Elapidae)
 - *Caudisona* Laurenti, 1768 (Viperidae)
@@ -137,13 +129,16 @@
 - *Euprepes* Wiegmann, 1834 (Scincidae)
 - *Gansophis* Head, 2005 (Colubridae)
 - *Gecko* Brongniart, 1800 (Gekkonidae)
+- *Geckoella* Gray, 1867 (Gekkonidae)
 - *Hemichirotes* Cope, 1894 (Amphisbaenidae)
 - *Holarchus* Cope, 1886 (Colubridae)
 - *Hurria* Daudin, 1803 (Colubridae)
 - *Katrinus* Hoser, 2000 (Boidae)
+- *Liophis* Wagler, 1830 (Colubridae)
 - *Lophyrus* Gray, 1827 (Tropiduridae)
 - *Megaerophis* Gray, 1849 (Elapidae)
 - *Mesaspis* Cope, 1878 (Anguidae)
+- *Micrelaps* Boettger, 1880 (Atractaspididae)
 - *Morenoa* Dugés, 1906 (Colubridae)
 - *Nebulifera* Oliver, Bauer, Greenbaum, Jackman & Hobbie, 2012 (Diplodactylidae)
 - *Notopseudonaja* Wells, 2002 (Elapidae)
@@ -151,9 +146,11 @@
 - *Palaia* Slavenko, Tamar, Tallowin, Kraus, Allison, Carranza & Meiri, 2021 (Scincidae)
 - *Paratapinophis* Angel, 1929 (Colubridae)
 - *Popeia* Malhotra & Thorpe, 2004 (Viperidae)
+- *Psammodynastes* Günther, 1858 (Pseudaspididae)
 - *Pseudodelma* Fischer, 1882 (Pygopodidae)
 - *Pseudotomodon* Koslowsky, 1896 (Colubridae)
 - *Ptychoglossus*  (Gymnophthalmidae)
+- *Ptychozoon* Kuhl & Van Hasselt, 1822 (Gekkonidae)
 - *Ramphotyhlops*  (Typhlopidae)
 - *Sepsiscus* Hutchinson, Couper, Amey & Wilmer, 2021 (Scincidae)
 - *Silubosaurus* Gray, 1845 (Scincidae)
@@ -164,6 +161,8 @@
 - *Typhline* Wiegmann, 1834 (Scincidae)
 - *Unechis* Worrell, 1961 (Elapidae)
 - *Uropsophus* Wagler, 1830 (Viperidae)
+- *Varzea* Hedges & Conn, 2012 (Scincidae)
+- *Xyelodontophis* Broadley & Wallach, 2002 (Colubridae)
 - *Zaocys* Cope, 1860 (Colubridae)
 - *Zonurus* Merrem, 1820 (Scincidae)
 
@@ -240,7 +239,6 @@
 | *Amieva* | GBIF: synonym of Ameiva Meyer, 1795 |
 | *Amiva* | GBIF: synonym of Ameiva Meyer, 1795 |
 | *Ammotachys* | GBIF: synonym of Gallotia Boulenger, 1916 |
-| *Amphekepubis* | PBDB: subjective synonym of Mosasaurus |
 | *Amphiglosse* | GBIF: synonym of Amphiglossus A.M.C.Duméril & Bibron, 1839 |
 | *Amphiophis* | GBIF: doubtful |
 | *Amphisaena* | GBIF: synonym of Amphisbaena Linnaeus, 1758 |
@@ -249,7 +247,6 @@
 | *Amphisbena* | GBIF: synonym of Amphisbaena Linnaeus, 1758 |
 | *Amphisboena* | GBIF: synonym of Amphisbaena Linnaeus, 1758 |
 | *Amphistrate* | GBIF: synonym of Langaha Bruguière, 1784 |
-| *Amphorosteus* | PBDB: nomen vanum Mosasauridae |
 | *Amphysbena* | GBIF: synonym of Amphisbaena Linnaeus, 1758 |
 | *Amydosaurus* | GBIF: doubtful |
 | *Amystes* | GBIF: doubtful |
@@ -261,6 +258,7 @@
 | *Angkistrodon* | GBIF: synonym of Agkistrodon de Beauvois, 1799 |
 | *Angolosaurus* | GBIF: synonym of Gerrhosaurus Wiegmann, 1828 |
 | *Anguinus* | GBIF: synonym of Anguis Linnaeus, 1758 |
+| *Anguisaurus* | PBDB: subjective synonym of Pleurosaurus |
 | *Angvis* | GBIF: synonym of Anguis Linnaeus, 1758 |
 | *Anholodon* | GBIF: doubtful |
 | *Anhuisaurus* | excluded.yaml: junior synonym |
@@ -430,6 +428,7 @@
 | *Campylodon* | GBIF: doubtful |
 | *Candisona* | GBIF: synonym of Caudisona Laurenti, 1768 |
 | *Cantonophis* | GBIF: doubtful |
+| *Caribicus* | GBIF: doubtful |
 | *Carinatogecko* | GBIF: synonym of Mediodactylus Szczerbak & Golubev, 1977 |
 | *Carolina* | PBDB: replaced by Carusia |
 | *Carophophis* | GBIF: synonym of Carphophis Gervais, 1843 |
@@ -522,7 +521,7 @@
 | *Comastes* | GBIF: doubtful |
 | *Composoma* | GBIF: synonym of Elaphe Fitzinger, 1833 |
 | *Compsosoma* | GBIF: synonym of Elaphe Fitzinger, 1833 |
-| *Coniophis* | PBDB: nomen dubium Serpentes; GBIF: doubtful |
+| *Comptus* | GBIF: doubtful |
 | *Conningsaurus* | GBIF: synonym of Siderolamprus Cope, 1860 |
 | *Conocephalus* | GBIF: doubtful |
 | *Constrictor* | GBIF: synonym of Boa Linnaeus, 1758 |
@@ -575,8 +574,4 @@
 ### Left to the volume that already has them
 
 *Aelurosaurus* (synapsida), *Ancistrodon* (avemetatarsalia), *Anisodon* (perissodactyla), *Anomalurus* (rodentia1), *Calamodon* (eutheria1), *Carlesia* (rodentia2), *Coryphodon* (eutheria1), *Diceros* (perissodactyla), *Drepanodon* (carnivora), *Enicognathus* (aves4), *Fordonia* (eutheria1), *Furcifer* (artiodactyla), *Ischnognathus* (ferae2), *Lamiasaurus* (synapsida), *Perameles* (metatheria2), *Tiaris* (aves8), *Wallia* (chiroptera), *Zephyrosaurus* (ornithopoda)
-
-### Literature leads (new names in titles; check each, then add with `extra`)
-
-- *Colubridae* — Sticking our nose into the Sonorini tribe: A new genus and species of snake (Squamata: Colubridae: Sonorini) from the Balsas Basin of Mexico (PLoS One, 2025) https://doi.org/10.1371/journal.pone.0337187
 
