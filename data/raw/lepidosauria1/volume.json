@@ -8,25 +8,112 @@
 "census_date": "2026-12-22",
 "built": "2026-12-22",
 "counts": {
-"valid": 240,
-"extinct": 239,
+"valid": 247,
+"extinct": 246,
 "living": 1,
 "with_entry": 0,
 "gaps": {
-"authority": 4,
-"type_species": 49,
-"species": 16,
-"age": 13,
-"formations": 23,
-"wikipedia": 74,
-"literature": 56,
-"images": 128,
-"silhouette": 7,
+"authority": 6,
+"type_species": 53,
+"species": 21,
+"age": 14,
+"formations": 28,
+"wikipedia": 77,
+"literature": 58,
+"images": 132,
+"silhouette": 12,
 "distribution": 0
 }
 },
 "rule": "Every genus here is written, whatever its gaps: a gap becomes a pending item of the entry (owner, 2026-12-02).",
 "genera": {
+"Acrosaurus": {
+"name": "Acrosaurus",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Meyer 1854",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Acrosaurus frischmanni",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Acrosaurus frischmanni",
+"authority": "Meyer 1854",
+"first_ma": 149.2,
+"last_ma": 145.06
+}
+],
+"age": {
+"first_ma": 149.2,
+"last_ma": 145.06,
+"early": "Tithonian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Altmühltal",
+"country": "Germany",
+"interval": "Early Tithonian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pleurosauridae",
+"family": "Pleurosauridae",
+"order": "Sphenodontia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. Cocude-Michel. 1963. Les Rhynchocéphales et les Sauriens des Calcaires lithographiques (Jurassique supérieur) d’Europe occidentale. Nouvelles Archives du Muséum d’Histoire Naturelle de Lyon 7:1-187",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Victor Beccari",
+"title": "The neglected postcranium of rhynchocephalians: implications for ecomorphology, systematics, and taxonomy",
+"doi": "10.5282/edoc.36050",
+"oa": true,
+"in_title": false,
+"abstract": "Rhynchocephalia is a clade of reptiles that originated in the Triassic and is today represented by a single extant species, Sphenodon punctatus. Historically, Sphenodon has been regarded as a “living fossil”, due to its seemingly unchanged anatomy when compared to early rhynchocephalians. Therefore, this animal has been used a model for understanding the evolution of reptiles, and how squamates, the sister clade of rhynchocephalians that includes lizards, snakes, and amphisbaenians, came to be. However, newfound interest regarding the evolution, taxonomy, and ecomorphology of lepidosaurs has challenged the view of a conservative, slow changing rhynchocephalian clade. During the Mesozoic, esp"
+},
+{
+"n": 2,
+"year": 2024,
+"authors": "Victor Beccari, Andrea Villa, Marc E. H. Jones, Gabriel S. F",
+"title": "A juvenile pleurosaurid (Lepidosauria: Rhynchocephalia) from the Tithonian of the Mörnsheim Formation, Germany",
+"doi": "10.1002/ar.25545",
+"oa": true,
+"in_title": false,
+"abstract": "Late Jurassic rhynchocephalians from the Solnhofen Archipelago have been known for almost two centuries. The number of specimens and taxa is constantly increasing, but little is known about the ontogeny of these animals. The well-documented marine taxon Pleurosaurus is one of such cases. With over 15 described (and many more undescribed) specimens, there were no unambiguous juveniles so far. Some authors have argued that Acrosaurus, another common component of the Solnhofen Archipelago herpetofauna, might represent an early ontogenetic stage of Pleurosaurus, but the lack of proper descriptions for this taxon makes this assignment tentative, at best. Here, we describe the first unambiguous po"
+}
+],
+"images": {
+"candidates": 9,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria1: Acrosaurus.jpg"
+},
+"silhouette": {
+"matched": "Pleurosauridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
+]
+},
 "Acteosaurus": {
 "name": "Acteosaurus",
 "extant": false,
@@ -2888,6 +2975,65 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Capelliniosuchus": {
+"name": "Capelliniosuchus",
+"extant": false,
+"sources": [
+"wikipedia"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 100.5,
+"last_ma": 66.0,
+"early": "Late Cretaceous",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"[[Late Cretaceous]]\", revision 1282828136"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Capelliniosuchus",
+"revid": 1282828136,
+"lead": "Capelliniosuchus is an extinct genus of mosasaur. It was discovered in Italy, and described by Simonelli, originally believing it to be a metriorhynchid crocodyliform similar to Dakosaurus. However, after re-examining the type specimen, Sirotti concluded that it was a junior synonym of Mosasaurus hoffmannii. A 2014 paper found the genus to be distinct from M. hoffmannii.",
+"facts": "",
+"original_guess": null
+},
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [
+[
+1,
+"fossil",
+"Capelliniosuchus mutinensis.JPG"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria1: Capelliniosuchus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"formations",
+"literature",
+"silhouette"
+]
 },
 "Carentonosaurus": {
 "name": "Carentonosaurus",
@@ -6932,6 +7078,81 @@
 "images"
 ]
 },
+"Dryadissector": {
+"name": "Dryadissector",
+"extant": false,
+"sources": [
+"wikipedia"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Wick et al. 2015",
+"source": "Wikipedia taxobox, revision 1270981061"
+},
+"type_species": {
+"value": "Dryadissector shilleri",
+"source": "Wikipedia taxobox, revision 1270981061"
+},
+"species": [],
+"age": {
+"first_ma": 82.0,
+"last_ma": 80.0,
+"early": "Campanian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"[[Late Cretaceous]], {{fossil range|82|80}}\", revision 1270981061"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Dryadissector",
+"revid": 1270981061,
+"lead": "Dryadissector (meaning \"Dryad dissector\" in Greek) is an extinct genus of varanoid lizard represented by the type species Dryadissector shilleri from the Late Cretaceous of Texas. Dryadissector is known only from isolated teeth, which may have been shed by living individuals. These teeth are common in early Campanian strata within the Aguja Formation, which date back about 82 to 80 million years. The teeth of Dryadissector are extremely similar to those of theropod dinosaurs, which led to them initially being misidentified as the remains of theropods. Like theropod teeth, the teeth of Dryadissector are recurved, laterally compressed, and serrated.",
+"facts": "the Foremost and Oldman formations in Alberta, where the varanoid Palaeosaniwa is found alongside theropods like Saurornitholestes), varanoids are a rare component of the fauna and their teeth are greatly outnumbered by those of theropods. the teeth of Dryadissector outnumber those of all theropod species combined.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Wick",
+"year": "2015",
+"title": "A theropod tooth assemblage from the lower Aguja Formation (early Campanian) of West Texas, and the roles of s",
+"doi": "10.1016/j.palaeo.2014.11.018"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2014,
+"authors": "Steven L. Wick, Thomas M. Lehman, Alyson A. Brink",
+"title": "A theropod tooth assemblage from the lower Aguja Formation (early Campanian) of West Texas, and the roles of small theropod and varanoid liz",
+"doi": "10.1016/j.palaeo.2014.11.018",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 7,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria1: Dryadissector.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"formations",
+"images",
+"silhouette"
+]
+},
 "Durotrigia": {
 "name": "Durotrigia",
 "extant": false,
@@ -8883,6 +9104,143 @@
 "distribution": null,
 "gaps": [
 "images"
+]
+},
+"Garamaudo": {
+"name": "Garamaudo",
+"extant": false,
+"sources": [
+"wikipedia"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Nathalie Bardet, Alexandra Houssaye, François-Louis Pelissie",
+"title": "Garamaudo bauciensis, a new freshwater mosasaurid (Reptilia, Squamata) from the Santonian (Late Cretaceous) of Provence, southeastern France",
+"doi": "10.24072/pcjournal.804",
+"oa": true,
+"in_title": true,
+"abstract": "Mosasauroids are primarily known as aquatic squamates that diversified in the marine realm during the Late Cretaceous. While most species had paddles, an elongated skull and body, and a laterally compressed tail, and lived in the open sea, some early species, with limbs similar to those of terrestrial animals and a varanoid-like body, lived in marine coastal shallow waters. Recently, mosasauroid remains have been discovered in freshwater environments in several continental deposits of the Santonian-Campanian of Europe. This study describes new cranial and postcranial mosasauroid remains from Santonian continental deposits in Provence, southeastern France, and attributes them to a new tethysa"
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "",
+"title": "Recommendation of: Garamaudo bauciensis, a new freshwater Mosasauridae (Reptilia, Squamata) from the Santonian (Late Cretaceous) of Provence",
+"doi": "10.24072/pci.paleo.100473",
+"oa": true,
+"in_title": true,
+"abstract": ""
+},
+{
+"n": 3,
+"year": 2026,
+"authors": "Nathalie Bardet, Alexandra Houssaye, François-Louis Pelissie",
+"title": "Author response of: Garamaudo bauciensis, a new freshwater Mosasauridae (Reptilia, Squamata) from the Santonian (Late Cretaceous) of Provenc",
+"doi": "10.24072/pci.paleo.100473.ar3",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2026,
+"authors": "",
+"title": "Decision Revise: Garamaudo bauciensis, a new freshwater Mosasauridae (Reptilia, Squamata) from the Santonian (Late Cretaceous) of Provence, ",
+"doi": "10.24072/pci.paleo.100473.d3",
+"oa": true,
+"in_title": true
+},
+{
+"n": 5,
+"year": 2026,
+"authors": "Nathalie Bardet, Alexandra Houssaye, François-Louis Pelissie",
+"title": "Author response of: Garamaudo bauciensis, a new freshwater Mosasauridae (Reptilia, Squamata) from the Santonian (Late Cretaceous) of Provenc",
+"doi": "10.24072/pci.paleo.100473.ar2",
+"oa": true,
+"in_title": true
+},
+{
+"n": 6,
+"year": 2026,
+"authors": "",
+"title": "Decision Revise: Garamaudo bauciensis, a new freshwater Mosasauridae (Reptilia, Squamata) from the Santonian (Late Cretaceous) of Provence, ",
+"doi": "10.24072/pci.paleo.100473.d2",
+"oa": true,
+"in_title": true
+},
+{
+"n": 7,
+"year": 2026,
+"authors": "Nathalie Bardet, Alexandra Houssaye, François-Louis Pelissie",
+"title": "Author response of: Garamaudo bauciensis, a new freshwater Mosasauridae (Reptilia, Squamata) from the Santonian (Late Cretaceous) of Provenc",
+"doi": "10.24072/pci.paleo.100473.ar1",
+"oa": true,
+"in_title": true
+},
+{
+"n": 8,
+"year": 2026,
+"authors": "",
+"title": "Decision Revise: Garamaudo bauciensis, a new freshwater Mosasauridae (Reptilia, Squamata) from the Santonian (Late Cretaceous) of Provence, ",
+"doi": "10.24072/pci.paleo.100473.d1",
+"oa": true,
+"in_title": true
+}
+],
+"images": {
+"candidates": 7,
+"suggested": [
+[
+3,
+"life",
+"Garamaudo bauciensis (CD13-PAL.2018.3.1.10, mandible).png"
+],
+[
+4,
+"life",
+"Garamaudo bauciensis (CD13-PAL.2018.3.1.16, humerus).png"
+],
+[
+5,
+"life",
+"Garamaudo bauciensis (CD13-PAL.2018.3.11, pelvis).png"
+],
+[
+6,
+"fossil",
+"Garamaudo bauciensis (vertebrae).png"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria1: Garamaudo.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"silhouette"
 ]
 },
 "Gavialimimus": {
@@ -11457,6 +11815,74 @@
 "images"
 ]
 },
+"Harranasaurus": {
+"name": "Harranasaurus",
+"extant": false,
+"sources": [
+"wikipedia"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Kaddumi 2009",
+"source": "Wikipedia taxobox, revision 1352617978"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 66.5,
+"last_ma": 66.1,
+"early": "Maastrichtian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{fossil range|66.5|66.1|Late [[Maastrichtian]]}}\", revision 1352617978"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Harranasaurus",
+"revid": 1352617978,
+"lead": "Harranasaurus (meaning \"Harrana lizard\") is an extinct genus of globidensin mosasaur from Jordan. The genus contains one known species, H. khuludae from the Muwaqqar Chalk Marl Formation of Jordan. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Kaddumi",
+"year": "2009",
+"title": "Fossils of the Harrana Fauna and the Adjacent Areas",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 3,
+"suggested": [
+[
+2,
+"fossil",
+"Harranasaurus mandible.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria1: Harranasaurus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"silhouette"
+]
+},
 "Helioscopos": {
 "name": "Helioscopos",
 "extant": false,
@@ -12600,6 +13026,73 @@
 },
 "silhouette": {
 "matched": "Squamata",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images"
+]
+},
+"Ischnosaurus": {
+"name": "Ischnosaurus",
+"extant": false,
+"sources": [
+"pbdb"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Thiollière 1856",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Ischnosaurus gervaisii",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Ischnosaurus gervaisii",
+"authority": "Thiollière 1856",
+"first_ma": 154.8,
+"last_ma": 149.2
+}
+],
+"age": {
+"first_ma": 154.8,
+"last_ma": 149.2,
+"early": "Kimmeridgian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "France",
+"interval": "Kimmeridgian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Homoeosauridae",
+"family": "Homoeosauridae",
+"order": "Sphenodontia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "P. Gervais. 1859. Zoologie et Paléontologie Françaises. Nouvelles Recherches sur les Animaux Vertébrés dont on Trouve les Ossements Enfouis dans le Sol de la France et sur leur Comparaison aves les Espèces Propres aux Autres Régions du Globe (Deuxième Edition) [French Zoology and Paleontology. New R",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria1: Ischnosaurus.jpg"
+},
+"silhouette": {
+"matched": "Sphenodontia",
 "genus_level": false
 },
 "distribution": null,
@@ -14666,6 +15159,79 @@
 "distribution": null,
 "gaps": [
 "type_species"
+]
+},
+"Lavergnesaurus": {
+"name": "Lavergnesaurus",
+"extant": false,
+"sources": [
+"wikipedia"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Čerňanský et al. 2026",
+"source": "Wikipedia taxobox, revision 1347339327"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 41.03,
+"last_ma": 37.71,
+"early": "Bartonian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"{{Fossil range|Bartonian}}\", revision 1347339327"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Lavergnesaurus",
+"revid": 1347339327,
+"lead": "Lavergnesaurus is an extinct monotypic genus of scincid lizard that lived in France during the Bartonian stage of the Eocene epoch. == Etymology == The generic name Lavergnesaurus is derived from the locality of Lavergne in France and from the Greek word saura, meaning lizard. The specific epithet of the type species, lamarcki, references Jean-Baptiste Lamarck, an early evolutionary biologist who developed the theory of evolution by acquired characteristics. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Čerňanský",
+"year": "2 Ap",
+"title": "The reptiles from the Lavergne locality of Phosphorites du Quercy in France show a high taxonomic diversity at",
+"doi": "10.3897/sjp.145.178570"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Andrej Čerňanský, Georgios L. Georgalis, Maëva J. Orliac, Je",
+"title": "The reptiles from the Lavergne locality of Phosphorites du Quercy in France show a high taxonomic diversity at the end of the middle Eocene ",
+"doi": "10.3897/sjp.145.178570",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria1: Lavergnesaurus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images",
+"silhouette"
 ]
 },
 "Leiodon": {
