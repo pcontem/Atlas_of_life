@@ -1,0 +1,93 @@
+name: Bothriagenys
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: The database lists it under parent Scincomorpha; no harvested phylogeny places it more precisely
+  within this group.
+authority: Nydam 2002
+type_species: ''
+type_species_note: ''
+summary: Bothriagenys is an extinct genus from the Cenomanian–Campanian of United States with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 72.2
+  early_interval: Cenomanian
+  late_interval: Campanian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Bothriagenys flectomendax
+  authority: Wick and Shiller 2020
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: ''
+- name: Bothriagenys mysterion
+  authority: Nydam 2002
+  first_ma: 100.5
+  last_ma: 72.2
+  interval: Cenomanian–Campanian
+  reference: ''
+formations:
+- formation: Aguja
+  group: ''
+  members: [Abajo Shale]
+  country: United States
+  regions: [Texas]
+  interval: Early Campanian
+  occurrences: 3
+  ma: [72.2, 83.6]
+  id: aguja-united-states
+- formation: Cedar Mountain
+  group: Dakota
+  members: [Mussentuchit]
+  country: United States
+  regions: [Utah]
+  interval: Early Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id: cedar-mountain-united-states
+- formation: Kaiparowits
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: kaiparowits-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Nydam. 2002. Lizards of the Mussentuchit Local Fauna (Albian-Cenomanian boundary) and comments on
+    the evolution of the Cretaceous lizard fauna of North America. Journal of Vertebrate Paleontology 22(3):645-660
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bothriagenys (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bothriagenys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

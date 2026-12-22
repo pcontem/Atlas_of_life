@@ -1,0 +1,77 @@
+name: Blanosaurus
+rank: genus
+parent: blanidae
+incertae_sedis: false
+placement_note: ''
+authority: Folie et al. 2013
+type_species: Blanosaurus primeocaenus
+type_species_note: The only valid species.
+summary: Blanosaurus is an extinct genus of Blanidae from the Ypresian of Belgium, France.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Blanosaurus primeocaenus
+  authority: Folie et al. 2013
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Picardie]
+  interval: MP 10
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: [unnamed-conde-en-brie-france, unnamed-premontre-level-2-france]
+- formation: Tienen
+  group: Landen
+  members: [Dormaal]
+  country: Belgium
+  regions: [Brabant]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: tienen-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: A. Folie, R. Smith, and T. Smith. 2013. New amphisbaenian lizards from the Early Paleogene of Europe and
+    their implications for the early evolution of modern amphisbaenians. Geologica Belgica 16(4):227-235
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Blanosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Blanosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

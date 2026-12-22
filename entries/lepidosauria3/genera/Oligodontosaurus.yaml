@@ -1,0 +1,78 @@
+name: Oligodontosaurus
+rank: genus
+parent: amphisbaenia
+incertae_sedis: true
+placement_note: The database lists it under family Oligodontosauridae; no harvested phylogeny places it more precisely
+  within this group.
+authority: Gilmore 1942
+type_species: Oligodontosaurus wyomingensis
+type_species_note: The only valid species.
+summary: Oligodontosaurus is an extinct genus of Amphisbaenia from the Danian–Ypresian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 63.4
+  last_ma: 51.1
+  early_interval: Danian
+  late_interval: Ypresian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Oligodontosaurus wyomingensis
+  authority: Gilmore 1942
+  first_ma: 63.4
+  last_ma: 57.5
+  interval: Danian–Thanetian
+  reference: original description
+formations:
+- formation: Fort Union
+  group: ''
+  members: [Ekalaka]
+  country: United States
+  regions: [Montana, Wyoming]
+  interval: Torrejonian–Tiffanian
+  occurrences: 2
+  ma: [57.5, 63.4]
+  id: fort-union-united-states
+- formation: Wind River
+  group: ''
+  members: [Lost Cabin]
+  country: United States
+  regions: [Wyoming]
+  interval: Lostcabinian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: wind-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: C. W. Gilmore. 1942. Paleocene faunas of the Polecat Bench Formation, Park County, Wyoming Part II. Lizards.
+    Proceedings of the American Philosophical Society 85(2):159-167
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oligodontosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oligodontosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

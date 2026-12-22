@@ -1,0 +1,78 @@
+name: Estescincosaurus
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: The database lists it under parent Scincoidea; no harvested phylogeny places it more precisely within
+  this group.
+authority: Sullivan 1997
+type_species: Estescincosaurus cooki
+type_species_note: The only valid species.
+summary: Estescincosaurus is an extinct genus from the Maastrichtian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Estescincosaurus cooki
+  authority: (Estes 1964)
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Late Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: lance-united-states
+- formation: Hell Creek
+  group: Montana
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Lancian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincoidea
+  genus_level: false
+sources:
+- kind: original
+  text: A. Bolet and S. E. Evans. 2010. A new lizard from the Early Cretaceous of Catalonia (Spain), and the Mesozoic
+    lizards of the Iberian Peninsula. Cretaceous Research 31:447-457
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Estescincosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Estescincosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

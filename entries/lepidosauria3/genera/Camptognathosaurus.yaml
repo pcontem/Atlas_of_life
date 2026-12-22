@@ -1,0 +1,94 @@
+name: Camptognathosaurus
+rank: genus
+parent: amphisbaenia
+incertae_sedis: true
+placement_note: The database lists it under family Polyodontobaenidae; no harvested phylogeny places it more precisely
+  within this group.
+authority: Folie et al. 2013
+type_species: ''
+type_species_note: ''
+summary: Camptognathosaurus is an extinct genus of Amphisbaenia from the Selandian–Thanetian of France, Germany
+  with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 61.66
+  last_ma: 56
+  early_interval: Selandian
+  late_interval: Thanetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Camptognathosaurus parisiensis
+  authority: Folie et al. 2013
+  first_ma: 61.66
+  last_ma: 56
+  interval: Selandian–Thanetian
+  reference: ''
+- name: Camptognathosaurus walbeckensis
+  authority: (Kuhn 1940)
+  first_ma: 61.66
+  last_ma: 56
+  interval: Selandian–Thanetian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Champagne-Ardenne, Oise]
+  interval: Late Paleocene
+  occurrences: 2
+  ma: [56.0, 59.24]
+  id: [unnamed-louvois-france, unnamed-petit-patis-rivecourt-france]
+- formation: Conglomérat de Cernay
+  group: ''
+  members: []
+  country: France
+  regions: [Champagne-Ardenne]
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: conglomerat-de-cernay-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Saxony-Anhalt]
+  interval: Selandian
+  occurrences: 1
+  ma: [59.24, 61.66]
+  id: unnamed-walbeck-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: A. Folie, R. Smith, and T. Smith. 2013. New amphisbaenian lizards from the Early Paleogene of Europe and
+    their implications for the early evolution of modern amphisbaenians. Geologica Belgica 16(4):227-235
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Camptognathosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Camptognathosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

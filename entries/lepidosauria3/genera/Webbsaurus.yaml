@@ -1,0 +1,70 @@
+name: Webbsaurus
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: The database lists it under parent Scincoidea; no harvested phylogeny places it more precisely within
+  this group.
+authority: Nydam 2013
+type_species: Webbsaurus lofgreni
+type_species_note: The only valid species.
+summary: Webbsaurus is an extinct genus from the Cenomanian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Webbsaurus lofgreni
+  authority: Nydam 2013
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Naturita
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Middle Cenomanian–Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: naturita-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincoidea
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. L. Nydam. 2013. Lizards and snakes from the Cenomanian through Campanian of southern Utah: filling the
+    gap in the fossil record of Squamata from the Late Cretaceous of the Western Interior of North America.  In
+    A. L. Titus & M. A. Loewen (ed.), At the Top of the Grand Staircase: The Late Cretaceous of Southern Utah'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Webbsaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Webbsaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

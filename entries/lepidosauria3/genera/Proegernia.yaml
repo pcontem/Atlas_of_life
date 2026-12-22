@@ -1,0 +1,84 @@
+name: Proegernia
+rank: genus
+parent: scincidae
+incertae_sedis: true
+placement_note: The database lists it under family Scincidae, parent Lygosominae; no harvested phylogeny places
+  it more precisely within this group.
+authority: Martin et al. 2004
+type_species: ''
+type_species_note: ''
+summary: Proegernia is an extinct genus of Scincidae from the Chattian of Australia with 2 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Proegernia mikebulli
+  authority: Thorn et al. 2021
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+- name: Proegernia palankarinnensis
+  authority: Martin et al. 2004
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+formations:
+- formation: Namba
+  group: ''
+  members: []
+  country: Australia
+  regions: [South Asutralia, South Australia]
+  interval: Late Oligocene
+  occurrences: 4
+  ma: [23.04, 27.3]
+  id: namba-australia
+- formation: Etadunna
+  group: ''
+  members: [Lower]
+  country: Australia
+  regions: [South Australia]
+  interval: Late Oligocene
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: etadunna-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. E. Martin, M. N. Hutchinson, R. Meredith, J. A. Case, and N. S. Pledge. 2004. The oldest genus of scincid
+    lizard (Squamata) from the Tertiary Etadunna Formation of South Australia. Journal of Herpetology 38(2):180-187
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proegernia (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proegernia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

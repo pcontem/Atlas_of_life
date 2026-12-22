@@ -1,0 +1,76 @@
+name: Jepsibaena
+rank: genus
+parent: rhineuridae
+incertae_sedis: false
+placement_note: ''
+authority: Vanzolini 1951
+type_species: Jepsibaena minor
+type_species_note: The only valid species.
+summary: Jepsibaena is an extinct genus of Rhineuridae from the Ypresian–Lutetian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 45.9
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Jepsibaena minor
+  authority: (Gilmore and Jepsen 1945)
+  first_ma: 51.1
+  last_ma: 45.9
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Wind River
+  group: ''
+  members: [Lost Cabin]
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: wind-river-united-states
+- formation: Wasatch
+  group: ''
+  members: [Main Body]
+  country: United States
+  regions: [Wyoming]
+  interval: Lysitean–Lostcabinian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: wasatch-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: P. E. Vanzolini. 1951. A systematic arrangement of the Family Amphisbaenidae (Sauria). Herpetologica 7(3):113-123
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jepsibaena (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jepsibaena
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

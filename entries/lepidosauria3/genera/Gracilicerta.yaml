@@ -1,0 +1,94 @@
+name: Gracilicerta
+rank: genus
+parent: lacertidae
+incertae_sedis: true
+placement_note: The database lists it under family Lacertidae; no harvested phylogeny places it more precisely within
+  this group.
+authority: Augé 2005
+type_species: Gracilicerta sindexi
+type_species_note: The only valid species.
+summary: Gracilicerta is an extinct genus of Lacertidae from the Bartonian–Priabonian of France, Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 33.9
+  early_interval: Bartonian
+  late_interval: Priabonian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Gracilicerta sindexi
+  authority: Augé 2005
+  first_ma: 41.03
+  last_ma: 33.9
+  interval: Bartonian–Priabonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions:
+  - Languedoc-Roussillon-Midi-Pyrénées
+  - Quercy, Midi-Pyrenees Region
+  - Quercy, Midi-Pyrenees region
+  interval: Bartonian–Priabonian
+  occurrences: 5
+  ma: [33.9, 41.03]
+  id:
+  - unnamed-escamps-x-france
+  - unnamed-gousnat-france
+  - unnamed-grezes-france
+  - unnamed-le-bretou-france
+- formation: Perrière
+  group: ''
+  members: []
+  country: France
+  regions: [Quercy, 'Quercy, Midi-Pyrenees Region']
+  interval: Priabonian
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: perriere-france
+- formation: Collegats
+  group: ''
+  members: [Sossís]
+  country: Spain
+  regions: [Catalonia]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: collegats-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f/vector.svg
+  png: https://images.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f/raster/512x139.png
+  page: https://www.phylopic.org/images/18af6753-2f5b-49d2-a28d-4cc1b7deaf6f
+  attribution: Gustav Mützel
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Lacerta agilis
+  matched: Lacertidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. L. Augé. 2005. Evolution des lézards du Paléogène en Europe. Mémoires du Muséum national d'histoire naturelle
+    192:1-369
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gracilicerta (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gracilicerta
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

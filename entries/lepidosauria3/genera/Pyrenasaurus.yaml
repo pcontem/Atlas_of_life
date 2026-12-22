@@ -1,0 +1,80 @@
+name: Pyrenasaurus
+rank: genus
+parent: scincoidea
+incertae_sedis: true
+placement_note: 'Known only from dentaries: a true skink or a relative of the skinks (cited revision).'
+authority: Bolet and Auge 2014
+type_species: Pyrenasaurus evansae
+type_species_note: Wikipedia taxobox, revision 1010021516.
+summary: Pyrenasaurus is an extinct genus from the Priabonian of France, Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pyrenasaurus evansae
+  authority: Bolet and Auge 2014
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: ['Quercy, Midi-Pyrenees Region']
+  interval: MP 19
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: unnamed-escamps-x-france
+- formation: Collegats
+  group: ''
+  members: [Sossís]
+  country: Spain
+  regions: [Catalonia]
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: collegats-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/vector.svg
+  png: https://images.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b/raster/975x1024.png
+  page: https://www.phylopic.org/images/3dc70587-4e15-4f59-a246-4ec21390957b
+  attribution: David Orr
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Plestiodon fasciatus
+  matched: Scincoidea
+  genus_level: false
+sources:
+- kind: original
+  text: A. Bolet and M. Auge. 2014. A new miniaturized lizard from the late Eocene of France and Spain. The Anatomical
+    Record 297(3):505-515
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pyrenasaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pyrenasaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pyrenasaurus”. English Wikipedia, revision 1010021516.
+  url: https://en.wikipedia.org/w/index.php?title=Pyrenasaurus&oldid=1010021516
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
