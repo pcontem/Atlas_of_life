@@ -1,0 +1,75 @@
+name: Parasaurillus
+rank: genus
+parent: squamata
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Squamata.
+authority: Evans and Searle 2002
+type_species: Parasaurillus pseudobtusus
+type_species_note: The only valid species.
+summary: Parasaurillus is an extinct genus from the Berriasian of United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 143.1
+  last_ma: 139.1
+  early_interval: Berriasian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Parasaurillus pseudobtusus
+  authority: Evans and Searle 2002
+  first_ma: 143.1
+  last_ma: 139.1
+  interval: Berriasian
+  reference: original description
+formations:
+- formation: Lulworth
+  group: Purbeck
+  members: [Worbarrow Tout]
+  country: United Kingdom
+  regions: [England]
+  interval: Early Berriasian–Middle Berriasian
+  occurrences: 4
+  ma: [139.1, 143.1]
+  id: lulworth-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: S. E. Evans and B. Searle. 2002. Lepidosaurian reptiles from the Purbeck Limestone Group of Dorset, southern
+    England.  In A. R. Milner, D. J. Batten (eds.), Life and Environments in Purbeck Times. Special Papers in Palaeontology
+    68:145-149
+- kind: literature
+  text: 'Evans, S.E.; Jones, M.E.H.; Matsumoto, R. 2012. A new lizard skull from the Purbeck Limestone Group (Lower
+    Cretaceous) of England. Bulletin de la Société Géologique de France 183(6): 517–524. doi:10.2113/gssgfbull.183.6.517'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parasaurillus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parasaurillus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Parasaurillus”. English Wikipedia, revision 1337811349.
+  url: https://en.wikipedia.org/w/index.php?title=Parasaurillus&oldid=1337811349
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,76 @@
+name: Bavarisaurus
+rank: genus
+parent: squamata
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Squamata.
+authority: Hoffstetter 1953
+type_species: Bavarisaurus macrodactylus
+type_species_note: The only valid species.
+summary: Bavarisaurus is an extinct genus from the Kimmeridgian of Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 152.21
+  last_ma: 149.2
+  early_interval: Kimmeridgian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Bavarisaurus macrodactylus
+  authority: (Wagner 1854)
+  first_ma: 152.21
+  last_ma: 149.2
+  interval: Kimmeridgian
+  reference: original description
+formations:
+- formation: Painten
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bayern]
+  interval: Late Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 152.21]
+  id: painten-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Evans, S. E. 1994. The Solnhofen (Jurassic: Tithonian) lizard genus Bavarisaurus.  New skull material and
+    a reinterpretation. Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen 192(1): 37–52. doi:10.1127/njgpa/192/1994/37'
+- kind: literature
+  text: 'Conrad, J.L. 2018. A new lizard (Squamata) was the last meal of ''''Compsognathus'''' (Theropoda: Dinosauria)
+    and is a holotype in a holotype. Zoological Journal of the Linnean Society 183(3): 584–634. doi:10.1093/zoolinnean/zlx055'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bavarisaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bavarisaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bavarisaurus”. English Wikipedia, revision 1350064885.
+  url: https://en.wikipedia.org/w/index.php?title=Bavarisaurus&oldid=1350064885
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

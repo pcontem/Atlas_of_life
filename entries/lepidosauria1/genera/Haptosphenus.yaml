@@ -1,0 +1,104 @@
+name: Haptosphenus
+rank: genus
+parent: chamopsiidae
+incertae_sedis: false
+placement_note: PBDB places the genus in Chamopsiidae.
+authority: Estes 1964
+type_species: Haptosphenus placodon
+type_species_note: The only valid species.
+summary: Haptosphenus is an extinct genus of Chamopsiidae from the Campanian–Maastrichtian of Canada, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Haptosphenus placodon
+  authority: Estes 1964
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Late Maastrichtian
+  occurrences: 4
+  ma: [66.0, 72.2]
+  id: lance-united-states
+- formation: Hell Creek
+  group: Montana
+  members: [Upper]
+  country: United States
+  regions: [Montana]
+  interval: Late Maastrichtian
+  occurrences: 3
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
+- formation: Frenchman
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Lancian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: frenchman-canada
+- formation: Marshalltown
+  group: Matawan
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: marshalltown-united-states
+- formation: Scollard
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Lancian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: scollard-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: R. Estes. 1964. Fossil vertebrates from the Late Cretaceous Lance Formation, eastern Wyoming. University
+    of California Publications in Geological Sciences 49:1-187
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Haptosphenus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Haptosphenus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

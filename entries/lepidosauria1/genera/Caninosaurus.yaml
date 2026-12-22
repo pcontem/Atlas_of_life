@@ -1,0 +1,78 @@
+name: Caninosaurus
+rank: genus
+parent: polyglyphanodontia
+incertae_sedis: false
+placement_note: PBDB places the genus in Polyglyphanodontidae; the cited revision keeps that family for the forms
+  with teeth set crosswise and gives Asian forms a separate family, Gilmoreteiidae.
+authority: Wang et al. 2025
+type_species: Caninosaurus ganzhouensis
+type_species_note: The only valid species.
+summary: Caninosaurus is an extinct genus of Polyglyphanodontidae from the Santonian–Campanian of China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 72.2
+  early_interval: Santonian
+  late_interval: Campanian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Caninosaurus ganzhouensis
+  authority: Wang et al. 2025
+  first_ma: 85.7
+  last_ma: 72.2
+  interval: Santonian–Campanian
+  reference: original description
+formations:
+- formation: Tangbian
+  group: Guifeng
+  members: []
+  country: China
+  regions: [Jiangxi]
+  interval: Santonian–Campanian
+  occurrences: 1
+  ma: [72.2, 85.7]
+  id: tangbian-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: M. Wang, L. Dong, J. Yu, F. Lou, W. Qiu, and F. Han. 2025. A new borioteiioid lizard with large caniniform
+    tooth from the Upper Cretaceous of South China. Journal of Systematic Palaeontology 23(1)
+- kind: literature
+  text: 'Xi, Dangpeng; Wan, Xiaoqiao; Li, Guobiao; Li, Gang 2019. Cretaceous integrative stratigraphy and timescale
+    of China. Science China Earth Sciences 62(1): 256–286. doi:10.1007/s11430-017-9262-y'
+- kind: literature
+  text: Xing, Lida; Niu, Kecheng; Evans, Susan E. 2023. A new polyglyphanodontian lizard with a complete lower temporal
+    bar from the Upper Cretaceous of southern China. Journal of Systematic Palaeontology 21(1). doi:10.1080/14772019.2023.2281494
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Caninosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Caninosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Caninosaurus”. English Wikipedia, revision 1375826027.
+  url: https://en.wikipedia.org/w/index.php?title=Caninosaurus&oldid=1375826027
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,108 @@
+name: Dicothodon
+rank: genus
+parent: polyglyphanodontidae
+incertae_sedis: false
+placement_note: A polyglyphanodontid in the cited Polyglyphanodontia revision and in PBDB.
+authority: Nydam 1999
+type_species: ''
+type_species_note: ''
+summary: Dicothodon is an extinct genus of Polyglyphanodontidae from the Cenomanian–Campanian of Mexico, United
+  States with 3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 72.2
+  early_interval: Cenomanian
+  late_interval: Campanian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Dicothodon bajaensis
+  authority: (Nydam 1999)
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: ''
+- name: Dicothodon cifellii
+  authority: Nydam et al. 2007
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: ''
+- name: Dicothodon moorensis
+  authority: Nydam 1999
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+formations:
+- formation: El Gallo
+  group: ''
+  members: [El Disecado]
+  country: Mexico
+  regions: [Baja California]
+  interval: Late Campanian
+  occurrences: 7
+  ma: [72.2, 83.6]
+  id: el-gallo-mexico
+- formation: Straight Cliffs
+  group: ''
+  members: [Smoky Hollow]
+  country: United States
+  regions: [Utah]
+  interval: Late Turonian
+  occurrences: 3
+  ma: [89.8, 93.9]
+  id: straight-cliffs-united-states
+- formation: Cedar Mountain
+  group: Dakota
+  members: [Mussentuchit]
+  country: United States
+  regions: [Utah]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: cedar-mountain-united-states
+- formation: Iron Springs
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: iron-springs-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. L. Nydam. 1999. Polyglyphanodontinae (Squamata: Teiidae) from the medial and Late Cretaceous: new taxa
+    from Utah, U.S.A. and Baja California del Norte, Mexico. Utah Geological Survey Miscellaneous Publication 99-1:303-317'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dicothodon (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dicothodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []

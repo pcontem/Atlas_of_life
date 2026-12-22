@@ -1046,3 +1046,9 @@ volume (a cost that grew with the square of the number of volumes). Now:
   volumes' clades once.
 - A new push to a branch cancels the check of the previous push. New generated files that were not committed (for example
   `site/g/<Genus>.json`) now fail the check; before, only changed files did.
+
+## 2026-12-22 — Lepidosauria is cut into volumes; the first is not about living lizards (owner)
+The owner chose, after the rodents, Lepidosauria I = Rhynchocephalia, early squamates and Mosasauria, to finish the marine reptiles and the
+fossil side first. The census gives 1,907–1,919 valid genera (about 1,210 living), so the living lizards and snakes, with the fossils
+of their groups, need several volumes. A fossil squamate goes into Lepidosauria I when it belongs to Paramacellodidae, Polyglyphanodontia or
+Mosasauria, or when no recent study in the harvested sources ties it to a living superfamily; the others wait for their group.

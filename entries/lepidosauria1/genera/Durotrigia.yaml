@@ -1,0 +1,97 @@
+name: Durotrigia
+rank: genus
+parent: squamata
+incertae_sedis: true
+placement_note: PBDB places the genus in Lacertilia, a group of early lizards that genetic trees do not recover
+  or that is used in a wide sense.
+authority: Hoffstetter 1967
+type_species: Durotrigia triconidens
+type_species_note: The only valid species.
+summary: Durotrigia is an extinct genus from the Bajocian–Berriasian of France, Russia, United Kingdom.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 168.6
+  last_ma: 139.1
+  early_interval: Bajocian
+  late_interval: Berriasian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Durotrigia triconidens
+  authority: Hoffstetter 1967
+  first_ma: 157.9
+  last_ma: 139.1
+  interval: Oxfordian–Berriasian
+  reference: original description
+formations:
+- formation: Djangura
+  group: ''
+  members: [Upper]
+  country: Russia
+  regions: [Karachay-Cherkessia]
+  interval: Late Bajocian
+  occurrences: 7
+  ma: [168.2, 168.6]
+  id: djangura-russia
+- formation: Lulworth
+  group: Purbeck
+  members: [Worbarrow Tout]
+  country: United Kingdom
+  regions: [England]
+  interval: Early Berriasian–Middle Berriasian
+  occurrences: 2
+  ma: [139.1, 143.1]
+  id: lulworth-united-kingdom
+- formation: Sables de Glos
+  group: ''
+  members: []
+  country: France
+  regions: [Basse-Normandie]
+  interval: Late Oxfordian
+  occurrences: 1
+  ma: [154.8, 157.9]
+  id: sables-de-glos-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/83053aee-0f56-4cf3-bbfa-9207e6f13f46/vector.svg
+  png: https://images.phylopic.org/images/83053aee-0f56-4cf3-bbfa-9207e6f13f46/raster/512x327.png
+  page: https://www.phylopic.org/images/83053aee-0f56-4cf3-bbfa-9207e6f13f46
+  attribution: Ghedo and T. Michael Keesey
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Ardeosaurus brevipes
+  matched: Lacertilia
+  genus_level: false
+sources:
+- kind: original
+  text: R. Hoffstetter. 1967. Coup d'oeil sur les Sauriens (lacertiliens) des couches de Purbeck (Jurassique supérieur
+    d'Angleterre Résumé d'un Mémoire). Colloques Internationaux du Centre National de la Recherche Scientifique
+    163:349-371
+- kind: literature
+  text: 'Evans, S.E.; Jones, M.E.H.; Matsumoto, R. 2012. A new lizard skull from the Purbeck Limestone Group (Lower
+    Cretaceous) of England. Bulletin de la Société Géologique de France 183(6): 517–524. doi:10.2113/gssgfbull.183.6.517'
+- kind: literature
+  text: 'Alifanov, V.R. 2019. Lizards of the Families Eoxantidae, Ardeosauridae, Globauridae, and Paramacellodidae
+    (Scincomorpha) from the Aptian-Albian of Mongolia. Paleontological Journal 53(1): 74–88. doi:10.1134/S0031030119010039'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Durotrigia (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Durotrigia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Durotrigia”. English Wikipedia, revision 1382597944.
+  url: https://en.wikipedia.org/w/index.php?title=Durotrigia&oldid=1382597944
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

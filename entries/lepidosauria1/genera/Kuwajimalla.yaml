@@ -1,0 +1,71 @@
+name: Kuwajimalla
+rank: genus
+parent: polyglyphanodontia
+incertae_sedis: false
+placement_note: PBDB places the genus in Polyglyphanodontia, without a family.
+authority: Evans and Manabe 2008
+type_species: Kuwajimalla kagaensis
+type_species_note: The only valid species.
+summary: Kuwajimalla is an extinct genus from the Barremian of Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 121.4
+  early_interval: Barremian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kuwajimalla kagaensis
+  authority: Evans and Manabe 2008
+  first_ma: 125.77
+  last_ma: 121.4
+  interval: Barremian
+  reference: original description
+formations:
+- formation: Kuwajima
+  group: Tetori
+  members: []
+  country: Japan
+  regions: [Ishikawa]
+  interval: Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: kuwajima-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: S. E. Evans and M. Manabe. 2008. An early herbivorous lizard from the Lower Cretaceous of Japan. Palaeontology
+    51(2):487-498
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kuwajimalla (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kuwajimalla
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kuwajimalla”. English Wikipedia, revision 1368642476.
+  url: https://en.wikipedia.org/w/index.php?title=Kuwajimalla&oldid=1368642476
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -3,17 +3,32 @@ name: Niobrara
 rank: formation
 group: Colorado
 country: United States
-regions: [Alabama, Kansas, Nebraska, South Dakota]
+regions:
+- Alabama
+- Colorado
+- Kansas
+- Nebraska
+- North Carolina
+- North Dakota
+- South Dakota
+- Texas
 location:
-  lat: 38.908
-  lng: -100.765
-  basis: median of 70 PBDB collections that yielded the atlas genera
+  lat: 38.906
+  lng: -100.5
+  basis: median of 107 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 100.5
+  first_ma: 143.1
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore indet., carbonate indet., terrestrial indet.]
-lithology: [not reported, chalk, '"shale"', '"limestone"']
+environment:
+- marine indet.
+- offshore indet.
+- carbonate indet.
+- deep subtidal shelf
+- coastal indet.
+- offshore ramp
+- terrestrial indet.
+lithology: [chalk, not reported, '"shale"', '"limestone"']
 pbdb_collections:
 - '13301'
 - '25071'
@@ -23,6 +38,7 @@ pbdb_collections:
 - '38721'
 - '49040'
 - '49045'
+- '62792'
 - '81970'
 - '82002'
 - '84697'
@@ -33,6 +49,7 @@ pbdb_collections:
 - '85282'
 - '85284'
 - '85294'
+- '85963'
 - '93217'
 - '93218'
 - '93219'
@@ -53,8 +70,18 @@ pbdb_collections:
 - '93391'
 - '93422'
 - '94652'
+- '99383'
+- '99384'
+- '99385'
 - '101104'
+- '103989'
+- '106063'
+- '107339'
+- '107427'
+- '107708'
+- '107782'
 - '107803'
+- '109698'
 - '116624'
 - '117841'
 - '117842'
@@ -62,19 +89,41 @@ pbdb_collections:
 - '117847'
 - '117851'
 - '117856'
+- '118151'
+- '118152'
+- '118153'
+- '118154'
+- '118155'
+- '118156'
+- '118157'
+- '118159'
+- '118160'
+- '118161'
+- '118162'
+- '118163'
 - '118183'
+- '118338'
 - '118879'
+- '123571'
+- '123572'
 - '123574'
+- '123577'
 - '132510'
 - '132511'
 - '167919'
 - '174624'
 - '188486'
+- '188487'
+- '189448'
+- '191649'
 - '194130'
+- '199538'
 - '203738'
 - '203740'
 - '203741'
 - '203742'
+- '212963'
+- '215772'
 - '231052'
 - '231053'
 - '231054'
@@ -84,8 +133,13 @@ pbdb_collections:
 - '231058'
 - '231059'
 - '231925'
+- '232231'
+- '241665'
+- '277363'
 - '277426'
 includes:
+- Beds recorded without a formation in PBDB (Smoky Hill River, 30 mi E Fort Wallace) belong to the Smoky Hill, a
+  member of the Niobrara Formation.
 - PBDB collection “Niobrara deposits (Toxochelys brachyrhinus type locality)” has no formation but is a locality
   of the Niobrara.
 summary: ''

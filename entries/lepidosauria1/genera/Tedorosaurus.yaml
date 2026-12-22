@@ -1,0 +1,71 @@
+name: Tedorosaurus
+rank: genus
+parent: squamata
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Squamata.
+authority: Shikama 1967
+type_species: Tedorosaurus asuwaensis
+type_species_note: The only valid species.
+summary: Tedorosaurus is an extinct genus from the Oxfordian of Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 161.5
+  last_ma: 154.8
+  early_interval: Oxfordian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tedorosaurus asuwaensis
+  authority: Shikama 1967
+  first_ma: 161.5
+  last_ma: 154.8
+  interval: Oxfordian
+  reference: original description
+formations:
+- formation: Kowashozu
+  group: Tetori
+  members: []
+  country: Japan
+  regions: [Fukui]
+  interval: Oxfordian
+  occurrences: 1
+  ma: [154.8, 161.5]
+  id: kowashozu-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: literature
+  text: T. Shikama. 1969. On a Jurassic reptile from Miyama-cho, Fukui Prefecture, Japan. Science Reports of the
+    Yokohoma National University, Section II 15:25-34
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tedorosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tedorosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tedorosaurus”. English Wikipedia, revision 1388337449.
+  url: https://en.wikipedia.org/w/index.php?title=Tedorosaurus&oldid=1388337449
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

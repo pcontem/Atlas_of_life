@@ -5,20 +5,33 @@ group: ''
 country: Netherlands
 regions: [Limburg]
 location:
-  lat: 50.828
-  lng: 5.726
-  basis: median of 6 PBDB collections that yielded the atlas genera
+  lat: 50.825
+  lng: 5.686
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 72.2
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- carbonate indet.
 - marine indet.
+- carbonate indet.
 - deep subtidal indet.
 - shallow subtidal indet.
-lithology: [chalk, '"limestone"', not reported, packstone]
-pbdb_collections: ['3915', '62496', '123181', '138726', '142084', '170081']
+lithology: [chalk, not reported, '"limestone"', packstone]
+pbdb_collections:
+- '3915'
+- '48876'
+- '51521'
+- '62496'
+- '67134'
+- '97855'
+- '123181'
+- '138726'
+- '142084'
+- '170081'
+- '196855'
+- '214545'
+- '219136'
 includes: []
 summary: ''
 paleoenvironment: ''

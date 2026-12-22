@@ -1,0 +1,68 @@
+name: Hydrargysaurus
+rank: genus
+parent: polyglyphanodontia
+incertae_sedis: false
+placement_note: PBDB places the genus in Polyglyphanodontia, without a family.
+authority: Wick and Shiller 2020
+type_species: Hydrargysaurus gladius
+type_species_note: The only valid species.
+summary: Hydrargysaurus is an extinct genus from the Campanian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Hydrargysaurus gladius
+  authority: Wick and Shiller 2020
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Aguja
+  group: ''
+  members: [Abajo Shale]
+  country: United States
+  regions: [Texas]
+  interval: Early Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: aguja-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: S. L. Wick and T. A. Shiller, II. 2020. New taxa among a remarkably diverse assemblage of fossil squamates
+    from the Aguja formation (lower Campanian) of west Texas. Cretaceous Research 114:104516:1-27
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hydrargysaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hydrargysaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,71 @@
+name: Kuroyuriella
+rank: genus
+parent: squamata
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Squamata.
+authority: Evans and Matusmoto 2015
+type_species: Kuroyuriella mikikoi
+type_species_note: The only valid species.
+summary: Kuroyuriella is an extinct genus from the Barremian of Japan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 121.4
+  early_interval: Barremian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kuroyuriella mikikoi
+  authority: Evans and Matusmoto 2015
+  first_ma: 125.77
+  last_ma: 121.4
+  interval: Barremian
+  reference: original description
+formations:
+- formation: Kuwajima
+  group: Tetori
+  members: []
+  country: Japan
+  regions: [Ishikawa]
+  interval: Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: kuwajima-japan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: S. E. Evans and R. Matusmoto. 2015. An assemblage of lizards from the Early Cretaceous of Japan. Palaeontologia
+    Electronica 18(2):1-36
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kuroyuriella (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kuroyuriella
+- kind: encyclopedia
+  text: Wikipedia contributors. “Kuroyuriella”. English Wikipedia, revision 1337797067.
+  url: https://en.wikipedia.org/w/index.php?title=Kuroyuriella&oldid=1337797067
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

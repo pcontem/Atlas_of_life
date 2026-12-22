@@ -1,0 +1,119 @@
+name: Carentonosaurus
+rank: genus
+parent: mosasauroidea
+incertae_sedis: true
+placement_note: PBDB places the genus in Aigialosauridae, a family that recent analyses do not recover.
+authority: Rage and Néraudeau 2004
+type_species: ''
+type_species_note: ''
+summary: Carentonosaurus is an extinct genus of Aigialosauridae from the Cenomanian of France, Portugal, Spain with
+  3 species in the sources.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Carentonosaurus algorensis
+  authority: Cabezuelo-Hernández and Pérez-García 2023
+  first_ma: 100.5
+  last_ma: 66
+  interval: Cenomanian–Maastrichtian
+  reference: ''
+- name: Carentonosaurus mineaui
+  authority: Rage and Néraudeau 2004
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+- name: Carentonosaurus soaresi
+  authority: Pimentel et al. 2023
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Poitou-Charentes]
+  interval: Early Cenomanian
+  occurrences: 3
+  ma: [93.9, 100.5]
+  id:
+  - unnamed-l-amas-quarry-france
+  - unnamed-les-renardieres-quarry-tonnay-charente-france
+- formation: La Cabaña
+  group: ''
+  members: []
+  country: Spain
+  regions: [Asturias]
+  interval: Late Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id: la-cabana-spain
+- formation: B3/C1
+  group: ''
+  members: []
+  country: France
+  regions: [Charente-Maritime]
+  interval: Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: b3-france
+- formation: Tentúgal
+  group: ''
+  members: [Lower]
+  country: Portugal
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: tentugal-portugal
+- formation: Arenas de Utrillas
+  group: ''
+  members: []
+  country: Spain
+  regions: ['Guadalajara ']
+  interval: Late Cretaceous
+  occurrences: 1
+  ma: [66.0, 100.5]
+  id: arenas-de-utrillas-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e498bf6-bc90-41d1-9c3c-00badad7a92f/vector.svg
+  png: https://images.phylopic.org/images/4e498bf6-bc90-41d1-9c3c-00badad7a92f/raster/512x289.png
+  page: https://www.phylopic.org/images/4e498bf6-bc90-41d1-9c3c-00badad7a92f
+  attribution: FunkMonk
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Aigialosaurus bucchichi
+  matched: Aigialosauridae
+  genus_level: false
+sources:
+- kind: original
+  text: J.-C. Rage and D. Néraudeau. 2004. A new pachyostotic squamate from the Cenomanian of France. Palaeontology
+    47(5):1195-1210
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Carentonosaurus (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Carentonosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
+  reviews: []
