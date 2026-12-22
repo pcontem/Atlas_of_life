@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Trossingen
   group: Keuper
-  members:
-  - Knollenmergel
+  members: [Knollenmergel]
   country: Germany
-  regions:
-  - Sachsen-Anhalt
+  regions: [Sachsen-Anhalt]
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: trossingen-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -67,8 +64,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'L. S. Freisem, J. Müller, H. Sues, and G. Sobral. 2024. A new sphenodontian (Diapsida: Lepidosauria) from the Upper
-    Triassic (Norian) of Germany and its implications for the mode of sphenodontian evolution. BMC Ecology and Evolution 24(1)'
+  text: 'L. S. Freisem, J. Müller, H. Sues, and G. Sobral. 2024. A new sphenodontian (Diapsida: Lepidosauria) from
+    the Upper Triassic (Norian) of Germany and its implications for the mode of sphenodontian evolution. BMC Ecology
+    and Evolution 24(1)'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Parvosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parvosaurus
@@ -81,6 +79,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

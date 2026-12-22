@@ -3,18 +3,37 @@ name: Lopez de Bertodano
 rank: formation
 group: ''
 country: Antarctica
-regions: [Seymour Island]
+regions: [Isla Marambio, Seymour Island, Vega Island]
 location:
-  lat: -64.237
-  lng: -56.764
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lat: -64.25
+  lng: -56.77
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 72.2
   last_ma: 61.66
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., offshore, coastal indet., platform/shelf-margin reef]
-lithology: [sandstone, '"shale"', siltstone, mudstone]
-pbdb_collections: ['8019', '13106', '45325', '63513', '131860', '140323', '204405', '232357', '233507', '234352']
+environment:
+- marine indet.
+- offshore
+- marginal marine indet.
+- coastal indet.
+- platform/shelf-margin reef
+lithology: [sandstone, not reported, siltstone, '"shale"']
+pbdb_collections:
+- '8019'
+- '13106'
+- '45325'
+- '63513'
+- '131860'
+- '140323'
+- '204405'
+- '214539'
+- '215568'
+- '232357'
+- '233507'
+- '234352'
+- '235930'
+- '235933'
 includes: []
 summary: ''
 paleoenvironment: ''

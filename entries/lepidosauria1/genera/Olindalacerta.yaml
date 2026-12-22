@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Crato
   group: Santana
-  members:
-  - Nova Olinda
+  members: [Nova Olinda]
   country: Brazil
-  regions:
-  - Ceará
+  regions: [Ceará]
   interval: Late Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 119.57
+  ma: [113.2, 119.57]
+  id: crato-brazil
 fossil_material:
   holotype: ''
   material: ''
@@ -55,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: S. E. Evans and Y. Yabumoto. 1998. A lizard from the Early Cretaceous Crato Formation, Araripe Basin, Brazil. Neues
-    Jahrbuch für Paläontologie und Geologie, Monatshefte 1998:349-364
+  text: S. E. Evans and Y. Yabumoto. 1998. A lizard from the Early Cretaceous Crato Formation, Araripe Basin, Brazil.
+    Neues Jahrbuch für Paläontologie und Geologie, Monatshefte 1998:349-364
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Olindalacerta (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Olindalacerta
@@ -66,6 +63,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

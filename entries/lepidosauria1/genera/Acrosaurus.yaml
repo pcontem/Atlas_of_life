@@ -2,8 +2,8 @@ name: Acrosaurus
 rank: genus
 parent: pleurosauridae
 incertae_sedis: true
-placement_note: PBDB lists the genus in Pleurosauridae; the cited Pleurosaurus revision gives it, with a query, as a synonym
-  of Pleurosaurus.
+placement_note: PBDB lists the genus in Pleurosauridae; the cited Pleurosaurus revision gives it, with a query,
+  as a synonym of Pleurosaurus.
 authority: Meyer 1854
 type_species: Acrosaurus frischmanni
 type_species_note: The only valid species.
@@ -30,13 +30,11 @@ formations:
   group: Weißjura
   members: []
   country: Germany
-  regions:
-  - Bayern
+  regions: [Bayern]
   interval: Early Tithonian
   occurrences: 1
-  ma:
-  - 145.06
-  - 149.2
+  ma: [145.06, 149.2]
+  id: altmuhltal-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -55,8 +53,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: M. Cocude-Michel. 1963. Les Rhynchocéphales et les Sauriens des Calcaires lithographiques (Jurassique supérieur) d’Europe
-    occidentale. Nouvelles Archives du Muséum d’Histoire Naturelle de Lyon 7:1-187
+  text: M. Cocude-Michel. 1963. Les Rhynchocéphales et les Sauriens des Calcaires lithographiques (Jurassique supérieur)
+    d’Europe occidentale. Nouvelles Archives du Muséum d’Histoire Naturelle de Lyon 7:1-187
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Acrosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acrosaurus
@@ -69,6 +67,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

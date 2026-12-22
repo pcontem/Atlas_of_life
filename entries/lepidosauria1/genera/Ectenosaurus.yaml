@@ -6,8 +6,8 @@ placement_note: A plioplatecarpine in the cited revisions and in PBDB.
 authority: Russell 1967
 type_species: ''
 type_species_note: ''
-summary: Ectenosaurus is an extinct genus of Mosasauridae from the Coniacian–Campanian of United States with 3 species in
-  the sources.
+summary: Ectenosaurus is an extinct genus of Mosasauridae from the Coniacian–Campanian of United States with 3 species
+  in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -40,39 +40,31 @@ species:
 formations:
 - formation: Niobrara
   group: Colorado
-  members:
-  - Smoky Hill Chalk
+  members: [Smoky Hill Chalk]
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Late Coniacian–Early Campanian
   occurrences: 3
-  ma:
-  - 72.2
-  - 89.8
+  ma: [72.2, 89.8]
+  id: niobrara-united-states
 - formation: Pen
   group: Terlingua
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Middle Santonian–Late Santonian
   occurrences: 1
-  ma:
-  - 83.6
-  - 85.7
+  ma: [83.6, 85.7]
+  id: pen-united-states
 - formation: Mooreville Chalk
   group: Selma
-  members:
-  - unnamed
+  members: [unnamed]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Early Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: mooreville-chalk-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -139,21 +131,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. A. Russell. 1967. Systematics and morphology of American mosasaurs (Reptilia, Sauria). Bulletin of the Peabody
-    Museum of Natural History 23:1-252
+  text: D. A. Russell. 1967. Systematics and morphology of American mosasaurs (Reptilia, Sauria). Bulletin of the
+    Peabody Museum of Natural History 23:1-252
 - kind: literature
-  text: Lindgren, Johan; Everhart, Michael J.; Caldwell, Michael W. 2011. Three-Dimensionally Preserved Integument Reveals
-    Hydrodynamic Adaptations in the Extinct Marine Lizard Ectenosaurus (Reptilia, Mosasauridae). PLOS ONE 6(11). doi:10.1371/journal.pone.0027343
+  text: Lindgren, Johan; Everhart, Michael J.; Caldwell, Michael W. 2011. Three-Dimensionally Preserved Integument
+    Reveals Hydrodynamic Adaptations in the Extinct Marine Lizard Ectenosaurus (Reptilia, Mosasauridae). PLOS ONE
+    6(11). doi:10.1371/journal.pone.0027343
 - kind: literature
   text: 'Willman, A.J.; Konishi, T.; Caldwell, M.W. 2021. A new species of ''''Ectenosaurus'''' (Mosasauridae: Plioplatecarpinae)
-    from western Kansas, USA, reveals a novel suite of osteological characters for the genus. Canadian Journal of Earth Sciences
-    58(9): 741–755. doi:10.1139/cjes-2020-0175'
+    from western Kansas, USA, reveals a novel suite of osteological characters for the genus. Canadian Journal of
+    Earth Sciences 58(9): 741–755. doi:10.1139/cjes-2020-0175'
 - kind: literature
-  text: 'Kiernan, C.R..; Ebersole, J.A. 2023. Two new plioplatecarpine mosasaurs (Mosasauridae; Plioplatecarpinae) of the
-    genus Ectenosaurus from the Upper Cretaceous of North America. Paleobios: 1–23. doi:10.5070/P9401362375'
+  text: 'Kiernan, C.R..; Ebersole, J.A. 2023. Two new plioplatecarpine mosasaurs (Mosasauridae; Plioplatecarpinae)
+    of the genus Ectenosaurus from the Upper Cretaceous of North America. Paleobios: 1–23. doi:10.5070/P9401362375'
 - kind: literature
-  text: 'Conrad, J.L.; Ast, J.C.; Montanari, S.; Norell, M.A. 2010. A combined evidence phylogenetic analysis of Anguimorpha
-    (Reptilia: Squamata). Cladistics 27(3): 230–277. doi:10.1111/j.1096-0031.2010.00330.x'
+  text: 'Conrad, J.L.; Ast, J.C.; Montanari, S.; Norell, M.A. 2010. A combined evidence phylogenetic analysis of
+    Anguimorpha (Reptilia: Squamata). Cladistics 27(3): 230–277. doi:10.1111/j.1096-0031.2010.00330.x'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ectenosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ectenosaurus
@@ -166,6 +159,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

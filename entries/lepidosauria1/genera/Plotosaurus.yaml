@@ -6,8 +6,8 @@ placement_note: In Mosasaurini in the cladogram of the cited Mosasaurinae revisi
 authority: Camp 1951
 type_species: ''
 type_species_note: ''
-summary: Plotosaurus is an extinct genus of Mosasauridae from the Campanian–Maastrichtian of Chile, Japan, United States with
-  2 species in the sources.
+summary: Plotosaurus is an extinct genus of Mosasauridae from the Campanian–Maastrichtian of Chile, Japan, United
+  States with 2 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -34,50 +34,40 @@ species:
 formations:
 - formation: Moreno
   group: Great Valley
-  members:
-  - Garzas
-  - Tierra Loma Shale
+  members: [Garzas, Tierra Loma Shale]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Maastrichtian
   occurrences: 6
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: moreno-united-states
 - formation: Isoai
   group: Nakaminato
   members: []
   country: Japan
-  regions:
-  - Ibaraki
+  regions: [Ibaraki]
   interval: Early Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: isoai-japan
 - formation: Hiraiso
   group: Nakaminato
   members: []
   country: Japan
-  regions:
-  - Ibaraki
+  regions: [Ibaraki]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: hiraiso-japan
 - formation: Quiriquina
   group: ''
   members: []
   country: Chile
-  regions:
-  - Concepcion Bay
+  regions: [Concepcion Bay]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: quiriquina-chile
 fossil_material:
   holotype: ''
   material: ''
@@ -156,20 +146,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Henry F. Osborn 1899. A complete mosasaur skeleton, osseous and cartilaginous. Memoirs of the American Museum of
-    Natural History 1(4): 167–188. doi:10.1126/science.10.260.919'
+  text: 'Henry F. Osborn 1899. A complete mosasaur skeleton, osseous and cartilaginous. Memoirs of the American
+    Museum of Natural History 1(4): 167–188. doi:10.1126/science.10.260.919'
 - kind: literature
   text: 'Johan Lindgren 2008. New data on the postcranial anatomy of the California mosasaur ''''Plotosaurus bennisoni''''
-    (Camp, 1942) (Upper Cretaceous: Maastrichtian), and the taxonomic status of ''''P. tuckeri'''' (Camp, 1942). Journal of
-    Vertebrate Paleontology 28(4): 1043–1054. doi:10.1671/0272-4634-28.4.1043'
+    (Camp, 1942) (Upper Cretaceous: Maastrichtian), and the taxonomic status of ''''P. tuckeri'''' (Camp, 1942).
+    Journal of Vertebrate Paleontology 28(4): 1043–1054. doi:10.1671/0272-4634-28.4.1043'
 - kind: literature
-  text: 'Eberhard Frey 2016. A mosasaur, cf. ''''Plotosaurus'''', from the upper Maastrichtian Quiriquina Formation in Central
-    Chile. Cretaceous Research 61: 17–25. doi:10.1016/j.cretres.2015.12.006'
+  text: 'Eberhard Frey 2016. A mosasaur, cf. ''''Plotosaurus'''', from the upper Maastrichtian Quiriquina Formation
+    in Central Chile. Cretaceous Research 61: 17–25. doi:10.1016/j.cretres.2015.12.006'
 - kind: literature
-  text: 'Paulina Jiménez-Huidobro 2019. Reassessment of cf. ''''Plotosaurus'''' from the upper Maastrichtian of Chile, with
-    comments on the South American distribution of halisaurine mosasaurs. Cretaceous Research 103: 104162. doi:10.1016/j.cretres.2019.06.008'
+  text: 'Paulina Jiménez-Huidobro 2019. Reassessment of cf. ''''Plotosaurus'''' from the upper Maastrichtian of
+    Chile, with comments on the South American distribution of halisaurine mosasaurs. Cretaceous Research 103: 104162.
+    doi:10.1016/j.cretres.2019.06.008'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Plotosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plotosaurus
@@ -182,6 +174,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

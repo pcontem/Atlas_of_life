@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Krasnoyarsk
+  regions: [Krasnoyarsk]
   interval: Barremian–Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 125.77
+  ma: [113.2, 125.77]
+  id: ilek-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. O. Averianov, P. P. Skutschas, A. V. Lopatin, S. V. Leschinskiy, A. S. Rezvyi, and A. V. Fayngerts. 2005. Early
-    Cretaceous mammals from Bol'Shoi Kemchug 3 locality in West Siberia, Russia. Russian Journal of Theriology 4(1):1-12
+  text: A. O. Averianov, P. P. Skutschas, A. V. Lopatin, S. V. Leschinskiy, A. S. Rezvyi, and A. V. Fayngerts. 2005.
+    Early Cretaceous mammals from Bol'Shoi Kemchug 3 locality in West Siberia, Russia. Russian Journal of Theriology
+    4(1):1-12
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ilekia (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ilekia
@@ -65,6 +64,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

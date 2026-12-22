@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Early Turonian
   occurrences: 1
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: tropic-shale-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: M.J. Polcyn, N. Bardet, L.B. Albright III, and A. Titus. 2023. A new lower Turonian mosasaurid from the Western Interior
-    Seaway and the antiquity of the unique basicranial circulation pattern in Plioplatecarpinae. Cretaceous Research 151(2023):105621
+  text: M.J. Polcyn, N. Bardet, L.B. Albright III, and A. Titus. 2023. A new lower Turonian mosasaurid from the
+    Western Interior Seaway and the antiquity of the unique basicranial circulation pattern in Plioplatecarpinae.
+    Cretaceous Research 151(2023):105621
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sarabosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sarabosaurus
@@ -68,6 +67,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Couche III
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Morocco
-  regions:
-  - Khouribga
+  regions: [Khouribga]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: couche-iii-morocco
 fossil_material:
   holotype: ''
   material: ''
@@ -58,9 +55,9 @@ sources:
   text: N. R. Longrich, M. J. Polcyn, N.-E. Jalil, X. Pereda-Suberbiola, and N. Bardet. 2024. A bizarre new plioplatecarpine
     mosasaurid from the Maastrichtian of Morocco. Cretaceous Research
 - kind: literature
-  text: Longrich, N. R.; Pereda-Suberbiola, X.; Jalil, N.-E.; Bardet, N. 2024. A New Species of the Durophagous Mosasaurid
-    ''Carinodens'' from the Late Maastrichtian Phosphates of Morocco and Implications for Maastrichtian Mosasaurid Diversity.
-    Diversity 17(1). doi:10.3390/d17010025
+  text: Longrich, N. R.; Pereda-Suberbiola, X.; Jalil, N.-E.; Bardet, N. 2024. A New Species of the Durophagous
+    Mosasaurid ''Carinodens'' from the Late Maastrichtian Phosphates of Morocco and Implications for Maastrichtian
+    Mosasaurid Diversity. Diversity 17(1). doi:10.3390/d17010025
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Khinjaria (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Khinjaria
@@ -73,6 +70,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

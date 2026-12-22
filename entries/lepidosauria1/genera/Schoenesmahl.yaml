@@ -2,8 +2,8 @@ name: Schoenesmahl
 rank: genus
 parent: squamata
 incertae_sedis: true
-placement_note: Listed with the ardeosaurids by the cited Ardeosauridae revision, a family of disputed position without defining
-  features in the harvested sources.
+placement_note: Listed with the ardeosaurids by the cited Ardeosauridae revision, a family of disputed position
+  without defining features in the harvested sources.
 authority: Conrad 2017
 type_species: Schoenesmahl dyspepsia
 type_species_note: The only valid species.
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bayern
+  regions: [Bayern]
   interval: Late Kimmeridgian
   occurrences: 1
-  ma:
-  - 149.2
-  - 152.21
+  ma: [149.2, 152.21]
+  id: painten-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -67,15 +65,16 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'J. L. Conrad. 2017. A new lizard (Squamata) was the last meal of Compsognathus (Theropoda: Dinosauria) and is a holotype
-    in a holotype. Zoological Journal of the Linnean Society zlx055:1-51'
+  text: 'J. L. Conrad. 2017. A new lizard (Squamata) was the last meal of Compsognathus (Theropoda: Dinosauria)
+    and is a holotype in a holotype. Zoological Journal of the Linnean Society zlx055:1-51'
 - kind: literature
-  text: 'Reisdorf, Achim G.; Wuttke, Michael 2012. Re-evaluating Moodie''s Opisthotonic-Posture Hypothesis in Fossil Vertebrates
-    Part I: Reptiles—the taphonomy of the bipedal dinosaurs Compsognathus longipes and Juravenator starki from the Solnhofen
-    Archipelago (Jurassic, Germany). Palaeobiodiversity and Palaeoenvironments 92(1): 119–168. doi:10.1007/s12549-011-0068-y'
+  text: 'Reisdorf, Achim G.; Wuttke, Michael 2012. Re-evaluating Moodie''s Opisthotonic-Posture Hypothesis in Fossil
+    Vertebrates Part I: Reptiles—the taphonomy of the bipedal dinosaurs Compsognathus longipes and Juravenator starki
+    from the Solnhofen Archipelago (Jurassic, Germany). Palaeobiodiversity and Palaeoenvironments 92(1): 119–168.
+    doi:10.1007/s12549-011-0068-y'
 - kind: literature
-  text: Bolet, Arnau; Stubbs, Thomas L; Herrera-Flores, Jorge A; Benton, Michael J 2022. The Jurassic rise of squamates as
-    supported by lepidosaur disparity and evolutionary rates. eLife 11. doi:10.7554/eLife.66511
+  text: Bolet, Arnau; Stubbs, Thomas L; Herrera-Flores, Jorge A; Benton, Michael J 2022. The Jurassic rise of squamates
+    as supported by lepidosaur disparity and evolutionary rates. eLife 11. doi:10.7554/eLife.66511
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Schoenesmahl (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Schoenesmahl
@@ -88,6 +87,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

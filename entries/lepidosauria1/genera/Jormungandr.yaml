@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Pierre Shale
   group: ''
-  members:
-  - Pembina
+  members: [Pembina]
   country: United States
-  regions:
-  - North Dakota
+  regions: [North Dakota]
   interval: Middle Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: pierre-shale-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -115,15 +112,15 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: 'A. R. Zietlow, C. A. Boyd, and N. E. Van Vranken. 2023. Jormungandr walhallaensis: a new mosasaurine (Squamata: Mosasauroidea)
-    from the Pierre Shale Formation (Pembina Member: Middle Campanian) of North Dakota. Bulletin of the American Museum of
-    Natural History 464:1-82'
+  text: 'A. R. Zietlow, C. A. Boyd, and N. E. Van Vranken. 2023. Jormungandr walhallaensis: a new mosasaurine (Squamata:
+    Mosasauroidea) from the Pierre Shale Formation (Pembina Member: Middle Campanian) of North Dakota. Bulletin
+    of the American Museum of Natural History 464:1-82'
 - kind: literature
-  text: 'Madzia, D. 2017. Inferring ''weak spots'' in phylogenetic trees: application to mosasauroid nomenclature. PeerJ 5.
-    doi:10.7717/peerj.3782'
+  text: 'Madzia, D. 2017. Inferring ''weak spots'' in phylogenetic trees: application to mosasauroid nomenclature.
+    PeerJ 5. doi:10.7717/peerj.3782'
 - kind: literature
-  text: 'Aotsuka, Keiichi; Sato, Tamaki 2016. Hesperornithiformes (Aves: Ornithurae) from the Upper Cretaceous Pierre Shale,
-    Southern Manitoba, Canada. Cretaceous Research 63: 154–169. doi:10.1016/j.cretres.2016.03.003'
+  text: 'Aotsuka, Keiichi; Sato, Tamaki 2016. Hesperornithiformes (Aves: Ornithurae) from the Upper Cretaceous Pierre
+    Shale, Southern Manitoba, Canada. Cretaceous Research 63: 154–169. doi:10.1016/j.cretres.2016.03.003'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Jormungandr (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jormungandr
@@ -136,6 +133,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

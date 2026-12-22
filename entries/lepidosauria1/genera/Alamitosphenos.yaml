@@ -2,8 +2,8 @@ name: Alamitosphenos
 rank: genus
 parent: neosphenodontia
 incertae_sedis: true
-placement_note: Listed in Opisthodontia, outside Eilenodontinae, in the cited Rhynchocephalia revision; Opisthodontia is not
-  used here because studies disagree on its contents.
+placement_note: Listed in Opisthodontia, outside Eilenodontinae, in the cited Rhynchocephalia revision; Opisthodontia
+  is not used here because studies disagree on its contents.
 authority: Agnolín et al. 2023
 type_species: Alamitosphenos mineri
 type_species_note: The only valid species.
@@ -28,16 +28,13 @@ species:
 formations:
 - formation: Los Alamitos
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
-  regions:
-  - Río Negro
+  regions: [Río Negro]
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: los-alamitos-argentina
 fossil_material:
   holotype: ''
   material: ''
@@ -68,9 +65,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: "F. L. Agnolín, A. M. Aranciaga Rolando, N. R. Chimento, and F. E. Novas. 2023. New small reptile remains from the\
-    \ Late Cretaceous of Patagonia increase\r\nmorphological diversity of sphenodontids (Lepidosauria). Proceedings of the\
-    \ Geologists' Association"
+  text: "F. L. Agnolín, A. M. Aranciaga Rolando, N. R. Chimento, and F. E. Novas. 2023. New small reptile remains\
+    \ from the Late Cretaceous of Patagonia increase\r\nmorphological diversity of sphenodontids (Lepidosauria).\
+    \ Proceedings of the Geologists' Association"
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Alamitosphenos (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Alamitosphenos
@@ -83,6 +80,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

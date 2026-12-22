@@ -6,8 +6,8 @@ placement_note: A plioplatecarpine in the cited revisions and in PBDB.
 authority: Cope 1869
 type_species: ''
 type_species_note: ''
-summary: Platecarpus is an extinct genus of Mosasauridae from the Cenomanian–Maastrichtian of Australia, Brazil, Canada with
-  5 species in the sources.
+summary: Platecarpus is an extinct genus of Mosasauridae from the Cenomanian–Maastrichtian of Australia, Brazil,
+  Canada with 5 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -52,192 +52,154 @@ species:
 formations:
 - formation: Niobrara
   group: Colorado
-  members:
-  - Smoky Hill Chalk
+  members: [Smoky Hill Chalk]
   country: United States
-  regions:
-  - Kansas
-  - North Dakota
+  regions: [Kansas, North Dakota]
   interval: Turonian–Santonian
   occurrences: 14
-  ma:
-  - 83.6
-  - 93.9
+  ma: [83.6, 93.9]
+  id: niobrara-united-states
 - formation: Pierre Shale
   group: Montana
-  members:
-  - Sharon Springs
+  members: [Sharon Springs]
   country: United States
-  regions:
-  - Kansas
-  - South Dakota
-  - Wyoming
+  regions: [Kansas, South Dakota, Wyoming]
   interval: Campanian
   occurrences: 10
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: pierre-shale-united-states
 - formation: Unnamed unit
   group: Selma
   members: []
   country: United States
-  regions:
-  - Alabama
-  - Kansas
-  - North Carolina
-  - Texas
+  regions: [Alabama, Kansas, North Carolina, Texas]
   interval: Cretaceous–Late Cretaceous
   occurrences: 6
-  ma:
-  - 66.0
-  - 143.1
+  ma: [66.0, 143.1]
+  id:
+  - black-creek-group-united-states
+  - eutaw-united-states
+  - niobrara-united-states
+  - selma-group-united-states
+  - unnamed-6-mi-s-of-sheridan-united-states
+  - unnamed-outlet-works-bardwell-dam-united-states
 - formation: Pierre Shale
   group: ''
-  members:
-  - Pembina
+  members: [Pembina]
   country: Canada
-  regions:
-  - Manitoba
+  regions: [Manitoba]
   interval: Middle Campanian–Maastrichtian
   occurrences: 4
-  ma:
-  - 66.0
-  - 83.6
+  ma: [66.0, 83.6]
+  id: pierre-shale-canada
 - formation: Unnamed unit
   group: ''
-  members:
-  - Brown Bed
+  members: [Brown Bed]
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Early Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: [unnamed-locality-p6502c-canada, unnamed-locality-p6502m-canada]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Skåne
+  regions: [Skåne]
   interval: Early Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: unnamed-ivo-klack-sweden
 - formation: Molecap Greensand
   group: ''
   members: []
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Cenomanian–Santonian
   occurrences: 2
-  ma:
-  - 83.6
-  - 100.5
+  ma: [83.6, 100.5]
+  id: molecap-greensand-australia
 - formation: Blufftown
   group: ''
   members: []
   country: United States
-  regions:
-  - Georgia
+  regions: [Georgia]
   interval: Late Santonian–Middle Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 85.7
+  ma: [72.2, 85.7]
+  id: blufftown-united-states
 - formation: Point Lookout
   group: ''
-  members:
-  - Hosta
+  members: [Hosta]
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Early Santonian–Middle Santonian
   occurrences: 1
-  ma:
-  - 83.6
-  - 85.7
+  ma: [83.6, 85.7]
+  id: point-lookout-united-states
 - formation: Tar Heel
   group: Black Creek
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Early Campanian–Middle Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: tar-heel-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Volgograd
+  regions: [Volgograd]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: unnamed-polunino-2-russia
 - formation: Eutaw
   group: ''
-  members:
-  - Tombigbee Sand
+  members: [Tombigbee Sand]
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Late Santonian–Early Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 85.7
+  ma: [72.2, 85.7]
+  id: eutaw-united-states
 - formation: Pierre
   group: ''
   members: []
   country: United States
-  regions:
-  - South Dakota
+  regions: [South Dakota]
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: pierre-united-states
 - formation: Ector Chalk
   group: Austin
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Early Coniacian
   occurrences: 1
-  ma:
-  - 85.7
-  - 89.8
+  ma: [85.7, 89.8]
+  id: ector-chalk-united-states
 - formation: Brownstown
   group: ''
   members: []
   country: United States
-  regions:
-  - Arkansas
+  regions: [Arkansas]
   interval: Early Santonian
   occurrences: 1
-  ma:
-  - 83.6
-  - 85.7
+  ma: [83.6, 85.7]
+  id: brownstown-united-states
 - formation: Mesaverde
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: mesaverde-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -245,9 +207,8 @@ formations:
   regions: []
   interval: Late Cretaceous
   occurrences: 1
-  ma:
-  - 66.0
-  - 100.5
+  ma: [66.0, 100.5]
+  id: unnamed-safaga-phosphate-company-mine-safaga-egypt
 - formation: Unnamed unit
   group: ''
   members: []
@@ -255,21 +216,17 @@ formations:
   regions: []
   interval: Late Turonian
   occurrences: 1
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: unnamed-oiteiro-28-brazil
 - formation: Boquillas
   group: ''
-  members:
-  - San Vicente
+  members: [San Vicente]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Late Coniacian–Early Santonian
   occurrences: 1
-  ma:
-  - 83.6
-  - 89.8
+  ma: [83.6, 89.8]
+  id: boquillas-united-states
 - formation: Muwaddar Chalk Marl
   group: ''
   members: []
@@ -277,76 +234,62 @@ formations:
   regions: []
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: muwaddar-chalk-marl-jordan
 - formation: Dukamaje
   group: ''
   members: []
   country: Niger
-  regions:
-  - Tahoua
+  regions: [Tahoua]
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: dukamaje-niger
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Niedersachsen
+  regions: [Niedersachsen]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: unnamed-teutonia-nord-quarry-late-campanian-misburg-germany
 - formation: Cotinguiba
   group: ''
-  members:
-  - Sapucari
+  members: [Sapucari]
   country: Brazil
-  regions:
-  - Northeast
+  regions: [Northeast]
   interval: Early Coniacian
   occurrences: 1
-  ma:
-  - 85.7
-  - 89.8
+  ma: [85.7, 89.8]
+  id: cotinguiba-brazil
 - formation: Torme
   group: ''
   members: []
   country: Spain
-  regions:
-  - Burgos
+  regions: [Burgos]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: torme-spain
 - formation: Montagne des Cornes
   group: ''
   members: []
   country: France
-  regions:
-  - Aude
+  regions: [Aude]
   interval: Late Santonian
   occurrences: 1
-  ma:
-  - 83.6
-  - 85.7
+  ma: [83.6, 85.7]
+  id: montagne-des-cornes-france
 - formation: Demopolis
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Middle Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: demopolis-united-states
 - formation: Karababa
   group: ''
   members: []
@@ -354,9 +297,8 @@ formations:
   regions: []
   interval: Late Coniacian–Late Santonian
   occurrences: 1
-  ma:
-  - 83.6
-  - 89.8
+  ma: [83.6, 89.8]
+  id: karababa-turkey
 fossil_material:
   holotype: ''
   material: ''
@@ -447,21 +389,22 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: E. D. Cope. 1869. On the reptilian orders Pythonomorpha and Streptosauria. Proceedings of the Boston Society of Natural
-    History 12:250-266
+  text: E. D. Cope. 1869. On the reptilian orders Pythonomorpha and Streptosauria. Proceedings of the Boston Society
+    of Natural History 12:250-266
 - kind: literature
-  text: 'Kear, B.P.; Long, J.A.; Martin, J.E. 2005. A review of Australian mosasaur occurrences. Netherlands Journal of Geosciences
-    84(3): 307–313. doi:10.1017/S0016774600021089'
+  text: 'Kear, B.P.; Long, J.A.; Martin, J.E. 2005. A review of Australian mosasaur occurrences. Netherlands Journal
+    of Geosciences 84(3): 307–313. doi:10.1017/S0016774600021089'
 - kind: literature
-  text: 'Lindgren, J. 2010. Convergent Evolution in Aquatic Tetrapods: Insights from an Exceptional Fossil Mosasaur. PLOS
-    ONE 5(8). doi:10.1371/journal.pone.0011998'
+  text: 'Lindgren, J. 2010. Convergent Evolution in Aquatic Tetrapods: Insights from an Exceptional Fossil Mosasaur.
+    PLOS ONE 5(8). doi:10.1371/journal.pone.0011998'
 - kind: literature
-  text: Taylor, L.T.; Minzoni, R.T.; Suarez, C.A.; Gonzalez, L.A.; Martin, L.D.; Lambert, W.J.; Ehret, D.J.; Harrell, T.L.
-    2021. Oxygen isotopes from the teeth of Cretaceous marine lizards reveal their migration and consumption of freshwater
-    in the Western Interior Seaway, North America. Palaeogeography, Palaeoclimatology, Palaeoecology 573. doi:10.1016/j.palaeo.2021.110406
+  text: Taylor, L.T.; Minzoni, R.T.; Suarez, C.A.; Gonzalez, L.A.; Martin, L.D.; Lambert, W.J.; Ehret, D.J.; Harrell,
+    T.L. 2021. Oxygen isotopes from the teeth of Cretaceous marine lizards reveal their migration and consumption
+    of freshwater in the Western Interior Seaway, North America. Palaeogeography, Palaeoclimatology, Palaeoecology
+    573. doi:10.1016/j.palaeo.2021.110406
 - kind: literature
-  text: Formoso, K. K.; Hebdon, N.; Fish, F. E.; Cieri, R. L.; Habib, M. B. 2026. Mosasaur tail morphology reveals burst swimming
-    performance and ecological diversity. Current Biology. doi:10.1016/j.cub.2026.09.036
+  text: Formoso, K. K.; Hebdon, N.; Fish, F. E.; Cieri, R. L.; Habib, M. B. 2026. Mosasaur tail morphology reveals
+    burst swimming performance and ecological diversity. Current Biology. doi:10.1016/j.cub.2026.09.036
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Platecarpus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Platecarpus
@@ -474,6 +417,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Morrison
   group: ''
-  members:
-  - Brushy Basin
+  members: [Brushy Basin]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Kimmeridgian–Tithonian
   occurrences: 1
-  ma:
-  - 143.1
-  - 154.8
+  ma: [143.1, 154.8]
+  id: morrison-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -55,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. L. Nydam, D. J. Chure, and S. E. Evans. 2013. Schillerosaurus gen. nov., a replacement name for the lizard genus
-    Schilleria Evans and Chure, 1999 a junior homonym of Schilleria Dahl, 1907. Zootaxa 3734(1):99-100
+  text: R. L. Nydam, D. J. Chure, and S. E. Evans. 2013. Schillerosaurus gen. nov., a replacement name for the lizard
+    genus Schilleria Evans and Chure, 1999 a junior homonym of Schilleria Dahl, 1907. Zootaxa 3734(1):99-100
 - kind: literature
   text: 'Randall L. Nydam 2013. ''''Schillerosaurus'''' gen. nov., a replacement name for the lizard genus ''''Schilleria''''
     Evans and Chure, 1999 a junior homonym of ''''Schilleria'''' Dahl, 1907. Zootaxa 3734(1): 99–100. doi:10.11646/zootaxa.3736.1.6'
@@ -72,6 +69,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Middle Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: mancos-shale-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -78,8 +76,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'J. R. Lively. 2020. Redescription and phylogenetic assessment of ‘Prognathodon’ stadtmani: implications for Globidensini
-    monophyly and character homology in Mosasaurinae. Journal of Vertebrate Paleontology 40(3):e1784183'
+  text: 'J. R. Lively. 2020. Redescription and phylogenetic assessment of ‘Prognathodon’ stadtmani: implications
+    for Globidensini monophyly and character homology in Mosasaurinae. Journal of Vertebrate Paleontology 40(3):e1784183'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gnathomortis (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gnathomortis
@@ -92,6 +90,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -6,8 +6,8 @@ placement_note: PBDB places the genus in Paramacellodidae.
 authority: Hoffstetter 1967
 type_species: Paramacellodus oweni
 type_species_note: Wikipedia taxobox, revision 1270978694.
-summary: Paramacellodus is an extinct genus of Paramacellodidae from the Bathonian–Cenomanian of France, Morocco, Russia with
-  4 species in the sources.
+summary: Paramacellodus is an extinct genus of Paramacellodidae from the Bathonian–Cenomanian of France, Morocco,
+  Russia with 4 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -46,112 +46,85 @@ species:
 formations:
 - formation: Morrison
   group: ''
-  members:
-  - Brushy Basin
-  - Lake Como
-  - Talking Rocks
+  members: [Brushy Basin, Lake Como, Talking Rocks]
   country: United States
-  regions:
-  - Colorado
-  - Utah
-  - Wyoming
+  regions: [Colorado, Utah, Wyoming]
   interval: Kimmeridgian–Tithonian
   occurrences: 11
-  ma:
-  - 143.1
-  - 154.8
+  ma: [143.1, 154.8]
+  id: morrison-united-states
 - formation: Lulworth
   group: Purbeck
-  members:
-  - Worbarrow Tout
+  members: [Worbarrow Tout]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Early Berriasian–Middle Berriasian
   occurrences: 5
-  ma:
-  - 139.1
-  - 143.1
+  ma: [139.1, 143.1]
+  id: lulworth-united-kingdom
 - formation: Cloverly
   group: ''
-  members:
-  - Himes
-  - Little Sheep Mudstone
+  members: [Himes, Little Sheep Mudstone]
   country: United States
-  regions:
-  - Montana
-  - Wyoming
+  regions: [Montana, Wyoming]
   interval: Aptian–Early Cenomanian
   occurrences: 2
-  ma:
-  - 93.9
-  - 121.4
+  ma: [93.9, 121.4]
+  id: cloverly-united-states
 - formation: Ilek
   group: ''
   members: []
   country: Russia
-  regions:
-  - Kemerovo
+  regions: [Kemerovo]
   interval: Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 121.4
+  ma: [113.2, 121.4]
+  id: ilek-russia
 - formation: Ksar Metlili
   group: ''
   members: []
   country: Morocco
-  regions:
-  - Oriental
+  regions: [Oriental]
   interval: Late Tithonian–Early Berriasian
   occurrences: 1
-  ma:
-  - 141.0
-  - 145.06
+  ma: [141.0, 145.06]
+  id: ksar-metlili-morocco
 - formation: La Huérguina
   group: ''
   members: []
   country: Spain
-  regions:
-  - Cuenca
+  regions: [Cuenca]
   interval: Late Barremian
   occurrences: 1
-  ma:
-  - 121.4
-  - 125.77
+  ma: [121.4, 125.77]
+  id: la-huerguina-spain
 - formation: Camarillas
   group: ''
   members: []
   country: Spain
-  regions:
-  - Aragón
+  regions: [Aragón]
   interval: Early Barremian
   occurrences: 1
-  ma:
-  - 121.4
-  - 125.77
+  ma: [121.4, 125.77]
+  id: camarillas-spain
 - formation: Kilmaluag
   group: Great Estuarine
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Bathonian
   occurrences: 1
-  ma:
-  - 165.3
-  - 168.2
+  ma: [165.3, 168.2]
+  id: kilmaluag-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Poitou-Charentes
+  regions: [Poitou-Charentes]
   interval: Berriasian
   occurrences: 1
-  ma:
-  - 137.05
-  - 143.1
+  ma: [137.05, 143.1]
+  id: unnamed-angeac-charente-france
 fossil_material:
   holotype: ''
   material: ''
@@ -170,11 +143,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. Hoffstetter. 1967. Coup d'oeil sur les Sauriens (lacertiliens) des couches de Purbeck (Jurassique supérieur d'Angleterre
-    Résumé d'un Mémoire). Colloques Internationaux du Centre National de la Recherche Scientifique 163:349-371
+  text: R. Hoffstetter. 1967. Coup d'oeil sur les Sauriens (lacertiliens) des couches de Purbeck (Jurassique supérieur
+    d'Angleterre Résumé d'un Mémoire). Colloques Internationaux du Centre National de la Recherche Scientifique
+    163:349-371
 - kind: literature
-  text: 'Evans, S.E.; Chure, D.J. 1998. Paramacellodid lizard skulls from the Jurassic Morrison Formation at Dinosaur National
-    Monument, Utah. Journal of Vertebrate Paleontology 18(1): 99–114. doi:10.1080/02724634.1998.10011037'
+  text: 'Evans, S.E.; Chure, D.J. 1998. Paramacellodid lizard skulls from the Jurassic Morrison Formation at Dinosaur
+    National Monument, Utah. Journal of Vertebrate Paleontology 18(1): 99–114. doi:10.1080/02724634.1998.10011037'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Paramacellodus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paramacellodus
@@ -187,6 +161,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

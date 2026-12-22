@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Campania
+  regions: [Campania]
   interval: Early Albian
   occurrences: 1
-  ma:
-  - 110.1
-  - 113.2
+  ma: [110.1, 113.2]
+  id: unnamed-civita-di-pietraroja-italy
 fossil_material:
   holotype: ''
   material: ''
@@ -90,17 +88,19 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: C. Barbera and L. Macuglia. 1988. Revisione dei tetrapodi del Cretacico Inferiore di Pietraroia (Matese Orientale,
-    Benevento) appartenenti alla collezione Costa del Museo di Paleontologia dell'Università di Napoli [Revision of the tetrapods
-    from the Lower Cretaceous of Pietraroia (Eastern Matese, Benevento) belonging to the Costa collection of the Paleontological
-    Museum of the University of Naples]. Memorie della Società Geologica Italiana 41(1):567-574
+  text: C. Barbera and L. Macuglia. 1988. Revisione dei tetrapodi del Cretacico Inferiore di Pietraroia (Matese
+    Orientale, Benevento) appartenenti alla collezione Costa del Museo di Paleontologia dell'Università di Napoli
+    [Revision of the tetrapods from the Lower Cretaceous of Pietraroia (Eastern Matese, Benevento) belonging to
+    the Costa collection of the Paleontological Museum of the University of Naples]. Memorie della Società Geologica
+    Italiana 41(1):567-574
 - kind: literature
-  text: 'Cau, Andrea; Baiano, Mattia A.; Raia, Pasquale 2014. A new sphenodontian (Reptilia, Lepidosauria) from the Lower
-    Cretaceous of Southern Italy and the phylogenetic affinities of the Pietraroia Plattenkalk rhynchocephalians. Cretaceous
-    Research 49: 172–180. doi:10.1016/j.cretres.2014.02.001'
+  text: 'Cau, Andrea; Baiano, Mattia A.; Raia, Pasquale 2014. A new sphenodontian (Reptilia, Lepidosauria) from
+    the Lower Cretaceous of Southern Italy and the phylogenetic affinities of the Pietraroia Plattenkalk rhynchocephalians.
+    Cretaceous Research 49: 172–180. doi:10.1016/j.cretres.2014.02.001'
 - kind: literature
-  text: 'Simões, Tiago R.; Caldwell, Michael W.; Pierce, Stephanie E. 2020. Sphenodontian phylogeny and the impact of model
-    choice in Bayesian morphological clock estimates of divergence times and evolutionary rates. BMC Biology 18(1): 191. doi:10.1186/s12915-020-00901-5'
+  text: 'Simões, Tiago R.; Caldwell, Michael W.; Pierce, Stephanie E. 2020. Sphenodontian phylogeny and the impact
+    of model choice in Bayesian morphological clock estimates of divergence times and evolutionary rates. BMC Biology
+    18(1): 191. doi:10.1186/s12915-020-00901-5'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Derasmosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Derasmosaurus
@@ -113,6 +113,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

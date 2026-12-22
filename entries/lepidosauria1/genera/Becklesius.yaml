@@ -6,8 +6,8 @@ placement_note: PBDB places the genus in Paramacellodidae.
 authority: Estes 1983
 type_species: ''
 type_species_note: ''
-summary: Becklesius is an extinct genus of Paramacellodidae from the Kimmeridgian–Maastrichtian of Portugal, Romania, Spain
-  with 3 species in the sources.
+summary: Becklesius is an extinct genus of Paramacellodidae from the Kimmeridgian–Maastrichtian of Portugal, Romania,
+  Spain with 3 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -40,61 +40,49 @@ species:
 formations:
 - formation: Lulworth
   group: Purbeck
-  members:
-  - Worbarrow Tout
+  members: [Worbarrow Tout]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Early Berriasian–Middle Berriasian
   occurrences: 4
-  ma:
-  - 139.1
-  - 143.1
+  ma: [139.1, 143.1]
+  id: lulworth-united-kingdom
 - formation: Pui Beds
   group: ''
   members: []
   country: Romania
-  regions:
-  - Hunedoara
+  regions: [Hunedoara]
   interval: Late Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: pui-beds-romania
 - formation: La Huérguina
   group: ''
   members: []
   country: Spain
-  regions:
-  - Cuenca
+  regions: [Cuenca]
   interval: Late Barremian
   occurrences: 2
-  ma:
-  - 121.4
-  - 125.77
+  ma: [121.4, 125.77]
+  id: la-huerguina-spain
 - formation: Alcobaça
   group: ''
   members: []
   country: Portugal
-  regions:
-  - Centro
+  regions: [Centro]
   interval: Kimmeridgian
   occurrences: 1
-  ma:
-  - 149.2
-  - 154.8
+  ma: [149.2, 154.8]
+  id: alcobaca-portugal
 - formation: Densuș-Ciula
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Romania
-  regions:
-  - Hunedoara
+  regions: [Hunedoara]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: densus-ciula-romania
 fossil_material:
   holotype: ''
   material: ''
@@ -126,6 +114,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

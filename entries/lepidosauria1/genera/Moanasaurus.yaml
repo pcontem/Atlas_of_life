@@ -27,27 +27,22 @@ species:
 formations:
 - formation: Tahora
   group: ''
-  members:
-  - Maungataniwha
+  members: [Maungataniwha]
   country: New Zealand
-  regions:
-  - Hawke's Bay
+  regions: [Hawke's Bay]
   interval: Late Campanian–Early Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 83.6
+  ma: [66.0, 83.6]
+  id: tahora-new-zealand
 - formation: Unnamed unit
   group: ''
   members: []
   country: Antarctica
-  regions:
-  - Isla Marambio
+  regions: [Isla Marambio]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: unnamed-quebrada-larga-antarctica
 fossil_material:
   holotype: ''
   material: ''
@@ -90,13 +85,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'K. R. Wright. 1989. On the taxonomic status of Moanasaurus mangahouangae Wiffen (Squamata: Mosasauridae). Journal
-    of Paleontology 63(1):126-127'
+  text: 'K. R. Wright. 1989. On the taxonomic status of Moanasaurus mangahouangae Wiffen (Squamata: Mosasauridae).
+    Journal of Paleontology 63(1):126-127'
 - kind: literature
-  text: 'Martin, J.E. 2007. Biostratigraphy of the Mosasauridae (Reptilia) from the Cretaceous of Antarctica. Geological Society,
-    London, Special Publications 258(1): 101–108. doi:10.1144/GSL.SP.2006.258.01.07'
+  text: 'Martin, J.E. 2007. Biostratigraphy of the Mosasauridae (Reptilia) from the Cretaceous of Antarctica. Geological
+    Society, London, Special Publications 258(1): 101–108. doi:10.1144/GSL.SP.2006.258.01.07'
 - kind: literature
-  text: 'Hallie P. Street 2016. A re-assessment of the genus Mosasaurus (Squamata: Mosasauridae). University of Alberta. doi:10.7939/R31N7XZ1K'
+  text: 'Hallie P. Street 2016. A re-assessment of the genus Mosasaurus (Squamata: Mosasauridae). University of
+    Alberta. doi:10.7939/R31N7XZ1K'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Moanasaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Moanasaurus
@@ -109,6 +105,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

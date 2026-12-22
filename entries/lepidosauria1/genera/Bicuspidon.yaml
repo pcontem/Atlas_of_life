@@ -6,8 +6,8 @@ placement_note: A polyglyphanodontid in the cited Polyglyphanodontia revision an
 authority: Nydam and Cifelli 2002
 type_species: Bicuspidon numerosus
 type_species_note: Wikipedia taxobox, revision 1298692110.
-summary: Bicuspidon is an extinct genus of Polyglyphanodontidae from the Cenomanian–Maastrichtian of Hungary, Morocco, Romania
-  with 4 species in the sources.
+summary: Bicuspidon is an extinct genus of Polyglyphanodontidae from the Cenomanian–Maastrichtian of Hungary, Morocco,
+  Romania with 4 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -46,60 +46,49 @@ species:
 formations:
 - formation: Cedar Mountain
   group: Dakota
-  members:
-  - Mussentuchit
+  members: [Mussentuchit]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Early Cenomanian
   occurrences: 9
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: cedar-mountain-united-states
 - formation: Naturita
   group: ''
   members: []
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Middle Cenomanian–Late Cenomanian
   occurrences: 2
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: naturita-united-states
 - formation: Pui Beds
   group: ''
   members: []
   country: Romania
-  regions:
-  - Hunedoara
+  regions: [Hunedoara]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: pui-beds-romania
 - formation: Csehbánya
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Veszprém
+  regions: [Veszprém]
   interval: Santonian
   occurrences: 1
-  ma:
-  - 83.6
-  - 85.7
+  ma: [83.6, 85.7]
+  id: csehbanya-hungary
 - formation: Ifezouane
   group: Kem Kem
   members: []
   country: Morocco
-  regions:
-  - Drâa-Tafilalet
+  regions: [Drâa-Tafilalet]
   interval: Early Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: ifezouane-morocco
 fossil_material:
   holotype: ''
   material: ''
@@ -118,17 +107,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. L. Nydam and R. L. Cifelli. 2002. A new teiid lizard from the Cedar Mountain Formation (Albian-Cenomanian boundary)
-    of Utah. Journal of Vertebrate Paleontology 22(2):276-285
+  text: R. L. Nydam and R. L. Cifelli. 2002. A new teiid lizard from the Cedar Mountain Formation (Albian-Cenomanian
+    boundary) of Utah. Journal of Vertebrate Paleontology 22(2):276-285
 - kind: literature
-  text: Romain Vullo 2018. The first Gondwanan borioteiioid lizard and the mid-Cretaceous dispersal event between North America
-    and Africa. The Science of Nature 105(11–12). doi:10.1007/s00114-018-1588-3
+  text: Romain Vullo 2018. The first Gondwanan borioteiioid lizard and the mid-Cretaceous dispersal event between
+    North America and Africa. The Science of Nature 105(11–12). doi:10.1007/s00114-018-1588-3
 - kind: literature
-  text: 'Makádi, László 2006. Bicuspidon aff. hatzegiensis (Squamata: Scincomorpha: Teiidae) from the Upper Cretaceous Csehbánya
-    Formation (Hungary, Bakony Mts). Acta Geologica Hungarica 49(4): 373–385. doi:10.1556/ageol.49.2006.4.5'
+  text: 'Makádi, László 2006. Bicuspidon aff. hatzegiensis (Squamata: Scincomorpha: Teiidae) from the Upper Cretaceous
+    Csehbánya Formation (Hungary, Bakony Mts). Acta Geologica Hungarica 49(4): 373–385. doi:10.1556/ageol.49.2006.4.5'
 - kind: literature
-  text: 'Gere, Kinga; Bodor, Emese Réka; Makádi, László; Ősi, Attila 2021. Complex food preference analysis of the Late Cretaceous
-    (Santonian) lizards from Iharkút (Bakony Mountains, Hungary). Historical Biology 33(12): 3686–3702. doi:10.1080/08912963.2021.1887862'
+  text: 'Gere, Kinga; Bodor, Emese Réka; Makádi, László; Ősi, Attila 2021. Complex food preference analysis of the
+    Late Cretaceous (Santonian) lizards from Iharkút (Bakony Mountains, Hungary). Historical Biology 33(12): 3686–3702.
+    doi:10.1080/08912963.2021.1887862'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bicuspidon (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bicuspidon
@@ -141,6 +131,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

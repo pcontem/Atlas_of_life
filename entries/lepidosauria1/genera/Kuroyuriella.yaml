@@ -29,13 +29,11 @@ formations:
   group: Tetori
   members: []
   country: Japan
-  regions:
-  - Ishikawa
+  regions: [Ishikawa]
   interval: Barremian
   occurrences: 1
-  ma:
-  - 121.4
-  - 125.77
+  ma: [121.4, 125.77]
+  id: kuwajima-japan
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: S. E. Evans and R. Matusmoto. 2015. An assemblage of lizards from the Early Cretaceous of Japan. Palaeontologia Electronica
-    18(2):1-36
+  text: S. E. Evans and R. Matusmoto. 2015. An assemblage of lizards from the Early Cretaceous of Japan. Palaeontologia
+    Electronica 18(2):1-36
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Kuroyuriella (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kuroyuriella
@@ -68,6 +66,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

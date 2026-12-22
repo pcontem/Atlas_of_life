@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Lancian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: lance-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: N. R. Longrich, B.-A. S. Bhullar, and J. A. Gauthier. 2013. Correction for Longrich et al, Mass extinction of lizards
-    and snakes at the Cretaceous–Paleogene boundary. Proceedings of the National Academy of Sciences 110(16):6608-6608
+  text: N. R. Longrich, B.-A. S. Bhullar, and J. A. Gauthier. 2013. Correction for Longrich et al, Mass extinction
+    of lizards and snakes at the Cretaceous–Paleogene boundary. Proceedings of the National Academy of Sciences
+    110(16):6608-6608
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lamiasaura (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lamiasaura
@@ -65,6 +64,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

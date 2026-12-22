@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Övörkhangai
+  regions: [Övörkhangai]
   interval: Late Aptian–Early Albian
   occurrences: 1
-  ma:
-  - 110.1
-  - 119.57
+  ma: [110.1, 119.57]
+  id: dzunbain-mongolia
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: V. R. Alifanov. 2019. Lizards of the Families Eoxantidae, Ardeosauridae, Globauridae, and Paramacellodidae (Scincomorpha)
-    from the Aptian–Albian of Mongolia. Paleontological Journal 53(1):74-88
+  text: V. R. Alifanov. 2019. Lizards of the Families Eoxantidae, Ardeosauridae, Globauridae, and Paramacellodidae
+    (Scincomorpha) from the Aptian–Albian of Mongolia. Paleontological Journal 53(1):74-88
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Naimanosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Naimanosaurus
@@ -68,6 +66,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

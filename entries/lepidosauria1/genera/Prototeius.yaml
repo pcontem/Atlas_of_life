@@ -29,13 +29,11 @@ formations:
   group: Matawan
   members: []
   country: United States
-  regions:
-  - New Jersey
+  regions: [New Jersey]
   interval: Late Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: marshalltown-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -54,9 +52,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. K. Denton and R. C. O'Neill. 1995. Prototeius stageri, gen. et sp. nov., a new teiid lizard from the Upper Cretaceous
-    Marshalltown Formation of New Jersey, with a preliminary phylogenetic revision of the Teiidae. Journal of Vertebrate Paleontology
-    15(2):235-253
+  text: R. K. Denton and R. C. O'Neill. 1995. Prototeius stageri, gen. et sp. nov., a new teiid lizard from the
+    Upper Cretaceous Marshalltown Formation of New Jersey, with a preliminary phylogenetic revision of the Teiidae.
+    Journal of Vertebrate Paleontology 15(2):235-253
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Prototeius (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prototeius
@@ -66,6 +64,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

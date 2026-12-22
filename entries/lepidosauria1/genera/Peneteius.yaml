@@ -6,8 +6,8 @@ placement_note: PBDB places the genus in Chamopsiidae.
 authority: Estes 1969
 type_species: ''
 type_species_note: ''
-summary: Peneteius is an extinct genus of Chamopsiidae from the Campanian–Maastrichtian of Mexico, United States with 2 species
-  in the sources.
+summary: Peneteius is an extinct genus of Chamopsiidae from the Campanian–Maastrichtian of Mexico, United States
+  with 2 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -34,73 +34,58 @@ species:
 formations:
 - formation: Hell Creek
   group: Montana
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Late Maastrichtian
   occurrences: 4
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
 - formation: Kaiparowits
   group: ''
   members: []
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Judithian
   occurrences: 4
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: kaiparowits-united-states
 - formation: Ojo Alamo
   group: ''
-  members:
-  - Naashoibito
+  members: [Naashoibito]
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: ojo-alamo-united-states
 - formation: Aguja
   group: ''
-  members:
-  - Alto Shale
+  members: [Alto Shale]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Middle Campanian–Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: aguja-united-states
 - formation: Williams Fork
   group: Mesaverde
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Late Campanian–Early Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 83.6
+  ma: [66.0, 83.6]
+  id: williams-fork-united-states
 - formation: Cerro del Pueblo
   group: Difunta
   members: []
   country: Mexico
-  regions:
-  - Coahuila
+  regions: [Coahuila]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: cerro-del-pueblo-mexico
 fossil_material:
   holotype: ''
   material: ''
@@ -129,6 +114,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

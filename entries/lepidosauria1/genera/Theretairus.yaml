@@ -27,18 +27,13 @@ species:
 formations:
 - formation: Morrison
   group: ''
-  members:
-  - Brushy Basin
-  - Talking Rocks
+  members: [Brushy Basin, Talking Rocks]
   country: United States
-  regions:
-  - Utah
-  - Wyoming
+  regions: [Utah, Wyoming]
   interval: Kimmeridgian–Tithonian
   occurrences: 2
-  ma:
-  - 143.1
-  - 154.8
+  ma: [143.1, 154.8]
+  id: morrison-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -71,12 +66,12 @@ sources:
 - kind: original
   text: G. G. Simpson. 1926. American terrrestrial Rhynchocephalia. American Journal of Science 12(67):12-16
 - kind: literature
-  text: 'Reynoso, Víctor-Hugo 2005. Possible evidence of a venom apparatus in a Middle Jurassic Sphenodontian from the Huizachal
-    red beds of Tamaulipas, México. Journal of Vertebrate Paleontology 25(3): 646–654. doi:10.1671/0272-4634(2005)025[0646:PEOAVA]2.0.CO;2'
+  text: 'Reynoso, Víctor-Hugo 2005. Possible evidence of a venom apparatus in a Middle Jurassic Sphenodontian from
+    the Huizachal red beds of Tamaulipas, México. Journal of Vertebrate Paleontology 25(3): 646–654. doi:10.1671/0272-4634(2005)025[0646:PEOAVA]2.0.CO;2'
 - kind: literature
   text: 'DeMar, David G.; Jones, Marc E. H.; Carrano, Matthew T. 2022. A nearly complete skeleton of a new eusphenodontian
-    from the Upper Jurassic Morrison Formation, Wyoming, USA, provides insight into the evolution and diversity of Rhynchocephalia
-    (Reptilia: Lepidosauria). Journal of Systematic Palaeontology 20(1): 1–64. doi:10.1080/14772019.2022.2093139'
+    from the Upper Jurassic Morrison Formation, Wyoming, USA, provides insight into the evolution and diversity
+    of Rhynchocephalia (Reptilia: Lepidosauria). Journal of Systematic Palaeontology 20(1): 1–64. doi:10.1080/14772019.2022.2093139'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Theretairus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Theretairus
@@ -89,6 +84,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Couche III
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Morocco
-  regions:
-  - Khouribga
+  regions: [Khouribga]
   interval: Late Maastrichtian
   occurrences: 3
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: couche-iii-morocco
 fossil_material:
   holotype: ''
   material: ''
@@ -116,20 +113,20 @@ silhouette:
 sources:
 - kind: original
   text: "N. R. Longrich, N.-E. Jalil, F. Khaldoune, O. K. Yazami, X. Pereda-Suberbiola, and N. Bardet. 2022. Thalassotitan\
-    \ atrox, a giant predatory mosasaurid (Squamata) from the\r\nupper Maastrichtian phosphates of Morocco. Cretaceous Research\
-    \ 140:105315:1-32"
+    \ atrox, a giant predatory mosasaurid (Squamata) from the\r\nupper Maastrichtian phosphates of Morocco. Cretaceous\
+    \ Research 140:105315:1-32"
 - kind: literature
-  text: 'Aaron R. H. Leblanc 2012. A new mosasaurine from the Maastrichtian (Upper Cretaceous) phosphates of Morocco and its
-    implications for mosasaurine systematics. Journal of Vertebrate Paleontology 32(1): 82–104. doi:10.1080/02724634.2012.624145'
+  text: 'Aaron R. H. Leblanc 2012. A new mosasaurine from the Maastrichtian (Upper Cretaceous) phosphates of Morocco
+    and its implications for mosasaurine systematics. Journal of Vertebrate Paleontology 32(1): 82–104. doi:10.1080/02724634.2012.624145'
 - kind: literature
-  text: 'Trevor H. Rempert 2024. Mosasaurs (Squamata: Mosasauridae) from the Late Cretaceous (Late Maastrichtian) of North
-    Carolina, USA. Proceedings of the Zoological Institute RAS 328(3): 384–391. doi:10.31610/trudyzin/2024.328.3.384'
+  text: 'Trevor H. Rempert 2024. Mosasaurs (Squamata: Mosasauridae) from the Late Cretaceous (Late Maastrichtian)
+    of North Carolina, USA. Proceedings of the Zoological Institute RAS 328(3): 384–391. doi:10.31610/trudyzin/2024.328.3.384'
 - kind: literature
   text: 'Johan Yans 2014. First carbon isotope chemostratigraphy of the Ouled Abdoun phosphate Basin, Morocco; implications
     for dating and evolution of earliest African placental mammals. Gondwana Research 25(1): 257–269. doi:10.1016/j.gr.2013.04.004'
 - kind: literature
-  text: Nathalie Bardet 2013. A giant chelonioid turtle from the Late Cretaceous of Morocco with a suction feeding apparatus
-    unique among tetrapods. PLOS ONE 8(7). doi:10.1371/journal.pone.0063586
+  text: Nathalie Bardet 2013. A giant chelonioid turtle from the Late Cretaceous of Morocco with a suction feeding
+    apparatus unique among tetrapods. PLOS ONE 8(7). doi:10.1371/journal.pone.0063586
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thalassotitan (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thalassotitan
@@ -142,6 +139,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -6,8 +6,8 @@ placement_note: A mosasaurine outside Globidensini and Mosasaurini in the cited 
 authority: Dollo 1889
 type_species: Prognathodon solvayi
 type_species_note: Wikipedia taxobox, revision 1391740716.
-summary: Prognathodon is an extinct genus of Mosasauridae from the Cenomanian–Danian of Angola, Argentina, Belgium with 12
-  species in the sources.
+summary: Prognathodon is an extinct genus of Mosasauridae from the Cenomanian–Danian of Angola, Argentina, Belgium
+  with 12 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -99,21 +99,20 @@ formations:
   regions: []
   interval: Late Maastrichtian
   occurrences: 10
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: unnamed-level-3-benguerir-morocco
 - formation: Unnamed unit
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Skane
-  - Skåne
+  regions: [Skane, Skåne]
   interval: Early Campanian
   occurrences: 6
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id:
+  - unnamed-balsvik-sweden
+  - unnamed-ignaberga-new-quarry-sweden
+  - unnamed-ivo-klack-sweden
 - formation: Unnamed unit
   group: ''
   members: []
@@ -121,45 +120,35 @@ formations:
   regions: []
   interval: Late Campanian–Early Maastrichtian
   occurrences: 5
-  ma:
-  - 66.0
-  - 83.6
+  ma: [66.0, 83.6]
+  id: [unnamed-khneifiss-l2-syria, unnamed-soukhneh-syria]
 - formation: Bearpaw Shale
   group: ''
-  members:
-  - Manyberries
+  members: [Manyberries]
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Late Campanian
   occurrences: 4
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: bearpaw-shale-canada
 - formation: Torme
   group: ''
   members: []
   country: Spain
-  regions:
-  - Burgos
+  regions: [Burgos]
   interval: Late Maastrichtian
   occurrences: 4
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: torme-spain
 - formation: Maastricht
   group: ''
-  members:
-  - Nekum
-  - Valkenburg
+  members: [Nekum, Valkenburg]
   country: Netherlands
-  regions:
-  - Limburg
+  regions: [Limburg]
   interval: Late Maastrichtian
   occurrences: 3
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: maastricht-netherlands
 - formation: Unnamed unit
   group: ''
   members: []
@@ -167,112 +156,92 @@ formations:
   regions: []
   interval: Turonian–Early Campanian
   occurrences: 3
-  ma:
-  - 72.2
-  - 93.9
+  ma: [72.2, 93.9]
+  id:
+  - unnamed-michery-france
+  - unnamed-mortagne-sur-gironde-france
+  - unnamed-saint-martin-des-bois-france
 - formation: Jagüel
   group: Malargüe
   members: []
   country: Argentina
-  regions:
-  - Río Negro
+  regions: [Río Negro]
   interval: Late Maastrichtian
   occurrences: 3
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: jaguel-argentina
 - formation: Navesink
   group: Monmouth
   members: []
   country: United States
-  regions:
-  - New Jersey
+  regions: [New Jersey]
   interval: Early Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: navesink-united-states
 - formation: Unnamed unit
   group: Selma
   members: []
   country: United States
-  regions:
-  - Alabama
-  - Texas
+  regions: [Alabama, Texas]
   interval: Late Santonian–Early Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 85.7
+  ma: [72.2, 85.7]
+  id: [navarro-group-united-states, selma-group-united-states]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Volgograd
+  regions: [Volgograd]
   interval: Late Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: unnamed-polunino-2-russia
 - formation: Mocuio
   group: ''
   members: []
   country: Angola
-  regions:
-  - Namibe
+  regions: [Namibe]
   interval: Early Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: mocuio-angola
 - formation: Pierre Shale
   group: Montana
-  members:
-  - Virgin Creek
+  members: [Virgin Creek]
   country: United States
-  regions:
-  - South Dakota
+  regions: [South Dakota]
   interval: Late Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: pierre-shale-united-states
 - formation: Gulpen
   group: ''
-  members:
-  - Lanaye
-  - upper Lixhe 3
+  members: [Lanaye, upper Lixhe 3]
   country: Netherlands
-  regions:
-  - Limburg
+  regions: [Limburg]
   interval: Late Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: gulpen-netherlands
 - formation: New Egypt
   group: Monmouth
   members: []
   country: United States
-  regions:
-  - New Jersey
+  regions: [New Jersey]
   interval: Late Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: new-egypt-united-states
 - formation: Baculites Limestone
   group: ''
   members: []
   country: France
-  regions:
-  - Basse-Normandie
+  regions: [Basse-Normandie]
   interval: Late Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: baculites-limestone-france
 - formation: Spiennes Chalk
   group: ''
   members: []
@@ -280,9 +249,8 @@ formations:
   regions: []
   interval: Late Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: spiennes-chalk-belgium
 - formation: Ciply-Malogne
   group: ''
   members: []
@@ -290,132 +258,107 @@ formations:
   regions: []
   interval: Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: ciply-malogne-belgium
 - formation: Severn
   group: ''
   members: []
   country: United States
-  regions:
-  - Maryland
+  regions: [Maryland]
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: severn-united-states
 - formation: Blufftown
   group: ''
   members: []
   country: United States
-  regions:
-  - Georgia
+  regions: [Georgia]
   interval: Late Santonian–Middle Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 85.7
+  ma: [72.2, 85.7]
+  id: blufftown-united-states
 - formation: Tar Heel
   group: Black Creek
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Early Campanian–Middle Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: tar-heel-united-states
 - formation: Ripley
   group: ''
-  members:
-  - Coon Creek Tongue
+  members: [Coon Creek Tongue]
   country: United States
-  regions:
-  - Tennessee
+  regions: [Tennessee]
   interval: Late Campanian–Early Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 83.6
+  ma: [66.0, 83.6]
+  id: ripley-united-states
 - formation: Rybushka
   group: ''
   members: []
   country: Russia
-  regions:
-  - Saratov
+  regions: [Saratov]
   interval: Early Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: rybushka-russia
 - formation: Couche III
   group: ''
   members: []
   country: Morocco
-  regions:
-  - Chaouia-Ouardigha
+  regions: [Chaouia-Ouardigha]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: couche-iii-morocco
 - formation: Lewis Shale
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: lewis-shale-united-states
 - formation: Laidmore
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - Canterbury
+  regions: [Canterbury]
   interval: Haumurian
   occurrences: 1
-  ma:
-  - 66.0
-  - 83.6
+  ma: [66.0, 83.6]
+  id: laidmore-new-zealand
 - formation: Conway
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: conway-new-zealand
 - formation: Moreno
   group: Great Valley
-  members:
-  - Tierra Loma Shale
+  members: [Tierra Loma Shale]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: moreno-united-states
 - formation: Adaffa
   group: ''
   members: []
   country: Saudi Arabia
-  regions:
-  - Tabuk
+  regions: [Tabuk]
   interval: Campanian–Early Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 83.6
+  ma: [66.0, 83.6]
+  id: adaffa-saudi-arabia
 - formation: Opoka
   group: ''
   members: []
@@ -423,9 +366,8 @@ formations:
   regions: []
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: opoka-poland
 - formation: Phosphorite Unit
   group: Balqa
   members: []
@@ -433,9 +375,8 @@ formations:
   regions: []
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: phosphorite-unit-jordan
 - formation: Grünsandstein
   group: ''
   members: []
@@ -443,31 +384,26 @@ formations:
   regions: []
   interval: Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: grunsandstein-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Angola
-  regions:
-  - Namibe
+  regions: [Namibe]
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: unnamed-baba-bentiaba-angola
 - formation: Vitoria
   group: ''
   members: []
   country: Spain
-  regions:
-  - Navarre
+  regions: [Navarre]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: vitoria-spain
 - formation: Nay
   group: ''
   members: []
@@ -475,21 +411,17 @@ formations:
   regions: []
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: nay-france
 - formation: Takatika Grit
   group: Tioriori
-  members:
-  - NPB
+  members: [NPB]
   country: New Zealand
-  regions:
-  - Chatham Islands Territory
+  regions: [Chatham Islands Territory]
   interval: Middle Campanian–Danian
   occurrences: 1
-  ma:
-  - 61.66
-  - 83.6
+  ma: [61.66, 83.6]
+  id: takatika-grit-new-zealand
 - formation: Craie de Ciply
   group: ''
   members: []
@@ -497,9 +429,8 @@ formations:
   regions: []
   interval: Early Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: craie-de-ciply-belgium
 - formation: Unnamed unit
   group: ''
   members: []
@@ -507,32 +438,26 @@ formations:
   regions: []
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: unnamed-manzadi-dr-congo
 - formation: Gulpen
   group: ''
-  members:
-  - Zeven Wegen
+  members: [Zeven Wegen]
   country: Belgium
-  regions:
-  - Liege
+  regions: [Liege]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: gulpen-belgium
 - formation: Raspay
   group: ''
   members: []
   country: Spain
-  regions:
-  - Murcia
+  regions: [Murcia]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: raspay-spain
 - formation: Scaglia Rossa
   group: ''
   members: []
@@ -540,76 +465,62 @@ formations:
   regions: []
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: scaglia-rossa-italy
 - formation: Hornerstown
   group: Rancocas
   members: []
   country: United States
-  regions:
-  - New Jersey
+  regions: [New Jersey]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: hornerstown-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Niedersachsen
+  regions: [Niedersachsen]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: unnamed-teutonia-nord-quarry-late-campanian-misburg-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Ukraine
-  regions:
-  - Luhansk
+  regions: [Luhansk]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: unnamed-severskii-donets-river-near-krymskoe-village-ukraine
 - formation: Peedee
   group: ''
   members: []
   country: United States
-  regions:
-  - South Carolina
+  regions: [South Carolina]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: peedee-united-states
 - formation: Demopolis Chalk
   group: Selma
-  members:
-  - Bluffport Marl
+  members: [Bluffport Marl]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: demopolis-chalk-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: South Africa
-  regions:
-  - Eastern Cape
+  regions: [Eastern Cape]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: unnamed-southwest-of-the-mzamba-river-pondoland-south-africa
 - formation: Mishash
   group: ''
   members: []
@@ -617,53 +528,44 @@ formations:
   regions: []
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: mishash-israel
 - formation: Valdenoceda
   group: ''
   members: []
   country: Spain
-  regions:
-  - Burgos
+  regions: [Burgos]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: valdenoceda-spain
 - formation: Stevns Klint
   group: ''
-  members:
-  - Højerup
+  members: [Højerup]
   country: Denmark
   regions: []
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: stevns-klint-denmark
 - formation: Møns Klint
   group: ''
-  members:
-  - Hvidskud
+  members: [Hvidskud]
   country: Denmark
   regions: []
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: mns-klint-denmark
 - formation: Tahora
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - Hawke's Bay
+  regions: [Hawke's Bay]
   interval: Late Campanian–Early Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 83.6
+  ma: [66.0, 83.6]
+  id: tahora-new-zealand
 - formation: Dakhla Shale
   group: ''
   members: []
@@ -671,20 +573,17 @@ formations:
   regions: []
   interval: Early Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: dakhla-shale-egypt
 - formation: Pedee
   group: ''
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: pedee-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -775,17 +674,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Konishi, Takuya; Brinkman, Donald; Massare, Judy A.; Caldwell, Michael W. 2011. New exceptional specimens of Prognathodon
-    overtoni (Squamata, Mosasauridae) from the upper Campanian of Alberta, Canada, and the systematics and ecology of the
-    genus. Journal of Vertebrate Paleontology 31(5): 1026–1046. doi:10.1080/02724634.2011.601714'
+  text: 'Konishi, Takuya; Brinkman, Donald; Massare, Judy A.; Caldwell, Michael W. 2011. New exceptional specimens
+    of Prognathodon overtoni (Squamata, Mosasauridae) from the upper Campanian of Alberta, Canada, and the systematics
+    and ecology of the genus. Journal of Vertebrate Paleontology 31(5): 1026–1046. doi:10.1080/02724634.2011.601714'
 - kind: literature
-  text: Christiansen, P.; Bonde, N. 2002. A new species of gigantic mosasaur from the Late Cretaceous of Israel. Journal of
-    Vertebrate Paleontology 22(3). doi:10.1671/0272-4634(2002)022[0629:ANSOGM]2.0.CO;2
+  text: Christiansen, P.; Bonde, N. 2002. A new species of gigantic mosasaur from the Late Cretaceous of Israel.
+    Journal of Vertebrate Paleontology 22(3). doi:10.1671/0272-4634(2002)022[0629:ANSOGM]2.0.CO;2
 - kind: literature
-  text: Bastiaans, Dylan; Kroll, Jeroen J.F.; Cornelissen, Dirk; Schulp, Anne S.; Jagt, John W.M. 2020. Cranial palaeopathologies
-    in a Late Cretaceous mosasaur from the Netherlands. Cretaceous Research 112. doi:10.1016/j.cretres.2020.104425
+  text: Bastiaans, Dylan; Kroll, Jeroen J.F.; Cornelissen, Dirk; Schulp, Anne S.; Jagt, John W.M. 2020. Cranial
+    palaeopathologies in a Late Cretaceous mosasaur from the Netherlands. Cretaceous Research 112. doi:10.1016/j.cretres.2020.104425
 - kind: literature
   text: Megan R. Woolley 2022. Unraveling the taxonomy of the South African mosasaurids. [[Frontiers Media 10. doi:10.3389/feart.2022.971968
 - kind: database
@@ -800,6 +700,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

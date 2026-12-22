@@ -27,17 +27,13 @@ species:
 formations:
 - formation: Morrison
   group: ''
-  members:
-  - Brushy Basin
-  - Salt Wash
+  members: [Brushy Basin, Salt Wash]
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Kimmeridgian–Tithonian
   occurrences: 6
-  ma:
-  - 143.1
-  - 154.8
+  ma: [143.1, 154.8]
+  id: morrison-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -49,8 +45,8 @@ images:
   file: Eilenodon tooth and jaw.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/6/64/Eilenodon_tooth_and_jaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Eilenodon_tooth_and_jaw.jpg
-  artist: Marc E. H. Jones, Peter W. Lucas, Abigail S. Tucker, Amy P. Watson, Joseph J. W. Sertich, John R. Foster, Ruth Williams,
-    Ulf Garbe, Joseph J. Bevitt, Floriana Salvemini
+  artist: Marc E. H. Jones, Peter W. Lucas, Abigail S. Tucker, Amy P. Watson, Joseph J. W. Sertich, John R. Foster,
+    Ruth Williams, Ulf Garbe, Joseph J. Bevitt, Floriana Salvemini
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2018-06-13'
@@ -69,12 +65,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'T. E. Rasmussen and G. Callison. 1981. A new herbivorous sphenodontid (Rhynchocephalia: Reptilia) from the Jurassic
-    of Colorado. Journal of Paleontology 55(5):1109-1116'
+  text: 'T. E. Rasmussen and G. Callison. 1981. A new herbivorous sphenodontid (Rhynchocephalia: Reptilia) from
+    the Jurassic of Colorado. Journal of Paleontology 55(5):1109-1116'
 - kind: literature
-  text: Jones, Marc E. H.; Lucas, Peter W.; Tucker, Abigail S.; Watson, Amy P.; Sertich, Joseph J. W.; Foster, John R.; Williams,
-    Ruth; Garbe, Ulf; Bevitt, Joseph J. 2018. Neutron scanning reveals unexpected complexity in the enamel thickness of an
-    herbivorous Jurassic reptile. Journal of the Royal Society Interface 15(143). doi:10.1098/rsif.2018.0039
+  text: Jones, Marc E. H.; Lucas, Peter W.; Tucker, Abigail S.; Watson, Amy P.; Sertich, Joseph J. W.; Foster, John
+    R.; Williams, Ruth; Garbe, Ulf; Bevitt, Joseph J. 2018. Neutron scanning reveals unexpected complexity in the
+    enamel thickness of an herbivorous Jurassic reptile. Journal of the Royal Society Interface 15(143). doi:10.1098/rsif.2018.0039
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eilenodon (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eilenodon
@@ -87,6 +83,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

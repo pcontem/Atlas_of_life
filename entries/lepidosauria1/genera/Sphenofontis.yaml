@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Torleite
   group: ''
-  members:
-  - Ebenwies
+  members: [Ebenwies]
   country: Germany
-  regions:
-  - Bayern
+  regions: [Bayern]
   interval: Late Kimmeridgian
   occurrences: 1
-  ma:
-  - 149.2
-  - 152.21
+  ma: [149.2, 152.21]
+  id: torleite-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -67,14 +64,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. Villa, R. Montie, M. Roper, M. Rothgaenger, and O. W. M. Rauhut. 2021. Sphenofontis velserae gen. et sp. nov.,
-    a new rhynchocephalian from the Late Jurassic of Brunn (Solnhofen Archipelago, southern Germany). PeerJ 9(e11363):1-51
+  text: A. Villa, R. Montie, M. Roper, M. Rothgaenger, and O. W. M. Rauhut. 2021. Sphenofontis velserae gen. et
+    sp. nov., a new rhynchocephalian from the Late Jurassic of Brunn (Solnhofen Archipelago, southern Germany).
+    PeerJ 9(e11363):1-51
 - kind: literature
-  text: 'Sachs, S.; Young, M.T.; Abel, P.; Mallison, H. 2019. A new species of the metriorhynchid crocodylomorph ''''Cricosaurus''''
-    from the Upper Jurassic of southern Germany. Acta Palaeontologica Polonica 64(X): xxx-xxx. doi:10.4202/app.00541.2018'
+  text: 'Sachs, S.; Young, M.T.; Abel, P.; Mallison, H. 2019. A new species of the metriorhynchid crocodylomorph
+    ''''Cricosaurus'''' from the Upper Jurassic of southern Germany. Acta Palaeontologica Polonica 64(X): xxx-xxx.
+    doi:10.4202/app.00541.2018'
 - kind: literature
-  text: Simões, Tiago R.; Kinney-Broderick, Grace; Pierce, Stephanie E. 2022. An exceptionally preserved Sphenodon-like sphenodontian
-    reveals deep time conservation of the tuatara skeleton and ontogeny. Communications Biology 5(1). doi:10.1038/s42003-022-03144-y
+  text: Simões, Tiago R.; Kinney-Broderick, Grace; Pierce, Stephanie E. 2022. An exceptionally preserved Sphenodon-like
+    sphenodontian reveals deep time conservation of the tuatara skeleton and ontogeny. Communications Biology 5(1).
+    doi:10.1038/s42003-022-03144-y
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sphenofontis (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sphenofontis
@@ -87,6 +87,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

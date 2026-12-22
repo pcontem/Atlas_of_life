@@ -36,37 +36,42 @@ formations:
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Holocene
   occurrences: 11
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id:
+  - unnamed-kings-cave-new-zealand
+  - unnamed-netherton-cave-new-zealand
+  - unnamed-sterndale-road-rockshelter-new-zealand
 - formation: Hillgrove
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - North Otago
-  - South Island
+  regions: [North Otago, South Island]
   interval: Late Pleistocene
   occurrences: 3
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: hillgrove-new-zealand
 - formation: Bannockburn
   group: Manuherikia
   members: []
   country: New Zealand
-  regions:
-  - Otago
-  - South Island
+  regions: [Otago, South Island]
   interval: Altonian
   occurrences: 2
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: bannockburn-new-zealand
+distribution:
+  summary: ''
+  countries: [NZ]
+  introduced: []
+  records: 1817
+  gbif_key: 7505284
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-22: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -133,8 +138,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: M. J. Benton. 1985. Classification and phylogeny of the diapsid reptiles. Zoological Journal of the Linnean Society
-    84(2):97-164
+  text: M. J. Benton. 1985. Classification and phylogeny of the diapsid reptiles. Zoological Journal of the Linnean
+    Society 84(2):97-164
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sphenodon (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sphenodon
@@ -144,12 +149,15 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Tuatara”. English Wikipedia, revision 1392756136.
   url: https://en.wikipedia.org/w/index.php?title=Tuatara&oldid=1392756136
+- kind: database
+  text: GBIF.org — occurrence records of Sphenodon per country (GBIF occurrence search, downloaded 2026-12-22).
+  url: https://www.gbif.org/species/7505284
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

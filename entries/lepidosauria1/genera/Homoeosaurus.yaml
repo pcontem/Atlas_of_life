@@ -6,8 +6,8 @@ placement_note: A leptorhynchian in the genus list of the cited Rhynchocephalia 
 authority: Meyer 1850
 type_species: ''
 type_species_note: ''
-summary: Homoeosaurus is an extinct genus of Homoeosauridae from the Kimmeridgian–Berriasian of France, Germany, United Kingdom
-  with 7 species in the sources.
+summary: Homoeosaurus is an extinct genus of Homoeosauridae from the Kimmeridgian–Berriasian of France, Germany,
+  United Kingdom with 7 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -66,47 +66,38 @@ formations:
   group: ''
   members: []
   country: France
-  regions:
-  - Provence-Alpes-Côte d'Azur
+  regions: [Provence-Alpes-Côte d'Azur]
   interval: Late Kimmeridgian–Early Tithonian
   occurrences: 4
-  ma:
-  - 145.06
-  - 152.21
+  ma: [145.06, 152.21]
+  id: unnamed-canjuers-les-bessons-quarry-france
 - formation: Solnhofen
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bayern
+  regions: [Bayern]
   interval: Early Tithonian
   occurrences: 3
-  ma:
-  - 145.06
-  - 149.2
+  ma: [145.06, 149.2]
+  id: altmuhltal-germany
 - formation: Lulworth
   group: Purbeck
-  members:
-  - Worbarrow Tout
+  members: [Worbarrow Tout]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Early Berriasian–Middle Berriasian
   occurrences: 1
-  ma:
-  - 139.1
-  - 143.1
+  ma: [139.1, 143.1]
+  id: lulworth-united-kingdom
 - formation: Painten
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bayern
+  regions: [Bayern]
   interval: Late Kimmeridgian
   occurrences: 1
-  ma:
-  - 149.2
-  - 152.21
+  ma: [149.2, 152.21]
+  id: painten-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -137,19 +128,20 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: M. J. Benton. 1985. Classification and phylogeny of the diapsid reptiles. Zoological Journal of the Linnean Society
-    84(2):97-164
+  text: M. J. Benton. 1985. Classification and phylogeny of the diapsid reptiles. Zoological Journal of the Linnean
+    Society 84(2):97-164
 - kind: literature
   text: 'DeMar, David G.; Jones, Marc E. H.; Carrano, Matthew T. 2022. A nearly complete skeleton of a new eusphenodontian
-    from the Upper Jurassic Morrison Formation, Wyoming, USA, provides insight into the evolution and diversity of Rhynchocephalia
-    (Reptilia: Lepidosauria). Journal of Systematic Palaeontology 20(1): 1–64. doi:10.1080/14772019.2022.2093139'
+    from the Upper Jurassic Morrison Formation, Wyoming, USA, provides insight into the evolution and diversity
+    of Rhynchocephalia (Reptilia: Lepidosauria). Journal of Systematic Palaeontology 20(1): 1–64. doi:10.1080/14772019.2022.2093139'
 - kind: literature
-  text: 'Reynoso, Víctor-Hugo 2005. Possible evidence of a venom apparatus in a Middle Jurassic Sphenodontian from the Huizachal
-    red beds of Tamaulipas, México. Journal of Vertebrate Paleontology 25(3): 646–654. doi:10.1671/0272-4634(2005)025[0646:PEOAVA]2.0.CO;2'
+  text: 'Reynoso, Víctor-Hugo 2005. Possible evidence of a venom apparatus in a Middle Jurassic Sphenodontian from
+    the Huizachal red beds of Tamaulipas, México. Journal of Vertebrate Paleontology 25(3): 646–654. doi:10.1671/0272-4634(2005)025[0646:PEOAVA]2.0.CO;2'
 - kind: literature
-  text: Beccari, Victor; Guillaume, Alexandre R. D.; Jones, Marc E. H.; Villa, Andrea; Cooper, Natalie; Regnault, Sophie;
-    Rauhut, Oliver W. M. 2025. An arboreal rhynchocephalian from the Late Jurassic of Germany, and the importance of the appendicular
-    skeleton for ecomorphology in lepidosaurs. Zoological Journal of the Linnean Society 204(3). doi:10.1093/zoolinnean/zlaf073
+  text: Beccari, Victor; Guillaume, Alexandre R. D.; Jones, Marc E. H.; Villa, Andrea; Cooper, Natalie; Regnault,
+    Sophie; Rauhut, Oliver W. M. 2025. An arboreal rhynchocephalian from the Late Jurassic of Germany, and the importance
+    of the appendicular skeleton for ecomorphology in lepidosaurs. Zoological Journal of the Linnean Society 204(3).
+    doi:10.1093/zoolinnean/zlaf073
 - kind: literature
   text: Rauhut, Oliver W. M.; Heyng, Alexander M.; López-Arbarello, Adriana; Hecker, Andreas 2012. A New Rhynchocephalian
     from the Late Jurassic of Germany with a Dentition That Is Unique amongst Tetrapods. PLOS ONE 7(10). doi:10.1371/journal.pone.0046839
@@ -165,6 +157,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

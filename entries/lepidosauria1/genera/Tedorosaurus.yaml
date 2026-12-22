@@ -29,13 +29,11 @@ formations:
   group: Tetori
   members: []
   country: Japan
-  regions:
-  - Fukui
+  regions: [Fukui]
   interval: Oxfordian
   occurrences: 1
-  ma:
-  - 154.8
-  - 161.5
+  ma: [154.8, 161.5]
+  id: kowashozu-japan
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: T. Shikama. 1969. On a Jurassic reptile from Miyama-cho, Fukui Prefecture, Japan. Science Reports of the Yokohoma
-    National University, Section II 15:25-34
+  text: T. Shikama. 1969. On a Jurassic reptile from Miyama-cho, Fukui Prefecture, Japan. Science Reports of the
+    Yokohoma National University, Section II 15:25-34
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tedorosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tedorosaurus
@@ -68,6 +66,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -6,8 +6,8 @@ placement_note: A mosasaurine whose place among the tribes differs between sourc
 authority: Owen 1842
 type_species: ''
 type_species_note: ''
-summary: Leiodon is an extinct genus of Mosasauridae from the Cenomanian–Maastrichtian of Antarctica, Brazil, France with
-  3 species in the sources.
+summary: Leiodon is an extinct genus of Mosasauridae from the Cenomanian–Maastrichtian of Antarctica, Brazil, France
+  with 3 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -45,43 +45,35 @@ formations:
   regions: []
   interval: Late Campanian–Early Maastrichtian
   occurrences: 7
-  ma:
-  - 66.0
-  - 83.6
+  ma: [66.0, 83.6]
+  id: unnamed-khneifiss-l2-syria
 - formation: López de Bertodano
   group: ''
-  members:
-  - Sandwich Bluff
+  members: [Sandwich Bluff]
   country: Antarctica
-  regions:
-  - Vega Island
+  regions: [Vega Island]
   interval: Late Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: lopez-de-bertodano-antarctica
 - formation: Gramame
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Pernambuco
+  regions: [Pernambuco]
   interval: Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: gramame-brazil
 - formation: Unnamed unit
   group: ''
   members: []
   country: Sweden
-  regions:
-  - Skane
+  regions: [Skane]
   interval: Early Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: unnamed-bastad-sweden
 - formation: Opoka
   group: ''
   members: []
@@ -89,9 +81,8 @@ formations:
   regions: []
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: opoka-poland
 - formation: Grünsandstein
   group: ''
   members: []
@@ -99,20 +90,17 @@ formations:
   regions: []
   interval: Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: grunsandstein-germany
 - formation: Phosphates
   group: ''
-  members:
-  - Couche III
+  members: [Couche III]
   country: Morocco
   regions: []
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: phosphates-morocco
 - formation: Unnamed unit
   group: ''
   members: []
@@ -120,9 +108,8 @@ formations:
   regions: []
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: unnamed-bakla-hill-ukraine
 - formation: Muwaddar Chalk Marl
   group: ''
   members: []
@@ -130,9 +117,8 @@ formations:
   regions: []
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: muwaddar-chalk-marl-jordan
 - formation: Craie de Meudon
   group: ''
   members: []
@@ -140,9 +126,8 @@ formations:
   regions: []
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: craie-de-meudon-france
 fossil_material:
   holotype: ''
   material: ''
@@ -161,8 +146,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. Owen. 1842. Report on British fossil reptiles, part II. Report of the British Association for the Advancement of
-    Science 11:60-204
+  text: R. Owen. 1842. Report on British fossil reptiles, part II. Report of the British Association for the Advancement
+    of Science 11:60-204
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Leiodon (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Leiodon
@@ -172,6 +157,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

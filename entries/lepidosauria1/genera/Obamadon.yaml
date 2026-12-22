@@ -29,24 +29,20 @@ formations:
   group: Montana
   members: []
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Lancian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
 - formation: Lance
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Lancian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: lance-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -77,14 +73,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: N. R. Longrich, B.-A. S. Bhullar, and J. A. Gauthier. 2012. Mass extinction of lizards and snakes at the Cretaceous–Paleogene
-    boundary. Proceedings of the National Academy of Sciences 109(52):21396-21401
+  text: N. R. Longrich, B.-A. S. Bhullar, and J. A. Gauthier. 2012. Mass extinction of lizards and snakes at the
+    Cretaceous–Paleogene boundary. Proceedings of the National Academy of Sciences 109(52):21396-21401
 - kind: literature
-  text: 'Nicholas R. Longrich, Bhart-Anjan S. Bhullar and Jacques A. Gauthier 2013. Correction for "Mass extinction of lizards
-    and snakes at the Cretaceous–Paleogene boundary," by Nicholas R. Longrich, Bhart-Anjan S. Bhullar, and Jacques A. Gauthier,
-    which appeared in issue 52, December 26, 2012, of Proc Natl Acad Sci USA (109:21396–21401; first published December 10,
-    2012; 10.1073/pnas.1211526110). Proceedings of the National Academy of Sciences of the United States of America 110(16):
-    6608. doi:10.1073/pnas.1303907110'
+  text: 'Nicholas R. Longrich, Bhart-Anjan S. Bhullar and Jacques A. Gauthier 2013. Correction for "Mass extinction
+    of lizards and snakes at the Cretaceous–Paleogene boundary," by Nicholas R. Longrich, Bhart-Anjan S. Bhullar,
+    and Jacques A. Gauthier, which appeared in issue 52, December 26, 2012, of Proc Natl Acad Sci USA (109:21396–21401;
+    first published December 10, 2012; 10.1073/pnas.1211526110). Proceedings of the National Academy of Sciences
+    of the United States of America 110(16): 6608. doi:10.1073/pnas.1303907110'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Obamadon (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Obamadon
@@ -97,6 +93,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

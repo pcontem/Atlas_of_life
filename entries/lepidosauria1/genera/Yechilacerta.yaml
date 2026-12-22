@@ -29,13 +29,11 @@ formations:
   group: Guifeng
   members: []
   country: China
-  regions:
-  - Jiangxi
+  regions: [Jiangxi]
   interval: Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: hekou-china
 fossil_material:
   holotype: ''
   material: ''
@@ -114,15 +112,16 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: L. Xing, K. Niu, and S. E. Evans. 2023. A new polyglyphanodontian lizard with a complete lower temporal bar from the
-    Upper Cretaceous of southern China. Journal of Systematic Palaeontology 21(1):2281494:1-21
+  text: L. Xing, K. Niu, and S. E. Evans. 2023. A new polyglyphanodontian lizard with a complete lower temporal
+    bar from the Upper Cretaceous of southern China. Journal of Systematic Palaeontology 21(1):2281494:1-21
 - kind: literature
   text: Xing, Lida; Niu, Kecheng; Yang, Tzu-Ruei; Wang, Donghao; Miyashita, Tetsuto; Mallon, Jordan C. 2022. Hadrosauroid
-    eggs and embryos from the Upper Cretaceous (Maastrichtian) of Jiangxi Province, China. BMC Ecology and Evolution 22(1).
-    doi:10.1186/s12862-022-02012-x
+    eggs and embryos from the Upper Cretaceous (Maastrichtian) of Jiangxi Province, China. BMC Ecology and Evolution
+    22(1). doi:10.1186/s12862-022-02012-x
 - kind: literature
-  text: Wang, Mengli; Dong, Liping; Yu, Juan; Lou, Fasheng; Qiu, Wenjiang; Han, Fenglu 2025. A new borioteiioid lizard with
-    large caniniform tooth from the Upper Cretaceous of South China. Journal of Systematic Palaeontology 23(1). doi:10.1080/14772019.2025.2509637
+  text: Wang, Mengli; Dong, Liping; Yu, Juan; Lou, Fasheng; Qiu, Wenjiang; Han, Fenglu 2025. A new borioteiioid
+    lizard with large caniniform tooth from the Upper Cretaceous of South China. Journal of Systematic Palaeontology
+    23(1). doi:10.1080/14772019.2025.2509637
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Yechilacerta (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yechilacerta
@@ -135,6 +134,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

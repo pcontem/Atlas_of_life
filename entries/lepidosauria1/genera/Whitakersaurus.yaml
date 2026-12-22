@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Chinle
   group: ''
-  members:
-  - Siltstone
+  members: [Siltstone]
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: chinle-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -55,8 +52,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'A. B. Heckert, S. G. Lucas, L. F. Rinehart, and A. P. Hunt. 2008. A new genus and species of sphenodontian from the
-    Ghost Ranch Coelophysis Quarry (Upper Triassic: Apachean), Rock Point Formation, New Mexico, USA. Palaeontology 51(4):827-845'
+  text: 'A. B. Heckert, S. G. Lucas, L. F. Rinehart, and A. P. Hunt. 2008. A new genus and species of sphenodontian
+    from the Ghost Ranch Coelophysis Quarry (Upper Triassic: Apachean), Rock Point Formation, New Mexico, USA. Palaeontology
+    51(4):827-845'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Whitakersaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Whitakersaurus
@@ -69,6 +67,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -6,8 +6,8 @@ placement_note: PBDB places the genus in Chamopsiidae.
 authority: Gao and Fox 1991
 type_species: ''
 type_species_note: ''
-summary: Socognathus is an extinct genus of Chamopsiidae from the Campanian–Maastrichtian of Canada, United States with 2
-  species in the sources.
+summary: Socognathus is an extinct genus of Chamopsiidae from the Campanian–Maastrichtian of Canada, United States
+  with 2 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -34,62 +34,49 @@ species:
 formations:
 - formation: Oldman
   group: Belly River
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Middle Campanian
   occurrences: 5
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: oldman-canada
 - formation: Aguja
   group: ''
-  members:
-  - Abajo Shale
+  members: [Abajo Shale]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Early Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: aguja-united-states
 - formation: Wapiti
   group: ''
   members: []
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: wapiti-canada
 - formation: Lance
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Lancian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: lance-united-states
 - formation: Dinosaur Park
   group: Belly River
   members: []
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Judithian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: dinosaur-park-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -108,16 +95,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: K. -Q. Gao and R. C. Fox. 1991. New teiid lizards from the Upper Cretaceous Oldman Formation (Judithian) of southeastern
-    Alberta, Canada, with a review of the Cretaceous record of teiids. Annals of Carnegie Museum 60(2):145-162
+  text: K. -Q. Gao and R. C. Fox. 1991. New teiid lizards from the Upper Cretaceous Oldman Formation (Judithian)
+    of southeastern Alberta, Canada, with a review of the Cretaceous record of teiids. Annals of Carnegie Museum
+    60(2):145-162
 - kind: literature
-  text: 'Nicholas R. Longrich 2012. Mass extinction of lizards and snakes at the Cretaceous–Paleogene boundary. Proceedings
-    of the National Academy of Sciences of the United States of America 109(52): 21396–21401. doi:10.1073/pnas.1211526110'
+  text: 'Nicholas R. Longrich 2012. Mass extinction of lizards and snakes at the Cretaceous–Paleogene boundary.
+    Proceedings of the National Academy of Sciences of the United States of America 109(52): 21396–21401. doi:10.1073/pnas.1211526110'
 - kind: literature
-  text: 'Nicholas R. Longrich 2013. Correction for "Mass extinction of lizards and snakes at the Cretaceous–Paleogene boundary,"
-    by Nicholas R. Longrich, Bhart-Anjan S. Bhullar, and Jacques A. Gauthier, which appeared in issue 52, December 26, 2012,
-    of Proc Natl Acad Sci USA (109:21396–21401; first published December 10, 2012; 10.1073/pnas.1211526110). Proceedings of
-    the National Academy of Sciences of the United States of America 110(16): 6608. doi:10.1073/pnas.1303907110'
+  text: 'Nicholas R. Longrich 2013. Correction for "Mass extinction of lizards and snakes at the Cretaceous–Paleogene
+    boundary," by Nicholas R. Longrich, Bhart-Anjan S. Bhullar, and Jacques A. Gauthier, which appeared in issue
+    52, December 26, 2012, of Proc Natl Acad Sci USA (109:21396–21401; first published December 10, 2012; 10.1073/pnas.1211526110).
+    Proceedings of the National Academy of Sciences of the United States of America 110(16): 6608. doi:10.1073/pnas.1303907110'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Socognathus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Socognathus
@@ -130,6 +118,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

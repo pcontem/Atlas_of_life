@@ -6,8 +6,8 @@ placement_note: An eilenodontine in the genus list of the cited Rhynchocephalia 
 authority: Simon and Kellner 2003
 type_species: Kaikaifilusaurus calvoi
 type_species_note: Wikipedia taxobox, revision 1388165064.
-summary: Kaikaifilusaurus is an extinct genus of Sphenodontidae from the Aptian–Albian of Argentina with 2 species in the
-  sources.
+summary: Kaikaifilusaurus is an extinct genus of Sphenodontidae from the Aptian–Albian of Argentina with 2 species
+  in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -34,40 +34,31 @@ species:
 formations:
 - formation: Candeleros
   group: Neuquén
-  members:
-  - Upper
+  members: [Upper]
   country: Argentina
-  regions:
-  - Neuquén
-  - Río Negro
+  regions: [Neuquén, Río Negro]
   interval: Early Albian
   occurrences: 2
-  ma:
-  - 110.1
-  - 113.2
+  ma: [110.1, 113.2]
+  id: candeleros-argentina
 - formation: Cerro Barcino
   group: Chubut
-  members:
-  - Puesto La Paloma
+  members: [Puesto La Paloma]
   country: Argentina
-  regions:
-  - Chubut
+  regions: [Chubut]
   interval: Late Aptian
   occurrences: 2
-  ma:
-  - 113.2
-  - 119.57
+  ma: [113.2, 119.57]
+  id: cerro-barcino-argentina
 - formation: Huincul
   group: Neuquén
   members: []
   country: Argentina
-  regions:
-  - Río Negro
+  regions: [Río Negro]
   interval: Middle Albian
   occurrences: 1
-  ma:
-  - 106.3
-  - 110.1
+  ma: [106.3, 110.1]
+  id: huincul-argentina
 fossil_material:
   holotype: ''
   material: ''
@@ -86,15 +77,16 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: M. E. Simon and A. W. A. Kellner. 2003. New sphenodontid (Lepidosauria, Rhynchocephalia, Eilenodontinae) from the
-    Candeleros Formation, Cenomanian of Patagonia, Argentina. Boletim do Museu Nacional, Geologia, nova série 68:1-12
+  text: M. E. Simon and A. W. A. Kellner. 2003. New sphenodontid (Lepidosauria, Rhynchocephalia, Eilenodontinae)
+    from the Candeleros Formation, Cenomanian of Patagonia, Argentina. Boletim do Museu Nacional, Geologia, nova
+    série 68:1-12
 - kind: literature
-  text: Maniel, I. J.; Almeida, R.; Kimbrough, D. L.; de la Puente, G. S.; Garrido, A. C.; Bellardini, F.; Mahoney, J. B.
-    2026. Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations, Neuquén Basin,
-    Argentina. Gondwana Research. doi:10.1016/j.gr.2026.06.020
+  text: Maniel, I. J.; Almeida, R.; Kimbrough, D. L.; de la Puente, G. S.; Garrido, A. C.; Bellardini, F.; Mahoney,
+    J. B. 2026. Albian zircon U-Pb crystallization ages from tuff beds in the Candeleros and Huincul formations,
+    Neuquén Basin, Argentina. Gondwana Research. doi:10.1016/j.gr.2026.06.020
 - kind: literature
-  text: Apesteguía, Sebastián; Smith, Nathan D.; Juárez Valieri, Rubén; Makovicky, Peter J. 2016. An Unusual New Theropod
-    with a Didactyl Manus from the Upper Cretaceous of Patagonia, Argentina. PLOS ONE 11(7). doi:10.1371/journal.pone.0157793
+  text: Apesteguía, Sebastián; Smith, Nathan D.; Juárez Valieri, Rubén; Makovicky, Peter J. 2016. An Unusual New
+    Theropod with a Didactyl Manus from the Upper Cretaceous of Patagonia, Argentina. PLOS ONE 11(7). doi:10.1371/journal.pone.0157793
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Kaikaifilusaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kaikaifilusaurus
@@ -107,6 +99,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Morocco
-  regions:
-  - Er-Rachidia
+  regions: [Er-Rachidia]
   interval: Early Turonian
   occurrences: 1
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: akrabou-morocco
 fossil_material:
   holotype: ''
   material: ''
@@ -90,15 +88,15 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: N. Bardet, X. Pereda Suberbiola, and N.-E. Jalil. 2003. A new mosasauroid (Squamata) from the Late Cretaceous (Turonian)
-    of Morocco. Comptes Rendus Palevol 2(8):607-616
+  text: N. Bardet, X. Pereda Suberbiola, and N.-E. Jalil. 2003. A new mosasauroid (Squamata) from the Late Cretaceous
+    (Turonian) of Morocco. Comptes Rendus Palevol 2(8):607-616
 - kind: literature
-  text: 'Polcyn, M. J.; Bell Jr., G. L. 2005. ''''Russellosaurus coheni'''' n. gen., n. sp., a 92 million-year-old mosasaur
-    from Texas (USA), and the definition of the parafamily Russellosaurina. Netherlands Journal of Geosciences 84(3): 321–333.
-    doi:10.1017/s0016774600021107'
+  text: 'Polcyn, M. J.; Bell Jr., G. L. 2005. ''''Russellosaurus coheni'''' n. gen., n. sp., a 92 million-year-old
+    mosasaur from Texas (USA), and the definition of the parafamily Russellosaurina. Netherlands Journal of Geosciences
+    84(3): 321–333. doi:10.1017/s0016774600021107'
 - kind: literature
-  text: Makádi, L. S.; Caldwell, M. W.; Ősi, A. 2012. The First Freshwater Mosasauroid (Upper Cretaceous, Hungary) and a New
-    Clade of Basal Mosasauroids. PLOS ONE 7(12). doi:10.1371/journal.pone.0051781
+  text: Makádi, L. S.; Caldwell, M. W.; Ősi, A. 2012. The First Freshwater Mosasauroid (Upper Cretaceous, Hungary)
+    and a New Clade of Basal Mosasauroids. PLOS ONE 7(12). doi:10.1371/journal.pone.0051781
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tethysaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tethysaurus
@@ -111,6 +109,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -2,8 +2,8 @@ name: Tianyusaurus
 rank: genus
 parent: polyglyphanodontia
 incertae_sedis: false
-placement_note: PBDB places the genus in Polyglyphanodontidae; the cited revision keeps that family for the forms with teeth
-  set crosswise and gives Asian forms a separate family, Gilmoreteiidae.
+placement_note: PBDB places the genus in Polyglyphanodontidae; the cited revision keeps that family for the forms
+  with teeth set crosswise and gives Asian forms a separate family, Gilmoreteiidae.
 authority: Lü et al. 2008
 type_species: Tianyusaurus zhengi
 type_species_note: The only valid species.
@@ -30,24 +30,20 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Henan
+  regions: [Henan]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: qiupa-china
 - formation: Unnamed unit
   group: Nanxiong
   members: []
   country: China
-  regions:
-  - Jiangxi
+  regions: [Jiangxi]
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: nanxiong-group-china
 fossil_material:
   holotype: ''
   material: ''
@@ -92,6 +88,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

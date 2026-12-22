@@ -29,13 +29,11 @@ formations:
   group: Santana
   members: []
   country: Brazil
-  regions:
-  - Ceará
+  regions: [Ceará]
   interval: Late Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 119.57
+  ma: [113.2, 119.57]
+  id: crato-brazil
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. C. Bonfim Júnior and R. B. Marques. 1997. Um novo lagarto do Cretáceo do Brazil (Lepidosauria, Squamata, Lacertilia
-    - Formação Santana, Aptiano da Bacia do Araripe. Anuário do Instituto do Geociencias 20:233-240
+  text: D. C. Bonfim Júnior and R. B. Marques. 1997. Um novo lagarto do Cretáceo do Brazil (Lepidosauria, Squamata,
+    Lacertilia - Formação Santana, Aptiano da Bacia do Araripe. Anuário do Instituto do Geociencias 20:233-240
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tijubina (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tijubina
@@ -65,6 +63,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

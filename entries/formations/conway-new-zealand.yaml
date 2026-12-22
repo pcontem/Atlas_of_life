@@ -1,20 +1,27 @@
 id: conway-new-zealand
 name: Conway
 rank: formation
-group: ''
+group: Eyre
 country: New Zealand
 regions: [Canterbury, South Island]
 location:
-  lat: -42.851
-  lng: 173.266
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: -42.575
+  lng: 173.492
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 83.6
   last_ma: 66.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [carbonate indet., basinal (carbonate), marine indet.]
-lithology: ['"carbonate"', siltstone, not reported]
-pbdb_collections: ['101408', '155319', '231246']
+environment:
+- foreshore
+- basinal (siliciclastic)
+- marine indet.
+- carbonate indet.
+- transition zone/lower shoreface
+- offshore
+- basinal (carbonate)
+lithology: [siltstone, sandstone, not reported, '"carbonate"']
+pbdb_collections: ['37089', '83537', '101382', '101408', '106757', '155319', '231246', '232395', '232397']
 includes: []
 summary: ''
 paleoenvironment: ''

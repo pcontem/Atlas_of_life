@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Spain
-  regions:
-  - Castilla-La Mancha
+  regions: [Castilla-La Mancha]
   interval: Late Barremian
   occurrences: 1
-  ma:
-  - 121.4
-  - 125.77
+  ma: [121.4, 125.77]
+  id: la-huerguina-spain
 fossil_material:
   holotype: ''
   material: ''
@@ -54,11 +52,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: S. E. Evans and L. J. Barbadillo. 1999. A short-limbed lizard from the Lower Cretaceous of Spain.  In D. M. Unwin
-    (ed.), Cretaceous Fossil Vertebrates. Special Papers in Palaeontology 60:73-85
+  text: S. E. Evans and L. J. Barbadillo. 1999. A short-limbed lizard from the Lower Cretaceous of Spain.  In D.
+    M. Unwin (ed.), Cretaceous Fossil Vertebrates. Special Papers in Palaeontology 60:73-85
 - kind: literature
-  text: 'Bolet, A.; Evans, S. E. 2012. A tiny lizard (Lepidosauria, Squamata) from the Lower Cretaceous of Spain. Palaeontology
-    55(3): 491–500. doi:10.1111/j.1475-4983.2012.01145.x'
+  text: 'Bolet, A.; Evans, S. E. 2012. A tiny lizard (Lepidosauria, Squamata) from the Lower Cretaceous of Spain.
+    Palaeontology 55(3): 491–500. doi:10.1111/j.1475-4983.2012.01145.x'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hoyalacerta (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hoyalacerta
@@ -71,6 +69,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

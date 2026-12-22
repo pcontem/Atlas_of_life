@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Carnian
   occurrences: 4
-  ma:
-  - 227.3
-  - 237.0
+  ma: [227.3, 237.0]
+  id: unnamed-cromhall-quarry-site-1-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -54,12 +52,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: N. C. Fraser. 1986. New Triassic sphenodontids from south-west England and a review of their classification. Palaeontology
-    29:165-186
+  text: N. C. Fraser. 1986. New Triassic sphenodontids from south-west England and a review of their classification.
+    Palaeontology 29:165-186
 - kind: literature
-  text: 'Herrera-Flores, Jorge A.; Stubbs, Thomas L.; Elsler, Armin; Benton, Michael J. 2018. Taxonomic reassessment of Clevosaurus
-    latidens Fraser, 1993 (Lepidosauria, Rhynchocephalia) and rhynchocephalian phylogeny based on parsimony and Bayesian inference.
-    Journal of Paleontology 92(4): 734–742. doi:10.1017/jpa.2017.136'
+  text: 'Herrera-Flores, Jorge A.; Stubbs, Thomas L.; Elsler, Armin; Benton, Michael J. 2018. Taxonomic reassessment
+    of Clevosaurus latidens Fraser, 1993 (Lepidosauria, Rhynchocephalia) and rhynchocephalian phylogeny based on
+    parsimony and Bayesian inference. Journal of Paleontology 92(4): 734–742. doi:10.1017/jpa.2017.136'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pelecymala (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pelecymala
@@ -72,6 +70,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

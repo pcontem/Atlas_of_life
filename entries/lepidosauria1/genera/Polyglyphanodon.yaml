@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: north-horn-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -78,7 +76,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: C. W. Gilmore. 1940. New fossil lizards from the Upper Cretaceous of Utah. Smithsonian Miscellaneous Collections 99(16):1-3
+  text: C. W. Gilmore. 1940. New fossil lizards from the Upper Cretaceous of Utah. Smithsonian Miscellaneous Collections
+    99(16):1-3
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Polyglyphanodon (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polyglyphanodon
@@ -91,6 +90,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

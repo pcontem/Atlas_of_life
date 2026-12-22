@@ -29,13 +29,11 @@ formations:
   group: Areado
   members: []
   country: Brazil
-  regions:
-  - Minas Gerais
+  regions: [Minas Gerais]
   interval: Barremian–Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 125.77
+  ma: [113.2, 125.77]
+  id: quirico-brazil
 fossil_material:
   holotype: ''
   material: ''
@@ -54,12 +52,13 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. Souza Bittencourt, T. Rodrigues Simoes, M. W. Caldwell, and M. C. Langer. 2020. Discovery of the oldest South American
-    fossil lizard illustrates the cosmopolitanism of early South American squamates. Nature Communications Biology 3(201):1-11
+  text: J. Souza Bittencourt, T. Rodrigues Simoes, M. W. Caldwell, and M. C. Langer. 2020. Discovery of the oldest
+    South American fossil lizard illustrates the cosmopolitanism of early South American squamates. Nature Communications
+    Biology 3(201):1-11
 - kind: literature
-  text: Bittencourt, Jonathas Souza; Simões, Tiago Rodrigues; Caldwell, Michael Wayne; Langer, Max Cardoso 2020. Discovery
-    of the oldest South American fossil lizard illustrates the cosmopolitanism of early South American squamates. Communications
-    Biology 3(1). doi:10.1038/s42003-020-0926-0
+  text: Bittencourt, Jonathas Souza; Simões, Tiago Rodrigues; Caldwell, Michael Wayne; Langer, Max Cardoso 2020.
+    Discovery of the oldest South American fossil lizard illustrates the cosmopolitanism of early South American
+    squamates. Communications Biology 3(1). doi:10.1038/s42003-020-0926-0
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Neokotus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neokotus
@@ -72,6 +71,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

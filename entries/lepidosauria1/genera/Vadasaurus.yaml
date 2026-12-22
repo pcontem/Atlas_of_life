@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Torleite
   group: ''
-  members:
-  - Arnstorf
+  members: [Arnstorf]
   country: Germany
-  regions:
-  - Bayern
+  regions: [Bayern]
   interval: Late Kimmeridgian
   occurrences: 1
-  ma:
-  - 149.2
-  - 152.21
+  ma: [149.2, 152.21]
+  id: torleite-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -103,12 +100,12 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: 'G. S. Bever and M. A. Norell. 2017. A new rhynchocephalian (Reptilia: Lepidosauria) from the Late Jurassic of Solnhofen
-    (Germany) and the origin of the marine Pleurosauridae. Royal Society Open Science 4:170570'
+  text: 'G. S. Bever and M. A. Norell. 2017. A new rhynchocephalian (Reptilia: Lepidosauria) from the Late Jurassic
+    of Solnhofen (Germany) and the origin of the marine Pleurosauridae. Royal Society Open Science 4:170570'
 - kind: literature
   text: 'DeMar, David G.; Jones, Marc E. H.; Carrano, Matthew T. 2022. A nearly complete skeleton of a new eusphenodontian
-    from the Upper Jurassic Morrison Formation, Wyoming, USA, provides insight into the evolution and diversity of Rhynchocephalia
-    (Reptilia: Lepidosauria). Journal of Systematic Palaeontology 20(1): 1–64. doi:10.1080/14772019.2022.2093139'
+    from the Upper Jurassic Morrison Formation, Wyoming, USA, provides insight into the evolution and diversity
+    of Rhynchocephalia (Reptilia: Lepidosauria). Journal of Systematic Palaeontology 20(1): 1–64. doi:10.1080/14772019.2022.2093139'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Vadasaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vadasaurus
@@ -121,6 +118,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

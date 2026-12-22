@@ -29,24 +29,20 @@ formations:
   group: Great Oolite
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Late Bathonian
   occurrences: 1
-  ma:
-  - 165.3
-  - 168.2
+  ma: [165.3, 168.2]
+  id: forest-marble-united-kingdom
 - formation: Kilmaluag
   group: Great Estuarine
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Bathonian
   occurrences: 1
-  ma:
-  - 165.3
-  - 168.2
+  ma: [165.3, 168.2]
+  id: kilmaluag-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -65,11 +61,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: S. E. Evans. 1998. Crown group lizards (Reptilia, Squamata) from the Middle Jurassic of the British Isles. Palaeontographica
-    Abteilung A 250:123-154
+  text: S. E. Evans. 1998. Crown group lizards (Reptilia, Squamata) from the Middle Jurassic of the British Isles.
+    Palaeontographica Abteilung A 250:123-154
 - kind: literature
-  text: 'Tałanda, Mateusz; Fernandez, Vincent; Panciroli, Elsa; Evans, Susan E.; Benson, Roger J. 2022. Synchrotron tomography
-    of a stem lizard elucidates early squamate anatomy. Nature 611(7934): 99–104. doi:10.1038/s41586-022-05332-6'
+  text: 'Tałanda, Mateusz; Fernandez, Vincent; Panciroli, Elsa; Evans, Susan E.; Benson, Roger J. 2022. Synchrotron
+    tomography of a stem lizard elucidates early squamate anatomy. Nature 611(7934): 99–104. doi:10.1038/s41586-022-05332-6'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bellairsia (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bellairsia
@@ -82,6 +78,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

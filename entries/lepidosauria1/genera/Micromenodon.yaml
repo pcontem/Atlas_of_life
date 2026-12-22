@@ -27,16 +27,13 @@ species:
 formations:
 - formation: Vinita
   group: Chesterfield
-  members:
-  - Tomahawk Creek
+  members: [Tomahawk Creek]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Tuvalian
   occurrences: 1
-  ma:
-  - 227.3
-  - 233.6
+  ma: [227.3, 233.6]
+  id: vinita-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -55,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: H.-D. Sues and R. R. Schoch. 2021. A new early-diverging sphenodontian (Lepidosauria, Rhynchocephalia) from the Upper
-    Triassic of Virginia, U.S.A. Journal of Paleontology 95(2):344-350
+  text: H.-D. Sues and R. R. Schoch. 2021. A new early-diverging sphenodontian (Lepidosauria, Rhynchocephalia) from
+    the Upper Triassic of Virginia, U.S.A. Journal of Paleontology 95(2):344-350
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Micromenodon (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Micromenodon
@@ -69,6 +66,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

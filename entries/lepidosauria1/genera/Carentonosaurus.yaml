@@ -6,8 +6,8 @@ placement_note: PBDB places the genus in Aigialosauridae, a family that recent a
 authority: Rage and Néraudeau 2004
 type_species: ''
 type_species_note: ''
-summary: Carentonosaurus is an extinct genus of Aigialosauridae from the Cenomanian of France, Portugal, Spain with 3 species
-  in the sources.
+summary: Carentonosaurus is an extinct genus of Aigialosauridae from the Cenomanian of France, Portugal, Spain with
+  3 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -42,57 +42,49 @@ formations:
   group: ''
   members: []
   country: France
-  regions:
-  - Poitou-Charentes
+  regions: [Poitou-Charentes]
   interval: Early Cenomanian
   occurrences: 3
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id:
+  - unnamed-l-amas-quarry-france
+  - unnamed-les-renardieres-quarry-tonnay-charente-france
 - formation: La Cabaña
   group: ''
   members: []
   country: Spain
-  regions:
-  - Asturias
+  regions: [Asturias]
   interval: Late Cenomanian
   occurrences: 2
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: la-cabana-spain
 - formation: B3/C1
   group: ''
   members: []
   country: France
-  regions:
-  - Charente-Maritime
+  regions: [Charente-Maritime]
   interval: Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: b3-france
 - formation: Tentúgal
   group: ''
-  members:
-  - Lower
+  members: [Lower]
   country: Portugal
   regions: []
   interval: Late Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: tentugal-portugal
 - formation: Arenas de Utrillas
   group: ''
   members: []
   country: Spain
-  regions:
-  - 'Guadalajara '
+  regions: ['Guadalajara ']
   interval: Late Cretaceous
   occurrences: 1
-  ma:
-  - 66.0
-  - 100.5
+  ma: [66.0, 100.5]
+  id: arenas-de-utrillas-spain
 fossil_material:
   holotype: ''
   material: ''
@@ -111,7 +103,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J.-C. Rage and D. Néraudeau. 2004. A new pachyostotic squamate from the Cenomanian of France. Palaeontology 47(5):1195-1210
+  text: J.-C. Rage and D. Néraudeau. 2004. A new pachyostotic squamate from the Cenomanian of France. Palaeontology
+    47(5):1195-1210
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Carentonosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Carentonosaurus
@@ -121,6 +114,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

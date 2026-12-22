@@ -29,13 +29,11 @@ formations:
   group: Areado
   members: []
   country: Brazil
-  regions:
-  - Minas Gerais
+  regions: [Minas Gerais]
   interval: Barremian–Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 125.77
+  ma: [113.2, 125.77]
+  id: quirico-brazil
 fossil_material:
   holotype: ''
   material: ''
@@ -57,8 +55,8 @@ sources:
   text: "J. C. de Carvalho and R. M. Santucci. 2023. A new fossil Squamata from the Quiricó Formation (Lower Cretaceous),\
     \ Sanfranciscana Basin, Minas Gerais, Brazil\r\n. Cretaceous Research 154(105717)"
 - kind: literature
-  text: Celerino de Carvalho, Joyce; Santucci, Rodrigo Miloni 2024. A new fossil Squamata from the Quiricó Formation (Lower
-    Cretaceous), Sanfranciscana Basin, Minas Gerais, Brazil. Cretaceous Research 154. doi:10.1016/j.cretres.2023.105717
+  text: Celerino de Carvalho, Joyce; Santucci, Rodrigo Miloni 2024. A new fossil Squamata from the Quiricó Formation
+    (Lower Cretaceous), Sanfranciscana Basin, Minas Gerais, Brazil. Cretaceous Research 154. doi:10.1016/j.cretres.2023.105717
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cryptobicuspidon (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cryptobicuspidon
@@ -71,6 +69,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

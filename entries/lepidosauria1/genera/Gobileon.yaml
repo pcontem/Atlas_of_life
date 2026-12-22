@@ -2,8 +2,8 @@ name: Gobileon
 rank: genus
 parent: polyglyphanodontia
 incertae_sedis: false
-placement_note: PBDB places the genus in Polyglyphanodontidae; the cited revision keeps that family for the forms with teeth
-  set crosswise and gives Asian forms a separate family, Gilmoreteiidae.
+placement_note: PBDB places the genus in Polyglyphanodontidae; the cited revision keeps that family for the forms
+  with teeth set crosswise and gives Asian forms a separate family, Gilmoreteiidae.
 authority: Alifanov 2000
 type_species: Gobileon emersoculatus
 type_species_note: The only valid species.
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Omnogov
+  regions: [Omnogov]
   interval: Middle Campanian–Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: baruungoyot-mongolia
 fossil_material:
   holotype: ''
   material: ''
@@ -55,8 +53,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: V. R. Alifanov. 2000. Macrocephalosaurs and the early evolution of lizards of Central Asia. Transactions of the Palaeontological
-    Institute of the Russian Academy of Sciences 272
+  text: V. R. Alifanov. 2000. Macrocephalosaurs and the early evolution of lizards of Central Asia. Transactions
+    of the Palaeontological Institute of the Russian Academy of Sciences 272
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gobileon (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gobileon
@@ -66,6 +64,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

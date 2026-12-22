@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Ovorkhangai
+  regions: [Ovorkhangai]
   interval: Early Cretaceous
   occurrences: 1
-  ma:
-  - 100.5
-  - 143.1
+  ma: [100.5, 143.1]
+  id: oosh-mongolia
 fossil_material:
   holotype: ''
   material: ''
@@ -66,11 +64,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. L. Conrad and J. D. Daza. 2015. Naming and rediagnosing the Cretaceous gekkonomorph (Reptilia, Squamata) from Öösh
-    (Övörkhangai, Mongolia). Journal of Vertebrate Paleontology 35(5):e980891:1-5
+  text: J. L. Conrad and J. D. Daza. 2015. Naming and rediagnosing the Cretaceous gekkonomorph (Reptilia, Squamata)
+    from Öösh (Övörkhangai, Mongolia). Journal of Vertebrate Paleontology 35(5):e980891:1-5
 - kind: literature
-  text: 'Conrad, Jack L.; Norell, Mark A. 2006. High-resolution X-ray computed tomography of an Early Cretaceous gekkonomorph
-    (Squamata) from Öösh (Övörkhangai; Mongolia). Historical Biology 18(4): 405–431. doi:10.1080/08912960600679570'
+  text: 'Conrad, Jack L.; Norell, Mark A. 2006. High-resolution X-ray computed tomography of an Early Cretaceous
+    gekkonomorph (Squamata) from Öösh (Övörkhangai; Mongolia). Historical Biology 18(4): 405–431. doi:10.1080/08912960600679570'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Norellius (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Norellius
@@ -83,6 +81,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

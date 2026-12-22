@@ -6,8 +6,8 @@ placement_note: A dolichosaurid in PBDB and in the cited revision, which notes t
 authority: Owen 1850
 type_species: ''
 type_species_note: ''
-summary: Coniasaurus is an extinct genus of Dolichosauridae from the Albian–Santonian of Canada, United Kingdom, United States
-  with 2 species in the sources.
+summary: Coniasaurus is an extinct genus of Dolichosauridae from the Albian–Santonian of Canada, United Kingdom,
+  United States with 2 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -34,159 +34,121 @@ species:
 formations:
 - formation: Greenhorn Limestone
   group: Colorado
-  members:
-  - Hartland Shale
-  - Jetmore Chalk
-  - Lincoln Limestone
+  members: [Hartland Shale, Jetmore Chalk, Lincoln Limestone]
   country: United States
-  regions:
-  - Colorado
-  - Kansas
+  regions: [Colorado, Kansas]
   interval: Middle Cenomanian–Early Turonian
   occurrences: 4
-  ma:
-  - 89.8
-  - 100.5
+  ma: [89.8, 100.5]
+  id: greenhorn-limestone-united-states
 - formation: Carlile Shale
   group: Colorado
-  members:
-  - Blue Hill
-  - Fairport
+  members: [Blue Hill, Fairport]
   country: United States
-  regions:
-  - Kansas
-  - Nebraska
+  regions: [Kansas, Nebraska]
   interval: Middle Turonian
   occurrences: 3
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: carlile-shale-united-states
 - formation: Beer Head Limestone
   group: Chalk
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Early Cenomanian–Middle Cenomanian
   occurrences: 2
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: beer-head-limestone-united-kingdom
 - formation: Ashville
   group: ''
-  members:
-  - Belle Fourche
+  members: [Belle Fourche]
   country: Canada
-  regions:
-  - Saskatchewan
+  regions: [Saskatchewan]
   interval: Middle Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: ashville-canada
 - formation: Britton
   group: Eagle Ford
-  members:
-  - lower
+  members: [lower]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Late Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: britton-united-states
 - formation: Lake Waco
   group: Eagle Ford
-  members:
-  - Bluebonnet
+  members: [Bluebonnet]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: lake-waco-united-states
 - formation: Niobrara
   group: Colorado
-  members:
-  - Smoky Hill Chalk
+  members: [Smoky Hill Chalk]
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Middle Santonian
   occurrences: 1
-  ma:
-  - 83.6
-  - 85.7
+  ma: [83.6, 85.7]
+  id: niobrara-united-states
 - formation: Lower Chalk
   group: Chalk
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Early Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: lower-chalk-united-kingdom
 - formation: Holywell Nodular Chalk
   group: Chalk
-  members:
-  - Plenus Marls
+  members: [Plenus Marls]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Late Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: holywell-nodular-chalk-united-kingdom
 - formation: Zig Zag Chalk
   group: Chalk
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Middle Cenomanian–Late Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: zig-zag-chalk-united-kingdom
 - formation: Unnamed unit
   group: Chalk
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: chalk-group-united-kingdom
 - formation: Tarrant
   group: Eagle Ford
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Late Albian–Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 106.3
+  ma: [93.9, 106.3]
+  id: tarrant-united-states
 - formation: Dakota
   group: ''
   members: []
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Middle Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: dakota-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -217,21 +179,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. Owen. 1850. Descriptions of the fossils of the Chalk Formation. Description of the fossil reptiles of the Chalk
-    Formation. The Geology and Fossils of the Tertiary and Cretaceous Formations of Sussex
+  text: R. Owen. 1850. Descriptions of the fossils of the Chalk Formation. Description of the fossil reptiles of
+    the Chalk Formation. The Geology and Fossils of the Tertiary and Cretaceous Formations of Sussex
 - kind: literature
-  text: 'Shimada K. & Bell G.L.Jr 2006. ''''Coniasaurus'''' Owen, 1850 (Reptilia: Squamata), from the Upper Cretaceous Niobrara
-    Chalk of western Kansas. Journal of Paleontology 80(3): 589–593. doi:10.1666/0022-3360(2006)80[589:corsft]2.0.co;2'
+  text: 'Shimada K. & Bell G.L.Jr 2006. ''''Coniasaurus'''' Owen, 1850 (Reptilia: Squamata), from the Upper Cretaceous
+    Niobrara Chalk of western Kansas. Journal of Paleontology 80(3): 589–593. doi:10.1666/0022-3360(2006)80[589:corsft]2.0.co;2'
 - kind: literature
-  text: 'Caldwell M.W. & Cooper J.A. 1999. Redescription, palaeobiogeography and palaeoecology of ''''Coniasaurus crassidens''''
-    Owen, 1850 (Squamata) from the Lower Chalk (Cretaceous; Cenomanian) of SE England. Zoological Journal of the Linnean Society
-    127(4): 423–452. doi:10.1111/j.1096-3642.1999.tb01380.x'
+  text: 'Caldwell M.W. & Cooper J.A. 1999. Redescription, palaeobiogeography and palaeoecology of ''''Coniasaurus
+    crassidens'''' Owen, 1850 (Squamata) from the Lower Chalk (Cretaceous; Cenomanian) of SE England. Zoological
+    Journal of the Linnean Society 127(4): 423–452. doi:10.1111/j.1096-3642.1999.tb01380.x'
 - kind: literature
-  text: 'Bardet, Nathalie 2008. The Cenomanian-Turonian (late Cretaceous) radiation of marine squamates (Reptilia): the role
-    of the Mediterranean Tethys. Bulletin de la Société Géologique de France 179(6): 605–623. doi:10.2113/gssgfbull.179.6.605'
+  text: 'Bardet, Nathalie 2008. The Cenomanian-Turonian (late Cretaceous) radiation of marine squamates (Reptilia):
+    the role of the Mediterranean Tethys. Bulletin de la Société Géologique de France 179(6): 605–623. doi:10.2113/gssgfbull.179.6.605'
 - kind: literature
-  text: 'Caldwell M.A. 1999. Squamate phylogeny and the relationships of snakes and mosasauroids. Zoological Journal of the
-    Linnean Society 125(1): 115–147. doi:10.1111/j.1096-3642.1999.tb00587.x'
+  text: 'Caldwell M.A. 1999. Squamate phylogeny and the relationships of snakes and mosasauroids. Zoological Journal
+    of the Linnean Society 125(1): 115–147. doi:10.1111/j.1096-3642.1999.tb00587.x'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Coniasaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Coniasaurus
@@ -244,6 +206,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from
-    the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
+    from the sources; holotype; material; biology; completeness.'
   reviews: []

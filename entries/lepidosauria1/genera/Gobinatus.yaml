@@ -2,8 +2,8 @@ name: Gobinatus
 rank: genus
 parent: polyglyphanodontia
 incertae_sedis: false
-placement_note: PBDB places the genus in Polyglyphanodontidae; the cited revision keeps that family for the forms with teeth
-  set crosswise and gives Asian forms a separate family, Gilmoreteiidae.
+placement_note: PBDB places the genus in Polyglyphanodontidae; the cited revision keeps that family for the forms
+  with teeth set crosswise and gives Asian forms a separate family, Gilmoreteiidae.
 authority: Alifanov 1993
 type_species: Gobinatus arenosus
 type_species_note: The only valid species.
@@ -30,24 +30,20 @@ formations:
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Omnogov
+  regions: [Omnogov]
   interval: Middle Campanian–Late Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: baruungoyot-mongolia
 - formation: Djadokhta
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Omnogov
+  regions: [Omnogov]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: djadokhta-mongolia
 fossil_material:
   holotype: ''
   material: ''
@@ -66,8 +62,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: V. R. Alifanov. 1993. New lizards of the family Macrocephalosauridae (Sauria) from the Upper Cretaceous of Mongolia,
-    critical remarks on the systematics of the Teiidae. Paleontological Journal 27(1):70-90
+  text: V. R. Alifanov. 1993. New lizards of the family Macrocephalosauridae (Sauria) from the Upper Cretaceous
+    of Mongolia, critical remarks on the systematics of the Teiidae. Paleontological Journal 27(1):70-90
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gobinatus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gobinatus
@@ -77,6 +73,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -29,13 +29,11 @@ formations:
   group: Huizachal
   members: []
   country: Mexico
-  regions:
-  - Tamaulipas
+  regions: [Tamaulipas]
   interval: Pliensbachian
   occurrences: 1
-  ma:
-  - 184.2
-  - 192.9
+  ma: [184.2, 192.9]
+  id: la-boca-mexico
 fossil_material:
   holotype: ''
   material: ''
@@ -54,11 +52,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'V.-H. Reynoso. 1996. A Middle Jurassic Sphenodon-like sphenodontian (Diapsida: Lepidosauria) from Huizachal Canyon,
-    Tamaulipas, Mexico. Journal of Vertebrate Paleontology 16(2):210-221'
+  text: 'V.-H. Reynoso. 1996. A Middle Jurassic Sphenodon-like sphenodontian (Diapsida: Lepidosauria) from Huizachal
+    Canyon, Tamaulipas, Mexico. Journal of Vertebrate Paleontology 16(2):210-221'
 - kind: literature
-  text: Simões, Tiago R.; Kinney-Broderick, Grace; Pierce, Stephanie E. 2022. An exceptionally preserved Sphenodon-like sphenodontian
-    reveals deep time conservation of the tuatara skeleton and ontogeny. Communications Biology 5(1). doi:10.1038/s42003-022-03144-y
+  text: Simões, Tiago R.; Kinney-Broderick, Grace; Pierce, Stephanie E. 2022. An exceptionally preserved Sphenodon-like
+    sphenodontian reveals deep time conservation of the tuatara skeleton and ontogeny. Communications Biology 5(1).
+    doi:10.1038/s42003-022-03144-y
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cynosphenodon (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cynosphenodon
@@ -71,6 +70,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

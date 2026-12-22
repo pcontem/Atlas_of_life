@@ -7,14 +7,26 @@ regions: [Tamaulipas]
 location:
   lat: 26.6
   lng: -99.517
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 192.9
   last_ma: 184.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: ['"floodplain"']
-lithology: [not reported, siltstone]
-pbdb_collections: ['28212', '136967', '136969', '136975', '226360']
+lithology: [not reported, mudstone, siltstone]
+pbdb_collections:
+- '28212'
+- '105237'
+- '136967'
+- '136969'
+- '136970'
+- '136975'
+- '226356'
+- '226357'
+- '226358'
+- '226359'
+- '226360'
+- '226361'
 includes: []
 summary: ''
 paleoenvironment: ''

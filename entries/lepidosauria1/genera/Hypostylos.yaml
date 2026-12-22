@@ -27,28 +27,22 @@ species:
 formations:
 - formation: Cedar Mountain
   group: Dakota
-  members:
-  - Mussentuchit
+  members: [Mussentuchit]
   country: United States
-  regions:
-  - Utah
+  regions: [Utah]
   interval: Early Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: cedar-mountain-united-states
 - formation: Aguja
   group: ''
-  members:
-  - Abajo Shale
+  members: [Abajo Shale]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Early Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: aguja-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -67,8 +61,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: S. L. Wick and T. A. Shiller, II. 2020. New taxa among a remarkably diverse assemblage of fossil squamates from the
-    Aguja formation (lower Campanian) of west Texas. Cretaceous Research 114:104516:1-27
+  text: S. L. Wick and T. A. Shiller, II. 2020. New taxa among a remarkably diverse assemblage of fossil squamates
+    from the Aguja formation (lower Campanian) of west Texas. Cretaceous Research 114:104516:1-27
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hypostylos (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hypostylos
@@ -78,6 +72,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

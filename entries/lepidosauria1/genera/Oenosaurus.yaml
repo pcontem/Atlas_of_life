@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bayern
+  regions: [Bayern]
   interval: Early Tithonian
   occurrences: 1
-  ma:
-  - 145.06
-  - 149.2
+  ma: [145.06, 149.2]
+  id: mornsheim-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -90,11 +88,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: O. W. M. Rauhut, A. M. Heyng, A. López-Arbarello, and A. Hecker. 2012. A new rhynchocephalian from the Late Jurassic
-    of Germany with a dentition that is unique amongst tetrapods. PLoS ONE 7(10):e46839:1-9
+  text: O. W. M. Rauhut, A. M. Heyng, A. López-Arbarello, and A. Hecker. 2012. A new rhynchocephalian from the Late
+    Jurassic of Germany with a dentition that is unique amongst tetrapods. PLoS ONE 7(10):e46839:1-9
 - kind: literature
-  text: Simões, Tiago R.; Caldwell, Michael W.; Pierce, Stephanie E. 2020. Sphenodontian phylogeny and the impact of model
-    choice in Bayesian morphological clock estimates of divergence times and evolutionary rates. BMC Biology 18(1). doi:10.1186/s12915-020-00901-5
+  text: Simões, Tiago R.; Caldwell, Michael W.; Pierce, Stephanie E. 2020. Sphenodontian phylogeny and the impact
+    of model choice in Bayesian morphological clock estimates of divergence times and evolutionary rates. BMC Biology
+    18(1). doi:10.1186/s12915-020-00901-5
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Oenosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oenosaurus
@@ -107,6 +106,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

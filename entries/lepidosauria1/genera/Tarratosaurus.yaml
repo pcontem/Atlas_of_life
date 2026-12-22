@@ -2,8 +2,8 @@ name: Tarratosaurus
 rank: genus
 parent: squamata
 incertae_sedis: true
-placement_note: PBDB places the genus in Lacertilia, a group of early lizards that genetic trees do not recover or that is
-  used in a wide sense.
+placement_note: PBDB places the genus in Lacertilia, a group of early lizards that genetic trees do not recover
+  or that is used in a wide sense.
 authority: Broschinksi and Sigogneau-Russell 1996
 type_species: Tarratosaurus anoualensis
 type_species_note: The only valid species.
@@ -30,14 +30,11 @@ formations:
   group: ''
   members: []
   country: Morocco
-  regions:
-  - Figuig
-  - Oriental
+  regions: [Figuig, Oriental]
   interval: Late Tithonian–Early Berriasian
   occurrences: 2
-  ma:
-  - 141.0
-  - 145.06
+  ma: [141.0, 145.06]
+  id: ksar-metlili-morocco
 fossil_material:
   holotype: ''
   material: ''
@@ -56,8 +53,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. Broschinksi and D. Sigogneau-Russell. 1996. Remarkable lizard remains from the Lower Cretaceous of Anoual (Morocco).
-    Annales de Paléontologie (Vert.–Invert.) 82(3):147-175
+  text: A. Broschinksi and D. Sigogneau-Russell. 1996. Remarkable lizard remains from the Lower Cretaceous of Anoual
+    (Morocco). Annales de Paléontologie (Vert.–Invert.) 82(3):147-175
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tarratosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tarratosaurus
@@ -67,6 +64,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

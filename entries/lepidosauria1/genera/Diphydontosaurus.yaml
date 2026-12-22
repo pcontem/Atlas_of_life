@@ -29,70 +29,59 @@ formations:
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
-  - Wales
+  regions: [England, Wales]
   interval: Carnian–Rhaetian
   occurrences: 11
-  ma:
-  - 201.4
-  - 237.0
+  ma: [201.4, 237.0]
+  id:
+  - unnamed-cromhall-quarry-site-1-united-kingdom
+  - unnamed-pant-y-ffynnon-quarry-bonvilston-united-kingdom
+  - unnamed-ruthin-quarry-united-kingdom
 - formation: Magnesian Conglomerate
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Rhaetian
   occurrences: 2
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: magnesian-conglomerate-united-kingdom
 - formation: Tecovas
   group: Chinle
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Norian
   occurrences: 1
-  ma:
-  - 205.7
-  - 227.3
+  ma: [205.7, 227.3]
+  id: tecovas-united-states
 - formation: Zorzino Limestone
   group: ''
   members: []
   country: Italy
-  regions:
-  - Lombardia
+  regions: [Lombardia]
   interval: Alaunian
   occurrences: 1
-  ma:
-  - 211.18
-  - 215.38
+  ma: [211.18, 215.38]
+  id: zorzino-limestone-italy
 - formation: Sables de Mortinsart
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Gaume
+  regions: [Gaume]
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: sables-de-mortinsart-belgium
 - formation: Klettgau
   group: ''
-  members:
-  - Gruhalde
+  members: [Gruhalde]
   country: Switzerland
-  regions:
-  - Schaffhausen
+  regions: [Schaffhausen]
   interval: Norian
   occurrences: 1
-  ma:
-  - 205.7
-  - 227.3
+  ma: [205.7, 227.3]
+  id: klettgau-switzerland
 fossil_material:
   holotype: ''
   material: ''
@@ -171,21 +160,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. I. Whiteside. 1986. The head skeleton of the Rhaetian sphenodontid Diphydontosaurus avonis gen. et sp. nov. and
-    the modernizing of a living fossil. Philisophical Transactions of the Royal Society of London, Series B 312:379-430
+  text: D. I. Whiteside. 1986. The head skeleton of the Rhaetian sphenodontid Diphydontosaurus avonis gen. et sp.
+    nov. and the modernizing of a living fossil. Philisophical Transactions of the Royal Society of London, Series
+    B 312:379-430
 - kind: literature
   text: '1986. The head skeleton of the Rhaetian sphenodontid Diphydontosaurus avonis gen. et sp.nov. and the modernizing
-    of a living fossil. Philosophical Transactions of the Royal Society of London. B, Biological Sciences 312(1156): 379–430.
-    doi:10.1098/rstb.1986.0014'
+    of a living fossil. Philosophical Transactions of the Royal Society of London. B, Biological Sciences 312(1156):
+    379–430. doi:10.1098/rstb.1986.0014'
 - kind: literature
-  text: Sues, Hans-Dieter; Schoch, Rainer R. 2023. The oldest known rhynchocephalian reptile from the Middle Triassic (Ladinian)
-    of Germany and its phylogenetic position among Lepidosauromorpha. The Anatomical Record. doi:10.1002/ar.25339
+  text: Sues, Hans-Dieter; Schoch, Rainer R. 2023. The oldest known rhynchocephalian reptile from the Middle Triassic
+    (Ladinian) of Germany and its phylogenetic position among Lepidosauromorpha. The Anatomical Record. doi:10.1002/ar.25339
 - kind: literature
-  text: Rauhut, O. W. M.; Heyng, A. M.; López-Arbarello, A.; Hecker, A. 2012. A new rhynchocephalian from the Late Jurassic
-    of Germany with a dentition that is unique amongst tetrapods. PLOS ONE 7(10). doi:10.1371/journal.pone.0046839
+  text: Rauhut, O. W. M.; Heyng, A. M.; López-Arbarello, A.; Hecker, A. 2012. A new rhynchocephalian from the Late
+    Jurassic of Germany with a dentition that is unique amongst tetrapods. PLOS ONE 7(10). doi:10.1371/journal.pone.0046839
 - kind: literature
-  text: 'Jones, MEH 2008. Skull shape and feeding strategy in ''''Sphenodon'''' and other Rhynchocephalia (Diapsida: Lepidosauria).
-    Journal of Morphology 269(8): 945–966. doi:10.1002/jmor.10634'
+  text: 'Jones, MEH 2008. Skull shape and feeding strategy in ''''Sphenodon'''' and other Rhynchocephalia (Diapsida:
+    Lepidosauria). Journal of Morphology 269(8): 945–966. doi:10.1002/jmor.10634'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Diphydontosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diphydontosaurus
@@ -198,6 +188,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

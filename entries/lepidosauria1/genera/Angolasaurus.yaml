@@ -27,26 +27,22 @@ species:
 formations:
 - formation: Itombe
   group: ''
-  members:
-  - Tadi Beds
+  members: [Tadi Beds]
   country: Angola
   regions: []
   interval: Coniacian
   occurrences: 2
-  ma:
-  - 85.7
-  - 89.8
+  ma: [85.7, 89.8]
+  id: itombe-angola
 - formation: Dukamaje
   group: ''
   members: []
   country: Niger
-  regions:
-  - Tahoua
+  regions: [Tahoua]
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: dukamaje-niger
 fossil_material:
   holotype: ''
   material: ''
@@ -91,17 +87,18 @@ sources:
 - kind: original
   text: M. T. Antunes. 1964. O Neocretácico e o Cenozoico do litoral de Angola. Junta de Investigações do Ultramar
 - kind: literature
-  text: 'Jacobs, L.L. 2009. Cretaceous paleogeography, paleoclimatology, and amniote biogeography of the low and mid-latitude
-    South Atlantic Ocean. Bulletin de la Société Géologique de France 180(4): 333–341. doi:10.2113/gssgfbull.180.4.333'
+  text: 'Jacobs, L.L. 2009. Cretaceous paleogeography, paleoclimatology, and amniote biogeography of the low and
+    mid-latitude South Atlantic Ocean. Bulletin de la Société Géologique de France 180(4): 333–341. doi:10.2113/gssgfbull.180.4.333'
 - kind: literature
   text: Mateus, O. 2019. Biodiversity of Angola. doi:10.1007/978-3-030-03083-4
 - kind: literature
-  text: 'Lingham-Soliar, T. 1994. The mosasaur ''''"Angolasaurus" bocagei'''' (Reptilia: Mosasauridae) from the Turonian of
-    Angola re-interpreted as the earliest member of the genus ''''Platecarpus''''. Paläontologische Zeitschrift 68(1–2). doi:10.1007/bf02989445'
+  text: 'Lingham-Soliar, T. 1994. The mosasaur ''''"Angolasaurus" bocagei'''' (Reptilia: Mosasauridae) from the
+    Turonian of Angola re-interpreted as the earliest member of the genus ''''Platecarpus''''. Paläontologische
+    Zeitschrift 68(1–2). doi:10.1007/bf02989445'
 - kind: literature
-  text: 'Konishi, Takuya; Caldwell, Michaell 2011. Two new plioplatecarpine (Squamata, Mosasauridae) genera from the Upper
-    Cretaceous of North America, and a global phylogenetic analysis of plioplatecarpines. Journal of Vertebrate Paleontology
-    31(4): 754–783. doi:10.1080/02724634.2011.579023'
+  text: 'Konishi, Takuya; Caldwell, Michaell 2011. Two new plioplatecarpine (Squamata, Mosasauridae) genera from
+    the Upper Cretaceous of North America, and a global phylogenetic analysis of plioplatecarpines. Journal of Vertebrate
+    Paleontology 31(4): 754–783. doi:10.1080/02724634.2011.579023'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Angolasaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Angolasaurus
@@ -114,6 +111,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

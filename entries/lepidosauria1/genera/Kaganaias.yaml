@@ -29,13 +29,11 @@ formations:
   group: Tetori
   members: []
   country: Japan
-  regions:
-  - Ishikawa
+  regions: [Ishikawa]
   interval: Barremian
   occurrences: 2
-  ma:
-  - 121.4
-  - 125.77
+  ma: [121.4, 125.77]
+  id: kuwajima-japan
 fossil_material:
   holotype: ''
   material: ''
@@ -69,20 +67,22 @@ sources:
   text: S. E. Evans, M. Manabe, M. Noro, S. Isaji, and M. Yamaguchi. 2006. A long-bodied lizard from the Lower Cretaceous
     of Japan. Palaeontology 49(6):1143-1165
 - kind: literature
-  text: Amiot, Romain; Kusuhashi, Nao; Saegusa, Haruo; Shibata, Masateru; Ikegami, Naoki; Shimojima, Shizuo; Sonoda, Teppei;
-    Fourel, François; Ikeda, Tadahiro; Lécuyer, Christophe; Philippe, Marc 2021. Paleoclimate and ecology of Cretaceous continental
-    ecosystems of Japan inferred from the stable oxygen and carbon isotope compositions of vertebrate bioapatite. Journal
-    of Asian Earth Sciences 205. doi:10.1016/j.jseaes.2020.104602
+  text: Amiot, Romain; Kusuhashi, Nao; Saegusa, Haruo; Shibata, Masateru; Ikegami, Naoki; Shimojima, Shizuo; Sonoda,
+    Teppei; Fourel, François; Ikeda, Tadahiro; Lécuyer, Christophe; Philippe, Marc 2021. Paleoclimate and ecology
+    of Cretaceous continental ecosystems of Japan inferred from the stable oxygen and carbon isotope compositions
+    of vertebrate bioapatite. Journal of Asian Earth Sciences 205. doi:10.1016/j.jseaes.2020.104602
 - kind: literature
-  text: 'Caldwell, Michael W.; Simões, Tiago R.; Palci, Alessandro; Garberoglio, Fernando F.; Reisz, Robert R.; Lee, Michael
-    S. Y.; Nydam, Randall L. 2021. Tetrapodophis amplectus is not a snake: re-assessment of the osteology, phylogeny and functional
-    morphology of an Early Cretaceous dolichosaurid lizard. Journal of Systematic Palaeontology 19(13): 893–952. doi:10.1080/14772019.2021.1983044'
+  text: 'Caldwell, Michael W.; Simões, Tiago R.; Palci, Alessandro; Garberoglio, Fernando F.; Reisz, Robert R.;
+    Lee, Michael S. Y.; Nydam, Randall L. 2021. Tetrapodophis amplectus is not a snake: re-assessment of the osteology,
+    phylogeny and functional morphology of an Early Cretaceous dolichosaurid lizard. Journal of Systematic Palaeontology
+    19(13): 893–952. doi:10.1080/14772019.2021.1983044'
 - kind: literature
-  text: Paparella, Ilaria; Palci, Alessandro; Nicosia, Umberto; Caldwell, Michael W. 2018. A new fossil marine lizard with
-    soft tissues from the Late Cretaceous of southern Italy. Royal Society Open Science 5(6). doi:10.1098/rsos.172411
+  text: Paparella, Ilaria; Palci, Alessandro; Nicosia, Umberto; Caldwell, Michael W. 2018. A new fossil marine lizard
+    with soft tissues from the Late Cretaceous of southern Italy. Royal Society Open Science 5(6). doi:10.1098/rsos.172411
 - kind: literature
-  text: Campbell Mekarski, Michelle; Pierce, Stephanie E.; Caldwell, Michael W. 2019. Spatiotemporal Distributions of Non-ophidian
-    Ophidiomorphs, With Implications for Their Origin, Radiation, and Extinction. Frontiers in Earth Science 7. doi:10.3389/feart.2019.00245
+  text: Campbell Mekarski, Michelle; Pierce, Stephanie E.; Caldwell, Michael W. 2019. Spatiotemporal Distributions
+    of Non-ophidian Ophidiomorphs, With Implications for Their Origin, Radiation, and Extinction. Frontiers in Earth
+    Science 7. doi:10.3389/feart.2019.00245
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Kaganaias (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kaganaias
@@ -95,6 +95,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

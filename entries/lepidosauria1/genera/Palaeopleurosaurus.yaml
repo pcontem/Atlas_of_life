@@ -27,29 +27,22 @@ species:
 formations:
 - formation: Posidonia Shale
   group: ''
-  members:
-  - Lias Epsilon II
-  - Lias Epsilon II/1
+  members: [Lias Epsilon II, Lias Epsilon II/1]
   country: Germany
-  regions:
-  - Baden-Württemberg
-  - Bayern
+  regions: [Baden-Württemberg, Bayern]
   interval: Early Toarcian
   occurrences: 3
-  ma:
-  - 182.9
-  - 184.2
+  ma: [182.9, 184.2]
+  id: posidonia-shale-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Oberpfalz
+  regions: [Oberpfalz]
   interval: Toarcian
   occurrences: 1
-  ma:
-  - 174.7
-  - 184.2
+  ma: [174.7, 184.2]
+  id: unnamed-freyung-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -104,11 +97,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. L. Carroll. 1985. A pleurosaur from the Lower Jurassic and the taxonomic position of the Sphenodontida. Palaeontographica
-    Abteilung A 189:1-28
+  text: R. L. Carroll. 1985. A pleurosaur from the Lower Jurassic and the taxonomic position of the Sphenodontida.
+    Palaeontographica Abteilung A 189:1-28
 - kind: literature
-  text: 'Klein, N.; Scheyer, T.M. 2017. Microanatomy and life history in ''''Palaeopleurosaurus'''' (Rhynchocephalia: Pleurosauridae)
-    from the Early Jurassic of Germany. The Science of Nature 104(4): 4. doi:10.1007/s00114-016-1427-3'
+  text: 'Klein, N.; Scheyer, T.M. 2017. Microanatomy and life history in ''''Palaeopleurosaurus'''' (Rhynchocephalia:
+    Pleurosauridae) from the Early Jurassic of Germany. The Science of Nature 104(4): 4. doi:10.1007/s00114-016-1427-3'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Palaeopleurosaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeopleurosaurus
@@ -121,6 +114,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

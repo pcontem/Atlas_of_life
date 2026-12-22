@@ -6,8 +6,8 @@ placement_note: A tylosaurine in all recent analyses (cited revision).
 authority: Hector 1874
 type_species: Taniwhasaurus oweni
 type_species_note: Wikipedia taxobox, revision 1363060548.
-summary: Taniwhasaurus is an extinct genus of Mosasauridae from the Coniacian–Maastrichtian of Antarctica, Japan, New Zealand
-  with 3 species in the sources.
+summary: Taniwhasaurus is an extinct genus of Mosasauridae from the Coniacian–Maastrichtian of Antarctica, Japan,
+  New Zealand with 3 species in the sources.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -42,25 +42,20 @@ formations:
   group: Eyre
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Campanian
   occurrences: 4
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: conway-new-zealand
 - formation: Snow Hill Island
   group: Marambio
-  members:
-  - Cape Lamb
-  - Gamma
+  members: [Cape Lamb, Gamma]
   country: Antarctica
   regions: []
   interval: Late Campanian–Early Maastrichtian
   occurrences: 3
-  ma:
-  - 66.0
-  - 83.6
+  ma: [66.0, 83.6]
+  id: snow-hill-island-antarctica
 - formation: Conway Siltstone
   group: ''
   members: []
@@ -68,42 +63,35 @@ formations:
   regions: []
   interval: Piripauan
   occurrences: 1
-  ma:
-  - 83.6
-  - 86.1
+  ma: [83.6, 86.1]
+  id: conway-siltstone-new-zealand
 - formation: Haborogawa
   group: Upper Yezo
   members: []
   country: Japan
-  regions:
-  - Hokkaido
+  regions: [Hokkaido]
   interval: Late Santonian–Early Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 85.7
+  ma: [72.2, 85.7]
+  id: haborogawa-japan
 - formation: Kashima
   group: Yezo
   members: []
   country: Japan
-  regions:
-  - Hokkaido
+  regions: [Hokkaido]
   interval: Late Santonian–Early Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 85.7
+  ma: [72.2, 85.7]
+  id: kashima-japan
 - formation: Unnamed unit
   group: ''
   members: []
   country: South Africa
-  regions:
-  - Eastern Cape
+  regions: [Eastern Cape]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: unnamed-southwest-of-the-mzamba-river-pondoland-south-africa
 fossil_material:
   holotype: ''
   material: ''
@@ -194,20 +182,20 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: J. Hector. 1874. On the fossil Reptilia of New Zealand. Transactions and Proceedings of the Royal Society of New Zealand
-    6:333-358
+  text: J. Hector. 1874. On the fossil Reptilia of New Zealand. Transactions and Proceedings of the Royal Society
+    of New Zealand 6:333-358
 - kind: literature
-  text: 'Michael W. Caldwell 2005. An unusual tylosaurine mosasaur from New Zealand: A new skull of ''''Taniwhasaurus oweni''''
-    (Lower Haumurian: Upper Cretaceous). Journal of Vertebrate Paleontology 25(2): 393–401. doi:10.1671/0272-4634(2005)025[0393:AUTMFN]2.0.CO;2'
+  text: 'Michael W. Caldwell 2005. An unusual tylosaurine mosasaur from New Zealand: A new skull of ''''Taniwhasaurus
+    oweni'''' (Lower Haumurian: Upper Cretaceous). Journal of Vertebrate Paleontology 25(2): 393–401. doi:10.1671/0272-4634(2005)025[0393:AUTMFN]2.0.CO;2'
 - kind: literature
-  text: 'James E. Martin 2006. Biostratigraphy of the Mosasauridae (Reptilia) from the Cretaceous of Antarctica. Geological
-    Society, London, Special Publications 258(1): 101–108. doi:10.1144/gsl.sp.2006.258.01.07'
+  text: 'James E. Martin 2006. Biostratigraphy of the Mosasauridae (Reptilia) from the Cretaceous of Antarctica.
+    Geological Society, London, Special Publications 258(1): 101–108. doi:10.1144/gsl.sp.2006.258.01.07'
 - kind: literature
   text: 'Rodrigo A. Otero 2017. ''''Kaikaifilu hervei'''' gen. et sp. nov., a new large mosasaur (Squamata, Mosasauridae)
     from the upper Maastrichtian of Antarctica. Cretaceous Research 70: 209–225. doi:10.1016/j.cretres.2016.11.002'
 - kind: literature
-  text: Pablo Gonzalez Ruiz 2019. A new Plotosaurini mosasaur skull from the upper Maastrichtian of Antarctica. Plotosaurini
-    paleogeographic occurrences. Cretaceous Research 103(2019). doi:10.1016/j.cretres.2019.06.012
+  text: Pablo Gonzalez Ruiz 2019. A new Plotosaurini mosasaur skull from the upper Maastrichtian of Antarctica.
+    Plotosaurini paleogeographic occurrences. Cretaceous Research 103(2019). doi:10.1016/j.cretres.2019.06.012
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Taniwhasaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Taniwhasaurus
@@ -220,6 +208,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

@@ -2,8 +2,8 @@ name: Sakurasaurus
 rank: genus
 parent: squamata
 incertae_sedis: true
-placement_note: PBDB places the genus in Scleroglossa, a group of early lizards that genetic trees do not recover or that
-  is used in a wide sense.
+placement_note: PBDB places the genus in Scleroglossa, a group of early lizards that genetic trees do not recover
+  or that is used in a wide sense.
 authority: Evans and Manabe 1999
 type_species: Sakurasaurus shokawensis
 type_species_note: The only valid species.
@@ -30,24 +30,20 @@ formations:
   group: Tetori
   members: []
   country: Japan
-  regions:
-  - Ishikawa
+  regions: [Ishikawa]
   interval: Barremian
   occurrences: 1
-  ma:
-  - 121.4
-  - 125.77
+  ma: [121.4, 125.77]
+  id: kuwajima-japan
 - formation: Okurodani
   group: Tetori
   members: []
   country: Japan
-  regions:
-  - Gifu
+  regions: [Gifu]
   interval: Late Hauterivian–Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 132.6
+  ma: [113.2, 132.6]
+  id: okurodani-japan
 fossil_material:
   holotype: ''
   material: ''
@@ -66,7 +62,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: S. E. Evans and M. Manabe. 1999. Early Cretaceous lizards from the Okurodani Formation of Japan. Geobios 32(6):889-899
+  text: S. E. Evans and M. Manabe. 1999. Early Cretaceous lizards from the Okurodani Formation of Japan. Geobios
+    32(6):889-899
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Sakurasaurus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sakurasaurus
@@ -76,6 +73,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []

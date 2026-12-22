@@ -29,58 +29,47 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Late Maastrichtian
   occurrences: 4
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: lance-united-states
 - formation: Hell Creek
   group: Montana
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Late Maastrichtian
   occurrences: 3
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
 - formation: Frenchman
   group: ''
   members: []
   country: Canada
-  regions:
-  - Saskatchewan
+  regions: [Saskatchewan]
   interval: Lancian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: frenchman-canada
 - formation: Marshalltown
   group: Matawan
   members: []
   country: United States
-  regions:
-  - New Jersey
+  regions: [New Jersey]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: marshalltown-united-states
 - formation: Scollard
   group: ''
   members: []
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Lancian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: scollard-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -99,8 +88,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. Estes. 1964. Fossil vertebrates from the Late Cretaceous Lance Formation, eastern Wyoming. University of California
-    Publications in Geological Sciences 49:1-187
+  text: R. Estes. 1964. Fossil vertebrates from the Late Cretaceous Lance Formation, eastern Wyoming. University
+    of California Publications in Geological Sciences 49:1-187
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Haptosphenus (downloaded 2026-12-22).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Haptosphenus
@@ -110,6 +99,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources;
-    holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
   reviews: []
