@@ -1,6 +1,6 @@
 ## Atlas census: rodentia5 — Muridae (2026-12-22)
 
-**215 valid genera** (52 extinct, 163 living; 0 already have an entry), 6 doubtful, 204 rejected, 135 left to other volumes.
+**215 valid genera** (52 extinct, 163 living; 0 already have an entry), 11 doubtful, 203 rejected, 135 left to other volumes.
 
 - Sources: PBDB 101 valid + 0 invalid names; GBIF 544 names (298 accepted); Catalogue of Life 159 living genera; Wikipedia 126 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 9, Wikipedia 6, COL 0.
@@ -9,16 +9,17 @@
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
-- *Abudhabia* (owner): GBIF: doubtful
 - *Afrocricetodon* (pbdb): GBIF: doubtful
 - *Ameuromys* (wikipedia): GBIF: doubtful
 - *Anthracomys* (pbdb): GBIF: doubtful
 - *Dakkamys* (pbdb): GBIF: doubtful
 - *Faraframys* (wikipedia): GBIF: doubtful
+- *Hooijeromys* (owner): GBIF: doubtful
 - *Karnimata* (pbdb): GBIF: doubtful
 - *Lophiomys* (pbdb): GBIF: synonym of Trilophomys Depéret, 1892
 - *Myomys* (pbdb): GBIF: synonym of Mastomys Thomas, 1915
 - *Proceromys* (pbdb): GBIF: doubtful
+- *Saharamys* (owner): GBIF: doubtful
 - *Saidomys* (pbdb, wikipedia): GBIF: doubtful
 - *Valerimys* (pbdb): GBIF: doubtful
 - *Wushanomys* (wikipedia): GBIF: doubtful
@@ -26,16 +27,22 @@
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
 - *Brachymelis* Miklouho-Maclay, 1884 (Muridae)
+- *Gracilimus* Rowe, Achmadi & Esselstyn, 2016 (Muridae)
+- *Hansdebruijnia* Storch & Dahlmann, 1995 (Muridae)
 - *Hattomys* Freudenthal, 1985 (Muridae)
 - *Helgenema* Smales, 2020 (Muridae)
+- *Hyorhinomys*  (Muridae)
 - *Paramelomystrongylus* Smales, 2020 (Muridae)
 - *Paramicrotoscoptes* Martin, 1975 (Muridae)
+- *Protatera* Jaeger, 1977 (Muridae)
 - *Pseudoberylmys*  (Muridae)
+- *Yunomys* Qui & Storch, 1990 (Muridae)
 
 ### Rejected
 
 | Genus | Why |
 |---|---|
+| *Abudhabia* | GBIF: doubtful |
 | *Acanthomys* | GBIF: synonym of Acomys I.Geoffroy, 1838 |
 | *Acosminthus* | GBIF: synonym of Acomys I.Geoffroy, 1838 |
 | *Acromys* | GBIF: synonym of Mus Linnaeus, 1758 |
@@ -108,7 +115,6 @@
 | *Hendecapleura* | GBIF: synonym of Gerbillus Desmarest, 1804 |
 | *Heteromimomys* | GBIF: doubtful |
 | *Hexianomys* | GBIF: synonym of Huananomys Zheng, 1992 |
-| *Hooijeromys* | GBIF: doubtful |
 | *Huananomys* | GBIF: doubtful |
 | *Hughjonestrongylus* | GBIF: doubtful |
 | *Hydromis* | GBIF: synonym of Hydromys É.Geoffroy, 1804 |
@@ -211,7 +217,6 @@
 | *Rhipodomys* | GBIF: doubtful |
 | *Rhizomyides* | GBIF: doubtful |
 | *Rhodomys* | GBIF: synonym of Occitanomys Michaux, 1969 |
-| *Saharamys* | GBIF: doubtful |
 | *Sarmatomys* | excluded.yaml: junior synonym |
 | *Senoussimys* | GBIF: doubtful |
 | *Shamalina* | GBIF: doubtful |

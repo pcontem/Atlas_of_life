@@ -7,20 +7,20 @@
 "census_date": "2026-12-22",
 "built": "2026-12-22",
 "counts": {
-"valid": 215,
-"extinct": 52,
+"valid": 221,
+"extinct": 58,
 "living": 163,
 "with_entry": 0,
 "gaps": {
-"authority": 7,
-"type_species": 110,
-"species": 27,
-"age": 9,
-"formations": 15,
-"wikipedia": 94,
-"literature": 39,
-"images": 99,
-"silhouette": 3,
+"authority": 11,
+"type_species": 116,
+"species": 33,
+"age": 15,
+"formations": 21,
+"wikipedia": 98,
+"literature": 42,
+"images": 105,
+"silhouette": 7,
 "distribution": 2
 }
 },
@@ -3398,6 +3398,49 @@
 "type_species"
 ]
 },
+"Baletemys": {
+"name": "Baletemys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia5: Baletemys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Bandicota": {
 "name": "Bandicota",
 "extant": true,
@@ -5433,6 +5476,49 @@
 "type_species",
 "wikipedia",
 "images"
+]
+},
+"Chingawaemys": {
+"name": "Chingawaemys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 7,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia5: Chingawaemys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Chiromyscus": {
@@ -11761,6 +11847,53 @@
 },
 "gaps": [
 "wikipedia",
+"images"
+]
+},
+"Hooijeromys": {
+"name": "Hooijeromys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Muridae",
+"order": "Rodentia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia5: Hooijeromys.jpg"
+},
+"silhouette": {
+"matched": "Muridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
 "images"
 ]
 },
@@ -18397,6 +18530,63 @@
 "type_species",
 "literature",
 "images"
+]
+},
+"Montemys": {
+"name": "Montemys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Thomas 1910",
+"source": "Wikipedia taxobox, revision 1371655482"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Delectable soft-furred mouse",
+"revid": 1371655482,
+"lead": "The delectable soft-furred mouse or East African praomys (Montemys delectorum) is a species of rodent in the family Muridae. It is the only member of the genus Montemys; it was formerly classified in the genus Praomys. It is found in Kenya, Malawi, Mozambique, Tanzania, and Zambia. Its natural habitat is subtropical or tropical moist montane forests. It is threatened by habitat loss.",
+"facts": "ISBN 978-0-8018-8221-0. OCLC 62265494.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Nicolas",
+"year": "2021",
+"title": "Phylogenomics of African radiation of Praomyini (Muridae: Murinae) rodents: First fully resolved phylogeny, ev",
+"doi": "10.1016/j.ympev.2021.107263"
+}
+],
+"papers": [],
+"images": {
+"candidates": 8,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia5: Montemys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"images",
+"silhouette"
 ]
 },
 "Muriculus": {
@@ -27084,6 +27274,63 @@
 "wikipedia"
 ]
 },
+"Saharamys": {
+"name": "Saharamys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Muridae",
+"order": "Rodentia",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2010,
+"authors": "Pierre Mein, Martin H. L. Pickford",
+"title": "Vallesian rodents from Sheikh Abdallah, Western Desert, Egypt",
+"doi": "10.1080/08912961003644104",
+"oa": false,
+"in_title": false,
+"abstract": "The aim of this contribution is to describe and interpret the fossil rodents from the Vallesian spelean breccias of the Sheikh Abdallah paleocave system, Western Desert, Egypt. Among the 1239 rodent teeth studied, there are three new genera and five new species. The fauna contains the earliest known murine in the world (four specimens), the earliest recorded hystricid in Africa and Europe (one specimen) and a primitive lophiomyine (15 specimens). The assemblage is dominated by Myocricetodon, of which there are four species comprising more than 1000 specimens, followed by a new genus of gerbilline (80 teeth), Africanomys (30 specimens), two genera of dendromurines (45 specimens), the squirrel"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia5: Saharamys.jpg"
+},
+"silhouette": {
+"matched": "Muridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Saidomys": {
 "name": "Saidomys",
 "extant": false,
@@ -27542,6 +27789,70 @@
 },
 "gaps": [
 "wikipedia"
+]
+},
+"Serengetimys": {
+"name": "Serengetimys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Kershaw 1921",
+"source": "Wikipedia taxobox, revision 1377859927"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Dwarf multimammate mouse",
+"revid": 1377859927,
+"lead": "The dwarf multimammate mouse (Serengetimys pernanus) is a species of rodent in the family Muridae. It is the only member of the genus Serengetimys; it was formerly classified in the genus Mastomys. It is found in Kenya, Rwanda, and Tanzania. Its natural habitat is savanna, such as that present in the famous Serengeti National Park, which gave the genus its name. == References == Wilson, D.",
+"facts": "ISBN 978-0-8018-8221-0. OCLC 62265494.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Nicolas",
+"year": "2021",
+"title": "Phylogenomics of African radiation of Praomyini (Muridae: Murinae) rodents: First fully resolved phylogeny, ev",
+"doi": "10.1016/j.ympev.2021.107263"
+},
+{
+"n": 2,
+"who": "",
+"year": "",
+"title": "Čeští vědci popsali pět nových rodů afrických savců - Akademie věd České republiky",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 8,
+"suggested": [],
+"oa_figures": 0,
+"sheet": "sheets/rodentia5: Serengetimys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"images",
+"silhouette"
 ]
 },
 "Solomys": {
