@@ -1,0 +1,103 @@
+name: Deltatherium
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB places the genus in Acreodi; this volume keeps such archaic ungulates directly in Eutheria
+  because the studies disagree on their relatives.
+authority: Cope 1881
+type_species: Deltatherium fundaminis
+type_species_note: The only valid species.
+summary: Deltatherium is an extinct genus from the Danian–Selandian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 63.4
+  last_ma: 60.9
+  early_interval: Danian
+  late_interval: Selandian
+  pbdb_occurrences: 11
+  note: ''
+species:
+- name: Deltatherium fundaminis
+  authority: Cope 1881
+  first_ma: 63.4
+  last_ma: 60.9
+  interval: Danian–Selandian
+  reference: original description
+formations:
+- formation: Nacimiento
+  group: ''
+  members: [Deltatherium Zone]
+  country: United States
+  regions: [New Mexico]
+  interval: Torrejonian
+  occurrences: 9
+  ma: [60.9, 63.4]
+  id: nacimiento-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Torrejonian
+  occurrences: 2
+  ma: [60.9, 63.4]
+  id: unnamed-bohannan-draw-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Deltatherium fundaminis (AMNH 16610).webp
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c7/Deltatherium_fundaminis_%28AMNH_16610%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Deltatherium_fundaminis_(AMNH_16610).webp
+  artist: Sarah L. Shelley, Ornella C. Bertrand, Stephen L. Brusatte & Thomas E. Williamson
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2021'
+  caption: Deltatherium
+  width: 1498
+  height: 973
+  review: unreviewed
+  local: img/gallery/Deltatherium_001.webp
+- kind: fossil
+  file: Deltatherium fundaminis - Fig. 2.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Deltatherium_fundaminis_-_Fig._2.png/960px-Deltatherium_fundaminis_-_Fig._2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Deltatherium_fundaminis_-_Fig._2.png
+  artist: Sarah L. Shelley, Ornella C. Bertrand, Stephen L. Brusatte & Thomas E. Williamson
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2021'
+  caption: Deltatherium
+  width: 2007
+  height: 1228
+  review: unreviewed
+  local: img/gallery/Deltatherium_002.webp
+silhouette:
+  src: https://images.phylopic.org/images/54cc53da-93bc-4149-959a-d3ae944ebc99/vector.svg
+  png: https://images.phylopic.org/images/54cc53da-93bc-4149-959a-d3ae944ebc99/raster/512x221.png
+  page: https://www.phylopic.org/images/54cc53da-93bc-4149-959a-d3ae944ebc99
+  attribution: Will Toosey
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Triisodon quivirensis
+  matched: Acreodi
+  genus_level: false
+sources:
+- kind: original
+  text: E. D. Cope. 1881. Mammalia of the lower Eocene beds. American Naturalist 15:337-338
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Deltatherium (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Deltatherium
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

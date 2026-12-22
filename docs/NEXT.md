@@ -5,6 +5,22 @@
 
 
 
+# Synapsida: the genera left between volumes (2026-12-22)
+
+Done: the coverage check of the whole clade (data/raw/coverage/synapsida/coverage_2026-12-22.md) found 8,092 of 8,169 valid genera with an
+entry (99.1 %). atlas.yml run 18 (`data/raw/synapsida3`) collected the 77 missing names that are real genera and the ones that one volume had
+parked in not_written.yaml for another. 90 were drafted from the data alone into the volumes that hold their clades (rule G2, as Aves IX), plus
+Pediolagus (the Chacoan mara) and Paralonchothrix in Rodentia II; Mixodectidae is a new clade of the volume Euarchonta. Built on top of
+Lepidosauria I.
+
+Open:
+- Every genus is a thin draft; sixteen have no age or authority in the harvested sources.
+- Not written, on purpose: Arrhinolemur (a fish), Pleurodon (a bivalve in PBDB), Macropoda (a beetle), Nyala (vernacular), Strepsiceros,
+  Diplostoma and Pseudostoma (old names of living genera), Gerbua, and the seven obsolete marsupial names already listed in not_written.yaml.
+- The check ran without the Wikipedia categories, which are slow for so large a clade; genera known only from Wikipedia may still be missing.
+- Placement to check: Arctostylopidae (12 genera in Eutheria), Quettacyonidae, Phenacolophidae, the Mammalia *incertae sedis* of Ameghino and Roth.
+- Tikitherium may be a Neogene shrew; Tingamarra may not be a placental.
+
 # Lepidosauria I — tuatara relatives, early squamates, mosasaurs (2026-12-22)
 
 Done: a census-only run sized all of Lepidosauria (1,919 valid genera, 1,211 living; 1,907 in the full run), atlas.yml run 15 (PBDB

@@ -1396,3 +1396,11 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Karnimata in Praomyini *incertae sedis*.
 - Added to a published volume: the spalacids Debruijnia, Pliospalax and Vetusspalax (Spalacinae) and the tachyoryctoidines Ayakozomys,
   Eumysodon and Tachyoryctoides (Spalacidae *incertae sedis*), which PBDB files under Muridae.
+
+## 2026-12-22 — Synapsid gap harvest
+
+- New clade Mixodectidae in the volume Euarchonta (root Euarchonta): Mixodectes, Dracontolestes, Eudaemonema, Prosinopa. The outline node
+  Mixodectes (Euarchontoglires) is replaced by its entry.
+- Arctostylopidae, Plagiomenidae, Phenacolophidae, Astigalidae, Petrolemuridae and Quettacyonidae get no clade entry (no defining features in the
+  harvested sources, or position disputed): their genera sit in the deepest agreed clade, with the family in the placement note.
+- Literature over PBDB: Andrewsarchus in Artiodactyla, not Acreodi; Victorlemoinea in Litopterna.

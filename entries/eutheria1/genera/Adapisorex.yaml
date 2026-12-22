@@ -1,0 +1,95 @@
+name: Adapisorex
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB places the genus in Adapisoricidae (Macroscelidea); other authors place it with the hedgehog
+  relatives, so it sits in the clade both share.
+authority: Lemoine 1883
+type_species: Adapisorex gaudryi
+type_species_note: The only valid species.
+summary: Adapisorex is an extinct genus of Adapisoricidae from the Selandian–Thanetian of Belgium, France, Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 61.66
+  last_ma: 56
+  early_interval: Selandian
+  late_interval: Thanetian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Adapisorex gaudryi
+  authority: Lemoine 1883
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Heers
+  group: ''
+  members: [Orp Sand]
+  country: Belgium
+  regions: []
+  interval: Selandian
+  occurrences: 1
+  ma: [59.24, 61.66]
+  id: heers-belgium
+- formation: Unnamed unit
+  group: Tremp
+  members: []
+  country: Spain
+  regions: [Cataluña]
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: tremp-group-spain
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Champagne-Ardenne]
+  interval: Thanetian
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: unnamed-louvois-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Saxony-Anhalt]
+  interval: Selandian
+  occurrences: 1
+  ma: [59.24, 61.66]
+  id: unnamed-walbeck-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409/vector.svg
+  png: https://images.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409/raster/512x311.png
+  page: https://www.phylopic.org/images/cff74f79-1c01-4049-a962-d7a90824f409
+  attribution: Kai Caspar
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhynchocyon petersi
+  matched: Macroscelidea
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Adapisorex (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Adapisorex
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

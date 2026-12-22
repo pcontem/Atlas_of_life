@@ -1,0 +1,75 @@
+name: Pahelia
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB lists the genus directly in Placentalia.
+authority: Zack et al. 2019
+type_species: Pahelia mysteriosa
+type_species_note: The only valid species.
+summary: Pahelia is an extinct genus from the Ypresian of India.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Pahelia mysteriosa
+  authority: Zack et al. 2019
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Cambay Shale
+  group: ''
+  members: []
+  country: India
+  regions: [Gujarat]
+  interval: Ypresian
+  occurrences: 3
+  ma: [48.07, 56.0]
+  id: cambay-shale-india
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/25689083-598c-430e-8c1f-4c3fcd779607/vector.svg
+  png: https://images.phylopic.org/images/25689083-598c-430e-8c1f-4c3fcd779607/raster/512x328.png
+  page: https://www.phylopic.org/images/25689083-598c-430e-8c1f-4c3fcd779607
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Purgatorius
+  matched: Placentalia
+  genus_level: false
+sources:
+- kind: original
+  text: S. P. Zack, K. D. Rose, L. T. Holbrook, K. Kumar, R. S. Rana, and T. Smith. 2019. An enigmatic new ungulate‐like
+    mammal from the early Eocene of India. Papers in Palaeontology
+- kind: literature
+  text: 'Zack, Shawn P.; Rose, Kenneth D.; Holbrook, Luke T.; Kumar, Kishor; Rana, Rajendra S.; Smith, Thierry 2021.
+    An enigmatic new ungulate-like mammal from the early Eocene of India. Papers in Palaeontology 7(1): 497–520.
+    doi:10.1002/spp2.1288'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pahelia (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pahelia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pahelia”. English Wikipedia, revision 1371822349.
+  url: https://en.wikipedia.org/w/index.php?title=Pahelia&oldid=1371822349
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,73 @@
+name: Dracontolestes
+rank: genus
+parent: mixodectidae
+incertae_sedis: false
+placement_note: PBDB places the genus in Mixodectidae.
+authority: Gazin 1941
+type_species: Dracontolestes aphantus
+type_species_note: The only valid species.
+summary: Dracontolestes is an extinct genus of Mixodectidae from the Danian–Selandian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 63.4
+  last_ma: 60.9
+  early_interval: Danian
+  late_interval: Selandian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dracontolestes aphantus
+  authority: Gazin 1941
+  first_ma: 63.4
+  last_ma: 60.9
+  interval: Danian–Selandian
+  reference: original description
+formations:
+- formation: North Horn
+  group: ''
+  members: [Joe's Valley]
+  country: United States
+  regions: [Utah]
+  interval: Torrejonian
+  occurrences: 1
+  ma: [60.9, 63.4]
+  id: north-horn-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/939b4912-10d2-4b52-a7bd-7da7d3911b54/vector.svg
+  png: https://images.phylopic.org/images/939b4912-10d2-4b52-a7bd-7da7d3911b54/raster/512x194.png
+  page: https://www.phylopic.org/images/939b4912-10d2-4b52-a7bd-7da7d3911b54
+  attribution: Max Weber
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Mixodectes pungens
+  matched: Mixodectidae
+  genus_level: false
+  w: 512
+  h: 194
+sources:
+- kind: original
+  text: C. L. Gazin. 1941. The mammalian faunas of the Paleocene of central Utah, with notes on the geology. Proceedings
+    of the United States National Museum 91(3121):1-53
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dracontolestes (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dracontolestes
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dracontolestes”. English Wikipedia, revision 1258124134.
+  url: https://en.wikipedia.org/w/index.php?title=Dracontolestes&oldid=1258124134
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,83 @@
+name: Lycarion
+rank: genus
+parent: carnivoramorpha
+incertae_sedis: true
+placement_note: PBDB lists the genus in Carnivoraformes, on the stem of Carnivora; the early carnivoraforms do not
+  form a natural family.
+authority: Matthew 1909
+type_species: Lycarion medius
+type_species_note: The only valid species.
+summary: Lycarion is an extinct genus from the Ypresian–Bartonian of United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 51.1
+  last_ma: 39.7
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lycarion medius
+  authority: (Matthew 1909)
+  first_ma: 51.1
+  last_ma: 39.7
+  interval: Ypresian–Bartonian
+  reference: original description
+formations:
+- formation: Washakie
+  group: ''
+  members: []
+  country: United States
+  regions: [Colorado, Wyoming]
+  interval: Bridgerian–Uintan
+  occurrences: 2
+  ma: [39.7, 51.1]
+  id: washakie-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Lycarion medius.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/5/54/Lycarion_medius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Lycarion_medius.jpg
+  artist: Tomiya, S.; Zack, S. P.; Spaulding, M.; Flynn, J. J.
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2021'
+  caption: Lycarion
+  width: 1008
+  height: 782
+  review: unreviewed
+  local: img/gallery/Lycarion_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/241cf625-5c5e-4c23-a3b0-b629597215ba/vector.svg
+  png: https://images.phylopic.org/images/241cf625-5c5e-4c23-a3b0-b629597215ba/raster/512x212.png
+  page: https://www.phylopic.org/images/241cf625-5c5e-4c23-a3b0-b629597215ba
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Vulpavus ovatus
+  matched: Carnivoraformes
+  genus_level: false
+sources:
+- kind: literature
+  text: S. Tomiya, S. P. Zack, M. Spaulding, and J. J. Flynn. 2021. Carnivorous mammals from the middle Eocene Washakie
+    Formation, Wyoming, USA, and their diversity trajectory in a post-warming world. Journal of Paleontology Memoir
+    95(82):1-115
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lycarion (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lycarion
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,70 @@
+name: Machocyon
+rank: genus
+parent: eutheria
+incertae_sedis: true
+placement_note: PBDB places the genus in Quettacyonidae; this volume keeps such archaic ungulates directly in Eutheria
+  because the studies disagree on their relatives.
+authority: Gingerich et al. 1999
+type_species: Machocyon abbasi
+type_species_note: The only valid species.
+summary: Machocyon is an extinct genus of Quettacyonidae from the Ypresian of Pakistan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Machocyon abbasi
+  authority: Gingerich et al. 1999
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Ghazij
+  group: ''
+  members: []
+  country: Pakistan
+  regions: [Balochistan]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: ghazij-pakistan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0715e45f-0af3-42d0-bfbd-9bb981c88b83/vector.svg
+  png: https://images.phylopic.org/images/0715e45f-0af3-42d0-bfbd-9bb981c88b83/raster/512x199.png
+  page: https://www.phylopic.org/images/0715e45f-0af3-42d0-bfbd-9bb981c88b83
+  attribution: Colin McElroy (vectorized by Andrew Schwartz)
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Chriacus
+  matched: Procreodi
+  genus_level: false
+sources:
+- kind: original
+  text: P. D. Gingerich, M. Arif, I. H. Khan, W. C. Clyde, and J. I. Bloch. 1999. Machocyon abbasi, a new early
+    Eocene quettacynoid (Mammalia, Condylarthra). Contributions from the Museum of Paleontology, The University
+    of Michigan 30(9):233-250
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Machocyon (downloaded 2026-12-22).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Machocyon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the
+    sources; holotype; material; biology; completeness.'
+  reviews: []
