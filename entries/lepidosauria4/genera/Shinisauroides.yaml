@@ -1,0 +1,76 @@
+name: Shinisauroides
+rank: genus
+parent: carusioidea
+incertae_sedis: true
+placement_note: PBDB places it in Carusiidae, close to Carusia.
+authority: Borsuk-Bialynicka 1985
+type_species: Shinisauroides latipalatum
+type_species_note: The only valid species.
+summary: Late Cretaceous lizard of Mongolia, a relative of Carusia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Shinisauroides latipalatum
+  authority: Borsuk-Bialynicka 1985
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Baruungoyot
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Middle Campanian–Late Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: baruungoyot-mongolia
+- formation: Djadokhta
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: djadokhta-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: M. Borsuk-Bialynicka. 1985. Carolinidae, a new family of xenosaurid-like lizards from the Late Cretaceous
+    of Mongolia. Acta Palaeontologica Polonica 30(3-4):151-176
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Shinisauroides (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Shinisauroides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

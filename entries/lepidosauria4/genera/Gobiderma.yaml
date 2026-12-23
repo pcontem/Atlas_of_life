@@ -1,0 +1,79 @@
+name: Gobiderma
+rank: genus
+parent: anguimorpha
+incertae_sedis: true
+placement_note: Filed in Monstersauria (PBDB) from anatomy; Reeder et al. (2015) separate the fossil monstersaurians
+  from Heloderma and nest those they tested on the monitor line, so it is kept in the deepest shared clade.
+authority: Borsuk-Bialynicka 1984
+type_species: Gobiderma pulchra
+type_species_note: The only valid species listed by PBDB.
+summary: Late Cretaceous lizard of the Gobi Desert, similar to a beaded lizard but with a longer skull.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Gobiderma pulchra
+  authority: Borsuk-Bialynicka 1984
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Baruungoyot
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Middle Campanian–Late Campanian
+  occurrences: 4
+  ma: [72.2, 83.6]
+  id: baruungoyot-mongolia
+- formation: Djadokhta
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: djadokhta-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9cae2028-126b-416f-9094-250782c5bc22/vector.svg
+  png: https://images.phylopic.org/images/9cae2028-126b-416f-9094-250782c5bc22/raster/512x477.png
+  page: https://www.phylopic.org/images/9cae2028-126b-416f-9094-250782c5bc22
+  attribution: Nicolas Mongiardino Koch
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Heloderma suspectum
+  matched: Monstersauria
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gobiderma (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gobiderma
+- kind: encyclopedia
+  text: Wikipedia contributors. “Gobiderma”. English Wikipedia, revision 1297152871.
+  url: https://en.wikipedia.org/w/index.php?title=Gobiderma&oldid=1297152871
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,71 @@
+name: Coloptychon
+rank: genus
+parent: gerrhonotinae
+incertae_sedis: false
+placement_note: ''
+authority: Peters 1877
+type_species: Coloptychon rhombifer
+type_species_note: The only valid species.
+summary: Alligator lizard of Central America with a single living species.
+extant: true
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Coloptychon rhombifer
+  authority: Peters 1877
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-23
+  note: 'Not mapped: GBIF treats it as doubtful.'
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/vector.svg
+  png: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/raster/512x272.png
+  page: https://www.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elgaria kingii
+  matched: Anguidae
+  genus_level: false
+sources:
+- kind: literature
+  text: N. Frank and E. Ramus. 1996. A Complete Guide to Scientific and Common Names of Reptiles and Amphibians
+    of the World.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Coloptychon (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Coloptychon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Isthmian alligator lizard”. English Wikipedia, revision 1354659430.
+  url: https://en.wikipedia.org/w/index.php?title=Isthmian_alligator_lizard&oldid=1354659430
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

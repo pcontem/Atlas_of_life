@@ -1,0 +1,72 @@
+name: Proplatynotia
+rank: genus
+parent: varanidae
+incertae_sedis: true
+placement_note: Dong et al. (2022) list it in Varanidae; other studies place it lower on the monitor line or, for
+  some analyses, outside.
+authority: Borsuk-Bialynicka 1984
+type_species: Proplatynotia longirostrata
+type_species_note: The only valid species.
+summary: Slender-snouted lizard from the Late Cretaceous of Mongolia, known from a skull about 4 cm long.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Proplatynotia longirostrata
+  authority: Borsuk-Bialynicka 1984
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Baruungoyot
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Middle Campanian–Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: baruungoyot-mongolia
+fossil_material:
+  holotype: ZPAL MgR-I/68, a mostly complete skull damaged at the back, from the Barun Goyot Formation, Mongolia.
+  material: ''
+  completeness: partial
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Lee, M.S.Y. 1997. The phylogeny of varanoid lizards and the affinities of snakes. Philosophical Transactions:
+    Biological Sciences 352(1349): 53–91. doi:10.1098/rstb.1997.0005'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proplatynotia (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proplatynotia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Proplatynotia”. English Wikipedia, revision 1296718650.
+  url: https://en.wikipedia.org/w/index.php?title=Proplatynotia&oldid=1296718650
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: ['PENDING (not given by the harvested sources): material; biology.']
+  reviews: []

@@ -1,0 +1,88 @@
+name: Pachyvaranus
+rank: genus
+parent: varanoidea
+incertae_sedis: true
+placement_note: Classified as a varanoid in the sources; its position relative to Lanthanotus and Varanus is not
+  settled there.
+authority: Arambourg 1952
+type_species: Pachyvaranus crassispondylus
+type_species_note: The only valid species.
+summary: Lizard with thickened bones from the latest Cretaceous, placed near the monitors.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Pachyvaranus crassispondylus
+  authority: Arambourg 1952
+  first_ma: 83.6
+  last_ma: 66
+  interval: Campanian–Maastrichtian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: []
+  interval: Late Maastrichtian
+  occurrences: 6
+  ma: [66.0, 72.2]
+  id:
+  - unnamed-casbah-tadla-morocco
+  - unnamed-level-3-benguerir-morocco
+  - unnamed-youssoufia-railway-trench-morocco
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Syria
+  regions: []
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 2
+  ma: [66.0, 83.6]
+  id: [unnamed-khneifiss-l2-syria, unnamed-soukkari-syria]
+- formation: Couche III
+  group: ''
+  members: [Upper]
+  country: Morocco
+  regions: []
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: couche-iii-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pachyvaranus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pachyvaranus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

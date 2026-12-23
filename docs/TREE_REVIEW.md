@@ -1434,3 +1434,15 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   Sphenosiagon, Meyasaurus) in Teiioidea *incertae sedis*; Slavoia, Hodzhakulia and Pachygenys in Squamata *incertae sedis*, since the studies place them
   either with the scincoids or with the lacertoids.
 - Added to a published volume: Glyptogenys (Polyglyphanodontia, Lepidosauria I), which PBDB files in Teiidae.
+
+## 2026-12-24 — Lepidosauria IV volume (Anguimorpha)
+
+- New volume `lepidosauria4`, root Anguimorpha, attached to the volume clade Squamata of Lepidosauria I. No outline node existed.
+- Anguimorpha > Paleoanguimorpha (Shinisauria, Varanoidea) and Neoanguimorpha (Helodermatidae, Diploglossa), after Pyron et al. (2013) and Reeder et al.
+  (2015), as reported by the cited revisions, against PBDB (Platynota, Anguiformes, Varanoidea with the beaded lizards).
+- Glyptosaurinae in Anguioidea, not Anguidae: Reeder et al. (2015) find it outside the living family, Conrad and Norell (2008) inside.
+- Fossil monstersaurians (Estesia, Gobiderma, Asprosaurus, Chianghsia, Primaderma, Paraderma, Palaeosaniwa, Morohasaurus) in Anguimorpha *incertae sedis*:
+  Reeder et al. (2015) separate them from Heloderma. Lowesaurus and Eurheloderma stay in Helodermatidae.
+- Literature over PBDB: Diploglossidae as a family, not a subfamily of Anguidae; Carusia in Carusioidea, not Scincomorpha; Lanthanotus outside Varanidae.
+- Families with one living genus and no other member are not entries (M6): Anniellidae, Lanthanotidae, Shinisauridae. Dorsetisauridae and Pachyvaranidae have no
+  defining features in the harvested sources: their genera sit in the deepest agreed clade.

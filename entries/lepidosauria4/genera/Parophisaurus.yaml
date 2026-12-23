@@ -1,0 +1,91 @@
+name: Parophisaurus
+rank: genus
+parent: anguinae
+incertae_sedis: false
+placement_note: ''
+authority: Sullivan 1987
+type_species: ''
+type_species_note: ''
+summary: Glass lizard relative from the Eocene and Oligocene of North America.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 23.04
+  early_interval: Ypresian
+  late_interval: Chattian
+  pbdb_occurrences: 12
+  note: ''
+species:
+- name: Parophisaurus mccloskeyi
+  authority: Weems 1999
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: ''
+- name: Parophisaurus pawneensis
+  authority: (Gilmore 1928)
+  first_ma: 33.9
+  last_ma: 23.04
+  interval: Rupelian–Chattian
+  reference: ''
+formations:
+- formation: Brule
+  group: ''
+  members: [Cedar Creek, Orella, lower Orella]
+  country: United States
+  regions: [Colorado, Nebraska, South Dakota, Wyoming]
+  interval: Orellan
+  occurrences: 10
+  ma: [31.8, 33.9]
+  id: brule-united-states
+- formation: Nanjemoy
+  group: ''
+  members: [Potapaco]
+  country: United States
+  regions: [Virginia]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
+- formation: Unnamed unit
+  group: White River
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Oligocene
+  occurrences: 1
+  ma: [23.04, 33.9]
+  id: pawnee-creek-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/vector.svg
+  png: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/raster/512x272.png
+  page: https://www.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elgaria kingii
+  matched: Anguidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. M. Sullivan. 1987. Parophisaurus pawneensis (Gilmore, 1928) new genus of anguid lizard from the middle
+    Oligocene of North America. Journal of Herpetology 21(2):115-133
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parophisaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parophisaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

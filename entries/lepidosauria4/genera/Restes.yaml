@@ -1,0 +1,96 @@
+name: Restes
+rank: genus
+parent: xenosauridae
+incertae_sedis: true
+placement_note: PBDB leaves it in Anguimorpha; the cited Xenosauridae revision lists it in that family.
+authority: Gauthier 1982
+type_species: Restes rugosus
+type_species_note: The only valid species.
+summary: Extinct knob-scaled lizard of North America, from the Late Cretaceous to the Eocene.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 45.9
+  early_interval: Campanian
+  late_interval: Lutetian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Restes rugosus
+  authority: Gauthier 1982
+  first_ma: 60.9
+  last_ma: 45.9
+  interval: Selandian–Lutetian
+  reference: original description
+formations:
+- formation: Wasatch
+  group: ''
+  members: [Main Body]
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian–Bridgerian
+  occurrences: 4
+  ma: [45.9, 56.0]
+  id: wasatch-united-states
+- formation: Fort Union
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Tiffanian
+  occurrences: 2
+  ma: [57.5, 60.9]
+  id: fort-union-united-states
+- formation: Aguja
+  group: ''
+  members: [Alto Shale]
+  country: United States
+  regions: [Texas]
+  interval: Judithian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: aguja-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Clarkforkian
+  occurrences: 1
+  ma: [56.0, 57.5]
+  id: unnamed-fossil-hollow-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1d6668b9-c93c-46eb-970f-e62c443db735/vector.svg
+  png: https://images.phylopic.org/images/1d6668b9-c93c-46eb-970f-e62c443db735/raster/512x377.png
+  page: https://www.phylopic.org/images/1d6668b9-c93c-46eb-970f-e62c443db735
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Xenosaurus rectocollaris
+  matched: Anguimorpha
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Restes (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Restes
+- kind: encyclopedia
+  text: Wikipedia contributors. “Guillaume Restes”. English Wikipedia, revision 1389430708.
+  url: https://en.wikipedia.org/w/index.php?title=Guillaume_Restes&oldid=1389430708
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

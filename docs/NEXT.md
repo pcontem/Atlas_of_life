@@ -5,6 +5,25 @@
 
 
 
+# Lepidosauria IV — monitors, beaded lizards, slow worms, alligator lizards and other anguimorphs (2026-12-24)
+
+Done: atlas.yml run 26 (Wikipedia categories of `sources.yaml`) and run 28 (six names the first run missed), 17 clade entries from the cited Wikipedia
+revisions and PBDB (data/raw/tree/clade_sources_2026-12-23_lepidosauria4.json), 117 genus drafts. Each summary was written by hand from the harvested text
+or, for the genera without an article, from the PBDB record; the other fields come from the data. Placement in docs/TREE_REVIEW.md.
+
+Open:
+- Most genera still lack size, holotype, material and biology. The images were looked at on a contact sheet (plants of the namesake Abronia, maps, old
+  engravings and photographs of other genera taken out): check them in the triage page.
+- Clades marked DEF need a primary diagnosis: Anguimorpha, Paleoanguimorpha, Shinisauria, Varanoidea, Neoanguimorpha, Diploglossa, Anguioidea,
+  Gerrhonotinae and Palaeovaranidae.
+- Placement to check: the fossil monstersaurians (Estesia, Gobiderma, Primaderma, Paraderma…), the Cretaceous genera PBDB files in Necrosauridae and
+  Platynota, Dorsetisauridae, Dalinghosaurus, and the Cretaceous Mongolian varanids.
+- Celestus and its relatives follow Schools & Hedges (2021), as in the cited revisions; the Catalogue of Life still keeps the older, wide Celestus.
+- Validity (M1): Eoglyptosaurus, Sullivania and Ophipseudopus have no species in PBDB; Coloptychon and Desertum are doubtful in GBIF.
+- Range to correct: Peltosaurus (its Miocene bones are now a skink). PBDB also dates Varanus from the Eocene.
+- New gecko for Lepidosauria II, found by the census: Bauerius (Catalogue of Life, Gekkonidae).
+- Nordenosaurus is a small crocodilian: decide in Pseudosuchia.
+
 # Lepidosauria III — skinks, girdled lizards, wall lizards, tegus and worm lizards (2026-12-22)
 
 Done: genus list from the census of Lepidosauria, atlas.yml run 22 (448 names) and run 25 (genera only the second census showed), 35 clade entries from the

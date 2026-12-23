@@ -1,0 +1,76 @@
+name: Paraglyptosaurus
+rank: genus
+parent: glyptosaurinae
+incertae_sedis: false
+placement_note: ''
+authority: Sullivan 1979
+type_species: Paraglyptosaurus yatkolai
+type_species_note: The only valid species.
+summary: Glyptosaurine lizard from the early Eocene of North America.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 51.1
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Paraglyptosaurus yatkolai
+  authority: Sullivan 1979
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: San Jose
+  group: ''
+  members: [Regina, Tapicitos]
+  country: United States
+  regions: [New Mexico]
+  interval: Wasatchian
+  occurrences: 5
+  ma: [51.1, 56.0]
+  id: san-jose-united-states
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 3
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/vector.svg
+  png: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/raster/512x272.png
+  page: https://www.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elgaria kingii
+  matched: Anguidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. M. Sullivan. 1979. Revision of the Paleogene genus Glyptosaurus (Reptilia, Anguidae). Bulletin of the
+    American Museum of Natural History 163(1):1-72
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paraglyptosaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paraglyptosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

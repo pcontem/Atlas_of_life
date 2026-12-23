@@ -1,0 +1,71 @@
+name: Tsagansaurus
+rank: genus
+parent: anguimorpha
+incertae_sedis: true
+placement_note: PBDB files it in Necrosauridae, whose type genus now stands in Palaeovaranidae (Paleogene of Europe);
+  its own affinity with that family has not been shown in the cited sources.
+authority: Alifanov 2018
+type_species: Tsagansaurus nemegetensis
+type_species_note: The only valid species.
+summary: Late Paleocene lizard of Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 56
+  early_interval: Thanetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tsagansaurus nemegetensis
+  authority: Alifanov 2018
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Naran Bulak
+  group: ''
+  members: [Zhigden]
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: naran-bulak-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: V. R. Alifanov. 2018. A New Platynotan Lizard (Parasaniwidae, Anguimorpha) from the Late Paleocene of Southern
+    Mongolia. Paleontological Journal 52(12):1432-1435
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tsagansaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tsagansaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tsagansaurus”. English Wikipedia, revision 1387798172.
+  url: https://en.wikipedia.org/w/index.php?title=Tsagansaurus&oldid=1387798172
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

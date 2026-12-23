@@ -1,21 +1,23 @@
 id: pawnee-creek-united-states
 name: Pawnee Creek
 rank: formation
-group: ''
+group: White River
 country: United States
-regions: [Colorado]
+regions: [Colorado, Florida, Montana, Nebraska, South Dakota]
 location:
   lat: 40.8
-  lng: -103.287
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lng: -103.276
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 18.5
+  first_ma: 33.9
   last_ma: 12.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"channel"', fluvial indet., fluvial-lacustrine indet.]
+environment: [terrestrial indet., fluvial-lacustrine indet., fluvial indet., '"channel"']
 lithology: [not reported, siltstone]
-pbdb_collections: ['17893', '17908', '17964', '17965', '18203', '18220', '18445', '74627', '191836', '239507']
-includes: []
+pbdb_collections: ['17893', '17908', '17964', '17965', '18203', '18220', '18445', '74627', '180115', '180120', '191836',
+  '239507']
+includes:
+- PBDB collection “Pawnee Creek beds” has no formation but is a locality of the Pawnee Creek.
 summary: ''
 paleoenvironment: ''
 sources:

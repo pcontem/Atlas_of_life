@@ -1,0 +1,87 @@
+name: Archaeovaranus
+rank: genus
+parent: varanidae
+incertae_sedis: false
+placement_note: ''
+authority: Dong et al. 2022
+type_species: Archaeovaranus lii
+type_species_note: The only valid species.
+summary: Early Eocene relative of the living monitors from China, known from a nearly complete skeleton.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Archaeovaranus lii
+  authority: Dong et al. 2022
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Yuhuangding
+  group: ''
+  members: [middle]
+  country: China
+  regions: [Hubei]
+  interval: Early Eocene
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: yuhuangding-china
+fossil_material:
+  holotype: IVPP V 22770, a nearly complete, disarticulated skeleton with skull, from Dajian, Yuhuangding Formation,
+    Hubei, China.
+  material: ''
+  completeness: near-complete
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Archaeovaranus.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Archaeovaranus.png/960px-Archaeovaranus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Archaeovaranus.png
+  artist: Liping Dong, Yuan-Qing Wang, Qi Zhao, Davit Vasilyan, Yuan Wang, Susan E. Evans
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2022'
+  caption: Archaeovaranus
+  width: 1835
+  height: 1023
+  review: unreviewed
+  local: img/gallery/Archaeovaranus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/2d596b17-f61d-47b6-a775-451f5750cf65/vector.svg
+  png: https://images.phylopic.org/images/2d596b17-f61d-47b6-a775-451f5750cf65/raster/512x255.png
+  page: https://www.phylopic.org/images/2d596b17-f61d-47b6-a775-451f5750cf65
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Telmasaurus grangeri
+  matched: Varanidae
+  genus_level: false
+  w: 512
+  h: 255
+sources:
+- kind: original
+  text: L. Dong, Y–Q. Wang, Q. Zhao, D. Vasilyan, Y. Wang, and S. E. Evans. 2022. A new stem-varanid lizard (Reptilia,
+    Squamata) from the early Eocene of China. Philosophical Transactions of the Royal Society B 377(20210041)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Archaeovaranus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Archaeovaranus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Archaeovaranus”. English Wikipedia, revision 1336627229.
+  url: https://en.wikipedia.org/w/index.php?title=Archaeovaranus&oldid=1336627229
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): material; biology.'
+  reviews: []

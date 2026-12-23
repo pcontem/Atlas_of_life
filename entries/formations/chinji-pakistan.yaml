@@ -7,15 +7,27 @@ regions: [Chakwal, Minanwali, Punjab]
 location:
   lat: 32.683
   lng: 72.367
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 15.98
   last_ma: 7.246
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [fluvial indet., terrestrial indet., '"floodplain"']
+environment: [terrestrial indet., fluvial indet., '"floodplain"']
 lithology: [not reported, sandstone, mudstone, '"shale"']
-pbdb_collections: ['11797', '13472', '13489', '34991', '35041', '92063', '92067', '92068', '192040', '200049', '225195',
-  '236036']
+pbdb_collections:
+- '11797'
+- '13472'
+- '13489'
+- '34991'
+- '35041'
+- '92063'
+- '92067'
+- '92068'
+- '192040'
+- '200049'
+- '224424'
+- '225195'
+- '236036'
 includes: []
 summary: ''
 paleoenvironment: ''
