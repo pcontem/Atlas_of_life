@@ -1,0 +1,77 @@
+name: Aiolosaurus
+rank: genus
+parent: varanidae
+incertae_sedis: true
+placement_note: Dong et al. (2022) list it in Varanidae; other studies place it lower on the monitor line or, for
+  some analyses, outside.
+authority: Gao and Norell 2000
+type_species: Aiolosaurus oriens
+type_species_note: The only valid species.
+summary: Monitor-like lizard from the Late Cretaceous of Mongolia, named after the Greek god of the winds.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Aiolosaurus oriens
+  authority: Gao and Norell 2000
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Djadokhta
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: djadokhta-mongolia
+fossil_material:
+  holotype: IGM 3/171, a partial skull and parts of the skeleton, from Ukhaa Tolgod, Djadochta Formation, Mongolia.
+  material: ''
+  completeness: partial
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7761ca72-d764-4700-93f5-cac1bb2db0b0/vector.svg
+  png: https://images.phylopic.org/images/7761ca72-d764-4700-93f5-cac1bb2db0b0/raster/512x125.png
+  page: https://www.phylopic.org/images/7761ca72-d764-4700-93f5-cac1bb2db0b0
+  attribution: François-Louis PELISSIER
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Lanthanotus borneensis
+  matched: Varanoidea
+  genus_level: false
+sources:
+- kind: original
+  text: K. Gao and M. A. Norell. 2000. Taxonomic composition and systematics of Late Cretaceous lizard assemblages
+    from Ukhaa Tolgod and adjacent localities, Mongolian Gobi Desert. Bulletin of the American Museum of Natural
+    History 249:1-118
+- kind: literature
+  text: 'Conrad, J.L. 2008. Phylogeny and systematics of Squamata (Reptilia) based on morphology. Bulletin of the
+    American Museum of Natural History 310: 1–182. doi:10.1206/310.1'
+- kind: literature
+  text: 'Norell, M.A. 2008. A new platynotan lizard (Diapsida: Squamata) from the Late Cretaceous Gobi Desert (Ömnögov),
+    Mongolia. American Museum Novitates(3605): 1–22. doi:10.1206/0003-0082(2008)3605[1:ANPLDS]2.0.CO;2'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aiolosaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aiolosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Aiolosaurus”. English Wikipedia, revision 1388166287.
+  url: https://en.wikipedia.org/w/index.php?title=Aiolosaurus&oldid=1388166287
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: ['PENDING (not given by the harvested sources): material; biology.']
+  reviews: []

@@ -1,0 +1,78 @@
+name: Cnodontosaurus
+rank: genus
+parent: anguimorpha
+incertae_sedis: true
+placement_note: The sources place it in Anguimorpha without agreement on, or study of, its position among the living
+  families.
+authority: Nydam 2013
+type_species: Cnodontosaurus suchockii
+type_species_note: The only valid species.
+summary: Early Late Cretaceous lizard of southern Utah.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 89.8
+  early_interval: Cenomanian
+  late_interval: Turonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Cnodontosaurus suchockii
+  authority: Nydam 2013
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Straight Cliffs
+  group: ''
+  members: [Smoky Hollow]
+  country: United States
+  regions: [Utah]
+  interval: Middle Turonian
+  occurrences: 2
+  ma: [89.8, 93.9]
+  id: straight-cliffs-united-states
+- formation: Naturita
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Middle Cenomanian–Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: naturita-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. L. Nydam. 2013. Lizards and snakes from the Cenomanian through Campanian of southern Utah: filling the
+    gap in the fossil record of Squamata from the Late Cretaceous of the Western Interior of North America.  In
+    A. L. Titus & M. A. Loewen (ed.), At the Top of the Grand Staircase: The Late Cretaceous of Southern Utah'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cnodontosaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cnodontosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

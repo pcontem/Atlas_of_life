@@ -1,0 +1,88 @@
+name: Merkurosaurus
+rank: genus
+parent: shinisauria
+incertae_sedis: false
+placement_note: ''
+authority: Klembara 2008
+type_species: Merkurosaurus ornatus
+type_species_note: The only valid species.
+summary: Relative of the crocodile lizard from the late Oligocene and early Miocene of Germany and the Czech Republic.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 15.98
+  early_interval: Chattian
+  late_interval: Burdigalian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Merkurosaurus ornatus
+  authority: Klembara 2008
+  first_ma: 22.4
+  last_ma: 15.98
+  interval: Aquitanian–Burdigalian
+  reference: original description
+formations:
+- formation: Wiesbaden
+  group: ''
+  members: []
+  country: Germany
+  regions: [Rhineland-Palatinate]
+  interval: MN 2
+  occurrences: 2
+  ma: [20.0, 22.4]
+  id: wiesbaden-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bavaria]
+  interval: MP 30
+  occurrences: 1
+  ma: [23.04, 27.3]
+  id: unnamed-oberleichtersbach-germany
+- formation: Most
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Ústí nad Labem]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: most-czech-republic
+fossil_material:
+  holotype: Pb 02045 (M. ornatus), Most Formation, Czech Republic.
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1d6668b9-c93c-46eb-970f-e62c443db735/vector.svg
+  png: https://images.phylopic.org/images/1d6668b9-c93c-46eb-970f-e62c443db735/raster/512x377.png
+  page: https://www.phylopic.org/images/1d6668b9-c93c-46eb-970f-e62c443db735
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Xenosaurus rectocollaris
+  matched: Anguimorpha
+  genus_level: false
+sources:
+- kind: original
+  text: J. Klembara. 2008. A New Anguimorph Lizard from the Lower Miocene of North-West Bohemia (Czech Republic).
+    Palaeontology 51(1):81-94
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Merkurosaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Merkurosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Merkurosaurus”. English Wikipedia, revision 1297151508.
+  url: https://en.wikipedia.org/w/index.php?title=Merkurosaurus&oldid=1297151508
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): material; biology; completeness.'
+  reviews: []

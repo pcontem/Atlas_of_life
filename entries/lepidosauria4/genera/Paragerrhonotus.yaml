@@ -1,0 +1,75 @@
+name: Paragerrhonotus
+rank: genus
+parent: gerrhonotinae
+incertae_sedis: false
+placement_note: ''
+authority: Estes 1963
+type_species: Paragerrhonotus ricardensis
+type_species_note: The only valid species.
+summary: Miocene alligator lizard of California.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 18.5
+  last_ma: 9.4
+  early_interval: Burdigalian
+  late_interval: Tortonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Paragerrhonotus ricardensis
+  authority: Estes 1963
+  first_ma: 18.5
+  last_ma: 9.4
+  interval: Burdigalian–Tortonian
+  reference: original description
+formations:
+- formation: Runningwater
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Early Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: runningwater-united-states
+- formation: Ricardo
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Clarendonian
+  occurrences: 1
+  ma: [9.4, 12.5]
+  id: ricardo-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/vector.svg
+  png: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/raster/512x272.png
+  page: https://www.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elgaria kingii
+  matched: Anguidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. Estes. 1963. A new gerrhonotine lizard from the Pliocene of California. Copeia 1963(4):676-680
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paragerrhonotus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paragerrhonotus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

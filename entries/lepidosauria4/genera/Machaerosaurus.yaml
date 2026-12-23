@@ -1,0 +1,121 @@
+name: Machaerosaurus
+rank: genus
+parent: anguioidea
+incertae_sedis: true
+placement_note: PBDB files it in Anguidae without a subfamily; it may instead belong to the glyptosaurines, here
+  outside that family, so it is kept in Anguioidea.
+authority: Gilmore 1928
+type_species: Machaerosaurus torrejonensis
+type_species_note: The only valid species.
+summary: Lizard known from the Late Cretaceous to the Eocene of North America.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 45.9
+  early_interval: Campanian
+  late_interval: Lutetian
+  pbdb_occurrences: 13
+  note: ''
+species:
+- name: Machaerosaurus torrejonensis
+  authority: Gilmore 1928
+  first_ma: 63.4
+  last_ma: 45.9
+  interval: Danian–Lutetian
+  reference: original description
+formations:
+- formation: Fort Union
+  group: ''
+  members: []
+  country: United States
+  regions: [Montana, Wyoming]
+  interval: Puercan–Clarkforkian
+  occurrences: 5
+  ma: [56.0, 66.0]
+  id: fort-union-united-states
+- formation: Nacimiento
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Torrejonian
+  occurrences: 2
+  ma: [60.9, 63.4]
+  id: nacimiento-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Clarkforkian
+  occurrences: 2
+  ma: [56.0, 57.5]
+  id: unnamed-fossil-hollow-united-states
+- formation: Wasatch
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: wasatch-united-states
+- formation: Marshalltown
+  group: Matawan
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: marshalltown-united-states
+- formation: Torrejon
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Torrejonian
+  occurrences: 1
+  ma: [60.9, 63.4]
+  id: torrejon-united-states
+- formation: Wind River
+  group: ''
+  members: [Lost Cabin]
+  country: United States
+  regions: [Wyoming]
+  interval: Lostcabinian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: wind-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/vector.svg
+  png: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/raster/512x272.png
+  page: https://www.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elgaria kingii
+  matched: Anguidae
+  genus_level: false
+sources:
+- kind: original
+  text: C. W. Gilmore. 1928. Fossil lizards of North America. Memoirs of the National Academy of Sciences 22(3):1-201
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Machaerosaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Machaerosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

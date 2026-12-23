@@ -1,0 +1,98 @@
+name: Telmasaurus
+rank: genus
+parent: varanidae
+incertae_sedis: true
+placement_note: Dong et al. (2022) list it in Varanidae; other studies place it lower on the monitor line or, for
+  some analyses, outside.
+authority: Gilmore 1943
+type_species: Telmasaurus grangeri
+type_species_note: The only valid species.
+summary: The largest monitor-like lizard of the Late Cretaceous of Mongolia, near the size of living monitors.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Telmasaurus grangeri
+  authority: Gilmore 1943
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Djadokhta
+  group: ''
+  members: [Bayn Dzak]
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: djadokhta-mongolia
+- formation: Baruungoyot
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Middle Campanian–Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: baruungoyot-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Telmasaurus22DB.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Telmasaurus22DB.jpg/960px-Telmasaurus22DB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Telmasaurus22DB.jpg
+  artist: Dmitry Bogdanov
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2022-11-03'
+  caption: Telmasaurus
+  width: 3543
+  height: 2167
+  review: unreviewed
+  local: img/gallery/Telmasaurus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/2d596b17-f61d-47b6-a775-451f5750cf65/vector.svg
+  png: https://images.phylopic.org/images/2d596b17-f61d-47b6-a775-451f5750cf65/raster/512x255.png
+  page: https://www.phylopic.org/images/2d596b17-f61d-47b6-a775-451f5750cf65
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Telmasaurus grangeri
+  matched: Varanidae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Lee, M.S.Y. 1997. The phylogeny of varanoid lizards and the affinities of snakes. Philosophical Transactions:
+    Biological Sciences 352(1349): 53–91. doi:10.1098/rstb.1997.0005'
+- kind: literature
+  text: 'Conrad, J.L. 2008. Re-assessment of varanid evolution based on new data from ''''Saniwa ensidens'''' Leidy,
+    1870 (Squamata, Reptilia). American Museum Novitates(3630): 1–15. doi:10.1206/596.1'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Telmasaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Telmasaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Telmasaurus”. English Wikipedia, revision 1388164600.
+  url: https://en.wikipedia.org/w/index.php?title=Telmasaurus&oldid=1388164600
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
