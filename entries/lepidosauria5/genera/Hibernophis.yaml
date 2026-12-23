@@ -1,0 +1,68 @@
+name: Hibernophis
+rank: genus
+parent: booidea
+incertae_sedis: true
+placement_note: PBDB places it in Booidea without a family.
+authority: Croghan et al. 2024
+type_species: Hibernophis breithaupti
+type_species_note: The only valid species.
+summary: Early Oligocene boa relative of the United States, named in 2024.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 31.8
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Hibernophis breithaupti
+  authority: Croghan et al. 2024
+  first_ma: 33.9
+  last_ma: 31.8
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: White River
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Orellan
+  occurrences: 3
+  ma: [31.8, 33.9]
+  id: white-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1f115cd0-96b2-4f3c-b9c7-3f3f88dd3231/vector.svg
+  png: https://images.phylopic.org/images/1f115cd0-96b2-4f3c-b9c7-3f3f88dd3231/raster/512x248.png
+  page: https://www.phylopic.org/images/1f115cd0-96b2-4f3c-b9c7-3f3f88dd3231
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Eryx jaculus
+  matched: Booidea
+  genus_level: false
+sources:
+- kind: original
+  text: "J. A. Croghan, A. Palci, S. Onary, M. S. Y. Lee, and M. W. Caldwell. 2024. Morphology and systematics of\
+    \ a new fossil snake from\r\nthe early Rupelian (Oligocene) White River Formation,\r\nWyoming. Zoological Journal\
+    \ of the Linnean Society"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hibernophis (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hibernophis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

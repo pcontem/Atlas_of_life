@@ -1,0 +1,101 @@
+name: Platyspondylia
+rank: genus
+parent: alethinophidia
+incertae_sedis: true
+placement_note: Assigned to Tropidophiidae from its vertebrae; the cited Tropidophiidae revision warns that such
+  fossils may belong either near Tropidophis or near Ungaliophis, so it is kept in the deepest shared clade.
+authority: Rage 1974
+type_species: ''
+type_species_note: ''
+summary: Eocene and Oligocene snake of France, Germany and Turkey.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 22.4
+  early_interval: Bartonian
+  late_interval: Aquitanian
+  pbdb_occurrences: 14
+  note: ''
+species:
+- name: Platyspondylia germanica
+  authority: Szyndlar and Rage 2003
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+- name: Platyspondylia lepta
+  authority: Rage 1974
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: ''
+- name: Platyspondylia sudrei
+  authority: Rage 1988
+  first_ma: 41.03
+  last_ma: 37.71
+  interval: Bartonian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Gard, Quercy, 'Quercy, Midi-Pyrenees Region']
+  interval: Bartonian–MP 28
+  occurrences: 11
+  ma: [23.04, 41.03]
+  id:
+  - unnamed-le-bretou-france
+  - unnamed-pech-desse-france
+  - unnamed-pech-du-fraysse-france
+  - unnamed-saint-privat-des-vieux-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: MP 22–MP 30
+  occurrences: 2
+  ma: [23.04, 33.9]
+  id: [unnamed-herrlingen-1-germany, unnamed-tomerdingen-2-germany]
+- formation: Unnamed unit
+  group: ''
+  members: [Lower]
+  country: Turkey
+  regions: [Anatolia]
+  interval: MP 30–MN 1
+  occurrences: 1
+  ma: [22.4, 27.3]
+  id: unnamed-kargi-2-turkey
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: J.-C. Rage. 1974. Les Serpents des Phosphorites du Quercy. Palaeovertebrata 6:274-303
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Platyspondylia (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Platyspondylia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

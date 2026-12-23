@@ -1,0 +1,75 @@
+name: Goinophis
+rank: genus
+parent: serpentes
+incertae_sedis: true
+placement_note: PBDB places it in Serpentes without a family.
+authority: Holman 1976
+type_species: Goinophis minusculus
+type_species_note: The only valid species.
+summary: Late Oligocene snake of the Gering Formation of Nebraska.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29.5
+  last_ma: 23.1
+  early_interval: Rupelian
+  late_interval: Chattian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Goinophis minusculus
+  authority: Holman 1976
+  first_ma: 29.5
+  last_ma: 24.7
+  interval: Rupelian–Chattian
+  reference: original description
+formations:
+- formation: Monroe Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Monroecreekian
+  occurrences: 2
+  ma: [23.1, 24.7]
+  id: monroe-creek-united-states
+- formation: Gering
+  group: ''
+  members: [Gering A]
+  country: United States
+  regions: [Nebraska]
+  interval: Geringian
+  occurrences: 1
+  ma: [24.7, 29.5]
+  id: gering-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/73bbff9f-ddea-4478-b32b-27ba61327a30/vector.svg
+  png: https://images.phylopic.org/images/73bbff9f-ddea-4478-b32b-27ba61327a30/raster/512x339.png
+  page: https://www.phylopic.org/images/73bbff9f-ddea-4478-b32b-27ba61327a30
+  attribution: Jessica Tingle
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Anilios endoterus
+  matched: Serpentes
+  genus_level: false
+sources:
+- kind: original
+  text: J. A. Holman. 1976. Snakes of the Gering Formation (lower Miocene) of Nebraska. Herpetologica 32:88-94
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Goinophis (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Goinophis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

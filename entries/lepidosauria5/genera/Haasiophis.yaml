@@ -1,0 +1,70 @@
+name: Haasiophis
+rank: genus
+parent: simoliophiidae
+incertae_sedis: false
+placement_note: ''
+authority: Tchernov et al. 2000
+type_species: Haasiophis terrasanctus
+type_species_note: The only valid species.
+summary: Cretaceous marine snake with hind limbs, known from one skeleton found near Ramallah.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Haasiophis terrasanctus
+  authority: Tchernov et al. 2000
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Bet Meir or Amminadav
+  group: ''
+  members: []
+  country: PS
+  regions: []
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: bet-meir-or-amminadav-ps
+fossil_material:
+  holotype: ''
+  material: A single skeleton from Ein Yabrud, West Bank.
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db45962a-5f4b-4f6b-aea1-9e01e02f05ca/vector.svg
+  png: https://images.phylopic.org/images/db45962a-5f4b-4f6b-aea1-9e01e02f05ca/raster/512x139.png
+  page: https://www.phylopic.org/images/db45962a-5f4b-4f6b-aea1-9e01e02f05ca
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Najash rionegrina
+  matched: Ophidia
+  genus_level: false
+sources:
+- kind: original
+  text: E. Tchernov, O. Rieppel, H. Zaher, M. J. Polcyn, and L. L. Jacobs. 2000. A fossil snake with limbs. Science
+    287:2010-2012
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Haasiophis (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Haasiophis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Haasiophis”. English Wikipedia, revision 1365996468.
+  url: https://en.wikipedia.org/w/index.php?title=Haasiophis&oldid=1365996468
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; biology; completeness.'
+  reviews: []

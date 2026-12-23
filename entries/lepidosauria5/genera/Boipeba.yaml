@@ -1,0 +1,94 @@
+name: Boipeba
+rank: genus
+parent: serpentes
+incertae_sedis: true
+placement_note: Sister to Typhlopoidea in the study that named it (cladogram of the cited Scolecophidia revision),
+  but inside it in PBDB.
+authority: Fachini et al. 2020
+type_species: Boipeba tayasuensis
+type_species_note: The only valid species.
+summary: Late Cretaceous blind snake of Brazil, known from a single vertebra.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Boipeba tayasuensis
+  authority: Fachini et al. 2020
+  first_ma: 83.6
+  last_ma: 66
+  interval: Campanian–Maastrichtian
+  reference: original description
+formations:
+- formation: Adamantina
+  group: Bauru
+  members: []
+  country: Brazil
+  regions: [São Paulo]
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: adamantina-brazil
+fossil_material:
+  holotype: A single vertebra from in front of the cloaca, Adamantina Formation, São Paulo, Brazil.
+  material: ''
+  completeness: fragmentary
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Cobra-cega.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cobra-cega.jpg/960px-Cobra-cega.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Cobra-cega.jpg
+  artist: Jorge Blanco
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2020-11-19'
+  caption: Boipeba
+  width: 2208
+  height: 1564
+  review: unreviewed
+- kind: fossil
+  file: 1-s2.0-S2589004220310312-gr2.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/1-s2.0-S2589004220310312-gr2.jpg/960px-1-s2.0-S2589004220310312-gr2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:1-s2.0-S2589004220310312-gr2.jpg
+  artist: Fachini et al. , 2020
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2020-11-19'
+  caption: Boipeba
+  width: 2208
+  height: 1447
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/73bbff9f-ddea-4478-b32b-27ba61327a30/vector.svg
+  png: https://images.phylopic.org/images/73bbff9f-ddea-4478-b32b-27ba61327a30/raster/512x339.png
+  page: https://www.phylopic.org/images/73bbff9f-ddea-4478-b32b-27ba61327a30
+  attribution: Jessica Tingle
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Anilios endoterus
+  matched: Typhlopoidea
+  genus_level: false
+sources:
+- kind: original
+  text: T. S. Fachini, S. Onary, A. Palci, M. S. Y. Lee, M. Bronzati, and A. S. Hsiou. 2020. Cretaceous blindsnake
+    from Brazil fills major gap in snake evolution. iScience 23(12):101834:1-13
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Boipeba (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Boipeba
+- kind: encyclopedia
+  text: Wikipedia contributors. “Boipeba tayasuensis”. English Wikipedia, revision 1314220328.
+  url: https://en.wikipedia.org/w/index.php?title=Boipeba_tayasuensis&oldid=1314220328
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: ['PENDING (not given by the harvested sources): material; biology.']
+  reviews: []

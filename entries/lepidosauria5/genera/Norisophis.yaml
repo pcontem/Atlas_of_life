@@ -1,0 +1,80 @@
+name: Norisophis
+rank: genus
+parent: ophidia
+incertae_sedis: true
+placement_note: An early snake found outside the living groups by some analyses and near or among them by others;
+  kept in the deepest shared clade.
+authority: Klein et al. 2017
+type_species: Norisophis begaa
+type_species_note: The only valid species.
+summary: Early snake from the Cenomanian of Morocco, close to the base of the snake tree.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Norisophis begaa
+  authority: Klein et al. 2017
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Kem Kem
+  members: []
+  country: Morocco
+  regions: [Drâa-Tafilalet]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: kem-kem-group-morocco
+- formation: Aoufous
+  group: Kem Kem
+  members: []
+  country: Morocco
+  regions: [Drâa-Tafilalet]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: aoufous-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db45962a-5f4b-4f6b-aea1-9e01e02f05ca/vector.svg
+  png: https://images.phylopic.org/images/db45962a-5f4b-4f6b-aea1-9e01e02f05ca/raster/512x139.png
+  page: https://www.phylopic.org/images/db45962a-5f4b-4f6b-aea1-9e01e02f05ca
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Najash rionegrina
+  matched: Ophidia
+  genus_level: false
+sources:
+- kind: original
+  text: C. G. Klein, N. R. Longrich, N. Ibrahim, S. Zouhri, and D. M. Martill. 2017. A new basal snake from the
+    mid-Cretaceous of Morocco. Cretaceous Research 72:134-141
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Norisophis (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Norisophis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Norisophis”. English Wikipedia, revision 1366604000.
+  url: https://en.wikipedia.org/w/index.php?title=Norisophis&oldid=1366604000
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

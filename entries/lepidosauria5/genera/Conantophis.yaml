@@ -1,0 +1,67 @@
+name: Conantophis
+rank: genus
+parent: booidea
+incertae_sedis: true
+placement_note: PBDB places it in Booidea without a family.
+authority: Holman and Harrison 2000
+type_species: Conantophis alachuaensis
+type_species_note: The only valid species.
+summary: Early Oligocene snake of Florida, described as a unique boa relative.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 31.8
+  last_ma: 29.5
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Conantophis alachuaensis
+  authority: Holman and Harrison 2000
+  first_ma: 31.8
+  last_ma: 29.5
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida]
+  interval: Whitneyan
+  occurrences: 1
+  ma: [29.5, 31.8]
+  id: unnamed-i-75-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1f115cd0-96b2-4f3c-b9c7-3f3f88dd3231/vector.svg
+  png: https://images.phylopic.org/images/1f115cd0-96b2-4f3c-b9c7-3f3f88dd3231/raster/512x248.png
+  page: https://www.phylopic.org/images/1f115cd0-96b2-4f3c-b9c7-3f3f88dd3231
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Eryx jaculus
+  matched: Booidea
+  genus_level: false
+sources:
+- kind: original
+  text: J. A. Holman and D. L. Harrison. 2000. Early Oligocene (Whitneyan) snakes from Florida (USA), a unique booid.
+    Acta Zoologica Cracoviensia 43(1-2):127-134
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Conantophis (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Conantophis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

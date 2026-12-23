@@ -1,0 +1,68 @@
+name: Daunophis
+rank: genus
+parent: boidae
+incertae_sedis: true
+placement_note: PBDB files it in Boinae, a group now restricted to tropical American boas; the affinity of this
+  Old World fossil within the boas is unsettled.
+authority: Swinton 1926
+type_species: Daunophis langi
+type_species_note: The only valid species.
+summary: Pliocene snake of Myanmar.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 2.58
+  early_interval: Zanclean
+  late_interval: Piacenzian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Daunophis langi
+  authority: Swinton 1926
+  first_ma: 5.333
+  last_ma: 2.58
+  interval: Zanclean–Piacenzian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Myanmar
+  regions: []
+  interval: Pliocene
+  occurrences: 1
+  ma: [2.58, 5.333]
+  id: unnamed-tichara-myanmar
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd/vector.svg
+  png: https://images.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd/raster/890x1024.png
+  page: https://www.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd
+  attribution: T. Michael Keesey (from a photo by Maximilian Paradiz)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Boa constrictor imperator
+  matched: Boidae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Daunophis (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Daunophis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
