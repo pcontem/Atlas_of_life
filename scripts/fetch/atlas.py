@@ -574,6 +574,7 @@ def build_volume(vol, census=None, merging=False):
             wikipedia=dict(title=w.get("title"), revid=w.get("revid"), lead=lead, facts=facts, original_guess=D.auto_original(R, n)) if wok else None,
             citations=cites[:14], papers=papers,
             images=dict(candidates=len(files), suggested=[[k, kd, files[k - 1][0][5:70]] for k, kd in imgs],
+                        unsure=[[k, t[5:70]] for k, t in D.unsure_images(R, n)],
                         oa_figures=len(oa.get(n) or []), sheet=f"sheets/{vol}: {n}.jpg"),
             silhouette=dict(matched=sil["matched"], genus_level=sil["genus_level"]) if sil else None,
             distribution=dist, gaps=gaps)

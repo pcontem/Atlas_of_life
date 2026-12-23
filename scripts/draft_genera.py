@@ -195,16 +195,26 @@ def dossier(R, g):
         print("  silhouette:", s["matched"], s.get("depicts"), s["attribution"], s["license"], "genus level" if s["genus_level"] else "relative")
 
 
-BAD_IMG = re.compile(r"(map\\b|range map|scale diagram|\\bsize|comparison|compar|phylogen|clad|diagram|chart|stamp|statue|model|sculpt|museum model|life-size|\.svg$|tamano|tamaño)", re.I)
-
-
+# pictures never suggested: charts, maps, trees, stamps, theme-park statues. The description counts only when it says that the
+# picture IS one ("size comparison of ..."), not when it mentions one ("based on the skeletal diagram", "of the clade ...")
+BAD_IMG = re.compile(r"(\bmaps?\b|\brange\b|\bsizes?\b|scale diagram|comparison|phylogen|cladogram|diagram|\bchart|\bstamps?\b|statue|\.svg$|tama[nñ]o)", re.I)
+BAD_DESC = re.compile(r"^\W*(\w+\W+){0,4}?(size (comparison|chart|diagram)|(range |distribution )?map\b|cladogram|phylogen|scale diagram|stamp|statue|diagram)|"
+                      r"compared? (to|with) an? (average )?(human|man|person)|not? for use in cladograms", re.I)
 LIFE_SURE = re.compile(r"\b(life|live|flesh|living|in.vivo) (restoration|reconstruction|appearance|rendition|image)|restoration in life|paleoart|palaeoart|"
-                       r"pal[ae]+oart|recreaci[oó]n|artist.?s (impression|restoration|reconstruction)|nobu tamura|bogdanov|speculative", re.I)
+                       r"pal[ae]+oart|recreaci[oó]n|artist.?s (impression|restoration|reconstruction)|speculative|in vivo|\bvivo\b|reconstituci[oó]n|restauraci[oó]n", re.I)
+# palaeoartists who publish on Commons: a picture by one of them that names no bones is a life restoration (their file names and
+# descriptions often give only the genus). The second pattern is the initials they add to the file name ("Lurdusaurus NT.jpg").
+ARTISTS = re.compile(r"nobu ?tamura|bogdanov|dibgd|дибгд|богданов|abelov|totaldino|paleoneolitic|conty|joerim|mojcaj|funkmonk|paleocolour|"
+                     r"arthurweasley|smokeybjb|seismicshrimp|tylwyth|levi (b\. )?mart|durbed|steveoc|debivort|cicchetti|fred ?wierum|"
+                     r"sauroarchive|gast[oó]n cuello|jenskunstfreund|smithsonian.*matternes|roger witter|mauricio ant[oó]n|"
+                     r"audrey\.?m\.?horn|petr menshikov|петр меньшиков|apokryltaros|stanton f|armin reindl|benwrops|bloopityboop", re.I)
+INITIALS = re.compile(r"(\b|_|(?<=[a-z]))(NT|BW|DB|TD|LM|LMR|JWArtwork|SW)\d*\b")
 BONES = re.compile(r"skull|fossil|holotype|paratype|syntype|specimen|\bjaw|mandib|maxilla|dentary|dentition|teeth|tooth|molar|scute|osteoderm|"
                    r"vertebra|\bbones?\b|\bmount|\bcasts?\b|skeleton|crani(um|al)|humer(us|i)\b|femur|femora|tibia|metatars|phalan|forelimb|"
                    r"hindlimb|pelvi|carapace|plastron|scale bars?|interpretive|line drawing|\bview\b|\bviews\b|\bCT\b", re.I)
 ART = re.compile(r"\b(restoration|restored|reconstruction|reconstructed|reconstitu\w*|illustration|illustrated|drawing|drawn|pencil|painting|"
-                 r"lithograph|engraving|watercolou?r|sketch)\b", re.I)
+                 r"lithograph|engraving|watercolou?r|sketch|portrait|depict\w*|lineart|artwork|models?|sculpture|hunting|"
+                 r"\w*recon?s?truc?t?tion|recreation|recreat\w*|dibujo|dessin|ilustra\w*|reconstru[cç]\w*|zeichnung|реконструкци\w*|рисунок)\b", re.I)
 
 
 FIGURE = re.compile(r"scale bars?|\bviews?\b|interpretive|line drawings? of|\bdrawings? of the (holotype|skull|specimen)|\(cropped from fig", re.I)
@@ -223,7 +233,12 @@ def img_kind(t, f):
         return "skeletal"
     if BONES.search(name) and not re.search(r"\bheads?\b", name, re.I):
         return "fossil"  # the file name itself names bones
-    if LIFE_SURE.search(desc + " " + (f.get("Artist") or "")):
+    artist = re.sub(r"<[^>]+>", "", f.get("Artist") or "").strip()
+    if LIFE_SURE.search(desc):
+        return "life"
+    if (ARTISTS.search(artist) or INITIALS.search(name)) and not FIGURE.search(desc) and not re.search(
+            r"\bskeletal\b|\bcasts?\b|\bmuseum|(drawing|reconstruction|restoration) of (the|a) (skull|skeleton|holotype)", desc, re.I) and not (
+            BONES.search(desc[:60]) and not ART.search(desc[:60])):
         return "life"
     core = BASED_ON.sub(" ", desc)  # what the picture shows, without what it was drawn from
     art, bones = ART.search(name) or ART.search(core), BONES.search(core)
@@ -231,6 +246,8 @@ def img_kind(t, f):
         return "skeletal"
     if bones and (FIGURE.search(core) or not art or bones.start() < 90):
         return "fossil"
+    if re.search(r"photograph|exhibit|museum|on display|took the picture", desc, re.I) and not art:
+        return None
     return "life" if art else None
 
 
@@ -251,7 +268,7 @@ def auto_images(R, g, maxn=None):
             continue
         if re.search(r"\.(mp3|ogg|oga|wav|flac|webm|ogv|midi?|opus|m4a|pdf|djvu)$", t, re.I):
             continue  # sound and video files of the Commons category are not images
-        if BAD_IMG.search(t) or BAD_IMG.search(f.get("ImageDescription", "")[:80]) or (g.lower() not in (t + f.get("ImageDescription", "")).lower()
+        if BAD_IMG.search(t) or BAD_DESC.search(f.get("ImageDescription", "")) or (g.lower() not in (t + f.get("ImageDescription", "")).lower()
                                                                                       and f.get("source") != "iNaturalist"):
             continue
         kd = img_kind(t, f)
@@ -262,7 +279,23 @@ def auto_images(R, g, maxn=None):
     # photographs before life restorations (owner, 2026-11-28); within each group Commons first,
     # iNaturalist photographs only fill what Commons lacks (owner, 2026-11-28)
     inat = {k for k, (t, f) in enumerate(files_of(R, g), 1) if f.get("source") == "iNaturalist"}
-    return sorted(out, key=lambda x: (x[1] != "photo", x[0] in inat))[:maxn]
+    order = sorted(out, key=lambda x: (x[1] != "photo", x[1] != "life", x[0] in inat))
+    # up to 8 life restorations are kept whatever the number of fossil pictures (owner, 2026-12-23)
+    first = [x for x in order if x[1] == "life"][:8] if not living(R, g) else []
+    keep = set(first + [x for x in order if x not in first][:max(0, maxn - len(first))])
+    return [x for x in order if x in keep]
+
+
+def unsure_images(R, g):
+    """Candidates that name the genus but whose text does not say what they show (kind None). Extinct genera only: they were
+    dropped without a word before 2026-12-23, and one in six life restorations with them. Look at them on the contact sheet."""
+    if living(R, g):
+        return []
+    return [(k, t) for k, (t, f) in enumerate(files_of(R, g), 1)
+            if f.get("source") != "iNaturalist" and re.match(r"(CC0|Public domain|CC BY(-SA)? \d|PD)", f.get("LicenseShortName", ""), re.I)
+            and not re.search(r"\.(mp3|ogg|oga|wav|flac|webm|ogv|midi?|opus|m4a|pdf|djvu|stl)$", t, re.I)
+            and not BAD_IMG.search(t) and not BAD_DESC.search(f.get("ImageDescription", ""))
+            and g.lower() in (t + f.get("ImageDescription", "")).lower() and not img_kind(t, f)]
 
 
 def auto_original(R, g):
@@ -309,6 +342,8 @@ def brief(R, g):
             print("  ABS p1:", (pp[0].get("abstract") or "")[:700])
     fl = files_of(R, g)
     print("  IMG auto:", " | ".join(f"{k}:{kd}:{fl[k - 1][0][5:40]}" for k, kd in auto_images(R, g)))
+    if unsure_images(R, g):
+        print("  IMG look (kind unknown, see the contact sheet):", " | ".join(f"{k}:{t[5:45]}" for k, t in unsure_images(R, g)))
     if s:
         print(f"  SIL: {s['matched']}{'' if s['genus_level'] else ' (relative)'} {s['license'].split('/')[-3:-1]}")
 
@@ -590,6 +625,8 @@ def card(vol, names):
                     print(f"  ABS p{x['n']}:", x["abstract"][:600])
         im = V["images"]
         print(f"  IMG {im['candidates']} candidates; auto:", " | ".join(f"{k}:{kd}:{t[:30]}" for k, kd, t in im["suggested"]))
+        if im.get("unsure"):
+            print("  IMG look (kind unknown, see the contact sheet):", " | ".join(f"{k}:{t[:40]}" for k, t in im["unsure"]))
         if V.get("silhouette"):
             print(f"  SIL: {V['silhouette']['matched']}{'' if V['silhouette']['genus_level'] else ' (relative)'}")
 
