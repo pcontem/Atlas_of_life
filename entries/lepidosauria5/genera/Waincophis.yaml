@@ -1,0 +1,110 @@
+name: Waincophis
+rank: genus
+parent: boidae
+incertae_sedis: true
+placement_note: PBDB files it in Boinae from vertebrae; kept in Boidae until its place among the tropical American
+  boas is confirmed.
+authority: Albino 1987
+type_species: ''
+type_species_note: ''
+summary: Paleogene and later snake of Argentina and Brazil.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 7.246
+  early_interval: Thanetian
+  late_interval: Tortonian
+  pbdb_occurrences: 10
+  note: ''
+species:
+- name: Waincophis australis
+  authority: Albino 1987
+  first_ma: 56
+  last_ma: 13.8
+  interval: Ypresian–Serravallian
+  reference: ''
+- name: Waincophis cameratus
+  authority: Rage 2001
+  first_ma: 59.24
+  last_ma: 48.07
+  interval: Thanetian–Ypresian
+  reference: ''
+- name: Waincophis pressulus
+  authority: Rage 2001
+  first_ma: 59.24
+  last_ma: 48.07
+  interval: Thanetian–Ypresian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Rio de Janeiro]
+  interval: Late Paleocene–Early Eocene
+  occurrences: 6
+  ma: [48.07, 59.24]
+  id: itaborai-brazil
+- formation: Sarmiento
+  group: ''
+  members: [Trelew]
+  country: Argentina
+  regions: [Chubut]
+  interval: Casamayoran–Colhuehuapian
+  occurrences: 2
+  ma: [17.5, 56.0]
+  id: sarmiento-argentina
+- formation: Collón Cura
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Neuquen]
+  interval: Colloncuran
+  occurrences: 1
+  ma: [13.8, 15.5]
+  id: collon-cura-argentina
+- formation: Solimoes
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Acre]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: solimoes-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd/vector.svg
+  png: https://images.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd/raster/890x1024.png
+  page: https://www.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd
+  attribution: T. Michael Keesey (from a photo by Maximilian Paradiz)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Boa constrictor imperator
+  matched: Boidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. M. Albino. 1987. Un nuevo Boidae (Reptilia: Serpentes) del Eoceno temprano de la Provincia del Chubut,
+    Argentina. Ameghiniana 24:61-66'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Waincophis (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Waincophis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Waincophis”. English Wikipedia, revision 1341296962.
+  url: https://en.wikipedia.org/w/index.php?title=Waincophis&oldid=1341296962
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

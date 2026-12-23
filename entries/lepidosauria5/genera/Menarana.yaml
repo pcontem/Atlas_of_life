@@ -1,0 +1,96 @@
+name: Menarana
+rank: genus
+parent: madtsoiidae
+incertae_sedis: false
+placement_note: ''
+authority: LaDuke et al. 2010
+type_species: ''
+type_species_note: ''
+summary: Late Cretaceous snake of Madagascar, about 2.4 m long, that probably burrowed with its head.
+size:
+  length_m: [2.4, 2.4]
+  note: Estimate given in the cited Wikipedia revision.
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Menarana laurasiae
+  authority: (Rage 1996)
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: ''
+- name: Menarana nosymena
+  authority: LaDuke et al. 2010
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: ''
+formations:
+- formation: Maevarano
+  group: ''
+  members: [Anembalemba]
+  country: Madagascar
+  regions: [Mahajanga]
+  interval: Maastrichtian
+  occurrences: 4
+  ma: [66.0, 72.2]
+  id: maevarano-madagascar
+- formation: Vitoria
+  group: ''
+  members: []
+  country: Spain
+  regions: [Castilla y Leon]
+  interval: Late Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: vitoria-spain
+- formation: Sedano
+  group: ''
+  members: []
+  country: Spain
+  regions: [Castilla y Leon]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: sedano-spain
+fossil_material:
+  holotype: ''
+  material: Vertebrae, rib fragments and part of the braincase from the Maevarano Formation, Madagascar.
+  completeness: partial
+  exceptional: ''
+biology: 'Probably burrowed head first: the bones of the floor of the braincase are strongly fused.'
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/db45962a-5f4b-4f6b-aea1-9e01e02f05ca/vector.svg
+  png: https://images.phylopic.org/images/db45962a-5f4b-4f6b-aea1-9e01e02f05ca/raster/512x139.png
+  page: https://www.phylopic.org/images/db45962a-5f4b-4f6b-aea1-9e01e02f05ca
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Najash rionegrina
+  matched: Madtsoiidae
+  genus_level: false
+sources:
+- kind: original
+  text: T. C. LaDuke, D. W. Krause, J. D. Scanlon, and N. J. Kley. 2010. A Late Cretaceous (Maastrichtian) snake
+    assemblage from the Maevarano Formation, Mahajanga Basin, Madagascar. Journal of Vertebrate Paleontology 30(1):109-138
+- kind: literature
+  text: 'Laduke, T.C. 2010. A Late Cretaceous (Maastrichtian) snake assemblage from the Maevarano Formation, Mahajanga
+    Basin, Madagascar. Journal of Vertebrate Paleontology 30(1): 109–138. doi:10.1080/02724630903409188'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Menarana (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Menarana
+- kind: encyclopedia
+  text: Wikipedia contributors. “Menarana”. English Wikipedia, revision 1283044577.
+  url: https://en.wikipedia.org/w/index.php?title=Menarana&oldid=1283044577
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: ['PENDING (not given by the harvested sources): type species; holotype.']
+  reviews: []

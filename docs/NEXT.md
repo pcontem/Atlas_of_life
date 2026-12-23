@@ -5,6 +5,24 @@
 
 
 
+# Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons (2026-12-24)
+
+Done: atlas.yml run 27 (Wikipedia categories of `sources.yaml`), 29 clade entries from the cited Wikipedia revisions and PBDB
+(data/raw/tree/clade_sources_2026-12-23_lepidosauria5.json), 186 genus drafts with summaries written by hand from the harvested text or the PBDB record.
+The four parviraptorids (Parviraptor, Diablophis, Eophis, Portugalophis) went into Lepidosauria I. Built on top of Lepidosauria IV, which must be merged first.
+
+Open:
+- Most genera still lack size, holotype, material and biology. The images were looked at on a contact sheet (soldiers and a town called Rena, buildings of the
+  city of Morelia, Egyptian reliefs of Renenutet, engravings and collages taken out): check them in the triage page.
+- Clades marked DEF need a primary diagnosis, above all Ophidia, Simoliophiidae, Alethinophidia, Amerophidia, Afrophidia and the superfamilies.
+- Placement to check: the stem or crown position of Najash, Dinilysia, Simoliophiidae and Madtsoiidae; the fossils named from vertebrae (Tropidophiidae of
+  Europe, the European "boines" Palaeopython, Paleryx and Bavarioboa, the many fossils directly in Alethinophidia).
+- Validity (M1): Coniophis (nomen dubium in PBDB), Paleoboa, Trachyboa (nested in Tropidophis; COL sinks it), Cathetorhinus.
+- Missing: Phosphoroboa (Georgalis, Rabi and Smith 2021) and Pouitella are named in the harvested articles but no source of the census lists them; Katrinus only
+  in GBIF. Harvest them with `extra`.
+- Next: Caenophidia, about 500 genera, in two volumes. Its genera are still in the tree outline, under Afrophidia. The census also found Brachyophis, Brygophis,
+  Dromophis, Liophis, Lystrophis, Micrelaps, Psammodynastes, Pseustes and Xyelodontophis; Renenutet waits in not_written.yaml.
+
 # Lepidosauria IV — monitors, beaded lizards, slow worms, alligator lizards and other anguimorphs (2026-12-24)
 
 Done: atlas.yml run 26 (Wikipedia categories of `sources.yaml`) and run 28 (six names the first run missed), 17 clade entries from the cited Wikipedia

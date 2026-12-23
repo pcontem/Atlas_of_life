@@ -1,0 +1,67 @@
+name: Dawsonophis
+rank: genus
+parent: boidae
+incertae_sedis: true
+placement_note: PBDB files it in Boidae without a subfamily; known from vertebrae or incomplete remains.
+authority: Holman 1979
+type_species: Dawsonophis wyomingensis
+type_species_note: The only valid species.
+summary: Middle Eocene snake of the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 45.9
+  last_ma: 39.7
+  early_interval: Lutetian
+  late_interval: Bartonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dawsonophis wyomingensis
+  authority: Holman 1979
+  first_ma: 45.9
+  last_ma: 39.7
+  interval: Lutetian–Bartonian
+  reference: original description
+formations:
+- formation: Wagon Bed ("Tepee Trail")
+  group: ''
+  members: [lower Hendry Ranch]
+  country: United States
+  regions: [Wyoming]
+  interval: Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: wagon-bed-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd/vector.svg
+  png: https://images.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd/raster/890x1024.png
+  page: https://www.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd
+  attribution: T. Michael Keesey (from a photo by Maximilian Paradiz)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Boa constrictor imperator
+  matched: Boidae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dawsonophis (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dawsonophis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

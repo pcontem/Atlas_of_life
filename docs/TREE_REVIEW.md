@@ -1446,3 +1446,16 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
 - Literature over PBDB: Diploglossidae as a family, not a subfamily of Anguidae; Carusia in Carusioidea, not Scincomorpha; Lanthanotus outside Varanidae.
 - Families with one living genus and no other member are not entries (M6): Anniellidae, Lanthanotidae, Shinisauridae. Dorsetisauridae and Pachyvaranidae have no
   defining features in the harvested sources: their genera sit in the deepest agreed clade.
+
+## 2026-12-24 — Lepidosauria V volume (snakes outside Caenophidia)
+
+- New volume `lepidosauria5`, root Ophidia, attached to the volume clade Squamata of Lepidosauria I. It replaces the outline node Ophidia and its groups,
+  except Caenophidia, which now hangs from the volume clade Afrophidia until its own volumes are written.
+- The outline groups "Stem snakes" and Scolecophidia are gone: the first was a grade, the second is probably paraphyletic (Miralles et al. 2018).
+- Ophidia > Simoliophiidae, Madtsoiidae, Serpentes; Serpentes > Typhlopoidea, Leptotyphlopidae, Anomalepididae, Alethinophidia; Alethinophidia > Amerophidia
+  and Afrophidia, after the cladograms of the cited Snake and Afrophidia revisions, against PBDB (Henophidia, Macrostomata, Anilioidea).
+- Boidae in the wide sense, with Boinae, Erycinae, Sanziniinae and Ungaliophiinae; the outline families Calabariidae, Candoiidae, Charinidae, Erycidae and
+  Sanziniidae are not used. Calabaria in Booidea; Candoia, Charina and Lichanura directly in Boidae.
+- Families with one living genus and no other member are not entries (M6): Xenotyphlopidae, Loxocemidae, Xenopeltidae, Cylindrophiidae, Anomochilidae, Xenophidiidae.
+- Palaeophiidae and Nigerophiidae in Alethinophidia, not Acrochordoidea, whose content is disputed.
+- Added to a published volume (Lepidosauria I): the parviraptorids, in Squamata *incertae sedis* beside Breugnathair (Benson et al. 2025), against PBDB (Serpentes).

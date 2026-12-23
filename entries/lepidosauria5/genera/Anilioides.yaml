@@ -1,0 +1,108 @@
+name: Anilioides
+rank: genus
+parent: boidae
+incertae_sedis: true
+placement_note: PBDB files it in Boidae without a subfamily; known from vertebrae or incomplete remains.
+authority: Auffenberg 1963
+type_species: ''
+type_species_note: ''
+summary: Oligocene and Miocene snake of the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 29.5
+  last_ma: 16.3
+  early_interval: Rupelian
+  late_interval: Burdigalian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Anilioides minuatus
+  authority: ''
+  first_ma: 18.5
+  last_ma: 16.3
+  interval: Burdigalian
+  reference: ''
+- name: Anilioides nebraskensis
+  authority: Holman 1976
+  first_ma: 29.5
+  last_ma: 18.5
+  interval: Rupelian–Burdigalian
+  reference: ''
+formations:
+- formation: Gering
+  group: ''
+  members: [Gering A, Unit C]
+  country: United States
+  regions: [Nebraska]
+  interval: Geringian
+  occurrences: 2
+  ma: [24.7, 29.5]
+  id: gering-united-states
+- formation: Fleming
+  group: ''
+  members: [upper Carnahan Bayou]
+  country: United States
+  regions: [Texas]
+  interval: Aquitanian
+  occurrences: 1
+  ma: [20.45, 23.04]
+  id: fleming-united-states
+- formation: Alachua
+  group: ''
+  members: []
+  country: United States
+  regions: [Florida]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: alachua-united-states
+- formation: Harrison
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Harrisonian
+  occurrences: 1
+  ma: [18.5, 23.1]
+  id: harrison-united-states
+- formation: Monroe Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Monroecreekian
+  occurrences: 1
+  ma: [23.1, 24.7]
+  id: monroe-creek-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd/vector.svg
+  png: https://images.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd/raster/890x1024.png
+  page: https://www.phylopic.org/images/4c9cae92-4271-4415-a1e0-36589b440bbd
+  attribution: T. Michael Keesey (from a photo by Maximilian Paradiz)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Boa constrictor imperator
+  matched: Boidae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anilioides (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anilioides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
