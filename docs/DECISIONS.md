@@ -1061,3 +1061,30 @@ Iguania, and Lepidosauria III = Scincoidea and Lacertoidea (with the amphisbaeni
 `draft_genera.py` took the species of a living genus from PBDB alone when PBDB listed any, so *Gekko* had one species instead of about a hundred.
 It now adds the accepted living species of the Catalogue of Life to the PBDB ones. Applied to Lepidosauria II and III; the older volumes with
 living genera (mammals, birds, turtles, crocodiles) still have the short lists.
+
+## 2026-12-23 — Figures and drawings of fossils are not life restorations (owner)
+The owner saw many fossil drawings and photographs under "Life restorations". Cause: `img_kind` in `draft_genera.py` read every
+"illustration", "drawing" or "reconstruction" as `life` (and even the "life" of "wildlife") before it looked for words such as skull or
+holotype, and sent anything mentioning a skeletal to `skeletal`; nobody then checked the guess on the picture. All 3,635 images of
+kind `life` were looked at on contact sheets: 587 moved to `fossil`, 90 to `skeletal`, 79 (living animals) to `photo`; 10 pictures of
+something else (a chameleon, a fish, mythological figures, the sensory homunculus…) were removed. A text search of the other kinds
+brought 57 restorations back to `life`. `img_kind` now names bones first; tests in `tests/test_img_kind.py`. Images the owner had
+already accepted were not touched. Still open: the kinds `fossil` and `skeletal`
+were only searched by text, not looked at one by one.
+
+**Museum sculptures are kept** (owner, same day; §4.4 used to refuse them): the 38 found (31 genera) all show the animal in the flesh and
+stay `life`; a sculpted, replica or reconstructed skeleton is `skeletal` (13 of the 587 above moved on from `fossil`). The automatic
+suggestions still skip files named "model" or "sculpture"; they can be added by hand.
+
+## 2026-12-23 — Search for the life restorations the script missed (owner)
+The owner asked for the restorations the script had not caught and for a script that catches more. An image classifier (ResNet-50 features and
+logistic regression, trained on the pictures checked the same day; not part of the repository) ranked the images of kind `fossil` and `skeletal`
+and the harvested Commons candidates of the extinct genera that no entry used; everything it scored 0.3 or more was looked at on contact sheets.
+- In the entries: 229 restorations were filed as `fossil` or `skeletal`, and 127 photographs of living animals as `fossil`; 7 pictures of namesakes removed.
+- Not in the entries: 2,214 restorations added, `unreviewed`. Left out: charts, stamps, theme-park statues, restorations before 1950,
+  toys, flipped or transparent copies, scenes named after another genus.
+- `img_kind` now knows the palaeoartists of Commons, the initials they add to file names and words in other languages; on the checked
+  pictures it names 86 % of the restorations (61 % at the start of the day). `BAD_IMG` dropped any picture whose description
+  mentioned a clade, a diagram or a comparison: only pictures that are one are dropped now. `auto_images` keeps up to 8
+  restorations whatever the number of fossils. Pictures of unknown kind are listed for a look instead of dropped in silence.
+- The image store passed 2 GB, the most GitHub takes in one push, and `media.py push` sent all of it every time: it now sends only the new files.

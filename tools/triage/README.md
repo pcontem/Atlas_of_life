@@ -26,7 +26,7 @@ them (marked with the names they mention). Candidates naming no genus at all sta
 
 Rules the tool enforces: licences outside CC0 / public domain / CC BY / CC BY-SA cannot be chosen; `photo` only for
 living genera. The workflow also keeps the per-kind limit (15, or the number of species when larger). Not checked by the tool (judge them yourself):
-museum models, statues, stamps, maps, size charts, pre-1950 restorations, AI images, pictures of other taxa
+theme-park statues, stamps, maps, size charts, pre-1950 restorations, AI images, pictures of other taxa
 (Commons categories and article pictures often include relatives).
 
 ## Token
