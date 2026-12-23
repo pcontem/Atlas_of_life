@@ -1061,3 +1061,17 @@ Iguania, and Lepidosauria III = Scincoidea and Lacertoidea (with the amphisbaeni
 `draft_genera.py` took the species of a living genus from PBDB alone when PBDB listed any, so *Gekko* had one species instead of about a hundred.
 It now adds the accepted living species of the Catalogue of Life to the PBDB ones. Applied to Lepidosauria II and III; the older volumes with
 living genera (mammals, birds, turtles, crocodiles) still have the short lists.
+
+## 2026-12-23 — Figures and drawings of fossils are not life restorations (owner)
+The owner saw many fossil drawings and photographs under "Life restorations". Cause: `img_kind` in `draft_genera.py` read every
+"illustration", "drawing" or "reconstruction" as `life` (and even the "life" of "wildlife") before it looked for words such as skull or
+holotype, and sent anything mentioning a skeletal to `skeletal`; nobody then checked the guess on the picture. All 3,635 images of
+kind `life` were looked at on contact sheets: 587 moved to `fossil`, 90 to `skeletal`, 79 (living animals) to `photo`; 10 pictures of
+something else (a chameleon, a fish, mythological figures, the sensory homunculus…) were removed. A text search of the other kinds
+brought 57 restorations back to `life`. `img_kind` now names bones first; tests in `tests/test_img_kind.py`. Images the owner had
+already accepted were not touched. Still open: the kinds `fossil` and `skeletal`
+were only searched by text, not looked at one by one.
+
+**Museum sculptures are kept** (owner, same day; §4.4 used to refuse them): the 38 found (31 genera) all show the animal in the flesh and
+stay `life`; a sculpted, replica or reconstructed skeleton is `skeletal` (13 of the 587 above moved on from `fossil`). The automatic
+suggestions still skip files named "model" or "sculpture"; they can be added by hand.

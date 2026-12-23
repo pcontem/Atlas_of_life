@@ -198,15 +198,40 @@ def dossier(R, g):
 BAD_IMG = re.compile(r"(map\\b|range map|scale diagram|\\bsize|comparison|compar|phylogen|clad|diagram|chart|stamp|statue|model|sculpt|museum model|life-size|\.svg$|tamano|tamaño)", re.I)
 
 
+LIFE_SURE = re.compile(r"\b(life|live|flesh|living|in.vivo) (restoration|reconstruction|appearance|rendition|image)|restoration in life|paleoart|palaeoart|"
+                       r"pal[ae]+oart|recreaci[oó]n|artist.?s (impression|restoration|reconstruction)|nobu tamura|bogdanov|speculative", re.I)
+BONES = re.compile(r"skull|fossil|holotype|paratype|syntype|specimen|\bjaw|mandib|maxilla|dentary|dentition|teeth|tooth|molar|scute|osteoderm|"
+                   r"vertebra|\bbones?\b|\bmount|\bcasts?\b|skeleton|crani(um|al)|humer(us|i)\b|femur|femora|tibia|metatars|phalan|forelimb|"
+                   r"hindlimb|pelvi|carapace|plastron|scale bars?|interpretive|line drawing|\bview\b|\bviews\b|\bCT\b", re.I)
+ART = re.compile(r"\b(restoration|restored|reconstruction|reconstructed|reconstitu\w*|illustration|illustrated|drawing|drawn|pencil|painting|"
+                 r"lithograph|engraving|watercolou?r|sketch)\b", re.I)
+
+
+FIGURE = re.compile(r"scale bars?|\bviews?\b|interpretive|line drawings? of|\bdrawings? of the (holotype|skull|specimen)|\(cropped from fig", re.I)
+BASED_ON = re.compile(r"\b(based|after|modelled|modeled|using|inferred|known|according to|found)\b.*?(?=[.;]|$)|\bfossil (site|elephant|mammal|reptile|bird|animal)\w*", re.I)
+
+
 def img_kind(t, f):
-    d = (t + " " + f.get("ImageDescription", "")).lower()
-    if re.search(r"skeletal (reconstruction|diagram)|skeletal\b", d):
-        return "skeletal"
-    if re.search(r"restoration|reconstruction|life |recreaci|reconstitu|paleoart|illustration|drawing|pencil", d) and not re.search(r"skull reconstruction", d):
+    """Kind guessed from the file name and description; None when the text does not say (a living genus then gets `photo`).
+    A drawing or reconstruction of BONES is a fossil figure, not a life restoration (owner, 2026-12-23), and "life" counts
+    only in phrases such as "life restoration", never inside "wildlife". It is a guess: look at every picture before use."""
+    name = re.sub(r"^File:|\.\w+$", "", t).replace("_", " ")
+    desc = re.sub(r"<[^>]+>", "", f.get("ImageDescription") or "")
+    if LIFE_SURE.search(name):
         return "life"
-    if re.search(r"skull|fossil|holotype|specimen|jaw|mandible|teeth|tooth|scute|osteoderm|vertebra|bone|mount|cast|skeleton|cranium|plate", d):
+    if re.search(r"\bskeletal\b", name, re.I):
+        return "skeletal"
+    if BONES.search(name) and not re.search(r"\bheads?\b", name, re.I):
+        return "fossil"  # the file name itself names bones
+    if LIFE_SURE.search(desc + " " + (f.get("Artist") or "")):
+        return "life"
+    core = BASED_ON.sub(" ", desc)  # what the picture shows, without what it was drawn from
+    art, bones = ART.search(name) or ART.search(core), BONES.search(core)
+    if re.search(r"\bskeletal\b", core, re.I):
+        return "skeletal"
+    if bones and (FIGURE.search(core) or not art or bones.start() < 90):
         return "fossil"
-    return None
+    return "life" if art else None
 
 
 def living(R, g):
