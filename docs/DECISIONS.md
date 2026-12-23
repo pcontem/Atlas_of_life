@@ -1075,3 +1075,16 @@ were only searched by text, not looked at one by one.
 **Museum sculptures are kept** (owner, same day; §4.4 used to refuse them): the 38 found (31 genera) all show the animal in the flesh and
 stay `life`; a sculpted, replica or reconstructed skeleton is `skeletal` (13 of the 587 above moved on from `fossil`). The automatic
 suggestions still skip files named "model" or "sculpture"; they can be added by hand.
+
+## 2026-12-23 — Search for the life restorations the script missed (owner)
+The owner asked for the restorations the script had not caught and for a script that catches more. An image classifier (ResNet-50 features and
+logistic regression, trained on the pictures checked the same day; not part of the repository) ranked the images of kind `fossil` and `skeletal`
+and the harvested Commons candidates of the extinct genera that no entry used; everything it scored 0.3 or more was looked at on contact sheets.
+- In the entries: 229 restorations were filed as `fossil` or `skeletal`, and 127 photographs of living animals as `fossil`; 7 pictures of namesakes removed.
+- Not in the entries: 2,214 restorations added, `unreviewed`. Left out: charts, stamps, theme-park statues, restorations before 1950,
+  toys, flipped or transparent copies, scenes named after another genus.
+- `img_kind` now knows the palaeoartists of Commons, the initials they add to file names and words in other languages; on the checked
+  pictures it names 86 % of the restorations (61 % at the start of the day). `BAD_IMG` dropped any picture whose description
+  mentioned a clade, a diagram or a comparison: only pictures that are one are dropped now. `auto_images` keeps up to 8
+  restorations whatever the number of fossils. Pictures of unknown kind are listed for a look instead of dropped in silence.
+- The image store passed 2 GB, the most GitHub takes in one push, and `media.py push` sent all of it every time: it now sends only the new files.

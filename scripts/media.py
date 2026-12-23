@@ -102,8 +102,11 @@ def push():
         # keep the files already on the media branch that this checkout lacks: another branch's manifest may still need
         # them (two media-fetch runs on different branches would otherwise erase each other's images, 2026-11-29)
         try:
-            git("fetch", "-q", "--depth", "1", remote, "media")
-            with tarfile.open(fileobj=io.BytesIO(git("archive", "FETCH_HEAD", "img", "sil"))) as t:
+            # fetched into the temporary repository itself: git then knows what GitHub already has and sends only the new files.
+            # The whole store in one push failed once it passed 2 GB, GitHub's limit for a push (2026-12-23)
+            git("init", "-q", "-b", "media", cwd=tmp)
+            git("fetch", "-q", "--depth", "1", remote, "media:refs/remotes/store/media", cwd=tmp)
+            with tarfile.open(fileobj=io.BytesIO(git("archive", "refs/remotes/store/media", "img", "sil", cwd=tmp))) as t:
                 kept = 0
                 for m in t.getmembers():
                     dest = pathlib.Path(tmp) / m.name
@@ -121,7 +124,7 @@ def push():
         git("add", "-A", cwd=tmp)
         git("-c", "user.name=atlas-media", "-c", "user.email=atlas-media@users.noreply.github.com",
             "commit", "-q", "-m", "Site images snapshot", cwd=tmp)
-        git("-c", "gc.auto=0", "-c", "maintenance.auto=false", "-c", "push.negotiate=true", "push", "-q", "-f", remote, "media:media", cwd=tmp)
+        git("-c", "gc.auto=0", "-c", "maintenance.auto=false", "push", "-q", "-f", remote, "media:media", cwd=tmp)
     print("media branch replaced with the current images")
 
 

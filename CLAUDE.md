@@ -252,6 +252,8 @@ Commons file twice. Kinds: `photo` (photograph of a living animal — living gen
 cast or a mount, or a scientific figure of the specimen), `skeletal` (skeletal reconstruction).
 A drawing, engraving or labelled figure of bones is `fossil` (`skeletal` when it reconstructs the skeleton or skull), never
 `life`: `life` shows the animal with its body covering (owner, 2026-12-23; `img_kind` only guesses, check the picture).
+A picture whose text does not say what it shows is not dropped: `draft_genera.py` lists it under "IMG look", to be judged on the
+contact sheet (an extinct genus often has only a restoration named after it, such as "Lurdusaurus NT.jpg").
 The site shows one tab per kind with thumbnails. Museum models and sculptures are kept (owner, 2026-12-23): `life` when they show
 the living animal, `skeletal` when they are a sculpted, replica or reconstructed skeleton (a specimen, its cast or its mount stays
 `fossil`). Not accepted at all: theme-park statues, stamps, posters, pre-1950 restorations, maps, faunal or size
