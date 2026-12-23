@@ -19,8 +19,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 | G8 | 2342 |
 | G9 | 996 |
 | I3 | 1660 |
-| I4 | 2885 |
-| I6 | 8163 |
+| I4 | 5328 |
+| I6 | 7983 |
 | Q1 | 27050 |
 | S2 | 15989 |
 | T2 | 16 |
@@ -50571,6 +50571,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Abelisaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Cited Wikipedia revision: the beds are the Anacleto Formation (not Allen) and the naming year given as 1985; PBDB gives 1984. Check.
 - **genus Abelmoschomys**
   - G11 holotype or material not yet described (pending)
@@ -50627,6 +50629,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Abrictosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The upper caniniform is 10.5 mm and the lower 17 mm in the specimen that has them (English Wikipedia revision); check against Hopson 1975 and Sereno 2012.
 - **genus Abrocoma**
   - G11 holotype or material not yet described (pending)
@@ -50717,6 +50721,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Acaenasuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Images 9 and 10 are restorations of Funcusvermis and are not used.; Check the life restorations.
 - **genus Acallosuchus**
   - G11 holotype or material not yet described (pending)
@@ -50791,6 +50796,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Acantholipan**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Size not given in the cited revision.
 - **genus Acanthorhynchus**
@@ -50859,6 +50865,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Acerodon**
   - G5 type species not yet established (pending)
@@ -50910,6 +50918,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Achelousaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Acheronictis**
   - G11 holotype or material not yet described (pending)
@@ -50934,6 +50944,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Acheroraptor**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Achilemys**
   - G5 type species not yet established (pending)
@@ -50946,9 +50959,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Achillesaurus**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Achillobator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Achlyoscapter**
@@ -51131,6 +51146,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Acristavus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Acritillas**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -51185,6 +51202,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Acrocanthosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Acrocephalus**
@@ -51431,11 +51450,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Adasaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Adcrocuta**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Addax**
   - G11 holotype or material not yet described (pending)
@@ -51459,7 +51481,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Adeloblarina**
@@ -51476,6 +51498,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Adelolophus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Adelomyarion**
@@ -51667,6 +51690,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Adratiklit**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Referred bones are assigned only on being stegosaurian; the exact find site is unknown.
 - **genus Adriosaurus**
   - G5 type species not yet established (pending)
@@ -51727,6 +51751,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aegisuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -51772,6 +51798,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aegyptosaurus**
   - I4 life restoration is 'outdated': review it for accuracy
@@ -51811,6 +51838,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aeluropsis**
   - G5 type species not yet established (pending)
@@ -51828,6 +51858,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PENDING species authority: PBDB gives only 'Broom' (no year) for Aelurosaurus angusticeps; find the year in the original description.
 - **genus Aeluroscalabotes**
   - G11 holotype or material not yet described (pending)
@@ -52007,6 +52039,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Aerosteon**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Aethalodelphis**
   - G5 type species not yet established (pending)
@@ -52076,8 +52109,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Catalogue number of the holotype to be added from Desojo et al. 2012.; No images found among the automatic candidates.
 - **genus Aetosauroides**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype and original-description details to be added from Casamiquela 1960.; Three species are listed on Wikipedia; PBDB lists three (inhamandensis and subsulcatus were named by Zacarias 1982).
 - **genus Aetosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives the authority as Fraas 1887; the Wikipedia citation names Fraas 1877 as the naming work - check.; A third species A. arcuatus (eastern North America) is listed on Wikipedia but not by PBDB.
 - **genus Aeviperditus**
   - G4 authority not yet established (pending)
@@ -52244,7 +52279,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Afromimus**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Afronycteris**
@@ -52283,7 +52318,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Pseudaelurus Gervais, 1850.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Afrotarsius**
   - G5 type species not yet established (pending)
@@ -52312,6 +52347,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): placement; type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Afrovenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -52428,11 +52464,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Agilisaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number to be read from Peng 1992.
 - **genus Agilodocodon**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Agkistrognathus**
   - G11 holotype or material not yet described (pending)
@@ -52442,6 +52482,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aglaeactis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -52468,7 +52509,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Agnotocastor**
   - G5 type species not yet established (pending)
@@ -52565,6 +52606,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Agujaceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
@@ -52730,8 +52773,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ajkaceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives Ősi et al. 2010 as the naming paper (citation 1 of the Wikipedia revision).
 - **genus Ajnabia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Akainacephalus**
@@ -52887,6 +52933,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Alamosaurus**
   - Q1 draft: not yet checked
@@ -52908,6 +52957,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Alaskacephale**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Named by Sullivan in 2006 (PBDB). PBDB parent was Pachycephalosaurini; atlas parent is Pachycephalosauria.
@@ -52945,6 +52995,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Albalophosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Albanensia**
   - G5 type species not yet established (pending)
@@ -52970,6 +53022,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): authority; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Albertaceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Albertadromeus**
@@ -52983,6 +53039,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Albertavenator**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Albertocetus**
@@ -53031,8 +53088,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Albertonykus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Albertosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Albertosuchus**
@@ -53052,7 +53116,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Albinykus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Albionbaatar**
   - G11 holotype or material not yet described (pending)
@@ -53094,7 +53158,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Alcippe**
@@ -53113,6 +53177,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G6 no species listed (every valid genus has at least its type species)
   - G8 no length: give one, or say in size.note why it is unknown
   - G10 no geological formation recorded yet (needs one for consolidation)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives no occurrences; age from the Morrison Formation — fill age note from the sources.
 - **genus Alcurus**
@@ -53150,6 +53216,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; S2: the PBDB reference (J. F. Clements, T. S. Schulenberg, and M. J. Iliff, D. Roberson, T. A. Fredericks, B. L. S…) is not the naming work; add the original description.
 - **genus Alectrosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -53212,6 +53281,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aletopelta**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Family-level placement of Aletopelta varies (Ankylosauridae or Nodosauridae); check the cited analyses.
@@ -53385,6 +53455,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Alioramus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Alipiopsitta**
   - S2 no 'original' source (the publication that named the taxon)
@@ -53552,6 +53625,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Allodaposuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Generally classified as a non-crocodylian eusuchian but sometimes placed among the earliest true crocodylians - placement to be checked.; PBDB places it in Allodaposuchidae.
 - **genus Allodelphis**
   - G5 type species not yet established (pending)
@@ -53639,6 +53716,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Allosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Allosminthus**
@@ -53707,6 +53787,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Alnashetri**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Alocodontulum**
   - G5 type species not yet established (pending)
@@ -53751,6 +53833,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Alopecorhinus**
@@ -53803,6 +53886,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Alormys**
   - G5 type species not yet established (pending)
@@ -53832,6 +53917,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Alphagaulus**
   - G5 type species not yet established (pending)
@@ -53860,6 +53947,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Alpkarakush**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1387595911 (2026-12-16); not yet checked against the naming paper.
 - **genus Alrausuchus**
@@ -53998,6 +54087,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Alvarezsaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Alveojunctus**
   - G5 type species not yet established (pending)
@@ -54026,6 +54117,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Alxasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Alymlestes**
@@ -54326,6 +54419,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Amebelodon**
   - G5 type species not yet established (pending)
@@ -54602,11 +54696,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Ampelognathus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Placement in Rhabdodontomorpha was first suggested by Fonseca et al. 2024 and supported by Czepiński and Madzia 2025; the original analysis (Tykoski et al. 2023) gave a different position.
 - **genus Ampelomeryx**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ampelornis**
@@ -54617,6 +54713,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Ampelosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Amphechinus**
@@ -54694,6 +54791,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Amphidelphis**
   - G5 type species not yet established (pending)
@@ -54853,6 +54953,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Amphisbaena**
   - G5 type species not yet established (pending)
@@ -54925,6 +55026,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Amurosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Amyda**
   - G5 type species not yet established (pending)
@@ -54981,7 +55083,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Anabisetia**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Naming paper: Coria and Calvo 2002 (J. Vert. Paleontol. 22:503-509), from PBDB; the Wikipedia revision cites no works, so check the placement in Elasmaria against Fonseca et al. 2024.
 - **genus Anacharsis**
   - G11 holotype or material not yet described (pending)
@@ -55132,6 +55234,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anasazisaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Anasinopa**
   - G5 type species not yet established (pending)
@@ -55267,6 +55371,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anchiceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives no named original paper (Brown 1914).
 - **genus Anchigyps**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -55288,6 +55396,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anchiornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Anchisaurus**
   - Q1 draft: Species list reduced to A. polyzelus from the Wikipedia revision; check whether colurus and solus are junior synonyms.
@@ -55395,6 +55505,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
 - **genus Andarakodon**
   - G9 age not yet established (pending)
@@ -55426,6 +55537,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Andesaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: not yet checked
 - **genus Andescynodon**
@@ -55662,6 +55775,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Angulomastacator**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Angustictis**
   - G11 holotype or material not yet described (pending)
@@ -55716,14 +55830,19 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): placement; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aniksosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Animantarx**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives no named original paper; Carpenter et al. 1999 is the naming work.
 - **genus Anisodon**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anisodontherium**
@@ -55823,6 +55942,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ankarapithecus**
   - G10 no geological formation recorded yet (needs one for consolidation)
@@ -55858,6 +55980,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; Check: the harvest flagged this genus as living (PBDB extant flag); it is extinct, last_ma set to the end of its last PBDB interval.
 - **genus Ankylosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Size not taken here (estimates differ); add from Arbour and Mallon 2017.; PBDB gives no named original paper; Brown 1908 is the naming work.
 - **genus Ankylosphenodon**
   - G11 holotype or material not yet described (pending)
@@ -55889,6 +56012,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anneavis**
   - G9 age not yet established (pending)
@@ -55916,6 +56040,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anodontosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sternberg named the genus in 1928; PBDB lists 1929 — check.; Size not given in the cited revision.
 - **genus Anodorhynchus**
@@ -55955,7 +56081,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anomalipes**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Anomalochelys**
   - G11 holotype or material not yet described (pending)
@@ -56022,6 +56148,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anomoemys**
   - G5 type species not yet established (pending)
@@ -56064,12 +56191,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anoplosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Check validity (several authors treat Anoplosaurus as doubtful).
 - **genus Anoplotherium**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anorrhinus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -56125,6 +56254,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Anseranas**
   - Q1 draft: not yet checked
 - **genus Anserimimus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -56189,8 +56319,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Antarctopelta**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Size not given in the cited revision.
 - **genus Antarctosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Valid species and original paper (Huene 1927) to be checked.
@@ -56203,7 +56335,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anteavis**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Antecalomys**
   - G5 type species not yet established (pending)
@@ -56248,6 +56381,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Antepithecus**
   - G5 type species not yet established (pending)
@@ -56264,6 +56399,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Antetonitrus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Anthipes**
@@ -56416,6 +56552,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Anthracothorax**
   - G5 type species 'Anthracothorax viridigula' is not in the species list
@@ -56453,7 +56592,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.; S2: the PBDB reference (J. del Hoyo, N. J. Collar, and D. A. Christie, A. Elliott, L. D. C. Fishpool. 2014. HBW an…) is not the naming work; add the original description.
 - **genus Anthropornis**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Anthus**
   - G5 type species not yet established (pending)
@@ -56579,6 +56718,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Life restoration not yet reviewed for accuracy (see CLAUDE.md, images).
 - **genus Anurolimnas**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
@@ -56699,6 +56840,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Apatoraptor**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Apatornis**
   - Q1 draft: not yet checked
@@ -56806,6 +56948,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aphelosaurus**
   - G11 holotype or material not yet described (pending)
@@ -56856,6 +56999,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): placement; type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aplestosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Apletotomeus**
   - G5 type species not yet established (pending)
@@ -56938,6 +57082,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Appalachiosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -57052,13 +57197,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Apteryx**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Aptornis**
   - G5 type species not yet established (pending)
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; S2: the PBDB reference (T. H. Worthy and J. A. Grant-Mackie. 2003. Late-Pleistocene avifaunas from Cape Wanbrow, O…) is not the naming work; add the original description.
@@ -57095,12 +57244,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aquilarhinus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Aquilavus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I6 no image
   - Q1 draft: Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Aquilops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Ara**
@@ -57186,6 +57339,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species epithet to be checked; Wikipedia gives the Early Cretaceous; PBDB gives the latest Jurassic; no Wikipedia citations were extracted.
 - **genus Araiochelys**
   - G11 holotype or material not yet described (pending)
@@ -57200,6 +57354,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aralosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Wikipedia and other works disagree about its relationships; a more recent analysis may place it outside Lambeosaurinae. Check.
 - **genus Aralosorex**
@@ -57232,6 +57388,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Type species pending: the taxobox of the cited Wikipedia revision gives Fulica cayennensis, which is not among the species listed here (synonym or older combination?); check and fill type_species.; Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; S2: the PBDB reference (J. F. Clements, T. S. Schulenberg, and M. J. Iliff, D. Roberson, T. A. Fredericks, B. L. S…) is not the naming work; add the original description.
 - **genus Aramidopsis**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -57261,6 +57419,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Araripesuchus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Seven species are referred to the genus, though the phylogeny of some has been argued over.; Type species to be confirmed from Price 1959.
 - **genus Aratasaurus**
@@ -57355,8 +57515,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Archaeoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -57370,6 +57536,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Archaeocursor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Archaeocycnus**
@@ -57474,6 +57641,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Archaeolemur**
   - G11 holotype or material not yet described (pending)
@@ -57598,14 +57766,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Archaeopteryx**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Species list kept to A. lithographica and A. albersdoerferi; PBDB also lists bavarica, macrura and oweni, whose validity varies between revisions (check O'Connor et al. 2026, Foth et al. 2026).; Holotype / neotype of A. lithographica to check in the primary literature.
 - **genus Archaeorhynchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Silhouette removed: the PhyloPic image has no raster file the media fetch could convert; add one later.
 - **genus Archaeornithoides**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Archaeornithomimus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Archaeornithura**
@@ -57635,6 +57806,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Archaeotherium**
   - G11 holotype or material not yet described (pending)
@@ -57646,6 +57818,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Archaeotragulus**
@@ -57737,6 +57911,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Archeopelta**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -57786,6 +57962,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Arcovenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology taken from the cited Wikipedia revision, not checked against the naming paper.; The Wikipedia revision places the genus in Majungasaurinae (Tortosa et al. 2014), defined as closer to Majungasaurus than to Carnotaurus, which conflicts with parent brachyrostra; review the placement.; Moved out of Brachyrostra (2026-12-14) on the basis of the English Wikipedia revision: majungasaurines and disputed forms are not brachyrostrans; check against the phylogenetic studies it cites.
 - **genus Arctamphicyon**
@@ -57837,6 +58015,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Arctocyonides**
   - G5 type species not yet established (pending)
@@ -57863,6 +58042,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Arctogalidia**
   - G5 type species not yet established (pending)
@@ -57875,7 +58056,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Arctomeles**
   - G5 type species not yet established (pending)
@@ -57905,7 +58090,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Arctosaurus**
   - G11 holotype or material not yet described (pending)
@@ -58001,6 +58188,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ardops**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -58056,6 +58244,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Arenysaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Arenysuchus**
   - Q1 draft: Check the images (image 3 is a site photo and is not used).
@@ -58100,6 +58289,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Argentinonectes**
   - G11 holotype or material not yet described (pending)
@@ -58119,6 +58311,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Argillipes**
   - G5 type species not yet established (pending)
@@ -58173,6 +58366,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Arguimus**
@@ -58267,6 +58461,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Argyrosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Arielulus**
   - G5 type species not yet established (pending)
@@ -58319,6 +58514,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aristosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -58351,6 +58547,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Arizonasaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Arkansaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -58362,6 +58561,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Armadillosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: A 2026 review (Kitayama and Bertini) proposes that A. arrudai is a junior synonym of Sphagesaurus huenei - consider M1 and excluded.yaml if accepted.; Holotype and completeness to be checked against Marinho and Carvalho 2009.
 - **genus Armandisaurus**
@@ -58457,6 +58657,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Arrhinoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The Wikipedia revision names both ROM 796 and USNM 15583 as holotype; confirm against Parks 1925.
 - **genus Arribasaurus**
@@ -58688,6 +58889,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Asfaltovenator**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
 - **genus Ashaninkacebus**
   - G11 holotype or material not yet described (pending)
@@ -58808,6 +59011,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Asiatosuchus**
   - Q1 draft: Most species listed by PBDB are regarded as nomina dubia or belong elsewhere (Wikipedia); the species list needs revision.; PhyloPic silhouette https://www.phylopic.org/images/90610e00-953b-4bd1-8b20-66832b1417e1 has no PNG of 512 px or more in the harvest; add it with a smaller raster.
 - **genus Asiatyrannus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Asiavis**
   - G9 age not yet established (pending)
@@ -58846,7 +59051,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Asiohomacodon**
@@ -59038,6 +59243,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Asteromys**
   - G5 type species not yet established (pending)
@@ -59114,6 +59320,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -59322,6 +59530,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Original paper (Monbaron et al. 1999) to be added.
 - **genus Atlascopcosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Originally assigned to the Hypsilophodontidae, a paraphyletic grade, so its position within Ornithopoda follows recent analyses (Boyd 2015; Fonseca et al. 2024) and should be checked.
 - **genus Atlasodon**
   - G11 holotype or material not yet described (pending)
@@ -59356,6 +59565,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -59466,8 +59676,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aucasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Text rests on the cited Wikipedia revision; not checked against the naming paper.; Holotype specimen number still to be added from the naming paper.; Novas (2009) suggested it might be a junior synonym of Abelisaurus and Paul (2010) renamed it Abelisaurus garridoi; other researchers keep the two genera separate.; The source list includes a study of Vespersaurus (de Souza et al. 2020); check its relevance.
@@ -59487,14 +59701,19 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Augustynolophus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Aulacephalodon**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aulacocephalus**
   - G11 holotype or material not yet described (pending)
@@ -59534,6 +59753,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aumelasia**
   - G5 type species not yet established (pending)
@@ -59583,6 +59803,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Auroraceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -59686,6 +59909,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Australocamelus**
   - G11 holotype or material not yet described (pending)
@@ -59789,6 +60013,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Australovenator**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Austriadactylus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -59809,6 +60034,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): authority; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Austrocheirus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text rests on the cited Wikipedia revision; not checked against the naming paper.; Parent moved from Noasauridae to Averostra: the cited revision reports no analysis placing it among noasaurids.; The cited revision names the Pari Aike Formation; the entry formation follows PBDB (Cerro Fortaleza).; Ezcurra et al. 2010 appears twice in the sources (original and literature); merge.
 - **genus Austrolagomys**
   - G5 type species not yet established (pending)
@@ -59845,6 +60071,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Austroraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Austrosqualodon**
   - G5 type species not yet established (pending)
@@ -59877,6 +60107,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Avaceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives Dodson 1986 as naming paper (citation 2 of the Wikipedia revision).
 - **genus Avahi**
@@ -59919,6 +60151,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Aviatyrannis**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1387595955 (2026-12-17); not yet checked against the naming paper.
 - **genus Aviceda**
   - G5 type species 'Aviceda cuculoides' is not in the species list
@@ -59934,6 +60167,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - Q1 draft: not yet checked
 - **genus Avimimus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Aviraptor**
@@ -60064,6 +60298,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Azibius**
   - G11 holotype or material not yet described (pending)
@@ -60156,6 +60391,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bactrosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -60223,6 +60459,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bagaceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bagacricetodon**
   - G11 holotype or material not yet described (pending)
@@ -60247,9 +60484,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bahariasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Relationship to Deltadromeus (possible synonymy) is debated; check before review.; Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
@@ -60400,6 +60642,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Balaur**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Balbaroo**
   - G11 holotype or material not yet described (pending)
@@ -60505,6 +60751,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Bambiraptor**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bambolinetta**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -60515,6 +60764,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Baminornis**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number to add from Chen et al. 2025.
 - **genus Bandaomys**
   - G11 holotype or material not yet described (pending)
@@ -60551,9 +60801,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Banji**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Bannykus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bantamyx**
   - G4 authority not yet established (pending)
@@ -60769,6 +61021,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PENDING: the harvested English Wikipedia page was not about this genus and was removed from the sources (2026-12-14); cite the correct article or the primary literature.
 - **genus Barosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Holotype specimen number not read; check Marsh 1890 and Lull 1919.
 - **genus Barracudasauroides**
@@ -60804,6 +61057,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; Type species filled from general knowledge.; Add the original naming work.
 - **genus Barsboldia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB lists it as Saurolophinae; the naming paper called it lambeosaurine and the Wikipedia revision calls it a large hadrosaurid. Parent kept at Hadrosauridae.
 - **genus Bartassochersis**
   - G11 holotype or material not yet described (pending)
@@ -60845,8 +61100,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Baryonyx**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
@@ -60898,6 +61157,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bashuchelys**
   - G5 type species not yet established (pending)
@@ -61095,6 +61355,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bathyspondylus**
   - G11 holotype or material not yet described (pending)
@@ -61141,6 +61402,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Batrachotomus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The length range is a placeholder - replace with a sourced estimate or set to null.; Described 22 years after its discovery.
 - **genus Batyrosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -61163,6 +61425,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bauruemys**
   - G11 holotype or material not yet described (pending)
@@ -61170,6 +61433,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Baurusuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Baurutitan**
@@ -61228,6 +61495,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bayannurosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The harvested Wikipedia page is flagged as not about the genus; check the revision.
 - **genus Bayanulanius**
@@ -61326,10 +61594,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Genus without a PBDB record (Wikipedia-recognised, rule of 2026-11-27): authority, age, species and formation entered by hand from the Wikipedia revision; check against the original description.
 - **genus Beipiaosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Beishanlong**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Beishanodon**
@@ -61350,6 +61623,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Belemnoziphius**
@@ -61426,6 +61700,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -61444,6 +61719,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bematherium**
   - G11 holotype or material not yet described (pending)
@@ -61519,6 +61796,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Berberosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Text rests on the cited Wikipedia revision; not checked against the naming paper.; Parent moved from Ceratosauridae to Ceratosauria: no analysis in the cited revision places it in that family.
@@ -61630,6 +61908,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bessoecetor**
   - G5 type species not yet established (pending)
@@ -61692,6 +61971,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bias**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -61712,6 +61992,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bicentenaria**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1366993200 (2026-12-17); not yet checked against the naming paper.
 - **genus Bicharracosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -61728,6 +62009,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bienotheroides**
   - G11 holotype or material not yet described (pending)
@@ -61793,6 +62075,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bishanopliosaurus**
   - G11 holotype or material not yet described (pending)
@@ -61823,8 +62106,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Size not given in the cited revision.
 - **genus Bistahieversor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Bisticeratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bistius**
@@ -62042,7 +62329,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bodvapithecus**
   - G5 type species not yet established (pending)
@@ -62074,7 +62361,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bohemiclavulus**
   - G11 holotype or material not yet described (pending)
@@ -62113,6 +62400,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Boissonneaua**
@@ -62160,12 +62448,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bolong**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bolosaurus**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -62218,8 +62508,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bonapartenykus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bonapartesaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bonapartherium**
@@ -62327,6 +62622,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Borealopelta**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Borealosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -62412,6 +62709,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Borhyaena**
@@ -62483,6 +62781,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Borsodia**
   - G4 authority not yet established (pending)
@@ -62628,6 +62927,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Boverisuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: B. rollinati was found to be based on insufficient material (nomen dubium), and the genus was reinstated as valid.; Material from Italy and Texas may represent another species (Brochu 2013).; Original naming work (Kuhn 1938) to be added.
 - **genus Bowdleria**
   - G5 type species not yet established (pending)
@@ -62713,6 +63013,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; Placement: PBDB places it in the subtribe Rhinonycterina of Hipposideridae; the literature ranks that group as the family Rhinonycteridae.
 - **genus Brachychampsa**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: B. sealeyi may be an immature B. montana.
@@ -62807,6 +63109,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Brachylophosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -62931,7 +63234,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Brachyrhizomys**
   - G5 type species not yet established (pending)
@@ -63001,6 +63304,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Brachytrachelopan**
   - I4 life restoration is 'outdated': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Brachyuranochampsa**
   - I6 no image
@@ -63059,6 +63363,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bramatherium**
   - G5 type species not yet established (pending)
@@ -63086,6 +63392,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Brancatherulum**
@@ -63237,11 +63544,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bravoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Naming paper Wick and Lehman 2013 (PBDB); not in Wikipedia citations extracted.
 - **genus Breagyps**
   - G8 no length: give one, or say in size.note why it is unknown
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Bretesuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bretzia**
@@ -63363,6 +63673,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Brighstoneus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB and English Wikipedia place it in Hadrosauriformes, which the atlas has no entry for yet; it sits in Styracosterna.
 - **genus Brillanceausuchus**
   - I6 no image
@@ -63386,6 +63698,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Sources disagree on validity: PBDB: nomen dubium Tapinocephalia (M1).; Sources disagree on validity: PBDB: nomen dubium Tapinocephalia.; PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Broadleysaurus**
@@ -63433,6 +63746,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Brontomerus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Brontomomys**
   - G9 age not yet established (pending)
@@ -63448,12 +63764,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Brontosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: The Wikipedia revision for this name was flagged as not about the genus by the harvest; its text was still used. Check it.; Holotype number of B. excelsus not read.
 - **genus Brontotholus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Named in 2025 (Woodruff et al.); check against the original paper.
@@ -63554,6 +63874,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -63736,6 +64058,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Buitreraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bulaklestes**
   - G11 holotype or material not yet described (pending)
@@ -63899,6 +64222,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Buphagus**
   - G5 type species not yet established (pending)
@@ -63927,8 +64251,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Buriolestes**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Burkesuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Check the skeletal reconstruction.
 - **genus Burmemys**
@@ -63946,6 +64272,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Buronius**
   - G5 type species not yet established (pending)
@@ -63954,6 +64281,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Burramys**
@@ -63971,6 +64299,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - Q1 draft: Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Bustingorrytitan**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bustrania**
   - G11 holotype or material not yet described (pending)
@@ -64058,6 +64387,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Bycanistes**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -64070,6 +64400,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Byronosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Bystrowisuchus**
   - I6 no image
@@ -64183,6 +64514,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cadurcogekko**
   - G5 type species not yet established (pending)
@@ -64229,6 +64561,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Caenagnathasia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Caenagnathus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -64312,6 +64645,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Caieiria**
   - Q1 draft: not yet checked
 - **genus Caihong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -64478,6 +64815,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Caletodraco**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text rests on the cited Wikipedia revision; not checked against the naming paper.
 - **genus Calherodius**
   - S2 no 'original' source (the publication that named the taxon)
@@ -64503,6 +64841,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -64552,6 +64891,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Callawayia**
   - G11 holotype or material not yet described (pending)
@@ -64573,6 +64913,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Callicebus**
   - G5 type species not yet established (pending)
@@ -64685,6 +65026,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Callosciurus**
   - G5 type species not yet established (pending)
@@ -64913,6 +65255,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Camarillasaurus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Camaroptera**
@@ -64983,10 +65326,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Camelotia**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Camelus**
   - G5 type species not yet established (pending)
@@ -65033,6 +65378,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Campephilus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; PhyloPic silhouette suggested by the harvest could not be fetched into the media store; find another.
 - **genus Campestrallomys**
   - G5 type species not yet established (pending)
@@ -65076,6 +65422,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Camposaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Downs 2000 treated it as a junior synonym of Coelophysis; kept valid following PBDB., Original naming paper not identified in the citations.
 - **genus Camptognathosaurus**
   - G5 type species not yet established (pending)
@@ -65091,6 +65438,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Camptosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Camptostoma**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -65143,9 +65492,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Canadaga**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Canardia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Canariomys**
@@ -65155,6 +65506,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
@@ -65169,6 +65521,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Candelariodon**
   - G11 holotype or material not yet described (pending)
@@ -65180,6 +65533,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -65379,6 +65733,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Capromys**
   - G11 holotype or material not yet described (pending)
@@ -65418,6 +65773,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Caracal**
   - G5 type species not yet established (pending)
@@ -65448,6 +65805,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Carbonodraco**
   - G11 holotype or material not yet described (pending)
@@ -65457,6 +65815,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Carcharodontosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Carcinella**
   - G9 age not yet established (pending)
@@ -65709,6 +66068,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Carnotaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Carnufex**
@@ -65718,6 +66079,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Carolinacetus**
@@ -65827,7 +66189,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Carpomys**
   - G11 holotype or material not yet described (pending)
@@ -65864,7 +66227,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Periptychus.; Sources disagree on validity: GBIF: synonym of Periptychus Cope, 1881.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Carsosaurus**
   - G11 holotype or material not yet described (pending)
@@ -65918,6 +66281,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Caryomys**
@@ -66082,6 +66446,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Castromys**
   - G5 type species not yet established (pending)
@@ -66208,11 +66573,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Catopsbaatar**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Catopuma**
   - G5 type species not yet established (pending)
@@ -66232,6 +66599,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Caudipteryx**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Caupedactylus**
@@ -66289,7 +66657,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cearachelys**
   - G11 holotype or material not yet described (pending)
@@ -66495,6 +66863,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): authority; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Centrosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives no named original paper (Lambe 1904/1905 — check the year).
 - **genus Centuriavis**
   - G5 type species not yet established (pending)
@@ -66517,6 +66886,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cephalogale**
   - G11 holotype or material not yet described (pending)
@@ -66595,15 +66965,18 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Cerasinops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Ceratocaudia**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Ceratogaulus**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ceratogymna**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -66616,7 +66989,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ceratonykus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Ceratophora**
   - G5 type species not yet established (pending)
@@ -66636,6 +67009,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: C. dentisulcatus and C. magnicornis are not accepted by most authors (possible growth stages of C. nasicornis); check the species list (M3).; Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Ceratosuchops**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -66781,6 +67155,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cerestenia**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -66830,6 +67206,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Certhia**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -66874,6 +67251,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cervavitulus**
   - G5 type species not yet established (pending)
@@ -66921,8 +67300,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cetiosauriscus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species to be checked; the type specimen of C. leedsi was found too different from Cetiosaurus.
 - **genus Cetiosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Valid species and the Moroccan material to be checked; the 2014 type species change (ICZN case 3472).
 - **genus Cetorhynchus**
   - G5 type species not yet established (pending)
@@ -66946,6 +67328,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cettia**
   - G5 type species not yet established (pending)
@@ -67141,6 +67526,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Chakisaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Age: PBDB gives Albian; the Wikipedia article calls the unit Early Cretaceous although the formation is often dated to the Cenomanian. Check.
 - **genus Chalarodon**
   - G5 type species not yet established (pending)
@@ -67237,6 +67623,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Chaliminia**
   - G11 holotype or material not yet described (pending)
@@ -67303,6 +67691,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Chamaeza**
@@ -67374,6 +67763,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -67454,8 +67846,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Changyuraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Changzhousaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -67482,12 +67877,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Chaoyangsaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Check the holotype number against Zhao et al. 1999.
 - **genus Chapalmalania**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -67526,6 +67923,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Chardinomys**
@@ -67588,6 +67987,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Charonosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -67828,6 +68230,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Chelydra**
@@ -67884,6 +68287,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Ancylotherium.; Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Chenanisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Chenanisuchus**
@@ -68058,6 +68464,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Chilantaisaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1380992875 (2026-12-16); not yet checked against the naming paper.; Placement and age of the Ulansuhai Formation are both disputed (Santonian–Campanian or Aptian–Albian, per the cited revision); consider incertae sedis (M2).
 - **genus Chilcacetus**
   - G5 type species not yet established (pending)
@@ -68127,6 +68535,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Chimaerasuchus**
@@ -68304,6 +68713,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Chirostenotes**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Chiroxiphia**
@@ -68670,6 +69081,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Choeropsis**
   - G11 holotype or material not yet described (pending)
@@ -68791,6 +69203,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): placement; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Christinus**
   - G5 type species not yet established (pending)
@@ -68886,6 +69299,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
@@ -68968,6 +69382,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
 - **genus Chuanjiesaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
@@ -69005,6 +69420,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Chubutisaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -69056,6 +69473,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Chungkingosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Species C. giganticus and C. magnus (Ulansky 2014) are listed by PBDB; check their status.
@@ -69412,6 +69830,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Spermophilus F.Cuvier, 1825.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Citipati**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Citipes**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -69461,7 +69880,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Claenodon**
@@ -69484,6 +69903,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - Q1 draft: not yet checked
 - **genus Claosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: The harvested Wikipedia page is flagged as possibly not about the genus although its lead is; check the revision.
 - **genus Clapasorex**
@@ -69527,6 +69947,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Clemensodon**
   - G11 holotype or material not yet described (pending)
@@ -69567,7 +69988,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cleptornis**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -69613,6 +70034,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Clidomys**
   - G11 holotype or material not yet described (pending)
@@ -69625,6 +70049,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Climacteris**
@@ -69771,8 +70197,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Catalogue numbers of the holotypes to be added.; No images found among the automatic candidates.
 - **genus Coahuilaceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Formation recorded by PBDB as an unnamed unit; the Wikipedia revision has no citation list extracted.
 - **genus Coahuilasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Coartaredens**
   - G11 holotype or material not yet described (pending)
@@ -69879,6 +70309,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Coelodontognathus**
   - G5 type species not yet established (pending)
@@ -69894,6 +70325,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PBDB places it in Bathyergidae (Tsaganomyinae); the cited revision keeps Tsaganomyidae apart.
 - **genus Coelophysis**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype statement and the neotype history come from the Wikipedia lead only; check against Colbert 1989 and the ICZN opinion., Material count is not stated in the brief.
 - **genus Coelops**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -69932,6 +70364,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Coelurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1383341007 (2026-12-17); not yet checked against the naming paper.
 - **genus Coelutaetus**
@@ -70033,6 +70470,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Colepiocephale**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Coletta**
@@ -70338,6 +70777,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Compsognathus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: C. corallestris is listed by PBDB but treated as a synonym of C. longipes in the cited revision; check the species list (M3).; Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Compsosaurus**
   - G6 species 'Compsosaurus priscus' has no authority yet (pending)
@@ -70359,6 +70799,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Comptonatus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB places it in Hadrosauriformes, which the atlas has no entry for yet; it sits in Styracosterna.
 - **genus Comtia**
   - G11 holotype or material not yet described (pending)
@@ -70374,6 +70815,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Concavenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Concavispina**
@@ -70403,6 +70849,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Conchoraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -70460,6 +70907,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Confractosuchus**
   - Q1 draft: not yet checked
 - **genus Confuciusornis**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB lists six species; several are probably synonyms of C. sanctus (check a revision).
 - **genus Congolacerta**
@@ -70555,6 +71003,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Conolophus**
   - G11 holotype or material not yet described (pending)
@@ -70686,6 +71135,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Convolosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Cookeroo**
   - G5 type species not yet established (pending)
@@ -70740,7 +71191,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Copepteryx**
   - G5 type species not yet established (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Cophocetus**
   - G11 holotype or material not yet described (pending)
@@ -70893,6 +71344,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cormohipparion**
   - G5 type species not yet established (pending)
@@ -70930,13 +71384,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Coronosaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Corosaurus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Corracheirus**
   - G11 holotype or material not yet described (pending)
@@ -71092,6 +71547,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Corythoraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Corythornis**
@@ -71101,6 +71559,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Corythosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Species list limited to C. casuarius; PBDB lists several other names, most probably synonyms. Check Wikipedia and Campione 2013.
 - **genus Corytophanes**
   - G5 type species not yet established (pending)
@@ -71206,6 +71666,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Coua**
   - G5 type species not yet established (pending)
@@ -71345,6 +71808,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cratoavis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Cratochelone**
@@ -71538,6 +72002,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; Year of Cricodon kannemeyeri (Seeley 1895) from the cited Wikipedia revision; PBDB gives the author without a year.
 - **genus Cricosaura**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -71548,6 +72013,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cricosaurus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - S2 no 'original' source (the publication that named the taxon)
@@ -71626,12 +72092,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Crittendenceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Wikipedia article gives no holotype data; fill from Dalman et al. 2018.
 - **genus Crivadiatherium**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Crocidosorex**
@@ -71681,6 +72150,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Crosbysaurus**
   - G11 holotype or material not yet described (pending)
@@ -71800,6 +72270,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cryolophosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Cryonectes**
   - G11 holotype or material not yet described (pending)
@@ -71900,6 +72372,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cryptocynodon**
   - G5 type species not yet established (pending)
@@ -71916,7 +72391,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cryptoleucopteryx**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -72156,13 +72631,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ctenosauriscus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Nature and completeness of the holotype to be checked against Butler et al. 2011.
 - **genus Ctenospondylus**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ctenosuchus**
   - G10 no geological formation recorded yet (needs one for consolidation)
@@ -72330,6 +72809,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Life restoration not yet reviewed for accuracy (see CLAUDE.md, images).
 - **genus Cuspirostrisornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Possible synonym of Cathayornis yandica.; PBDB has no occurrence: age and formation need checking.
 - **genus Cutia**
   - G5 type species not yet established (pending)
@@ -72376,6 +72856,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cuyamacamelus**
   - G11 holotype or material not yet described (pending)
@@ -72401,6 +72882,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cyanerpes**
@@ -72679,6 +73164,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cynaelurus**
   - G5 type species not yet established (pending)
@@ -72733,6 +73220,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cynictis**
   - G11 holotype or material not yet described (pending)
@@ -72834,7 +73322,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cynosphenodon**
   - G11 holotype or material not yet described (pending)
@@ -72874,6 +73363,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Cyornis**
   - G5 type species not yet established (pending)
@@ -73037,6 +73528,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Dacentrurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Miragaia longicollum is regarded by some researchers as a junior synonym of this taxon; follow up (Costa et al. 2025).; PBDB ages extend to the Barremian through genus-level records; the Early Cretaceous French material (Angeac-Charente) is attributed to Dacentrurus sensu lato.
 - **genus Dacnis**
   - G5 type species not yet established (pending)
@@ -73066,6 +73558,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): authority year (the sources give only 'Filhol'); authority; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dactylocnemis**
   - G4 authority not yet established (pending)
@@ -73141,6 +73634,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dagasuchus**
   - Q1 draft: Check the images.
@@ -73154,7 +73648,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dahalokely**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -73181,6 +73675,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dakosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
@@ -73212,6 +73709,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dakotaraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Dakotaseps**
   - G10 no geological formation recorded yet (needs one for consolidation)
@@ -73236,6 +73737,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Daliansaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -73248,6 +73750,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -73401,6 +73906,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dapingfangornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -73413,6 +73921,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PENDING species authority: PBDB gives only '(Owen)' (no year) for Daptocephalus leoniceps; find the year in the original description.
 - **genus Daptomys**
@@ -73476,6 +73986,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Caenopithecine adapiform (PBDB); the subfamily is not used as a clade.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Darwinopterus**
   - G5 type species not verified against a source
@@ -73510,8 +74023,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Dasosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Daspletosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Dasycercus**
   - G5 type species not yet established (pending)
@@ -73614,6 +74131,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Datonglong**
   - I6 no image
@@ -73632,6 +74150,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Daurlong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Daurosaurus**
   - I6 no image
@@ -73719,6 +74240,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Decipomys**
   - G5 type species not yet established (pending)
@@ -73758,6 +74283,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Decuriasuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB places it in Suchia; Wikipedia calls it a loricatan. Original naming work is França et al. 2011.
 - **genus Dege**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -73779,6 +74306,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Deinocheirus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Deinogalerix**
   - G5 type species not yet established (pending)
@@ -73791,8 +74321,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Deinonychus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Deinosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -73946,6 +74480,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Deltadromeus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Deltamys**
   - G11 holotype or material not yet described (pending)
@@ -73960,6 +74496,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Deltatherium**
   - G11 holotype or material not yet described (pending)
@@ -73979,6 +74516,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Demandasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Democricetodon**
@@ -74012,6 +74551,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Dendrexetastes**
   - G8 no length: give one, or say in size.note why it is unknown
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
@@ -74112,6 +74652,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Dendroplex**
   - G8 no length: give one, or say in size.note why it is unknown
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -74144,7 +74685,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Denisodon**
   - G11 holotype or material not yet described (pending)
@@ -74154,10 +74696,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dentaneosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Check the images and the life restoration.; Images 7 and 8 show several taxa and were not used.
 - **genus Denversaurus**
   - G10 no geological formation recorded yet (needs one for consolidation)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PBDB counts 16 occurrences but the harvest holds no occurrence rows under this name, so formations are left empty; add them from PBDB.
 - **genus Denverus**
@@ -74218,6 +74761,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dermochelys**
   - G11 holotype or material not yet described (pending)
@@ -74342,6 +74886,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Desmatosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Original naming work (Case 1920) to be added.
 - **genus Desmatotherium**
   - G5 type species not yet established (pending)
@@ -74409,6 +74954,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): placement; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dessonornis**
   - G6 species 'Dessonornis humeralis' has no authority yet (pending)
@@ -74431,7 +74979,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Deuterotherium**
   - G11 holotype or material not yet described (pending)
@@ -74474,6 +75024,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diabloceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Diablomomys**
   - G11 holotype or material not yet described (pending)
@@ -74514,6 +75070,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diacodon**
   - G5 type species not yet established (pending)
@@ -74535,11 +75092,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diadiaphorus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Proterotherium.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; Validity (M1): PBDB treats Diadiaphorus as a subjective synonym of Proterotherium; written because its Wikipedia revision and the Proterotheriidae revision treat it as a valid genus. Check the latest revision of Proterotheriidae.
 - **genus Diaelurodon**
@@ -74560,6 +75119,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diamantinasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Diamantochloris**
@@ -74608,6 +75168,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dianomomys**
   - G11 holotype or material not yet described (pending)
@@ -74697,6 +75258,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dibothrosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Second species D. xingsuensis (Wu 1986) is listed by PBDB; Wu and Chatterjee re-examined the holotype of D. xingsuensis - check its status.; Holotype number to be added from Simmons 1965.
 - **genus Dicaeum**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -74722,6 +75284,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dicerorhinus**
   - G5 type species not yet established (pending)
@@ -74741,6 +75305,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dichodon**
   - G4 authority not yet established (pending)
@@ -74748,6 +75313,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): authority year (the sources give only 'Owen'); authority; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dichrozona**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -74781,6 +75347,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Tayassu G.Fischer.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dicraeosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number and museum not read; check Janensch 1914.; Wikipedia revision flagged as not about the genus by the harvest; check it.
@@ -74833,13 +75400,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dicynodontoides**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dideilotherium**
   - G9 age not yet established (pending)
@@ -74885,7 +75453,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): placement; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Didunculus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -74958,6 +75527,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diictodon**
   - G11 holotype or material not yet described (pending)
@@ -75008,6 +75578,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Dilong**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: The harvested Wikipedia page is a Chinese dragon-name page; draft the text from Xu et al. 2004 once the paper is added.; Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Dilophodelphis**
@@ -75022,6 +75596,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dilophosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number not given in the brief; check Welles 1954 and 1970., Chinese species D. sinensis is placed in Sinosaurus by later work; check species list., Size and mass not read.
 - **genus Diluvicursor**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -75067,6 +75642,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dimorphodon**
@@ -75146,6 +75723,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Dineobellator**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Dinevenator**
   - I6 no image
@@ -75183,6 +75762,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dinochelys**
   - G11 holotype or material not yet described (pending)
@@ -75205,6 +75787,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dinocyon**
   - G11 holotype or material not yet described (pending)
@@ -75218,11 +75801,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dinofelis**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dinogale**
   - G11 holotype or material not yet described (pending)
@@ -75234,6 +75821,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dinohippus**
   - G5 type species not yet established (pending)
@@ -75362,6 +75953,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diopsittaca**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -75404,6 +75996,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diphydontosaurus**
   - G11 holotype or material not yet described (pending)
@@ -75438,6 +76031,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diplasiotherium**
@@ -75450,6 +76044,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diplobunops**
   - G11 holotype or material not yet described (pending)
@@ -75457,6 +76053,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diplocynodon**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: No original description among the sources yet; type species deduced from the authority.; Species list from PBDB; check against Massonne et al. (2022).
@@ -75581,6 +76179,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dipsalidictis**
   - G5 type species not yet established (pending)
@@ -75658,6 +76259,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dissacusium**
   - G5 type species not yet established (pending)
@@ -75673,6 +76275,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Disteiromys**
   - G11 holotype or material not yet described (pending)
@@ -75728,6 +76331,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Diuqin**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Dives**
@@ -75851,6 +76455,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Doellomys**
@@ -75950,6 +76555,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -76412,8 +77018,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: No image candidates.
 - **genus Dracoraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number to be read in Martill et al. 2016.
 - **genus Dracovenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number not read.
 - **genus Drakonycteris**
@@ -76515,6 +77126,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Drepanosorex**
   - G5 type species not yet established (pending)
@@ -76557,8 +77169,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dromaeosauroides**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Dromaeosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: "D." explanatus (Cope 1876) is a tooth species listed by PBDB and left out of the species list.
 - **genus Dromaius**
@@ -76604,9 +77218,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dromornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -76721,12 +77338,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dryornis**
   - G8 no length: give one, or say in size.note why it is unknown
   - I6 no image
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Dryosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The harvested Wikipedia page is flagged as possibly not about the genus; check the revision and the type-species authority (Marsh 1878; genus 1894).
 - **genus Dryoscopus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -76743,6 +77363,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PENDING: the harvested English Wikipedia page was not about this genus and was removed from the sources (2026-12-14); cite the correct article or the primary literature.
 - **genus Dryptosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Drytomomys**
@@ -76791,6 +77414,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dubreuillosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Dubusia**
   - G5 type species not yet established (pending)
@@ -76898,6 +77523,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Duonychus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Duriatitan**
   - Q1 draft: Original naming paper (Barrett et al. 2010) to be added; sources used are the 1874 note and a 2010 Dorset review.
@@ -76908,11 +77535,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Durlstotherium**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Durotrigia**
   - G11 holotype or material not yet described (pending)
@@ -76943,6 +77572,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Dusisiren**
   - G11 holotype or material not yet described (pending)
@@ -77007,6 +77637,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Size not given in the cited revision.
 - **genus Dyrosaurus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; Type species deduced; confirm it is D. phosphaticus.
@@ -77120,6 +77751,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Dzharacursor**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Dzharaonyx**
@@ -77144,6 +77776,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ebenavia**
@@ -77188,6 +77821,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Echinodon**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Wikipedia says all specimens come from the Purbeck Group of Dorset and possibly France; PBDB also lists a Morrison Formation occurrence. Check that occurrence.
 - **genus Echinops**
   - G11 holotype or material not yet described (pending)
@@ -77342,6 +77976,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Edentosuchus**
   - I6 no image
@@ -77374,10 +78010,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Edmontonia**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Panoplosaurus was long confused with this genus; check which specimens belong where.; PBDB lists E. australis, which belongs to Glyptodontopelta (Burns 2008).
 - **genus Edmontosaurus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species set by Lambe in 1917 as E. regalis (general knowledge, not yet checked); the harvest does not say. Check.
 - **genus Edowa**
   - G11 holotype or material not yet described (pending)
@@ -77504,6 +78143,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Einiosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives Sampson 1994 as naming paper (citation 9 of the Wikipedia revision lists Sampson 1995).
 - **genus Eira**
   - G11 holotype or material not yet described (pending)
@@ -77532,6 +78173,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ekembo**
   - G5 type species not yet established (pending)
@@ -77543,13 +78185,21 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ekorus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ekrixinatosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology taken from the cited Wikipedia revision, not checked against the naming paper.
 - **genus Ektopodon**
@@ -77629,6 +78279,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Elaphrosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Elaphurus**
   - G11 holotype or material not yet described (pending)
@@ -77661,12 +78312,18 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Elasmotherium**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -77742,7 +78399,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eleutherodon**
@@ -77886,6 +78543,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Elmisaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Elochelys**
   - G5 type species not yet established (pending)
@@ -77897,6 +78555,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -77920,6 +78579,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Elosuchus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; Holotype not stated; type species deduced (E. cherifiensis).; Size: up to 7.7 m from skull length; no genus range.
 - **genus Elotherium**
@@ -77998,6 +78658,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Emausaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Emballonura**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -78054,11 +78715,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Emeroleter**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Emeus**
   - G5 type species not yet established (pending)
@@ -78067,6 +78730,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.; S2: the PBDB reference (R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.…) is not the naming work; add the original description.
 - **genus Emiliasaura**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Eminia**
@@ -78217,6 +78881,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Enantiornis**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Enantiostylops**
   - G9 age not yet established (pending)
@@ -78239,6 +78904,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Endotherium**
   - G11 holotype or material not yet described (pending)
@@ -78253,6 +78919,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -78313,6 +78980,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Enigmacursor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Enigmaleo**
   - G5 type species not yet established (pending)
@@ -78331,6 +79000,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Enigmosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Enkurosula**
@@ -78399,6 +79069,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Entelodontellus**
@@ -78497,6 +79169,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eoabelisaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Eoalligator**
   - Q1 draft: English Wikipedia says remains come from Late Cretaceous to Paleocene beds of Nanxiong (Zhenshui and Shanghu formations); PBDB dates the occurrences to the Selandian-Thanetian.; A 2016 study suggested it may be the same animal as Asiatosuchus nanlingensis; a 2018 study argued they differ.
@@ -78558,12 +79231,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eobasileus**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eobranisamys**
@@ -78588,6 +79263,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Eocaiman**
   - Q1 draft: not yet checked
 - **genus Eocarcharia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1382020589 (2026-12-16); not yet checked against the naming paper.; The skull bones may belong to two unrelated animals: later studies place the holotype postorbital in a baryonychine spinosaurid and only the maxilla and teeth in a carcharodontosaurid. Placement in Carcharodontosauridae follows the naming paper; check the later studies (M2).
 - **genus Eocardia**
   - G5 type species not yet established (pending)
@@ -78706,6 +79382,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eocoracias**
@@ -78956,6 +79633,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eohupehsuchus**
   - G11 holotype or material not yet described (pending)
@@ -79051,6 +79729,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eomakhaira**
   - G11 holotype or material not yet described (pending)
@@ -79092,6 +79772,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eomicrobiotherium**
   - G5 type species not yet established (pending)
@@ -79172,6 +79853,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eonaucum**
   - G11 holotype or material not yet described (pending)
@@ -79181,6 +79863,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eoneophron**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Eoneornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -79262,6 +79947,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Eopinacosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Genus is very recent (Penkalski 2026); check against the original paper. PBDB also lists the species under Pinacosaurus (P. mephistocephalus); keep it only here.; Size not given in the cited revision.
 - **genus Eoplatanista**
   - G5 type species not yet established (pending)
@@ -79283,6 +79969,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eoprocardia**
@@ -79431,6 +80118,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eosimops**
   - G11 holotype or material not yet described (pending)
@@ -79440,7 +80128,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eosinopteryx**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Possible junior synonym of Anchiornis.
 - **genus Eosiren**
@@ -79571,7 +80259,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eothoracosaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Eothyris**
@@ -79596,6 +80284,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Biarmosuchus (M1).; Sources disagree on validity: PBDB: subjective synonym of Biarmosuchus.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eotomistoma**
   - G11 holotype or material not yet described (pending)
@@ -79614,6 +80303,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eotriceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Eotriconodon**
@@ -79642,6 +80332,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eotyrannus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -79778,6 +80473,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Epidexipteryx**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -79806,6 +80502,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Epiklohnia**
   - G11 holotype or material not yet described (pending)
@@ -80205,7 +80902,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Erichosaurus**
   - G6 species 'Erichosaurus diminutus' has no authority yet (pending)
@@ -80219,6 +80916,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eridanosaurus**
@@ -80297,6 +80995,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Erlikosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Erlikotherium**
   - G11 holotype or material not yet described (pending)
@@ -80345,6 +81044,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eropeplus**
   - G11 holotype or material not yet described (pending)
@@ -80377,6 +81077,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Erpetosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Considered close to Crocodylomorpha in 2000 and 2002, but a 2012 analysis found its placement very uncertain.; Original naming work (Newton 1894) to be added.
@@ -80475,6 +81176,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Erythrovenator**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Erythrozootes**
   - G9 age not yet established (pending)
@@ -80511,7 +81214,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eschatornis**
   - G4 authority not yet established (pending)
@@ -80583,6 +81286,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Estescincosaurus**
   - G11 holotype or material not yet described (pending)
@@ -80635,7 +81344,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eteketoni**
   - G5 type species not yet established (pending)
@@ -80668,6 +81377,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Etjosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
@@ -80738,6 +81448,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eubucco**
@@ -80778,6 +81489,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eucholoeops**
   - G11 holotype or material not yet described (pending)
@@ -80810,7 +81523,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Euclastes**
   - G5 type species not yet established (pending)
@@ -80880,6 +81595,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eudaemonema**
   - G5 type species not yet established (pending)
@@ -80928,7 +81645,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eudiscoderma**
@@ -81031,6 +81748,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Euhelopus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Euhelopodidae may not be monophyletic and Euhelopus has been placed near Mamenchisaurus or among Somphospondyli; the group is kept per PBDB and the backbone.; The PBDB reference (Romer 1956) is a textbook; the original naming of Helopus zdanskyi (Wiman 1929) should be added.
 - **genus Euhookeria**
   - G11 holotype or material not yet described (pending)
@@ -81208,6 +81927,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eunymphicus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -81374,6 +82095,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eurillas**
   - G5 type species not yet established (pending)
@@ -81432,6 +82154,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eurolagus**
@@ -81502,6 +82226,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Life restoration not yet reviewed for accuracy (see CLAUDE.md, images).
 - **genus Europelta**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PhyloPic silhouette (Europelta carbonensis, uuid cd970ad1-0efd-4b26-8595-99ef104f96ef) could not be fetched; add it again once the file is readable.
 - **genus Europolemur**
   - G11 holotype or material not yet described (pending)
@@ -81548,6 +82274,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Euryapteryx**
   - G5 type species not yet established (pending)
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.; S2: the PBDB reference (R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.…) is not the naming work; add the original description.
@@ -81699,6 +82427,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Euryzygomatomys**
   - G11 holotype or material not yet described (pending)
@@ -81742,6 +82471,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Euspondylus**
   - G5 type species not yet established (pending)
@@ -81753,6 +82484,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eustreptospondylus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Eutamias**
   - G5 type species not yet established (pending)
@@ -81766,6 +82498,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Eutelornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -81876,6 +82609,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Exallerix**
   - G5 type species not yet established (pending)
@@ -81962,6 +82696,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Falcarius**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: The second species F. suarezarum (formerly Geminiraptor, Freimuth et al. 2026) is not yet in the PBDB species list: add it.
@@ -82059,6 +82795,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Fasolasuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Faxinalipterus**
   - G11 holotype or material not yet described (pending)
@@ -82142,6 +82880,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ferenceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Genus very recent (2026); check the original paper.
 - **genus Feresa**
   - G5 type species not yet established (pending)
@@ -82218,6 +82960,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ferrisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Ferrodraco**
@@ -82405,7 +83148,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Fluviatilavis**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only (no usable Wikipedia page in the harvest); complete from the original description.
 - **genus Fluvicola**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -82428,7 +83171,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Foetopterus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -82828,6 +83571,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Fucadytes**
   - G6 species 'Fucadytes discrepans' has no authority yet (pending)
@@ -82864,6 +83608,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Fukuiraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
 - **genus Fukuisaurus**
   - S2 no 'original' source (the publication that named the taxon)
@@ -82871,6 +83616,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Fukuititan**
   - Q1 draft: not yet checked
 - **genus Fukuivenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -82994,6 +83741,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Fylax**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Gactornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -83108,6 +83856,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Galbula**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -83118,6 +83867,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Galeamopus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Completeness of the G. hayi skeleton (skull included?) to be checked in Tschopp et al. 2015.
 - **genus Galechirus**
   - G5 type species not yet established (pending)
@@ -83125,7 +83875,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PENDING species authority: PBDB gives only 'Broom' (no year) for Galechirus whaitsi; find the year in the original description.
 - **genus Galecyon**
   - G11 holotype or material not yet described (pending)
@@ -83176,6 +83926,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Galera**
   - G5 type species not yet established (pending)
@@ -83258,7 +84009,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Galleonosaurus**
   - Q1 draft: not yet checked
@@ -83287,6 +84038,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gallimimus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
@@ -83376,6 +84128,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Galvesaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Possible junior synonym of Lusotitan (Mocho et al. 2017); the 2019 study keeps them as sister taxa. Check before final.
 - **genus Gamatavus**
@@ -83456,6 +84209,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gandititan**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Gangraia**
   - G5 type species not yet established (pending)
@@ -83503,6 +84257,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gansus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -83520,7 +84275,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ganzhousaurus**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Garamaudo**
@@ -83568,6 +84323,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Gargoyleosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Size not given in the cited revision.
 - **genus Garjainia**
   - G5 type species not yet established (pending)
@@ -83622,6 +84378,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Garudimimus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Written from the cited Wikipedia revision only; the naming paper was not read. Check holotype, material and biology against it.
 - **genus Garumbatitan**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -83637,6 +84395,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gasosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
 - **genus Gasparinisaura**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -83649,6 +84408,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Facts from web search (Kinneer et al. 2016 abstract; NHM Dino Directory; Wikipedia article text, no fixed revision harvested). Replace with a fixed English Wikipedia revision (S3) when the harvest is refreshed, and add the Kirkland 1998 citation.; PBDB gives age Valanginian–Albian; the Yellow Cat Member has been dated to Valanginian–Barremian, so check the age.
 - **genus Gastornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -83812,6 +84572,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Geiselemys**
   - G5 type species not yet established (pending)
@@ -83926,9 +84688,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Holotype, material and biology taken from the cited Wikipedia revision, not checked against the naming paper.; Review the parent: the sources variously support Noasauridae, a majungasaurine abelisaurid and Furileusauria.; Moved out of Brachyrostra (2026-12-14) on the basis of the English Wikipedia revision: majungasaurines and disputed forms are not brachyrostrans; check against the phylogenetic studies it cites.
 - **genus Genyodectes**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Age given as Aptian by Wikipedia; PBDB lists Albian.; Not read beyond the Wikipedia lead, to complete from the naming paper: material, biology.
 - **genus Genyornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -83970,6 +84734,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Geococcyx**
   - G5 type species not yet established (pending)
@@ -84058,7 +84823,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Georgiasaurus**
   - G11 holotype or material not yet described (pending)
@@ -84079,6 +84844,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Geosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; Add the original description (Cuvier 1824) and the holotype data.
@@ -84366,6 +85133,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gideonmantellia**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Giganhinga**
   - G6 species 'Giganhinga kiyuensis' has no authority yet (pending)
@@ -84377,6 +85145,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Giganotosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
@@ -84433,8 +85203,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gigantoraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Gigantornis**
@@ -84444,6 +85217,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gigantspinosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Name was long treated as a nomen nudum in the West; Maidment and Wei 2006 showed the abstract was sufficient.; Check Bathonian-Callovian age in PBDB against the Oxfordian age of the Upper Shaximiao in the text.
 - **genus Gigarcanum**
@@ -84502,6 +85278,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Giraffatitan**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Giraffokeryx**
@@ -84757,6 +85534,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Globidentosuchus**
   - I6 no image
@@ -84811,6 +85589,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Glycichaera**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -84843,6 +85622,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
@@ -84874,6 +85654,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Glyptodontopelta**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -84897,6 +85680,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gnathabelodon**
@@ -84984,6 +85768,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gobicathartes**
   - G5 type species not yet established (pending)
@@ -85001,6 +85786,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gobicyon**
   - G11 holotype or material not yet described (pending)
@@ -85014,6 +85801,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gobihadros**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Gobihippus**
@@ -85115,6 +85903,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Gobisaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Size not given; Zhongyuansaurus (HGM 41HIII-0002) is a possible junior synonym discussed in the revision — check.
 - **genus Gobisorex**
   - G5 type species not yet established (pending)
@@ -85136,6 +85925,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: No image among the harvested candidates.
 - **genus Gobivenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Godavarisaurus**
@@ -85262,6 +86052,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gonatodes**
   - G5 type species not yet established (pending)
@@ -85293,6 +86084,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gondwanatitan**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: not yet checked
@@ -85315,6 +86107,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: not yet checked
 - **genus Gongshuilong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Gongxianosaurus**
@@ -85374,6 +86167,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gonkoken**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Gonocephalus**
@@ -85442,6 +86236,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gorgopithecus**
   - G11 holotype or material not yet described (pending)
@@ -85450,6 +86247,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gorgosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Gorilla**
@@ -85478,6 +86276,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gorsachius**
@@ -85487,6 +86288,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Goupilictis**
   - G11 holotype or material not yet described (pending)
@@ -85508,6 +86310,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Goyocephale**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Fill holotype number and formation from Perle et al. 1982.
 - **genus Graamocetus**
@@ -85554,6 +86357,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Filed under the spelling Gracilineustes; the backbone had the misspelling Gracilineusteus (removed).; Authority Young et al. 2010 is taken from PBDB; confirm the naming paper and that it is the original description.
 - **genus Graciliraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Graciliscincus**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -85702,6 +86506,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Granatellus**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -85837,6 +86642,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Brachypterygius.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Greniodon**
   - G11 holotype or material not yet described (pending)
@@ -85900,6 +86707,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Griseotyrannus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -85961,14 +86769,18 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Sources disagree on validity: PBDB: nomen dubium Phocidae.; PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gryphoceratops**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Gryposaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Gryposuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: not yet checked
@@ -85982,9 +86794,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Guaibasaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Gualicho**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1378635323 (2026-12-17); not yet checked against the naming paper.
@@ -85992,6 +86807,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gualta**
   - G11 holotype or material not yet described (pending)
@@ -86040,9 +86856,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Guanlong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Guarinisuchus**
   - G10 no geological formation recorded yet (needs one for consolidation)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: No geological formation is recorded in the atlas yet: PBDB has no occurrence for this genus. English Wikipedia and the literature give the locality: Maria Farinha Formation, Brazil (Danian). No coordinates or PBDB collection yet.; Validity (M1): PBDB treats Guarinisuchus as a subjective synonym of Hyposaurus; English Wikipedia and a 2026 histology paper treat it as valid. Kept as valid; check recent revisions.; Completeness not verified (the sources consulted do not say); no images yet.
 - **genus Guaruba**
@@ -86071,6 +86890,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Guemesia**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Gueragama**
@@ -86180,7 +87000,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Diacodexis Cope, 1882.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gulfoceras**
   - G11 holotype or material not yet described (pending)
@@ -86326,6 +87146,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Gymnocrex**
   - G5 type species not yet established (pending)
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; S2: the PBDB reference (J. del Hoyo, N. J. Collar, and D. A. Christie, A. Elliott, L. D. C. Fishpool. 2014. HBW an…) is not the naming work; add the original description.
@@ -86359,6 +87180,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Gymnophaps**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
@@ -86411,6 +87233,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Gypaetus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Gypohierax**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -86689,6 +87512,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Hagryphus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Hahnia**
   - G11 holotype or material not yet described (pending)
@@ -86728,6 +87553,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -86827,6 +87653,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Haliskia**
@@ -86855,6 +87684,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hallopus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The skeletal image is a combined Hallopus/Macelognathus reconstruction; check that it suits the genus.; Add holotype number from Ruebenstahl 2022.
 - **genus Halmadromus**
@@ -86885,6 +87715,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Halszkaraptor**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Haltictops**
   - G5 type species not yet established (pending)
@@ -86902,6 +87733,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Hamadasuchus**
   - G5 type species not verified against a source
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; No Wikipedia text or citations available; country and type species filled from general knowledge.; Add the original naming work and a holotype.
 - **genus Hamipterus**
   - Q1 draft: not yet checked
@@ -86971,7 +87803,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hansdebruijnia**
   - G5 type species not yet established (pending)
@@ -86990,6 +87822,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Haolong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The harvested Wikipedia page is flagged as possibly not about the genus although its lead is; check the revision.
 - **genus Haopterus**
@@ -87015,6 +87850,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -87070,9 +87906,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Haplocanthosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype of H. priscus (CM 572) to be confirmed; skull in the Cleveland mount is a replica.; Placement below Diplodocoidea is that of the backbone and PBDB; check recent phylogenies.
 - **genus Haplocheirus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Haploconus**
   - G5 type species not yet established (pending)
@@ -87193,6 +88032,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Haptosphenus**
   - G11 holotype or material not yet described (pending)
@@ -87222,6 +88062,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Harenadraco**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Haringtonhippus**
   - G5 type species not yet established (pending)
@@ -87239,7 +88080,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Harpacochampsa**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: The Wikipedia lead says Early Miocene while PBDB gives Middle Miocene (Camfield Beds vs Bullock Creek); check.
 - **genus Harpactes**
@@ -87252,6 +88093,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Harpagophagus**
@@ -87322,6 +88166,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Harpymimus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Harpyodus**
   - G5 type species not yet established (pending)
@@ -87432,6 +88278,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Haughtoniana**
   - G5 type species not yet established (pending)
@@ -87561,7 +88408,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Helanshania**
   - G11 holotype or material not yet described (pending)
@@ -87835,6 +88682,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Helvetiodon**
   - G11 holotype or material not yet described (pending)
@@ -87854,6 +88702,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hemibelideus**
@@ -87912,6 +88761,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hemidactylus**
   - G5 type species not yet established (pending)
@@ -88015,6 +88865,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hemipus**
   - G5 type species not yet established (pending)
@@ -88328,12 +89181,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Herpetoskylax**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Herpetotheres**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -88342,6 +89196,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -88415,6 +89270,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hesperoedura**
   - G4 authority not yet established (pending)
@@ -88454,8 +89310,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Cantius.; Sources disagree on validity: GBIF: synonym of Cantius E.L.Simons, 1962.; PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hesperonychus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Hesperonyx**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Hesperopetes**
@@ -88475,8 +89333,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hesperornis**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Hesperornithoides**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Hesperosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -88488,6 +89350,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hesperosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Original naming work is Colbert 1952; confirm holotype details.; Wikipedia dates the strata to the Carnian while PBDB gives Norian-Rhaetian - check.
 - **genus Hesperotarsius**
@@ -88612,6 +89475,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Heterodontosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number and size come from the English Wikipedia revision; check them against the naming paper (Crompton and Charig 1962) and Sereno 2012.
 - **genus Heterodontosuchus**
@@ -88864,6 +89728,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hexatarsostinus**
   - G5 type species not yet established (pending)
@@ -88895,6 +89760,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Heyuannia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Hezhengia**
@@ -88999,6 +89866,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hipphaplus**
   - G9 age not yet established (pending)
@@ -89013,6 +89882,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hippocamelus**
@@ -89022,6 +89892,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hippodraco**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Hippohyus**
@@ -89061,6 +89932,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hipposideros**
   - G5 type species not yet established (pending)
@@ -89148,6 +90021,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Histiotus**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -89253,7 +90127,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hohlachia**
   - G11 holotype or material not yet described (pending)
@@ -89354,6 +90228,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Homalocephale**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Homalodontotherium**
   - G5 type species not yet established (pending)
@@ -89466,6 +90342,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Homunculus**
   - G11 holotype or material not yet described (pending)
@@ -89477,13 +90355,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Honanotherium**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -89548,6 +90427,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Hongshanornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Silhouette removed: the PhyloPic image has no raster file the media fetch could convert; add one later.
 - **genus Hongshanxi**
   - G11 holotype or material not yet described (pending)
@@ -89604,6 +90484,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hoplitosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -89654,6 +90535,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hoplophorus**
   - G5 type species not yet established (pending)
@@ -89703,7 +90586,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Horornis**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -89794,6 +90677,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hsisosuchus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Verify the type species and holotype number (Young and Chow 1953).
 - **genus Hsiuannania**
   - G5 type species not yet established (pending)
@@ -89826,6 +90710,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): placement; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hualianceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Huallasaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -89853,6 +90739,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Huanansaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -89896,6 +90783,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Huashanosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Huasteconodon**
   - G11 holotype or material not yet described (pending)
@@ -89917,6 +90805,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Only secondary sources: add the original description (primary literature).; Life restoration not yet reviewed for accuracy (see CLAUDE.md, images).
 - **genus Huaxiagnathus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Written from the cited Wikipedia revision only; the naming paper was not read. Wikipedia (rev. 1374696655) reports Cau and Paterna (2025) treating Sinotyrannus as a junior synonym of Huaxiagnathus and Cau (2024) questioning its compsognathid placement: check the placement.
 - **genus Huaxiamys**
   - G11 holotype or material not yet described (pending)
@@ -89933,10 +90823,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Huayracursor**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Replaces the misspelt backbone node "Huryacursor" (Plateosauridae); placement from Hechenleitner et al. (2025).
 - **genus Hudiesaurus**
   - I6 no image
@@ -89950,6 +90844,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Huehuecanauhtlus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Huehuecuetzpalli**
@@ -90008,7 +90904,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Huinculsaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Hukoutherium**
   - G5 type species not yet established (pending)
@@ -90037,6 +90933,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: The image shows two taxa; check it.; PBDB lists a third species, H. rori.
 - **genus Hulsanpes**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Humblotia**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -90171,6 +91068,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hyaenotherium**
@@ -90183,6 +91088,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hybemys**
   - G5 type species not yet established (pending)
@@ -90337,6 +91244,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hydrornis**
   - G5 type species not yet established (pending)
@@ -90409,6 +91319,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hylaeosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Four species were named; only H. armatus is valid in the cited revision (PBDB also lists H. oweni).; Holotype specimen number to be filled from the Natural History Museum record.
@@ -90596,6 +91507,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hyorhinomys**
   - G6 species 'Hyorhinomys stuempkei' has no authority yet (pending)
@@ -90654,6 +91568,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hypacrosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Hypargos**
   - G5 type species not yet established (pending)
@@ -90683,6 +91599,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hyperdichobune**
@@ -90728,6 +91645,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -90798,9 +91716,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hypnovenator**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Hypocharmosyna**
@@ -90879,6 +91799,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hypomylos**
   - G5 type species not yet established (pending)
@@ -90961,6 +91882,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Hypselorhachis**
   - Q1 draft: Check the image.
 - **genus Hypselospinus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PBDB places it in Neoiguanodontia, which the atlas has no clade for; it sits in Ankylopollexia.
 - **genus Hypsicalotes**
@@ -91044,6 +91966,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hypsorhynchocyon**
@@ -91083,6 +92006,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hyracodon**
   - G5 type species not yet established (pending)
@@ -91102,6 +92026,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Hystricops**
@@ -91128,11 +92055,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Iani**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Ianthasaurus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ianthocincla**
@@ -91214,10 +92145,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Iberomesornis**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Iberospinus**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.; Two Commons images (a life reconstruction and a caudal vertebra) could not be downloaded by media-fetch and were removed; add images again through the triage page.
 - **genus Iberosuchus**
@@ -91255,6 +92190,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Icadyptes**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Icaphoca**
   - G11 holotype or material not yet described (pending)
@@ -91283,6 +92219,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ichibengops**
   - G11 holotype or material not yet described (pending)
@@ -91331,11 +92268,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ichthyornis**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Silhouette removed: the PhyloPic image has no raster file the media fetch could convert; add one later.
 - **genus Ichthyosaurus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ichthyotitan**
   - G11 holotype or material not yet described (pending)
@@ -91346,6 +92289,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ichthyovenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -91498,6 +92443,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ictonyx**
   - G5 type species not yet established (pending)
@@ -91666,6 +92615,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Iguanodon**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB places Iguanodon directly in Ankylopollexia; it sits in Iguanodontidae here because that family is defined from it (Madzia et al. 2021, English Wikipedia).; Check the type-species statement; the harvested note says the type species was set after revision, source not read.; Iguanodon galvensis moved to Paulodon (Sancarlo et al. 2025) and removed from the species list (M3); the Camarillas Formation occurrences may belong to Paulodon: check.
 - **genus Iharkutosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -91684,6 +92634,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ikelohyaena**
   - G11 holotype or material not yet described (pending)
@@ -91759,6 +92710,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ilokelesia**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Imagocnus**
   - G11 holotype or material not yet described (pending)
@@ -91795,12 +92749,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Imperobator**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Impidens**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Impregnochelys**
   - G11 holotype or material not yet described (pending)
@@ -91833,6 +92788,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Inawentu**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -91899,6 +92856,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Incisivosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Incolornis**
@@ -91914,6 +92874,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Indiagama**
   - G11 holotype or material not yet described (pending)
@@ -92045,13 +93006,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): authority; type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Indosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: material, biology.; Moved out of Brachyrostra (2026-12-14) on the basis of the English Wikipedia revision: majungasaurines and disputed forms are not brachyrostrans; check against the phylogenetic studies it cites.
 - **genus Indosinosuchus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Completeness is provisional; add holotype data.
 - **genus Indosiren**
   - G11 holotype or material not yet described (pending)
@@ -92060,6 +93024,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Indosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Indotestudo**
@@ -92166,10 +93132,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Inkayacu**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Inopinatia**
   - G11 holotype or material not yet described (pending)
@@ -92181,6 +93148,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Insulacebus**
   - G11 holotype or material not yet described (pending)
@@ -92254,9 +93224,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Invictarx**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Size not given in the cited revision.
 - **genus Invictibellatrix**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Invictokoala**
@@ -92329,6 +93302,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Irdinolophus**
@@ -92414,6 +93389,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Irritator**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Irtyshogaulus**
   - G5 type species not yet established (pending)
@@ -92447,6 +93425,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Type species epithet to be checked.
 - **genus Isasicursor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Ischigualastia**
   - G11 holotype or material not yet described (pending)
@@ -92457,8 +93437,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ischioceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number is written ZCDM V0O016 in the Wikipedia revision; check the original paper.
 - **genus Ischnodon**
   - G11 holotype or material not yet described (pending)
@@ -92566,6 +93549,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): placement; type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; Placement from the cited Wikipedia revision (an anourosoricin shrew).
 - **genus Isisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -92704,6 +93691,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Isthmomys**
   - G5 type species not yet established (pending)
@@ -92716,6 +93704,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Life restoration not yet reviewed for accuracy (see CLAUDE.md, images).
 - **genus Istiorachis**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Isutaetus**
@@ -92785,6 +93774,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Itemirus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Iteravis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -92828,7 +93818,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Biarmosuchus (M1).; Sources disagree on validity: PBDB: subjective synonym of Biarmosuchus.; PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ixalerpeton**
   - G11 holotype or material not yet described (pending)
@@ -92941,7 +93932,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Jackmahoneya**
   - G11 holotype or material not yet described (pending)
@@ -92958,6 +93949,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Jaculinykus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Jaculus**
   - G5 type species not yet established (pending)
@@ -92996,6 +93989,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Jainosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Original naming paper (Hunt et al. 1995) to be added; no Wikipedia citations were extracted.
@@ -93004,7 +93999,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Jaklapallisaurus**
   - G5 type species not verified against a source
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species epithet to be checked; the one candidate image shows a faunal scene.
 - **genus Jamilcotatus**
   - G5 type species not yet established (pending)
@@ -93071,6 +94066,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Janosikia**
@@ -93168,6 +94165,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Jaxartosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Jaxtasuchus**
   - G11 holotype or material not yet described (pending)
@@ -93204,6 +94202,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Life restoration not yet reviewed for accuracy (see CLAUDE.md, images).
 - **genus Jeholornis**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number to add from Zhou and Zhang 2002.
 - **genus Jeholosaurus**
   - G5 type species not verified against a source
@@ -93235,7 +94237,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Jeyawati**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Jhagirilophus**
   - G11 holotype or material not yet described (pending)
@@ -93296,16 +94298,18 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Jiangxisaurus**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Jiangxisuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Jiangxititan**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Analyses differ; a titanosaur in Mo et al. 2023 and a non-titanosaurian somphospondylan in Han et al. 2024; no image among the candidates.
 - **genus Jianianhualong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Jibeinia**
@@ -93350,13 +94354,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Jinfengopteryx**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Jingiella**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Jingshanosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Dong Zhiming considered it possibly a large specimen of Yunnanosaurus; which would make it a junior synonym; PBDB treats it as valid. Holotype; material and completeness not read.
 - **genus Jinguofortis**
@@ -93381,7 +94388,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Size not given in the cited revision.
 - **genus Jinzhousaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Completeness 'near-complete' assumes the holotype includes skull and postcranium (described separately, papers of 2009 and 2010); check.
 - **genus Jirahgorgon**
   - G5 type species not yet established (pending)
@@ -93416,6 +94423,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Joaquinraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Jobancetus**
   - G11 holotype or material not yet described (pending)
@@ -93424,6 +94432,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Jobaria**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Upper mass estimate read from a cut sentence; check the Wikipedia revision. Age conflict between the revision and PBDB.
 - **genus Joculusium**
   - G11 holotype or material not yet described (pending)
@@ -93444,6 +94453,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Jormungandr**
   - G11 holotype or material not yet described (pending)
@@ -93459,6 +94469,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -93511,6 +94522,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Judiceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Judinornis**
@@ -93617,6 +94629,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Jurassichelon**
   - G11 holotype or material not yet described (pending)
@@ -93625,11 +94638,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Juratyrant**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Juravenator**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The juvenile status and skin impressions are mentioned in the Wikipedia lead; confirm from Goehlich and Chiappe 2006 and Chiappe and Goehlich 2010.; Holotype, material and biology paraphrased from the cited Wikipedia revision 1384661599 (2026-12-17); not yet checked against the naming paper.
 - **genus Juscelinomys**
@@ -93786,11 +94800,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kairuku**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Kaiwhekea**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kakamega**
@@ -93889,6 +94908,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kalthifrons**
   - Q1 draft: not yet checked
@@ -93896,7 +94918,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kambara**
   - Q1 draft: not yet checked
@@ -93923,6 +94945,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kamuysaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Kanakysaurus**
@@ -93968,6 +94993,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -94028,6 +95055,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kaprosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
@@ -94196,6 +95224,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kayentasuchus**
   - Q1 draft: not yet checked
@@ -94209,6 +95238,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Ezcurra (2012, 2017) treats the holotype as Megapnosaurus (Syntarsus) kayentakatae; Mortimer (2010) questions its availability. Owner decision: move to excluded.yaml as junior synonym? (M1); Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
 - **genus Kayrasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -94255,6 +95285,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Keilhauia**
   - G11 holotype or material not yet described (pending)
@@ -94279,6 +95310,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Kelenken**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
 - **genus Kelenkura**
   - G11 holotype or material not yet described (pending)
@@ -94291,6 +95325,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1381211923 (2026-12-17); not yet checked against the naming paper.
 - **genus Kelumapusaura**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Kembawacela**
@@ -94355,6 +95390,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kentrosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type is a syntype series; a lectotype question is raised in Mallison 2011 (cited by the revision); verify.
 - **genus Kenyalagomys**
@@ -94442,11 +95478,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kerberos**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kerberosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -94513,6 +95552,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Khaan**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Khaichinguana**
@@ -94540,6 +95580,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Khankhuuluu**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Kharakhutulia**
@@ -94780,6 +95821,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Kileskus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Kilgai**
   - G11 holotype or material not yet described (pending)
@@ -94835,6 +95877,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kinnareemimus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -94937,6 +95980,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Kiyacursor**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Kiyatherium**
   - G11 holotype or material not yet described (pending)
@@ -94984,6 +96031,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Klamelisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -95088,14 +96137,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kocurypelta**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Kogaionon**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kogia**
   - G5 type species not yet established (pending)
@@ -95128,7 +96177,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kokopellia**
@@ -95157,6 +96206,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Koleken**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text rests on the cited Wikipedia revision; not checked against the naming paper.; The cited revision puts it in an unresolved group with the other carnotaurins.
 - **genus Kollikodon**
@@ -95193,6 +96249,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kolponomos**
   - G5 type species not yet established (pending)
@@ -95283,6 +96340,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kopidosaurus**
   - G11 holotype or material not yet described (pending)
@@ -95297,6 +96355,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Koreaceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Placement within Neoceratopsia unstable (no skull); PBDB puts it in Leptoceratopsidae.; PBDB gives no named original paper; Lee et al. 2010 named the genus.
 - **genus Koreanosaurus**
@@ -95342,8 +96401,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): authority; type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Koshisaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Kosmoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Kosmodraco**
   - G11 holotype or material not yet described (pending)
@@ -95354,6 +96418,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Kostensuchus**
   - G5 type species not verified against a source
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; Type species filled from general knowledge.
 - **genus Kotasaurus**
@@ -95483,6 +96548,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kritosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Material formerly assigned to Kritosaurus navajovius has been reclassified (Ahshislesaurus); check the species list.
 - **genus Kronokotherium**
   - G11 holotype or material not yet described (pending)
@@ -95494,6 +96562,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -95522,8 +96593,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kryptohadros**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The harvested Wikipedia page is flagged as possibly not about the genus although its lead is; check the revision.
 - **genus Kryptops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Wikipedia says the type material may be chimeric (Cerroni et al. 2019).; Not read beyond the Wikipedia lead, to complete from the naming paper: material, biology.
 - **genus Kuanchuanius**
@@ -95538,6 +96611,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -95585,7 +96659,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kuehneotherium**
   - G11 holotype or material not yet described (pending)
@@ -95623,6 +96697,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kulindadromeus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Kulindapteryx**
@@ -95679,6 +96754,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Life restoration not yet reviewed for accuracy (see CLAUDE.md, images).
 - **genus Kunpengornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Kunsia**
   - G5 type species not yet established (pending)
@@ -95782,7 +96858,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kuterintja**
   - G11 holotype or material not yet described (pending)
@@ -95816,6 +96893,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kwanasaurus**
@@ -95860,6 +96939,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Kyitchaungia**
@@ -95911,7 +96992,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Labidosauriscus**
   - G11 holotype or material not yet described (pending)
@@ -95925,8 +97006,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Labocania**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Labrostochelys**
@@ -96024,6 +97109,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Laevisuchus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Lafresnaya**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -96196,8 +97282,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Laiyangosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Lajasvenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Written from the cited Wikipedia revision only; the naming paper was not read. Check holotype, material and biology against it.
 - **genus Lakigecko**
@@ -96248,6 +97336,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lamarqueavis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Lamarquesaurus**
@@ -96467,7 +97557,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Langstonia**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Some authors keep the species in Sebecus (Wikipedia revision 1382249727).; The Villavieja item uses the two PBDB occurrences of Sebecus huilensis from that formation (PBDB still files the species under Sebecus); one Honda Group occurrence without a formation and one Peruvian occurrence are not linked yet.; The Pebas item rests on a single PBDB occurrence identified only as cf. Langstonia sp.
 - **genus Laniarius**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -96558,6 +97649,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lanthanotherium**
   - G5 type species not yet established (pending)
@@ -96642,10 +97734,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Laplatasaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: No image among the harvested candidates. Type species name from the revision's account; check Gallina and Otero 2015.
 - **genus Lapparentemys**
@@ -96699,6 +97791,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -96805,6 +97898,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Latenivenatrix**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Latentemys**
@@ -96967,6 +98062,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lavocatisaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Lavocatomys**
   - G11 holotype or material not yet described (pending)
@@ -96978,6 +98074,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -96998,6 +98097,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Leaellynasaura**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
@@ -97078,6 +98178,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Leidyosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
@@ -97277,6 +98378,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lende**
   - G11 holotype or material not yet described (pending)
@@ -97374,6 +98477,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Leontocebus**
@@ -97465,6 +98570,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Lepidus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The harvested English Wikipedia article is about the Roman general, not the genus; use Nesbitt and Ezcurra 2015 for a rewrite., Type species, size and holotype not read.
 - **genus Lepilemur**
   - G5 type species not yet established (pending)
@@ -97533,6 +98639,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Leptasthenura**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -97544,6 +98651,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lepthyaena**
   - G9 age not yet established (pending)
@@ -97558,12 +98667,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Leptictis**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Leptobos**
   - G5 type species not yet established (pending)
@@ -97572,6 +98686,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Leptoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Leptochamops**
@@ -97610,6 +98726,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -97665,6 +98782,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Leptomys**
   - G5 type species not yet established (pending)
@@ -97718,6 +98836,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Leptopoecile**
@@ -97764,7 +98883,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Leptosaurus**
   - G5 type species not yet established (pending)
@@ -97893,6 +99012,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lesothosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Fabrosaurus australis Ginsburg 1964, based on a dentary probably from Lesothosaurus, is a nomen dubium (English Wikipedia revision cited); it is in excluded.yaml.; Stormbergia is a junior subjective synonym (Baron, Norman and Barrett 2017); it is in excluded.yaml.
 - **genus Lessemsaurus**
@@ -97930,6 +99050,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lestophis**
   - G5 type species not yet established (pending)
@@ -97999,6 +99120,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -98101,6 +99223,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Liaoceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Liaochelys**
@@ -98151,6 +99275,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Liarthrus**
   - G4 authority not yet established (pending)
@@ -98187,6 +99312,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Liburnascincus**
@@ -98331,6 +99457,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Liliensternus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number not read; Lophostropheus (France) was once referred here.
 - **genus Lilliputia**
   - G11 holotype or material not yet described (pending)
@@ -98345,6 +99475,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Limaysaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Revision cites a 2026 zircon study on the age; read it before fixing the age.
@@ -98484,6 +99615,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Graculavus Marsh, 1872.; PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Limusaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype.
 - **genus Linaria**
@@ -98525,8 +99658,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lingwulong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Age and formation unresolved (Yanan vs Zhiluo); check before consolidation.; Placement uncertain between 2018 and 2025 analyses; check whether Mannion and Moore 2025 put it inside Diplodocoidea.
@@ -98540,11 +99675,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Check the holotype number IVPP V 23589 in Yao et al. 2019 (truncated in the harvested text).
 - **genus Linhenykus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Linheraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Linhevenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Linlongopterus**
@@ -98650,6 +99789,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Liops**
   - G9 age not yet established (pending)
@@ -98734,6 +99878,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lissemys**
   - G5 type species not yet established (pending)
@@ -98746,6 +99891,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lissolepis**
   - G5 type species not yet established (pending)
@@ -98811,6 +99957,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Lithornis**
   - G5 type species not verified against a source
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Litocherus**
   - G5 type species not yet established (pending)
@@ -98923,6 +100070,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Liyamayi**
   - G11 holotype or material not yet described (pending)
@@ -98950,7 +100098,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Llukalkan**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: material, biology.
 - **genus Llullataruca**
   - G11 holotype or material not yet described (pending)
@@ -98962,6 +100110,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lobodon**
   - G11 holotype or material not yet described (pending)
@@ -99022,13 +100171,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lohuecotitan**
   - I6 no image
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: No image among the harvested candidates.
 - **genus Lokiceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Lokonepithecus**
   - G11 holotype or material not yet described (pending)
@@ -99040,6 +100190,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lomacetus**
   - G11 holotype or material not yet described (pending)
@@ -99185,6 +100339,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Longirostravis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -99194,6 +100349,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Longirostrotylopus**
   - G11 holotype or material not yet described (pending)
@@ -99206,6 +100362,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Longmornis**
@@ -99287,6 +100444,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lophiohippus**
   - G11 holotype or material not yet described (pending)
@@ -99502,11 +100662,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lophorhothon**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: not yet checked
 - **genus Lophorina**
   - G8 no length: give one, or say in size.note why it is unknown
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -99649,6 +100811,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Losillasaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Losodokodon**
   - G11 holotype or material not yet described (pending)
@@ -99662,6 +100825,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lotosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Originally placed in its own family Lotosauridae (Zhang 1975); original paper to be added.
 - **genus Louisamphisbaena**
@@ -99684,8 +100848,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lourinhanosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1381390913 (2026-12-17); not yet checked against the naming paper.
 - **genus Lourinhasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -99799,6 +100966,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.; Completeness 'fragmentary' is a placeholder; check the original description.; Authority taken from the PBDB primary reference (Ameghino 1894), as PBDB gives none; check.
 - **genus Luanchuanraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Luangwa**
   - G5 type species not yet established (pending)
@@ -100012,8 +101180,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): authority; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lurdusaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Lurocalis**
   - G5 type species not yet established (pending)
@@ -100074,6 +101244,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lusotitan**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Type species epithet to be checked.
@@ -100191,6 +101363,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lycalopex**
   - G5 type species not yet established (pending)
@@ -100239,6 +101416,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lycorhinus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Lycorhinus parvidens (Broom) is in PBDB but is not treated as valid in the English Wikipedia revision; check.; Lanasaurus is listed in excluded.yaml as a junior synonym following the English Wikipedia revision of Lycorhinus.
 - **genus Lycorus**
   - G11 holotype or material not yet described (pending)
@@ -100256,6 +101434,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Lycyaena**
   - G11 holotype or material not yet described (pending)
@@ -100378,8 +101557,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PENDING species authority: PBDB gives only 'Broom' (no year) for Lystrosaurus andersoni; find the year in the original description.
 - **genus Lythronax**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Lytoloma**
   - G5 type species not yet established (pending)
@@ -100464,6 +101651,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Machaeromeryx**
   - G5 type species not yet established (pending)
@@ -100493,11 +101683,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Machairoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Machairodus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Macheiramphus**
@@ -100511,6 +101704,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Machimosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; Authority from the Wikipedia article (PBDB has none); name emended from Madrimosaurus in 1838.; Size: up to 7.15 m for M. rex (Fanti et al. 2016); no genus-wide range.
@@ -100549,6 +101743,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -100634,12 +101829,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Macrocollum**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Macrocranion**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; The harvested data flagged it as living with a last age of 0 (PBDB/GBIF); the cited Wikipedia revision describes an extinct Eocene genus, so extant is false and the last age comes from the species and formations (check).
 - **genus Macrodelphinus**
   - G5 type species not yet established (pending)
@@ -100704,6 +101902,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Macromerion**
@@ -100980,7 +102179,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Magdalenabradys**
   - G11 holotype or material not yet described (pending)
@@ -101028,6 +102227,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Magnapaulia**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Magnatalpa**
   - G11 holotype or material not yet described (pending)
@@ -101042,6 +102242,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Magnosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Magnotherium**
   - G11 holotype or material not yet described (pending)
@@ -101089,6 +102290,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Check the skeletal reconstruction.; Add size from Ősi et al. 2018 (the paper title mentions a large body).
 - **genus Mahajangasuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Mahakala**
   - I6 no image
@@ -101112,8 +102314,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Maiasaura**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -101137,6 +102341,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): placement; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Maip**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Majiashanosaurus**
@@ -101277,6 +102482,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives Thunnosauria; the cited revision of Ichthyosauridae reports it as the sister of Ichthyosaurus (Fischer et al. 2013).; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Malawisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: not yet checked
@@ -101311,6 +102517,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Check the life restorations.; Verify the type species.
 - **genus Malefica**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Maleriraptor**
   - G11 holotype or material not yet described (pending)
@@ -101322,6 +102529,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Malfelis**
   - G11 holotype or material not yet described (pending)
@@ -101349,6 +102557,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mallomys**
   - G11 holotype or material not yet described (pending)
@@ -101404,6 +102613,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mambawakale**
   - Q1 draft: Check the images; the Manda Beds 1963 photograph (image 11) is not used.; Pallisteria Charig 1967 is the informal name; consider an excluded.yaml entry (nomen nudum) after checking the sources.
@@ -101439,12 +102649,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mammuthus**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Manacus**
@@ -101546,6 +102760,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Manidens**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Check the 2022 craniomandibular and later redescriptions for revised holotype data.
 - **genus Manipulonyx**
   - I6 no image
@@ -101579,6 +102794,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Mantellisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Mantheyus**
   - G11 holotype or material not yet described (pending)
@@ -101659,6 +102876,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mapusaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1387417651 (2026-12-16); not yet checked against the naming paper.
 - **genus Maquiamys**
@@ -101757,6 +102978,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Marfilomys**
   - G11 holotype or material not yet described (pending)
@@ -101810,6 +103032,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mariliasuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: First remains collected in 1995 by William Nava and described in 1999 by Carvalho and Bertini; original paper to be added.
 - **genus Marinavis**
@@ -101929,6 +103152,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Marshosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Martellictis**
@@ -101999,8 +103223,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Masiakasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype.
 - **genus Masilabune**
@@ -102292,6 +103519,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Maxakalisaurus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species epithet to be checked.
 - **genus Maximucinus**
   - G11 holotype or material not yet described (pending)
@@ -102491,6 +103719,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): authority; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Medusaceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives Ryan et al. 2010 as authority; not in the Wikipedia citations.
 - **genus Meemannavis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -102571,6 +103800,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -102700,6 +103930,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megalagus**
   - G5 type species not yet established (pending)
@@ -102725,6 +103956,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megalapteryx**
@@ -102760,17 +103994,22 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megalneusaurus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megaloceros**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megalochelys**
   - G11 holotype or material not yet described (pending)
@@ -102842,6 +104081,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megalopterodon**
   - G5 type species not yet established (pending)
@@ -102853,6 +104093,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megalosaurus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PBDB range Rhaetian–Maastrichtian includes species assigned from other continents; the atlas lists only valid species of the genus (M3).; PBDB species from Africa and Asia (africanus, dapukaensis, tibetensis) and poikilopleuron are unlikely to belong to the genus; check the species list (M3).; Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Megalotragus**
@@ -102905,6 +104146,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Meganthropus**
   - G5 type species not yet established (pending)
@@ -102913,6 +104155,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Homo Linnaeus, 1758.; PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megaoryzomys**
@@ -102943,7 +104186,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megapnosaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Original name Syntarsus rhodesiensis Raath 1969 was preoccupied by a beetle genus; PBDB lists the genus authority as Ivie et al. 2001., Images: none usable among the candidates.
 - **genus Megapodius**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -102960,6 +104204,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megaquiscalus**
   - G5 type species not yet established (pending)
@@ -102971,6 +104216,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megaraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Megarynchus**
@@ -103065,6 +104316,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megatriorchis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
@@ -103094,6 +104346,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megaxenops**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -103138,6 +104391,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Megoreodon**
   - G5 type species not yet established (pending)
@@ -103191,6 +104446,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Meiostylodon**
   - G11 holotype or material not yet described (pending)
@@ -103217,6 +104475,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mekosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -103677,6 +104936,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: No image among the harvested candidates. Holotype, material and biology to be read from González-Riga 2003.
 - **genus Menefeeceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Menelikia**
   - G11 holotype or material not yet described (pending)
@@ -103773,11 +105033,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Menoceras**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -103824,6 +105086,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Meraxes**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1384221068 (2026-12-16); not yet checked against the naming paper.
 - **genus Merganetta**
@@ -103938,6 +105205,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Merychyus**
   - G11 holotype or material not yet described (pending)
@@ -103960,6 +105230,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Merycodus**
   - G5 type species not yet established (pending)
@@ -103977,6 +105248,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -104068,6 +105340,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Mesembriornis**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
 - **genus Mesembriportax**
   - G11 holotype or material not yet described (pending)
@@ -104153,6 +105426,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mesodapedon**
   - G11 holotype or material not yet described (pending)
@@ -104208,6 +105482,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mesokentriodon**
@@ -104277,6 +105552,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mesophylla**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -104291,6 +105567,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mesoplodon**
   - G5 type species not yet established (pending)
@@ -104481,6 +105758,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Metachirus**
@@ -104711,6 +105990,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Meteamys**
   - G11 holotype or material not yet described (pending)
@@ -104785,6 +106066,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Metriacanthosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1383227270 (2026-12-16); not yet checked against the naming paper.; Paul (1988) merged it with Yangchuanosaurus; Naish and Martill (2007) kept them apart (per the cited revision).
 - **genus Metridiochoerus**
   - G11 holotype or material not yet described (pending)
@@ -104809,6 +106091,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Metriorhynchus**
   - G5 type species 'Metriorhynchus brevirostris' is not in the species list
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; PBDB's primary reference is a compendium, not the naming work; add the original description.; Several former species moved to Thalattosuchus in 2020/2021 (Young et al.); recheck the species list.
@@ -104849,6 +106133,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Miacis**
@@ -105033,6 +106318,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Microcnemus**
   - G11 holotype or material not yet described (pending)
@@ -105205,6 +106491,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Microlophus**
   - G5 type species not yet established (pending)
@@ -105241,6 +106528,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Micromomys**
@@ -105307,6 +106595,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Micropachycephalosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives no named original paper; Dong 1978 named the genus.
 - **genus Micropallas**
@@ -105387,6 +106677,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Microraptor**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Microrhopias**
@@ -105460,6 +106751,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Microsuchus**
   - I6 no image
@@ -105597,7 +106889,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Microvaranops**
   - G11 holotype or material not yet described (pending)
@@ -105606,6 +106898,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Microvenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: "Microvenator" chagyabi (Zhao 1986) is an indeterminate coelurosaur and is left out of the species list.
 - **genus Microwhaitsia**
   - G11 holotype or material not yet described (pending)
@@ -105662,7 +106955,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Migmanychion**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Migraveramus**
   - G5 type species not yet established (pending)
@@ -105733,6 +107026,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Millerosaurus**
@@ -105742,6 +107036,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Milliyowi**
@@ -105939,6 +107236,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Minimocursor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Minimovellentodon**
   - G11 holotype or material not yet described (pending)
@@ -106005,6 +107304,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G10 no geological formation recorded yet (needs one for consolidation)
   - Q1 draft: Ethical/provenance flag: the holotype was probably exported illegally; the Djadokhta Formation locality is not confirmed.; PBDB lists no occurrence and no formation.
 - **genus Minqaria**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Minusculodelphis**
@@ -106175,7 +107476,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Miodelphis**
   - G11 holotype or material not yet described (pending)
@@ -106303,6 +107604,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Miolacerta**
@@ -106593,6 +107895,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Acinonyx Brookes, 1828.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mirafra**
@@ -106635,6 +107941,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Mirarce**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Mirasaura**
   - G5 type species not yet established (pending)
@@ -106654,6 +107961,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mirischia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1378659669 (2026-12-17); not yet checked against the naming paper.
@@ -106810,11 +108120,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mixotoxodon**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -106874,6 +108186,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Auto-suggested image 10 looked unreliable and was left out.
 - **genus Moabosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The 2017 describing paper found it a basal titanosauriform macronarian (Wikipedia); PBDB and the backbone put it in Turiasauria, which is kept. Check.
 - **genus Moanasaurus**
   - G11 holotype or material not yet described (pending)
@@ -106891,7 +108204,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mochlodon**
   - G5 type species 'Mochlodon suessi' is not in the species list
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: M. vorosi, named in 2012, has been regarded as a junior synonym of the ceratopsian Ajkaceratops (English Wikipedia revision cited; Maidment et al. 2026); check the species list.
 - **genus Mochlus**
   - G5 type species not yet established (pending)
@@ -106949,6 +108262,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mogilia**
   - G5 type species not yet established (pending)
@@ -107089,6 +108404,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -107156,6 +108472,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mongolochamops**
   - G11 holotype or material not yet described (pending)
@@ -107173,7 +108490,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mongolopala**
   - G11 holotype or material not yet described (pending)
@@ -107221,6 +108538,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Monobaatar**
   - G11 holotype or material not yet described (pending)
@@ -107229,6 +108547,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Monoclonius**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Validity (nomen dubium?) and species list need review (M1); several species were moved to other genera.
 - **genus Monocnemodon**
   - G11 holotype or material not yet described (pending)
@@ -107269,8 +108590,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Monolophosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
 - **genus Mononykus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Monopeltis**
@@ -107354,7 +108680,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Genus named by Sternberg 1951 (PBDB); the Wikipedia revision cites Brown and Schlaikjer 1942 for the species.
 - **genus Montealtosuchus**
   - G5 type species not verified against a source
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; Type species filled from general knowledge.; Holotype not stated.
 - **genus Montecincla**
@@ -107444,6 +108770,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Moralesictis**
   - G10 no geological formation recorded yet (needs one for consolidation)
@@ -107476,6 +108803,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Morenosaurus**
   - G11 holotype or material not yet described (pending)
@@ -107497,6 +108825,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Morlodon**
@@ -107524,6 +108854,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Morococcyx**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -107534,10 +108865,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Moros**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The harvested Wikipedia page is the Greek mythology entry; add the Moros intrepidus article and Zanno et al. 2019.; Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Morotherium**
@@ -107587,7 +108924,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Named for Morrinho de Santa Luzia, a hill near the collection site, and the nearby chapel of Santa Luzia.
 - **genus Morrosaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Morsoravis**
   - G11 holotype or material not yet described (pending)
@@ -107615,6 +108952,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB data only (no usable Wikipedia page in the harvest); complete from the original description.
 - **genus Mosaiceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Wikipedia revision lists no citations; PBDB authority Zheng et al. 2015.
 - **genus Mosaicomeryx**
@@ -107628,6 +108966,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -107656,12 +108999,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Moschowhaitsia**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Moschus**
   - G11 holotype or material not yet described (pending)
@@ -107773,6 +109120,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Mundia**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -107813,6 +109165,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -107878,6 +109231,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Murusraptor**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Mus**
   - G5 type species not yet established (pending)
@@ -107886,6 +109240,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Musankwa**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
@@ -107984,6 +109339,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Muttaburrasaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The deposit age is given as 96.3 ± 8.6 Ma from detrital zircon near the holotype; PBDB gives Albian to Cenomanian.
 - **genus Muyelensaurus**
   - G5 type species not verified against a source
@@ -108062,6 +109420,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mycterosuchus**
@@ -108204,6 +109563,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mylanodon**
   - G11 holotype or material not yet described (pending)
@@ -108216,6 +109579,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mylodonopsis**
@@ -108230,6 +109594,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Mylomygale**
   - G5 type species not yet established (pending)
@@ -108395,7 +109760,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Myosauroides**
   - G11 holotype or material not yet described (pending)
@@ -108407,7 +109772,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Myosciurus**
   - G11 holotype or material not yet described (pending)
@@ -108448,6 +109813,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -108738,7 +110104,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nagatitan**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Nahmavis**
   - G11 holotype or material not yet described (pending)
@@ -109136,6 +110504,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nannoscincus**
   - G5 type species not yet established (pending)
@@ -109264,6 +110633,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nanophoca**
   - G11 holotype or material not yet described (pending)
@@ -109284,13 +110654,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft from PBDB data only (no Wikipedia page in the harvest); complete from the original description.
 - **genus Nanosaurus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The Enigmacursor description (2025) reviewed Nanosaurus agilis; check which material still belongs to the genus.
 - **genus Nanosiren**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nanosmilus**
   - G11 holotype or material not yet described (pending)
@@ -109312,12 +110684,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nanotyrannus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB lists species N. lethaeus Zanno and Napoli 2025; verify the validity debate against Zanno and Napoli 2025 and Carr et al. before the entry is checked.; Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Nanshiungosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: "N." bohlini (Dong and Yu 1997) is listed by PBDB but regarded as unlikely to belong here; left out of the species list.
 - **genus Nanuqsaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Nanxiongilambda**
@@ -109328,7 +110705,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nanyangosaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Naomichelys**
   - G11 holotype or material not yet described (pending)
@@ -109359,7 +110736,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Narambuenatitan**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: No image among the harvested candidates.
 - **genus Naranbulagornis**
@@ -109442,8 +110819,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Nasua Storr, 1780.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nasutoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Natalus**
   - G5 type species not yet established (pending)
@@ -109514,6 +110897,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Navaornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Nazcacetus**
@@ -109595,7 +110979,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Necrobyas**
   - G5 type species not yet established (pending)
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.; S2: the PBDB reference (C. Gaillard. 1939. Contribution a l'étude des oiseaux fossiles [Contribution to the study …) is not the naming work; add the original description.
@@ -109604,6 +110989,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Necrolestes**
@@ -109686,6 +111072,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nedcolbertia**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -109717,6 +111104,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: not yet checked
 - **genus Neimongosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Nekrolagus**
   - G11 holotype or material not yet described (pending)
@@ -109727,6 +111115,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Nelepsittacus**
   - G5 type species not yet established (pending)
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Nelsonia**
@@ -109755,12 +111147,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nemegtomaia**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Nemegtonykus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Nemegtosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -109832,6 +111228,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Neobohaiornis**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Neobrachytherium**
   - G5 type species not yet established (pending)
@@ -109895,6 +111292,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Neococcyx**
   - G5 type species not yet established (pending)
@@ -110120,6 +111518,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Neomorphus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Neomys**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -110283,6 +111683,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Neopsittacus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -110329,6 +111730,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Neosericornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -110445,6 +111847,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Antecosuchus (M1).; Sources disagree on validity: PBDB: subjective synonym of Antecosuchus.; PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Neovenator**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1383349044 (2026-12-16); not yet checked against the naming paper.
 - **genus Neovison**
   - G11 holotype or material not yet described (pending)
@@ -110492,6 +111897,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Neptunidraco**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Age: late Bajocian to earliest Bathonian per Wikipedia; PBDB range is wider.
 - **genus Neptunochelys**
@@ -110806,6 +112212,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Neuquenraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Possible junior synonym of Unenlagia.
 - **genus Neuquensaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -110867,6 +112274,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Neusticurus**
   - G5 type species not yet established (pending)
@@ -110935,6 +112343,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Niassodon**
   - G11 holotype or material not yet described (pending)
@@ -110960,6 +112369,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nicoria**
   - G11 holotype or material not yet described (pending)
@@ -110974,6 +112384,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nidimys**
@@ -111012,6 +112423,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nigersaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Niglarodon**
   - G5 type species not yet established (pending)
@@ -111044,7 +112456,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nikolomylus**
   - G5 type species not yet established (pending)
@@ -111134,6 +112546,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ninamys**
   - G5 type species not yet established (pending)
@@ -111175,6 +112588,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ninox**
   - G5 type species not yet established (pending)
@@ -111210,6 +112624,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Niparajacetus**
   - G5 type species not yet established (pending)
@@ -111230,6 +112645,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Authority year: PBDB says 2027, but the cited Wikipedia revision and its citation give Oyabu et al. 2026; the entry uses 2026. Check the publication record (owner asked for this check).; Size not given in the cited revision.
 - **genus Nipponosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Niptomomys**
@@ -111299,6 +112715,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Noasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: material, biology.
 - **genus Noatherium**
   - G11 holotype or material not yet described (pending)
@@ -111540,7 +112962,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Notatesseraeraptor**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology taken from the cited Wikipedia revision, not checked against the naming paper.; The harvest flagged the Wikipedia article as not about the genus; its text does describe this dinosaur.; No adult body length given in the sources used.; The original source citation names Zahner alone, while the authority and the Wikipedia revision name Zahner and Brinkmann; check against the paper.
 - **genus Noteosuchus**
   - G11 holotype or material not yet described (pending)
@@ -111557,6 +112979,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nothobachia**
@@ -111629,6 +113052,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nothotylopus**
   - G11 holotype or material not yet described (pending)
@@ -111653,6 +113079,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -111697,6 +113124,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -111756,6 +113184,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Notochelys**
   - G11 holotype or material not yet described (pending)
@@ -111777,7 +113206,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Notocitellus**
   - G11 holotype or material not yet described (pending)
@@ -111785,6 +113214,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Notocolossus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Notocricetodon**
@@ -111843,7 +113274,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Notohypsilophodon**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Placement in Elasmaria rests on PBDB; Rozadilla et al. 2016 and Ibiricu et al. 2014 should be checked.
 - **genus Notolagus**
   - G5 type species not yet established (pending)
@@ -111972,6 +113403,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Notosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Notosyodon**
   - G11 holotype or material not yet described (pending)
@@ -111989,6 +113421,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Notoziphius**
   - G11 holotype or material not yet described (pending)
@@ -112008,6 +113441,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Novavis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Genus without a PBDB record (Wikipedia-recognised, rule of 2026-11-27): authority, age, species and formation entered by hand from the Wikipedia revision; check against the original description.
 - **genus Novocynodon**
   - G6 species 'Novocynodon kutorgai' has no authority yet (pending)
@@ -112026,6 +113460,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nqwebasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -112134,6 +113570,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nurhachius**
   - G5 type species not verified against a source
@@ -112154,6 +113591,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nuthetes**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Nuurtherium**
   - G11 holotype or material not yet described (pending)
@@ -112176,6 +113614,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nyanzameryx**
   - G9 age not yet established (pending)
@@ -112203,6 +113642,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nyctalus**
@@ -112233,7 +113673,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nyctibius**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -112332,6 +113772,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Nyctiphrynus**
@@ -112470,7 +113911,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Oblitosaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Oboia**
   - G11 holotype or material not yet described (pending)
@@ -112546,6 +113987,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ocepesuchus**
   - I6 no image
@@ -112770,11 +114212,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Odontocyclops**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Odontophorus**
   - G5 type species 'Odontophorus gujanensis' is not in the species list
@@ -112815,7 +114259,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Oedistoma**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -112939,6 +114383,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Oksoko**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -113243,6 +114688,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Olorotitan**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Olsenia**
   - G11 holotype or material not yet described (pending)
@@ -113262,6 +114712,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Olympicomys**
   - G11 holotype or material not yet described (pending)
@@ -113307,6 +114758,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Omeisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -113359,6 +114812,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Oncocherus**
   - G11 holotype or material not yet described (pending)
@@ -113440,6 +114895,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Onychoprion**
   - G5 type species not verified against a source
@@ -113514,6 +114970,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ophidiocephalus**
   - G4 authority not yet established (pending)
@@ -113562,6 +115020,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ophthalmothule**
@@ -113645,6 +115104,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Oraristrix**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Orcaella**
@@ -113909,6 +115370,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -114090,6 +115553,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Orkoraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Orlitia**
   - G11 holotype or material not yet described (pending)
@@ -114119,6 +115584,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: No images yet: Commons candidates harvested, not reviewed (triage page).; Check the original-paper index: papers.json lists Seeley 1887 as item 3 and Howse & Milner 1993 as item 1 for this genus.
 - **genus Ornitholestes**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Written from the cited Wikipedia revision only; the naming paper was not read. Check holotype, material and biology against it.
 - **genus Ornithomimus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -114133,6 +115602,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ornithosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Dasygnathus longidens (Huxley 1877), renamed Dasygnathoides, was synonymised with Ornithosuchus by Walker 1964 but a 2016 study found it indeterminate beyond Pseudosuchia.; Wikipedia lists no citations in this revision; add literature sources.; Second species O. taylori (Broom 1913) is listed by PBDB.
@@ -114171,6 +115643,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Oroklambda**
   - G5 type species not yet established (pending)
@@ -114546,7 +116019,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Osteolaemus**
   - G5 type species 'Osteolaemus tetraspis' is not in the species list
@@ -114555,11 +116028,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ostromia**
   - G8 no length: give one, or say in size.note why it is unknown
   - G10 no geological formation recorded yet (needs one for consolidation)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: No PBDB occurrence: formation (Painten Formation, Germany) to be added with a PBDB collection.
 - **genus Otaria**
   - G5 type species not yet established (pending)
@@ -114734,6 +116209,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ottoceros**
   - G11 holotype or material not yet described (pending)
@@ -114791,6 +116267,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Graecopithecus.; Sources disagree on validity: GBIF: synonym of Graecopithecus von Königswald, 1972.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ouranosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: not yet checked
@@ -114829,6 +116306,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Oviraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -114869,6 +116347,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): authority year (the sources give only 'Filhol'); authority; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Oxalaia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Oxemys**
@@ -115053,6 +116540,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pachyarmatherium**
   - G5 type species not yet established (pending)
@@ -115100,6 +116590,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pachycephalosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species given as P. wyomingensis by PBDB's first-named species and P. grangeri by the Wikipedia taxobox; confirm.
 - **genus Pachycetus**
   - G5 type species not yet established (pending)
@@ -115137,6 +116628,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pachycrocuta**
   - G5 type species not yet established (pending)
@@ -115161,10 +116653,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pachydyptes**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Pachygazella**
@@ -115271,6 +116764,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Type species pending: the taxobox of the cited Wikipedia revision gives Psaris cuvierii, which is not among the species listed here (synonym or older combination?); check and fill type_species.; Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; S2: the PBDB reference (J. F. Clements, T. S. Schulenberg, and M. J. Iliff, D. Roberson, T. A. Fredericks, B. L. S…) is not the naming work; add the original description.
 - **genus Pachyrhinosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Pachyrukhos**
@@ -115278,6 +116772,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pachysiagon**
@@ -115292,7 +116787,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pachytitan**
   - G9 age not yet established (pending)
@@ -115492,6 +116987,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pakasuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Completeness to be checked against O'Connor et al. 2010.; The age was first given as about 105 Ma and later revised to Cenomanian-Campanian.
 - **genus Pakibune**
   - G11 holotype or material not yet described (pending)
@@ -115503,6 +116999,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -115594,6 +117091,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaeeudyptes**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Palaegithalus**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -115622,6 +117120,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaelodus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Palaeoamasia**
   - G11 holotype or material not yet described (pending)
@@ -115675,6 +117175,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaeocavia**
@@ -115837,6 +117338,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaeoglaux**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Palaeogrus**
   - G5 type species not yet established (pending)
@@ -115854,7 +117356,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaeohierax**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -115945,11 +117447,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaeomastodon**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -116023,6 +117528,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaeonossax**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -116124,6 +117630,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaeopotorous**
   - G9 age not yet established (pending)
@@ -116228,6 +117735,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaeospheniscus**
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -116302,6 +117810,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaeotis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -116325,6 +117834,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Palaeotringa**
@@ -116503,6 +118013,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paleopsilopterus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -116643,6 +118155,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paludavis**
   - G4 authority not yet established (pending)
@@ -116680,6 +118193,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paludirex**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Paludititan**
@@ -116814,6 +118328,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pamparaptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Pampatemnus**
   - G11 holotype or material not yet described (pending)
@@ -116826,6 +118341,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pampusana**
   - G5 type species not yet established (pending)
@@ -116972,6 +118488,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Panoplosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Edmontonia was for a time considered the same genus; keep them apart.; PBDB reaches the Maastrichtian (Ferris Formation); the cited revision lists only Campanian specimens.
 - **genus Panphagia**
@@ -116982,6 +118500,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pantepuisaurus**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -117015,6 +118534,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -117285,7 +118806,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Parabuteo**
   - G5 type species not yet established (pending)
@@ -117306,7 +118827,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Camelus Linnaeus, 1758.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paracathartes**
@@ -117683,6 +119205,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paraepanorthus**
   - G5 type species not yet established (pending)
@@ -117838,6 +119361,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Parahesperornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Parahexacodus**
   - G11 holotype or material not yet described (pending)
@@ -117850,6 +119374,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Parahongshanornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -117904,6 +119429,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paraktioeomys**
   - G11 holotype or material not yet described (pending)
@@ -117944,8 +119470,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Paralitherizinosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Paralititan**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Mass range quoted as 30-55 t in the revision; check the cited sources.
@@ -118363,6 +119892,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
 - **genus Parapithecus**
   - G11 holotype or material not yet described (pending)
@@ -118434,6 +119964,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -118523,6 +120054,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Pararhabdodon**
   - G5 type species not verified against a source
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Pararhizomys**
   - G5 type species not yet established (pending)
@@ -118549,6 +120081,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Parasaurolophus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Parasauromalus**
@@ -118561,7 +120095,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Parascalops**
   - G5 type species not yet established (pending)
@@ -118779,6 +120314,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paratritemnodon**
   - G5 type species not yet established (pending)
@@ -118808,6 +120344,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paratypothorax**
@@ -118837,6 +120374,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paraxenisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Paraxerus**
@@ -118915,13 +120454,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PENDING species authority: PBDB gives only 'Owen' (no year) for Pareiasaurus serridens; find the year in the original description.
 - **genus Pareiasuchus**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: English Wikipedia redirects this name to “Pareiasaurus” (possible synonym or spelling): check validity (M1).; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pareisactus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -118931,7 +120473,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paremballonura**
   - G5 type species not yet established (pending)
@@ -118963,6 +120505,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pareudiastes**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Pareumys**
   - G5 type species not yet established (pending)
@@ -119033,6 +120576,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -119363,6 +120907,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Parvosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Parydrosorex**
   - G11 holotype or material not yet described (pending)
@@ -119475,6 +121021,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Patagona**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -119506,10 +121054,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Patagopelta**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: No image candidates found.
 - **genus Patagopteryx**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Patagorhacos**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -119521,6 +121072,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Patagornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
 - **genus Patagosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -119529,6 +121081,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Patagosphenos**
   - G11 holotype or material not yet described (pending)
@@ -119590,6 +121143,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -119686,7 +121243,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Paulodon**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sancarlo et al. (2025) moved Iguanodon galvensis to this genus; paleontologists have informally disagreed with their method (English Wikipedia, Iguanodon, revision 1383267898). Iguanodon no longer lists the species (M3).
 - **genus Paulogervaisia**
   - G11 holotype or material not yet described (pending)
@@ -119841,6 +121399,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Pedopenna**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Pedrerasaurus**
@@ -119941,7 +121500,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pelargodes**
   - G9 age not yet established (pending)
@@ -119970,6 +121529,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pelecanimimus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Written from the cited Wikipedia revision only; the naming paper was not read. Check holotype, material and biology against it.
 - **genus Pelecanoides**
@@ -120098,6 +121665,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Pelorosaurus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species and valid species to be checked; the genus has a long and tangled history.
 - **genus Pelorovis**
   - G11 holotype or material not yet described (pending)
@@ -120200,6 +121769,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pendraig**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Formation listed as an unnamed unit by PBDB.
 - **genus Penegephyrosaurus**
   - G6 species 'Penegephyrosaurus curtiscoppi' has no authority yet (pending)
@@ -120245,6 +121815,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -120308,6 +121880,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pentaceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB lists three species; Longrich 2014 named P. aquilonius — check which are valid.
 - **genus Pentacodon**
@@ -120440,7 +122013,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Peramuroides**
   - G11 holotype or material not yet described (pending)
@@ -120675,6 +122248,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Perisoreus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -120837,6 +122411,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Peruchinchilla**
   - G5 type species not yet established (pending)
@@ -120881,6 +122456,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pessopteryx**
   - G11 holotype or material not yet described (pending)
@@ -120976,7 +122552,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Petrobrasaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: No image among the harvested candidates.
 - **genus Petrochelidon**
   - G5 type species not yet established (pending)
@@ -121250,6 +122826,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Phalaropus**
   - I6 no image
@@ -121402,6 +122979,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Phascolosorex**
@@ -121700,6 +123279,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Phiomicetus**
   - G11 holotype or material not yet described (pending)
@@ -121970,6 +123550,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pholidornis**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -121979,6 +123560,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pholidosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Pholidoscelis**
   - G5 type species not yet established (pending)
@@ -122042,6 +123624,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Phorusrhacos**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; PBDB places this family in Gruiformes; placed in Cariamiformes following the literature (docs/TREE_REVIEW.md).
 - **genus Phosphatherium**
   - G11 holotype or material not yet described (pending)
@@ -122162,7 +123745,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Dinosaurus (M1).; Sources disagree on validity: PBDB: subjective synonym of Dinosaurus.; PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Phthoramys**
   - G5 type species not yet established (pending)
@@ -122196,8 +123780,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Phuwiangosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Phuwiangvenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Phygosaurus**
@@ -122393,6 +123979,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Piatnitzkysaurus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Piauhytherium**
@@ -122570,6 +124157,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Pinacosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Four species in PBDB (P. grangeri, hilwitnorum, mephistocephalus, ninghsiensis); check their status.
 - **genus Pinacosuchus**
   - I6 no image
@@ -122648,6 +124236,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pinoryctes**
   - G11 holotype or material not yet described (pending)
@@ -122811,6 +124400,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Pisanosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: The group (Ornithischia or Silesauridae) is disputed; Silesauridae are out of the volume, so check the entry if later analyses settle it.
 - **genus Piscator**
@@ -122819,7 +124409,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB data only (no usable Wikipedia page in the harvest); complete from the original description.
 - **genus Piscivoravis**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Silhouette removed: the PhyloPic image has no raster file the media fetch could convert; add one later.
 - **genus Piscivorenantiornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -122873,7 +124463,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.; S2: the PBDB reference (J. F. Clements, T. S. Schulenberg, and M. J. Iliff, D. Roberson, T. A. Fredericks, B. L. S…) is not the naming work; add the original description.
 - **genus Pitekunsaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: No image among the candidates.
 - **genus Pithanodelphis**
   - G11 holotype or material not yet described (pending)
@@ -122980,6 +124570,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Piveteausaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Placentidens**
   - G11 holotype or material not yet described (pending)
@@ -122992,6 +124583,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -123008,6 +124603,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -123086,6 +124684,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Plagiomene**
   - G5 type species not yet established (pending)
@@ -123129,6 +124729,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Planicoxa**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Planigale**
@@ -123255,6 +124856,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Platemys**
   - G5 type species not yet established (pending)
@@ -123266,6 +124869,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Plateosauravus was suggested by A. Yates in place of Euskelosaurus; now regarded as based on undiagnostic material.
 - **genus Plateosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Valid species and their ages to be checked; PBDB lists nine species.
@@ -123279,6 +124883,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -123480,6 +125085,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Platytholus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Named in 2023 (Horner et al., PBDB).
 - **genus Plaxhaplous**
@@ -123581,6 +125187,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Plesiaddax**
   - G11 holotype or material not yet described (pending)
@@ -123661,6 +125271,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Plesiocricetodon**
   - G5 type species not yet established (pending)
@@ -123735,6 +125346,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Plesiohadros**
   - I6 no image
@@ -123803,6 +125415,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Plesiopithecus**
   - G11 holotype or material not yet described (pending)
@@ -123824,6 +125437,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Plesiopliopithecus**
   - G11 holotype or material not yet described (pending)
@@ -123835,6 +125449,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Plesiorhineura**
@@ -123855,6 +125470,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -123904,6 +125522,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -124015,6 +125635,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pleurosternon**
@@ -124095,7 +125716,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pliodelphis**
   - G11 holotype or material not yet described (pending)
@@ -124147,6 +125768,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pliohyrax**
   - G5 type species not yet established (pending)
@@ -124154,6 +125776,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pliokogia**
   - G11 holotype or material not yet described (pending)
@@ -124366,6 +125989,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pliosciuropterus**
   - G5 type species not yet established (pending)
@@ -124505,6 +126131,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pluridens**
@@ -124642,6 +126269,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Poecile**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -124730,6 +126358,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pogonomelomys**
   - G5 type species not yet established (pending)
@@ -124848,6 +126478,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Polonosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Polrussia**
   - G11 holotype or material not yet described (pending)
@@ -124875,6 +126506,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Polycynodon**
@@ -124947,6 +126579,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Sources disagree on validity: PBDB: nomen vanum Plesiosauria.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Polysphenodon**
@@ -125157,6 +126791,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Poposaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Remains once assigned to Poposaurus have been reassigned to other taxa such as Paleorhinus (Lees 1907 discusses a skull).
 - **genus Porcula**
   - G11 holotype or material not yet described (pending)
@@ -125176,7 +126813,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Porphyrio**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -125266,6 +126903,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Postosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Postpalerinaceus**
   - G11 holotype or material not yet described (pending)
@@ -125347,6 +126989,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Potorous**
   - G5 type species not yet established (pending)
@@ -125588,7 +127232,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pravusuchus**
   - G6 species 'Pravusuchus hortus' has no authority yet (pending)
@@ -125646,8 +127291,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Prenocephale**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Check the holotype number and the Kirtland Formation record.
 - **genus Prenoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Preondactylus**
@@ -125768,6 +127417,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): authority; type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Prestosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Wikipedia says von Huene named the genus in 1938; PBDB gives Huene 1942 - check.; Size to be added from Desojo et al. 2020.
 - **genus Priacodon**
   - G11 holotype or material not yet described (pending)
@@ -125790,7 +127441,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Primisminthus**
   - G5 type species not yet established (pending)
@@ -126279,6 +127931,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Probactrosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Probaena**
   - G5 type species not yet established (pending)
@@ -126608,11 +128261,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Procompsognathus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number not read; position within Coelophysoidea has varied between studies.
 - **genus Proconsul**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Procoptodon**
   - G5 type species not yet established (pending)
@@ -126621,11 +128280,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Procranioceras**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Procrax**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -126750,6 +128411,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Prodiplocynodon**
   - I6 no image
@@ -126916,7 +128581,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Proganochelys**
   - G5 type species not yet established (pending)
@@ -126970,6 +128635,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Progne**
@@ -127122,6 +128789,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Prolacertoides**
   - G11 holotype or material not yet described (pending)
@@ -127151,6 +128820,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Prolapsus**
@@ -127208,6 +128878,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Prolistriodon**
   - G5 type species not yet established (pending)
@@ -127251,6 +128922,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Paramachaerodus.; Sources disagree on validity: GBIF: synonym of Megantereon Croizet & Jobert, 1828.; PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -127562,6 +129236,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): authority year (the sources give only 'Gervais'); authority; type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Propalorchestes**
@@ -127579,6 +129255,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Propanoplosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Size of the hatchling not given in the cited revision; adult size unknown.
@@ -127626,7 +129303,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Proplesictis**
   - G11 holotype or material not yet described (pending)
@@ -127770,6 +129447,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Prosaurolophus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Prosaurosphargis**
@@ -128054,6 +129733,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Protarchaeopteryx**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Protarctos**
   - G5 type species not yet established (pending)
@@ -128088,6 +129770,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; Only GBIF supports this genus in the harvested sources; cite the original description (S2).
 - **genus Protathlitis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Validity doubtful: described as potentially chimeric (Wikipedia rev 1331347304); recheck against Isasmendi et al. 2024 and Rauhut et al.; Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -128520,6 +130203,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Protolabis**
   - G5 type species not yet established (pending)
@@ -128614,7 +130298,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Protoplotus**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; Completeness 'fragmentary' is a placeholder; check the original description.
 - **genus Protoprocyon**
   - G11 holotype or material not yet described (pending)
@@ -128673,6 +130357,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Protororqualus**
   - G5 type species not yet established (pending)
@@ -128684,6 +130369,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Protorothyris**
@@ -128744,11 +130430,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Protostega**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Protosteiromys**
@@ -128785,6 +130473,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Prototocyon**
   - G11 holotype or material not yet described (pending)
@@ -128877,6 +130566,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Protursus**
@@ -128957,6 +130647,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Prunella**
   - G5 type species not yet established (pending)
@@ -129054,6 +130745,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Listed in Placochelyidae by the cited Wikipedia revision of the family; PBDB gives Placochelyida without a family.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -130087,6 +131779,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pseudothylacynus**
@@ -130202,6 +131895,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Psilorhamphus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -130256,11 +131951,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Psittacosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Several species (about nine) in PBDB; check which are still valid.
 - **genus Psittacotherium**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Psittacula**
@@ -130638,6 +132336,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ptyctolaemus**
   - G5 type species not yet established (pending)
@@ -130729,6 +132428,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Puertasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
@@ -130756,6 +132457,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -130812,7 +132514,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pumiliopareia**
   - G11 holotype or material not yet described (pending)
@@ -130954,6 +132656,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pycnonemosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text rests on the cited Wikipedia revision; not checked against the naming paper.; The cited revision places the beds in the Cachoeira do Bom Jardim Formation, of Campanian age; the entry formation and age follow PBDB (unnamed unit, Cenomanian to Maastrichtian).
 - **genus Pycnonotus**
@@ -131121,7 +132825,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Pyrenasaurus**
   - G11 holotype or material not yet described (pending)
@@ -131187,12 +132891,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Pyroraptor**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Pyrotherium**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -131275,6 +132984,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Qantassaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Qarunavus**
   - G5 type species not yet established (pending)
@@ -131334,9 +133045,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Qianjiangsaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Qianlong**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype and measurements taken from news releases and a summary of Han et al. (2023), not from the article itself: check against the paper (10.1093/nsr/nwad258).
 - **genus Qianohippus**
   - G11 holotype or material not yet described (pending)
@@ -131346,6 +133058,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Qianosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Qianshanornis**
@@ -131411,11 +133124,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Qiupalong**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Qiupanykus**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Quadratodon**
   - G5 type species not yet established (pending)
@@ -131629,6 +133343,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Quilmesaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text rests on the cited Wikipedia revision; not checked against the naming paper.; Juárez Valieri et al. (2007) found no unique trait and called it a nomen vanum, so its validity is doubtful; decide whether to keep it (M1).; Placement history: Theropoda, possibly Tetanurae (Coria 2001); Abelisauridae (Juárez Valieri et al. 2007); Carnotaurini (Tortosa et al. 2014); Furileusauria (Filippi et al. 2016).
 - **genus Quinkana**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -131658,6 +133373,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Qunkasaura**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Qurliqnoria**
   - G5 type species not yet established (pending)
@@ -131677,7 +133393,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Radinopsyche**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -131732,6 +133448,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.; Moved out of Brachyrostra (2026-12-14) on the basis of the English Wikipedia revision: majungasaurines and disputed forms are not brachyrostrans; check against the phylogenetic studies it cites.
 - **genus Rahonavis**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Raibliania**
   - G11 holotype or material not yet described (pending)
@@ -131739,6 +133457,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rajasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology taken from the cited Wikipedia revision, not checked against the naming paper.; The Wikipedia revision places the genus in Majungasaurinae (Tortosa 2014), which conflicts with parent brachyrostra; review the placement.; The harvest flagged the Wikipedia article as not about the genus; its text does describe this dinosaur.; Moved out of Brachyrostra (2026-12-14) on the basis of the English Wikipedia revision: majungasaurines and disputed forms are not brachyrostrans; check against the phylogenetic studies it cites.
 - **genus Rajouria**
@@ -131862,6 +133583,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Ramphomicron**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -131951,6 +133673,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Rapetosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Original citation index 15 taken from the brief; check that it is Curry Rogers and Forster 2001.
 - **genus Raphenacodus**
@@ -131981,12 +133704,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Raptorex**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Raranimus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Raricricetodon**
   - G11 holotype or material not yet described (pending)
@@ -132012,6 +133738,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rativates**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -132072,6 +133799,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Check the life restorations.
 - **genus Rebbachisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Holotype number and material to be read from Lavocat 1954 and Wilson and Allain 2015.
 - **genus Rebbanasaurus**
@@ -132118,11 +133847,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Regaliceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Regisaurus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Regulus**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -132265,6 +133997,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Repomys**
   - G5 type species not yet established (pending)
@@ -132344,6 +134078,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rhabdodon**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: R. suessi (Bunzel 1871) is now Mochlodon suessi; the species list keeps only R. priscus.
 - **genus Rhabdognathus**
   - G5 type species not verified against a source
@@ -132389,6 +134125,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rhacheosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Filed under the spelling Rhacheosaurus; the backbone had the misspelling Racheosaurus (removed).; Naming paper: von Meyer 1831, Nova Acta Academiae Leopoldino-Carolinae 15(2):173-184 (from an older Wikipedia text, not in the fixed revision); PBDB's reference is Meyer 1845. Verify and add as original.
 - **genus Rhachiocephalus**
@@ -132747,6 +134484,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rhiodenticulatus**
   - G11 holotype or material not yet described (pending)
@@ -132758,7 +134496,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rhipidomys**
   - G11 holotype or material not yet described (pending)
@@ -132946,6 +134684,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rhombomylus**
   - G5 type species not yet established (pending)
@@ -133144,6 +134885,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rhynchotragus**
   - G11 holotype or material not yet described (pending)
@@ -133183,7 +134925,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Riabininohadros**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: not yet checked
 - **genus Riacama**
@@ -133281,9 +135023,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PBDB's range (to the Late Pleistocene) includes material from East Africa once referred to "Crocodylus" lloydi; Wikipedia limits the genus to the early Miocene of Egypt and possibly Libya.
 - **genus Rinchenia**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Rinconraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Rinconsaurus**
@@ -133322,13 +135066,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Riojasaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Riojasuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Riojavenatrix**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -133376,6 +135123,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Riparovenator**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Rissa**
@@ -133421,6 +135171,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Robiacina**
   - G5 type species not yet established (pending)
@@ -133462,6 +135213,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rodiotherium**
   - G4 authority not yet established (pending)
@@ -133553,6 +135306,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rooneyia**
   - G11 holotype or material not yet described (pending)
@@ -133632,6 +135386,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rougetius**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
@@ -133696,6 +135451,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rubidgina**
@@ -133768,6 +135528,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rugops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Rugosodon**
@@ -133947,7 +135709,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Russellagus**
   - G11 holotype or material not yet described (pending)
@@ -134037,6 +135799,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ruyangosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Mass figure belongs to the 24.8 m estimate; holotype number to be read from Lu et al. 2009.
 - **genus Rynchops**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -134046,7 +135809,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Rzebikia**
   - G6 species 'Rzebikia polonicus' has no authority yet (pending)
@@ -134169,11 +135933,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Saghatherium**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sagittarius**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -134219,6 +135985,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sahelictis**
   - G5 type species not yet established (pending)
@@ -134239,6 +136007,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sahitisuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Check the images.
 - **genus Sahnitherium**
   - G11 holotype or material not yet described (pending)
@@ -134259,6 +136029,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Saichania**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Saidomys**
@@ -134372,6 +136144,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Salea**
   - G5 type species not yet established (pending)
@@ -134476,6 +136250,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Check the eggshell attribution before keeping the egg image.
 - **genus Saltatherium**
   - G11 holotype or material not yet described (pending)
@@ -134511,6 +136286,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Saltriovenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype.
 - **genus Saltuarius**
@@ -134734,6 +136512,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Santanaraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1384707438 (2026-12-17); not yet checked against the naming paper.
 - **genus Santiagorothia**
   - G11 holotype or material not yet described (pending)
@@ -134876,6 +136655,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Sarcosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Ezcurra 2021 revised the genus; check species list against that paper.
 - **genus Sarcosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -134903,6 +136685,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sarkidiornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -134924,6 +136711,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Thin draft: summary written from PBDB data only (no usable Wikipedia page in the harvest); complete from the original description.
 - **genus Sarmientosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Images are figures from the open-access description; check captions and kinds.
 - **genus Sarnacius**
@@ -134953,6 +136741,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sasayamagnomus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -135058,6 +136847,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Saurodactylus**
   - G5 type species not yet established (pending)
@@ -135081,6 +136874,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Saurolophus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Sauromalus**
   - G5 type species not yet established (pending)
@@ -135117,9 +136912,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Sauropelta**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype specimen number still to be filled from Ostrom 1970.
 - **genus Saurophaganax**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1381618909 (2026-12-16); not yet checked against the naming paper.; Validity doubtful (chimeric, possibly a sauropod per Wikipedia rev 1381618909); consider moving to excluded.yaml after checking Danison et al.; M1: Danison et al. 2024 treat Saurophaganax maximus as a nomen dubium (per the cited revision); owner to decide on moving it to excluded.yaml.
 - **genus Sauropia**
@@ -135155,8 +136952,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Saurornithoides**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Saurornitholestes**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Sauroscaptor**
@@ -135173,6 +136975,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PENDING species authority: PBDB gives only 'Huxley' (no year) for Saurosternon baini; find the year in the original description.
 - **genus Saurosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Savannasaurus**
@@ -135363,7 +137167,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PENDING species authority: PBDB gives only 'Owen' (no year) for Scaloposaurus constrictus; find the year in the original description.
 - **genus Scaloposuchus**
   - G11 holotype or material not yet described (pending)
@@ -135393,7 +137197,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Scaniacypselus**
   - G8 no length: give one, or say in size.note why it is unknown
   - G10 no geological formation recorded yet (needs one for consolidation)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; Completeness 'fragmentary' is a placeholder; check the original description.; No PBDB occurrence, so no formation; add it from the original description.
 - **genus Scaniornis**
@@ -135413,6 +137217,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Scansoriopteryx**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: The age of the Daohugou Beds is contested: check the formation assigned by PBDB.
@@ -135518,6 +137324,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Scarturus**
@@ -135572,9 +137381,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sceloglaux**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Sceloporus**
@@ -135894,6 +137705,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Scipionyx**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Written from the cited Wikipedia revision only; the naming paper was not read. Check holotype, material and biology against it.
 - **genus Sciroseps**
   - G11 holotype or material not yet described (pending)
@@ -135905,6 +137720,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Scissirostrum**
@@ -135974,6 +137790,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Sciurumimus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Sciurus**
@@ -135992,6 +137811,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Scleromochlus**
   - G11 holotype or material not yet described (pending)
@@ -136022,6 +137842,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sclerostropheus**
   - G11 holotype or material not yet described (pending)
@@ -136249,6 +138070,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Scylacoides**
   - G11 holotype or material not yet described (pending)
@@ -136266,6 +138088,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Scylacosuchus**
   - G11 holotype or material not yet described (pending)
@@ -136302,12 +138125,16 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PBDB gives the authority as Stirton 1953; Simpson 1937 named S. icaeorhinus - check.; Wikipedia recognises two species (S. icaeorhinus and S. ayrampu); several others were moved to their own genera.; Several recent analyses recover Sebecosuchia as polyphyletic.
 - **genus Secernosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Secodontosaurus**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sectisodon**
@@ -136328,6 +138155,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sefapanosaurus**
   - G7 summary must be one sentence ending in '.', ≤170 characters (now 174)
@@ -136340,8 +138169,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Segisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype number and original naming paper (Camp 1936) not read.
 - **genus Segnosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Seia**
@@ -136360,6 +138191,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Seitaad**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Original paper (Sertich and Loewen 2010) is cited as item 1; check.
 - **genus Seiurus**
@@ -136524,6 +138356,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Semioptera**
   - G8 no length: give one, or say in size.note why it is unknown
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
@@ -136680,6 +138513,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Serikornis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
@@ -136855,6 +138689,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; Holotype not stated.; Size: up to 4 m; no genus range.
 - **genus Shanag**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Shandgolictis**
   - G11 holotype or material not yet described (pending)
@@ -136932,6 +138767,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Shanweiniao**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Shanxiornis**
   - G6 species 'Shanxiornis fenyinis' has no authority yet (pending)
@@ -136948,6 +138784,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING holotype number and biology: not in the cited revision.; Wikipedia text suggests coelurosaur affinities; Holtz et al. place it in Avetheropoda.; Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
 - **genus Shaochilong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1359506745 (2026-12-16); not yet checked against the naming paper.; The 'first definitive carcharodontosaurid' wording is the title of Brusatte et al. 2009 as cited by Wikipedia; Wikipedia also mentions a more restrictive age suggestion — see lead.; Placement in Carcharodontosauridae is disputed (tyrannosauroid or allosauroid in other analyses, per the cited revision); consider incertae sedis (M2).
 - **genus Shapajamys**
   - G11 holotype or material not yet described (pending)
@@ -137030,6 +138867,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Shazurus**
   - G11 holotype or material not yet described (pending)
@@ -137075,6 +138916,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Shenzhousaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: material, biology.
 - **genus Sheppardia**
@@ -137150,14 +138992,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: No images yet: Commons candidates harvested, not reviewed (triage page).; Holotype, material, completeness and biology must be filled from Qin et al. 2019; completeness is a placeholder.
 - **genus Shixinggia**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Shokawa**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sholicola**
   - G5 type species not yet established (pending)
@@ -137176,6 +139018,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Shoshonius**
   - G5 type species not yet established (pending)
@@ -137189,11 +139033,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Shringasaurus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -137207,7 +139057,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Shuilingornis**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Shunosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -137231,6 +139081,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Originally described as a theropod dinosaur (Chatterjee 1993).
 - **genus Shuvuuia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Shweboemys**
@@ -137332,6 +139185,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Cadurcodon.; Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Siats**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Siberosiphneus**
   - G4 authority not yet established (pending)
@@ -137358,7 +139213,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sibirotitan**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: No image among the harvested candidates.
 - **genus Sibotherium**
   - G11 holotype or material not yet described (pending)
@@ -137409,6 +139264,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sierraceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Wikipedia revision text is brief; check size and holotype contents against Dalman et al. 2022.
 - **genus Sierritasuchus**
@@ -137448,6 +139304,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Sigilmassasaurus**
   - G8 no length: give one, or say in size.note why it is unknown
   - G10 no geological formation recorded yet (needs one for consolidation)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Possible synonym of Spinosaurus; validity debated (Wikipedia rev 1360889948). Check primary literature.; Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Sigmala**
@@ -137525,6 +139382,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sillosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Sillustania**
   - G11 holotype or material not yet described (pending)
@@ -137563,7 +139422,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Silvacola**
   - G11 holotype or material not yet described (pending)
@@ -137615,6 +139474,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Silvisaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Simamphicyon**
@@ -137672,6 +139532,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Similicaudipteryx**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Similiornis**
@@ -137744,6 +139605,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Simoedosaurus**
   - G5 type species not yet established (pending)
@@ -137751,6 +139613,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Simojovelhyus**
@@ -137764,6 +139627,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Simomylodon**
@@ -137826,8 +139691,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Simosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
@@ -138010,6 +139877,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinocalliopteryx**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Written from the cited Wikipedia revision only; the naming paper was not read. Check holotype, material and biology against it.
 - **genus Sinocapra**
   - G11 holotype or material not yet described (pending)
@@ -138023,12 +139891,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinocephale**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Genus erected by Evans et al. 2021 (PBDB).
 - **genus Sinoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Sinochelys**
@@ -138107,6 +139980,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinolagomys**
   - G5 type species not yet established (pending)
@@ -138150,16 +140024,21 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinopa**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinophoneus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinopliosaurus**
@@ -138184,6 +140063,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Sinornis**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Sinornithoides**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -138192,6 +140072,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Sinornithosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Sinoryx**
@@ -138204,6 +140085,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinosauropteryx**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The 'first outside Avialae' wording is taken from the lead of Wikipedia rev 1378640797; check the exact claim before checking the entry.; Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Sinosaurosphargis**
   - G11 holotype or material not yet described (pending)
@@ -138212,6 +140095,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Sinosinopa**
   - G11 holotype or material not yet described (pending)
@@ -138238,6 +140122,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinotragus**
   - G5 type species not yet established (pending)
@@ -138248,9 +140134,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinotyrannus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Sinovenator**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Sinozapus**
@@ -138260,6 +140148,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1376681621 (2026-12-16); not yet checked against the naming paper.
 - **genus Sintocephalus**
   - G11 holotype or material not yet described (pending)
@@ -138268,6 +140158,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sinusonasus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Siouxlindrodon**
@@ -138285,6 +140176,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Siphonorhis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Sipia**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -138315,12 +140207,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sirindhorna**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Siriusgnathus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sirystes**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -138607,6 +140501,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Skorpiovenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology taken from the cited Wikipedia revision, not checked against the naming paper.; The sources list the naming paper twice (as 2008 original and 2009 literature); it was released online in 2008 and printed in 2009.
 - **genus Skoufotragus**
   - G5 type species not yet established (pending)
@@ -138625,6 +140523,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sloanbaatar**
@@ -138656,6 +140555,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Smiliornis**
   - G9 age not yet established (pending)
@@ -138749,6 +140649,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Socognathus**
@@ -138904,7 +140805,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sonorasaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: No image among the harvested candidates.
 - **genus Sonselasuchus**
@@ -138935,7 +140836,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sophiornis**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Sordes**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -139179,6 +141080,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): authority; type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Spectrovenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Speculanas**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -139303,7 +141208,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sphaerotholus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PBDB lists five species (including S. lyonsi and S. triregnum, named in 2023); check which are valid.
 - **genus Sphagesaurus**
@@ -139320,6 +141226,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -139448,6 +141356,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; S2: the PBDB reference (J. F. Clements, T. S. Schulenberg, and M. J. Iliff, D. Roberson, T. A. Fredericks, B. L. S…) is not the naming work; add the original description.
 - **genus Spiclypeus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Spicomellus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -139507,13 +141416,21 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Spinophorosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Spinops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Spinosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB lists Spinosaurus mirabilis Sereno et al. 2026; verify the species and its age before the entry is checked.; Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Spinostropheus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Placement_note based on the citation list only; check Rauhut and Carrano 2016.; Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Spinosuchus**
@@ -139548,6 +141465,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Spizaetus**
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -139670,6 +141588,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Squaloziphius**
   - G11 holotype or material not yet described (pending)
@@ -139721,6 +141640,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stagonolepis**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Original description (Agassiz 1844) and holotype to be added.; South American material formerly assigned to the genus belongs to Aetosauroides.
@@ -139811,6 +141731,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stegoceras**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PBDB lists S. browni, S. novomexicanum and S. validum; S. bexelli became Sinocephale.
 - **genus Stegodibelodon**
@@ -139823,6 +141744,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stegolophodon**
@@ -139845,6 +141769,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stegomosuchus**
   - G10 no geological formation recorded yet (needs one for consolidation)
@@ -139856,6 +141781,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Size not given in the cited revision.
 - **genus Stegosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype specimen number of S. stenops (and of Marsh's original S. armatus type) still to be filled from Opinion 2320 or Galton and Carpenter 2016.; PBDB range reaches the Cenomanian through genus-level records (Cedar Mountain); the cited revision treats the genus as Late Jurassic.; Validity of S. armatus, duplex, sulcatus and ungulatus is debated (Galton and Carpenter 2016); check each.
 - **genus Stegosimpsonia**
@@ -139877,6 +141803,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stegotheriopsis**
   - G5 type species not yet established (pending)
@@ -139895,6 +141823,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stegouros**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Parankylosauria is the earliest branch of Ankylosauria in Soto-Acuña et al. 2021; the atlas has no Parankylosauria clade.
 - **genus Stehlinella**
   - G5 type species not yet established (pending)
@@ -140121,6 +142050,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stenomyti**
@@ -140128,6 +142058,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Catalogue number to be added from Small and Martz 2013.; No images found among the automatic candidates.
 - **genus Stenonychosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Stenonycteris**
@@ -140140,17 +142074,21 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stenopelix**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Stenoplesictis**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stenopterygius**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stenorhynchosaurus**
   - G11 holotype or material not yet described (pending)
@@ -140225,6 +142163,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stephanoxis**
   - G5 type species not yet established (pending)
@@ -140256,7 +142195,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stereorachis**
   - G6 species 'Stereorachis dominans' has no authority yet (pending)
@@ -140264,6 +142203,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PBDB spells this genus Stereorhachis (data/census/not_written.yaml); check the spelling of the original description and add the PBDB occurrence.; PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -140372,6 +142312,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -140517,11 +142458,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stokesosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Stolokrosuchus**
   - Q1 draft: Originally placed in Peirosauridae; later studies recovered it as possibly closely related to other groups - placement to be checked.; Original naming work is Larsson and Gado 2000 (PBDB).
 - **genus Stomatosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The Wikipedia text was flagged as possibly not about the genus; its lead does describe Stomatosuchus.; Wikipedia lists no citations in this revision; add literature sources.; Original naming work is Stromer 1925 (PBDB).
 - **genus Stomiopera**
@@ -140620,6 +142564,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; PhyloPic silhouette suggested by the harvest could not be fetched into the media store; find another.
 - **genus Streptospondylus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Stresemannia**
@@ -140643,6 +142589,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Strigogyps**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -140759,7 +142707,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Struthiomimus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -140774,6 +142722,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: English Wikipedia redirects this name to “Struthiocephalus” (possible synonym or spelling): check validity (M1).; PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Struthiosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Many species were referred to the genus; check which of S. austriacus, S. transylvanicus and S. languedocensis are accepted in the latest review.; Size not given in the snippets read; add from the revision.
 - **genus Stryfnotherium**
@@ -140857,6 +142806,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stylidens**
   - G11 holotype or material not yet described (pending)
@@ -140868,6 +142820,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Stylochoerus**
@@ -140920,6 +142873,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Styracosaurus**
@@ -140936,6 +142891,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -140997,6 +142954,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sublegatus**
@@ -141061,8 +143019,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Suchomimus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -141178,6 +143140,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Suleimania**
   - G11 holotype or material not yet described (pending)
@@ -141222,6 +143186,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sumpalla**
@@ -141293,6 +143258,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sunosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Wikipedia counts four species (S. miaoi, S. junggarensis, S. shartegensis and S. thailandicus); PBDB lists miaoi, junggarensis and shunanensis.; Some material may be Early Cretaceous.
 - **genus Suomys**
@@ -141372,6 +143338,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sole member of Susisuchidae.
 - **genus Suskityrannus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Sutekhsuchus**
@@ -141455,6 +143424,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Syllomus**
   - G5 type species not yet established (pending)
@@ -141673,6 +143644,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Synorhacma**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -141700,6 +143672,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Synthliboramphus**
   - G5 type species not verified against a source
@@ -141726,6 +143699,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Sypheotides**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -142021,6 +143995,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Talarurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Talegalla**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -142029,8 +144005,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Talenkauen**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Taleta**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Talos**
@@ -142100,6 +144079,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tameryraptor**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Tamias**
@@ -142172,6 +144155,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tantalatos**
   - G5 type species not yet established (pending)
@@ -142184,6 +144168,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tanycolagreus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1380977717 (2026-12-17); not yet checked against the naming paper.
 - **genus Tanygnathus**
@@ -142351,12 +144337,15 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tapinocephalus**
   - G4 authority not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): authority year (the sources give only 'Owen'); authority; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tapinopus**
   - G9 age not yet established (pending)
@@ -142435,6 +144424,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tapuiasaurus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: Type species epithet to be checked. Image 13 should be confirmed as a skull reconstruction.
 - **genus Taquetochelys**
@@ -142472,10 +144462,18 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: PBDB: subjective synonym of Cheirogaster.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tarascosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Tarbosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Tarchia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Validity of Minotaurasaurus (junior synonym?) and of T. teresae/T. tumanovae to be checked.; PBDB gives no named original paper; Maryańska 1977 named the genus.; Size not given in the cited revision.
 - **genus Tardenomys**
@@ -142498,6 +144496,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tarjadia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The Chañares formation item showed a Judithian (72.2 Ma) upper limit from one PBDB collection (col:26092), corrected here to Ladinian; the formation entry still spans the wrong value.; Naming year given as 1998 in the cited Wikipedia revision and 1999 in PBDB: check.
 - **genus Tarka**
   - G11 holotype or material not yet described (pending)
@@ -142701,7 +144700,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: English Wikipedia redirects this name to “Struthiocephalus” (possible synonym or spelling): check validity (M1).; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tauromeryx**
   - G9 age not yet established (pending)
@@ -142729,6 +144728,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Taurovenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Written from the cited Wikipedia revision only; the naming paper was not read. Check holotype, material and biology against it.
 - **genus Tavachelydra**
@@ -142834,6 +144836,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Techmarscincus**
@@ -142946,6 +144949,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Teilhardosaurus**
@@ -143053,6 +145057,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Telicomys**
   - G5 type species not yet established (pending)
@@ -143074,6 +145079,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Telmatodon**
@@ -143089,6 +145095,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; Completeness 'fragmentary' is a placeholder; check the original description.
 - **genus Telmatosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: not yet checked
 - **genus Telodontomys**
@@ -143184,6 +145192,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Allacerops Wood, 1932.; PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tenontosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: The harvested Wikipedia page is flagged as possibly not about the genus although its lead is; check the revision.
 - **genus Tenrec**
   - G11 holotype or material not yet described (pending)
@@ -143250,6 +145259,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Sources disagree on validity: GBIF: synonym of Tomarctus Cope, 1873.; PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tephrodornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -143312,6 +145322,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Teratophoneus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Teratopithecus**
@@ -143325,8 +145336,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; PhyloPic silhouette suggested by the harvest could not be fetched into the media store; find another.
 - **genus Teratosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Check the life restorations.; PBDB lists T. bengalensis, T. lloydi and T. schuetzii; the Indian and Polish material may belong elsewhere.
@@ -143424,6 +145438,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Terrestrisuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Wikipedia dates it to the Rhaetian; PBDB gives Carnian - check.; Proposed to be a juvenile of Saltoposuchus.
 - **genus Territornis**
   - G5 type species not yet established (pending)
@@ -143503,7 +145518,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tethysaurus**
   - G11 holotype or material not yet described (pending)
@@ -143511,6 +145526,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tethyshadros**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Tethytragus**
   - G5 type species not yet established (pending)
@@ -143532,6 +145550,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tetracerus**
@@ -143564,7 +145585,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tetradactylus**
   - G5 type species not yet established (pending)
@@ -143593,6 +145614,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tetramerorhinus**
   - G11 holotype or material not yet described (pending)
@@ -143605,7 +145628,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tetrao**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -143727,6 +145750,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thaiagymnura**
   - G11 holotype or material not yet described (pending)
@@ -143800,6 +145824,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thalassodraco**
   - G5 type species not yet established (pending)
@@ -143831,6 +145856,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thalassonomosaurus**
   - G5 type species not yet established (pending)
@@ -143859,12 +145885,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thalattosaurus**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thalattosuchus**
@@ -143906,6 +145934,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Type species pending: not given in the sources used (no taxobox entry, several species); fill type_species from the original description or a checklist.; Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Thambetochen**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -143957,6 +145986,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thanatotheristes**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -144025,6 +146055,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thecodontosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB lists T. hermannianus and T. minimus; the Wikipedia revision regards the genus as having one valid species. The Bristol fossils also come from several fissure-fill sites; check age and formations (PBDB gives unnamed units).
 - **genus Thectocercus**
@@ -144160,6 +146193,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; Silhouette removed: the PhyloPic image has no raster file the media fetch could convert; add one later.
 - **genus Therizinosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Theropithecus**
@@ -144315,6 +146350,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thomasia**
@@ -144351,6 +146387,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thoracosaurus**
   - G5 type species not verified against a source
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Traditionally related to the false gharial; later work supports affinities within Gavialoidea, though a 2018 tip-dating study differed.; Original naming work (Leidy 1852) to be added.
 - **genus Thoraxion**
   - G4 authority not yet established (pending)
@@ -144416,6 +146453,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -144527,6 +146565,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thylacopygmaeus**
   - G11 holotype or material not yet described (pending)
@@ -144540,6 +146581,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thylacotinga**
@@ -144572,9 +146615,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Thyreosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Thyrohyrax**
@@ -144597,6 +146641,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Tianyulong**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Name and year of the naming paper vary in the Wikipedia text (2006 vs 2009); the paper is Zheng et al. 2009, Nature 458:333-336 (PBDB).
 - **genus Tianyuornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -144604,6 +146649,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Silhouette removed: the PhyloPic image has no raster file the media fetch could convert; add one later.
 - **genus Tianyuraptor**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Tianyusaurus**
@@ -144615,6 +146661,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -144643,6 +146690,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ticinosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Original naming work (Krebs 1965) to be added.
 - **genus Tickellia**
@@ -144686,6 +146734,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Material assigned to the genus to be read from Young 1937.
 - **genus Tietasaura**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Tigriornis**
@@ -144756,6 +146805,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tillomys**
   - G5 type species not yet established (pending)
@@ -144803,6 +146853,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Timurlengia**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Tinamisornis**
@@ -144890,6 +146941,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Titanoceratops**
   - G10 no geological formation recorded yet (needs one for consolidation)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Validity debated (some treat it as Pentaceratops); formation not recorded in PBDB; add Fruitland/Kirtland formation after checking Longrich 2011.
 - **genus Titanocetus**
   - G11 holotype or material not yet described (pending)
@@ -144903,6 +146955,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Titanodectes**
   - G10 no geological formation recorded yet (needs one for consolidation)
@@ -144924,6 +146977,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Titanoides**
   - G11 holotype or material not yet described (pending)
@@ -144931,9 +146985,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Titanomachya**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Titanomys**
@@ -144958,11 +147014,17 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Titanosuchus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -144993,6 +147055,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tiuclaenus**
   - G5 type species not yet established (pending)
@@ -145025,6 +147088,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tlatolophus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Tlaxcallicetus**
@@ -145231,10 +147296,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tongnanlong**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Tongtianlong**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Tongxinictis**
@@ -145341,6 +147408,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Sources disagree on validity: GBIF: doubtful.; PENDING (not given by the harvested sources): authority; type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tornieria**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Wikipedia says Skeleton B (T. robusta) is a titanosaur; check which material remains in Tornieria.; Check the museum numbers of the holotype in Fraas 1908 or Remes 2006.
 - **genus Torolutra**
   - G11 holotype or material not yet described (pending)
@@ -145377,6 +147445,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Torosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Debate about Torosaurus being a mature Triceratops (Scannella and Horner 2010) is not yet resolved in this entry; check with recent literature.; PBDB gives Marsh 1891 as naming paper.
 - **genus Torotix**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -145412,8 +147481,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Only secondary sources: add the original description (primary literature).
 - **genus Torvoneustes**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Torvosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Torynobelodon**
   - G6 species 'Torynobelodon loomisi' has no authority yet (pending)
@@ -145445,6 +147516,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Touit**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
@@ -145478,6 +147550,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -145515,6 +147589,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Toyotamaphimeia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: The status of "Tomistoma" taiwanicus is revised by Cho et al. (2023); PBDB also lists the spelling variant machikanense.
 - **genus Tracheloptychus**
@@ -145722,8 +147797,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tratayenia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Traukutitan**
   - G5 type species not verified against a source
@@ -145907,6 +147985,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PBDB family Eocardiidae, listed in Cavioidea by the cited revisions; not used as a clade.
 - **genus Triceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Only T. horridus and T. prorsus are widely regarded as valid; the species list from PBDB includes names the Wikipedia revision calls nomina dubia. Check species.
@@ -146133,6 +148212,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Trigontherium**
   - G5 type species not yet established (pending)
@@ -146145,6 +148225,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): placement; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Trilaccogaulus**
@@ -146192,6 +148274,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -146295,6 +148378,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tritheledon**
   - G11 holotype or material not yet described (pending)
@@ -146316,6 +148400,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -146433,6 +148518,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tromerosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -146524,6 +148610,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Trugon**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -146544,6 +148631,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tsaagan**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Tsagamys**
@@ -146662,6 +148751,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Tsintaosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Its crest was long thought to be a unicorn-like spike; Prieto-Marquez and Wagner 2013 reinterpreted it. Check the details.
 - **genus Tsoabichi**
@@ -146755,6 +148847,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Tuojiangosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Tupaia**
@@ -146798,6 +148894,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Turanoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Peter Dodson (2004) considered the genus a nomen dubium; Sues and Averianov (2009) found it valid.
 - **genus Turcocerus**
@@ -146848,8 +148945,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Turfanosuchus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: A 2014 study grouped it with Gracilisuchus and Yonghesuchus in Gracilisuchidae.; Original naming work (Young 1973) to be added.
 - **genus Turgaiscapha**
@@ -146869,6 +148970,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Turiasaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Turiasorex**
   - G5 type species not yet established (pending)
@@ -146979,6 +149082,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Tyarrpecinus**
@@ -147045,6 +149151,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -147147,6 +149255,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Type species pending: the taxobox of the cited Wikipedia revision gives Tyrannulus nigricapillus<br>Black-capped tyrannulet, which is not among the species listed here (synonym or older combination?); check and fill type_species.; Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Tyrannomimus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Tyrannomys**
   - G11 holotype or material not yet described (pending)
@@ -147165,8 +149275,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Tyrannosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB lists T. imperator, T. regina and T. mcraeensis, whose separation from T. rex is disputed (Scherer 2024 in the cited revision), and T. luanchuanensis; check the species list (M3).; Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Tyrannotitan**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1386390602 (2026-12-16); not yet checked against the naming paper.
 - **genus Tyrannulus**
@@ -147238,6 +149352,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G5 type species not verified against a source
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Species list taken from PBDB and not yet checked against recent revisions.; No citations available in the Wikipedia text.; Type species filled from general knowledge.; Add the original naming work and a holotype.
 - **genus Uberabatitan**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -147268,6 +149383,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Udanoceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Udelartitan**
@@ -147320,6 +149438,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Uintacyon**
   - G6 species 'Uintacyon edax' has no authority yet (pending)
@@ -147356,6 +149475,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; Images: the 1886 restoration by Blanadet was removed (pre-1950 restorations are not accepted, §4.4); choose a modern restoration in the triage page.
 - **genus Uintornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -147406,11 +149526,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ulemosaurus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ulkenulastomys**
@@ -147501,6 +149624,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Unaysaurus**
   - G5 type species not verified against a source
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Type species epithet to be checked.
 - **genus Uncia**
   - G11 holotype or material not yet described (pending)
@@ -147528,6 +149652,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Unenlagia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Unescoceratops**
@@ -147559,7 +149686,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.; PENDING: no acceptable image among the harvested candidates (maps, charts and diagrams removed).
 - **genus Unquillosaurus**
@@ -147614,7 +149741,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Uragasaurus**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Uralocynodon**
@@ -147680,6 +149809,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Uriash**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: not yet checked
@@ -147922,6 +150052,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Ursolestes**
   - G11 holotype or material not yet described (pending)
@@ -148026,6 +150157,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Utahceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Utahgenys**
   - G5 type species not yet established (pending)
@@ -148043,6 +150180,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Utahraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Utatsusaurus**
@@ -148092,12 +150232,14 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Vagaceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Wikipedia revision has no citation list extracted; check holotype number (CMN 41357?) against Sampson et al. 2010.
 - **genus Vahiny**
   - I6 no image
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: No image among the harvested candidates.
 - **genus Valdosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Valenia**
   - G11 holotype or material not yet described (pending)
@@ -148162,7 +150304,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Vallehermosomys**
   - G5 type species not yet established (pending)
@@ -148179,6 +150321,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Vallibonavenatrix**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -148333,6 +150478,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Varanops**
   - G11 holotype or material not yet described (pending)
@@ -148340,11 +150487,18 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Varanosaurus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -148366,6 +150520,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Variraptor**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Possibly chimaeric (cited Wikipedia revision).
 - **genus Variviverra**
@@ -148467,8 +150622,10 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Vectaerovenator**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text taken from the cited Wikipedia revision (2026-12-15); not yet checked against the naming paper.
 - **genus Vectidromeus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Vectipelta**
@@ -148484,6 +150641,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Vectiraptor**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Vectisuchus**
   - I6 no image
@@ -148511,8 +150669,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Vegavis**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Velafrons**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Veles**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -148529,6 +150691,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Position uncertain: basal theropod or dinosauriform.
 - **genus Velociraptor**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Velocisaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -148536,9 +150700,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Venaticosuchus**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Venenosaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
@@ -148566,7 +150732,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Veragromovia**
   - G11 holotype or material not yet described (pending)
@@ -148616,6 +150782,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Life restoration not yet reviewed for accuracy (see CLAUDE.md, images).
 - **genus Vespersaurus**
   - G11 completeness not yet established (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text rests on the cited Wikipedia revision; not checked against the naming paper.; PENDING material and completeness: the cited revision does not list the elements.; Age follows PBDB (Aptian to Campanian); the cited revision also speaks of the Late Cretaceous.; The source list includes a study of the pterosaur Caiuajara (Canejo et al. 2022); check its relevance.
 - **genus Vespertiliavus**
@@ -148684,12 +150853,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Viatkosuchus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Viator**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -148697,6 +150867,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB data only; complete from the original description.; PENDING: the harvested English Wikipedia page was not about this genus and was removed from the sources (2026-12-14); cite the correct article or the primary literature.
 - **genus Viavenator**
   - G11 completeness not yet established (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Text rests on the cited Wikipedia revision; not checked against the naming paper.; PENDING holotype, material and completeness: the cited revision does not give them.; The naming paper appears twice in the sources (as volume 60 and volume 61); merge after checking.
 - **genus Victoriaceros**
@@ -148720,6 +150891,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Victorlemoinea**
   - G11 holotype or material not yet described (pending)
@@ -148846,6 +151018,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Vinitasaura**
@@ -148977,14 +151150,19 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Vitosaura**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, biology.
 - **genus Vivaron**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Check the images (image 10 is a premaxilla, listed as fossil).
 - **genus Vivaxosaurus**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Viverra**
   - G11 holotype or material not yet described (pending)
@@ -149026,6 +151204,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Voay**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Voeltzkowia**
@@ -149075,7 +151254,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Volgatitan**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: No image among the harvested candidates. Placement conflict, 2018 titanosaur vs 2026 mamenchisaurid.
 - **genus Volgavis**
@@ -149124,6 +151304,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; no usable Wikipedia page in the harvest; complete from the original description.
 - **genus Vouivria**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - S2 no 'original' source (the publication that named the taxon)
@@ -149228,7 +151409,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Wadilemur**
   - G11 holotype or material not yet described (pending)
@@ -149264,6 +151445,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Waimanu**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Thin draft: summary written from PBDB data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Waimanutaha**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -149451,6 +151633,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Wannanosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Wannchampsus**
   - Q1 draft: Check the images.
@@ -149539,7 +151723,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Washakius**
   - G5 type species not yet established (pending)
@@ -149623,6 +151807,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - G10 no geological formation recorded yet (needs one for consolidation)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: No PBDB occurrence: formation not filled (Solnhofen / Altmühltal Formation to add with an occurrence).; Possible junior synonym of Archaeopteryx (Mayr et al. 2007).
 - **genus Wellnhopterus**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -149634,6 +151819,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Wendiceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
@@ -149708,6 +151895,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Wiehenvenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Wieslochia**
@@ -149849,7 +152039,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Woodbinesuchus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Woodburnehyus**
   - G11 holotype or material not yet described (pending)
@@ -149929,7 +152119,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Wrightohyus**
   - G11 holotype or material not yet described (pending)
@@ -149938,6 +152128,9 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Wuerhosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Size not given in the cited revision.; Check the validity of W. ordosensis, which Tumanova and Alifanov (2018) and later authors discuss.
 - **genus Wuguia**
@@ -149956,16 +152149,19 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Wulatelong**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Wulong**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Wumengosaurus**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Wunketru**
   - G5 type species not yet established (pending)
@@ -150227,6 +152423,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Xenoceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Xenocervulus**
   - G5 type species not yet established (pending)
@@ -150276,6 +152474,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Xenodacnis**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -150289,6 +152488,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Xenodiphyodon**
@@ -150456,6 +152656,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Xenospingus**
   - D2 living genus without a present-day distribution (run .github/workflows/gbif.yml)
@@ -150512,6 +152713,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: Thin draft: summary written from PBDB and Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.
 - **genus Xenovenator**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Xenuromys**
@@ -150589,6 +152791,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Xiangyunloong**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Xianshanosaurus**
   - Q1 draft: not yet checked
@@ -150617,6 +152820,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: not yet checked
 - **genus Xiaotingia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Xibalbaonyx**
   - G11 holotype or material not yet described (pending)
@@ -150660,6 +152864,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Xinjiangovenator**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1387596139 (2026-12-17); not yet checked against the naming paper.
 - **genus Xinjiangtitan**
   - I4 life restoration is 'unreviewed': review it for accuracy
@@ -150689,6 +152894,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Xiongguanlong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
@@ -150791,9 +152998,13 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; age; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Xuanhanosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PBDB dates it Bajocian while the Wikipedia lead gives the Bathonian (about 166 Ma); check Zhou et al. 2022.; Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Xuanhuaceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives Zhao et al. 2006 as authority; the Wikipedia revision has no citation list for this genus.
 - **genus Xueshimys**
@@ -150807,6 +153018,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I6 no image
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Xuwulong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Xylechimys**
   - G11 holotype or material not yet described (pending)
@@ -150898,7 +153110,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Yamanasaurus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: No image among the harvested candidates.
 - **genus Yamatocetus**
@@ -150921,6 +153133,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Size not given in the cited revision.
 - **genus Yandangornis**
   - Q1 draft: not yet checked
@@ -150941,6 +153155,11 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Formation given as Yixian in Wikipedia and Jiufotang in PBDB: check Wang and Zhou 2018.
 - **genus Yangchuanosaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1380245076 (2026-12-16); not yet checked against the naming paper.; Y. hepingensis is placed in Sinraptor in some works and in Yangchuanosaurus by Rauhut et al. (2019, 2024), per the cited revision.
 - **genus Yanjisuchus**
@@ -150970,6 +153189,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Yanshuella**
   - G5 type species not yet established (pending)
@@ -150984,6 +153205,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yantarogekko**
@@ -151047,7 +153269,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yaxartemys**
   - G5 type species not yet established (pending)
@@ -151065,6 +153287,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yehuecauhceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Yelmochelys**
@@ -151091,7 +153314,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yi**
   - G8 no length: give one, or say in size.note why it is unknown
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Yikezhaogia**
@@ -151109,6 +153332,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yimenosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Yindirtemys**
   - G5 type species not yet established (pending)
@@ -151119,9 +153343,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yingshanosaurus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: Original naming paper is Zhou 1984 (Chinese)? PBDB lists Zhou 1986; check authority year.
 - **genus Yinlong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PBDB gives no named original paper; Xu et al. 2006 named the genus.
 - **genus Yinshanosaurus**
@@ -151131,7 +153358,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - Q1 draft: PENDING (not given by the harvested sources): type species; species list; geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yixianopterus**
@@ -151242,6 +153469,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yuanchuavis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -151260,6 +153489,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): geological formation; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yuanmouraptor**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1343896983 (2026-12-16); not yet checked against the naming paper.
 - **genus Yuanmousaurus**
   - I6 no image
@@ -151284,6 +153515,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yuanyanglong**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Yubaatar**
@@ -151329,6 +153561,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yulong**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: not yet checked
 - **genus Yumaceras**
@@ -151369,7 +153602,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yunmenglong**
   - G5 type species not verified against a source
@@ -151466,6 +153699,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yurgovuchia**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Yuruatherium**
   - G11 holotype or material not yet described (pending)
@@ -151475,9 +153709,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Yutyrannus**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Rewritten on 2026-12-09 from the full text of the cited Wikipedia revision; check holotype, material and sizes against the primary literature before review.
 - **genus Yuxisaurus**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Size not given in the cited revision.
 - **genus Yuzhoulong**
@@ -151528,6 +153765,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Zaisanolophus**
   - G5 type species not yet established (pending)
@@ -151568,8 +153806,12 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Zalmoxes**
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Zalophus**
   - G5 type species not yet established (pending)
@@ -151778,6 +154020,8 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Zby**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Zdanskyictis**
   - G5 type species not yet established (pending)
@@ -151967,6 +154211,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: not yet checked
 - **genus Zhenyuanlong**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Zhenyuanopterus**
   - I3 silhouette is non-commercial only (https://creativecommons.org/licenses/by-nc-sa/3.0/); replace with a CC0/BY/BY-SA one if available
@@ -152008,6 +154253,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Zhongjianosaurus**
   - G8 no length: give one, or say in size.note why it is unknown
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Zhongornis**
   - G8 no length: give one, or say in size.note why it is unknown
@@ -152016,18 +154262,22 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
 - **genus Zhongyuansaurus**
   - G8 no length: give one, or say in size.note why it is unknown
   - G10 no geological formation recorded yet (needs one for consolidation)
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Arbour and Currie (2015) suggested it may be a junior synonym of Gobisaurus; check.; Z. junchangi (2025) is not in PBDB; add it with its authority from the 2025 paper.; PBDB counts 2 occurrences but the harvest holds no occurrence rows under this name, so formations are left empty; add them from PBDB. Wikipedia names the Haoling Formation (Henan).
 - **genus Zhouornis**
   - G8 no length: give one, or say in size.note why it is unknown
   - Q1 draft: not yet checked
 - **genus Zhuchengceratops**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Zhuchengtitan**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Zhuchengtyrannus**
-  - I6 no image
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Not read beyond the Wikipedia lead, to complete from the naming paper: holotype, material, biology.
 - **genus Zhujegale**
   - G5 type species not yet established (pending)
@@ -152189,6 +154439,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Zoonavena**
   - G8 no length: give one, or say in size.note why it is unknown
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - S2 no 'original' source (the publication that named the taxon)
   - S2 only secondary sources (database/encyclopedia); add primary literature
   - Q1 draft: Thin draft: summary written from Catalogue of Life data only; the cited Wikipedia revision was not yet read for the text; complete from the original description.; PhyloPic silhouette suggested by the harvest could not be fetched into the media store; find another.
@@ -152290,16 +154541,22 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - Q1 draft: No geological formation is recorded in the atlas yet: PBDB has no occurrence for this genus. English Wikipedia and the literature give the locality: Santa Lucía Formation, Vila Vila, southern Bolivia (Danian). No coordinates or PBDB collection yet.; Completeness not verified (the sources consulted do not say); no images yet.
 - **genus Zuniceratops**
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Zuolong**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Holotype, material and biology paraphrased from the cited Wikipedia revision 1384344397 (2026-12-17); not yet checked against the naming paper.
 - **genus Zuoyunlong**
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
 - **genus Zupaysaurus**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: Position among coelophysoids and dilophosaurid-grade theropods varies between analyses.
 - **genus Zuul**
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: not yet checked
@@ -152354,17 +154611,22 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
   - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Zygomaturus**
   - G5 type species not yet established (pending)
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
 - **genus Zygophyseter**
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - Q1 draft: PENDING (not given by the harvested sources): summary written from the data alone; to be rewritten from the sources; holotype; material; biology; completeness.
@@ -152373,6 +154635,7 @@ A volume is consolidated when `python3 scripts/validate.py --strict` passes.
   - G11 holotype or material not yet described (pending)
   - G11 completeness not yet established (pending)
   - G12 biology not yet written (pending)
+  - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
   - I4 life restoration is 'unreviewed': review it for accuracy
