@@ -1,0 +1,87 @@
+name: Morohasaurus
+rank: genus
+parent: anguimorpha
+incertae_sedis: true
+placement_note: Filed in Monstersauria (PBDB) from anatomy; Reeder et al. (2015) separate the fossil monstersaurians
+  from Heloderma and nest those they tested on the monitor line, so it is kept in the deepest shared clade.
+authority: Ikeda et al. 2022
+type_species: Morohasaurus kamitakiensis
+type_species_note: The only valid species.
+summary: Early Cretaceous lizard of Japan known from a single lower jaw bone with blade-like teeth.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 110.1
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Morohasaurus kamitakiensis
+  authority: Ikeda et al. 2022
+  first_ma: 113.2
+  last_ma: 110.1
+  interval: Albian
+  reference: original description
+formations:
+- formation: Ohyamashimo
+  group: Sasayama
+  members: []
+  country: Japan
+  regions: [Hyogo]
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: ohyamashimo-japan
+fossil_material:
+  holotype: ''
+  material: A single left dentary.
+  completeness: fragmentary
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Morohasaurus HolotypeJH.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Morohasaurus_HolotypeJH.jpg/960px-Morohasaurus_HolotypeJH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Morohasaurus_HolotypeJH.jpg
+  artist: Palaeotaku
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2025-09-30'
+  caption: Morohasaurus
+  width: 2371
+  height: 2358
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/9cae2028-126b-416f-9094-250782c5bc22/vector.svg
+  png: https://images.phylopic.org/images/9cae2028-126b-416f-9094-250782c5bc22/raster/512x477.png
+  page: https://www.phylopic.org/images/9cae2028-126b-416f-9094-250782c5bc22
+  attribution: Nicolas Mongiardino Koch
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Heloderma suspectum
+  matched: Monstersauria
+  genus_level: false
+sources:
+- kind: original
+  text: 'T. Ikeda, H. Ota, T. Tanaka, K. Ikuno, K. Kubota, K. Tanaka, and H. Saegusa. 2022. A fossil Monstersauria
+    (Squamata: Anguimorpha) from the Lower Cretaceous Ohyamashimo Formation of the Sasayama Group in Tamba City,
+    Hyogo Prefecture, Japan. Cretaceous Research 130:105063'
+- kind: literature
+  text: 'Ikeda, T.; Ota, H.; Tanaka, T.; Ikuno, K.; Kubota, K.; Tanaka, K.; Saegusa, H. 2021. A fossil Monstersauria
+    (Squamata: Anguimorpha) from the Lower Cretaceous Ohyamashimo Formation of the Sasayama Group in Tamba City,
+    Hyogo Prefecture, Japan. Cretaceous Research 130. doi:10.1016/j.cretres.2021.105063'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Morohasaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Morohasaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Morohasaurus”. English Wikipedia, revision 1315506688.
+  url: https://en.wikipedia.org/w/index.php?title=Morohasaurus&oldid=1315506688
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: ['PENDING (not given by the harvested sources): holotype; biology.']
+  reviews: []

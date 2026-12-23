@@ -1,0 +1,84 @@
+name: Stenoplacosaurus
+rank: genus
+parent: glyptosaurinae
+incertae_sedis: false
+placement_note: ''
+authority: Sullivan and Dong 2018
+type_species: Stenoplacosaurus mongoliensis
+type_species_note: The only valid species.
+summary: Eocene glyptosaurine of Inner Mongolia, China, the only one known from Asia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 37.71
+  early_interval: Ypresian
+  late_interval: Bartonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Stenoplacosaurus mongoliensis
+  authority: (Sullivan 1979)
+  first_ma: 56
+  last_ma: 37.71
+  interval: Ypresian–Bartonian
+  reference: original description
+formations:
+- formation: Heti
+  group: ''
+  members: [Rencun]
+  country: China
+  regions: [Henan]
+  interval: Sharamurunian
+  occurrences: 1
+  ma: [37.71, 56.0]
+  id: heti-china
+- formation: Shara Murum
+  group: ''
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: shara-murum-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/vector.svg
+  png: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/raster/512x272.png
+  page: https://www.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elgaria kingii
+  matched: Anguidae
+  genus_level: false
+sources:
+- kind: original
+  text: "R. M. Sullivan and L. Dong. 2018. Stenoplacosaurus mongoliensis, a new generic name for \"Placosaurus\"\
+    \r\nmongoliensis (Anguidae, Glyptosaurinae) from the Shara Murun Formation, Nei\r\nMongol (Inner Mongolia),\
+    \ China. New Mexico Museum of Natural History and Science Bulletin 79:691-694"
+- kind: literature
+  text: 'Sullivan, R. M.; Augé, M. 2006. Redescription of the holotype of ''''Placosaurus rugosus'''' Gervais 1848–1852
+    (Squamata, Anguidae, Glyptosaurinae) from the Eocene of France and a revision of the genus. Journal of Vertebrate
+    Paleontology 26: 127–132. doi:10.1671/0272-4634(2006)26[127:ROTHOP]2.0.CO;2'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stenoplacosaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stenoplacosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Stenoplacosaurus”. English Wikipedia, revision 1296932802.
+  url: https://en.wikipedia.org/w/index.php?title=Stenoplacosaurus&oldid=1296932802
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

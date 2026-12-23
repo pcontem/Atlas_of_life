@@ -1088,3 +1088,8 @@ and the harvested Commons candidates of the extinct genera that no entry used; e
   mentioned a clade, a diagram or a comparison: only pictures that are one are dropped now. `auto_images` keeps up to 8
   restorations whatever the number of fossils. Pictures of unknown kind are listed for a look instead of dropped in silence.
 - The image store passed 2 GB, the most GitHub takes in one push, and `media.py push` sent all of it every time: it now sends only the new files.
+
+## 2026-12-24 — Anguimorpha and the first snakes
+The owner asked for the next two volumes without choosing. They are Lepidosauria IV = Anguimorpha (117 genera) and Lepidosauria V = the snakes outside
+Caenophidia, fossil and living. The snakes have about 700 valid genera, too many for one volume: Caenophidia (about 500) follows in two more, cut between
+its families. Until then its genera stay in the tree outline, under the volume clade Afrophidia.

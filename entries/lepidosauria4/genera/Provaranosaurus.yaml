@@ -1,0 +1,110 @@
+name: Provaranosaurus
+rank: genus
+parent: anguimorpha
+incertae_sedis: true
+placement_note: PBDB files it in Necrosauridae, whose type genus now stands in Palaeovaranidae (Paleogene of Europe);
+  its own affinity with that family has not been shown in the cited sources.
+authority: Gilmore 1942
+type_species: ''
+type_species_note: ''
+summary: Paleocene and early Eocene lizard of Wyoming.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 63.4
+  last_ma: 51.1
+  early_interval: Danian
+  late_interval: Ypresian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Provaranosaurus acutus
+  authority: Gilmore 1942
+  first_ma: 60.9
+  last_ma: 57.5
+  interval: Selandian–Thanetian
+  reference: ''
+- name: Provaranosaurus fatuus
+  authority: Smith and Gauthier 2013
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Fort Union
+  group: ''
+  members: [Ekalaka]
+  country: United States
+  regions: [Montana, Wyoming]
+  interval: Torrejonian–Tiffanian
+  occurrences: 3
+  ma: [57.5, 63.4]
+  id: fort-union-united-states
+- formation: Willwood
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 2
+  ma: [51.1, 56.0]
+  id: willwood-united-states
+- formation: Wasatch
+  group: ''
+  members: [Main Body]
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 2
+  ma: [51.1, 56.0]
+  id: wasatch-united-states
+- formation: San Jose
+  group: ''
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Wasatchian
+  occurrences: 1
+  ma: [51.1, 56.0]
+  id: san-jose-united-states
+- formation: Bullion Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [North Dakota]
+  interval: Tiffanian
+  occurrences: 1
+  ma: [57.5, 60.9]
+  id: bullion-creek-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: C. W. Gilmore. 1942. Paleocene faunas of the Polecat Bench Formation, Park County, Wyoming Part II. Lizards.
+    Proceedings of the American Philosophical Society 85(2):159-167
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Provaranosaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Provaranosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,106 @@
+name: Helvetisaurus
+rank: genus
+parent: anguinae
+incertae_sedis: false
+placement_note: ''
+authority: Augé 2005
+type_species: Helvetisaurus picteti
+type_species_note: The only valid species.
+summary: Eocene and Oligocene glass lizard relative from Europe.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 41.03
+  last_ma: 27.3
+  early_interval: Bartonian
+  late_interval: Rupelian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Helvetisaurus picteti
+  authority: Hoffstetter 1942
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Quercy, 'Quercy, Midi-Pyrenees Region']
+  interval: Priabonian–MP 21
+  occurrences: 5
+  ma: [27.3, 37.71]
+  id:
+  - unnamed-escamps-x-france
+  - unnamed-moissac-iv-france
+  - unnamed-sainte-neboule-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: unnamed-mormont-entreroches-switzerland
+- formation: Perrière
+  group: ''
+  members: []
+  country: France
+  regions: [Quercy]
+  interval: Late Eocene
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: perriere-france
+- formation: Perriere
+  group: ''
+  members: []
+  country: France
+  regions: ['Quercy, Midi-Pyrenees Region']
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: perriere-france
+- formation: Calcaire de Saint-Ouen
+  group: ''
+  members: []
+  country: France
+  regions: [Picardie Region]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: calcaire-de-saint-ouen-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/vector.svg
+  png: https://images.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3/raster/512x272.png
+  page: https://www.phylopic.org/images/2aa26747-c0fc-40fc-a5fd-baf6b1328af3
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elgaria kingii
+  matched: Anguidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. L. Augé. 2005. Evolution des lézards du Paléogène en Europe. Mémoires du Muséum national d'histoire naturelle
+    192:1-369
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Helvetisaurus (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Helvetisaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

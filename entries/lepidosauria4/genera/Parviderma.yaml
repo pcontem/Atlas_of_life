@@ -1,0 +1,67 @@
+name: Parviderma
+rank: genus
+parent: anguimorpha
+incertae_sedis: true
+placement_note: PBDB places it in Platynota, a grouping of monitors and beaded lizards that molecular studies do
+  not support; kept in the deepest shared clade.
+authority: Borsuk-Bialynicka 1984
+type_species: Parviderma inexacta
+type_species_note: The only valid species.
+summary: Small lizard from the Late Cretaceous of Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Parviderma inexacta
+  authority: Borsuk-Bialynicka 1984
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Baruungoyot
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Omnogov]
+  interval: Middle Campanian–Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: baruungoyot-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7761ca72-d764-4700-93f5-cac1bb2db0b0/vector.svg
+  png: https://images.phylopic.org/images/7761ca72-d764-4700-93f5-cac1bb2db0b0/raster/512x125.png
+  page: https://www.phylopic.org/images/7761ca72-d764-4700-93f5-cac1bb2db0b0
+  attribution: François-Louis PELISSIER
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Lanthanotus borneensis
+  matched: Platynota
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parviderma (downloaded 2026-12-23).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parviderma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
