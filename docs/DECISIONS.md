@@ -1069,5 +1069,9 @@ holotype, and sent anything mentioning a skeletal to `skeletal`; nobody then che
 kind `life` were looked at on contact sheets: 587 moved to `fossil`, 90 to `skeletal`, 79 (living animals) to `photo`; 10 pictures of
 something else (a chameleon, a fish, mythological figures, the sensory homunculus…) were removed. A text search of the other kinds
 brought 57 restorations back to `life`. `img_kind` now names bones first; tests in `tests/test_img_kind.py`. Images the owner had
-already accepted were not touched. Still open: museum models kept as `life` (§4.4 does not accept them), and the kinds `fossil` and
-`skeletal` were only searched by text, not looked at one by one.
+already accepted were not touched. Still open: the kinds `fossil` and `skeletal`
+were only searched by text, not looked at one by one.
+
+**Museum sculptures are kept** (owner, same day; §4.4 used to refuse them): the 38 found (31 genera) all show the animal in the flesh and
+stay `life`; a sculpted, replica or reconstructed skeleton is `skeletal` (13 of the 587 above moved on from `fossil`). The automatic
+suggestions still skip files named "model" or "sculpture"; they can be added by hand.
