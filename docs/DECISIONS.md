@@ -1097,3 +1097,9 @@ its families. Until then its genera stay in the tree outline, under the volume c
 ## 2026-12-24 — Caenophidia in two volumes (owner)
 The owner approved the split of the advanced snakes: Lepidosauria VI = Caenophidia outside Colubridae (212 genera) and Lepidosauria VII = Colubridae.
 Colubridae is taken in the wide sense of the Reptile Database, with natricines and dipsadines as subfamilies, as the tree outline already had it.
+
+## 2026-12-24 — Two genera with one name: the literature decides (Fordonia)
+The owner asked to settle Fordonia. The name belongs to the snake (Fordonia Gray 1842); the Eocene mammal Fordonia Marandat 1989 is a junior
+homonym, and Prokofiev (2023, Munis Entomology & Zoology 18(1): 696–697) already replaced it with **Ypresocyon**. The mammal's entry is renamed and
+the snake gets the entry Fordonia. PBDB still uses the old name, so the entry carries the optional field `pbdb_name`, which `make_formations.py` and
+`triage_data.py` read to find its occurrences. For other homonyms: look for a published replacement name first; never coin one here.
