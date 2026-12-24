@@ -1,0 +1,73 @@
+name: Bathyglyptus
+rank: genus
+parent: reptiliomorpha
+incertae_sedis: true
+placement_note: PBDB lists it under the old order Cotylosauria, which mixes early reptiles and their relatives, and gives
+  no family. It stands in Reptiliomorpha until a revision places it (M2).
+authority: Case 1911
+type_species: Bathyglyptus theodori
+type_species_note: The only valid species.
+summary: Early Permian tetrapod from the United States named by Case in 1911 and known from one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 274.4
+  early_interval: Kungurian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Bathyglyptus theodori
+  authority: Case 1911
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: original description
+formations:
+- formation: Arroyo
+  group: Clear Fork
+  members: []
+  country: United States
+  regions:
+  - Texas
+  interval: Kungurian
+  occurrences: 1
+  ma:
+  - 274.4
+  - 283.3
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/vector.svg
+  png: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/raster/512x258.png
+  page: https://www.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Archeria crassidisca
+  matched: Cotylosauria
+  genus_level: false
+sources:
+- kind: original
+  text: E. C. Case. 1911. A revision of the Cotylosauria of North America. Carnegie Institution of Washington Publication
+    145:1-121
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bathyglyptus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bathyglyptus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dimetrodon”. English Wikipedia, revision 1388523142.
+  url: https://en.wikipedia.org/w/index.php?title=Dimetrodon&oldid=1388523142
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
