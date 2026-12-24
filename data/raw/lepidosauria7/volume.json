@@ -7,26 +7,27 @@
 "Sibynophiidae",
 "Pseudoxenodontidae",
 "Calamariidae",
-"Grayiidae"
+"Grayiidae",
+"Elapidae"
 ],
 "exclude": [],
-"census_date": "2026-12-23",
-"built": "2026-12-23",
+"census_date": "2026-12-24",
+"built": "2026-12-24",
 "counts": {
-"valid": 317,
-"extinct": 39,
+"valid": 320,
+"extinct": 42,
 "living": 278,
 "with_entry": 0,
 "gaps": {
-"authority": 42,
-"type_species": 219,
-"species": 33,
-"age": 20,
-"formations": 20,
-"wikipedia": 84,
-"literature": 62,
-"images": 107,
-"silhouette": 0,
+"authority": 45,
+"type_species": 222,
+"species": 35,
+"age": 23,
+"formations": 23,
+"wikipedia": 87,
+"literature": 63,
+"images": 110,
+"silhouette": 1,
 "distribution": 26
 }
 },
@@ -31621,6 +31622,98 @@
 },
 "gaps": []
 },
+"Leptomicrurus": {
+"name": "Leptomicrurus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [
+{
+"name": "Leptomicrurus collaris",
+"authority": "(Schlegel 1837)",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Leptomicrurus narduccii",
+"authority": "(Jan 1863)",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Leptomicrurus renjifoi",
+"authority": "Lamar 2003",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Leptomicrurus scutiventris",
+"authority": "(Cope 1870)",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Elapidae",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.5gtwms",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 1100721 species occurrences available in GBIF matching the query: { \"and\" : [\"TaxonKey is one of (Heterodon, Anilius, Phalotris, Rhinobothryum, Xenodon, Sonora, Drepanoides, Clelia, Urotheca, Hydrodynastes, Nerodia, Dipsas, Simophis, Leptodeira, Oxyrhopus, Siphlophis, Ninia, Stenorrhina, Pantherophis, Pseudelaphe, Xenopholis, Rhinocheilus, Tantilla, Tropidodipsas, Lygophis, Gyalopion, Atractus, Hydrops, Chilomeniscus, Geophis, Scaphiodontophis, Chironius, Chionactis, Helicops, Farancia, Thamnophis, Sibon, Apostolepis, Liophis, Scolecophis, Cemophora, Micruroides, Pseudoboa, Elapomorphus, Pliocercus, Rodriguesophis, Leptomicrurus, Erythrolamprus, Micrurus, Coronelaps, Lam"
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.qf45vg",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 690148 species occurrences available in GBIF matching the query: { \"and\" : [\"TaxonKey is one of (Heterodon, Anilius, Phalotris, Rhinobothryum, Xenodon, Sonora, Drepanoides, Clelia, Urotheca, Hydrodynastes, Nerodia, Dipsas, Simophis, Leptodeira, Oxyrhopus, Siphlophis, Ninia, Stenorrhina, Pantherophis, Pseudelaphe, Xenopholis, Rhinocheilus, Tantilla, Tropidodipsas, Lygophis, Gyalopion, Atractus, Hydrops, Chilomeniscus, Geophis, Scaphiodontophis, Chironius, Chionactis, Helicops, Farancia, Sibon, Apostolepis, Liophis, Scolecophis, Cemophora, Micruroides, Pseudoboa, Elapomorphus, Pliocercus, Rodriguesophis, Leptomicrurus, Erythrolamprus, Micrurus, Coronelaps, Lampropeltis)\", "
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria7: Leptomicrurus.jpg"
+},
+"silhouette": {
+"matched": "Elapidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Leptophis": {
 "name": "Leptophis",
 "extant": true,
@@ -60485,6 +60578,53 @@
 "type_species"
 ]
 },
+"Uromacerina": {
+"name": "Uromacerina",
+"extant": false,
+"sources": [
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Dipsadidae",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria7: Uromacerina.jpg"
+},
+"silhouette": {
+"matched": "Dipsadidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Urotheca": {
 "name": "Urotheca",
 "extant": true,
@@ -60966,6 +61106,60 @@
 "introduced": []
 },
 "gaps": []
+},
+"Wallophis": {
+"name": "Wallophis",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2020,
+"authors": "Rajabizadeh M, Pyron RA, Nazarov R, Poyarkov NA, Adriaens D,",
+"title": "Additions to the phylogeny of colubrine snakes in Southwestern Asia, with description of a new genus and species (Serpentes: Colubridae: Col",
+"doi": "10.7717/peerj.9016",
+"oa": true,
+"in_title": false,
+"abstract": "Reptiles are still being described worldwide at a pace of hundreds of species a year. While many discoveries are from remote tropical areas, biodiverse arid regions still harbor many novel taxa. Here, we present an updated phylogeny of colubrid snakes from the Western Palearctic by analyzing a supermatrix of all available global snake species with molecular data and report on the discovery of a new genus and species of colubrine snake from southeastern Iran. The new taxon, named Persiophis fahimii Gen. et sp. nov., is nested within a clade containing Middle Eastern and South Asian ground racers (Lytorhynchus, Rhynchocalamus, Wallaceophis, and Wallophis). This species has a derived morphology"
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria7: Wallophis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
 },
 "Xenelaphis": {
 "name": "Xenelaphis",
