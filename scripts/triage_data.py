@@ -89,6 +89,10 @@ def build(vol):
     for p in (ROOT / "entries" / vol / "genera").glob("*.yaml"):
         e = entries_io.load(p)
         entries[e["name"]] = e
+    # a replaced homonym: PBDB keeps the old name, whose harvested pictures show the other animal (Fordonia, 2026-12-24)
+    for n, e in entries.items():
+        if e.get("pbdb_name") and e["pbdb_name"] not in entries:
+            genera[n] = genera.pop(e["pbdb_name"], {})
     own, epithets, allnames = name_index(vol, raw, genera, entries)
     by_genus = {}
     for title, f in sorted(commons.items()):
