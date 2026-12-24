@@ -1,0 +1,7151 @@
+{
+ "volume": "lepidosauria7",
+ "clades": [
+  "Colubridae",
+  "Dipsadidae",
+  "Natricidae",
+  "Sibynophiidae",
+  "Pseudoxenodontidae",
+  "Calamariidae",
+  "Grayiidae",
+  "Elapidae"
+ ],
+ "exclude": [],
+ "pbdb_base": "Dipsadidae",
+ "date": "2026-12-24",
+ "since": 2023,
+ "wikipedia_config": {
+  "pbdb": "Serpentes",
+  "wikipedia": {
+   "categories": [
+    "Colubrids",
+    "Colubridae",
+    "Colubrinae",
+    "Ahaetuliinae",
+    "Natricinae",
+    "Dipsadinae",
+    "Xenodontinae",
+    "Calamariinae",
+    "Pseudoxenodontinae",
+    "Sibynophiinae",
+    "Grayiinae",
+    "Dipsadidae"
+   ],
+   "depth": 2,
+   "probe": [
+    "Coluber",
+    "Elaphe",
+    "Lampropeltis",
+    "Pantherophis",
+    "Boiga",
+    "Ahaetulla",
+    "Chrysopelea",
+    "Natrix",
+    "Thamnophis",
+    "Rhabdophis",
+    "Dipsas",
+    "Sibon",
+    "Xenodon",
+    "Heterodon",
+    "Diadophis",
+    "Farancia",
+    "Calamaria",
+    "Pseudoxenodon",
+    "Sibynophis",
+    "Grayia",
+    "Texasophis",
+    "Paleoheterodon"
+   ]
+  },
+  "literature": [
+   "colubrid",
+   "colubrine",
+   "natricine",
+   "dipsadine",
+   "dipsadid",
+   "xenodontine",
+   "calamariine",
+   "sibynophiine",
+   "garter snake",
+   "ratsnake"
+  ],
+  "source": "data/census/sources.yaml"
+ },
+ "wikipedia_missing_categories": [
+  "Category:Colubrids",
+  "Category:Xenodontinae",
+  "Category:Grayiinae"
+ ],
+ "gbif_missing": [],
+ "col_bases": [
+  "Colubridae",
+  "Acrochordidae",
+  "Aniliidae",
+  "Anomalepididae",
+  "Anomalophiidae",
+  "Boidae",
+  "Crotalidae",
+  "Dipsadidae",
+  "Elapidae",
+  "Lapparentopheidae",
+  "Leptotyphlopidae",
+  "Loxocemidae",
+  "Madtsoiidae",
+  "Natricidae",
+  "Nigeropheidae",
+  "Nigerophiidae",
+  "Pachyophidae",
+  "Palaeophiidae",
+  "Pseudoxyrhophiidae",
+  "Pythonidae",
+  "Russellophiidae",
+  "Tropidophiidae",
+  "Typhlopidae",
+  "Uropeltidae",
+  "Viperidae"
+ ],
+ "valid": {
+  "Abastor": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Acalyptophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Acanthophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Acrochordus": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Acrochordidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Adelophis": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Adelphicos": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Adelphicos"
+  },
+  "Adelphostigma": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Adelphostigma"
+  },
+  "Aeluroglena": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Aeluroglena"
+  },
+  "Afronatrix": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Agkistrodon": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Ahaetulla": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Ahaetulla"
+  },
+  "Aipysurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Alluaudina": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Alsophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Alsophis"
+  },
+  "Amastridium": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Amastridium"
+  },
+  "Ameiseophis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Amnesteophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Amnesteophis"
+  },
+  "Amnisiophis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Amnisiophis"
+  },
+  "Amphiesma": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Amphiesma"
+  },
+  "Amphiesmoides": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Amphiesmoides"
+  },
+  "Amplorhinus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Anguiculus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Anguiculus"
+  },
+  "Anomalophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anomalophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Anoplohydrus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Anoplohydrus"
+  },
+  "Antaioserpens": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Aploaspis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Apographon": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Apographon"
+  },
+  "Apostolepis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Apostolepis"
+  },
+  "Aprosdoketophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Aprosdoketophis"
+  },
+  "Arcanumophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Arcanumophis"
+  },
+  "Archelaphe": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Archelaphe"
+  },
+  "Argyrogena": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Arizona": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Arizona (snake)"
+  },
+  "Arrhyton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Arrhyton"
+  },
+  "Aspidelaps": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Aspidomorphus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Aspidura": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Aspidura"
+  },
+  "Astrotia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Atheris": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Atractus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Atractus"
+  },
+  "Atretium": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Atretium"
+  },
+  "Atropoides": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Austrelaps": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Azemiops": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Baliodryas": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Baliodryas"
+  },
+  "Bamanophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Bamanophis"
+  },
+  "Bascanium": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Bitia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Bitis": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Blythia": {
+   "sources": [
+    "wikipedia",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Blythia"
+  },
+  "Bogertophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Bogertophis"
+  },
+  "Boiga": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Boiga"
+  },
+  "Boiruna": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Boiruna"
+  },
+  "Borikenophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Borikenophis"
+  },
+  "Bothriechis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Bothrocophias": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Bothrops": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Brachyorrhos": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Brachyorrhos"
+  },
+  "Brachyurophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Bungarus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Caaeteboia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Caaeteboia"
+  },
+  "Cacophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Calamaria": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Calamaria"
+  },
+  "Calamodontophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Calamodontophis"
+  },
+  "Calamophis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Calamophis"
+  },
+  "Calamorhabdium": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Calamorhabdium"
+  },
+  "Calliophis": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Calloselasma": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Cantoria": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Cantoria (snake)"
+  },
+  "Caraiba": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Caraiba"
+  },
+  "Carphophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Carphophis"
+  },
+  "Caudisonia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Causus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Cemophora": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Cemophora"
+  },
+  "Cenaspis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Cenaspis"
+  },
+  "Cerastes": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Cerberus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Cerberus (snake)"
+  },
+  "Cercophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Cerrophidion": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Chapinophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Chapinophis"
+  },
+  "Chersodromus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Chersodromus"
+  },
+  "Chilomeniscus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Chionactis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Chironius": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Chironius"
+  },
+  "Chitulia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Chlorosoma": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Chlorosoma"
+  },
+  "Chotaophis": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Chrysopelea": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Chrysopelea"
+  },
+  "Clelia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Clelia (snake)"
+  },
+  "Clonophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Clonophis"
+  },
+  "Coelognathus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Coelognathus"
+  },
+  "Collorhabdium": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Collorhabdium"
+  },
+  "Coluber": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Colubroelaps": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Compsophis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Coniophanes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Coniophanes"
+  },
+  "Conophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Conophis"
+  },
+  "Conopsis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Conopsis"
+  },
+  "Contia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Contia (snake)"
+  },
+  "Coronelaps": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Coronelaps"
+  },
+  "Coronella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Coronella"
+  },
+  "Craspedocephalus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Crisantophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Crotalus": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Crotaphopeltis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Crotaphopeltis"
+  },
+  "Cryophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Cryptophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Cubophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dipsadidae",
+   "order": "Squamata",
+   "wikipedia": "Cubophis"
+  },
+  "Cyclophiops": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Cyclophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Daboia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Dakotaophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Dasypeltis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dasypeltis"
+  },
+  "Deinagkistrodon": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Demansia": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Dendrelaphis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dendrelaphis"
+  },
+  "Dendroaspis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Dendrophidion": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dendrophidion"
+  },
+  "Denisonia": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Diadophis": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Diaphorolepis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Diaphorolepis"
+  },
+  "Dibernardia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dibernardia"
+  },
+  "Dieurostus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dieurostus"
+  },
+  "Dinodon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Dipsadoboa": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dipsadoboa"
+  },
+  "Dipsas": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dipsas"
+  },
+  "Dispholidus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dispholidus"
+  },
+  "Disteira": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Disteiramecdup": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Ditaxodon": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Ditypophis": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Djokoiskandarus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Djokoiskandarus"
+  },
+  "Dolichophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dolichophis"
+  },
+  "Drepanoides": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Drepanoides"
+  },
+  "Dromicodryas": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Dromicus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Dromophis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dromophis"
+  },
+  "Dryinoides": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Drymarchon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Drymarchon"
+  },
+  "Drymobius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Drymobius"
+  },
+  "Drymoluber": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Drymoluber"
+  },
+  "Dryophiops": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dryophiops"
+  },
+  "Dryophylax": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dryophylax"
+  },
+  "Drysdalia": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Duberria": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Echinanthera": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Echinanthera"
+  },
+  "Echiopsis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Echis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Eirenis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Eirenis"
+  },
+  "Elachistodon": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Elaphe": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Elaphe"
+  },
+  "Elapognathus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Elapoidis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Elapoidis"
+  },
+  "Elapomorphus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Elapomorphus"
+  },
+  "Elapotinus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Elaps": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Elapsoidea": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Emmochliophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Emmochliophis"
+  },
+  "Emydocephalus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Enhydrina": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Enhydris": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Enhydris"
+  },
+  "Enuliophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Enulius": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Enulius"
+  },
+  "Ephalophis": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Eristicophis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Erpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Erpeton"
+  },
+  "Erythrolamprus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Erythrolamprus"
+  },
+  "Etheridgeum": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Etheridgeum"
+  },
+  "Euprepiophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Euprepiophis"
+  },
+  "Eutaenia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Eutrachelophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Eutrachelophis"
+  },
+  "Farancia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Farancia"
+  },
+  "Ficimia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ficimia"
+  },
+  "Floridaophis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Fowlea": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Fowlea"
+  },
+  "Furina": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Galvarinus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Galvarinus"
+  },
+  "Gansophis": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Garthius": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Geagras": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Geophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Geophis"
+  },
+  "Gerarda": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Gerarda (snake)"
+  },
+  "Gloydius": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Gomesophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Gongylosoma": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Gongylosoma"
+  },
+  "Gonyosoma": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Gonyosoma"
+  },
+  "Grayia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Grayia (snake)"
+  },
+  "Gyalopion": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Gyalopion"
+  },
+  "Gyiophis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Gyiophis"
+  },
+  "Haitiophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Haldea": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Hapsidophrys": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hapsidophrys"
+  },
+  "Headonophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Hebius": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hebius"
+  },
+  "Helicops": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Helicops (snake)"
+  },
+  "Helophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Hemachatus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Hemerophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hemerophis"
+  },
+  "Hemiaspis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Hemibungarus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Hemorrhois": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hemorrhois"
+  },
+  "Herpetoreas": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Herpetoreas"
+  },
+  "Heterodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Heterodon"
+  },
+  "Heteroliodon": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Heurnia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Heurnia"
+  },
+  "Hierophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hierophis"
+  },
+  "Hispanophis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Homalophis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Homalophis"
+  },
+  "Homalopsis": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Homalopsis"
+  },
+  "Hoplocephalus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Hydrablabes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hydrablabes"
+  },
+  "Hydraethiops": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hydraethiops"
+  },
+  "Hydrelaps": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Hydrodynastes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hydrodynastes"
+  },
+  "Hydromorphus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hydromorphus"
+  },
+  "Hydrophis": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Hydrops": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hydrops (snake)"
+  },
+  "Hypnale": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Hypsiglena": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hypsiglena"
+  },
+  "Hypsirhynchus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hypsirhynchus"
+  },
+  "Hypsiscopus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hypsiscopus"
+  },
+  "Ialtris": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ialtris"
+  },
+  "Iguanognathus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Imantodes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Imantodes"
+  },
+  "Incaspis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Incaspis"
+  },
+  "Incongruelaps": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Isanophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Ithycyphus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Karnsophis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Karnsophis"
+  },
+  "Kerilia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Kolpophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Krebsophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Russellophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Kualatahan": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Kualatahan"
+  },
+  "Lachesis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Lampropeltis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Lampropeltis"
+  },
+  "Lamprophis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lamprophis"
+  },
+  "Laophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Lapemis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Laticauda": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Leioheterodon": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Leioselasma": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Leptodeira": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Leptodeira"
+  },
+  "Leptodrymus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Leptodrymus"
+  },
+  "Leptomicrurus": {
+   "sources": [
+    "col",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Leptophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Leptophis"
+  },
+  "Limnophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Limnophis"
+  },
+  "Liochlorophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Opheodrys Fitzinger, 1843"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Liodytes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Regina"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Liodytes"
+  },
+  "Lioheterophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Lioheterophis"
+  },
+  "Liopeltis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Liopeltis"
+  },
+  "Liophidium": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Liophis": {
+   "sources": [
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Liophis"
+  },
+  "Liopholidophis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Liparophis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Lodia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Loveridgelaps": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Lycodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lycodon"
+  },
+  "Lycodryas": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Lycognathophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Lygophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lygophis"
+  },
+  "Lystrophis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Xenodon Boie, 1826"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lystrophis"
+  },
+  "Lytorhynchus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lytorhynchus"
+  },
+  "Macrocalamus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Macrocalamus"
+  },
+  "Macroprotodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Macroprotodon"
+  },
+  "Macrovipera": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Madagascarophis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Magliophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Magliophis"
+  },
+  "Malpolon": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Manolepis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Masticophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Masticophis"
+  },
+  "Mastigodryas": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mastigodryas"
+  },
+  "Mehelya": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mehelya"
+  },
+  "Meizodon": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Meizodon"
+  },
+  "Mesotes": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mesotes"
+  },
+  "Metlapilcoatlus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Microcephalophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Micronatrix": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Micropechis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Micropisthodon": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Micruroides": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Micrurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Mintonophis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mintonophis"
+  },
+  "Miocoluber": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Mionatrix": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mionatrix"
+  },
+  "Miralia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Miralia"
+  },
+  "Mixcoatlus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Montatheris": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Montivipera": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Mopanveldophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mopanveldophis"
+  },
+  "Muhtarophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Muhtarophis"
+  },
+  "Mussurana": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mussurana (genus)"
+  },
+  "Myanophis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Myanophis"
+  },
+  "Myron": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Myron (snake)"
+  },
+  "Myrrophis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Myrrophis"
+  },
+  "Naja": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Narophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Natriciteres": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Natriciteres"
+  },
+  "Natrix": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Natrix"
+  },
+  "Nebraskophis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Neelaps": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Neonatrix": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Nerodia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Nerodia"
+  },
+  "Ninia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ninia"
+  },
+  "Notechis": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Nothopsis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Ogmodon": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Oligodon": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Oligodon"
+  },
+  "Omoadiphas": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Omoadiphas"
+  },
+  "Oocatochus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Oocatochus"
+  },
+  "Opheodrys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Opheodrys"
+  },
+  "Ophibolus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Ophidium": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Ophiophagus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Ophryacus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Opisthotropis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Opisthotropis"
+  },
+  "Oreocalamus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Oreocalamus (snake)"
+  },
+  "Oreocryptophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Oreocryptophis"
+  },
+  "Orientocoluber": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Osceola": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Ovophis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Oxybelis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Oxybelis"
+  },
+  "Oxyrhopus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Oxyrhopus"
+  },
+  "Oxyuranus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Paikwaophis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Paikwaophis"
+  },
+  "Palaeomalpolon": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Palaeonatrix": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Palaeonatrix"
+  },
+  "Paleofarancia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Paleoheterodon": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Paleonatrix": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Palusophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Palusophis"
+  },
+  "Pantherophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pantherophis"
+  },
+  "Paracoluber": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Parahydrophis": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Paraoxybelis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Paraphimophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Paraphimophis"
+  },
+  "Parapistocalamus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pararhadinaea": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Parastenophis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Paratapinophis": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Paraxenophis": {
+   "sources": [
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Paraxenophis"
+  },
+  "Paroplocephalus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pelamis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Periergophis": {
+   "sources": [
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Periergophis"
+  },
+  "Persiophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Persiophis"
+  },
+  "Phalotris": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Phalotris"
+  },
+  "Philodryas": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Philodryas"
+  },
+  "Philothamnus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Philothamnus"
+  },
+  "Phimophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Phimophis"
+  },
+  "Phimothyra": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Salvadora Baird & Girard, 1853"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Phisalixella": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Phrynonax": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Phrynonax"
+  },
+  "Phyllorhynchus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Phyllorhynchus"
+  },
+  "Phytolopsis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Phytolopsis"
+  },
+  "Pituophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pituophis"
+  },
+  "Plagiopholis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Plagiopholis"
+  },
+  "Platyceps": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Platyceps"
+  },
+  "Plesiodipsas": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pliocercus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pliocercus"
+  },
+  "Pollackophis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Polyodontognathus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Porthidium": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Proahaetulla": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Proahaetulla"
+  },
+  "Proatheris": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Procerophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Protagras": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Protobothrops": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pseudablabes": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Philodryas Wagler, 1830"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Pseudagkistrodon": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudagkistrodon"
+  },
+  "Pseudalsophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudalsophis"
+  },
+  "Pseudechis": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pseudelaphe": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Pseudoelaps Fitzinger, 1826"
+   ],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "",
+   "wikipedia": "Pseudelaphe"
+  },
+  "Pseudoboa": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudoboa"
+  },
+  "Pseudocemophora": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pseudocerastes": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pseudoeryx": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudoeryx"
+  },
+  "Pseudoferania": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudoferania"
+  },
+  "Pseudoficimia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudoficimia"
+  },
+  "Pseudohaje": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pseudoleptodeira": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pseudonaja": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pseudorabdion": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudorabdion"
+  },
+  "Pseudotomodon": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Pseudoxenodon": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudoxenodon"
+  },
+  "Pseudoxyrhopus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Pseustes": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Spilotes Wagler, 1830"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseustes"
+  },
+  "Psomophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Psomophis"
+  },
+  "Ptyas": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ptyas"
+  },
+  "Ptychophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Rabdion": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rabdion"
+  },
+  "Raclitia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Raclitia"
+  },
+  "Regina": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Regina (snake)"
+  },
+  "Rhabdophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhabdophis"
+  },
+  "Rhabdops": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhabdops"
+  },
+  "Rhachidelus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhachidelus"
+  },
+  "Rhadinaea": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhadinaea"
+  },
+  "Rhadinella": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhadinella"
+  },
+  "Rhadinophanes": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Rhamnophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhamnophis"
+  },
+  "Rhinechis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Rhinobothryum": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhinobothryum"
+  },
+  "Rhinocheilus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhinocheilus"
+  },
+  "Rhinoplocephalus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Rhynchocalamus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhynchocalamus"
+  },
+  "Rodriguesophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rodriguesophis"
+  },
+  "Russellophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Russellophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Sahyadriophis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Sahyadriophis"
+  },
+  "Salomonelaps": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Salvadora": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Salvadora (snake)"
+  },
+  "Saphenophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Saphenophis"
+  },
+  "Scaphiodontophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Scaphiodontophis"
+  },
+  "Scaphiophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Scaphiophis"
+  },
+  "Scolecophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Scolecophis"
+  },
+  "Seminatrix": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Liodytes Cope, 1885"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Senticolis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Senticolis"
+  },
+  "Sibon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Sibon (snake)"
+  },
+  "Sibynophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Sibynophis"
+  },
+  "Simophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Simophis"
+  },
+  "Simoselaps": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Sinomicrurus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Siphlophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Siphlophis"
+  },
+  "Sistrurus": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Sivaophis": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Smithophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Smithophis"
+  },
+  "Sonora": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Sonora (snake)"
+  },
+  "Sordellina": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Spalerosophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Spalerosophis"
+  },
+  "Spilotes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Spilotes"
+  },
+  "Stegonotus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Stegonotus (snake)"
+  },
+  "Stenorrhina": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Stenorrhina"
+  },
+  "Stichophanes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Stichophanes"
+  },
+  "Stilosoma": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Lampropeltis Fitzinger, 1843"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Storeria": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Storeria"
+  },
+  "Subsessor": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Subsessor"
+  },
+  "Sumatranus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Sumatranus"
+  },
+  "Suta": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Symphimus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Symphimus"
+  },
+  "Sympholis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Sympholis"
+  },
+  "Synophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Synophis"
+  },
+  "Tachymenis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tachymenis"
+  },
+  "Tachymenoides": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tachymenoides"
+  },
+  "Taeniophallus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Taeniophallus"
+  },
+  "Tantalophis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Tantilla": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tantilla"
+  },
+  "Tantillita": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tantillita"
+  },
+  "Telescopus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Telescopus"
+  },
+  "Tetralepis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Texasophis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Thalassophina": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Thalassophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Thamnodynastes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Thamnodynastes"
+  },
+  "Thamnophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": "Thamnophis"
+  },
+  "Thamnosophis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudoxyrhophiidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Thelotornis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Thermophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Thermophis"
+  },
+  "Thrasops": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Thrasops"
+  },
+  "Tomodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tomodon"
+  },
+  "Toxicocalamus": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Toxicodryas": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Toxicodryas"
+  },
+  "Trachischium": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Trachischium"
+  },
+  "Tretanorhinus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tretanorhinus"
+  },
+  "Trimeresurus": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Trimerodytes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Trimerodytes"
+  },
+  "Trimetopon": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Trimetopon"
+  },
+  "Trimorphodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Trimorphodon"
+  },
+  "Tropidechis": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Tropidoclonion": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tropidoclonion"
+  },
+  "Tropidoclonium": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Tropidoclonion Cope, 1860"
+   ],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Tropidodipsas": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tropidodipsas"
+  },
+  "Tropidodryas": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tropidodryas"
+  },
+  "Tropidolaemus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Viperidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Tropidonophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tropidonophis"
+  },
+  "Tropidonotus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Uromacer": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Uromacer"
+  },
+  "Urotheca": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Urotheca"
+  },
+  "Vectophis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Vermicella": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Vipera": {
+   "sources": [
+    "pbdb",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crotalidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Virginia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Virginia (snake)"
+  },
+  "Wallaceophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Wallaceophis"
+  },
+  "Walterinnesia": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Xenelaphis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Xenelaphis"
+  },
+  "Xenochrophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Xenochrophis"
+  },
+  "Xenodermus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elapidae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Xenodon": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Xenodon"
+  },
+  "Xenopholis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Xenopholis"
+  },
+  "Xenoxybelis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Xenoxybelis"
+  },
+  "Xyelodontophis": {
+   "sources": [
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Xyelodontophis"
+  },
+  "Yakacoatl": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Yakacoatl"
+  },
+  "Zamenis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Zamenis"
+  },
+  "Zelceophis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Colubridae",
+   "order": "Squamata",
+   "wikipedia": null
+  },
+  "Zilantophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Zilantophis"
+  },
+  "Zonateres": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Zonateres"
+  },
+  "Uromacerina": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dipsadidae",
+   "order": "",
+   "wikipedia": null
+  },
+  "Wallophis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Wallophis"
+  }
+ },
+ "doubtful": {
+  "Eridiphas": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Dipsadidae",
+   "authority": "",
+   "gbif_key": 2454029
+  },
+  "Hemigenius": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Natricidae",
+   "authority": "Dugès, 1888",
+   "gbif_key": 4818358
+  },
+  "Holarchus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Colubridae",
+   "authority": "Cope, 1886",
+   "gbif_key": 2459464
+  },
+  "Hurria": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Colubridae",
+   "authority": "Daudin, 1803",
+   "gbif_key": 2455605
+  },
+  "Morenoa": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Colubridae",
+   "authority": "Dugés, 1906",
+   "gbif_key": 3239030
+  },
+  "Oreophis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Colubridae",
+   "authority": "Dugès, 1897",
+   "gbif_key": 5223324
+  },
+  "Trigonocephalus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Colubridae",
+   "authority": "Oppel, 1811",
+   "gbif_key": 8412624
+  },
+  "Uromacerina": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Dipsadidae",
+   "authority": "",
+   "gbif_key": 2454418
+  },
+  "Zaocys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Colubridae",
+   "authority": "Cope, 1860",
+   "gbif_key": 2459463
+  },
+  "Alecto": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Elapidae",
+   "authority": "Wagler, 1830",
+   "gbif_key": 2449927
+  },
+  "Aspidoclonion": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Elapidae",
+   "authority": "Wagler, 1828",
+   "gbif_key": 2469992
+  },
+  "Cannia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Elapidae",
+   "authority": "Wells & Wellington, 1983,2001",
+   "gbif_key": 2450283
+  },
+  "Incongruelaps": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Elapidae",
+   "authority": "Scanlon, Lee & Archer, 2003",
+   "gbif_key": 4820988
+  },
+  "Megaerophis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Elapidae",
+   "authority": "Gray, 1849",
+   "gbif_key": 2470604
+  },
+  "Notopseudonaja": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Elapidae",
+   "authority": "Wells, 2002",
+   "gbif_key": 2449778
+  },
+  "Polyodontognathus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Elapidae",
+   "authority": "Wall, 1921",
+   "gbif_key": 2449445
+  },
+  "Unechis": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Elapidae",
+   "authority": "Worrell, 1961",
+   "gbif_key": 2450173
+  }
+ },
+ "rejected": {
+  "Ablabes": "GBIF: doubtful",
+  "Ablabophis": "GBIF: doubtful",
+  "Achalinopsis": "GBIF: doubtful",
+  "Acontiophis": "GBIF: doubtful",
+  "Acrophis": "GBIF: synonym of Agrophis Müller, 1895",
+  "Adelphicus": "GBIF: synonym of Adelphicos Jan, 1862",
+  "Adiastema": "GBIF: doubtful",
+  "Aepidea": "GBIF: doubtful",
+  "Agrophis": "GBIF: doubtful",
+  "Ahaetula": "GBIF: doubtful",
+  "Alleidophis": "GBIF: doubtful",
+  "Allophis": "GBIF: doubtful",
+  "Alopecion": "GBIF: doubtful",
+  "Alopecophis": "GBIF: doubtful",
+  "Amblymetopon": "GBIF: doubtful",
+  "Amphiophis": "GBIF: doubtful",
+  "Amphistrate": "GBIF: synonym of Langaha Bruguière, 1784",
+  "Anholodon": "GBIF: doubtful",
+  "Anisodontes": "GBIF: doubtful",
+  "Anodon": "excluded.yaml: junior synonym",
+  "Anoplodipsas": "GBIF: doubtful",
+  "Anoplophallus": "GBIF: doubtful",
+  "Antillophis": "GBIF: synonym of Hypsirhynchus Günther, 1858",
+  "Aphelophis": "excluded.yaml: junior synonym",
+  "Aporophis": "GBIF: doubtful",
+  "Aproaspidops": "GBIF: doubtful",
+  "Aproterodon": "GBIF: doubtful",
+  "Archerpeton": "GBIF: doubtful",
+  "Asthenophis": "GBIF: doubtful",
+  "Atomarchus": "GBIF: doubtful",
+  "Atomophis": "GBIF: doubtful",
+  "Aturia": "GBIF: doubtful",
+  "Avonlovellus": "GBIF: synonym of Gongylosoma Fitzinger, 1843",
+  "Balanophis": "GBIF: doubtful",
+  "Barbourina": "GBIF: doubtful",
+  "Bascanion": "PBDB: subjective synonym of Coluber; GBIF: doubtful",
+  "Bergenia": "GBIF: doubtful",
+  "Bibilava": "GBIF: doubtful",
+  "Blythea": "GBIF: synonym of Blythia Theobold, 1868",
+  "Botrophis": "PBDB: nomen dubium Serpentes",
+  "Brachyophidium": "excluded.yaml: junior synonym",
+  "Brachyrruton": "GBIF: doubtful",
+  "Brachyura": "GBIF: doubtful",
+  "Bucephalus": "GBIF: doubtful",
+  "Calamohydrus": "GBIF: doubtful",
+  "Callipelta": "GBIF: synonym of Callopeltis Bonaparte, 1841",
+  "Callirhinus": "GBIF: doubtful",
+  "Callopeltis": "GBIF: doubtful",
+  "Callopisma": "GBIF: doubtful",
+  "Calopeltis": "GBIF: doubtful",
+  "Campylodon": "GBIF: doubtful",
+  "Cantonophis": "GBIF: doubtful",
+  "Carophophis": "GBIF: synonym of Carphophis Gervais, 1843",
+  "Carphophiops": "GBIF: doubtful",
+  "Carphoptis": "GBIF: synonym of Carphophis Gervais, 1843",
+  "Carpophis": "GBIF: synonym of Carphophis Gervais, 1843",
+  "Celata": "GBIF: synonym of Celuta Baird & Girard, 1853",
+  "Celuta": "GBIF: doubtful",
+  "Cercaspis": "GBIF: doubtful",
+  "Chamaetortus": "GBIF: doubtful",
+  "Changulia": "GBIF: doubtful",
+  "Chatachlein": "GBIF: doubtful",
+  "Chilopoma": "PBDB: subjective synonym of Thamnophis; GBIF: doubtful",
+  "Chlonophis": "GBIF: synonym of Clonophis Cope, 1889",
+  "Chlorophis": "GBIF: doubtful",
+  "Chorisodon": "GBIF: doubtful",
+  "Chrysochlora": "GBIF: synonym of Chrysopelea H.Boie, 1826",
+  "Chrysopelia": "GBIF: synonym of Chrysopelea H.Boie, 1826",
+  "Cloelia": "GBIF: synonym of Clelia Fitzinger, 1826",
+  "Clorophis": "GBIF: synonym of Chlorophis Hallowell, 1857",
+  "Clotho": "PBDB: subjective synonym of Bitis",
+  "Cochliophagus": "GBIF: doubtful",
+  "Coelopeltis": "GBIF: doubtful",
+  "Collaria": "GBIF: synonym of Eirenis Jan, 1863",
+  "Colobognathus": "GBIF: doubtful",
+  "Colophrys": "GBIF: doubtful",
+  "Colorhogia": "GBIF: doubtful",
+  "Comastes": "GBIF: doubtful",
+  "Composoma": "GBIF: synonym of Elaphe Fitzinger, 1833",
+  "Compsosoma": "GBIF: synonym of Elaphe Fitzinger, 1833",
+  "Conocephalus": "GBIF: doubtful",
+  "Crypsidomus": "GBIF: synonym of Rhamnophis Günther, 1862",
+  "Cryptodacus": "GBIF: doubtful",
+  "Cryptolycus": "GBIF: doubtful",
+  "Cryptophidion": "GBIF: doubtful",
+  "Cyclagigas": "GBIF: synonym of Hydrodynastes Fitzinger, 1843",
+  "Cynophis": "GBIF: doubtful",
+  "Dakaria": "GBIF: doubtful",
+  "Darlingtonia": "GBIF: synonym of Ialtris Cope, 1862",
+  "Deirodon": "GBIF: synonym of Dasypeltis Wagler, 1830",
+  "Dendorophis": "GBIF: synonym of Leptophis Bell, 1825",
+  "Dendrophidium": "GBIF: synonym of Dendrophidion Fitzinger, 1843",
+  "Dendrophis": "GBIF: synonym of Leptophis Bell, 1825",
+  "Dianodon": "GBIF: synonym of Dinodon Duméril, 1853",
+  "Dicraulax": "GBIF: doubtful",
+  "Dimades": "GBIF: doubtful",
+  "Dinophis": "excluded.yaml: junior synonym",
+  "Dipeltophis": "GBIF: doubtful",
+  "Diplotropis": "GBIF: doubtful",
+  "Dipsadoides": "GBIF: doubtful",
+  "Dipsadomorphus": "GBIF: doubtful",
+  "Dipsadomorus": "GBIF: doubtful",
+  "Dipsadophidium": "GBIF: doubtful",
+  "Dipsodomorphus": "GBIF: synonym of Dipsadomorphus Fitzinger, 1843",
+  "Dipsodomorus": "GBIF: synonym of Dipsadomorphus Fitzinger, 1843",
+  "Dirosema": "GBIF: doubtful",
+  "Dirrhox": "GBIF: doubtful",
+  "Dolniceophis": "PBDB: subjective synonym of Palaeonatrix; GBIF: doubtful",
+  "Dryadophis": "GBIF: synonym of Mastigodryas Amaral, 1935",
+  "Dryocalamus": "GBIF: doubtful",
+  "Dryophis": "GBIF: doubtful",
+  "Elaphis": "GBIF: synonym of Elaphe Wagler, 1833",
+  "Elapochorus": "GBIF: synonym of Elapochrus Peters, 1860",
+  "Elapochrus": "GBIF: doubtful",
+  "Elapodis": "GBIF: doubtful",
+  "Elapomojus": "GBIF: doubtful",
+  "Eminophis": "GBIF: doubtful",
+  "Enhydrus": "GBIF: doubtful",
+  "Entechinus": "GBIF: doubtful",
+  "Eoseirenis": "GBIF: synonym of Eirenis Jan, 1863",
+  "Epimones": "GBIF: synonym of Erythrolamprus Boie, 1826",
+  "Eremiophis": "GBIF: doubtful",
+  "Eremophis": "GBIF: doubtful",
+  "Erpetodryas": "GBIF: doubtful",
+  "Erythrolampus": "GBIF: synonym of Erythrolamprus Boie, 1826",
+  "Erytrolamprus": "GBIF: synonym of Erythrolamprus Boie, 1826",
+  "Estesius": "excluded.yaml: junior synonym",
+  "Eteirodipsas": "GBIF: doubtful",
+  "Eudipsas": "GBIF: doubtful",
+  "Eudryas": "GBIF: synonym of Mastigodryas Amaral, 1935",
+  "Eugnathus": "GBIF: doubtful",
+  "Eumesodon": "GBIF: doubtful",
+  "Europhrys": "GBIF: doubtful",
+  "Eurostus": "GBIF: doubtful",
+  "Eurotus": "GBIF: synonym of Eurostus Duméril, 1853",
+  "Eurypholis": "GBIF: doubtful",
+  "Eutainia": "GBIF: doubtful",
+  "Exelencophis": "GBIF: doubtful",
+  "Falconeria": "GBIF: doubtful",
+  "Feranioides": "GBIF: doubtful",
+  "Fleischmannia": "GBIF: doubtful",
+  "Galedon": "GBIF: doubtful",
+  "Galeophis": "GBIF: doubtful",
+  "Gastropyxis": "GBIF: doubtful",
+  "Geatractus": "GBIF: doubtful",
+  "Geleophis": "GBIF: synonym of Galeophis Berthold, 1859",
+  "Geodipsas": "GBIF: doubtful",
+  "Geophidium": "GBIF: doubtful",
+  "Geoptyas": "GBIF: doubtful",
+  "Georgia": "GBIF: doubtful",
+  "Gerrhosteus": "GBIF: doubtful",
+  "Glaphyrophis": "GBIF: doubtful",
+  "Glypholycus": "GBIF: doubtful",
+  "Gongylophis": "excluded.yaml: junior synonym",
+  "Gonionotus": "GBIF: doubtful",
+  "Gonyasoma": "GBIF: synonym of Gonyosoma Wagler, 1828",
+  "Gonyophis": "GBIF: synonym of Gonyosoma Wagler, 1828",
+  "Gonysoma": "GBIF: synonym of Gonyosoma Wagler, 1828",
+  "Graya": "GBIF: synonym of Grayia Günther, 1858",
+  "Grotea": "GBIF: doubtful",
+  "Gyalopium": "GBIF: synonym of Gyalopion Cope, 1860",
+  "Haemorrbois": "GBIF: synonym of Hemorrhois F.Boie, 1826",
+  "Haemorrhois": "GBIF: synonym of Hemorrhois F.Boie, 1826",
+  "Halsophis": "GBIF: synonym of Alsophis Fitzinger, 1843",
+  "Haplocercus": "GBIF: synonym of Aspidura Wagler, 1830",
+  "Haplonodon": "GBIF: doubtful",
+  "Hapsidrophis": "GBIF: synonym of Hapsidophrys Fischer, 1856",
+  "Heleophis": "GBIF: doubtful",
+  "Helicopsoides": "GBIF: doubtful",
+  "Hemiodontus": "GBIF: doubtful",
+  "Herbertophis": "GBIF: doubtful",
+  "Heterolepis": "GBIF: doubtful",
+  "Heterorhachis": "GBIF: doubtful",
+  "Heterurus": "GBIF: doubtful",
+  "Hetorodon": "GBIF: synonym of Heterodon Latreille, 1801",
+  "Himantodes": "GBIF: synonym of Imantodes A.M.C.Duméril, 1853",
+  "Hoffstetterella": "PBDB: nomen dubium Serpentes",
+  "Holuropholis": "GBIF: doubtful",
+  "Homalocranion": "GBIF: doubtful",
+  "Homalosoma": "GBIF: doubtful",
+  "Hydrablables": "GBIF: synonym of Hydrablabes Boulenger, 1891",
+  "Hydrocalamus": "GBIF: doubtful",
+  "Hydrodipsas": "GBIF: doubtful",
+  "Hydrophobus": "GBIF: doubtful",
+  "Hydrus": "GBIF: synonym of Pelamis Daudin, 1803",
+  "Hylophis": "GBIF: doubtful",
+  "Hypsirhina": "GBIF: doubtful",
+  "Idiophis": "GBIF: doubtful",
+  "Idiopholis": "GBIF: doubtful",
+  "Ignanognathus": "GBIF: synonym of Iguanognathus Boulenger, 1898",
+  "Isoscelis": "GBIF: doubtful",
+  "Katophis": "GBIF: synonym of Tropidonophis Jan, 1863",
+  "Keiometopon": "GBIF: doubtful",
+  "Kotabilycodon": "GBIF: synonym of Lycodon Fitzinger, 1826",
+  "Lamprosoma": "GBIF: synonym of Chionactis Cope, 1860",
+  "Langaha": "GBIF: doubtful",
+  "Leimadophis": "GBIF: doubtful",
+  "Leionotus": "GBIF: doubtful",
+  "Lepidocephalus": "GBIF: doubtful",
+  "Lepidognathus": "GBIF: doubtful",
+  "Lepteodeira": "GBIF: synonym of Leptodeira Fitzinger, 1843",
+  "Leptgnathus": "GBIF: synonym of Leptognathus Duméril & Bibron, 1854",
+  "Leptocalamus": "GBIF: doubtful",
+  "Leptodira": "GBIF: synonym of Leptodeira Fitzinger, 1843",
+  "Leptognathus": "GBIF: doubtful",
+  "Leptophidium": "GBIF: doubtful",
+  "Leptophina": "GBIF: synonym of Leptophis Bell, 1825",
+  "Lepturophis": "GBIF: doubtful",
+  "Lielaphis": "GBIF: doubtful",
+  "Lioheterodon": "GBIF: doubtful",
+  "Lioninia": "GBIF: doubtful",
+  "Liopletis": "GBIF: synonym of Liopeltis Fitzinger, 1843",
+  "Lycognathus": "GBIF: doubtful",
+  "Lycognatophis": "GBIF: synonym of Lycognathophis Boulenger, 1893",
+  "Lycotorhynchus": "GBIF: synonym of Lytorhynchus Peters, 1862",
+  "Lydodon": "GBIF: synonym of Lycodon Fitzinger, 1826",
+  "Macrophis": "GBIF: doubtful",
+  "Macropisthodon": "GBIF: doubtful",
+  "Macropophis": "GBIF: doubtful",
+  "Macrops": "GBIF: doubtful",
+  "Macrosoma": "GBIF: synonym of Psammophis Fitzinger, 1826",
+  "Megalops": "GBIF: doubtful",
+  "Mesopeltis": "GBIF: doubtful",
+  "Metoporhina": "GBIF: doubtful",
+  "Microdromus": "GBIF: doubtful",
+  "Microphis": "GBIF: doubtful",
+  "Microps": "GBIF: synonym of Tropidoclonion Cope, 1860",
+  "Migiurtinophis": "GBIF: doubtful",
+  "Mike": "GBIF: doubtful",
+  "Mimometopon": "GBIF: doubtful",
+  "Mindanaosnakebustersus": "GBIF: synonym of Lycodon Fitzinger, 1826",
+  "Mintonius": "GBIF: doubtful",
+  "Mizodon": "GBIF: doubtful",
+  "Moeriophis": "excluded.yaml: junior synonym",
+  "Montypythonoides": "excluded.yaml: junior synonym",
+  "Myanmarelfakhari": "GBIF: synonym of Oligodon H.Boie, 1826",
+  "Nanus": "PBDB: subjective synonym of Coluber; GBIF: doubtful",
+  "Neomacer": "GBIF: synonym of Uromacer A.M.C.Duméril, Bibron & A.H.A.Duméril, 1854",
+  "Neopareas": "GBIF: doubtful",
+  "Neospades": "GBIF: doubtful",
+  "Nerophidion": "GBIF: doubtful",
+  "Nessovophis": "excluded.yaml: junior synonym",
+  "Neusterophis": "GBIF: doubtful",
+  "Nuchisulcophis": "GBIF: doubtful",
+  "Oacatochus": "GBIF: synonym of Oocatochus Helfenberger, 2001",
+  "Odontomus": "GBIF: doubtful",
+  "Ogmius": "GBIF: doubtful",
+  "Oligolepis": "GBIF: doubtful",
+  "Olisthenes": "GBIF: doubtful",
+  "Olygodon": "GBIF: synonym of Oligodon H.Boie, 1826",
+  "Oophilositum": "GBIF: doubtful",
+  "Opetiodon": "GBIF: doubtful",
+  "Opheodryas": "GBIF: synonym of Opheodrys Fitzinger, 1843",
+  "Opheomorphus": "GBIF: doubtful",
+  "Ophidion": "PBDB: nomen dubium Serpentes",
+  "Ophidioniscus": "PBDB: nomen dubium Serpentes",
+  "Ophielaps": "GBIF: doubtful",
+  "Ophiodrys": "GBIF: synonym of Opheodrys Fitzinger, 1843",
+  "Ophiomorphus": "excluded.yaml: junior synonym",
+  "Ophis": "GBIF: doubtful",
+  "Ophites": "GBIF: doubtful",
+  "Ophitis": "GBIF: synonym of Ophites Wagler, 1830",
+  "Opisthiodon": "GBIF: doubtful",
+  "Opisthoplus": "GBIF: synonym of Tomodon Duméril, 1853",
+  "Opisthotrophis": "GBIF: synonym of Opisthotropis Günther, 1872",
+  "Orthriophis": "GBIF: doubtful",
+  "Oxycalamus": "GBIF: doubtful",
+  "Oxyorrhos": "GBIF: doubtful",
+  "Oxyrhina": "GBIF: doubtful",
+  "Oxyropus": "GBIF: synonym of Oxyrhopus Wagler, 1830",
+  "Oxyrrhopus": "GBIF: synonym of Oxyrhopus Wagler, 1830",
+  "Padangia": "GBIF: synonym of Etheridgeum Wallach, 1988",
+  "Palaelaphis": "PBDB: nomen dubium Colubridae",
+  "Palaeoelaphe": "PBDB: subjective synonym of Elaphe",
+  "Palaeonaja": "GBIF: doubtful",
+  "Pappophis": "GBIF: doubtful",
+  "Paraepicrates": "excluded.yaml: junior synonym",
+  "Parahelicops": "GBIF: doubtful",
+  "Paralycodon": "GBIF: synonym of Lycodon Fitzinger, 1826",
+  "Paranatrix": "GBIF: doubtful",
+  "Parapostolepis": "GBIF: synonym of Apostolepis Cope, 1862",
+  "Paraptychophis": "GBIF: doubtful",
+  "Pararhabdophis": "GBIF: doubtful",
+  "Paratychophis": "GBIF: synonym of Paraptychophis de Lema, 1967",
+  "Paroxyrhopus": "GBIF: doubtful",
+  "Passirita": "GBIF: doubtful",
+  "Paulelliottus": "GBIF: synonym of Gongylosoma Fitzinger, 1843",
+  "Pediophis": "GBIF: synonym of Eirenis Jan, 1863",
+  "Pelophis": "GBIF: synonym of Helophis de Witte & Laurent, 1942",
+  "Periops": "GBIF: doubtful",
+  "Petalognathus": "GBIF: doubtful",
+  "Philodendros": "GBIF: doubtful",
+  "Philothalmus": "GBIF: synonym of Philothamnus A.Smith, 1847",
+  "Phragmitophis": "GBIF: doubtful",
+  "Phrydops": "GBIF: doubtful",
+  "Phydrops": "GBIF: synonym of Phrydops Boulenger, 1905",
+  "Phyllophis": "GBIF: doubtful",
+  "Phyllosira": "GBIF: doubtful",
+  "Phylodryas": "GBIF: synonym of Philodryas Wagler, 1830",
+  "Pimophis": "GBIF: synonym of Phimophis Cope, 1860",
+  "Pityophis": "GBIF: synonym of Pituophis Holbrook, 1842",
+  "Plastor": "GBIF: synonym of Oxybelis Wagler, 1830",
+  "Platyinion": "GBIF: synonym of Philodryas Wagler, 1830",
+  "Platyplecturus": "not_written.yaml: misspelling",
+  "Platypteryx": "GBIF: doubtful",
+  "Plecturus": "not_written.yaml: misspelling",
+  "Pleiocercus": "GBIF: synonym of Pliocercus Cope, 1860",
+  "Pleiokerkos": "GBIF: synonym of Pliocercus Cope, 1860",
+  "Podophis": "not_written.yaml: replaced name",
+  "Pogonaspis": "GBIF: doubtful",
+  "Polydontophis": "GBIF: synonym of Polyodontophis Boulenger, 1890",
+  "Polyodontophis": "GBIF: doubtful",
+  "Polyondontophis": "GBIF: synonym of Polyodontophis Boulenger, 1890",
+  "Prammophis": "GBIF: synonym of Psammophis Fitzinger, 1826",
+  "Proboscidophis": "GBIF: doubtful",
+  "Procinura": "GBIF: doubtful",
+  "Procteria": "GBIF: doubtful",
+  "Proterodon": "GBIF: doubtful",
+  "Protropidonotus": "GBIF: synonym of Elapidae",
+  "Provipera": "PBDB: nomen dubium Viperidae",
+  "Prymnomiodon": "GBIF: doubtful",
+  "Psammophis": "GBIF: doubtful",
+  "Pseuderyx": "GBIF: synonym of Pseudoeryx Fitzinger, 1826",
+  "Pseudoclelia": "GBIF: doubtful",
+  "Pseudocyclophis": "GBIF: doubtful",
+  "Pseudoepicrates": "excluded.yaml: junior synonym",
+  "Pseudoerix": "GBIF: synonym of Pseudoeryx Fitzinger, 1826",
+  "Pseudoithycyphus": "GBIF: doubtful",
+  "Pseudopareas": "GBIF: doubtful",
+  "Pseudophis": "GBIF: doubtful",
+  "Pseudorhabdion": "GBIF: synonym of Pseudorabdion Jan, 1862",
+  "Pseudotarbophis": "GBIF: doubtful",
+  "Pseudotyphlops": "excluded.yaml: junior synonym",
+  "Psuestes": "GBIF: synonym of Spilotes Wagler, 1830",
+  "Pylmophis": "PBDB: nomen dubium Colubridae",
+  "Rabdosoma": "GBIF: doubtful",
+  "Rachidelus": "GBIF: doubtful",
+  "Rachiodon": "GBIF: doubtful",
+  "Rageophis": "PBDB: nomen dubium Boidae",
+  "Raphiodon": "GBIF: synonym of Dasypeltis Wagler, 1830",
+  "Regida": "GBIF: synonym of Regina Baird & Girard, 1853",
+  "Rhabdion": "GBIF: synonym of Rabdion A.M.C.Duméril, 1853",
+  "Rhabdotophis": "GBIF: doubtful",
+  "Rhadinea": "GBIF: doubtful",
+  "Rhadinophis": "GBIF: doubtful",
+  "Rhegnops": "GBIF: doubtful",
+  "Rhinchophis": "GBIF: synonym of Rhynchophis Mocquard, 1897",
+  "Rhinobothrium": "GBIF: synonym of Rhinobothryum Wagler, 1830",
+  "Rhinochilus": "GBIF: synonym of Rhinocheilus Baird & Girard, 1853",
+  "Rhinodryas": "GBIF: doubtful",
+  "Rhinosimus": "GBIF: synonym of Phimophis Cope, 1860",
+  "Rhynchonyx": "GBIF: doubtful",
+  "Rhynchophis": "GBIF: doubtful",
+  "Scaptophis": "PBDB: nomen dubium Colubridae",
+  "Schmidtophis": "GBIF: doubtful",
+  "Schwartzophis": "GBIF: doubtful",
+  "Scopelophis": "GBIF: synonym of Lycognathophis Boulenger, 1893",
+  "Scotophis": "GBIF: doubtful",
+  "Scytalophis": "PBDB: nomen dubium Boidae",
+  "Sibinophis": "GBIF: synonym of Sibynophis Fitzinger, 1843",
+  "Sibynomorphus": "GBIF: doubtful",
+  "Simocephalus": "GBIF: doubtful",
+  "Sinoelfakhari": "GBIF: synonym of Oligodon H.Boie, 1826",
+  "Sinonatrix": "GBIF: doubtful",
+  "Spaelosophis": "GBIF: synonym of Spalerosophis Jan, 1865",
+  "Spaniopholis": "GBIF: doubtful",
+  "Sphalerosophis": "GBIF: doubtful",
+  "Sphecodes": "GBIF: doubtful",
+  "Sphenocalamus": "GBIF: doubtful",
+  "Spulotes": "GBIF: synonym of Spilotes Wagler, 1830",
+  "Stenophis": "GBIF: doubtful",
+  "Stenorhabdium": "GBIF: doubtful",
+  "Stenorhina": "GBIF: synonym of Stenorrhina A.M.C.Duméril, 1853",
+  "Stoliczkaia": "GBIF: synonym of Stoliczkaia Jerdon, 1870",
+  "Stremmatognathus": "GBIF: doubtful",
+  "Streptophorus": "GBIF: doubtful",
+  "Stylophis": "GBIF: doubtful",
+  "Stylosoma": "GBIF: synonym of Lampropeltis Fitzinger, 1843",
+  "Styporhynchus": "GBIF: doubtful",
+  "Styporhyncus": "GBIF: synonym of Styporhynchus Peters, 1863",
+  "Sympeltophis": "GBIF: doubtful",
+  "Symphinus": "GBIF: synonym of Symphimus Cope, 1870",
+  "Synchalinus": "GBIF: doubtful",
+  "Tachynectes": "GBIF: doubtful",
+  "Tachyophis": "PBDB: nomen dubium Colubridae",
+  "Tachyplotus": "GBIF: doubtful",
+  "Taeniophis": "GBIF: doubtful",
+  "Tamnodynastes": "GBIF: synonym of Thamnodynastes Wagler, 1830",
+  "Taphrometopon": "GBIF: doubtful",
+  "Tapinophis": "GBIF: doubtful",
+  "Tarbophis": "GBIF: doubtful",
+  "Tauntonophis": "GBIF: doubtful",
+  "Teleolepis": "GBIF: doubtful",
+  "Tetragonosoma": "GBIF: doubtful",
+  "Thalaerophis": "GBIF: synonym of Leptophis Bell, 1825",
+  "Thalerophis": "GBIF: synonym of Leptophis Bell, 1825",
+  "Thalesius": "GBIF: synonym of Xenodon Boie, 1826",
+  "Titanophis": "excluded.yaml: junior synonym",
+  "Toluca": "GBIF: synonym of Conopsis Günther, 1858",
+  "Toxycodryas": "GBIF: synonym of Toxicodryas Hallowell, 1857",
+  "Trachyischium": "GBIF: synonym of Trachischium Günther, 1853",
+  "Trachyophis": "GBIF: doubtful",
+  "Tragops": "GBIF: doubtful",
+  "Trasops": "GBIF: synonym of Thrasops Hallowell, 1857",
+  "Tretralepis": "GBIF: synonym of Tetralepis Boettger, 1892",
+  "Triglyphodon": "GBIF: doubtful",
+  "Trigonurus": "GBIF: doubtful",
+  "Trimerorhinus": "GBIF: doubtful",
+  "Trimorphon": "GBIF: synonym of Trimorphodon Cope, 1861",
+  "Tripanurgos": "GBIF: synonym of Siphlophis Fitzinger, 1843",
+  "Trirhinopholis": "GBIF: doubtful",
+  "Tropidonatrix": "GBIF: synonym of Tropidonotus Kuhl, 1826",
+  "Tropidonatus": "GBIF: synonym of Tropidonotus Kuhl, 1826",
+  "Trypanurgos": "GBIF: synonym of Siphlophis Fitzinger, 1843",
+  "Typhlocalamus": "GBIF: doubtful",
+  "Typhlogeophis": "GBIF: doubtful",
+  "Tyria": "GBIF: doubtful",
+  "Ulupe": "GBIF: doubtful",
+  "Umbrivaga": "GBIF: synonym of Erythrolamprus Wagler, 1830",
+  "Vialovophis": "excluded.yaml: junior synonym",
+  "Waglerophis": "GBIF: synonym of Xenodon Boie, 1826",
+  "Wallophis": "GBIF: doubtful",
+  "Wellsserpens": "GBIF: synonym of Chrysopelea H.Boie, 1826",
+  "Wernerodakaria": "GBIF: doubtful",
+  "Xenurophis": "GBIF: doubtful",
+  "Zacholus": "GBIF: doubtful",
+  "Zamenophis": "GBIF: doubtful",
+  "Zapyrus": "GBIF: doubtful",
+  "Acalyptophis": "GBIF: doubtful",
+  "Acalyptus": "GBIF: doubtful",
+  "Acanthopis": "GBIF: synonym of Acanthophis Daudin, 1803",
+  "Acantophis": "GBIF: synonym of Acanthophis Daudin, 1803",
+  "Adeniophis": "GBIF: doubtful",
+  "Aepyurus": "GBIF: synonym of Aipysurus Lacepède, 1804",
+  "Afronaja": "GBIF: synonym of Naja Laurenti, 1768",
+  "Aggressiserpens": "GBIF: synonym of Acanthophis Daudin, 1803",
+  "Aipsurus": "GBIF: synonym of Aipysurus Lacepède, 1804",
+  "Aipsusus": "GBIF: synonym of Aipysurus Lacepède, 1804",
+  "Apisthocalamus": "GBIF: synonym of Apistocalamus Boulenger, 1897",
+  "Apistocalamus": "GBIF: doubtful",
+  "Aspisurus": "GBIF: synonym of Aipysurus Lacepède, 1804",
+  "Astrotia": "GBIF: doubtful",
+  "Asturia": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Benmooreus": "GBIF: synonym of Calliophis Gray, 1835",
+  "Bioliophis": "GBIF: synonym of Calliophis Gray, 1835",
+  "Boulengerina": "GBIF: synonym of Naja Laurenti, 1768",
+  "Brachysoma": "GBIF: doubtful",
+  "Callophis": "GBIF: synonym of Calliophis Gray, 1835",
+  "Chitulia": "GBIF: doubtful",
+  "Crottyhydrophis": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Crytophis": "GBIF: synonym of Cryptophis Worrell, 1961",
+  "Cyrtophis": "GBIF: doubtful",
+  "Dendraphis": "GBIF: synonym of Dendroaspis Schlegel, 1848",
+  "Dendrospis": "GBIF: synonym of Dendroaspis Schlegel, 1848",
+  "Diamenia": "GBIF: synonym of Demansia Gray, 1842",
+  "Diemansia": "GBIF: synonym of Demansia Gray, 1842",
+  "Diemenia": "GBIF: synonym of Demansia Gray, 1842",
+  "Diemennia": "GBIF: synonym of Demansia Gray, 1842",
+  "Diseira": "GBIF: synonym of Disteira Lacepède, 1804",
+  "Disteira": "GBIF: doubtful",
+  "Disteiramecdup": "GBIF: doubtful",
+  "Disteria": "GBIF: synonym of Disteira Lacepède, 1804",
+  "Distira": "GBIF: synonym of Disteira Lacepède, 1804",
+  "Dolichodira": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Doliophis": "GBIF: doubtful",
+  "Drepanodontis": "GBIF: doubtful",
+  "Dugitophis": "GBIF: synonym of Pseudonaja Günther, 1858",
+  "Elapechis": "GBIF: doubtful",
+  "Elaphrodytes": "GBIF: synonym of Pelamis Daudin, 1803",
+  "Elapidocephalus": "GBIF: synonym of Demansia Gray, 1842",
+  "Elapocephalus": "GBIF: doubtful",
+  "Elapocranium": "GBIF: synonym of Demansia Gray, 1842",
+  "Elapoidea": "GBIF: synonym of Elapsoidea Bocage, 1866",
+  "Elaps": "GBIF: doubtful",
+  "Enhydrina": "GBIF: doubtful",
+  "Euprepiosoma": "GBIF: doubtful",
+  "Glyphodon": "GBIF: doubtful",
+  "Hamadryas": "GBIF: synonym of Ophiophagus Günther, 1864",
+  "Hawkeswoodelapidus": "GBIF: synonym of Elapognathus Boulenger, 1896",
+  "Hemibungaus": "GBIF: synonym of Hemibungarus W.C.H.Peters, 1862",
+  "Holocephalus": "GBIF: synonym of Hoplocephalus Wagler, 1830",
+  "Homaloselaps": "GBIF: synonym of Vermicella Gray, 1858",
+  "Hornea": "GBIF: doubtful",
+  "Hydophis": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Hydrophus": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Hydrophys": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Hypotropis": "GBIF: synonym of Aipysurus Lacepède, 1804",
+  "Kerilia": "GBIF: doubtful",
+  "Kolpophis": "GBIF: doubtful",
+  "Labemis": "GBIF: synonym of Lapemis Gray, 1835",
+  "Lapemis": "GBIF: doubtful",
+  "Lapemys": "GBIF: synonym of Lapemis Gray, 1835",
+  "Leioselasma": "GBIF: doubtful",
+  "Limnonaja": "GBIF: doubtful",
+  "Liopala": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Liopola": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Lioselasma": "GBIF: synonym of Leioselasma Lacepède, 1804",
+  "Lukefabaus": "GBIF: synonym of Cryptophis Worrell, 1961",
+  "Lunelaps": "GBIF: doubtful",
+  "Macconchieus": "GBIF: synonym of Cryptophis Worrell, 1961",
+  "Mainophis": "GBIF: doubtful",
+  "Maticora": "GBIF: synonym of Calliophis Gray, 1835",
+  "Mediohydrophis": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Melanomystax": "GBIF: doubtful",
+  "Melwardia": "GBIF: doubtful",
+  "Merremia": "GBIF: doubtful",
+  "Microcephalus": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Micromastophis": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Naia": "GBIF: synonym of Naja Laurenti, 1768",
+  "Oceanius": "GBIF: doubtful",
+  "Ophrias": "GBIF: synonym of Acanthophis Daudin, 1803",
+  "Oplocephalus": "GBIF: synonym of Notechis Boulenger, 1896",
+  "Parademansia": "GBIF: doubtful",
+  "Paranaja": "GBIF: synonym of Naja Laurenti, 1768",
+  "Parapistoclamus": "GBIF: synonym of Parapistocalamus Roux, 1934",
+  "Parasuta": "GBIF: doubtful",
+  "Paulstokesus": "GBIF: synonym of Calliophis Gray, 1835",
+  "Pelagophis": "GBIF: doubtful",
+  "Pelamis": "GBIF: doubtful",
+  "Pelamydrus": "GBIF: synonym of Pelamis Daudin, 1803",
+  "Pelamys": "GBIF: synonym of Pelamis Daudin, 1803",
+  "Petrodymon": "GBIF: synonym of Cacophis Günther, 1863",
+  "Placidaserpens": "GBIF: doubtful",
+  "Platura": "GBIF: synonym of Laticauda Laurenti, 1768",
+  "Platurus": "GBIF: synonym of Laticauda Laurenti, 1768",
+  "Platyurus": "GBIF: synonym of Laticauda Laurenti, 1768",
+  "Polyodontes": "GBIF: doubtful",
+  "Polypholophis": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Porrecticollis": "GBIF: synonym of Hydrophis Latreille, 1801",
+  "Praescutata": "GBIF: doubtful",
+  "Pseudeches": "GBIF: synonym of Pseudechis Wagler, 1830",
+  "Pseudechys": "GBIF: synonym of Pseudechis Wagler, 1830",
+  "Pseudelaps": "GBIF: doubtful",
+  "Pseudodisteira": "GBIF: synonym of Acalyptophis Boulenger, 1896",
+  "Pseudodistira": "GBIF: synonym of Acalyptophis Boulenger, 1896",
+  "Pseudoelaphe": "GBIF: synonym of Pseudoelaps Fitzinger, 1826",
+  "Pseudoelaps": "GBIF: doubtful",
+  "Pseudolaticauda": "GBIF: doubtful",
+  "Pseudonaia": "GBIF: synonym of Pseudonaja Günther, 1858",
+  "Rhinelaps": "GBIF: doubtful",
+  "Rhinhoplocephalus": "GBIF: synonym of Rhinoplocephalus F.Müller, 1885",
+  "Rhynchoelaps": "GBIF: doubtful",
+  "Sepedon": "GBIF: doubtful",
+  "Sepedonophis": "GBIF: doubtful",
+  "Simotes": "GBIF: doubtful",
+  "Sipedon": "GBIF: synonym of Sepedon Merrem, 1820",
+  "Smithsohydrophis": "GBIF: doubtful",
+  "Staszewskius": "GBIF: synonym of Drysdalia Worrell, 1961",
+  "Stephanohydra": "GBIF: doubtful",
+  "Swilea": "GBIF: synonym of Calliophis Gray, 1835",
+  "Thalassophina": "GBIF: doubtful",
+  "Thalassophis": "GBIF: doubtful",
+  "Tomogaster": "GBIF: doubtful",
+  "Tomyris": "GBIF: doubtful",
+  "Ultrocalamus": "GBIF: doubtful",
+  "Uraeus": "GBIF: doubtful",
+  "Vermicalla": "GBIF: synonym of Vermicella Gray, 1858",
+  "Xenurelaps": "GBIF: doubtful"
+ },
+ "other_volume": {
+  "Acrantophis": "lepidosauria5",
+  "Acutotyphlops": "lepidosauria5",
+  "Adinophis": "lepidosauria5",
+  "Afrotortrix": "lepidosauria5",
+  "Afrotyphlops": "lepidosauria5",
+  "Alamitophis": "lepidosauria5",
+  "Albaneryx": "lepidosauria5",
+  "Amananulam": "lepidosauria5",
+  "Amaru": "lepidosauria5",
+  "Amerotyphlops": "lepidosauria5",
+  "Ancistrodon": "avemetatarsalia",
+  "Anilioides": "lepidosauria5",
+  "Anilios": "lepidosauria5",
+  "Anilius": "lepidosauria5",
+  "Anisodon": "perissodactyla",
+  "Anomalepis": "lepidosauria5",
+  "Anomochilus": "lepidosauria5",
+  "Antaresia": "lepidosauria5",
+  "Antillotyphlops": "lepidosauria5",
+  "Apodora": "lepidosauria5",
+  "Archaeophis": "lepidosauria5",
+  "Argyrophis": "lepidosauria5",
+  "Aspidites": "lepidosauria5",
+  "Australophis": "lepidosauria5",
+  "Bavarioboa": "lepidosauria5",
+  "Boa": "lepidosauria5",
+  "Boavus": "lepidosauria5",
+  "Boipeba": "lepidosauria5",
+  "Borealilysia": "lepidosauria5",
+  "Bothrochilus": "lepidosauria5",
+  "Bransateryx": "lepidosauria5",
+  "Cadurceryx": "lepidosauria5",
+  "Cadurcoboa": "lepidosauria5",
+  "Calabaria": "lepidosauria5",
+  "Calamagras": "lepidosauria5",
+  "Calamodon": "eutheria1",
+  "Candoia": "lepidosauria5",
+  "Cerberophis": "lepidosauria5",
+  "Charina": "lepidosauria5",
+  "Cheilophis": "lepidosauria5",
+  "Chilabothrus": "lepidosauria5",
+  "Chubutophis": "lepidosauria5",
+  "Colombophis": "lepidosauria5",
+  "Conantophis": "lepidosauria5",
+  "Coniophis": "lepidosauria5",
+  "Coprophis": "lepidosauria5",
+  "Corallus": "lepidosauria5",
+  "Coryphodon": "eutheria1",
+  "Cubatyphlops": "lepidosauria5",
+  "Cyclotyphlops": "lepidosauria5",
+  "Cylindrophis": "lepidosauria5",
+  "Daunophis": "lepidosauria5",
+  "Dawsonophis": "lepidosauria5",
+  "Diablophis": "lepidosauria1",
+  "Dinilysia": "lepidosauria5",
+  "Drepanodon": "carnivora",
+  "Dunnophis": "lepidosauria5",
+  "Enicognathus": "aves4",
+  "Eoanilius": "lepidosauria5",
+  "Eoconstrictor": "lepidosauria5",
+  "Eomadtsoia": "lepidosauria5",
+  "Eophis": "lepidosauria1",
+  "Epacrophis": "lepidosauria5",
+  "Epicrates": "lepidosauria5",
+  "Epictia": "lepidosauria5",
+  "Eryx": "lepidosauria5",
+  "Eunectes": "lepidosauria5",
+  "Eupodophis": "lepidosauria5",
+  "Exiliboa": "lepidosauria5",
+  "Falseryx": "lepidosauria5",
+  "Fordonia": "eutheria1",
+  "Gaimanophis": "lepidosauria5",
+  "Geringophis": "lepidosauria5",
+  "Gigantophis": "lepidosauria5",
+  "Goinophis": "lepidosauria5",
+  "Grypotyphlops": "lepidosauria5",
+  "Habrophallos": "lepidosauria5",
+  "Hechtophis": "lepidosauria5",
+  "Helagras": "lepidosauria5",
+  "Helminthophis": "lepidosauria5",
+  "Herensugea": "lepidosauria5",
+  "Hibernophis": "lepidosauria5",
+  "Hordleophis": "lepidosauria5",
+  "Huberophis": "lepidosauria5",
+  "Indophis": "lepidosauria5",
+  "Indotyphlops": "lepidosauria5",
+  "Ischnognathus": "ferae2",
+  "Itaboraiophis": "lepidosauria5",
+  "Kataria": "lepidosauria5",
+  "Kelyophis": "lepidosauria5",
+  "Lapparentophis": "lepidosauria5",
+  "Leiopython": "lepidosauria5",
+  "Leptotyphlops": "lepidosauria5",
+  "Letheobia": "lepidosauria5",
+  "Liasis": "lepidosauria5",
+  "Lichanura": "lepidosauria5",
+  "Liotyphlops": "lepidosauria5",
+  "Lithophis": "lepidosauria5",
+  "Loxocemus": "lepidosauria5",
+  "Lunaophis": "lepidosauria5",
+  "Madatyphlops": "lepidosauria5",
+  "Madtsoia": "lepidosauria5",
+  "Malayopython": "lepidosauria5",
+  "Malayotyphlops": "lepidosauria5",
+  "Melanophidium": "lepidosauria5",
+  "Menarana": "lepidosauria5",
+  "Mesophis": "lepidosauria5",
+  "Messelophis": "lepidosauria5",
+  "Messelopython": "lepidosauria5",
+  "Michauxophis": "lepidosauria5",
+  "Mitophis": "lepidosauria5",
+  "Morelia": "lepidosauria5",
+  "Myriopholis": "lepidosauria5",
+  "Namibiana": "lepidosauria5",
+  "Nanowana": "lepidosauria5",
+  "Neurodromicus": "lepidosauria5",
+  "Nidophis": "lepidosauria5",
+  "Nigerophis": "lepidosauria5",
+  "Nubianophis": "lepidosauria5",
+  "Nyctophilopython": "lepidosauria5",
+  "Ogmophis": "lepidosauria5",
+  "Pachyophis": "lepidosauria5",
+  "Pachyrhachis": "lepidosauria5",
+  "Palaeophis": "lepidosauria5",
+  "Palaeopython": "lepidosauria5",
+  "Paleryx": "lepidosauria5",
+  "Parapalaeophis": "lepidosauria5",
+  "Paraplatyspondylia": "lepidosauria5",
+  "Paraungaliophis": "lepidosauria5",
+  "Patagoniophis": "lepidosauria5",
+  "Paulacoutophis": "lepidosauria5",
+  "Platyplectrurus": "lepidosauria5",
+  "Platyspondylia": "lepidosauria5",
+  "Platyspondylophis": "lepidosauria5",
+  "Plectrurus": "lepidosauria5",
+  "Plesiotortrix": "lepidosauria5",
+  "Portugalophis": "lepidosauria1",
+  "Powellophis": "lepidosauria5",
+  "Pseudoindotyphlops": "lepidosauria5",
+  "Pseudoplectrurus": "lepidosauria5",
+  "Pterosphenus": "lepidosauria5",
+  "Pterygoboa": "lepidosauria5",
+  "Python": "lepidosauria5",
+  "Rageryx": "lepidosauria5",
+  "Ramphotyphlops": "lepidosauria5",
+  "Rena": "lepidosauria5",
+  "Rhinoguinea": "lepidosauria5",
+  "Rhinoleptus": "lepidosauria5",
+  "Rhinophis": "lepidosauria5",
+  "Rhinotyphlops": "lepidosauria5",
+  "Rieppelophis": "lepidosauria5",
+  "Rionegrophis": "lepidosauria5",
+  "Rottophis": "lepidosauria5",
+  "Rukwanyoka": "lepidosauria5",
+  "Sanjuanophis": "lepidosauria5",
+  "Sanzinia": "lepidosauria5",
+  "Siagonodon": "lepidosauria5",
+  "Simalia": "lepidosauria5",
+  "Sundatyphlops": "lepidosauria5",
+  "Szyndlaria": "lepidosauria5",
+  "Tallahattaophis": "lepidosauria5",
+  "Teretrurus": "lepidosauria5",
+  "Tetracheilostoma": "lepidosauria5",
+  "Titanoboa": "lepidosauria5",
+  "Totlandophis": "lepidosauria5",
+  "Tregophis": "lepidosauria5",
+  "Tricheilostoma": "lepidosauria5",
+  "Trilepida": "lepidosauria5",
+  "Tropidophis": "lepidosauria5",
+  "Tuscahomaophis": "lepidosauria5",
+  "Typhlophis": "lepidosauria5",
+  "Typhlops": "lepidosauria5",
+  "Ungaliophis": "lepidosauria5",
+  "Uropeltis": "lepidosauria5",
+  "Vasuki": "lepidosauria5",
+  "Waincophis": "lepidosauria5",
+  "Wonambi": "lepidosauria5",
+  "Woutersophis": "lepidosauria5",
+  "Xenopeltis": "lepidosauria5",
+  "Xerotyphlops": "lepidosauria5",
+  "Xiaophis": "lepidosauria5",
+  "Yurlunggur": "lepidosauria5"
+ },
+ "leads": [
+  {
+   "name": "Onchoproteocephalidea",
+   "title": "A new genus and three new species of tapeworms (Cestoda: Onchoproteocephalidea) in Erythrolamprus snakes (Colubridae: Dipsadinae) in South America",
+   "doi": "10.14411/fp.2026.008",
+   "year": 2026,
+   "journal": "Folia Parasitol",
+   "via": "europepmc",
+   "term": "colubrid"
+  },
+  {
+   "name": "Colubridae",
+   "title": "Sticking our nose into the Sonorini tribe: A new genus and species of snake (Squamata: Colubridae: Sonorini) from the Balsas Basin of Mexico",
+   "doi": "10.1371/journal.pone.0337187",
+   "year": 2025,
+   "journal": "PLoS One",
+   "via": "europepmc",
+   "term": "colubrid"
+  },
+  {
+   "name": "Serpentes",
+   "title": "Revalidation of the arboreal Asian snake genera Gonyophis Boulenger, 1891, Rhynchophis Mocquard, 1897, and Rhadinophis Vogt, 1922, with description of a new genus and tribe (Squamata: Serpentes: Colubridae)",
+   "doi": "10.20944/preprints202407.2225.v1",
+   "year": 2024,
+   "journal": "",
+   "via": "europepmc",
+   "term": "colubrid"
+  }
+ ]
+}

@@ -1475,3 +1475,15 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
 - The sea-snake genera split off Hydrophis (Pelamis, Lapemis, Astrotia, Enhydrina and others) are synonyms in `excluded.yaml`, after the Catalogue of Life
   and against PBDB; Microcephalophis stays separate.
 - Outline spellings dropped: the genus "Cyclocoridae", Hemirhagerhis (Hemirhagerrhis), Goniotophis (Gonionotophis), Stenophis (accepted neither by GBIF nor by the Catalogue of Life).
+
+## 2026-12-24 — Lepidosauria VII volume (Colubridae)
+
+- New volume `lepidosauria7`, root Colubridae, attached to the volume clade Colubriformes of Lepidosauria VI. It replaces the last outline node of the snakes.
+- Colubridae in the wide sense of the Reptile Database: natricines, dipsadines, calamariines, sibynophiines and pseudoxenodontines are subfamilies, not
+  families (Zaher et al. 2009 rank several of them as families).
+- Ahaetuliinae kept apart from Colubrinae, as in the outline and its cited revision; Lampropeltini is the only tribe with an entry.
+- Grayiinae has one genus and no entry (M6): Grayia sits directly in Colubridae. Colubroelaps in Sibynophiinae, after its cited revision.
+- Xenodontinae, inside Dipsadinae, holds the South American and West Indian genera; its membership comes from general knowledge of Zaher et al. (2009) and Grazziotin et al. (2012),
+  not read for this volume, and is to be checked.
+- Fossil genera PBDB files in Colubrinae or Colubridae without a phylogeny stand in Colubridae *incertae sedis*.
+- Outline names dropped: Macropisthodon and Sinonatrix (accepted by none of the census sources), Pseudorhabdion (Pseudorabdion).
