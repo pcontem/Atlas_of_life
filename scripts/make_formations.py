@@ -131,6 +131,11 @@ MEMBER_OF, FORM_NAMES, SITE_ID, FORM_AGE = {}, collections.defaultdict(set), {},
 SHARED_RAW = {"archosauriformes", "avemetatarsalia", "herrerasauria"}
 
 
+def pbdb_name(e):
+    """Name PBDB files the genus under: `pbdb_name` when a homonym was replaced and PBDB keeps the old name (Ypresocyon)."""
+    return e.get("pbdb_name") or e["name"]
+
+
 def main():
     FORM.mkdir(parents=True, exist_ok=True)
     forms = {}
@@ -157,7 +162,7 @@ def main():
                 name = f["formation"]
                 if name == "Unnamed unit":
                     # unnamed beds: each PBDB collection is placed on its own (one genus item may span several sites)
-                    used = [o["col"] for o in occ[e["name"]] if not o["form"] and COUNTRY.get(o["cc"], o["cc"]) == f["country"]
+                    used = [o["col"] for o in occ[pbdb_name(e)] if not o["form"] and COUNTRY.get(o["cc"], o["cc"]) == f["country"]
                             and (not f["regions"] or o["state"] in f["regions"])]
                     units = {}
                     for c in used:
@@ -176,7 +181,7 @@ def main():
                         note = f"PBDB records the {names[0]} as a member of the {parent} Formation."
                         names = [parent] + names
                     fid = slug(names[0] + " " + f["country"])
-                    used = [o["col"] for o in occ[e["name"]] if any(same(o["form"], n) for n in names)]
+                    used = [o["col"] for o in occ[pbdb_name(e)] if any(same(o["form"], n) for n in names)]
                     units = {fid: ((fid, names[0], names, note), used)}
                 ids = []
                 for fid, ((_, title, names, note), used) in units.items():

@@ -32,8 +32,6 @@ from the cited Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12
 from the harvested text and then searched for claims it does not support. Placement in docs/TREE_REVIEW.md.
 
 Open:
-- **Fordonia**: the crab-eating mud snake Fordonia Gray is valid and living, but the atlas already has the Eocene eutherian Fordonia Marandat 1989. The snake
-  has priority and the mammal needs a new name. Two entries cannot share a name (G1): owner to decide. Meanwhile it waits in not_written.yaml.
 - Most genera still lack size, holotype, material and biology. The images were looked at on a contact sheet (vases and engravings of Cerberus, the town of
   Cantoria, trees of Bofa in Tanzania, a book by Polemon, maps, old plates, jars and dissections taken out): check them in the triage page. Bofa, Cantoria and
   Cerberus are left without a picture, and Toxicocalamus with one.
