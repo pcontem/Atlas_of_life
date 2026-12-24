@@ -19,24 +19,24 @@
 "Anomalophiidae"
 ],
 "exclude": [],
-"census_date": "2026-12-23",
-"built": "2026-12-23",
+"census_date": "2026-12-24",
+"built": "2026-12-24",
 "counts": {
-"valid": 227,
-"extinct": 11,
-"living": 216,
+"valid": 232,
+"extinct": 15,
+"living": 217,
 "with_entry": 0,
 "gaps": {
-"authority": 28,
-"type_species": 137,
-"species": 9,
-"age": 3,
-"formations": 3,
-"wikipedia": 57,
+"authority": 30,
+"type_species": 141,
+"species": 13,
+"age": 5,
+"formations": 7,
+"wikipedia": 59,
 "literature": 23,
-"images": 69,
-"silhouette": 1,
-"distribution": 18
+"images": 71,
+"silhouette": 5,
+"distribution": 19
 }
 },
 "rule": "Every genus here is written, whatever its gaps: a gap becomes a pending item of the entry (owner, 2026-12-02).",
@@ -2067,6 +2067,101 @@
 "gaps": [
 "type_species",
 "images"
+]
+},
+"Alopecion": {
+"name": "Alopecion",
+"extant": true,
+"sources": [
+"col",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": {
+"value": "Alopecion guttatum",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Alopecion guttatum",
+"authority": "(Smith 1843)",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 0.0117,
+"last_ma": 0.0,
+"early": "Holocene",
+"late": "",
+"source": "living genus without fossil record in PBDB",
+"occurrences": 0
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Lamprophiidae",
+"order": "Squamata",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.k6wd76",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 73401 species occurrences available in GBIF matching the query: { \"TaxonKey\" : [\"is one of (Alopecion [GBIF Backbone Taxonomy], Alopoglossus amazonius [GBIF Backbone Taxonomy], Alopoglossus andeanus [GBIF Backbone Taxonomy], Alopoglossus angulatus [GBIF Backbone Taxonomy], Alopoglossus atriventris [GBIF Backbone Taxonomy], Alopoglossus avilapiresae [GBIF Backbone Taxonomy], Alopoglossus bicolor [GBIF Backbone Taxonomy], Alopoglossus bilineatus [GBIF Backbone Taxonomy], Alopoglossus brevifrontalis [GBIF Backbone Taxonomy], Alopoglossus buckleyi [GBIF Backbone Taxonomy], Alopoglossus carinicaudatus [GBIF Backbone Taxonomy], Alopoglossus collii [GBIF Backbone Taxonomy], Alo"
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.a2fvf8",
+"oa": true,
+"in_title": false,
+"abstract": "A dataset containing 97373 species occurrences available in GBIF matching the query: { \"and\" : [ \"TaxonKey is one of (Acanthophis antarcticus, Acanthophis cryptamydros, Acanthophis hawkei, Acanthophis laevis, Acanthophis praelongus, Acanthophis pyrrhus, Acanthophis rugosus, Acanthophis wellsi, Achalinus ater, Achalinus, Achalinus damingensis, Achalinus dehuaensis, Achalinus emilyae, Achalinus formosanus, Achalinus hainanus, Achalinus huangjietangi, Achalinus hunanensis, Achalinus, Achalinus jinggangensis, Achalinus juliani, Achalinus meiguensis, Achalinus, Achalinus niger, Achalinus ningshanensis, Achalinus panzhihuaensis, Achalinus pingbianensis, Achalinus, Achalinus rufescens, Achalinus, A"
+},
+{
+"n": 3,
+"year": 2022,
+"authors": "Arthur Tiutenko, Claudia Koch, Maciej Pabijan, Oleksandr I. ",
+"title": "Generic affinities of African house snakes revised: a new genus for Boodon erlangeri (Serpentes: Elapoidea: Lamprophiidae: Lamprophiinae)",
+"doi": "10.5281/zenodo.7270489",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 3,
+"suggested": [
+[
+3,
+"photo",
+"iNaturalist photo 87937784"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria6: Alopecion.jpg"
+},
+"silhouette": {
+"matched": "Lamprophiidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"wikipedia",
+"distribution"
 ]
 },
 "Amblyodipsas": {
@@ -35460,6 +35555,98 @@
 "wikipedia"
 ]
 },
+"Paraxenophis": {
+"name": "Paraxenophis",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Georgalis et al. 2019",
+"source": "Wikipedia taxobox, revision 1371822386"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 23.04,
+"last_ma": 2.58,
+"early": "Neogene",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"Neogene\", revision 1371822386"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Paraxenophis",
+"revid": 1371822386,
+"lead": "Paraxenophis is an extinct genus of colubrid that inhabited Greece during the Neogene period. It contains a single species, P. spanios. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Georgalis",
+"year": "2019",
+"title": "Fossil amphibians and reptiles from the Neogene locality of Maramena (Greece), the most diverse European herpe",
+"doi": "10.26879/908"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Georgios L. Georgalis, Andrea Villa, Martin Ivanov, Massimo ",
+"title": "New diverse amphibian and reptile assemblages from the late Neogene of northern Greece provide novel insights into the emergence of extant h",
+"doi": "10.1186/s13358-024-00332-7",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Georgios L. Georgalis, Massimo Delfino",
+"title": "The Fossil Record of Lizards and Snakes (Reptilia: Squamata) in Greece",
+"doi": "10.1007/978-3-030-68398-6_7",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2019,
+"authors": "Georgios L. Georgalis, Andrea Villa, Martin Ivanov, Davit Va",
+"title": "Fossil amphibians and reptiles from the Neogene locality of Maramena (Greece), the most diverse European herpetofauna at the Miocene/Pliocen",
+"doi": "10.26879/908",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria6: Paraxenophis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images",
+"silhouette"
+]
+},
 "Pareas": {
 "name": "Pareas",
 "extant": true,
@@ -36285,6 +36472,98 @@
 "wikipedia",
 "images",
 "distribution"
+]
+},
+"Periergophis": {
+"name": "Periergophis",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Georgalis et al. 2019",
+"source": "Wikipedia taxobox, revision 1371818690"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 23.04,
+"last_ma": 2.58,
+"early": "Neogene",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"Neogene\", revision 1371818690"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Periergophis",
+"revid": 1371818690,
+"lead": "Periergophis is an extinct genus of colubrid that inhabited Greece during the Neogene period. It contains a single species, P. micros. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Georgalis",
+"year": "2019",
+"title": "Fossil amphibians and reptiles from the Neogene locality of Maramena (Greece), the most diverse European herpe",
+"doi": "10.26879/908"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Georgios L. Georgalis, Andrea Villa, Martin Ivanov, Massimo ",
+"title": "New diverse amphibian and reptile assemblages from the late Neogene of northern Greece provide novel insights into the emergence of extant h",
+"doi": "10.1186/s13358-024-00332-7",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2021,
+"authors": "Georgios L. Georgalis, Massimo Delfino",
+"title": "The Fossil Record of Lizards and Snakes (Reptilia: Squamata) in Greece",
+"doi": "10.1007/978-3-030-68398-6_7",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2019,
+"authors": "Georgios L. Georgalis, Andrea Villa, Martin Ivanov, Davit Va",
+"title": "Fossil amphibians and reptiles from the Neogene locality of Maramena (Greece), the most diverse European herpetofauna at the Miocene/Pliocen",
+"doi": "10.26879/908",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/lepidosauria6: Periergophis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images",
+"silhouette"
 ]
 },
 "Phisalixella": {
@@ -38059,6 +38338,149 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Psammodynastes": {
+"name": "Psammodynastes",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Günther 1858",
+"source": "Wikipedia taxobox, revision 1369381811"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Psammodynastes",
+"revid": 1369381811,
+"lead": "Psammodynastes is a genus of elapoid snakes, containing two species native to tropical and subtropical Asia. It is the only member of the family Psammodynastidae. They are also known as mock vipers due to their superficial resemblance to true vipers. Their Batesian mimicry of vipers extends to them having a fake venom fang at the front of the mouth revealed during threat displays, although they are actually rear-fanged snakes with weak venom meant for small animals. It was formerly placed in the family Pseudaspididae (alternatively the subfamily Pseudaspidinae of Lamprophiidae), which otherwise contains two monotypic snake genera native to Africa.",
+"facts": "Although both species in this genus co-occur in parts of Indonesia, they occupy different habitats, with P. pictus appearing to be significantly more dependent on aquatic habitats and having piscivorous tendencies.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "Search results {{!",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Das",
+"year": "2024",
+"title": "Phylogenomics of Psammodynastes and Buhoma (Elapoidea: Serpentes), with the description of a new Asian snake f",
+"doi": "10.1038/s41598-024-60215-2"
+},
+{
+"n": 3,
+"who": "Helsinki",
+"year": "",
+"title": "Viper-mimicking snake from Asia is a unique branch in the reptile evolutionary tree",
+"doi": ""
+},
+{
+"n": 4,
+"who": "Asad",
+"year": "2020",
+"title": "Possible spatial separation at macro-habitat scales between two congeneric Psammodynastes species, including o",
+"doi": "10.13140/RG.2.2.12301.36325"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Das S, Greenbaum E, Brecko J, Pauwels OSG, Ruane S, Pirro S,",
+"title": "Phylogenomics of Psammodynastes and Buhoma (Elapoidea: Serpentes), with the description of a new Asian snake family.",
+"doi": "10.1038/s41598-024-60215-2",
+"oa": true,
+"in_title": true
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+1,
+"fossil",
+"Back patterning of Mock Viper (Psammodynastes pulverulentus papen"
+]
+],
+"unsure": [
+[
+4,
+"Common Mock Viper Close Up.jpg"
+],
+[
+5,
+"Common Mock Viper Psammodynastes pulverulentus by Ashahar alias K"
+],
+[
+6,
+"Dark-spotted mock viper 2.jpg"
+],
+[
+7,
+"Dark-spotted mock viper.jpg"
+],
+[
+8,
+"Psammodynastes pictus - Sarawak - Shreeram M V.jpg"
+],
+[
+9,
+"Psammodynastes pictus 30515432.jpg"
+],
+[
+10,
+"Psammodynastes pulverulentus - Shreeram MV - Reiek Mizoram.jpg"
+],
+[
+11,
+"Psammodynastes pulverulentus 431060964.jpg"
+],
+[
+12,
+"Psammodynastes pulverulentus 537307453.jpg"
+],
+[
+13,
+"Psammodynastes pulverulentus 537307483.jpg"
+],
+[
+14,
+"Psammodynastes pulverulentus 596601635.jpg"
+],
+[
+15,
+"Psammodynastes pulverulentus Mt Malinao.jpg"
+]
+],
+"oa_figures": 2,
+"sheet": "sheets/lepidosauria6: Psammodynastes.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"silhouette"
 ]
 },
 "Psammophis": {
@@ -40466,6 +40888,109 @@
 },
 "gaps": [
 "images"
+]
+},
+"Renenutet": {
+"name": "Renenutet",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Marwa A. El-Hares, Hussam Zaher, Desouki A. El-Mekkawy, Sana",
+"title": "New records of legless squamates from the lowest upper Eocene deposits of the Fayum Depression, Egypt",
+"doi": "10.1080/02724634.2021.1992770",
+"oa": false,
+"in_title": false,
+"abstract": "The Eocene was a key interval for the diversification of squamates worldwide. However, little is known about their early evolution in Africa due to the scarcity of Paleogene fossil squamates from that continent. One of the most important Eocene vertebrate assemblages in Africa is known from the Fayum Depression of Egypt, but only a few lizards and snakes have been reported from these deposits. Here we report the first Paleogene record of the clade Amphisbaenia in Egypt, from the lowest upper Eocene Birket Qarun Locality 2 (BQ-2). It corresponds to a mid-trunk vertebra characterized by a depressed centrum with a flattened base, hemispherical synapophyses, and absence of a neural spine. Additi"
+},
+{
+"n": 2,
+"year": 2020,
+"authors": "Hussam Zaher, Annelise Folie, Ana Bottallo de Aguiar Quadros",
+"title": "Additional vertebral material of Thaumastophis (Serpentes: Caenophidia) from the early Eocene of India provides new insights on the early di",
+"doi": "10.1016/j.geobios.2020.06.009",
+"oa": false,
+"in_title": false,
+"abstract": ""
+},
+{
+"n": 3,
+"year": 2015,
+"authors": "Jacob A. McCartney, Erik R. Seiffert",
+"title": "A late Eocene snake fauna from the Fayum Depression, Egypt",
+"doi": "10.1080/02724634.2015.1029580",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+11,
+"life",
+"Renenutet (Goddess).png"
+]
+],
+"unsure": [
+[
+2,
+"DiosaEgipcia.jpg"
+],
+[
+6,
+"Fragmentary block with the names of Renenutet and Nephtys; Ptolem"
+],
+[
+7,
+"Incerta prov., rilievo con renenutet, 1539-1292 ac ca..JPG"
+],
+[
+9,
+"MadinatMadiLeftCLeftWall.jpg"
+],
+[
+10,
+"Nepret, Renenutet and Hu as cobras (KV11).jpg"
+],
+[
+13,
+"Runy and Renenutet, Met Museum, USA.jpg"
+]
+],
+"oa_figures": 1,
+"sheet": "sheets/lepidosauria6: Renenutet.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"silhouette"
 ]
 },
 "Rhagerhis": {
