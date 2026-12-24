@@ -5,17 +5,28 @@ group: Sakamena
 country: Madagascar
 regions: [Diana]
 location:
-  lat: -13.417
-  lng: 48.917
-  basis: median of 11 PBDB collections that yielded the atlas genera
+  lat: -13.392
+  lng: 48.925
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 251.902
   last_ma: 248.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deltaic indet., coastal indet.]
-lithology: ['"siliciclastic"', claystone]
-pbdb_collections: ['92493', '144038', '144080', '144081', '144083', '144086', '144087', '144089', '144090', '144094',
-  '144100']
+environment: [deltaic indet., coastal indet., paralic indet.]
+lithology: ['"siliciclastic"', claystone, '"shale"']
+pbdb_collections:
+- '92079'
+- '92493'
+- '144038'
+- '144080'
+- '144081'
+- '144083'
+- '144086'
+- '144087'
+- '144089'
+- '144090'
+- '144094'
+- '144100'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -27,51 +27,40 @@ species:
 formations:
 - formation: Allen
   group: Malargüe
-  members:
-  - Lower
+  members: [Lower]
   country: Argentina
-  regions:
-  - Río Negro
+  regions: [Río Negro]
   interval: Maastrichtian–Early Maastrichtian
   occurrences: 3
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: allen-argentina
 - formation: Los Alamitos
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Argentina
-  regions:
-  - Río Negro
+  regions: [Río Negro]
   interval: Maastrichtian–Early Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: los-alamitos-argentina
 - formation: Dorotea
   group: ''
   members: []
   country: Chile
-  regions:
-  - Última Esperanza
+  regions: [Última Esperanza]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: dorotea-chile
 - formation: Chorrillo
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Argentina
-  regions:
-  - Santa Cruz
+  regions: [Santa Cruz]
   interval: Early Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: chorrillo-argentina
 fossil_material:
   holotype: ''
   material: ''
@@ -90,8 +79,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. O. Gómez. 2016. A new pipid frog from the Upper Cretaceous of Patagonia and early evolution of crown-group Pipidae.
-    Cretaceous Research 62:52-64
+  text: R. O. Gómez. 2016. A new pipid frog from the Upper Cretaceous of Patagonia and early evolution of crown-group
+    Pipidae. Cretaceous Research 62:52-64
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Kuruleufenia (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kuruleufenia

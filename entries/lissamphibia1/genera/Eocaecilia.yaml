@@ -8,9 +8,7 @@ type_species: Eocaecilia micropodia
 type_species_note: The only valid species.
 summary: Early Jurassic caecilian from Arizona that still had small legs.
 size:
-  length_m:
-  - 0.15
-  - 0.15
+  length_m: [0.15, 0.15]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 199.5
@@ -29,16 +27,13 @@ species:
 formations:
 - formation: Kayenta
   group: Glen Canyon
-  members:
-  - Silty Facies
+  members: [Silty Facies]
   country: United States
-  regions:
-  - Arizona
+  regions: [Arizona]
   interval: Sinemurian–Pliensbachian
   occurrences: 1
-  ma:
-  - 184.2
-  - 199.5
+  ma: [184.2, 199.5]
+  id: kayenta-united-states
 fossil_material:
   holotype: ''
   material: ''

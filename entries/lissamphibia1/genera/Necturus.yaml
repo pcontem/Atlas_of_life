@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Mudpuppies and waterdogs, aquatic salamanders of eastern North America that keep their gills for life.
 extant: true
 size:
-  length_m:
-  - 0.2
-  - 0.4
+  length_m: [0.2, 0.4]
   note: Total length given by the cited Wikipedia revision.
 age:
   first_ma: 60.9
@@ -80,25 +78,20 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Saskatchewan
+  regions: [Saskatchewan]
   interval: Ti4
   occurrences: 1
-  ma:
-  - 57.5
-  - 60.9
+  ma: [57.5, 60.9]
+  id: ravenscrag-canada
 - formation: Wicomico
   group: ''
-  members:
-  - Arredondo
+  members: [Arredondo]
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: wicomico-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -203,16 +196,18 @@ sources:
 - kind: original
   text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
 - kind: literature
-  text: 'Haines, Adam M.; Pennuto, Christopher M. 2022. Common Mudpuppy (''''Necturus maculosus'''' (Rafinesque, 1818)) in
-    Western New York: A Seasonal Comparison of Diet, Body Condition, and Capture Methods. Journal of Herpetology 56(3). doi:10.1670/20-141'
+  text: 'Haines, Adam M.; Pennuto, Christopher M. 2022. Common Mudpuppy (''''Necturus maculosus'''' (Rafinesque,
+    1818)) in Western New York: A Seasonal Comparison of Diet, Body Condition, and Capture Methods. Journal of Herpetology
+    56(3). doi:10.1670/20-141'
 - kind: literature
-  text: 'Chabarria, Ryan E.; Murray, Christopher M.; Moler, Paul E.; Bart, Henry L.; Crother, Brian I.; Guyer, Craig 2018.
-    Evolutionary insights into the North American ''''Necturus beyeri'''' complex (Amphibia: Caudata) based on molecular genetic
-    and morphological analyses. Journal of Zoological Systematics and Evolutionary Research 56(3): 352–363. doi:10.1111/jzs.12203'
+  text: 'Chabarria, Ryan E.; Murray, Christopher M.; Moler, Paul E.; Bart, Henry L.; Crother, Brian I.; Guyer, Craig
+    2018. Evolutionary insights into the North American ''''Necturus beyeri'''' complex (Amphibia: Caudata) based
+    on molecular genetic and morphological analyses. Journal of Zoological Systematics and Evolutionary Research
+    56(3): 352–363. doi:10.1111/jzs.12203'
 - kind: literature
-  text: 'Collins, Merri K.; Spear, Stephen F.; Groves, John D.; Williams, Lori A.; Kuchta, Shawn R. 2019. Searching for a
-    Salamander: Distribution and Habitat of the Mudpuppy (''''Necturus maculosus'''') in Southeast Ohio Using eDNA as a Rapid
-    Assessment Technique. The American Midland Naturalist 182(2). doi:10.1674/0003-0031-182.2.191'
+  text: 'Collins, Merri K.; Spear, Stephen F.; Groves, John D.; Williams, Lori A.; Kuchta, Shawn R. 2019. Searching
+    for a Salamander: Distribution and Habitat of the Mudpuppy (''''Necturus maculosus'''') in Southeast Ohio Using
+    eDNA as a Rapid Assessment Technique. The American Midland Naturalist 182(2). doi:10.1674/0003-0031-182.2.191'
 - kind: literature
   text: 'Lennox, Robert J.; Twardek, William M.; Cooke, Steven J. 2018. Observations of Mudpuppy (''''Necturus maculosus'''')
     bycatch in a recreational ice fishery in northern Ontario. The Canadian Field-Naturalist 132(1): 61–66. doi:10.22621/cfn.v132i1.2040'
@@ -220,7 +215,8 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Necturus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Necturus
 - kind: database
-  text: Catalogue of Life, latest release — Necturus Rafinesque, 1819 and its accepted living species (downloaded 2026-12-24).
+  text: Catalogue of Life, latest release — Necturus Rafinesque, 1819 and its accepted living species (downloaded
+    2026-12-24).
   url: https://www.catalogueoflife.org/data/taxon/5Y88
 - kind: encyclopedia
   text: Wikipedia contributors. “Necturus”. English Wikipedia, revision 1385856567.
@@ -231,6 +227,6 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): authority year (the sources give only ''Rafinesque''); authority; type
-    species; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): authority year (the sources give only ''Rafinesque''); authority;
+    type species; holotype; material; biology; completeness.'
   reviews: []

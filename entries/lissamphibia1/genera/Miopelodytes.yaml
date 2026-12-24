@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Nevada
+  regions: [Nevada]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: elko-shales-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -54,7 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: E. H. Taylor. 1941. A new anuran from the middle Miocene of Nevada. University of Kansas Science Bulletin 27(4):61-69
+  text: E. H. Taylor. 1941. A new anuran from the middle Miocene of Nevada. University of Kansas Science Bulletin
+    27(4):61-69
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Miopelodytes (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miopelodytes

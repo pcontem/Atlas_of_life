@@ -33,86 +33,67 @@ species:
 formations:
 - formation: Lulworth
   group: Purbeck
-  members:
-  - Worbarrow Tout
+  members: [Worbarrow Tout]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Early Berriasian–Middle Berriasian
   occurrences: 3
-  ma:
-  - 139.1
-  - 143.1
+  ma: [139.1, 143.1]
+  id: lulworth-united-kingdom
 - formation: Lourinhã
   group: ''
-  members:
-  - Praia da Amoreira-Porto Novo
+  members: [Praia da Amoreira-Porto Novo]
   country: Portugal
-  regions:
-  - Centro
-  - Lourinha
+  regions: [Centro, Lourinha]
   interval: Late Kimmeridgian
   occurrences: 2
-  ma:
-  - 149.2
-  - 152.21
+  ma: [149.2, 152.21]
+  id: lourinha-portugal
 - formation: Densuș-Ciula
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Romania
-  regions:
-  - Hunedoara
+  regions: [Hunedoara]
   interval: Early Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: densus-ciula-romania
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Campania
+  regions: [Campania]
   interval: Early Albian
   occurrences: 1
-  ma:
-  - 110.1
-  - 113.2
+  ma: [110.1, 113.2]
+  id: unnamed-civita-di-pietraroja-italy
 - formation: Annero
   group: ''
-  members:
-  - Vitabäck Clays
+  members: [Vitabäck Clays]
   country: Sweden
-  regions:
-  - Skåne
+  regions: [Skåne]
   interval: Berriasian
   occurrences: 1
-  ma:
-  - 137.05
-  - 143.1
+  ma: [137.05, 143.1]
+  id: annero-sweden
 - formation: La Huérguina
   group: ''
   members: []
   country: Spain
-  regions:
-  - Castilla-La Mancha
+  regions: [Castilla-La Mancha]
   interval: Late Barremian
   occurrences: 1
-  ma:
-  - 121.4
-  - 125.77
+  ma: [121.4, 125.77]
+  id: la-huerguina-spain
 - formation: Alcobaça
   group: ''
   members: []
   country: Portugal
-  regions:
-  - Centro
+  regions: [Centro]
   interval: Kimmeridgian
   occurrences: 1
-  ma:
-  - 149.2
-  - 154.8
+  ma: [149.2, 154.8]
+  id: alcobaca-portugal
 fossil_material:
   holotype: ''
   material: ''
@@ -157,15 +138,16 @@ sources:
 - kind: original
   text: G. McGowan and S. E. Evans. 1995. Albanerpetontid amphibians from the Cretaceous of Spain. Nature 373:143-145
 - kind: literature
-  text: 'Guillaume, Alexandre R. D.; Natário, Carlos; Mateus, Octávio; Moreno-Azanza, Miguel 2023. Plasticity in the morphology
-    of the fused frontals of Albanerpetontidae (Lissamphibia; Allocaudata). Historical Biology 35(4): 537–554. doi:10.1080/08912963.2022.2054712'
+  text: 'Guillaume, Alexandre R. D.; Natário, Carlos; Mateus, Octávio; Moreno-Azanza, Miguel 2023. Plasticity in
+    the morphology of the fused frontals of Albanerpetontidae (Lissamphibia; Allocaudata). Historical Biology 35(4):
+    537–554. doi:10.1080/08912963.2022.2054712'
 - kind: literature
-  text: 'Rees, Jan; Evans, Susan E. 2002. Amphibian remains from the Lower Cretaceous of Sweden: the first Scandinavian record
-    of the enigmatic group Albanerpetontidae. GFF 124(2): 87–91. doi:10.1080/11035890201242087'
+  text: 'Rees, Jan; Evans, Susan E. 2002. Amphibian remains from the Lower Cretaceous of Sweden: the first Scandinavian
+    record of the enigmatic group Albanerpetontidae. GFF 124(2): 87–91. doi:10.1080/11035890201242087'
 - kind: literature
-  text: 'Daza, Juan D.; Stanley, Edward L.; Bolet, Arnau; Bauer, Aaron M.; Arias, J. Salvador; Čerňanský, Andrej; Bevitt,
-    Joseph J.; Wagner, Philipp; Evans, Susan E. 2020. Enigmatic amphibians in mid-Cretaceous amber were chameleon-like ballistic
-    feeders. Science 370(6517): 687–691. doi:10.1126/science.abb6005'
+  text: 'Daza, Juan D.; Stanley, Edward L.; Bolet, Arnau; Bauer, Aaron M.; Arias, J. Salvador; Čerňanský, Andrej;
+    Bevitt, Joseph J.; Wagner, Philipp; Evans, Susan E. 2020. Enigmatic amphibians in mid-Cretaceous amber were
+    chameleon-like ballistic feeders. Science 370(6517): 687–691. doi:10.1126/science.abb6005'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Celtedens (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Celtedens

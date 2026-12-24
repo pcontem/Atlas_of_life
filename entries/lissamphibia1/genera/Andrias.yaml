@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1388979443.
 summary: Asian giant salamanders, the largest living amphibians, with fossils in Europe and North America.
 extant: true
 size:
-  length_m:
-  - 1.8
-  - 1.8
+  length_m: [1.8, 1.8]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 27.3
@@ -80,139 +78,113 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bavaria
-  - North Rhine-Westfalia
+  regions: [Bavaria, North Rhine-Westfalia]
   interval: MP 30–Tortonian
   occurrences: 6
-  ma:
-  - 7.246
-  - 27.3
+  ma: [7.246, 27.3]
+  id:
+  - unnamed-hammerschmiede-5-channel-germany
+  - unnamed-oberleichtersbach-germany
+  - unnamed-rott-germany
 - formation: Runningwater
   group: ''
   members: []
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Early Hemingfordian
   occurrences: 2
-  ma:
-  - 16.3
-  - 18.5
+  ma: [16.3, 18.5]
+  id: runningwater-united-states
 - formation: Brackwater Molasse
   group: Molasse
-  members:
-  - Grimmelfinger Schichten
-  - Kirchberg beds
+  members: [Grimmelfinger Schichten, Kirchberg beds]
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Burdigalian
   occurrences: 2
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: brackwater-molasse-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Pecs Megyei Varos
+  regions: [Pecs Megyei Varos]
   interval: Sarmatian–Pannonian
   occurrences: 2
-  ma:
-  - 7.246
-  - 12.8
+  ma: [7.246, 12.8]
+  id: unnamed-pecs-danicz-hungary
 - formation: Valentine
   group: Ogallala
-  members:
-  - Cornell Dam
+  members: [Cornell Dam]
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Barstovian
   occurrences: 1
-  ma:
-  - 12.5
-  - 16.3
+  ma: [12.5, 16.3]
+  id: valentine-united-states
 - formation: Pawnee Creek
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Hemingfordian
   occurrences: 1
-  ma:
-  - 16.3
-  - 18.5
+  ma: [16.3, 18.5]
+  id: pawnee-creek-united-states
 - formation: Snake Creek
   group: ''
-  members:
-  - subcycle 3
+  members: [subcycle 3]
   country: United States
-  regions:
-  - Nebraska
+  regions: [Nebraska]
   interval: Hemingfordian
   occurrences: 1
-  ma:
-  - 16.3
-  - 18.5
+  ma: [16.3, 18.5]
+  id: snake-creek-united-states
 - formation: Ville
   group: ''
-  members:
-  - Frimmersdorf
+  members: [Frimmersdorf]
   country: Germany
   regions: []
   interval: MN 5
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: ville-germany
 - formation: Wood Mountain
   group: ''
   members: []
   country: Canada
-  regions:
-  - Saskatchewan
+  regions: [Saskatchewan]
   interval: Barstovian
   occurrences: 1
-  ma:
-  - 12.5
-  - 16.3
+  ma: [12.5, 16.3]
+  id: wood-mountain-canada
 - formation: Most
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Ústí nad Labem
+  regions: [Ústí nad Labem]
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: most-czech-republic
 - formation: Reuver clay
   group: ''
   members: []
   country: Germany
-  regions:
-  - North Rhine-Westphalia
+  regions: [North Rhine-Westphalia]
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: reuver-clay-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Ukraine
-  regions:
-  - Khmel'nitsk'yi
+  regions: [Khmel'nitsk'yi]
   interval: Vallesian
   occurrences: 1
-  ma:
-  - 8.725
-  - 11.63
+  ma: [8.725, 11.63]
+  id: unnamed-grytsiv-ukraine
 fossil_material:
   holotype: ''
   material: ''

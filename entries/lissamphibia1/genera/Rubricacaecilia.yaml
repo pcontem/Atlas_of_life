@@ -8,9 +8,7 @@ type_species: Rubricacaecilia monbaroni
 type_species_note: The only valid species.
 summary: Caecilian from the Jurassic–Cretaceous boundary of Morocco.
 size:
-  length_m:
-  - 0.2
-  - 0.2
+  length_m: [0.2, 0.2]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 145.06
@@ -31,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Morocco
-  regions:
-  - Oriental
+  regions: [Oriental]
   interval: Late Tithonian–Early Berriasian
   occurrences: 1
-  ma:
-  - 141.0
-  - 145.06
+  ma: [141.0, 145.06]
+  id: ksar-metlili-morocco
 fossil_material:
   holotype: ''
   material: ''
@@ -68,12 +64,13 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: 'S. E. Evans and D. Sigogneau-Russell. 2001. A stem-group caecillian (Lissamphibia: Gymnophiona) from the Lower Cretaceous
-    of North Africa. Palaeontology 44(2):259-273'
+  text: 'S. E. Evans and D. Sigogneau-Russell. 2001. A stem-group caecillian (Lissamphibia: Gymnophiona) from the
+    Lower Cretaceous of North Africa. Palaeontology 44(2):259-273'
 - kind: literature
-  text: 'Lasseron, Maxime; Allain, Ronan; Gheerbrant, Emmanuel; Haddoumi, Hamid; Jalil, Nour-Eddine; Métais, Grégoire; Rage,
-    Jean-Claude; Vullo, Romain; Zouhri, Samir 2020. New data on the microvertebrate fauna from the Upper Jurassic or lowest
-    Cretaceous of Ksar Metlili (Anoual Syncline, eastern Morocco). Geological Magazine 157(3): 367–392. doi:10.1017/S0016756819000761'
+  text: 'Lasseron, Maxime; Allain, Ronan; Gheerbrant, Emmanuel; Haddoumi, Hamid; Jalil, Nour-Eddine; Métais, Grégoire;
+    Rage, Jean-Claude; Vullo, Romain; Zouhri, Samir 2020. New data on the microvertebrate fauna from the Upper Jurassic
+    or lowest Cretaceous of Ksar Metlili (Anoual Syncline, eastern Morocco). Geological Magazine 157(3): 367–392.
+    doi:10.1017/S0016756819000761'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rubricacaecilia (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rubricacaecilia

@@ -2,8 +2,8 @@ name: Prosiren
 rank: genus
 parent: caudata
 incertae_sedis: true
-placement_note: 'PBDB classification: Prosirenidae. No recent analysis in the harvested sources fixes its position inside
-  the group (M2).'
+placement_note: 'PBDB classification: Prosirenidae. No recent analysis in the harvested sources fixes its position
+  inside the group (M2).'
 authority: Goin and Auffenberg 1958
 type_species: Prosiren elinorae
 type_species_note: Wikipedia taxobox, revision 1369498539.
@@ -30,36 +30,29 @@ formations:
   group: Trinity
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Albian
   occurrences: 3
-  ma:
-  - 100.5
-  - 113.2
+  ma: [100.5, 113.2]
+  id: paluxy-united-states
 - formation: Antlers
   group: Trinity
-  members:
-  - Middle
+  members: [Middle]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Late Aptian–Early Albian
   occurrences: 2
-  ma:
-  - 110.1
-  - 119.57
+  ma: [110.1, 119.57]
+  id: antlers-united-states
 - formation: Twin Mountains
   group: Trinity
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Late Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 119.57
+  ma: [113.2, 119.57]
+  id: twin-mountains-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -78,8 +71,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'C. J. Goin and W. Auffenberg. 1958. New salamanders of the family Sirenidae from the Cretaceous of North America.
-    Fieldiana: Geology 10(33):449-459'
+  text: 'C. J. Goin and W. Auffenberg. 1958. New salamanders of the family Sirenidae from the Cretaceous of North
+    America. Fieldiana: Geology 10(33):449-459'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Prosiren (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prosiren

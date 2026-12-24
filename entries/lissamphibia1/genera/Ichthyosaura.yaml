@@ -9,9 +9,7 @@ type_species_note: ''
 summary: The alpine newt of continental Europe, with an orange belly.
 extant: true
 size:
-  length_m:
-  - 0.07
-  - 0.12
+  length_m: [0.07, 0.12]
   note: Total length given by the cited Wikipedia revision.
 age:
   first_ma: 5.09
@@ -26,25 +24,20 @@ formations:
   group: ''
   members: []
   country: Italy
-  regions:
-  - Verona
+  regions: [Verona]
   interval: Villafranchian
   occurrences: 1
-  ma:
-  - 1.8
-  - 3.55
+  ma: [1.8, 3.55]
+  id: unnamed-rivoli-veronese-adige-valley-near-verona-northeastern-italy-italy
 - formation: Capo Mannu dune complex
   group: ''
-  members:
-  - D4
+  members: [D4]
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: capo-mannu-dune-complex-italy
 - formation: Spilia
   group: ''
   members: []
@@ -52,9 +45,8 @@ formations:
   regions: []
   interval: Ruscinian
   occurrences: 1
-  ma:
-  - 3.55
-  - 5.09
+  ma: [3.55, 5.09]
+  id: spilia-greece
 fossil_material:
   holotype: ''
   material: ''

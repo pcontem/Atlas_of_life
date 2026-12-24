@@ -48,19 +48,18 @@ formations:
   group: ''
   members: []
   country: Spain
-  regions:
-  - Alicante
-  - Burgos
-  - Castellon
-  - Castilla-Leon
-  - Palencia
-  - Soria
-  - Villaverde
+  regions: [Alicante, Burgos, Castellon, Castilla-Leon, Palencia, Soria, Villaverde]
   interval: Pleistocene
   occurrences: 11
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id:
+  - unnamed-ambrona-level-as1-spain
+  - unnamed-atapuerca-td6-as-spain
+  - unnamed-casablanca-3-spain
+  - unnamed-el-salt-unit-xb-spain
+  - unnamed-estanque-de-tormentas-de-butarque-h-02-spain
+  - unnamed-sima-del-elefante-te7-spain
+  - unnamed-sima-del-elefante-te8-spain
 - formation: Unnamed unit
   group: ''
   members: []
@@ -74,86 +73,76 @@ formations:
   - Quercy, Midi-Pyrenees Region
   interval: Bartonian–Pleistocene
   occurrences: 7
-  ma:
-  - 0.0117
-  - 41.03
+  ma: [0.0117, 41.03]
+  id:
+  - unnamed-abimes-de-la-fage-france
+  - unnamed-grotte-de-l-eglise-cenac-et-saint-julien-dordogne-aquitaine-france
+  - unnamed-grotte-du-lazaret-nice-france
+  - unnamed-le-bretou-france
+  - unnamed-mas-rambault-herault-france
 - formation: Perrière
   group: ''
   members: []
   country: France
-  regions:
-  - Quercy, Midi-Pyrenees Region
+  regions: ['Quercy, Midi-Pyrenees Region']
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: perriere-france
 - formation: Upper Freshwater Molasse
   group: Molasse
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: MN 5
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: upper-freshwater-molasse-germany
 - formation: Edelény
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Borsod-Abaúj-Zemplén
+  regions: [Borsod-Abaúj-Zemplén]
   interval: MN 9
   occurrences: 1
-  ma:
-  - 9.67
-  - 11.1
+  ma: [9.67, 11.1]
+  id: edeleny-hungary
 - formation: Unnamed unit
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Heves
+  regions: [Heves]
   interval: MN 7 + 8
   occurrences: 1
-  ma:
-  - 11.1
-  - 12.75
+  ma: [11.1, 12.75]
+  id: unnamed-felsotarkany-felnemet-2-3-hungary
 - formation: Unnamed unit
   group: ''
   members: []
   country: Netherlands
-  regions:
-  - Limburg
+  regions: [Limburg]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-tegelen-small-mammals-netherlands
 - formation: Unnamed unit
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - Somerset
+  regions: [Somerset]
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-chelm-s-combe-rock-shelter-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Namur
+  regions: [Namur]
   interval: Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-scladina-and-sous-saint-paul-caves-belgium
 fossil_material:
   holotype: ''
   material: ''

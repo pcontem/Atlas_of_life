@@ -39,54 +39,44 @@ species:
 formations:
 - formation: Upper Freshwater Molasse
   group: Molasse
-  members:
-  - Fluviatile Untere Serie
-  - Untere Fluviatile Serie
+  members: [Fluviatile Untere Serie, Untere Fluviatile Serie]
   country: Germany
-  regions:
-  - Baden-Württemberg
-  - Bavaria
+  regions: [Baden-Württemberg, Bavaria]
   interval: Langhian
   occurrences: 4
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: upper-freshwater-molasse-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Gard
-  - Midi-Pyrenees
+  regions: [Gard, Midi-Pyrenees]
   interval: Chattian–Late Pliocene
   occurrences: 4
-  ma:
-  - 2.58
-  - 27.3
+  ma: [2.58, 27.3]
+  id: [unnamed-saint-privat-des-vieux-france, unnamed-sos-france]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bavaria
-  - Hesse
-  - North Rhine-Westfalia
+  regions: [Bavaria, Hesse, North Rhine-Westfalia]
   interval: MP 30–Tortonian
   occurrences: 4
-  ma:
-  - 7.246
-  - 27.3
+  ma: [7.246, 27.3]
+  id:
+  - unnamed-echzell-germany
+  - unnamed-hammerschmiede-5-channel-germany
+  - unnamed-oberleichtersbach-germany
+  - unnamed-rott-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Moravia
+  regions: [Moravia]
   interval: Orleanian
   occurrences: 4
-  ma:
-  - 15.98
-  - 20.0
+  ma: [15.98, 20.0]
+  id: unnamed-turtle-joint-west-quarry-mokra-miocene-czech-republic
 - formation: Laa
   group: ''
   members: []
@@ -94,87 +84,71 @@ formations:
   regions: []
   interval: MN 5
   occurrences: 3
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: laa-austria
 - formation: Unnamed unit
   group: ''
   members: []
   country: Romania
-  regions:
-  - Arad
+  regions: [Arad]
   interval: Sarmatian–Turolian
   occurrences: 2
-  ma:
-  - 5.09
-  - 12.8
+  ma: [5.09, 12.8]
+  id: unnamed-taut-romania
 - formation: Edelény
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Borsod-Abaúj-Zemplén
+  regions: [Borsod-Abaúj-Zemplén]
   interval: MN 9
   occurrences: 2
-  ma:
-  - 9.67
-  - 11.1
+  ma: [9.67, 11.1]
+  id: edeleny-hungary
 - formation: Unnamed unit
   group: ''
   members: []
   country: Austria
-  regions:
-  - Burgenland
+  regions: [Burgenland]
   interval: Sarmatian–MN 11
   occurrences: 2
-  ma:
-  - 7.9
-  - 12.8
+  ma: [7.9, 12.8]
+  id: unnamed-kohfidisch-austria
 - formation: Gaverdovsky
   group: ''
   members: []
   country: Russia
-  regions:
-  - Adygea
+  regions: [Adygea]
   interval: Late Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: gaverdovsky-russia
 - formation: Ville
   group: ''
-  members:
-  - Frimmersdorf
+  members: [Frimmersdorf]
   country: Germany
   regions: []
   interval: MN 5
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: ville-germany
 - formation: Brackwater Molasse
   group: Molasse
-  members:
-  - Kirchberg beds
+  members: [Kirchberg beds]
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: brackwater-molasse-germany
 - formation: Enspel
   group: ''
   members: []
   country: Germany
-  regions:
-  - Rheinland-Pfalz
+  regions: [Rheinland-Pfalz]
   interval: MP 28
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: enspel-germany
 - formation: Unnamed unit
   group: ''
   members: []
@@ -182,31 +156,26 @@ formations:
   regions: []
   interval: Aquitanian–Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: unnamed-ayaguz-kazakhstan
 - formation: facies à Congeria
   group: ''
   members: []
   country: Italy
-  regions:
-  - Piedmont
+  regions: [Piedmont]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: facies-a-congeria-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Poland
-  regions:
-  - Silesia
+  regions: [Silesia]
   interval: Langhian–Serravallian
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: unnamed-opole-1-silesia-poland
 - formation: Unnamed unit
   group: ''
   members: []
@@ -214,20 +183,17 @@ formations:
   regions: []
   interval: MN 5–MN 6
   occurrences: 1
-  ma:
-  - 12.75
-  - 15.98
+  ma: [12.75, 15.98]
+  id: unnamed-gracanica-coal-mine-bosnia-and-herzegovina
 - formation: Unnamed unit
   group: ''
   members: []
   country: Ukraine
-  regions:
-  - Khmel'nitsk'yi
+  regions: [Khmel'nitsk'yi]
   interval: Vallesian
   occurrences: 1
-  ma:
-  - 8.725
-  - 11.63
+  ma: [8.725, 11.63]
+  id: unnamed-grytsiv-ukraine
 fossil_material:
   holotype: ''
   material: ''

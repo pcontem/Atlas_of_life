@@ -2,16 +2,14 @@ name: Chunerpeton
 rank: genus
 parent: caudata
 incertae_sedis: true
-placement_note: Analyses disagree between a cryptobranchoid, a salamander outside that group and a stem salamander (Rong et
-  al. 2020), so it stands in Caudata (M2).
+placement_note: Analyses disagree between a cryptobranchoid, a salamander outside that group and a stem salamander
+  (Rong et al. 2020), so it stands in Caudata (M2).
 authority: Gao and Shubin 2003
 type_species: Chunerpeton tianyiensis
 type_species_note: The only valid species.
 summary: Jurassic salamander from Inner Mongolia that kept its gills as an adult.
 size:
-  length_m:
-  - 0.18
-  - 0.18
+  length_m: [0.18, 0.18]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 168.2
@@ -32,38 +30,29 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Hebei
-  - Liaoning
-  - Nei Mongol
+  regions: [Hebei, Liaoning, Nei Mongol]
   interval: Late Bathonian–Early Kimmeridgian
   occurrences: 4
-  ma:
-  - 152.21
-  - 168.2
+  ma: [152.21, 168.2]
+  id: tiaojishan-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: China
-  regions:
-  - Liaoning
+  regions: [Liaoning]
   interval: Late Jurassic
   occurrences: 1
-  ma:
-  - 143.1
-  - 161.5
+  ma: [143.1, 161.5]
+  id: unnamed-wubaiding-village-china
 - formation: Jiulongshan
   group: ''
-  members:
-  - Daohugou
+  members: [Daohugou]
   country: China
-  regions:
-  - Hebei
+  regions: [Hebei]
   interval: Kimmeridgian
   occurrences: 1
-  ma:
-  - 149.2
-  - 154.8
+  ma: [149.2, 154.8]
+  id: jiulongshan-china
 fossil_material:
   holotype: ''
   material: ''
@@ -144,18 +133,18 @@ sources:
 - kind: original
   text: K.-Q. Gao and N. H. Shubin. 2003. Earliest known crown-group salamanders. Nature 422:424-428
 - kind: literature
-  text: 'Ke-Qin Gao & Neil H. Shubin 2003. Earliest known crown-group salamanders. [[Nature (journal) 422(6930): 424–428.
-    doi:10.1038/nature01491'
+  text: 'Ke-Qin Gao & Neil H. Shubin 2003. Earliest known crown-group salamanders. [[Nature (journal) 422(6930):
+    424–428. doi:10.1038/nature01491'
 - kind: literature
   text: 'Rong, Yu-Fen; Vasilyan, Davit; Dong, Li-Ping; Wang, Yuan 2020. Revision of Chunerpeton tianyiense (Lissamphibia,
     Caudata): Is it a cryptobranchid salamander?. Palaeoworld 30(4): 708–723. doi:10.1016/j.palwor.2020.12.001'
 - kind: literature
-  text: Jia, Jia; Anderson, Jason S.; Gao, Ke-Qin 2021. Middle Jurassic stem hynobiids from China shed light on the evolution
-    of basal salamanders. iScience 24(7). doi:10.1016/j.isci.2021.102744
+  text: Jia, Jia; Anderson, Jason S.; Gao, Ke-Qin 2021. Middle Jurassic stem hynobiids from China shed light on
+    the evolution of basal salamanders. iScience 24(7). doi:10.1016/j.isci.2021.102744
 - kind: literature
-  text: Jones, Marc E. H.; Benson, Roger B. J.; Skutschas, Pavel; Hill, Lucy; Panciroli, Elsa; Schmitt, Armin D.; Walsh, Stig
-    A.; Evans, Susan E. 2022. Middle Jurassic fossils document an early stage in salamander evolution. Proceedings of the
-    National Academy of Sciences 119(30). doi:10.1073/pnas.2114100119
+  text: Jones, Marc E. H.; Benson, Roger B. J.; Skutschas, Pavel; Hill, Lucy; Panciroli, Elsa; Schmitt, Armin D.;
+    Walsh, Stig A.; Evans, Susan E. 2022. Middle Jurassic fossils document an early stage in salamander evolution.
+    Proceedings of the National Academy of Sciences 119(30). doi:10.1073/pnas.2114100119
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Chunerpeton (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chunerpeton

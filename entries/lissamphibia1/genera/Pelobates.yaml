@@ -66,14 +66,15 @@ formations:
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Barany
-  - Heves
+  regions: [Barany, Heves]
   interval: MN 7 + 8–Middle Pleistocene
   occurrences: 16
-  ma:
-  - 0.129
-  - 12.75
+  ma: [0.129, 12.75]
+  id:
+  - unnamed-felsotarkany-3-10-hungary
+  - unnamed-felsotarkany-felnemet-2-3-hungary
+  - unnamed-somssich-hill-no-2-hungary
+  - unnamed-villany-locality-3-hungary
 - formation: Unnamed unit
   group: ''
   members: []
@@ -91,38 +92,48 @@ formations:
   - Villaverde
   interval: Late Pliocene–Late Pleistocene
   occurrences: 13
-  ma:
-  - 0.0117
-  - 3.6
+  ma: [0.0117, 3.6]
+  id:
+  - unnamed-ambrona-level-as1-spain
+  - unnamed-aridos-1-spain
+  - unnamed-atapuerca-td6-as-spain
+  - unnamed-casablanca-3-spain
+  - unnamed-estanque-de-tormentas-de-butarque-h-02-spain
+  - unnamed-jarama-ii-spain
+  - unnamed-las-higueruelas-spain
+  - unnamed-manzanares-river-terrace-near-madrid-spain
+  - unnamed-medas-islands-spain
+  - unnamed-sima-del-elefante-te7-spain
+  - unnamed-sima-del-elefante-te8-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Aquitaine Region
-  - Herault
-  - Limousin Region
-  - Midi-Pyrenees
+  regions: [Aquitaine Region, Herault, Limousin Region, Midi-Pyrenees]
   interval: Pliocene–Pleistocene
   occurrences: 7
-  ma:
-  - 0.0117
-  - 5.333
+  ma: [0.0117, 5.333]
+  id:
+  - unnamed-abimes-de-la-fage-france
+  - unnamed-grotte-de-l-eglise-cenac-et-saint-julien-dordogne-aquitaine-france
+  - unnamed-hortus-cave-france
+  - unnamed-mas-rambault-herault-france
+  - unnamed-montmaurin-haute-garonne-france
+  - unnamed-montousse-5-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Chalkidiki
-  - Chios
-  - Kos
-  - Pella
-  - Serres
+  regions: [Chalkidiki, Chios, Kos, Pella, Serres]
   interval: Villafranchian–Pleistocene
   occurrences: 7
-  ma:
-  - 0.0117
-  - 3.55
+  ma: [0.0117, 3.55]
+  id:
+  - unnamed-cardamena-greece
+  - unnamed-latomi-1-greece
+  - unnamed-petralona-cave-greece
+  - unnamed-rema-aslan-greece
+  - unnamed-sotiras-greece
 - formation: Unnamed unit
   group: ''
   members: []
@@ -130,94 +141,80 @@ formations:
   regions: []
   interval: MN 15–Pleistocene
   occurrences: 4
-  ma:
-  - 0.0117
-  - 4.16
+  ma: [0.0117, 4.16]
+  id: [unnamed-kadzielnia-poland, unnamed-kamyk-poland, unnamed-weze-poland]
 - formation: Unnamed unit
   group: Moldavian Platform
   members: []
   country: Romania
-  regions:
-  - Arad
-  - Ilfov
+  regions: [Arad, Ilfov]
   interval: Sarmatian–Early Pleistocene
   occurrences: 4
-  ma:
-  - 0.774
-  - 12.8
+  ma: [0.774, 12.8]
+  id:
+  - moldavian-platform-group-romania
+  - unnamed-copaceni-romania
+  - unnamed-taut-romania
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bavaria
-  - Hesse
-  - North Rhine-Westfalia
-  - Thüringen
+  regions: [Bavaria, Hesse, North Rhine-Westfalia, Thüringen]
   interval: MP 30–Early Pleistocene
   occurrences: 4
-  ma:
-  - 0.774
-  - 27.3
+  ma: [0.774, 27.3]
+  id:
+  - unnamed-echzell-germany
+  - unnamed-ehringsdorf-basis-of-unteren-travertin-germany
+  - unnamed-oberleichtersbach-germany
+  - unnamed-rott-germany
 - formation: Upper Freshwater Molasse
   group: Molasse
-  members:
-  - Fluviatile Untere Serie
+  members: [Fluviatile Untere Serie]
   country: Germany
-  regions:
-  - Baden-Württemberg
-  - Bavaria
+  regions: [Baden-Württemberg, Bavaria]
   interval: Langhian
   occurrences: 3
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: upper-freshwater-molasse-germany
 - formation: Sajovolgyi
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Nograd
+  regions: [Nograd]
   interval: MN 6–MN 7 + 8
   occurrences: 3
-  ma:
-  - 11.1
-  - 13.82
+  ma: [11.1, 13.82]
+  id: sajovolgyi-hungary
 - formation: Unnamed unit
   group: ''
   members: []
   country: Austria
-  regions:
-  - Burgenland
-  - Niederoesterreich
+  regions: [Burgenland, Niederoesterreich]
   interval: Sarmatian–Middle Pleistocene
   occurrences: 3
-  ma:
-  - 0.129
-  - 12.8
+  ma: [0.129, 12.8]
+  id: [unnamed-hundsheim-bei-hainburg-austria, unnamed-kohfidisch-austria]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Ankara
+  regions: [Ankara]
   interval: Aquitanian–Ruscinian
   occurrences: 2
-  ma:
-  - 3.55
-  - 23.04
+  ma: [3.55, 23.04]
+  id: unnamed-calta-turkey
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Foggia
-  - Piedmont
+  regions: [Foggia, Piedmont]
   interval: MN 16–Early Pleistocene
   occurrences: 2
-  ma:
-  - 0.774
-  - 3.55
+  ma: [0.774, 3.55]
+  id:
+  - unnamed-cascina-arondelli-triversa-valley-southern-piedmont-italy
+  - unnamed-pirro-nord-p-77-1-2-italy
 - formation: Laa
   group: ''
   members: []
@@ -225,42 +222,35 @@ formations:
   regions: []
   interval: MN 5
   occurrences: 2
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: laa-austria
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Krasnodar Krai
+  regions: [Krasnodar Krai]
   interval: Messinian
   occurrences: 2
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: unnamed-solnechnodolsk-russia
 - formation: facies à Congeria
   group: ''
   members: []
   country: Italy
-  regions:
-  - Piedmont
+  regions: [Piedmont]
   interval: Messinian
   occurrences: 2
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: facies-a-congeria-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Moravia
+  regions: [Moravia]
   interval: Orleanian
   occurrences: 2
-  ma:
-  - 15.98
-  - 20.0
+  ma: [15.98, 20.0]
+  id: unnamed-turtle-joint-west-quarry-mokra-miocene-czech-republic
 - formation: Lefkon
   group: ''
   members: []
@@ -268,98 +258,80 @@ formations:
   regions: []
   interval: Turolian
   occurrences: 2
-  ma:
-  - 5.09
-  - 8.725
+  ma: [5.09, 8.725]
+  id: lefkon-greece
 - formation: Unnamed unit
   group: ''
   members: []
   country: Ukraine
-  regions:
-  - Khmel'nitsk'yi
-  - Odessa
+  regions: [Khmel'nitsk'yi, Odessa]
   interval: Vallesian–MN 12
   occurrences: 2
-  ma:
-  - 6.965
-  - 11.63
+  ma: [6.965, 11.63]
+  id: [unnamed-cherevichnoie-lower-ukraine, unnamed-grytsiv-ukraine]
 - formation: Gaverdovsky
   group: ''
   members: []
   country: Russia
-  regions:
-  - Adygea
+  regions: [Adygea]
   interval: Late Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: gaverdovsky-russia
 - formation: Ville
   group: ''
-  members:
-  - Frimmersdorf
+  members: [Frimmersdorf]
   country: Germany
   regions: []
   interval: MN 5
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: ville-germany
 - formation: Enspel
   group: ''
   members: []
   country: Germany
-  regions:
-  - Rheinland-Pfalz
+  regions: [Rheinland-Pfalz]
   interval: MP 28
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: enspel-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Netherlands
-  regions:
-  - Limburg
+  regions: [Limburg]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-tegelen-small-mammals-netherlands
 - formation: Unnamed unit
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 2.58
+  ma: [0.0117, 2.58]
+  id: unnamed-boxgrove-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Croatia
-  regions:
-  - Istria
+  regions: [Istria]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-sandalja-1-bei-pula-croatia
 - formation: Reuver clay
   group: ''
   members: []
   country: Germany
-  regions:
-  - North Rhine-Westphalia
+  regions: [North Rhine-Westphalia]
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: reuver-clay-germany
 - formation: Spilia
   group: ''
   members: []
@@ -367,20 +339,17 @@ formations:
   regions: []
   interval: Ruscinian
   occurrences: 1
-  ma:
-  - 3.55
-  - 5.09
+  ma: [3.55, 5.09]
+  id: spilia-greece
 - formation: Colombacci
   group: ''
   members: []
   country: Italy
-  regions:
-  - Ravenna
+  regions: [Ravenna]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: colombacci-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -388,20 +357,17 @@ formations:
   regions: []
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-tabun-cave-level-e-israel
 - formation: Porsuk
   group: ''
   members: []
   country: Turkey
-  regions:
-  - Eskişehir
+  regions: [Eskişehir]
   interval: MN 14
   occurrences: 1
-  ma:
-  - 4.16
-  - 5.09
+  ma: [4.16, 5.09]
+  id: porsuk-turkey
 fossil_material:
   holotype: ''
   material: ''

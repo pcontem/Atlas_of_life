@@ -372,29 +372,26 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
-  - Florida
-  - Georgia
-  - Maryland
-  - Tennessee
+  regions: [Alabama, Florida, Georgia, Maryland, Tennessee]
   interval: Late Hemphillian–Late Pleistocene
   occurrences: 6
-  ma:
-  - 0.0117
-  - 9.4
+  ma: [0.0117, 9.4]
+  id:
+  - unnamed-bell-cave-united-states
+  - unnamed-cumberland-cave-united-states
+  - unnamed-devil-s-den-united-states
+  - unnamed-gray-fossil-site-united-states
+  - unnamed-ladd-s-quarry-united-states
+  - unnamed-sabertooth-cave-united-states
 - formation: Wicomico
   group: ''
-  members:
-  - Arredondo
+  members: [Arredondo]
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: wicomico-united-states
 fossil_material:
   holotype: ''
   material: ''
