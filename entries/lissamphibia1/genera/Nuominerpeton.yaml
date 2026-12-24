@@ -1,0 +1,76 @@
+name: Nuominerpeton
+rank: genus
+parent: cryptobranchoidea
+incertae_sedis: false
+placement_note: ''
+authority: Jia and Gao 2016
+type_species: Nuominerpeton aquilonaris
+type_species_note: The only valid species.
+summary: Early Cretaceous salamander from China, close to the Asiatic salamanders.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 121.4
+  last_ma: 113.2
+  early_interval: Aptian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Nuominerpeton aquilonaris
+  authority: Jia and Gao 2016
+  first_ma: 121.4
+  last_ma: 113.2
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Longjiang
+  group: ''
+  members: []
+  country: China
+  regions: [Inner Mongolia]
+  interval: Early Aptian
+  occurrences: 2
+  ma: [119.57, 121.4]
+  id: longjiang-china
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: China
+  regions: [Inner Mongolia]
+  interval: Aptian
+  occurrences: 1
+  ma: [113.2, 121.4]
+  id: unnamed-moqi-fauna-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/d1644001-d86d-4541-9501-295a873aed2a/vector.svg
+  png: https://images.phylopic.org/images/d1644001-d86d-4541-9501-295a873aed2a/raster/512x426.png
+  page: https://www.phylopic.org/images/d1644001-d86d-4541-9501-295a873aed2a
+  attribution: zoosnow
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Onychodactylus fischeri
+  matched: Cryptobranchoidea
+  genus_level: false
+sources:
+- kind: original
+  text: J. Jia and K.-Q. Gao. 2016. A new hynobiid-like salamander (Amphibia, Urodela) from Inner Mongolia, China,
+    provides a rare case study of developmental features in an Early Cretaceous fossil urodele. PeerJ 4:e2499:1-44
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nuominerpeton (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nuominerpeton
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

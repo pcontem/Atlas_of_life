@@ -1499,3 +1499,14 @@ Sources: the Wikipedia revisions cited in the clade entries (with their cladogra
   Eobrachyopidae, Benthosuchidae and Thoosuchidae are not used as clades. Lapillopsidae stands directly in Temnospondyli because its place is disputed.
 - **Lissamphibia** stays in Temnospondyli.
 - Devonian genera (Acanthostega, Ichthyostega, Ventastega...) and Early Carboniferous forms with no agreed place stand directly in Tetrapoda, *incertae sedis*.
+
+## 2026-12-24 — Lissamphibia I
+Sources: the Wikipedia revisions cited in the clade entries (with their cladograms), PBDB and the Catalogue of Life.
+- **Lissamphibia** hangs from Temnospondyli and holds Albanerpetontidae, Gymnophiona and Batrachia (Caudata + Salientia). The temnospondyl origin is the most common result, not
+  the only one; the debate is told in the clade entries.
+- **Caudata** = Karauridae + Urodela; Urodela = Cryptobranchoidea, Sirenidae, Salamandroidea and the extinct Batrachosauroididae. Dicamptodon is kept in Ambystomatidae; Rhyacotriton, alone in its
+  family, stands directly in Salamandroidea (M6). Pleurodelinae and Salamandrinae inside Salamandridae.
+- **Salientia** holds Triadobatrachus and the first jumping forms; **Anura** the living frogs' group with Alytidae, Bombinatoridae, Pelobatoidea and Pipoidea.
+  Ascaphus and Leiopelma stand directly in Anura. "Archaeobatrachia" is a grade and is not used.
+- **Neobatrachia** is a new tree node under Anura for genera still to be written.
+- Fossil frogs PBDB files in Discoglossidae because of primitive features stand in Anura *incertae sedis* (M2).

@@ -5,6 +5,22 @@
 
 
 
+# Lissamphibia I — salamanders, caecilians, albanerpetontids and frogs outside Neobatrachia (2026-12-24)
+
+Done: atlas.yml run 35 (Wikipedia categories, Catalogue of Life) and run 37 (five genera the first run missed), 42 clade entries, 307 genus drafts (131 living),
+one-line summaries written by hand from the harvested text. Placement in docs/TREE_REVIEW.md. Built on top of Tetrapoda I, which must be merged first.
+
+Open:
+- Most genera still lack size, holotype, material and biology. The images were looked at on contact sheets; check them in the triage page.
+- Frogs are measured without a tail (body length), so a length is given only when a source states it.
+- **Nevobatrachus** Mahony 2019 is the replacement name of the Cretaceous frog Cordicephalus Nevo 1968 (name already in use). PBDB keeps the old name (`pbdb_name`).
+- Ages still missing for fossils without PBDB occurrences: Lutetiobatrachus, Messelobatrachus, Miopelobates, Orthophyia, Opisthocoelellus, Wolterstorffiella and others.
+- Neighbours in Megophryidae (Atympanophrys, Boulenophrys, Brachytarsophrys, Ophryophryne, Pelobatrachus, Xenophrys...): the Catalogue of Life splits what other lists keep in
+  Megophrys. All are written as valid genera; for the owner to confirm.
+- **Neobatrachia** (most living frogs) is the next volume of this group. The 18 of its genera met here wait as nodes under `neobatrachia` in the tree. Indobatrachus stands there
+  although its superfamily is disputed: both candidates are neobatrachians.
+- Names in data/census/not_written.yaml (Engystoma, Epirhexis) are to be decided in the Neobatrachia volume.
+
 # Tetrapoda I — four-limbed vertebrates outside the amniotes and the living amphibians (2026-12-24)
 
 Done: atlas.yml run 34 (Wikipedia categories) and run 38 (Devonian and burrowing genera the first run missed), 59 clade entries, 489 genus drafts, all extinct,

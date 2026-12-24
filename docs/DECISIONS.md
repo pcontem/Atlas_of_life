@@ -1109,3 +1109,7 @@ The owner asked for the next two volumes without naming them. The amniotes are c
 vertebrates outside the amniotes and the living amphibian groups, all extinct) and **Lissamphibia I** (salamanders, caecilians, albanerpetontids and frogs
 outside Neobatrachia). Neobatrachia, with most living frogs, is left for its own volumes. Tetrapoda is used in the wide sense, for all vertebrates with limbs, so the Devonian forms
 are in; fish-like relatives are out. A volume may have several roots under one `attach_to` clade (here nine under Tetrapoda).
+
+## 2026-12-24 — A second homonym settled by a published name (Nevobatrachus)
+Same rule as for Fordonia: the Cretaceous frog Cordicephalus Nevo 1968 has a published replacement name, **Nevobatrachus** Mahony 2019, so its entry carries that
+name and `pbdb_name: Cordicephalus`.

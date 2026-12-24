@@ -1,0 +1,91 @@
+name: Pliobatrachus
+rank: genus
+parent: palaeobatrachidae
+incertae_sedis: true
+placement_note: 'PBDB classification: Palaeobatrachidae. No recent analysis in the harvested sources fixes its position
+  inside the group (M2).'
+authority: Fejérváry 1917
+type_species: Pliobatrachus langhae
+type_species_note: The only valid species.
+summary: Pliocene and Pleistocene water frog from central Europe.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 5.333
+  last_ma: 0.0117
+  early_interval: Zanclean
+  late_interval: Late Pleistocene
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Pliobatrachus langhae
+  authority: Fejérváry 1917
+  first_ma: 5.333
+  last_ma: 0.0117
+  interval: Zanclean–Late Pleistocene
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: MN 15–Pleistocene
+  occurrences: 3
+  ma: [0.0117, 4.16]
+  id: [unnamed-kamyk-poland, unnamed-weze-poland]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Hungary
+  regions: [Barany, Fejer, North Hungary]
+  interval: Early Pliocene–Early Pleistocene
+  occurrences: 3
+  ma: [0.774, 5.333]
+  id:
+  - unnamed-kislang-hungary
+  - unnamed-osztramos-locality-7-hungary
+  - unnamed-somssich-hill-no-2-hungary
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Slovakia
+  regions: []
+  interval: Villafranchian
+  occurrences: 1
+  ma: [1.8, 3.55]
+  id: unnamed-hajnacka-i-1-slovakia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/01a21193-6599-463c-a5f0-75b6fe03189d/vector.svg
+  png: https://images.phylopic.org/images/01a21193-6599-463c-a5f0-75b6fe03189d/raster/512x282.png
+  page: https://www.phylopic.org/images/01a21193-6599-463c-a5f0-75b6fe03189d
+  attribution: Auckland Museum and T. Michael Keesey
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Leiopelma archeyi
+  matched: Anura
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pliobatrachus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pliobatrachus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Palaeobatrachus”. English Wikipedia, revision 1385995958.
+  url: https://en.wikipedia.org/w/index.php?title=Palaeobatrachus&oldid=1385995958
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,107 @@
+name: Theatonius
+rank: genus
+parent: anura
+incertae_sedis: true
+placement_note: 'PBDB classification: no family. No recent analysis in the harvested sources fixes its position
+  inside the group (M2).'
+authority: Fox 1976
+type_species: Theatonius lancensis
+type_species_note: Wikipedia taxobox, revision 1329661449.
+summary: Late Cretaceous frog from the western United States and New Jersey.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Theatonius lancensis
+  authority: Fox 1976
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Kaiparowits
+  group: ''
+  members: []
+  country: United States
+  regions: [Utah]
+  interval: Late Campanian
+  occurrences: 4
+  ma: [72.2, 83.6]
+  id: kaiparowits-united-states
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Lancian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: lance-united-states
+- formation: Hell Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [Montana]
+  interval: Lancian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
+- formation: Marshalltown
+  group: Matawan
+  members: []
+  country: United States
+  regions: [New Jersey]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: marshalltown-united-states
+- formation: Williams Fork
+  group: Mesaverde
+  members: []
+  country: United States
+  regions: [Colorado]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: williams-fork-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/01a21193-6599-463c-a5f0-75b6fe03189d/vector.svg
+  png: https://images.phylopic.org/images/01a21193-6599-463c-a5f0-75b6fe03189d/raster/512x282.png
+  page: https://www.phylopic.org/images/01a21193-6599-463c-a5f0-75b6fe03189d
+  attribution: Auckland Museum and T. Michael Keesey
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Leiopelma archeyi
+  matched: Anura
+  genus_level: false
+sources:
+- kind: original
+  text: R. C. Fox. 1976. An edentulous frog (Theatonius lancensis, new genus and species) from the Upper Cretaceous
+    Lance Formation of Wyoming. Canadian Journal of Earth Sciences 13(10):1486-1490
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Theatonius (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Theatonius
+- kind: encyclopedia
+  text: Wikipedia contributors. “Theatonius”. English Wikipedia, revision 1329661449.
+  url: https://en.wikipedia.org/w/index.php?title=Theatonius&oldid=1329661449
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

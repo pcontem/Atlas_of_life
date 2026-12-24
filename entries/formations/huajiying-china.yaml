@@ -6,15 +6,19 @@ country: China
 regions: [Hebei]
 location:
   lat: 41.0
-  lng: 117.068
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lng: 117.485
+  basis: median of 5 PBDB collections that yielded the atlas genera
 age:
   first_ma: 132.6
-  last_ma: 121.4
+  last_ma: 113.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lacustrine indet., lacustrine - large]
+environment:
+- terrestrial indet.
+- lacustrine - large
+- fluvial-lacustrine indet.
+- lacustrine indet.
 lithology: [not reported, siltstone, mudstone]
-pbdb_collections: ['68022', '156414', '163268', '194615']
+pbdb_collections: ['68022', '92074', '156414', '163268', '194615']
 includes: []
 summary: ''
 paleoenvironment: ''
