@@ -32,6 +32,7 @@ import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+from blocklist import blocked  # noqa: E402
 from make_formations import COUNTRY  # noqa: E402
 
 TODAY_RAW = None
@@ -266,6 +267,8 @@ def auto_images(R, g, maxn=None):
         lic = f.get("LicenseShortName", "")
         if not re.match(r"(CC0|Public domain|CC BY(-SA)? \d|CC BY-SA \d|CC BY \d|PD)", lic, re.I) or "NC" in lic or "ND" in lic:
             continue
+        if blocked(f, t):
+            continue  # artists not used in the atlas (I8)
         if re.search(r"\.(mp3|ogg|oga|wav|flac|webm|ogv|midi?|opus|m4a|pdf|djvu)$", t, re.I):
             continue  # sound and video files of the Commons category are not images
         if BAD_IMG.search(t) or BAD_DESC.search(f.get("ImageDescription", "")) or (g.lower() not in (t + f.get("ImageDescription", "")).lower()
@@ -292,7 +295,7 @@ def unsure_images(R, g):
     if living(R, g):
         return []
     return [(k, t) for k, (t, f) in enumerate(files_of(R, g), 1)
-            if f.get("source") != "iNaturalist" and re.match(r"(CC0|Public domain|CC BY(-SA)? \d|PD)", f.get("LicenseShortName", ""), re.I)
+            if f.get("source") != "iNaturalist" and not blocked(f, t) and re.match(r"(CC0|Public domain|CC BY(-SA)? \d|PD)", f.get("LicenseShortName", ""), re.I)
             and not re.search(r"\.(mp3|ogg|oga|wav|flac|webm|ogv|midi?|opus|m4a|pdf|djvu|stl)$", t, re.I)
             and not BAD_IMG.search(t) and not BAD_DESC.search(f.get("ImageDescription", ""))
             and g.lower() in (t + f.get("ImageDescription", "")).lower() and not img_kind(t, f)]
@@ -389,6 +392,9 @@ def addimg(R, vol, specs):
         p = ROOT / "entries" / vol / "genera" / f"{g}.yaml"
         e = yaml.safe_load(p.read_text())
         im = image(files_of(R, g), int(n), kind, cap)
+        if blocked(im):
+            print(f"refused {g} {n}: work by {blocked(im)} (data/blocked_artists.yaml)")
+            continue
         if any(x["page"] == im["page"] for x in e.get("images") or []):
             continue
         e.setdefault("images", []).append(im)
@@ -524,6 +530,7 @@ def write(R, vol, batch, force=False, raw_vol=None):
         files = files_of(R, g)
         images = [image(files, n, kind, ", ".join(str(c) for c in cap), h.get("artists", {}).get(n))
                   for n, kind, *cap in h.get("images", [])]
+        images = [i for i in images if not blocked(i)]  # artists not used in the atlas (I8)
         if not h.get("parent"):
             h["parent"], isd, pn = place(vol, V, r)
             h.setdefault("incertae_sedis", isd)

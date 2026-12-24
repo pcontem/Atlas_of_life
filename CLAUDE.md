@@ -42,6 +42,7 @@ The word for a page about a taxon is **entry** (never "ficha").
 | `site/img/`, `site/sil/` | images and silhouettes — **not in main**: they live on the branch `media` (one commit, replaced on each update) | via `scripts/media.py` |
 | `media/manifest.json` | path, size, sha256 and volume of every media file (the validator checks against it) | via `scripts/media.py` |
 | `media/config.json` | `base_url`: public address of the Cloudflare R2 bucket that serves the images (empty = published with the site) | yes, rarely |
+| `data/blocked_artists.yaml`, `scripts/blocklist.py`, `tests/test_blocklist.py` | artists whose work is never used (I8), read by the validator, the drafting, triage and harvest scripts | yaml yes; rest code |
 | `scripts/media.py` | `pull` the images into site/, `push` new ones (makes 240-px thumbnails, updates the manifest), `sync` them to R2 | code |
 | `scripts/fetch/` | `pbdb.py`, `gplates.py`: download fresh PBDB and GPlates data (run by the data-refresh workflow); `harvest.py`: raw material for a new genus volume (run by `harvest.yml`) | code |
 | `scripts/fetch/census.py`, `data/census/sources.yaml` | **census** of a group's genera against PBDB, English Wikipedia and recent literature (run by `census.yml`); the yaml says which PBDB taxon, Wikipedia categories and search words each group uses | code; yaml yes |
@@ -306,6 +307,10 @@ comparison charts, AI-generated images, and photos of other taxa.
   `kind`, `title`, `artist`, `site`, `url` (https, the artwork's own page), `accessed`
   (YYYY-MM-DD), `review` (same scale as I4). Max 6 per genus; shown under the gallery as
   "More reconstructions elsewhere". No permission requests: anything that would need one is a link.
+- **I8 E Blocked artists** (owner, 2026-12-25): work by an artist listed in `data/blocked_artists.yaml` is never used, whatever its licence:
+  not copied, not linked (`external`), not used as a silhouette, not suggested in the triage page. First name: Mario Lanzas, who asked
+  personally. To block another artist, add the name and its spellings there, remove the pictures from the entries and list the removed copies under
+  `purge` (path and sha256, so `media.py push` drops them from the media branch). Never argue from a free licence to bring one back.
 - Free sources besides Commons (copy allowed, licence checked per item and recorded): figures of
   open-access papers under CC BY (PLOS ONE, PeerJ, Scientific Reports, Royal Society Open Science,
   Acta Palaeontologica Polonica, Fossil Record, Frontiers…; cite the paper in `caption`),

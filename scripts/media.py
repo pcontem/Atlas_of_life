@@ -22,6 +22,8 @@ maintain this atlas; a single-commit branch gives the same result with plain git
 import hashlib, io, json, pathlib, subprocess, sys, tarfile
 import yaml
 
+from blocklist import purged
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
 MAN = ROOT / "media/manifest.json"
@@ -107,12 +109,15 @@ def push():
             git("init", "-q", "-b", "media", cwd=tmp)
             git("fetch", "-q", "--depth", "1", remote, "media:refs/remotes/store/media", cwd=tmp)
             with tarfile.open(fileobj=io.BytesIO(git("archive", "refs/remotes/store/media", "img", "sil", cwd=tmp))) as t:
-                kept = 0
+                kept, drop = 0, purged()
                 for m in t.getmembers():
                     dest = pathlib.Path(tmp) / m.name
                     if m.isfile() and ".." not in m.name and not dest.exists():
+                        b = t.extractfile(m).read()
+                        if drop.get(m.name) == hashlib.sha256(b).hexdigest():
+                            continue  # work of an artist who asked to be left out (data/blocked_artists.yaml)
                         dest.parent.mkdir(parents=True, exist_ok=True)
-                        dest.write_bytes(t.extractfile(m).read())
+                        dest.write_bytes(b)
                         kept += 1
                 print(f"kept {kept} file(s) of the media branch not in this checkout")
         except SystemExit:

@@ -26,6 +26,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import draft_genera as dg  # noqa: E402
 from triage_data import clean_license, text  # noqa: E402
+from blocklist import blocked  # noqa: E402
 
 KINDS = ("photo", "life", "fossil", "skeletal")
 REVIEWS = ("unreviewed", "accepted", "outdated")
@@ -92,6 +93,8 @@ def apply(vol, dry=False):
                 if idx is None:
                     log.append(f"- {g}: skipped {key} — not among the harvested candidates"); continue
                 f = files[idx - 1][1]
+                if blocked(f, key):
+                    log.append(f"- {g}: skipped {key} — work by {blocked(f, key)}, who is not used in the atlas (I8)"); continue
                 lic = clean_license(f.get("LicenseShortName"))
                 if not lic:
                     log.append(f"- {g}: skipped {key} — licence {f.get('LicenseShortName')!r} not allowed (I3)"); continue

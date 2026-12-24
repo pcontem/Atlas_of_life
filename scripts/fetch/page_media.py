@@ -26,6 +26,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+from blocklist import blocked  # noqa: E402
 SITE = ROOT / "site"
 WP = "https://en.wikipedia.org/w/api.php"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
@@ -109,6 +111,10 @@ def fill(node, im, title, name, notes):
         notes.append(f"PICTURE: '{file}' refused, licence '{meta['license']}'; choose another")
         print(f"{node}/{name}: licence refused '{meta['license']}' ({file})")
         return im, False
+    if blocked(meta):
+        notes.append(f"PICTURE: '{file}' refused, by an artist not used in the atlas (I8); choose another")
+        print(f"{node}/{name}: refused, work by {blocked(meta)} ({file})")
+        return im, False
     b = get(meta["url"], raw=True)
     if not b:
         return im, False
@@ -147,7 +153,7 @@ def home_hero():
             if max(cur.size) >= HERO_MIN:
                 return
     meta = info(h["file"])
-    if not meta or not LICENSE_OK.match(meta["license"]):
+    if not meta or blocked(meta) or not LICENSE_OK.match(meta["license"]):
         print(f"home hero: no usable Commons record for '{h['file']}'")
         return
     url = meta.get("orig") or meta["url"]
