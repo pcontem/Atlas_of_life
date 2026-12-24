@@ -30,6 +30,8 @@ import datetime, html, io, json, pathlib, re, sys, time, urllib.parse, urllib.re
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts/fetch"))
 from pbdb import get as pbdb_get, occ_row, coll  # noqa: E402
+sys.path.append(str(ROOT / "scripts"))
+from blocklist import blocked  # noqa: E402
 
 UA = {"User-Agent": "AtlasOfLife/1.0 (https://github.com/pcontem/Atlas_of_life; data harvest for a sourced encyclopedia)"}
 WIKI = "https://en.wikipedia.org/w/api.php"
@@ -336,7 +338,7 @@ def commons(wikires, names, nsp, living=()):
             files[p["title"]].update(url=ii.get("url"), page=ii.get("descriptionurl"), thumb=ii.get("thumburl"),
                                      width=ii.get("width"), height=ii.get("height"), mime=ii.get("mime"),
                                      **{k: strip_html(md.get(k, {}).get("value", ""))[:500] for k in META if k in md})
-    return files
+    return {t: f for t, f in files.items() if not blocked(f, t)}  # artists not used in the atlas (I8)
 
 
 # ---------- PhyloPic ----------

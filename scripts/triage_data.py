@@ -12,6 +12,7 @@ Decisions made in the tool are kept apart, in data/triage/<volume>_decisions/.
 import html, json, pathlib, re, sys
 
 import entries_io
+from blocklist import blocked
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 LICENSE_OK = re.compile(r"^(CC0|CC BY(?:-SA)? \d\.\d(?: [A-Za-z]{2,3})?)")
@@ -96,6 +97,8 @@ def build(vol):
     own, epithets, allnames = name_index(vol, raw, genera, entries)
     by_genus = {}
     for title, f in sorted(commons.items()):
+        if blocked(f, title):  # artists not used in the atlas (I8)
+            continue
         if not f.get("thumb") or not (f.get("mime") or "").startswith("image/") or f.get("mime") == "image/svg+xml":
             continue
         for g in f["genera"]:

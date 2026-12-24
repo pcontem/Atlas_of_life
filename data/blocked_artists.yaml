@@ -1,0 +1,54 @@
+# Artists whose work is never used in the atlas, whatever its licence: not copied, not linked, not suggested.
+# Read by scripts/blocklist.py; the validator (rule I8) rejects any picture, link or silhouette that matches.
+#   name     the artist
+#   match    spellings of the name or of the account; compared without accents, case, spaces or punctuation, anywhere in the
+#            author, file name, title, page address or description of a picture
+#   reason   why, and who decided
+#   purge    path under site/ -> sha256 of the copies the atlas used to hold: media.py push drops them from the media branch
+- name: Mario Lanzas
+  match: [Mario Lanzas, Mariolanzas]
+  since: '2026-12-25'
+  reason: The artist personally asked not to be included in the atlas (owner, 2026-12-25).
+  purge:
+    img/gallery/Acrocanthosaurus_004.webp: 7828956684c7975ef8390730c0fbccfe896e40d03a558e6f8ca77c6e1f1de245
+    img/gallery/Andrewsarchus_002.webp: a5c1fd1cd55d29e4093d3444cff53b9f0dca43ee9c17021b99295adeb08acd46
+    img/gallery/Austroraptor_005.webp: 9ea2aafe4deef751f685d31e3f2e353e1981b5388ed9ea7b4dc8eb317b64cff1
+    img/gallery/Berberosaurus_001.webp: 76ab0ac96ee7e5139be4e03074d6994c66072449a4ec74490e14d0f45046268f
+    img/gallery/Concavenator_004.webp: acb9ffbd60905cca9ccc003c65b5a74de5d1f3c08ee56e04f9a53f3b36279241
+    img/gallery/Cymbospondylus_007.webp: 34cd242b417a470ee89044d09183b07e2b7cf70b3b62f52871156f2516de29e6
+    img/gallery/Diamantinasaurus_001.webp: 7b3bfa463c20b67fe237be2479605a2ca19d33fea2ba22014ac8983acde0d3ff
+    img/gallery/Europatitan_001.webp: da95ed528579724d337a3d047674a52aa691a9d694dade8983e7284585de6506
+    img/gallery/Ichthyovenator_004.webp: aab3c7cbca17df3a066b5bd6e71e14b4ec8b09e6d6da8e4afc23325f0476a883
+    img/gallery/Irritator_005.webp: aab3c7cbca17df3a066b5bd6e71e14b4ec8b09e6d6da8e4afc23325f0476a883
+    img/gallery/Mapusaurus_006.webp: 9b713ca6d4398754f00ed698dab754d570adc7fe1ebef5e36c18008ce06a6f3f
+    img/gallery/Melanorosaurus_001.webp: a990f77543e1b2196cc2be763aa3f30d1b08d8eae015562a7f066f108433879f
+    img/gallery/Mystriosuchus_002.webp: 06dd2a6742ec0ba36de6bf72536a897e22b9b19260e21fc01fa836fc0720999d
+    img/gallery/Ostromia_003.webp: 7b6b6aab1085221a908a875f99547102b7f720863c114c5d811f975870b6b774
+    img/gallery/Pelecanimimus_007.webp: 7e1c72325f1bd071e29e481c12020762817dab9808b3cbc062b92d7ad60b1baf
+    img/gallery/Pycnonemosaurus_001.webp: b23747da72cbce144732c05f7ab235ccc3840959adc7a4d5d0cd4149b546e3ba
+    img/gallery/Shringasaurus_002.webp: 5bd4de2dca7940cc7cac8db455f21b84aab0f1fe31a25f822b15ce41fe3c643d
+    img/gallery/Siamraptor_001.webp: 45eb9686b75f5d9c2b052a8cd96c1dcd0ee3db5e708529052925f15a50dd14d9
+    img/gallery/Tarascosaurus_002.webp: fa958b680f0d37a7b69f6595638b56c7914448518a0342a6325c5606a718ff8a
+    img/gallery/Thecodontosaurus_004.webp: b74eaf5d9115068ee20adee782805fa1ff9589099ccdf43bb67907727354d2ab
+    img/gallery/Vallibonavenatrix_004.webp: e45137cf20aee2143ed8b29c6766111f0afe2b4984c0c6981b8924247b578a22
+    img/thumb/gallery/Acrocanthosaurus_004.webp: 768cdb7043870c2c71a75337a0fcdab793b5a36ff508c198ba474f59887512cb
+    img/thumb/gallery/Andrewsarchus_002.webp: ec3908b6159fbf53040765461fde1fdecaa11c5f5db6261ba3c3bf93ba822ef3
+    img/thumb/gallery/Austroraptor_005.webp: ab7b7771d861575426c4a5257a2c85f238e509118fdbf7887698a6a7eb92fc72
+    img/thumb/gallery/Berberosaurus_001.webp: 4ea1a8b06afc9838d8686dab1209f8665ce84e3388e03dd92d2fd7e2d6197a75
+    img/thumb/gallery/Concavenator_004.webp: c5212aff3f82ce18105d7f31ab47e4199bf75143ade93a25213a8402f37a84a8
+    img/thumb/gallery/Cymbospondylus_007.webp: 7b8aec4e14c20e194dc9e8bd0130c2a74a680f13a7a0dc800482ba7b71f8643c
+    img/thumb/gallery/Diamantinasaurus_001.webp: ffe8854bc6f1057628462bc1a0098242b405c762c04e1647c031650149dd3ae4
+    img/thumb/gallery/Europatitan_001.webp: 138a4e96828eb9313210927b95c0491fc0a368d5ed3dceb4e59968dce806b203
+    img/thumb/gallery/Ichthyovenator_004.webp: 3b38ef93db95edb066eaaa9ab4a5dd080e790272cc14645260286bdf81235a04
+    img/thumb/gallery/Irritator_005.webp: 3b38ef93db95edb066eaaa9ab4a5dd080e790272cc14645260286bdf81235a04
+    img/thumb/gallery/Mapusaurus_006.webp: 0e14f87b5b69466631549278879a99bb595bb21b9fb692c9732ec639f7227d4f
+    img/thumb/gallery/Melanorosaurus_001.webp: b2e2c1766ed573f5f3edf6c5c2d465ad9af616069c5da8680313cebdd4e7861b
+    img/thumb/gallery/Mystriosuchus_002.webp: 7d8525d3d29000c1cf62c0b59c9c229a00859e8a9d912fe188494cf894b29a0c
+    img/thumb/gallery/Ostromia_003.webp: 232295c78f5e69adcba18458f7135c123c59a5e07c95f52abab7893a5b2915be
+    img/thumb/gallery/Pelecanimimus_007.webp: 710e2f3b8488cf8264cb32959a675d32459f3e1718e33df90b12c236a7b6b09d
+    img/thumb/gallery/Pycnonemosaurus_001.webp: 0b47b0054b82ad88c1f91cb52924a5f5c6542025688c37f53a40b2287c8c9514
+    img/thumb/gallery/Shringasaurus_002.webp: 9f3032c680b5fdb338a7106fa1b0a46ab7e168a2727c1fe76a4cfac8c6cdaf0a
+    img/thumb/gallery/Siamraptor_001.webp: 631e91b3a613c0369ca4f8b3867fa74b9c773d6ed283bf4496f62712139ea1cc
+    img/thumb/gallery/Tarascosaurus_002.webp: 7e199d9f7d6928a352435c4f44f7c4fd8c99e23989ee7fd60780ddee0ac0698e
+    img/thumb/gallery/Thecodontosaurus_004.webp: a783b8d98942291e709f12af64f12b62ee9d7d162dc74294578f4664b1cfa2fb
+    img/thumb/gallery/Vallibonavenatrix_004.webp: 5bc35d2117254b9544a41380cbcabdd7923d652481fab707d9b0da6bd28cebf1

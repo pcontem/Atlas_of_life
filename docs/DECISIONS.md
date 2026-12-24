@@ -1113,3 +1113,8 @@ are in; fish-like relatives are out. A volume may have several roots under one `
 ## 2026-12-24 — A second homonym settled by a published name (Nevobatrachus)
 Same rule as for Fordonia: the Cretaceous frog Cordicephalus Nevo 1968 has a published replacement name, **Nevobatrachus** Mahony 2019, so its entry carries that
 name and `pbdb_name: Cordicephalus`.
+
+## 2026-12-25 — Mario Lanzas is not used in the atlas (owner)
+The artist personally asked not to be included. His 21 pictures (one in each of 21 genera) are taken out of the entries, the media store and the triage page,
+and `data/blocked_artists.yaml` keeps his work out from now on (rule I8), although its Commons licence would allow it. The raw Commons metadata in `data/raw/`
+stays as downloaded (it holds no pictures and is never edited by hand); every script that reads it skips his files.

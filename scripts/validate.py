@@ -10,6 +10,7 @@ STRICT = allowed while an entry is a draft; must be fixed before the volume is "
 """
 import json, pathlib, re, sys, collections
 
+from blocklist import blocked
 from entries_io import load
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -217,6 +218,8 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan", attach=N
             err("I2", iw, "page must be the Wikimedia Commons file page, the open-access article's DOI link or the iNaturalist photo page")
         if not LICENSE_OK.match(i.get("license") or ""):
             err("I3", iw, f"licence '{i.get('license')}' not allowed (CC0, public domain, CC BY, CC BY-SA)")
+        if blocked(i):
+            err("I8", iw, f"work by {blocked(i)}, who is not used in the atlas (data/blocked_artists.yaml)")
         if i.get("review") not in IMAGE_REVIEW:
             err("I4", iw, f"review must be one of {sorted(IMAGE_REVIEW)}")
         elif i.get("kind") == "life" and i["review"] != "accepted":
@@ -238,6 +241,8 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan", attach=N
         for k in ("kind", "title", "artist", "site", "url", "accessed", "review"):
             if not x.get(k):
                 err("I7", xw, f"missing {k}")
+        if blocked(x):
+            err("I8", xw, f"work by {blocked(x)}, who is not used in the atlas (data/blocked_artists.yaml)")
         if x.get("kind") not in IMAGE_KINDS:
             err("I7", xw, f"kind must be one of {sorted(IMAGE_KINDS)}")
         if not str(x.get("url", "")).startswith("https://"):
@@ -255,6 +260,8 @@ def check_genus(e, path, clade_ids, excluded_names, measure="wingspan", attach=N
             strict("I3", w, f"silhouette is non-commercial only ({lic}); replace with a CC0/BY/BY-SA one if available")
         elif not SIL_LICENSE_OK.search(lic):
             err("I3", w, f"silhouette licence not allowed: {lic}")
+        if blocked(sil):
+            err("I8", w, f"silhouette by {blocked(sil)}, who is not used in the atlas (data/blocked_artists.yaml)")
         if not sil.get("attribution"):
             err("I2", w, "silhouette without attribution")
         uid = (sil.get("page") or "").split("/images/")[-1]
@@ -529,6 +536,8 @@ def check_home():
                 err("H2", w, f"missing {k}")
         if i and not LICENSE_OK.match(i.get("license") or ""):
             err("H2", w, f"licence '{i.get('license')}' not allowed")
+        if blocked(i):
+            err("I8", w, f"work by {blocked(i)}, who is not used in the atlas (data/blocked_artists.yaml)")
         if i and i.get("local") not in MEDIA:
             err("H2", w, f"image not in media/manifest.json: {i.get('local')}")
     for g in h.get("groups") or []:
@@ -562,6 +571,8 @@ def check_pages():
                     err("H2", wi, f"missing {k}")
             if not LICENSE_OK.match(i.get("license") or ""):
                 err("H2", wi, f"licence '{i.get('license')}' not allowed")
+            if blocked(i):
+                err("I8", wi, f"work by {blocked(i)}, who is not used in the atlas (data/blocked_artists.yaml)")
             if i.get("local") not in MEDIA:
                 err("H2", wi, f"image not in media/manifest.json: {i.get('local')}")
         for g in h.get("groups") or []:
