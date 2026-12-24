@@ -43,6 +43,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 68
+  gbif_key: 2450605
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -98,6 +108,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Colobosauroides”. English Wikipedia, revision 1354640220.
   url: https://en.wikipedia.org/w/index.php?title=Colobosauroides&oldid=1354640220
+- kind: database
+  text: GBIF.org — occurrence records of Colobosauroides per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/2450605
 curation:
   status: draft
   origin: ai-draft

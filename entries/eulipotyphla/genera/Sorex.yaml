@@ -1038,6 +1038,16 @@ formations:
   occurrences: 1
   ma: [0.21, 1.4]
   id: turlock-lake-united-states
+distribution:
+  summary: ''
+  countries: [AT, BE, BG, CA, CH, DE, DK, EE, ES, FI, FR, GB, IE, IM, IT, JP, LU, NL, 'NO', PL, RU, SE, UA, US]
+  introduced: []
+  records: 168311
+  gbif_key: 2435935
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -1133,6 +1143,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Sorex”. English Wikipedia, revision 1391916192.
   url: https://en.wikipedia.org/w/index.php?title=Sorex&oldid=1391916192
+- kind: database
+  text: GBIF.org — occurrence records of Sorex per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/2435935
 curation:
   status: draft
   origin: ai-draft

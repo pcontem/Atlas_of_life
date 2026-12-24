@@ -61,6 +61,16 @@ formations:
   occurrences: 1
   ma: [17.5, 21.0]
   id: chichinales-argentina
+distribution:
+  summary: ''
+  countries: [CL, EC, PE]
+  introduced: []
+  records: 929
+  gbif_key: 2472008
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -170,6 +180,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Callopistes”. English Wikipedia, revision 1354640002.
   url: https://en.wikipedia.org/w/index.php?title=Callopistes&oldid=1354640002
+- kind: database
+  text: GBIF.org — occurrence records of Callopistes per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/2472008
 curation:
   status: draft
   origin: ai-draft

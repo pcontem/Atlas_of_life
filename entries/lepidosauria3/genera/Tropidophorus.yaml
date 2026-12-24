@@ -226,6 +226,16 @@ formations:
   occurrences: 2
   ma: [13.82, 15.98]
   id: upper-freshwater-molasse-germany
+distribution:
+  summary: ''
+  countries: [CN, HK, ID, MY, PH, TH, VN]
+  introduced: []
+  records: 398
+  gbif_key: 2461780
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -326,6 +336,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Tropidophorus”. English Wikipedia, revision 1354639826.
   url: https://en.wikipedia.org/w/index.php?title=Tropidophorus&oldid=1354639826
+- kind: database
+  text: GBIF.org — occurrence records of Tropidophorus per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/2461780
 curation:
   status: draft
   origin: ai-draft

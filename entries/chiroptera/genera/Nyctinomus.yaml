@@ -55,6 +55,16 @@ formations:
   occurrences: 1
   ma: [23.04, 27.3]
   id: unnamed-la-ferme-pavoux-france
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 7698558
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -77,6 +87,9 @@ sources:
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nyctinomus (downloaded 2026-12-16).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nyctinomus
+- kind: database
+  text: GBIF.org — occurrence records of Nyctinomus per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/7698558
 curation:
   status: draft
   origin: ai-draft

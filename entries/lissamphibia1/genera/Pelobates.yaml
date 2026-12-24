@@ -368,6 +368,16 @@ formations:
   occurrences: 1
   ma: [4.16, 5.09]
   id: porsuk-turkey
+distribution:
+  summary: ''
+  countries: [AT, BE, BY, CZ, DE, DK, EE, ES, FR, GR, HR, HU, IL, IT, KZ, LT, NL, PL, PT, RO, RS, RU, SE, UA]
+  introduced: []
+  records: 49392
+  gbif_key: 2430563
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -463,6 +473,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “European spadefoot toad”. English Wikipedia, revision 1389667613.
   url: https://en.wikipedia.org/w/index.php?title=European_spadefoot_toad&oldid=1389667613
+- kind: database
+  text: GBIF.org — occurrence records of Pelobates per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/2430563
 curation:
   status: draft
   origin: ai-draft

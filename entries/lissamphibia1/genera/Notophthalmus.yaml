@@ -117,6 +117,16 @@ formations:
   occurrences: 1
   ma: [15.98, 20.45]
   id: calvert-united-states
+distribution:
+  summary: ''
+  countries: [CA, US]
+  introduced: []
+  records: 65811
+  gbif_key: 3241039
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -231,6 +241,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Notophthalmus”. English Wikipedia, revision 1319561970.
   url: https://en.wikipedia.org/w/index.php?title=Notophthalmus&oldid=1319561970
+- kind: database
+  text: GBIF.org — occurrence records of Notophthalmus per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/3241039
 curation:
   status: draft
   origin: ai-draft

@@ -194,6 +194,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MX]
+  introduced: []
+  records: 78
+  gbif_key: 2431680
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -239,6 +249,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Thorius”. English Wikipedia, revision 1385873522.
   url: https://en.wikipedia.org/w/index.php?title=Thorius&oldid=1385873522
+- kind: database
+  text: GBIF.org — occurrence records of Thorius per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/2431680
 curation:
   status: draft
   origin: ai-draft

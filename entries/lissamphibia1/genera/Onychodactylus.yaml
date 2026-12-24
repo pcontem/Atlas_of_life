@@ -92,6 +92,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CN, JP, KR, RU]
+  introduced: []
+  records: 1757
+  gbif_key: 2431167
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -210,6 +220,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Clawed salamander”. English Wikipedia, revision 1385847334.
   url: https://en.wikipedia.org/w/index.php?title=Clawed_salamander&oldid=1385847334
+- kind: database
+  text: GBIF.org — occurrence records of Onychodactylus per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/2431167
 curation:
   status: draft
   origin: ai-draft

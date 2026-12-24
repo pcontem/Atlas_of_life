@@ -47,6 +47,16 @@ formations:
   occurrences: 1
   ma: [3.55, 5.09]
   id: spilia-greece
+distribution:
+  summary: ''
+  countries: [AT, BE, CH, DE, DK, ES, FR, GB, IT, LI, LU, NL, PL, UA]
+  introduced: []
+  records: 288638
+  gbif_key: 2431782
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -99,6 +109,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Alpine newt”. English Wikipedia, revision 1392992620.
   url: https://en.wikipedia.org/w/index.php?title=Alpine_newt&oldid=1392992620
+- kind: database
+  text: GBIF.org — occurrence records of Ichthyosaura per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/2431782
 curation:
   status: draft
   origin: ai-draft
