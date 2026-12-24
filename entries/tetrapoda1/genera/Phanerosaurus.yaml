@@ -1,0 +1,71 @@
+name: Phanerosaurus
+rank: genus
+parent: diadectidae
+incertae_sedis: true
+placement_note: 'PBDB classification: Diadectidae. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
+authority: Meyer 1860
+type_species: Phanerosaurus naumanni
+type_species_note: The only valid species.
+summary: Early Permian diadectid from the Leukersdorf Formation near Zwickau, Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 293.52
+  early_interval: Asselian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Phanerosaurus naumanni
+  authority: Meyer 1860
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: original description
+formations:
+- formation: Leukersdorf
+  group: ''
+  members: []
+  country: Germany
+  regions: [Saxony]
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: leukersdorf-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e8bd3c5-74bf-48e6-a3b1-7a6f83913bb9/vector.svg
+  png: https://images.phylopic.org/images/4e8bd3c5-74bf-48e6-a3b1-7a6f83913bb9/raster/512x163.png
+  page: https://www.phylopic.org/images/4e8bd3c5-74bf-48e6-a3b1-7a6f83913bb9
+  attribution: Original drawing by Dmitry Bogdanov, vectorized by Roberto Díaz Sibaja
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Diadectes
+  matched: Diadectidae
+  genus_level: false
+sources:
+- kind: original
+  text: H. v. Meyer. 1860. Phanerosaurus naumanni aus dem Sandstein des Rothliegenden in Deutschland. Paleontographica
+    7:248-252
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Phanerosaurus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phanerosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Phanerosaurus”. English Wikipedia, revision 1283166872.
+  url: https://en.wikipedia.org/w/index.php?title=Phanerosaurus&oldid=1283166872
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

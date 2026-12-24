@@ -1,0 +1,108 @@
+name: Tatrasuchus
+rank: genus
+parent: mastodonsauridae
+incertae_sedis: false
+placement_note: ''
+authority: Maryanska and Shishkin 1996
+type_species: Tatrasuchus kulczyckii
+type_species_note: Wikipedia taxobox, revision 1391444785.
+summary: Middle Triassic capitosaurian from Poland and Germany, close to Cyclotosaurus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 243.43
+  last_ma: 237
+  early_interval: Anisian
+  late_interval: Ladinian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Tatrasuchus kulczyckii
+  authority: Maryanska and Shishkin 1996
+  first_ma: 243.43
+  last_ma: 239.48
+  interval: Anisian–Ladinian
+  reference: original description
+- name: Tatrasuchus wildi
+  authority: (Schoch 1997)
+  first_ma: 239.48
+  last_ma: 237
+  interval: Ladinian
+  reference: ''
+formations:
+- formation: Erfurt
+  group: Keuper
+  members: [Lettenkeuper, Upper Lettenkeuper]
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Longobardian
+  occurrences: 4
+  ma: [237.0, 239.48]
+  id: erfurt-germany
+- formation: Partnach
+  group: ''
+  members: []
+  country: Austria
+  regions: [Vorarlberg]
+  interval: Ladinian
+  occurrences: 1
+  ma: [237.0, 241.464]
+  id: partnach-austria
+- formation: Furkaska
+  group: ''
+  members: [Partnach Beds]
+  country: Poland
+  regions: []
+  interval: Illyrian–Fassanian
+  occurrences: 1
+  ma: [239.48, 243.43]
+  id: furkaska-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/vector.svg
+  png: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/raster/512x263.png
+  page: https://www.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Edops craigi
+  matched: Temnospondyli
+  genus_level: false
+sources:
+- kind: literature
+  text: 'R. J. Damiani. 2001. A systematic revision and phylogenetic analysis of Triassic mastodonsauroids (Temnospondyli:
+    Stereospondyli). Zoological Journal of the Linnean Society 133(4):379-482'
+- kind: literature
+  text: 'Ross J. Damiani 2001. A systematic revision and phylogenetic analysis of Triassic mastodonsauroids (Temnospondyli:
+    Stereospondyli). Zoological Journal of the Linnean Society 133(4): 379–482. doi:10.1111/j.1096-3642.2001.tb00635.x'
+- kind: literature
+  text: 'Morales, Michael 1988. New metoposaurid and capitosauroid labyrinthodonts from the Triassic of Germany
+    and the Society Union. Journal of Vertebrate Paleontology 8(3 (abstract supplement)): 23A. doi:10.1080/02724634.1988.10011734'
+- kind: literature
+  text: Marzola, Marco; Mateus, Octávio; Shubin, Neil H.; Clemmensen, Lars B. 2017. ''Cyclotosaurus naraserluki,''sp.
+    nov., a new Late Triassic cyclotosaurid (Amphibia, Temnospondyli) from the Fleming Fjord Formation of the Jameson
+    Land Basin (East Greenland). Journal of Vertebrate Paleontology 37(2). doi:10.1080/02724634.2017.1303501
+- kind: literature
+  text: 'Schoch, Rainer R.; Ullmann, Frank; Rozynek, Brigitte; Ziegler, Reinhard; Seegis, Dieter; Sues, Hans-Dieter
+    2018. Tetrapod diversity and palaeoecology in the German Middle Triassic (Lower Keuper) documented by tooth
+    morphotypes. Palaeobiodiversity and Palaeoenvironments 98(4): 615–638. doi:10.1007/s12549-018-0327-2'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tatrasuchus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tatrasuchus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tatrasuchus”. English Wikipedia, revision 1391444785.
+  url: https://en.wikipedia.org/w/index.php?title=Tatrasuchus&oldid=1391444785
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

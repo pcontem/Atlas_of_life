@@ -1,0 +1,93 @@
+name: Pariotichus
+rank: genus
+parent: gymnarthridae
+incertae_sedis: false
+placement_note: ''
+authority: Cope 1878
+type_species: Pariotichus brachyops
+type_species_note: The only valid species listed by PBDB.
+summary: Early Permian gymnarthrid from Texas, known from one partial skull.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 293.52
+  last_ma: 274.4
+  early_interval: Sakmarian
+  late_interval: Kungurian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Pariotichus brachyops
+  authority: Cope 1878
+  first_ma: 293.52
+  last_ma: 274.4
+  interval: Sakmarian–Kungurian
+  reference: original description
+formations:
+- formation: Arroyo
+  group: Clear Fork
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: arroyo-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Sakmarian–Artinskian
+  occurrences: 1
+  ma: [283.3, 293.52]
+  id: unnamed-north-fork-of-the-little-wichita-8-united-states
+- formation: Clyde
+  group: ''
+  members: [Grape Creek]
+  country: United States
+  regions: [Texas]
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: clyde-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: E. D. Cope. 1878. Descriptions of extinct Batrachia and Reptilia from the Permian formations of Texas. Proceedings
+    of the American Philosophical Society 17:505-530
+- kind: literature
+  text: Case, Ermine Cowles 1911. A revision of the Cotylosauria of North America. Carnegie Institution of Washington.
+    doi:10.5962/bhl.title.45604
+- kind: literature
+  text: 'Sequeira, Sandra E.K. 1998. The cranial morphology and taxonomy of the saurerpetontid Isodectes obtusus
+    comb. nov. (Amphibia: Temnospondyli) from the Lower Permian of Texas. Zoological Journal of the Linnean Society
+    122(1–2): 237–259. doi:10.1111/j.1096-3642.1998.tb02531.x'
+- kind: literature
+  text: 'Ruta, Marcello; Jeffery, Jonathan E.; Coates, Michael I. 2003. A supertree of early tetrapods. Proceedings
+    of the Royal Society of London. Series B: Biological Sciences 270(1532): 2507–2516. doi:10.1098/rspb.2003.2524'
+- kind: literature
+  text: 'Huttenlocker, Adam K.; Pardo, Jason D.; Small, Bryan J.; Anderson, Jason S. 2013. Cranial morphology of
+    recumbirostrans (Lepospondyli) from the Permian of Kansas and Nebraska, and early morphological evolution inferred
+    by micro-computed tomography. Journal of Vertebrate Paleontology 33(3): 540–552. doi:10.1080/02724634.2013.728998'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pariotichus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pariotichus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pariotichus”. English Wikipedia, revision 1149358110.
+  url: https://en.wikipedia.org/w/index.php?title=Pariotichus&oldid=1149358110
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

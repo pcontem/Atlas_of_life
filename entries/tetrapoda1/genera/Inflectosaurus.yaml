@@ -1,0 +1,73 @@
+name: Inflectosaurus
+rank: genus
+parent: trematosauria
+incertae_sedis: true
+placement_note: 'PBDB classification: Platystegidae. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
+authority: Shishkin 1960
+type_species: Inflectosaurus amplus
+type_species_note: The only valid species.
+summary: Early Triassic trematosaurian temnospondyl from Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 248.6
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Inflectosaurus amplus
+  authority: Shishkin 1960
+  first_ma: 248.6
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Bogdo
+  group: Yarenskian
+  members: [Dorikranites beds]
+  country: Russia
+  regions: [Astrakhan]
+  interval: Spathian
+  occurrences: 2
+  ma: [247.0, 248.6]
+  id: bogdo-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/vector.svg
+  png: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/raster/512x263.png
+  page: https://www.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Edops craigi
+  matched: Temnospondyli
+  genus_level: false
+sources:
+- kind: original
+  text: M. A. Shishkin. 1960. [New Triassic trematosaurid Inflectosaurus amplus]. Paleontologicheskii Zhurnal 1960(2):130-148
+- kind: literature
+  text: 'Novikov, I. V. 2007. New data on Trematosauroid labyrinthodonts of Eastern Europe: 1. Genus Inflectosaurus
+    Shishkin, 1960. Paleontological Journal 41(2): 167–174. doi:10.1134/S0031030107020074'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Inflectosaurus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Inflectosaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Inflectosaurus”. English Wikipedia, revision 1283165181.
+  url: https://en.wikipedia.org/w/index.php?title=Inflectosaurus&oldid=1283165181
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

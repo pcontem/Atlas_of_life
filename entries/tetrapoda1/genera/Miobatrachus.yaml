@@ -1,0 +1,67 @@
+name: Miobatrachus
+rank: genus
+parent: temnospondyli
+incertae_sedis: true
+placement_note: 'PBDB classification: no family. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
+authority: Watson 1941
+type_species: Miobatrachus romeri
+type_species_note: The only valid species.
+summary: Late Carboniferous temnospondyl from the United States, named by Watson in 1941.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 307.4
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Miobatrachus romeri
+  authority: Watson 1941
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Carbondale
+  group: ''
+  members: [Francis Creek Shale]
+  country: United States
+  regions: [Illinois]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/vector.svg
+  png: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/raster/512x263.png
+  page: https://www.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Edops craigi
+  matched: Temnospondyli
+  genus_level: false
+sources:
+- kind: original
+  text: D. M. S. Watson. 1941. The origin of frogs. Transactions of the Royal Society of Edinburgh 60:195-231
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Miobatrachus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miobatrachus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,94 @@
+name: Trematosuchus
+rank: genus
+parent: trematosauridae
+incertae_sedis: false
+placement_note: ''
+authority: Watson 1919
+type_species: Trematosuchus sobeyi
+type_species_note: The only valid species.
+summary: Early Triassic trematosaurid from South Africa, first named as a species of Trematosaurus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Trematosuchus sobeyi
+  authority: (Haughton 1915)
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Burgersdorp
+  group: Beaufort
+  members: []
+  country: South Africa
+  regions: [Eastern Cape]
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: burgersdorp-south-africa
+- formation: Katberg
+  group: Beaufort
+  members: []
+  country: South Africa
+  regions: [Eastern Cape]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: katberg-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Trematosuchus sobeyi.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Trematosuchus_sobeyi.jpg/960px-Trematosuchus_sobeyi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Trematosuchus_sobeyi.jpg
+  artist: DrTetrapod
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2017-03-15'
+  caption: Trematosuchus
+  width: 3300
+  height: 2512
+  review: unreviewed
+  local: img/gallery/Trematosuchus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/576b48e8-bcb4-4ff5-bcc3-ef92b32af8c4/vector.svg
+  png: https://images.phylopic.org/images/576b48e8-bcb4-4ff5-bcc3-ef92b32af8c4/raster/512x227.png
+  page: https://www.phylopic.org/images/576b48e8-bcb4-4ff5-bcc3-ef92b32af8c4
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Trematosaurus brauni
+  matched: Trematosauridae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Steyer, J. S. 2002. The first articulated trematosaur ''amphibian'' from the Lower Triassic of Madagascar:
+    implications for the phylogeny of the group. Palaeontology 45(4): 771–793. doi:10.1111/1475-4983.00260'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Trematosuchus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Trematosuchus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Trematosuchus”. English Wikipedia, revision 1354843453.
+  url: https://en.wikipedia.org/w/index.php?title=Trematosuchus&oldid=1354843453
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

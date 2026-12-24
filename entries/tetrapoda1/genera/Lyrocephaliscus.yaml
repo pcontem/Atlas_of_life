@@ -1,0 +1,81 @@
+name: Lyrocephaliscus
+rank: genus
+parent: trematosauridae
+incertae_sedis: false
+placement_note: ''
+authority: Kuhn 1961
+type_species: Lyrocephaliscus euri
+type_species_note: The only valid species.
+summary: Trematosaurid temnospondyl from the Early Triassic of Svalbard.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 248.6
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Lyrocephaliscus euri
+  authority: (Wiman 1914)
+  first_ma: 250.8
+  last_ma: 248.6
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Kongressfjellet
+  group: ''
+  members: [Sticky Keep]
+  country: Svalbard
+  regions: []
+  interval: Smithian
+  occurrences: 5
+  ma: [248.6, 250.8]
+  id: kongressfjellet-svalbard
+- formation: Vikinghogda
+  group: ''
+  members: [Lusitaniadalen]
+  country: Svalbard
+  regions: []
+  interval: Smithian
+  occurrences: 1
+  ma: [248.6, 250.8]
+  id: vikinghogda-svalbard
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/vector.svg
+  png: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/raster/512x263.png
+  page: https://www.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Edops craigi
+  matched: Temnospondyli
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Steyer, J. S. 2002. The first articulated trematosaur ''amphibian'' from the Lower Triassic of Madagascar:
+    implications for the phylogeny of the group. Palaeontology 45(4): 771–793. doi:10.1111/1475-4983.00260'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lyrocephaliscus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lyrocephaliscus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lyrocephaliscus”. English Wikipedia, revision 1354843124.
+  url: https://en.wikipedia.org/w/index.php?title=Lyrocephaliscus&oldid=1354843124
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

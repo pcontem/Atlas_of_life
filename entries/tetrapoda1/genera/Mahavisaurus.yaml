@@ -1,0 +1,91 @@
+name: Mahavisaurus
+rank: genus
+parent: rhytidosteidae
+incertae_sedis: false
+placement_note: ''
+authority: Lehman 1966
+type_species: Mahavisaurus dentatus
+type_species_note: The only valid species.
+summary: Early Triassic rhytidosteid temnospondyl from Madagascar, known from a nearly complete skull.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 251.902
+  last_ma: 248.6
+  early_interval: Induan
+  late_interval: Olenekian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Mahavisaurus dentatus
+  authority: Lehman 1966
+  first_ma: 251.902
+  last_ma: 248.6
+  interval: Induan–Olenekian
+  reference: original description
+formations:
+- formation: Middle Sakamena
+  group: Sakamena
+  members: []
+  country: Madagascar
+  regions: [Diana]
+  interval: Induan–Smithian
+  occurrences: 4
+  ma: [248.6, 251.902]
+  id: middle-sakamena-madagascar
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Madagascar
+  regions: []
+  interval: Smithian
+  occurrences: 1
+  ma: [248.6, 250.8]
+  id: unnamed-anaborano-ifasy-river-upper-level-madagascar
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Mahavisaurus.JPG
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mahavisaurus.JPG/960px-Mahavisaurus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Mahavisaurus.JPG
+  artist: Ghedoghedo
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2014-05-20'
+  caption: Mahavisaurus
+  width: 2062
+  height: 2834
+  review: unreviewed
+  local: img/gallery/Mahavisaurus_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/vector.svg
+  png: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/raster/512x263.png
+  page: https://www.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Edops craigi
+  matched: Temnospondyli
+  genus_level: false
+sources:
+- kind: original
+  text: J.-P. Lehman. 1966. Nouveaux Stégocéphales de Madagascar. Annales de Paléontologie (Vertébrés) 52:117-139
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mahavisaurus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mahavisaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mahavisaurus”. English Wikipedia, revision 1350232851.
+  url: https://en.wikipedia.org/w/index.php?title=Mahavisaurus&oldid=1350232851
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1103,3 +1103,9 @@ The owner asked to settle Fordonia. The name belongs to the snake (Fordonia Gray
 homonym, and Prokofiev (2023, Munis Entomology & Zoology 18(1): 696–697) already replaced it with **Ypresocyon**. The mammal's entry is renamed and
 the snake gets the entry Fordonia. PBDB still uses the old name, so the entry carries the optional field `pbdb_name`, which `make_formations.py` and
 `triage_data.py` read to find its occurrences. For other homonyms: look for a published replacement name first; never coin one here.
+
+## 2026-12-24 — Two amphibian volumes after the amniotes: Tetrapoda I and Lissamphibia I
+The owner asked for the next two volumes without naming them. The amniotes are complete, so the next groups along the tree were taken: **Tetrapoda I** (four-limbed
+vertebrates outside the amniotes and the living amphibian groups, all extinct) and **Lissamphibia I** (salamanders, caecilians, albanerpetontids and frogs
+outside Neobatrachia). Neobatrachia, with most living frogs, is left for its own volumes. Tetrapoda is used in the wide sense, for all vertebrates with limbs, so the Devonian forms
+are in; fish-like relatives are out. A volume may have several roots under one `attach_to` clade (here nine under Tetrapoda).

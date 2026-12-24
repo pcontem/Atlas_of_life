@@ -1,0 +1,73 @@
+name: Megamolgophis
+rank: genus
+parent: recumbirostra
+incertae_sedis: true
+placement_note: 'PBDB classification: no family. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
+authority: Romer 1952
+type_species: Megamolgophis agostini
+type_species_note: Wikipedia taxobox, revision 1217608107.
+summary: Eel-like tetrapod from the Permian and Carboniferous of the Appalachian region of the United States.
+size:
+  length_m: [1.3, 1.3]
+  note: Estimate for the holotype by Romer (1952), as reported by the cited Wikipedia revision.
+age:
+  first_ma: 307.4
+  last_ma: 290.1
+  early_interval: Moscovian
+  late_interval: Sakmarian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Megamolgophis agostini
+  authority: ''
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Greene
+  group: Dunkard
+  members: []
+  country: United States
+  regions: [Maryland]
+  interval: Sakmarian
+  occurrences: 1
+  ma: [290.1, 293.52]
+  id: greene-united-states
+- formation: Unnamed unit
+  group: Conemaugh
+  members: []
+  country: United States
+  regions: [Pennsylvania]
+  interval: Stephanian
+  occurrences: 1
+  ma: [300.3, 307.4]
+  id: conemaugh-group-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Lucas, Spencer G. 2013. Vertebrate biostratigraphy and biochronology of the upper Paleozoic Dunkard Group,
+    Pennsylvania–West Virginia–Ohio, USA. International Journal of Coal Geology 119: 79–87. doi:10.1016/j.coal.2013.04.007'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Megamolgophis (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megamolgophis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Megamolgophis”. English Wikipedia, revision 1217608107.
+  url: https://en.wikipedia.org/w/index.php?title=Megamolgophis&oldid=1217608107
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

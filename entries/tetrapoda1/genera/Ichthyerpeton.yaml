@@ -1,0 +1,97 @@
+name: Ichthyerpeton
+rank: genus
+parent: tetrapoda
+incertae_sedis: true
+placement_note: Early four-limbed vertebrate whose place among the first tetrapods is not settled in the harvested
+  sources, so it stands directly in Tetrapoda in the broad sense (M2).
+authority: Huxley 1867
+type_species: Ichthyerpeton squamosum
+type_species_note: The only valid species.
+summary: Late Carboniferous tetrapod from the Jarrow coal of Ireland, with features that prevent a clear placement.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 318.7
+  last_ma: 307.4
+  early_interval: Bashkirian
+  late_interval: Moscovian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ichthyerpeton squamosum
+  authority: Moodie 1909
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Allegheny
+  members: [Upper Freeport Coal]
+  country: United States
+  regions: [Ohio]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: allegheny-group-united-states
+- formation: Coolbaun Formation
+  group: ''
+  members: []
+  country: Ireland
+  regions: [Lenister]
+  interval: Westphalian A
+  occurrences: 1
+  ma: [316.9, 318.7]
+  id: coolbaun-ireland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Ichthyerpeton bradleyae.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/98/Ichthyerpeton_bradleyae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Ichthyerpeton_bradleyae.jpg
+  artist: Wright, E.P., and Huxley, T.H., 1866.
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2021-05-22'
+  caption: Ichthyerpeton
+  width: 1313
+  height: 629
+  review: unreviewed
+  local: img/gallery/Ichthyerpeton_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/1a82c611-2276-4607-a23f-5b0ca6c62c86/vector.svg
+  png: https://images.phylopic.org/images/1a82c611-2276-4607-a23f-5b0ca6c62c86/raster/512x334.png
+  page: https://www.phylopic.org/images/1a82c611-2276-4607-a23f-5b0ca6c62c86
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Greererpeton burkemorani
+  matched: Colosteidae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. L. Moodie. 1909. A contribution to a monograph of the extinct Amphibia of North America. New forms from
+    the Carboniferous. Journal of Geology 17(1):38-82
+- kind: literature
+  text: 'Gogáin, Aodhán Ó; Jackson, Patrick N. Wyse 2021. Microcomputed tomography of the holotype of the early
+    tetrapod Ichthyerpeton bradleyae (Huxley in Wright and Huxley, 1866) from the Pennsylvanian of Ireland. Journal
+    of Paleontology 95(5): 1048–1060. doi:10.1017/jpa.2021.31'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ichthyerpeton (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ichthyerpeton
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ichthyerpeton”. English Wikipedia, revision 1316895551.
+  url: https://en.wikipedia.org/w/index.php?title=Ichthyerpeton&oldid=1316895551
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,129 @@
+name: Angusaurus
+rank: genus
+parent: trematosauria
+incertae_sedis: true
+placement_note: 'PBDB classification: Benthosuchidae. The harvested sources do not agree on, or do not state, a
+  more exact place, so it stands in the deepest group they share (M2).'
+authority: Getmanov 1989
+type_species: ''
+type_species_note: ''
+summary: Trematosaurian temnospondyl from the Early Triassic of Russia, with four species in PBDB.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 251.902
+  last_ma: 247
+  early_interval: Induan
+  late_interval: Olenekian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Angusaurus dentatus
+  authority: Getmanov 1989
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+- name: Angusaurus succedaneus
+  authority: Getmanov 1989
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+- name: Angusaurus tsylmensis
+  authority: Novikov et al. 1990
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+- name: Angusaurus weidenbaumi
+  authority: Kuzmin 1935
+  first_ma: 251.902
+  last_ma: 247
+  interval: Induan–Olenekian
+  reference: ''
+formations:
+- formation: Gostevskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg, Samara]
+  interval: Spathian
+  occurrences: 3
+  ma: [247.0, 248.6]
+  id: gostevskaya-russia
+- formation: Vetlugian
+  group: ''
+  members: [Sludkinsk]
+  country: Russia
+  regions: [Buzulukskij, Samara]
+  interval: Smithian
+  occurrences: 2
+  ma: [248.6, 250.8]
+  id: vetlugian-russia
+- formation: Charkabozh
+  group: ''
+  members: []
+  country: Russia
+  regions: [Komi]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: charkabozh-russia
+- formation: Vetlugian Series
+  group: ''
+  members: []
+  country: Russia
+  regions: [Ivanovo]
+  interval: Early Triassic
+  occurrences: 1
+  ma: [247.0, 251.902]
+  id: vetlugian-series-russia
+- formation: Rybinsk
+  group: ''
+  members: []
+  country: Russia
+  regions: [Yaroslavl]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: rybinsk-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/vector.svg
+  png: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/raster/512x263.png
+  page: https://www.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Edops craigi
+  matched: Temnospondyli
+  genus_level: false
+sources:
+- kind: literature
+  text: I. V. Novikov, V. R. Lozovsky, M. A. Shishkin, and M. G. Minikh. 1990. Novyy gorizont v nizhnem triase Vostochno-Yevropeyskoy
+    platformy [A new horizon in the Lower Triassic of the East European Platform]. Doklady Akademii Nauk SSSR 315(2):453-456
+- kind: literature
+  text: 'Fernández-Coll, Meritxell; Arbez, Thomas; Bernardini, Federico; Fortuny, Josep 2019. Cranial anatomy of
+    the Early Triassic trematosaurine Angusaurus (Temnospondyli: Stereospondyli): 3D endocranial insights and phylogenetic
+    implications. Journal of Iberian Geology 45(2): 269–286. doi:10.1007/s41513-018-0064-4'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Angusaurus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Angusaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Angusaurus”. English Wikipedia, revision 1392617416.
+  url: https://en.wikipedia.org/w/index.php?title=Angusaurus&oldid=1392617416
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,69 @@
+name: Novascoticus
+rank: genus
+parent: reptiliomorpha
+incertae_sedis: true
+placement_note: 'A "microsaur". Recent work no longer treats Microsauria as one natural group: many of its members
+  form Recumbirostra. The harvested sources do not place this genus in Recumbirostra with confidence, so it stands
+  in Reptiliomorpha (M2).'
+authority: Carroll 1966
+type_species: Novascoticus multidens
+type_species_note: The only valid species.
+summary: Late Carboniferous "microsaur" from Nova Scotia, Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 318.7
+  last_ma: 316.9
+  early_interval: Bashkirian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Novascoticus multidens
+  authority: (Dawson 1882)
+  first_ma: 318.7
+  last_ma: 316.9
+  interval: Bashkirian
+  reference: original description
+formations:
+- formation: Joggins
+  group: Cumberland
+  members: []
+  country: Canada
+  regions: [Nova Scotia]
+  interval: Westphalian A
+  occurrences: 1
+  ma: [316.9, 318.7]
+  id: joggins-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866/vector.svg
+  png: https://images.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866/raster/512x183.png
+  page: https://www.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866
+  attribution: Jacob Schick
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Microbrachis pelikani
+  matched: Microsauria
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1966. Microsaurs from the Westphalian B of Joggins, Nova Scotia. Proceedings of the Linnean
+    Society of London 177:63-97
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Novascoticus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Novascoticus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

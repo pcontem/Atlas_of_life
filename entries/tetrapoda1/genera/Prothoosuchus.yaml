@@ -1,0 +1,95 @@
+name: Prothoosuchus
+rank: genus
+parent: trematosauria
+incertae_sedis: true
+placement_note: 'PBDB classification: Trematosauridae. The harvested sources do not agree on, or do not state, a
+  more exact place, so it stands in the deepest group they share (M2).'
+authority: Getmanov 1989
+type_species: ''
+type_species_note: ''
+summary: Early Triassic trematosaurian temnospondyl from Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Prothoosuchus blomi
+  authority: Getmanov 1989
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+- name: Prothoosuchus samariensis
+  authority: Getmanov 1989
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: ''
+formations:
+- formation: Mechet'
+  group: ''
+  members: [Sludkian]
+  country: Russia
+  regions: [Orenburg]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: mechet-russia
+- formation: Kzylsaiskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Samara]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: kzylsaiskaya-russia
+- formation: Gostevskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Samara]
+  interval: Spathian
+  occurrences: 1
+  ma: [247.0, 248.6]
+  id: gostevskaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/576b48e8-bcb4-4ff5-bcc3-ef92b32af8c4/vector.svg
+  png: https://images.phylopic.org/images/576b48e8-bcb4-4ff5-bcc3-ef92b32af8c4/raster/512x227.png
+  page: https://www.phylopic.org/images/576b48e8-bcb4-4ff5-bcc3-ef92b32af8c4
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Trematosaurus brauni
+  matched: Trematosauridae
+  genus_level: false
+sources:
+- kind: literature
+  text: V. P. Tverdokhlebov, G. I. Tverdokhlebova, M. V. Surkov, and M. J. Benton. 2003. Tetrapod localities from
+    the Triassic of the SE of European Russia. Earth-Science Reviews 60(1-2):1-66
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prothoosuchus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prothoosuchus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Prothoosuchus”. English Wikipedia, revision 1354843356.
+  url: https://en.wikipedia.org/w/index.php?title=Prothoosuchus&oldid=1354843356
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

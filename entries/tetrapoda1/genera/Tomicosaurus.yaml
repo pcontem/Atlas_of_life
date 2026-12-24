@@ -1,0 +1,67 @@
+name: Tomicosaurus
+rank: genus
+parent: reptiliomorpha
+incertae_sedis: true
+placement_note: PBDB lists it under the old order Cotylosauria, which mixes early reptiles and their relatives,
+  and gives no family. It stands in Reptiliomorpha until a revision places it (M2).
+authority: Case 1907
+type_species: Tomicosaurus casei
+type_species_note: The only valid species.
+summary: Early Permian tetrapod from the United States named by Case in 1907.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 290.1
+  last_ma: 283.3
+  early_interval: Artinskian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tomicosaurus casei
+  authority: Hay 1930
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Admiral
+  group: Wichita
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Artinskian
+  occurrences: 1
+  ma: [283.3, 290.1]
+  id: admiral-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/vector.svg
+  png: https://images.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a/raster/512x258.png
+  page: https://www.phylopic.org/images/2a0b824f-620d-4b7c-a8f9-2de4b7953f1a
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Archeria crassidisca
+  matched: Cotylosauria
+  genus_level: false
+sources:
+- kind: literature
+  text: O. P. Hay. 1930. Second Bibliography and Catalogue of the Fossil Vertebrata of North America 390(II):1-1074
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tomicosaurus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tomicosaurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
