@@ -1,0 +1,67 @@
+name: Dryinoides
+rank: genus
+parent: colubridae
+incertae_sedis: true
+placement_note: PBDB files it in Colubridae; no phylogeny in the harvested sources includes it.
+authority: Auffenberg 1958
+type_species: Dryinoides oxyrhachis
+type_species_note: The only valid species.
+summary: A Miocene colubrid from the Madison Valley beds of the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 16.3
+  last_ma: 12.5
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dryinoides oxyrhachis
+  authority: Auffenberg 1958
+  first_ma: 16.3
+  last_ma: 12.5
+  interval: Burdigalian–Serravallian
+  reference: original description
+formations:
+- formation: Madison Valley
+  group: ''
+  members: [Lower Clay]
+  country: United States
+  regions: [Montana]
+  interval: Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: madison-valley-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/vector.svg
+  png: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/raster/512x318.png
+  page: https://www.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elaphe quatuorlineata
+  matched: Colubridae
+  genus_level: false
+sources:
+- kind: original
+  text: W. Auffenberg. 1958. A new genus of colubrid snake from the upper Miocene of North America. American Museum
+    Novitates 1874:1-16
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dryinoides (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dryinoides
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

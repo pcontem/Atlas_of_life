@@ -5,6 +5,26 @@
 
 
 
+# Lepidosauria VII — colubrid snakes (2026-12-24)
+
+Done: atlas.yml run 30 (Wikipedia categories of `sources.yaml`) and run 33 (Leptomicrurus, Uromacerina, Wallophis), 10 clade entries from the cited Wikipedia
+revisions and PBDB, 289 genus drafts with summaries written by hand from the harvested text and then searched for claims it does not support. Placement in
+docs/TREE_REVIEW.md. Built on top of Lepidosauria VI, which must be merged first. Leptomicrurus (Elapidae) went into Lepidosauria VI.
+
+Open:
+- Most genera still lack size, holotype, material and biology. The images were looked at on contact sheets (plants of the namesakes Grayia and Salvadora, places
+  called Sonora and Arizona, maps, old plates, jars and collages taken out): check them in the triage page.
+- **Dipsadinae and Xenodontinae**: which genera are xenodontines comes from general knowledge of Zaher et al. (2009) and Grazziotin et al. (2012), not from the
+  papers themselves. Check it against them, or keep every such genus in Dipsadinae. Xenodontinae hangs from Dipsadinae here, so nothing is misplaced at the higher level.
+- Clades marked DEF need a primary diagnosis.
+- No source read yet: Wallophis and Uromacerina (not_written.yaml), both living and valid; Liparophis; the old names Abastor, Cyclophis, Lodia and Tropidonotus.
+- Chotaophis, Gansophis and Sivaophis (Siwalik Group, Pakistan): age and formation to be read in Head 2005. Paraxenophis and Periergophis (Maramena, Greece):
+  locality and beds in Georgalis et al. 2019.
+- Validity (M1): Seminatrix (Liodytes in Wikipedia and GBIF); Rhinechis, sunk in Zamenis, leaves the fossil Rhinechis agassizii without a genus entry; Mesotes,
+  Blythia, Xyelodontophis and Dryophylax, which the Catalogue of Life harvest does not list.
+- Fossils with no subfamily agreed stand directly in Colubridae *incertae sedis* (placement notes in the entries).
+- Dromophis (Psammophiidae, Lepidosauria VI) and Eridiphas (Dipsadinae) were not collected: accepted by one source, doubtful in another.
+
 # Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (2026-12-24)
 
 Done: atlas.yml run 29 (Wikipedia categories of `sources.yaml`) and run 31 (Psammodynastes, Alopecion and Renenutet, missed by the first), 20 clade entries

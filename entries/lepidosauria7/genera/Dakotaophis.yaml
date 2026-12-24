@@ -1,0 +1,112 @@
+name: Dakotaophis
+rank: genus
+parent: colubridae
+incertae_sedis: true
+placement_note: PBDB files it in Colubridae; no phylogeny in the harvested sources includes it.
+authority: Holman 1976
+type_species: Dakotaophis greeni
+type_species_note: The only valid species.
+summary: A Miocene colubrid of the northern Great Plains, known from one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 18.5
+  last_ma: 12.5
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Dakotaophis greeni
+  authority: Holman 1976
+  first_ma: 18.5
+  last_ma: 12.5
+  interval: Burdigalian–Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Barstovian
+  occurrences: 2
+  ma: [12.5, 16.3]
+  id: unnamed-immense-journey-quarry-united-states
+- formation: Fort Randall
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: fort-randall-united-states
+- formation: Runningwater
+  group: ''
+  members: []
+  country: United States
+  regions: [Nebraska]
+  interval: Early Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: runningwater-united-states
+- formation: Fleming
+  group: ''
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Early Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: fleming-united-states
+- formation: Rosebud
+  group: ''
+  members: []
+  country: United States
+  regions: [South Dakota]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: rosebud-united-states
+- formation: Arikaree
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: arikaree-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/vector.svg
+  png: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/raster/512x318.png
+  page: https://www.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elaphe quatuorlineata
+  matched: Colubridae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dakotaophis (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dakotaophis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

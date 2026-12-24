@@ -1,0 +1,82 @@
+name: Mionatrix
+rank: genus
+parent: colubridae
+incertae_sedis: true
+placement_note: PBDB files it in Colubridae; no phylogeny in the harvested sources includes it.
+authority: Sun 1961
+type_species: Mionatrix datomeus
+type_species_note: The only valid species.
+summary: A Miocene colubrid from Linqu in Shandong, China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Mionatrix datomeus
+  authority: Sun Ailin 1861
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Shanwang
+  group: ''
+  members: [Middle]
+  country: China
+  regions: [Shandong]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: shanwang-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Mionatrix-Paleozoological Museum of China.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mionatrix-Paleozoological_Museum_of_China.jpg/960px-Mionatrix-Paleozoological_Museum_of_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Mionatrix-Paleozoological_Museum_of_China.jpg
+  artist: Jonathan Chen
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2019-06-04'
+  caption: Holotype of Mionatrix diatomus on display at the Paleozoological Museum of China.
+  width: 2311
+  height: 1520
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/vector.svg
+  png: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/raster/512x318.png
+  page: https://www.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elaphe quatuorlineata
+  matched: Colubridae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mionatrix (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mionatrix
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mionatrix”. English Wikipedia, revision 1296786797.
+  url: https://en.wikipedia.org/w/index.php?title=Mionatrix&oldid=1296786797
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
