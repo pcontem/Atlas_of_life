@@ -65,8 +65,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Rodentia V — Old World rats and mice, gerbils, spiny mice and the crested rat (Muridae) (`rodentia5`) | 2026-12-22 | 212 | 0 | 0 | 212 | 0 | 12 | 121 | 4 | 0 |
 | Lepidosauria IV — monitors, beaded lizards, slow worms, alligator lizards and other anguimorphs (`lepidosauria4`) | 2026-12-24 | 117 | 0 | 19 | 98 | 0 | 17 | 71 | 3 | 0 |
 | Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons (`lepidosauria5`) | 2026-12-24 | 186 | 0 | 19 | 167 | 0 | 29 | 96 | 13 | 0 |
+| Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (`lepidosauria6`) | 2026-12-24 | 212 | 0 | 0 | 212 | 0 | 20 | 63 | 0 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **16613** | **1497** | **616** | **14500** | **0** | **1482** | **8152** | **5344** | **8** |
+| **Total** | | **16825** | **1497** | **616** | **14712** | **0** | **1502** | **8215** | **5344** | **8** |
 
 ## NEXT
 
@@ -75,10 +76,10 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 3 | 8 |
-| Thin drafts to rewrite | 574 | 14500 |
+| Thin drafts to rewrite | 582 | 14712 |
 | Partial entries to complete | 35 | 616 |
-| Images | 57 | 8152 |
-| Scope checks | 23 | 493 |
+| Images | 58 | 8215 |
+| Scope checks | 24 | 394 |
 
 ### 1. Genera to write
 
@@ -1243,6 +1244,22 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Epictia, Habrophallos, Mitophis, Rena, Rhinoguinea, Rhinoleptus, Siagonodon, Tetracheilostoma, Tricheilostoma, Trilepida, Epacrophis, Leptotyphlops, Myriopholis, Namibiana, Xenotyphlops, Cathetorhinus, Gerrhopilus
 - [ ] **`thin-lepidosauria5-07`** — Rewrite thin drafts — Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons: Typhlopidae, Simoliophiidae (22)
   Acutotyphlops, Afrotyphlops, Amerotyphlops, Anilios, Antillotyphlops, Argyrophis, Cubatyphlops, Cyclotyphlops, Grypotyphlops, Indotyphlops, Letheobia, Madatyphlops, Malayotyphlops, Pseudoindotyphlops, Ramphotyphlops, Rhinotyphlops, Sundatyphlops, Typhlops, Xerotyphlops, Mesophis, Pachyophis, Simoliophis
+- [ ] **`thin-lepidosauria6-01`** — Rewrite thin drafts — Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: Caenophidia, Colubroides, Elapoidea, Atractaspididae, Cyclocoridae (29)
+  Acrochordus, Anomalophis, Krebsophis, Protagras, Russellophis, Headonophis, Procerophis, Renenutet, Vectophis, Brachyophis, Buhoma, Micrelaps, Prosymna, Psammodynastes, Amblyodipsas, Aparallactus, Atractaspis, Chilorhinophis, Homoroselaps, Hypoptophis, Macrelaps, Poecilopholis, Polemon, Xenocalamus, Cyclocorus, Hologerrhum, Levitonius, Myersophis, Oxyrhabdium
+- [ ] **`thin-lepidosauria6-02`** — Rewrite thin drafts — Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: Elapidae, Hydrophiinae (30)
+  Aspidelaps, Bungarus, Calliophis, Dendroaspis, Elapsoidea, Hemachatus, Hemibungarus, Micruroides, Micrurus, Naja, Ophiophagus, Pseudohaje, Sinomicrurus, Walterinnesia, Acanthophis, Antaioserpens, Aspidomorphus, Austrelaps, Brachyurophis, Cacophis, Cryptophis, Demansia, Denisonia, Drysdalia, Echiopsis, Elapognathus, Furina, Hemiaspis, Hoplocephalus, Incongruelaps
+- [ ] **`thin-lepidosauria6-03`** — Rewrite thin drafts — Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: Hydrophiinae, Hydrophiini (26)
+  Laticauda, Loveridgelaps, Micropechis, Narophis, Neelaps, Notechis, Ogmodon, Oxyuranus, Parapistocalamus, Paroplocephalus, Pseudechis, Pseudonaja, Rhinoplocephalus, Salomonelaps, Simoselaps, Suta, Toxicocalamus, Tropidechis, Vermicella, Aipysurus, Emydocephalus, Ephalophis, Hydrelaps, Hydrophis, Microcephalophis, Parahydrophis
+- [ ] **`thin-lepidosauria6-04`** — Rewrite thin drafts — Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: Lamprophiidae, Psammophiidae, Pseudaspididae (29)
+  Alopecion, Boaedon, Bofa, Bothrolycus, Bothrophthalmus, Chamaelycus, Dendrolycus, Elaiophis, Gonionotophis, Gracililima, Hormonotus, Inyoka, Lamprophis, Limaformosa, Lycodonomorphus, Lycophidion, Mehelya, Montaspis, Pseudoboodon, Dipsina, Hemirhagerrhis, Kladirostratus, Malpolon, Mimophis, Psammophis, Psammophylax, Rhamphiophis, Pseudaspis, Pythonodipsas
+- [ ] **`thin-lepidosauria6-05`** — Rewrite thin drafts — Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: Pseudoxyrhophiidae (22)
+  Alluaudina, Amplorhinus, Brygophis, Compsophis, Ditypophis, Dromicodryas, Duberria, Elapotinus, Heteroliodon, Ithycyphus, Langaha, Leioheterodon, Liophidium, Liopholidophis, Lycodryas, Madagascarophis, Micropisthodon, Pararhadinaea, Parastenophis, Phisalixella, Pseudoxyrhopus, Thamnosophis
+- [ ] **`thin-lepidosauria6-06`** — Rewrite thin drafts — Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: Homalopsidae, Pareidae (29)
+  Bitia, Brachyorrhos, Calamophis, Cantoria, Cerberus, Dieurostus, Djokoiskandarus, Enhydris, Erpeton, Ferania, Gerarda, Gyiophis, Heurnia, Homalophis, Homalopsis, Hypsiscopus, Karnsophis, Kualatahan, Mintonophis, Miralia, Myanophis, Myron, Myrrophis, Phytolopsis, Pseudoferania, Raclitia, Subsessor, Sumatranus, Xylophis
+- [ ] **`thin-lepidosauria6-07`** — Rewrite thin drafts — Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: Pareinae, Viperidae, Crotalinae (28)
+  Aplopeltura, Asthenodipsas, Pareas, Azemiops, Laophis, Agkistrodon, Atropoides, Bothriechis, Bothrocophias, Bothrops, Calloselasma, Cerrophidion, Craspedocephalus, Crotalus, Deinagkistrodon, Garthius, Gloydius, Hypnale, Lachesis, Metlapilcoatlus, Mixcoatlus, Ophryacus, Ovophis, Porthidium, Protobothrops, Sistrurus, Trimeresurus, Tropidolaemus
+- [ ] **`thin-lepidosauria6-08`** — Rewrite thin drafts — Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: Viperinae, Xenodermidae (19)
+  Atheris, Bitis, Causus, Cerastes, Daboia, Echis, Eristicophis, Macrovipera, Montatheris, Montivipera, Proatheris, Pseudocerastes, Vipera, Achalinus, Fimbrios, Parafimbrios, Paraxenodermus, Stoliczkia, Xenodermus
 
 ### 3. Partial entries to complete
 
@@ -1435,6 +1452,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Acutodon, Advenus, Aiolosaurus, Apodosauriscus, Arcanosaurus, Arpadosaurus, Bainguis, Barlochersaurus, Blutwurstia, Cemeterius, Changetisaurus, Cherminotus, Chianghsia, Cnodontosaurus, Coloptychon, Colpodontosaurus, Desertum, Dryadissector, Ekshmer, Entomophontes, Eodiploglossus, Eoglyptosaurus, Exostinus, Gaultia, Glyptosaurus, Gobiderma, Guarocuyus, Headonhillia, Helvetisaurus, Labrodioctes, Litakis, Lowesaurus, Machaerosaurus, Melanosaurus, Merkurosaurus, Odaxosaurus, Ophipseudopus, Ophisauriscus, Ophisauromimus, Ovoo, Pachyvaranus, Palaeovaranus, Paradorsetisaurus, Paragerrhonotus, Paraglyptosaurus, Paraplacosauriops, Parasaniwa, Paravaranus, Paraxestops, Parodaxosaurus, Parophisaurus, Parviderma, Placosauriops, Placosaurus, Primaderma, Proplatynotia, Provaranosaurus, Proxestops, Ragesaurus, Rajaurisaurus, Restes, Saniwides, Shestakovia, Shinisauroides, Smithosaurus, Stenoplacosaurus, Sullivania, Tsagansaurus, Wetmorena, Xenostius, Zhongyuanxi
 - [ ] **`images-lepidosauria5-01`** — Images of Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons: 96 genera without image, 13 life restorations not yet accepted (I4) (96)
   Adinophis, Afrotortrix, Alamitophis, Albaneryx, Amaru, Anilioides, Anomalepis, Argyrophis, Australophis, Bavarioboa, Bolyeria, Borealilysia, Bransateryx, Cadurceryx, Cadurcoboa, Calamagras, Cathetorhinus, Cerberophis, Cheilophis, Chubutophis, Conantophis, Coprophis, Cyclotyphlops, Daunophis, Dawsonophis, Dunnophis, Eoanilius, Eomadtsoia, Epacrophis, Falseryx, Gaimanophis, Geringophis, Gerrhopilus, Goinophis, Haasiophis, Hechtophis, Helagras, Herensugea, Hibernophis, Hordleophis, Huberophis, Indophis, Itaboraiophis, Kataria, Kelyophis, Lithophis, Lunaophis, Malayotyphlops, Menarana, Mesophis, Messelophis, Messelopython, Michauxophis, Mitophis, Nanowana, Neurodromicus, Nigerophis, Norisophis, Nubianophis, Nyctophilopython, Ogmophis, Paleoboa, Paleryx, Parapalaeophis, Paraplatyspondylia, Paraungaliophis, Patagoniophis, Paulacoutophis, Platyspondylia, Platyspondylophis, Plesiotortrix, Powellophis, Pseudoplectrurus, Pterygoboa, Rageryx, Rhinoguinea, Rhinoleptus, Rottophis, Rukwanyoka, Sanjuanophis, Seismophis, Simoliophis, Sundatyphlops, Szyndlaria, Tallahattaophis, Tametara, Totlandophis, Tregophis, Tricheilostoma, Tuscahomaophis, Waincophis, Woutersophis, Xenophidion, Xenotyphlops, Xiaophis, Yurlunggur
+- [ ] **`images-lepidosauria6-01`** — Images of Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: 63 genera without image, 0 life restorations not yet accepted (I4) (63)
+  Alluaudina, Amplorhinus, Anomalophis, Bitia, Bofa, Brachyophis, Brygophis, Calamophis, Cantoria, Cerberus, Chamaelycus, Chilorhinophis, Dendrolycus, Dipsina, Ditypophis, Djokoiskandarus, Elaiophis, Ephalophis, Ferania, Fimbrios, Gerarda, Gyiophis, Headonophis, Heurnia, Homalophis, Hormonotus, Hypoptophis, Incongruelaps, Inyoka, Karnsophis, Kladirostratus, Krebsophis, Kualatahan, Laophis, Levitonius, Microcephalophis, Micropisthodon, Mintonophis, Miralia, Montaspis, Myanophis, Myersophis, Myron, Narophis, Ogmodon, Parahydrophis, Parapistocalamus, Paraxenodermus, Phisalixella, Phytolopsis, Poecilopholis, Proatheris, Procerophis, Protagras, Pseudoboodon, Pythonodipsas, Raclitia, Renenutet, Russellophis, Salomonelaps, Stoliczkia, Sumatranus, Vectophis
 
 ### 5. Scope checks
 
@@ -1478,14 +1497,16 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Carolodarwinia, Eionaletherium, Huayqueriana, Maizotemnus, Megadolodus, Otronia, Proacrodon, Shecenia, Talquinodus, Uruguayodon, Veratalpa
 - [ ] **`scope-euarchonta-01`** — Check scope: harvested with Euarchonta — primates, plesiadapiforms, colugos and treeshrews, family outside its clades (4)
   Muriqui, Pliogalago, Proparabosca, Sifaka
-- [ ] **`scope-lepidosauria1-01`** — Check scope: harvested with Lepidosauria I — the tuatara and its relatives, early squamates and mosasaurs, family outside its clades (11)
-  Amphorosteus, Bothrolycus, Bothrophthalmus, Dendrolycus, Dipsina, Ferania, Gracililima, Macrelaps, Montaspis, Poecilopholis, Rhynchocephalia
-- [ ] **`scope-lepidosauria3-01`** — Check scope: harvested with Lepidosauria III — skinks, girdled lizards, wall lizards, tegus and worm lizards, family outside its clades (102)
-  Abastor, Acalyptophis, Ameiseophis, Anomalophis, Aploaspis, Astrotia, Bascanium, Bitia, Cantoria, Caudisonia, Chilomeniscus, Chionactis, Chitulia, Coniophanes, Contia, Cyclophiops, Cyclophis, Dakotaophis, Dinodon, Disteira, Disteiramecdup, Ditypophis, Dromicus, Dryinoides, Elaps, Enhydrina, Ephalophis, Eutaenia, Floridaophis, Gerarda, Gyalopion, Haldea, Headonophis, Helicops, Hierophis, Hispanophis, Hypsiglena, Incongruelaps, Kerilia, Kolpophis, Krebsophis, Laophis, Lapemis, Leioselasma, Leptodeira, Liochlorophis, Lodia, Lycodon, Macroprotodon, Masticophis, Megacnemus, Micronatrix, Miocoluber, Mionatrix, Myron, Nebraskophis, Neonatrix, Opheodrys, Ophibolus, Ophidium, Osceola, Palaeomalpolon, Palaeonatrix, Paleofarancia, Paleoheterodon, Paleonatrix, Paracoluber, Parahydrophis, Paraoxybelis, Pelamis, Phimothyra, Phyllorhynchus, Platyceps, Pollackophis, Polyodontognathus, Procerophis, Protagras, Pseudoboa, Pseudocemophora, Rhadinaea, Rhinechis, Rhinocheilus, Russellophis, Salvadora, Seminatrix, Spilotes, Stilosoma, Telescopus, Texasophis, Thalassophina, Thalassophis, Tomodon, Trachelosaurus, Tretanorhinus, Trimorphodon, Tropidoclonion, Tropidoclonium, Tropidonotus, Vectophis, Zamenis, Zelceophis, Zilantophis
-- [ ] **`scope-lepidosauria4-01`** — Check scope: harvested with Lepidosauria IV — monitors, beaded lizards, slow worms, alligator lizards and other anguimorphs, family outside its clades (159)
-  Adelphostigma, Aeluroglena, Alluaudina, Amastridium, Amnesteophis, Amnisiophis, Amphiesmoides, Anguiculus, Anoplohydrus, Apographon, Aprosdoketophis, Arcanumophis, Archelaphe, Arrhyton, Atropoides, Baliodryas, Bamanophis, Bauerius, Caaeteboia, Calamodontophis, Calamorhabdium, Caraiba, Causus, Cenaspis, Cercophis, Chapinophis, Chersodromus, Clelia, Coelognathus, Collorhabdium, Colubroelaps, Conophis, Conopsis, Coronelaps, Crisantophis, Cryophis, Diaphorolepis, Dibernardia, Ditaxodon, Dolichophis, Drymoluber, Drysdalia, Echinanthera, Eirenis, Elapoidis, Elapomorphus, Emmochliophis, Enuliophis, Enulius, Eristicophis, Etheridgeum, Eutrachelophis, Galvarinus, Gongylosoma, Haitiophis, Hebius, Helophis, Hemerophis, Hydrablabes, Hydraethiops, Hydromorphus, Hydrops, Hypsirhynchus, Ialtris, Iguanognathus, Incaspis, Isanophis, Leptomicrurus, Limnophis, Lioheterophis, Liopeltis, Liopholidophis, Loveridgelaps, Magliophis, Meizodon, Mesotes, Microcephalophis, Micropisthodon, Montivipera, Mopanveldophis, Muhtarophis, Mussurana, Narophis, Natriciteres, Ninia, Oligodon, Omoadiphas, Oocatochus, Oreocalamus, Orientocoluber, Oxyrhopus, Paikwaophis, Palusophis, Paraphimophis, Parapistocalamus, Parastenophis, Paroplocephalus, Persiophis, Phalotris, Phimophis, Phisalixella, Plagiopholis, Plesiodipsas, Proahaetulla, Proatheris, Pseudagkistrodon, Pseudalsophis, Pseudoeryx, Pseudoleptodeira, Pseudorabdion, Pseudoxyrhopus, Psomophis, Ptychophis, Rabdion, Rhabdops, Rhachidelus, Rhadinella, Rhadinophanes, Rhinoplocephalus, Rodriguesophis, Sahyadriophis, Salomonelaps, Saphenophis, Scolecophis, Senticolis, Simophis, Siphlophis, Smithophis, Sordellina, Spalerosophis, Stegonotus, Stenorrhina, Stichophanes, Synophis, Tachymenis, Tachymenoides, Taeniophallus, Tantalophis, Tantillita, Tetralepis, Thamnosophis, Thermophis, Thrasops, Toxicocalamus, Toxicodryas, Trimerodytes, Trimetopon, Tropidodipsas, Tropidodryas, Tropidonophis, Uromacer, Urotheca, Wallaceophis, Wallophis, Xenelaphis, Xenodon, Xenopholis, Xenoxybelis, Yakacoatl
-- [ ] **`scope-lepidosauria5-01`** — Check scope: harvested with Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons, family outside its clades (44)
-  Anaconda, Boaedon, Brachyophis, Brygophis, Buhoma, Calamophis, Chamaelycus, Chilorhinophis, Cyclocorus, Djokoiskandarus, Dromophis, Elaiophis, Fimbrios, Gonionotophis, Gyiophis, Hemirhagerrhis, Heurnia, Homalophis, Hormonotus, Hypoptophis, Inyoka, Karnsophis, Kladirostratus, Kualatahan, Levitonius, Liophis, Lystrophis, Mehelya, Mintonophis, Miralia, Myanophis, Myersophis, Myrrophis, Paraxenophis, Periergophis, Phytolopsis, Psammodynastes, Pseudoboodon, Pseustes, Raclitia, Stoliczkia, Subsessor, Sumatranus, Xyelodontophis
+- [ ] **`scope-lepidosauria1-01`** — Check scope: harvested with Lepidosauria I — the tuatara and its relatives, early squamates and mosasaurs, family outside its clades (2)
+  Amphorosteus, Rhynchocephalia
+- [ ] **`scope-lepidosauria3-01`** — Check scope: harvested with Lepidosauria III — skinks, girdled lizards, wall lizards, tegus and worm lizards, family outside its clades (2)
+  Megacnemus, Trachelosaurus
+- [ ] **`scope-lepidosauria4-01`** — Check scope: harvested with Lepidosauria IV — monitors, beaded lizards, slow worms, alligator lizards and other anguimorphs, family outside its clades (2)
+  Bauerius, Leptomicrurus
+- [ ] **`scope-lepidosauria5-01`** — Check scope: harvested with Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons, family outside its clades (8)
+  Anaconda, Dromophis, Liophis, Lystrophis, Paraxenophis, Periergophis, Pseustes, Xyelodontophis
+- [ ] **`scope-lepidosauria6-01`** — Check scope: harvested with Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids, family outside its clades (203)
+  Abastor, Adelphostigma, Aeluroglena, Amastridium, Ameiseophis, Amnesteophis, Amnisiophis, Amphiesmoides, Anguiculus, Anoplohydrus, Apographon, Aprosdoketophis, Arcanumophis, Archelaphe, Arrhyton, Baliodryas, Bamanophis, Bascanium, Caaeteboia, Calamodontophis, Calamorhabdium, Caraiba, Cenaspis, Cercophis, Chapinophis, Chersodromus, Chilomeniscus, Chionactis, Clelia, Coelognathus, Collorhabdium, Colubroelaps, Coniophanes, Conophis, Conopsis, Contia, Coronelaps, Crisantophis, Cryophis, Cyclophiops, Cyclophis, Dakotaophis, Diaphorolepis, Dibernardia, Dinodon, Ditaxodon, Dolichophis, Dromicus, Dryinoides, Drymoluber, Echinanthera, Eirenis, Elapoidis, Elapomorphus, Emmochliophis, Enuliophis, Enulius, Etheridgeum, Eutaenia, Eutrachelophis, Floridaophis, Galvarinus, Gongylosoma, Gyalopion, Haitiophis, Haldea, Hebius, Helicops, Helophis, Hemerophis, Hierophis, Hispanophis, Hydrablabes, Hydraethiops, Hydromorphus, Hydrops, Hypsiglena, Hypsirhynchus, Ialtris, Iguanognathus, Incaspis, Isanophis, Leptodeira, Limnophis, Liochlorophis, Lioheterophis, Liopeltis, Lodia, Lycodon, Macroprotodon, Magliophis, Masticophis, Meizodon, Mesotes, Micronatrix, Miocoluber, Mionatrix, Mopanveldophis, Muhtarophis, Mussurana, Natriciteres, Nebraskophis, Neonatrix, Ninia, Oligodon, Omoadiphas, Oocatochus, Opheodrys, Ophibolus, Ophidium, Oreocalamus, Orientocoluber, Osceola, Oxyrhopus, Paikwaophis, Palaeomalpolon, Palaeonatrix, Paleofarancia, Paleoheterodon, Paleonatrix, Palusophis, Paracoluber, Paraoxybelis, Paraphimophis, Persiophis, Phalotris, Phimophis, Phimothyra, Phyllorhynchus, Plagiopholis, Platyceps, Plesiodipsas, Pollackophis, Proahaetulla, Pseudagkistrodon, Pseudalsophis, Pseudoboa, Pseudocemophora, Pseudoeryx, Pseudoleptodeira, Pseudorabdion, Psomophis, Ptychophis, Rabdion, Rhabdops, Rhachidelus, Rhadinaea, Rhadinella, Rhadinophanes, Rhinechis, Rhinocheilus, Rodriguesophis, Sahyadriophis, Salvadora, Saphenophis, Scolecophis, Seminatrix, Senticolis, Simophis, Siphlophis, Smithophis, Sordellina, Spalerosophis, Spilotes, Stegonotus, Stenorrhina, Stichophanes, Stilosoma, Synophis, Tachymenis, Tachymenoides, Taeniophallus, Tantalophis, Tantillita, Telescopus, Tetralepis, Texasophis, Thermophis, Thrasops, Tomodon, Toxicodryas, Tretanorhinus, Trimerodytes, Trimetopon, Trimorphodon, Tropidoclonion, Tropidoclonium, Tropidodipsas, Tropidodryas, Tropidonophis, Tropidonotus, Uromacer, Urotheca, Wallaceophis, Wallophis, Xenelaphis, Xenodon, Xenopholis, Xenoxybelis, Yakacoatl, Zamenis, Zelceophis, Zilantophis
 
 ## Left out on purpose
 
@@ -1632,8 +1653,11 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Nordenosaurus | `lepidosauria4` | other volume | Named as a giant xenosaurid, reinterpreted in 1982 as a small crocodilian; belongs with Pseudosuchia. |
 | Platyplecturus | `lepidosauria5` | misspelling | Misspelling of Platyplectrurus (GBIF treats it as a synonym of Platyplectrurus Günther, 1868). |
 | Plecturus | `lepidosauria5` | misspelling | Misspelling of Plectrurus Duméril, 1851, a shield-tailed snake. |
-| Renenutet | `lepidosauria5` | other volume | A colubroid snake of the Priabonian of Egypt (cited Wikipedia revision); for the later volumes of Caenophidia. |
 | Podophis | `lepidosauria5` | replaced name | First name of the two-legged snake of the Cenomanian of Lebanon (Rage and Escuillié 2000), now Eupodophis Rage and Escuillié 2001. The replacement is read from the two PBDB records (same authors, same animal); check in the 2001 paper. |
+| Fordonia | `lepidosauria6` | homonym | The crab-eating mud snake Fordonia Gray, a valid living genus of Homalopsidae. The atlas already uses the name for the Eocene eutherian Fordonia Marandat 1989, a later homonym; the owner decides how to tell them apart. |
+| Caudisonia | `lepidosauria6` | misspelling | PBDB spelling of Caudisona Laurenti 1768, an old name of the rattlesnakes (Crotalus). |
+| Disteiramecdup | `lepidosauria6` | not a genus | A placeholder record of PBDB for a duplicate of Disteira, not a published name. |
+| Elaps | `lepidosauria6` | replaced name | Old catch-all name for coral snakes, listed by PBDB without species; English Wikipedia redirects it to Elapidae. Its species stand in Micrurus, Calliophis, Homoroselaps and others. |
 | Echidna | `mammalia1` | homonym | The census matched the English Wikipedia page Echidna (the monotremes, family Tachyglossidae); the genus Echidna is a moray eel. |
 | Volaticotherini | `mammalia1` | misspelling | A clade name (eutriconodont gliders), not a genus; it entered the census through a Wikipedia category. |
 | Arrhinolemur | `mammalia1` | other volume | A freshwater fish (Anostomidae) that Ameghino took for a primate; PBDB still files it among the mammals. |
@@ -3475,6 +3499,29 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Gerrhopilidae**: ○Cathetorhinus ⌀, ○Gerrhopilus ⌀
 - **Typhlopidae**: ○Acutotyphlops, ○Afrotyphlops, ○Amerotyphlops, ○Anilios, ○Antillotyphlops, ○Argyrophis ⌀, ○Cubatyphlops, ○Cyclotyphlops ⌀, ○Grypotyphlops, ○Indotyphlops, ○Letheobia, ○Madatyphlops, ○Malayotyphlops ⌀, ○Pseudoindotyphlops, ○Ramphotyphlops, ○Rhinotyphlops, ○Sundatyphlops ⌀, ○Typhlops, ○Xerotyphlops
 - **Simoliophiidae**: ◐Eupodophis, ◐Haasiophis ⌀, ○Mesophis ⌀, ○Pachyophis, ◐Pachyrhachis, ○Simoliophis ⌀
+
+### Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (`lepidosauria6`) — 212 genera, 20 clades
+
+- **Caenophidia**: ○Acrochordus, ○Anomalophis ⌀, ○Krebsophis ⌀, ○Protagras ⌀, ○Russellophis ⌀
+- **Colubroides**: ○Headonophis ⌀, ○Procerophis ⌀, ○Renenutet ⌀, ○Vectophis ⌀
+- **Colubriformes**
+- **Elapoidea**: ○Brachyophis ⌀, ○Buhoma, ○Micrelaps, ○Prosymna, ○Psammodynastes
+- **Atractaspididae**: ○Amblyodipsas, ○Aparallactus, ○Atractaspis, ○Chilorhinophis ⌀, ○Homoroselaps, ○Hypoptophis ⌀, ○Macrelaps, ○Poecilopholis ⌀, ○Polemon, ○Xenocalamus
+- **Cyclocoridae**: ○Cyclocorus, ○Hologerrhum, ○Levitonius ⌀, ○Myersophis ⌀, ○Oxyrhabdium
+- **Elapidae**: ○Aspidelaps, ○Bungarus, ○Calliophis, ○Dendroaspis, ○Elapsoidea, ○Hemachatus, ○Hemibungarus, ○Micruroides, ○Micrurus, ○Naja, ○Ophiophagus, ○Pseudohaje, ○Sinomicrurus, ○Walterinnesia
+- **Hydrophiinae**: ○Acanthophis, ○Antaioserpens, ○Aspidomorphus, ○Austrelaps, ○Brachyurophis, ○Cacophis, ○Cryptophis, ○Demansia, ○Denisonia, ○Drysdalia, ○Echiopsis, ○Elapognathus, ○Furina, ○Hemiaspis, ○Hoplocephalus, ○Incongruelaps ⌀, ○Laticauda, ○Loveridgelaps, ○Micropechis, ○Narophis ⌀, ○Neelaps, ○Notechis, ○Ogmodon ⌀, ○Oxyuranus, ○Parapistocalamus ⌀, ○Paroplocephalus, ○Pseudechis, ○Pseudonaja, ○Rhinoplocephalus, ○Salomonelaps ⌀, ○Simoselaps, ○Suta, ○Toxicocalamus, ○Tropidechis, ○Vermicella
+- **Hydrophiini**: ○Aipysurus, ○Emydocephalus, ○Ephalophis ⌀, ○Hydrelaps, ○Hydrophis, ○Microcephalophis ⌀, ○Parahydrophis ⌀
+- **Lamprophiidae**: ○Alopecion, ○Boaedon, ○Bofa ⌀, ○Bothrolycus, ○Bothrophthalmus, ○Chamaelycus ⌀, ○Dendrolycus ⌀, ○Elaiophis ⌀, ○Gonionotophis, ○Gracililima, ○Hormonotus ⌀, ○Inyoka ⌀, ○Lamprophis, ○Limaformosa, ○Lycodonomorphus, ○Lycophidion, ○Mehelya, ○Montaspis ⌀, ○Pseudoboodon ⌀
+- **Psammophiidae**: ○Dipsina ⌀, ○Hemirhagerrhis, ○Kladirostratus ⌀, ○Malpolon, ○Mimophis, ○Psammophis, ○Psammophylax, ○Rhamphiophis
+- **Pseudaspididae**: ○Pseudaspis, ○Pythonodipsas ⌀
+- **Pseudoxyrhophiidae**: ○Alluaudina ⌀, ○Amplorhinus ⌀, ○Brygophis ⌀, ○Compsophis, ○Ditypophis ⌀, ○Dromicodryas, ○Duberria, ○Elapotinus, ○Heteroliodon, ○Ithycyphus, ○Langaha, ○Leioheterodon, ○Liophidium, ○Liopholidophis, ○Lycodryas, ○Madagascarophis, ○Micropisthodon ⌀, ○Pararhadinaea, ○Parastenophis, ○Phisalixella ⌀, ○Pseudoxyrhopus, ○Thamnosophis
+- **Homalopsidae**: ○Bitia ⌀, ○Brachyorrhos, ○Calamophis ⌀, ○Cantoria ⌀, ○Cerberus ⌀, ○Dieurostus, ○Djokoiskandarus ⌀, ○Enhydris, ○Erpeton, ○Ferania ⌀, ○Gerarda ⌀, ○Gyiophis ⌀, ○Heurnia ⌀, ○Homalophis ⌀, ○Homalopsis, ○Hypsiscopus, ○Karnsophis ⌀, ○Kualatahan ⌀, ○Mintonophis ⌀, ○Miralia ⌀, ○Myanophis ⌀, ○Myron ⌀, ○Myrrophis, ○Phytolopsis ⌀, ○Pseudoferania, ○Raclitia ⌀, ○Subsessor, ○Sumatranus ⌀
+- **Pareidae**: ○Xylophis
+- **Pareinae**: ○Aplopeltura, ○Asthenodipsas, ○Pareas
+- **Viperidae**: ○Azemiops, ○Laophis ⌀
+- **Crotalinae**: ○Agkistrodon, ○Atropoides, ○Bothriechis, ○Bothrocophias, ○Bothrops, ○Calloselasma, ○Cerrophidion, ○Craspedocephalus, ○Crotalus, ○Deinagkistrodon, ○Garthius, ○Gloydius, ○Hypnale, ○Lachesis, ○Metlapilcoatlus, ○Mixcoatlus, ○Ophryacus, ○Ovophis, ○Porthidium, ○Protobothrops, ○Sistrurus, ○Trimeresurus, ○Tropidolaemus
+- **Viperinae**: ○Atheris, ○Bitis, ○Causus, ○Cerastes, ○Daboia, ○Echis, ○Eristicophis, ○Macrovipera, ○Montatheris, ○Montivipera, ○Proatheris ⌀, ○Pseudocerastes, ○Vipera
+- **Xenodermidae**: ○Achalinus, ○Fimbrios ⌀, ○Parafimbrios, ○Paraxenodermus ⌀, ○Stoliczkia ⌀, ○Xenodermus
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 35 clades
 

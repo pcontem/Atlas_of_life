@@ -1,0 +1,77 @@
+name: Vectophis
+rank: genus
+parent: colubroides
+incertae_sedis: true
+placement_note: PBDB places it in Colubroidea in the old, wide sense, the group called Colubroides here, without
+  a family.
+authority: Rage and Ford 1980
+type_species: Vectophis wardi
+type_species_note: The only valid species.
+summary: An early caenophidian snake from the Late Eocene of the Isle of Wight, England.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 37.71
+  last_ma: 33.9
+  early_interval: Priabonian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Vectophis wardi
+  authority: Rage and Ford 1980
+  first_ma: 37.71
+  last_ma: 33.9
+  interval: Priabonian
+  reference: original description
+formations:
+- formation: Lower Headon Beds
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Eocene
+  occurrences: 2
+  ma: [33.9, 37.71]
+  id: lower-headon-beds-united-kingdom
+- formation: Headon Hill
+  group: ''
+  members: [Totland Bay]
+  country: United Kingdom
+  regions: [England]
+  interval: MP 17A–MP 17B
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: headon-hill-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/vector.svg
+  png: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/raster/512x318.png
+  page: https://www.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elaphe quatuorlineata
+  matched: Colubroidea
+  genus_level: false
+sources:
+- kind: original
+  text: J. C. Rage and R. L. E. Ford. 1980. Amphibians and Squamates from the Upper Eocene of the Isle of Wight.
+    Tertiary Research 3(2):47-60
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vectophis (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vectophis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
