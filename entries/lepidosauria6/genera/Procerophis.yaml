@@ -1,0 +1,77 @@
+name: Procerophis
+rank: genus
+parent: colubroides
+incertae_sedis: true
+placement_note: PBDB places it in Colubroidea in the old, wide sense, the group called Colubroides here, without
+  a family.
+authority: Rage et al. 2008
+type_species: Procerophis sahnii
+type_species_note: The only valid species.
+summary: An early caenophidian snake from the Eocene of India and Egypt.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Procerophis sahnii
+  authority: Rage et al. 2008
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Cambay Shale
+  group: ''
+  members: []
+  country: India
+  regions: [Gujarat]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: cambay-shale-india
+- formation: Birket Qarun
+  group: ''
+  members: [Umm Rigl]
+  country: Egypt
+  regions: []
+  interval: Priabonian
+  occurrences: 1
+  ma: [33.9, 37.71]
+  id: birket-qarun-egypt
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/vector.svg
+  png: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/raster/512x318.png
+  page: https://www.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elaphe quatuorlineata
+  matched: Colubroidea
+  genus_level: false
+sources:
+- kind: original
+  text: J.-C. Rage, A. Folie, R. S. Rana, H. Singh, K. D. Rose, and T. Smith. 2008. A diverse snake fauna from the
+    early Eocene of Vastan Lignite Mine, Gujarat, India. Acta Palaeontologica Polonica 53(3):391-403
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Procerophis (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Procerophis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
