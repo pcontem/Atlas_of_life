@@ -1459,3 +1459,31 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
 - Families with one living genus and no other member are not entries (M6): Xenotyphlopidae, Loxocemidae, Xenopeltidae, Cylindrophiidae, Anomochilidae, Xenophidiidae.
 - Palaeophiidae and Nigerophiidae in Alethinophidia, not Acrochordoidea, whose content is disputed.
 - Added to a published volume (Lepidosauria I): the parviraptorids, in Squamata *incertae sedis* beside Breugnathair (Benson et al. 2025), against PBDB (Serpentes).
+
+## 2026-12-24 — Lepidosauria VI volume (Caenophidia outside Colubridae)
+
+- New volume `lepidosauria6`, root Caenophidia, attached to the volume clade Afrophidia of Lepidosauria V. It replaces the outline node Caenophidia and its
+  groups, except Colubridae, which now hangs from the volume clade Colubriformes until Lepidosauria VII is merged.
+- Caenophidia > Colubroides > Xenodermidae + Colubriformes; Colubriformes > Pareidae, Viperidae, Homalopsidae, Elapoidea and Colubridae, after the cladograms
+  of the cited Caenophidia and Colubroides revisions (Zaher et al. 2009, Pyron et al. 2013, Figueroa et al. 2016). Endoglyptodonta has no entry: no source text.
+- PBDB's Crotalidae is not used: rattlesnakes and other pit vipers are the subfamily Crotalinae of Viperidae; Bitis and Vipera, filed there by PBDB, are Viperinae.
+- Causus in Viperinae (molecular studies cited in its revision), not in a subfamily of its own. Azemiops directly in Viperidae.
+- Homalopsidae holds the genera PBDB still files in Colubridae (Bitia, Cantoria, Cerberus, Enhydris, Erpeton, Gerarda, Homalopsis, Myron).
+- Elapoidea with the families of the Reptile Database (Cyclocoridae, Elapidae, Psammophiidae, Pseudaspididae, Atractaspididae, Pseudoxyrhophiidae,
+  Lamprophiidae); Das et al. 2023 and 2024 rank most of them as subfamilies of Lamprophiidae. Oxyrhabdium moved from Caenophidia to Cyclocoridae.
+- Families with one genus are not entries (M6): Acrochordidae, Prosymnidae, Micrelapidae, Psammodynastidae, Anomalophiidae; Russellophiidae has no source text.
+- The sea-snake genera split off Hydrophis (Pelamis, Lapemis, Astrotia, Enhydrina and others) are synonyms in `excluded.yaml`, after the Catalogue of Life
+  and against PBDB; Microcephalophis stays separate.
+- Outline spellings dropped: the genus "Cyclocoridae", Hemirhagerhis (Hemirhagerrhis), Goniotophis (Gonionotophis), Stenophis (accepted neither by GBIF nor by the Catalogue of Life).
+
+## 2026-12-24 — Lepidosauria VII volume (Colubridae)
+
+- New volume `lepidosauria7`, root Colubridae, attached to the volume clade Colubriformes of Lepidosauria VI. It replaces the last outline node of the snakes.
+- Colubridae in the wide sense of the Reptile Database: natricines, dipsadines, calamariines, sibynophiines and pseudoxenodontines are subfamilies, not
+  families (Zaher et al. 2009 rank several of them as families).
+- Ahaetuliinae kept apart from Colubrinae, as in the outline and its cited revision; Lampropeltini is the only tribe with an entry.
+- Grayiinae has one genus and no entry (M6): Grayia sits directly in Colubridae. Colubroelaps in Sibynophiinae, after its cited revision.
+- Xenodontinae, inside Dipsadinae, holds the South American and West Indian genera; its membership comes from general knowledge of Zaher et al. (2009) and Grazziotin et al. (2012),
+  not read for this volume, and is to be checked.
+- Fossil genera PBDB files in Colubrinae or Colubridae without a phylogeny stand in Colubridae *incertae sedis*.
+- Outline names dropped: Macropisthodon and Sinonatrix (accepted by none of the census sources), Pseudorhabdion (Pseudorabdion).

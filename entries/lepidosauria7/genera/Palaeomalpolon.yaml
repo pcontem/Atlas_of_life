@@ -1,0 +1,58 @@
+name: Palaeomalpolon
+rank: genus
+parent: colubridae
+incertae_sedis: true
+placement_note: PBDB files it in Colubridae; no phylogeny in the harvested sources includes it.
+authority: Szyndlar 1981
+type_species: Palaeomalpolon borealis
+type_species_note: The only valid species.
+summary: A fossil colubrid with a single species, named by Szyndlar in 1981.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: null
+  last_ma: null
+  early_interval: ''
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: 'Age not yet established: no harvested source (PBDB, Catalogue of Life, Wikipedia) gives one (pending).'
+species:
+- name: Palaeomalpolon borealis
+  authority: Szyndlar 1981
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/vector.svg
+  png: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/raster/512x318.png
+  page: https://www.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elaphe quatuorlineata
+  matched: Colubridae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeomalpolon (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeomalpolon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): age; geological formation; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,60 @@
+name: Protagras
+rank: genus
+parent: caenophidia
+incertae_sedis: true
+placement_note: PBDB files the genus in Crotalidae; an Eocene pit viper would be older than every accepted one,
+  so it is kept in Caenophidia until the fossils are restudied.
+authority: Cope 1872
+type_species: Protagras lacustris
+type_species_note: The only valid species.
+summary: A snake named by Cope in 1872 from the Eocene of Wyoming, of uncertain relationships.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: null
+  last_ma: null
+  early_interval: ''
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: 'Age not yet established: no harvested source (PBDB, Catalogue of Life, Wikipedia) gives one (pending).'
+species:
+- name: Protagras lacustris
+  authority: Cope 1871
+  first_ma: 56
+  last_ma: 12.5
+  interval: Ypresian–Serravallian
+  reference: original description
+formations: []
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f21cdb39-67c2-489e-873c-c2d812f884b5/vector.svg
+  png: https://images.phylopic.org/images/f21cdb39-67c2-489e-873c-c2d812f884b5/raster/512x332.png
+  page: https://www.phylopic.org/images/f21cdb39-67c2-489e-873c-c2d812f884b5
+  attribution: Steven Traver
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Calloselasma rhodostoma
+  matched: Crotalidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. D. Cope. 1872. Third account of new Vertebrata from the Bridger Eocene of Wyoming Valley. Proceedings
+    of the American Philosophical Society (separate)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protagras (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protagras
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Check validity (M1): named by Cope in 1872 from the Bridger Eocene, no occurrences in PBDB.'
+  - 'PENDING (not given by the harvested sources): age; geological formation; holotype; material; biology; completeness.'
+  reviews: []

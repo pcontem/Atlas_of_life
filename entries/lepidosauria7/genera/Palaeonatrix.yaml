@@ -1,0 +1,121 @@
+name: Palaeonatrix
+rank: genus
+parent: natricinae
+incertae_sedis: true
+placement_note: PBDB files it in Colubridae without a subfamily; the name and the Wikipedia revision point to the
+  natricines, and no phylogeny in the harvested sources includes it.
+authority: Szyndlar 1982
+type_species: Palaeonatrix lehmani
+type_species_note: The only valid species.
+summary: A Miocene colubrid of Germany and Czechia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 11.63
+  early_interval: Burdigalian
+  late_interval: Serravallian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Palaeonatrix lehmani
+  authority: (Rage and Roček 1983)
+  first_ma: 16.9
+  last_ma: 11.63
+  interval: Burdigalian–Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Midi-Pyrenees]
+  interval: MN 4–Serravallian
+  occurrences: 3
+  ma: [11.63, 16.9]
+  id: [unnamed-sansan-france, unnamed-sos-france]
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Karlovy Vary]
+  interval: MN 4
+  occurrences: 2
+  ma: [15.98, 16.9]
+  id: unnamed-dolnice-czech-republic
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bavaria]
+  interval: MN 4
+  occurrences: 1
+  ma: [15.98, 16.9]
+  id: unnamed-petersbuch-2-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Poland
+  regions: [Silesia]
+  interval: Langhian–Serravallian
+  occurrences: 1
+  ma: [11.63, 15.98]
+  id: unnamed-opole-1-silesia-poland
+- formation: Brackwater Molasse
+  group: Molasse
+  members: [Kirchberg beds]
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: brackwater-molasse-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Austria
+  regions: [Styria]
+  interval: MN 4
+  occurrences: 1
+  ma: [15.98, 16.9]
+  id: unnamed-oberdorf-lignite-mine-horizon-o4-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/vector.svg
+  png: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/raster/512x318.png
+  page: https://www.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elaphe quatuorlineata
+  matched: Colubridae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: literature
+  text: 'Vasilyan, Davit; Čerňanský, Andrej; Szyndlar, Zbigniew; Mörs, Thomas 2022. Amphibian and reptilian fauna
+    from the early Miocene of Echzell, Germany. Fossil Record 25(1): 99–145. doi:10.3897/fr.25.83781'
+- kind: literature
+  text: 'Szyndlar, Zbigniew 1987. Snakes from the lower Miocene locality of Dolnice (Czechoslovakia). Journal of
+    Vertebrate Paleontology 7(1): 55–71. doi:10.1080/02724634.1987.10011637'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeonatrix (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeonatrix
+- kind: encyclopedia
+  text: Wikipedia contributors. “Palaeonatrix”. English Wikipedia, revision 1296786826.
+  url: https://en.wikipedia.org/w/index.php?title=Palaeonatrix&oldid=1296786826
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

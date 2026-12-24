@@ -1,0 +1,94 @@
+name: Paracoluber
+rank: genus
+parent: colubridae
+incertae_sedis: true
+placement_note: PBDB files it in Colubrinae; no phylogeny in the harvested sources includes it.
+authority: Holman 1970
+type_species: Paracoluber storeri
+type_species_note: The only valid species.
+summary: A Miocene and Pliocene colubrid of Canada and the United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 18.5
+  last_ma: 1.4
+  early_interval: Burdigalian
+  late_interval: Calabrian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Paracoluber storeri
+  authority: Holman 1970
+  first_ma: 18.5
+  last_ma: 4.7
+  interval: Burdigalian–Zanclean
+  reference: original description
+formations:
+- formation: Ash Hollow
+  group: ''
+  members: [Merritt Dam]
+  country: United States
+  regions: [Nebraska]
+  interval: Late Clarendonian–Hemphillian
+  occurrences: 2
+  ma: [4.7, 12.5]
+  id: ash-hollow-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [Indiana]
+  interval: Late Hemphillian–Blancan
+  occurrences: 1
+  ma: [1.4, 9.4]
+  id: unnamed-pipe-creek-sinkhole-united-states
+- formation: Wood Mountain
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Barstovian
+  occurrences: 1
+  ma: [12.5, 16.3]
+  id: wood-mountain-canada
+- formation: Arikaree
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Hemingfordian
+  occurrences: 1
+  ma: [16.3, 18.5]
+  id: arikaree-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/vector.svg
+  png: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/raster/512x318.png
+  page: https://www.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elaphe quatuorlineata
+  matched: Colubridae
+  genus_level: false
+sources:
+- kind: original
+  text: J. A. Holman. 1970. Herpetofauna of the Wood Mountain Formation (Upper Miocene) of Saskatchewan. Canadian
+    Journal of Earth Sciences 7:1317-1325
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paracoluber (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paracoluber
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

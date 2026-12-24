@@ -1093,3 +1093,7 @@ and the harvested Commons candidates of the extinct genera that no entry used; e
 The owner asked for the next two volumes without choosing. They are Lepidosauria IV = Anguimorpha (117 genera) and Lepidosauria V = the snakes outside
 Caenophidia, fossil and living (186 genera). The snakes have about 700 valid genera, too many for one volume: Caenophidia (about 500) follows in two more, cut between
 its families. Until then its genera stay in the tree outline, under the volume clade Afrophidia.
+
+## 2026-12-24 — Caenophidia in two volumes (owner)
+The owner approved the split of the advanced snakes: Lepidosauria VI = Caenophidia outside Colubridae (212 genera) and Lepidosauria VII = Colubridae.
+Colubridae is taken in the wide sense of the Reptile Database, with natricines and dipsadines as subfamilies, as the tree outline already had it.

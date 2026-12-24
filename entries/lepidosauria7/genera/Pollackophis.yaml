@@ -1,0 +1,68 @@
+name: Pollackophis
+rank: genus
+parent: colubridae
+incertae_sedis: true
+placement_note: PBDB files it in Colubridae; no phylogeny in the harvested sources includes it.
+authority: Holman 1998
+type_species: Pollackophis depressus
+type_species_note: The only valid species.
+summary: An Early Miocene colubrid from the Pollack Farm site in Delaware, United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 20.45
+  last_ma: 15.98
+  early_interval: Burdigalian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pollackophis depressus
+  authority: Holman 1998
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: original description
+formations:
+- formation: Calvert
+  group: Chesapeake
+  members: [Fairhaven]
+  country: United States
+  regions: [Delaware]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: calvert-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/vector.svg
+  png: https://images.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1/raster/512x318.png
+  page: https://www.phylopic.org/images/55a9026d-8a47-44a2-838d-2d71dd6823d1
+  attribution: Alex Slavenko
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Elaphe quatuorlineata
+  matched: Colubridae
+  genus_level: false
+sources:
+- kind: original
+  text: J. A. Holman. 1998. Reptiles of the Lower Miocene (Hemmingfordian) Pollack Farm Fossil Site, Delaware. Geology
+    and Paleontology of the Lower Miocene Pollack Farm Site, Delaware. Delaware Geological Survey Special Publication.
+    21:141-147
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pollackophis (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pollackophis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

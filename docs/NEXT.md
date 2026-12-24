@@ -5,6 +5,45 @@
 
 
 
+# Lepidosauria VII — colubrid snakes (2026-12-24)
+
+Done: atlas.yml run 30 (Wikipedia categories of `sources.yaml`) and run 33 (Leptomicrurus, Uromacerina, Wallophis), 10 clade entries from the cited Wikipedia
+revisions and PBDB, 289 genus drafts with summaries written by hand from the harvested text and then searched for claims it does not support. Placement in
+docs/TREE_REVIEW.md. Built on top of Lepidosauria VI, which must be merged first. Leptomicrurus (Elapidae) went into Lepidosauria VI.
+
+Open:
+- Most genera still lack size, holotype, material and biology. The images were looked at on contact sheets (plants of the namesakes Grayia and Salvadora, places
+  called Sonora and Arizona, maps, old plates, jars and collages taken out): check them in the triage page.
+- **Dipsadinae and Xenodontinae**: which genera are xenodontines comes from general knowledge of Zaher et al. (2009) and Grazziotin et al. (2012), not from the
+  papers themselves. Check it against them, or keep every such genus in Dipsadinae. Xenodontinae hangs from Dipsadinae here, so nothing is misplaced at the higher level.
+- Clades marked DEF need a primary diagnosis.
+- No source read yet: Wallophis and Uromacerina (not_written.yaml), both living and valid; Liparophis; the old names Abastor, Cyclophis, Lodia and Tropidonotus.
+- Chotaophis, Gansophis and Sivaophis (Siwalik Group, Pakistan): age and formation to be read in Head 2005. Paraxenophis and Periergophis (Maramena, Greece):
+  locality and beds in Georgalis et al. 2019.
+- Validity (M1): Seminatrix (Liodytes in Wikipedia and GBIF); Rhinechis, sunk in Zamenis, leaves the fossil Rhinechis agassizii without a genus entry; Mesotes,
+  Blythia, Xyelodontophis and Dryophylax, which the Catalogue of Life harvest does not list.
+- Fossils with no subfamily agreed stand directly in Colubridae *incertae sedis* (placement notes in the entries).
+- Dromophis (Psammophiidae, Lepidosauria VI) and Eridiphas (Dipsadinae) were not collected: accepted by one source, doubtful in another.
+
+# Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (2026-12-24)
+
+Done: atlas.yml run 29 (Wikipedia categories of `sources.yaml`) and run 31 (Psammodynastes, Alopecion and Renenutet, missed by the first), 20 clade entries
+from the cited Wikipedia revisions and PBDB (data/raw/tree/clade_sources_2026-12-24_lepidosauria6.json), 212 genus drafts with summaries written by hand
+from the harvested text and then searched for claims it does not support. Placement in docs/TREE_REVIEW.md.
+
+Open:
+- **Fordonia**: the crab-eating mud snake Fordonia Gray is valid and living, but the atlas already has the Eocene eutherian Fordonia Marandat 1989. The snake
+  has priority and the mammal needs a new name. Two entries cannot share a name (G1): owner to decide. Meanwhile it waits in not_written.yaml.
+- Most genera still lack size, holotype, material and biology. The images were looked at on a contact sheet (vases and engravings of Cerberus, the town of
+  Cantoria, trees of Bofa in Tanzania, a book by Polemon, maps, old plates, jars and dissections taken out): check them in the triage page. Bofa, Cantoria and
+  Cerberus are left without a picture, and Toxicocalamus with one.
+- Clades marked DEF need a primary diagnosis: Caenophidia, Xenodermidae, Colubriformes, Pareidae, Homalopsidae, Elapoidea and most of its families, Hydrophiinae.
+- Placement to check: Causus in Viperinae; Buhoma, Brachyophis, Poecilopholis and Montaspis; the Eocene and Cretaceous fossils directly in Caenophidia and
+  Colubroides (Anomalophis, Russellophis, Krebsophis, Headonophis, Vectophis, Procerophis, Renenutet, Protagras).
+- Validity (M1): Rhagerhis (kept in Malpolon); Polyodontognathus, Chitulia and Disteira (type species to check against Hydrophis); Protagras; Mehelya beside
+  Gonionotophis and Limaformosa.
+- Krebsophis: PBDB dates the Wadi Milk beds to the Campanian–Maastrichtian, the naming paper to the Cenomanian.
+
 # Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons (2026-12-24)
 
 Done: atlas.yml run 27 (Wikipedia categories of `sources.yaml`), 29 clade entries from the cited Wikipedia revisions and PBDB

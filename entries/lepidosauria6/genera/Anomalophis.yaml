@@ -1,0 +1,68 @@
+name: Anomalophis
+rank: genus
+parent: caenophidia
+incertae_sedis: true
+placement_note: PBDB places it in Anomalophiidae, a family without an entry of its own; the cited Caenophidia revision
+  puts the family at the base of the group.
+authority: Auffenberg 1959
+type_species: Anomalophis bolcensis
+type_species_note: The only valid species.
+summary: An Early Eocene snake from Italy, known from one species and set apart in a family of its own.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Anomalophis bolcensis
+  authority: Auffenberg 1959
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: unnamed-monte-bolca-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/vector.svg
+  png: https://images.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46/raster/512x214.png
+  page: https://www.phylopic.org/images/88177b24-a78b-4049-8280-cc4c74b5df46
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Eurotamandua joresi
+  matched: Squamata
+  genus_level: false
+sources:
+- kind: original
+  text: W. Auffenberg. 1959. Anomalophis bolcensis (Massalongo), a new genus of fossil snake from the Italian Eocene.
+    Breviora 114:1-16
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Anomalophis (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anomalophis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
