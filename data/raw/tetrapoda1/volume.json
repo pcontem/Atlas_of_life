@@ -12,26 +12,27 @@
 "Seymouriamorpha",
 "Diadectomorpha",
 "Ichthyostegalia",
-"Batrachosauria"
+"Batrachosauria",
+"Ichthyostegidae"
 ],
 "exclude": [],
 "census_date": "2026-12-24",
 "built": "2026-12-24",
 "counts": {
-"valid": 617,
-"extinct": 616,
+"valid": 643,
+"extinct": 642,
 "living": 1,
 "with_entry": 0,
 "gaps": {
-"authority": 15,
-"type_species": 220,
-"species": 182,
-"age": 54,
-"formations": 186,
-"wikipedia": 95,
-"literature": 102,
-"images": 302,
-"silhouette": 171,
+"authority": 18,
+"type_species": 224,
+"species": 187,
+"age": 58,
+"formations": 193,
+"wikipedia": 105,
+"literature": 108,
+"images": 312,
+"silhouette": 177,
 "distribution": 0
 }
 },
@@ -1793,6 +1794,171 @@
 "distribution": null,
 "gaps": [
 "images"
+]
+},
+"Adelogyrinus": {
+"name": "Adelogyrinus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Watson 1928",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Adelogyrinus simorhynchus",
+"source": "Wikipedia taxobox, revision 1328197025"
+},
+"species": [
+{
+"name": "Adelogyrinus simorhynchus",
+"authority": "Watson 1929",
+"first_ma": 346.7,
+"last_ma": 330.3
+}
+],
+"age": {
+"first_ma": 346.7,
+"last_ma": 330.3,
+"early": "Visean",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "West Lothian Oil Shale",
+"country": "United Kingdom",
+"interval": "Visean",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Adelogyrinidae",
+"family": "Adelogyrinidae",
+"order": "Adelospondyli",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": {
+"title": "Adelogyrinus",
+"revid": 1328197025,
+"lead": "Adelogyrinus is an extinct genus of adelospondyl tetrapodomorph, fossils of which were found in the Dunnet Shale of Scotland. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "†''Adelogyrinus'' Watson 1928",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 13,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Adelogyrinus.jpg"
+},
+"silhouette": {
+"matched": "Adelogyrinidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
+]
+},
+"Adelospondylus": {
+"name": "Adelospondylus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Carroll 1967",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Adelospondylus watsoni",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Adelospondylus watsoni",
+"authority": "Carroll 1967",
+"first_ma": 330.3,
+"last_ma": 326.9
+}
+],
+"age": {
+"first_ma": 330.3,
+"last_ma": 326.9,
+"early": "Serpukhovian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Limestone Coal",
+"country": "United Kingdom",
+"interval": "Pendleian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Adelogyrinidae",
+"family": "Adelogyrinidae",
+"order": "Adelospondyli",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+2,
+"life",
+"Adelospondylus NT small-removebg.png"
+],
+[
+3,
+"life",
+"Adelospondylus NT small.jpg"
+],
+[
+4,
+"life",
+"Adelospondylus2.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/tetrapoda1: Adelospondylus.jpg"
+},
+"silhouette": {
+"matched": "Adelospondylus",
+"genus_level": true
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature"
 ]
 },
 "Adenoderma": {
@@ -10749,6 +10915,75 @@
 "gaps": [
 "age",
 "formations",
+"wikipedia",
+"literature",
+"images"
+]
+},
+"Bolterpeton": {
+"name": "Bolterpeton",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Anderson and Reisz 2003",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Bolterpeton carrolli",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Bolterpeton carrolli",
+"authority": "Anderson and Reisz 2003",
+"first_ma": 290.1,
+"last_ma": 283.3
+}
+],
+"age": {
+"first_ma": 290.1,
+"last_ma": 283.3,
+"early": "Artinskian",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "United States",
+"interval": "Artinskian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Gymnarthridae",
+"family": "Gymnarthridae",
+"order": "Cotylosauria",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. S. Anderson and R. R. Reisz. 2003. A new microsaur (Tetrapoda: Lepospondyli) from the Lower Permian of Richards Spur (Fort Sill), Oklahoma. Canadian Journal of Earth Sciences 40(4):499-505",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 8,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Bolterpeton.jpg"
+},
+"silhouette": {
+"matched": "Gymnarthridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
 "wikipedia",
 "literature",
 "images"
@@ -20722,6 +20957,146 @@
 "images"
 ]
 },
+"Densignathus": {
+"name": "Densignathus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Daeschler 2000",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Densignathus rowei",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Densignathus rowei",
+"authority": "Daeschler 2000",
+"first_ma": 365.2,
+"last_ma": 358.86
+}
+],
+"age": {
+"first_ma": 365.2,
+"last_ma": 358.86,
+"early": "Famennian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Catskill",
+"country": "United States",
+"interval": "Late Famennian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Tetrapodomorpha",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. A. Clack, P. E. Ahlberg, H. Blom, and S. M. Finney. 2012. A new genus of Devonian tetrapod from North-East Greenland, with new information on the lower jaw of Ichthyostega. Palaeontology 55(1):73-86",
+"wikipedia": {
+"title": "Densignathus",
+"revid": 1285804463,
+"lead": "Densignathus is an extinct genus of early stem-tetrapod from the Late Devonian-aged Catskill Formation of Pennsylvania in the United States. A lower jaw has been found from the Red Hill fossil site, which is known for a diversity of lobe-finned fishes and other early tetrapods like Hynerpeton. The type species, Densignathus rowei, was named in honor of paleontologist Norman Douglas Rowe in 2000. == References ==",
+"facts": "",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Daeschler",
+"year": "2000",
+"title": "Early tetrapod jaws from the Late Devonian of Pennsylvania, USA",
+"doi": "10.1666/0022-3360(2000)074<0301:etjftl>2.0.co;2"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Xuelian Guo, Gregory J. Retallack, Jinhao Liu",
+"title": "Paleoenvironments of Late Devonian tetrapods in China",
+"doi": "10.1038/s41598-023-47728-y",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2016,
+"authors": "Gregory J. Retallack, R.R. Hunt, Timothy S. White",
+"title": "Late Devonian tetrapod habitats indicated by palaeosols in Pennsylvania",
+"doi": "10.6084/m9.figshare.3454724",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2013,
+"authors": "George R. McGhee",
+"title": "CHAPTER 5. The Second Animal Invasion",
+"doi": "10.7312/mcgh16056-006",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2009,
+"authors": "Gregory J. Retallack, R.R. Hunt, Timothy S. White",
+"title": "Late Devonian tetrapod habitats indicated by palaeosols in Pennsylvania",
+"doi": "10.1144/0016-76492009-022",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2000,
+"authors": "Edward B. Daeschler",
+"title": "EARLY TETRAPOD JAWS FROM THE LATE DEVONIAN OF PENNSYLVANIA, USA",
+"doi": "10.1017/s0022336000031504",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1998,
+"authors": "Edward B. Daeschler",
+"title": "Vertebrate fauna from the non-marine facies of the Catskill Formation (Late Devonian) in Pennsylvania",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 14,
+"suggested": [
+[
+5,
+"fossil",
+"Densignathus.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 3,
+"sheet": "sheets/tetrapoda1: Densignathus.jpg"
+},
+"silhouette": {
+"matched": "Tetrapodomorpha",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Derwentia": {
 "name": "Derwentia",
 "extant": false,
@@ -23297,6 +23672,94 @@
 "images"
 ]
 },
+"Dolichopareias": {
+"name": "Dolichopareias",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Watson 1928",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Dolichopareias disjectus",
+"source": "Wikipedia taxobox, revision 1328189738"
+},
+"species": [
+{
+"name": "Dolichopareias disjectus",
+"authority": "Watson 1929",
+"first_ma": 358.86,
+"last_ma": 330.3
+}
+],
+"age": {
+"first_ma": 358.86,
+"last_ma": 330.3,
+"early": "Tournaisian",
+"late": "Visean",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "United Kingdom",
+"interval": "Tournaisian–Visean",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Adelogyrinidae",
+"family": "Adelogyrinidae",
+"order": "Adelospondyli",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": {
+"title": "Dolichopareias",
+"revid": 1328189738,
+"lead": "Dolichopareias is an extinct genus of adelospondyl tetrapodomorph. == See also == Prehistoric amphibian List of prehistoric amphibians == References == == External links == 2D, stereoscopic, and 3D imagery of the type specimen of Dolichopareias disjectus",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Brough",
+"year": "1967",
+"title": "The Lower Carboniferous Microsaurs",
+"doi": "10.1098/rstb.1967.0004"
+},
+{
+"n": 2,
+"who": "",
+"year": "",
+"title": "†''Dolichopareias'' Watson 1928",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 14,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Dolichopareias.jpg"
+},
+"silhouette": {
+"matched": "Adelogyrinidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
+]
+},
 "Dolichosoma": {
 "name": "Dolichosoma",
 "extant": false,
@@ -25002,6 +25465,133 @@
 "images",
 "silhouette"
 ]
+},
+"Elginerpeton": {
+"name": "Elginerpeton",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Ahlberg 1995",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Elginerpeton pancheni",
+"source": "Wikipedia taxobox, revision 1390471043"
+},
+"species": [
+{
+"name": "Elginerpeton pancheni",
+"authority": "Ahlberg 1995",
+"first_ma": 375.2,
+"last_ma": 372.15
+}
+],
+"age": {
+"first_ma": 375.2,
+"last_ma": 372.15,
+"early": "Frasnian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "United Kingdom",
+"interval": "Late Frasnian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Elginerpetontidae",
+"family": "Elginerpetontidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "B. Swartz. 2012. A marine stem-tetrapod from the Devonian of western North America. PloS one 7(3):e33683",
+"wikipedia": {
+"title": "Elginerpeton",
+"revid": 1390471043,
+"lead": "Elginerpeton is a genus of stegocephalian (stem-tetrapod), the fossils of which were recovered from Scat Craig, Morayshire in the UK, from rocks dating to the late Devonian Period (Late Frasnian stage, 375 million years ago). The type species is Elginerpeton pancheni. Elginerpeton is known from skeletal fragments including a partial shoulder and hip, a femur, tibia (lower hind limb), and jaw fragments. The holotype is a lower jaw fragment estimated at 40 centimeters in total length. The total body is estimated to have measured about 1.5 m (5 ft) in length.",
+"facts": "A biomechanical analysis of stegocephalian jaws has indicated that Elginerpeton had an unusual feeding habit among tetrapod relatives. These two features combined indicated that the jaw was best suited for quick, strong bites for hunting small yet fast prey.",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Ahlberg",
+"year": "1995",
+"title": "Elginerpeton pancheni and the earliest tetrapod clade",
+"doi": "10.1038/373420a0"
+},
+{
+"n": 2,
+"who": "Neenan",
+"year": "2014",
+"title": "Feeding biomechanics in Acanthostega and across the fish–tetrapod transition",
+"doi": "10.1098/rspb.2013.2689"
+},
+{
+"n": 3,
+"who": "",
+"year": "",
+"title": "Elginerpeton pacheni",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2004,
+"authors": "T.S. Kemp",
+"title": "Evolution of the mammal-like reptiles",
+"doi": "10.1093/oso/9780198507604.003.0006",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2004,
+"authors": "John Albert Long, Malcolm S. Gordon",
+"title": "The Greatest Step in Vertebrate History: A Paleobiological Review of the Fish‐Tetrapod Transition",
+"doi": "10.1086/425183",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2004,
+"authors": "Michel Laurin, Jason S. Anderson",
+"title": "Meaning of the Name Tetrapoda in the Scientific Literature: An Exchange",
+"doi": "10.1080/10635150490264716",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+6,
+"life",
+"Elginerpeton BW.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Elginerpeton.jpg"
+},
+"silhouette": {
+"matched": "Elginerpeton",
+"genus_level": true
+},
+"distribution": null,
+"gaps": []
 },
 "Empedias": {
 "name": "Empedias",
@@ -31625,6 +32215,151 @@
 "distribution": null,
 "gaps": []
 },
+"Hynerpeton": {
+"name": "Hynerpeton",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Daeschler et al. 1994",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Hynerpeton bassetti",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Hynerpeton bassetti",
+"authority": "Daeschler et al. 1994",
+"first_ma": 365.2,
+"last_ma": 358.86
+}
+],
+"age": {
+"first_ma": 365.2,
+"last_ma": 358.86,
+"early": "Famennian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Catskill",
+"country": "United States",
+"interval": "Late Famennian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Tetrapodomorpha",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "E. B. Daeschler, N. H. Shubin, K.S. Thomson, and W.W. Amaral. 1994. A Devonian Tetrapod from North America. Science 265(5172):639-642",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Xuelian Guo, Gregory J. Retallack, Jinhao Liu",
+"title": "Paleoenvironments of Late Devonian tetrapods in China",
+"doi": "10.1038/s41598-023-47728-y",
+"oa": true,
+"in_title": false,
+"abstract": "The major evolutionary transition from fish to amphibian included Late Devonian tetrapods that were neither fish nor amphibian. They had thick necks and small limbs with many digits on elongate flexuous bodies more suitable for water than land. Habitats of Devonian tetrapods are of interest in assessing selective pressures on their later evolution for land within three proposed habitats: 1, tidal flats, 2, desert ponds, and 3, woodland streams. Here we assess paleoenvironments of the Late Devonian tetrapod Sinostega from paleosols in Shixiagou Canyon near Zhongning, Ningxia, China. Fossil tetrapods, fish, molluscs, and plants of the Zhongning Formation are associated with different kinds of "
+},
+{
+"n": 2,
+"year": 2016,
+"authors": "Gregory J. Retallack, R.R. Hunt, Timothy S. White",
+"title": "Late Devonian tetrapod habitats indicated by palaeosols in Pennsylvania",
+"doi": "10.6084/m9.figshare.3454724",
+"oa": true,
+"in_title": false,
+"abstract": "Late Devonian (Famennian) tetrapods from the Duncannon Member of the Catskill Formation, near Hyner (Pennsylvania, USA) have been found within palaeosols that offer a new line of evidence for their ancient environments. Hyner has yielded at least two fossil tetrapod species, Hynerpeton basseti and Densignathus rowei. Subhumid Vertisol palaeosols and semiarid Aridisol palaeosols alternate at Hyner, as in other Catskill Formation sedimentary cycles attributed to Milankovitch-eccentricity periods (100 ka). Tetrapods were found in palaeosols of subhumid, not semiarid, phases of 100 ka palaeoclimate cycles. In addition, palaeosols at Hyner record an unusually warm and wet climatic episode compare"
+},
+{
+"n": 3,
+"year": 2013,
+"authors": "George R. McGhee",
+"title": "CHAPTER 5. The Second Animal Invasion",
+"doi": "10.7312/mcgh16056-006",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2009,
+"authors": "Gregory J. Retallack, R.R. Hunt, Timothy S. White",
+"title": "Late Devonian tetrapod habitats indicated by palaeosols in Pennsylvania",
+"doi": "10.1144/0016-76492009-022",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2000,
+"authors": "Edward B. Daeschler",
+"title": "EARLY TETRAPOD JAWS FROM THE LATE DEVONIAN OF PENNSYLVANIA, USA",
+"doi": "10.1017/s0022336000031504",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1998,
+"authors": "Edward B. Daeschler",
+"title": "Vertebrate fauna from the non-marine facies of the Catskill Formation (Late Devonian) in Pennsylvania",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+12,
+"life",
+"Hynerpeton BW.jpg"
+],
+[
+1,
+"fossil",
+"ANSP 20901.jpg"
+],
+[
+13,
+"fossil",
+"Hynerpeton medial shoulder.png"
+]
+],
+"unsure": [
+[
+11,
+"Hynerpeton ANSP.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Hynerpeton.jpg"
+},
+"silhouette": {
+"matched": "Hynerpeton",
+"genus_level": true
+},
+"distribution": null,
+"gaps": [
+"wikipedia"
+]
+},
 "Hyperokynodon": {
 "name": "Hyperokynodon",
 "extant": false,
@@ -32031,6 +32766,325 @@
 "gaps": [
 "images"
 ]
+},
+"Ichthyostega": {
+"name": "Ichthyostega",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Säve-Söderbergh 1932",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Ichthyostega stensioei",
+"source": "Wikipedia taxobox, revision 1390389379"
+},
+"species": [
+{
+"name": "Ichthyostega eigili",
+"authority": "Säve-Söderbergh 1932",
+"first_ma": 372.15,
+"last_ma": 358.86
+},
+{
+"name": "Ichthyostega stensioei",
+"authority": "Säve-Söderbergh 1932",
+"first_ma": 372.15,
+"last_ma": 358.86
+},
+{
+"name": "Ichthyostega watsoni",
+"authority": "Säve-Söderbergh 1932",
+"first_ma": 372.15,
+"last_ma": 358.86
+},
+{
+"name": "Ichthyostega wimani",
+"authority": "Säve-Söderbergh 1932",
+"first_ma": 372.15,
+"last_ma": 358.86
+}
+],
+"age": {
+"first_ma": 372.15,
+"last_ma": 358.86,
+"early": "Famennian",
+"late": "",
+"source": "PBDB",
+"occurrences": 6
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Greenland",
+"interval": "Famennian",
+"n": 4
+},
+{
+"formation": "Britta Dal",
+"country": "Greenland",
+"interval": "Famennian",
+"n": 1
+},
+{
+"formation": "Evieux",
+"country": "Belgium",
+"interval": "Late Famennian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Ichthyostegidae",
+"family": "Ichthyostegidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "G. Säve-Söderbergh. 1932. Preliminary note on Devonian stegocephalians from East Greenland. Meddelelser om Grønland 94(7):1-107",
+"wikipedia": {
+"title": "Ichthyostega",
+"revid": 1390389379,
+"lead": "Ichthyostega, from Ancient Greek ἰχθύς (ikthús), meaning \"fish\", and στέγη (stégē), meaning \"roof\", is an extinct genus of limbed tetrapodomorphs from the Late Devonian of what is now Greenland. It was among the earliest four-limbed vertebrates ever in the fossil record and was one of the first with weight-bearing adaptations for terrestrial locomotion. Ichthyostega possessed lungs and limbs that helped it navigate through shallow water in swamps. Although Ichthyostega is often labelled a 'tetrapod' because of its limbs and fingers, it evolved long before true crown group tetrapods and could more accurately be referred to as a stegocephalian or stem tetrapod. Likewise, while undoubtedly of amphibian build and habit, it is not a true member of the group in the narrow sense, as the first modern amphibians (members of the group Lissamphibia) appeared in the Triassic Period.",
+"facts": "Until finds of other early stegocephalians and closely related fishes in the late 20th century, Ichthyostega stood alone as a transitional fossil between fish and tetrapods, combining fish and tetrapod features. == History == In 1932 Gunnar Säve-Söderbergh described four Ichthyostega species from the Late Devonian of East Greenland and one species belonging to the genus Ichthyostegopsis, I. The comparisons were done on 14 specimens collected in 1931 by the Danish East Greenland Expedition. Additional specimens were collected between 1933 and 1955. == Description == Ichthyostega was a fairly large animal for its time, as it was broadly built and about 1.5 m (4 ft 11 in) long. The skull was low, with dorsally placed eyes and large labyrinthodont teeth. It had seven digits on each hind leg, along with a peculiar, poorly ossified mass that lies anteriorly adjacent to the digits. The evolutionary tree of early stegocephalians below follows the results of one such analysis performed by Swartz in 2012. The hindlimbs were smaller than the forelimbs and unlikely to have borne full weight in an adult, while the broad, overlapping ribs would have inhibited side-to-side movements. ISBN 978-0-253-35675-8. == External links == Tree of Life Site on early tetrapods Getting a Leg Up on Land Scientific American 21 November 2005, article by Jennifer A.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Haaramo",
+"year": "",
+"title": "Taxonomic history of the genus †Ichthyostega Säve-Söderbergh, 1932",
+"doi": ""
+},
+{
+"n": 2,
+"who": "",
+"year": "",
+"title": "Ichthyostega",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Clack",
+"year": "2003",
+"title": "A uniquely specialized ear in a very early tetrapod",
+"doi": "10.1038/nature01904"
+},
+{
+"n": 4,
+"who": "Coates",
+"year": "1990",
+"title": "Polydactyly in the earliest known tetrapod limbs",
+"doi": "10.1038/347066a0"
+},
+{
+"n": 5,
+"who": "Ahlberg",
+"year": "2005",
+"title": "The axial skeleton of the Devonian tetrapod Ichthyostega",
+"doi": "10.1038/nature03893"
+},
+{
+"n": 6,
+"who": "Jarvik",
+"year": "15 A",
+"title": "The Devonian tetrapod ''Ichthyostega''",
+"doi": "10.18261/8200376605-1996-01"
+},
+{
+"n": 7,
+"who": "Swartz",
+"year": "2012",
+"title": "A marine stem-tetrapod from the Devonian of Western North America",
+"doi": "10.1371/journal.pone.0033683"
+},
+{
+"n": 8,
+"who": "Pardo",
+"year": "1 Ju",
+"title": "New information on the neurocranium of Archeria crassidisca and the relationships of the Embolomeri",
+"doi": "10.1093/zoolinnean/zlad156"
+},
+{
+"n": 9,
+"who": "",
+"year": "",
+"title": "Devonian Times – Tetrapods Answer",
+"doi": ""
+},
+{
+"n": 10,
+"who": "Stephanie E. Pierce",
+"year": "2012",
+"title": "Three-dimensional limb joint mobility in the early tetrapod ''Ichthyostega''",
+"doi": "10.1038/nature11124"
+},
+{
+"n": 11,
+"who": "Williams",
+"year": "24 M",
+"title": "Ichthyostega, one of the first creatures to step on land, could not have walked on four legs, say scientists",
+"doi": ""
+},
+{
+"n": 12,
+"who": "Mosher",
+"year": "23 M",
+"title": "Evolutionary Flop: Early 4-Footed Land Animal Was No Walker?",
+"doi": ""
+},
+{
+"n": 13,
+"who": "Blom",
+"year": "2005",
+"title": "Taxonomic Revision Of The Late Devonian Tetrapod Ichthyostega from East Greenland",
+"doi": "10.1111/j.1475-4983.2004.00435.x"
+},
+{
+"n": 14,
+"who": "Westenberg",
+"year": "1999",
+"title": "— From Fins to Feet",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Strong CRC, Bishop PJ, Hutchinson JR, Pierce SE.",
+"title": "Digital volumetric modeling reveals unique body plan experimentation in the Devonian tetrapod &lt;i&gt;Ichthyostega&lt;/i&gt;.",
+"doi": "10.1016/j.isci.2025.112486",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2026,
+"authors": "Per Erik Ahlberg, Timothy R. Smithson",
+"title": "A tribute to Jenny Clack",
+"doi": "10.1144/gslspecpub2025-57",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2025,
+"authors": "Marcelli Ferreira",
+"title": "Illustrating evolution: the transition from fish to tetrapods to promote scientific communication",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2025,
+"authors": "Takahashi Y, Igawa T, Nanba C, Ogino H, Uchiyama H, Kitajima",
+"title": "Perichordal Vertebral Column Formation in Rana kobai.",
+"doi": "10.1002/jmor.70044",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2023,
+"authors": "Robert Peter Gale, James S. Welsh, P. Andrew Karam",
+"title": "Why are haematopoietic stem cells in the bone marrow: ontology recapitulates phylogeny",
+"doi": "10.1038/s41375-023-01986-x",
+"oa": true,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2021,
+"authors": "Per Erik Ahlberg, Timothy R. Smithson",
+"title": "Jennifer A. Clack. 3 November 1947—26 March 2020",
+"doi": "10.1098/rsbm.2021.0008",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2021,
+"authors": "Xupeng Bi, Guojie Zhang",
+"title": "Ancestral developmental potentials in early bony fish contributed to vertebrate water-to-land transition",
+"doi": "10.24272/j.issn.2095-8137.2021.066",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2021,
+"authors": "William S. Brown",
+"title": "Vertebrate Life, 10th edition",
+"doi": "10.1525/abt.2021.83.3.195",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+5,
+"life",
+"Fishapods tetrapods.JPG"
+],
+[
+12,
+"life",
+"Ichthyostega stensioei.png"
+],
+[
+9,
+"fossil",
+"Ichthyostega caudal skeleton.jpg"
+],
+[
+10,
+"skeletal",
+"Ichthyostega skeletal reconstruction 2018.png"
+],
+[
+11,
+"fossil",
+"Ichthyostega skull in Copenhagen.jpg"
+],
+[
+13,
+"fossil",
+"Ichthyostega tail.jpg"
+],
+[
+15,
+"fossil",
+"Skeleton of Ichthyostega.JPG"
+]
+],
+"unsure": [
+[
+1,
+"202003 Ichthyostega (rotated).png"
+],
+[
+2,
+"202003 Ichthyostega.png"
+]
+],
+"oa_figures": 2,
+"sheet": "sheets/tetrapoda1: Ichthyostega.jpg"
+},
+"silhouette": {
+"matched": "Ichthyostega",
+"genus_level": true
+},
+"distribution": null,
+"gaps": []
 },
 "Indobatrachus": {
 "name": "Indobatrachus",
@@ -33095,6 +34149,93 @@
 "distribution": null,
 "gaps": []
 },
+"Jakubsonia": {
+"name": "Jakubsonia",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Lebedev 2004",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Jakubsonia livnensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Jakubsonia livnensis",
+"authority": "Lebedev 2004",
+"first_ma": 372.15,
+"last_ma": 365.2
+}
+],
+"age": {
+"first_ma": 372.15,
+"last_ma": 365.2,
+"early": "Famennian",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Russia",
+"interval": "Early Famennian",
+"n": 1
+},
+{
+"formation": "Dankov-Lebedyan Beds",
+"country": "Russia",
+"interval": "Middle Famennian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Tetrapodomorpha",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "O. A. Lebedev. 2004. A new tetrapod Jakubsonia livnensis from the Early Femennian (Devonian) of Russia and palaeoecological remarks in the Late Devonian tetrapod habitats. Acta Universitatis Latviensis, Series Earth and Environment Sciences 679:79-98",
+"wikipedia": {
+"title": "Jakubsonia",
+"revid": 1283221509,
+"lead": "Jakubsonia is an extinct genus of early tetrapod from the Late Devonian of Russia. The type species, Jakubsonia livnensis, was described and named in 2004. == References ==",
+"facts": "",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Lebedev",
+"year": "2004",
+"title": "A new tetrapod ''Jakubsonia livnensis'' from the Early Famennian (Devonian) of Russia and palaeoecological rem",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 13,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Jakubsonia.jpg"
+},
+"silhouette": {
+"matched": "Tetrapodomorpha",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
+]
+},
 "Jammerbergia": {
 "name": "Jammerbergia",
 "extant": false,
@@ -33420,6 +34561,90 @@
 "distribution": null,
 "gaps": [
 "images"
+]
+},
+"Joermungandr": {
+"name": "Joermungandr",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Mann et al. 2021",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Joermungandr bolti",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Joermungandr bolti",
+"authority": "Mann et al. 2021",
+"first_ma": 309.8,
+"last_ma": 307.4
+}
+],
+"age": {
+"first_ma": 309.8,
+"last_ma": 307.4,
+"early": "Moscovian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Carbondale",
+"country": "United States",
+"interval": "Westphalian D",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Recumbirostra",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Cotylosauria",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "A. Mann, A. S. Calthorpe, and H. C. Maddin. 2021. Joermungandr bolti, an exceptionally preserved ‘microsaur’ from the Mazon Creek Lagerstätte reveals patterns of integumentary evolution in Recumbirostra. Royal Society Open Science 8(210319)",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Arjan Mann, Ami S. Calthorpe, Hillary C. Maddin",
+"title": "Joermungandr bolti, an exceptionally preserved ‘microsaur’ from the Mazon Creek Lagerstätte reveals patterns of integumentary evolution in R",
+"doi": "10.1098/rsos.210319",
+"oa": true,
+"in_title": true,
+"abstract": "The Carboniferous Pennsylvanian-aged (309-307 Ma) Mazon Creek Lagerstätte produces some of the earliest fossils of major Palaeozoic tetrapod lineages. Recently, several new tetrapod specimens collected from Mazon Creek have come to light, including the earliest fossorially adapted recumbirostrans. Here, we describe a new long-bodied recumbirostran, Joermungandr bolti gen. et sp. nov., known from a single part and counterpart concretion bearing a virtually complete skeleton. Uniquely, Joermungandr preserves a full suite of dorsal, flank and ventral dermal scales, together with a series of thinned and reduced gastralia. Investigation of these scales using scanning electron microscopy reveals u"
+}
+],
+"images": {
+"candidates": 9,
+"suggested": [
+[
+1,
+"fossil",
+"Joermungandr bolti.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Joermungandr.jpg"
+},
+"silhouette": {
+"matched": "Recumbirostra",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia"
 ]
 },
 "Kamacops": {
@@ -34435,6 +35660,61 @@
 "silhouette": null,
 "distribution": null,
 "gaps": [
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
+"Klauswaldia": {
+"name": "Klauswaldia",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Krätschmer and Resch 2005",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Klauswaldia nobile",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Klauswaldia nobile",
+"authority": "Krätschmer and Resch 2005",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "K. Krätschmer and M. Resch. 2005. Klauswaldia nobile gen. et spec. nov. Ein außergewöhnlicher stereospondyler Stego- cephale aus dem Rotliegend (Unter-Perm) von Odernheim (Rheinland-Pfalz, SW-Deutschland). Geowissenschaftliche Beiträge zum Saarpfälzischen Rotliegenden 3:1-52",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Klauswaldia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"age",
+"formations",
 "wikipedia",
 "literature",
 "images",
@@ -41579,6 +42859,129 @@
 "silhouette"
 ]
 },
+"Metaxygnathus": {
+"name": "Metaxygnathus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Campbell and Bell 1977",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Metaxygnathus denticulus",
+"source": "Wikipedia taxobox, revision 1390472376"
+},
+"species": [
+{
+"name": "Metaxygnathus denticulatus",
+"authority": "Campbell and Bell 1977",
+"first_ma": 372.15,
+"last_ma": 358.86
+}
+],
+"age": {
+"first_ma": 372.15,
+"last_ma": 358.86,
+"early": "Famennian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Australia",
+"interval": "Famennian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Tetrapodomorpha",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. A. Clack, P. E. Ahlberg, H. Blom, and S. M. Finney. 2012. A new genus of Devonian tetrapod from North-East Greenland, with new information on the lower jaw of Ichthyostega. Palaeontology 55(1):73-86",
+"wikipedia": {
+"title": "Metaxygnathus",
+"revid": 1390472376,
+"lead": "Metaxygnathus is an extinct genus of ichthyostegalian found in Late Devonian deposits of New South Wales, Australia. It is known only from a lower jawbone. Previously thought to be a lobe-finned fish, it has now been reassigned to the earliest group of tetrapodomorphs. == References == Campbell, K.S.W. and M.W.",
+"facts": "Archived from the original on December 24, 2004.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "2002",
+"title": "Four-legged fossil find in Asia rewrites history",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Clack",
+"year": "2012",
+"title": "A new genus of Devonian tetrapod from North-East Greenland, with new information on the lower jaw of Ichthyost",
+"doi": "10.1111/j.1475-4983.2011.01117.x"
+},
+{
+"n": 3,
+"who": "",
+"year": "",
+"title": "Metaxygnathus denticulatus",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Gavin C. Young",
+"title": "Relative age of the Devonian tetrapod Metaxygnathus, based on the associated fossil fish assemblage at Jemalong, New South Wales",
+"doi": "10.1080/03115518.2024.2327039",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2024,
+"authors": "Gregory J. Retallack",
+"title": "Late Devonian fossils of New South Wales and early tetrapod habitats",
+"doi": "10.18261/let.57.1.5",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2013,
+"authors": "Neville Stewart Pledge",
+"title": "First South Australian Labyrinthodont: A Possible Chigutisaurid Stereospondyl Amphibian from the Late Triassic at Leigh Creek",
+"doi": "10.1080/3721426.2013.10887176",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 14,
+"suggested": [],
+"unsure": [],
+"oa_figures": 2,
+"sheet": "sheets/tetrapoda1: Metaxygnathus.jpg"
+},
+"silhouette": {
+"matched": "Tetrapodomorpha",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
+]
+},
 "Metoposaurus": {
 "name": "Metoposaurus",
 "extant": false,
@@ -43636,6 +45039,50 @@
 "distribution": null,
 "gaps": []
 },
+"Nagini": {
+"name": "Nagini",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Nagini.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Nannaroter": {
 "name": "Nannaroter",
 "extant": false,
@@ -45141,6 +46588,87 @@
 "type_species",
 "wikipedia",
 "literature",
+"images"
+]
+},
+"Obruchevichthys": {
+"name": "Obruchevichthys",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Vorobyeva 1977",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Obruchevichthys gracilis",
+"source": "Wikipedia taxobox, revision 1390468557"
+},
+"species": [
+{
+"name": "Obruchevichthys gracilis",
+"authority": "Vorobyeva 1977",
+"first_ma": 382.31,
+"last_ma": 372.15
+}
+],
+"age": {
+"first_ma": 382.31,
+"last_ma": 372.15,
+"early": "Frasnian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Ogre",
+"country": "Latvia",
+"interval": "Frasnian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Elginerpetontidae",
+"family": "Elginerpetontidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "E. I. Vorobyeva. 1977. [Morphology and nature of evolution of crossopterygian fishes]. Trudy Paleontologischeskogo Instituta, Akademia Nauk SSSR 163:1-239",
+"wikipedia": {
+"title": "Obruchevichthys",
+"revid": 1390468557,
+"lead": "Obruchevichthys is an extinct genus of stem-tetrapod from Latvia during the Late Devonian. When the jawbone, the only known fossil of this creature, was uncovered in Latvia, it was mistaken as a lobe-fin fish. However, when it was analyzed, it proved to hold many similarities to Elginerpeton, from Scotland. It was then declared belonging to the earliest group of tetrapods. == References == == External links == \"Devonian Times article on Obruchevichthys gracilis\".",
+"facts": "Archived from the original on 9 May 2008.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "''Devonian Times'' article on ''Obruchevichthys gracilis''",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 14,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Obruchevichthys.jpg"
+},
+"silhouette": {
+"matched": "Elginerpetontidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
 "images"
 ]
 },
@@ -47282,6 +48810,105 @@
 "images"
 ]
 },
+"Palaeomolgophis": {
+"name": "Palaeomolgophis",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Brough and Brough 1967",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Palaeomolgophis scoticus",
+"source": "Wikipedia taxobox, revision 1283165000"
+},
+"species": [
+{
+"name": "Palaeomolgophis scoticus",
+"authority": "Brough and Brough 1967",
+"first_ma": 346.7,
+"last_ma": 330.3
+}
+],
+"age": {
+"first_ma": 346.7,
+"last_ma": 330.3,
+"early": "Visean",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "United Kingdom",
+"interval": "Visean",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Adelogyrinidae",
+"family": "Adelogyrinidae",
+"order": "Adelospondyli",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": {
+"title": "Palaeomolgophis",
+"revid": 1283165000,
+"lead": "Palaeomolgophis is an extinct genus of eel-like adelospondyl tetrapodomorphs containing a single species—Palaeomolgophis scoticus. Their limbs are much reduced, and they were probably fully aquatic. == References == == External links == 2D, stereoscopic, and 3D imagery of the type specimen of Palaeomolgophis scoticus",
+"facts": "",
+"original_guess": 3
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "†''Palaeomolgophis'' Brough and Brough 1967",
+"doi": ""
+},
+{
+"n": 2,
+"who": "",
+"year": "19 M",
+"title": "Amphibian Evolution: The Life of Early Land Vertebrates",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Brough",
+"year": "1967",
+"title": "The Lower Carboniferous Microsaurs",
+"doi": "10.1098/rstb.1967.0004"
+}
+],
+"papers": [],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+9,
+"life",
+"Palaeomolgophis.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Palaeomolgophis.jpg"
+},
+"silhouette": {
+"matched": "Adelogyrinidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Palaeopleurodeles": {
 "name": "Palaeopleurodeles",
 "extant": false,
@@ -47869,6 +49496,180 @@
 "distribution": null,
 "gaps": [
 "images"
+]
+},
+"Pantylus": {
+"name": "Pantylus",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Cope 1881",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Pantylus coicodus",
+"authority": "Cope 1896",
+"first_ma": 283.3,
+"last_ma": 274.4
+},
+{
+"name": "Pantylus cordatus",
+"authority": "Cope 1881",
+"first_ma": 298.9,
+"last_ma": 274.4
+},
+{
+"name": "Pantylus tryptychus",
+"authority": "Cummins 1908",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 298.9,
+"last_ma": 274.4,
+"early": "Asselian",
+"late": "Kungurian",
+"source": "PBDB",
+"occurrences": 7
+},
+"formations": [
+{
+"formation": "Waggoner Ranch",
+"country": "United States",
+"interval": "Artinskian–Kungurian",
+"n": 2
+},
+{
+"formation": "Arroyo",
+"country": "United States",
+"interval": "Kungurian",
+"n": 1
+},
+{
+"formation": "Belle Plains",
+"country": "United States",
+"interval": "Artinskian",
+"n": 1
+},
+{
+"formation": "Archer City",
+"country": "United States",
+"interval": "Wolfcampian",
+"n": 1
+},
+{
+"formation": "Putnam",
+"country": "United States",
+"interval": "Wolfcampian",
+"n": 1
+},
+{
+"formation": "Clyde",
+"country": "United States",
+"interval": "Artinskian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Pantylidae",
+"family": "Pantylidae",
+"order": "Cotylosauria",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "E. D. Cope. 1881. On some new Batrachia and Reptilia from the Permian beds of Texas. Bulletin of the United States Geological and Geographical Survey 6(1):79-82",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Maren Jansen, David Marjanović",
+"title": "Batropetes Carroll & Gaskill 1971",
+"doi": "10.5281/zenodo.20762804",
+"oa": true,
+"in_title": false,
+"abstract": "BONE MICROANATOMY, PROPORTIONS AND LIFESTYLE OF BATROPETES Micro-CT data from MB.Am.1232, a postcranial skeleton of an adult Batropetes palatinus, reveal a thin, solid cortex throughout the proximal and distal limb bones, the girdles and the vertebrae (Fig. 3). In the humerus, the cortex makes up less than half of the diameter at mid-diaphysis; elsewhere in the humerus, and everywhere in the femur, it is much less. All ribs are split throughout their length, which is visible both on the outside (Fig. 2) and in the scan images (Fig. 3); this indicates collapse of an extensive marrow cavity under diagenetic pressure. These observations confirm (e.g. Buffrénil & Rage 1993; Laurin et al. 2004, 2"
+},
+{
+"n": 2,
+"year": 2016,
+"authors": "Piñeiro G, Núñez Demarco P, Meneghel MD.",
+"title": "The ontogenetic transformation of the mesosaurid tarsus: a contribution to the origin of the primitive amniotic astragalus.",
+"doi": "10.7717/peerj.2036",
+"oa": true,
+"in_title": false,
+"abstract": "The hypotheses about the origin of the primitive amniotic tarsus are very speculative. Early studies argued that the origin of the astragalus, one of the largest proximal bones in the tarsus of basal amniotes, was produced by either the fusion of two, three, or even four of the original tarsal bones, the intermedium, the tibiale and the proximal centralia (c4 and c3), or that the intermedium alone transforms into the primitive astragalus. More recent studies have shown that the structure of the tarsus in Captorhinus supports the former hypothesis about a fusion of the intermedium, the tibiale, the proximal centrale (c4) and eventually c3, producing a purportedly multipartite structure of the"
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+2,
+"life",
+"Pantylus cordatus 2.jpg"
+],
+[
+4,
+"life",
+"Pantylus1DB.jpg"
+],
+[
+6,
+"life",
+"The Osteology of the Reptiles p131 Fig-105.png"
+],
+[
+7,
+"fossil",
+"The Osteology of the Reptiles p17.png"
+],
+[
+8,
+"fossil",
+"The Osteology of the Reptiles p21.png"
+],
+[
+9,
+"fossil",
+"The Osteology of the Reptiles p26 Fig-13.png"
+],
+[
+10,
+"fossil",
+"The Osteology of the Reptiles p31 Fig-18.png"
+]
+],
+"unsure": [
+[
+1,
+"Microsauria.jpg"
+],
+[
+3,
+"Pantylus cordatus.JPG"
+]
+],
+"oa_figures": 5,
+"sheet": "sheets/tetrapoda1: Pantylus.jpg"
+},
+"silhouette": {
+"matched": "Pantylus",
+"genus_level": true
+},
+"distribution": null,
+"gaps": [
+"type_species",
+"wikipedia"
 ]
 },
 "Papposaurus": {
@@ -49611,6 +51412,96 @@
 },
 "distribution": null,
 "gaps": []
+},
+"Pelodosotis": {
+"name": "Pelodosotis",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Carroll and Gaskill 1978",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Pelodosotis elongatum",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Pelodosotis elongatum",
+"authority": "Carroll and Gaskill 1978",
+"first_ma": 283.3,
+"last_ma": 274.4
+}
+],
+"age": {
+"first_ma": 283.3,
+"last_ma": 274.4,
+"early": "Kungurian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Arroyo",
+"country": "United States",
+"interval": "Kungurian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Ostodolepidae",
+"family": "Ostodolepidae",
+"order": "Cotylosauria",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll and P. Gaskill. 1978. The Order Microsauria. Memoirs of the American Philosophical Society 126:1-211",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Jörg Fröbisch, Michel Laurin, Mark J. MacDougall, Sean Patri",
+"title": "Editorial: Origin and early evolution of amniotes",
+"doi": "10.3389/fevo.2025.1656851",
+"oa": true,
+"in_title": false,
+"abstract": "Since the original recognition of the clade by Haeckel in 1866, the last few decades have seen a much-increased interest and research effort in investigating the origin and early evolution of amniotes (e.g., Gauthier et al., 1988;Laurin and Reisz, 1995;Sumida and Martin, 1997;Reisz, 1997;Ford and Benson, 2020;Brocklehurst and Benson, 2021;Simões et al., 2022). Especially the advent and development of new methodologies and approaches has allowed for new perspectives and insights into the origin, relationships, diversification patterns and paleobiology of this major clade of terrestrial vertebrates and several aspects of their evolutionary history remain hotly debated. This Research Topic comp"
+}
+],
+"images": {
+"candidates": 6,
+"suggested": [
+[
+5,
+"life",
+"Pelodosotis1DB.jpg"
+]
+],
+"unsure": [
+[
+3,
+"Microsauria.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Pelodosotis.jpg"
+},
+"silhouette": {
+"matched": "Ostodolepidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia"
+]
 },
 "Pelorocephalus": {
 "name": "Pelorocephalus",
@@ -54047,6 +55938,112 @@
 "formations",
 "images",
 "silhouette"
+]
+},
+"Proxilodon": {
+"name": "Proxilodon",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Huttenlocker et al. 2013",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Proxilodon englehorni",
+"source": "Wikipedia taxobox, revision 1321713600"
+},
+"species": [
+{
+"name": "Proxilodon bonneri",
+"authority": "(Schultze and Foreman 1981)",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 298.9,
+"last_ma": 251.902,
+"early": "Permian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"[[Early Permian]]\", revision 1321713600"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "Recumbirostra",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Cotylosauria",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "A. K. Huttenlocker, J. D. Pardo, B. J. Small, and J. S. Anderson. 2013. Cranial morphology of recumbirostrans (Lepospondyli) from the Permian of Kansas and Nebraska, and early morphological evolution inferred by micro-computed tomography. Journal of Vertebrate Paleontology 33:540-552",
+"wikipedia": {
+"title": "Proxilodon",
+"revid": 1321713600,
+"lead": "Proxilodon is an extinct genus of recumbirostran microsaur from the Early Permian Speiser Formation of Kansas, United States. It contains a single species, Proxilodon bonneri, (formerly \"Euryodus\" bonneri). == History of study == There is only one known specimen of Proxilodon bonneri, the former holotype of Euryodus bonneri, named by Schultze & Foreman (1981). It was collected in 1976 by Brian Foreman from a roadcut site in Kansas in the lower Speiser Formation (often called the Speiser Shale) that preserves primarily aquatic vertebrates, such as the lungfish Gnathorhiza, the dvinosaur temnospondyl Acroplous vorax, the nectridean lepospondyl Diplocaulus, and the lysorophian Lysorophus tricarinatus. The species was named after Orville Bonner, who prepared the specimen, a complete skull with the left lower jaw in articulation and associated vertebrae and a fragmentary humerus.",
+"facts": "(2013) identified numerous differences from other species of Euryodus and erected the new genus Proxilodon, derived from a Latinized version of the Greek 'Euryodus,' which means 'broad-tooth' and which was the original taxonomic identification; 'proxilus' in Latin for broad/wide, and '-odon' refers to 'tooth.'  == Anatomy == As with gymnarthrids like Euryodus, Proxilodon possesses a long postorbital region and a slightly convex occiput, but it also has a much narrower skull than is typical of Euryodus and a higher premaxillary tooth count, among other features, that differentiate it from gymnarthrids at large. The holotype skull is typically sized for 'microsaurs,' measuring slightly less than 19 mm in length.",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Huttenlocker",
+"year": "2013",
+"title": "Cranial morphology of recumbirostrans (Lepospondyli) from the Permian of Kansas and Nebraska, and early morpho",
+"doi": "10.1080/02724634.2013.728998"
+},
+{
+"n": 2,
+"who": "Schultze",
+"year": "1981",
+"title": "A new gymnarthrid microsaur from the Lower Permian of Kansas with a review of the tuditanomorph microsaurs (Am",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2014,
+"authors": "K Huttenlocker, P Pardo, Simon Small, S Anderson",
+"title": "Microsaurus from the Permian of Nebraska and Kansas and their Early Morphological Evolution Inferred by Micro-CT (project)",
+"doi": "10.7934/p463",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2013,
+"authors": "Adam K. Huttenlocker, Jason D. Pardo, Bryan J. Small, Jason ",
+"title": "Cranial morphology of recumbirostrans (Lepospondyli) from the Permian of Kansas and Nebraska, and early morphological evolution inferred by ",
+"doi": "10.1080/02724634.2013.728998",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 5,
+"suggested": [],
+"unsure": [
+[
+4,
+"Proxilodon.jpg"
+]
+],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Proxilodon.jpg"
+},
+"silhouette": {
+"matched": "Recumbirostra",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"formations",
+"images"
 ]
 },
 "Pseudophlegethontia": {
@@ -60022,6 +62019,102 @@
 "literature"
 ]
 },
+"Sinostega": {
+"name": "Sinostega",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Zhu et al. 2002",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Sinostega pani",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Sinostega pani",
+"authority": "Zhu et al. 2002",
+"first_ma": 372.15,
+"last_ma": 358.86
+}
+],
+"age": {
+"first_ma": 372.15,
+"last_ma": 358.86,
+"early": "Famennian",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Zhongning",
+"country": "China",
+"interval": "Famennian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Tetrapodomorpha",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "M. Zhu, P. E. Ahlberg, W. Zhao, and L. Jia. 2002. First Devonian tetrapod from Asia. Nature 420:760",
+"wikipedia": {
+"title": "Sinostega",
+"revid": 1283221552,
+"lead": "Sinostega (\"Chinese roof\") is an extinct genus of early \"tetrapod\" from the Late Devonian of China. The fossil was discovered in the Ningxia Hui Autonomous Region, northwest China, and consist of a fragmentary lower jawbone measuring 7 cm in length. It is the first Devonian tetrapod to be found in Asia. == References == Zhu, M., Ahlberg, P. E., Zhao, W., and Jia, L..",
+"facts": "\"First Devonian tetrapod from Asia.\" Nature 420:760. == External links == [1] http://english.cas.ac.cn/Eng2003/page/SRA/D_3.htm Archived 2006-12-09 at the Wayback Machine",
+"original_guess": null
+},
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2023,
+"authors": "Xuelian Guo, Gregory J. Retallack, Jinhao Liu",
+"title": "Paleoenvironments of Late Devonian tetrapods in China",
+"doi": "10.1038/s41598-023-47728-y",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2006,
+"authors": "Y Wang, Susan E. Evans",
+"title": "Advances in the study of fossil amphibians and squamates from China: the past fifteen years",
+"doi": null,
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 14,
+"suggested": [
+[
+11,
+"fossil",
+"Sinostega-Paleozoological Museum of China.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 2,
+"sheet": "sheets/tetrapoda1: Sinostega.jpg"
+},
+"silhouette": {
+"matched": "Tetrapodomorpha",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Slaugenhopia": {
 "name": "Slaugenhopia",
 "extant": false,
@@ -62453,6 +64546,70 @@
 "distribution": null,
 "gaps": [
 "images"
+]
+},
+"Tanyka": {
+"name": "Tanyka",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+12,
+"fossil",
+"Tanyka amnicola (dentition).png"
+],
+[
+13,
+"fossil",
+"Tanyka amnicola (jaw articulation and rotation).png"
+],
+[
+14,
+"fossil",
+"Tanyka amnicola (localities and geology).png"
+],
+[
+15,
+"fossil",
+"Tanyka amnicola (referred specimens).png"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Tanyka.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"silhouette"
 ]
 },
 "Taphrognathus": {
@@ -66166,6 +68323,214 @@
 "type_species"
 ]
 },
+"Tulerpeton": {
+"name": "Tulerpeton",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Lebedeu 1984",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Tulerpeton curtum",
+"source": "Wikipedia taxobox, revision 1390469724"
+},
+"species": [
+{
+"name": "Tulerpeton curtum",
+"authority": "Lebedev 1984",
+"first_ma": 365.2,
+"last_ma": 358.86
+}
+],
+"age": {
+"first_ma": 365.2,
+"last_ma": 358.86,
+"early": "Famennian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Kovanshchina",
+"country": "Russia",
+"interval": "Late Famennian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Tulerpetidae",
+"family": "Tulerpetidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.",
+"wikipedia": {
+"title": "Tulerpeton",
+"revid": 1390469724,
+"lead": "Tulerpeton is an extinct genus of Devonian four-limbed vertebrate, known from a fossil that was found in the Tula Region of Russia at a site named Andreyevka. This genus, Acanthostega, and Ichthyostega represent the earliest tetrapods. == Description == Tulerpeton is considered one of the first \"tetrapods\" (in the broad sense of the word) to have evolved. It is known from a fragmented skull, the left side of the pectoral girdle, and the entire right forelimb and right hindlimb along with a few belly scales. This species is differentiated from the less derived \"aquatic tetrapods\" (such as Acanthostega and Ichthyostega) by a strengthened limb structure.",
+"facts": "== Era == Tulerpeton lived approximately 365 million years ago, in the Late Devonian period when the climate was fairly warm and there were no glaciers. The Andreyevka fossil bed where it was discovered was at least 200 km from the nearest landmass during this era. In the book “Vertebrate Life”, authors Pough, Janis, and Heiser say that,” The development of a distinct neck, with the loss of the opercular bones and the later gain of a specialized articulation between the skull and the vertebral column (not yet present in the earliest tetrapods), may be related to lifting the snout out of the water to breath [sic?] air or to snap at prey items.” The six fingered hands and toes were stronger than the fins from which they developed, therefore Tulerpeton had an advantage in propelling itself through shallow and brackish water, but the limbs do not yet seem strong enough for extensive use on land. Archived from the original on February 26, 2005. and Long, J.A.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Lebedev",
+"year": "",
+"title": "The postcranial skeleton of the Devonian tetrapod Tulerpeton curtum Lebedev",
+"doi": ""
+},
+{
+"n": 2,
+"who": "",
+"year": "1995",
+"title": "The postcranial skeleton of the Devonian tetrapod ''Tulerpeton curtum'' Lebedev",
+"doi": "10.1111/j.1096-3642.1995.tb00119.x"
+},
+{
+"n": 3,
+"who": "",
+"year": "1996",
+"title": "The Devonian tetrapod ''Acanthostega gunnari'' Jarvik: postcranial anatomy, basal tetrapod interrelationships ",
+"doi": "10.1017/S0263593300006787"
+},
+{
+"n": 4,
+"who": "Laurin",
+"year": "1999",
+"title": "A new study of ''Solenodonsaurus janenschi'', and a reconsideration of amniote origins and stegocephalian evol",
+"doi": "10.1139/e99-036"
+},
+{
+"n": 5,
+"who": "Ruta",
+"year": "2003",
+"title": "Early tetrapod relationships revisited",
+"doi": "10.1017/S1464793102006103"
+},
+{
+"n": 6,
+"who": "Vallin",
+"year": "2004",
+"title": "Cranial morphology and affinities of ''Microbrachis'', and a reappraisal of the phylogeny and lifestyle of the",
+"doi": "10.1671/5.1"
+},
+{
+"n": 7,
+"who": "Ruta",
+"year": "2007",
+"title": "Dates, nodes and character conflict: addressing the lissamphibian origin problem",
+"doi": "10.1017/S1477201906002008"
+},
+{
+"n": 8,
+"who": "",
+"year": "",
+"title": "The Devonian Times reports on Tulerpeton",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Marcelli Ferreira",
+"title": "Illustrating evolution: the transition from fish to tetrapods to promote scientific communication",
+"doi": null,
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2022,
+"authors": "Kuznetsov AN.",
+"title": "How big can a walking fish be? A theoretical inference based on observations on four land-dwelling fish genera of South Vietnam.",
+"doi": "10.1111/1749-4877.12599",
+"oa": true,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2019,
+"authors": "П. А. Безносов, Jennifer Alice Clack, Ervīns Lukševičs, Marc",
+"title": "Morphology of the earliest reconstructable tetrapod Parmastega aelidae",
+"doi": "10.1038/s41586-019-1636-y",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2013,
+"authors": "George R. McGhee",
+"title": "CHAPTER 5. The Second Animal Invasion",
+"doi": "10.7312/mcgh16056-006",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2004,
+"authors": "John Albert Long, Malcolm S. Gordon",
+"title": "The Greatest Step in Vertebrate History: A Paleobiological Review of the Fish‐Tetrapod Transition",
+"doi": "10.1086/425183",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 1994,
+"authors": "Alexandr A. Alekseev, Oleg A. Lebedev, Igor S. Barskov, Mari",
+"title": "On the stratigraphic position of the Famennian and Tournaisian fossil vertebrate beds in Andreyevka, Tula Region, Central Russia",
+"doi": "10.1016/s0016-7878(08)80137-x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 1993,
+"authors": "Oleg A. Lebedev, Jennifer Alice Clack",
+"title": "Upper Devonian tetrapods from Andreyevka, Tula region, Russia",
+"doi": "10.5281/zenodo.16322977",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+7,
+"life",
+"Fishapods tetrapods.JPG"
+],
+[
+14,
+"life",
+"Tulerpeton12DB (flipped).jpg"
+],
+[
+15,
+"life",
+"Tulerpeton12DB.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/tetrapoda1: Tulerpeton.jpg"
+},
+"silhouette": {
+"matched": "Tulerpeton",
+"genus_level": true
+},
+"distribution": null,
+"gaps": []
+},
 "Tungussogyrinus": {
 "name": "Tungussogyrinus",
 "extant": false,
@@ -66403,6 +68768,94 @@
 "distribution": null,
 "gaps": []
 },
+"Tutusius": {
+"name": "Tutusius",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gess & Alberg 2018",
+"source": "Wikipedia taxobox, revision 1283221565"
+},
+"type_species": {
+"value": "Tutusius umlambo",
+"source": "Wikipedia taxobox, revision 1283221565"
+},
+"species": [],
+"age": {
+"first_ma": 360.0,
+"last_ma": 360.0,
+"early": "Famennian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"[[Late Devonian]], {{Fossil range|360}}\", revision 1283221565"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Tutusius",
+"revid": 1283221565,
+"lead": "Tutusius is a genus of extinct tetrapod from the Devonian of South Africa, containing a single species, Tutusius umlambo. It was described from the +/- 360 myo Gondwana locality of Waterloo Farm lagerstätte on the south-eastern coast of South Africa, which at the time was located within the Antarctic Circle. Together with the find of Umzantsia amazana from the same locality, this provides the first evidence that Devonian tetrapods were not restricted to the tropics as was formerly believed, and suggests that they may have been global in distribution. Waterloo Farm fossils have been metamorphosed and intensely flattened, with the bone tissue replaced by secondary metamorphic mica that is partially altered to kaolinite and chlorite during uplift. They also provide the first evidence of Devonian tetrapods from the continent of Africa, and only the second and third such taxa from Gondwana.",
+"facts": "It was described in 2018 by palaeontologists Robert Gess and Per Erik Ahlberg in 2018. The lagerstätte dates to the Late Devonian roughly 360 million years ago. Tutusius, along with Umzantsia from the same lagerstätte, are the first evidence of Devonian tetrapods beyond 30° in latitude from the equator and on the supercontinent Gondwana (except for a single body fossil and footprint from what is now Australia). It tapers to a point anteroventrally and carries a single attachment scar for the scapulocoracoid, which extends along the anteroventral process, forms a v-shaped dorsal peak, and ends posteriorly in a projecting buttress.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Gess",
+"year": "2018",
+"title": "A tetrapod fauna from within the Devonian Antarctic Circle",
+"doi": "10.1126/science.aaq1645"
+},
+{
+"n": 2,
+"who": "",
+"year": "June",
+"title": "First tetrapods of Africa lived within the Devonian Antarctic Circle",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+7,
+"life",
+"Gessetal2023 environment reconstruction.png"
+],
+[
+13,
+"fossil",
+"Waterloo Farm tetrapod outlines (Tutusius umlambo).jpg"
+]
+],
+"unsure": [
+[
+14,
+"Waterloo Farm tetrapod outlines (Tutusius umlambo)1.jpg"
+]
+],
+"oa_figures": 1,
+"sheet": "sheets/tetrapoda1: Tutusius.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"formations",
+"silhouette"
+]
+},
 "Tyrannoroter": {
 "name": "Tyrannoroter",
 "extant": false,
@@ -66574,6 +69027,94 @@
 "species",
 "formations",
 "images",
+"silhouette"
+]
+},
+"Umzantsia": {
+"name": "Umzantsia",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gess & Alberg 2018",
+"source": "Wikipedia taxobox, revision 1283221576"
+},
+"type_species": {
+"value": "Umzantsia amazana",
+"source": "Wikipedia taxobox, revision 1283221576"
+},
+"species": [],
+"age": {
+"first_ma": 360.0,
+"last_ma": 360.0,
+"early": "Famennian",
+"late": "",
+"occurrences": 0,
+"source": "Wikipedia taxobox fossil range \"[[Late Devonian]], {{Fossil range|360}}\", revision 1283221576"
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Umzantsia",
+"revid": 1283221576,
+"lead": "Umzantsia is an extinct genus of limbed stegocephalians ('tetrapods', in the broad sense) from the Devonian of South Africa. It contains a single species, Umzantsia amazana. The genus is based on ~360 million year old skull and shoulder bones from the Waterloo Farm lagerstätte, a locality on the south-eastern coast of South Africa. In the Devonian, this area of Gondwana was located within the Antarctic Circle. Together with the find of Tutusius umlambo from the same locality, this provides the first evidence that Devonian limbed vertebrates were not restricted to the tropics as was formerly believed, and suggests that they may have been global in distribution.",
+"facts": "The dermal ornamentation covers about 80% of the cleithrum of Umzantsia; this fishlike characteristic contrasts with the un-ornamented cleithra of most other Devonian limbed vertebrates, suggesting a phylogenetic position transitional between proper limbed vertebrates (traditionally called tetrapods) and more basal taxa such as Tiktaalik. The cleithrum tapers to a point anteroventrally and carries a single attachment scar for the scapulocoracoid, which extends along the anteroventral process, forms a v-shaped dorsal peak, and ends posteriorly in a projecting buttress.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Gess",
+"year": "2018",
+"title": "A tetrapod fauna from within the Devonian Antarctic Circle",
+"doi": "10.1126/science.aaq1645"
+},
+{
+"n": 2,
+"who": "",
+"year": "June",
+"title": "First tetrapods of Africa lived within the Devonian Antarctic Circle",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+7,
+"life",
+"Gessetal2023 environment reconstruction.png"
+],
+[
+14,
+"fossil",
+"Waterloo Farm tetrapod outlines2(Umzntsia amazana)1.jpg"
+]
+],
+"unsure": [
+[
+13,
+"Waterloo Farm tetrapod Umzantsia amazana.jpg"
+]
+],
+"oa_figures": 2,
+"sheet": "sheets/tetrapoda1: Umzantsia.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"formations",
 "silhouette"
 ]
 },
@@ -67746,6 +70287,220 @@
 "silhouette"
 ]
 },
+"Ventastega": {
+"name": "Ventastega",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Ahlberg et al. 1994",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Ventastega curonica",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Ventastega curonica",
+"authority": "Ahlberg et al. 1994",
+"first_ma": 372.15,
+"last_ma": 358.86
+}
+],
+"age": {
+"first_ma": 372.15,
+"last_ma": 358.86,
+"early": "Famennian",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Ketleri",
+"country": "Latvia",
+"interval": "Famennian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Tetrapodomorpha",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "G. F. Hanke and M. V. H. Wilson. 2004. New teleostome fishes and acanthodian systematics.  In G. Arratia, M. Wilson, R. Cloutier (eds.), Recent Advances in the Origins and Early Radiation of Vertebrates",
+"wikipedia": {
+"title": "Ventastega",
+"revid": 1390401514,
+"lead": "Ventastega (Venta referring to the Venta River at the Ketleri Formation where Ventastega was discovered) is an extinct genus of stem tetrapod that lived during the Upper Fammenian of the Late Devonian, approximately 372.2 to 358.9 million years ago. Only one species is known that belongs in the genus, Ventastega curonica, which was described in 1996 after fossils were discovered in 1933 and mistakenly associated with a fish called Polyplocodus wenjukovi. ‘Curonica’ in the species name refers to Curonia, the Latin name for Kurzeme, a region in western Latvia. Ventastega curonica was discovered in two localities in Latvia, and was the first stem tetrapod described in Latvia along with being only the 4th Devonian tetrapodomorph known at the time of description. Based on the morphology of both cranial and post-cranial elements discovered (see below), Ventastega is more primitive than other D",
+"facts": "== Discovery == Walter Gross was the first person to collect partial Ventastega remains, collecting some teeth in addition to scales from a locality called Ketleri in a Latvian Upper Famennian formation while on a collection trip in 1933. Gross attributed all remains to an osteolepiform fish named Polyplocodus wenjukov, before later in 1944 reattributing some of the fragments to a species called Panderichthys bystrowi when a piece of a lower jaw was collected from the same locality. After this collection they realized the previously collected remains were assigned incorrectly, and were actually part of a newly discovered tetrapod, which they named and described in a paper published in 1996. In the follow years, several more fragments of Ventastega curonica remains have been discovered at both the Ketleri and Pavāri localities, with all specimens residing at the Natural History Museum of Latvia. == Description == === Cranial elements === ==== Lower jaw ==== The Ventastega holotype (LDM 81/521) is a right lower jaw ramus from Pavāri, and was described by Per Erik Ahlberg, Ervīns Lukševičs, and Oleg Lebedev. The lower jaw ramus total length was estimated to be over 200mm. The dentary is long and shallow, and has a butt joint as the contact with the coronoid series, indicating the dentary is loosely attached to the jaw. Another lower jaw specimen (LDM 81/552) is the only known comp",
+"original_guess": 2
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "†''Ventastega'' Ahlberg et al. 1994",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Ahlberg",
+"year": "1994",
+"title": "The First Tetrapod Finds from the Devonian (Upper Famennian) of Latvia",
+"doi": "10.1098/rstb.1994.0027"
+},
+{
+"n": 3,
+"who": "Ahlberg",
+"year": "June",
+"title": "Ventastega curonica and the origin of tetrapod morphology",
+"doi": "10.1038/nature06991"
+},
+{
+"n": 4,
+"who": "RUTA",
+"year": "May ",
+"title": "Early tetrapod relationships revisited",
+"doi": "10.1017/s1464793102006103"
+},
+{
+"n": 5,
+"who": "Jennifer A. Clack",
+"year": "2016",
+"title": "Phylogenetic and environmental context of a Tournaisian tetrapod fauna",
+"doi": "10.1038/s41559-016-0002"
+},
+{
+"n": 6,
+"who": "Clack",
+"year": "2009",
+"title": "The Fish–Tetrapod Transition: New Fossils and Interpretations",
+"doi": "10.1007/s12052-009-0119-2"
+},
+{
+"n": 7,
+"who": "Ruta",
+"year": "2006",
+"title": "Evolutionary patterns in early tetrapods. I. Rapid initial diversification followed by decrease in rates of ch",
+"doi": "10.1098/rspb.2006.3577"
+},
+{
+"n": 8,
+"who": "Clack",
+"year": "2007",
+"title": "Devonian climate change, breathing, and the origin of the tetrapod stem group",
+"doi": "10.1093/icb/icm055"
+},
+{
+"n": 9,
+"who": "Clack",
+"year": "May ",
+"title": "Devonian tetrapod trackways and trackmakers; a review of the fossils and footprints",
+"doi": "10.1016/s0031-0182(96)00142-3"
+},
+{
+"n": 10,
+"who": "Coates",
+"year": "July",
+"title": "Fish-like gills and breathing in the earliest known tetrapod",
+"doi": "10.1038/352234a0"
+},
+{
+"n": 11,
+"who": "Clack",
+"year": "Marc",
+"title": "The emergence of early tetrapods",
+"doi": "10.1016/j.palaeo.2005.07.019"
+},
+{
+"n": 12,
+"who": "Luksevics",
+"year": "2004",
+"title": "Sedimentology, fauna, and taphonomy of the Pavāri site, Late Devonian of Latvia",
+"doi": ""
+},
+{
+"n": 13,
+"who": "",
+"year": "",
+"title": "Pavāru atsegumi {{!",
+"doi": ""
+},
+{
+"n": 14,
+"who": "",
+"year": "",
+"title": "Ventastega curonica",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "П. А. Безносов, Jennifer Alice Clack, Ervīns Lukševičs, Marc",
+"title": "Morphology of the earliest reconstructable tetrapod Parmastega aelidae",
+"doi": "10.1038/s41586-019-1636-y",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2013,
+"authors": "Stuart Shigeo Sumida, Kathleen R Devlin",
+"title": "Transitions between Major Classes: Vertebrates",
+"doi": "10.1002/9780470015902.a0001662.pub3",
+"oa": false,
+"in_title": false
+},
+{
+"n": 3,
+"year": 2011,
+"authors": "Ervīns Lukševičs, Per Erik Ahlberg, Ģirts Stinkulis, Jeļena ",
+"title": "Frasnian vertebrate taphonomy and sedimentology of macrofossil concentrations from the Langsēde Cliff, Latvia",
+"doi": "10.1111/j.1502-3931.2011.00288.x",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 15,
+"suggested": [
+[
+13,
+"life",
+"Ventastega BW.jpg"
+],
+[
+14,
+"life",
+"Ventastega life restoration white background (flipped).jpg"
+],
+[
+15,
+"life",
+"Ventastega life restoration white background.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/tetrapoda1: Ventastega.jpg"
+},
+"silhouette": {
+"matched": "Tetrapodomorpha",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
+},
 "Vieraella": {
 "name": "Vieraella",
 "extant": false,
@@ -68685,6 +71440,50 @@
 "distribution": null,
 "gaps": [
 "type_species"
+]
+},
+"Webererpeton": {
+"name": "Webererpeton",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Webererpeton.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Wellesaurus": {
@@ -70143,6 +72942,111 @@
 "images",
 "silhouette"
 ]
+},
+"Ymeria": {
+"name": "Ymeria",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Clack et al. 2012",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Ymeria denticulata",
+"source": "Wikipedia taxobox, revision 1317389234"
+},
+"species": [
+{
+"name": "Ymeria denticulata",
+"authority": "Clack et al. 2012",
+"first_ma": 372.15,
+"last_ma": 358.86
+}
+],
+"age": {
+"first_ma": 372.15,
+"last_ma": 358.86,
+"early": "Famennian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Greenland",
+"interval": "Famennian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Ichthyostegidae",
+"family": "Ichthyostegidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. A. Clack, P. E. Ahlberg, H. Blom, and S. M. Finney. 2012. A new genus of Devonian tetrapod from North-East Greenland, with new information on the lower jaw of Ichthyostega. Palaeontology 55(1):73-86",
+"wikipedia": {
+"title": "Ymeria",
+"revid": 1317389234,
+"lead": "Ymeria is an extinct genus of early stem tetrapod from the Devonian of Greenland. Of the two other genera of stem tetrapods from Greenland, Acanthostega and Ichthyostega, Ymeria is most closely related to Ichthyostega, though the single known specimen is smaller, the skull about 10 cm in length. A single interclavicle resembles that of Ichthyostega, an indication Ymeria may have resembled this genus in the post-cranial skeleton. == Discovery == Ymeria is primarily known from a partial holotype skull including the lower jaws and palate, as well as impressions of the shoulder girdle. The holotype comes from the southern slope of Mt.",
+"facts": "Fossils of Devonian tetrapods like Ichthyostega have been known from Ymer Island since 1929. The skull of Ymeria found in 1947 by a team of paleontologists from Sweden and Denmark. === Classification === Swedish paleontologist Erik Jarvik, a member of the 1947 expedition, could not assign the skull to either Ichthyostega or Acanthostega. In 1988, English paleontologist Jennifer Clack was the first to propose that the material represented a third type of tetrapod from Greenland, based mainly on the teeth. While the skull shape is closest to Ichthyostega, the teeth are smaller, more numerous and less curved, indicating the two exploited different foods. The material was assigned to a new genus and species, Ymeria denticulata, in 2012. == Description == The cranium of the holotype only preserves a few fragmentary bones. The premaxillae and maxilla bear numerous tapering teeth, with about 11 on each premaxilla and up to 24 on each maxilla. This is slightly more than Ichthyostega (which has 8–10 on the premaxilla and 16–23 on the maxilla), and Ymeria further differs by having the largest teeth be slightly further forwards in the snout. Like other early tetrapods and their close relatives, there were two main rows of teeth on each lower jaw. It had at most 33 teeth, including a symphysial fang (an enlarged tooth near the chin) which was only slightly larger than the other dentary tee",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Clack",
+"year": "2012",
+"title": "A new genus of Devonian tetrapod from North-East Greenland, with new information on the lower jaw of Ichthyost",
+"doi": "10.1111/j.1475-4983.2011.01117.x"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Marco Marzola, Octávio Mateus, Jesper Milàn, Lars B. Clemmen",
+"title": "A review of Palaeozoic and Mesozoic tetrapods from Greenland",
+"doi": "10.37570/bgsd-2018-66-02",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2013,
+"authors": "George R. McGhee",
+"title": "CHAPTER 5. The Second Animal Invasion",
+"doi": "10.7312/mcgh16056-006",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 13,
+"suggested": [
+[
+13,
+"fossil",
+"Ymeria.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/tetrapoda1: Ymeria.jpg"
+},
+"silhouette": {
+"matched": "Ichthyostegidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
 },
 "Yuanansuchus": {
 "name": "Yuanansuchus",
