@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Very large Middle Triassic capitosaurian from Russia, with a skull that could exceed one metre.
 size:
-  length_m:
-  - 3.5
-  - 3.5
+  length_m: [3.5, 3.5]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 250.8
@@ -49,37 +47,29 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Bashkortostan
-  - Orenburg
+  regions: [Bashkortostan, Orenburg]
   interval: Anisian–Illyrian
   occurrences: 9
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: donguz-russia
 - formation: Yerrapalli
   group: ''
   members: []
   country: India
-  regions:
-  - Andhra Pradesh
+  regions: [Andhra Pradesh]
   interval: Anisian
   occurrences: 2
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: yerrapalli-india
 - formation: Petropavlovka
   group: ''
-  members:
-  - Yarensk
+  members: [Yarensk]
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Olenekian
   occurrences: 1
-  ma:
-  - 247.0
-  - 250.8
+  ma: [247.0, 250.8]
+  id: petropavlovka-russia
 fossil_material:
   holotype: ''
   material: ''

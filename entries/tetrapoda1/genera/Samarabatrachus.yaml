@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Induan
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: sukhorechka-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: I. V. Novikov. 2016. New tempospondyl amphibians from the basal Triassic of the Obshchii Syrt Highland, Eastern Europe.
-    Paleontological Journal 50(3):297-310
+  text: I. V. Novikov. 2016. New tempospondyl amphibians from the basal Triassic of the Obshchii Syrt Highland,
+    Eastern Europe. Paleontological Journal 50(3):297-310
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Samarabatrachus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Samarabatrachus

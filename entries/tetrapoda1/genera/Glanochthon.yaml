@@ -33,43 +33,31 @@ species:
 formations:
 - formation: Meisenheim
   group: Rotliegend
-  members:
-  - M10
-  - M6
-  - M7
+  members: [M10, M6, M7]
   country: Germany
-  regions:
-  - Rhineland-Palatinate
-  - Rhineland-Palatine
-  - Saarland
+  regions: [Rhineland-Palatinate, Rhineland-Palatine, Saarland]
   interval: Asselian–Autunian
   occurrences: 5
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: meisenheim-germany
 - formation: Lauterecken-Odernheim
   group: ''
-  members:
-  - L10
+  members: [L10]
   country: Germany
-  regions:
-  - Saarland
+  regions: [Saarland]
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: lauterecken-odernheim-germany
 - formation: Goldlauter
   group: ''
   members: []
   country: Germany
-  regions:
-  - Thuringia
+  regions: [Thuringia]
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: goldlauter-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -88,8 +76,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. R. Schoch and F. Witzmann. 2009. The temnospondyl Glanochthon from the Lower Permian Meisenheim Formation of Germany.
-    Special Papers in Palaeontology 81:121-136
+  text: R. R. Schoch and F. Witzmann. 2009. The temnospondyl Glanochthon from the Lower Permian Meisenheim Formation
+    of Germany. Special Papers in Palaeontology 81:121-136
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Glanochthon (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Glanochthon

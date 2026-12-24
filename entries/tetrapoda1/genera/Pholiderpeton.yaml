@@ -8,9 +8,7 @@ type_species: Pholiderpeton scutigerum
 type_species_note: Wikipedia taxobox, revision 1390061604.
 summary: Large Late Carboniferous embolomere from England, including the animal once called Eogyrinus.
 size:
-  length_m:
-  - 2.0
-  - 4.0
+  length_m: [2.0, 4.0]
   note: Total length given by the cited Wikipedia revision.
 age:
   first_ma: 330.3
@@ -43,50 +41,41 @@ formations:
   group: Lower Coal Measures
   members: []
   country: United Kingdom
-  regions:
-  - England
-  - Scotland
+  regions: [England, Scotland]
   interval: Bashkirian–Moscovian
   occurrences: 4
-  ma:
-  - 307.0
-  - 323.4
+  ma: [307.0, 323.4]
+  id:
+  - lower-coal-measures-group-united-kingdom
+  - middle-coal-measures-group-united-kingdom
+  - unnamed-quarter-near-hamilton-strathclyde-region-united-kingdom
 - formation: Middle Coal Measures
   group: Pennine Coal Measures
   members: []
   country: United Kingdom
-  regions:
-  - England
-  - Scotland
+  regions: [England, Scotland]
   interval: Westphalian
   occurrences: 3
-  ma:
-  - 307.4
-  - 318.7
+  ma: [307.4, 318.7]
+  id: middle-coal-measures-united-kingdom
 - formation: Lower Coal Measures
   group: Pennine Coal Measures
-  members:
-  - Mickley 3
+  members: [Mickley 3]
   country: United Kingdom
-  regions:
-  - England
-  - Scotland
+  regions: [England, Scotland]
   interval: Westphalian A
   occurrences: 2
-  ma:
-  - 316.9
-  - 318.7
+  ma: [316.9, 318.7]
+  id: lower-coal-measures-united-kingdom
 - formation: Point Edward
   group: Canso
   members: []
   country: Canada
-  regions:
-  - Nova Scotia
+  regions: [Nova Scotia]
   interval: Serpukhovian–Bashkirian
   occurrences: 1
-  ma:
-  - 315.2
-  - 330.3
+  ma: [315.2, 330.3]
+  id: point-edward-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -143,17 +132,17 @@ sources:
 - kind: original
   text: T. H. Huxley. 1869. On a new labyrinthodont from Bradford. Quarterly Journal of the Geological Society 25:309-311
 - kind: literature
-  text: 'Panchen, A. L. 1966. The axial skeleton of the labyrinthodont ''''Eogyrinus attheyi''''. Journal of Zoology 150(2):
-    199–222. doi:10.1111/j.1469-7998.1966.tb03004.x'
+  text: 'Panchen, A. L. 1966. The axial skeleton of the labyrinthodont ''''Eogyrinus attheyi''''. Journal of Zoology
+    150(2): 199–222. doi:10.1111/j.1469-7998.1966.tb03004.x'
 - kind: literature
-  text: 'Panchen, A. L. 1972. The skull and skeleton of ''''Eogyrinus attheyi'''' Watson (Amphibia: Labyrinthodontia). Phil.
-    Trans. R. Soc. Lond. B 263(851): 279–326. doi:10.1098/rstb.1972.0002'
+  text: 'Panchen, A. L. 1972. The skull and skeleton of ''''Eogyrinus attheyi'''' Watson (Amphibia: Labyrinthodontia).
+    Phil. Trans. R. Soc. Lond. B 263(851): 279–326. doi:10.1098/rstb.1972.0002'
 - kind: literature
-  text: 'Clack, J.A. 1987. ''''Pholiderpeton scutigerum'''' Huxley, an amphibian from the Yorkshire coal measures. Philosophical
-    Transactions of the Royal Society of London B: Biological Sciences 318(1188): 1–107. doi:10.1098/rstb.1987.0082'
+  text: 'Clack, J.A. 1987. ''''Pholiderpeton scutigerum'''' Huxley, an amphibian from the Yorkshire coal measures.
+    Philosophical Transactions of the Royal Society of London B: Biological Sciences 318(1188): 1–107. doi:10.1098/rstb.1987.0082'
 - kind: literature
-  text: 'Miall, Louis C. 1869. On a New Carboniferous Labyrinthodont from the Neighbourhood of Bradford. Proceedings of the
-    Yorkshire Geological Society 5(1): 15–23. doi:10.1144/pygs.5.15'
+  text: 'Miall, Louis C. 1869. On a New Carboniferous Labyrinthodont from the Neighbourhood of Bradford. Proceedings
+    of the Yorkshire Geological Society 5(1): 15–23. doi:10.1144/pygs.5.15'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pholiderpeton (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pholiderpeton

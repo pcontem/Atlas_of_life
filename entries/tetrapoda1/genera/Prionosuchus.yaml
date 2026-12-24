@@ -8,8 +8,9 @@ type_species: Prionosuchus plummeri
 type_species_note: Wikipedia taxobox, revision 1383716006.
 summary: Very large archegosaurid with a long, gharial-like snout, from the Permian of Brazil.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [5.5, 5.5]
+  note: More than this length, estimated for one very fragmentary specimen from related species and living gharials
+    (cited Wikipedia revision).
 age:
   first_ma: 283.3
   last_ma: 274.4
@@ -29,13 +30,11 @@ formations:
   group: ''
   members: []
   country: Brazil
-  regions:
-  - Maranhao
+  regions: [Maranhao]
   interval: Kungurian
   occurrences: 1
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: lower-pedra-de-fogo-brazil
 fossil_material:
   holotype: ''
   material: ''

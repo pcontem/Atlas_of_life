@@ -29,24 +29,20 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Mittelsachsen
+  regions: [Mittelsachsen]
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: bortewitz-germany
 - formation: Goldlauter
   group: ''
   members: []
   country: Germany
-  regions:
-  - Thuringia
+  regions: [Thuringia]
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: goldlauter-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -65,11 +61,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'J. A. Boy. 1986. Studien über die Branchiosauridae (Amphibia: Temnospondyli) 1. Neue und wenig bekannte Arten aus
-    dem mitteleuropäischen Rotligenden (?oberstes Karbon bis unteres Perm). Palaeontologische Zeitschrift 60:131-166'
+  text: 'J. A. Boy. 1986. Studien über die Branchiosauridae (Amphibia: Temnospondyli) 1. Neue und wenig bekannte
+    Arten aus dem mitteleuropäischen Rotligenden (?oberstes Karbon bis unteres Perm). Palaeontologische Zeitschrift
+    60:131-166'
 - kind: literature
-  text: 'Fröbisch, Nadia B.; Schoch, Rainer R. 2009. Testing the Impact of Miniaturization on Phylogeny: Paleozoic Dissorophoid
-    Amphibians. Systematic Biology 58(3): 312–327. doi:10.1093/sysbio/syp029'
+  text: 'Fröbisch, Nadia B.; Schoch, Rainer R. 2009. Testing the Impact of Miniaturization on Phylogeny: Paleozoic
+    Dissorophoid Amphibians. Systematic Biology 58(3): 312–327. doi:10.1093/sysbio/syp029'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Schoenfelderpeton (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Schoenfelderpeton

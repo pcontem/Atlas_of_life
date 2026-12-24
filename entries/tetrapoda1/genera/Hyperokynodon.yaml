@@ -9,8 +9,8 @@ type_species: Hyperokynodon keuperinus
 type_species_note: The only valid species.
 summary: Trematosaurid from the Late Triassic of Germany, much younger than most of its family.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [2.8, 3.2]
+  note: Estimated from related trematosaurs (cited Wikipedia revision).
 age:
   first_ma: 237
   last_ma: 227.3
@@ -28,16 +28,13 @@ species:
 formations:
 - formation: Stuttgart
   group: Keuper
-  members:
-  - Schilfsandstein
+  members: [Schilfsandstein]
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Carnian
   occurrences: 1
-  ma:
-  - 227.3
-  - 237.0
+  ma: [227.3, 237.0]
+  id: stuttgart-germany
 fossil_material:
   holotype: ''
   material: ''

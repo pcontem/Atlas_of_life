@@ -2,15 +2,15 @@ name: Hynerpeton
 rank: genus
 parent: tetrapoda
 incertae_sedis: true
-placement_note: Limbed vertebrate of the Devonian, outside the tetrapod crown group. The analyses in the harvested sources
-  order these stem tetrapods differently, so it stands directly in Tetrapoda in the broad sense (M2).
+placement_note: Limbed vertebrate of the Devonian, outside the tetrapod crown group. The analyses in the harvested
+  sources order these stem tetrapods differently, so it stands directly in Tetrapoda in the broad sense (M2).
 authority: Daeschler et al. 1994
 type_species: Hynerpeton bassetti
 type_species_note: The only valid species.
 summary: Late Devonian tetrapod from Pennsylvania, known from one species, H. bassetti.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [0.7, 0.7]
+  note: Estimated from one bone (cited Wikipedia revision).
 age:
   first_ma: 365.2
   last_ma: 358.86
@@ -28,16 +28,13 @@ species:
 formations:
 - formation: Catskill
   group: ''
-  members:
-  - Duncannon
+  members: [Duncannon]
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: catskill-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -92,8 +89,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: E. B. Daeschler, N. H. Shubin, K.S. Thomson, and W.W. Amaral. 1994. A Devonian Tetrapod from North America. Science
-    265(5172):639-642
+  text: E. B. Daeschler, N. H. Shubin, K.S. Thomson, and W.W. Amaral. 1994. A Devonian Tetrapod from North America.
+    Science 265(5172):639-642
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hynerpeton (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hynerpeton

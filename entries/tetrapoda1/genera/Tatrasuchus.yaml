@@ -33,39 +33,31 @@ species:
 formations:
 - formation: Erfurt
   group: Keuper
-  members:
-  - Lettenkeuper
-  - Upper Lettenkeuper
+  members: [Lettenkeuper, Upper Lettenkeuper]
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Longobardian
   occurrences: 4
-  ma:
-  - 237.0
-  - 239.48
+  ma: [237.0, 239.48]
+  id: erfurt-germany
 - formation: Partnach
   group: ''
   members: []
   country: Austria
-  regions:
-  - Vorarlberg
+  regions: [Vorarlberg]
   interval: Ladinian
   occurrences: 1
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: partnach-austria
 - formation: Furkaska
   group: ''
-  members:
-  - Partnach Beds
+  members: [Partnach Beds]
   country: Poland
   regions: []
   interval: Illyrian–Fassanian
   occurrences: 1
-  ma:
-  - 239.48
-  - 243.43
+  ma: [239.48, 243.43]
+  id: furkaska-poland
 fossil_material:
   holotype: ''
   material: ''

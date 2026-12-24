@@ -8,8 +8,9 @@ type_species: Koolasuchus cleelandi
 type_species_note: Wikipedia taxobox, revision 1368847310.
 summary: Early Cretaceous chigutisaurid from Victoria, Australia, one of the last of all temnospondyls.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [3.0, 3.0]
+  note: Largest length and mass (cited Wikipedia revision).
+  mass_kg: [500.0, 500.0]
 age:
   first_ma: 121.4
   last_ma: 110.1
@@ -29,13 +30,11 @@ formations:
   group: Strzelecki
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Early Aptian–Early Albian
   occurrences: 6
-  ma:
-  - 110.1
-  - 121.4
+  ma: [110.1, 121.4]
+  id: wonthaggi-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -102,20 +101,23 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. Warren, T. M. Rich, and P. Vickers-Rich. 1997. The last last labyrinthodont?. Palaeontographica Abteilung A 247:1-24
+  text: A. Warren, T. M. Rich, and P. Vickers-Rich. 1997. The last last labyrinthodont?. Palaeontographica Abteilung
+    A 247:1-24
 - kind: literature
-  text: 'Poropat, Stephen F.; Bell, Phil R.; Hart, Lachlan J.; Salisbury, Steven W.; Kear, Benjamin P. 2023. An annotated
-    checklist of Australian Mesozoic tetrapods. Alcheringa: An Australasian Journal of Palaeontology 47(2): 129–205. doi:10.1080/03115518.2023.2228367'
+  text: 'Poropat, Stephen F.; Bell, Phil R.; Hart, Lachlan J.; Salisbury, Steven W.; Kear, Benjamin P. 2023. An
+    annotated checklist of Australian Mesozoic tetrapods. Alcheringa: An Australasian Journal of Palaeontology 47(2):
+    129–205. doi:10.1080/03115518.2023.2228367'
 - kind: literature
-  text: 'Poropat, Stephen F.; Martin, Sarah K.; Tosolini, Anne-Marie P.; Wagstaff, Barbara E.; Bean, Lynne B.; Kear, Benjamin
-    P.; Vickers-Rich, Patricia; Rich, Thomas H. 2018. Early Cretaceous polar biotas of Victoria, southeastern Australia—an
-    overview of research to date. Alcheringa: An Australasian Journal of Palaeontology 42(2): 157–229. doi:10.1080/03115518.2018.1453085'
+  text: 'Poropat, Stephen F.; Martin, Sarah K.; Tosolini, Anne-Marie P.; Wagstaff, Barbara E.; Bean, Lynne B.; Kear,
+    Benjamin P.; Vickers-Rich, Patricia; Rich, Thomas H. 2018. Early Cretaceous polar biotas of Victoria, southeastern
+    Australia—an overview of research to date. Alcheringa: An Australasian Journal of Palaeontology 42(2): 157–229.
+    doi:10.1080/03115518.2018.1453085'
 - kind: literature
   text: 'Jupp, R.; Warren, A. A. 1986. The mandibles of the Triassic temnospondyl amphibians. Alcheringa: An Australasian
     Journal of Palaeontology 10(2): 99–124. doi:10.1080/03115518608619164'
 - kind: literature
-  text: 'Warren, A.A.; Kool, L.; Cleeland, M.; Rich, T.H.; Rich, P. Vickers 1991. An Early Cretaceous labyrinthodont. Alcheringa:
-    An Australasian Journal of Palaeontology 15(4): 327–332. doi:10.1080/03115519108619027'
+  text: 'Warren, A.A.; Kool, L.; Cleeland, M.; Rich, T.H.; Rich, P. Vickers 1991. An Early Cretaceous labyrinthodont.
+    Alcheringa: An Australasian Journal of Palaeontology 15(4): 327–332. doi:10.1080/03115519108619027'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Koolasuchus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Koolasuchus

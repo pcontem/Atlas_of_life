@@ -33,51 +33,43 @@ species:
 formations:
 - formation: Poldarsa
   group: ''
-  members:
-  - Kichuga
-  - Purtovino
+  members: [Kichuga, Purtovino]
   country: Russia
-  regions:
-  - Vologda
+  regions: [Vologda]
   interval: Late Severodvinian–Wuchiapingian
   occurrences: 6
-  ma:
-  - 254.14
-  - 264.28
+  ma: [254.14, 264.28]
+  id: poldarsa-russia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
-  - Vologda
+  regions: [Orenburg, Vologda]
   interval: Late Severodvinian
   occurrences: 3
-  ma:
-  - 259.857
-  - 264.28
+  ma: [259.857, 264.28]
+  id:
+  - unnamed-babintsevo-pin-4617-russia
+  - unnamed-mikulino-pin-3712-russia
+  - unnamed-ust-e-strel-ny-pin-4548-russia
 - formation: Malokinelskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Late Severodvinian
   occurrences: 2
-  ma:
-  - 259.857
-  - 264.28
+  ma: [259.857, 264.28]
+  id: malokinelskaya-russia
 - formation: Ilyinskoe
   group: ''
   members: []
   country: Russia
-  regions:
-  - Tatarstan
+  regions: [Tatarstan]
   interval: Late Severodvinian
   occurrences: 1
-  ma:
-  - 259.857
-  - 264.28
+  ma: [259.857, 264.28]
+  id: ilyinskoe-russia
 - formation: Kama Region Fifth
   group: ''
   members: []
@@ -85,9 +77,8 @@ formations:
   regions: []
   interval: Vyatkian
   occurrences: 1
-  ma:
-  - 256.8
-  - 259.857
+  ma: [256.8, 259.857]
+  id: kama-region-fifth-russia
 fossil_material:
   holotype: ''
   material: ''

@@ -47,48 +47,38 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Sachsen-Anhalt
-  - Saxony-Anhalt
+  regions: [Sachsen-Anhalt, Saxony-Anhalt]
   interval: Stephanian–Autunian
   occurrences: 2
-  ma:
-  - 283.3
-  - 307.4
+  ma: [283.3, 307.4]
+  id: wettin-germany
 - formation: Niederhäslich-Schweinsdorf
   group: Rotliegend
-  members:
-  - Niederhäslich limestone
+  members: [Niederhäslich limestone]
   country: Germany
-  regions:
-  - Saxony
+  regions: [Saxony]
   interval: Sakmarian
   occurrences: 1
-  ma:
-  - 290.1
-  - 293.52
+  ma: [290.1, 293.52]
+  id: niederhaslich-schweinsdorf-germany
 - formation: Goldlauter
   group: ''
   members: []
   country: Germany
-  regions:
-  - Thuringia
+  regions: [Thuringia]
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: goldlauter-germany
 - formation: Bortewitz
   group: ''
   members: []
   country: Germany
-  regions:
-  - Mittelsachsen
+  regions: [Mittelsachsen]
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: bortewitz-germany
 - formation: Mohrenbach
   group: ''
   members: []
@@ -96,20 +86,17 @@ formations:
   regions: []
   interval: Stephanian
   occurrences: 1
-  ma:
-  - 300.3
-  - 307.4
+  ma: [300.3, 307.4]
+  id: mohrenbach-germany
 - formation: Line
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Bohemian Region
+  regions: [Bohemian Region]
   interval: Stephanian C
   occurrences: 1
-  ma:
-  - 300.3
-  - 300.9
+  ma: [300.3, 300.9]
+  id: line-czech-republic
 - formation: El Menizla
   group: ''
   members: []
@@ -117,9 +104,8 @@ formations:
   regions: []
   interval: Stephanian A–Stephanian B
   occurrences: 1
-  ma:
-  - 300.9
-  - 305.0
+  ma: [300.9, 305.0]
+  id: el-menizla-morocco
 fossil_material:
   holotype: ''
   material: ''

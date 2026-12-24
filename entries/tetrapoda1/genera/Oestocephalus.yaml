@@ -57,53 +57,40 @@ species:
 formations:
 - formation: Unnamed unit
   group: Allegheny
-  members:
-  - Upper Freeport Coal
-  - Upper Kittanning Coal
+  members: [Upper Freeport Coal, Upper Kittanning Coal]
   country: United States
-  regions:
-  - Ohio
-  - Pennsylvania
+  regions: [Ohio, Pennsylvania]
   interval: Desmoinesian
   occurrences: 4
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: allegheny-group-united-states
 - formation: Kladno
   group: ''
-  members:
-  - Nýřany
+  members: [Nýřany]
   country: Czech Republic
-  regions:
-  - Pilsen
+  regions: [Pilsen]
   interval: Westphalian D
   occurrences: 2
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: kladno-czech-republic
 - formation: Middle Coal Measures
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Westphalian B
   occurrences: 1
-  ma:
-  - 314.6
-  - 316.9
+  ma: [314.6, 316.9]
+  id: middle-coal-measures-united-kingdom
 - formation: Slaný
   group: ''
-  members:
-  - Kounov
+  members: [Kounov]
   country: Czech Republic
-  regions:
-  - Rakovník
+  regions: [Rakovník]
   interval: Stephanian B
   occurrences: 1
-  ma:
-  - 300.9
-  - 301.4
+  ma: [300.9, 301.4]
+  id: slany-czech-republic
 fossil_material:
   holotype: ''
   material: ''
@@ -134,8 +121,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: E. D. Cope. 1868. Synopsis of the Extinct Batrachia of North America. Proceedings of the Academy of Natural Sciences
-    of Philadelphia 1868:208-221
+  text: E. D. Cope. 1868. Synopsis of the Extinct Batrachia of North America. Proceedings of the Academy of Natural
+    Sciences of Philadelphia 1868:208-221
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Oestocephalus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oestocephalus

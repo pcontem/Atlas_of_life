@@ -10,9 +10,7 @@ type_species: Hyloplesion longicostatum
 type_species_note: The only valid species.
 summary: Late Carboniferous "microsaur" from the Czech Republic, the only genus of its family.
 size:
-  length_m:
-  - 0.077
-  - 0.077
+  length_m: [0.077, 0.077]
   note: Largest of the known specimens, 17–77 mm long (cited Wikipedia revision).
 age:
   first_ma: 315.2
@@ -31,17 +29,13 @@ species:
 formations:
 - formation: Kladno
   group: ''
-  members:
-  - Nyrany
-  - Nýřany
+  members: [Nyrany, Nýřany]
   country: Czech Republic
-  regions:
-  - Pilsen
+  regions: [Pilsen]
   interval: Moscovian
   occurrences: 2
-  ma:
-  - 307.0
-  - 315.2
+  ma: [307.0, 315.2]
+  id: kladno-czech-republic
 fossil_material:
   holotype: ''
   material: ''

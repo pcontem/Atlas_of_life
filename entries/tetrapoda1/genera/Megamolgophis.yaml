@@ -9,9 +9,7 @@ type_species: Megamolgophis agostini
 type_species_note: Wikipedia taxobox, revision 1217608107.
 summary: Eel-like tetrapod from the Permian and Carboniferous of the Appalachian region of the United States.
 size:
-  length_m:
-  - 1.3
-  - 1.3
+  length_m: [1.3, 1.3]
   note: Estimate for the holotype by Romer (1952), as reported by the cited Wikipedia revision.
 age:
   first_ma: 307.4
@@ -32,24 +30,20 @@ formations:
   group: Dunkard
   members: []
   country: United States
-  regions:
-  - Maryland
+  regions: [Maryland]
   interval: Sakmarian
   occurrences: 1
-  ma:
-  - 290.1
-  - 293.52
+  ma: [290.1, 293.52]
+  id: greene-united-states
 - formation: Unnamed unit
   group: Conemaugh
   members: []
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Stephanian
   occurrences: 1
-  ma:
-  - 300.3
-  - 307.4
+  ma: [300.3, 307.4]
+  id: conemaugh-group-united-states
 fossil_material:
   holotype: ''
   material: ''

@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Small branchiosaurid temnospondyl of Late Carboniferous and Early Permian lakes in Europe, somewhat like
   a salamander.
 size:
-  length_m:
-  - 0.05
-  - 0.12
+  length_m: [0.05, 0.12]
   note: Total length given by the cited Wikipedia revision.
 age:
   first_ma: 307.4
@@ -72,87 +70,67 @@ species:
 formations:
 - formation: Meisenheim
   group: Rotliegend
-  members:
-  - M7
+  members: [M7]
   country: Germany
-  regions:
-  - Rhineland-Palatinate
-  - Rhineland-Palatine
+  regions: [Rhineland-Palatinate, Rhineland-Palatine]
   interval: Gzhelian–Autunian
   occurrences: 14
-  ma:
-  - 283.3
-  - 303.7
+  ma: [283.3, 303.7]
+  id: meisenheim-germany
 - formation: Goldlauterer
   group: ''
-  members:
-  - Lower Goldlauterer
-  - Upper Goldlauterer
+  members: [Lower Goldlauterer, Upper Goldlauterer]
   country: Germany
-  regions:
-  - Thuringia
-  - Thüringia
+  regions: [Thuringia, Thüringia]
   interval: Asselian–Autunian
   occurrences: 6
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: goldlauterer-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sardinia
+  regions: [Sardinia]
   interval: Autunian–Permian
   occurrences: 3
-  ma:
-  - 251.902
-  - 298.9
+  ma: [251.902, 298.9]
+  id: unnamed-perdasdefogu-basin-level-d-sardinia-italy
 - formation: Goldlauter
   group: ''
   members: []
   country: Germany
-  regions:
-  - Thuringia
+  regions: [Thuringia]
   interval: Asselian
   occurrences: 3
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: goldlauter-germany
 - formation: Niederhäslich-Schweinsdorf
   group: Rotliegend
-  members:
-  - Niederhäslich limestone
+  members: [Niederhäslich limestone]
   country: Germany
-  regions:
-  - Saxony
+  regions: [Saxony]
   interval: Sakmarian
   occurrences: 1
-  ma:
-  - 290.1
-  - 293.52
+  ma: [290.1, 293.52]
+  id: niederhaslich-schweinsdorf-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Boheme
+  regions: [Boheme]
   interval: Rotliegendes
   occurrences: 1
-  ma:
-  - 259.857
-  - 283.3
+  ma: [259.857, 283.3]
+  id: broumov-czech-republic
 - formation: Mohrenbach
   group: ''
   members: []
   country: Germany
-  regions:
-  - Thuringia
+  regions: [Thuringia]
   interval: Gzhelian
   occurrences: 1
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: mohrenbach-germany
 - formation: Unnamed unit
   group: ''
   members: []
@@ -160,9 +138,8 @@ formations:
   regions: []
   interval: Asselian–Sakmarian
   occurrences: 1
-  ma:
-  - 290.1
-  - 298.9
+  ma: [290.1, 298.9]
+  id: unnamed-buxieres-les-mines-france
 - formation: Prosecne
   group: ''
   members: []
@@ -170,109 +147,89 @@ formations:
   regions: []
   interval: Cisuralian
   occurrences: 1
-  ma:
-  - 274.4
-  - 298.9
+  ma: [274.4, 298.9]
+  id: prosecne-czech-republic
 - formation: Muse
   group: ''
   members: []
   country: France
-  regions:
-  - Saone et Laoire
+  regions: [Saone et Laoire]
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: muse-france
 - formation: Ilmenau
   group: ''
   members: []
   country: Germany
-  regions:
-  - Thuringia
+  regions: [Thuringia]
   interval: Gzhelian
   occurrences: 1
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: ilmenau-germany
 - formation: Bortewitz
   group: ''
   members: []
   country: Germany
-  regions:
-  - Mittelsachsen
+  regions: [Mittelsachsen]
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: bortewitz-germany
 - formation: Millery Series
   group: ''
   members: []
   country: France
-  regions:
-  - Saone et Loire
+  regions: [Saone et Loire]
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: millery-series-france
 - formation: Autun
   group: ''
   members: []
   country: France
-  regions:
-  - Burgundy
+  regions: [Burgundy]
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: autun-france
 - formation: Quirnbach
   group: ''
   members: []
   country: Germany
-  regions:
-  - Rhineland-Palatinate
+  regions: [Rhineland-Palatinate]
   interval: Kuzel
   occurrences: 1
-  ma:
-  - 297.7
-  - 300.3
+  ma: [297.7, 300.3]
+  id: quirnbach-germany
 - formation: Oberhof
   group: ''
   members: []
   country: Germany
-  regions:
-  - Thuringia
+  regions: [Thuringia]
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: oberhof-germany
 - formation: Vrchlabí
   group: ''
-  members:
-  - Rudnik
+  members: [Rudnik]
   country: Czech Republic
-  regions:
-  - Krkonose
+  regions: [Krkonose]
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: vrchlabi-czech-republic
 - formation: Great Seams
   group: ''
   members: []
   country: France
-  regions:
-  - Saône-et-Loire
+  regions: [Saône-et-Loire]
   interval: Stephanian
   occurrences: 1
-  ma:
-  - 300.3
-  - 307.4
+  ma: [300.3, 307.4]
+  id: great-seams-france
 fossil_material:
   holotype: ''
   material: ''

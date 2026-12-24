@@ -2,16 +2,15 @@ name: Tuditanus
 rank: genus
 parent: reptiliomorpha
 incertae_sedis: true
-placement_note: 'A "microsaur". Recent work no longer treats Microsauria as one natural group: many of its members form Recumbirostra.
-  The harvested sources do not place this genus in Recumbirostra with confidence, so it stands in Reptiliomorpha (M2).'
+placement_note: 'A "microsaur". Recent work no longer treats Microsauria as one natural group: many of its members
+  form Recumbirostra. The harvested sources do not place this genus in Recumbirostra with confidence, so it stands
+  in Reptiliomorpha (M2).'
 authority: Cope 1871
 type_species: ''
 type_species_note: ''
 summary: Small Late Carboniferous "microsaur" from Ohio.
 size:
-  length_m:
-  - 0.24
-  - 0.24
+  length_m: [0.24, 0.24]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 309.8
@@ -60,16 +59,13 @@ species:
 formations:
 - formation: Unnamed unit
   group: Allegheny
-  members:
-  - Upper Freeport Coal
+  members: [Upper Freeport Coal]
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: allegheny-group-united-states
 fossil_material:
   holotype: ''
   material: ''

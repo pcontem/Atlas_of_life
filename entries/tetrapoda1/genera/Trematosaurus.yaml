@@ -47,81 +47,65 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Olenekian
   occurrences: 3
-  ma:
-  - 247.0
-  - 250.8
+  ma: [247.0, 250.8]
+  id: gostevskaya-russia
 - formation: Unnamed unit
   group: Middle Buntsandstein
   members: []
   country: Germany
-  regions:
-  - Bavaria
-  - Thüringen
+  regions: [Bavaria, Thüringen]
   interval: Buntsandstein–Olenekian
   occurrences: 2
-  ma:
-  - 247.0
-  - 259.857
+  ma: [247.0, 259.857]
+  id: [buntsandstein-group-germany, middle-buntsandstein-group-germany]
 - formation: Blue Anchor
   group: Mercia Mudstone
   members: []
   country: United Kingdom
-  regions:
-  - Wales
+  regions: [Wales]
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: blue-anchor-united-kingdom
 - formation: Lipovskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Volgograd
+  regions: [Volgograd]
   interval: Olenekian
   occurrences: 1
-  ma:
-  - 247.0
-  - 250.8
+  ma: [247.0, 250.8]
+  id: lipovskaya-russia
 - formation: Yarenskian
   group: Gamskaya
   members: []
   country: Russia
-  regions:
-  - Komi
+  regions: [Komi]
   interval: Olenekian
   occurrences: 1
-  ma:
-  - 247.0
-  - 250.8
+  ma: [247.0, 250.8]
+  id: yarenskian-russia
 - formation: Petropavlovskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Spathian
   occurrences: 1
-  ma:
-  - 247.0
-  - 248.6
+  ma: [247.0, 248.6]
+  id: petropavlovskaya-russia
 - formation: Solling
   group: Middle Buntsandstein
-  members:
-  - Bausandstein
+  members: [Bausandstein]
   country: Germany
-  regions:
-  - Sachsen-Anhalt
+  regions: [Sachsen-Anhalt]
   interval: Spathian
   occurrences: 1
-  ma:
-  - 247.0
-  - 248.6
+  ma: [247.0, 248.6]
+  id: solling-germany
 fossil_material:
   holotype: ''
   material: ''

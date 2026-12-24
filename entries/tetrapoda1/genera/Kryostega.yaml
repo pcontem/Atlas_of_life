@@ -2,15 +2,15 @@ name: Kryostega
 rank: genus
 parent: stereospondyli
 incertae_sedis: true
-placement_note: 'PBDB classification: no family. The harvested sources do not agree on, or do not state, a more exact place,
-  so it stands in the deepest group they share (M2).'
+placement_note: 'PBDB classification: no family. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
 authority: Sidor et al. 2008
 type_species: Kryostega collinsoni
 type_species_note: The only valid species.
 summary: Large Middle Triassic stereospondyl from Antarctica.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [4.57, 4.57]
+  note: Estimate (cited Wikipedia revision).
 age:
   first_ma: 247
   last_ma: 241.464
@@ -28,15 +28,13 @@ species:
 formations:
 - formation: Fremouw
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Antarctica
   regions: []
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: fremouw-antarctica
 fossil_material:
   holotype: ''
   material: ''
@@ -79,8 +77,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: C. A. Sidor, R. Damiani, and W. R. Hammer. 2008. A new Triassic temnospondyl from Antarctica and a review of Fremouw
-    Formation biostratigraphy. Journal of Vertebrate Paleontology 28(3):656-663
+  text: C. A. Sidor, R. Damiani, and W. R. Hammer. 2008. A new Triassic temnospondyl from Antarctica and a review
+    of Fremouw Formation biostratigraphy. Journal of Vertebrate Paleontology 28(3):656-663
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Kryostega (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kryostega

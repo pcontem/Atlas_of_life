@@ -29,13 +29,11 @@ formations:
   group: Clear Fork
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Kungurian
   occurrences: 1
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: arroyo-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -66,7 +64,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. L. Carroll and P. Gaskill. 1978. The Order Microsauria. Memoirs of the American Philosophical Society 126:1-211
+  text: R. L. Carroll and P. Gaskill. 1978. The Order Microsauria. Memoirs of the American Philosophical Society
+    126:1-211
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pelodosotis (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pelodosotis

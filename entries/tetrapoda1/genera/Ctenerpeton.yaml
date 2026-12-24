@@ -41,36 +41,29 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Westphalian
   occurrences: 1
-  ma:
-  - 307.4
-  - 318.7
+  ma: [307.4, 318.7]
+  id: pottsville-united-states
 - formation: Upper Kittanning Coal
   group: Allegheny
   members: []
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Desmoinesian
   occurrences: 1
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: upper-kittanning-coal-united-states
 - formation: Unnamed unit
   group: Allegheny
-  members:
-  - Upper Freeport Coal
+  members: [Upper Freeport Coal]
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: allegheny-group-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -92,8 +85,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: E. D. Cope. 1897. On New Paleozoic Vertebrata from Illinois, Ohio and Pennsylvania. Proceedings of the American Philosophical
-    Society 36:71-91
+  text: E. D. Cope. 1897. On New Paleozoic Vertebrata from Illinois, Ohio and Pennsylvania. Proceedings of the American
+    Philosophical Society 36:71-91
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ctenerpeton (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ctenerpeton

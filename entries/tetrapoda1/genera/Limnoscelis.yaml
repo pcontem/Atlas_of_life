@@ -8,8 +8,8 @@ type_species: Limnoscelis paludis
 type_species_note: Wikipedia taxobox, revision 1377309485.
 summary: Large diadectomorph from the Late Carboniferous and Early Permian of New Mexico and Colorado.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [2.0, 2.0]
+  note: About seven feet, for L. paludis (cited Wikipedia revision).
 age:
   first_ma: 306
   last_ma: 286
@@ -35,35 +35,29 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
+  regions: [Colorado]
   interval: Missourian
   occurrences: 2
-  ma:
-  - 303.7
-  - 306.0
+  ma: [303.7, 306.0]
+  id: sangre-de-cristo-united-states
 - formation: Cutler
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Virgilian
   occurrences: 1
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: cutler-united-states
 - formation: Abo/Cutler
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Virgilian–Wolfcampian
   occurrences: 1
-  ma:
-  - 286.0
-  - 303.7
+  ma: [286.0, 303.7]
+  id: abo-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -154,20 +148,20 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: S. W. Williston. 1911. A new family of reptiles from the Permian of New Mexico. The American Journal of Science, series
-    4 33:378-398
+  text: S. W. Williston. 1911. A new family of reptiles from the Permian of New Mexico. The American Journal of
+    Science, series 4 33:378-398
 - kind: literature
-  text: 'Berman, D.S.; Sumida, S.S. 1990. A new species of Limnoscelis (Amphibia, Diadectomorpha) from the Late Pennsylvanian
-    Sangre de Cristo Formation of Central Colorado. Annals of Carnegie Museum 59(4): 303–341. doi:10.5962/p.240774'
+  text: 'Berman, D.S.; Sumida, S.S. 1990. A new species of Limnoscelis (Amphibia, Diadectomorpha) from the Late
+    Pennsylvanian Sangre de Cristo Formation of Central Colorado. Annals of Carnegie Museum 59(4): 303–341. doi:10.5962/p.240774'
 - kind: literature
-  text: 'Laurin, M.; Reisz, R.R. 1995. A Reevaluation of Early Amniote Phylogeny. Zoological Journal of the Linnean Society
-    113(2): 165–223. doi:10.1111/j.1096-3642.1995.tb00932.x'
+  text: 'Laurin, M.; Reisz, R.R. 1995. A Reevaluation of Early Amniote Phylogeny. Zoological Journal of the Linnean
+    Society 113(2): 165–223. doi:10.1111/j.1096-3642.1995.tb00932.x'
 - kind: literature
-  text: 'Berman, D.S.; Sumida, S.S.; Lombard, R.E. 1992. Reinterpretation of the Temporal and Occipital Regions in Diadectes
-    and the Relationships of Diadectomorphs. Journal of Paleontology 66(3): 481–499. doi:10.1017/S0022336000034028'
+  text: 'Berman, D.S.; Sumida, S.S.; Lombard, R.E. 1992. Reinterpretation of the Temporal and Occipital Regions
+    in Diadectes and the Relationships of Diadectomorphs. Journal of Paleontology 66(3): 481–499. doi:10.1017/S0022336000034028'
 - kind: literature
-  text: 'Williston, S.W.; Case, E.C. 1912. The Permo-Carboniferous of Northern New Mexico. The Journal of Geology 20(1): 1–12.
-    doi:10.1086/621924'
+  text: 'Williston, S.W.; Case, E.C. 1912. The Permo-Carboniferous of Northern New Mexico. The Journal of Geology
+    20(1): 1–12. doi:10.1086/621924'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Limnoscelis (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Limnoscelis

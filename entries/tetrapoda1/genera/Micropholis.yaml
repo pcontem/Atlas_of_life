@@ -29,26 +29,20 @@ formations:
   group: Beaufort
   members: []
   country: South Africa
-  regions:
-  - Eastern Cape
-  - Free State
+  regions: [Eastern Cape, Free State]
   interval: Induan–Olenekian
   occurrences: 11
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: katberg-south-africa
 - formation: Normandien
   group: Beaufort
-  members:
-  - Harrismith
+  members: [Harrismith]
   country: South Africa
-  regions:
-  - Free State
+  regions: [Free State]
   interval: Induan
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: normandien-south-africa
 - formation: Fremouw
   group: Beacon
   members: []
@@ -56,9 +50,8 @@ formations:
   regions: []
   interval: Early Triassic
   occurrences: 1
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: fremouw-antarctica
 fossil_material:
   holotype: ''
   material: ''
@@ -113,21 +106,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: T. H. Huxley. 1859. On some Amphibian and Reptilian Remains from South Africa and Australia. Quarterly Journal of
-    the Geological Society 15:642-649
+  text: T. H. Huxley. 1859. On some Amphibian and Reptilian Remains from South Africa and Australia. Quarterly Journal
+    of the Geological Society 15:642-649
 - kind: literature
-  text: Gee, Bryan M.; Sidor, Christian A. 2021. First record of the amphibamiform Micropholis stowi from the lower Fremouw
-    Formation (Lower Triassic) of Antarctica. Journal of Vertebrate Paleontology 41. doi:10.1080/02724634.2021.1904251
+  text: Gee, Bryan M.; Sidor, Christian A. 2021. First record of the amphibamiform Micropholis stowi from the lower
+    Fremouw Formation (Lower Triassic) of Antarctica. Journal of Vertebrate Paleontology 41. doi:10.1080/02724634.2021.1904251
 - kind: literature
-  text: 'Boy, Jürgen A. 1985. Micropholis the last surviving dissorophoid (Amphibia, Temnospondyli; Lower Triassic). Neues
-    Jahrbuch für Geologie und Paläontologie - Monatshefte 1985(1): 29–45. doi:10.1127/njgpm/1985/1985/29'
+  text: 'Boy, Jürgen A. 1985. Micropholis the last surviving dissorophoid (Amphibia, Temnospondyli; Lower Triassic).
+    Neues Jahrbuch für Geologie und Paläontologie - Monatshefte 1985(1): 29–45. doi:10.1127/njgpm/1985/1985/29'
 - kind: literature
-  text: 'Schoch, Rainer R.; Rubidge, Bruce S. 2005. The amphibamid Micropholis from the Lystrosaurus Assemblage Zone of South
-    africa. Journal of Vertebrate Paleontology 25(3): 502–522. doi:10.1671/0272-4634(2005)025[0502:TAMFTL]2.0.CO;2'
+  text: 'Schoch, Rainer R.; Rubidge, Bruce S. 2005. The amphibamid Micropholis from the Lystrosaurus Assemblage
+    Zone of South africa. Journal of Vertebrate Paleontology 25(3): 502–522. doi:10.1671/0272-4634(2005)025[0502:TAMFTL]2.0.CO;2'
 - kind: literature
   text: Mchugh, Julia B. 2015. Paleohistology of Micropholis stowi (Dissorophoidea) and Lydekkerina huxleyi (Lydekkerinidae)
-    humeri from the Karoo Basin of South Africa, and implications for bone microstructure evolution in temnospondyl amphibians.
-    Journal of Vertebrate Paleontology 35(1). doi:10.1080/02724634.2014.902845
+    humeri from the Karoo Basin of South Africa, and implications for bone microstructure evolution in temnospondyl
+    amphibians. Journal of Vertebrate Paleontology 35(1). doi:10.1080/02724634.2014.902845
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Micropholis (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Micropholis

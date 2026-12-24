@@ -41,59 +41,47 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
-  - Vologda
+  regions: [Orenburg, Vologda]
   interval: Induan–Olenekian
   occurrences: 2
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: [unnamed-krasnaya-yaruga-gully-russia, unnamed-vakhnevo-locality-russia]
 - formation: Lipovskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Volgograd
+  regions: [Volgograd]
   interval: Olenekian
   occurrences: 1
-  ma:
-  - 247.0
-  - 250.8
+  ma: [247.0, 250.8]
+  id: lipovskaya-russia
 - formation: Staritskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Olenekian
   occurrences: 1
-  ma:
-  - 247.0
-  - 250.8
+  ma: [247.0, 250.8]
+  id: staritskaya-russia
 - formation: Shangshihezi
   group: ''
   members: []
   country: China
-  regions:
-  - Henan
+  regions: [Henan]
   interval: Wuchiapingian
   occurrences: 1
-  ma:
-  - 254.14
-  - 259.857
+  ma: [254.14, 259.857]
+  id: shangshihezi-china
 - formation: Mechet'
   group: ''
-  members:
-  - Sludkian
+  members: [Sludkian]
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Olenekian
   occurrences: 1
-  ma:
-  - 247.0
-  - 250.8
+  ma: [247.0, 250.8]
+  id: mechet-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -124,8 +112,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: I. V. Novikov and M. A. Shishkin. 2000. Triassic chroniosuchians (Amphibia, Anthracosauromorpha) and the evolution
-    of trunk dermal scutes in bystrowianids. Paleontological Journal 34(2):S165-S178
+  text: I. V. Novikov and M. A. Shishkin. 2000. Triassic chroniosuchians (Amphibia, Anthracosauromorpha) and the
+    evolution of trunk dermal scutes in bystrowianids. Paleontological Journal 34(2):S165-S178
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Dromotectum (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dromotectum

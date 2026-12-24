@@ -9,9 +9,7 @@ type_species: ''
 type_species_note: ''
 summary: Long-snouted Permian temnospondyl from Russia and Brazil.
 size:
-  length_m:
-  - 3.0
-  - 3.0
+  length_m: [3.0, 3.0]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 266.9
@@ -44,50 +42,40 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
-  - Perm
+  regions: [Orenburg, Perm]
   interval: Urzhumian
   occurrences: 2
-  ma:
-  - 264.28
-  - 266.9
+  ma: [264.28, 266.9]
+  id:
+  - unnamed-ezhovo-locality-pin-1758-russia
+  - unnamed-novo-nikolskoye-3-pin-2793-russia
 - formation: Rio do Rasto
   group: Passa Dois
-  members:
-  - Morro Pelado
-  - Serrinha/Morro Pelado
+  members: [Morro Pelado, Serrinha/Morro Pelado]
   country: Brazil
-  regions:
-  - Paraná
-  - Rio Grande do Sul
+  regions: [Paraná, Rio Grande do Sul]
   interval: Wordian–Wuchiapingian
   occurrences: 2
-  ma:
-  - 254.14
-  - 266.9
+  ma: [254.14, 266.9]
+  id: rio-do-rasto-brazil
 - formation: Bolshekinelskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Urzhumian
   occurrences: 1
-  ma:
-  - 264.28
-  - 266.9
+  ma: [264.28, 266.9]
+  id: bolshekinelskaya-russia
 - formation: Amanakskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Urzhumian–Early Severodvinian
   occurrences: 1
-  ma:
-  - 259.857
-  - 266.9
+  ma: [259.857, 266.9]
+  id: amanakskaya-russia
 fossil_material:
   holotype: ''
   material: ''

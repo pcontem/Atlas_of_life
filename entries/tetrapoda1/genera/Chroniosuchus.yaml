@@ -8,8 +8,8 @@ type_species: ''
 type_species_note: ''
 summary: Late Permian chroniosuchid from Russia, a crocodile-like predator with overlapping scutes along the spine.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [1.5, 1.5]
+  note: Total length given by the cited Wikipedia revision.
 age:
   first_ma: 266.9
   last_ma: 256.8
@@ -41,70 +41,61 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
-  - Vladimir
-  - Vologda
+  regions: [Orenburg, Vladimir, Vologda]
   interval: Late Severodvinian–Vyatkian
   occurrences: 5
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id:
+  - unnamed-aristovo-pin-3582-or-2357-russia
+  - unnamed-boevoi-locality-russia
+  - unnamed-gorokhovets-pin-4818-russia
+  - unnamed-pron-kino-pin-521-russia
+  - unnamed-savvatii-pin-3969-russia
 - formation: Kutuluk
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Late Severodvinian–Vyatkian
   occurrences: 2
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id: kutuluk-russia
 - formation: Kulchumovskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Late Severodvinian–Vyatkian
   occurrences: 2
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id: kulchumovskaya-russia
 - formation: Kutulukskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Tatarian–Vyatkian
   occurrences: 2
-  ma:
-  - 256.8
-  - 266.9
+  ma: [256.8, 266.9]
+  id: kutulukskaya-russia
 - formation: Salarevo
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangelsk
+  regions: [Arkhangelsk]
   interval: Late Severodvinian–Vyatkian
   occurrences: 2
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id: salarevo-russia
 - formation: Isheevo
   group: ''
-  members:
-  - Cheremushka
+  members: [Cheremushka]
   country: Russia
   regions: []
   interval: Wordian
   occurrences: 1
-  ma:
-  - 264.28
-  - 266.9
+  ma: [264.28, 266.9]
+  id: isheevo-russia
 fossil_material:
   holotype: ''
   material: ''

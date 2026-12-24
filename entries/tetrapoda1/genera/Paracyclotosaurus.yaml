@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Large capitosaurian from the Middle Triassic of Australia, India and South Africa.
 size:
-  length_m:
-  - 2.45
-  - 2.45
+  length_m: [2.45, 2.45]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 247
@@ -41,38 +39,31 @@ species:
 formations:
 - formation: Ashfield Shale
   group: Wianamatta
-  members:
-  - Rouse Hill Siltstone
+  members: [Rouse Hill Siltstone]
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: ashfield-shale-australia
 - formation: Burgersdorp
   group: Beaufort
   members: []
   country: South Africa
-  regions:
-  - Eastern Cape
+  regions: [Eastern Cape]
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: burgersdorp-south-africa
 - formation: Denwa
   group: ''
   members: []
   country: India
-  regions:
-  - Madhya Pradesh
+  regions: [Madhya Pradesh]
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: denwa-india
 fossil_material:
   holotype: ''
   material: ''

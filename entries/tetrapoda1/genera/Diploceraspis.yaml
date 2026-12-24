@@ -33,68 +33,49 @@ species:
 formations:
 - formation: Greene
   group: Dunkard
-  members:
-  - lower
-  - mdidle
-  - middle
-  - upper
+  members: [lower, mdidle, middle, upper]
   country: United States
-  regions:
-  - Pennsylvania
-  - West Virginia
+  regions: [Pennsylvania, West Virginia]
   interval: Sakmarian
   occurrences: 20
-  ma:
-  - 290.1
-  - 293.52
+  ma: [290.1, 293.52]
+  id: greene-united-states
 - formation: Washington
   group: Dunkard
-  members:
-  - lower
+  members: [lower]
   country: United States
-  regions:
-  - Ohio
-  - West Virginia
+  regions: [Ohio, West Virginia]
   interval: Stephanian–Sakmarian
   occurrences: 2
-  ma:
-  - 290.1
-  - 307.4
+  ma: [290.1, 307.4]
+  id: washington-united-states
 - formation: Unnamed unit
   group: Conemaugh
   members: []
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Stephanian
   occurrences: 1
-  ma:
-  - 300.3
-  - 307.4
+  ma: [300.3, 307.4]
+  id: conemaugh-group-united-states
 - formation: Greeene
   group: Dunkard
-  members:
-  - middle
+  members: [middle]
   country: United States
-  regions:
-  - West Virginia
+  regions: [West Virginia]
   interval: Sakmarian
   occurrences: 1
-  ma:
-  - 290.1
-  - 293.52
+  ma: [290.1, 293.52]
+  id: greeene-united-states
 - formation: Pittsburgh
   group: Monongahela
-  members:
-  - Monongahela "B" freshwater Limestone
+  members: [Monongahela "B" freshwater Limestone]
   country: United States
-  regions:
-  - West Virginia
+  regions: [West Virginia]
   interval: Virgilian
   occurrences: 1
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: pittsburgh-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -163,11 +144,12 @@ sources:
 - kind: original
   text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
 - kind: literature
-  text: 'Germain D. 2010. The Moroccan diplocaulid: the last lepospondyl, the single one on Gondwana. Historical Biology 22(1–3):
-    4–39. doi:10.1080/08912961003779678'
+  text: 'Germain D. 2010. The Moroccan diplocaulid: the last lepospondyl, the single one on Gondwana. Historical
+    Biology 22(1–3): 4–39. doi:10.1080/08912961003779678'
 - kind: literature
-  text: 'May, William J.; Hall, Joseph D. 2016. First Occurrence of the Diplocaulid Genus Diploceraspis from the Wellington
-    Formation (Lower Permian) of Northern Oklahoma. Transactions of the Kansas Academy of Science 119(2): 193–199. doi:10.1660/062.119.0209'
+  text: 'May, William J.; Hall, Joseph D. 2016. First Occurrence of the Diplocaulid Genus Diploceraspis from the
+    Wellington Formation (Lower Permian) of Northern Oklahoma. Transactions of the Kansas Academy of Science 119(2):
+    193–199. doi:10.1660/062.119.0209'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Diploceraspis (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diploceraspis

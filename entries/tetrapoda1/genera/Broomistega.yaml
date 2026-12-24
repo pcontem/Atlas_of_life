@@ -27,28 +27,22 @@ species:
 formations:
 - formation: Normandien
   group: Beaufort
-  members:
-  - Harrismith
+  members: [Harrismith]
   country: South Africa
-  regions:
-  - Free State
-  - KwaZulu-Natal
+  regions: [Free State, KwaZulu-Natal]
   interval: Induan–Olenekian
   occurrences: 2
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: normandien-south-africa
 - formation: Unnamed unit
   group: Beaufort
   members: []
   country: South Africa
-  regions:
-  - KwaZulu-Natal
+  regions: [KwaZulu-Natal]
   interval: Induan
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: beaufort-group-south-africa
 fossil_material:
   holotype: ''
   material: ''
@@ -72,8 +66,8 @@ images:
   file: Broomistega putterilli BP 1 7200.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Broomistega_putterilli_BP_1_7200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Broomistega_putterilli_BP_1_7200.jpg
-  artist: Vincent Fernandez, Fernando Abdala, Kristian J. Carlson, Della Collins Cook, Bruce S. Rubidge, Adam Yates, Paul
-    Tafforeau
+  artist: Vincent Fernandez, Fernando Abdala, Kristian J. Carlson, Della Collins Cook, Bruce S. Rubidge, Adam Yates,
+    Paul Tafforeau
   license: CC BY-SA 2.5
   license_url: https://creativecommons.org/licenses/by-sa/2.5
   date: '2013-06-22'
@@ -85,8 +79,8 @@ images:
   file: Odd couple.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Odd_couple.png/960px-Odd_couple.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Odd_couple.png
-  artist: Vincent Fernandez, Fernando Abdala, Kristian J. Carlson, Della Collins Cook, Bruce S. Rubidge, Adam Yates, Paul
-    Tafforeau
+  artist: Vincent Fernandez, Fernando Abdala, Kristian J. Carlson, Della Collins Cook, Bruce S. Rubidge, Adam Yates,
+    Paul Tafforeau
   license: CC BY 2.5
   license_url: https://creativecommons.org/licenses/by/2.5
   date: '2013'
@@ -105,11 +99,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'M. A. Shishkin and B. S. Rubidge. 2000. A relict rhinesuchid (Amphibia: Temnospondyli) from the Lower Triassic of
-    South Africa. Palaeontology 43(4):653-670'
+  text: 'M. A. Shishkin and B. S. Rubidge. 2000. A relict rhinesuchid (Amphibia: Temnospondyli) from the Lower Triassic
+    of South Africa. Palaeontology 43(4):653-670'
 - kind: literature
-  text: 'Fernandez, V.; Abdala, F.; Carlson, K. J.; Cook, D. C.; Rubidge, B. S.; Yates, A.; Tafforeau, P. 2013. Synchrotron
-    Reveals Early Triassic Odd Couple: Injured Amphibian and Aestivating Therapsid Share Burrow. PLOS ONE 8(6). doi:10.1371/journal.pone.0064978'
+  text: 'Fernandez, V.; Abdala, F.; Carlson, K. J.; Cook, D. C.; Rubidge, B. S.; Yates, A.; Tafforeau, P. 2013.
+    Synchrotron Reveals Early Triassic Odd Couple: Injured Amphibian and Aestivating Therapsid Share Burrow. PLOS
+    ONE 8(6). doi:10.1371/journal.pone.0064978'
 - kind: literature
   text: 'Damiani, R. J. 2004. Temnospondyls from the Beaufort Group (Karoo Basin) of South Africa and Their Biostratigraphy.
     Gondwana Research 7: 165–173. doi:10.1016/S1342-937X(05)70315-4'

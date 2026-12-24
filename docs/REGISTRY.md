@@ -65,11 +65,11 @@ Content level: **full** = holotype, material and biology written from the source
 | Rodentia V — Old World rats and mice, gerbils, spiny mice and the crested rat (Muridae) (`rodentia5`) | 2026-12-22 | 212 | 0 | 0 | 212 | 0 | 12 | 121 | 4 | 0 |
 | Lepidosauria IV — monitors, beaded lizards, slow worms, alligator lizards and other anguimorphs (`lepidosauria4`) | 2026-12-24 | 117 | 0 | 19 | 98 | 0 | 17 | 71 | 3 | 0 |
 | Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons (`lepidosauria5`) | 2026-12-24 | 186 | 0 | 19 | 167 | 0 | 29 | 96 | 13 | 0 |
-| Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (`lepidosauria6`) | 2026-12-24 | 213 | 0 | 0 | 213 | 0 | 20 | 64 | 0 | 0 |
+| Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (`lepidosauria6`) | 2026-12-24 | 214 | 0 | 1 | 213 | 0 | 20 | 64 | 0 | 0 |
 | Lepidosauria VII — colubrid snakes (`lepidosauria7`) | 2026-12-24 | 289 | 0 | 0 | 289 | 0 | 10 | 93 | 0 | 0 |
-| Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (`tetrapoda1`) | 2026-12-24 | 0 | 0 | 0 | 0 | 0 | 59 | 0 | 0 | 404 |
+| Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (`tetrapoda1`) | 2026-12-24 | 489 | 0 | 0 | 489 | 0 | 59 | 198 | 299 | 1 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **17115** | **1497** | **616** | **15002** | **0** | **1571** | **8309** | **5344** | **412** |
+| **Total** | | **17605** | **1497** | **617** | **15491** | **0** | **1571** | **8507** | **5643** | **9** |
 
 ## NEXT
 
@@ -77,11 +77,11 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 
 | Kind | Units | Genera |
 |---|--:|--:|
-| Genera to write | 17 | 412 |
-| Thin drafts to rewrite | 592 | 15002 |
-| Partial entries to complete | 35 | 616 |
-| Images | 59 | 8309 |
-| Scope checks | 25 | 419 |
+| Genera to write | 4 | 9 |
+| Thin drafts to rewrite | 611 | 15491 |
+| Partial entries to complete | 36 | 617 |
+| Images | 60 | 8507 |
+| Scope checks | 25 | 277 |
 
 ### 1. Genera to write
 
@@ -93,34 +93,8 @@ _harvested or in the backbone, no entry yet: skill atlas-entries; see docs/NEXT.
   Andinocervus, Bothriogenys, Deperetia, Duboisia, Passalites, Shansitherium
 - [ ] **`write-chiroptera-01`** — Write missing genera of Chiroptera — bats, from the Eocene stem bats to fruit bats, horseshoe bats, leaf-nosed, vesper and free-tailed bats (1)
   Baerus
-- [ ] **`write-tetrapoda1-01`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Abiadisaurus, Acanthostomatops, Acerastea, Acheloma, Acroplous, Actinodon, Actiobates, Adamanterpeton, Adelogyrinus, Adelospondylus, Adenoderma, Aletrimyti, Almasaurus, Alveusdectes, Ambedus, Amphibamus, Anakamacops, Anaschisma, Anconastes, Angusaurus, Animasaurus, Anisodexis, Antarctosuchus, Anthracobamus, Apachesaurus, Apateon, Aphaneramma, Arachana, Aranetsia, Arcadia
-- [ ] **`write-tetrapoda1-02`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Archegosaurus, Archotosaurus, Arenaerpeton, Arganasaurus, Ariekanerpeton, Arizonerpeton, Aspidosaurus, Astreptorhachis, Australerpeton, Axitectum, Bageherpeton, Balanerpeton, Banksiops, Baphetes, Bashkirosaurus, Bathignathus, Batrachiderpeton, Batrachosaurus, Batrachosuchoides, Batrachosuchus, Batropetes, Benthosphenus, Benthosuchus, Bermanerpeton, Blinasaurus, Bogdania, Bolbodon, Bolterpeton, Boreopelta, Bothriceps
-- [ ] **`write-tetrapoda1-03`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Brachyops, Branchierpeton, Branchiosaurus, Brevidorsum, Broiliellus, Bromerpeton, Broomistega, Bruktererpeton, Bukobaja, Bulgosuchus, Bystrowiana, Bystrowiella, Cabralia, Cacops, Calamops, Callistomordax, Calmasuchus, Capetus, Capulomala, Cardiocephalus, Carrolla, Cheliderpeton, Chelydosaurus, Chemnitzion, Chenoprosopus, Cherninia, Chilonyx, Chinlestegophis, Chomatobatrachus, Chroniosaurus
-- [ ] **`write-tetrapoda1-04`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Chroniosuchus, Clamorosaurus, Cochleosaurus, Collidosuchus, Coloraderpeton, Colosteus, Compsocerops, Conjunctio, Cosgriffius, Crossotelos, Ctenerpeton, Cyclotosaurus, Dasyceps, Dawsonerpeton, Deltacephalus, Deltaherpeton, Deltasaurus, Dendrerpeton, Dendrysekos, Derwentia, Desmatodon, Diabloroter, Diadectes, Diadectoides, Diasparactus, Diceratosaurus, Diplocaulus, Diploceraspis, Disparactus, Dissorophus
-- [ ] **`write-tetrapoda1-05`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Doleserpeton, Dolichopareias, Dolichosoma, Dromotectum, Ductilodon, Dutuitosaurus, Dvellecanus, Dvinosaurus, Ecolsonia, Edingerella, Edops, Eimerisaurus, Empedias, Eocyclotosaurus, Eolydekkerina, Eoscopus, Erpetosaurus, Eryops, Eryosuchus, Erythrobatrachus, Eucritta, Eugyrinus, Eumicrerpeton, Eurycervix, Euryodus, Eusauropleura, Fayella, Fedexia, Ferganobatrachus, Georgenthalia
-- [ ] **`write-tetrapoda1-06`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Gephyrostegus, Gerobatrachus, Gerrothorax, Glanochthon, Glaukerpeton, Gobiops, Greererpeton, Hadrokkosaurus, Hapsidopareion, Hassiacoscutum, Hemiprichisaurus, Heptasaurus, Huskerpeton, Hylerpeton, Hyperokynodon, Iberospondylus, Ichthyerpeton, Indobrachyops, Infernovenator, Inflectosaurus, Ingentidens, Intasuchus, Iratusaurus, Isodectes, Jammerbergia, Jarilinus, Jiyuanitectum, Joermungandr, Kamacops, Kashmirosaurus
-- [ ] **`write-tetrapoda1-07`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Keraterpeton, Keratobrachyops, Kestrosaurus, Koinia, Komatosuchus, Konzhukovia, Koolasuchus, Korkonterpeton, Kourerpeton, Kryostega, Kuttycephalus, Kyrinion, Laccosaurus, Lafonius, Laidleria, Laosuchus, Lapillopsis, Leiocephalikon, Leptorophus, Lethiscus, Limnerpeton, Limnogyrinus, Limnoscelis, Llistrofus, Loxomma, Luzocephalus, Lydekkerina, Lyrocephaliscus, Lyrocephalus, Lysipterygium
-- [ ] **`write-tetrapoda1-08`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Macrerpeton, Macromerium, Madygenerpeton, Mahavisaurus, Makowskia, Manubrantlia, Mastodonsaurus, Megalocephalus, Megalophthalma, Melanerpeton, Melanopelta, Melosaurus, Mentosaurus, Metoposaurus, Meyerosuchus, Micraroter, Micromelerpeton, Micropholis, Microposaurus, Milnererpeton, Miobatrachus, Montcellia, Mordex, Nannaroter, Nannospondylus, Nanobamus, Nanolania, Negevodus, Neldasaurus, Nigerpeton
-- [ ] **`write-tetrapoda1-09`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Ninumbeehan, Nooxobeia, Notobrachyops, Nyranerpeton, Occidens, Odenwaldia, Oestocephalus, Onchiodon, Ophiderpeton, Oradectes, Orobates, Orthosauriscus, Ossinodus, Osteophorus, Ostodolepis, Palaeomolgophis, Palatinerpeton, Palodromeus, Panthasaurus, Pantylus, Paracyclotosaurus, Parapytanga, Pariotichus, Parioxys, Parotosuchus, Pasawioops, Pederpes, Pelodosotis, Pelorocephalus, Peltobatrachus
-- [ ] **`write-tetrapoda1-10`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Peltostega, Peronedon, Perryella, Phanerosaurus, Phlegethontia, Pholidogaster, Phonerpeton, Phratochronis, Plagiobatrachus, Plagiorophus, Plagiosaurus, Plagioscutum, Plagiosternum, Plagiosuchus, Platycepsion, Platyhystrix, Platyoposaurus, Platyops, Platyrhinops, Platystega, Platystegos, Plemmyradytes, Pleuronoura, Pneumatostega, Porierpeton, Potamochoston, Prionosuchus, Procochleosaurus, Procuhy, Promastodonsaurus
-- [ ] **`write-tetrapoda1-11`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Promelanerpeton, Prothoosuchus, Proxilodon, Pseudophlegethontia, Ptyonius, Qantas, Quasicaecilia, Quasicyclotosaurus, Rastosuchus, Reiszerpeton, Rewana, Rewanobatrachus, Rhadalognathus, Rhigerpeton, Rhineceps, Rhinesuchoides, Rhinesuchus, Rhytidosteus, Ricnodon, Rileymillerus, Rotaryus, Rotaurisaurus, Rubeostratilia, Saharastega, Samarabatrachus, Sangaia, Sassenisaurus, Sauropleura, Scapanops, Schoenfelderpeton
-- [ ] **`write-tetrapoda1-12`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Sclerocephalus, Sclerothorax, Selenocara, Seroherpeton, Siderops, Sillerpeton, Sinobrachyops, Slaugenhopia, Sparagmites, Sparodus, Spinarerpeton, Stanocephalosaurus, Stegops, Stegotretus, Stenokranio, Stenotosaurus, Stoschiosaurus, Subcyclotosaurus, Suchonica, Syndyodosuchus, Synesuchus, Syrtosuchus, Tambachia, Tambaroter, Taphrognathus, Tatrasuchus, Tersomius, Tertrema, Tertremoides, Thabanchuia
-- [ ] **`write-tetrapoda1-13`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (30)
-  Thoosuchus, Timonya, Tirraturhinus, Tomeia, Trachystegos, Trematolestes, Trematosaurus, Trematosuchoides, Trematosuchus, Trematotegmen, Trigonosternum, Trimerorhachis, Trucheosaurus, Trypanognathus, Tryphosuchus, Tseajaia, Tungussogyrinus, Tupilakosaurus, Uralerpeton, Uralosuchus, Uranocentrodon, Urocordylus, Urumgia, Uruyiella, Vanastega, Vigilius, Vladlenosaurus, Volgosuchus, Vyborosaurus, Vyushkoviana
-- [ ] **`write-tetrapoda1-14`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (14)
-  Wantzosaurus, Warrenisuchus, Watsonisuchus, Wellesaurus, Wetlugasaurus, Whatcheeria, Xenobrachyops, Xenotosuchus, Xestorrhytias, Yarengia, Yuanansuchus, Yumenerpeton, Zatrachys, Zygosaurus
+- [ ] **`write-tetrapoda1-01`** — Write missing genera of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (1)
+  Disparactus
 
 ### 2. Thin drafts to rewrite
 
@@ -653,11 +627,11 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
 - [ ] **`thin-eutheria1-01`** — Rewrite thin drafts — Eutheria I — eutherians outside Placentalia: Eutheria (30)
   Aboletylestes, Acmeodon, Acristatherium, Adapisorex, Adunator, Allostylops, Altacreodus, Alveugena, Amaramnis, Ambilestes, Ambolestes, Amphigyion, Anatolostylops, Aphronorus, Arctostylops, Asioictops, Asiostylops, Avunculus, Bagalestes, Batodon, Bayshinoryctes, Betonnia, Bisonalveus, Blacktops, Bobolestes, Bothriostylops, Carnilestes, Chacopterygus, Cimolestes, Cokotherium
 - [ ] **`thin-eutheria1-02`** — Rewrite thin drafts — Eutheria I — eutherians outside Placentalia: Eutheria (30)
-  Delphodon, Diaphyodectes, Didelphodus, Durlstodon, Durlstotherium, Enantiostylops, Endotherium, Eoictops, Eomaia, Eurolestes, Ferrequitherium, Fordonia, Gelastops, Gypsonictops, Horolodectes, Hovurlestes, Hypictops, Hyracolestes, Ilerdoryctes, Indoclemensia, Juramaia, Kazachostylops, Leptictidium, Leptictis, Litocherus, Maelestes, Megaleptictis, Mesodectes, Metasarcodon, Microtherulum
+  Delphodon, Diaphyodectes, Didelphodus, Durlstodon, Durlstotherium, Enantiostylops, Endotherium, Eoictops, Eomaia, Eurolestes, Ferrequitherium, Gelastops, Gypsonictops, Horolodectes, Hovurlestes, Hypictops, Hyracolestes, Ilerdoryctes, Indoclemensia, Juramaia, Kazachostylops, Leptictidium, Leptictis, Litocherus, Maelestes, Megaleptictis, Mesodectes, Metasarcodon, Microtherulum, Migrostylops
 - [ ] **`thin-eutheria1-03`** — Rewrite thin drafts — Eutheria I — eutherians outside Placentalia: Eutheria (30)
-  Migrostylops, Mingotherium, Montanalestes, Murtoilestes, Myrmecoboides, Namalestes, Naranius, Nosella, Pahelia, Palaeictops, Palaeorycteropus, Palaeostylops, Paleotomus, Paranyctoides, Petrolemur, Phakodon, Phenacops, Procerberus, Prodiacodon, Prokennalestes, Prosarcodon, Protungulatum, Pseudorhynchocyon, Pseudorhyncocyon, Puercolestes, Quadratodon, Sahnitherium, Sarcodon, Sazlestes, Scileptictis
+  Mingotherium, Montanalestes, Murtoilestes, Myrmecoboides, Namalestes, Naranius, Nosella, Pahelia, Palaeictops, Palaeorycteropus, Palaeostylops, Paleotomus, Paranyctoides, Petrolemur, Phakodon, Phenacops, Procerberus, Prodiacodon, Prokennalestes, Prosarcodon, Protungulatum, Pseudorhynchocyon, Pseudorhyncocyon, Puercolestes, Quadratodon, Sahnitherium, Sarcodon, Sazlestes, Scileptictis, Scollardius
 - [ ] **`thin-eutheria1-04`** — Rewrite thin drafts — Eutheria I — eutherians outside Placentalia: Eutheria, Adapisoriculidae (21)
-  Scollardius, Sikuomys, Sinodelphys, Sinostylops, Stenoleptictis, Stenostylops, Suratilestes, Tamirkhan, Telacodon, Todralestes, Wanglia, Wanostylops, Xenacodon, Adapisoriculus, Afrodon, Bustylus, Deccanolestes, Garatherium, Indolestes, Namibiodon, Proremiculus
+  Sikuomys, Sinodelphys, Sinostylops, Stenoleptictis, Stenostylops, Suratilestes, Tamirkhan, Telacodon, Todralestes, Wanglia, Wanostylops, Xenacodon, Ypresocyon, Adapisoriculus, Afrodon, Bustylus, Deccanolestes, Garatherium, Indolestes, Namibiodon, Proremiculus
 - [ ] **`thin-eutheria1-05`** — Rewrite thin drafts — Eutheria I — eutherians outside Placentalia: Apatemyidae, Asioryctitheria (20)
   Apatemys, Carcinella, Eochiromys, Frugivastodon, Heterohyus, Jepsenella, Labidolemur, Russellmys, Sinclairella, Stehlinella, Teilhardella, Unuchinia, Asioryctes, Bulaklestes, Daulestes, Kennalestes, Sailestes, Sasayamamylos, Uchkudukodon, Ukhaatherium
 - [ ] **`thin-eutheria1-06`** — Rewrite thin drafts — Eutheria I — eutherians outside Placentalia: Didymoconidae, Palaeoryctidae (30)
@@ -1310,6 +1284,44 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Uromacer, Xenodon, Xenopholis, Xenoxybelis, Zonateres, Afronatrix, Amphiesma, Amphiesmoides, Anoplohydrus, Aspidura, Atretium, Blythia, Clonophis, Fowlea, Hebius, Helophis, Herpetoreas, Hydrablabes, Hydraethiops, Isanophis, Limnophis, Liodytes, Lycognathophis, Micronatrix, Natriciteres, Natrix, Neonatrix, Nerodia, Opisthotropis, Palaeonatrix
 - [ ] **`thin-lepidosauria7-10`** — Rewrite thin drafts — Lepidosauria VII — colubrid snakes: Natricinae, Pseudoxenodontinae, Sibynophiinae (20)
   Pseudagkistrodon, Regina, Rhabdophis, Rhabdops, Sahyadriophis, Seminatrix, Smithophis, Storeria, Thamnophis, Trachischium, Trimerodytes, Tropidoclonion, Tropidonophis, Virginia, Xenochrophis, Plagiopholis, Pseudoxenodon, Colubroelaps, Scaphiodontophis, Sibynophis
+- [ ] **`thin-tetrapoda1-01`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Temnospondyli, Dissorophoidea (24)
+  Balanerpeton, Capetus, Chalcosaurus, Chelydosaurus, Dendrerpeton, Dendrysekos, Eurycervix, Hemiprichisaurus, Iberospondylus, Lysipterygium, Macrerpeton, Macromerium, Miobatrachus, Palatinerpeton, Perryella, Platystegos, Pleuronoura, Porierpeton, Potamochoston, Saharastega, Sparagmites, Limnerpeton, Palodromeus, Stegops
+- [ ] **`thin-tetrapoda1-02`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Amphibamiformes, Amphibamidae, Branchiosauridae, Micropholidae, Micromelerpetidae (29)
+  Anthracobamus, Georgenthalia, Gerobatrachus, Jeanerpeton, Kermitops, Nanobamus, Plemmyradytes, Rubeostratilia, Amphibamus, Doleserpeton, Platyrhinops, Apateon, Branchiosaurus, Eumicrerpeton, Leptorophus, Melanerpeton, Milnererpeton, Schoenfelderpeton, Tungussogyrinus, Xerodromeus, Eoscopus, Micropholis, Pasawioops, Tersomius, Branchierpeton, Eimerisaurus, Limnogyrinus, Micromelerpeton, Nyranerpeton
+- [ ] **`thin-tetrapoda1-03`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Dissorophidae, Trematopidae (27)
+  Anakamacops, Aspidosaurus, Astreptorhachis, Brevidorsum, Broiliellus, Buxierophus, Cacops, Conjunctio, Dissorophus, Iratusaurus, Kamacops, Nooxobeia, Parioxys, Platyhystrix, Reiszerpeton, Scapanops, Zygosaurus, Acheloma, Actiobates, Anconastes, Ecolsonia, Fedexia, Mattauschia, Mordex, Phonerpeton, Rotaryus, Tambachia
+- [ ] **`thin-tetrapoda1-04`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Dvinosauria, Trimerorhachidae, Tupilakosauridae, Edopoidea, Cochleosauridae (24)
+  Acroplous, Bermanerpeton, Dawsonerpeton, Dvinosaurus, Erpetosaurus, Eugyrinus, Isodectes, Neldasaurus, Timonya, Trypanognathus, Lafonius, Procuhy, Trimerorhachis, Batrachosuchoides, Kourerpeton, Slaugenhopia, Thabanchuia, Tupilakosaurus, Edops, Adamanterpeton, Chenoprosopus, Cochleosaurus, Nigerpeton, Procochleosaurus
+- [ ] **`thin-tetrapoda1-05`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Eryopidae, Lapillopsidae, Stereospondylomorpha (21)
+  Actinodon, Anisodexis, Clamorosaurus, Eryops, Glaukerpeton, Onchiodon, Osteophorus, Stenokranio, Lapillopsis, Manubrantlia, Rhigerpeton, Rotaurisaurus, Archegosaurus, Cheliderpeton, Glanochthon, Intasuchus, Klauswaldia, Konzhukovia, Korkonterpeton, Sclerocephalus, Syndyodosuchus
+- [ ] **`thin-tetrapoda1-06`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Archegosauridae, Stereospondyli, Brachyopoidea (24)
+  Bageherpeton, Bashkirosaurus, Collidosuchus, Kashmirosaurus, Koinia, Melosaurus, Platyoposaurus, Prionosuchus, Tryphosuchus, Uralosuchus, Arachana, Benthosuchus, Capulomala, Chinlestegophis, Kryostega, Laidleria, Ninumbeehan, Peltobatrachus, Rileymillerus, Uruyiella, Bothriceps, Hadrokkosaurus, Keratobrachyops, Platycepsion
+- [ ] **`thin-tetrapoda1-07`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Brachyopidae, Chigutisauridae, Capitosauria (30)
+  Banksiops, Bathignathus, Batrachosuchus, Brachyops, Ferganobatrachus, Gobiops, Notobrachyops, Sinobrachyops, Vanastega, Vigilius, Xenobrachyops, Arenaerpeton, Compsocerops, Koolasuchus, Kuttycephalus, Pelorocephalus, Siderops, Abiadisaurus, Antarctosuchus, Calmasuchus, Edingerella, Eocyclotosaurus, Eryosuchus, Huangfuchuansuchus, Mentosaurus, Meyerosuchus, Odenwaldia, Paracyclotosaurus, Parotosuchus, Procyclotosaurus
+- [ ] **`thin-tetrapoda1-08`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Capitosauria, Mastodonsauridae (27)
+  Promastodonsaurus, Quasicyclotosaurus, Rhadalognathus, Samarabatrachus, Sclerothorax, Selenocara, Stanocephalosaurus, Stenotosaurus, Subcyclotosaurus, Tomeia, Vladlenosaurus, Warrenisuchus, Watsonisuchus, Wellesaurus, Wetlugasaurus, Xenotosuchus, Yarengia, Yuanansuchus, Bulgosuchus, Cherninia, Cyclotosaurus, Heptasaurus, Jammerbergia, Kestrosaurus, Komatosuchus, Mastodonsaurus, Tatrasuchus
+- [ ] **`thin-tetrapoda1-09`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Lydekkerinidae, Plagiosauridae, Rhinesuchidae (25)
+  Chomatobatrachus, Deltacephalus, Eolydekkerina, Luzocephalus, Lydekkerina, Aranetsia, Arctobatrachus, Gerrothorax, Megalophthalma, Melanopelta, Plagiobatrachus, Plagiorophus, Plagiosaurus, Plagioscutum, Plagiosternum, Plagiosuchus, Australerpeton, Broomistega, Laccosaurus, Parapytanga, Rastosuchus, Rhineceps, Rhinesuchoides, Rhinesuchus, Uranocentrodon
+- [ ] **`thin-tetrapoda1-10`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Rhytidosteidae, Trematosauria (25)
+  Acerastea, Arcadia, Boreopelta, Deltasaurus, Derwentia, Indobrachyops, Mahavisaurus, Nanolania, Peltostega, Pneumatostega, Rewana, Rhytidosteus, Sangaia, Trucheosaurus, Almasaurus, Angusaurus, Calamops, Callistomordax, Inflectosaurus, Prothoosuchus, Qantas, Syrtosuchus, Thoosuchus, Volgosuchus, Vyborosaurus
+- [ ] **`thin-tetrapoda1-11`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Metoposauridae, Trematosauridae (29)
+  Anaschisma, Apachesaurus, Arganasaurus, Buettnererpeton, Dutuitosaurus, Metoposaurus, Negevodus, Panthasaurus, Paranaschisma, Tecovaserpeton, Aphaneramma, Benthosphenus, Bukobaja, Cosgriffius, Erythrobatrachus, Hyperokynodon, Lyrocephaliscus, Microposaurus, Platystega, Stoschiosaurus, Tertrema, Tertremoides, Tirraturhinus, Trematolestes, Trematosaurus, Trematosuchoides, Trematosuchus, Trematotegmen, Wantzosaurus
+- [ ] **`thin-tetrapoda1-12`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Zatracheidae, Reptiliomorpha, Chroniosuchia, Bystrowianidae (30)
+  Acanthostomatops, Chemnitzion, Dasyceps, Zatrachys, Altenglanerpeton, Bathyglyptus, Boii, Chamasaurus, Crinodon, Cymatorhiza, Hyloplesion, Microbrachis, Novascoticus, Odonterpeton, Paramicrobrachis, Ricnodon, Solenodonsaurus, Tomicosaurus, Trihecaton, Tuditanus, Laosuchus, Axitectum, Bystrowiana, Bystrowiella, Dromotectum, Hassiacoscutum, Jiyuanitectum, Synesuchus, Vyushkoviana, Yumenerpeton
+- [ ] **`thin-tetrapoda1-13`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Chroniosuchidae, Diadectomorpha, Diadectidae, Gephyrostegidae (22)
+  Chroniosaurus, Chroniosuchus, Ingentidens, Jarilinus, Madygenerpeton, Phratochronis, Suchonica, Uralerpeton, Ambedus, Limnoscelis, Stephanospondylus, Tseajaia, Alveusdectes, Desmatodon, Diadectes, Diasparactus, Kuwavaatakdectes, Orobates, Phanerosaurus, Bruktererpeton, Eusauropleura, Gephyrostegus
+- [ ] **`thin-tetrapoda1-14`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Recumbirostra, Brachystelechidae, Gymnarthridae, Hapsidopareiidae, Molgophidae, Ostodolepidae (30)
+  Aletrimyti, Bromerpeton, Dvellecanus, Huskerpeton, Joermungandr, Megamolgophis, Proxilodon, Rhynchonkos, Saxonerpeton, Batropetes, Carrolla, Diabloroter, Quasicaecilia, Bolterpeton, Cardiocephalus, Elfridia, Euryodus, Hylerpeton, Leiocephalikon, Pariotichus, Sparodus, Hapsidopareion, Llistrofus, Brachydectes, Infernovenator, Micraroter, Nannaroter, Ostodolepis, Pelodosotis, Tambaroter
+- [ ] **`thin-tetrapoda1-15`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Pantylidae, Seymouriamorpha, Discosauriscidae, Whatcheeriidae, Colosteidae, Baphetoidea (29)
+  Pantylus, Stegotretus, Trachystegos, Tyrannoroter, Adenoderma, Ariekanerpeton, Biarmica, Enosuchus, Karpinskiosaurus, Kitiakia, Kotlassia, Leptoropha, Microphon, Seymouria, Utegenia, Waggoneria, Discosauriscus, Makowskia, Spinarerpeton, Occidens, Ossinodus, Pederpes, Whatcheeria, Colosteus, Deltaherpeton, Greererpeton, Pholidogaster, Eucritta, Spathicephalus
+- [ ] **`thin-tetrapoda1-16`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Baphetidae, Embolomeri, Aistopoda (30)
+  Baphetes, Kyrinion, Loxomma, Megalocephalus, Anthracosaurus, Archeria, Aversor, Calligenethlon, Carbonoherpeton, Cricotillus, Cricotus, Diplovertebron, Eobaphetes, Eoherpeton, Neopteroplax, Nummulosaurus, Palaeoherpeton, Papposaurus, Pholiderpeton, Proterogyrinus, Pteroplax, Seroherpeton, Spondylerpeton, Coloraderpeton, Lethiscus, Oestocephalus, Ophiderpeton, Phlegethontia, Pseudophlegethontia, Sillerpeton
+- [ ] **`thin-tetrapoda1-17`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Adelospondyli, Nectridea, Diplocaulidae, Urocordylidae, Tetrapoda (30)
+  Acherontiscus, Adelogyrinus, Adelospondylus, Dolichopareias, Palaeomolgophis, Albadris, Arizonerpeton, Sauravus, Scincosaurus, Batrachiderpeton, Diceratosaurus, Diplocaulus, Diploceraspis, Ductilodon, Keraterpeton, Peronedon, Crossotelos, Ctenerpeton, Lepterpeton, Montcellia, Ptyonius, Sauropleura, Urocordylus, Acanthostega, Antlerpeton, Aytonerpeton, Brittagnathus, Caerorhachis, Casineria, Crassigyrinus
+- [ ] **`thin-tetrapoda1-18`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Tetrapoda (30)
+  Densignathus, Diploradus, Doragnathus, Eldeceeon, Elginerpeton, Gaiasia, Hynerpeton, Ichthyerpeton, Ichthyostega, Jakubsonia, Kirktonecta, Koilops, Kraterokheirodon, Mesanerpeton, Metaxygnathus, Obruchevichthys, Ossirarus, Pariostegus, Parmastega, Perittodus, Sigournea, Silvanerpeton, Sinostega, Tantallognathus, Tanyka, Termonerpeton, Tulerpeton, Tutusius, Umzantsia, Utaherpeton
+- [ ] **`thin-tetrapoda1-19`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Tetrapoda (3)
+  Ventastega, Westlothiana, Ymeria
 
 ### 3. Partial entries to complete
 
@@ -1385,6 +1397,8 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Estesia, Morohasaurus, Zhongyuanxi, Anniella, Fontisaurus, Cadurcopanoplos, Xenosaurus, Heloderma, Acutodon, Bahndwivici, Merkurosaurus, Shinisaurus, Arcanosaurus, Dryadissector, Lanthanotus, Aiolosaurus, Archaeovaranus, Proplatynotia, Varanus
 - [ ] **`partial-lepidosauria5-01`** — Complete partial entries — Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons: Ophidia, Madtsoiidae, Serpentes, Alethinophidia, Bolyeriidae, Booidea, Boidae, Boinae, Aniliidae, Simoliophiidae (19)
   Dinilysia, Lapparentophis, Tametara, Alamitophis, Menarana, Nidophis, Powellophis, Sanajeh, Vasuki, Boipeba, Colombophis, Casarea, Eoconstrictor, Candoia, Titanoboa, Anilius, Eupodophis, Haasiophis, Pachyrhachis
+- [ ] **`partial-lepidosauria6-01`** — Complete partial entries — Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: Homalopsidae (1)
+  Fordonia
 
 ### 4. Images
 
@@ -1457,7 +1471,7 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
 - [ ] **`images-afrotheria-01`** — Images of Afrotheria — elephants, sea cows, hyraxes, aardvarks, sengis, tenrecs and golden moles: 127 genera without image, 96 life restorations not yet accepted (I4) (127)
   Abdahyrax, Afrohypselodontus, Afromastodon, Amahuacatherium, Anisosiren, Anomotherium, Antilohyrax, Arenagale, Ashokia, Axainamasia, Blancotherium, Brachyhyrax, Brevirhynchocyon, Bunohyrax, Callistosiren, Chambius, Chesalophodon, Chlorotalpa, Cleopatrodon, Cryptomastodon, Culebratherium, Dagbatitherium, Dakhlasiren, Damarachloris, Dasogale, Diamantochloris, Dimaitherium, Echinops, Emmenodon, Eochrysochloris, Eorhynchocyon, Eritreum, Erythrozootes, Eteketoni, Eurybelodon, Geniohyus, Geogale, Gigantohyrax, Gnathabelodon, Hadrogeneios, Hemimastodon, Hengduanshanhyrax, Herodotius, Hiwegicyon, Hypsorhynchocyon, Indosiren, Italosiren, Jawharia, Kaupitherium, Kelba, Khamsaconus, Kharisiren, Kilgai, Libysiren, Limnogale, Losodokodon, Lunania, Masthodon, Mastotherium, Megalohyrax, Meroehyrax, Metoldobotes, Microgale, Microhyrax, Miodugong, Miorhynchocyon, Miosengi, Morrillia, Mylomygale, Myohyrax, Namachloris, Namagale, Namahyrax, Namasengi, Namatherium, Nanogale, Nasilio, Ndamathaia, Nementchatherium, Nengohyrax, Neodesmostylus, Nesogale, Norosiren, Oligorhynchocyon, Omanitherium, Palaeoamasia, Palaeothentoides, Parachoerodon, Parageogale, Paralitherium, Parapliohyrax, Paratetralophodon, Pentalophodon, Postschizotherium, Potamosiren, Priscosiren, Proamblysomus, Prochrysochloris, Progomphotherium, Prohalicore, Prohyrax, Promicrogale, Promyohyrax, Pronasilio, Protenrec, Protypotheroides, Qarunavus, Ribodon, Rukwalorax, Rukwasengi, Rupestrohyrax, Saloumia, Seggeurius, Selenetherium, Selenohyrax, Selenolophodon, Serbelodon, Sirenavus, Sogdohyrax, Sperrgale, Stegoloxodon, Stenobelodon, Synconolophus, Thyrohyrax, Torynobelodon, Widanelfarasia, Xenosiren
 - [ ] **`images-eutheria1-01`** — Images of Eutheria I — eutherians outside Placentalia: 202 genera without image, 48 life restorations not yet accepted (I4) (202)
-  Aaptoryctes, Aboletylestes, Acmeodon, Acristatherium, Adapidium, Adapisorex, Adapisoriculus, Adunator, Afrodon, Allostylops, Alostera, Altacreodus, Altilambda, Alveugena, Alymlestes, Ambilestes, Amphigyion, Anatolostylops, Anchilestes, Anthraconyx, Anthraryctes, Archaeomangus, Archaeoryctes, Arctostylops, Asioictops, Asioryctes, Asiostylops, Aspanlestes, Avitotherium, Avunculus, Azilestes, Azygonyx, Bagalestes, Barunlestes, Basalina, Batodon, Bayshinoryctes, Belgoryctes, Benaius, Betonnia, Bisonalveus, Blacktops, Bobolestes, Borisodon, Bothriostylops, Bulaklestes, Caenolambda, Calamodon, Carcinella, Carnilestes, Celaenolambda, Chacopterygus, Chungchienia, Convallisodon, Crustulus, Cyriacotherium, Daulestes, Deccanolestes, Delphodon, Diaphyodectes, Didelphodus, Dilambda, Dryptodon, Dysnoetodon, Enantiostylops, Endotherium, Eochiromys, Eoictops, Eoungulatum, Eozhelestes, Ergilictis, Erlikotherium, Esthonyx, Eurodon, Eurolestes, Ferrequitherium, Fordonia, Frugivastodon, Gallolestes, Garatherium, Guichilambda, Haplolambda, Harpyodus, Heterocoryphodon, Higotherium, Horolodectes, Hovurlestes, Hsiangolestes, Huananius, Huerfanodon, Hunanictis, Hyotheridium, Hypictops, Hypsilolambda, Hyracolestes, Ignatiolambda, Ilerdoryctes, Indoclemensia, Indoesthonyx, Indolestes, Jarveia, Jepsenella, Jiajianictis, Kazachostylops, Kennatherium, Khaichinula, Kuanchuanius, Kulbeckia, Labes, Labidolemur, Lainodon, Lainoryctes, Leptolambda, Litocherus, Lofochaius, Maelestes, Megalesthonyx, Meiostylodon, Mesodectes, Metasarcodon, Migrostylops, Mingotherium, Mistralestes, Mongoloryctes, Montanalestes, Murtoilestes, Namalestes, Namibiodon, Nanlingilambda, Naranius, Nosella, Nuryctes, Oroklambda, Ottoryctes, Oxlestes, Pahelia, Palaeictops, Palaeorycteropus, Palaeostylops, Pantolambdodon, Pararyctes, Parazhelestes, Paresthonyx, Petrolemur, Phakodon, Phanotherus, Phenacops, Pinoryctes, Plesiesthonyx, Plethorodon, Presbytherium, Procerberus, Prodiacodon, Prokennalestes, Proremiculus, Prosarcodon, Prozalambdalestes, Pseudorhynchocyon, Pseudorhyncocyon, Puercolestes, Quadratodon, Russellmys, Sahnitherium, Sailestes, Sarcodon, Sasayamamylos, Sazlestes, Schowalteria, Scileptictis, Scollardius, Sheikhdzheilia, Sikuomys, Simplodon, Sinclairella, Sinostylops, Sorlestes, Stehlinella, Stenoleptictis, Stenostylops, Suratilestes, Tamirkhan, Teilhardella, Telacodon, Todralestes, Tsaganius, Tshotgoria, Uchkudukodon, Ukhaatherium, Unuchinia, Valentinella, Voltaia, Wanglia, Wanolestes, Wanostylops, Wutucoryphodon, Xenacodon, Yuesthonyx, Zeuctherium, Zhalmouzia, Zhangolestes, Zhelestes, Zofialestes
+  Aaptoryctes, Aboletylestes, Acmeodon, Acristatherium, Adapidium, Adapisorex, Adapisoriculus, Adunator, Afrodon, Allostylops, Alostera, Altacreodus, Altilambda, Alveugena, Alymlestes, Ambilestes, Amphigyion, Anatolostylops, Anchilestes, Anthraconyx, Anthraryctes, Archaeomangus, Archaeoryctes, Arctostylops, Asioictops, Asioryctes, Asiostylops, Aspanlestes, Avitotherium, Avunculus, Azilestes, Azygonyx, Bagalestes, Barunlestes, Basalina, Batodon, Bayshinoryctes, Belgoryctes, Benaius, Betonnia, Bisonalveus, Blacktops, Bobolestes, Borisodon, Bothriostylops, Bulaklestes, Caenolambda, Calamodon, Carcinella, Carnilestes, Celaenolambda, Chacopterygus, Chungchienia, Convallisodon, Crustulus, Cyriacotherium, Daulestes, Deccanolestes, Delphodon, Diaphyodectes, Didelphodus, Dilambda, Dryptodon, Dysnoetodon, Enantiostylops, Endotherium, Eochiromys, Eoictops, Eoungulatum, Eozhelestes, Ergilictis, Erlikotherium, Esthonyx, Eurodon, Eurolestes, Ferrequitherium, Frugivastodon, Gallolestes, Garatherium, Guichilambda, Haplolambda, Harpyodus, Heterocoryphodon, Higotherium, Horolodectes, Hovurlestes, Hsiangolestes, Huananius, Huerfanodon, Hunanictis, Hyotheridium, Hypictops, Hypsilolambda, Hyracolestes, Ignatiolambda, Ilerdoryctes, Indoclemensia, Indoesthonyx, Indolestes, Jarveia, Jepsenella, Jiajianictis, Kazachostylops, Kennatherium, Khaichinula, Kuanchuanius, Kulbeckia, Labes, Labidolemur, Lainodon, Lainoryctes, Leptolambda, Litocherus, Lofochaius, Maelestes, Megalesthonyx, Meiostylodon, Mesodectes, Metasarcodon, Migrostylops, Mingotherium, Mistralestes, Mongoloryctes, Montanalestes, Murtoilestes, Namalestes, Namibiodon, Nanlingilambda, Naranius, Nosella, Nuryctes, Oroklambda, Ottoryctes, Oxlestes, Pahelia, Palaeictops, Palaeorycteropus, Palaeostylops, Pantolambdodon, Pararyctes, Parazhelestes, Paresthonyx, Petrolemur, Phakodon, Phanotherus, Phenacops, Pinoryctes, Plesiesthonyx, Plethorodon, Presbytherium, Procerberus, Prodiacodon, Prokennalestes, Proremiculus, Prosarcodon, Prozalambdalestes, Pseudorhynchocyon, Pseudorhyncocyon, Puercolestes, Quadratodon, Russellmys, Sahnitherium, Sailestes, Sarcodon, Sasayamamylos, Sazlestes, Schowalteria, Scileptictis, Scollardius, Sheikhdzheilia, Sikuomys, Simplodon, Sinclairella, Sinostylops, Sorlestes, Stehlinella, Stenoleptictis, Stenostylops, Suratilestes, Tamirkhan, Teilhardella, Telacodon, Todralestes, Tsaganius, Tshotgoria, Uchkudukodon, Ukhaatherium, Unuchinia, Valentinella, Voltaia, Wanglia, Wanolestes, Wanostylops, Wutucoryphodon, Xenacodon, Ypresocyon, Yuesthonyx, Zeuctherium, Zhalmouzia, Zhangolestes, Zhelestes, Zofialestes
 - [ ] **`images-cetacea-01`** — Images of Cetacea — whales, dolphins and porpoises, from the walking whales of the Eocene to the living species: 266 genera without image, 134 life restorations not yet accepted (I4) (266)
   Acrodelphis, Adicetus, Aethalodelphis, Africanacetus, Agorophius, Albacetus, Amphicetus, Amphidelphis, Anacharsis, Angelocetus, Anoplonassa, Antwerpibalaena, Aondelphis, Aporotus, Araeodelphis, Archaeobalaena, Archaeocetus, Archaeodelphis, Archaeophocaena, Archaeoziphius, Archaeschrichtius, Argyrocetus, Arimidelphis, Ashleycetus, Ashorocetus, Atlanticetus, Atropatenocetus, Aureia, Auroracetus, Australithax, Austrosqualodon, Awadelphis, Awamokoa, Balaenella, Bartoncetus, Belemnoziphius, Belonodelphis, Beneziphius, Borealodon, Brabocetus, Brevirostrodelphis, Brujadelphis, Calafiacetus, Cammackacetus, Caolodelphis, Carolinacetus, Casatia, Caviziphius, Ceterhinops, Cetorhynchus, Charadrobalaena, Chonecetus, Cochimicetus, Cophocetus, Cozzuoliphyseter, Crenatocetus, Crisocetus, Dalpiazina, Delphinavus, Delphinodon, Dhedacetus, Diaphorocetus, Diunatans, Dolgopolis, Echericetus, Echovenator, Ediscetus, Enigmatocetus, Ensidelphis, Eocetus, Eodelphinus, Eolipotes, Eomysticetus, Eophyseter, Eoplatanista, Epiodon, Eucetotherium, Eudelphis, Ferecetotherium, Fragilicetus, Furcacetus, Gandakasia, Gaviacetus, Glaucabalaena, Globicetus, Goniodelphis, Graamocetus, Gricetoides, Grimadelphis, Haborodelphis, Haborophocoena, Hadrodelphis, Halicetus, Herbeinodelphis, Herentalia, Heterodelphis, Hibacetus, Himalayacetus, Hoplocetus, Huaridelphis, Idiocetus, Idiophyseter, Ihlengesi, Imerocetus, Imerodelphis, Imocetus, Incacetus, Iniopsis, Inticetus, Isanacetus, Ischyrorhynchus, Isocetus, Isoninia, Jobancetus, Joumocetus, Kaaucetus, Kalakocetus, Kampholophos, Kennedycetus, Kharthlidelphis, Khoikhoicetus, Kogiopsis, Kurdalagonus, Kwanzacetus, Lamprolithax, Leptodelphis, Liolithax, Loncodelphis, Loxolithax, Macrokentriodon, Macrosqualodelphis, Maiabalaena, Makaracetus, Mamaziphius, Marzanoptera, Matapanui, Mauicetus, Medocinia, Meherrinia, Mesocetus, Metasqualodon, Microberardius, Microcetus, Micromysticetus, Microphocaena, Microzeuglodon, Miminiacetus, Miobalaenoptera, Miocaperea, Miodelphis, Miophocaena, Miophyseter, Mithridatocetus, Morawanocetus, Mycteriacetus, Mystacodon, Nalacetus, Nanisocetus, Nannocetus, Nannolithax, Natchitochia, Nazcacetus, Nehalaennia, Nenga, Nihohae, Ninjadelphis, Ninoziphius, Niparajacetus, Norisdelphis, Norrisanima, Notocetus, Notoziphius, Numataphocoena, Oedolithax, Oligodelphis, Orycterocetus, Otradnocetus, Pachyacanthus, Palaeobalaena, Palaeophocaena, Papahu, Parabalaenoptera, Parasqualodon, Perditicetus, Peripolocetus, Persufflatius, Phiomicetus, Phocaenopsis, Phocageneus, Phococetus, Pictodelphis, Piscocetus, Piscolithax, Piscorhynchus, Pithanodelphis, Placoziphius, Platylithax, Platyosphys, Platyscaphokogia, Platysvercus, Plesiocetopsis, Pliokogia, Pliopontos, Pontistes, Pontobasileus, Praemegaptera, Prepomatodelphis, Proinia, Protodelphinus, Protoglobicephala, Pterocetus, Pterophocaena, Quasibalaena, Rayanistes, Rhabodosteus, Rododelphis, Romaleodelphis, Sachalinocetus, Sagmatias, Salishicetus, Salumiphocaena, Samaydelphis, Sarmatodelphis, Saurocetes, Scaldiporia, Scaphokogia, Septemtriocetus, Simocetus, Sinanodelphis, Sophianacetus, Squalodelphis, Squaloziphius, Stenasodelphis, Sulakocetus, Taikicetus, Takracetus, Thalassocetus, Thinocetus, Tiphyocetus, Tlaxcallicetus, Togocetus, Tohoraata, Tohoraonepu, Toipahautea, Tokarahia, Tretosphrys, Tupelocetus, Tusciziphius, Uranocetus, Urkudelphis, Vampalus, Vanbreenia, Waharoa, Westmorelandelphis, Whakakai, Willungacetus, Wimahl, Xenorophus, Xhosacetus, Yamatocetus, Yaquinacetus, Zarhachis, Zarhinocetus, Ziphiodelphis, Ziphirostrum, Zygiocetus
 - [ ] **`images-perissodactyla-01`** — Images of Perissodactyla — horses, rhinoceroses, tapirs, brontotheres, chalicotheres and their stem relatives: 199 genera without image, 164 life restorations not yet accepted (I4) (199)
@@ -1506,6 +1520,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Alluaudina, Amplorhinus, Anomalophis, Bitia, Bofa, Brachyophis, Brygophis, Calamophis, Cantoria, Cerberus, Chamaelycus, Chilorhinophis, Dendrolycus, Dipsina, Ditypophis, Djokoiskandarus, Elaiophis, Ephalophis, Ferania, Fimbrios, Gerarda, Gyiophis, Headonophis, Heurnia, Homalophis, Hormonotus, Hypoptophis, Incongruelaps, Inyoka, Karnsophis, Kladirostratus, Krebsophis, Kualatahan, Laophis, Leptomicrurus, Levitonius, Microcephalophis, Micropisthodon, Mintonophis, Miralia, Montaspis, Myanophis, Myersophis, Myron, Narophis, Ogmodon, Parahydrophis, Parapistocalamus, Paraxenodermus, Phisalixella, Phytolopsis, Poecilopholis, Proatheris, Procerophis, Protagras, Pseudoboodon, Pythonodipsas, Raclitia, Renenutet, Russellophis, Salomonelaps, Stoliczkia, Sumatranus, Vectophis
 - [ ] **`images-lepidosauria7-01`** — Images of Lepidosauria VII — colubrid snakes: 93 genera without image, 0 life restorations not yet accepted (I4) (93)
   Adelphostigma, Aeluroglena, Ameiseophis, Amnesteophis, Amnisiophis, Amphiesmoides, Anguiculus, Anoplohydrus, Apographon, Aprosdoketophis, Arcanumophis, Archelaphe, Arrhyton, Bamanophis, Blythia, Caaeteboia, Calamorhabdium, Cenaspis, Cercophis, Chapinophis, Chotaophis, Collorhabdium, Colubroelaps, Crisantophis, Cryophis, Dakotaophis, Ditaxodon, Dryinoides, Dryophylax, Elapomorphus, Emmochliophis, Enulius, Etheridgeum, Eutrachelophis, Floridaophis, Galvarinus, Gansophis, Haitiophis, Helophis, Hemerophis, Hispanophis, Hydrablabes, Hydromorphus, Iguanognathus, Incaspis, Isanophis, Lioheterophis, Meizodon, Mesotes, Micronatrix, Miocoluber, Mopanveldophis, Muhtarophis, Nebraskophis, Neonatrix, Omoadiphas, Oreocalamus, Orientocoluber, Paikwaophis, Palaeomalpolon, Palaeonatrix, Paleofarancia, Paleoheterodon, Palusophis, Paracoluber, Paraoxybelis, Paraphimophis, Paraxenophis, Periergophis, Persiophis, Plesiodipsas, Pollackophis, Pseudagkistrodon, Pseudocemophora, Ptychophis, Rhachidelus, Rhadinophanes, Rodriguesophis, Saphenophis, Sivaophis, Smithophis, Sordellina, Stichophanes, Tantalophis, Tetralepis, Texasophis, Thermophis, Thrasops, Tretanorhinus, Trimetopon, Xyelodontophis, Zelceophis, Zilantophis
+- [ ] **`images-tetrapoda1-01`** — Images of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: 198 genera without image, 299 life restorations not yet accepted (I4) (198)
+  Abiadisaurus, Acerastea, Actiobates, Adamanterpeton, Adelogyrinus, Adenoderma, Aletrimyti, Almasaurus, Altenglanerpeton, Ambedus, Angusaurus, Anisodexis, Anthracobamus, Antlerpeton, Arachana, Aranetsia, Arizonerpeton, Astreptorhachis, Aversor, Aytonerpeton, Baphetes, Bashkirosaurus, Bathignathus, Bathyglyptus, Batrachosuchoides, Benthosphenus, Bermanerpeton, Biarmica, Bolterpeton, Brevidorsum, Bromerpeton, Bukobaja, Buxierophus, Calamops, Calligenethlon, Capulomala, Carbonoherpeton, Chamasaurus, Chelydosaurus, Chinlestegophis, Chomatobatrachus, Cosgriffius, Cricotillus, Crinodon, Crossotelos, Cymatorhiza, Dawsonerpeton, Deltacephalus, Deltaherpeton, Dendrysekos, Desmatodon, Diabloroter, Diploradus, Doleserpeton, Dolichopareias, Doragnathus, Ductilodon, Dvellecanus, Eimerisaurus, Elfridia, Erpetosaurus, Erythrobatrachus, Eugyrinus, Eurycervix, Eusauropleura, Ferganobatrachus, Glanochthon, Glaukerpeton, Gobiops, Hapsidopareion, Hassiacoscutum, Hemiprichisaurus, Huangfuchuansuchus, Huskerpeton, Hylerpeton, Hyperokynodon, Infernovenator, Inflectosaurus, Iratusaurus, Jakubsonia, Jiyuanitectum, Kashmirosaurus, Kestrosaurus, Kirktonecta, Kitiakia, Klauswaldia, Koinia, Komatosuchus, Korkonterpeton, Kraterokheirodon, Kuttycephalus, Kuwavaatakdectes, Kyrinion, Laccosaurus, Lafonius, Lepterpeton, Leptorophus, Lethiscus, Limnerpeton, Lyrocephaliscus, Lysipterygium, Macrerpeton, Macromerium, Mattauschia, Megamolgophis, Melanerpeton, Melanopelta, Mentosaurus, Mesanerpeton, Metaxygnathus, Meyerosuchus, Milnererpeton, Miobatrachus, Montcellia, Nanobamus, Negevodus, Novascoticus, Nummulosaurus, Nyranerpeton, Obruchevichthys, Ostodolepis, Palaeoherpeton, Palatinerpeton, Palodromeus, Panthasaurus, Papposaurus, Paramicrobrachis, Pariostegus, Pariotichus, Parioxys, Pasawioops, Perittodus, Peronedon, Perryella, Phanerosaurus, Phratochronis, Plagiobatrachus, Plagiorophus, Plagioscutum, Platycepsion, Platystega, Platystegos, Plemmyradytes, Pleuronoura, Pneumatostega, Porierpeton, Potamochoston, Procochleosaurus, Procyclotosaurus, Promastodonsaurus, Prothoosuchus, Ptyonius, Qantas, Quasicyclotosaurus, Reiszerpeton, Rhadalognathus, Rhigerpeton, Rhinesuchoides, Ricnodon, Rileymillerus, Rotaurisaurus, Samarabatrachus, Schoenfelderpeton, Selenocara, Sigournea, Sillerpeton, Slaugenhopia, Sparagmites, Sparodus, Spinarerpeton, Spondylerpeton, Stegotretus, Stoschiosaurus, Synesuchus, Syrtosuchus, Tambaroter, Tantallognathus, Tatrasuchus, Tertremoides, Tomeia, Tomicosaurus, Trachystegos, Trematosuchoides, Trematotegmen, Trihecaton, Tyrannoroter, Uralosuchus, Uruyiella, Vanastega, Vladlenosaurus, Volgosuchus, Vyborosaurus, Vyushkoviana, Waggoneria, Wellesaurus, Xerodromeus, Yarengia, Yumenerpeton
 
 ### 5. Scope checks
 
@@ -1559,8 +1575,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Anaconda
 - [ ] **`scope-lepidosauria7-01`** — Check scope: harvested with Lepidosauria VII — colubrid snakes, family outside its clades (2)
   Dromophis, Ophidium
-- [ ] **`scope-tetrapoda1-01`** — Check scope: harvested with Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes, family outside its clades (234)
-  Acanthostega, Acherontiscus, Albadris, Albanerpeton, Albionbatrachus, Altenglanerpeton, Amblyodon, Anoualerpeton, Anthracosaurus, Antlerpeton, Archaeotriton, Archeria, Archerpeton, Arctobatrachus, Arkanserpeton, Arnognathus, Austropelor, Aversor, Aviturus, Aytonerpeton, Bakonybatrachus, Baranophrys, Bathyglyptus, Batrachosauroides, Biarmica, Boii, Brachycormus, Brachydectes, Brittagnathus, Buettnererpeton, Buxierophus, Caerorhachis, Calligenethlon, Callobatrachus, Capitosaurus, Carbonoherpeton, Casineria, Celtedens, Chalcosaurus, Chamasaurus, Chelomophrynus, Chelotriton, Chunerpeton, Comobatrachus, Comonecturoides, Conodectes, Crassigyrinus, Cricotillus, Cricotus, Crinodon, Cryobatrachus, Cymatorhiza, Czatkobatrachus, Delphaciognathus, Densignathus, Diadetognathus, Dictyocephalus, Diploradus, Diplovertebron, Discosauriscus, Doragnathus, Dynamognathus, Eldeceeon, Elfridia, Elginerpeton, Enneabatrachus, Enosuchus, Eobaphetes, Eobatrachus, Eocaecilia, Eodiscoglossus, Eoherpeton, Eopelobates, Eorhinophrynus, Eosauravus, Eoscapherpeton, Eoxenopoides, Estesina, Eupelor, Eurosaurus, Eurycephalella, Eurythorax, Funcusvermis, Gaiasia, Galverpeton, Gonioglyptus, Habrosaurus, Hatzegobatrachus, Heleocola, Hensonbatrachus, Horezmia, Huangfuchuansuchus, Hyloplesion, Hynerpeton, Hyphasma, Icanosaurus, Indobatrachus, Indobenthosuchus, Indolyrocephalus, Indorana, Iridotriton, Jakubsonia, Jeanerpeton, Karaurus, Karpinskiosaurus, Kermitops, Kirktonecta, Kitiakia, Klauswaldia, Koalliella, Koilops, Kokartus, Kotlassia, Kraterokheirodon, Kulgeriherpeton, Kuruleufenia, Kuwavaatakdectes, Lepterpeton, Leptophractus, Leptoropha, Liaoxitriton, Limnospondylus, Limnostygis, Lisserpeton, Lithobatrachus, Llankibatrachus, Macropelobates, Marmorerpeton, Mattauschia, Megalotriton, Megamolgophis, Mesanerpeton, Mesophryne, Metaxygnathus, Microbrachis, Microphon, Miopelobates, Miopelodytes, Mioproteus, Monsechobatrachus, Neopteroplax, Nesovtriton, Notobatrachus, Novascoticus, Nummulosaurus, Obruchevichthys, Odonterpeton, Oligosemia, Opisthotriton, Orthocosta, Orycterochoerus, Ossirarus, Oumtkoutia, Pachygonia, Palaeoherpeton, Palaeopleurodeles, Palaeoproteus, Paleoamphiuma, Pangerpeton, Papposaurus, Paradiscoglossus, Paramicrobrachis, Paranaschisma, Pariostegus, Parmastega, Peratosauroides, Perittodus, Pholiderpeton, Piceoerpeton, Proamphiuma, Procyclotosaurus, Procynops, Prodesmodon, Prodiscoglossus, Proterogyrinus, Protobradys, Pteroplax, Ptychosphenodon, Qinglongtriton, Rarosaurus, Regalerpeton, Rhinosauriscus, Rhynchonkos, Rubricacaecilia, Sauravus, Saxonerpeton, Scapherpeton, Scincosaurus, Scotiophryne, Seelya, Seminobatrachus, Seymouria, Shirerpeton, Sigournea, Silvanerpeton, Sinerpeton, Singidella, Sinostega, Smilerpeton, Solenodonsaurus, Spathicephalus, Spondylerpeton, Stephanospondylus, Synorerpeton, Syphonodon, Tantallognathus, Tecovaserpeton, Tephrodytes, Termonerpeton, Thaumastosaurus, Thyrsidium, Tomicosaurus, Triadobatrachus, Triassurus, Trihecaton, Tuditanus, Tulerpeton, Tyrannoroter, Tyrrellbatrachus, Ukrainurus, Urupia, Utaherpeton, Utegenia, Valdotriton, Varibatrachus, Ventastega, Vieraella, Waggoneria, Wesserpeton, Westlothiana, Xerodromeus, Yizhoubatrachus, Ymeria, Zaphrissa
+- [ ] **`scope-tetrapoda1-01`** — Check scope: harvested with Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes, family outside its clades (92)
+  Albanerpeton, Albionbatrachus, Anoualerpeton, Archaeotriton, Aviturus, Bakonybatrachus, Baranophrys, Batrachosauroides, Brachycormus, Callobatrachus, Celtedens, Chelomophrynus, Chelotriton, Chunerpeton, Comobatrachus, Czatkobatrachus, Dynamognathus, Enneabatrachus, Eobatrachus, Eocaecilia, Eodiscoglossus, Eopelobates, Eorhinophrynus, Eoscapherpeton, Eoxenopoides, Estesina, Eurycephalella, Funcusvermis, Galverpeton, Habrosaurus, Hatzegobatrachus, Hensonbatrachus, Horezmia, Indorana, Iridotriton, Karaurus, Koalliella, Kokartus, Kulgeriherpeton, Kuruleufenia, Liaoxitriton, Limnospondylus, Lisserpeton, Lithobatrachus, Llankibatrachus, Macropelobates, Marmorerpeton, Megalotriton, Mesophryne, Miopelobates, Miopelodytes, Mioproteus, Monsechobatrachus, Nesovtriton, Notobatrachus, Oligosemia, Opisthotriton, Oumtkoutia, Palaeopleurodeles, Palaeoproteus, Paleoamphiuma, Pangerpeton, Paradiscoglossus, Peratosauroides, Piceoerpeton, Proamphiuma, Procynops, Prodesmodon, Prodiscoglossus, Qinglongtriton, Regalerpeton, Rubricacaecilia, Scapherpeton, Scotiophryne, Seminobatrachus, Shirerpeton, Sinerpeton, Singidella, Synorerpeton, Tephrodytes, Thaumastosaurus, Triadobatrachus, Triassurus, Tyrrellbatrachus, Ukrainurus, Urupia, Valdotriton, Varibatrachus, Vieraella, Wesserpeton, Yizhoubatrachus, Zaphrissa
 
 ## Left out on purpose
 
@@ -1708,7 +1724,6 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Platyplecturus | `lepidosauria5` | misspelling | Misspelling of Platyplectrurus (GBIF treats it as a synonym of Platyplectrurus Günther, 1868). |
 | Plecturus | `lepidosauria5` | misspelling | Misspelling of Plectrurus Duméril, 1851, a shield-tailed snake. |
 | Podophis | `lepidosauria5` | replaced name | First name of the two-legged snake of the Cenomanian of Lebanon (Rage and Escuillié 2000), now Eupodophis Rage and Escuillié 2001. The replacement is read from the two PBDB records (same authors, same animal); check in the 2001 paper. |
-| Fordonia | `lepidosauria6` | homonym | The crab-eating mud snake Fordonia Gray, a valid living genus of Homalopsidae. The atlas already uses the name for the Eocene eutherian Fordonia Marandat 1989, a later homonym; the owner decides how to tell them apart. |
 | Caudisonia | `lepidosauria6` | misspelling | PBDB spelling of Caudisona Laurenti 1768, an old name of the rattlesnakes (Crotalus). |
 | Disteiramecdup | `lepidosauria6` | not a genus | A placeholder record of PBDB for a duplicate of Disteira, not a published name. |
 | Elaps | `lepidosauria6` | replaced name | Old catch-all name for coral snakes, listed by PBDB without species; English Wikipedia redirects it to Elapidae. Its species stand in Micrurus, Calliophis, Homoroselaps and others. |
@@ -1916,6 +1931,27 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Therezinosaurus | `testudinata` | misspelling | PBDB lists this variant spelling of Therizinosaurus (Maleev 1954), a theropod first thought to be a tortoise-like reptile; the genus has an entry in Theropoda II. |
 | Therezinosaurus | `testudinata` | misspelling | PBDB lists it without a family under Testudines; the name is a spelling of the theropod Therizinosaurus (docs/NEXT.md, Testudinata), not a turtle genus. |
 | Annemys | `testudinata` | replaced name | PBDB marks the name as replaced but names no replacement. |
+| Bogdania | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Eosauravus | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Eurythorax | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Hyphasma | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Lyrocephalus | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Nagini | `tetrapoda1` | no source | A limbless recumbirostran of Mazon Creek known from the literature; the harvest found neither a PBDB record nor a Wikipedia article (the title is a disambiguation page). To be written once the paper is read. |
+| Promelanerpeton | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Rhinosauriscus | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Sassenisaurus | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Smilerpeton | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Thyrsidium | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Trigonosternum | `tetrapoda1` | no source | PBDB holds the name alone, without occurrences or an age, and no other harvested source says whether it is valid. To be decided once a source is read. |
+| Arnognathus | `tetrapoda1` | other volume | A therapsid synapsid (Wikipedia). |
+| Comonecturoides | `tetrapoda1` | other volume | A nomen dubium based on salamander-like remains of the Morrison Formation (Wikipedia); belongs to Lissamphibia. |
+| Delphaciognathus | `tetrapoda1` | other volume | A therapsid synapsid (Wikipedia). |
+| Eurosaurus | `tetrapoda1` | other volume | A therapsid synapsid (Wikipedia). |
+| Heleocola | `tetrapoda1` | other volume | A Cretaceous metatherian mammal (Wikipedia). |
+| Indobatrachus | `tetrapoda1` | other volume | A Paleocene frog of India (Wikipedia); belongs to Lissamphibia. |
+| Orycterochoerus | `tetrapoda1` | other volume | A Miocene artiodactyl (Wikipedia). |
+| Protobradys | `tetrapoda1` | other volume | An Eocene mammal of unknown affinities (Wikipedia). |
+| Rarosaurus | `tetrapoda1` | other volume | A Late Cretaceous marine reptile (Wikipedia). |
 | Himeoolithus | `theropoda1` | ichnotaxon | An egg form-genus, named for exceptionally small theropod eggs from the Lower Cretaceous Ohyamashimo Formation of Japan (Tanaka et al. 2020); PBDB does not flag it as an oogenus. |
 | Ornithomimidorum | `theropoda1` | no source | PBDB lists it in Ornithomimidae from Huene (1926) only, with no species or occurrence; no Wikipedia page. |
 | Yaverlandia | `theropoda1` | other volume | Known from two partial skulls from the Wessex Formation (Isle of Wight); first called a pachycephalosaur, then a possible maniraptoran, and in 2026 (Naish and Sweetman) found enigmatic, with features also seen in crocodyliforms, so no volume can place it yet. |
@@ -2895,7 +2931,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 
 ### Eutheria I — eutherians outside Placentalia (`eutheria1`) — 253 genera, 14 clades
 
-- **Eutheria**: ○Aboletylestes ⌀, ○Acmeodon ⌀, ○Acristatherium ⌀, ○Adapisorex ⌀, ○Adunator ⌀, ○Allostylops ⌀, ○Altacreodus ⌀, ○Alveugena ⌀, ○Amaramnis, ○Ambilestes ⌀, ○Ambolestes, ○Amphigyion ⌀, ○Anatolostylops ⌀, ○Aphronorus, ○Arctostylops ⌀, ○Asioictops ⌀, ○Asiostylops ⌀, ○Avunculus ⌀, ○Bagalestes ⌀, ○Batodon ⌀, ○Bayshinoryctes ⌀, ○Betonnia ⌀, ○Bisonalveus ⌀, ○Blacktops ⌀, ○Bobolestes ⌀, ○Bothriostylops ⌀, ○Carnilestes ⌀, ○Chacopterygus ⌀, ○Cimolestes, ○Cokotherium, ○Delphodon ⌀, ○Diaphyodectes ⌀, ○Didelphodus ⌀, ○Durlstodon, ○Durlstotherium, ○Enantiostylops ⌀, ○Endotherium ⌀, ○Eoictops ⌀, ○Eomaia, ○Eurolestes ⌀, ○Ferrequitherium ⌀, ○Fordonia ⌀, ○Gelastops, ○Gypsonictops, ○Horolodectes ⌀, ○Hovurlestes ⌀, ○Hypictops ⌀, ○Hyracolestes ⌀, ○Ilerdoryctes ⌀, ○Indoclemensia ⌀, ○Juramaia, ○Kazachostylops ⌀, ○Leptictidium, ○Leptictis, ○Litocherus ⌀, ○Maelestes ⌀, ○Megaleptictis, ○Mesodectes ⌀, ○Metasarcodon ⌀, ○Microtherulum, ○Migrostylops ⌀, ○Mingotherium ⌀, ○Montanalestes ⌀, ○Murtoilestes ⌀, ○Myrmecoboides, ○Namalestes ⌀, ○Naranius ⌀, ○Nosella ⌀, ○Pahelia ⌀, ○Palaeictops ⌀, ○Palaeorycteropus ⌀, ○Palaeostylops ⌀, ○Paleotomus, ○Paranyctoides, ○Petrolemur ⌀, ○Phakodon ⌀, ○Phenacops ⌀, ○Procerberus ⌀, ○Prodiacodon ⌀, ○Prokennalestes ⌀, ○Prosarcodon ⌀, ○Protungulatum, ○Pseudorhynchocyon ⌀, ○Pseudorhyncocyon ⌀, ○Puercolestes ⌀, ○Quadratodon ⌀, ○Sahnitherium ⌀, ○Sarcodon ⌀, ○Sazlestes ⌀, ○Scileptictis ⌀, ○Scollardius ⌀, ○Sikuomys ⌀, ○Sinodelphys, ○Sinostylops ⌀, ○Stenoleptictis ⌀, ○Stenostylops ⌀, ○Suratilestes ⌀, ○Tamirkhan ⌀, ○Telacodon ⌀, ○Todralestes ⌀, ○Wanglia ⌀, ○Wanostylops ⌀, ○Xenacodon ⌀
+- **Eutheria**: ○Aboletylestes ⌀, ○Acmeodon ⌀, ○Acristatherium ⌀, ○Adapisorex ⌀, ○Adunator ⌀, ○Allostylops ⌀, ○Altacreodus ⌀, ○Alveugena ⌀, ○Amaramnis, ○Ambilestes ⌀, ○Ambolestes, ○Amphigyion ⌀, ○Anatolostylops ⌀, ○Aphronorus, ○Arctostylops ⌀, ○Asioictops ⌀, ○Asiostylops ⌀, ○Avunculus ⌀, ○Bagalestes ⌀, ○Batodon ⌀, ○Bayshinoryctes ⌀, ○Betonnia ⌀, ○Bisonalveus ⌀, ○Blacktops ⌀, ○Bobolestes ⌀, ○Bothriostylops ⌀, ○Carnilestes ⌀, ○Chacopterygus ⌀, ○Cimolestes, ○Cokotherium, ○Delphodon ⌀, ○Diaphyodectes ⌀, ○Didelphodus ⌀, ○Durlstodon, ○Durlstotherium, ○Enantiostylops ⌀, ○Endotherium ⌀, ○Eoictops ⌀, ○Eomaia, ○Eurolestes ⌀, ○Ferrequitherium ⌀, ○Gelastops, ○Gypsonictops, ○Horolodectes ⌀, ○Hovurlestes ⌀, ○Hypictops ⌀, ○Hyracolestes ⌀, ○Ilerdoryctes ⌀, ○Indoclemensia ⌀, ○Juramaia, ○Kazachostylops ⌀, ○Leptictidium, ○Leptictis, ○Litocherus ⌀, ○Maelestes ⌀, ○Megaleptictis, ○Mesodectes ⌀, ○Metasarcodon ⌀, ○Microtherulum, ○Migrostylops ⌀, ○Mingotherium ⌀, ○Montanalestes ⌀, ○Murtoilestes ⌀, ○Myrmecoboides, ○Namalestes ⌀, ○Naranius ⌀, ○Nosella ⌀, ○Pahelia ⌀, ○Palaeictops ⌀, ○Palaeorycteropus ⌀, ○Palaeostylops ⌀, ○Paleotomus, ○Paranyctoides, ○Petrolemur ⌀, ○Phakodon ⌀, ○Phenacops ⌀, ○Procerberus ⌀, ○Prodiacodon ⌀, ○Prokennalestes ⌀, ○Prosarcodon ⌀, ○Protungulatum, ○Pseudorhynchocyon ⌀, ○Pseudorhyncocyon ⌀, ○Puercolestes ⌀, ○Quadratodon ⌀, ○Sahnitherium ⌀, ○Sarcodon ⌀, ○Sazlestes ⌀, ○Scileptictis ⌀, ○Scollardius ⌀, ○Sikuomys ⌀, ○Sinodelphys, ○Sinostylops ⌀, ○Stenoleptictis ⌀, ○Stenostylops ⌀, ○Suratilestes ⌀, ○Tamirkhan ⌀, ○Telacodon ⌀, ○Todralestes ⌀, ○Wanglia ⌀, ○Wanostylops ⌀, ○Xenacodon ⌀, ○Ypresocyon ⌀
 - **Adapisoriculidae**: ○Adapisoriculus ⌀, ○Afrodon ⌀, ○Bustylus, ○Deccanolestes ⌀, ○Garatherium ⌀, ○Indolestes ⌀, ○Namibiodon ⌀, ○Proremiculus ⌀
 - **Apatemyidae**: ○Apatemys, ○Carcinella ⌀, ○Eochiromys ⌀, ○Frugivastodon ⌀, ○Heterohyus, ○Jepsenella ⌀, ○Labidolemur ⌀, ○Russellmys ⌀, ○Sinclairella ⌀, ○Stehlinella ⌀, ○Teilhardella ⌀, ○Unuchinia ⌀
 - **Asioryctitheria**: ○Asioryctes ⌀, ○Bulaklestes ⌀, ○Daulestes ⌀, ○Kennalestes, ○Sailestes ⌀, ○Sasayamamylos ⌀, ○Uchkudukodon ⌀, ○Ukhaatherium ⌀
@@ -3563,7 +3599,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Typhlopidae**: ○Acutotyphlops, ○Afrotyphlops, ○Amerotyphlops, ○Anilios, ○Antillotyphlops, ○Argyrophis ⌀, ○Cubatyphlops, ○Cyclotyphlops ⌀, ○Grypotyphlops, ○Indotyphlops, ○Letheobia, ○Madatyphlops, ○Malayotyphlops ⌀, ○Pseudoindotyphlops, ○Ramphotyphlops, ○Rhinotyphlops, ○Sundatyphlops ⌀, ○Typhlops, ○Xerotyphlops
 - **Simoliophiidae**: ◐Eupodophis, ◐Haasiophis ⌀, ○Mesophis ⌀, ○Pachyophis, ◐Pachyrhachis, ○Simoliophis ⌀
 
-### Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (`lepidosauria6`) — 213 genera, 20 clades
+### Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (`lepidosauria6`) — 214 genera, 20 clades
 
 - **Caenophidia**: ○Acrochordus, ○Anomalophis ⌀, ○Krebsophis ⌀, ○Protagras ⌀, ○Russellophis ⌀
 - **Colubroides**: ○Headonophis ⌀, ○Procerophis ⌀, ○Renenutet ⌀, ○Vectophis ⌀
@@ -3578,7 +3614,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Psammophiidae**: ○Dipsina ⌀, ○Hemirhagerrhis, ○Kladirostratus ⌀, ○Malpolon, ○Mimophis, ○Psammophis, ○Psammophylax, ○Rhamphiophis
 - **Pseudaspididae**: ○Pseudaspis, ○Pythonodipsas ⌀
 - **Pseudoxyrhophiidae**: ○Alluaudina ⌀, ○Amplorhinus ⌀, ○Brygophis ⌀, ○Compsophis, ○Ditypophis ⌀, ○Dromicodryas, ○Duberria, ○Elapotinus, ○Heteroliodon, ○Ithycyphus, ○Langaha, ○Leioheterodon, ○Liophidium, ○Liopholidophis, ○Lycodryas, ○Madagascarophis, ○Micropisthodon ⌀, ○Pararhadinaea, ○Parastenophis, ○Phisalixella ⌀, ○Pseudoxyrhopus, ○Thamnosophis
-- **Homalopsidae**: ○Bitia ⌀, ○Brachyorrhos, ○Calamophis ⌀, ○Cantoria ⌀, ○Cerberus ⌀, ○Dieurostus, ○Djokoiskandarus ⌀, ○Enhydris, ○Erpeton, ○Ferania ⌀, ○Gerarda ⌀, ○Gyiophis ⌀, ○Heurnia ⌀, ○Homalophis ⌀, ○Homalopsis, ○Hypsiscopus, ○Karnsophis ⌀, ○Kualatahan ⌀, ○Mintonophis ⌀, ○Miralia ⌀, ○Myanophis ⌀, ○Myron ⌀, ○Myrrophis, ○Phytolopsis ⌀, ○Pseudoferania, ○Raclitia ⌀, ○Subsessor, ○Sumatranus ⌀
+- **Homalopsidae**: ○Bitia ⌀, ○Brachyorrhos, ○Calamophis ⌀, ○Cantoria ⌀, ○Cerberus ⌀, ○Dieurostus, ○Djokoiskandarus ⌀, ○Enhydris, ○Erpeton, ○Ferania ⌀, ◐Fordonia, ○Gerarda ⌀, ○Gyiophis ⌀, ○Heurnia ⌀, ○Homalophis ⌀, ○Homalopsis, ○Hypsiscopus, ○Karnsophis ⌀, ○Kualatahan ⌀, ○Mintonophis ⌀, ○Miralia ⌀, ○Myanophis ⌀, ○Myron ⌀, ○Myrrophis, ○Phytolopsis ⌀, ○Pseudoferania, ○Raclitia ⌀, ○Subsessor, ○Sumatranus ⌀
 - **Pareidae**: ○Xylophis
 - **Pareinae**: ○Aplopeltura, ○Asthenodipsas, ○Pareas
 - **Viperidae**: ○Azemiops, ○Laophis ⌀
@@ -3599,67 +3635,68 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Pseudoxenodontinae**: ○Plagiopholis, ○Pseudoxenodon
 - **Sibynophiinae**: ○Colubroelaps ⌀, ○Scaphiodontophis, ○Sibynophis
 
-### Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (`tetrapoda1`) — 0 genera, 59 clades
+### Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (`tetrapoda1`) — 489 genera, 59 clades
 
-- **Temnospondyli**
-- **Dissorophoidea**
-- **Amphibamiformes**
-- **Amphibamidae**
-- **Branchiosauridae**
-- **Micropholidae**
-- **Micromelerpetidae**
+- **Temnospondyli**: ○Balanerpeton, ○Capetus, ○Chalcosaurus, ○Chelydosaurus ⌀, ○Dendrerpeton, ○Dendrysekos ⌀, ○Eurycervix ⌀, ○Hemiprichisaurus ⌀, ○Iberospondylus, ○Lysipterygium ⌀, ○Macrerpeton ⌀, ○Macromerium ⌀, ○Miobatrachus ⌀, ○Palatinerpeton ⌀, ○Perryella ⌀, ○Platystegos ⌀, ○Pleuronoura ⌀, ○Porierpeton ⌀, ○Potamochoston ⌀, ○Saharastega, ○Sparagmites ⌀
+- **Dissorophoidea**: ○Limnerpeton ⌀, ○Palodromeus ⌀, ○Stegops
+- **Amphibamiformes**: ○Anthracobamus ⌀, ○Georgenthalia, ○Gerobatrachus, ○Jeanerpeton, ○Kermitops, ○Nanobamus ⌀, ○Plemmyradytes ⌀, ○Rubeostratilia
+- **Amphibamidae**: ○Amphibamus, ○Doleserpeton ⌀, ○Platyrhinops
+- **Branchiosauridae**: ○Apateon, ○Branchiosaurus, ○Eumicrerpeton, ○Leptorophus ⌀, ○Melanerpeton ⌀, ○Milnererpeton ⌀, ○Schoenfelderpeton ⌀, ○Tungussogyrinus, ○Xerodromeus ⌀
+- **Micropholidae**: ○Eoscopus, ○Micropholis, ○Pasawioops ⌀, ○Tersomius
+- **Micromelerpetidae**: ○Branchierpeton, ○Eimerisaurus ⌀, ○Limnogyrinus, ○Micromelerpeton, ○Nyranerpeton ⌀
 - **Olsoniformes**
-- **Dissorophidae**
-- **Trematopidae**
-- **Dvinosauria**
-- **Trimerorhachidae**
-- **Tupilakosauridae**
-- **Edopoidea**
-- **Cochleosauridae**
-- **Eryopidae**
-- **Lapillopsidae**
-- **Stereospondylomorpha**
-- **Archegosauridae**
-- **Stereospondyli**
-- **Brachyopoidea**
-- **Brachyopidae**
-- **Chigutisauridae**
-- **Capitosauria**
-- **Mastodonsauridae**
-- **Lydekkerinidae**
-- **Plagiosauridae**
-- **Rhinesuchidae**
-- **Rhytidosteidae**
-- **Trematosauria**
-- **Metoposauridae**
-- **Trematosauridae**
-- **Zatracheidae**
-- **Reptiliomorpha**
-- **Chroniosuchia**
-- **Bystrowianidae**
-- **Chroniosuchidae**
-- **Diadectomorpha**
-- **Diadectidae**
-- **Gephyrostegidae**
-- **Recumbirostra**
-- **Brachystelechidae**
-- **Gymnarthridae**
-- **Hapsidopareiidae**
-- **Molgophidae**
-- **Ostodolepidae**
-- **Pantylidae**
-- **Seymouriamorpha**
-- **Discosauriscidae**
-- **Whatcheeriidae**
-- **Colosteidae**
-- **Baphetoidea**
-- **Baphetidae**
-- **Embolomeri**
-- **Aistopoda**
-- **Adelospondyli**
-- **Nectridea**
-- **Diplocaulidae**
-- **Urocordylidae**
+- **Dissorophidae**: ○Anakamacops, ○Aspidosaurus, ○Astreptorhachis ⌀, ○Brevidorsum ⌀, ○Broiliellus, ○Buxierophus ⌀, ○Cacops, ○Conjunctio, ○Dissorophus, ○Iratusaurus ⌀, ○Kamacops, ○Nooxobeia, ○Parioxys ⌀, ○Platyhystrix, ○Reiszerpeton ⌀, ○Scapanops, ○Zygosaurus
+- **Trematopidae**: ○Acheloma, ○Actiobates ⌀, ○Anconastes, ○Ecolsonia, ○Fedexia, ○Mattauschia ⌀, ○Mordex, ○Phonerpeton, ○Rotaryus, ○Tambachia
+- **Dvinosauria**: ○Acroplous, ○Bermanerpeton ⌀, ○Dawsonerpeton ⌀, ○Dvinosaurus, ○Erpetosaurus ⌀, ○Eugyrinus ⌀, ○Isodectes, ○Neldasaurus, ○Timonya, ○Trypanognathus
+- **Trimerorhachidae**: ○Lafonius ⌀, ○Procuhy, ○Trimerorhachis
+- **Tupilakosauridae**: ○Batrachosuchoides ⌀, ○Kourerpeton, ○Slaugenhopia ⌀, ○Thabanchuia, ○Tupilakosaurus
+- **Edopoidea**: ○Edops
+- **Cochleosauridae**: ○Adamanterpeton ⌀, ○Chenoprosopus, ○Cochleosaurus, ○Nigerpeton, ○Procochleosaurus ⌀
+- **Eryopidae**: ○Actinodon, ○Anisodexis ⌀, ○Clamorosaurus, ○Eryops, ○Glaukerpeton ⌀, ○Onchiodon, ○Osteophorus, ○Stenokranio
+- **Lapillopsidae**: ○Lapillopsis, ○Manubrantlia, ○Rhigerpeton ⌀, ○Rotaurisaurus ⌀
+- **Stereospondylomorpha**: ○Archegosaurus, ○Cheliderpeton, ○Glanochthon ⌀, ○Intasuchus, ○Klauswaldia ⌀, ○Konzhukovia, ○Korkonterpeton ⌀, ○Sclerocephalus, ○Syndyodosuchus
+- **Archegosauridae**: ○Bageherpeton, ○Bashkirosaurus ⌀, ○Collidosuchus, ○Kashmirosaurus ⌀, ○Koinia ⌀, ○Melosaurus, ○Platyoposaurus, ○Prionosuchus, ○Tryphosuchus, ○Uralosuchus ⌀
+- **Stereospondyli**: ○Arachana ⌀, ○Benthosuchus, ○Capulomala ⌀, ○Chinlestegophis ⌀, ○Kryostega, ○Laidleria, ○Ninumbeehan, ○Peltobatrachus, ○Rileymillerus ⌀, ○Uruyiella ⌀
+- **Brachyopoidea**: ○Bothriceps, ○Hadrokkosaurus, ○Keratobrachyops, ○Platycepsion ⌀
+- **Brachyopidae**: ○Banksiops, ○Bathignathus ⌀, ○Batrachosuchus, ○Brachyops, ○Ferganobatrachus ⌀, ○Gobiops ⌀, ○Notobrachyops, ○Sinobrachyops, ○Vanastega ⌀, ○Vigilius, ○Xenobrachyops
+- **Chigutisauridae**: ○Arenaerpeton, ○Compsocerops, ○Koolasuchus, ○Kuttycephalus ⌀, ○Pelorocephalus, ○Siderops
+- **Capitosauria**: ○Abiadisaurus ⌀, ○Antarctosuchus, ○Calmasuchus, ○Edingerella, ○Eocyclotosaurus, ○Eryosuchus, ○Huangfuchuansuchus ⌀, ○Mentosaurus ⌀, ○Meyerosuchus ⌀, ○Odenwaldia, ○Paracyclotosaurus, ○Parotosuchus, ○Procyclotosaurus ⌀, ○Promastodonsaurus ⌀, ○Quasicyclotosaurus ⌀, ○Rhadalognathus ⌀, ○Samarabatrachus ⌀, ○Sclerothorax, ○Selenocara ⌀, ○Stanocephalosaurus, ○Stenotosaurus, ○Subcyclotosaurus, ○Tomeia ⌀, ○Vladlenosaurus ⌀, ○Warrenisuchus, ○Watsonisuchus, ○Wellesaurus ⌀, ○Wetlugasaurus, ○Xenotosuchus, ○Yarengia ⌀, ○Yuanansuchus
+- **Mastodonsauridae**: ○Bulgosuchus, ○Cherninia, ○Cyclotosaurus, ○Heptasaurus, ○Jammerbergia, ○Kestrosaurus ⌀, ○Komatosuchus ⌀, ○Mastodonsaurus, ○Tatrasuchus ⌀
+- **Lydekkerinidae**: ○Chomatobatrachus ⌀, ○Deltacephalus ⌀, ○Eolydekkerina, ○Luzocephalus, ○Lydekkerina
+- **Plagiosauridae**: ○Aranetsia ⌀, ○Arctobatrachus, ○Gerrothorax, ○Megalophthalma, ○Melanopelta ⌀, ○Plagiobatrachus ⌀, ○Plagiorophus ⌀, ○Plagiosaurus, ○Plagioscutum ⌀, ○Plagiosternum, ○Plagiosuchus
+- **Rhinesuchidae**: ○Australerpeton, ○Broomistega, ○Laccosaurus ⌀, ○Parapytanga, ○Rastosuchus, ○Rhineceps, ○Rhinesuchoides ⌀, ○Rhinesuchus, ○Uranocentrodon
+- **Rhytidosteidae**: ○Acerastea ⌀, ○Arcadia, ○Boreopelta, ○Deltasaurus, ○Derwentia, ○Indobrachyops, ○Mahavisaurus, ○Nanolania, ○Peltostega, ○Pneumatostega ⌀, ○Rewana, ○Rhytidosteus, ○Sangaia, ○Trucheosaurus
+- **Trematosauria**: ○Almasaurus ⌀, ○Angusaurus ⌀, ○Calamops ⌀, ○Callistomordax, ○Inflectosaurus ⌀, ○Prothoosuchus ⌀, ○Qantas ⌀, ○Syrtosuchus ⌀, ○Thoosuchus, ○Volgosuchus ⌀, ○Vyborosaurus ⌀
+- **Metoposauridae**: ○Anaschisma, ○Apachesaurus, ○Arganasaurus, ○Buettnererpeton, ○Dutuitosaurus, ○Metoposaurus, ○Negevodus ⌀, ○Panthasaurus ⌀, ○Paranaschisma, ○Tecovaserpeton
+- **Trematosauridae**: ○Aphaneramma, ○Benthosphenus ⌀, ○Bukobaja ⌀, ○Cosgriffius ⌀, ○Erythrobatrachus ⌀, ○Hyperokynodon ⌀, ○Lyrocephaliscus ⌀, ○Microposaurus, ○Platystega ⌀, ○Stoschiosaurus ⌀, ○Tertrema, ○Tertremoides ⌀, ○Tirraturhinus, ○Trematolestes, ○Trematosaurus, ○Trematosuchoides ⌀, ○Trematosuchus, ○Trematotegmen ⌀, ○Wantzosaurus
+- **Zatracheidae**: ○Acanthostomatops, ○Chemnitzion, ○Dasyceps, ○Zatrachys
+- **Reptiliomorpha**: ○Altenglanerpeton ⌀, ○Bathyglyptus ⌀, ○Boii, ○Chamasaurus ⌀, ○Crinodon ⌀, ○Cymatorhiza ⌀, ○Hyloplesion, ○Microbrachis, ○Novascoticus ⌀, ○Odonterpeton, ○Paramicrobrachis ⌀, ○Ricnodon ⌀, ○Solenodonsaurus, ○Tomicosaurus ⌀, ○Trihecaton ⌀, ○Tuditanus
+- **Chroniosuchia**: ○Laosuchus
+- **Bystrowianidae**: ○Axitectum, ○Bystrowiana, ○Bystrowiella, ○Dromotectum, ○Hassiacoscutum ⌀, ○Jiyuanitectum ⌀, ○Synesuchus ⌀, ○Vyushkoviana ⌀, ○Yumenerpeton ⌀
+- **Chroniosuchidae**: ○Chroniosaurus, ○Chroniosuchus, ○Ingentidens, ○Jarilinus, ○Madygenerpeton, ○Phratochronis ⌀, ○Suchonica, ○Uralerpeton
+- **Diadectomorpha**: ○Ambedus ⌀, ○Limnoscelis, ○Stephanospondylus, ○Tseajaia
+- **Diadectidae**: ○Alveusdectes, ○Desmatodon ⌀, ○Diadectes, ○Diasparactus, ○Kuwavaatakdectes ⌀, ○Orobates, ○Phanerosaurus ⌀
+- **Gephyrostegidae**: ○Bruktererpeton, ○Eusauropleura ⌀, ○Gephyrostegus
+- **Recumbirostra**: ○Aletrimyti ⌀, ○Bromerpeton ⌀, ○Dvellecanus ⌀, ○Huskerpeton ⌀, ○Joermungandr, ○Megamolgophis ⌀, ○Proxilodon, ○Rhynchonkos, ○Saxonerpeton
+- **Brachystelechidae**: ○Batropetes, ○Carrolla, ○Diabloroter ⌀, ○Quasicaecilia
+- **Gymnarthridae**: ○Bolterpeton ⌀, ○Cardiocephalus, ○Elfridia ⌀, ○Euryodus, ○Hylerpeton ⌀, ○Leiocephalikon, ○Pariotichus ⌀, ○Sparodus ⌀
+- **Hapsidopareiidae**: ○Hapsidopareion ⌀, ○Llistrofus
+- **Molgophidae**: ○Brachydectes, ○Infernovenator ⌀
+- **Ostodolepidae**: ○Micraroter, ○Nannaroter, ○Ostodolepis ⌀, ○Pelodosotis, ○Tambaroter ⌀
+- **Pantylidae**: ○Pantylus, ○Stegotretus ⌀, ○Trachystegos ⌀, ○Tyrannoroter ⌀
+- **Seymouriamorpha**: ○Adenoderma ⌀, ○Ariekanerpeton, ○Biarmica ⌀, ○Enosuchus, ○Karpinskiosaurus, ○Kitiakia ⌀, ○Kotlassia, ○Leptoropha, ○Microphon, ○Seymouria, ○Utegenia, ○Waggoneria ⌀
+- **Discosauriscidae**: ○Discosauriscus, ○Makowskia, ○Spinarerpeton ⌀
+- **Whatcheeriidae**: ○Occidens, ○Ossinodus, ○Pederpes, ○Whatcheeria
+- **Colosteidae**: ○Colosteus, ○Deltaherpeton ⌀, ○Greererpeton, ○Pholidogaster
+- **Baphetoidea**: ○Eucritta, ○Spathicephalus
+- **Baphetidae**: ○Baphetes ⌀, ○Kyrinion ⌀, ○Loxomma, ○Megalocephalus
+- **Embolomeri**: ○Anthracosaurus, ○Archeria, ○Aversor ⌀, ○Calligenethlon ⌀, ○Carbonoherpeton ⌀, ○Cricotillus ⌀, ○Cricotus, ○Diplovertebron, ○Eobaphetes, ○Eoherpeton, ○Neopteroplax, ○Nummulosaurus ⌀, ○Palaeoherpeton ⌀, ○Papposaurus ⌀, ○Pholiderpeton, ○Proterogyrinus, ○Pteroplax, ○Seroherpeton, ○Spondylerpeton ⌀
+- **Aistopoda**: ○Coloraderpeton, ○Lethiscus ⌀, ○Oestocephalus, ○Ophiderpeton, ○Phlegethontia, ○Pseudophlegethontia, ○Sillerpeton ⌀
+- **Adelospondyli**: ○Acherontiscus, ○Adelogyrinus ⌀, ○Adelospondylus, ○Dolichopareias ⌀, ○Palaeomolgophis
+- **Nectridea**: ○Albadris, ○Arizonerpeton ⌀, ○Sauravus, ○Scincosaurus
+- **Diplocaulidae**: ○Batrachiderpeton, ○Diceratosaurus, ○Diplocaulus, ○Diploceraspis, ○Ductilodon ⌀, ○Keraterpeton, ○Peronedon ⌀
+- **Urocordylidae**: ○Crossotelos ⌀, ○Ctenerpeton, ○Lepterpeton ⌀, ○Montcellia ⌀, ○Ptyonius ⌀, ○Sauropleura, ○Urocordylus
+- **Tetrapoda**: ○Acanthostega, ○Antlerpeton ⌀, ○Aytonerpeton ⌀, ○Brittagnathus, ○Caerorhachis, ○Casineria, ○Crassigyrinus, ○Densignathus, ○Diploradus ⌀, ○Doragnathus ⌀, ○Eldeceeon, ○Elginerpeton, ○Gaiasia, ○Hynerpeton, ○Ichthyerpeton, ○Ichthyostega, ○Jakubsonia ⌀, ○Kirktonecta ⌀, ○Koilops, ○Kraterokheirodon ⌀, ○Mesanerpeton ⌀, ○Metaxygnathus ⌀, ○Obruchevichthys ⌀, ○Ossirarus, ○Pariostegus ⌀, ○Parmastega, ○Perittodus ⌀, ○Sigournea ⌀, ○Silvanerpeton, ○Sinostega, ○Tantallognathus ⌀, ○Tanyka, ○Termonerpeton, ○Tulerpeton, ○Tutusius, ○Umzantsia, ○Utaherpeton, ○Ventastega, ○Westlothiana, ○Ymeria
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 35 clades
 

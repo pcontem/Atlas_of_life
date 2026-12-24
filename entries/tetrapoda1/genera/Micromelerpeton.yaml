@@ -41,25 +41,20 @@ formations:
   group: Glan
   members: []
   country: Germany
-  regions:
-  - Rheinland-Pfalz
-  - Rhineland-Pfalz
+  regions: [Rheinland-Pfalz, Rhineland-Pfalz]
   interval: Gzhelian–Autunian
   occurrences: 2
-  ma:
-  - 283.3
-  - 303.7
+  ma: [283.3, 303.7]
+  id: meisenheim-germany
 - formation: Autun
   group: ''
   members: []
   country: France
-  regions:
-  - Burgundy
+  regions: [Burgundy]
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: autun-france
 fossil_material:
   holotype: ''
   material: ''
@@ -150,8 +145,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: O. M. B. Bulman and W. F. Whittard. 1926. On Branchiosaurus and allied genera. Proceedings of the Zoological Society
-    of London 1926:533-579
+  text: O. M. B. Bulman and W. F. Whittard. 1926. On Branchiosaurus and allied genera. Proceedings of the Zoological
+    Society of London 1926:533-579
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Micromelerpeton (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Micromelerpeton

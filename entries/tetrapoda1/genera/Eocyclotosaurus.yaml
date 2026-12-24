@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Middle Triassic capitosaurian from Europe and the United States, with a long slender snout.
 size:
-  length_m:
-  - 1.0
-  - 1.0
+  length_m: [1.0, 1.0]
   note: More than this total length, given by the cited Wikipedia revision.
 age:
   first_ma: 247
@@ -53,66 +51,49 @@ species:
 formations:
 - formation: Moenkopi
   group: ''
-  members:
-  - Anton Chico
-  - Holbrook
+  members: [Anton Chico, Holbrook]
   country: United States
-  regions:
-  - Arizona
-  - New Mexico
+  regions: [Arizona, New Mexico]
   interval: Aegean–Anisian
   occurrences: 7
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: moenkopi-united-states
 - formation: Otter Sandstone
   group: Sherwood Sandstone
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Anisian
   occurrences: 2
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: otter-sandstone-united-kingdom
 - formation: Röt
   group: Upper Buntsandstein
-  members:
-  - Violet Horizon 5
+  members: [Violet Horizon 5]
   country: Germany
-  regions:
-  - Baden-Württeberg
-  - Baden-Württemberg
+  regions: [Baden-Württeberg, Baden-Württemberg]
   interval: Aegean–Bithynian
   occurrences: 2
-  ma:
-  - 244.4
-  - 247.0
+  ma: [244.4, 247.0]
+  id: rot-germany
 - formation: Grès à Voltzia
   group: Buntsandstein
-  members:
-  - Grès à meules
+  members: [Grès à meules]
   country: France
-  regions:
-  - Bas-Rhin
-  - Vosges
+  regions: [Bas-Rhin, Vosges]
   interval: Anisian
   occurrences: 2
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: gres-a-voltzia-france
 - formation: Upper Buntsandstein
   group: ''
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: upper-buntsandstein-germany
 fossil_material:
   holotype: ''
   material: ''

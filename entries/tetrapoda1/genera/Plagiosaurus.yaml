@@ -33,38 +33,31 @@ species:
 formations:
 - formation: Trossingen
   group: Keuper
-  members:
-  - Knollenmergel
+  members: [Knollenmergel]
   country: Germany
-  regions:
-  - Sachsen-Anhalt
+  regions: [Sachsen-Anhalt]
   interval: Rhaetian
   occurrences: 2
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: trossingen-germany
 - formation: Grès à Avicula contorta
   group: ''
   members: []
   country: France
-  regions:
-  - Lorraine
+  regions: [Lorraine]
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: gres-a-avicula-contorta-france
 - formation: Unnamed unit
   group: Steinmergel
   members: []
   country: Luxembourg
-  regions:
-  - Diekirch
+  regions: [Diekirch]
   interval: Alaunian
   occurrences: 1
-  ma:
-  - 211.18
-  - 215.38
+  ma: [211.18, 215.38]
+  id: steinmergel-group-luxembourg
 fossil_material:
   holotype: ''
   material: ''
@@ -95,12 +88,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: O. Jaekel. 1914. Über die Wirbeltierfunde in der oberen Trias von Halberstadt [On the vertebrate remains in the Upper
-    Triassic of Halberstadt]. Paläontologische Zeitschrift 1(1):155-215
+  text: O. Jaekel. 1914. Über die Wirbeltierfunde in der oberen Trias von Halberstadt [On the vertebrate remains
+    in the Upper Triassic of Halberstadt]. Paläontologische Zeitschrift 1(1):155-215
 - kind: literature
-  text: 'Witzmann, F.; Schoch, R. R. 2024. Osteology and phylogenetic position of ''''Plagiosaurus depressus'''' (Temnospondyli:
-    Plagiosauridae) from the Late Triassic of Germany and the repeated loss of dermal bones in plagiosaurids. Zoological Journal
-    of the Linnean Society. doi:10.1093/zoolinnean/zlae014'
+  text: 'Witzmann, F.; Schoch, R. R. 2024. Osteology and phylogenetic position of ''''Plagiosaurus depressus''''
+    (Temnospondyli: Plagiosauridae) from the Late Triassic of Germany and the repeated loss of dermal bones in plagiosaurids.
+    Zoological Journal of the Linnean Society. doi:10.1093/zoolinnean/zlae014'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Plagiosaurus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plagiosaurus

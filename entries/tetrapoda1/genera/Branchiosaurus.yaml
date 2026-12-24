@@ -53,63 +53,49 @@ formations:
   group: ''
   members: []
   country: France
-  regions:
-  - Allier
-  - Bourgogne
+  regions: [Allier, Bourgogne]
   interval: Stephanian B–Stephanian C
   occurrences: 3
-  ma:
-  - 300.3
-  - 301.4
+  ma: [300.3, 301.4]
+  id:
+  - unnamed-commentry-france
+  - unnamed-montceau-les-mines-saone-et-loire-france
 - formation: Kladno
   group: ''
-  members:
-  - Nyrany
-  - Nýřany
+  members: [Nyrany, Nýřany]
   country: Czech Republic
-  regions:
-  - Pilsen
+  regions: [Pilsen]
   interval: Moscovian
   occurrences: 2
-  ma:
-  - 307.0
-  - 315.2
+  ma: [307.0, 315.2]
+  id: kladno-czech-republic
 - formation: Conemaugh
   group: ''
-  members:
-  - Clarksburg
+  members: [Clarksburg]
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Late Pennsylvanian
   occurrences: 1
-  ma:
-  - 298.9
-  - 307.0
+  ma: [298.9, 307.0]
+  id: conemaugh-united-states
 - formation: Vrchlabí
   group: ''
-  members:
-  - Rudnik
+  members: [Rudnik]
   country: Czech Republic
-  regions:
-  - Krkonose
+  regions: [Krkonose]
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: vrchlabi-czech-republic
 - formation: Vrchlabi
   group: ''
-  members:
-  - Rudnik
+  members: [Rudnik]
   country: Czech Republic
-  regions:
-  - Liberec
+  regions: [Liberec]
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: vrchlabi-czech-republic
 fossil_material:
   holotype: ''
   material: ''
@@ -212,8 +198,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. Fritsch. 1876. Über die Fauna der Gaskohle des Pilsner und Rakonitzer Beckens. Sitzungs-Berichte der koniglichen
-    bohmischen Gellschaft der Wissenschaften Prag 1875:70-78
+  text: A. Fritsch. 1876. Über die Fauna der Gaskohle des Pilsner und Rakonitzer Beckens. Sitzungs-Berichte der
+    koniglichen bohmischen Gellschaft der Wissenschaften Prag 1875:70-78
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Branchiosaurus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Branchiosaurus

@@ -9,8 +9,8 @@ type_species: ''
 type_species_note: ''
 summary: Late Permian seymouriamorph from Russia, with two species.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [1.0, 1.0]
+  note: Total length given by the cited Wikipedia revision.
 age:
   first_ma: 264.28
   last_ma: 256.8
@@ -36,24 +36,22 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Vladimir
+  regions: [Vladimir]
   interval: Late Severodvinian–Vyatkian
   occurrences: 2
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id:
+  - unnamed-gorokhovets-pin-4818-russia
+  - unnamed-vyazniki-localities-pin-1100-russia
 - formation: Salarevo
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangelsk
+  regions: [Arkhangelsk]
   interval: Late Severodvinian–Vyatkian
   occurrences: 1
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id: salarevo-russia
 fossil_material:
   holotype: ''
   material: ''

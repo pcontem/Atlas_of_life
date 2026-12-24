@@ -10,9 +10,7 @@ type_species: Microbrachis pelikani
 type_species_note: Wikipedia taxobox, revision 1283144774.
 summary: Elongated, salamander-like "microsaur" from the Late Carboniferous of the Czech Republic, with small limbs.
 size:
-  length_m:
-  - 0.15
-  - 0.15
+  length_m: [0.15, 0.15]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 309.8
@@ -43,16 +41,13 @@ species:
 formations:
 - formation: Kladno
   group: ''
-  members:
-  - Nýřany
+  members: [Nýřany]
   country: Czech Republic
-  regions:
-  - Pilsen
+  regions: [Pilsen]
   interval: Westphalian D
   occurrences: 3
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: kladno-czech-republic
 fossil_material:
   holotype: ''
   material: ''

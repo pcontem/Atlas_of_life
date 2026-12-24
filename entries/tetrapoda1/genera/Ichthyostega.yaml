@@ -2,15 +2,15 @@ name: Ichthyostega
 rank: genus
 parent: tetrapoda
 incertae_sedis: true
-placement_note: Limbed vertebrate of the Devonian, outside the tetrapod crown group. The analyses in the harvested sources
-  order these stem tetrapods differently, so it stands directly in Tetrapoda in the broad sense (M2).
+placement_note: Limbed vertebrate of the Devonian, outside the tetrapod crown group. The analyses in the harvested
+  sources order these stem tetrapods differently, so it stands directly in Tetrapoda in the broad sense (M2).
 authority: Säve-Söderbergh 1932
 type_species: Ichthyostega stensioei
 type_species_note: Wikipedia taxobox, revision 1390389379.
 summary: Late Devonian limbed vertebrate from Greenland, among the earliest four-limbed animals in the fossil record.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [1.5, 1.5]
+  note: Total length given by the cited Wikipedia revision.
 age:
   first_ma: 372.15
   last_ma: 358.86
@@ -51,9 +51,8 @@ formations:
   regions: []
   interval: Famennian
   occurrences: 4
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: celsius-berg-group-greenland
 - formation: Britta Dal
   group: Celsius Bjerg
   members: []
@@ -61,20 +60,17 @@ formations:
   regions: []
   interval: Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 372.15
+  ma: [358.86, 372.15]
+  id: britta-dal-greenland
 - formation: Evieux
   group: ''
-  members:
-  - Crupet
+  members: [Crupet]
   country: Belgium
   regions: []
   interval: Late Famennian
   occurrences: 1
-  ma:
-  - 358.86
-  - 365.2
+  ma: [358.86, 365.2]
+  id: evieux-belgium
 fossil_material:
   holotype: ''
   material: ''
@@ -165,16 +161,17 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: G. Säve-Söderbergh. 1932. Preliminary note on Devonian stegocephalians from East Greenland. Meddelelser om Grønland
-    94(7):1-107
+  text: G. Säve-Söderbergh. 1932. Preliminary note on Devonian stegocephalians from East Greenland. Meddelelser
+    om Grønland 94(7):1-107
 - kind: literature
-  text: 'Clack, J. A.; Ahlberg, P. E.; Finney, S. M.; Dominguez Alonso, P.; Robinson, J.; Ketcham, R. A. 2003. A uniquely
-    specialized ear in a very early tetrapod. Nature 425(6953): 65–69. doi:10.1038/nature01904'
+  text: 'Clack, J. A.; Ahlberg, P. E.; Finney, S. M.; Dominguez Alonso, P.; Robinson, J.; Ketcham, R. A. 2003. A
+    uniquely specialized ear in a very early tetrapod. Nature 425(6953): 65–69. doi:10.1038/nature01904'
 - kind: literature
-  text: 'Coates, M. I.; Clack, J. A. 1990. Polydactyly in the earliest known tetrapod limbs. Nature 347(6288): 66–69. doi:10.1038/347066a0'
+  text: 'Coates, M. I.; Clack, J. A. 1990. Polydactyly in the earliest known tetrapod limbs. Nature 347(6288): 66–69.
+    doi:10.1038/347066a0'
 - kind: literature
-  text: 'Ahlberg, Per Erik; Clack, Jennifer A.; Blom, Henning 2005. The axial skeleton of the Devonian tetrapod Ichthyostega.
-    Nature 437(7055): 137–140. doi:10.1038/nature03893'
+  text: 'Ahlberg, Per Erik; Clack, Jennifer A.; Blom, Henning 2005. The axial skeleton of the Devonian tetrapod
+    Ichthyostega. Nature 437(7055): 137–140. doi:10.1038/nature03893'
 - kind: literature
   text: 'Jarvik, Erik 1996. The Devonian tetrapod ''''Ichthyostega''''. Fossils and Strata 40: 1–206. doi:10.18261/8200376605-1996-01'
 - kind: database

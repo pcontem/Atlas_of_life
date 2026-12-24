@@ -2,8 +2,8 @@ name: Saxonerpeton
 rank: genus
 parent: recumbirostra
 incertae_sedis: true
-placement_note: 'PBDB classification: no family. The harvested sources do not agree on, or do not state, a more exact place,
-  so it stands in the deepest group they share (M2).'
+placement_note: 'PBDB classification: no family. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
 authority: Carroll and Gaskill 1978
 type_species: Saxonerpeton geinitzi
 type_species_note: Wikipedia taxobox, revision 1354843566.
@@ -28,16 +28,13 @@ species:
 formations:
 - formation: Döhlen
   group: Rotliegend
-  members:
-  - 1. Flöz (1st seam)
+  members: [1. Flöz (1st seam)]
   country: Germany
-  regions:
-  - Saxony
+  regions: [Saxony]
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: dohlen-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -68,7 +65,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. L. Carroll and P. Gaskill. 1978. The Order Microsauria. Memoirs of the American Philosophical Society 126:1-211
+  text: R. L. Carroll and P. Gaskill. 1978. The Order Microsauria. Memoirs of the American Philosophical Society
+    126:1-211
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Saxonerpeton (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Saxonerpeton

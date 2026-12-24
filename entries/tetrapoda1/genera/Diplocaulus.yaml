@@ -6,11 +6,10 @@ placement_note: ''
 authority: Cope 1877
 type_species: ''
 type_species_note: ''
-summary: Largest and best-known nectridean, with a boomerang-shaped head, from the Permian of North America and Morocco.
+summary: Largest and best-known nectridean, with a boomerang-shaped head, from the Permian of North America and
+  Morocco.
 size:
-  length_m:
-  - 1.0
-  - 1.0
+  length_m: [1.0, 1.0]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 307.4
@@ -83,233 +82,184 @@ species:
 formations:
 - formation: Vale
   group: Clear Fork
-  members:
-  - '"Bullwagon"'
-  - Lower Vale
+  members: ['"Bullwagon"', Lower Vale]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Artinskian–Roadian
   occurrences: 23
-  ma:
-  - 266.9
-  - 290.1
+  ma: [266.9, 290.1]
+  id: vale-united-states
 - formation: Arroyo
   group: Clear Fork
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Kungurian
   occurrences: 19
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: arroyo-united-states
 - formation: Wellington
   group: Sumner
-  members:
-  - Billings Pool
-  - McCann Sandstone
+  members: [Billings Pool, McCann Sandstone]
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Artinskian–Leonardian
   occurrences: 4
-  ma:
-  - 274.4
-  - 290.1
+  ma: [274.4, 290.1]
+  id: wellington-united-states
 - formation: Hennessey
   group: ''
-  members:
-  - Fairmont Shale
+  members: [Fairmont Shale]
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Kungurian
   occurrences: 3
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: hennessey-united-states
 - formation: Lueders
   group: Wichita
-  members:
-  - Maybelle limestone
+  members: [Maybelle limestone]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Artinskian–Kungurian
   occurrences: 3
-  ma:
-  - 274.4
-  - 290.1
+  ma: [274.4, 290.1]
+  id: lueders-united-states
 - formation: Choza
   group: Clear Fork
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Leonardian
   occurrences: 3
-  ma:
-  - 274.4
-  - 286.0
+  ma: [274.4, 286.0]
+  id: choza-united-states
 - formation: Abo
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Wolfcampian
   occurrences: 3
-  ma:
-  - 286.0
-  - 298.9
+  ma: [286.0, 298.9]
+  id: abo-united-states
 - formation: Garber Sandstone
   group: Sumner
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Permian
   occurrences: 3
-  ma:
-  - 251.902
-  - 298.9
+  ma: [251.902, 298.9]
+  id: garber-sandstone-united-states
 - formation: Unnamed unit
   group: Conemaugh
   members: []
   country: United States
-  regions:
-  - Oklahoma
-  - Pennsylvania
+  regions: [Oklahoma, Pennsylvania]
   interval: Stephanian–Leonardian
   occurrences: 2
-  ma:
-  - 274.4
-  - 307.4
+  ma: [274.4, 307.4]
+  id: [conemaugh-group-united-states, unnamed-waurika-site-1-united-states]
 - formation: Admiral
   group: Wichita
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Artinskian
   occurrences: 1
-  ma:
-  - 283.3
-  - 290.1
+  ma: [283.3, 290.1]
+  id: admiral-united-states
 - formation: Bead Mountain
   group: ''
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Artinskian
   occurrences: 1
-  ma:
-  - 283.3
-  - 290.1
+  ma: [283.3, 290.1]
+  id: bead-mountain-united-states
 - formation: Waggoner Ranch
   group: Wichita
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Artinskian–Kungurian
   occurrences: 1
-  ma:
-  - 274.4
-  - 290.1
+  ma: [274.4, 290.1]
+  id: waggoner-ranch-united-states
 - formation: Ikakern
   group: ''
-  members:
-  - Tourbihine
+  members: [Tourbihine]
   country: Morocco
-  regions:
-  - Marrakech-Tensift-Al Haouz
+  regions: [Marrakech-Tensift-Al Haouz]
   interval: Wuchiapingian
   occurrences: 1
-  ma:
-  - 254.14
-  - 259.857
+  ma: [254.14, 259.857]
+  id: ikakern-morocco
 - formation: Bond
   group: McLeansboro
   members: []
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Missourian
   occurrences: 1
-  ma:
-  - 303.7
-  - 306.0
+  ma: [303.7, 306.0]
+  id: bond-united-states
 - formation: Casselman
   group: Conemaugh
   members: []
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Virgilian
   occurrences: 1
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: casselman-united-states
 - formation: Chickasha
   group: El Reno
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Roadian–Wordian
   occurrences: 1
-  ma:
-  - 264.28
-  - 274.4
+  ma: [264.28, 274.4]
+  id: chickasha-united-states
 - formation: Bern Limestone
   group: Wabaunsee
-  members:
-  - Soldier Creek Shale
+  members: [Soldier Creek Shale]
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Virgilian
   occurrences: 1
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: bern-limestone-united-states
 - formation: Garber
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Leonardian
   occurrences: 1
-  ma:
-  - 274.4
-  - 286.0
+  ma: [274.4, 286.0]
+  id: garber-united-states
 - formation: Abo/Cutler
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Wolfcampian
   occurrences: 1
-  ma:
-  - 286.0
-  - 298.9
+  ma: [286.0, 298.9]
+  id: abo-united-states
 - formation: Sangre de Cristo
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Gzhelian–Sakmarian
   occurrences: 1
-  ma:
-  - 290.1
-  - 303.7
+  ma: [290.1, 303.7]
+  id: sangre-de-cristo-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -412,19 +362,20 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: E. D. Cope. 1877. Descriptions of extinct Vertebrata from the Permian and Triassic formations of the United States.
-    Proceedings of the American Philosophical Society 17(100):182-193
+  text: E. D. Cope. 1877. Descriptions of extinct Vertebrata from the Permian and Triassic formations of the United
+    States. Proceedings of the American Philosophical Society 17(100):182-193
 - kind: literature
-  text: 'Cruickshank, A. R. I.; Skews, B. W. 1980. The Functional Significance of Nectridean Tabular Horns (Amphibia: Lepospondyli).
-    Proceedings of the Royal Society B: Biological Sciences 209(1177): 513–537. doi:10.1098/rspb.1980.0110'
+  text: 'Cruickshank, A. R. I.; Skews, B. W. 1980. The Functional Significance of Nectridean Tabular Horns (Amphibia:
+    Lepospondyli). Proceedings of the Royal Society B: Biological Sciences 209(1177): 513–537. doi:10.1098/rspb.1980.0110'
 - kind: literature
-  text: 'Case, E.C. 1900. Contributions from Walker Museum. I: The Vertebrates from the Permian Bone Bed of Vermilion County,
-    Illinois. The Journal of Geology 8(8): 698–729. doi:10.1086/620866'
+  text: 'Case, E.C. 1900. Contributions from Walker Museum. I: The Vertebrates from the Permian Bone Bed of Vermilion
+    County, Illinois. The Journal of Geology 8(8): 698–729. doi:10.1086/620866'
 - kind: literature
-  text: 'Case, E.C. 1908. On the Value of the Evidence Furnished by Vertebrate Fossils of Age of Certain So-Called Permian
-    Beds in America. The Journal of Geology 16(6): 572–580. doi:10.1086/621555'
+  text: 'Case, E.C. 1908. On the Value of the Evidence Furnished by Vertebrate Fossils of Age of Certain So-Called
+    Permian Beds in America. The Journal of Geology 16(6): 572–580. doi:10.1086/621555'
 - kind: literature
-  text: 'Olson, Everret C. 1953. Integrating Factors in Amphibian Skulls. The Journal of Geology 61(6): 557–568. doi:10.1086/626128'
+  text: 'Olson, Everret C. 1953. Integrating Factors in Amphibian Skulls. The Journal of Geology 61(6): 557–568.
+    doi:10.1086/626128'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Diplocaulus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diplocaulus

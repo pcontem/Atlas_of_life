@@ -35,47 +35,38 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
-  - Samara
+  regions: [Orenburg, Samara]
   interval: Induan
   occurrences: 12
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: kopanskaya-russia
 - formation: Wordy Creek
   group: ''
   members: []
   country: Greenland
-  regions:
-  - Northeast Greenland National Park
+  regions: [Northeast Greenland National Park]
   interval: Induan
   occurrences: 2
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: wordy-creek-greenland
 - formation: Vokhminskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Nizhegorod
+  regions: [Nizhegorod]
   interval: Induan
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: vokhminskaya-russia
 - formation: Sukhorechka
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Induan
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: sukhorechka-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -106,11 +97,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: E. Nielsen. 1954. Tupilakosaurus helimani n. g. et n. sp. An interesting batrachomorph from the Triassic of East Greenland.
-    Meddelelser om Grønland udgivne ap Kommissionen for Videnskabelige Undersøgelser i Grønland 72(8):1-33
+  text: E. Nielsen. 1954. Tupilakosaurus helimani n. g. et n. sp. An interesting batrachomorph from the Triassic
+    of East Greenland. Meddelelser om Grønland udgivne ap Kommissionen for Videnskabelige Undersøgelser i Grønland
+    72(8):1-33
 - kind: literature
-  text: 'Nielsen, Eigil 1967. New observations on the skull-roof of the holotype of ''''Tupilakosaurus heilmani'''' Nielsen.
-    Journal of the Linnean Society (Zoology) 47(311): 225–229. doi:10.1111/j.1096-3642.1967.tb01405.x'
+  text: 'Nielsen, Eigil 1967. New observations on the skull-roof of the holotype of ''''Tupilakosaurus heilmani''''
+    Nielsen. Journal of the Linnean Society (Zoology) 47(311): 225–229. doi:10.1111/j.1096-3642.1967.tb01405.x'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tupilakosaurus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tupilakosaurus

@@ -8,9 +8,7 @@ type_species: Greererpeton burkemorani
 type_species_note: The only valid species.
 summary: Long-bodied Early Carboniferous colosteid from West Virginia, about the size of a giant salamander.
 size:
-  length_m:
-  - 1.0
-  - 1.5
+  length_m: [1.0, 1.5]
   note: Total length given by the cited Wikipedia revision.
 age:
   first_ma: 330.3
@@ -29,50 +27,40 @@ species:
 formations:
 - formation: Kinkaid
   group: ''
-  members:
-  - Cave Hill
+  members: [Cave Hill]
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Arnsbergian
   occurrences: 2
-  ma:
-  - 323.6
-  - 326.9
+  ma: [323.6, 326.9]
+  id: kinkaid-united-states
 - formation: Bluefield
   group: ''
-  members:
-  - Bickett Shale
+  members: [Bickett Shale]
   country: United States
-  regions:
-  - West Virginia
+  regions: [West Virginia]
   interval: Arnsbergian
   occurrences: 1
-  ma:
-  - 323.6
-  - 326.9
+  ma: [323.6, 326.9]
+  id: bluefield-united-states
 - formation: Hinton
   group: Mauch Chunk
   members: []
   country: United States
-  regions:
-  - West Virginia
+  regions: [West Virginia]
   interval: Serpukhovian
   occurrences: 1
-  ma:
-  - 323.4
-  - 330.3
+  ma: [323.4, 330.3]
+  id: hinton-united-states
 - formation: Pomquet
   group: Mabou
   members: []
   country: Canada
-  regions:
-  - Nova Scotia
+  regions: [Nova Scotia]
   interval: Serpukhovian
   occurrences: 1
-  ma:
-  - 323.4
-  - 330.3
+  ma: [323.4, 330.3]
+  id: pomquet-canada
 fossil_material:
   holotype: ''
   material: ''

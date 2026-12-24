@@ -2,16 +2,14 @@ name: Karpinskiosaurus
 rank: genus
 parent: seymouriamorpha
 incertae_sedis: true
-placement_note: 'PBDB classification: Karpinskiosauridae. The harvested sources do not agree on, or do not state, a more exact
-  place, so it stands in the deepest group they share (M2).'
+placement_note: 'PBDB classification: Karpinskiosauridae. The harvested sources do not agree on, or do not state,
+  a more exact place, so it stands in the deepest group they share (M2).'
 authority: Sushkin 1926
 type_species: ''
 type_species_note: ''
 summary: Late Permian seymouriamorph from Russia, with two species.
 size:
-  length_m:
-  - 0.5
-  - 0.75
+  length_m: [0.5, 0.75]
   note: Total length given by the cited Wikipedia revision.
 age:
   first_ma: 266.9
@@ -38,71 +36,62 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
-  - Vladimir
-  - Vologda
+  regions: [Orenburg, Vladimir, Vologda]
   interval: Late Severodvinian–Vyatkian
   occurrences: 8
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id:
+  - unnamed-aristovo-pin-3582-or-2357-russia
+  - unnamed-babintsevo-pin-4617-russia
+  - unnamed-blyumental-4-pin-5129-russia
+  - unnamed-gorokhovets-pin-4818-russia
+  - unnamed-pron-kino-pin-521-russia
+  - unnamed-vyazniki-localities-pin-1100-russia
 - formation: Kutuluk
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Late Severodvinian–Vyatkian
   occurrences: 2
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id: kutuluk-russia
 - formation: Salarevo
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangelsk
-  - Vologda
+  regions: [Arkhangelsk, Vologda]
   interval: Late Severodvinian–Vyatkian
   occurrences: 2
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id: salarevo-russia
 - formation: Kutulukskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Vyatkian
   occurrences: 1
-  ma:
-  - 256.8
-  - 259.857
+  ma: [256.8, 259.857]
+  id: kutulukskaya-russia
 - formation: Malaya Kinel
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Vyatkian
   occurrences: 1
-  ma:
-  - 256.8
-  - 259.857
+  ma: [256.8, 259.857]
+  id: malaya-kinel-russia
 - formation: Kulchumovskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Late Severodvinian–Vyatkian
   occurrences: 1
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id: kulchumovskaya-russia
 - formation: Kama Region Third
   group: ''
   members: []
@@ -110,9 +99,8 @@ formations:
   regions: []
   interval: Urzhumian–Severodvinian
   occurrences: 1
-  ma:
-  - 259.857
-  - 266.9
+  ma: [259.857, 266.9]
+  id: kama-region-third-russia
 fossil_material:
   holotype: ''
   material: ''
@@ -143,13 +131,13 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: P. P. Sushkin. 1926. Notes on the pre-Jurassic Tetrapoda from Russia. I. Dicynodon amalitzkii, n. sp. — II. Contributions
-    to the morphology and ethology of the Anomodontia. — III. On Seymouriamorphae from the Upper Permian of North Dvina. Palaeontologia
-    Hungarica 1:323-344
+  text: P. P. Sushkin. 1926. Notes on the pre-Jurassic Tetrapoda from Russia. I. Dicynodon amalitzkii, n. sp. —
+    II. Contributions to the morphology and ethology of the Anomodontia. — III. On Seymouriamorphae from the Upper
+    Permian of North Dvina. Palaeontologia Hungarica 1:323-344
 - kind: literature
-  text: 'Klembara, Jozef 2011. The cranial anatomy, ontogeny, and relationships of Karpinskiosaurus secundus (Amalitzky) (Seymouriamorpha,
-    Karpinskiosauridae) from the Upper Permian of European Russia. Zoological Journal of the Linnean Society 161: 184–212.
-    doi:10.1111/j.1096-3642.2009.00629.x'
+  text: 'Klembara, Jozef 2011. The cranial anatomy, ontogeny, and relationships of Karpinskiosaurus secundus (Amalitzky)
+    (Seymouriamorpha, Karpinskiosauridae) from the Upper Permian of European Russia. Zoological Journal of the Linnean
+    Society 161: 184–212. doi:10.1111/j.1096-3642.2009.00629.x'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Karpinskiosaurus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Karpinskiosaurus

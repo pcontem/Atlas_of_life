@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Giant Middle Triassic capitosaurian of Europe, one of the largest amphibians known.
 size:
-  length_m:
-  - 6.0
-  - 6.0
+  length_m: [6.0, 6.0]
   note: May have exceeded this total length (cited Wikipedia revision).
 age:
   first_ma: 247
@@ -77,79 +75,61 @@ species:
 formations:
 - formation: Erfurt
   group: Keuper
-  members:
-  - Lettenkeuper
-  - Lower Lettenkeuper
-  - Untere Graue Mergel
-  - Upper Lettenkeuper
+  members: [Lettenkeuper, Lower Lettenkeuper, Untere Graue Mergel, Upper Lettenkeuper]
   country: Germany
-  regions:
-  - Baden-Württemberg
-  - Thuringia
+  regions: [Baden-Württemberg, Thuringia]
   interval: Ladinian–Longobardian
   occurrences: 12
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: erfurt-germany
 - formation: Bromsgrove Sandstone
   group: Sherwood Sandstone
-  members:
-  - Finstall
+  members: [Finstall]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Anisian–Middle Triassic
   occurrences: 4
-  ma:
-  - 237.0
-  - 247.0
+  ma: [237.0, 247.0]
+  id: bromsgrove-sandstone-united-kingdom
 - formation: Bukobay
   group: ''
   members: []
   country: Russia
-  regions:
-  - Bashkortostan
-  - Orenburg
+  regions: [Bashkortostan, Orenburg]
   interval: Ladinian
   occurrences: 3
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: bukobay-russia
 - formation: Unnamed unit
   group: Upper Buntsandstein
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
-  - Nordrhein-Westfalen
+  regions: [Baden-Württemberg, Nordrhein-Westfalen]
   interval: Middle Triassic
   occurrences: 3
-  ma:
-  - 237.0
-  - 247.0
+  ma: [237.0, 247.0]
+  id:
+  - buntsandstein-group-germany
+  - muschelkalk-germany
+  - upper-buntsandstein-group-germany
 - formation: Upper Buntsandstein
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bavaria
-  - Schwarzwald
+  regions: [Bavaria, Schwarzwald]
   interval: Anisian
   occurrences: 2
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: upper-buntsandstein-germany
 - formation: Blue Anchor
   group: Mercia Mudstone
   members: []
   country: United Kingdom
-  regions:
-  - Wales
+  regions: [Wales]
   interval: Rhaetian
   occurrences: 1
-  ma:
-  - 201.4
-  - 205.7
+  ma: [201.4, 205.7]
+  id: blue-anchor-united-kingdom
 - formation: Gutenstein
   group: ''
   members: []
@@ -157,31 +137,26 @@ formations:
   regions: []
   interval: Pelsonian–Illyrian
   occurrences: 1
-  ma:
-  - 241.464
-  - 244.4
+  ma: [241.464, 244.4]
+  id: gutenstein-austria
 - formation: Unnamed unit
   group: Muschelkalk
   members: []
   country: France
-  regions:
-  - Grand Est
+  regions: [Grand Est]
   interval: Ladinian
   occurrences: 1
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: muschelkalk-group-france
 - formation: Röt
   group: Upper Buntsandstein
   members: []
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Aegean–Bithynian
   occurrences: 1
-  ma:
-  - 244.4
-  - 247.0
+  ma: [244.4, 247.0]
+  id: rot-germany
 - formation: Lower Keuper
   group: ''
   members: []
@@ -189,9 +164,8 @@ formations:
   regions: []
   interval: Ladinian
   occurrences: 1
-  ma:
-  - 237.0
-  - 241.464
+  ma: [237.0, 241.464]
+  id: lower-keuper-poland
 fossil_material:
   holotype: ''
   material: ''
@@ -282,20 +256,20 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: G. F. Jaeger. 1828. Über die Fossile Reptilien, Welche in Württemberg Aufgefunden Sind [On the Fossil Reptiles That
-    Are Found in Württemberg]. Verlag der Metzler'schen Buchhandlung, Stuttgart
+  text: G. F. Jaeger. 1828. Über die Fossile Reptilien, Welche in Württemberg Aufgefunden Sind [On the Fossil Reptiles
+    That Are Found in Württemberg]. Verlag der Metzler'schen Buchhandlung, Stuttgart
 - kind: literature
-  text: 'Rainer R. Schoch 2022. The Middle Triassic vertebrate deposits of Kupferzell (Germany): Palaeoenvironmental evolution
-    of complex ecosystems. Palaeogeography, Palaeoclimatology, Palaeoecology 603. doi:10.1016/j.palaeo.2022.111181'
+  text: 'Rainer R. Schoch 2022. The Middle Triassic vertebrate deposits of Kupferzell (Germany): Palaeoenvironmental
+    evolution of complex ecosystems. Palaeogeography, Palaeoclimatology, Palaeoecology 603. doi:10.1016/j.palaeo.2022.111181'
 - kind: literature
-  text: 'Daniel Schwarz 2026. Reconstructing the major skull myology of the giant stem-amphibian ''''Mastodonsaurus'''': A
-    case study for early tetrapods. Journal of Anatomy xxx. doi:10.1111/joa.70239'
+  text: 'Daniel Schwarz 2026. Reconstructing the major skull myology of the giant stem-amphibian ''''Mastodonsaurus'''':
+    A case study for early tetrapods. Journal of Anatomy xxx. doi:10.1111/joa.70239'
 - kind: literature
-  text: 'Eudald Mujal 2022. Feeding habits of the Middle Triassic pseudosuchian ''''Batrachotomus kupferzellensis'''' from
-    Germany and palaeoecological implications for archosaurs. Palaeontology 65(e12597): 1–31. doi:10.1111/pala.12597'
+  text: 'Eudald Mujal 2022. Feeding habits of the Middle Triassic pseudosuchian ''''Batrachotomus kupferzellensis''''
+    from Germany and palaeoecological implications for archosaurs. Palaeontology 65(e12597): 1–31. doi:10.1111/pala.12597'
 - kind: literature
-  text: 'Rainer R. Schoch 2024. Growing giants: ontogeny and life history of the temnospondyl ''''Mastodonsaurus giganteus''''
-    (Stereospondyli) from the Middle Triassic of Germany. Fossil Record 27(3): 401–422. doi:10.3897/fr.27.125379'
+  text: 'Rainer R. Schoch 2024. Growing giants: ontogeny and life history of the temnospondyl ''''Mastodonsaurus
+    giganteus'''' (Stereospondyli) from the Middle Triassic of Germany. Fossil Record 27(3): 401–422. doi:10.3897/fr.27.125379'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Mastodonsaurus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mastodonsaurus

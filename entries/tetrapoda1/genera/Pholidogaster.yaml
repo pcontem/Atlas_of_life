@@ -8,9 +8,7 @@ type_species: Pholidogaster pisciformis
 type_species_note: The only valid species.
 summary: Long-bodied Early Carboniferous colosteid from Scotland, with small, feeble limbs.
 size:
-  length_m:
-  - 1.0
-  - 1.0
+  length_m: [1.0, 1.0]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 346.7
@@ -34,20 +32,17 @@ formations:
   regions: []
   interval: Brigantian
   occurrences: 1
-  ma:
-  - 330.3
-  - 335.9
+  ma: [330.3, 335.9]
+  id: gilmerton-ironstone-united-kingdom
 - formation: Unnamed unit
   group: Strathclyde
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Visean
   occurrences: 1
-  ma:
-  - 330.3
-  - 346.7
+  ma: [330.3, 346.7]
+  id: strathclyde-group-united-kingdom
 fossil_material:
   holotype: ''
   material: ''

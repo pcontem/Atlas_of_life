@@ -8,8 +8,8 @@ type_species: Dvinosaurus primus
 type_species_note: Wikipedia taxobox, revision 1352448091.
 summary: Gilled, fully aquatic temnospondyl from the Middle and Late Permian of Russia, with a big triangular head.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [1.0, 1.0]
+  note: Total length given by the cited Wikipedia revision.
 age:
   first_ma: 266.9
   last_ma: 254.14
@@ -59,97 +59,82 @@ formations:
   group: ''
   members: []
   country: Russia
-  regions:
-  - Archangel'sk
-  - Nizhnii Novgorod
-  - Orenburg
-  - Vladimir
-  - Vologda
+  regions: [Archangel'sk, Nizhnii Novgorod, Orenburg, Vladimir, Vologda]
   interval: Urzhumian–Vyatkian
   occurrences: 12
-  ma:
-  - 256.8
-  - 266.9
+  ma: [256.8, 266.9]
+  id:
+  - unnamed-aristovo-pin-3582-or-2357-russia
+  - unnamed-babintsevo-pin-4617-russia
+  - unnamed-gorokhovets-pin-4818-russia
+  - unnamed-north-dvina-quarry-russia
+  - unnamed-pron-kino-pin-521-russia
+  - unnamed-purly-locality-pin-1538-russia
+  - unnamed-savvatii-pin-3969-russia
+  - unnamed-vyazniki-localities-pin-1100-russia
 - formation: Salarevo
   group: ''
   members: []
   country: Russia
-  regions:
-  - Arkhangelsk
+  regions: [Arkhangelsk]
   interval: Late Severodvinian–Vyatkian
   occurrences: 4
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id: salarevo-russia
 - formation: Poldarsa
   group: ''
-  members:
-  - Kichuga
-  - Purtovino
+  members: [Kichuga, Purtovino]
   country: Russia
-  regions:
-  - Vologda
+  regions: [Vologda]
   interval: Late Severodvinian–Wuchiapingian
   occurrences: 3
-  ma:
-  - 254.14
-  - 264.28
+  ma: [254.14, 264.28]
+  id: poldarsa-russia
 - formation: Malokinelskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Tatarian
   occurrences: 2
-  ma:
-  - 256.8
-  - 266.9
+  ma: [256.8, 266.9]
+  id: malokinelskaya-russia
 - formation: Urpalov
   group: Kotelnich
-  members:
-  - Vanyushonki
+  members: [Vanyushonki]
   country: Russia
-  regions:
-  - Kirov
+  regions: [Kirov]
   interval: Early Severodvinian
   occurrences: 1
-  ma:
-  - 259.857
-  - 264.28
+  ma: [259.857, 264.28]
+  id: urpalov-russia
 - formation: Ilyinskoe
   group: ''
   members: []
   country: Russia
-  regions:
-  - Tatarstan
+  regions: [Tatarstan]
   interval: Late Severodvinian
   occurrences: 1
-  ma:
-  - 259.857
-  - 264.28
+  ma: [259.857, 264.28]
+  id: ilyinskoe-russia
 - formation: Kutuluk
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Late Severodvinian–Vyatkian
   occurrences: 1
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id: kutuluk-russia
 - formation: Kutulukskaya
   group: ''
   members: []
   country: Russia
-  regions:
-  - Orenburg
+  regions: [Orenburg]
   interval: Late Severodvinian–Vyatkian
   occurrences: 1
-  ma:
-  - 256.8
-  - 264.28
+  ma: [256.8, 264.28]
+  id: kutulukskaya-russia
 - formation: Kama Region Fifth
   group: ''
   members: []
@@ -157,9 +142,8 @@ formations:
   regions: []
   interval: Vyatkian
   occurrences: 1
-  ma:
-  - 256.8
-  - 259.857
+  ma: [256.8, 259.857]
+  id: kama-region-fifth-russia
 fossil_material:
   holotype: ''
   material: ''

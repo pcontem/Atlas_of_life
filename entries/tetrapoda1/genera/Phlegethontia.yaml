@@ -6,11 +6,10 @@ placement_note: ''
 authority: Cope 1871
 type_species: ''
 type_species_note: ''
-summary: Snake-like aistopod with a lightly built skull, from the Carboniferous and Permian of Europe and North America.
+summary: Snake-like aistopod with a lightly built skull, from the Carboniferous and Permian of Europe and North
+  America.
 size:
-  length_m:
-  - 1.0
-  - 1.0
+  length_m: [1.0, 1.0]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 318.7
@@ -41,40 +40,31 @@ species:
 formations:
 - formation: Unnamed unit
   group: Allegheny
-  members:
-  - Upper Freeport Coal
+  members: [Upper Freeport Coal]
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Westphalian D
   occurrences: 3
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: allegheny-group-united-states
 - formation: Lueders
   group: Wichita
-  members:
-  - Maybelle limestone
+  members: [Maybelle limestone]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Artinskian–Kungurian
   occurrences: 2
-  ma:
-  - 274.4
-  - 290.1
+  ma: [274.4, 290.1]
+  id: lueders-united-states
 - formation: Kladno
   group: ''
-  members:
-  - Nýřany
+  members: [Nýřany]
   country: Czech Republic
-  regions:
-  - Pilsen
+  regions: [Pilsen]
   interval: Westphalian D
   occurrences: 2
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: kladno-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
@@ -82,54 +72,44 @@ formations:
   regions: []
   interval: Stephanian B
   occurrences: 2
-  ma:
-  - 300.9
-  - 301.4
+  ma: [300.9, 301.4]
+  id: unnamed-montceau-les-mines-saone-et-loire-france
 - formation: Carbondale
   group: ''
-  members:
-  - Francis Creek Shale
+  members: [Francis Creek Shale]
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
 - formation: Black Prince Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Arizona
+  regions: [Arizona]
   interval: Westphalian A–Westphalian B
   occurrences: 1
-  ma:
-  - 314.6
-  - 318.7
+  ma: [314.6, 318.7]
+  id: black-prince-limestone-united-states
 - formation: Sangre de Cristo
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Gzhelian–Sakmarian
   occurrences: 1
-  ma:
-  - 290.1
-  - 303.7
+  ma: [290.1, 303.7]
+  id: sangre-de-cristo-united-states
 - formation: Abo
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Wolfcampian
   occurrences: 1
-  ma:
-  - 286.0
-  - 298.9
+  ma: [286.0, 298.9]
+  id: abo-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -186,8 +166,8 @@ sources:
 - kind: original
   text: E. D. Cope. 1871. Stated Meeting, Nov. 3d, 1871. Proceedings of the American Philosophical Society 12:176-177
 - kind: literature
-  text: 'Anderson, J. S. 2002. Revision of the aïstopod genus ''''Phlegethontia'''' (Tetrapoda: Lepospondyli). Journal of
-    Paleontology 76(6): 1029–1046. doi:10.1666/0022-3360(2002)076<1029:rotagp>2.0.co;2'
+  text: 'Anderson, J. S. 2002. Revision of the aïstopod genus ''''Phlegethontia'''' (Tetrapoda: Lepospondyli). Journal
+    of Paleontology 76(6): 1029–1046. doi:10.1666/0022-3360(2002)076<1029:rotagp>2.0.co;2'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Phlegethontia (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phlegethontia

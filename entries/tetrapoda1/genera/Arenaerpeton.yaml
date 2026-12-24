@@ -8,8 +8,8 @@ type_species: Arenaerpeton supinatus
 type_species_note: Wikipedia taxobox, revision 1354894184.
 summary: Triassic chigutisaurid from New South Wales, Australia, known from a skull and partial skeleton in sandstone.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [1.2, 1.2]
+  note: Calculated from the incomplete holotype (cited Wikipedia revision).
 age:
   first_ma: 251.902
   last_ma: 247
@@ -29,13 +29,11 @@ formations:
   group: ''
   members: []
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Early Triassic
   occurrences: 1
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: unnamed-kincumber-quarry-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -66,9 +64,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: L. J. Hart, B. M. Gee, P. M. Smith, and M. R. McCurry. 2023. A new chigutisaurid (Brachyopoidea, Temnospondyli) with
-    soft tissue preservation from the Triassic Sydney Basin, New South Wales, Australia. Journal of Vertebrate Paleontology
-    42(6):e2232829
+  text: L. J. Hart, B. M. Gee, P. M. Smith, and M. R. McCurry. 2023. A new chigutisaurid (Brachyopoidea, Temnospondyli)
+    with soft tissue preservation from the Triassic Sydney Basin, New South Wales, Australia. Journal of Vertebrate
+    Paleontology 42(6):e2232829
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Arenaerpeton (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Arenaerpeton

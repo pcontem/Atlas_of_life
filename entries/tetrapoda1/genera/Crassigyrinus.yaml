@@ -9,9 +9,7 @@ type_species: Crassigyrinus scoticus
 type_species_note: Wikipedia taxobox, revision 1392637204.
 summary: Early Carboniferous aquatic predator from Scotland, with huge jaws, a streamlined body and tiny limbs.
 size:
-  length_m:
-  - 2.0
-  - 2.0
+  length_m: [2.0, 2.0]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 335.9
@@ -32,47 +30,38 @@ formations:
   group: Mauch Chunk
   members: []
   country: United States
-  regions:
-  - West Virginia
+  regions: [West Virginia]
   interval: Serpukhovian
   occurrences: 2
-  ma:
-  - 323.4
-  - 330.3
+  ma: [323.4, 330.3]
+  id: hinton-united-states
 - formation: Gilmerton Ironstone
   group: Lower Limestone
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Brigantian
   occurrences: 1
-  ma:
-  - 330.3
-  - 335.9
+  ma: [330.3, 335.9]
+  id: gilmerton-ironstone-united-kingdom
 - formation: Bluefield
   group: ''
-  members:
-  - Bickett Shale
+  members: [Bickett Shale]
   country: United States
-  regions:
-  - West Virginia
+  regions: [West Virginia]
   interval: Arnsbergian
   occurrences: 1
-  ma:
-  - 323.6
-  - 326.9
+  ma: [323.6, 326.9]
+  id: bluefield-united-states
 - formation: Unnamed unit
   group: Limestone Coal
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Pendleian
   occurrences: 1
-  ma:
-  - 326.9
-  - 330.3
+  ma: [326.9, 330.3]
+  id: limestone-coal-group-united-kingdom
 fossil_material:
   holotype: ''
   material: ''

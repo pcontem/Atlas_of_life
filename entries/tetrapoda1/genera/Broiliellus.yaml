@@ -53,58 +53,47 @@ formations:
   group: Wichita
   members: []
   country: United States
-  regions:
-  - Ohio
-  - Texas
+  regions: [Ohio, Texas]
   interval: Wolfcampian
   occurrences: 2
-  ma:
-  - 286.0
-  - 298.9
+  ma: [286.0, 298.9]
+  id: [washington-group-united-states, wichita-group-united-states]
 - formation: Waggoner Ranch
   group: Wichita
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Artinskian–Kungurian
   occurrences: 2
-  ma:
-  - 274.4
-  - 290.1
+  ma: [274.4, 290.1]
+  id: waggoner-ranch-united-states
 - formation: Arroyo
   group: Clear Fork
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Kungurian
   occurrences: 1
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: arroyo-united-states
 - formation: Archer City
   group: Wichita
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Wolfcampian
   occurrences: 1
-  ma:
-  - 286.0
-  - 298.9
+  ma: [286.0, 298.9]
+  id: archer-city-united-states
 - formation: El Cobre Canyon
   group: Cutler
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Wolfcampian
   occurrences: 1
-  ma:
-  - 286.0
-  - 298.9
+  ma: [286.0, 298.9]
+  id: el-cobre-canyon-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -135,13 +124,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: S. W. Williston. 1914. Broiliellus, a new genus of amphibians from the Permian of Texas. Journal of Geology 22:49-56
+  text: S. W. Williston. 1914. Broiliellus, a new genus of amphibians from the Permian of Texas. Journal of Geology
+    22:49-56
 - kind: literature
-  text: 'Schoch, R. R. 2012. Character distribution and phylogeny of the dissorophid temnospondyls. Fossil Record 15(2): 121–137.
-    doi:10.1002/mmng.201200010'
+  text: 'Schoch, R. R. 2012. Character distribution and phylogeny of the dissorophid temnospondyls. Fossil Record
+    15(2): 121–137. doi:10.1002/mmng.201200010'
 - kind: literature
-  text: 'Holmes, R.; Berman, D. S.; Anderson, J. S. 2013. A new dissorophid (Temnospondyli, Dissorophoidea) from the Early
-    Permian of New Mexico (United States). Comptes Rendus Palevol 12(7–8): 419–435. doi:10.1016/j.crpv.2013.07.002'
+  text: 'Holmes, R.; Berman, D. S.; Anderson, J. S. 2013. A new dissorophid (Temnospondyli, Dissorophoidea) from
+    the Early Permian of New Mexico (United States). Comptes Rendus Palevol 12(7–8): 419–435. doi:10.1016/j.crpv.2013.07.002'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Broiliellus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Broiliellus

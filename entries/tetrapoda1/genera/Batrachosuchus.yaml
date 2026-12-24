@@ -41,37 +41,29 @@ formations:
   group: Beaufort
   members: []
   country: South Africa
-  regions:
-  - Eastern Cape
-  - Free State
+  regions: [Eastern Cape, Free State]
   interval: Anisian
   occurrences: 3
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: burgersdorp-south-africa
 - formation: Blina Shale
   group: ''
   members: []
   country: Australia
-  regions:
-  - Western Australia
+  regions: [Western Australia]
   interval: Induan–Olenekian
   occurrences: 2
-  ma:
-  - 247.0
-  - 251.902
+  ma: [247.0, 251.902]
+  id: blina-shale-australia
 - formation: Ntawere
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: Zambia
-  regions:
-  - Eastern
+  regions: [Eastern]
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: ntawere-zambia
 fossil_material:
   holotype: ''
   material: ''
@@ -102,12 +94,12 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: R. Broom. 1903. On a new Stegocephalian (Batrachosuchus browni) from the Karroo Beds of Aliwal North, South Africa.
-    Geological Magazine, New Series, Decade IV 10(11):499-501
+  text: R. Broom. 1903. On a new Stegocephalian (Batrachosuchus browni) from the Karroo Beds of Aliwal North, South
+    Africa. Geological Magazine, New Series, Decade IV 10(11):499-501
 - kind: literature
-  text: Sharon Chernin 1977. A new brachyopid, Batrachosuchus concordi sp. nov. from the Upper Luangwa Valley, Zambia with
-    a redescription of Batrachosuchus browni Broom, 1903. University of the Witwatersrand, Johannesburg Institutional Repository
-    on DSpace (University of the Witwatersrand, Johannesburg).
+  text: Sharon Chernin 1977. A new brachyopid, Batrachosuchus concordi sp. nov. from the Upper Luangwa Valley, Zambia
+    with a redescription of Batrachosuchus browni Broom, 1903. University of the Witwatersrand, Johannesburg Institutional
+    Repository on DSpace (University of the Witwatersrand, Johannesburg).
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Batrachosuchus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Batrachosuchus

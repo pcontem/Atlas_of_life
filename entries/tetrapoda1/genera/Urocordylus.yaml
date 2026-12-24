@@ -8,9 +8,7 @@ type_species: Urocordylus wandesfordii
 type_species_note: Wikipedia taxobox, revision 1354843510.
 summary: Long-tailed nectridean from the Late Carboniferous of Ireland, the type genus of its family.
 size:
-  length_m:
-  - 0.5
-  - 0.5
+  length_m: [0.5, 0.5]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 318.7
@@ -37,25 +35,20 @@ formations:
   group: ''
   members: []
   country: Ireland
-  regions:
-  - Lenister
+  regions: [Lenister]
   interval: Westphalian A
   occurrences: 1
-  ma:
-  - 316.9
-  - 318.7
+  ma: [316.9, 318.7]
+  id: coolbaun-ireland
 - formation: Kladno
   group: ''
-  members:
-  - Nýřany
+  members: [Nýřany]
   country: Czech Republic
-  regions:
-  - Pilsen
+  regions: [Pilsen]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: kladno-czech-republic
 fossil_material:
   holotype: ''
   material: ''
@@ -77,8 +70,8 @@ images:
   review: unreviewed
 sources:
 - kind: original
-  text: E. P. Wright and T. H. Huxley. 1866. On a collection of fossils from the Jarrow Colliery, Kilkenny. Geological Magazine
-    3:165-171
+  text: E. P. Wright and T. H. Huxley. 1866. On a collection of fossils from the Jarrow Colliery, Kilkenny. Geological
+    Magazine 3:165-171
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Urocordylus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Urocordylus

@@ -39,49 +39,40 @@ species:
 formations:
 - formation: Kongressfjellet
   group: ''
-  members:
-  - Sticky Keep
+  members: [Sticky Keep]
   country: Svalbard
   regions: []
   interval: Smithian
   occurrences: 11
-  ma:
-  - 248.6
-  - 250.8
+  ma: [248.6, 250.8]
+  id: kongressfjellet-svalbard
 - formation: Zhitkov
   group: ''
   members: []
   country: Russia
-  regions:
-  - Primorye
+  regions: [Primorye]
   interval: Spathian
   occurrences: 2
-  ma:
-  - 247.0
-  - 248.6
+  ma: [247.0, 248.6]
+  id: zhitkov-russia
 - formation: Mianwali
   group: ''
-  members:
-  - Mittiwali
+  members: [Mittiwali]
   country: Pakistan
-  regions:
-  - Azad Jammu & Kashmir
+  regions: [Azad Jammu & Kashmir]
   interval: Induan
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: mianwali-pakistan
 - formation: Middle Sakamena
   group: Sakamena
   members: []
   country: Madagascar
-  regions:
-  - Diana
+  regions: [Diana]
   interval: Induan–Smithian
   occurrences: 1
-  ma:
-  - 248.6
-  - 251.902
+  ma: [248.6, 251.902]
+  id: middle-sakamena-madagascar
 fossil_material:
   holotype: ''
   material: ''
@@ -112,23 +103,23 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. S. Woodward. 1904. On two new labyrinthodont skulls of the genera Capitosaurus and Aphaneramma. Proceedings of
-    the Zoological Society of London 1904(2):170-176
+  text: A. S. Woodward. 1904. On two new labyrinthodont skulls of the genera Capitosaurus and Aphaneramma. Proceedings
+    of the Zoological Society of London 1904(2):170-176
 - kind: literature
-  text: 'Scheyer, Torsten M.; Romano, Carlo; Jenks, Jim; Bucher, Hugo 2014. Early Triassic Marine Biotic Recovery: The Predators''
-    Perspective. PLOS ONE 9(3). doi:10.1371/journal.pone.0088987'
+  text: 'Scheyer, Torsten M.; Romano, Carlo; Jenks, Jim; Bucher, Hugo 2014. Early Triassic Marine Biotic Recovery:
+    The Predators'' Perspective. PLOS ONE 9(3). doi:10.1371/journal.pone.0088987'
 - kind: literature
-  text: 'Maisch, Michael W. 2020. ''''Aphaneramma kokeni'''' (von Huene, 1920), a lonchorhynchine trematosaurid (Amphibia:
-    Temnospondyli) from the Lower Triassic of Pakistan. Neues Jahrbuch für Geologie und Paläontologie - Abhandlungen 295(3):
-    211–241. doi:10.1127/njgpa/2020/0879'
+  text: 'Maisch, Michael W. 2020. ''''Aphaneramma kokeni'''' (von Huene, 1920), a lonchorhynchine trematosaurid
+    (Amphibia: Temnospondyli) from the Lower Triassic of Pakistan. Neues Jahrbuch für Geologie und Paläontologie
+    - Abhandlungen 295(3): 211–241. doi:10.1127/njgpa/2020/0879'
 - kind: literature
-  text: 'Fortuny, Josep; Gastou, Stéphanie; Esquillié, François; Ranivoharimanana, Lovasoa; Steyer, Sébastien 2017. A new
-    extreme longirostrine temnospondyl from the Triassic of Madagascar: phylogenetic and palaeobiogeographical implications
-    for trematosaurids. Journal of Systematic Palaeontology 16(8): 675–688. doi:10.1080/14772019.2017.1335805'
+  text: 'Fortuny, Josep; Gastou, Stéphanie; Esquillié, François; Ranivoharimanana, Lovasoa; Steyer, Sébastien 2017.
+    A new extreme longirostrine temnospondyl from the Triassic of Madagascar: phylogenetic and palaeobiogeographical
+    implications for trematosaurids. Journal of Systematic Palaeontology 16(8): 675–688. doi:10.1080/14772019.2017.1335805'
 - kind: literature
-  text: Kear, Benjamin P.; Campione, Nicolás E.; Siversson, Mikael; Bazzi, Mohamad; Hart, Lachlan J. 2026. Revision of the
-    trematosaurid Erythrobatrachus noonkanbahensis confirms a cryptic marine temnospondyl community from the Lower Triassic
-    of Western Australia. Journal of Vertebrate Paleontology. doi:10.1080/02724634.2025.2601224
+  text: Kear, Benjamin P.; Campione, Nicolás E.; Siversson, Mikael; Bazzi, Mohamad; Hart, Lachlan J. 2026. Revision
+    of the trematosaurid Erythrobatrachus noonkanbahensis confirms a cryptic marine temnospondyl community from
+    the Lower Triassic of Western Australia. Journal of Vertebrate Paleontology. doi:10.1080/02724634.2025.2601224
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aphaneramma (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aphaneramma

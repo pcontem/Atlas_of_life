@@ -35,25 +35,22 @@ formations:
   group: Beaufort
   members: []
   country: South Africa
-  regions:
-  - Eastern Cape
-  - Western Cape
+  regions: [Eastern Cape, Western Cape]
   interval: Capitanian–Wuchiapingian
   occurrences: 3
-  ma:
-  - 254.14
-  - 264.28
+  ma: [254.14, 264.28]
+  id:
+  - beaufort-group-south-africa
+  - unnamed-sewefontein-prince-albert-south-africa
 - formation: Abrahamskraal
   group: Beaufort
   members: []
   country: South Africa
-  regions:
-  - Western Cape
+  regions: [Western Cape]
   interval: Capitanian
   occurrences: 1
-  ma:
-  - 259.857
-  - 264.28
+  ma: [259.857, 264.28]
+  id: abrahamskraal-south-africa
 fossil_material:
   holotype: ''
   material: ''
@@ -72,11 +69,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: E. C. Olson and R. Broom. 1937. New genera and species of tetrapods from the Karroo Beds of South Africa. Journal
-    of Paleontology 11(7):613-619
+  text: E. C. Olson and R. Broom. 1937. New genera and species of tetrapods from the Karroo Beds of South Africa.
+    Journal of Paleontology 11(7):613-619
 - kind: literature
-  text: 'Mariscano, C.A.; Latimer, E.; Rubidge, B.; Smith, R.M.H. 2017. The Rhinesuchidae and early history of the Stereospondyli
-    (Amphibia: Temnospondyli) at the end of the Palaeozoic. Zoological Journal of the Linnean Society. doi:10.1093/zoolinnean/zlw032'
+  text: 'Mariscano, C.A.; Latimer, E.; Rubidge, B.; Smith, R.M.H. 2017. The Rhinesuchidae and early history of the
+    Stereospondyli (Amphibia: Temnospondyli) at the end of the Palaeozoic. Zoological Journal of the Linnean Society.
+    doi:10.1093/zoolinnean/zlw032'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rhinesuchoides (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhinesuchoides

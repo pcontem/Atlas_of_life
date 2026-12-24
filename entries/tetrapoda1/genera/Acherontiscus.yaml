@@ -9,8 +9,8 @@ type_species_note: Wikipedia taxobox, revision 1388714282.
 summary: Small, long-bodied tetrapod from the Early Carboniferous of Scotland, with no limbs preserved in the only
   fossil.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [0.14, 0.14]
+  note: Length of the only known specimen (cited Wikipedia revision).
 age:
   first_ma: 330.3
   last_ma: 326.9
@@ -30,13 +30,11 @@ formations:
   group: Clackmannan
   members: []
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Pendleian
   occurrences: 1
-  ma:
-  - 326.9
-  - 330.3
+  ma: [326.9, 330.3]
+  id: limestone-coal-united-kingdom
 fossil_material:
   holotype: ''
   material: ''

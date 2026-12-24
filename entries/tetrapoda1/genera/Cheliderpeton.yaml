@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Early Permian temnospondyl from Bohemia and Germany with a skull about 16 cm long.
 size:
-  length_m:
-  - 0.65
-  - 0.65
+  length_m: [0.65, 0.65]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 298.9
@@ -37,24 +35,20 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Rhineland-Palatine
+  regions: [Rhineland-Palatine]
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: meisenheim-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Boheme
+  regions: [Boheme]
   interval: Rotliegendes
   occurrences: 1
-  ma:
-  - 259.857
-  - 283.3
+  ma: [259.857, 283.3]
+  id: broumov-czech-republic
 - formation: Broumov
   group: ''
   members: []
@@ -62,32 +56,26 @@ formations:
   regions: []
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: broumov-czech-republic
 - formation: Lower Rotliegendes
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Liberec Region
+  regions: [Liberec Region]
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: lower-rotliegendes-czech-republic
 - formation: Vrchlabí
   group: ''
-  members:
-  - Rudnik
+  members: [Rudnik]
   country: Czech Republic
-  regions:
-  - Krkonose
+  regions: [Krkonose]
   interval: Asselian
   occurrences: 1
-  ma:
-  - 293.52
-  - 298.9
+  ma: [293.52, 298.9]
+  id: vrchlabi-czech-republic
 fossil_material:
   holotype: ''
   material: ''

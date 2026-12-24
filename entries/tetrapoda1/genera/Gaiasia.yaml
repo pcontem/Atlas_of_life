@@ -6,10 +6,12 @@ placement_note: Described as a close relative of the Colosteidae, but outside th
 authority: Marsicano et al. 2024
 type_species: Gaiasia jennyae
 type_species_note: The only valid species.
-summary: Large freshwater predator from the Early Permian of Namibia, a late stem tetrapod with a skull about 60 cm long.
+summary: Large freshwater predator from the Early Permian of Namibia, a late stem tetrapod with a skull about 60
+  cm long.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [2.5, 4.0]
+  note: Range given in news articles on the discovery; the published size is that of the skull (cited Wikipedia
+    revision).
 age:
   first_ma: 298.9
   last_ma: 274.4
@@ -32,9 +34,8 @@ formations:
   regions: []
   interval: Cisuralian
   occurrences: 1
-  ma:
-  - 274.4
-  - 298.9
+  ma: [274.4, 298.9]
+  id: gai-as-namibia
 fossil_material:
   holotype: ''
   material: ''
@@ -65,11 +66,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: C. A. Marsicano, J. D. Pardo, R. M. H. Smith, A. C. Mancuso, L. C. Gaetano, and H. Mocke. 2024. Giant stem tetrapod
-    was apex predator in Gondwanan late Palaeozoic ice age. Nature
+  text: C. A. Marsicano, J. D. Pardo, R. M. H. Smith, A. C. Mancuso, L. C. Gaetano, and H. Mocke. 2024. Giant stem
+    tetrapod was apex predator in Gondwanan late Palaeozoic ice age. Nature
 - kind: literature
-  text: 'Ahlberg, P. E.; Smithson, T. R. 2021. Jennifer A. Clack. 3 November 1947—26 March 2020. Biographical Memoirs of Fellows
-    of the Royal Society 71: 79–101. doi:10.1098/rsbm.2021.0008'
+  text: 'Ahlberg, P. E.; Smithson, T. R. 2021. Jennifer A. Clack. 3 November 1947—26 March 2020. Biographical Memoirs
+    of Fellows of the Royal Society 71: 79–101. doi:10.1098/rsbm.2021.0008'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gaiasia (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gaiasia

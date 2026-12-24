@@ -29,13 +29,11 @@ formations:
   group: Beaufort
   members: []
   country: South Africa
-  regions:
-  - Free State
+  regions: [Free State]
   interval: Induan
   occurrences: 1
-  ma:
-  - 250.8
-  - 251.902
+  ma: [250.8, 251.902]
+  id: beaufort-group-south-africa
 fossil_material:
   holotype: ''
   material: ''
@@ -66,8 +64,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'A. A. Warren. 1998. Karoo tupilakosaurid: a relict from Gondwana. Transactions of the Royal Society of Edinburgh:
-    Earth Sciences 89:145-160'
+  text: 'A. A. Warren. 1998. Karoo tupilakosaurid: a relict from Gondwana. Transactions of the Royal Society of
+    Edinburgh: Earth Sciences 89:145-160'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thabanchuia (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thabanchuia

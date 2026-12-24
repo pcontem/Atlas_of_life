@@ -8,8 +8,8 @@ type_species: Platyhystrix rugosus
 type_species_note: The only valid species.
 summary: Dissorophid with a tall sail on its back, from the Late Carboniferous and Early Permian of the United States.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [1.0, 1.0]
+  note: With the tail (cited Wikipedia revision).
 age:
   first_ma: 303.7
   last_ma: 283.3
@@ -29,104 +29,83 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Colorado
-  - New Mexico
-  - Utah
+  regions: [Colorado, New Mexico, Utah]
   interval: Virgilian–Wolfcampian
   occurrences: 5
-  ma:
-  - 286.0
-  - 303.7
+  ma: [286.0, 303.7]
+  id: cutler-united-states
 - formation: El Cobre Canyon
   group: Cutler
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Wolfcampian
   occurrences: 3
-  ma:
-  - 286.0
-  - 298.9
+  ma: [286.0, 298.9]
+  id: el-cobre-canyon-united-states
 - formation: Abo
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Wolfcampian
   occurrences: 2
-  ma:
-  - 286.0
-  - 298.9
+  ma: [286.0, 298.9]
+  id: abo-united-states
 - formation: Abo/Cutler
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Wolfcampian
   occurrences: 1
-  ma:
-  - 286.0
-  - 298.9
+  ma: [286.0, 298.9]
+  id: abo-united-states
 - formation: Petrolia
   group: Wichita
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Artinskian
   occurrences: 1
-  ma:
-  - 283.3
-  - 290.1
+  ma: [283.3, 290.1]
+  id: petrolia-united-states
 - formation: Belle Plains
   group: Wichita
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Artinskian
   occurrences: 1
-  ma:
-  - 283.3
-  - 290.1
+  ma: [283.3, 290.1]
+  id: belle-plains-united-states
 - formation: Bern Limestone
   group: Wabaunsee
-  members:
-  - Soldier Creek Shale
+  members: [Soldier Creek Shale]
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Virgilian
   occurrences: 1
-  ma:
-  - 298.9
-  - 303.7
+  ma: [298.9, 303.7]
+  id: bern-limestone-united-states
 - formation: Sangre de Cristo
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Gzhelian–Sakmarian
   occurrences: 1
-  ma:
-  - 290.1
-  - 303.7
+  ma: [290.1, 303.7]
+  id: sangre-de-cristo-united-states
 - formation: Laborcita
   group: ''
   members: []
   country: United States
-  regions:
-  - New Mexico
+  regions: [New Mexico]
   interval: Wolfcampian
   occurrences: 1
-  ma:
-  - 286.0
-  - 298.9
+  ma: [286.0, 298.9]
+  id: laborcita-united-states
 fossil_material:
   holotype: ''
   material: ''

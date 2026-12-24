@@ -2,8 +2,8 @@ name: Subcyclotosaurus
 rank: genus
 parent: capitosauria
 incertae_sedis: true
-placement_note: 'PBDB classification: Mastodonsauridae. The harvested sources do not agree on, or do not state, a more exact
-  place, so it stands in the deepest group they share (M2).'
+placement_note: 'PBDB classification: Mastodonsauridae. The harvested sources do not agree on, or do not state,
+  a more exact place, so it stands in the deepest group they share (M2).'
 authority: Watson 1958
 type_species: Subcyclotosaurus brookvalensis
 type_species_note: Wikipedia taxobox, revision 1289870245.
@@ -28,16 +28,13 @@ species:
 formations:
 - formation: Hawkesbury Sandstone
   group: ''
-  members:
-  - Brookvale Shale
+  members: [Brookvale Shale]
   country: Australia
-  regions:
-  - New South Wales
+  regions: [New South Wales]
   interval: Anisian
   occurrences: 1
-  ma:
-  - 241.464
-  - 247.0
+  ma: [241.464, 247.0]
+  id: hawkesbury-sandstone-australia
 fossil_material:
   holotype: ''
   material: ''
@@ -68,8 +65,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. M. S. Watson. 1958. A new labyrinthodont (Paracyclotosaurus) from the upper Trias of New South Wales. Bulletin
-    of the British Museum (Natural History) Geology 3(7):233-262
+  text: D. M. S. Watson. 1958. A new labyrinthodont (Paracyclotosaurus) from the upper Trias of New South Wales.
+    Bulletin of the British Museum (Natural History) Geology 3(7):233-262
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Subcyclotosaurus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Subcyclotosaurus

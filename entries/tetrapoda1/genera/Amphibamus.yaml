@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Small temnospondyl from the Late Carboniferous of North America, considered close to the ancestry of modern
   amphibians.
 size:
-  length_m:
-  - 0.2
-  - 0.2
+  length_m: [0.2, 0.2]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 309.8
@@ -30,16 +28,13 @@ species:
 formations:
 - formation: Carbondale
   group: Kewanee
-  members:
-  - Francis Creek Shale
+  members: [Francis Creek Shale]
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Westphalian D
   occurrences: 4
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
 fossil_material:
   holotype: ''
   material: ''

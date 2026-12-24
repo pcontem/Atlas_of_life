@@ -8,8 +8,8 @@ type_species: Doleserpeton annectens
 type_species_note: The only valid species.
 summary: Small Early Permian amphibamid from Oklahoma whose two-cusped teeth recall those of modern amphibians.
 size:
-  length_m: null
-  note: No size given in the harvested sources (pending).
+  length_m: [0.055, 0.055]
+  note: Estimated from snout to tail (cited Wikipedia revision).
 age:
   first_ma: 290.1
   last_ma: 274.4
@@ -29,13 +29,13 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Oklahoma
+  regions: [Oklahoma]
   interval: Artinskian–Leonardian
   occurrences: 2
-  ma:
-  - 274.4
-  - 290.1
+  ma: [274.4, 290.1]
+  id:
+  - unnamed-richards-spur-united-states
+  - unnamed-south-carnegie-site-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -54,11 +54,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'J. R. Bolt. 1969. Lissamphibian Origins: Possible Protolissamphibian from the Lower Permian of Oklahoma. Science
-    166:888-891'
+  text: 'J. R. Bolt. 1969. Lissamphibian Origins: Possible Protolissamphibian from the Lower Permian of Oklahoma.
+    Science 166:888-891'
 - kind: literature
-  text: Gee BM, Haridy Y, Reisz RR 2020. Histological skeletochronology indicates developmental plasticity in the early Permian
-    stem lissamphibian <i>Doleserpeton annectens</i>. Ecology and evolution. doi:10.1002/ece3.6054
+  text: Gee BM, Haridy Y, Reisz RR 2020. Histological skeletochronology indicates developmental plasticity in the
+    early Permian stem lissamphibian <i>Doleserpeton annectens</i>. Ecology and evolution. doi:10.1002/ece3.6054
   url: https://doi.org/10.1002/ece3.6054
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Doleserpeton (downloaded 2026-12-24).

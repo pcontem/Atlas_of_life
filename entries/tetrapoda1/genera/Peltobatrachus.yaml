@@ -2,16 +2,14 @@ name: Peltobatrachus
 rank: genus
 parent: stereospondyli
 incertae_sedis: true
-placement_note: 'PBDB classification: no family. The harvested sources do not agree on, or do not state, a more exact place,
-  so it stands in the deepest group they share (M2).'
+placement_note: 'PBDB classification: no family. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
 authority: Panchen 1959
 type_species: Peltobatrachus pustulatus
 type_species_note: The only valid species.
 summary: Slow-moving, armoured Late Permian temnospondyl from Tanzania.
 size:
-  length_m:
-  - 0.7
-  - 0.7
+  length_m: [0.7, 0.7]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 259.857
@@ -32,13 +30,11 @@ formations:
   group: Songea
   members: []
   country: Tanzania
-  regions:
-  - Ruvuma
+  regions: [Ruvuma]
   interval: Wuchiapingian
   occurrences: 2
-  ma:
-  - 254.14
-  - 259.857
+  ma: [254.14, 259.857]
+  id: usili-tanzania
 fossil_material:
   holotype: ''
   material: ''
@@ -81,12 +77,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. L. Panchen. 1959. A new armoured amphibian from the Upper Permian of East Africa. Philosophical Transactions of
-    the Royal Society of London B 242:207-281
+  text: A. L. Panchen. 1959. A new armoured amphibian from the Upper Permian of East Africa. Philosophical Transactions
+    of the Royal Society of London B 242:207-281
 - kind: literature
-  text: 'Ruta, Marcello; Pisani, Davide; Lloyd, Graeme T; Benton, Michael J 2007. A supertree of Temnospondyli: Cladogenetic
-    patterns in the most species-rich group of early tetrapods. Proceedings of the Royal Society B: Biological Sciences 274(1629):
-    3087–3095. doi:10.1098/rspb.2007.1250'
+  text: 'Ruta, Marcello; Pisani, Davide; Lloyd, Graeme T; Benton, Michael J 2007. A supertree of Temnospondyli:
+    Cladogenetic patterns in the most species-rich group of early tetrapods. Proceedings of the Royal Society B:
+    Biological Sciences 274(1629): 3087–3095. doi:10.1098/rspb.2007.1250'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Peltobatrachus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Peltobatrachus

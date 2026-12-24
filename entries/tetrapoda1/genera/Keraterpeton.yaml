@@ -8,9 +8,7 @@ type_species: Keraterpeton galvani
 type_species_note: Wikipedia taxobox, revision 1351130636.
 summary: Salamander-like Late Carboniferous nectridean from Europe, with a tail making up two thirds of its length.
 size:
-  length_m:
-  - 0.3
-  - 0.3
+  length_m: [0.3, 0.3]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 323.4
@@ -49,36 +47,29 @@ formations:
   group: ''
   members: []
   country: Ireland
-  regions:
-  - Lenister
+  regions: [Lenister]
   interval: Westphalian A
   occurrences: 1
-  ma:
-  - 316.9
-  - 318.7
+  ma: [316.9, 318.7]
+  id: coolbaun-ireland
 - formation: Unnamed unit
   group: Middle Coal Measures
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Bashkirian
   occurrences: 1
-  ma:
-  - 315.2
-  - 323.4
+  ma: [315.2, 323.4]
+  id: middle-coal-measures-group-united-kingdom
 - formation: Slaný
   group: ''
-  members:
-  - Kounov
+  members: [Kounov]
   country: Czech Republic
-  regions:
-  - Rakovník
+  regions: [Rakovník]
   interval: Stephanian B
   occurrences: 1
-  ma:
-  - 300.9
-  - 301.4
+  ma: [300.9, 301.4]
+  id: slany-czech-republic
 fossil_material:
   holotype: ''
   material: ''
@@ -109,8 +100,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: E. P. Wright and T. H. Huxley. 1866. On a collection of fossils from the Jarrow Colliery, Kilkenny. Geological Magazine
-    3:165-171
+  text: E. P. Wright and T. H. Huxley. 1866. On a collection of fossils from the Jarrow Colliery, Kilkenny. Geological
+    Magazine 3:165-171
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Keraterpeton (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Keraterpeton

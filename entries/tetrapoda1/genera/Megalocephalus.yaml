@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Late Carboniferous baphetid from the British Isles and Ohio; its name means "big head".
 size:
-  length_m:
-  - 1.5
-  - 1.5
+  length_m: [1.5, 1.5]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 323.4
@@ -43,37 +41,32 @@ formations:
   group: Lower Coal Measures
   members: []
   country: United Kingdom
-  regions:
-  - England
-  - Scotland
+  regions: [England, Scotland]
   interval: Bashkirian–Westphalian
   occurrences: 9
-  ma:
-  - 307.4
-  - 323.4
+  ma: [307.4, 323.4]
+  id:
+  - lower-coal-measures-group-united-kingdom
+  - middle-coal-measures-group-united-kingdom
+  - unnamed-quarter-near-hamilton-strathclyde-region-united-kingdom
 - formation: Unnamed unit
   group: Allegheny
-  members:
-  - Upper Freeport Coal
+  members: [Upper Freeport Coal]
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Desmoinesian
   occurrences: 2
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: allegheny-group-united-states
 - formation: Middle Coal Measures
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Bashkirian
   occurrences: 1
-  ma:
-  - 315.2
-  - 323.4
+  ma: [315.2, 323.4]
+  id: middle-coal-measures-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -130,18 +123,18 @@ sources:
 - kind: original
   text: J. P. Lehman. 1955. Rhachitomi. In J. Piveteau (ed.) Traite de Paleontologie. 5:67-125
 - kind: literature
-  text: 'Ward, Peter; Labandeira, Conrad; Laurin, Michel; Berner, Robert A. 2008. Confirmation of Romer''s Gap as a low oxygen
-    interval constraining the timing of initial arthropod and vertebrate terrestrialization. Proceedings of the National Academy
-    of Sciences 103(45): 16818–16822. doi:10.1073/pnas.0607824103'
+  text: 'Ward, Peter; Labandeira, Conrad; Laurin, Michel; Berner, Robert A. 2008. Confirmation of Romer''s Gap as
+    a low oxygen interval constraining the timing of initial arthropod and vertebrate terrestrialization. Proceedings
+    of the National Academy of Sciences 103(45): 16818–16822. doi:10.1073/pnas.0607824103'
 - kind: literature
-  text: 'Beaumont, Eileen H. 1977. Cranial morphology of the Loxommatidae (Amphibia: Labyrinthodontia). Philosophical Transactions
-    of the Royal Society of London. B, Biological Sciences 280(971): 29–101. doi:10.1098/rstb.1977.0099'
+  text: 'Beaumont, Eileen H. 1977. Cranial morphology of the Loxommatidae (Amphibia: Labyrinthodontia). Philosophical
+    Transactions of the Royal Society of London. B, Biological Sciences 280(971): 29–101. doi:10.1098/rstb.1977.0099'
 - kind: literature
   text: 'Hook, Robert W.; Baird, Donald 1986. The Diamond Coal Mine of Linton, Ohio, and its Pennsylvanian-age vertebrates.
     Journal of Vertebrate Paleontology 6(2): 174–190. doi:10.1080/02724634.1986.10011609'
 - kind: literature
-  text: 'Clack, J A 2003. A new baphetid (stem tetrapod) from the Upper Carboniferous of Tyne and Wear, U.K., and the evolution
-    of the tetrapod occiput. Canadian Journal of Earth Sciences 40(4): 483–498. doi:10.1139/e02-065'
+  text: 'Clack, J A 2003. A new baphetid (stem tetrapod) from the Upper Carboniferous of Tyne and Wear, U.K., and
+    the evolution of the tetrapod occiput. Canadian Journal of Earth Sciences 40(4): 483–498. doi:10.1139/e02-065'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Megalocephalus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megalocephalus

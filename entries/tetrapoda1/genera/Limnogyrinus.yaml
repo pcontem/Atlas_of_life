@@ -33,27 +33,22 @@ species:
 formations:
 - formation: Kladno
   group: ''
-  members:
-  - Nýřany
+  members: [Nýřany]
   country: Czech Republic
-  regions:
-  - Pilsen
+  regions: [Pilsen]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: kladno-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Thuringia
+  regions: [Thuringia]
   interval: Autunian
   occurrences: 1
-  ma:
-  - 283.3
-  - 298.9
+  ma: [283.3, 298.9]
+  id: unnamed-thuringer-wald-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -84,8 +79,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'A. R. Milner. 1986. Dissorophoid amphibians from the Upper Carboniferous of Nyrany. In: Z. Rocek (ed.) Studies in
-    Herpetology.'
+  text: 'A. R. Milner. 1986. Dissorophoid amphibians from the Upper Carboniferous of Nyrany. In: Z. Rocek (ed.)
+    Studies in Herpetology.'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Limnogyrinus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Limnogyrinus

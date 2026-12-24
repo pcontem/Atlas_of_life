@@ -33,51 +33,40 @@ species:
 formations:
 - formation: Unnamed unit
   group: Allegheny
-  members:
-  - Upper Freeport Coal
+  members: [Upper Freeport Coal]
   country: United States
-  regions:
-  - Ohio
-  - Pennsylvania
+  regions: [Ohio, Pennsylvania]
   interval: Desmoinesian–Stephanian
   occurrences: 6
-  ma:
-  - 300.3
-  - 312.8
+  ma: [300.3, 312.8]
+  id: [allegheny-group-united-states, conemaugh-group-united-states]
 - formation: Arroyo
   group: Clear Fork
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Kungurian
   occurrences: 5
-  ma:
-  - 274.4
-  - 283.3
+  ma: [274.4, 283.3]
+  id: arroyo-united-states
 - formation: Upper Kittanning Coal
   group: Allegheny
   members: []
   country: United States
-  regions:
-  - Pennsylvania
+  regions: [Pennsylvania]
   interval: Desmoinesian
   occurrences: 2
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: upper-kittanning-coal-united-states
 - formation: Carbondale
   group: ''
-  members:
-  - Francis Creek Shale
+  members: [Francis Creek Shale]
   country: United States
-  regions:
-  - Illinois
+  regions: [Illinois]
   interval: Westphalian D
   occurrences: 1
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -110,8 +99,9 @@ sources:
 - kind: original
   text: E. D. Cope. 1896. The reptilian order Cotylosauria. Proceedings of the American Philosophical Society 34:436-457
 - kind: literature
-  text: 'Sequeira, S. E. K. 1998. The cranial morphology and taxonomy of the saurerpetontid Isodectes obtusus comb. Nov. (Amphibia:
-    Temnospondyli) from the Lower Permian of Texas. Zoological Journal of the Linnean Society 122: 237–259. doi:10.1111/j.1096-3642.1998.tb02531.x'
+  text: 'Sequeira, S. E. K. 1998. The cranial morphology and taxonomy of the saurerpetontid Isodectes obtusus comb.
+    Nov. (Amphibia: Temnospondyli) from the Lower Permian of Texas. Zoological Journal of the Linnean Society 122:
+    237–259. doi:10.1111/j.1096-3642.1998.tb02531.x'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Isodectes (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Isodectes

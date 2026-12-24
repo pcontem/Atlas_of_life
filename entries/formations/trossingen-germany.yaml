@@ -3,24 +3,39 @@ name: Trossingen
 rank: formation
 group: Keuper
 country: Germany
-regions: [Baden-Württemberg, Bayern, Sachsen-Anhalt, Thuringia]
+regions: [Baden-Württemberg, Bayern, Sachsen-Anhalt, Saxony-Anhalt, Thuringia]
 location:
-  lat: 49.51
-  lng: 11.026
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: 51.14
+  lng: 11.074
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 227.3
   last_ma: 201.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- terrestrial indet.
 - '"floodplain"'
+- terrestrial indet.
+- delta plain
 - marginal marine indet.
 - lacustrine - small
-- delta plain
-lithology: [marl, sandstone, conglomerate, claystone]
-pbdb_collections: ['22682', '22684', '48683', '48687', '48689', '48690', '48694', '75758', '139478', '139483', '139485',
-  '139489']
+lithology: [marl, sandstone, claystone, mudstone]
+pbdb_collections:
+- '22682'
+- '22684'
+- '48683'
+- '48687'
+- '48689'
+- '48690'
+- '48694'
+- '75758'
+- '139478'
+- '139483'
+- '139484'
+- '139485'
+- '139486'
+- '139488'
+- '139489'
+- '275900'
 includes: []
 summary: ''
 paleoenvironment: ''

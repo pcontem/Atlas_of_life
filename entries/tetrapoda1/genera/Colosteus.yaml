@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Colosteid from Linton, Ohio, where it is one of the most common Late Carboniferous tetrapods.
 size:
-  length_m:
-  - 1.0
-  - 1.0
+  length_m: [1.0, 1.0]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 312.8
@@ -41,16 +39,13 @@ species:
 formations:
 - formation: Unnamed unit
   group: Allegheny
-  members:
-  - Upper Freeport Coal
+  members: [Upper Freeport Coal]
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Desmoinesian
   occurrences: 2
-  ma:
-  - 306.0
-  - 312.8
+  ma: [306.0, 312.8]
+  id: allegheny-group-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -81,8 +76,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: E. D. Cope. 1869. Synopsis of the Extinct Batrachia, Reptilia and Aves of North America. Part I. Transactions of the
-    American Philosophical Society, New Series 14:1-104
+  text: E. D. Cope. 1869. Synopsis of the Extinct Batrachia, Reptilia and Aves of North America. Part I. Transactions
+    of the American Philosophical Society, New Series 14:1-104
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Colosteus (downloaded 2026-12-24).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Colosteus

@@ -8,9 +8,7 @@ type_species: ''
 type_species_note: ''
 summary: Snake-like Carboniferous aistopod with about 230 vertebrae and no limbs.
 size:
-  length_m:
-  - 0.7
-  - 0.7
+  length_m: [0.7, 0.7]
   note: Largest or only total length given by the cited Wikipedia revision.
 age:
   first_ma: 335.9
@@ -49,48 +47,38 @@ formations:
   group: ''
   members: []
   country: Ireland
-  regions:
-  - Lenister
+  regions: [Lenister]
   interval: Westphalian A
   occurrences: 2
-  ma:
-  - 316.9
-  - 318.7
+  ma: [316.9, 318.7]
+  id: coolbaun-ireland
 - formation: Unnamed unit
   group: Allegheny
-  members:
-  - Upper Freeport Coal
+  members: [Upper Freeport Coal]
   country: United States
-  regions:
-  - Ohio
+  regions: [Ohio]
   interval: Westphalian D
   occurrences: 2
-  ma:
-  - 307.4
-  - 309.8
+  ma: [307.4, 309.8]
+  id: allegheny-group-united-states
 - formation: Black Prince Limestone
   group: ''
   members: []
   country: United States
-  regions:
-  - Arizona
+  regions: [Arizona]
   interval: Westphalian A–Westphalian B
   occurrences: 1
-  ma:
-  - 314.6
-  - 318.7
+  ma: [314.6, 318.7]
+  id: black-prince-limestone-united-states
 - formation: East Kirkton Limestone
   group: Upper Oil Shale
-  members:
-  - East Kirkton Limestone
+  members: [East Kirkton Limestone]
   country: United Kingdom
-  regions:
-  - Scotland
+  regions: [Scotland]
   interval: Brigantian
   occurrences: 1
-  ma:
-  - 330.3
-  - 335.9
+  ma: [330.3, 335.9]
+  id: east-kirkton-limestone-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
