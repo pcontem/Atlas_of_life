@@ -1,0 +1,4807 @@
+{
+ "volume": "lissamphibia1",
+ "clades": [
+  "Caudata",
+  "Gymnophiona",
+  "Albanerpetontidae",
+  "Ascaphidae",
+  "Leiopelmatidae",
+  "Bombinatoridae",
+  "Alytidae",
+  "Discoglossidae",
+  "Pipidae",
+  "Palaeobatrachidae",
+  "Rhinophrynidae",
+  "Scaphiopodidae",
+  "Pelobatidae",
+  "Pelodytidae",
+  "Megophryidae",
+  "Notobatrachidae",
+  "Gobiatidae",
+  "Protobatrachidae"
+ ],
+ "exclude": [],
+ "pbdb_base": "Lissamphibia^Neobatrachia",
+ "date": "2026-12-24",
+ "since": 2023,
+ "wikipedia_config": {
+  "pbdb": "Lissamphibia",
+  "wikipedia": {
+   "categories": [
+    "Salamanders",
+    "Salamander genera",
+    "Prehistoric salamanders",
+    "Cryptobranchidae",
+    "Hynobiidae",
+    "Ambystomatidae",
+    "Salamandridae",
+    "Plethodontidae",
+    "Proteidae",
+    "Sirenidae",
+    "Amphiumidae",
+    "Batrachosauroididae",
+    "Scapherpetontidae",
+    "Karauridae",
+    "Albanerpetontidae",
+    "Allocaudata",
+    "Caecilians",
+    "Caecilian genera",
+    "Prehistoric caecilians",
+    "Archaeobatrachia",
+    "Mesobatrachia",
+    "Leiopelmatidae",
+    "Ascaphidae",
+    "Bombinatoridae",
+    "Alytidae",
+    "Discoglossidae",
+    "Pipidae",
+    "Palaeobatrachidae",
+    "Rhinophrynidae",
+    "Scaphiopodidae",
+    "Pelobatidae",
+    "Pelodytidae",
+    "Megophryidae",
+    "Prehistoric frogs",
+    "Mesozoic frogs"
+   ],
+   "depth": 2,
+   "probe": [
+    "Salamandra",
+    "Triturus",
+    "Ambystoma",
+    "Andrias",
+    "Cryptobranchus",
+    "Hynobius",
+    "Plethodon",
+    "Bolitoglossa",
+    "Proteus",
+    "Necturus",
+    "Siren",
+    "Amphiuma",
+    "Karaurus",
+    "Albanerpeton",
+    "Yaksha",
+    "Caecilia",
+    "Ichthyophis",
+    "Rhinatrema",
+    "Eocaecilia",
+    "Triadobatrachus",
+    "Prosalirus",
+    "Ascaphus",
+    "Leiopelma",
+    "Bombina",
+    "Alytes",
+    "Discoglossus",
+    "Latonia",
+    "Xenopus",
+    "Pipa",
+    "Palaeobatrachus",
+    "Rhinophrynus",
+    "Scaphiopus",
+    "Pelobates",
+    "Pelodytes",
+    "Megophrys",
+    "Leptobrachium"
+   ]
+  },
+  "literature": [
+   "salamander",
+   "stem salamander",
+   "caecilian",
+   "albanerpetontid",
+   "stem frog",
+   "plethodontid",
+   "hynobiid",
+   "salamandrid",
+   "pipid frog",
+   "pipimorph",
+   "megophryid",
+   "palaeobatrachid",
+   "pelobatid",
+   "batrachosauroidid"
+  ],
+  "source": "data/census/sources.yaml"
+ },
+ "wikipedia_missing_categories": [
+  "Category:Salamander genera",
+  "Category:Hynobiidae",
+  "Category:Ambystomatidae",
+  "Category:Amphiumidae",
+  "Category:Batrachosauroididae",
+  "Category:Scapherpetontidae",
+  "Category:Karauridae",
+  "Category:Allocaudata",
+  "Category:Caecilian genera",
+  "Category:Prehistoric caecilians",
+  "Category:Ascaphidae",
+  "Category:Discoglossidae",
+  "Category:Palaeobatrachidae"
+ ],
+ "gbif_missing": [
+  "Discoglossidae",
+  "Notobatrachidae"
+ ],
+ "col_bases": [
+  "Caudata",
+  "Gymnophiona",
+  "Ascaphidae",
+  "Leiopelmatidae",
+  "Bombinatoridae",
+  "Alytidae",
+  "Discoglossidae",
+  "Pipidae",
+  "Rhinophrynidae",
+  "Scaphiopodidae",
+  "Pelobatidae",
+  "Pelodytidae",
+  "Megophryidae"
+ ],
+ "valid": {
+  "Adelphesiren": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Sirenidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Aerugoamnis": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Afrocaecilia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": null
+  },
+  "Albanerpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Albanerpetontidae",
+   "order": "Temnospondyli",
+   "wikipedia": "Albanerpeton"
+  },
+  "Albionbatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaeobatrachidae",
+   "order": "Anura",
+   "wikipedia": "Albionbatrachus"
+  },
+  "Altanulia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Altanulia"
+  },
+  "Alytes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Alytes"
+  },
+  "Amazops": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Rhinatrematidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Amazops"
+  },
+  "Amblystoma": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ambystomatidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Ambystoma": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ambystomatidae",
+   "order": "Caudata",
+   "wikipedia": "Ambystoma"
+  },
+  "Amphitriton": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ambystomatidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Amphiuma": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiumidae",
+   "order": "Urodela",
+   "wikipedia": "Amphiuma"
+  },
+  "Andrias": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cryptobranchidae",
+   "order": "Urodela",
+   "wikipedia": "Andrias"
+  },
+  "Aneides": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Anoualerpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Albanerpetontidae",
+   "order": "Temnospondyli",
+   "wikipedia": "Anoualerpeton"
+  },
+  "Apodops": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Apodops"
+  },
+  "Apricosiren": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": "Apricosiren"
+  },
+  "Aquiloeurycea": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Aquiloeurycea"
+  },
+  "Aralobatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Aralobatrachus"
+  },
+  "Archaeotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Archaeotriton"
+  },
+  "Ascaphus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Leiopelmatidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Atretochoana": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Typhlonectidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Atretochoana"
+  },
+  "Atympanophrys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822"
+   ],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Atympanophrys"
+  },
+  "Avitabatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Avitabatrachus"
+  },
+  "Aviturus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cryptobranchidae",
+   "order": "Urodela",
+   "wikipedia": "Aviturus"
+  },
+  "Aygroua": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Bakonybatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Bakonybatrachus"
+  },
+  "Balveherpeton": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Baranophrys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Baranophrys"
+  },
+  "Barbourula": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Barbourula"
+  },
+  "Bargmannia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Dicamptodontidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Batrachosauroides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Batrachosauroididae",
+   "order": "Proteida",
+   "wikipedia": "Batrachosauroides"
+  },
+  "Batrachoseps": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Batrachoseps"
+  },
+  "Batrachuperus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hynobiidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Baurubatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Baurubatrachus"
+  },
+  "Beelzebufo": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Beelzebufo"
+  },
+  "Beiyanerpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Beiyanerpeton"
+  },
+  "Bishara": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": null
+  },
+  "Bissektia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Bolitoglossa": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Bolitoglossa"
+  },
+  "Bombina": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bombinatoridae",
+   "order": "Anura",
+   "wikipedia": "Bombina"
+  },
+  "Boulengerula": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Boulengerula"
+  },
+  "Boulenophrys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822"
+   ],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Boulenophrys"
+  },
+  "Brachycormus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Brachycormus"
+  },
+  "Brachytarsophrys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822"
+   ],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Brachytarsophrys"
+  },
+  "Bradytriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Bradytriton"
+  },
+  "Brasilotyphlus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Brasilotyphlus"
+  },
+  "Caecilia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Caecilia"
+  },
+  "Callobatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: nomen dubium Anura",
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Alytidae",
+   "order": "Anura",
+   "wikipedia": "Callobatrachus"
+  },
+  "Calotriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Caudata",
+   "wikipedia": "Calotriton"
+  },
+  "Carpathotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Carpathotriton"
+  },
+  "Celtedens": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Albanerpetontidae",
+   "order": "Temnospondyli",
+   "wikipedia": "Celtedens"
+  },
+  "Chelomophrynus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Rhinophrynidae",
+   "order": "Anura",
+   "wikipedia": "Chelomophrynus"
+  },
+  "Chelotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Chelotriton"
+  },
+  "Chikila": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Chikilidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Chikila"
+  },
+  "Chioglossa": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Chioglossa"
+  },
+  "Chiropterotriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Chiropterotriton"
+  },
+  "Chrysotriton": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Dicamptodontidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Chthonerpeton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Typhlonectidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Chthonerpeton"
+  },
+  "Chunerpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Chunerpeton"
+  },
+  "Comobatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: nomen dubium Anura"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Comobatrachus"
+  },
+  "Cordicephalus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Cratia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Cratia"
+  },
+  "Cratopipa": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Cretadhefdaa": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Cretadhefdaa"
+  },
+  "Cretasalia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gobiatidae",
+   "order": "Anura",
+   "wikipedia": "Cretasalia"
+  },
+  "Crotaphatrema": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Scolecomorphidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Crotaphatrema"
+  },
+  "Cryptobranchus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cryptobranchidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Cryptotriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Cryptotriton"
+  },
+  "Cynops": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Caudata",
+   "wikipedia": "Cynops"
+  },
+  "Czatkobatrachus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Salientia",
+   "wikipedia": null
+  },
+  "Dendrotriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Dendrotriton"
+  },
+  "Dermophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Dermophis"
+  },
+  "Desmognathus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Desmognathus"
+  },
+  "Dicamptodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dicamptodontidae",
+   "order": "Urodela",
+   "wikipedia": "Dicamptodon"
+  },
+  "Diemyctylus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Notophthalmus Rafinesque, 1820"
+   ],
+   "has_entry": false,
+   "family": "Pleurodelidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Discoglossus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Discoglossus"
+  },
+  "Dynamognathus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Dynamognathus"
+  },
+  "Echinotriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Caudata",
+   "wikipedia": "Echinotriton"
+  },
+  "Egoria": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": null
+  },
+  "Electrorana": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Electrorana"
+  },
+  "Eleutherodactylus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Eleutherodactylidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Elkobatrachus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelobatidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Engystoma": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Engystomatidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Enigmatosaurus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Pelobatidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Enneabatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Enneabatrachus"
+  },
+  "Ensatina": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Ensatina"
+  },
+  "Eobarbourula": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bombinatoridae",
+   "order": "Anura",
+   "wikipedia": "Eobarbourula"
+  },
+  "Eobatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: nomen dubium Anura"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Eobatrachus"
+  },
+  "Eocaecilia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Temnospondyli",
+   "wikipedia": null
+  },
+  "Eodiscoglossus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Eodiscoglossus"
+  },
+  "Eopelobates": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelobatidae",
+   "order": "Anura",
+   "wikipedia": "Eopelobates"
+  },
+  "Eorhinophrynus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Rhinophrynidae",
+   "order": "Anura",
+   "wikipedia": "Eorhinophrynus"
+  },
+  "Eoscapherpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cryptobranchidae",
+   "order": "Urodela",
+   "wikipedia": "Eoscapherpeton"
+  },
+  "Eoxenopoides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Eoxenopoides"
+  },
+  "Epicrionops": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Rhinatrematidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Epicrionops"
+  },
+  "Epirhexis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cystignathidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Estesina": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Euproctus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Euproctus"
+  },
+  "Euronecturus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proteidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Eurycea": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Eurycea"
+  },
+  "Eurycephalella": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Eurycephalella"
+  },
+  "Funcusvermis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Temnospondyli",
+   "wikipedia": null
+  },
+  "Galverpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": "Galverpeton"
+  },
+  "Gansubatrachus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Gegeneophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Gegeneophis"
+  },
+  "Genibatrachus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Geotrypetes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Geotrypetes"
+  },
+  "Geyeriella": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dicamptodontidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Gobiates": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gobiatidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Gobiatoides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Gobiatidae",
+   "order": "Anura",
+   "wikipedia": "Gobiatoides"
+  },
+  "Gracilibatrachus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Grandisonia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": null
+  },
+  "Grillitschia": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Gymnopis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Gymnopis"
+  },
+  "Gyrinophilus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Gyrinophilus"
+  },
+  "Habrosaurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sirenidae",
+   "order": "Urodela",
+   "wikipedia": "Habrosaurus"
+  },
+  "Hadromophryne": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Hatzegobatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bombinatoridae",
+   "order": "Anura",
+   "wikipedia": "Hatzegobatrachus"
+  },
+  "Hemidactylium": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Hemidactylium"
+  },
+  "Hemitrypus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Hensonbatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Hensonbatrachus"
+  },
+  "Herpele": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Herpele"
+  },
+  "Heteroclitotriton": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": null
+  },
+  "Horezmia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Scapherpetontidae",
+   "order": "Urodela",
+   "wikipedia": "Horezmia"
+  },
+  "Hungarobatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hungarobatrachus"
+  },
+  "Hydromantes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Hydromantes"
+  },
+  "Hylaeobatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": "Hylaeobatrachus"
+  },
+  "Hymenochirus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Hymenochirus"
+  },
+  "Hynobius": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hynobiidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Hypogeophis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Grandisoniidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Hypogeophis"
+  },
+  "Iberobatrachus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Ichthyophis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ichthyophiidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Ichthyophis"
+  },
+  "Ichthyosaura": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Ichthyosaura"
+  },
+  "Idiocranium": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Grandisoniidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Idiocranium"
+  },
+  "Inbecetenanura": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Indorana": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Indorana"
+  },
+  "Indotyphlus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Grandisoniidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Indotyphlus"
+  },
+  "Iridotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Iridotriton"
+  },
+  "Isthmura": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Isthmura"
+  },
+  "Itemirella": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Ixalotriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Ixalotriton"
+  },
+  "Jeholotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Jeholotriton"
+  },
+  "Jingophrys": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Kababisha": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sirenidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Karaurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Karauridae",
+   "order": "Caudata",
+   "wikipedia": "Karaurus"
+  },
+  "Karsenia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Karsenia"
+  },
+  "Kiyatriton": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Kizylkuma": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Kizylkuma"
+  },
+  "Koaliella": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Koalliella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Koalliella"
+  },
+  "Kokartus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Karauridae",
+   "order": "Caudata",
+   "wikipedia": "Kokartus"
+  },
+  "Kulgeriherpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": "Kulgeriherpeton"
+  },
+  "Kuruleufenia": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Kuruleufenia"
+  },
+  "Laccotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Laccotriton"
+  },
+  "Laotriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Caudata",
+   "wikipedia": "Laotriton"
+  },
+  "Latonia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Latonia (frog)"
+  },
+  "Leiopelma": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Leiopelmatidae",
+   "order": "Anura",
+   "wikipedia": "Leiopelma"
+  },
+  "Leptobrachella": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Leptobrachella"
+  },
+  "Leptobrachium": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelobatidae",
+   "order": "Anura",
+   "wikipedia": "Leptobrachium"
+  },
+  "Liaobatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: nomen dubium Anura"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Liaobatrachus"
+  },
+  "Liaoxitriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Liaoxitriton"
+  },
+  "Limnospondylus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Limnospondylus"
+  },
+  "Linglongtriton": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Lisserpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Scapherpetontidae",
+   "order": "Urodela",
+   "wikipedia": "Lisserpeton"
+  },
+  "Lissotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Lissotriton"
+  },
+  "Lithobates": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Lithobatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lithobatrachus"
+  },
+  "Lithodytes": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cystignathidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Liua": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hynobiidae",
+   "order": "Urodela",
+   "wikipedia": "Liua"
+  },
+  "Llankibatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Llankibatrachus"
+  },
+  "Luetkenotyphlus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siphonopidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Luetkenotyphlus"
+  },
+  "Lutetiobatrachus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Salientia",
+   "wikipedia": null
+  },
+  "Lyciasalamandra": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Caudata",
+   "wikipedia": "Lyciasalamandra"
+  },
+  "Macropelobates": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelobatidae",
+   "order": "Anura",
+   "wikipedia": "Macropelobates"
+  },
+  "Manculus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Eurycea Rafinesque, 1822"
+   ],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Mariliabatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mariliabatrachus"
+  },
+  "Marmorerpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": "Marmorerpeton"
+  },
+  "Megalotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Megalotriton"
+  },
+  "Megophrys": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Megophrys"
+  },
+  "Menopoma": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Cryptobranchus Leuckart, 1821"
+   ],
+   "has_entry": false,
+   "family": "Menopomidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Mertensiella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Mertensiella"
+  },
+  "Mesophryne": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: nomen dubium Anura"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Mesophryne"
+  },
+  "Messelobatrachus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaeobatrachidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Microcaecilia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siphonopidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Microcaecilia"
+  },
+  "Mimosiphonops": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siphonopidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Mimosiphonops"
+  },
+  "Miopelobates": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Pelobatidae",
+   "order": "Anura",
+   "wikipedia": "Miopelobates"
+  },
+  "Miopelodytes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelodytidae",
+   "order": "Anura",
+   "wikipedia": "Miopelodytes"
+  },
+  "Mioproteus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proteidae",
+   "order": "Urodela",
+   "wikipedia": "Mioproteus"
+  },
+  "Monsechobatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Monsechobatrachus"
+  },
+  "Muraenopsis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Amphiuma Garden, 1821"
+   ],
+   "has_entry": false,
+   "family": "Amphiumidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Nectocaecilia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Typhlonectidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Nectocaecilia"
+  },
+  "Necturus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proteidae",
+   "order": "Urodela",
+   "wikipedia": "Necturus"
+  },
+  "Nesovtriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Nesovtriton"
+  },
+  "Neurergus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Caudata",
+   "wikipedia": "Neurergus"
+  },
+  "Neusibatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Neusibatrachus"
+  },
+  "Nezpercius": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Noterpeton": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sirenidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Notobatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Salientia",
+   "wikipedia": "Notobatrachus"
+  },
+  "Notophthalmus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Notophthalmus"
+  },
+  "Nototriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Nototriton"
+  },
+  "Nukusurus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Albanerpetontidae",
+   "order": "Temnospondyli",
+   "wikipedia": null
+  },
+  "Nuominerpeton": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Nyctanolis": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Nyctanolis"
+  },
+  "Odontophrynus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Odontophrynidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Oedipina": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Oedipina"
+  },
+  "Oligosemia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Oligosemia"
+  },
+  "Ommatotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Ommatotriton"
+  },
+  "Onychodactylus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hynobiidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Ophryophryne": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822"
+   ],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Ophryophryne"
+  },
+  "Opisthocoelellus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Opisthotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Batrachosauroididae",
+   "order": "Proteida",
+   "wikipedia": "Opisthotriton"
+  },
+  "Oreolalax": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Oreolalax"
+  },
+  "Orthophyia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proteidae",
+   "order": "Urodela",
+   "wikipedia": "Orthophyia"
+  },
+  "Oscaecilia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Caeciliidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Oscaecilia"
+  },
+  "Ostrombatrachos": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Salientia",
+   "wikipedia": null
+  },
+  "Oumtkoutia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Oumtkoutia"
+  },
+  "Pachycentrata": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Pachycentrata"
+  },
+  "Pachyhynobius": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hynobiidae",
+   "order": "Caudata",
+   "wikipedia": "Pachyhynobius"
+  },
+  "Pachytriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Caudata",
+   "wikipedia": "Pachytriton"
+  },
+  "Palaeobatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaeobatrachidae",
+   "order": "Anura",
+   "wikipedia": "Palaeobatrachus"
+  },
+  "Palaeoplethodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Palaeoplethodon"
+  },
+  "Palaeopleurodeles": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Palaeopleurodeles"
+  },
+  "Palaeoproteus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Batrachosauroididae",
+   "order": "Proteida",
+   "wikipedia": "Palaeoproteus"
+  },
+  "Paleoamphiuma": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiumidae",
+   "order": "Urodela",
+   "wikipedia": "Paleoamphiuma"
+  },
+  "Pangerpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Pangerpeton"
+  },
+  "Paradactylodon": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hynobiidae",
+   "order": "Caudata",
+   "wikipedia": null
+  },
+  "Paradiscoglossus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Paradiscoglossus"
+  },
+  "Parahynobius": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Hynobiidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Paralatonia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Alytidae",
+   "order": "Anura",
+   "wikipedia": "Paralatonia"
+  },
+  "Paramesotriton": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Caudata",
+   "wikipedia": "Paramesotriton"
+  },
+  "Paranecturus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proteidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Parrisia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Batrachosauroididae",
+   "order": "Proteida",
+   "wikipedia": "Parrisia"
+  },
+  "Parvimolge": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Parvimolge"
+  },
+  "Patagopipa": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Panpipidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Pelobates": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelobatidae",
+   "order": "Anura",
+   "wikipedia": "Pelobates"
+  },
+  "Pelobatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822"
+   ],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Pelobatrachus"
+  },
+  "Pelodytes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelodytidae",
+   "order": "Anura",
+   "wikipedia": "Pelodytes"
+  },
+  "Pelophilus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Peratosauroides": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Batrachosauroididae",
+   "order": "Proteida",
+   "wikipedia": "Peratosauroides"
+  },
+  "Phaeognathus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Phaeognathus"
+  },
+  "Phosphotriton": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Phrynobatrachus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Piceoerpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Scapherpetontidae",
+   "order": "Urodela",
+   "wikipedia": "Piceoerpeton"
+  },
+  "Pipa": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Pipa (frog)"
+  },
+  "Platyplectrum": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Plethodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Plethodon"
+  },
+  "Pleurodeles": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Pleurodeles"
+  },
+  "Plioambystoma": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Ambystoma Tschudi, 1838"
+   ],
+   "has_entry": false,
+   "family": "Ambystomatidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Pliobatrachus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Palaeobatrachidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Polysemia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Praslinia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Grandisoniidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Praslinia"
+  },
+  "Pristimantis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Proamphiuma": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiumidae",
+   "order": "Urodela",
+   "wikipedia": "Proamphiuma"
+  },
+  "Procerobatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Procerobatrachus"
+  },
+  "Procynops": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Procynops"
+  },
+  "Prodesmodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Batrachosauroididae",
+   "order": "Proteida",
+   "wikipedia": "Prodesmodon"
+  },
+  "Prodiscoglossus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Prodiscoglossus"
+  },
+  "Prosalirus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Salientia",
+   "wikipedia": null
+  },
+  "Prosiren": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Prosirenidae",
+   "order": "Caudata",
+   "wikipedia": "Prosiren"
+  },
+  "Prospea": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Scaphiopodidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Proteus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Proteidae",
+   "order": "Urodela",
+   "wikipedia": "Proteus (amphibian)"
+  },
+  "Pseudhymenochirus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Pseudhymenochirus"
+  },
+  "Pseudobranchus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sirenidae",
+   "order": "Urodela",
+   "wikipedia": "Pseudobranchus"
+  },
+  "Pseudoeurycea": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Pseudoeurycea"
+  },
+  "Pseudohynobius": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hynobiidae",
+   "order": "Caudata",
+   "wikipedia": null
+  },
+  "Pseudotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Pseudotriton"
+  },
+  "Qinglongtriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Qinglongtriton"
+  },
+  "Ramonellus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": null
+  },
+  "Ranodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hynobiidae",
+   "order": "Urodela",
+   "wikipedia": "Ranodon"
+  },
+  "Regalerpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Regalerpeton"
+  },
+  "Rhadinosteus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Rhinophrynidae",
+   "order": "Anura",
+   "wikipedia": "Rhadinosteus"
+  },
+  "Rhinatrema": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Rhinatrematidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Rhinatrema"
+  },
+  "Rhinophrynus": {
+   "sources": [
+    "pbdb",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Rhinophrynidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Rhyacotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Rhyacotritonidae",
+   "order": "Urodela",
+   "wikipedia": "Rhyacotriton"
+  },
+  "Rocekophryne": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Rubricacaecilia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Temnospondyli",
+   "wikipedia": null
+  },
+  "Saevesoederberghia": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Saevesoederberghia"
+  },
+  "Salamandra": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Salamandra"
+  },
+  "Salamandrella": {
+   "sources": [
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Hynobiidae",
+   "order": "Caudata",
+   "wikipedia": null
+  },
+  "Salamandrina": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Salamandrina"
+  },
+  "Saltenia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Panpipidae",
+   "order": "Anura",
+   "wikipedia": "Saltenia"
+  },
+  "Sarawakiphrys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Sarawakiphrys"
+  },
+  "Scapherpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Scapherpetontidae",
+   "order": "Urodela",
+   "wikipedia": "Scapherpeton"
+  },
+  "Scaphiopus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelobatidae",
+   "order": "Anura",
+   "wikipedia": "Scaphiopus"
+  },
+  "Schistometopum": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dermophiidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Schistometopum"
+  },
+  "Scolecomorphus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Scolecomorphidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Scolecomorphus"
+  },
+  "Scotiophryne": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Scotiophryne"
+  },
+  "Scutiger": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Scutiger (frog)"
+  },
+  "Seminobatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Seminobatrachus"
+  },
+  "Shelania": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Panpipidae",
+   "order": "Anura",
+   "wikipedia": "Shelania"
+  },
+  "Shirerpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Albanerpetontidae",
+   "order": "Temnospondyli",
+   "wikipedia": "Shirerpeton"
+  },
+  "Shomronella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Shomronella"
+  },
+  "Silurana": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Xenopus Wagler, 1827"
+   ],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Silurana"
+  },
+  "Sinerpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Sinerpeton"
+  },
+  "Singidella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Singidella"
+  },
+  "Siphonops": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siphonopidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Siphonops"
+  },
+  "Siren": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sirenidae",
+   "order": "Urodela",
+   "wikipedia": "Siren (genus)"
+  },
+  "Spea": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelobatidae",
+   "order": "Anura",
+   "wikipedia": "Spea"
+  },
+  "Speleomantes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Speleomantes"
+  },
+  "Spelerpes": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [
+    "GBIF: synonym of Eurycea Rafinesque, 1822"
+   ],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Stereochilus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Urodela",
+   "wikipedia": "Stereochilus (amphibian)"
+  },
+  "Sunnybatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Sunnybatrachus"
+  },
+  "Sylvacaecilia": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Grandisoniidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Sylvacaecilia"
+  },
+  "Synorerpeton": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Synorerpeton"
+  },
+  "Taricha": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Taricha"
+  },
+  "Tephrodytes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelodytidae",
+   "order": "Anura",
+   "wikipedia": "Tephrodytes"
+  },
+  "Thaumastosaurus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Theatonius": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Thoraciliacus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Thoraciliacus"
+  },
+  "Thorius": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Thorius"
+  },
+  "Tregobatrachus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tregobatrachidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Triadobatrachus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Salientia",
+   "wikipedia": null
+  },
+  "Triassurus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Triassuridae",
+   "order": "Caudata",
+   "wikipedia": null
+  },
+  "Triturus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Triturus"
+  },
+  "Tylototriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salamandridae",
+   "order": "Urodela",
+   "wikipedia": "Tylototriton"
+  },
+  "Typhlonectes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Typhlonectidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Typhlonectes"
+  },
+  "Tyrrellbatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Tyrrellbatrachus"
+  },
+  "Ukrainurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": "Ukrainurus"
+  },
+  "Uldzinia": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pelobatidae",
+   "order": "Anura",
+   "wikipedia": null
+  },
+  "Uraeotyphlus": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ichthyophiidae",
+   "order": "Gymnophiona",
+   "wikipedia": "Uraeotyphlus"
+  },
+  "Urspelerpes": {
+   "sources": [
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodontidae",
+   "order": "Caudata",
+   "wikipedia": "Urspelerpes"
+  },
+  "Urupia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Caudata",
+   "wikipedia": "Urupia"
+  },
+  "Valdotriton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Urodela",
+   "wikipedia": "Valdotriton"
+  },
+  "Varibatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Varibatrachus"
+  },
+  "Vieraella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Vieraella"
+  },
+  "Vulcanobatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Vulcanobatrachus"
+  },
+  "Wealdenbatrachus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Anura",
+   "wikipedia": "Wealdenbatrachus"
+  },
+  "Wesserpeton": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Albanerpetontidae",
+   "order": "Temnospondyli",
+   "wikipedia": "Wesserpeton"
+  },
+  "Wolterstorffiella": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dicamptodontidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Xenophrys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822"
+   ],
+   "has_entry": false,
+   "family": "Megophryidae",
+   "order": "Anura",
+   "wikipedia": "Xenophrys"
+  },
+  "Xenopus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col",
+    "gbif"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pipidae",
+   "order": "Anura",
+   "wikipedia": "Xenopus"
+  },
+  "Yaksha": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Albanerpetontidae",
+   "order": "Temnospondyli",
+   "wikipedia": null
+  },
+  "Yizhoubatrachus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: nomen dubium Anura"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Yizhoubatrachus"
+  },
+  "Ymboirana": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ymboirana"
+  },
+  "Zaissanurus": {
+   "sources": [
+    "pbdb",
+    "gbif"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cryptobranchidae",
+   "order": "Urodela",
+   "wikipedia": null
+  },
+  "Zaphrissa": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Discoglossidae",
+   "order": "Anura",
+   "wikipedia": "Zaphrissa"
+  }
+ },
+ "doubtful": {
+  "Afghanodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Hynobiidae",
+   "authority": "Dubois & Raffaëlli, 2012",
+   "gbif_key": 10687235
+  },
+  "Airophrys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Proteidae",
+   "authority": "Hughes & Thomas, 2014",
+   "gbif_key": 9026071
+  },
+  "Hemitriton": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Ambystomatidae",
+   "authority": "Dugés, 1852",
+   "gbif_key": 5218403
+  },
+  "Leptobatrachium": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Megophryidae",
+   "authority": "",
+   "gbif_key": 9201291
+  },
+  "Miobatrachus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Protobatrachidae",
+   "authority": "Watson, 1941",
+   "gbif_key": 4817146
+  },
+  "Owensus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Proteidae",
+   "authority": "Hughes & Thomas, 2014",
+   "gbif_key": 9032005
+  },
+  "Potamotyphlus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Typhlonectidae",
+   "authority": "Taylor, 1968",
+   "gbif_key": 9986988
+  }
+ },
+ "rejected": {
+  "Abranchus": "GBIF: synonym of Cryptobranchus Leuckart, 1821",
+  "Aelurolalax": "GBIF: synonym of Scutiger Theobald, 1868",
+  "Aelurophryne": "GBIF: synonym of Scutiger Theobald, 1868",
+  "Aenaides": "GBIF: synonym of Aneides Baird, 1851",
+  "Alethotriton": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Algiandra": "GBIF: synonym of Salamandra Garsault, 1764",
+  "Allomesotriton": "GBIF: synonym of Paramesotriton Chang, 1935",
+  "Alpandra": "GBIF: synonym of Salamandra Garsault, 1764",
+  "Ambyostoma": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Ambystomichnus": "form taxon (ichnogenus or oogenus; PBDB flags IF)",
+  "Ammoryctis": "GBIF: synonym of Alytes Wagler, 1830",
+  "Amphiumophis": "GBIF: synonym of Caecilia Linnaeus, 1758",
+  "Anaides": "GBIF: synonym of Aneides Baird, 1851",
+  "Asterodactylus": "GBIF: synonym of Pipa Laurenti, 1768",
+  "Atylodes": "GBIF: synonym of Speleomantes Dubois, 1984",
+  "Atympanolalax": "GBIF: synonym of Oreolalax Myers & Leviton, 1962",
+  "Autodax": "GBIF: synonym of Aneides Baird, 1851",
+  "Axoloteles": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Axolotus": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Bactrachuperus": "GBIF: synonym of Batrachuperus Boulenger, 1878",
+  "Baleaphryne": "PBDB: subjective synonym of Alytes; GBIF: synonym of Alytes Wagler, 1830",
+  "Bathysiredon": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Batrachohyperus": "GBIF: synonym of Batrachuperus Boulenger, 1878",
+  "Batrachopsis": "GBIF: doubtful",
+  "Batrachyperus": "GBIF: synonym of Batrachuperus Boulenger, 1878",
+  "Bdellophis": "GBIF: synonym of Scolecomorphus Boulenger, 1883",
+  "Blepsimolge": "GBIF: synonym of Eurycea Rafinesque, 1822",
+  "Bombinator": "GBIF: synonym of Bombina Oken, 1816",
+  "Borborocoites": "GBIF: synonym of Palaeobatrachus Tschudi, 1838",
+  "Borealophrys": "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822",
+  "Borneophrys": "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822",
+  "Bradybates": "GBIF: synonym of Pleurodeles Michahelles, 1830",
+  "Bradytes": "GBIF: synonym of Pleurodeles Michahelles, 1830",
+  "Bryotriton": "GBIF: synonym of Nototriton Wake & Elias, 1983",
+  "Bulga": "GBIF: synonym of Euproctus Gené, 1838",
+  "Caecilita": "GBIF: synonym of Microcaecilia Taylor, 1968",
+  "Caledon": "GBIF: synonym of Proteus Laurenti, 1768",
+  "Camarataxis": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Carpophrys": "GBIF: synonym of Leptobrachella Smith, 1925",
+  "Castaneides": "GBIF: synonym of Aneides Baird, 1851; Wikipedia redirects to Climbing salamander",
+  "Catedon": "GBIF: synonym of Proteus Laurenti, 1768",
+  "Caudacaecilia": "GBIF: synonym of Ichthyophis Fitzinger, 1826",
+  "Ceratophryne": "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822",
+  "Chondrotus": "GBIF: synonym of Dicamptodon Strauch, 1870",
+  "Chrycodonta": "GBIF: synonym of Amphiuma Garden, 1821",
+  "Chrysodonta": "GBIF: synonym of Amphiuma Garden, 1821",
+  "Cicilia": "GBIF: synonym of Caecilia Linnaeus, 1758",
+  "Cinops": "GBIF: synonym of Cynops Tschudi, 1838",
+  "Coecilia": "GBIF: synonym of Caecilia Linnaeus, 1758",
+  "Colodactylus": "GBIF: synonym of Discoglossus Otth, 1837",
+  "Comonecturoides": "PBDB: nomen dubium Caudata; GBIF: doubtful",
+  "Copeotyphlinus": "GBIF: synonym of Gymnopis Peters, 1874",
+  "Cophophryne": "GBIF: synonym of Scutiger Theobald, 1868",
+  "Corsandra": "GBIF: synonym of Salamandra Garsault, 1764",
+  "Cotobotes": "GBIF: synonym of Hemidactylium Tschudi, 1838",
+  "Cryptopsophis": "GBIF: synonym of Gymnopis Peters, 1874",
+  "Cultripes": "GBIF: synonym of Pelobates Wagler, 1830",
+  "Cuttysarkus": "PBDB: subjective synonym of Prodesmodon; GBIF: doubtful",
+  "Cylindrosoma": "GBIF: synonym of Eurycea Rafinesque, 1822",
+  "Cynotriton": "GBIF: synonym of Cynops Tschudi, 1838",
+  "Dactylethra": "GBIF: synonym of Xenopus Wagler, 1827",
+  "Dactyletra": "GBIF: synonym of Xenopus Wagler, 1827",
+  "Dactylonyx": "GBIF: synonym of Onychodactylus Tschudi, 1838",
+  "Dalianbatrachus": "PBDB: nomen dubium Anura",
+  "Dehmiella": "GBIF: synonym of Salamandra Garsault, 1764",
+  "Desmiostoma": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Didocus": "GBIF: synonym of Pelobates Wagler, 1830",
+  "Diemictylus": "GBIF: synonym of Notophthalmus Rafinesque, 1820",
+  "Diemyctelus": "GBIF: synonym of Notophthalmus Rafinesque, 1820",
+  "Eladinea": "GBIF: synonym of Bolitoglossa Duméril, Bibron & Duméril, 1854",
+  "Ellipsoglossa": "GBIF: synonym of Hynobius Tschudi, 1838",
+  "Epicrium": "GBIF: synonym of Ichthyophis Fitzinger, 1826",
+  "Exaeretus": "GBIF: synonym of Mertensiella Wolterstorff, 1925",
+  "Exobranchia": "GBIF: synonym of Necturus Rafinesque, 1819",
+  "Gegenes": "GBIF: synonym of Gegeneophis Peters, 1880",
+  "Gegenophis": "GBIF: synonym of Gegeneophis Peters, 1880",
+  "Geognathus": "GBIF: synonym of Desmognathus Baird, 1850",
+  "Geomolge": "GBIF: synonym of Onychodactylus Tschudi, 1838",
+  "Geotriton": "GBIF: doubtful",
+  "Gigantophrys": "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822",
+  "Glandula": "GBIF: synonym of Bombina Oken, 1816",
+  "Glossolega": "GBIF: synonym of Pleurodeles Michahelles, 1830",
+  "Glossoliga": "GBIF: synonym of Pleurodeles Michahelles, 1830",
+  "Grobina": "GBIF: synonym of Bombina Oken, 1816",
+  "Gymnophis": "GBIF: synonym of Gymnopis Peters, 1874",
+  "Haideotriton": "GBIF: synonym of Eurycea Rafinesque, 1822",
+  "Haptoglossa": "GBIF: synonym of Oedipina Keferstein, 1868",
+  "Hemipipa": "GBIF: synonym of Pipa Laurenti, 1768",
+  "Hemisalamandra": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Heredia": "GBIF: synonym of Ensatina Gray, 1850",
+  "Heterotriton": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Hightonia": "GBIF: synonym of Plethodon Tschudi, 1838",
+  "Hydochthon": "GBIF: synonym of Proteus Laurenti, 1768",
+  "Hydrognathus": "GBIF: synonym of Desmognathus Baird, 1850",
+  "Hydromantoides": "GBIF: synonym of Hydromantes Gistel, 1848",
+  "Hydrosalamandra": "GBIF: synonym of Andrias Tschudi, 1837",
+  "Hydroscopes": "GBIF: synonym of Hynobius Tschudi, 1838",
+  "Hyperobatrachus": "GBIF: synonym of Batrachuperus Boulenger, 1878",
+  "Hypochthon": "GBIF: synonym of Proteus Laurenti, 1768",
+  "Hypochton": "GBIF: synonym of Proteus Laurenti, 1768",
+  "Hypselotriton": "GBIF: synonym of Cynops Tschudi, 1838",
+  "Iranodon": "GBIF: synonym of Paradactylodon Risch, 1984",
+  "Isodactylium": "GBIF: synonym of Salamandrella Dybowski, 1870",
+  "Jeholobatrachus": "PBDB: nomen nudum Anura",
+  "Karstotriton": "GBIF: synonym of Paramesotriton Chang, 1935",
+  "Lalax": "GBIF: synonym of Leptobrachella Smith, 1925",
+  "Lalos": "GBIF: synonym of Leptobrachella Smith, 1925",
+  "Lanebatrachus": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Larvarius": "GBIF: synonym of Proteus Laurenti, 1768",
+  "Latonix": "GBIF: synonym of Latonia Meyer, 1843",
+  "Leioaspetos": "GBIF: synonym of Leiopelma Fitzinger, 1861",
+  "Leptolalax": "GBIF: synonym of Leptobrachella Smith, 1925",
+  "Leptopus": "GBIF: synonym of Pipa Laurenti, 1768",
+  "Leurognathus": "GBIF: synonym of Desmognathus Baird, 1850",
+  "Liangshantriton": "GBIF: synonym of Tylototriton Anderson, 1871",
+  "Libycus": "GBIF: doubtful",
+  "Limnarches": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Lineatriton": "GBIF: synonym of Pseudoeurycea Taylor, 1944",
+  "Linguaelapsus": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Liopelma": "GBIF: synonym of Leiopelma Fitzinger, 1861",
+  "Liuia": "GBIF: synonym of Ranodon Kessler, 1866",
+  "Liuophrys": "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822",
+  "Lophinus": "GBIF: synonym of Lissotriton Bell, 1839",
+  "Magnadigita": "GBIF: synonym of Bolitoglossa Duméril, Bibron & Duméril, 1854",
+  "Makihynobius": "GBIF: synonym of Hynobius Tschudi, 1838",
+  "Mayamandra": "GBIF: synonym of Bolitoglossa Duméril, Bibron & Duméril, 1854",
+  "Megalobatrachus": "PBDB: subjective synonym of Andrias; GBIF: synonym of Andrias Tschudi, 1837",
+  "Megalobranchus": "GBIF: synonym of Andrias Tschudi, 1837",
+  "Megalophrys": "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822",
+  "Megalophys": "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822",
+  "Megapterna": "GBIF: synonym of Euproctus Gené, 1838",
+  "Meinus": "GBIF: synonym of Lissotriton Bell, 1839",
+  "Menobranchus": "GBIF: synonym of Necturus Rafinesque, 1819",
+  "Mesotriton": "GBIF: synonym of Ichthyosaura Sonnini de Manoncourt & Latreille, 1801; Wikipedia redirects to Alpine newt",
+  "Mimandra": "GBIF: synonym of Salamandra Garsault, 1764",
+  "Minascaecilia": "GBIF: synonym of Gymnopis Peters, 1874",
+  "Mogophrys": "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822",
+  "Molga": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Molge": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Montsechobatrachus": "PBDB: nomen dubium Anura",
+  "Musergus": "GBIF: synonym of Neurergus Cope, 1862",
+  "Mynbulakia": "PBDB: subjective synonym of Eoscapherpeton",
+  "Nanotriton": "GBIF: synonym of Bolitoglossa Duméril, Bibron & Duméril, 1854",
+  "Nasopus": "form taxon (ichnogenus or oogenus; PBDB flags IF)",
+  "Nectusus": "GBIF: synonym of Necturus Rafinesque, 1819",
+  "Neimengtriton": "GBIF: doubtful",
+  "Neoscaphiopus": "PBDB: subjective synonym of Spea; GBIF: synonym of Spea Cope, 1866",
+  "Neotriton": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Nesobia": "GBIF: synonym of Leptobrachella Smith, 1925",
+  "Neuerges": "GBIF: synonym of Neurergus Cope, 1862",
+  "Nireus": "GBIF: synonym of Leptobrachium Tschudi, 1838",
+  "Nothophthalmus": "GBIF: synonym of Notophthalmus Rafinesque, 1820",
+  "Notiomolge": "GBIF: synonym of Eurycea Rafinesque, 1822",
+  "Notophtalmus": "GBIF: synonym of Notophthalmus Rafinesque, 1820",
+  "Notophthalma": "GBIF: synonym of Notophthalmus Rafinesque, 1820",
+  "Notophthalmia": "GBIF: synonym of Notophthalmus Rafinesque, 1820",
+  "Notopthalmus": "GBIF: synonym of Notophthalmus Rafinesque, 1820",
+  "Oaxakia": "GBIF: synonym of Bolitoglossa Duméril, Bibron & Duméril, 1854",
+  "Obstetricans": "GBIF: synonym of Alytes Wagler, 1830",
+  "Oedipus": "GBIF: synonym of Bolitoglossa Duméril, Bibron & Duméril, 1854",
+  "Oeditriton": "GBIF: synonym of Oedipina Keferstein, 1868",
+  "Oedopina": "GBIF: synonym of Oedipina Keferstein, 1868",
+  "Oedopinola": "GBIF: synonym of Oedipina Keferstein, 1868",
+  "Ogallalabatrachus": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Oiacurus": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Onychopus": "GBIF: synonym of Onychodactylus Tschudi, 1838",
+  "Opheobatrachus": "GBIF: synonym of Oedipina Keferstein, 1868",
+  "Ophiobatrachus": "GBIF: synonym of Oedipina Keferstein, 1868",
+  "Oriandra": "GBIF: synonym of Salamandra Garsault, 1764",
+  "Pachybatrachus": "PBDB: replaced by Pachycentrata; GBIF: synonym of Pachycentrata Báez & Rage, 2004",
+  "Pachymandra": "GBIF: synonym of Bolitoglossa Duméril, Bibron & Duméril, 1854",
+  "Pachypalaminus": "GBIF: synonym of Hynobius Tschudi, 1838",
+  "Paedomolge": "GBIF: synonym of Eurycea Rafinesque, 1822",
+  "Paleotaricha": "GBIF: synonym of Taricha Gray, 1850",
+  "Palmatotriton": "GBIF: synonym of Bolitoglossa Duméril, Bibron & Duméril, 1854",
+  "Paloeobatrachus": "GBIF: synonym of Palaeobatrachus Tschudi, 1838",
+  "Panophrys": "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822",
+  "Paradiscglossus": "GBIF: synonym of Paradiscoglossus Estes & Sanchiz, 1982",
+  "Paramegophrys": "GBIF: synonym of Leptobrachella Smith, 1925",
+  "Parvibranchus": "GBIF: synonym of Pseudobranchus Gray, 1825",
+  "Parvicaecilia": "GBIF: synonym of Microcaecilia Taylor, 1968",
+  "Parvurus": "GBIF: synonym of Necturus Rafinesque, 1819",
+  "Pectoglossa": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Pelodytopsis": "GBIF: synonym of Pelodytes Bonaparte, 1838",
+  "Pelolates": "GBIF: synonym of Pelobates Wagler, 1830",
+  "Pelonectes": "GBIF: synonym of Euproctus Gené, 1838",
+  "Petraponia": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Petropenia": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Phanerobranchus": "GBIF: synonym of Necturus Rafinesque, 1819",
+  "Phatnomatorhina": "GBIF: synonym of Euproctus Gené, 1838",
+  "Pingia": "GBIF: synonym of Pachytriton Boulenger, 1878",
+  "Piparius": "GBIF: synonym of Pipa Laurenti, 1768",
+  "Plagiodon": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Plethopsis": "GBIF: synonym of Batrachoseps Bonaparte, 1839",
+  "Pleuroderes": "GBIF: synonym of Pleurodeles Michahelles, 1830",
+  "Plicagnathus": "PBDB: subjective synonym of Cryptobranchus; GBIF: synonym of Andrias Tschudi, 1837",
+  "Potomotyphlus": "GBIF: synonym of Potamotyphlus Taylor, 1968",
+  "Poyarius": "GBIF: synonym of Hynobius Tschudi, 1838",
+  "Protaeus": "GBIF: synonym of Proteus Laurenti, 1768",
+  "Proteocordylus": "GBIF: synonym of Andrias Tschudi, 1837",
+  "Protobatrachus": "PBDB: replaced by Triadobatrachus; GBIF: synonym of Triadobatrachus Kuhn, 1962",
+  "Protohynobius": "GBIF: synonym of Pseudohynobius Fei & Yang, 1983",
+  "Protonophis": "GBIF: synonym of Cryptobranchus Leuckart, 1821",
+  "Protonopsis": "GBIF: synonym of Cryptobranchus Leuckart, 1821",
+  "Protopipa": "GBIF: synonym of Pipa Laurenti, 1768",
+  "Pseudopelobates": "GBIF: synonym of Pelobates Wagler, 1830",
+  "Pseudosalamandra": "GBIF: synonym of Hynobius Tschudi, 1838",
+  "Pseudosiphonops": "GBIF: synonym of Mimosiphonops Taylor, 1968",
+  "Pseudotyphlonectes": "GBIF: synonym of Typhlonectes Peters, 1880",
+  "Pyronicia": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Qianotriton": "GBIF: synonym of Tylototriton Anderson, 1871",
+  "Qiantriton": "GBIF: synonym of Tylototriton Anderson, 1871",
+  "Rafinus": "GBIF: synonym of Notophthalmus Rafinesque, 1820",
+  "Ranidens": "GBIF: synonym of Ranodon Kessler, 1866",
+  "Rhinophryne": "GBIF: synonym of Rhinophrynus Duméril & Bibron, 1841",
+  "Rhithrotriton": "GBIF: synonym of Neurergus Cope, 1862",
+  "Rhyacosiredon": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Salamandroidis": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Salamandrops": "GBIF: synonym of Cryptobranchus Leuckart, 1821",
+  "Satobius": "GBIF: synonym of Hynobius Tschudi, 1838",
+  "Saurocercus": "GBIF: synonym of Eurycea Rafinesque, 1822",
+  "Saurophis": "GBIF: synonym of Plethodon Tschudi, 1838",
+  "Sauropsis": "GBIF: synonym of Plethodon Tschudi, 1838",
+  "Scotiphryne": "GBIF: synonym of Scotiophryne Estes, 1969",
+  "Seiranota": "GBIF: synonym of Salamandrina Fitzinger, 1826",
+  "Septentriomolge": "GBIF: synonym of Eurycea Rafinesque, 1822",
+  "Septobrachium": "GBIF: synonym of Leptobrachium Tschudi, 1838",
+  "Sieboldia": "PBDB: subjective synonym of Cryptobranchus; GBIF: synonym of Andrias Tschudi, 1837",
+  "Sieboldiana": "GBIF: synonym of Andrias Tschudi, 1837",
+  "Sieboldtia": "GBIF: synonym of Andrias Tschudi, 1837",
+  "Sinobius": "GBIF: synonym of Pachyhynobius Fei, Qu & Wu, 1983",
+  "Siranota": "GBIF: synonym of Salamandrina Fitzinger, 1826",
+  "Siredon": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Sirena": "GBIF: synonym of Siren Österdam, 1766",
+  "Sirene": "excluded.yaml: junior synonym",
+  "Sirenodon": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Sirenoidis": "GBIF: synonym of Amphiuma Garden, 1821",
+  "Stegoporus": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Syren": "GBIF: synonym of Siren Österdam, 1766",
+  "Thoruis": "GBIF: synonym of Thorius Cope, 1869",
+  "Tianophrys": "GBIF: synonym of Megophrys Kuhl & Van Hasselt, 1822",
+  "Tremeropugus": "GBIF: synonym of Xenopus Wagler, 1827",
+  "Tristella": "GBIF: synonym of Notophthalmus Rafinesque, 1820",
+  "Tritogenius": "GBIF: synonym of Andrias Tschudi, 1837",
+  "Tritomegas": "GBIF: synonym of Andrias Tschudi, 1837",
+  "Triton": "PBDB: replaced by Triturus; GBIF: synonym of Triturus Rafinesque, 1815",
+  "Tritonella": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Tritonurus": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Trituroides": "GBIF: synonym of Paramesotriton Chang, 1935",
+  "Tsinpa": "GBIF: synonym of Liua Zhao & Hu, 1983",
+  "Turanomolge": "GBIF: synonym of Triturus Rafinesque, 1815",
+  "Twittya": "GBIF: synonym of Taricha Gray, 1850",
+  "Tylotriton": "GBIF: synonym of Tylototriton Anderson, 1871",
+  "Typhlomolge": "GBIF: synonym of Eurycea Rafinesque, 1822",
+  "Typhlotriton": "GBIF: synonym of Eurycea Rafinesque, 1822",
+  "Ulanurus": "PBDB: subjective synonym of Aviturus",
+  "Uraetyphlus": "GBIF: synonym of Uraeotyphlus Peters, 1880",
+  "Urotropis": "GBIF: synonym of Cryptobranchus Leuckart, 1821",
+  "Vibrissaphora": "GBIF: synonym of Leptobrachium Tschudi, 1838",
+  "Xenobius": "GBIF: synonym of Pachyhynobius Fei, Qu & Wu, 1983",
+  "Xiphoctonus": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Xiphonura": "GBIF: synonym of Ambystoma Tschudi, 1838",
+  "Yaotriton": "GBIF: synonym of Tylototriton Anderson, 1871"
+ },
+ "other_volume": {},
+ "leads": [
+  {
+   "name": "Cryptobranchidae",
+   "title": "A new genus of giant salamander (Urodela, Cryptobranchidae) from the Pliocene of Japan",
+   "doi": "10.7717/peerj.21362",
+   "year": 2026,
+   "journal": "PeerJ",
+   "via": "europepmc",
+   "term": "salamander"
+  },
+  {
+   "name": "Phengodidae",
+   "title": "Platysognathus gen. nov. a new genus of railroad-worm beetle (Coleoptera: Phengodidae, Mastinocerinae) from Colombian Amazona",
+   "doi": "10.11646/zootaxa.5636.3.11",
+   "year": 2025,
+   "journal": "Zootaxa",
+   "via": "europepmc",
+   "term": "salamander"
+  },
+  {
+   "name": "Trichomycteridae",
+   "title": "&lt;b&gt;Relationships and description of a new genus of psammophilic catfish from northeastern Brazil (Siluriformes: Trichomycteridae)&lt;/b&gt;",
+   "doi": "10.11646/zootaxa.5814.1.4",
+   "year": 2026,
+   "journal": "Zootaxa",
+   "via": "europepmc",
+   "term": "salamander"
+  }
+ ]
+}
