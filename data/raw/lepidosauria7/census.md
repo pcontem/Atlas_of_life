@@ -1,15 +1,14 @@
 ## Atlas census: lepidosauria7 — Dipsadidae, Elapidae (2026-12-24)
 
-**313 valid genera** (257 extinct, 56 living; 0 already have an entry), 9 doubtful, 135 rejected, 1 left to other volumes.
+**229 valid genera** (228 extinct, 1 living; 226 already have an entry), 7 doubtful, 139 rejected, 83 left to other volumes.
 
 - Sources: PBDB 1 valid + 0 invalid names; GBIF 202 names (65 accepted); Catalogue of Life 55 living genera; Wikipedia 256 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 0, Wikipedia 254, COL 0.
+- Valid through one source only: PBDB 0, Wikipedia 226, COL 0.
 - PBDB base: `Dipsadidae`; COL bases: Dipsadidae, Elapidae.
 - Wikipedia categories not found: Category:Colubrids, Category:Xenodontinae, Category:Grayiinae.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
-- *Leptomicrurus* (owner): GBIF: doubtful
 - *Pseudelaphe* (wikipedia): GBIF: synonym of Pseudoelaps Fitzinger, 1826
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
@@ -18,17 +17,15 @@
 - *Aspidoclonion* Wagler, 1828 (Elapidae)
 - *Cannia* Wells & Wellington, 1983,2001 (Elapidae)
 - *Eridiphas*  (Dipsadidae)
-- *Incongruelaps* Scanlon, Lee & Archer, 2003 (Elapidae)
 - *Megaerophis* Gray, 1849 (Elapidae)
 - *Notopseudonaja* Wells, 2002 (Elapidae)
-- *Polyodontognathus* Wall, 1921 (Elapidae)
 - *Unechis* Worrell, 1961 (Elapidae)
 
 ### Rejected
 
 | Genus | Why |
 |---|---|
-| *Acalyptophis* | GBIF: doubtful |
+| *Acalyptophis* | excluded.yaml: junior synonym |
 | *Acalyptus* | GBIF: doubtful |
 | *Acanthopis* | GBIF: synonym of Acanthophis Daudin, 1803 |
 | *Acantophis* | GBIF: synonym of Acanthophis Daudin, 1803 |
@@ -41,7 +38,7 @@
 | *Apisthocalamus* | GBIF: synonym of Apistocalamus Boulenger, 1897 |
 | *Apistocalamus* | GBIF: doubtful |
 | *Aspisurus* | GBIF: synonym of Aipysurus Lacepède, 1804 |
-| *Astrotia* | GBIF: doubtful |
+| *Astrotia* | excluded.yaml: junior synonym |
 | *Asturia* | GBIF: synonym of Hydrophis Latreille, 1801 |
 | *Aturia* | GBIF: doubtful |
 | *Benmooreus* | GBIF: synonym of Calliophis Gray, 1835 |
@@ -49,7 +46,7 @@
 | *Boulengerina* | GBIF: synonym of Naja Laurenti, 1768 |
 | *Brachysoma* | GBIF: doubtful |
 | *Callophis* | GBIF: synonym of Calliophis Gray, 1835 |
-| *Chitulia* | GBIF: doubtful |
+| *Chitulia* | excluded.yaml: junior synonym |
 | *Crottyhydrophis* | GBIF: synonym of Hydrophis Latreille, 1801 |
 | *Crytophis* | GBIF: synonym of Cryptophis Worrell, 1961 |
 | *Cyrtophis* | GBIF: doubtful |
@@ -61,8 +58,8 @@
 | *Diemennia* | GBIF: synonym of Demansia Gray, 1842 |
 | *Dinophis* | excluded.yaml: junior synonym |
 | *Diseira* | GBIF: synonym of Disteira Lacepède, 1804 |
-| *Disteira* | GBIF: doubtful |
-| *Disteiramecdup* | GBIF: doubtful |
+| *Disteira* | excluded.yaml: junior synonym |
+| *Disteiramecdup* | not_written.yaml: not a genus |
 | *Disteria* | GBIF: synonym of Disteira Lacepède, 1804 |
 | *Distira* | GBIF: synonym of Disteira Lacepède, 1804 |
 | *Dolichodira* | GBIF: synonym of Hydrophis Latreille, 1801 |
@@ -75,8 +72,8 @@
 | *Elapocephalus* | GBIF: doubtful |
 | *Elapocranium* | GBIF: synonym of Demansia Gray, 1842 |
 | *Elapoidea* | GBIF: synonym of Elapsoidea Bocage, 1866 |
-| *Elaps* | GBIF: doubtful |
-| *Enhydrina* | GBIF: doubtful |
+| *Elaps* | not_written.yaml: replaced name |
+| *Enhydrina* | excluded.yaml: junior synonym |
 | *Euprepiosoma* | GBIF: doubtful |
 | *Glyphodon* | GBIF: doubtful |
 | *Hamadryas* | GBIF: synonym of Ophiophagus Günther, 1864 |
@@ -90,18 +87,20 @@
 | *Hydrophys* | GBIF: synonym of Hydrophis Latreille, 1801 |
 | *Hydrus* | GBIF: synonym of Pelamis Daudin, 1803 |
 | *Hypotropis* | GBIF: synonym of Aipysurus Lacepède, 1804 |
-| *Kerilia* | GBIF: doubtful |
-| *Kolpophis* | GBIF: doubtful |
+| *Kerilia* | excluded.yaml: junior synonym |
+| *Kolpophis* | excluded.yaml: junior synonym |
 | *Labemis* | GBIF: synonym of Lapemis Gray, 1835 |
-| *Lapemis* | GBIF: doubtful |
+| *Lapemis* | excluded.yaml: junior synonym |
 | *Lapemys* | GBIF: synonym of Lapemis Gray, 1835 |
-| *Leioselasma* | GBIF: doubtful |
+| *Leioselasma* | excluded.yaml: junior synonym |
 | *Limnonaja* | GBIF: doubtful |
 | *Liopala* | GBIF: synonym of Hydrophis Latreille, 1801 |
+| *Liophis* | excluded.yaml: junior synonym |
 | *Liopola* | GBIF: synonym of Hydrophis Latreille, 1801 |
 | *Lioselasma* | GBIF: synonym of Leioselasma Lacepède, 1804 |
 | *Lukefabaus* | GBIF: synonym of Cryptophis Worrell, 1961 |
 | *Lunelaps* | GBIF: doubtful |
+| *Lystrophis* | excluded.yaml: junior synonym |
 | *Macconchieus* | GBIF: synonym of Cryptophis Worrell, 1961 |
 | *Mainophis* | GBIF: doubtful |
 | *Maticora* | GBIF: synonym of Calliophis Gray, 1835 |
@@ -115,14 +114,14 @@
 | *Oceanius* | GBIF: doubtful |
 | *Ophrias* | GBIF: synonym of Acanthophis Daudin, 1803 |
 | *Oplocephalus* | GBIF: synonym of Notechis Boulenger, 1896 |
-| *Palaeonaja* | GBIF: doubtful |
+| *Palaeonaja* | excluded.yaml: junior synonym |
 | *Parademansia* | GBIF: doubtful |
 | *Paranaja* | GBIF: synonym of Naja Laurenti, 1768 |
 | *Parapistoclamus* | GBIF: synonym of Parapistocalamus Roux, 1934 |
 | *Parasuta* | GBIF: doubtful |
 | *Paulstokesus* | GBIF: synonym of Calliophis Gray, 1835 |
 | *Pelagophis* | GBIF: doubtful |
-| *Pelamis* | GBIF: doubtful |
+| *Pelamis* | excluded.yaml: junior synonym |
 | *Pelamydrus* | GBIF: synonym of Pelamis Daudin, 1803 |
 | *Pelamys* | GBIF: synonym of Pelamis Daudin, 1803 |
 | *Petrodymon* | GBIF: synonym of Cacophis Günther, 1863 |
@@ -131,10 +130,11 @@
 | *Platurus* | GBIF: synonym of Laticauda Laurenti, 1768 |
 | *Platyurus* | GBIF: synonym of Laticauda Laurenti, 1768 |
 | *Polyodontes* | GBIF: doubtful |
+| *Polyodontognathus* | excluded.yaml: junior synonym |
 | *Polypholophis* | GBIF: synonym of Hydrophis Latreille, 1801 |
 | *Porrecticollis* | GBIF: synonym of Hydrophis Latreille, 1801 |
 | *Praescutata* | GBIF: doubtful |
-| *Protropidonotus* | GBIF: synonym of Elapidae |
+| *Protropidonotus* | excluded.yaml: nomen dubium |
 | *Pseudeches* | GBIF: synonym of Pseudechis Wagler, 1830 |
 | *Pseudechys* | GBIF: synonym of Pseudechis Wagler, 1830 |
 | *Pseudelaps* | GBIF: doubtful |
@@ -144,6 +144,7 @@
 | *Pseudoelaps* | GBIF: doubtful |
 | *Pseudolaticauda* | GBIF: doubtful |
 | *Pseudonaia* | GBIF: synonym of Pseudonaja Günther, 1858 |
+| *Pseustes* | excluded.yaml: junior synonym |
 | *Rhinelaps* | GBIF: doubtful |
 | *Rhinhoplocephalus* | GBIF: synonym of Rhinoplocephalus F.Müller, 1885 |
 | *Rhynchoelaps* | GBIF: doubtful |
@@ -155,8 +156,8 @@
 | *Staszewskius* | GBIF: synonym of Drysdalia Worrell, 1961 |
 | *Stephanohydra* | GBIF: doubtful |
 | *Swilea* | GBIF: synonym of Calliophis Gray, 1835 |
-| *Thalassophina* | GBIF: doubtful |
-| *Thalassophis* | GBIF: doubtful |
+| *Thalassophina* | excluded.yaml: junior synonym |
+| *Thalassophis* | excluded.yaml: junior synonym |
 | *Tomogaster* | GBIF: doubtful |
 | *Tomyris* | GBIF: doubtful |
 | *Ultrocalamus* | GBIF: doubtful |
@@ -166,7 +167,7 @@
 
 ### Left to the volume that already has them
 
-*Fordonia* (eutheria1)
+*Acanthophis* (lepidosauria6), *Aipysurus* (lepidosauria6), *Antaioserpens* (lepidosauria6), *Aspidelaps* (lepidosauria6), *Aspidomorphus* (lepidosauria6), *Austrelaps* (lepidosauria6), *Brachyorrhos* (lepidosauria6), *Brachyurophis* (lepidosauria6), *Bungarus* (lepidosauria6), *Cacophis* (lepidosauria6), *Calamophis* (lepidosauria6), *Calliophis* (lepidosauria6), *Cerberus* (lepidosauria6), *Cryptophis* (lepidosauria6), *Demansia* (lepidosauria6), *Dendroaspis* (lepidosauria6), *Denisonia* (lepidosauria6), *Dieurostus* (lepidosauria6), *Djokoiskandarus* (lepidosauria6), *Drysdalia* (lepidosauria6), *Echiopsis* (lepidosauria6), *Elapognathus* (lepidosauria6), *Elapsoidea* (lepidosauria6), *Emydocephalus* (lepidosauria6), *Enhydris* (lepidosauria6), *Ephalophis* (lepidosauria6), *Fordonia* (eutheria1), *Furina* (lepidosauria6), *Gyiophis* (lepidosauria6), *Hemachatus* (lepidosauria6), *Hemiaspis* (lepidosauria6), *Hemibungarus* (lepidosauria6), *Heurnia* (lepidosauria6), *Homalophis* (lepidosauria6), *Homalopsis* (lepidosauria6), *Hoplocephalus* (lepidosauria6), *Hydrelaps* (lepidosauria6), *Hydrophis* (lepidosauria6), *Hypsiscopus* (lepidosauria6), *Incongruelaps* (lepidosauria6), *Karnsophis* (lepidosauria6), *Kualatahan* (lepidosauria6), *Lamprophis* (lepidosauria6), *Laticauda* (lepidosauria6), *Leptomicrurus* (lepidosauria6), *Loveridgelaps* (lepidosauria6), *Mehelya* (lepidosauria6), *Microcephalophis* (lepidosauria6), *Micropechis* (lepidosauria6), *Micruroides* (lepidosauria6), *Micrurus* (lepidosauria6), *Mintonophis* (lepidosauria6), *Miralia* (lepidosauria6), *Myanophis* (lepidosauria6), *Myron* (lepidosauria6), *Myrrophis* (lepidosauria6), *Naja* (lepidosauria6), *Narophis* (lepidosauria6), *Neelaps* (lepidosauria6), *Notechis* (lepidosauria6), *Ogmodon* (lepidosauria6), *Ophiophagus* (lepidosauria6), *Oxyuranus* (lepidosauria6), *Parahydrophis* (lepidosauria6), *Parapistocalamus* (lepidosauria6), *Paroplocephalus* (lepidosauria6), *Phytolopsis* (lepidosauria6), *Pseudechis* (lepidosauria6), *Pseudoferania* (lepidosauria6), *Pseudohaje* (lepidosauria6), *Pseudonaja* (lepidosauria6), *Raclitia* (lepidosauria6), *Rhinoplocephalus* (lepidosauria6), *Salomonelaps* (lepidosauria6), *Simoselaps* (lepidosauria6), *Sinomicrurus* (lepidosauria6), *Subsessor* (lepidosauria6), *Sumatranus* (lepidosauria6), *Suta* (lepidosauria6), *Toxicocalamus* (lepidosauria6), *Tropidechis* (lepidosauria6), *Vermicella* (lepidosauria6), *Walterinnesia* (lepidosauria6)
 
 ### Literature leads (new names in titles; check each, then add with `extra`)
 
