@@ -65,10 +65,10 @@ Content level: **full** = holotype, material and biology written from the source
 | Rodentia V — Old World rats and mice, gerbils, spiny mice and the crested rat (Muridae) (`rodentia5`) | 2026-12-22 | 212 | 0 | 0 | 212 | 0 | 12 | 121 | 4 | 0 |
 | Lepidosauria IV — monitors, beaded lizards, slow worms, alligator lizards and other anguimorphs (`lepidosauria4`) | 2026-12-24 | 117 | 0 | 19 | 98 | 0 | 17 | 71 | 3 | 0 |
 | Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons (`lepidosauria5`) | 2026-12-24 | 186 | 0 | 19 | 167 | 0 | 29 | 96 | 13 | 0 |
-| Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (`lepidosauria6`) | 2026-12-24 | 213 | 0 | 0 | 213 | 0 | 20 | 64 | 0 | 0 |
+| Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (`lepidosauria6`) | 2026-12-24 | 214 | 0 | 1 | 213 | 0 | 20 | 64 | 0 | 0 |
 | Lepidosauria VII — colubrid snakes (`lepidosauria7`) | 2026-12-24 | 289 | 0 | 0 | 289 | 0 | 10 | 93 | 0 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **17115** | **1497** | **616** | **15002** | **0** | **1512** | **8309** | **5344** | **8** |
+| **Total** | | **17116** | **1497** | **617** | **15002** | **0** | **1512** | **8309** | **5344** | **8** |
 
 ## NEXT
 
@@ -78,9 +78,9 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 |---|--:|--:|
 | Genera to write | 3 | 8 |
 | Thin drafts to rewrite | 592 | 15002 |
-| Partial entries to complete | 35 | 616 |
+| Partial entries to complete | 36 | 617 |
 | Images | 59 | 8309 |
-| Scope checks | 24 | 186 |
+| Scope checks | 24 | 185 |
 
 ### 1. Genera to write
 
@@ -1356,6 +1356,8 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Estesia, Morohasaurus, Zhongyuanxi, Anniella, Fontisaurus, Cadurcopanoplos, Xenosaurus, Heloderma, Acutodon, Bahndwivici, Merkurosaurus, Shinisaurus, Arcanosaurus, Dryadissector, Lanthanotus, Aiolosaurus, Archaeovaranus, Proplatynotia, Varanus
 - [ ] **`partial-lepidosauria5-01`** — Complete partial entries — Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons: Ophidia, Madtsoiidae, Serpentes, Alethinophidia, Bolyeriidae, Booidea, Boidae, Boinae, Aniliidae, Simoliophiidae (19)
   Dinilysia, Lapparentophis, Tametara, Alamitophis, Menarana, Nidophis, Powellophis, Sanajeh, Vasuki, Boipeba, Colombophis, Casarea, Eoconstrictor, Candoia, Titanoboa, Anilius, Eupodophis, Haasiophis, Pachyrhachis
+- [ ] **`partial-lepidosauria6-01`** — Complete partial entries — Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids: Homalopsidae (1)
+  Fordonia
 
 ### 4. Images
 
@@ -1528,8 +1530,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Bauerius
 - [ ] **`scope-lepidosauria5-01`** — Check scope: harvested with Lepidosauria V — early snakes, blind snakes, pipe snakes, boas and pythons, family outside its clades (1)
   Anaconda
-- [ ] **`scope-lepidosauria7-01`** — Check scope: harvested with Lepidosauria VII — colubrid snakes, family outside its clades (3)
-  Dromophis, Fordonia, Ophidium
+- [ ] **`scope-lepidosauria7-01`** — Check scope: harvested with Lepidosauria VII — colubrid snakes, family outside its clades (2)
+  Dromophis, Ophidium
 
 ## Left out on purpose
 
@@ -3531,7 +3533,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Typhlopidae**: ○Acutotyphlops, ○Afrotyphlops, ○Amerotyphlops, ○Anilios, ○Antillotyphlops, ○Argyrophis ⌀, ○Cubatyphlops, ○Cyclotyphlops ⌀, ○Grypotyphlops, ○Indotyphlops, ○Letheobia, ○Madatyphlops, ○Malayotyphlops ⌀, ○Pseudoindotyphlops, ○Ramphotyphlops, ○Rhinotyphlops, ○Sundatyphlops ⌀, ○Typhlops, ○Xerotyphlops
 - **Simoliophiidae**: ◐Eupodophis, ◐Haasiophis ⌀, ○Mesophis ⌀, ○Pachyophis, ◐Pachyrhachis, ○Simoliophis ⌀
 
-### Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (`lepidosauria6`) — 213 genera, 20 clades
+### Lepidosauria VI — file snakes, vipers, mud snakes, cobras and other elapoids (`lepidosauria6`) — 214 genera, 20 clades
 
 - **Caenophidia**: ○Acrochordus, ○Anomalophis ⌀, ○Krebsophis ⌀, ○Protagras ⌀, ○Russellophis ⌀
 - **Colubroides**: ○Headonophis ⌀, ○Procerophis ⌀, ○Renenutet ⌀, ○Vectophis ⌀
@@ -3546,7 +3548,7 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Psammophiidae**: ○Dipsina ⌀, ○Hemirhagerrhis, ○Kladirostratus ⌀, ○Malpolon, ○Mimophis, ○Psammophis, ○Psammophylax, ○Rhamphiophis
 - **Pseudaspididae**: ○Pseudaspis, ○Pythonodipsas ⌀
 - **Pseudoxyrhophiidae**: ○Alluaudina ⌀, ○Amplorhinus ⌀, ○Brygophis ⌀, ○Compsophis, ○Ditypophis ⌀, ○Dromicodryas, ○Duberria, ○Elapotinus, ○Heteroliodon, ○Ithycyphus, ○Langaha, ○Leioheterodon, ○Liophidium, ○Liopholidophis, ○Lycodryas, ○Madagascarophis, ○Micropisthodon ⌀, ○Pararhadinaea, ○Parastenophis, ○Phisalixella ⌀, ○Pseudoxyrhopus, ○Thamnosophis
-- **Homalopsidae**: ○Bitia ⌀, ○Brachyorrhos, ○Calamophis ⌀, ○Cantoria ⌀, ○Cerberus ⌀, ○Dieurostus, ○Djokoiskandarus ⌀, ○Enhydris, ○Erpeton, ○Ferania ⌀, ○Gerarda ⌀, ○Gyiophis ⌀, ○Heurnia ⌀, ○Homalophis ⌀, ○Homalopsis, ○Hypsiscopus, ○Karnsophis ⌀, ○Kualatahan ⌀, ○Mintonophis ⌀, ○Miralia ⌀, ○Myanophis ⌀, ○Myron ⌀, ○Myrrophis, ○Phytolopsis ⌀, ○Pseudoferania, ○Raclitia ⌀, ○Subsessor, ○Sumatranus ⌀
+- **Homalopsidae**: ○Bitia ⌀, ○Brachyorrhos, ○Calamophis ⌀, ○Cantoria ⌀, ○Cerberus ⌀, ○Dieurostus, ○Djokoiskandarus ⌀, ○Enhydris, ○Erpeton, ○Ferania ⌀, ◐Fordonia, ○Gerarda ⌀, ○Gyiophis ⌀, ○Heurnia ⌀, ○Homalophis ⌀, ○Homalopsis, ○Hypsiscopus, ○Karnsophis ⌀, ○Kualatahan ⌀, ○Mintonophis ⌀, ○Miralia ⌀, ○Myanophis ⌀, ○Myron ⌀, ○Myrrophis, ○Phytolopsis ⌀, ○Pseudoferania, ○Raclitia ⌀, ○Subsessor, ○Sumatranus ⌀
 - **Pareidae**: ○Xylophis
 - **Pareinae**: ○Aplopeltura, ○Asthenodipsas, ○Pareas
 - **Viperidae**: ○Azemiops, ○Laophis ⌀
