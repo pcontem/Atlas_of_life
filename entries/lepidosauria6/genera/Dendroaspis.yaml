@@ -44,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BJ, BW, CD, CF, CG, CI, CM, GA, GH, GM, GN, KE, MW, MZ, NA, NG, SL, SZ, TZ, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 1705
+  gbif_key: 2469869
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-24: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -147,6 +157,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Mamba”. English Wikipedia, revision 1383364185.
   url: https://en.wikipedia.org/w/index.php?title=Mamba&oldid=1383364185
+- kind: database
+  text: GBIF.org — occurrence records of Dendroaspis per country (GBIF occurrence search, downloaded 2026-12-24).
+  url: https://www.gbif.org/species/2469869
 curation:
   status: draft
   origin: ai-draft
