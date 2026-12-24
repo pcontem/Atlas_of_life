@@ -5,22 +5,24 @@ group: ''
 country: United States
 regions: [Colorado, New Mexico, Utah]
 location:
-  lat: 37.174
-  lng: -108.042
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  lat: 37.105
+  lng: -108.033
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 303.7
+  first_ma: 306.0
   last_ma: 274.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - fluvial-lacustrine indet.
-- '"channel"'
 - terrestrial indet.
 - fine channel fill
+- dry floodplain
 - '"floodplain"'
+- '"channel"'
 - fluvial indet.
-lithology: ['"siliciclastic"', sandstone, conglomerate]
-pbdb_collections: ['13257', '34761', '80110', '85475', '85476', '85478', '85480', '171346', '180940']
+lithology: ['"siliciclastic"', siltstone, conglomerate, sandstone]
+pbdb_collections: ['12943', '13257', '34761', '80110', '85475', '85476', '85478', '85479', '85480', '171346', '180940',
+  '180944']
 includes: []
 summary: ''
 paleoenvironment: ''

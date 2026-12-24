@@ -1,0 +1,71 @@
+name: Rhadalognathus
+rank: genus
+parent: capitosauria
+incertae_sedis: true
+placement_note: 'PBDB classification: Heylerosauridae. The harvested sources do not agree on, or do not state, a
+  more exact place, so it stands in the deepest group they share (M2).'
+authority: Welles 1947
+type_species: Rhadalognathus boweni
+type_species_note: The only valid species.
+summary: Middle Triassic capitosaurian from the United States, with a skull about 43 cm long.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 247
+  last_ma: 244.4
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Rhadalognathus boweni
+  authority: Welles 1947
+  first_ma: 247
+  last_ma: 244.4
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Moenkopi
+  group: ''
+  members: [Holbrook]
+  country: United States
+  regions: [Arizona]
+  interval: Aegean–Bithynian
+  occurrences: 1
+  ma: [244.4, 247.0]
+  id: moenkopi-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/vector.svg
+  png: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/raster/512x263.png
+  page: https://www.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Edops craigi
+  matched: Temnospondyli
+  genus_level: false
+sources:
+- kind: original
+  text: S. P. Welles. 1947. Vertebrates from the Upper Moenkopi Formation of northern Arizona. University of California
+    Publications in Geological Sciences 27(7):241-294
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rhadalognathus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhadalognathus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rhadalognathus”. English Wikipedia, revision 1390955769.
+  url: https://en.wikipedia.org/w/index.php?title=Rhadalognathus&oldid=1390955769
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

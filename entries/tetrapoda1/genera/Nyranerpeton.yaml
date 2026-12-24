@@ -1,0 +1,83 @@
+name: Nyranerpeton
+rank: genus
+parent: micromelerpetidae
+incertae_sedis: false
+placement_note: ''
+authority: Werneburg 2012
+type_species: ''
+type_species_note: ''
+summary: Late Carboniferous micromelerpetid from the Czech Republic and France, named in 2012.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 300.3
+  early_interval: Moscovian
+  late_interval: Gzhelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Nyranerpeton amilneri
+  authority: Werneburg 2012
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: ''
+- name: Nyranerpeton montceauense
+  authority: Werneburg 2019
+  first_ma: 301.4
+  last_ma: 300.3
+  interval: Gzhelian
+  reference: ''
+formations:
+- formation: Kladno
+  group: ''
+  members: [Nýřany]
+  country: Czech Republic
+  regions: [Pilsen]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: kladno-czech-republic
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Bourgogne]
+  interval: Stephanian B–Stephanian C
+  occurrences: 1
+  ma: [300.3, 301.4]
+  id: unnamed-montceau-les-mines-saone-et-loire-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/02637edc-76d3-447b-ac9d-8ca43c6a78bf/vector.svg
+  png: https://images.phylopic.org/images/02637edc-76d3-447b-ac9d-8ca43c6a78bf/raster/512x333.png
+  page: https://www.phylopic.org/images/02637edc-76d3-447b-ac9d-8ca43c6a78bf
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Branchierpeton amblystomum
+  matched: Micromelerpetidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. Werneburg. 2012. Dissorophoide Amphibien aus dem Asturian (Ober-Karbon) von Nyrany in Bohmen (Tschechische
+    Republik) - der Schlussel zum Verstandnis der fruhen "Branchiosaurier". Veröffentlichungen des Naturhistorischen
+    Museums Schleusingen 27:3-50
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nyranerpeton (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nyranerpeton
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

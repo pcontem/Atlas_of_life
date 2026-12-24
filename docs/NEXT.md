@@ -5,6 +5,25 @@
 
 
 
+# Tetrapoda I — four-limbed vertebrates outside the amniotes and the living amphibians (2026-12-24)
+
+Done: atlas.yml run 34 (Wikipedia categories) and run 38 (Devonian and burrowing genera the first run missed), 59 clade entries, 489 genus drafts, all extinct,
+with one-line summaries written by hand from the harvested text and then searched for claims it does not support. Placement in docs/TREE_REVIEW.md.
+Built on top of the Fordonia fix, which must be merged first.
+
+Open:
+- Most genera still lack holotype, material and biology, and many lack a size. For the recumbirostrans PBDB places inside Amniota the harvest has only the
+  Wikipedia article: species, formations and occurrences are pending (Batropetes, Brachydectes, Cardiocephalus, Euryodus, Pariotichus, Sparodus and others).
+- The images were looked at on contact sheets (size charts, limb-comparison plates, old engravings, a garden statue, an airline hangar and a pope taken out);
+  check them in the triage page.
+- **"Microsaurs"** outside Recumbirostra (Microbrachis, Hyloplesion, Tuditanus, Crinodon, Boii...) stand in Reptiliomorpha *incertae sedis*. To be placed one by one from
+  a recent analysis (Pardo et al. 2017 and later work on Recumbirostra).
+- PBDB files Recumbirostra inside Amniota; other analyses keep it outside. Here it stands in Reptiliomorpha. For the owner: move it if the amniote position wins.
+- Validity (M1): Cricotus (its type species is a nomen dubium in one view) beside Archeria; Papposaurus; Heptasaurus; Glaukerpeton; Ferganobatrachus; Llistrofus;
+  Peronedon, which PBDB sinks in Diplocaulus and the cited revision keeps.
+- Names with a PBDB record and nothing else (Eosauravus, Smilerpeton, Trigonosternum...) and Nagini are in data/census/not_written.yaml until a source is read.
+- Fish-like relatives (Tiktaalik, Panderichthys, Elpistostege) belong to a later volume. Asaphestera stays in Synapsida, Hylonomus and Brouffia in Sauropsida.
+
 # Lepidosauria VII — colubrid snakes (2026-12-24)
 
 Done: atlas.yml run 30 (Wikipedia categories of `sources.yaml`) and run 33 (Leptomicrurus, Uromacerina, Wallophis), 10 clade entries from the cited Wikipedia

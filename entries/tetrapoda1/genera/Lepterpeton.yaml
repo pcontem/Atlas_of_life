@@ -1,0 +1,80 @@
+name: Lepterpeton
+rank: genus
+parent: urocordylidae
+incertae_sedis: true
+placement_note: 'PBDB classification: Ptyoniidae. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
+authority: Wright and Huxley 1866
+type_species: Lepterpeton dobbsii
+type_species_note: The only valid species.
+summary: Late Carboniferous nectridean from the Jarrow coal of Ireland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 318.7
+  last_ma: 307.4
+  early_interval: Bashkirian
+  late_interval: Moscovian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lepterpeton dobbsii
+  authority: Wright and Huxley 1866
+  first_ma: 318.7
+  last_ma: 316.9
+  interval: Bashkirian
+  reference: original description
+formations:
+- formation: Coolbaun Formation
+  group: ''
+  members: []
+  country: Ireland
+  regions: [Lenister]
+  interval: Westphalian A
+  occurrences: 1
+  ma: [316.9, 318.7]
+  id: coolbaun-ireland
+- formation: Kladno
+  group: ''
+  members: [Nýřany]
+  country: Czech Republic
+  regions: [Pilsen]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: kladno-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866/vector.svg
+  png: https://images.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866/raster/512x183.png
+  page: https://www.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866
+  attribution: Jacob Schick
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Microbrachis pelikani
+  matched: Microsauria
+  genus_level: false
+sources:
+- kind: original
+  text: E. P. Wright and T. H. Huxley. 1866. On a collection of fossils from the Jarrow Colliery, Kilkenny. Geological
+    Magazine 3:165-171
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lepterpeton (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lepterpeton
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lepterpeton”. English Wikipedia, revision 1354843161.
+  url: https://en.wikipedia.org/w/index.php?title=Lepterpeton&oldid=1354843161
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

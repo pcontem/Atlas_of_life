@@ -1,0 +1,78 @@
+name: Hyperokynodon
+rank: genus
+parent: trematosauridae
+incertae_sedis: true
+placement_note: 'PBDB classification: Trematosauridae. The harvested sources do not agree on, or do not state, a
+  more exact place, so it stands in the deepest group they share (M2).'
+authority: Plieninger 1852
+type_species: Hyperokynodon keuperinus
+type_species_note: The only valid species.
+summary: Trematosaurid from the Late Triassic of Germany, much younger than most of its family.
+size:
+  length_m: [2.8, 3.2]
+  note: Estimated from related trematosaurs (cited Wikipedia revision).
+age:
+  first_ma: 237
+  last_ma: 227.3
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Hyperokynodon keuperinus
+  authority: Plieninger 1852
+  first_ma: 237
+  last_ma: 227.3
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Stuttgart
+  group: Keuper
+  members: [Schilfsandstein]
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: stuttgart-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/576b48e8-bcb4-4ff5-bcc3-ef92b32af8c4/vector.svg
+  png: https://images.phylopic.org/images/576b48e8-bcb4-4ff5-bcc3-ef92b32af8c4/raster/512x227.png
+  page: https://www.phylopic.org/images/576b48e8-bcb4-4ff5-bcc3-ef92b32af8c4
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Trematosaurus brauni
+  matched: Trematosauridae
+  genus_level: false
+sources:
+- kind: literature
+  text: R. R. Schoch, A. R. Milner, and H. Hellrung. 2002. The last trematosaurid amphibian Hyperokynodon keuperinus
+    revisited. Stuttgarter Beiträge zur Naturkunde Serie B (Geologie und Paläontologie 321:1-9
+- kind: literature
+  text: 'Warren, A. 1985. A new rhytidosteid (Amphibia, Labyrinthodontia) from the Early Triassic Arcadia Formation
+    of Queensland, Australia, and the relationships of Triassic temnospondyls. Journal of Vertebrate Paleontology
+    5(4): 303–327. doi:10.1080/02724634.1985.10011868'
+- kind: literature
+  text: 'Case, E.C. 1946. A census of the determinable genera of the Stegocephalia. Transactions of the American
+    Philosophical Society 35(4): 323–420. doi:10.2307/1005567'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hyperokynodon (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hyperokynodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Hyperokynodon”. English Wikipedia, revision 1354843045.
+  url: https://en.wikipedia.org/w/index.php?title=Hyperokynodon&oldid=1354843045
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

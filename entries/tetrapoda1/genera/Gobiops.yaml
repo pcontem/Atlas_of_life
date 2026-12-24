@@ -1,0 +1,103 @@
+name: Gobiops
+rank: genus
+parent: brachyopidae
+incertae_sedis: false
+placement_note: ''
+authority: Shishkin 1991
+type_species: Gobiops desertus
+type_species_note: Wikipedia taxobox, revision 1282366591.
+summary: Jurassic brachyopid temnospondyl from Mongolia and China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 168.2
+  last_ma: 143.1
+  early_interval: Bathonian
+  late_interval: Tithonian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Gobiops desertus
+  authority: Shishkin 1991
+  first_ma: 165.3
+  last_ma: 143.1
+  interval: Callovian–Tithonian
+  reference: original description
+formations:
+- formation: Toutunhe
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Callovian–Oxfordian
+  occurrences: 1
+  ma: [154.8, 165.3]
+  id: toutunhe-china
+- formation: Moskovoretskaya
+  group: ''
+  members: [Meshchera]
+  country: Russia
+  regions: [Moskva]
+  interval: Late Bathonian
+  occurrences: 1
+  ma: [165.3, 168.2]
+  id: moskovoretskaya-russia
+- formation: Lianmuqin
+  group: Tugulu
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Valanginian–Albian
+  occurrences: 1
+  ma: [100.5, 137.05]
+  id: lianmuqin-china
+- formation: Shar Teg
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Govi-Altay]
+  interval: Late Jurassic
+  occurrences: 1
+  ma: [143.1, 161.5]
+  id: shar-teg-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1c913df8-10d4-4f68-8b88-ed454a139695/vector.svg
+  png: https://images.phylopic.org/images/1c913df8-10d4-4f68-8b88-ed454a139695/raster/512x210.png
+  page: https://www.phylopic.org/images/1c913df8-10d4-4f68-8b88-ed454a139695
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Batrachosuchus watsoni
+  matched: Brachyopidae
+  genus_level: false
+sources:
+- kind: literature
+  text: A. Warren and C. Marsicano. 2000. A phylogeny of the Brachyopoidea (Temnospondyli, Stereospondyli). Journal
+    of Vertebrate Paleontology 20:462-483
+- kind: literature
+  text: 'Maisch, Michael; Matzke, Andreas 2005. Temnospondyl amphibians from the Jurassic of the Southern Junggar
+    Basin (NW China). Paläontologische Zeitschrift 79(2): 285–301. doi:10.1007/BF02990189'
+- kind: literature
+  text: 'Warren, A.; Marsicano, C. 2000. A phylogeny of the Brachyopoidea (Temnospondyli, Stereospondyli). Journal
+    of Vertebrate Paleontology 20(3): 462. doi:10.1671/0272-4634(2000)020[0462:APOTBT]2.0.CO;2'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gobiops (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gobiops
+- kind: encyclopedia
+  text: Wikipedia contributors. “Gobiops”. English Wikipedia, revision 1282366591.
+  url: https://en.wikipedia.org/w/index.php?title=Gobiops&oldid=1282366591
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,94 @@
+name: Glanochthon
+rank: genus
+parent: stereospondylomorpha
+incertae_sedis: false
+placement_note: ''
+authority: Schoch and Witzmann 2009
+type_species: ''
+type_species_note: ''
+summary: Early Permian temnospondyl from the Saar–Nahe Basin of Germany, with two species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 283.3
+  early_interval: Asselian
+  late_interval: Artinskian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Glanochthon angusta
+  authority: Schoch and Witzmann 2009
+  first_ma: 298.9
+  last_ma: 283.3
+  interval: Asselian–Artinskian
+  reference: ''
+- name: Glanochthon latirostris
+  authority: (Jordan 1849)
+  first_ma: 298.9
+  last_ma: 283.3
+  interval: Asselian–Artinskian
+  reference: ''
+formations:
+- formation: Meisenheim
+  group: Rotliegend
+  members: [M10, M6, M7]
+  country: Germany
+  regions: [Rhineland-Palatinate, Rhineland-Palatine, Saarland]
+  interval: Asselian–Autunian
+  occurrences: 5
+  ma: [283.3, 298.9]
+  id: meisenheim-germany
+- formation: Lauterecken-Odernheim
+  group: ''
+  members: [L10]
+  country: Germany
+  regions: [Saarland]
+  interval: Autunian
+  occurrences: 1
+  ma: [283.3, 298.9]
+  id: lauterecken-odernheim-germany
+- formation: Goldlauter
+  group: ''
+  members: []
+  country: Germany
+  regions: [Thuringia]
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: goldlauter-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b3807496-8be4-4acd-bd61-ebc7cab9cf69/vector.svg
+  png: https://images.phylopic.org/images/b3807496-8be4-4acd-bd61-ebc7cab9cf69/raster/512x228.png
+  page: https://www.phylopic.org/images/b3807496-8be4-4acd-bd61-ebc7cab9cf69
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Intasuchus silvicola
+  matched: Stereospondylomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: R. R. Schoch and F. Witzmann. 2009. The temnospondyl Glanochthon from the Lower Permian Meisenheim Formation
+    of Germany. Special Papers in Palaeontology 81:121-136
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Glanochthon (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Glanochthon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Glanochthon”. English Wikipedia, revision 1331491835.
+  url: https://en.wikipedia.org/w/index.php?title=Glanochthon&oldid=1331491835
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

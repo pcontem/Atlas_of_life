@@ -1,0 +1,71 @@
+name: Komatosuchus
+rank: genus
+parent: mastodonsauridae
+incertae_sedis: true
+placement_note: 'PBDB classification: Mastodonsauridae. The harvested sources do not agree on, or do not state,
+  a more exact place, so it stands in the deepest group they share (M2).'
+authority: Novikov and Shishkin 1992
+type_species: Komatosuchus chalyshevi
+type_species_note: The only valid species.
+summary: Early Triassic temnospondyl from Russia known from one species.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Komatosuchus chalyshevi
+  authority: Novikov and Shishkin 1992
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Nyadeytinskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkhangel'sk]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: nyadeytinskaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/vector.svg
+  png: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/raster/512x263.png
+  page: https://www.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Edops craigi
+  matched: Temnospondyli
+  genus_level: false
+sources:
+- kind: original
+  text: I. V. Novikov and M. A. Shishkin. 1992. New Middle Triassic labyrinthodonts from the Pechora Urals. Paleontological
+    Journal 26:92-102
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Komatosuchus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Komatosuchus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Komatosuchus”. English Wikipedia, revision 1354843209.
+  url: https://en.wikipedia.org/w/index.php?title=Komatosuchus&oldid=1354843209
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,72 @@
+name: Ambedus
+rank: genus
+parent: diadectomorpha
+incertae_sedis: true
+placement_note: 'PBDB classification: Diadectidae. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
+authority: Kissel and Reisz 2004
+type_species: Ambedus pusilus
+type_species_note: The only valid species.
+summary: Early Permian diadectomorph from Ohio whose name, "to nibble", refers to its plant diet.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 293.52
+  last_ma: 290.1
+  early_interval: Sakmarian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ambedus pusilus
+  authority: Kissel and Reisz 2004
+  first_ma: 293.52
+  last_ma: 290.1
+  interval: Sakmarian
+  reference: original description
+formations:
+- formation: Greene
+  group: Dunkard
+  members: [Niniveh Limestone]
+  country: United States
+  regions: [Ohio]
+  interval: Sakmarian
+  occurrences: 1
+  ma: [290.1, 293.52]
+  id: greene-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e8bd3c5-74bf-48e6-a3b1-7a6f83913bb9/vector.svg
+  png: https://images.phylopic.org/images/4e8bd3c5-74bf-48e6-a3b1-7a6f83913bb9/raster/512x163.png
+  page: https://www.phylopic.org/images/4e8bd3c5-74bf-48e6-a3b1-7a6f83913bb9
+  attribution: Original drawing by Dmitry Bogdanov, vectorized by Roberto Díaz Sibaja
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Diadectes
+  matched: Diadectidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. A. Kissel and R. R. Reisz. 2004. Ambedus pusillus, new genus, new species, a small diadectid (Tetrapoda:
+    Diadectomorpha) from the Lower Permian of Ohio, with a consideration of diadectomorph phylogeny. Annals of Carnegie
+    Museum 73:197-212'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ambedus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ambedus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ambedus”. English Wikipedia, revision 1287854706.
+  url: https://en.wikipedia.org/w/index.php?title=Ambedus&oldid=1287854706
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

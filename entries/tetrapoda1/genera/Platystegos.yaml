@@ -1,0 +1,68 @@
+name: Platystegos
+rank: genus
+parent: temnospondyli
+incertae_sedis: true
+placement_note: 'PBDB classification: Dendrerpetidae. The harvested sources do not agree on, or do not state, a
+  more exact place, so it stands in the deepest group they share (M2).'
+authority: Dawson 1895
+type_species: Platystegos loricatum
+type_species_note: The only valid species.
+summary: Late Carboniferous temnospondyl from Nova Scotia, named by Dawson in 1895.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 318.7
+  last_ma: 316.9
+  early_interval: Bashkirian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Platystegos loricatum
+  authority: Dawson 1895
+  first_ma: 318.7
+  last_ma: 316.9
+  interval: Bashkirian
+  reference: original description
+formations:
+- formation: Joggins
+  group: Cumberland
+  members: []
+  country: Canada
+  regions: [Nova Scotia]
+  interval: Westphalian A
+  occurrences: 1
+  ma: [316.9, 318.7]
+  id: joggins-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/vector.svg
+  png: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/raster/512x263.png
+  page: https://www.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Edops craigi
+  matched: Temnospondyli
+  genus_level: false
+sources:
+- kind: literature
+  text: O. P. Hay. 1902. Bibliography and Catalogue of the Fossil Vertebrata of North America. Bulletin of the United
+    States Geological Survey 179:1-868
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Platystegos (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Platystegos
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

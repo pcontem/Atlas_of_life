@@ -1,0 +1,72 @@
+name: Crinodon
+rank: genus
+parent: reptiliomorpha
+incertae_sedis: true
+placement_note: 'A "microsaur". Recent work no longer treats Microsauria as one natural group: many of its members
+  form Recumbirostra. The harvested sources do not place this genus in Recumbirostra with confidence, so it stands
+  in Reptiliomorpha (M2).'
+authority: Carroll and Gaskill 1978
+type_species: Crinodon limnophyes
+type_species_note: The only valid species.
+summary: Late Carboniferous "microsaur" from Nýřany in the Czech Republic.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 307.4
+  early_interval: Moscovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Crinodon limnophyes
+  authority: (Steen 1938)
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Kladno
+  group: ''
+  members: [Nýřany]
+  country: Czech Republic
+  regions: [Pilsen]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: kladno-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866/vector.svg
+  png: https://images.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866/raster/512x183.png
+  page: https://www.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866
+  attribution: Jacob Schick
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Microbrachis pelikani
+  matched: Microsauria
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll and P. Gaskill. 1978. The Order Microsauria. Memoirs of the American Philosophical Society
+    126:1-211
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Crinodon (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Crinodon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Crinodon”. English Wikipedia, revision 1354842925.
+  url: https://en.wikipedia.org/w/index.php?title=Crinodon&oldid=1354842925
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

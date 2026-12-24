@@ -1487,3 +1487,15 @@ Euparkeriidae, Doswelliidae, Proterochampsidae, Aphanosauria, Lagerpetidae, Sile
   not read for this volume, and is to be checked.
 - Fossil genera PBDB files in Colubrinae or Colubridae without a phylogeny stand in Colubridae *incertae sedis*.
 - Outline names dropped: Macropisthodon and Sinonatrix (accepted by none of the census sources), Pseudorhabdion (Pseudorabdion).
+
+## 2026-12-24 — Tetrapoda I (early tetrapods)
+Sources: the Wikipedia revisions cited in the clade entries (with their cladograms) checked against PBDB.
+- **Amniota** moved from Tetrapoda into the new clade **Reptiliomorpha**, beside Diadectomorpha, Seymouriamorpha, Gephyrostegidae, Chroniosuchia and Recumbirostra.
+- **Embolomeri, Aistopoda, Nectridea, Adelospondyli, Colosteidae, Baphetoidea and Whatcheeriidae** hang directly from Tetrapoda: analyses disagree on their order and on
+  whether they are stem tetrapods or reptiliomorphs (M2). "Lepospondyli" and "Microsauria" are not used: recent work finds neither to be a natural group.
+- **Recumbirostra** kept in Reptiliomorpha against PBDB, which files it inside Amniota: the analyses in the cited revisions disagree.
+- **Chroniosuchia** in Reptiliomorpha, although some analyses find a deeper position (stated in the clade entry).
+- **Temnospondyli**: Dvinosauria, Edopoidea, Eryopidae, Zatracheidae, Dissorophoidea and Stereospondylomorpha as the main branches. Families with one genus get no entry (M6);
+  Eobrachyopidae, Benthosuchidae and Thoosuchidae are not used as clades. Lapillopsidae stands directly in Temnospondyli because its place is disputed.
+- **Lissamphibia** stays in Temnospondyli.
+- Devonian genera (Acanthostega, Ichthyostega, Ventastega...) and Early Carboniferous forms with no agreed place stand directly in Tetrapoda, *incertae sedis*.

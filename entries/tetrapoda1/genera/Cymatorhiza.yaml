@@ -1,0 +1,69 @@
+name: Cymatorhiza
+rank: genus
+parent: reptiliomorpha
+incertae_sedis: true
+placement_note: 'A "microsaur". Recent work no longer treats Microsauria as one natural group: many of its members
+  form Recumbirostra. The harvested sources do not place this genus in Recumbirostra with confidence, so it stands
+  in Reptiliomorpha (M2).'
+authority: Olson and Barghusen 1962
+type_species: Cymatorhiza kittsi
+type_species_note: The only valid species.
+summary: '"Microsaur" from the Permian of the United States, described by Olson and Barghusen in 1962.'
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 274.4
+  last_ma: 264.28
+  early_interval: Roadian
+  late_interval: Wordian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cymatorhiza kittsi
+  authority: Olson and Barghusen 1962
+  first_ma: 274.4
+  last_ma: 264.28
+  interval: Roadian–Wordian
+  reference: original description
+formations:
+- formation: Chickasha
+  group: El Reno
+  members: []
+  country: United States
+  regions: [Oklahoma]
+  interval: Roadian–Wordian
+  occurrences: 2
+  ma: [264.28, 274.4]
+  id: chickasha-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866/vector.svg
+  png: https://images.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866/raster/512x183.png
+  page: https://www.phylopic.org/images/eba5905f-47ba-46c1-aa84-b7047028d866
+  attribution: Jacob Schick
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Microbrachis pelikani
+  matched: Microsauria
+  genus_level: false
+sources:
+- kind: original
+  text: E. C. Olson and H. Barghusen. 1962. Permian vertebrates from Oklahoma and Texas.  Part I.—Vertebrates from
+    the Flowerpot Formation, Permian of Oklahoma. Oklahoma Geological Survey, Circular 59:5-48
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cymatorhiza (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cymatorhiza
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

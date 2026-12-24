@@ -5,16 +5,20 @@ group: ''
 country: Russia
 regions: [Vologda]
 location:
-  lat: 60.557
-  lng: 45.172
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 60.531
+  lng: 44.912
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
   first_ma: 264.28
-  last_ma: 259.857
+  last_ma: 254.14
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., wet floodplain]
-lithology: [not reported, claystone, sandstone]
-pbdb_collections: ['187928', '189125', '233448', '233451']
+environment:
+- terrestrial indet.
+- wet floodplain
+- lacustrine indet.
+- fluvial-lacustrine indet.
+lithology: [not reported, siltstone, claystone, lime mudstone]
+pbdb_collections: ['104754', '124277', '187928', '189125', '189499', '189500', '233371', '233448', '233451']
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,73 @@
+name: Panthasaurus
+rank: genus
+parent: metoposauridae
+incertae_sedis: false
+placement_note: ''
+authority: Chakravorti and Sengupta 2018
+type_species: Panthasaurus maleriensis
+type_species_note: The only valid species.
+summary: Large metoposaurid from the Late Triassic Maleri Formation of India.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 205.7
+  early_interval: Carnian
+  late_interval: Norian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Panthasaurus maleriensis
+  authority: (Chowdhury 1965)
+  first_ma: 237
+  last_ma: 205.7
+  interval: Carnian–Norian
+  reference: original description
+formations:
+- formation: Maleri
+  group: Gondwana
+  members: [Lower]
+  country: India
+  regions: [Andhra Pradesh, Telangana]
+  interval: Carnian–Norian
+  occurrences: 4
+  ma: [205.7, 237.0]
+  id: maleri-india
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/37cb580c-c83d-41ef-97f9-60cdc3553f01/vector.svg
+  png: https://images.phylopic.org/images/37cb580c-c83d-41ef-97f9-60cdc3553f01/raster/512x172.png
+  page: https://www.phylopic.org/images/37cb580c-c83d-41ef-97f9-60cdc3553f01
+  attribution: Dmitry Bogdanov
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Metoposaurus diagnosticus kraselovi
+  matched: Metoposauridae
+  genus_level: false
+sources:
+- kind: original
+  text: S. Chakravorti and D. P. Sengupta. 2018. Taxonomy, morphometry and morphospace of cranial bones of Panthasaurus
+    gen. nov. maleriensis from the Late Triassic of India. Journal of Iberian Geology
+- kind: literature
+  text: 'Chowdhury, T.R. 1965. A new metoposauroid amphibian from the Upper Triassic Maleri Formation of Central
+    India. Philosophical Transactions of the Royal Society of London B 250(761): 1–52. doi:10.1098/rstb.1965.0019'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Panthasaurus (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Panthasaurus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Panthasaurus”. English Wikipedia, revision 1287627666.
+  url: https://en.wikipedia.org/w/index.php?title=Panthasaurus&oldid=1287627666
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

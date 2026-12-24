@@ -1,0 +1,68 @@
+name: Acerastea
+rank: genus
+parent: rhytidosteidae
+incertae_sedis: true
+placement_note: 'PBDB classification: Derwentiidae. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
+authority: Warren and Hutchinson 1987
+type_species: Acerastea wadeae
+type_species_note: The only valid species.
+summary: Early Triassic stereospondyl from Australia known from one species, A. wadeae.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 251.902
+  last_ma: 250.8
+  early_interval: Induan
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Acerastea wadeae
+  authority: Warren and Hutchinson 1987
+  first_ma: 251.902
+  last_ma: 250.8
+  interval: Induan
+  reference: original description
+formations:
+- formation: Arcadia
+  group: Rewan
+  members: []
+  country: Australia
+  regions: [Queensland]
+  interval: Induan
+  occurrences: 1
+  ma: [250.8, 251.902]
+  id: arcadia-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/vector.svg
+  png: https://images.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f/raster/512x263.png
+  page: https://www.phylopic.org/images/4e30477a-f64c-4d2f-9a5e-92cb24fe528f
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Edops craigi
+  matched: Temnospondyli
+  genus_level: false
+sources:
+- kind: original
+  text: A. A. Warren and M. N. Hutchinson. 1987. The skeleton of a new hornless rhytidosteid (Amphibia, Temnospondyli).
+    Alcheringa 11:291-302
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Acerastea (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Acerastea
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

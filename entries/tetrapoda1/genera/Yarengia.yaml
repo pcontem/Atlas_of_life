@@ -1,0 +1,89 @@
+name: Yarengia
+rank: genus
+parent: capitosauria
+incertae_sedis: true
+placement_note: 'PBDB classification: no family. The harvested sources do not agree on, or do not state, a more
+  exact place, so it stands in the deepest group they share (M2).'
+authority: Shishkin 1960
+type_species: Yarengia perplexa
+type_species_note: Wikipedia taxobox, revision 1329696323.
+summary: Early Triassic capitosaurian from the Yarenga River in Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Yarengia perplexa
+  authority: Shishkin 1960
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Petropavlovskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Bashkortostan, Orenburg]
+  interval: Spathian
+  occurrences: 2
+  ma: [247.0, 248.6]
+  id: petropavlovskaya-russia
+- formation: Petropavlovka
+  group: ''
+  members: [Yarensk]
+  country: Russia
+  regions: [Orenburg]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: petropavlovka-russia
+- formation: Yarenskian
+  group: ''
+  members: []
+  country: Russia
+  regions: [Arkhangel'sk]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: yarenskian-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/62aaaa50-5ebc-40b4-8cc7-358e708bc3e6/vector.svg
+  png: https://images.phylopic.org/images/62aaaa50-5ebc-40b4-8cc7-358e708bc3e6/raster/512x156.png
+  page: https://www.phylopic.org/images/62aaaa50-5ebc-40b4-8cc7-358e708bc3e6
+  attribution: Dmitry Bogdanov (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Paracyclotosaurus davidi
+  matched: Capitosauroidea
+  genus_level: false
+sources:
+- kind: literature
+  text: R. Schoch and A. R. Milner. 2000. Stereospondyli. Handbuch der Paläoherpetologie - Encyclopedia of Paleoherpetology
+    3B:1-203
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Yarengia (downloaded 2026-12-24).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yarengia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Yarengia”. English Wikipedia, revision 1329696323.
+  url: https://en.wikipedia.org/w/index.php?title=Yarengia&oldid=1329696323
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

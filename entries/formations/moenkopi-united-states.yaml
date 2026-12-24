@@ -3,18 +3,45 @@ name: Moenkopi
 rank: formation
 group: ''
 country: United States
-regions: [Arizona, New Mexico]
+regions: [Arizona, New Mexico, Utah]
 location:
   lat: 35.024
-  lng: -110.4
-  basis: median of 10 PBDB collections that yielded the atlas genera
+  lng: -110.5
+  basis: median of 21 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 247.0
-  last_ma: 244.4
+  first_ma: 250.8
+  last_ma: 241.464
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"channel"', fine channel fill]
-lithology: [conglomerate, mudstone, siltstone, sandstone]
-pbdb_collections: ['34888', '49853', '49854', '49855', '49856', '95092', '95094', '95095', '95112', '135441']
+environment:
+- terrestrial indet.
+- '"channel"'
+- '"floodplain"'
+- fine channel fill
+- lacustrine indet.
+- pond
+lithology: [not reported, conglomerate, sandstone, mudstone]
+pbdb_collections:
+- '34888'
+- '49853'
+- '49854'
+- '49855'
+- '49856'
+- '95077'
+- '95088'
+- '95089'
+- '95090'
+- '95091'
+- '95092'
+- '95094'
+- '95095'
+- '95105'
+- '95106'
+- '95109'
+- '95112'
+- '135406'
+- '135441'
+- '196355'
+- '196998'
 includes: []
 summary: ''
 paleoenvironment: ''
