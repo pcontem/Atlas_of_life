@@ -3,12 +3,12 @@
 #   name     the artist
 #   match    spellings of the name or of the account; compared without accents, case, spaces or punctuation, anywhere in the
 #            author, file name, title, page address or description of a picture
-#   reason   why, and who decided
+#   reason   who decided and when; never private reasons or conversations
 #   purge    path under site/ -> sha256 of the copies the atlas used to hold: media.py push drops them from the media branch
 - name: Mario Lanzas
   match: [Mario Lanzas, Mariolanzas]
   since: '2026-12-25'
-  reason: The artist personally asked not to be included in the atlas (owner, 2026-12-25).
+  reason: Decision of the owner (2026-12-25).
   purge:
     img/gallery/Acrocanthosaurus_004.webp: 7828956684c7975ef8390730c0fbccfe896e40d03a558e6f8ca77c6e1f1de245
     img/gallery/Andrewsarchus_002.webp: a5c1fd1cd55d29e4093d3444cff53b9f0dca43ee9c17021b99295adeb08acd46

@@ -1114,7 +1114,11 @@ are in; fish-like relatives are out. A volume may have several roots under one `
 Same rule as for Fordonia: the Cretaceous frog Cordicephalus Nevo 1968 has a published replacement name, **Nevobatrachus** Mahony 2019, so its entry carries that
 name and `pbdb_name: Cordicephalus`.
 
-## 2026-12-25 — Mario Lanzas is not used in the atlas (owner)
-The artist personally asked not to be included. His 21 pictures (one in each of 21 genera) are taken out of the entries, the media store and the triage page,
-and `data/blocked_artists.yaml` keeps his work out from now on (rule I8), although its Commons licence would allow it. The raw Commons metadata in `data/raw/`
-stays as downloaded (it holds no pictures and is never edited by hand); every script that reads it skips his files.
+## 2026-12-25 — Blocked artists (owner)
+The work of an artist on the list is not used in the atlas. For the first name on it, 21 pictures (one in each of 21 genera) are taken out of the entries, the media store and the triage page,
+and `data/blocked_artists.yaml` keeps the work out from now on (rule I8), even when its licence would allow it. The raw Commons metadata in `data/raw/`
+stays as downloaded (it holds no pictures and is never edited by hand); every script that reads it skips those files.
+
+## 2026-12-25 — The About page says how AI is used (owner)
+A card says what the AI model does (drafts text, looks at candidate pictures to sort them, helps with the code) and what it does not (make or alter pictures; the atlas trains no
+model). A second card tells artists how to have their work taken out, whatever its licence. Keep both true: update them when the way of working changes.

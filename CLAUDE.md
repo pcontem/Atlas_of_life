@@ -308,9 +308,9 @@ comparison charts, AI-generated images, and photos of other taxa.
   (YYYY-MM-DD), `review` (same scale as I4). Max 6 per genus; shown under the gallery as
   "More reconstructions elsewhere". No permission requests: anything that would need one is a link.
 - **I8 E Blocked artists** (owner, 2026-12-25): work by an artist listed in `data/blocked_artists.yaml` is never used, whatever its licence:
-  not copied, not linked (`external`), not used as a silhouette, not suggested in the triage page. First name: Mario Lanzas, who asked
-  personally. To block another artist, add the name and its spellings there, remove the pictures from the entries and list the removed copies under
+  not copied, not linked (`external`), not used as a silhouette, not suggested in the triage page. To block another artist, add the name and its spellings there, remove the pictures from the entries and list the removed copies under
   `purge` (path and sha256, so `media.py push` drops them from the media branch). Never argue from a free licence to bring one back.
+  Do not write in the repository why an artist is listed or what was said in private (owner, 2026-12-25). The About page tells artists how to ask.
 - Free sources besides Commons (copy allowed, licence checked per item and recorded): figures of
   open-access papers under CC BY (PLOS ONE, PeerJ, Scientific Reports, Royal Society Open Science,
   Acta Palaeontologica Polonica, Fossil Record, Frontiers…; cite the paper in `caption`),
