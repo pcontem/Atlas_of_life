@@ -115,7 +115,7 @@ def push():
                     if m.isfile() and ".." not in m.name and not dest.exists():
                         b = t.extractfile(m).read()
                         if drop.get(m.name) == hashlib.sha256(b).hexdigest():
-                            continue  # work of an artist who asked to be left out (data/blocked_artists.yaml)
+                            continue  # work of a blocked artist (data/blocked_artists.yaml)
                         dest.parent.mkdir(parents=True, exist_ok=True)
                         dest.write_bytes(b)
                         kept += 1

@@ -1,0 +1,28 @@
+name: For artists
+description: Have your work taken out of the atlas, or a credit corrected.
+title: "Artist: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You do not need to give a reason. This form is public: please leave out anything private.
+  - type: input
+    id: name
+    attributes:
+      label: Name or account your work is credited to
+    validations: { required: true }
+  - type: dropdown
+    id: request
+    attributes:
+      label: What would you like?
+      options:
+        - Take all my work out and do not use it again
+        - Take out only the pictures listed below
+        - Correct a credit
+        - Replace an outdated picture
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes:
+      label: Pictures or details (optional)
+      description: Links to the pictures or the pages where they appear, or other names you publish under.
