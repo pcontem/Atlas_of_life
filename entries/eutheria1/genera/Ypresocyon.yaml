@@ -1,14 +1,15 @@
-name: Fordonia
+name: Ypresocyon
 rank: genus
 parent: eutheria
 incertae_sedis: true
 placement_note: 'PBDB family Pseudorhyncocyonidae (PBDB: Leptictida, possibly paraphyletic); the family is not used
   as a clade, so its position among eutherians is left open (M2).'
-authority: Marandat 1989
-type_species: ''
-type_species_note: ''
-summary: Fordonia is an extinct genus of Pseudorhyncocyonidae from the Ypresian of France, United Kingdom with 2
-  species in the sources.
+authority: Prokofiev 2023
+pbdb_name: Fordonia
+type_species: Ypresocyon lavocati
+type_species_note: Named as the type species in the replacement note (Prokofiev 2023), read from its abstract.
+summary: Early Eocene pseudorhyncocyonid mammal of France and England, called Fordonia until 2023, a name already
+  taken by a snake.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -25,14 +26,14 @@ age:
   pbdb_occurrences: 5
   note: ''
 species:
-- name: Fordonia lavocati
-  authority: Marandat 1989
+- name: Ypresocyon lavocati
+  authority: (Marandat 1989)
   first_ma: 56
   last_ma: 48.07
   interval: Ypresian
   reference: ''
-- name: Fordonia lawsoni
-  authority: Hooker 2013
+- name: Ypresocyon lawsoni
+  authority: (Hooker 2013)
   first_ma: 56
   last_ma: 48.07
   interval: Ypresian
@@ -83,20 +84,26 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
+  text: 'Prokofiev, A. M. 2023. Replacing two fossil vertebrate names, currently preoccupied (Placodermi and Mammalia).
+    Munis Entomology & Zoology 18(1): 696–697 (replacement name Ypresocyon; abstract read).'
+  url: https://www.munisentzool.org/Issue/abstract/replacing-two-fossil-vertebrate-names-currently-preoccupied-placodermi-and-mammalia_13958
+- kind: original
   text: B. Marandat. 1989. Mammiferes nouveaux de l'Ilerdien des Corbieres et du Minervois (Bas-Languedoc, France).
-    Palaeovertebrata 19(3):161-167
+    Palaeovertebrata 19(3):161-167 (named the genus Fordonia, a junior homonym of the snake Fordonia Gray 1842)
+- kind: literature
+  text: J. J. Hooker. 2013. Origin and evolution of the Pseudorhyncocyonidae, a European Paleogene family of insectivorous
+    placental mammals. Palaeontology 56(4):807-835
 - kind: database
-  text: Paleobiology Database — taxon and occurrence records for Fordonia (downloaded 2026-12-12).
+  text: Paleobiology Database — taxon and occurrence records, filed there under the old name Fordonia (downloaded
+    2026-12-12).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Fordonia
-- kind: encyclopedia
-  text: Wikipedia contributors. “Fordonia”. English Wikipedia, revision 1384954578.
-  url: https://en.wikipedia.org/w/index.php?title=Fordonia&oldid=1384954578
 curation:
   status: draft
   origin: ai-draft
   checked_by: ''
   checked_on: ''
   notes:
-  - 'PENDING (not given by the harvested sources): type species; summary written from the data alone; to be rewritten
-    from the sources; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - Replacement name read from the abstract of Prokofiev 2023 only; PBDB still files the genus as Fordonia Marandat
+    1989 (2026-12-24).
   reviews: []
