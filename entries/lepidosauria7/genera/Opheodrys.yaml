@@ -75,6 +75,16 @@ formations:
   occurrences: 1
   ma: [0.21, 1.4]
   id: good-creek-united-states
+distribution:
+  summary: ''
+  countries: [CA, MX, US]
+  introduced: []
+  records: 21265
+  gbif_key: 2458586
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-23: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -171,6 +181,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Opheodrys”. English Wikipedia, revision 1388556172.
   url: https://en.wikipedia.org/w/index.php?title=Opheodrys&oldid=1388556172
+- kind: database
+  text: GBIF.org — occurrence records of Opheodrys per country (GBIF occurrence search, downloaded 2026-12-23).
+  url: https://www.gbif.org/species/2458586
 curation:
   status: draft
   origin: ai-draft

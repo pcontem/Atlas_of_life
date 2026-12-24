@@ -140,6 +140,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, BZ, CO, CR, EC, GF, GT, GY, HN, MX, NI, PA, PE, PY, SR, SV, TT, VE]
+  introduced: []
+  records: 5211
+  gbif_key: 2453157
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-23: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -249,6 +259,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Leptophis”. English Wikipedia, revision 1354864779.
   url: https://en.wikipedia.org/w/index.php?title=Leptophis&oldid=1354864779
+- kind: database
+  text: GBIF.org — occurrence records of Leptophis per country (GBIF occurrence search, downloaded 2026-12-23).
+  url: https://www.gbif.org/species/2453157
 curation:
   status: draft
   origin: ai-draft

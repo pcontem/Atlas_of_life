@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BJ, CD, CG, CI, CM, GA, GH, LR, NG, SL, ST, UG]
+  introduced: []
+  records: 214
+  gbif_key: 2452572
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-23: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -139,6 +149,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Hapsidophrys”. English Wikipedia, revision 1354674312.
   url: https://en.wikipedia.org/w/index.php?title=Hapsidophrys&oldid=1354674312
+- kind: database
+  text: GBIF.org — occurrence records of Hapsidophrys per country (GBIF occurrence search, downloaded 2026-12-23).
+  url: https://www.gbif.org/species/2452572
 curation:
   status: draft
   origin: ai-draft

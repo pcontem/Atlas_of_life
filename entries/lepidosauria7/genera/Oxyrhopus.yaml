@@ -110,6 +110,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, BZ, CO, CR, EC, GF, GY, HN, MX, NI, PA, PE, PY, SR, TT, UY, VE]
+  introduced: []
+  records: 5177
+  gbif_key: 2454982
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-23: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -216,6 +226,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Oxyrhopus”. English Wikipedia, revision 1217459616.
   url: https://en.wikipedia.org/w/index.php?title=Oxyrhopus&oldid=1217459616
+- kind: database
+  text: GBIF.org — occurrence records of Oxyrhopus per country (GBIF occurrence search, downloaded 2026-12-23).
+  url: https://www.gbif.org/species/2454982
 curation:
   status: draft
   origin: ai-draft

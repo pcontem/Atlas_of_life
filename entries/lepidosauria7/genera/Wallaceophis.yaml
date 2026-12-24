@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [IN]
+  introduced: []
+  records: 5
+  gbif_key: 9074381
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-23: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -93,6 +103,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Wallaceophis”. English Wikipedia, revision 1374741931.
   url: https://en.wikipedia.org/w/index.php?title=Wallaceophis&oldid=1374741931
+- kind: database
+  text: GBIF.org — occurrence records of Wallaceophis per country (GBIF occurrence search, downloaded 2026-12-23).
+  url: https://www.gbif.org/species/9074381
 curation:
   status: draft
   origin: ai-draft

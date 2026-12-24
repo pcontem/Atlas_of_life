@@ -44,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AM, CY, DZ, ES, GE, GR, IL, IR, IT, KZ, LB, MA, PS, PT, TN, TR, UZ]
+  introduced: []
+  records: 11706
+  gbif_key: 2458996
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-23: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -138,6 +148,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Hemorrhois”. English Wikipedia, revision 1353880331.
   url: https://en.wikipedia.org/w/index.php?title=Hemorrhois&oldid=1353880331
+- kind: database
+  text: GBIF.org — occurrence records of Hemorrhois per country (GBIF occurrence search, downloaded 2026-12-23).
+  url: https://www.gbif.org/species/2458996
 curation:
   status: draft
   origin: ai-draft

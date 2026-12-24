@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, CO, GF, PY]
+  introduced: []
+  records: 214
+  gbif_key: 10915145
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-23: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -49,6 +59,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Palusophis”. English Wikipedia, revision 1355353777.
   url: https://en.wikipedia.org/w/index.php?title=Palusophis&oldid=1355353777
+- kind: database
+  text: GBIF.org — occurrence records of Palusophis per country (GBIF occurrence search, downloaded 2026-12-23).
+  url: https://www.gbif.org/species/10915145
 curation:
   status: draft
   origin: ai-draft

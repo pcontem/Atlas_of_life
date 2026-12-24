@@ -70,6 +70,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [GT, MX]
+  introduced: []
+  records: 148
+  gbif_key: 2456586
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-23: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -171,6 +181,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Tropidodipsas”. English Wikipedia, revision 1354673363.
   url: https://en.wikipedia.org/w/index.php?title=Tropidodipsas&oldid=1354673363
+- kind: database
+  text: GBIF.org — occurrence records of Tropidodipsas per country (GBIF occurrence search, downloaded 2026-12-23).
+  url: https://www.gbif.org/species/2456586
 curation:
   status: draft
   origin: ai-draft

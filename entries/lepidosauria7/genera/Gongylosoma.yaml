@@ -69,6 +69,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [ID, IN, MY, TH, VN]
+  introduced: []
+  records: 157
+  gbif_key: 2452529
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-23: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -170,6 +180,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Gongylosoma”. English Wikipedia, revision 1169846769.
   url: https://en.wikipedia.org/w/index.php?title=Gongylosoma&oldid=1169846769
+- kind: database
+  text: GBIF.org — occurrence records of Gongylosoma per country (GBIF occurrence search, downloaded 2026-12-23).
+  url: https://www.gbif.org/species/2452529
 curation:
   status: draft
   origin: ai-draft

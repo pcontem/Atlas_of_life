@@ -62,6 +62,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AE, EH, IL, IN, IR, MA, MR, OM]
+  introduced: []
+  records: 754
+  gbif_key: 2458600
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-23: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -166,6 +176,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Lytorhynchus”. English Wikipedia, revision 1354673615.
   url: https://en.wikipedia.org/w/index.php?title=Lytorhynchus&oldid=1354673615
+- kind: database
+  text: GBIF.org — occurrence records of Lytorhynchus per country (GBIF occurrence search, downloaded 2026-12-23).
+  url: https://www.gbif.org/species/2458600
 curation:
   status: draft
   origin: ai-draft
