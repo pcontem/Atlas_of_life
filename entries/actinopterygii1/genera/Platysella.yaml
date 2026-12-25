@@ -1,0 +1,90 @@
+name: Platysella
+rank: genus
+parent: aeduellidae
+incertae_sedis: false
+placement_note: ''
+authority: Heyler and Poplin 1983
+type_species: ''
+type_species_note: ''
+summary: Latest Carboniferous and Early Permian freshwater fish from central France.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 301.4
+  last_ma: 274.4
+  early_interval: Gzhelian
+  late_interval: Kungurian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Platysella descusi
+  authority: Heyler and Poplin 1983
+  first_ma: 301.4
+  last_ma: 300.3
+  interval: Gzhelian
+  reference: ''
+- name: Platysella lallyi
+  authority: Heyler and Poplin 1983
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: ''
+- name: Platysella poplinae
+  authority: Heyler 2002
+  first_ma: 298.9
+  last_ma: 274.4
+  interval: Asselian–Kungurian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: [Auvergne-Rhône-Alpes, Bourgogne]
+  interval: Stephanian B–Cisuralian
+  occurrences: 2
+  ma: [274.4, 301.4]
+  id:
+  - unnamed-bourbon-larchambault-france
+  - unnamed-montceau-les-mines-saone-et-loire-france
+- formation: Muse
+  group: ''
+  members: []
+  country: France
+  regions: [Massif Central]
+  interval: Asselian
+  occurrences: 1
+  ma: [293.52, 298.9]
+  id: muse-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/131bc937-df96-464e-9926-74f63b69eba3/vector.svg
+  png: https://images.phylopic.org/images/131bc937-df96-464e-9926-74f63b69eba3/raster/512x191.png
+  page: https://www.phylopic.org/images/131bc937-df96-464e-9926-74f63b69eba3
+  attribution: Daniel Gonçalves
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Aeduella blainvillei
+  matched: Aeduellidae
+  genus_level: false
+sources:
+- kind: original
+  text: D. Heyler and C. Poplin. 1983. Acinoptèrygiens du Stéphanien de Montceau-les-Mines (Saône-et-Loire, France).
+    Palaeovertebrata 13(3):33-50
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Platysella (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Platysella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

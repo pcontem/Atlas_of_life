@@ -1,0 +1,69 @@
+name: Disichthys
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Broom 1913
+type_species: Disichthys kimberleyensis
+type_species_note: The only valid species.
+summary: Permian fish from the Northern Cape of South Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 251.902
+  early_interval: Asselian
+  late_interval: Changhsingian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Disichthys kimberleyensis
+  authority: Broom 1913
+  first_ma: 298.9
+  last_ma: 251.902
+  interval: Asselian–Changhsingian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: South Africa
+  regions: [Northern Cape]
+  interval: Permian
+  occurrences: 1
+  ma: [251.902, 298.9]
+  id: unnamed-wesselton-mine-kimberley-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: literature
+  text: R. A. Jubb and B. G. Gardiner. 1975. A preliminary catalogue of identifiable fossil fish material from southern
+    Adrica. Annals of the South Africa Museum/ Annale van die Suid-Afrikaanse Museum 67(11):381-440
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Disichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Disichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

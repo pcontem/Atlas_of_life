@@ -1,0 +1,68 @@
+name: Ducanichthys
+rank: genus
+parent: neopterygii
+incertae_sedis: true
+placement_note: Early relative of the modern neopterygians, formerly filed in “Perleidiformes” or other groups that
+  recent analyses do not recover; it stands in the deepest clade agreed on (M2).
+authority: Bürgin et al. 1991
+type_species: Ducanichthys aculeatus
+type_species_note: The only valid species.
+summary: Middle Triassic marine fish from the Prosanto Formation of the Swiss Alps.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 241.464
+  last_ma: 239.48
+  early_interval: Ladinian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ducanichthys aculeatus
+  authority: Bürgin et al. 1991
+  first_ma: 241.464
+  last_ma: 239.48
+  interval: Ladinian
+  reference: original description
+formations:
+- formation: Prosanto
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Fassanian
+  occurrences: 1
+  ma: [239.48, 241.464]
+  id: prosanto-switzerland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/vector.svg
+  png: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/raster/512x401.png
+  page: https://www.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gyrodus circularis
+  matched: Neopterygii
+  genus_level: false
+sources:
+- kind: original
+  text: T. Bürgin, U. Eichenberger, H. Furrer, and K. Tschanz. 1991. Die Prosanto Formation - eine fischreiche Fossil-Lagerstätte
+    in der Mitteltrias der Silvretta-Decke (Kanton Graubünden, Schweiz). Eclogae Geologicae Helvetiae 84:921-990
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ducanichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ducanichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

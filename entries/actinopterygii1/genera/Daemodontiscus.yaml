@@ -1,0 +1,70 @@
+name: Daemodontiscus
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Friedman et al. 2024
+type_species: Daemodontiscus harrisae
+type_species_note: The only valid species.
+summary: Large Late Carboniferous predator with big teeth from the Atrasado Formation of New Mexico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 303.7
+  early_interval: Kasimovian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Daemodontiscus harrisae
+  authority: Friedman et al. 2024
+  first_ma: 307
+  last_ma: 303.7
+  interval: Kasimovian
+  reference: original description
+formations:
+- formation: Atrasado
+  group: ''
+  members: [Tinajas]
+  country: United States
+  regions: [New Mexico]
+  interval: Kasimovian
+  occurrences: 1
+  ma: [303.7, 307.0]
+  id: atrasado-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/vector.svg
+  png: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/raster/512x143.png
+  page: https://www.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4
+  attribution: R. H. Traquair
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Palaeoniscum freieslebeni
+  matched: Actinopterygii
+  genus_level: false
+sources:
+- kind: original
+  text: M. Friedman, R. Figueroa, J. Hodnett, S. Lucas, R. Higgins, S. Pierce, and S. GIles. 2024. new genus and
+    species of large macrodont actinopterygian from the Pennsylvanian (Kasimovian/Missourian) atrasado formation
+    of New Mexico. Contributions from the Museum of Paleontology, University of Michigan 36:8-42
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Daemodontiscus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Daemodontiscus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

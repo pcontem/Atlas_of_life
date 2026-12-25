@@ -1,0 +1,96 @@
+name: Eurynotoides
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Berg 1940
+type_species: ''
+type_species_note: ''
+summary: Permian freshwater fish from south-central Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 274.4
+  last_ma: 264.28
+  early_interval: Roadian
+  late_interval: Wordian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Eurynotoides cyprinion
+  authority: Berg 1940
+  first_ma: 266.9
+  last_ma: 264.28
+  interval: Wordian
+  reference: ''
+- name: Eurynotoides multa
+  authority: Bakaev 2023
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+- name: Eurynotoides nanus
+  authority: (Eichwald 1857)
+  first_ma: 266.9
+  last_ma: 264.28
+  interval: Wordian
+  reference: ''
+formations:
+- formation: Belebei
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg]
+  interval: Urzhumian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: belebei-russia
+- formation: Amanakskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg]
+  interval: Urzhumian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: amanakskaya-russia
+- formation: Kazankovo-Markino
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Roadian
+  occurrences: 1
+  ma: [266.9, 274.4]
+  id: kazankovo-markino-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: A. S. Bakaev 2023. Revision of Permian Ray-Finned Fishes from the Kazankovo-Markino Formation of the Kuznetsk
+    Basin. Paleontological Journal 57(3). doi:10.1134/S0031030123030036
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eurynotoides (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eurynotoides
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eurynotoides”. English Wikipedia, revision 1278825469.
+  url: https://en.wikipedia.org/w/index.php?title=Eurynotoides&oldid=1278825469
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

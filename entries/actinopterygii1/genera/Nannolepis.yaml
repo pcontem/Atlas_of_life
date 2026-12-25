@@ -1,0 +1,71 @@
+name: Nannolepis
+rank: genus
+parent: peltopleuriformes
+incertae_sedis: true
+placement_note: 'Placement tentative: it follows the cited clade revision or the Paleobiology Database and has not
+  been confirmed by a recent analysis read for this entry.'
+authority: ''
+type_species: Nannolepis elegans
+type_species_note: The only valid species.
+summary: Triassic marine fish from the Alps of Italy and Austria.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 243.43
+  last_ma: 233.6
+  early_interval: Anisian
+  late_interval: Carnian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Nannolepis elegans
+  authority: Griffith 1977
+  first_ma: 237
+  last_ma: 233.6
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Besano
+  group: ''
+  members: [Grenzbitumenzone]
+  country: Italy
+  regions: []
+  interval: Illyrian
+  occurrences: 2
+  ma: [241.464, 243.43]
+  id: besano-italy
+- formation: Reingrabener Schiefer
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Julian
+  occurrences: 1
+  ma: [233.6, 237.0]
+  id: reingrabener-schiefer-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nannolepis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nannolepis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Nannolepis”. English Wikipedia, revision 1244928977.
+  url: https://en.wikipedia.org/w/index.php?title=Nannolepis&oldid=1244928977
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

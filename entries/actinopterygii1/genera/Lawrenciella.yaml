@@ -1,0 +1,90 @@
+name: Lawrenciella
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Poplin 1984
+type_species: Lawrenciella schaefferi
+type_species_note: The only valid species.
+summary: Late Carboniferous fish from Kansas and Oklahoma, known from its braincase.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 303.7
+  early_interval: Kasimovian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lawrenciella schaefferi
+  authority: Poplin 1984
+  first_ma: 307
+  last_ma: 303.7
+  interval: Kasimovian
+  reference: original description
+formations:
+- formation: Lawrence
+  group: ''
+  members: [Haskell Limestone]
+  country: United States
+  regions: [Kansas]
+  interval: Kasimovian
+  occurrences: 1
+  ma: [303.7, 307.0]
+  id: lawrence-united-states
+- formation: Coffeyville
+  group: ''
+  members: [Tackett]
+  country: United States
+  regions: [Oklahoma]
+  interval: Kasimovian
+  occurrences: 1
+  ma: [303.7, 307.0]
+  id: coffeyville-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: skeletal
+  file: Palaeopterygian neurocrania in left lateral view.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Palaeopterygian_neurocrania_in_left_lateral_view.jpg/960px-Palaeopterygian_neurocrania_in_left_lateral_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Palaeopterygian_neurocrania_in_left_lateral_view.jpg
+  artist: Abigail Caron, Vishruth Venkataraman, Kristen Tietjen and Michael Coates
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2023'
+  caption: Lawrenciella
+  width: 4010
+  height: 3174
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/vector.svg
+  png: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/raster/512x143.png
+  page: https://www.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4
+  attribution: R. H. Traquair
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Palaeoniscum freieslebeni
+  matched: Palaeoniscoidei
+  genus_level: false
+sources:
+- kind: original
+  text: 'C. Poplin. 1984. Lawrenciella schaefferi n. g. n. sp. (Pisces: Actinopterygii) and the use of endocranial
+    characters in the classification of the Palaeonisciformes. Journal of Vertebrate Paleontology 4(3):413-421'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lawrenciella (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lawrenciella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

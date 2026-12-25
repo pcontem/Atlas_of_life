@@ -1,0 +1,86 @@
+name: Commentrya
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Sauvage 1888
+type_species: ''
+type_species_note: ''
+summary: Late Carboniferous freshwater fish from the Commentry shales of France and from Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 298.9
+  early_interval: Kasimovian
+  late_interval: Gzhelian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Commentrya barroisi
+  authority: Waterlot 1934
+  first_ma: 307
+  last_ma: 303.7
+  interval: Kasimovian
+  reference: ''
+- name: Commentrya traquairi
+  authority: Sauvage 1888
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Saarland]
+  interval: Kasimovian
+  occurrences: 2
+  ma: [303.7, 307.0]
+  id:
+  - unnamed-500m-south-of-wahlschied-germany
+  - unnamed-west-of-volklingen-germany
+- formation: Commentry Shales
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Gzhelian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: commentry-shales-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: literature
+  text: 'H-P. Schultze, K. E. Mickle, C. Poplin, E. J. Hilton, and L. Grande. 2021. Handbook of Paleoichthyology,
+    Volume 8A: Actinopterygii I.'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Commentrya (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Commentrya
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

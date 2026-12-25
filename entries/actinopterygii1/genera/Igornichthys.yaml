@@ -1,0 +1,84 @@
+name: Igornichthys
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Heyler 1977
+type_species: ''
+type_species_note: ''
+summary: Early Permian freshwater fish from Burgundy, France, and the Czech Republic.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 283.3
+  early_interval: Asselian
+  late_interval: Artinskian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Igornichthys bohemicus
+  authority: Štamberg 2016
+  first_ma: 298.9
+  last_ma: 293.52
+  interval: Asselian
+  reference: ''
+- name: Igornichthys doubingeri
+  authority: Heyler 1977
+  first_ma: 298.9
+  last_ma: 283.3
+  interval: Asselian–Artinskian
+  reference: ''
+formations:
+- formation: Vrchlabí
+  group: ''
+  members: [Rudnik, Stará Paka Sandstone]
+  country: Czech Republic
+  regions: [Krkonose, Liberec]
+  interval: Asselian
+  occurrences: 3
+  ma: [293.52, 298.9]
+  id: vrchlabi-czech-republic
+- formation: Igornay
+  group: ''
+  members: []
+  country: France
+  regions: [Bourgogne]
+  interval: Autunian
+  occurrences: 2
+  ma: [283.3, 298.9]
+  id: igornay-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: literature
+  text: S. Štamberg. 2013. Knowledge of the Carboniferous and Permian Actinopterygian fishes of the Bohemian Massif
+    - 100 years after Antonín Frič. Acta Musei Nationalis Pragae, Series B - Historia Naturalis 69(3-4):159-182
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Igornichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Igornichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

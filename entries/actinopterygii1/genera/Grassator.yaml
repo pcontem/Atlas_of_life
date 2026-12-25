@@ -1,0 +1,79 @@
+name: Grassator
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Kazantseva 1968
+type_species: Grassator bidens
+type_species_note: The only valid species.
+summary: Early Carboniferous fish from Tuva and the Minusinsk Basin of Siberia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 358.86
+  last_ma: 346.7
+  early_interval: Tournaisian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Grassator bidens
+  authority: Kazantseva 1968
+  first_ma: 358.86
+  last_ma: 346.7
+  interval: Tournaisian
+  reference: original description
+formations:
+- formation: Herbesskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Tuva]
+  interval: Tournaisian
+  occurrences: 2
+  ma: [346.7, 358.86]
+  id: herbesskaya-russia
+- formation: Lower Os’kin
+  group: ''
+  members: []
+  country: Russia
+  regions: [Krasnoyarsk Krai]
+  interval: Tournaisian
+  occurrences: 1
+  ma: [346.7, 358.86]
+  id: lower-oskin-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. Kazantseva. 1968. Palaeoniscids from the bystryanka formation of the minusinsk depressions.  In D.V.
+    Obruchev (ed.), Essays on phylogeny and systematics of fossil fishes and jawless fishes [Ocherki po filogenii
+    i sistematike iskopaemyh ryb i beschelyustnyh]
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Grassator (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Grassator
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

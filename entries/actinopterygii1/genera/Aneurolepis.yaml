@@ -1,0 +1,85 @@
+name: Aneurolepis
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: Affinities within the ray-finned fishes unknown (M2).
+authority: White and Moy-Thomas 1941
+type_species: Aneurolepis macroptera
+type_species_note: The only valid species.
+summary: Middle Triassic marine fish from Monte San Giorgio, on the border of Switzerland and Italy.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 243.43
+  last_ma: 237
+  early_interval: Anisian
+  late_interval: Ladinian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Aneurolepis macroptera
+  authority: (Bellotti 1857)
+  first_ma: 239.48
+  last_ma: 237
+  interval: Ladinian
+  reference: original description
+formations:
+- formation: Perledo-Varenna
+  group: ''
+  members: [Perledo]
+  country: Italy
+  regions: []
+  interval: Longobardian
+  occurrences: 4
+  ma: [237.0, 239.48]
+  id: perledo-varenna-italy
+- formation: Besano
+  group: ''
+  members: [Grenzbitumenzone]
+  country: Italy
+  regions: []
+  interval: Illyrian
+  occurrences: 1
+  ma: [241.464, 243.43]
+  id: besano-italy
+- formation: Besano
+  group: ''
+  members: [Grenzbitumenzone]
+  country: Switzerland
+  regions: []
+  interval: Illyrian
+  occurrences: 1
+  ma: [241.464, 243.43]
+  id: besano-switzerland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/vector.svg
+  png: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/raster/512x143.png
+  page: https://www.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4
+  attribution: R. H. Traquair
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Palaeoniscum freieslebeni
+  matched: Actinopterygii
+  genus_level: false
+sources:
+- kind: literature
+  text: A. López-Arbarello, R. Stockar, and T. Bürgin. 2014. Phylogenetic relationships of the Triassic Archaeosemionotus
+    Deecke (Halecomorphi, Ionoscopiformes) from the Perledo Fauna. PLoS One 9(10):e108665
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aneurolepis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aneurolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

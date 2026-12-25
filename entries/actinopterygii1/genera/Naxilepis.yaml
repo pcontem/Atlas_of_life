@@ -1,0 +1,89 @@
+name: Naxilepis
+rank: genus
+parent: osteichthyes
+incertae_sedis: true
+placement_note: Thought to lie on the stem of the bony fishes, outside both ray-finned and lobe-finned fishes, so
+  it stands directly in Osteichthyes (M2).
+authority: Wang and Dong 1989
+type_species: Naxilepis gracilis
+type_species_note: The only valid species.
+summary: Silurian fish from China known from scales, near the origin of the bony fishes.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 430.6
+  last_ma: 422.7
+  early_interval: Homerian
+  late_interval: Ludfordian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Naxilepis gracilis
+  authority: Wang and Dong 1989
+  first_ma: 430.6
+  last_ma: 422.7
+  interval: Homerian–Ludfordian
+  reference: original description
+formations:
+- formation: Yujiadashan
+  group: ''
+  members: []
+  country: China
+  regions: [Junnan]
+  interval: Homerian
+  occurrences: 1
+  ma: [426.7, 430.6]
+  id: yujiadashan-china
+- formation: Miaogao
+  group: ''
+  members: []
+  country: China
+  regions: [Junnan]
+  interval: Ludfordian
+  occurrences: 1
+  ma: [422.7, 425.0]
+  id: miaogao-china
+- formation: Miaokao
+  group: ''
+  members: []
+  country: China
+  regions: [Yunnan]
+  interval: Ludlow
+  occurrences: 1
+  ma: [422.7, 426.7]
+  id: miaokao-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c1bf8acf-7d75-48f3-a757-9ac4b5d37c3e/vector.svg
+  png: https://images.phylopic.org/images/c1bf8acf-7d75-48f3-a757-9ac4b5d37c3e/raster/512x184.png
+  page: https://www.phylopic.org/images/c1bf8acf-7d75-48f3-a757-9ac4b5d37c3e
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Guiyu oneiros
+  matched: Osteichthyes
+  genus_level: false
+sources:
+- kind: original
+  text: N. Wang and Z. Dong. 1989. Discovery of Late Silurian microfossils of Agnatha and fishes from Yunnan. Acta
+    Palaeontologica Sinica 31:280-303
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Naxilepis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Naxilepis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Naxilepis”. English Wikipedia, revision 1355589227.
+  url: https://en.wikipedia.org/w/index.php?title=Naxilepis&oldid=1355589227
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,111 @@
+name: Holurus
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Traquair 1881
+type_species: ''
+type_species_note: ''
+summary: Early Carboniferous fish from Eskdale in southern Scotland and from Belarus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 358.86
+  last_ma: 330.3
+  early_interval: Tournaisian
+  late_interval: Visean
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Holurus fulcratus
+  authority: Traquair 1881
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Holurus parki
+  authority: Traquair 1881
+  first_ma: 358.86
+  last_ma: 330.3
+  interval: Tournaisian–Visean
+  reference: ''
+formations:
+- formation: Glencartholm Volcanic Beds
+  group: Upper Border
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Arundian
+  occurrences: 1
+  ma: [339.9, 346.7]
+  id: glencartholm-volcanic-beds-united-kingdom
+- formation: Calciferous Sandstone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Arundian
+  occurrences: 1
+  ma: [339.9, 346.7]
+  id: calciferous-sandstone-united-kingdom
+- formation: Tyne limestone
+  group: Yoredale
+  members: [Glencartholm volcanic]
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Asbian
+  occurrences: 1
+  ma: [335.9, 339.9]
+  id: tyne-limestone-united-kingdom
+- formation: Gostov
+  group: ''
+  members: []
+  country: Belarus
+  regions: [Homel]
+  interval: Visean
+  occurrences: 1
+  ma: [330.3, 346.7]
+  id: gostov-belarus
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belarus
+  regions: [Homel]
+  interval: Tournaisian
+  occurrences: 1
+  ma: [346.7, 358.86]
+  id: unnamed-boreholes-around-turov-and-petrikov-malykovka-regional-stage-belarus
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/vector.svg
+  png: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/raster/512x143.png
+  page: https://www.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4
+  attribution: R. H. Traquair
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Palaeoniscum freieslebeni
+  matched: Palaeoniscidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. Traquair. 1881. Report on Fishes coll by Geol Surv in Eskdale and Liddesdale. Transactions of the Royal
+    Society of Edinburgh 30
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Holurus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Holurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

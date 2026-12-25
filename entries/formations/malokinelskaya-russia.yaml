@@ -5,16 +5,37 @@ group: ''
 country: Russia
 regions: [Orenburg]
 location:
-  lat: 52.816
-  lng: 53.639
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 52.504
+  lng: 53.647
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
   first_ma: 266.9
   last_ma: 256.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deltaic indet., '"channel"', fluvial-lacustrine indet., delta plain]
-lithology: [sandstone, '"siliciclastic"', claystone, marl]
-pbdb_collections: ['93207', '189503', '189505', '196153']
+environment:
+- '"floodplain"'
+- '"channel"'
+- deltaic indet.
+- lacustrine indet.
+- coastal indet.
+- fluvial-lacustrine indet.
+- delta plain
+- fine channel fill
+lithology: [claystone, marl, sandstone, '"siliciclastic"']
+pbdb_collections:
+- '93207'
+- '189503'
+- '189505'
+- '196114'
+- '196153'
+- '196155'
+- '196156'
+- '196157'
+- '196158'
+- '196159'
+- '196160'
+- '196161'
+- '196165'
 includes: []
 summary: ''
 paleoenvironment: ''

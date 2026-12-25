@@ -1,0 +1,81 @@
+name: Illiniichthys
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Schultze and Bardack 1987
+type_species: Illiniichthys cozarti
+type_species_note: The only valid species.
+summary: Late Carboniferous freshwater fish from Mazon Creek, Illinois.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 303.7
+  early_interval: Moscovian
+  late_interval: Kasimovian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Illiniichthys cozarti
+  authority: Schultze and Bardack 1987
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: original description
+formations:
+- formation: Carbondale
+  group: ''
+  members: [Francis Creek Shale]
+  country: United States
+  regions: [Illinois]
+  interval: Westphalian D
+  occurrences: 2
+  ma: [307.4, 309.8]
+  id: carbondale-united-states
+- formation: Wild Cow
+  group: Madera
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Kasimovian
+  occurrences: 1
+  ma: [303.7, 307.0]
+  id: wild-cow-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: original
+  text: H.P. Schultze and D. Bardack. 1987. Diversity and size changes in palaeonisciform fishes (Actinopterygii,
+    Pisces) from the Pennsylvanian Mazon Creek fauna, Illinois, USA. Journal of Vertebrate Paleontology 7:1-23
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Illiniichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Illiniichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Illiniichthys”. English Wikipedia, revision 1366836352.
+  url: https://en.wikipedia.org/w/index.php?title=Illiniichthys&oldid=1366836352
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

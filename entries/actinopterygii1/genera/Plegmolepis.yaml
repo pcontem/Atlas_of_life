@@ -1,0 +1,99 @@
+name: Plegmolepis
+rank: genus
+parent: acrolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Aldinger 1937
+type_species: ''
+type_species_note: ''
+summary: Permian fish from East Greenland and European Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 254.14
+  early_interval: Kungurian
+  late_interval: Wuchiapingian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Plegmolepis groenlandica
+  authority: Aldinger 1937
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: ''
+- name: Plegmolepis kochi
+  authority: Aldinger 1937
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: ''
+formations:
+- formation: Ravnefjeld
+  group: ''
+  members: []
+  country: Greenland
+  regions: []
+  interval: Wuchiapingian
+  occurrences: 3
+  ma: [254.14, 259.857]
+  id: ravnefjeld-greenland
+- formation: Baytugan
+  group: ''
+  members: []
+  country: Russia
+  regions: [Udmurtia]
+  interval: Ufimian–Late Kazanian
+  occurrences: 1
+  ma: [266.9, 277.3]
+  id: baytugan-russia
+- formation: Intinsky
+  group: ''
+  members: [Solikamsk]
+  country: Russia
+  regions: [Perm]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: intinsky-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Perm]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: unnamed-dozmer-pechora-river-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: original
+  text: H. Aldinger. 1937. Permische ganoidfische aus Ostgrönland. Meddelelser om Grønland 102(3):1-392
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plegmolepis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plegmolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

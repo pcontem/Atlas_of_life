@@ -1,0 +1,67 @@
+name: Engycolobodus
+rank: genus
+parent: colobodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Oertle 1927
+type_species: Engycolobodus letticus
+type_species_note: The only valid species.
+summary: Middle Triassic fish from Baden-Württemberg, Germany.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 239.48
+  last_ma: 237
+  early_interval: Ladinian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Engycolobodus letticus
+  authority: (Fraas 1861)
+  first_ma: 239.48
+  last_ma: 237
+  interval: Ladinian
+  reference: original description
+formations:
+- formation: Erfurt
+  group: ''
+  members: [Upper Lettenkeuper]
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Longobardian
+  occurrences: 1
+  ma: [237.0, 239.48]
+  id: erfurt-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c527d63a-32dc-428a-8a1f-ed2022c111be/vector.svg
+  png: https://images.phylopic.org/images/c527d63a-32dc-428a-8a1f-ed2022c111be/raster/512x191.png
+  page: https://www.phylopic.org/images/c527d63a-32dc-428a-8a1f-ed2022c111be
+  attribution: Ghedo (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Perleidus
+  matched: Perleidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: G. F. Oertle. 1927. "Semionotus letticus O. Fraas" und andere Ganoiden aus dem Hoehenecher Kalk von innen
+    geschen. Neus Jahrbuch fuer Mineralogie und Palaeontologie. Beil Bildung, Abt. B 58:309-334
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Engycolobodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Engycolobodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

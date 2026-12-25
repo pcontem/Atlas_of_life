@@ -1,0 +1,77 @@
+name: Serenoichthys
+rank: genus
+parent: polypteridae
+incertae_sedis: false
+placement_note: ''
+authority: Dutheil 1999
+type_species: Serenoichthys kemkemensis
+type_species_note: The only valid species.
+summary: Tiny bichir about 5 cm long from the Late Cretaceous of Morocco.
+size:
+  length_m: [0.05, 0.05]
+  note: Length stated by the cited Wikipedia revision.
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Serenoichthys kemkemensis
+  authority: Dutheil 1999
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Kem Kem
+  members: [Unit 2]
+  country: Morocco
+  regions: [Souss-Massa]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: kem-kem-group-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Serenoichthys kemkemensis 2019.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/9/95/Serenoichthys_kemkemensis_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Serenoichthys_kemkemensis_2019.jpg
+  artist: Nizar Ibrahim, Paul C. Sereno, David J. Varricchio, David M. Martill, Didier B. Dutheil, David M. Unwin,
+    Lahssen Baidder, Hans C. E. Larsson, Samir Zouhri, Abdelhadi Kaoukaya
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2020-04-21'
+  caption: Serenoichthys
+  width: 1512
+  height: 711
+  review: unreviewed
+sources:
+- kind: original
+  text: 'D. B. Dutheil. 1999. The first articulated fossil cladistian: Serenoichthys kemkemensis, gen. et sp. nov.,
+    from the Cretaceous of Morocco. Journal of Vertebrate Paleontology 19(2):243-246'
+- kind: literature
+  text: 'Ibrahim, Nizar; Paul C., Sereno 2020. Geology and paleontology of the Upper Cretaceous Kem Kem Group of
+    eastern Morocco. ZooKeys(928): 73–75. doi:10.3897/zookeys.928.47517'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Serenoichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Serenoichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Serenoichthys”. English Wikipedia, revision 1316554874.
+  url: https://en.wikipedia.org/w/index.php?title=Serenoichthys&oldid=1316554874
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

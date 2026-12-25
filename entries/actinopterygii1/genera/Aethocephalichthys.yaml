@@ -1,0 +1,77 @@
+name: Aethocephalichthys
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: Affinities within the ray-finned fishes unknown (M2).
+authority: Fielitz et al. 1999
+type_species: Aethocephalichthys hyainarhinos
+type_species_note: The only valid species.
+summary: Puzzling Late Cretaceous fish found in Mississippi and New Zealand.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 66
+  early_interval: Santonian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Aethocephalichthys hyainarhinos
+  authority: Fielitz et al. 1999
+  first_ma: 85.7
+  last_ma: 66
+  interval: Santonian–Maastrichtian
+  reference: original description
+formations:
+- formation: Eutaw
+  group: ''
+  members: [Tombigbee Sand]
+  country: United States
+  regions: [Mississippi]
+  interval: Late Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: eutaw-united-states
+- formation: Tahora
+  group: ''
+  members: []
+  country: New Zealand
+  regions: []
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: tahora-new-zealand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/vector.svg
+  png: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/raster/512x143.png
+  page: https://www.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4
+  attribution: R. H. Traquair
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Palaeoniscum freieslebeni
+  matched: Actinopterygii
+  genus_level: false
+sources:
+- kind: original
+  text: C. Fielitz, J. D. Stewart, and J. Wiffen. 1999. Aethocephalichthys hyainarhinos gen. et sp. nov., a new
+    and enigmatic Late Cretaceous actinopterygian from North America and New Zealand.  In G. Arratia, H. P. Schultz
+    (eds.), Mesozoic Fishes 2 - Systematics and Fossil Record
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Aethocephalichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aethocephalichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

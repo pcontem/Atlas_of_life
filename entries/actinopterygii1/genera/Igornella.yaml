@@ -1,0 +1,91 @@
+name: Igornella
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Heyer 1969
+type_species: Igornella comblei
+type_species_note: Wikipedia taxobox, revision 1379590297.
+summary: Freshwater fish of the latest Carboniferous and Early Permian lakes of France.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 301.4
+  last_ma: 283.3
+  early_interval: Gzhelian
+  late_interval: Artinskian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Igornella comblei
+  authority: Heyler 1969
+  first_ma: 298.9
+  last_ma: 283.3
+  interval: Asselian–Artinskian
+  reference: original description
+- name: Igornella montcellensis
+  authority: Heyler and Poplin 1994
+  first_ma: 301.4
+  last_ma: 300.9
+  interval: Gzhelian
+  reference: ''
+formations:
+- formation: Igornay
+  group: ''
+  members: []
+  country: France
+  regions: [Bourgogne, Bourgogne-Franche-Comté]
+  interval: Autunian
+  occurrences: 2
+  ma: [283.3, 298.9]
+  id: igornay-france
+- formation: Great Seams
+  group: ''
+  members: []
+  country: France
+  regions: [Saône-et-Loire]
+  interval: Stephanian B
+  occurrences: 1
+  ma: [300.9, 301.4]
+  id: great-seams-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Štamberg, Stanislav 2016. A new actinopterygian species of Igornichthys Heyler, 1972 from the Permian of
+    the Krkonoše Piedmont Basin (Bohemian Massif, Czech Republic), and its relationship to the actinopterygians
+    of other European Permo-Carboniferous basins. Geodiversitas 38(4): 475–488. doi:10.5252/g2016n4a1'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Igornella (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Igornella
+- kind: encyclopedia
+  text: Wikipedia contributors. “Igornella”. English Wikipedia, revision 1379590297.
+  url: https://en.wikipedia.org/w/index.php?title=Igornella&oldid=1379590297
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

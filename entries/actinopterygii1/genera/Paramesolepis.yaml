@@ -1,0 +1,78 @@
+name: Paramesolepis
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Moy-Thomas and Dyne 1938
+type_species: ''
+type_species_note: ''
+summary: Early Carboniferous marine fish from Glencartholm, Scotland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 346.7
+  last_ma: 335.9
+  early_interval: Visean
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Paramesolepis rhomba
+  authority: (Traquair 1890)
+  first_ma: 346.7
+  last_ma: 335.9
+  interval: Visean
+  reference: ''
+- name: Paramesolepis tuberculata
+  authority: Moy-Thomas and Bradley Dyne 1938
+  first_ma: 346.7
+  last_ma: 339.9
+  interval: Visean
+  reference: ''
+formations:
+- formation: Glencartholm Volcanic Beds
+  group: Upper Border
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Arundian
+  occurrences: 2
+  ma: [339.9, 346.7]
+  id: glencartholm-volcanic-beds-united-kingdom
+- formation: Tyne limestone
+  group: Yoredale
+  members: [Glencartholm volcanic]
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Asbian
+  occurrences: 1
+  ma: [335.9, 339.9]
+  id: tyne-limestone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paramesolepis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paramesolepis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Paramesolepis”. English Wikipedia, revision 1271911000.
+  url: https://en.wikipedia.org/w/index.php?title=Paramesolepis&oldid=1271911000
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

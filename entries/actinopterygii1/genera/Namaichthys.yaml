@@ -1,0 +1,121 @@
+name: Namaichthys
+rank: genus
+parent: acrolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Gürich 1923
+type_species: ''
+type_species_note: ''
+summary: Late Carboniferous and Permian fish from southern Africa.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 303.7
+  last_ma: 254.14
+  early_interval: Gzhelian
+  late_interval: Wuchiapingian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Namaichthys digitata
+  authority: (Woodward 1891)
+  first_ma: 290.1
+  last_ma: 266.9
+  interval: Artinskian–Roadian
+  reference: ''
+- name: Namaichthys molyneuxi
+  authority: (Woodward 1903)
+  first_ma: 266.9
+  last_ma: 264.28
+  interval: Wordian
+  reference: ''
+- name: Namaichthys schroederi
+  authority: Gürich 1923
+  first_ma: 303.7
+  last_ma: 298.9
+  interval: Gzhelian
+  reference: ''
+- name: Namaichthys sculpta
+  authority: (Egerton 1856)
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: ''
+formations:
+- formation: Ganigobis
+  group: Dwyka Tillite
+  members: []
+  country: Namibia
+  regions: []
+  interval: Gzhelian
+  occurrences: 3
+  ma: [298.9, 303.7]
+  id: ganigobis-namibia
+- formation: Unnamed unit
+  group: Beaufort
+  members: []
+  country: South Africa
+  regions: [Eastern Cape]
+  interval: Artinskian–Wuchiapingian
+  occurrences: 2
+  ma: [254.14, 290.1]
+  id: [beaufort-group-south-africa, ecca-group-south-africa]
+- formation: Unnamed unit
+  group: Ecca
+  members: []
+  country: Zimbabwe
+  regions: []
+  interval: Wordian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: ecca-group-zimbabwe
+- formation: Kookfontein
+  group: Ecca
+  members: []
+  country: South Africa
+  regions: [Western Cape]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: kookfontein-south-africa
+- formation: Lower Dwyka Shales
+  group: Dwyka
+  members: []
+  country: Namibia
+  regions: [ǁKaras]
+  interval: Gzhelian
+  occurrences: 1
+  ma: [298.9, 303.7]
+  id: lower-dwyka-shales-namibia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: literature
+  text: B. G. Gardiner. 1962. Namaichthys Schroederi, Gürich and other Palaeozoic Fishes from South Africa. Palaeontology
+    5(1):9-21
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Namaichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Namaichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

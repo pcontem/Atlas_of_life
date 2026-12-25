@@ -3,17 +3,25 @@ name: Ballagan
 rank: formation
 group: Inverclyde
 country: United Kingdom
-regions: [Ayrshire, Liddesdale, Scotland]
+regions: [Ayrshire, England, Liddesdale, Scotland]
 location:
-  lat: 55.844
-  lng: -2.166
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: 55.818
+  lng: -2.205
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 358.86
   last_ma: 330.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"floodplain"', terrestrial indet., lagoonal, fluvial indet., mire/swamp]
-lithology: [siltstone, not reported, '"limestone"', breccia]
+environment:
+- '"floodplain"'
+- terrestrial indet.
+- fluvial indet.
+- lagoonal
+- mire/swamp
+- pond
+- lacustrine indet.
+- deltaic indet.
+lithology: [siltstone, not reported, '"siliciclastic"', breccia]
 pbdb_collections:
 - '10655'
 - '106270'
@@ -27,6 +35,10 @@ pbdb_collections:
 - '196859'
 - '196860'
 - '200947'
+- '229809'
+- '229960'
+- '229981'
+- '230372'
 includes: []
 summary: ''
 paleoenvironment: ''

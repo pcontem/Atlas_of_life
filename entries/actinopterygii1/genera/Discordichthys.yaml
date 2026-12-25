@@ -1,0 +1,78 @@
+name: Discordichthys
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Minich 1998
+type_species: Discordichthys spinifer
+type_species_note: The only valid species.
+summary: Middle Permian fish from Orenburg, Russia, the type of an order of its own.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 266.9
+  last_ma: 259.857
+  early_interval: Wordian
+  late_interval: Capitanian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Discordichthys spinifer
+  authority: Minich 1998
+  first_ma: 266.9
+  last_ma: 259.857
+  interval: Wordian–Capitanian
+  reference: original description
+formations:
+- formation: Isheevo
+  group: ''
+  members: [Crimson Mud, Crimson Shale]
+  country: Russia
+  regions: [Chuvasia Republic]
+  interval: Wordian
+  occurrences: 5
+  ma: [264.28, 266.9]
+  id: isheevo-russia
+- formation: Amanakskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg]
+  interval: Urzhumian–Early Severodvinian
+  occurrences: 1
+  ma: [259.857, 266.9]
+  id: amanakskaya-russia
+- formation: Kotelnich
+  group: ''
+  members: [Sloboda]
+  country: Russia
+  regions: [Chuvasia Republic]
+  interval: Early Severodvinian
+  occurrences: 1
+  ma: [259.857, 264.28]
+  id: kotelnich-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: A. V. Minikh. 2006. Late Permian Discordichthyiformes (Osteichthyes) from European Russia. Paleontological
+    Journal 40(5):564-571
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Discordichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Discordichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

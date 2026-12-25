@@ -3,18 +3,43 @@ name: Line
 rank: formation
 group: ''
 country: Czech Republic
-regions: [Bohemian Region]
+regions:
+- Bohemian Region
+- Central Bohemia
+- Kladno
+- Litoměřice
+- Mladá Boleslav
+- Ústí nad Labem
 location:
-  lat: 50.417
-  lng: 14.443
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 50.353
+  lng: 14.447
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 300.9
+  first_ma: 301.4
   last_ma: 300.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet.]
-lithology: [not reported]
-pbdb_collections: ['176539']
+environment: [fluvial indet., lacustrine indet., marine indet.]
+lithology: [sandstone, not reported, mudstone]
+pbdb_collections:
+- '176539'
+- '227303'
+- '227304'
+- '227306'
+- '227308'
+- '227309'
+- '227313'
+- '227318'
+- '227325'
+- '227332'
+- '227336'
+- '227343'
+- '227347'
+- '227349'
+- '227350'
+- '227356'
+- '227403'
+- '227454'
+- '227465'
 includes: []
 summary: ''
 paleoenvironment: ''

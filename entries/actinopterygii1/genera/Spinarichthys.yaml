@@ -1,0 +1,103 @@
+name: Spinarichthys
+rank: genus
+parent: aeduellidae
+incertae_sedis: false
+placement_note: ''
+authority: Štamberg 1986
+type_species: Spinarichthys dispersus
+type_species_note: The only valid species.
+summary: Late Carboniferous freshwater fish from the coal basins of Bohemia, Czech Republic.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 309.8
+  last_ma: 300.3
+  early_interval: Moscovian
+  late_interval: Gzhelian
+  pbdb_occurrences: 20
+  note: ''
+species:
+- name: Spinarichthys dispersus
+  authority: (Fritsch 1895)
+  first_ma: 309.8
+  last_ma: 300.3
+  interval: Moscovian–Gzhelian
+  reference: original description
+formations:
+- formation: Slaný
+  group: ''
+  members: [Hředle, Kounov, Mšec]
+  country: Czech Republic
+  regions: [Central Bohemia, Kladno, Plzeň, Rakovník]
+  interval: Stephanian B
+  occurrences: 9
+  ma: [300.9, 301.4]
+  id: slany-czech-republic
+- formation: Semily
+  group: ''
+  members: [Ploužnice Lake Deposits, Štěpanice-Čikvásky Lake Deposits]
+  country: Czech Republic
+  regions: [Central Bohemia, Hradec Králové, Liberec, Semily]
+  interval: Stephanian C
+  occurrences: 6
+  ma: [300.3, 300.9]
+  id: semily-czech-republic
+- formation: Líně
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: [Central Bohemia]
+  interval: Stephanian C
+  occurrences: 3
+  ma: [300.3, 300.9]
+  id: line-czech-republic
+- formation: Kladno
+  group: ''
+  members: [Nýřany]
+  country: Czech Republic
+  regions: [Pilsen]
+  interval: Westphalian D
+  occurrences: 1
+  ma: [307.4, 309.8]
+  id: kladno-czech-republic
+- formation: Syřenov
+  group: ''
+  members: [Upper]
+  country: Czech Republic
+  regions: []
+  interval: Stephanian B
+  occurrences: 1
+  ma: [300.9, 301.4]
+  id: syrenov-czech-republic
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/131bc937-df96-464e-9926-74f63b69eba3/vector.svg
+  png: https://images.phylopic.org/images/131bc937-df96-464e-9926-74f63b69eba3/raster/512x191.png
+  page: https://www.phylopic.org/images/131bc937-df96-464e-9926-74f63b69eba3
+  attribution: Daniel Gonçalves
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Aeduella blainvillei
+  matched: Aeduellidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'H-P. Schultze, K. E. Mickle, C. Poplin, E. J. Hilton, and L. Grande. 2021. Handbook of Paleoichthyology,
+    Volume 8A: Actinopterygii I.'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Spinarichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spinarichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

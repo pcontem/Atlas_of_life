@@ -1,0 +1,78 @@
+name: Neuburgichthys
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Schultze et al. 2021
+type_species: Neuburgichthys mariae
+type_species_note: The only valid species.
+summary: Late Carboniferous fish from eastern Kazakhstan.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 323.4
+  last_ma: 298.9
+  early_interval: Bashkirian
+  late_interval: Gzhelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Neuburgichthys mariae
+  authority: Schultze et al. 2021
+  first_ma: 323.4
+  last_ma: 298.9
+  interval: Bashkirian–Gzhelian
+  reference: original description
+formations:
+- formation: Akansaiskaya
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: [Kalyn-Kara]
+  interval: Pennsylvanian
+  occurrences: 1
+  ma: [298.9, 323.4]
+  id: akansaiskaya-kazakhstan
+- formation: Kenderlykskaya
+  group: ''
+  members: []
+  country: Kazakhstan
+  regions: [Kalyn-Kara]
+  interval: Pennsylvanian
+  occurrences: 1
+  ma: [298.9, 323.4]
+  id: kenderlykskaya-kazakhstan
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/vector.svg
+  png: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/raster/512x143.png
+  page: https://www.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4
+  attribution: R. H. Traquair
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Palaeoniscum freieslebeni
+  matched: Actinopterygii
+  genus_level: false
+sources:
+- kind: original
+  text: 'H-P. Schultze, K. E. Mickle, C. Poplin, E. J. Hilton, and L. Grande. 2021. Handbook of Paleoichthyology,
+    Volume 8A: Actinopterygii I.'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neuburgichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neuburgichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

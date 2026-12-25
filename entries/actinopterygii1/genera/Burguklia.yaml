@@ -1,0 +1,101 @@
+name: Burguklia
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Kazantseva-Selezneva 1980
+type_species: ''
+type_species_note: ''
+summary: Permian fish from Siberia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 298.9
+  last_ma: 251.902
+  early_interval: Asselian
+  late_interval: Changhsingian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Burguklia gdali
+  authority: Kazantseva-Selezneva 1980
+  first_ma: 298.9
+  last_ma: 251.902
+  interval: Asselian–Changhsingian
+  reference: ''
+- name: Burguklia minichorum
+  authority: Bakaev and Kogan 2020
+  first_ma: 266.9
+  last_ma: 259.857
+  interval: Wordian–Capitanian
+  reference: ''
+formations:
+- formation: Isheevo
+  group: ''
+  members: [Crimson Mud]
+  country: Russia
+  regions: [Chuvasia Republic]
+  interval: Urzhumian
+  occurrences: 3
+  ma: [264.28, 266.9]
+  id: isheevo-russia
+- formation: Kotelnich
+  group: ''
+  members: [Sloboda]
+  country: Russia
+  regions: [Chuvasia Republic]
+  interval: Early Severodvinian
+  occurrences: 1
+  ma: [259.857, 264.28]
+  id: kotelnich-russia
+- formation: Burgukli
+  group: ''
+  members: []
+  country: Russia
+  regions: [Siberia]
+  interval: Asselian–Kungurian
+  occurrences: 1
+  ma: [274.4, 298.9]
+  id: burgukli-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [not applicable]
+  interval: Capitanian–Changhsingian
+  occurrences: 1
+  ma: [251.902, 264.28]
+  id: unnamed-central-siberian-palaeoniscoids-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/vector.svg
+  png: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/raster/512x143.png
+  page: https://www.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4
+  attribution: R. H. Traquair
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Palaeoniscum freieslebeni
+  matched: Actinopterygii
+  genus_level: false
+sources:
+- kind: original
+  text: A. Kazantseva-Selezneva. 1980. Permian palaeonisci of middle Siberia. Paleontologicheskii zhurnal 1:95-103
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Burguklia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Burguklia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
