@@ -1,16 +1,17 @@
 ## Atlas census: actinopterygii1 — Actinopterygii (2026-12-25)
 
-**736 valid genera** (728 extinct, 8 living; 0 already have an entry), 0 doubtful, 34 rejected, 2 left to other volumes.
+**706 valid genera** (704 extinct, 2 living; 0 already have an entry), 0 doubtful, 33 rejected, 0 left to other volumes.
 
-- Sources: PBDB 263 valid + 5 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 7 living genera; Wikipedia 556 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 141, Wikipedia 469, COL 1.
-- PBDB base: `Acipenseriformes,Aeduelliformes,Amphicentriformes,Elonichthyiformes,Eurynotoidiformes,Louwoichthyiformes,Luganoiiformes,Paphosisciformes,Peltopleuriformes,Perleidiformes,Pholidopleuriformes,Placopleuriformes,Platysomiformes,Polypteriformes,Ptycholepidiformes,Redfieldiiformes,Saurichthyiformes,Scanilepidiformes,Tarrasiiformes,Coccocephalichthyidae,Coccolepidae,Dictyopygidae,Dwykiidae,Guildayichthyidae,Kenderlichthyidae,Nematoptychiidae,Palaeobergiidae,Pingolepidae,Tarrasiidae,Tienshaniscidae,Trebicianiidae,Uighuroniscidae,Angatubichthys,Angolaichthys,Austelliscus,Bethesdaichthys,Blourugia,Cheirolepis,Concentrilepis,Denticopsis,Ducanichthys,Frederichthys,Frodoichthys,Garrardiscus,Gigapteryx,Gimlichthys,Gogosardina,Guaymayenia,Kelemejtubus,Kompasia,Lambeia,Lanarkichthys,Limnomis,Melanecta,Mesopoma,Moythomasia,Nazaria,Neochallaia,Nonaphalagodus,Pacorichthys,Parkeichthys,Pickeringius,Pseudohaplolepis,Pteronisculus,Ruedersdorfia,Tenupiscis,Westlepis,Woodichthys,Zangerlichthys,Coccolepididae`; COL bases: Polypteriformes, Acipenseriformes.
+- Sources: PBDB 253 valid + 4 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 2 living genera; Wikipedia 554 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 152, Wikipedia 483, COL 1.
+- PBDB base: `Palaeonisciformes,Aesopichthyidae,Asarotidae,Centrolepidae,Charleuxiidae,Cyclolepidae,Discordichthyidae,Gyrolepidotidae,Karaunguriidae,Mesolepidae,Moythomasiidae,Saurichthyidae,Aetheretmon,Aethocephalichthys,Akanolepis,Amblypterus,Ameghinichthys,Aneurolepis,Apholidotus,Atkinsonella,Australichthys,Avonichthys,Baoqingichthys,Beagiascus,Bishofia,Bluefieldius,Burguklia,Cuneognathus,Daemodontiscus,Daphnaechelus,Diplospondichthys,Holuropsis,Inichthys,Irajapintoseidon,Kalops,Kansasiella,Khantausia,Kutaichthys,Lineagruan,Meemannia,Meisenheimichthys,Ministrella,Monesedeiphus,Nadteyichthys,Neuburgichthys,Notacmon,Nozamichthys,Oxypteriscus,Palaeoneiros,Palaeoniscinotus,Paramblypterus,Phanerosteon,Phoebeannaia,Piratata,Praeolepis,Raynerius,Roslerichthys,Rubidus,Senekichthys,Sphyragnathus,Spinofacia,Stambergichthys,Stegotrachelus,Tanypterichthys,Tanyrhinichthys,Trawdenia,Uranichthys,Uydenichthys,Yaomoshania,Mauritanichthys`; COL bases: Polypteriformes.
 - **GBIF has no backbone taxon named** Actinopterygii (give its families or orders as clades).
 - Wikipedia categories not found: Category:Palaeoniscoidei, Category:Cheirolepidiformes, Category:Haplolepidae, Category:Phanerorhynchiformes, Category:Saurichthyidae, Category:Luganoiiformes, Category:Scanilepiformes, Category:Chondrosteiformes, Category:Acipenseridae, Category:Paddlefish, Category:Prehistoric chondrosteans, Category:Prehistoric holosteans, Category:Macrosemiiformes, Category:Dapediiformes, Category:Amiidae, Category:Pycnodontidae, Category:Pachycormidae, Category:Aspidorhynchidae, Category:Amphistiidae.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
 - *Eosaurichthys* (wikipedia): PBDB: subjective synonym of Saurichthys
+- *Pteroniscus* (wikipedia): PBDB: nomen nudum Oxygnathus
 - *Sinosaurichthys* (wikipedia): PBDB: subjective synonym of Saurichthys
 
 ### Rejected
@@ -18,43 +19,38 @@
 | Genus | Why |
 |---|---|
 | *Acidorhynchus* | PBDB: subjective synonym of Saurorhynchus |
-| *Acipenses* | PBDB: subjective synonym of Acipenser |
-| *Aldingeria* | PBDB: replaced by Moythomasia |
-| *Alilepis* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Anatoia* | PBDB: nomen dubium Pseudobeaconiidae |
-| *Apholidotos* | PBDB: nomen dubium Tarrasiidae |
-| *Asterodon* | PBDB: subjective synonym of Colobodus |
+| *Actinophorus* | PBDB: subjective synonym of Tegeolepis |
+| *Archaeonichthys* | PBDB: subjective synonym of Amblypterus |
+| *Archaeoniscus* | PBDB: subjective synonym of Amblypterus |
 | *Athrodon* | excluded.yaml: junior synonym |
-| *Brachysomus* | PBDB: replaced by Guizhoubrachysomus |
+| *Beaconia* | PBDB: subjective synonym of Brookvalia |
 | *Brevisaurichthys* | PBDB: subjective synonym of Saurichthys |
-| *Caminchaia* | PBDB: nomen dubium Pseudobeaconiidae |
-| *Coccocephalichthys* | PBDB: replaced by Coccocephalus |
-| *Cocconiscus* | PBDB: replaced by Coccocephalus |
-| *Dactylolepis* | PBDB: subjective synonym of Colobodus |
-| *Diaphorognathus* | PBDB: subjective synonym of Boreosomus |
-| *Dimorpholepis* | PBDB: subjective synonym of Perleidus |
-| *Echentaia* | PBDB: nomen dubium Pseudobeaconiidae |
-| *Eupleurodus* | PBDB: subjective synonym of Colobodus |
+| *Broometta* | PBDB: subjective synonym of Atherstonia |
+| *Catopterus* | PBDB: replaced by Redfieldius |
+| *Chalkichthys* | PBDB: subjective synonym of Paramblypterus |
+| *Cosmolepides* | PBDB: subjective synonym of Mansfieldiscus |
+| *Cosmopoma* | PBDB: subjective synonym of Paramblypterus |
+| *Dictyopleurichthys* | PBDB: subjective synonym of Brookvalia |
+| *Eurecana* | PBDB: subjective synonym of Turseodus |
+| *Eurysomus* | PBDB: subjective synonym of Globulodus |
+| *Gardineria* | PBDB: replaced by Gardinerpiscis |
 | *Giffonus* | PBDB: subjective synonym of Belonorhynchus |
-| *Glaucolepis* | PBDB: replaced by Pteronisculus |
+| *Gwyneddichtis* | PBDB: subjective synonym of Turseodus |
 | *Ichthyorhynchus* | PBDB: subjective synonym of Saurichthys |
-| *Mecolepis* | PBDB: subjective synonym of Haplolepis |
-| *Mekolepis* | PBDB: subjective synonym of Haplolepis |
-| *Mendocinia* | PBDB: replaced by Mendocinichthys |
-| *Neavichthys* | PBDB: subjective synonym of Arctosomus |
-| *Omphalodus* | PBDB: subjective synonym of Colobodus |
-| *Oshia* | PBDB: replaced by Oshiaichthys |
-| *Pasambaya* | PBDB: nomen dubium Pseudobeaconiidae |
-| *Pterygopterus* | PBDB: subjective synonym of Thoracopterus |
-| *Schaefferichthys* | PBDB: subjective synonym of Platysomus |
+| *Isodus* | PBDB: nomen dubium Palaeoniscidae |
+| *Lambeichthys* | PBDB: subjective synonym of Bobasatrania |
+| *Lekanichthys* | PBDB: subjective synonym of Globulodus |
+| *Lepidopterus* | PBDB: subjective synonym of Westollia |
+| *Marquesia* | PBDB: replaced by Schaefferius |
+| *Microconodus* | PBDB: subjective synonym of Drydenius |
+| *Mimia* | PBDB: replaced by Mimipiscis |
+| *Severnichthys* | PBDB: nomen dubium Birgeria |
 | *Stylorhynchus* | PBDB: subjective synonym of Saurichthys |
 | *Systolichthys* | PBDB: subjective synonym of Saurichthys |
-| *Venusichthys* | PBDB: subjective synonym of Placopleurus |
-| *Zhangina* | PBDB: subjective synonym of Plesioperleidus |
-
-### Left to the volume that already has them
-
-*Dolichopterus* (aves1), *Eurylepis* (lepidosauria3)
+| *Thrissonotus* | PBDB: nomen nudum Cosmolepis |
+| *Trissolepis* | PBDB: objective synonym of Sphaerolepis |
+| *Urolepis* | PBDB: replaced by Aneurolepis |
+| *Xenesthes* | PBDB: replaced by Birgeria |
 
 ### Literature leads (new names in titles; check each, then add with `extra`)
 
