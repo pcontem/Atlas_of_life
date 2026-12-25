@@ -1,0 +1,86 @@
+name: Abisaadia
+rank: genus
+parent: anguilliformes
+incertae_sedis: false
+placement_note: ''
+authority: Belouze et al. 2003
+type_species: Abisaadia hakelensis
+type_species_note: The only valid species.
+summary: An eel from the Late Cretaceous (Cenomanian) of Lebanon, known from one species, A. hakelensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Abisaadia hakelensis
+  authority: (Davis 1887)
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 3
+  ma: [93.9, 100.5]
+  id: unnamed-haqel-lebanon
+- formation: Sannine Limestone
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: sannine-limestone-lebanon
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/vector.svg
+  png: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/raster/512x180.png
+  page: https://www.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f
+  attribution: Richard J. Harris
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Monognathus
+  matched: Anguilliformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'Belouze, A.; Gayet, M.; Atallah, C. 2003. Les premiers Anguilliformes : I. Révision des genres cénomaniens
+    Anguillavus HAY, 1903 et Luenchelys nov. gen. Géobios 36(3): 241–273. doi:10.1016/S0016-6995(03)00029-9'
+  url: https://doi.org/10.1016/S0016-6995(03)00029-9
+- kind: original
+  text: 'A. Belouze, M. Gayet, and C. Atallah. 2003. Les premiers Anguilliformes : II. Paraphylie du genre Urenchelys
+    Woodward, 1900 et relations phylogénétiques. Geobios 36:351-378'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Abisaadia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Abisaadia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Eel”. English Wikipedia, revision 1389604659.
+  url: https://en.wikipedia.org/w/index.php?title=Eel&oldid=1389604659
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Eel) without further data: read the original description for species, age,
+    locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

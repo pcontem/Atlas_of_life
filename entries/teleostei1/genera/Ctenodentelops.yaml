@@ -1,0 +1,73 @@
+name: Ctenodentelops
+rank: genus
+parent: elopidae
+incertae_sedis: false
+placement_note: ''
+authority: Forey et al. 2003
+type_species: Ctenodentelops striatus
+type_species_note: The only valid species.
+summary: An elopiform from the Late Cretaceous (Cenomanian) of Lebanon, known from one species, C. striatus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ctenodentelops striatus
+  authority: Forey et al. 2003
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Sannine
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Middle Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: sannine-lebanon
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/vector.svg
+  png: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/raster/512x216.png
+  page: https://www.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Megalops cyprinoides
+  matched: Elopidae
+  genus_level: false
+sources:
+- kind: original
+  text: P. L. Forey, L. Yi, C. Patterson, and C. E. Davis. 2003. Fossil fishes from the Cenomanian (Upper Cretaceous)
+    of Namoura, Lebanon. Journal of Systematic Palaeontology 1(4):227-330
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ctenodentelops (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ctenodentelops
+- kind: encyclopedia
+  text: Wikipedia contributors. “Elopidae”. English Wikipedia, revision 1368263313.
+  url: https://en.wikipedia.org/w/index.php?title=Elopidae&oldid=1368263313
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Elopidae) without further data: read the original description for species,
+    age, locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

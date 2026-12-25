@@ -1,0 +1,69 @@
+name: Farinichthys
+rank: genus
+parent: albuliformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Albuliformes
+  / Albulidae. No recent phylogenetic analysis placing it was read (pending).
+authority: Gallo and De Figueiredo 2003
+type_species: Farinichthys gigas
+type_species_note: The only valid species.
+summary: An albuliform from the Paleocene (Thanetian) of Brazil, known from one species, F. gigas.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 59.24
+  last_ma: 56
+  early_interval: Thanetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Farinichthys gigas
+  authority: Gallo and De Figueiredo 2003
+  first_ma: 59.24
+  last_ma: 56
+  interval: Thanetian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Brazil
+  regions: [Pernambuco]
+  interval: Late Paleocene
+  occurrences: 1
+  ma: [56.0, 59.24]
+  id: unnamed-poty-quarry-locality-near-recife-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/vector.svg
+  png: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/raster/512x245.png
+  page: https://www.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hiodon tergisus
+  matched: Albulidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'V. Gallo and F. De Figueiredo. 2003. Farinichthys gigas, a new Albulid fish (Teleostei: Elopomorpha) from
+    the Paleocene of the Pernambuco-Paraiba Basin, northeastern Brazil. Journal of Vertebrate Paleontology 22(4):747-758'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Farinichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Farinichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

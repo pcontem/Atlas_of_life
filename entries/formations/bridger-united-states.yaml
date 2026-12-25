@@ -21,19 +21,20 @@ regions:
 location:
   lat: 41.7
   lng: -110.325
-  basis: median of 383 PBDB collections that yielded the atlas genera
+  basis: median of 394 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
-  last_ma: 37.71
+  last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
 - fluvial indet.
-- crevasse splay
-- mire/swamp
+- lacustrine indet.
 - lacustrine - large
+- crevasse splay
 - pond
-lithology: [not reported, tuff, mudstone, siltstone]
+- mire/swamp
+lithology: [not reported, tuff, siltstone, mudstone]
 pbdb_collections:
 - '16079'
 - '16080'
@@ -360,6 +361,7 @@ pbdb_collections:
 - '131895'
 - '131939'
 - '131940'
+- '136094'
 - '141584'
 - '144593'
 - '168275'
@@ -403,6 +405,13 @@ pbdb_collections:
 - '176732'
 - '176733'
 - '176735'
+- '179965'
+- '180198'
+- '180199'
+- '180200'
+- '180521'
+- '182921'
+- '185669'
 - '186964'
 - '186965'
 - '186966'
@@ -415,9 +424,12 @@ pbdb_collections:
 - '191004'
 - '193357'
 - '198266'
+- '216020'
 - '223427'
 - '226066'
 - '226067'
+- '232898'
+- '279541'
 includes:
 - PBDB collection “3 miles above the mouth of Cottonwood Creek (middle third of Bridger beds)” has no formation
   but is a locality of the Bridger.

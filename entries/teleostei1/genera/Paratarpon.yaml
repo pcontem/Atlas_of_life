@@ -1,0 +1,91 @@
+name: Paratarpon
+rank: genus
+parent: megalopidae
+incertae_sedis: false
+placement_note: ''
+authority: Bardack 1970
+type_species: Paratarpon apogerontus
+type_species_note: The only valid species.
+summary: A Late Cretaceous tarpon relative of western North America.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Paratarpon apogerontus
+  authority: Bardack 1970
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Dinosaur Park
+  group: Belly River
+  members: []
+  country: Canada
+  regions: [Alberta, Saskatchewan]
+  interval: Late Campanian
+  occurrences: 3
+  ma: [72.2, 83.6]
+  id: dinosaur-park-canada
+- formation: Fox Hills
+  group: Montana
+  members: []
+  country: United States
+  regions: [North Dakota]
+  interval: Late Maastrichtian
+  occurrences: 2
+  ma: [66.0, 72.2]
+  id: fox-hills-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Paratarpon.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Paratarpon.jpg/960px-Paratarpon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Paratarpon.jpg
+  artist: Carpenter, Kenneth
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2006-10-18'
+  caption: Paratarpon apogerontus
+  width: 2816
+  height: 2112
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/vector.svg
+  png: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/raster/512x216.png
+  page: https://www.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Megalops cyprinoides
+  matched: Elopidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paratarpon (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paratarpon
+- kind: encyclopedia
+  text: Wikipedia contributors. “Paratarpon”. English Wikipedia, revision 1272898371.
+  url: https://en.wikipedia.org/w/index.php?title=Paratarpon&oldid=1272898371
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
