@@ -1578,7 +1578,7 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - **Phyllodontidae** stand in Albuliformes, against PBDB (Elopiformes).
 - **Osteoglossomorpha**: Lycopteridae, Hiodontiformes and Osteoglossiformes. Arapaimidae (with *Heterotis*) is a family beside Osteoglossidae, which keeps Osteoglossinae and Phareodontinae.
 
-# Teleostei II — 2026-12-25
+## 2026-12-25 — Teleostei II
 
 New clades under Teleostei, from the cited Wikipedia revisions and the studies they follow (Near and Thacker 2024 for the living groups; Marramà and Carnevale 2026 for clupeomorphs), checked against PBDB:
 - **Otocephala** holds Clupeomorpha, Alepocephaliformes and Ostariophysi. Slickheads were placed near the argentines in older classifications; molecular studies put them here.
