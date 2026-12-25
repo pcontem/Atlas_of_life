@@ -1,11 +1,11 @@
-## Atlas census: actinopterygii1 — Osteichthyes (2026-12-25)
+## Atlas census: actinopterygii1 — Actinopterygii, Osteichthyes (2026-12-25)
 
 **740 valid genera** (728 extinct, 12 living; 0 already have an entry), 0 doubtful, 39 rejected, 1 left to other volumes.
 
 - Sources: PBDB 289 valid + 10 invalid names; GBIF 0 names (0 accepted); Catalogue of Life 7 living genera; Wikipedia 556 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 182, Wikipedia 475, COL 3.
-- PBDB base: `Osteichthyes^Actinopterygii^Sarcopterygii`; COL bases: Polypteriformes, Acipenseriformes.
-- **GBIF has no backbone taxon named** Osteichthyes (give its families or orders as clades).
+- PBDB base: `Actinopterygii^Teleostei,Osteichthyes^Actinopterygii^Sarcopterygii`; COL bases: Polypteriformes, Acipenseriformes.
+- **GBIF has no backbone taxon named** Actinopterygii, Osteichthyes (give its families or orders as clades).
 - Wikipedia categories not found: Category:Palaeoniscoidei, Category:Cheirolepidiformes, Category:Haplolepidae, Category:Phanerorhynchiformes, Category:Saurichthyidae, Category:Luganoiiformes, Category:Scanilepiformes, Category:Chondrosteiformes, Category:Acipenseridae, Category:Paddlefish, Category:Prehistoric chondrosteans, Category:Prehistoric holosteans, Category:Macrosemiiformes, Category:Dapediiformes, Category:Amiidae, Category:Pycnodontidae, Category:Pachycormidae, Category:Aspidorhynchidae, Category:Amphistiidae.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
