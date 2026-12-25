@@ -78,60 +78,58 @@ formations:
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Mangaorapan–Bortonian
   occurrences: 6
-  ma:
-  - 39.1
-  - 52.0
+  ma: [39.1, 52.0]
+  id:
+  - unnamed-meyers-creek-new-zealand
+  - unnamed-pentland-hills-new-zealand
+  - unnamed-waihao-river-south-branch-new-zealand
 - formation: Unnamed unit
   group: ''
-  members:
-  - Ruwarung
+  members: [Ruwarung]
   country: Australia
-  regions:
-  - South Australia
-  - Victoria
+  regions: [South Australia, Victoria]
   interval: Middle Eocene–Oligocene
   occurrences: 5
-  ma:
-  - 23.04
-  - 48.07
+  ma: [23.04, 48.07]
+  id:
+  - unnamed-bells-beach-australia
+  - unnamed-coonalpyn-australia
+  - unnamed-observation-bohrung-1-australia
+  - unnamed-spring-creek-dennant-collection-australia
+  - unnamed-tintinara-school-australia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Limburg
+  regions: [Limburg]
   interval: Oligocene–Miocene
   occurrences: 5
-  ma:
-  - 5.333
-  - 33.9
+  ma: [5.333, 33.9]
+  id:
+  - borgloon-belgium
+  - unnamed-grimmertingen-belgium
+  - unnamed-kleine-spouwen-belgium
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Lower Saxony,
-  - Mecklenburg-Vorpommern
+  regions: ['Lower Saxony,', Mecklenburg-Vorpommern]
   interval: Lutetian–Chattian
   occurrences: 3
-  ma:
-  - 23.04
-  - 48.07
+  ma: [23.04, 48.07]
+  id: [sternberg-germany, unnamed-osteroden-sand-pit-germany]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Veneto
+  regions: [Veneto]
   interval: Tortonian–Early Pliocene
   occurrences: 3
-  ma:
-  - 3.6
-  - 11.63
+  ma: [3.6, 11.63]
+  id: unnamed-vernasca-castell-arquato-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -139,72 +137,56 @@ formations:
   regions: []
   interval: Burdigalian–Langhian
   occurrences: 3
-  ma:
-  - 13.82
-  - 20.45
+  ma: [13.82, 20.45]
+  id:
+  - unnamed-jean-tic-france
+  - unnamed-saubriges-paleocanyon-burdigalian-france
+  - unnamed-saubriges-paleocanyon-langhian-france
 - formation: Cook Mountain
   group: Claiborne
-  members:
-  - Archusa Marl
-  - Landrum
-  - Wheelock
+  members: [Archusa Marl, Landrum, Wheelock]
   country: United States
-  regions:
-  - Mississippi
-  - Texas
+  regions: [Mississippi, Texas]
   interval: Bartonian
   occurrences: 3
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: cook-mountain-united-states
 - formation: Unnamed unit
   group: Yazoo Clay
-  members:
-  - Shubuta Clay
+  members: [Shubuta Clay]
   country: United States
-  regions:
-  - Louisiana
-  - Mississippi
-  - Texas
+  regions: [Louisiana, Mississippi, Texas]
   interval: Lutetian–Priabonian
   occurrences: 3
-  ma:
-  - 33.9
-  - 48.07
+  ma: [33.9, 48.07]
+  id: [stone-city-united-states, yazoo-clay-united-states]
 - formation: Barton Clay
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Middle Eocene
   occurrences: 2
-  ma:
-  - 37.71
-  - 48.07
+  ma: [37.71, 48.07]
+  id: barton-clay-united-kingdom
 - formation: Selsey
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 2
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: selsey-united-kingdom
 - formation: Reklaw
   group: Claiborne
-  members:
-  - Marquez Shale
+  members: [Marquez Shale]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: reklaw-united-states
 - formation: Lellinge Greensand
   group: ''
   members: []
@@ -212,9 +194,8 @@ formations:
   regions: []
   interval: Selandian
   occurrences: 2
-  ma:
-  - 59.24
-  - 61.66
+  ma: [59.24, 61.66]
+  id: lellinge-greensand-denmark
 - formation: Unnamed unit
   group: ''
   members: []
@@ -222,42 +203,35 @@ formations:
   regions: []
   interval: Selandian
   occurrences: 2
-  ma:
-  - 59.24
-  - 61.66
+  ma: [59.24, 61.66]
+  id: [unnamed-kongedyb-denmark, unnamed-vestre-gasvrk-denmark]
 - formation: Elmore
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
 - formation: Jan Juc
   group: ''
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: jan-juc-australia
 - formation: Yorktown
   group: Chesapeake
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Zanclean
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: yorktown-united-states
 - formation: Rupel
   group: ''
   members: []
@@ -265,9 +239,8 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: rupel-germany
 - formation: Alzey
   group: ''
   members: []
@@ -275,9 +248,8 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: alzey-germany
 - formation: Tashlik
   group: Luzanovka
   members: []
@@ -285,32 +257,26 @@ formations:
   regions: []
   interval: Selandian–Thanetian
   occurrences: 1
-  ma:
-  - 56.0
-  - 61.66
+  ma: [56.0, 61.66]
+  id: tashlik-ukraine
 - formation: Porters Creek
   group: Midway
-  members:
-  - Matthews Landing Marl
+  members: [Matthews Landing Marl]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Selandian
   occurrences: 1
-  ma:
-  - 59.24
-  - 61.66
+  ma: [59.24, 61.66]
+  id: porters-creek-united-states
 - formation: Unnamed unit
   group: Morozaki
   members: []
   country: Japan
-  regions:
-  - Aichi
+  regions: [Aichi]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: morozaki-group-japan
 - formation: Unnamed unit
   group: ''
   members: []
@@ -318,9 +284,8 @@ formations:
   regions: []
   interval: Serravallian
   occurrences: 1
-  ma:
-  - 11.63
-  - 13.82
+  ma: [11.63, 13.82]
+  id: unnamed-karagaily-section-level-10-kazakhstan
 - formation: Eger
   group: ''
   members: []
@@ -328,9 +293,8 @@ formations:
   regions: []
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: eger-hungary
 - formation: Bassevelde Sand
   group: ''
   members: []
@@ -338,65 +302,53 @@ formations:
   regions: []
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: bassevelde-sand-belgium
 - formation: Kishima
   group: Kishima
   members: []
   country: Japan
-  regions:
-  - Saga
+  regions: [Saga]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: kishima-japan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Peloponnese
+  regions: [Peloponnese]
   interval: Zanclean
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: unnamed-agia-triada-greece
 - formation: Stone City
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: stone-city-united-states
 - formation: Cane River
   group: Claiborne
-  members:
-  - Middle Glauconitic Clay
+  members: [Middle Glauconitic Clay]
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: cane-river-united-states
 - formation: Agatdal
   group: ''
-  members:
-  - Sonja
+  members: [Sonja]
   country: Greenland
   regions: []
   interval: Danian
   occurrences: 1
-  ma:
-  - 61.66
-  - 66.0
+  ma: [61.66, 66.0]
+  id: agatdal-greenland
 - formation: Marnes de Saint-Etienne-d’Orthe
   group: ''
   members: []
@@ -404,32 +356,26 @@ formations:
   regions: []
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: marnes-de-saint-etienne-dorthe-france
 - formation: Piney Point
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: piney-point-united-states
 - formation: Nanjemoy
   group: ''
-  members:
-  - Potapaco
+  members: [Potapaco]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
 - formation: Navidad
   group: ''
   members: []
@@ -437,20 +383,17 @@ formations:
   regions: []
   interval: Early Miocene
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: navidad-chile
 - formation: Sant’Agata Fossili
   group: ''
   members: []
   country: Italy
-  regions:
-  - Asti
+  regions: [Asti]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: santagata-fossili-italy
 - formation: Liuchungchi
   group: ''
   members: []
@@ -458,43 +401,35 @@ formations:
   regions: []
   interval: Calabrian
   occurrences: 1
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: liuchungchi-taiwan
 - formation: Weches
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: weches-united-states
 - formation: Lisbon
   group: ''
-  members:
-  - upper
+  members: [upper]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Bartonian
   occurrences: 1
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: lisbon-united-states
 - formation: Yokosuka
   group: ''
   members: []
   country: Japan
-  regions:
-  - Kanagawa
+  regions: [Kanagawa]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: yokosuka-japan
 - formation: Aalter
   group: ''
   members: []
@@ -502,21 +437,27 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: aalter-belgium
 - formation: Hatchetigbee Bluff
   group: Wilcox
-  members:
-  - Bashi
+  members: [Bashi]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: hatchetigbee-bluff-united-states
+distribution:
+  summary: ''
+  countries: [JP]
+  introduced: []
+  records: 101
+  gbif_key: 8110324
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -583,16 +524,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pterothrissus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pterothrissus
 - kind: database
-  text: Catalogue of Life, latest release — Pterothrissus Hilgendorf, 1877 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Pterothrissus Hilgendorf, 1877 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVRQD
 - kind: encyclopedia
   text: Wikipedia contributors. “Japanese gissu”. English Wikipedia, revision 1379795961.
   url: https://en.wikipedia.org/w/index.php?title=Japanese_gissu&oldid=1379795961
+- kind: database
+  text: GBIF.org — occurrence records of Pterothrissus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/8110324
 curation:
   status: draft
   origin: ai-draft

@@ -302,6 +302,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AO, BW, CG, CI, GA, GH, GM, GN, ML, MW, UG, ZA, ZM]
+  introduced: []
+  records: 393
+  gbif_key: 2402369
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -368,24 +378,28 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Lavoué, S. 2014. ''''Petrocephalus boboto'''' and ''''Petrocephalus arnegardi'''', two new species of African electric
-    fish (Osteoglossomorpha, Mormyridae) from the Congo River basin. ZooKeys(400): 43–65. doi:10.3897/zookeys.400.6743'
+  text: 'Lavoué, S. 2014. ''''Petrocephalus boboto'''' and ''''Petrocephalus arnegardi'''', two new species of African
+    electric fish (Osteoglossomorpha, Mormyridae) from the Congo River basin. ZooKeys(400): 43–65. doi:10.3897/zookeys.400.6743'
 - kind: literature
-  text: 'Lavoué, S. 2012. ''''Petrocephalus'''' Marcusen, 1854 (Osteoglossomorpha: Mormyridae) of the Bangweulu-Mweru ecoregion
-    (Luapula River system, Congo Basin), with the description of a new species. Journal of Natural History 46(35–36): 2159–2178.
-    doi:10.1080/00222933.2012.708449'
+  text: 'Lavoué, S. 2012. ''''Petrocephalus'''' Marcusen, 1854 (Osteoglossomorpha: Mormyridae) of the Bangweulu-Mweru
+    ecoregion (Luapula River system, Congo Basin), with the description of a new species. Journal of Natural History
+    46(35–36): 2159–2178. doi:10.1080/00222933.2012.708449'
 - kind: literature
-  text: 'Lavoué, S. 2016. ''''Petrocephalus leo'''', a new species of African electric fish (Osteoglossomorpha: Mormyridae)
-    from the Oubangui River basin (Congo basin). Zootaxa 4121(3): 319–330. doi:10.11646/zootaxa.4121.3.6'
+  text: 'Lavoué, S. 2016. ''''Petrocephalus leo'''', a new species of African electric fish (Osteoglossomorpha:
+    Mormyridae) from the Oubangui River basin (Congo basin). Zootaxa 4121(3): 319–330. doi:10.11646/zootaxa.4121.3.6'
 - kind: literature
-  text: 'Lavoué, S. 2011. A new species of ''''Petrocephalus'''' Marcusen 1854 (Osteoglossomorpha: Mormyridae) from the Sanaga
-    River basin, Cameroon. Zootaxa 2934: 20–28. doi:10.11646/zootaxa.2934.1.2'
+  text: 'Lavoué, S. 2011. A new species of ''''Petrocephalus'''' Marcusen 1854 (Osteoglossomorpha: Mormyridae) from
+    the Sanaga River basin, Cameroon. Zootaxa 2934: 20–28. doi:10.11646/zootaxa.2934.1.2'
 - kind: database
-  text: Catalogue of Life, latest release — Petrocephalus Marcusen, 1854 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Petrocephalus Marcusen, 1854 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVK56
 - kind: encyclopedia
   text: Wikipedia contributors. “Petrocephalus”. English Wikipedia, revision 1386040611.
   url: https://en.wikipedia.org/w/index.php?title=Petrocephalus&oldid=1386040611
+- kind: database
+  text: GBIF.org — occurrence records of Petrocephalus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402369
 curation:
   status: draft
   origin: ai-draft

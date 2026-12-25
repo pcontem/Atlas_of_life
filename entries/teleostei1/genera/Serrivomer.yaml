@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Sawtooth eels of the deep Atlantic, Pacific and Indian Oceans.
 extant: true
 size:
-  length_m:
-  - 0.406
-  - 0.78
+  length_m: [0.406, 0.78]
   note: Maximum length of the smallest and the largest species, from the cited Wikipedia revision.
 age:
   first_ma: 15.98
@@ -83,9 +81,18 @@ formations:
   regions: []
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: unnamed-torricella-peligna-italy
+distribution:
+  summary: ''
+  countries: [BR, CA, FM, GL, ID, IS, NC, NZ, PH, PW, US]
+  introduced: []
+  records: 917
+  gbif_key: 2403663
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -121,7 +128,8 @@ images:
   file: Serrivomer sector.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Serrivomer_sector.png/960px-Serrivomer_sector.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Serrivomer_sector.png
-  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F. NAVARRO
+  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F.
+    NAVARRO
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: 15 Novembe
@@ -158,11 +166,15 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Serrivomer (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Serrivomer
 - kind: database
-  text: Catalogue of Life, latest release — Serrivomer Gill & Ryder, 1883 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Serrivomer Gill & Ryder, 1883 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVSHC
 - kind: encyclopedia
   text: Wikipedia contributors. “Serrivomer”. English Wikipedia, revision 1370531433.
   url: https://en.wikipedia.org/w/index.php?title=Serrivomer&oldid=1370531433
+- kind: database
+  text: GBIF.org — occurrence records of Serrivomer per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403663
 curation:
   status: draft
   origin: ai-draft

@@ -48,13 +48,21 @@ formations:
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - North Island
+  regions: [North Island]
   interval: Mangapanian–Nukumaruan
   occurrences: 2
-  ma:
-  - 1.63
-  - 3.0
+  ma: [1.63, 3.0]
+  id: unnamed-tauweru-bridge-west-new-zealand
+distribution:
+  summary: ''
+  countries: [AU, CL, NZ, ZA]
+  introduced: []
+  records: 8266
+  gbif_key: 2403278
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -78,8 +86,8 @@ images:
   file: Congridae (10.11646-zootaxa.4845.2.2) Figure 9.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Congridae_%2810.11646-zootaxa.4845.2.2%29_Figure_9.jpg/960px-Congridae_%2810.11646-zootaxa.4845.2.2%29_Figure_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Congridae_(10.11646-zootaxa.4845.2.2)_Figure_9.jpg
-  artist: 'Smith, D.G., Karmovskaya, E.S. & da Silva, J.P.C.B. 2020. A new congrid eel (Teleostei: Anguilliformes: Congridae)
-    from the Western Pacific, with an analysis of its relationships. Zootaxa 4845(2): 191–210.'
+  artist: 'Smith, D.G., Karmovskaya, E.S. & da Silva, J.P.C.B. 2020. A new congrid eel (Teleostei: Anguilliformes:
+    Congridae) from the Western Pacific, with an analysis of its relationships. Zootaxa 4845(2): 191–210.'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-09-02'
@@ -98,16 +106,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: W. W. Schwarzhans. 1980. Fish otoliths from the New Zealand Tertiary. New Zealand Geological Survey Report 113:1-269
+  text: W. W. Schwarzhans. 1980. Fish otoliths from the New Zealand Tertiary. New Zealand Geological Survey Report
+    113:1-269
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bassanago (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bassanago
 - kind: database
-  text: Catalogue of Life, latest release — Bassanago Whitley, 1948 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Bassanago Whitley, 1948 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV5N8
 - kind: encyclopedia
   text: Wikipedia contributors. “Bassanago”. English Wikipedia, revision 1367838358.
   url: https://en.wikipedia.org/w/index.php?title=Bassanago&oldid=1367838358
+- kind: database
+  text: GBIF.org — occurrence records of Bassanago per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403278
 curation:
   status: draft
   origin: ai-draft

@@ -180,47 +180,47 @@ formations:
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
-  - Southland
+  regions: [South Island, Southland]
   interval: Mangaorapan–Miocene
   occurrences: 12
-  ma:
-  - 5.333
-  - 52.0
+  ma: [5.333, 52.0]
+  id:
+  - unnamed-balfour-limestone-quarry-new-zealand
+  - unnamed-head-of-lake-waitaki-new-zealand
+  - unnamed-kellys-farm-new-zealand
+  - unnamed-long-beach-clifden-new-zealand
+  - unnamed-meyers-creek-new-zealand
+  - unnamed-pentland-hills-new-zealand
+  - unnamed-waihao-river-south-branch-new-zealand
+  - unnamed-waikaia-new-zealand
+  - unnamed-waikaka-stream-new-zealand
 - formation: Waihao Greensand
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Porangan–Bortonian
   occurrences: 5
-  ma:
-  - 39.1
-  - 45.7
+  ma: [39.1, 45.7]
+  id: waihao-greensand-new-zealand
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Provence-Alpes-Cote d'Azur
+  regions: [Provence-Alpes-Cote d'Azur]
   interval: Priabonian–Langhian
   occurrences: 4
-  ma:
-  - 13.82
-  - 37.71
+  ma: [13.82, 37.71]
+  id: unnamed-synclinal-d-allons-site-b-banks-of-the-torrent-ivoire-france
 - formation: Gatun
   group: ''
-  members:
-  - lower Gatun
+  members: [lower Gatun]
   country: Panama
   regions: []
   interval: Tortonian
   occurrences: 3
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: gatun-panama
 - formation: Rifle Butts
   group: Kaierero
   members: []
@@ -228,20 +228,17 @@ formations:
   regions: []
   interval: Altonian
   occurrences: 3
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: rifle-butts-new-zealand
 - formation: Hrušky
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - Mikulov
+  regions: [Mikulov]
   interval: Badenian
   occurrences: 3
-  ma:
-  - 12.8
-  - 13.82
+  ma: [12.8, 13.82]
+  id: hrusky-czech-republic
 - formation: Navidad
   group: ''
   members: []
@@ -249,21 +246,17 @@ formations:
   regions: []
   interval: Early Miocene
   occurrences: 3
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: navidad-chile
 - formation: Red Bluff
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
-  - Mississippi
+  regions: [Alabama, Mississippi]
   interval: Chattian
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: red-bluff-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -271,9 +264,8 @@ formations:
   regions: []
   interval: Tortonian–Gelasian
   occurrences: 2
-  ma:
-  - 1.8
-  - 11.63
+  ma: [1.8, 11.63]
+  id: [unnamed-stirone-river-italy, unnamed-virca-italy]
 - formation: Eger
   group: ''
   members: []
@@ -281,53 +273,44 @@ formations:
   regions: []
   interval: Late Oligocene
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: eger-hungary
 - formation: Kishima
   group: Kishima
   members: []
   country: Japan
-  regions:
-  - Saga
+  regions: [Saga]
   interval: Rupelian
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: kishima-japan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Crete
+  regions: [Crete]
   interval: Tortonian–Piacenzian
   occurrences: 2
-  ma:
-  - 2.58
-  - 11.63
+  ma: [2.58, 11.63]
+  id: [faneromeni-greece, unnamed-voutes-greece]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Middle Miocene
   occurrences: 2
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: [unnamed-balcombe-bay-langhian-australia, unnamed-shelford-australia]
 - formation: Unnamed unit
   group: ''
   members: []
   country: Indonesia
-  regions:
-  - Aceh
+  regions: [Aceh]
   interval: Neogene
   occurrences: 2
-  ma:
-  - 2.58
-  - 23.04
+  ma: [2.58, 23.04]
+  id: [unnamed-peudada-indonesia, unnamed-peusangan-indonesia]
 - formation: Lacui
   group: ''
   members: []
@@ -335,124 +318,98 @@ formations:
   regions: []
   interval: Burdigalian
   occurrences: 2
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: lacui-chile
 - formation: Cook Mountain
   group: Claiborne
-  members:
-  - Landrum
-  - Wheelock
+  members: [Landrum, Wheelock]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Bartonian
   occurrences: 2
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: cook-mountain-united-states
 - formation: Elmore
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
 - formation: Barton Clay
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Bartonian
   occurrences: 1
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: barton-clay-united-kingdom
 - formation: Port Campbell Limestone
   group: ''
-  members:
-  - Muddy Creek Marl
+  members: [Muddy Creek Marl]
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: port-campbell-limestone-australia
 - formation: Jan Juc
   group: ''
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: jan-juc-australia
 - formation: Mint Spring Marl
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: mint-spring-marl-united-states
 - formation: Yazoo
   group: Jackson
-  members:
-  - Tullos
+  members: [Tullos]
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: yazoo-united-states
 - formation: Cantaure
   group: ''
   members: []
   country: Venezuela
-  regions:
-  - Paraguana
+  regions: [Paraguana]
   interval: Early Miocene
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: cantaure-venezuela
 - formation: Porters Creek
   group: Midway
-  members:
-  - Matthews Landing Marl
+  members: [Matthews Landing Marl]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Selandian
   occurrences: 1
-  ma:
-  - 59.24
-  - 61.66
+  ma: [59.24, 61.66]
+  id: porters-creek-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Late Pleistocene–Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.129
+  ma: [0.0, 0.129]
+  id: unnamed-delta-south-pass-mudlump-united-states
 - formation: Kiscell Clay
   group: ''
   members: []
@@ -460,20 +417,17 @@ formations:
   regions: []
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: kiscell-clay-hungary
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Lower Saxony,
+  regions: ['Lower Saxony,']
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: unnamed-osteroden-sand-pit-germany
 - formation: Donzacq Marl
   group: ''
   members: []
@@ -481,9 +435,8 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: donzacq-marl-france
 - formation: Miretrain Marl
   group: ''
   members: []
@@ -491,20 +444,17 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: miretrain-marl-france
 - formation: Nousse
   group: ''
-  members:
-  - Upper
+  members: [Upper]
   country: France
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: nousse-france
 - formation: Tainui Shell Bed
   group: ''
   members: []
@@ -512,64 +462,53 @@ formations:
   regions: []
   interval: Castlecliffian
   occurrences: 1
-  ma:
-  - 0.34
-  - 1.63
+  ma: [0.34, 1.63]
+  id: tainui-shell-bed-new-zealand
 - formation: Gellibrand
   group: ''
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: gellibrand-australia
 - formation: Wharekuri Greensand
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Duntroonian
   occurrences: 1
-  ma:
-  - 25.2
-  - 27.3
+  ma: [25.2, 27.3]
+  id: wharekuri-greensand-new-zealand
 - formation: Otaio Gorge Sandstone
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Waipawan–Mangaorapan
   occurrences: 1
-  ma:
-  - 48.9
-  - 56.0
+  ma: [48.9, 56.0]
+  id: otaio-gorge-sandstone-new-zealand
 - formation: Chatton
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Duntroonian
   occurrences: 1
-  ma:
-  - 25.2
-  - 27.3
+  ma: [25.2, 27.3]
+  id: chatton-new-zealand
 - formation: Ranquil
   group: ''
   members: []
   country: Chile
-  regions:
-  - Bio-Bio
+  regions: [Bio-Bio]
   interval: Late Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: ranquil-chile
 - formation: Chagres Sandstone
   group: ''
   members: []
@@ -577,20 +516,17 @@ formations:
   regions: []
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: chagres-sandstone-panama
 - formation: Sant’Agata Fossili
   group: ''
   members: []
   country: Italy
-  regions:
-  - Asti
+  regions: [Asti]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: santagata-fossili-italy
 - formation: Liuchungchi
   group: ''
   members: []
@@ -598,9 +534,8 @@ formations:
   regions: []
   interval: Calabrian
   occurrences: 1
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: liuchungchi-taiwan
 - formation: Argille Azzurre
   group: ''
   members: []
@@ -608,31 +543,36 @@ formations:
   regions: []
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: argille-azzurre-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Czech Republic
-  regions:
-  - South Moravian Region
+  regions: [South Moravian Region]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: unnamed-novislav-czech-republic
 - formation: Unnamed unit
   group: ''
   members: []
   country: Austria
-  regions:
-  - Carinthia
+  regions: [Carinthia]
   interval: Badenian
   occurrences: 1
-  ma:
-  - 12.8
-  - 13.82
+  ma: [12.8, 13.82]
+  id: unnamed-lavanttal-austria
+distribution:
+  summary: ''
+  countries: [MX, PA, US]
+  introduced: []
+  records: 54
+  gbif_key: 2403418
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -699,11 +639,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Kodeeswaran, Paramasivam; Mohapatra, Anil; Kumar, Thipramalai Thangappan Pillai Ajith; Lal, Kuldeep Kumar 2023. A
-    new deep‐water conger eel of the genus Rhynchoconger ( Anguilliformes: Congridae ) from the south‐west coast of India,
-    Arabian Sea. Journal of Fish Biology 102(5): 1245–1252. doi:10.1111/jfb.15367'
+  text: 'Kodeeswaran, Paramasivam; Mohapatra, Anil; Kumar, Thipramalai Thangappan Pillai Ajith; Lal, Kuldeep Kumar
+    2023. A new deep‐water conger eel of the genus Rhynchoconger ( Anguilliformes: Congridae ) from the south‐west
+    coast of India, Arabian Sea. Journal of Fish Biology 102(5): 1245–1252. doi:10.1111/jfb.15367'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rhynchoconger (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhynchoconger
@@ -714,6 +655,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Rhynchoconger”. English Wikipedia, revision 1381996253.
   url: https://en.wikipedia.org/w/index.php?title=Rhynchoconger&oldid=1381996253
+- kind: database
+  text: GBIF.org — occurrence records of Rhynchoconger per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403418
 curation:
   status: draft
   origin: ai-draft

@@ -9,9 +9,7 @@ type_species_note: ''
 summary: A large genus of African elephantfishes, from finger-long species to some over a metre.
 extant: true
 size:
-  length_m:
-  - 0.15
-  - 1.0
+  length_m: [0.15, 1.0]
   note: Smallest species under 15 cm, largest more than 1 m; from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -310,6 +308,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BW, CF, CG, CI, GA, GH, GN, ML, MW, NA, NG, TD, TZ, UG, ZA, ZM, ZW]
+  introduced: []
+  records: 673
+  gbif_key: 2402429
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -364,14 +372,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Decru, Eva 2019. ''''Marcusenius wamuinii'''' (Teleostei: Mormyridae), a new elephantfish from the Mangroves National
-    Park, Democratic Republic of the Congo. Ichthyological Exploration of Freshwaters: 1–15. doi:10.23788/IEF-1090'
+  text: 'Decru, Eva 2019. ''''Marcusenius wamuinii'''' (Teleostei: Mormyridae), a new elephantfish from the Mangroves
+    National Park, Democratic Republic of the Congo. Ichthyological Exploration of Freshwaters: 1–15. doi:10.23788/IEF-1090'
 - kind: database
   text: Catalogue of Life, latest release — Marcusenius Gill, 1862 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVHGY
 - kind: encyclopedia
   text: Wikipedia contributors. “Marcusenius”. English Wikipedia, revision 1367822697.
   url: https://en.wikipedia.org/w/index.php?title=Marcusenius&oldid=1367822697
+- kind: database
+  text: GBIF.org — occurrence records of Marcusenius per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402429
 curation:
   status: draft
   origin: ai-draft

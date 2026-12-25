@@ -63,97 +63,76 @@ species:
 formations:
 - formation: Yixian
   group: Jehol
-  members:
-  - Jianshangou
-  - Jingangshan
+  members: [Jianshangou, Jingangshan]
   country: China
-  regions:
-  - Hebei
-  - Liaoning
-  - Nei Mongol
+  regions: [Hebei, Liaoning, Nei Mongol]
   interval: Late Barremian–Early Aptian
   occurrences: 6
-  ma:
-  - 119.57
-  - 125.77
+  ma: [119.57, 125.77]
+  id: yixian-china
 - formation: Jiufotang
   group: Jehol
-  members:
-  - '2'
+  members: ['2']
   country: China
-  regions:
-  - Liaoning
+  regions: [Liaoning]
   interval: Aptian
   occurrences: 4
-  ma:
-  - 113.2
-  - 121.4
+  ma: [113.2, 121.4]
+  id: jiufotang-china
 - formation: Jingchuan
   group: Zhidan
   members: []
   country: China
-  regions:
-  - Nei Mongol
+  regions: [Nei Mongol]
   interval: Late Barremian
   occurrences: 2
-  ma:
-  - 121.4
-  - 125.77
+  ma: [121.4, 125.77]
+  id: jingchuan-china
 - formation: Mengyin
   group: ''
   members: []
   country: China
-  regions:
-  - Shandong
+  regions: [Shandong]
   interval: Berriasian–Valanginian
   occurrences: 1
-  ma:
-  - 132.6
-  - 143.1
+  ma: [132.6, 143.1]
+  id: mengyin-china
 - formation: Andaikhudag
   group: ''
   members: []
   country: Mongolia
-  regions:
-  - Ovorkhangai
+  regions: [Ovorkhangai]
   interval: Hauterivian–Barremian
   occurrences: 1
-  ma:
-  - 121.4
-  - 132.6
+  ma: [121.4, 132.6]
+  id: andaikhudag-mongolia
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Transbaikal
+  regions: [Transbaikal]
   interval: Early Aptian
   occurrences: 1
-  ma:
-  - 119.57
-  - 121.4
+  ma: [119.57, 121.4]
+  id: unnamed-turga-russia
 - formation: Yingzuilazi
   group: ''
   members: []
   country: China
-  regions:
-  - Jilin
+  regions: [Jilin]
   interval: Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 121.4
+  ma: [113.2, 121.4]
+  id: yingzuilazi-china
 - formation: Longjiang
   group: ''
   members: []
   country: China
-  regions:
-  - Inner Mongolia
+  regions: [Inner Mongolia]
   interval: Early Aptian
   occurrences: 1
-  ma:
-  - 119.57
-  - 121.4
+  ma: [119.57, 121.4]
+  id: longjiang-china
 fossil_material:
   holotype: ''
   material: ''
@@ -271,21 +250,24 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: Z. -H. Zhou and Y. Wang. 2010. Vertebrate diversity of the Jehol Biota as compared with other Lagerstätten. Science
-    China, Earth Sciences 53(12):1895-1907
+  text: Z. -H. Zhou and Y. Wang. 2010. Vertebrate diversity of the Jehol Biota as compared with other Lagerstätten.
+    Science China, Earth Sciences 53(12):1895-1907
 - kind: literature
   text: 'Cavin, Lionel; Piuz, André; Ferrante, Christophe; Guinot, Guillaume 2021. Giant Mesozoic coelacanths (Osteichthyes,
-    Actinistia) reveal high body size disparity decoupled from taxic diversity. Scientific Reports 11(1): 11812. doi:10.1038/s41598-021-90962-5'
+    Actinistia) reveal high body size disparity decoupled from taxic diversity. Scientific Reports 11(1): 11812.
+    doi:10.1038/s41598-021-90962-5'
 - kind: literature
-  text: 'Jolivet, Marc; Arzhannikova, Anastasia; Frolov, Andrei; Arzhannikov, Sergei; Kulagina, Natalia; Akulova, Varvara;
-    Vassallo, Riccardo 2017. Late Jurassic - Early Cretaceous paleoenvironmental evolution of the Transbaikal basins (SE Siberia):
-    implications for the Mongol-Okhotsk orogeny. Bulletin de la Société géologique de France 188(1–2): 9. doi:10.1051/bsgf/2017010'
+  text: 'Jolivet, Marc; Arzhannikova, Anastasia; Frolov, Andrei; Arzhannikov, Sergei; Kulagina, Natalia; Akulova,
+    Varvara; Vassallo, Riccardo 2017. Late Jurassic - Early Cretaceous paleoenvironmental evolution of the Transbaikal
+    basins (SE Siberia): implications for the Mongol-Okhotsk orogeny. Bulletin de la Société géologique de France
+    188(1–2): 9. doi:10.1051/bsgf/2017010'
 - kind: literature
-  text: 'Pan, Yanhong; Fürsich, Franz T.; Zhang, Jiangyong; Wang, Yaqiong; Zheng, Xiaoting 2015. Biostratinomic analysis of
-    Lycoptera beds from the Early Cretaceous Yixian Formation, western Liaoning, China. Palaeontology 58(3): 537–561. doi:10.1111/pala.12160'
+  text: 'Pan, Yanhong; Fürsich, Franz T.; Zhang, Jiangyong; Wang, Yaqiong; Zheng, Xiaoting 2015. Biostratinomic
+    analysis of Lycoptera beds from the Early Cretaceous Yixian Formation, western Liaoning, China. Palaeontology
+    58(3): 537–561. doi:10.1111/pala.12160'
 - kind: literature
-  text: 'Hilton, Eric J.; Lavoué, Sébastien 2018. A review of the systematic biology of fossil and living bony-tongue fishes,
-    Osteoglossomorpha (Actinopterygii: Teleostei). Neotropical Ichthyology 16(3). doi:10.1590/1982-0224-20180031'
+  text: 'Hilton, Eric J.; Lavoué, Sébastien 2018. A review of the systematic biology of fossil and living bony-tongue
+    fishes, Osteoglossomorpha (Actinopterygii: Teleostei). Neotropical Ichthyology 16(3). doi:10.1590/1982-0224-20180031'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lycoptera (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lycoptera

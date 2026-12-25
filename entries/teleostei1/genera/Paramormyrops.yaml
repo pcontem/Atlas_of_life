@@ -80,6 +80,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CG, GA]
+  introduced: []
+  records: 15
+  gbif_key: 2402621
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -122,12 +132,15 @@ silhouette:
   genus_level: true
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Paramormyrops Taverne, Thys van den Audenaerde & Heymer, 1977 and its accepted
-    living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Paramormyrops Taverne, Thys van den Audenaerde & Heymer, 1977 and its
+    accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVNLV
 - kind: encyclopedia
   text: Wikipedia contributors. “Paramormyrops”. English Wikipedia, revision 1367803892.
   url: https://en.wikipedia.org/w/index.php?title=Paramormyrops&oldid=1367803892
+- kind: database
+  text: GBIF.org — occurrence records of Paramormyrops per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402621
 curation:
   status: draft
   origin: ai-draft

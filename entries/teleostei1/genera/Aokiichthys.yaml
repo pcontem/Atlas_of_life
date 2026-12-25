@@ -9,9 +9,7 @@ type_species: ''
 type_species_note: ''
 summary: A tiny freshwater fish that split into several species in an Early Cretaceous lake in Kyushu, Japan.
 size:
-  length_m:
-  - 0.035
-  - 0.075
+  length_m: [0.035, 0.075]
   note: From the cited Wikipedia revision.
 age:
   first_ma: 143.1
@@ -56,13 +54,11 @@ formations:
   group: Wakino
   members: []
   country: Japan
-  regions:
-  - Fukuoka
+  regions: [Fukuoka]
   interval: Neocomian
   occurrences: 6
-  ma:
-  - 125.77
-  - 143.1
+  ma: [125.77, 143.1]
+  id: first-japan
 fossil_material:
   holotype: ''
   material: ''
@@ -72,11 +68,11 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: Y. Yabumoto. 1994. Early Cretaceous freshwater fish fauna in Kyushu, Japan. Bulletin of the Kitakyushu Museum of Natural
-    History 13:107-254
+  text: Y. Yabumoto. 1994. Early Cretaceous freshwater fish fauna in Kyushu, Japan. Bulletin of the Kitakyushu Museum
+    of Natural History 13:107-254
 - kind: literature
-  text: 'Yabumoto, Yoshitaka 1994. Early Cretaceous Freshwater Fish Fauna in Kyushu, Japan. Bulletin of Kitakyushu Museum
-    of Natural History 13: 107–254 [147].'
+  text: 'Yabumoto, Yoshitaka 1994. Early Cretaceous Freshwater Fish Fauna in Kyushu, Japan. Bulletin of Kitakyushu
+    Museum of Natural History 13: 107–254 [147].'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aokiichthys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aokiichthys

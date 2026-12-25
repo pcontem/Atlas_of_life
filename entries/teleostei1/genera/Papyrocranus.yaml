@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CI, CM, GN, SN]
+  introduced: []
+  records: 62
+  gbif_key: 2402282
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -74,11 +84,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Papyrocranus Greenwood, 1963 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Papyrocranus Greenwood, 1963 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVMNF
 - kind: encyclopedia
   text: Wikipedia contributors. “Papyrocranus”. English Wikipedia, revision 1376770361.
   url: https://en.wikipedia.org/w/index.php?title=Papyrocranus&oldid=1376770361
+- kind: database
+  text: GBIF.org — occurrence records of Papyrocranus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402282
 curation:
   status: draft
   origin: ai-draft

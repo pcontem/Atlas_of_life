@@ -92,6 +92,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [IL]
+  introduced: []
+  records: 20
+  gbif_key: 2402916
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -122,14 +132,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Tighe, K.A. 2015. Three new species of the genus ''''Chlopsis'''' (Anguilliformes: Chlopsidae) from the Indo-Pacific.
-    Zootaxa 4060(1): 19–29. doi:10.11646/zootaxa.4060.1.4'
+  text: 'Tighe, K.A. 2015. Three new species of the genus ''''Chlopsis'''' (Anguilliformes: Chlopsidae) from the
+    Indo-Pacific. Zootaxa 4060(1): 19–29. doi:10.11646/zootaxa.4060.1.4'
 - kind: database
-  text: Catalogue of Life, latest release — Chlopsis Rafinesque, 1810 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Chlopsis Rafinesque, 1810 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV434
 - kind: encyclopedia
   text: Wikipedia contributors. “Chlopsis”. English Wikipedia, revision 1390184668.
   url: https://en.wikipedia.org/w/index.php?title=Chlopsis&oldid=1390184668
+- kind: database
+  text: GBIF.org — occurrence records of Chlopsis per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402916
 curation:
   status: draft
   origin: ai-draft

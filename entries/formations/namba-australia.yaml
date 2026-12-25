@@ -5,15 +5,20 @@ group: ''
 country: Australia
 regions: [South Asutralia, South Australia, Victoria]
 location:
-  lat: -31.131
-  lng: 140.213
-  basis: median of 19 PBDB collections that yielded the atlas genera
+  lat: -31.13
+  lng: 140.212
+  basis: median of 20 PBDB collections that yielded the atlas genera
 age:
   first_ma: 27.3
   last_ma: 11.63
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine indet., terrestrial indet., marine indet., '"channel"']
-lithology: [not reported, claystone, sandstone]
+environment:
+- lacustrine indet.
+- terrestrial indet.
+- '"channel"'
+- marine indet.
+- lacustrine - large
+lithology: [claystone, not reported, sandstone, mudstone]
 pbdb_collections:
 - '28308'
 - '45652'
@@ -31,6 +36,7 @@ pbdb_collections:
 - '224280'
 - '224281'
 - '224282'
+- '224545'
 - '227321'
 - '229277'
 - '278730'

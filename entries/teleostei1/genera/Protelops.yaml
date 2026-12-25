@@ -2,8 +2,8 @@ name: Protelops
 rank: genus
 parent: elopiformes
 incertae_sedis: true
-placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Elopiformes / Elopidae.
-  No recent phylogenetic analysis placing it was read (pending).
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Elopiformes
+  / Elopidae. No recent phylogenetic analysis placing it was read (pending).
 authority: Laube 1885
 type_species: ''
 type_species_note: ''
@@ -36,13 +36,11 @@ formations:
   group: White Chalk
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Cenomanian–Turonian
   occurrences: 1
-  ma:
-  - 89.8
-  - 100.5
+  ma: [89.8, 100.5]
+  id: holleywell-new-pit-lewes-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -61,7 +59,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Protelops (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protelops

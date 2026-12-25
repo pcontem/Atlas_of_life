@@ -888,24 +888,20 @@ formations:
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: selsey-united-kingdom
 - formation: Elmore
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
 - formation: Lede
   group: ''
   members: []
@@ -913,9 +909,8 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: lede-belgium
 - formation: Calcaire Grossier
   group: ''
   members: []
@@ -923,20 +918,74 @@ formations:
   regions: []
   interval: Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 56.0
+  ma: [33.9, 56.0]
+  id: calcaire-grossier-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Belgium
-  regions:
-  - Limburg
+  regions: [Limburg]
   interval: Oligocene–Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 33.9
+  ma: [5.333, 33.9]
+  id: unnamed-grimmertingen-belgium
+distribution:
+  summary: ''
+  countries:
+  - AU
+  - BQ
+  - BR
+  - BZ
+  - CK
+  - CL
+  - CO
+  - CR
+  - CW
+  - EC
+  - EG
+  - ES
+  - FJ
+  - GP
+  - HK
+  - HN
+  - ID
+  - IL
+  - IN
+  - JP
+  - KE
+  - KY
+  - MP
+  - MQ
+  - MU
+  - MV
+  - MX
+  - MY
+  - MZ
+  - NC
+  - NF
+  - NZ
+  - OM
+  - PA
+  - PF
+  - PH
+  - PR
+  - RE
+  - SA
+  - SC
+  - TH
+  - TW
+  - TZ
+  - UM
+  - US
+  - VI
+  - ZA
+  introduced: []
+  records: 114341
+  gbif_key: 2403463
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -1003,30 +1052,35 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'M. Fourriére, H. Reyes-Bonilla, F. A. Rodríguez-Zaragoza, and N. Crane. 2014. Fishes of Clipperton Atoll, Eastern
-    Pacific: Checklist, Endemism, and Analysis of Completeness of the Inventory. Pacific Science 68(3):375-395'
+  text: 'M. Fourriére, H. Reyes-Bonilla, F. A. Rodríguez-Zaragoza, and N. Crane. 2014. Fishes of Clipperton Atoll,
+    Eastern Pacific: Checklist, Endemism, and Analysis of Completeness of the Inventory. Pacific Science 68(3):375-395'
 - kind: literature
-  text: 'Smith, D. G.; Brokovich, E.; Einbinder, S. 2008. ''''Gymnothorax baranesi'''', a new moray eel (Anguilliformes: Muraenidae)
-    from the Red Sea. Zootaxa 1678(1): 63–68. doi:10.5281/zenodo.180363'
+  text: 'Smith, D. G.; Brokovich, E.; Einbinder, S. 2008. ''''Gymnothorax baranesi'''', a new moray eel (Anguilliformes:
+    Muraenidae) from the Red Sea. Zootaxa 1678(1): 63–68. doi:10.5281/zenodo.180363'
 - kind: literature
-  text: 'Bohlke, E. B.; McCosker, J. E. 2001. The moray eels of Australia and New Zealand, with the description of two new
-    species (Anguilliformes: Muraenidae). Records of the Australian Museum 53(1): 71–102. doi:10.3853/j.0067-1975.53.2001.1325'
+  text: 'Bohlke, E. B.; McCosker, J. E. 2001. The moray eels of Australia and New Zealand, with the description
+    of two new species (Anguilliformes: Muraenidae). Records of the Australian Museum 53(1): 71–102. doi:10.3853/j.0067-1975.53.2001.1325'
 - kind: literature
-  text: 'Mohapatra, Anil; Kiruba-Sankar, R.; Praveenraj, J.; Mohanty, Swarup Ranjan 2019. A new short brown unpatterned moray
-    eel Gymnothorax andamanensis (Muraenidae: Muraeninae) from Andaman waters, India. Zootaxa 4661(1): 189–196. doi:10.11646/zootaxa.4661.1.11'
+  text: 'Mohapatra, Anil; Kiruba-Sankar, R.; Praveenraj, J.; Mohanty, Swarup Ranjan 2019. A new short brown unpatterned
+    moray eel Gymnothorax andamanensis (Muraenidae: Muraeninae) from Andaman waters, India. Zootaxa 4661(1): 189–196.
+    doi:10.11646/zootaxa.4661.1.11'
 - kind: literature
-  text: 'David G. Smith 2024. A new species of short unpatterned moray eel (Anguilliformes: Muraenidae) from the northwestern
-    Indian Ocean, including the Socotra Archipelago, with a redescription of ''''Gymnothorax pseudoherrei'''' Böhlke. Zootaxa
-    5477(4): 465–474. doi:10.11646/zootaxa.5477.4.4'
+  text: 'David G. Smith 2024. A new species of short unpatterned moray eel (Anguilliformes: Muraenidae) from the
+    northwestern Indian Ocean, including the Socotra Archipelago, with a redescription of ''''Gymnothorax pseudoherrei''''
+    Böhlke. Zootaxa 5477(4): 465–474. doi:10.11646/zootaxa.5477.4.4'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gymnothorax (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gymnothorax
 - kind: database
-  text: Catalogue of Life, latest release — Gymnothorax Bloch, 1795 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Gymnothorax Bloch, 1795 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVBBY
 - kind: encyclopedia
   text: Wikipedia contributors. “Gymnothorax”. English Wikipedia, revision 1363061858.
   url: https://en.wikipedia.org/w/index.php?title=Gymnothorax&oldid=1363061858
+- kind: database
+  text: GBIF.org — occurrence records of Gymnothorax per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403463
 curation:
   status: draft
   origin: ai-draft

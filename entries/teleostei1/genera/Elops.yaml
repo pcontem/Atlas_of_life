@@ -78,13 +78,11 @@ formations:
   group: Thames
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Miretrain Marl
   group: ''
   members: []
@@ -92,42 +90,35 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 2
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: miretrain-marl-france
 - formation: Bermont
   group: ''
   members: []
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Calabrian
   occurrences: 2
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: bermont-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Georgia
+  regions: [Georgia]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-isle-of-hope-united-states
 - formation: Speeton Clay
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Early Hauterivian
   occurrences: 1
-  ma:
-  - 125.77
-  - 132.6
+  ma: [125.77, 132.6]
+  id: speeton-clay-united-kingdom
 - formation: Donzacq Marl
   group: ''
   members: []
@@ -135,20 +126,17 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: donzacq-marl-france
 - formation: Stone City
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: stone-city-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -156,31 +144,36 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-ia-gora-site-unit-j-middle-caicos-tc
 - formation: Hatchetigbee
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: hatchetigbee-united-states
 - formation: Bashi
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: bashi-united-states
+distribution:
+  summary: ''
+  countries: [BR, CI, CO, MR, NG, SN, US]
+  introduced: []
+  records: 166850
+  gbif_key: 2346674
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -247,19 +240,19 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: C. Linnaeus. 1766. Systema naturae sive regna tria naturae, secundum classes, ordines, genera, species, cum characteribus,
-    differentiis, synonymis, locis. Laurentii Salvii, Holmiae. 12th edition
+  text: C. Linnaeus. 1766. Systema naturae sive regna tria naturae, secundum classes, ordines, genera, species,
+    cum characteribus, differentiis, synonymis, locis. Laurentii Salvii, Holmiae. 12th edition
 - kind: literature
-  text: 'Lin, Chien-Hsiang; Nolf, Dirk; Steurbaut, Etienne; Girone, Angela 2017. Fish otoliths from the Lutetian of the Aquitaine
-    Basin (SW France), a breakthrough in the knowledge of the European Eocene ichthyofauna. Journal of Systematic Palaeontology
-    15(11): 879–907. doi:10.1080/14772019.2016.1246112'
+  text: 'Lin, Chien-Hsiang; Nolf, Dirk; Steurbaut, Etienne; Girone, Angela 2017. Fish otoliths from the Lutetian
+    of the Aquitaine Basin (SW France), a breakthrough in the knowledge of the European Eocene ichthyofauna. Journal
+    of Systematic Palaeontology 15(11): 879–907. doi:10.1080/14772019.2016.1246112'
 - kind: literature
-  text: 'Schwarzhans, Werner 1986. Fish otoliths from the lower Tertiary of Ellesmere Island. Canadian Journal of Earth Sciences
-    23(6): 787–793. doi:10.1139/e86-080'
+  text: 'Schwarzhans, Werner 1986. Fish otoliths from the lower Tertiary of Ellesmere Island. Canadian Journal of
+    Earth Sciences 23(6): 787–793. doi:10.1139/e86-080'
 - kind: literature
-  text: 'de Sousa, Rodrigo Petry Corrêa; Bessa-Brito, Carla Denise; Guimarães-Costa, Auryceia; Evangelista-Gomes, Grazielle;
-    Sampaio, Iracilda; de Oliveira, Edivaldo Herculano Corrêa; Vallinoto, Marcelo 2022. Exploring the Diversity of Elopidae
-    (Teleostei; Elopiformes) Using DNA Barcoding Analysis. Diversity 14(11): 1008. doi:10.3390/d14111008'
+  text: 'de Sousa, Rodrigo Petry Corrêa; Bessa-Brito, Carla Denise; Guimarães-Costa, Auryceia; Evangelista-Gomes,
+    Grazielle; Sampaio, Iracilda; de Oliveira, Edivaldo Herculano Corrêa; Vallinoto, Marcelo 2022. Exploring the
+    Diversity of Elopidae (Teleostei; Elopiformes) Using DNA Barcoding Analysis. Diversity 14(11): 1008. doi:10.3390/d14111008'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Elops (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elops
@@ -269,6 +262,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Elops”. English Wikipedia, revision 1387141924.
   url: https://en.wikipedia.org/w/index.php?title=Elops&oldid=1387141924
+- kind: database
+  text: GBIF.org — occurrence records of Elops per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2346674
 curation:
   status: draft
   origin: ai-draft

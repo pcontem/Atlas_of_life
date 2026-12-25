@@ -44,9 +44,8 @@ formations:
   regions: []
   interval: Late Cenomanian–Late Santonian
   occurrences: 3
-  ma:
-  - 83.6
-  - 100.5
+  ma: [83.6, 100.5]
+  id: [unnamed-haqel-lebanon, unnamed-sahil-alma-lebanon]
 - formation: Sannine
   group: ''
   members: []
@@ -54,9 +53,8 @@ formations:
   regions: []
   interval: Middle Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: sannine-lebanon
 fossil_material:
   holotype: ''
   material: ''
@@ -75,8 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: P. L. Forey. 1973. A revision of the elopiform fishes, fossil and recent. Bulletin of the British Museum (Natural
-    History), Geology Supplement 10:1-222
+  text: P. L. Forey. 1973. A revision of the elopiform fishes, fossil and recent. Bulletin of the British Museum
+    (Natural History), Geology Supplement 10:1-222
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lebonichthys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lebonichthys
@@ -89,8 +87,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Named in the cited classification (Bonefishes) without further data: read the original description for species, age,
-    locality and material.'
+  - 'Named in the cited classification (Bonefishes) without further data: read the original description for species,
+    age, locality and material.'
   - Summary built only from the database record or a classification list; rewrite it from the original description.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

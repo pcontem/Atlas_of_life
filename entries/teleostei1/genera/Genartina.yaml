@@ -2,13 +2,13 @@ name: Genartina
 rank: genus
 parent: albuliformes
 incertae_sedis: true
-placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Albuliformes. No
-  recent phylogenetic analysis placing it was read (pending).
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Albuliformes.
+  No recent phylogenetic analysis placing it was read (pending).
 authority: Frizzell and Dante 1965
 type_species: ''
 type_species_note: ''
-summary: An albuliform from the Paleocene to Eocene of the United States and Denmark, with three species in the Paleobiology
-  Database.
+summary: An albuliform from the Paleocene to Eocene of the United States and Denmark, with three species in the
+  Paleobiology Database.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -41,49 +41,40 @@ species:
 formations:
 - formation: Cook Mountain
   group: ''
-  members:
-  - Wheelock
+  members: [Wheelock]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Middle Eocene
   occurrences: 2
-  ma:
-  - 37.71
-  - 48.07
+  ma: [37.71, 48.07]
+  id: cook-mountain-united-states
 - formation: Stone City
   group: ''
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 56.0
+  ma: [33.9, 56.0]
+  id: stone-city-united-states
 - formation: Weches
   group: ''
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Middle Eocene
   occurrences: 1
-  ma:
-  - 37.71
-  - 48.07
+  ma: [37.71, 48.07]
+  id: weches-united-states
 - formation: Lisbon
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Middle Eocene
   occurrences: 1
-  ma:
-  - 37.71
-  - 48.07
+  ma: [37.71, 48.07]
+  id: lisbon-united-states
 - formation: Lellinge Greensand
   group: ''
   members: []
@@ -91,9 +82,8 @@ formations:
   regions: []
   interval: Selandian
   occurrences: 1
-  ma:
-  - 59.24
-  - 61.66
+  ma: [59.24, 61.66]
+  id: lellinge-greensand-denmark
 - formation: Unnamed unit
   group: ''
   members: []
@@ -101,21 +91,17 @@ formations:
   regions: []
   interval: Selandian
   occurrences: 1
-  ma:
-  - 59.24
-  - 61.66
+  ma: [59.24, 61.66]
+  id: unnamed-vestre-gasvrk-denmark
 - formation: Santiago
   group: ''
-  members:
-  - B
+  members: [B]
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: santiago-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -134,8 +120,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. L. Frizzell and J. H. Dante. 1965. Otoliths of some early Cenozoic fishes of the Gulf Coast. Journal of Paleontology
-    39(4):687-718
+  text: D. L. Frizzell and J. H. Dante. 1965. Otoliths of some early Cenozoic fishes of the Gulf Coast. Journal
+    of Paleontology 39(4):687-718
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Genartina (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Genartina

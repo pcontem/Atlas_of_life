@@ -225,54 +225,57 @@ formations:
   regions: []
   interval: Tortonian
   occurrences: 4
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id:
+  - unnamed-costa-vescovato-italy
+  - unnamed-montegibbio-italy
+  - unnamed-stirone-river-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - North Island
+  regions: [North Island]
   interval: Lillburnian–Kapitean
   occurrences: 2
-  ma:
-  - 5.333
-  - 15.1
+  ma: [5.333, 15.1]
+  id: unnamed-x17-f9496-new-zealand
 - formation: Gutingkeng
   group: ''
   members: []
   country: Taiwan
-  regions:
-  - Taiwan
+  regions: [Taiwan]
   interval: Early Pliocene
   occurrences: 2
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: gutingkeng-taiwan
 - formation: Waihao Greensand
   group: ''
-  members:
-  - upper
+  members: [upper]
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Kaiatan
   occurrences: 1
-  ma:
-  - 36.7
-  - 39.1
+  ma: [36.7, 39.1]
+  id: waihao-greensand-new-zealand
 - formation: Sant’Agata Fossili
   group: ''
   members: []
   country: Italy
-  regions:
-  - Asti
+  regions: [Asti]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: santagata-fossili-italy
+distribution:
+  summary: ''
+  countries: [AS, CL, CO, MX, NC, NZ, PW, RE, TW, UM, US, WF]
+  introduced: []
+  records: 319
+  gbif_key: 2403344
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -284,8 +287,8 @@ images:
   file: Congridae (10.11646-zootaxa.4845.2.2) Figure 9.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Congridae_%2810.11646-zootaxa.4845.2.2%29_Figure_9.jpg/960px-Congridae_%2810.11646-zootaxa.4845.2.2%29_Figure_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Congridae_(10.11646-zootaxa.4845.2.2)_Figure_9.jpg
-  artist: 'Smith, D.G., Karmovskaya, E.S. & da Silva, J.P.C.B. 2020. A new congrid eel (Teleostei: Anguilliformes: Congridae)
-    from the Western Pacific, with an analysis of its relationships. Zootaxa 4845(2): 191–210.'
+  artist: 'Smith, D.G., Karmovskaya, E.S. & da Silva, J.P.C.B. 2020. A new congrid eel (Teleostei: Anguilliformes:
+    Congridae) from the Western Pacific, with an analysis of its relationships. Zootaxa 4845(2): 191–210.'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-09-02'
@@ -297,8 +300,8 @@ images:
   file: Bathycongrus villosus (10.11646-zootaxa.4845.2.2) Figure 1.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bathycongrus_villosus_%2810.11646-zootaxa.4845.2.2%29_Figure_1.jpg/960px-Bathycongrus_villosus_%2810.11646-zootaxa.4845.2.2%29_Figure_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Bathycongrus_villosus_(10.11646-zootaxa.4845.2.2)_Figure_1.jpg
-  artist: 'Smith, D.G., Karmovskaya, E.S. & da Silva, J.P.C.B. 2020. A new congrid eel (Teleostei: Anguilliformes: Congridae)
-    from the Western Pacific, with an analysis of its relationships. Zootaxa 4845(2): 191–210.'
+  artist: 'Smith, D.G., Karmovskaya, E.S. & da Silva, J.P.C.B. 2020. A new congrid eel (Teleostei: Anguilliformes:
+    Congridae) from the Western Pacific, with an analysis of its relationships. Zootaxa 4845(2): 191–210.'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-09-02'
@@ -310,8 +313,8 @@ images:
   file: Bathycongrus villosus (10.11646-zootaxa.4845.2.2) Figure 2.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bathycongrus_villosus_%2810.11646-zootaxa.4845.2.2%29_Figure_2.jpg/960px-Bathycongrus_villosus_%2810.11646-zootaxa.4845.2.2%29_Figure_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Bathycongrus_villosus_(10.11646-zootaxa.4845.2.2)_Figure_2.jpg
-  artist: 'Smith, D.G., Karmovskaya, E.S. & da Silva, J.P.C.B. 2020. A new congrid eel (Teleostei: Anguilliformes: Congridae)
-    from the Western Pacific, with an analysis of its relationships. Zootaxa 4845(2): 191–210.'
+  artist: 'Smith, D.G., Karmovskaya, E.S. & da Silva, J.P.C.B. 2020. A new congrid eel (Teleostei: Anguilliformes:
+    Congridae) from the Western Pacific, with an analysis of its relationships. Zootaxa 4845(2): 191–210.'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-09-02'
@@ -332,17 +335,22 @@ sources:
 - kind: literature
   text: E. Casier. 1966. Faune ichthyologique du London Clay
 - kind: literature
-  text: 'Karmovskaya, E.S. 2011. New Species of the Genus ''''Bathycongrus''''—''''B. parviporus'''' (Congridae, Anguilliformes)—from
-    Waters of Central Vietnam (Nha Trang and Van Phong Bays). Journal of Ichthyology 51(6): 417–425. doi:10.1134/S0032945211040060'
+  text: 'Karmovskaya, E.S. 2011. New Species of the Genus ''''Bathycongrus''''—''''B. parviporus'''' (Congridae,
+    Anguilliformes)—from Waters of Central Vietnam (Nha Trang and Van Phong Bays). Journal of Ichthyology 51(6):
+    417–425. doi:10.1134/S0032945211040060'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bathycongrus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bathycongrus
 - kind: database
-  text: Catalogue of Life, latest release — Bathycongrus Ogilby, 1898 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Bathycongrus Ogilby, 1898 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV5QR
 - kind: encyclopedia
   text: Wikipedia contributors. “Bathycongrus”. English Wikipedia, revision 1366360561.
   url: https://en.wikipedia.org/w/index.php?title=Bathycongrus&oldid=1366360561
+- kind: database
+  text: GBIF.org — occurrence records of Bathycongrus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403344
 curation:
   status: draft
   origin: ai-draft

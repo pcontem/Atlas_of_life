@@ -46,117 +46,104 @@ species:
 formations:
 - formation: Calvert
   group: Chesapeake
-  members:
-  - Plum Point
+  members: [Plum Point]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Serravallian
   occurrences: 2
-  ma:
-  - 11.63
-  - 13.82
+  ma: [11.63, 13.82]
+  id: calvert-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Chattian–Langhian
   occurrences: 2
-  ma:
-  - 13.82
-  - 27.3
+  ma: [13.82, 27.3]
+  id: [unnamed-balcombe-bay-langhian-australia, unnamed-bells-beach-australia]
 - formation: Jan Juc
   group: ''
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: jan-juc-australia
 - formation: Alachua
   group: ''
   members: []
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Late Clarendonian
   occurrences: 1
-  ma:
-  - 9.4
-  - 12.5
+  ma: [9.4, 12.5]
+  id: alachua-united-states
 - formation: Bermont
   group: ''
   members: []
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Calabrian
   occurrences: 1
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: bermont-united-states
 - formation: Pungo River
   group: ''
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Aquitanian–Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 23.04
+  ma: [13.82, 23.04]
+  id: pungo-river-united-states
 - formation: Tlayúa
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: Mexico
-  regions:
-  - Puebla
+  regions: [Puebla]
   interval: Middle Albian–Late Albian
   occurrences: 1
-  ma:
-  - 100.5
-  - 110.1
+  ma: [100.5, 110.1]
+  id: tlayua-mexico
 - formation: London Clay
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Choptank
   group: Chesapeake
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Serravallian
   occurrences: 1
-  ma:
-  - 11.63
-  - 13.82
+  ma: [11.63, 13.82]
+  id: choptank-united-states
 - formation: Eastover
   group: Chesapeake
-  members:
-  - Claremont Manor
+  members: [Claremont Manor]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: eastover-united-states
+distribution:
+  summary: ''
+  countries: [AU, BL, BQ, BZ, CO, GF, KY, MX, PR, TW, US, VI]
+  introduced: []
+  records: 62457
+  gbif_key: 2346650
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -223,16 +210,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Megalops (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megalops
 - kind: database
-  text: Catalogue of Life, latest release — Megalops Lacepède, 1803 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Megalops Lacepède, 1803 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVJW8
 - kind: encyclopedia
   text: Wikipedia contributors. “Tarpon”. English Wikipedia, revision 1390116005.
   url: https://en.wikipedia.org/w/index.php?title=Tarpon&oldid=1390116005
+- kind: database
+  text: GBIF.org — occurrence records of Megalops per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2346650
 curation:
   status: draft
   origin: ai-draft

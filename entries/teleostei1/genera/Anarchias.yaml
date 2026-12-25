@@ -86,6 +86,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [JP, MU, MX, NC, PA, PF, TO, WF]
+  introduced: []
+  records: 143
+  gbif_key: 2404342
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -140,24 +150,28 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'M. Fourriére, H. Reyes-Bonilla, F. A. Rodríguez-Zaragoza, and N. Crane. 2014. Fishes of Clipperton Atoll, Eastern
-    Pacific: Checklist, Endemism, and Analysis of Completeness of the Inventory. Pacific Science 68(3):375-395'
+  text: 'M. Fourriére, H. Reyes-Bonilla, F. A. Rodríguez-Zaragoza, and N. Crane. 2014. Fishes of Clipperton Atoll,
+    Eastern Pacific: Checklist, Endemism, and Analysis of Completeness of the Inventory. Pacific Science 68(3):375-395'
 - kind: literature
-  text: 'McCosker, John E; Stewart, Andrew L 2010. Additions to the New Zealand marine eel fauna with the description of a
-    new moray, ''''Anarchias supremus'''' (Teleostei: Muraenidae), and comments on the identity of ''''Gymnothorax griffini''''
-    Whitley & Phillips. Journal of the Royal Society of New Zealand 36(2): 83&ndash;95. doi:10.1080/03014223.2006.9517802'
+  text: 'McCosker, John E; Stewart, Andrew L 2010. Additions to the New Zealand marine eel fauna with the description
+    of a new moray, ''''Anarchias supremus'''' (Teleostei: Muraenidae), and comments on the identity of ''''Gymnothorax
+    griffini'''' Whitley & Phillips. Journal of the Royal Society of New Zealand 36(2): 83&ndash;95. doi:10.1080/03014223.2006.9517802'
 - kind: literature
-  text: 'Reece, Joshua S; Smith, David G; Holm, Erling 2010. The Moray Eels of the ''''Anarchias cantonensis'''' Group (Anguilliformes:
-    Muraenidae), with Description of Two New Species. Copeia 2010(3): 421&ndash;430. doi:10.1643/Ci-09-189'
+  text: 'Reece, Joshua S; Smith, David G; Holm, Erling 2010. The Moray Eels of the ''''Anarchias cantonensis''''
+    Group (Anguilliformes: Muraenidae), with Description of Two New Species. Copeia 2010(3): 421&ndash;430. doi:10.1643/Ci-09-189'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Anarchias (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anarchias
 - kind: database
-  text: Catalogue of Life, latest release — Anarchias Jordan & Starks, 1906 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Anarchias Jordan & Starks, 1906 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KTYLD
 - kind: encyclopedia
   text: Wikipedia contributors. “Anarchias”. English Wikipedia, revision 1345186478.
   url: https://en.wikipedia.org/w/index.php?title=Anarchias&oldid=1345186478
+- kind: database
+  text: GBIF.org — occurrence records of Anarchias per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404342
 curation:
   status: draft
   origin: ai-draft

@@ -51,96 +51,80 @@ species:
 formations:
 - formation: Green River
   group: ''
-  members:
-  - Fossil Butte
-  - Laney
+  members: [Fossil Butte, Laney]
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Wasatchian–Eocene
   occurrences: 6
-  ma:
-  - 33.9
-  - 56.0
+  ma: [33.9, 56.0]
+  id: green-river-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: India
-  regions:
-  - Andhra Pradesh
-  - Madhya Pradesh
+  regions: [Andhra Pradesh, Madhya Pradesh]
   interval: Late Maastrichtian
   occurrences: 4
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id:
+  - unnamed-asifabad-a-india
+  - unnamed-kisalpuri-india
+  - unnamed-naskal-microvertebrate-site-india
+  - unnamed-timsanpalli-india
 - formation: Santa Lucía
   group: ''
   members: []
   country: Bolivia
-  regions:
-  - Mizque
+  regions: [Mizque]
   interval: Danian
   occurrences: 1
-  ma:
-  - 61.66
-  - 66.0
+  ma: [61.66, 66.0]
+  id: santa-lucia-bolivia
 - formation: Bridger
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Bridgerian
   occurrences: 1
-  ma:
-  - 45.9
-  - 51.1
+  ma: [45.9, 51.1]
+  id: bridger-united-states
 - formation: Tenejapa-Lacandon
   group: ''
   members: []
   country: Mexico
-  regions:
-  - Chiapas
+  regions: [Chiapas]
   interval: Danian
   occurrences: 1
-  ma:
-  - 61.66
-  - 66.0
+  ma: [61.66, 66.0]
+  id: tenejapa-lacandon-mexico
 - formation: Infratrappean Beds
   group: ''
   members: []
   country: India
-  regions:
-  - Andhra Pradesh
+  regions: [Andhra Pradesh]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: infratrappean-beds-india
 - formation: Lameta
   group: ''
-  members:
-  - Lower Limestone
+  members: [Lower Limestone]
   country: India
-  regions:
-  - Madhya Pradesh
+  regions: [Madhya Pradesh]
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: lameta-india
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - washington
+  regions: [washington]
   interval: Paleogene
   occurrences: 1
-  ma:
-  - 23.04
-  - 66.0
+  ma: [23.04, 66.0]
+  id: unnamed-gmu-334-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -173,8 +157,8 @@ images:
   height: 758
   review: unreviewed
 - kind: fossil
-  file: FMIB 51753 Phareodus testis (Cope) From a specimen 20 inches long collected at Fossil, Wyo, in the Museum of the Univ
-    of Wyoming.jpeg
+  file: FMIB 51753 Phareodus testis (Cope) From a specimen 20 inches long collected at Fossil, Wyo, in the Museum
+    of the Univ of Wyoming.jpeg
   url: https://upload.wikimedia.org/wikipedia/commons/3/3c/FMIB_51753_Phareodus_testis_%28Cope%29_From_a_specimen_20_inches_long_collected_at_Fossil%2C_Wyo%2C_in_the_Museum_of_the_Univ_of_Wyoming.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:FMIB_51753_Phareodus_testis_(Cope)_From_a_specimen_20_inches_long_collected_at_Fossil,_Wyo,_in_the_Museum_of_the_Univ_of_Wyoming.jpeg
   artist: Wilbur C. Knight
@@ -190,7 +174,7 @@ images:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Gfp-phareodus-sp.jpg/960px-Gfp-phareodus-sp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Gfp-phareodus-sp.jpg
   artist: Yinan Chen
-  license: Public Domain
+  license: Public domain
   license_url: https://web.archive.org/web/20230926203737/https://creativecommons.org/licenses/publicdomain/
   date: ''
   caption: Phareodus
@@ -304,11 +288,11 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: J. Leidy. 1873. Part I. Contributions to the extinct vertebrate fauna of the western territories.  In F. V. Hayden
-    (ed.), Report of the United States Geological Survey of the Territories 1:1-358
+  text: J. Leidy. 1873. Part I. Contributions to the extinct vertebrate fauna of the western territories.  In F.
+    V. Hayden (ed.), Report of the United States Geological Survey of the Territories 1:1-358
 - kind: literature
-  text: 'Mustoe, G.E. 2023. The First Discovery of a Fish Fossil (''''Phareodus'''' sp.) from Paleogene Fluvial Deposits in
-    Western Washington State, USA. Geosciences 13(9): 255. doi:10.3390/geosciences13090255'
+  text: 'Mustoe, G.E. 2023. The First Discovery of a Fish Fossil (''''Phareodus'''' sp.) from Paleogene Fluvial
+    Deposits in Western Washington State, USA. Geosciences 13(9): 255. doi:10.3390/geosciences13090255'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Phareodus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phareodus

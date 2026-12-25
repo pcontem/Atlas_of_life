@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 2
+  gbif_key: 2404598
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -44,11 +54,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Leptenchelys Myers & Wade, 1941 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Leptenchelys Myers & Wade, 1941 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVHV6
 - kind: encyclopedia
   text: Wikipedia contributors. “Leptenchelys”. English Wikipedia, revision 1367823254.
   url: https://en.wikipedia.org/w/index.php?title=Leptenchelys&oldid=1367823254
+- kind: database
+  text: GBIF.org — occurrence records of Leptenchelys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404598
 curation:
   status: draft
   origin: ai-draft

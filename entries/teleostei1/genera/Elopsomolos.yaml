@@ -29,13 +29,11 @@ formations:
   group: Weißjura
   members: []
   country: Germany
-  regions:
-  - Bayern
+  regions: [Bayern]
   interval: Late Kimmeridgian
   occurrences: 1
-  ma:
-  - 149.2
-  - 152.21
+  ma: [149.2, 152.21]
+  id: painten-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -54,12 +52,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'Arratia, Gloria 2000. Remarkable teleostean fishes from the Late Jurassic of southern Germany and their phylogenetic
-    relationships. Fossil Record 3(1): 137–179. doi:10.1002/mmng.20000030108'
+  text: 'Arratia, Gloria 2000. Remarkable teleostean fishes from the Late Jurassic of southern Germany and their
+    phylogenetic relationships. Fossil Record 3(1): 137–179. doi:10.1002/mmng.20000030108'
   url: https://doi.org/10.1002/mmng.20000030108
 - kind: original
-  text: G. Arratia. 2000. Remarkable teleostean fishes from the Late Jurassic of southern Germany and their phylogenetic relationships.
-    Mitteilungen aus dem Museum für Naturkunde in Berlin, Geowissenschaften Reihe 3:137-179
+  text: G. Arratia. 2000. Remarkable teleostean fishes from the Late Jurassic of southern Germany and their phylogenetic
+    relationships. Mitteilungen aus dem Museum für Naturkunde in Berlin, Geowissenschaften Reihe 3:137-179
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Elopsomolos (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Elopsomolos
@@ -72,8 +70,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Named in the cited classification (Elopidae) without further data: read the original description for species, age, locality
-    and material.'
+  - 'Named in the cited classification (Elopidae) without further data: read the original description for species,
+    age, locality and material.'
   - Summary built only from the database record or a classification list; rewrite it from the original description.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

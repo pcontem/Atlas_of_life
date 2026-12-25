@@ -99,9 +99,18 @@ formations:
   regions: []
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: unnamed-saubriges-paleocanyon-chattian-france
+distribution:
+  summary: ''
+  countries: [AO, AU, BJ, CA, CD, CG, CI, CL, CM, CO, GA, GH, GN, GQ, GW, LR, NC, NG, NZ, SL, TG, UM, US, ZA]
+  introduced: []
+  records: 1201
+  gbif_key: 2405460
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -170,17 +179,21 @@ sources:
 - kind: literature
   text: L. R. David. 1943. Miocene Fishes of Southern California. Geological Society of America Special Paper 43:1-187
 - kind: literature
-  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes. Zootaxa 3882(1):
-    1–230. doi:10.11646/zootaxa.3882.1.1'
+  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes.
+    Zootaxa 3882(1): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Halosaurus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Halosaurus
 - kind: database
-  text: Catalogue of Life, latest release — Halosaurus Johnson, 1864 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Halosaurus Johnson, 1864 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVD9R
 - kind: encyclopedia
   text: Wikipedia contributors. “Halosaurus”. English Wikipedia, revision 1345029511.
   url: https://en.wikipedia.org/w/index.php?title=Halosaurus&oldid=1345029511
+- kind: database
+  text: GBIF.org — occurrence records of Halosaurus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405460
 curation:
   status: draft
   origin: ai-draft

@@ -74,6 +74,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, JP, PF, WF]
+  introduced: []
+  records: 31
+  gbif_key: 2404834
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -106,8 +116,8 @@ images:
   height: 871
   review: unreviewed
 - kind: photo
-  file: Muraenichthys macrostomus - 1864 - Print - Iconographia Zoologica - Special Collections University of Amsterdam -
-    UBA01 IZ15200041.tif
+  file: Muraenichthys macrostomus - 1864 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ15200041.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Muraenichthys_macrostomus_-_1864_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200041.tif/lossy-page1-960px-Muraenichthys_macrostomus_-_1864_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200041.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Muraenichthys_macrostomus_-_1864_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200041.tif
   artist: Unknown (no author on the Commons page)
@@ -129,14 +139,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Hibino, Y. 2015. A new species of ''''Muraenichthys'''' (Anguilliformes: Ophichthidae) from the Indo-Pacific, with
-    revised generic diagnosis. Zootaxa 4060(1): 62–70. doi:10.11646/zootaxa.4060.1.10'
+  text: 'Hibino, Y. 2015. A new species of ''''Muraenichthys'''' (Anguilliformes: Ophichthidae) from the Indo-Pacific,
+    with revised generic diagnosis. Zootaxa 4060(1): 62–70. doi:10.11646/zootaxa.4060.1.10'
 - kind: database
-  text: Catalogue of Life, latest release — Muraenichthys Bleeker, 1853 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Muraenichthys Bleeker, 1853 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV62Z
 - kind: encyclopedia
   text: Wikipedia contributors. “Muraenichthys”. English Wikipedia, revision 1383669477.
   url: https://en.wikipedia.org/w/index.php?title=Muraenichthys&oldid=1383669477
+- kind: database
+  text: GBIF.org — occurrence records of Muraenichthys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404834
 curation:
   status: draft
   origin: ai-draft

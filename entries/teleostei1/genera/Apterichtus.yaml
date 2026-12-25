@@ -152,6 +152,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BR, ES, FR, ID, JP, NC, PF, PH]
+  introduced: []
+  records: 231
+  gbif_key: 2405277
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -218,11 +228,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Apterichtus Duméril, 1806 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Apterichtus Duméril, 1806 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KTYPZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Apterichtus”. English Wikipedia, revision 1390201462.
   url: https://en.wikipedia.org/w/index.php?title=Apterichtus&oldid=1390201462
+- kind: database
+  text: GBIF.org — occurrence records of Apterichtus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405277
 curation:
   status: draft
   origin: ai-draft

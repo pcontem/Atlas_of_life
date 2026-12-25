@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The white ribbon eel, a slender moray of Indo-Pacific reefs.
 extant: true
 size:
-  length_m:
-  - 0.2
-  - 0.76
+  length_m: [0.2, 0.76]
   note: From the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [GU, ID, JP, PH, SC]
+  introduced: []
+  records: 94
+  gbif_key: 2404390
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -94,11 +102,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Pseudechidna Bleeker, 1863 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Pseudechidna Bleeker, 1863 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVQVH
 - kind: encyclopedia
   text: Wikipedia contributors. “White ribbon eel”. English Wikipedia, revision 1354831935.
   url: https://en.wikipedia.org/w/index.php?title=White_ribbon_eel&oldid=1354831935
+- kind: database
+  text: GBIF.org — occurrence records of Pseudechidna per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404390
 curation:
   status: draft
   origin: ai-draft

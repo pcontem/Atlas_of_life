@@ -28,16 +28,13 @@ species:
 formations:
 - formation: Nachukui
   group: ''
-  members:
-  - Apak
-  - Muruongori
+  members: [Apak, Muruongori]
   country: Kenya
   regions: []
   interval: Zanclean–Piacenzian
   occurrences: 2
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: nachukui-kenya
 - formation: Unnamed unit
   group: ''
   members: []
@@ -45,31 +42,26 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 2
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-gobero-mid-holocene-middens-1-4-niger
 - formation: Nawata
   group: ''
-  members:
-  - Lower Nawata
+  members: [Lower Nawata]
   country: Kenya
   regions: []
   interval: Tortonian–Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: nawata-kenya
 - formation: Nawata or Nachukui
   group: ''
-  members:
-  - Upper Nawata and Apak
+  members: [Upper Nawata and Apak]
   country: Kenya
   regions: []
   interval: Messinian–Zanclean
   occurrences: 1
-  ma:
-  - 3.6
-  - 7.246
+  ma: [3.6, 7.246]
+  id: nawata-or-nachukui-kenya
 - formation: Lokone Sandstone
   group: ''
   members: []
@@ -77,20 +69,27 @@ formations:
   regions: []
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: lokone-sandstone-kenya
 - formation: Maradah
   group: ''
-  members:
-  - Qarat Jahanam
+  members: [Qarat Jahanam]
   country: Libya
   regions: []
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: maradah-libya
+distribution:
+  summary: ''
+  countries: [BJ, CI, CM, GA, NG, TD]
+  introduced: []
+  records: 176
+  gbif_key: 7703723
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -133,19 +132,23 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'P. C. Sereno, E. A. A. Garcea, H. Jousse, C. M. Stojanowski, J.-F. Saliège, A. Maga, O. A. Ide, K. J. Knudson, A.
-    M. Mercuri, T. W. Stafford Jr., T. G. Kaye, C. Giraudi, I. Massamba N''siala, E. Cocca, H. M. Moots, D. B. Dutheil, and
-    J. P. Stivers. 2008. Lakeside cemeteries in the Sahara: 5000 years of Holocene population and environmental change. PLoS
-    ONE 3(8):e2995'
+  text: 'P. C. Sereno, E. A. A. Garcea, H. Jousse, C. M. Stojanowski, J.-F. Saliège, A. Maga, O. A. Ide, K. J. Knudson,
+    A. M. Mercuri, T. W. Stafford Jr., T. G. Kaye, C. Giraudi, I. Massamba N''siala, E. Cocca, H. M. Moots, D. B.
+    Dutheil, and J. P. Stivers. 2008. Lakeside cemeteries in the Sahara: 5000 years of Holocene population and environmental
+    change. PLoS ONE 3(8):e2995'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Heterotis (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heterotis
 - kind: database
-  text: Catalogue of Life, latest release — Heterotis Rüppell, 1828 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Heterotis Rüppell, 1828 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVCC6
 - kind: encyclopedia
   text: Wikipedia contributors. “African arowana”. English Wikipedia, revision 1334732063.
   url: https://en.wikipedia.org/w/index.php?title=African_arowana&oldid=1334732063
+- kind: database
+  text: GBIF.org — occurrence records of Heterotis per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/7703723
 curation:
   status: draft
   origin: ai-draft

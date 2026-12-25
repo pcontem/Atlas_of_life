@@ -36,13 +36,11 @@ formations:
   group: Wakino
   members: []
   country: Japan
-  regions:
-  - Fukuoka
+  regions: [Fukuoka]
   interval: Neocomian
   occurrences: 1
-  ma:
-  - 125.77
-  - 143.1
+  ma: [125.77, 143.1]
+  id: third-japan
 fossil_material:
   holotype: ''
   material: ''
@@ -64,8 +62,8 @@ images:
   review: unreviewed
 sources:
 - kind: literature
-  text: Y. Yabumoto. 1994. Early Cretaceous freshwater fish fauna in Kyushu, Japan. Bulletin of the Kitakyushu Museum of Natural
-    History 13:107-254
+  text: Y. Yabumoto. 1994. Early Cretaceous freshwater fish fauna in Kyushu, Japan. Bulletin of the Kitakyushu Museum
+    of Natural History 13:107-254
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Yungkangichthys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Yungkangichthys
@@ -78,8 +76,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Named in the cited classification (Lycopteridae) without further data: read the original description for species, age,
-    locality and material.'
+  - 'Named in the cited classification (Lycopteridae) without further data: read the original description for species,
+    age, locality and material.'
   - Summary built only from the database record or a classification list; rewrite it from the original description.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

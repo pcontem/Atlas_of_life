@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The abyssal halosaur, the largest of its family, found in all oceans between 1,100 and 3,500 m.
 extant: true
 size:
-  length_m:
-  - 0.9
-  - 0.9
+  length_m: [0.9, 0.9]
   note: Up to 90 cm, from the Wikipedia revision on the family.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, CA, FR, NZ, US]
+  introduced: []
+  records: 420
+  gbif_key: 2405478
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -94,11 +102,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Halosauropsis Collett, 1896 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Halosauropsis Collett, 1896 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVD9Q
 - kind: encyclopedia
   text: Wikipedia contributors. “Abyssal halosaur”. English Wikipedia, revision 1329080744.
   url: https://en.wikipedia.org/w/index.php?title=Abyssal_halosaur&oldid=1329080744
+- kind: database
+  text: GBIF.org — occurrence records of Halosauropsis per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405478
 curation:
   status: draft
   origin: ai-draft

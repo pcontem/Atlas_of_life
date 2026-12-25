@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 10386718
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -44,14 +54,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Smith, D. G. 2018. A new genus and species of congrid eel from the Philippines (Anguillliformes: Congridae: Bathymyrinae).
-    Zootaxa 4454(1): 78-83. doi:10.11646/zootaxa.4454.1.9'
+  text: 'Smith, D. G. 2018. A new genus and species of congrid eel from the Philippines (Anguillliformes: Congridae:
+    Bathymyrinae). Zootaxa 4454(1): 78-83. doi:10.11646/zootaxa.4454.1.9'
 - kind: database
-  text: Catalogue of Life, latest release — Rostroconger Smith, 2018 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Rostroconger Smith, 2018 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/D5345
 - kind: encyclopedia
   text: Wikipedia contributors. “Rostroconger”. English Wikipedia, revision 1355393988.
   url: https://en.wikipedia.org/w/index.php?title=Rostroconger&oldid=1355393988
+- kind: database
+  text: GBIF.org — occurrence records of Rostroconger per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/10386718
 curation:
   status: draft
   origin: ai-draft

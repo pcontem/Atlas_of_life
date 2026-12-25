@@ -29,25 +29,20 @@ formations:
   group: Belly River
   members: []
   country: Canada
-  regions:
-  - Alberta
-  - Saskatchewan
+  regions: [Alberta, Saskatchewan]
   interval: Late Campanian
   occurrences: 3
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: dinosaur-park-canada
 - formation: Fox Hills
   group: Montana
   members: []
   country: United States
-  regions:
-  - North Dakota
+  regions: [North Dakota]
   interval: Late Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: fox-hills-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -78,7 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Paratarpon (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paratarpon

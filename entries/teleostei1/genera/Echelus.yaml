@@ -51,9 +51,8 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 2
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: miretrain-marl-france
 - formation: Unnamed unit
   group: ''
   members: []
@@ -61,31 +60,38 @@ formations:
   regions: []
   interval: Burdigalian–Langhian
   occurrences: 2
-  ma:
-  - 13.82
-  - 20.45
+  ma: [13.82, 20.45]
+  id:
+  - unnamed-saubriges-paleocanyon-burdigalian-france
+  - unnamed-saubriges-paleocanyon-langhian-france
 - formation: London Clay
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Lower Saxony,
+  regions: ['Lower Saxony,']
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: unnamed-osteroden-sand-pit-germany
+distribution:
+  summary: ''
+  countries: [AU, ES, HR, IL]
+  introduced: []
+  records: 125
+  gbif_key: 2403274
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -152,23 +158,28 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Young, Sally V. T.; Williams, R. J. 2008. New information on the cranial anatomy of the eel genus Echelus Rafinesque,
-    1810 (Ophichthidae: Anguilliformes) from the Early Eocene. Geological Society, London, Special Publications 295(1): 311–336.
-    doi:10.1144/SP295.15'
+  text: 'Young, Sally V. T.; Williams, R. J. 2008. New information on the cranial anatomy of the eel genus Echelus
+    Rafinesque, 1810 (Ophichthidae: Anguilliformes) from the Early Eocene. Geological Society, London, Special Publications
+    295(1): 311–336. doi:10.1144/SP295.15'
 - kind: literature
-  text: 'McCosker, J.E. 2015. New species of the snake eels ''''Echelus'''' and ''''Ophichthus'''' (Anguilliformes: Ophichthidae)
-    from Taiwan. Zootaxa 4060(1): 71–85. doi:10.11646/zootaxa.4060.1.11'
+  text: 'McCosker, J.E. 2015. New species of the snake eels ''''Echelus'''' and ''''Ophichthus'''' (Anguilliformes:
+    Ophichthidae) from Taiwan. Zootaxa 4060(1): 71–85. doi:10.11646/zootaxa.4060.1.11'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Echelus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Echelus
 - kind: database
-  text: Catalogue of Life, latest release — Echelus Rafinesque, 1810 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Echelus Rafinesque, 1810 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV7BY
 - kind: encyclopedia
   text: Wikipedia contributors. “Echelus”. English Wikipedia, revision 1367726027.
   url: https://en.wikipedia.org/w/index.php?title=Echelus&oldid=1367726027
+- kind: database
+  text: GBIF.org — occurrence records of Echelus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403274
 curation:
   status: draft
   origin: ai-draft

@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 4286559
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -44,11 +54,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Sauromuraenesox Alcock, 1889 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Sauromuraenesox Alcock, 1889 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVSJ8
 - kind: encyclopedia
   text: Wikipedia contributors. “Sauromuraenesox”. English Wikipedia, revision 1355393976.
   url: https://en.wikipedia.org/w/index.php?title=Sauromuraenesox&oldid=1355393976
+- kind: database
+  text: GBIF.org — occurrence records of Sauromuraenesox per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/4286559
 curation:
   status: draft
   origin: ai-draft

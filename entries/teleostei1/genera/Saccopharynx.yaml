@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1372222826.
 summary: The gulper eels, black deep-sea fishes with huge mouths, stretchy stomachs and a glowing tail tip.
 extant: true
 size:
-  length_m:
-  - 2.0
-  - 2.0
+  length_m: [2.0, 2.0]
   note: Up to 2 m, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -82,6 +80,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [US]
+  introduced: []
+  records: 15
+  gbif_key: 2415364
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -90,8 +98,8 @@ fossil_material:
 biology: ''
 images:
 - kind: photo
-  file: FMIB 36014 Saccopharynx ampullaceus; a deep-sea eel, with the head of a larbe fish, which it has swallowed, showing
-    through the thin.jpeg
+  file: FMIB 36014 Saccopharynx ampullaceus; a deep-sea eel, with the head of a larbe fish, which it has swallowed,
+    showing through the thin.jpeg
   url: https://upload.wikimedia.org/wikipedia/commons/b/bd/FMIB_36014_Saccopharynx_ampullaceus%3B_a_deep-sea_eel%2C_with_the_head_of_a_larbe_fish%2C_which_it_has_swallowed%2C_showing_through_the_thin.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:FMIB_36014_Saccopharynx_ampullaceus;_a_deep-sea_eel,_with_the_head_of_a_larbe_fish,_which_it_has_swallowed,_showing_through_the_thin.jpeg
   artist: Sydney John Hickson
@@ -115,8 +123,8 @@ images:
   height: 516
   review: unreviewed
 - kind: photo
-  file: Saccopharynx flagellum - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
-    - UBA01 IZ15200001.tif
+  file: Saccopharynx flagellum - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of
+    Amsterdam - UBA01 IZ15200001.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Saccopharynx_flagellum_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200001.tif/lossy-page1-960px-Saccopharynx_flagellum_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200001.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Saccopharynx_flagellum_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200001.tif
   artist: Unknown (no author on the Commons page)
@@ -128,8 +136,8 @@ images:
   height: 3264
   review: unreviewed
 - kind: photo
-  file: Saccopharynx pelecanoides - 1881-1894 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
-    - UBA01 IZ15300001.tif
+  file: Saccopharynx pelecanoides - 1881-1894 - Print - Iconographia Zoologica - Special Collections University
+    of Amsterdam - UBA01 IZ15300001.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Saccopharynx_pelecanoides_-_1881-1894_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15300001.tif/lossy-page1-960px-Saccopharynx_pelecanoides_-_1881-1894_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15300001.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Saccopharynx_pelecanoides_-_1881-1894_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15300001.tif
   artist: Unknown (no author on the Commons page)
@@ -151,11 +159,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Saccopharynx Mitchill, 1824 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Saccopharynx Mitchill, 1824 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVXZD
 - kind: encyclopedia
   text: Wikipedia contributors. “Saccopharynx”. English Wikipedia, revision 1372222826.
   url: https://en.wikipedia.org/w/index.php?title=Saccopharynx&oldid=1372222826
+- kind: database
+  text: GBIF.org — occurrence records of Saccopharynx per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2415364
 curation:
   status: draft
   origin: ai-draft

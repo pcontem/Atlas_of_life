@@ -36,24 +36,20 @@ formations:
   group: Wakino
   members: []
   country: Japan
-  regions:
-  - Fukuoka
+  regions: [Fukuoka]
   interval: Neocomian
   occurrences: 4
-  ma:
-  - 125.77
-  - 143.1
+  ma: [125.77, 143.1]
+  id: third-japan
 - formation: Dongmyeong
   group: Gyeongsang
   members: []
   country: South Korea
-  regions:
-  - Kyongsangnam-do
+  regions: [Kyongsangnam-do]
   interval: Late Aptian–Early Albian
   occurrences: 1
-  ma:
-  - 110.1
-  - 119.57
+  ma: [110.1, 119.57]
+  id: dongmyeong-south-korea
 fossil_material:
   holotype: ''
   material: ''
@@ -84,8 +80,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: Y. Yabumoto. 1994. Early Cretaceous freshwater fish fauna in Kyushu, Japan. Bulletin of the Kitakyushu Museum of Natural
-    History 13:107-254
+  text: Y. Yabumoto. 1994. Early Cretaceous freshwater fish fauna in Kyushu, Japan. Bulletin of the Kitakyushu Museum
+    of Natural History 13:107-254
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Wakinoichthys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wakinoichthys

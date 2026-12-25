@@ -54,24 +54,30 @@ formations:
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - North Island
+  regions: [North Island]
   interval: Otaian
   occurrences: 1
-  ma:
-  - 18.7
-  - 21.7
+  ma: [18.7, 21.7]
+  id: waioha-shellbeds-new-zealand
 - formation: Unnamed unit
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Otaian
   occurrences: 1
-  ma:
-  - 18.7
-  - 21.7
+  ma: [18.7, 21.7]
+  id: unnamed-tengawai-river-new-zealand
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 2404402
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -102,16 +108,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Panturichthys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Panturichthys
 - kind: database
-  text: Catalogue of Life, latest release — Panturichthys Pellegrin, 1913 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Panturichthys Pellegrin, 1913 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVM76
 - kind: encyclopedia
   text: Wikipedia contributors. “Panturichthys”. English Wikipedia, revision 1256533051.
   url: https://en.wikipedia.org/w/index.php?title=Panturichthys&oldid=1256533051
+- kind: database
+  text: GBIF.org — occurrence records of Panturichthys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404402
 curation:
   status: draft
   origin: ai-draft

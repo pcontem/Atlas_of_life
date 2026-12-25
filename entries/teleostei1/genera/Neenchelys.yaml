@@ -92,6 +92,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 2404987
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -110,20 +120,24 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Hibino, Y. 2015. A new species of ''''Neenchelys'''' (Anguilliformes: Ophichthidae: Myrophinae) from the eastern
-    Indian Ocean. Zootaxa 4060(1): 56–61. doi:10.11646/zootaxa.4060.1.9'
+  text: 'Hibino, Y. 2015. A new species of ''''Neenchelys'''' (Anguilliformes: Ophichthidae: Myrophinae) from the
+    eastern Indian Ocean. Zootaxa 4060(1): 56–61. doi:10.11646/zootaxa.4060.1.9'
 - kind: literature
   text: 'Ho, H.-C. 2015. Renaming of three recently described eels of the genus ''''Neenchelys'''' (Teleostei: Anguilliformes:
     Ophichthidae) from the western Pacific. Zootaxa 4060(1): 49–51. doi:10.11646/zootaxa.4060.1.7'
 - kind: literature
-  text: 'Ho, H.-C. 2015. A new species of the worm-eel genus ''''Neenchelys'''' (Anguilliformes: Ophichthidae) from southern
-    Taiwan. Zootaxa 4060(1): 52–55. doi:10.11646/zootaxa.4060.1.8'
+  text: 'Ho, H.-C. 2015. A new species of the worm-eel genus ''''Neenchelys'''' (Anguilliformes: Ophichthidae) from
+    southern Taiwan. Zootaxa 4060(1): 52–55. doi:10.11646/zootaxa.4060.1.8'
 - kind: database
-  text: Catalogue of Life, latest release — Neenchelys Bamber, 1915 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Neenchelys Bamber, 1915 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVKZN
 - kind: encyclopedia
   text: Wikipedia contributors. “Neenchelys”. English Wikipedia, revision 1256780383.
   url: https://en.wikipedia.org/w/index.php?title=Neenchelys&oldid=1256780383
+- kind: database
+  text: GBIF.org — occurrence records of Neenchelys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404987
 curation:
   status: draft
   origin: ai-draft

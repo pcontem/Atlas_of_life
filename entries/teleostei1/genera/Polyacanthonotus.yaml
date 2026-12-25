@@ -38,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, CA]
+  introduced: []
+  records: 114
+  gbif_key: 2405508
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -92,14 +102,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes. Zootaxa 3882(1):
-    1–230. doi:10.11646/zootaxa.3882.1.1'
+  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes.
+    Zootaxa 3882(1): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: database
-  text: Catalogue of Life, latest release — Polyacanthonotus Bleeker, 1874 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Polyacanthonotus Bleeker, 1874 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVPVC
 - kind: encyclopedia
   text: Wikipedia contributors. “Polyacanthonotus”. English Wikipedia, revision 1345197744.
   url: https://en.wikipedia.org/w/index.php?title=Polyacanthonotus&oldid=1345197744
+- kind: database
+  text: GBIF.org — occurrence records of Polyacanthonotus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405508
 curation:
   status: draft
   origin: ai-draft

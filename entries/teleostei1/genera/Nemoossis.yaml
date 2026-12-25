@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BJ, CD, CG, CI, CM, GA, GH, GN, GQ, GW, LR, NG, SL, TG]
+  introduced: []
+  records: 609
+  gbif_key: 8889393
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -44,12 +54,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Nemoossis Hidaka, Tsukamoto & Iwatsuki, 2016 and its accepted living species (downloaded
-    2026-12-25).
+  text: Catalogue of Life, latest release — Nemoossis Hidaka, Tsukamoto & Iwatsuki, 2016 and its accepted living
+    species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVL9J
 - kind: encyclopedia
   text: Wikipedia contributors. “Long-fin bonefish”. English Wikipedia, revision 1370353429.
   url: https://en.wikipedia.org/w/index.php?title=Long-fin_bonefish&oldid=1370353429
+- kind: database
+  text: GBIF.org — occurrence records of Nemoossis per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/8889393
 curation:
   status: draft
   origin: ai-draft

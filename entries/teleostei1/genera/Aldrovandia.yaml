@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Halosaurs of the deep Pacific, Atlantic and Indian Oceans.
 extant: true
 size:
-  length_m:
-  - 0.55
-  - 0.55
+  length_m: [0.55, 0.55]
   note: Up to 55 cm, from the cited Wikipedia revision.
 age:
   first_ma: 15.98
@@ -62,13 +60,21 @@ formations:
   group: Morozaki
   members: []
   country: Japan
-  regions:
-  - Aichi
+  regions: [Aichi]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: morozaki-group-japan
+distribution:
+  summary: ''
+  countries: [AO, AS, AU, BR, CA, CO, NZ, PW, UM, US]
+  introduced: []
+  records: 683
+  gbif_key: 2405485
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -135,17 +141,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: F. Ohe. 1993. Deep fish assemblage from the Middle Miocene Morozaki Group, southern part of Chita Penninsula, Aichi
-    Prefecture, central Japan. Fossils from the Miocene Morozaki Group. Nagoya, Japan
+  text: F. Ohe. 1993. Deep fish assemblage from the Middle Miocene Morozaki Group, southern part of Chita Penninsula,
+    Aichi Prefecture, central Japan. Fossils from the Miocene Morozaki Group. Nagoya, Japan
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Aldrovandia (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Aldrovandia
 - kind: database
-  text: Catalogue of Life, latest release — Aldrovandia Goode & Bean, 1896 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Aldrovandia Goode & Bean, 1896 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KTWZ8
 - kind: encyclopedia
   text: Wikipedia contributors. “Aldrovandia”. English Wikipedia, revision 1345028680.
   url: https://en.wikipedia.org/w/index.php?title=Aldrovandia&oldid=1345028680
+- kind: database
+  text: GBIF.org — occurrence records of Aldrovandia per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405485
 curation:
   status: draft
   origin: ai-draft

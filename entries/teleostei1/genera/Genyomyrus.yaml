@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: A Congo River elephantfish, sole species of its genus.
 extant: true
 size:
-  length_m:
-  - 0.45
-  - 0.45
+  length_m: [0.45, 0.45]
   note: About 45 cm, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [CF]
+  introduced: []
+  records: 6
+  gbif_key: 2402531
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -70,11 +78,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Genyomyrus Boulenger, 1898 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Genyomyrus Boulenger, 1898 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVC3T
 - kind: encyclopedia
   text: Wikipedia contributors. “Genyomyrus”. English Wikipedia, revision 1355331913.
   url: https://en.wikipedia.org/w/index.php?title=Genyomyrus&oldid=1355331913
+- kind: database
+  text: GBIF.org — occurrence records of Genyomyrus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402531
 curation:
   status: draft
   origin: ai-draft

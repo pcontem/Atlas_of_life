@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The redface moray, a small moray of the Atlantic, eastern Pacific and western Indian Ocean.
 extant: true
 size:
-  length_m:
-  - 0.209
-  - 0.209
+  length_m: [0.209, 0.209]
   note: Up to 209 mm, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 7
+  gbif_key: 2404179
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -58,12 +66,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Monopenchelys Böhlke & McCosker, 1982 and its accepted living species (downloaded
-    2026-12-25).
+  text: Catalogue of Life, latest release — Monopenchelys Böhlke & McCosker, 1982 and its accepted living species
+    (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVJQ3
 - kind: encyclopedia
   text: Wikipedia contributors. “Monopenchelys”. English Wikipedia, revision 1366337888.
   url: https://en.wikipedia.org/w/index.php?title=Monopenchelys&oldid=1366337888
+- kind: database
+  text: GBIF.org — occurrence records of Monopenchelys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404179
 curation:
   status: draft
   origin: ai-draft

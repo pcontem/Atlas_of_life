@@ -2,8 +2,8 @@ name: Urenchelys
 rank: genus
 parent: anguilliformes
 incertae_sedis: true
-placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Anguilliformes /
-  Urenchelyidae. No recent phylogenetic analysis placing it was read (pending).
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Anguilliformes
+  / Urenchelyidae. No recent phylogenetic analysis placing it was read (pending).
 authority: Woodward 1900
 type_species: ''
 type_species_note: ''
@@ -42,35 +42,29 @@ formations:
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Early Turonian–Middle Turonian
   occurrences: 2
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: [unnamed-dover-united-kingdom, unnamed-houghton-united-kingdom]
 - formation: Niobrara
   group: Colorado
   members: []
   country: United States
-  regions:
-  - Kansas
+  regions: [Kansas]
   interval: Santonian
   occurrences: 1
-  ma:
-  - 83.6
-  - 85.7
+  ma: [83.6, 85.7]
+  id: niobrara-united-states
 - formation: Holleywell, New Pit, Lewes
   group: White Chalk
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Cenomanian–Turonian
   occurrences: 1
-  ma:
-  - 89.8
-  - 100.5
+  ma: [89.8, 100.5]
+  id: holleywell-new-pit-lewes-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
@@ -78,9 +72,8 @@ formations:
   regions: []
   interval: Early Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: unnamed-aachen-lutticher-strae-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -99,7 +92,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Urenchelys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Urenchelys

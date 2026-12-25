@@ -9,9 +9,7 @@ type_species_note: ''
 summary: The onejaws, tiny, nearly blind deep-sea eels with no upper jaw and a venomous fang on the snout.
 extant: true
 size:
-  length_m:
-  - 0.04
-  - 0.159
+  length_m: [0.04, 0.159]
   note: Usual lengths from 4 cm, maximum 15.9 cm, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -112,6 +110,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 2
+  gbif_key: 2415391
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -178,18 +186,23 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes. Zootaxa 3882(1):
-    1–230. doi:10.11646/zootaxa.3882.1.1'
+  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes.
+    Zootaxa 3882(1): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: literature
-  text: 'Poulsen, Jan Y.; Miller, Michael J.; Sado, Tetsuya; Hanel, Reinhold; Tsukamoto, Katsumi; Miya, Masaki 2018. Resolving
-    deep-sea pelagic saccopharyngiform eel mysteries: Identification of Neocyema and Monognathidae leptocephali and establishment
-    of a new fish family "Neocyematidae" based on larvae, adults and mitogenomic gene orders. PLOS ONE 13(7). doi:10.1371/journal.pone.0199982'
+  text: 'Poulsen, Jan Y.; Miller, Michael J.; Sado, Tetsuya; Hanel, Reinhold; Tsukamoto, Katsumi; Miya, Masaki 2018.
+    Resolving deep-sea pelagic saccopharyngiform eel mysteries: Identification of Neocyema and Monognathidae leptocephali
+    and establishment of a new fish family "Neocyematidae" based on larvae, adults and mitogenomic gene orders.
+    PLOS ONE 13(7). doi:10.1371/journal.pone.0199982'
 - kind: database
-  text: Catalogue of Life, latest release — Monognathus Bertin, 1936 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Monognathus Bertin, 1936 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVJMW
 - kind: encyclopedia
   text: Wikipedia contributors. “Monognathus”. English Wikipedia, revision 1313919095.
   url: https://en.wikipedia.org/w/index.php?title=Monognathus&oldid=1313919095
+- kind: database
+  text: GBIF.org — occurrence records of Monognathus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2415391
 curation:
   status: draft
   origin: ai-draft

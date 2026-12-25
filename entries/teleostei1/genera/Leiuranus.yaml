@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, ID, JP, NC, NF, PF, PH, SC]
+  introduced: []
+  records: 189
+  gbif_key: 2404454
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -98,11 +108,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Leiuranus Bleeker, 1853 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Leiuranus Bleeker, 1853 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVGR9
 - kind: encyclopedia
   text: Wikipedia contributors. “Leiuranus”. English Wikipedia, revision 1320475999.
   url: https://en.wikipedia.org/w/index.php?title=Leiuranus&oldid=1320475999
+- kind: database
+  text: GBIF.org — occurrence records of Leiuranus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404454
 curation:
   status: draft
   origin: ai-draft

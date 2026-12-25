@@ -2,8 +2,8 @@ name: Ectasis
 rank: genus
 parent: elopiformes
 incertae_sedis: true
-placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Elopiformes / Elopidae.
-  No recent phylogenetic analysis placing it was read (pending).
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Elopiformes
+  / Elopidae. No recent phylogenetic analysis placing it was read (pending).
 authority: Jordan and Gilbert 1919
 type_species: Ectasis proriger
 type_species_note: The only valid species.
@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: fernando-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -55,7 +53,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ectasis (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ectasis

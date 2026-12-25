@@ -92,6 +92,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, JP, TW]
+  introduced: []
+  records: 61
+  gbif_key: 2402991
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -122,14 +132,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Lin, J. 2015. ''''Saurenchelys gigas'''' sp. nov., a new nettastomatid eel (Teleostei, Anguilliformes, Nettastomatidae)
-    from the western central Pacific. Zootaxa 4060(1): 121–130. doi:10.11646/zootaxa.4060.1.14'
+  text: 'Lin, J. 2015. ''''Saurenchelys gigas'''' sp. nov., a new nettastomatid eel (Teleostei, Anguilliformes,
+    Nettastomatidae) from the western central Pacific. Zootaxa 4060(1): 121–130. doi:10.11646/zootaxa.4060.1.14'
 - kind: database
-  text: Catalogue of Life, latest release — Saurenchelys Peters, 1864 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Saurenchelys Peters, 1864 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVSHQ
 - kind: encyclopedia
   text: Wikipedia contributors. “Saurenchelys”. English Wikipedia, revision 1354869238.
   url: https://en.wikipedia.org/w/index.php?title=Saurenchelys&oldid=1354869238
+- kind: database
+  text: GBIF.org — occurrence records of Saurenchelys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402991
 curation:
   status: draft
   origin: ai-draft

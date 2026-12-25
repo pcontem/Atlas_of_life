@@ -675,31 +675,37 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 2
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: miretrain-marl-france
 - formation: Selsey
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: selsey-united-kingdom
 - formation: Elmore
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
+distribution:
+  summary: ''
+  countries: [AU, BD, BQ, BR, CL, CO, CR, CV, EC, ES, FJ, GF, GP, ID, JP, MQ, MX, MY, NC, NF, PA, PE, PF, PH, RE,
+    SG, TH, TL, TW, US, ZA]
+  introduced: []
+  records: 3312
+  gbif_key: 2404600
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -766,11 +772,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: C.-H. Lin, D. Nolf, E. Steurbaut, and A. Girone. 2017. Fish otoliths from the Lutetian of the Aquitaine Basin (SW
-    France), a breakthrough in the knowledge of the European Eocene ichthyofauna. Journal of Systematic Palaeontology 15(11):879-907
+  text: C.-H. Lin, D. Nolf, E. Steurbaut, and A. Girone. 2017. Fish otoliths from the Lutetian of the Aquitaine
+    Basin (SW France), a breakthrough in the knowledge of the European Eocene ichthyofauna. Journal of Systematic
+    Palaeontology 15(11):879-907
 - kind: literature
-  text: 'McCosker, J.E. 2015. New species of the snake eels ''''Echelus'''' and ''''Ophichthus'''' (Anguilliformes: Ophichthidae)
-    from Taiwan. Zootaxa 4060(1): 71–85. doi:10.11646/zootaxa.4060.1.11'
+  text: 'McCosker, J.E. 2015. New species of the snake eels ''''Echelus'''' and ''''Ophichthus'''' (Anguilliformes:
+    Ophichthidae) from Taiwan. Zootaxa 4060(1): 71–85. doi:10.11646/zootaxa.4060.1.11'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ophichthus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ophichthus
@@ -780,6 +787,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Ophichthus”. English Wikipedia, revision 1379783142.
   url: https://en.wikipedia.org/w/index.php?title=Ophichthus&oldid=1379783142
+- kind: database
+  text: GBIF.org — occurrence records of Ophichthus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404600
 curation:
   status: draft
   origin: ai-draft

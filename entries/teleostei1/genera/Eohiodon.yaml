@@ -6,8 +6,8 @@ placement_note: ''
 authority: Cavender 1966
 type_species: ''
 type_species_note: ''
-summary: A mooneye from the Paleocene to Eocene of the United States, Canada and elsewhere, with three species in the Paleobiology
-  Database.
+summary: A mooneye from the Paleocene to Eocene of the United States, Canada and elsewhere, with three species in
+  the Paleobiology Database.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -40,61 +40,49 @@ species:
 formations:
 - formation: Green River
   group: ''
-  members:
-  - Fossil Butte
+  members: [Fossil Butte]
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Wasatchian
   occurrences: 3
-  ma:
-  - 51.1
-  - 56.0
+  ma: [51.1, 56.0]
+  id: green-river-united-states
 - formation: Klondike Mountain
   group: ''
-  members:
-  - Tom Thumb Tuff
+  members: [Tom Thumb Tuff]
   country: United States
-  regions:
-  - Washington
+  regions: [Washington]
   interval: Lutetian
   occurrences: 2
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: klondike-mountain-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: [unnamed-h3-horsefly-river-locality-canada, unnamed-horsefly-mine-canada]
 - formation: Santa Lucía
   group: ''
   members: []
   country: Bolivia
-  regions:
-  - Mizque
+  regions: [Mizque]
   interval: Danian
   occurrences: 1
-  ma:
-  - 61.66
-  - 66.0
+  ma: [61.66, 66.0]
+  id: santa-lucia-bolivia
 - formation: Tranquille Beds
   group: Kamloops
   members: []
   country: Canada
-  regions:
-  - British Columbia
+  regions: [British Columbia]
   interval: Middle Eocene
   occurrences: 1
-  ma:
-  - 37.71
-  - 48.07
+  ma: [37.71, 48.07]
+  id: tranquille-beds-canada
 fossil_material:
   holotype: ''
   material: ''
@@ -113,7 +101,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: T. Cavender. 1966. Systematic Position of the North American Eocene Fish, "Leuciscus" rosei Hussakof. Copeia 1966(2):311-320
+  text: T. Cavender. 1966. Systematic Position of the North American Eocene Fish, "Leuciscus" rosei Hussakof. Copeia
+    1966(2):311-320
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Eohiodon (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eohiodon

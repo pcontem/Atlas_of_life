@@ -174,13 +174,11 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - Florida
+  regions: [Florida]
   interval: Calabrian
   occurrences: 2
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: bermont-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -188,42 +186,35 @@ formations:
   regions: []
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-harkstead-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-hot-springs-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Piedmont
+  regions: [Piedmont]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: unnamed-alba-italy
 - formation: Niveau du gypse d'Aix
   group: ''
   members: []
   country: France
-  regions:
-  - Bouches-Du-Rhone
+  regions: [Bouches-Du-Rhone]
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: niveau-du-gypse-d-aix-france
 - formation: Lede
   group: ''
   members: []
@@ -231,43 +222,45 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: lede-belgium
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Quebec
+  regions: [Quebec]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-hector-trudel-site-pointe-du-buisson-canada
 - formation: Unnamed unit
   group: ''
   members: []
   country: Belgium
-  regions:
-  - East Flanders
+  regions: [East Flanders]
   interval: Oligocene–Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 33.9
+  ma: [5.333, 33.9]
+  id: unnamed-kruibeke-belgium
 - formation: Boom
   group: ''
-  members:
-  - Terhagen
+  members: [Terhagen]
   country: Belgium
-  regions:
-  - Antwerp
+  regions: [Antwerp]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: boom-belgium
+distribution:
+  summary: ''
+  countries: [AU, BE, CA, CH, DE, DK, ES, FR, GB, IT, NL, 'NO', NZ, RE, SE, US]
+  introduced: []
+  records: 1212253
+  gbif_key: 2403092
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -279,8 +272,8 @@ images:
   file: Anguilla Export Treemap.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/fe/Anguilla_Export_Treemap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Anguilla_Export_Treemap.jpg
-  artist: 'R Haussman, Cesar Hidalgo, et. al. Creative Commons Attribution-Share alike 3.0 Unported license. See permission
-    to share at: http://atlas.media.mit.edu/about/permissions/'
+  artist: 'R Haussman, Cesar Hidalgo, et. al. Creative Commons Attribution-Share alike 3.0 Unported license. See
+    permission to share at: http://atlas.media.mit.edu/about/permissions/'
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0
   date: '2012-03-29'
@@ -323,20 +316,22 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Welter-Schultes, F. W.; Klug, R. 2009. Nomenclatural consequences resulting from the rediscovery of ''''Les figures
-    des plantes et animaux d''usage en médecine'''', a rare work published by Garsault in 1764, in the zoological literature.
-    The Bulletin of Zoological Nomenclature 66(3): 225–241. doi:10.21805/bzn.v66i3.a1'
+  text: 'Welter-Schultes, F. W.; Klug, R. 2009. Nomenclatural consequences resulting from the rediscovery of ''''Les
+    figures des plantes et animaux d''usage en médecine'''', a rare work published by Garsault in 1764, in the zoological
+    literature. The Bulletin of Zoological Nomenclature 66(3): 225–241. doi:10.21805/bzn.v66i3.a1'
 - kind: literature
-  text: 'Simenstad, Charles A.; Dadswell, Michael J.; Klauda, Ronald J.; Moffitt, Christine M.; Saunders, Richard L.; Rulifson,
-    Roger A.; Cooper, John E. 1989. Common Strategies of Anadromous and Catadromous Fishes. Copeia 1989(4): 1094. doi:10.2307/1446011'
+  text: 'Simenstad, Charles A.; Dadswell, Michael J.; Klauda, Ronald J.; Moffitt, Christine M.; Saunders, Richard
+    L.; Rulifson, Roger A.; Cooper, John E. 1989. Common Strategies of Anadromous and Catadromous Fishes. Copeia
+    1989(4): 1094. doi:10.2307/1446011'
 - kind: literature
-  text: 'Pfaff, Cathrin; Zorzin, Roberto; Kriwet, Jürgen 2016. Evolution of the locomotory system in eels (Teleostei: Elopomorpha).
-    BMC Evolutionary Biology 16(1): 159. doi:10.1186/s12862-016-0728-7'
+  text: 'Pfaff, Cathrin; Zorzin, Roberto; Kriwet, Jürgen 2016. Evolution of the locomotory system in eels (Teleostei:
+    Elopomorpha). BMC Evolutionary Biology 16(1): 159. doi:10.1186/s12862-016-0728-7'
 - kind: literature
-  text: 'Berg, T; Steen, J. B 1965. Physiological mechanisms for aerial respiration in the eel. Comparative Biochemistry and
-    Physiology 15(4): 469–484. doi:10.1016/0010-406X(65)90147-7'
+  text: 'Berg, T; Steen, J. B 1965. Physiological mechanisms for aerial respiration in the eel. Comparative Biochemistry
+    and Physiology 15(4): 469–484. doi:10.1016/0010-406X(65)90147-7'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Anguilla (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Anguilla
@@ -346,6 +341,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Anguillidae”. English Wikipedia, revision 1392584459.
   url: https://en.wikipedia.org/w/index.php?title=Anguillidae&oldid=1392584459
+- kind: database
+  text: GBIF.org — occurrence records of Anguilla per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403092
 curation:
   status: draft
   origin: ai-draft

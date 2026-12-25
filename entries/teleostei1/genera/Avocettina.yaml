@@ -44,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BJ, CA, CD, CG, CI, CM, GA, GB, GH, GN, GQ, GW, ID, LR, NC, NG, NZ, PG, SL, TG]
+  introduced: []
+  records: 563
+  gbif_key: 2403709
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -55,7 +65,8 @@ images:
   file: Avocettina bowersii.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Avocettina_bowersii.png/960px-Avocettina_bowersii.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Avocettina_bowersii.png
-  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F. NAVARRO
+  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F.
+    NAVARRO
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: 15 Novembe
@@ -110,11 +121,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Avocettina Jordan & Davis, 1891 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Avocettina Jordan & Davis, 1891 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KTZH2
 - kind: encyclopedia
   text: Wikipedia contributors. “Avocettina”. English Wikipedia, revision 1256363314.
   url: https://en.wikipedia.org/w/index.php?title=Avocettina&oldid=1256363314
+- kind: database
+  text: GBIF.org — occurrence records of Avocettina per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403709
 curation:
   status: draft
   origin: ai-draft

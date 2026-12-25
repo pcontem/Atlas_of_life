@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The viper moray, a large fanged hunter of Indo-Pacific reefs.
 extant: true
 size:
-  length_m:
-  - 2.5
-  - 2.5
+  length_m: [2.5, 2.5]
   note: Up to 250 cm, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [PF, RE, US]
+  introduced: []
+  records: 78
+  gbif_key: 2404280
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -82,18 +90,23 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Biswas, Sudeepta; Mishra, Subhrendu S.; Das, Nilamadhab P.I.; Selvanayagam, Mariadoss; Nayak, Lakshman; Satpathy,
-    Kamala K. 2012. New Records of Four Reef-Associated Fishes from East Coast of India. Acta Ichthyologica Et Piscatoria
-    42(3): 253–258. doi:10.3750/AIP2011.42.3.10'
+  text: 'Biswas, Sudeepta; Mishra, Subhrendu S.; Das, Nilamadhab P.I.; Selvanayagam, Mariadoss; Nayak, Lakshman;
+    Satpathy, Kamala K. 2012. New Records of Four Reef-Associated Fishes from East Coast of India. Acta Ichthyologica
+    Et Piscatoria 42(3): 253–258. doi:10.3750/AIP2011.42.3.10'
 - kind: literature
-  text: 'Loh, Kar-Hoe; Shao, Kwang-Tsao; Chen, Hong-Ming 2012. ADDITIONS TO THE TAIWAN MARINE EEL FAUNA WITH FIRST RECORDS
-    OF THREE RARE MORAY EELS (ANGUILLIFORMES: MURAENIDAE). Journal of Marine Science and Technology 20(2). doi:10.51400/2709-6998.1840'
+  text: 'Loh, Kar-Hoe; Shao, Kwang-Tsao; Chen, Hong-Ming 2012. ADDITIONS TO THE TAIWAN MARINE EEL FAUNA WITH FIRST
+    RECORDS OF THREE RARE MORAY EELS (ANGUILLIFORMES: MURAENIDAE). Journal of Marine Science and Technology 20(2).
+    doi:10.51400/2709-6998.1840'
 - kind: database
-  text: Catalogue of Life, latest release — Enchelynassa Kaup, 1855 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Enchelynassa Kaup, 1855 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV9SM
 - kind: encyclopedia
   text: Wikipedia contributors. “Viper moray”. English Wikipedia, revision 1366551022.
   url: https://en.wikipedia.org/w/index.php?title=Viper_moray&oldid=1366551022
+- kind: database
+  text: GBIF.org — occurrence records of Enchelynassa per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404280
 curation:
   status: draft
   origin: ai-draft

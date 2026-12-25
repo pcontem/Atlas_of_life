@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The bobtail eel, a small, arrow-shaped fish of the deep sea found around the world.
 extant: true
 size:
-  length_m:
-  - 0.13
-  - 0.15
+  length_m: [0.13, 0.15]
   note: Commonly 13 cm, at most 15 cm, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [ES, ID, MA, PT, US]
+  introduced: []
+  records: 66
+  gbif_key: 2415359
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -58,14 +66,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes. Zootaxa 3882(1):
-    1–230. doi:10.11646/zootaxa.3882.1.1'
+  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes.
+    Zootaxa 3882(1): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: database
   text: Catalogue of Life, latest release — Cyema Günther, 1878 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV68Y
 - kind: encyclopedia
   text: Wikipedia contributors. “Cyema”. English Wikipedia, revision 1355297459.
   url: https://en.wikipedia.org/w/index.php?title=Cyema&oldid=1355297459
+- kind: database
+  text: GBIF.org — occurrence records of Cyema per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2415359
 curation:
   status: draft
   origin: ai-draft

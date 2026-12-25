@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The nebulous snake eel of shallow Indo-Pacific waters.
 extant: true
 size:
-  length_m:
-  - 0.47
-  - 0.47
+  length_m: [0.47, 0.47]
   note: Maximum length, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 5
+  gbif_key: 2405118
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -46,11 +54,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Xestochilus McCosker, 1998 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Xestochilus McCosker, 1998 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVWVZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Xestochilus”. English Wikipedia, revision 1366337981.
   url: https://en.wikipedia.org/w/index.php?title=Xestochilus&oldid=1366337981
+- kind: database
+  text: GBIF.org — occurrence records of Xestochilus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405118
 curation:
   status: draft
   origin: ai-draft

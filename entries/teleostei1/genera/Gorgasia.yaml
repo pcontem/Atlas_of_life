@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1373399460.
 summary: Garden eels that keep most of the body in a burrow and pick plankton from the current.
 extant: true
 size:
-  length_m:
-  - 0.4
-  - 1.2
+  length_m: [0.4, 1.2]
   note: From the shortest to the longest species, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -106,6 +104,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [EG, FJ, ID, IL, JP, MH, MV, MY, PF, PH, SB, US]
+  introduced: []
+  records: 339
+  gbif_key: 2403050
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -172,30 +180,34 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: W. Schwarzhans and A. Bratischko. 2011. The otoliths from the middle Paleocene of Luzanivka (Cherkasy district, Ukraine).
-    Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen 261(1):83-110
+  text: W. Schwarzhans and A. Bratischko. 2011. The otoliths from the middle Paleocene of Luzanivka (Cherkasy district,
+    Ukraine). Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen 261(1):83-110
 - kind: literature
   text: Meek, Seth E.; Hildebrand, Samuel F. 1923. The marine fishes of Panama. by Seth E. Meek and Samuel F. Hildebrand.
     Field Museum of Natural History. doi:10.5962/bhl.title.2887
 - kind: literature
-  text: 'Donham, Emily; Foster, Michael S.; Rice, Marc R.; Cailliet, Gregor M.; Yoklavich, Mary M.; Hamilton, Scott L. 2017.
-    Natural History Observations of Hawaiian Garden Eels, ''''Gorgasia hawaiiensis'''' (Congridae: Heterocongrinae), from
-    the Island of Hawai''i. Pacific Science 71(2): 135–147. doi:10.2984/71.2.3'
+  text: 'Donham, Emily; Foster, Michael S.; Rice, Marc R.; Cailliet, Gregor M.; Yoklavich, Mary M.; Hamilton, Scott
+    L. 2017. Natural History Observations of Hawaiian Garden Eels, ''''Gorgasia hawaiiensis'''' (Congridae: Heterocongrinae),
+    from the Island of Hawai''i. Pacific Science 71(2): 135–147. doi:10.2984/71.2.3'
 - kind: literature
-  text: 'Robison, Bruce H.; Lancraft, Thomas M. 1984. ''''Gorgasia barnesi'''' (Congridae: Heterocongrinae), a New Garden
-    Eel from the Banda Sea. Copeia 1984(2): 404. doi:10.2307/1445198'
+  text: 'Robison, Bruce H.; Lancraft, Thomas M. 1984. ''''Gorgasia barnesi'''' (Congridae: Heterocongrinae), a New
+    Garden Eel from the Banda Sea. Copeia 1984(2): 404. doi:10.2307/1445198'
 - kind: literature
-  text: 'Raju, Solomon N. 1974. Distribution, Growth and Metamorphosis of Leptocephali of the Garden Eels, Taenioconger sp.
-    and Gorgasia sp. Copeia 1974(2): 494–500. doi:10.2307/1442540'
+  text: 'Raju, Solomon N. 1974. Distribution, Growth and Metamorphosis of Leptocephali of the Garden Eels, Taenioconger
+    sp. and Gorgasia sp. Copeia 1974(2): 494–500. doi:10.2307/1442540'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gorgasia (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gorgasia
 - kind: database
-  text: Catalogue of Life, latest release — Gorgasia Meek & Hildebrand, 1923 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Gorgasia Meek & Hildebrand, 1923 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVCHX
 - kind: encyclopedia
   text: Wikipedia contributors. “Gorgasia”. English Wikipedia, revision 1373399460.
   url: https://en.wikipedia.org/w/index.php?title=Gorgasia&oldid=1373399460
+- kind: database
+  text: GBIF.org — occurrence records of Gorgasia per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403050
 curation:
   status: draft
   origin: ai-draft

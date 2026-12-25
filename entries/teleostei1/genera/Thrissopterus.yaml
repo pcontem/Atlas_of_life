@@ -33,9 +33,8 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: pesciara-italy
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +53,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: A. F. Bannikov. 2014. The systematic composition of the Eocene actinopterygian fish fauna from Monte Bolca, northern
-    Italy, as known to date. Studi e ricerche sui giacimenti terziari di Bolca, XV - Miscellanea paleontologica 12:23-34
+  text: A. F. Bannikov. 2014. The systematic composition of the Eocene actinopterygian fish fauna from Monte Bolca,
+    northern Italy, as known to date. Studi e ricerche sui giacimenti terziari di Bolca, XV - Miscellanea paleontologica
+    12:23-34
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thrissopterus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thrissopterus
@@ -68,8 +68,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Named in the cited classification (Arapaimidae) without further data: read the original description for species, age,
-    locality and material.'
+  - 'Named in the cited classification (Arapaimidae) without further data: read the original description for species,
+    age, locality and material.'
   - Summary built only from the database record or a classification list; rewrite it from the original description.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

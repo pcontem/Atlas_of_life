@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Garden eels living in colonies on sandy sea floors, most diverse in the Indo-Pacific.
 extant: true
 size:
-  length_m:
-  - 0.4
-  - 0.4
+  length_m: [0.4, 0.4]
   note: About 40 cm, from the cited Wikipedia revision.
 age:
   first_ma: 61.66
@@ -179,31 +177,80 @@ formations:
   regions: []
   interval: Selandian–Thanetian
   occurrences: 1
-  ma:
-  - 56.0
-  - 61.66
+  ma: [56.0, 61.66]
+  id: tashlik-ukraine
 - formation: Unnamed unit
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Duntroonian
   occurrences: 1
-  ma:
-  - 25.2
-  - 27.3
+  ma: [25.2, 27.3]
+  id: unnamed-kellys-farm-new-zealand
 - formation: Piney Point
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: piney-point-united-states
+distribution:
+  summary: ''
+  countries:
+  - AU
+  - BL
+  - BQ
+  - BS
+  - BZ
+  - CO
+  - CR
+  - CW
+  - DM
+  - DO
+  - EC
+  - EG
+  - ES
+  - FJ
+  - GP
+  - HN
+  - ID
+  - JP
+  - KE
+  - KY
+  - MH
+  - MQ
+  - MV
+  - MX
+  - MY
+  - NC
+  - PA
+  - PF
+  - PG
+  - PH
+  - PR
+  - PT
+  - PW
+  - RE
+  - SB
+  - TC
+  - TH
+  - TL
+  - TW
+  - TZ
+  - US
+  - VG
+  - VI
+  - YT
+  introduced: []
+  records: 2003
+  gbif_key: 2403127
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -236,7 +283,8 @@ images:
   height: 2048
   review: unreviewed
 - kind: photo
-  file: Anguilas jardineras (Heteroconger longissimus), franja marina Teno-Rasca, Tenerife, España, 2022-01-05, DD 63.jpg
+  file: Anguilas jardineras (Heteroconger longissimus), franja marina Teno-Rasca, Tenerife, España, 2022-01-05,
+    DD 63.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Anguilas_jardineras_%28Heteroconger_longissimus%29%2C_franja_marina_Teno-Rasca%2C_Tenerife%2C_Espa%C3%B1a%2C_2022-01-05%2C_DD_63.jpg/960px-Anguilas_jardineras_%28Heteroconger_longissimus%29%2C_franja_marina_Teno-Rasca%2C_Tenerife%2C_Espa%C3%B1a%2C_2022-01-05%2C_DD_63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Anguilas_jardineras_(Heteroconger_longissimus),_franja_marina_Teno-Rasca,_Tenerife,_Espa%C3%B1a,_2022-01-05,_DD_63.jpg
   artist: Diego Delso
@@ -248,7 +296,8 @@ images:
   height: 4057
   review: unreviewed
 - kind: photo
-  file: Anguilas jardineras (Heteroconger longissimus), franja marina Teno-Rasca, Tenerife, España, 2022-01-08, DD 02.jpg
+  file: Anguilas jardineras (Heteroconger longissimus), franja marina Teno-Rasca, Tenerife, España, 2022-01-08,
+    DD 02.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Anguilas_jardineras_%28Heteroconger_longissimus%29%2C_franja_marina_Teno-Rasca%2C_Tenerife%2C_Espa%C3%B1a%2C_2022-01-08%2C_DD_02.jpg/960px-Anguilas_jardineras_%28Heteroconger_longissimus%29%2C_franja_marina_Teno-Rasca%2C_Tenerife%2C_Espa%C3%B1a%2C_2022-01-08%2C_DD_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Anguilas_jardineras_(Heteroconger_longissimus),_franja_marina_Teno-Rasca,_Tenerife,_Espa%C3%B1a,_2022-01-08,_DD_02.jpg
   artist: Diego Delso
@@ -270,20 +319,24 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: W. Schwarzhans and A. Bratischko. 2011. The otoliths from the middle Paleocene of Luzanivka (Cherkasy district, Ukraine).
-    Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen 261(1):83-110
+  text: W. Schwarzhans and A. Bratischko. 2011. The otoliths from the middle Paleocene of Luzanivka (Cherkasy district,
+    Ukraine). Neues Jahrbuch für Geologie und Paläontologie, Abhandlungen 261(1):83-110
 - kind: literature
-  text: 'Bleeker 1868. Description de trois espèces inédites des poissons des îles d''Amboine et de Waigiou. Verslagen en
-    Mededeelingen der Koninklijke Akademie van Wetenschappen. Afdeeling Natuurkunde 2: 331–335.'
+  text: 'Bleeker 1868. Description de trois espèces inédites des poissons des îles d''Amboine et de Waigiou. Verslagen
+    en Mededeelingen der Koninklijke Akademie van Wetenschappen. Afdeeling Natuurkunde 2: 331–335.'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Heteroconger (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heteroconger
 - kind: database
-  text: Catalogue of Life, latest release — Heteroconger Bleeker, 1868 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Heteroconger Bleeker, 1868 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVBSF
 - kind: encyclopedia
   text: Wikipedia contributors. “Heteroconger”. English Wikipedia, revision 1373414789.
   url: https://en.wikipedia.org/w/index.php?title=Heteroconger&oldid=1373414789
+- kind: database
+  text: GBIF.org — occurrence records of Heteroconger per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403127
 curation:
   status: draft
   origin: ai-draft

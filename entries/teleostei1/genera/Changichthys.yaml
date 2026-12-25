@@ -30,13 +30,11 @@ formations:
   group: Jehol
   members: []
   country: China
-  regions:
-  - Liaoning
+  regions: [Liaoning]
   interval: Late Barremian–Early Aptian
   occurrences: 1
-  ma:
-  - 119.57
-  - 125.77
+  ma: [119.57, 125.77]
+  id: yixian-china
 fossil_material:
   holotype: ''
   material: ''
@@ -46,7 +44,8 @@ biology: ''
 images: []
 sources:
 - kind: original
-  text: D. Su. 1991. [A new fossil hiodontoid fish from Fuxin Group of western Liaoning, China]. Vertebrata PalAsiatica 29(1):38-45
+  text: D. Su. 1991. [A new fossil hiodontoid fish from Fuxin Group of western Liaoning, China]. Vertebrata PalAsiatica
+    29(1):38-45
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Changichthys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Changichthys
@@ -59,8 +58,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Named in the cited classification (Lycopteridae) without further data: read the original description for species, age,
-    locality and material.'
+  - 'Named in the cited classification (Lycopteridae) without further data: read the original description for species,
+    age, locality and material.'
   - Summary built only from the database record or a classification list; rewrite it from the original description.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

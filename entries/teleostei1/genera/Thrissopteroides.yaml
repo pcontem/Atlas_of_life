@@ -2,8 +2,8 @@ name: Thrissopteroides
 rank: genus
 parent: elopidae
 incertae_sedis: true
-placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Elopiformes / Elopidae.
-  No recent phylogenetic analysis placing it was read (pending).
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Elopiformes
+  / Elopidae. No recent phylogenetic analysis placing it was read (pending).
 authority: von der Marck 1873
 type_species: ''
 type_species_note: ''
@@ -57,9 +57,8 @@ formations:
   regions: []
   interval: Late Campanian
   occurrences: 3
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: ahlen-germany
 - formation: Unnamed unit
   group: ''
   members: []
@@ -67,9 +66,8 @@ formations:
   regions: []
   interval: Late Santonian
   occurrences: 1
-  ma:
-  - 83.6
-  - 85.7
+  ma: [83.6, 85.7]
+  id: unnamed-sahil-alma-lebanon
 fossil_material:
   holotype: ''
   material: ''
@@ -88,9 +86,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: W. von der Marck. 1873. Neue Beiträge zur Kenntniss der fossilen Fische und anderer Thierreste aus der jüngsten Kreide
-    Westfalens, sowie Aufzählung sämmtlicher seither in der westfälischen Kreide aufgefundenen Fischreste. Palaeontographica
-    22:55-74
+  text: W. von der Marck. 1873. Neue Beiträge zur Kenntniss der fossilen Fische und anderer Thierreste aus der jüngsten
+    Kreide Westfalens, sowie Aufzählung sämmtlicher seither in der westfälischen Kreide aufgefundenen Fischreste.
+    Palaeontographica 22:55-74
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Thrissopteroides (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thrissopteroides
@@ -103,8 +101,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Named in the cited classification (Elopidae) without further data: read the original description for species, age, locality
-    and material.'
+  - 'Named in the cited classification (Elopidae) without further data: read the original description for species,
+    age, locality and material.'
   - Summary built only from the database record or a classification list; rewrite it from the original description.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

@@ -60,47 +60,48 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Lower Saxony,
+  regions: ['Lower Saxony,']
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: unnamed-osteroden-sand-pit-germany
 - formation: Unnamed unit
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: stone-city-united-states
 - formation: Lisbon
   group: ''
-  members:
-  - upper
+  members: [upper]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Bartonian
   occurrences: 1
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: lisbon-united-states
 - formation: Cholan
   group: ''
   members: []
   country: Taiwan
-  regions:
-  - Taoyuan
+  regions: [Taoyuan]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: cholan-taiwan
+distribution:
+  summary: ''
+  countries: [AU, IN, JP, KR, MZ, NZ, TW, ZA]
+  introduced: []
+  records: 890
+  gbif_key: 2405367
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -121,8 +122,8 @@ images:
   height: 1536
   review: unreviewed
 - kind: photo
-  file: Muraenesox cinereus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
-    IZ15200032.tif
+  file: Muraenesox cinereus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ15200032.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Muraenesox_cinereus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200032.tif/lossy-page1-960px-Muraenesox_cinereus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200032.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Muraenesox_cinereus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200032.tif
   artist: Unknown (no author on the Commons page)
@@ -134,8 +135,8 @@ images:
   height: 3264
   review: unreviewed
 - kind: photo
-  file: Muraenesox cinereus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
-    IZ15200034.tif
+  file: Muraenesox cinereus - 1700-1880 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ15200034.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Muraenesox_cinereus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200034.tif/lossy-page1-960px-Muraenesox_cinereus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200034.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Muraenesox_cinereus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200034.tif
   artist: Unknown (no author on the Commons page)
@@ -147,8 +148,8 @@ images:
   height: 3195
   review: unreviewed
 - kind: photo
-  file: Muraenesox cinereus - 1841-1852 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
-    IZ15200030.tif
+  file: Muraenesox cinereus - 1841-1852 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ15200030.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Muraenesox_cinereus_-_1841-1852_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200030.tif/lossy-page1-960px-Muraenesox_cinereus_-_1841-1852_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200030.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Muraenesox_cinereus_-_1841-1852_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15200030.tif
   artist: Unknown (no author on the Commons page)
@@ -170,16 +171,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Muraenesox (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Muraenesox
 - kind: database
-  text: Catalogue of Life, latest release — Muraenesox McClelland, 1844 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Muraenesox McClelland, 1844 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVKLS
 - kind: encyclopedia
   text: Wikipedia contributors. “Muraenesox”. English Wikipedia, revision 1257330077.
   url: https://en.wikipedia.org/w/index.php?title=Muraenesox&oldid=1257330077
+- kind: database
+  text: GBIF.org — occurrence records of Muraenesox per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405367
 curation:
   status: draft
   origin: ai-draft

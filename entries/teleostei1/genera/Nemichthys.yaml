@@ -38,6 +38,17 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, CA, CI, CM, CR, ES, GA, GB, GH, GN, GQ, GS, GW, ID, IS, JP, LR, MX, NG, NZ, PH, SL, TW, UM, US,
+    ZA]
+  introduced: []
+  records: 2047
+  gbif_key: 2403685
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -104,11 +115,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Nemichthys Richardson, 1848 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Nemichthys Richardson, 1848 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVL8W
 - kind: encyclopedia
   text: Wikipedia contributors. “Nemichthys”. English Wikipedia, revision 1366727058.
   url: https://en.wikipedia.org/w/index.php?title=Nemichthys&oldid=1366727058
+- kind: database
+  text: GBIF.org — occurrence records of Nemichthys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403685
 curation:
   status: draft
   origin: ai-draft

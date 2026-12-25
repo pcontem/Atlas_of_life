@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The basketwork eel, a deep-water eel of southern oceans.
 extant: true
 size:
-  length_m:
-  - 0.8
-  - 1.2
+  length_m: [0.8, 1.2]
   note: From the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, NZ]
+  introduced: []
+  records: 6798
+  gbif_key: 2402861
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -58,11 +66,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Diastobranchus Barnard, 1923 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Diastobranchus Barnard, 1923 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV8WZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Basketwork eel”. English Wikipedia, revision 1383711154.
   url: https://en.wikipedia.org/w/index.php?title=Basketwork_eel&oldid=1383711154
+- kind: database
+  text: GBIF.org — occurrence records of Diastobranchus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402861
 curation:
   status: draft
   origin: ai-draft

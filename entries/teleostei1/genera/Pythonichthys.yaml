@@ -52,66 +52,49 @@ species:
 formations:
 - formation: Unnamed unit
   group: Claiborne
-  members:
-  - Shubuta Clay
+  members: [Shubuta Clay]
   country: United States
-  regions:
-  - Louisiana
-  - Mississippi
-  - Texas
+  regions: [Louisiana, Mississippi, Texas]
   interval: Lutetian–Priabonian
   occurrences: 3
-  ma:
-  - 33.9
-  - 48.07
+  ma: [33.9, 48.07]
+  id: [stone-city-united-states, yazoo-clay-united-states]
 - formation: Moodys Branch
   group: ''
   members: []
   country: United States
-  regions:
-  - Alabama
-  - Mississippi
+  regions: [Alabama, Mississippi]
   interval: Bartonian
   occurrences: 2
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: moodys-branch-united-states
 - formation: Cook Mountain
   group: Claiborne
-  members:
-  - Landrum
-  - Wheelock
+  members: [Landrum, Wheelock]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Bartonian
   occurrences: 2
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: cook-mountain-united-states
 - formation: Yazoo
   group: Jackson
-  members:
-  - Tullos
+  members: [Tullos]
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: yazoo-united-states
 - formation: Cantaure
   group: ''
   members: []
   country: Venezuela
-  regions:
-  - Paraguana
+  regions: [Paraguana]
   interval: Early Miocene
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: cantaure-venezuela
 - formation: Bowden
   group: ''
   members: []
@@ -119,42 +102,35 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: bowden-jamaica
 - formation: Stone City
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: stone-city-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - North Shore
+  regions: [North Shore]
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: unnamed-parengarenga-harbour-north-shore-new-zealand
 - formation: Piney Point
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: piney-point-united-states
 - formation: Lacui
   group: ''
   members: []
@@ -162,21 +138,27 @@ formations:
   regions: []
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: lacui-chile
 - formation: Lisbon
   group: ''
-  members:
-  - upper
+  members: [upper]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Bartonian
   occurrences: 1
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: lisbon-united-states
+distribution:
+  summary: ''
+  countries: [CI, CM, GA, GH, GN, GQ, GW, LR, NG, SL]
+  introduced: []
+  records: 203
+  gbif_key: 2404413
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -207,30 +189,35 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: O. Aguilera and D. de Aguilera. 2001. An exceptional coastal upwelling fish assemblage in the Caribbean Neogene. Journal
-    of Paleontology 75(3):732-742
+  text: O. Aguilera and D. de Aguilera. 2001. An exceptional coastal upwelling fish assemblage in the Caribbean
+    Neogene. Journal of Paleontology 75(3):732-742
 - kind: literature
-  text: Schwarzhans, Werner; Stringer, Gary L. 2020. Fish Otoliths from the Late Maastrichtian Kemp Clay (Texas, Usa) and
-    the Early Danian Clayton Formation (Arkansas, Usa) and an Assessment of Extinction and Survival of Teleost Lineages Across
-    the K-Pg Boundary Based on Otoliths. Rivista Italiana di Paleontologia e Stratigrafia 126(2). doi:10.13130/2039-4942/13425
+  text: Schwarzhans, Werner; Stringer, Gary L. 2020. Fish Otoliths from the Late Maastrichtian Kemp Clay (Texas,
+    Usa) and the Early Danian Clayton Formation (Arkansas, Usa) and an Assessment of Extinction and Survival of
+    Teleost Lineages Across the K-Pg Boundary Based on Otoliths. Rivista Italiana di Paleontologia e Stratigrafia
+    126(2). doi:10.13130/2039-4942/13425
 - kind: literature
   text: Schwarzhans, Werner W.; Jagt, John W. M. 2021. Silicified otoliths from the Maastrichtian type area (Netherlands,
-    Belgium) document early gadiform and perciform fishes during the Late Cretaceous, prior to the K/Pg boundary extinction
-    event. Cretaceous Research 127. doi:10.1016/j.cretres.2021.104921
+    Belgium) document early gadiform and perciform fishes during the Late Cretaceous, prior to the K/Pg boundary
+    extinction event. Cretaceous Research 127. doi:10.1016/j.cretres.2021.104921
 - kind: literature
-  text: 'Stringer, Gary L.; Grimsley, Gary J.; Fonger, George C.; Carpenter, Jeffrey D. 2026. Taxonomy, palaeoecology and
-    biostratigraphy of the Palaeocene teleostean otolith assemblages of the Aquia Formation (Selandian Piscataway and Thanetian
-    Paspotansa members), Maryland, USA, including new genera and species. Historical Biology: An International Journal of
-    Paleobiology. doi:10.1080/08912963.2026.2645139'
+  text: 'Stringer, Gary L.; Grimsley, Gary J.; Fonger, George C.; Carpenter, Jeffrey D. 2026. Taxonomy, palaeoecology
+    and biostratigraphy of the Palaeocene teleostean otolith assemblages of the Aquia Formation (Selandian Piscataway
+    and Thanetian Paspotansa members), Maryland, USA, including new genera and species. Historical Biology: An International
+    Journal of Paleobiology. doi:10.1080/08912963.2026.2645139'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pythonichthys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pythonichthys
 - kind: database
-  text: Catalogue of Life, latest release — Pythonichthys Poey, 1868 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Pythonichthys Poey, 1868 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVQWY
 - kind: encyclopedia
   text: Wikipedia contributors. “Pythonichthys”. English Wikipedia, revision 1354694326.
   url: https://en.wikipedia.org/w/index.php?title=Pythonichthys&oldid=1354694326
+- kind: database
+  text: GBIF.org — occurrence records of Pythonichthys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404413
 curation:
   status: draft
   origin: ai-draft

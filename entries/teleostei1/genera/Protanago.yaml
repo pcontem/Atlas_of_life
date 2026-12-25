@@ -2,13 +2,13 @@ name: Protanago
 rank: genus
 parent: bathymyrinae
 incertae_sedis: true
-placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Anguilliformes /
-  Congridae. No recent phylogenetic analysis placing it was read (pending).
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Anguilliformes
+  / Congridae. No recent phylogenetic analysis placing it was read (pending).
 authority: Schwarzhans et al. 2024
 type_species: ''
 type_species_note: ''
-summary: A bathymyrine eel from the Eocene to Oligocene of the United States, Britain and elsewhere, with two species in the
-  Paleobiology Database.
+summary: A bathymyrine eel from the Eocene to Oligocene of the United States, Britain and elsewhere, with two species
+  in the Paleobiology Database.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -37,135 +37,105 @@ formations:
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Alabama
-  - Louisiana
-  - Mississippi
-  - Texas
+  regions: [Alabama, Louisiana, Mississippi, Texas]
   interval: Tertiary
   occurrences: 5
-  ma:
-  - 2.58
-  - 66.0
+  ma: [2.58, 66.0]
+  id:
+  - gosport-sand-united-states
+  - jackson-united-states
+  - stone-city-united-states
+  - yazoo-clay-united-states
 - formation: Moodys Branch
   group: Jackson
   members: []
   country: United States
-  regions:
-  - Alabama
-  - Louisiana
-  - Mississippi
+  regions: [Alabama, Louisiana, Mississippi]
   interval: Bartonian
   occurrences: 5
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: moodys-branch-united-states
 - formation: Lisbon
   group: ''
-  members:
-  - lower and middle
-  - upper
+  members: [lower and middle, upper]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Lutetian–Bartonian
   occurrences: 4
-  ma:
-  - 37.71
-  - 48.07
+  ma: [37.71, 48.07]
+  id: lisbon-united-states
 - formation: Cook Mountain
   group: Claiborne
-  members:
-  - Archusa Marl
-  - Wheelock
+  members: [Archusa Marl, Wheelock]
   country: United States
-  regions:
-  - Mississippi
-  - Texas
+  regions: [Mississippi, Texas]
   interval: Bartonian
   occurrences: 3
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: cook-mountain-united-states
 - formation: Barton Clay
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Bartonian
   occurrences: 1
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: barton-clay-united-kingdom
 - formation: Barton Beds
   group: ''
-  members:
-  - Middle
+  members: [Middle]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Bartonian
   occurrences: 1
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: barton-beds-united-kingdom
 - formation: Kosciusko
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: kosciusko-united-states
 - formation: Catahoula
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: catahoula-united-states
 - formation: Piney Point
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: piney-point-united-states
 - formation: Byram
   group: ''
-  members:
-  - Glendon Limestone
+  members: [Glendon Limestone]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: byram-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Saxony-Anhalt
+  regions: [Saxony-Anhalt]
   interval: Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 33.9
+  ma: [23.04, 33.9]
+  id: unnamed-westeregein-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -184,8 +154,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: D. J. Cicimurri, J. A. Ebersole, G. L. Stringer, J. E. Starnes, and G. E. Phillips. 2025. Late Oligocene fishes (Chondrichthyes
-    and Osteichthyes) from the Catahoula Formation in Wayne County, Mississippi, USA. European Journal of Taxonomy 984(3904):1-131
+  text: D. J. Cicimurri, J. A. Ebersole, G. L. Stringer, J. E. Starnes, and G. E. Phillips. 2025. Late Oligocene
+    fishes (Chondrichthyes and Osteichthyes) from the Catahoula Formation in Wayne County, Mississippi, USA. European
+    Journal of Taxonomy 984(3904):1-131
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Protanago (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protanago

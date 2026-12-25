@@ -30,13 +30,11 @@ formations:
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -55,13 +53,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'Bonde, Niels 2008. Osteoglossomorphs of the marine Lower Eocene of Denmark – with remarks on other Eocene taxa and
-    their importance for palaeobiogeography. Geological Society, London, Special Publications 295(1): 253–310. doi:10.1144/SP295.14'
+  text: 'Bonde, Niels 2008. Osteoglossomorphs of the marine Lower Eocene of Denmark – with remarks on other Eocene
+    taxa and their importance for palaeobiogeography. Geological Society, London, Special Publications 295(1): 253–310.
+    doi:10.1144/SP295.14'
   url: https://doi.org/10.1144/SP295.14
 - kind: literature
   text: 'M. Friedman, H. T. Beckett, R. A. Close, and Z. Johnson. 2016. The English Chalk and London Clay: two remarkable
-    British bony fish Lagerstatten.  In Z. Johanson, P. M. Barrett, M. Richter, M. Smith (eds.), Arthur Smith Woodward: His
-    Life and Influence on Modern Vertebrate Palaeontology. Special Publications 430'
+    British bony fish Lagerstatten.  In Z. Johanson, P. M. Barrett, M. Richter, M. Smith (eds.), Arthur Smith Woodward:
+    His Life and Influence on Modern Vertebrate Palaeontology. Special Publications 430'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Heterosteoglossum (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heterosteoglossum
@@ -74,8 +73,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Named in the cited classification (Osteoglossidae) without further data: read the original description for species, age,
-    locality and material.'
+  - 'Named in the cited classification (Osteoglossidae) without further data: read the original description for
+    species, age, locality and material.'
   - Summary built only from the database record or a classification list; rewrite it from the original description.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

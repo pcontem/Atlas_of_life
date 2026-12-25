@@ -32,9 +32,8 @@ formations:
   regions: []
   interval: Middle Cenomanian
   occurrences: 2
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: sannine-lebanon
 - formation: Sannine Limestone
   group: ''
   members: []
@@ -42,9 +41,8 @@ formations:
   regions: []
   interval: Late Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 100.5
+  ma: [93.9, 100.5]
+  id: sannine-limestone-lebanon
 fossil_material:
   holotype: ''
   material: ''
@@ -63,12 +61,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: 'Belouze, A.; Gayet, M.; Atallah, C. 2003. Les premiers Anguilliformes : I. Révision des genres cénomaniens Anguillavus
-    HAY, 1903 et Luenchelys nov. gen. Géobios 36(3): 241–273. doi:10.1016/S0016-6995(03)00029-9'
+  text: 'Belouze, A.; Gayet, M.; Atallah, C. 2003. Les premiers Anguilliformes : I. Révision des genres cénomaniens
+    Anguillavus HAY, 1903 et Luenchelys nov. gen. Géobios 36(3): 241–273. doi:10.1016/S0016-6995(03)00029-9'
   url: https://doi.org/10.1016/S0016-6995(03)00029-9
 - kind: original
-  text: 'A. Belouze, M. Gayet, and C. Atallah. 2003. Les premiers Anguilliformes : I. Révision des genres cénomaniens Anguillavus
-    Hay, 1903 et Luenchelys nov. gen. Geobios 36:241-273'
+  text: 'A. Belouze, M. Gayet, and C. Atallah. 2003. Les premiers Anguilliformes : I. Révision des genres cénomaniens
+    Anguillavus Hay, 1903 et Luenchelys nov. gen. Geobios 36:241-273'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Luenchelys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Luenchelys
@@ -81,8 +79,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Named in the cited classification (Eel) without further data: read the original description for species, age, locality
-    and material.'
+  - 'Named in the cited classification (Eel) without further data: read the original description for species, age,
+    locality and material.'
   - Summary built only from the database record or a classification list; rewrite it from the original description.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

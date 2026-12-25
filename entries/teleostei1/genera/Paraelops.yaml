@@ -29,25 +29,20 @@ formations:
   group: Santana
   members: []
   country: Brazil
-  regions:
-  - Pernacumbo
-  - Pernambuco
+  regions: [Pernacumbo, Pernambuco]
   interval: Late Aptian–Early Albian
   occurrences: 3
-  ma:
-  - 110.1
-  - 119.57
+  ma: [110.1, 119.57]
+  id: romualdo-brazil
 - formation: Unnamed unit
   group: Santana
   members: []
   country: Brazil
-  regions:
-  - Ceara
+  regions: [Ceara]
   interval: Late Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 119.57
+  ma: [113.2, 119.57]
+  id: santana-group-brazil
 fossil_material:
   holotype: ''
   material: ''
@@ -66,8 +61,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: R. da. Silva Santos. 1971. Nouveau genre et Espece d'Elopidae du Bassin Sedimentaire de la Chapada do Araripe. Anais
-    da Academia Brasileira de Ciencias 43(2):439-442
+  text: R. da. Silva Santos. 1971. Nouveau genre et Espece d'Elopidae du Bassin Sedimentaire de la Chapada do Araripe.
+    Anais da Academia Brasileira de Ciencias 43(2):439-442
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Paraelops (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paraelops
@@ -80,8 +75,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Named in the cited classification (Elopiformes) without further data: read the original description for species, age,
-    locality and material.'
+  - 'Named in the cited classification (Elopiformes) without further data: read the original description for species,
+    age, locality and material.'
   - Summary built only from the database record or a classification list; rewrite it from the original description.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

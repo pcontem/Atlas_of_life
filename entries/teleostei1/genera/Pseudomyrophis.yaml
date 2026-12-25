@@ -50,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 3
+  gbif_key: 2404439
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -61,8 +71,8 @@ images:
   file: Plate 28 (Wade, 1946).jpg
   url: https://upload.wikimedia.org/wikipedia/commons/8/8b/Plate_28_%28Wade%2C_1946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Plate_28_(Wade,_1946).jpg
-  artist: 'Wade, C.B. 1946. Two new genera and five new species of apodal fishes from the eastern Pacific. Allan Hancock Pacific
-    Expeditions 9(7): 181–214, Plates 24–28.'
+  artist: 'Wade, C.B. 1946. Two new genera and five new species of apodal fishes from the eastern Pacific. Allan
+    Hancock Pacific Expeditions 9(7): 181–214, Plates 24–28.'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '1946'
@@ -81,11 +91,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Pseudomyrophis Wade, 1946 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Pseudomyrophis Wade, 1946 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVQ7Y
 - kind: encyclopedia
   text: Wikipedia contributors. “Pseudomyrophis”. English Wikipedia, revision 1367823278.
   url: https://en.wikipedia.org/w/index.php?title=Pseudomyrophis&oldid=1367823278
+- kind: database
+  text: GBIF.org — occurrence records of Pseudomyrophis per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404439
 curation:
   status: draft
   origin: ai-draft

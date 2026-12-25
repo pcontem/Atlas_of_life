@@ -44,6 +44,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BD, IN, JP, MZ, TW, ZA]
+  introduced: []
+  records: 104
+  gbif_key: 2404269
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -98,17 +108,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Huang, Wen-Chien; Mohapatra, Anil; Thu, Pham The; Chen, Hong-Ming; Liao, Te-Yu 2020. A review of the genus Strophidon
-    (Anguilliformes: Muraenidae), with description of a new species. Journal of Fish Biology 97(5): 1462–1480. doi:10.1111/jfb.14514'
+  text: 'Huang, Wen-Chien; Mohapatra, Anil; Thu, Pham The; Chen, Hong-Ming; Liao, Te-Yu 2020. A review of the genus
+    Strophidon (Anguilliformes: Muraenidae), with description of a new species. Journal of Fish Biology 97(5): 1462–1480.
+    doi:10.1111/jfb.14514'
 - kind: literature
-  text: 'Prokofiev, A. M. 2020. New Moray Eel Species of Strophidon genus (Muraenidae) from Vietnam. Journal of Ichthyology
-    60(2): 129–134. doi:10.1134/S0032945220020174'
+  text: 'Prokofiev, A. M. 2020. New Moray Eel Species of Strophidon genus (Muraenidae) from Vietnam. Journal of
+    Ichthyology 60(2): 129–134. doi:10.1134/S0032945220020174'
 - kind: database
-  text: Catalogue of Life, latest release — Strophidon McClelland, 1844 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Strophidon McClelland, 1844 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVVHH
 - kind: encyclopedia
   text: Wikipedia contributors. “Strophidon”. English Wikipedia, revision 1371778239.
   url: https://en.wikipedia.org/w/index.php?title=Strophidon&oldid=1371778239
+- kind: database
+  text: GBIF.org — occurrence records of Strophidon per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404269
 curation:
   status: draft
   origin: ai-draft

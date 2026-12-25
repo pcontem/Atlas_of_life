@@ -9,9 +9,7 @@ type_species_note: ''
 summary: The South American arowanas, which leap from the water to snatch insects and small animals.
 extant: true
 size:
-  length_m:
-  - 1.0
-  - 1.0
+  length_m: [1.0, 1.0]
   note: About 1 m, from the cited Wikipedia revision.
 age:
   first_ma: 72.2
@@ -44,35 +42,39 @@ formations:
   group: ''
   members: []
   country: India
-  regions:
-  - Maharashtra
+  regions: [Maharashtra]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: takli-india
 - formation: Unnamed unit
   group: ''
   members: []
   country: India
-  regions:
-  - Andhra Pradesh
+  regions: [Andhra Pradesh]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: unnamed-naskal-microvertebrate-site-india
 - formation: Unnamed unit
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: stone-city-united-states
+distribution:
+  summary: ''
+  countries: [BR, CO, EC, GF, GY, HK, PE, SG, VN]
+  introduced: []
+  records: 412
+  gbif_key: 3237877
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -139,12 +141,12 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: E. D. Cope. 1871. On the fishes of the Tertiary shales of Green River, Wyoming Territory.  In F. V. Hayden (ed.),
-    Preliminary Report of the United States Geological Survey of Wyoming, and Portions of Contiguous Territories, (Being a
-    Second Annual Report of Progress,) Conducted Under the Authority of the Secretary of the Interior
+  text: E. D. Cope. 1871. On the fishes of the Tertiary shales of Green River, Wyoming Territory.  In F. V. Hayden
+    (ed.), Preliminary Report of the United States Geological Survey of Wyoming, and Portions of Contiguous Territories,
+    (Being a Second Annual Report of Progress,) Conducted Under the Authority of the Secretary of the Interior
 - kind: literature
-  text: 'Olivares 2013. Population structure of the black arowana (Osteoglossum ferreirai) in Brazil and Colombia: implications
-    for its management. Conserv. Genet. 14: 695–703. doi:10.1007/s10592-013-0463-1'
+  text: 'Olivares 2013. Population structure of the black arowana (Osteoglossum ferreirai) in Brazil and Colombia:
+    implications for its management. Conserv. Genet. 14: 695–703. doi:10.1007/s10592-013-0463-1'
 - kind: literature
   text: 'Julia Tovar Verba 2018. Mice on menu: opportunistic feeding behaviour of the Amazonian silver arowana Osteoglossum
     bicirrhosum. Journal of Fish Biology 93(1): 132–133. doi:10.1111/jfb.13665'
@@ -152,11 +154,15 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Osteoglossum (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Osteoglossum
 - kind: database
-  text: Catalogue of Life, latest release — Osteoglossum Cuvier, 1829 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Osteoglossum Cuvier, 1829 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVLB4
 - kind: encyclopedia
   text: Wikipedia contributors. “Osteoglossum”. English Wikipedia, revision 1354824103.
   url: https://en.wikipedia.org/w/index.php?title=Osteoglossum&oldid=1354824103
+- kind: database
+  text: GBIF.org — occurrence records of Osteoglossum per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/3237877
 curation:
   status: draft
   origin: ai-draft

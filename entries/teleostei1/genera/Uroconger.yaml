@@ -66,58 +66,47 @@ formations:
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Mecklenburg-Vorpommern
+  regions: [Mecklenburg-Vorpommern]
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: sternberg-germany
 - formation: Yazoo
   group: Jackson
-  members:
-  - Tullos
+  members: [Tullos]
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: yazoo-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - Southland
+  regions: [Southland]
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: unnamed-long-beach-clifden-new-zealand
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: unnamed-hamilton-faunal-site-australia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -125,9 +114,18 @@ formations:
   regions: []
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: unnamed-biarritz-france
+distribution:
+  summary: ''
+  countries: [AU, TW]
+  introduced: []
+  records: 110
+  gbif_key: 2403254
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -158,7 +156,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Uroconger (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Uroconger
@@ -168,6 +167,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Uroconger”. English Wikipedia, revision 1363219693.
   url: https://en.wikipedia.org/w/index.php?title=Uroconger&oldid=1363219693
+- kind: database
+  text: GBIF.org — occurrence records of Uroconger per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403254
 curation:
   status: draft
   origin: ai-draft

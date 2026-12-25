@@ -50,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, CA, NC, NZ, US]
+  introduced: []
+  records: 39
+  gbif_key: 2402908
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -97,7 +107,8 @@ images:
   file: Venefica tentaculata.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Venefica_tentaculata.png/960px-Venefica_tentaculata.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Venefica_tentaculata.png
-  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F. NAVARRO
+  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F.
+    NAVARRO
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: 15 Novembe
@@ -116,11 +127,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Venefica Jordan & Davis, 1891 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Venefica Jordan & Davis, 1891 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVXYH
 - kind: encyclopedia
   text: Wikipedia contributors. “Venefica”. English Wikipedia, revision 1257395912.
   url: https://en.wikipedia.org/w/index.php?title=Venefica&oldid=1257395912
+- kind: database
+  text: GBIF.org — occurrence records of Venefica per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402908
 curation:
   status: draft
   origin: ai-draft

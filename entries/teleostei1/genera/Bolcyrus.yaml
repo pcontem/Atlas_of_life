@@ -38,21 +38,17 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: pesciara-italy
 - formation: Nanjemoy
   group: ''
-  members:
-  - Potapaco
+  members: [Potapaco]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -95,10 +91,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Mehta, Rita S.; Ward, Andrea B.; Alfaro, Michael E.; Wainwright, Peter C. 2010. Elongation of the Body in Eels. Integrative
-    and Comparative Biology 50(6): 1091–1105. doi:10.1093/icb/icq075'
+  text: 'Mehta, Rita S.; Ward, Andrea B.; Alfaro, Michael E.; Wainwright, Peter C. 2010. Elongation of the Body
+    in Eels. Integrative and Comparative Biology 50(6): 1091–1105. doi:10.1093/icb/icq075'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Bolcyrus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bolcyrus

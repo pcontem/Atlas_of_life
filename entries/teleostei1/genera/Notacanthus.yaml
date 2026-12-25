@@ -78,35 +78,39 @@ formations:
   group: Morozaki
   members: []
   country: Japan
-  regions:
-  - Aichi
+  regions: [Aichi]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: morozaki-group-japan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Germany
-  regions:
-  - Lower Saxony,
+  regions: ['Lower Saxony,']
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: unnamed-osteroden-sand-pit-germany
 - formation: Yakuoji
   group: ''
   members: []
   country: Japan
-  regions:
-  - Mie
+  regions: [Mie]
   interval: Early Miocene
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: yakuoji-japan
+distribution:
+  summary: ''
+  countries: [AU, CA, CL, GL, JP, NZ, TW, US, ZA]
+  introduced: []
+  records: 7584
+  gbif_key: 2405526
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -154,7 +158,8 @@ images:
   file: Notacanthus cf. chemnitzii.png
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Notacanthus_cf._chemnitzii.png/960px-Notacanthus_cf._chemnitzii.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Notacanthus_cf._chemnitzii.png
-  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F. NAVARRO
+  artist: D. ROSS ROBERTSON, ARTURO ANGULO, CAROLE C. BALDWIN, DIANE PITASSY, AMY DRISKELL, LEE WEIGT, IGNACIO J.F.
+    NAVARRO
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: 15 Novembe
@@ -173,19 +178,24 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes. Zootaxa 3882(1):
-    1–230. doi:10.11646/zootaxa.3882.1.1'
+  text: 'Van Der Laan, Richard; Eschmeyer, William N.; Fricke, Ronald 2014. Family-group names of Recent fishes.
+    Zootaxa 3882(1): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Notacanthus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Notacanthus
 - kind: database
-  text: Catalogue of Life, latest release — Notacanthus Bloch, 1788 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Notacanthus Bloch, 1788 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVLY2
 - kind: encyclopedia
   text: Wikipedia contributors. “Notacanthus”. English Wikipedia, revision 1362499211.
   url: https://en.wikipedia.org/w/index.php?title=Notacanthus&oldid=1362499211
+- kind: database
+  text: GBIF.org — occurrence records of Notacanthus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405526
 curation:
   status: draft
   origin: ai-draft

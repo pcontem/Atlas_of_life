@@ -110,6 +110,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [CF]
+  introduced: []
+  records: 29
+  gbif_key: 2402533
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -176,15 +186,19 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Lamanna F, Kirschbaum F, Ernst AR, Feulner PG, Mamonekene V, Paul C, Tiedemann R 2016. Species delimitation and phylogenetic
-    relationships in a genus of African weakly-electric fishes (Osteoglossiformes, Mormyridae, ''''Campylomormyrus''''). Molecular
-    Phylogenetics and Evolution 101: 8–18. doi:10.1016/j.ympev.2016.04.035'
+  text: 'Lamanna F, Kirschbaum F, Ernst AR, Feulner PG, Mamonekene V, Paul C, Tiedemann R 2016. Species delimitation
+    and phylogenetic relationships in a genus of African weakly-electric fishes (Osteoglossiformes, Mormyridae,
+    ''''Campylomormyrus''''). Molecular Phylogenetics and Evolution 101: 8–18. doi:10.1016/j.ympev.2016.04.035'
 - kind: database
-  text: Catalogue of Life, latest release — Campylomormyrus Bleeker, 1874 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Campylomormyrus Bleeker, 1874 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV2M8
 - kind: encyclopedia
   text: Wikipedia contributors. “Campylomormyrus”. English Wikipedia, revision 1354869048.
   url: https://en.wikipedia.org/w/index.php?title=Campylomormyrus&oldid=1354869048
+- kind: database
+  text: GBIF.org — occurrence records of Campylomormyrus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402533
 curation:
   status: draft
   origin: ai-draft

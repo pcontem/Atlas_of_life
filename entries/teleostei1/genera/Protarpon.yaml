@@ -41,24 +41,20 @@ formations:
   group: Thames
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 4
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Couche II
   group: ''
-  members:
-  - IIb
+  members: [IIb]
   country: Morocco
   regions: []
   interval: Danian
   occurrences: 1
-  ma:
-  - 61.66
-  - 66.0
+  ma: [61.66, 66.0]
+  id: couche-ii-morocco
 fossil_material:
   holotype: ''
   material: ''
@@ -77,8 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: P. L. Forey. 1973. A revision of the elopiform fishes, fossil and recent. Bulletin of the British Museum (Natural
-    History), Geology Supplement 10:1-222
+  text: P. L. Forey. 1973. A revision of the elopiform fishes, fossil and recent. Bulletin of the British Museum
+    (Natural History), Geology Supplement 10:1-222
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Protarpon (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protarpon

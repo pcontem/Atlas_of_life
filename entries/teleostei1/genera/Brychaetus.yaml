@@ -27,40 +27,31 @@ species:
 formations:
 - formation: Nanjemoy
   group: Pamunkey
-  members:
-  - Potapaco
+  members: [Potapaco]
   country: United States
-  regions:
-  - 'Maryland '
-  - Virginia
+  regions: ['Maryland ', Virginia]
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
 - formation: Elmore
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
 - formation: Yazoo
   group: Jackson
-  members:
-  - Tullos
+  members: [Tullos]
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: yazoo-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -68,20 +59,17 @@ formations:
   regions: []
   interval: Maastrichtian–Danian
   occurrences: 1
-  ma:
-  - 61.66
-  - 72.2
+  ma: [61.66, 72.2]
+  id: unnamed-huarachani-lake-titicaca-bolivia
 - formation: Tuscahoma
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Early Eocene
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: tuscahoma-united-states
 - formation: Ménaka
   group: ''
   members: []
@@ -89,9 +77,8 @@ formations:
   regions: []
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: menaka-mali
 - formation: Teberemt, Tamaguélelt, Continental Terminal
   group: ''
   members: []
@@ -99,20 +86,17 @@ formations:
   regions: []
   interval: Paleocene–Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 66.0
+  ma: [33.9, 66.0]
+  id: teberemt-tamaguelelt-continental-terminal-mali
 - formation: Tamaguélelt
   group: ''
   members: []
   country: Mali
-  regions:
-  - Gao
+  regions: [Gao]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: tamaguelelt-mali
 - formation: Unnamed unit
   group: ''
   members: []
@@ -120,9 +104,8 @@ formations:
   regions: []
   interval: Thanetian
   occurrences: 1
-  ma:
-  - 56.0
-  - 59.24
+  ma: [56.0, 59.24]
+  id: unnamed-sessao-niger
 - formation: London Clay
   group: Thames
   members: []
@@ -130,9 +113,8 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 fossil_material:
   holotype: ''
   material: ''
@@ -175,18 +157,20 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Hilton, Eric J.; Carpenter, Jeffrey 2020. Bony-Tongue Fishes (Teleostei: Osteoglossomorpha) from the Eocene Nanjemoy
-    Formation, Virginia. Northeastern Naturalist 27(1): 25–34. doi:10.1656/045.027.0102'
+  text: 'Hilton, Eric J.; Carpenter, Jeffrey 2020. Bony-Tongue Fishes (Teleostei: Osteoglossomorpha) from the Eocene
+    Nanjemoy Formation, Virginia. Northeastern Naturalist 27(1): 25–34. doi:10.1656/045.027.0102'
 - kind: literature
-  text: 'O''leary, Maureen A.; Bouaré, Mamadou L.; Claeson, Kerin M.; Heilbronn, Kelly; Hill, Robert V.; Mccartney, Jacob;
-    Sessa, Jocelyn A.; Sissoko, Famory; Tapanila, Leif; Wheeler, Elisabeth; Roberts, Eric M. 2019. Stratigraphy and Paleobiology
-    of the Upper Cretaceous-Lower Paleogene Sediments from the Trans-Saharan Seaway in Mali. Bulletin of the American Museum
-    of Natural History 2019(436): 1–183. doi:10.1206/0003-0090.436.1.1'
+  text: 'O''leary, Maureen A.; Bouaré, Mamadou L.; Claeson, Kerin M.; Heilbronn, Kelly; Hill, Robert V.; Mccartney,
+    Jacob; Sessa, Jocelyn A.; Sissoko, Famory; Tapanila, Leif; Wheeler, Elisabeth; Roberts, Eric M. 2019. Stratigraphy
+    and Paleobiology of the Upper Cretaceous-Lower Paleogene Sediments from the Trans-Saharan Seaway in Mali. Bulletin
+    of the American Museum of Natural History 2019(436): 1–183. doi:10.1206/0003-0090.436.1.1'
 - kind: literature
-  text: 'Bonde, Niels 2008. Osteoglossomorphs of the marine Lower Eocene of Denmark – with remarks on other Eocene taxa and
-    their importance for palaeobiogeography. Geological Society, London, Special Publications 295(1): 253–310. doi:10.1144/SP295.14'
+  text: 'Bonde, Niels 2008. Osteoglossomorphs of the marine Lower Eocene of Denmark – with remarks on other Eocene
+    taxa and their importance for palaeobiogeography. Geological Society, London, Special Publications 295(1): 253–310.
+    doi:10.1144/SP295.14'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Brychaetus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Brychaetus

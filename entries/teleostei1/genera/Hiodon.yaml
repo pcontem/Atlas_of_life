@@ -40,38 +40,41 @@ species:
 formations:
 - formation: Kishenehn
   group: ''
-  members:
-  - Coal Creek
+  members: [Coal Creek]
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 56.0
+  ma: [33.9, 56.0]
+  id: kishenehn-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Quebec
+  regions: [Quebec]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-hector-trudel-site-pointe-du-buisson-canada
 - formation: Clarno
   group: ''
   members: []
   country: United States
-  regions:
-  - Oregon
+  regions: [Oregon]
   interval: Eocene–Early Oligocene
   occurrences: 1
-  ma:
-  - 27.3
-  - 56.0
+  ma: [27.3, 56.0]
+  id: clarno-united-states
+distribution:
+  summary: ''
+  countries: [CA, US]
+  introduced: []
+  records: 901
+  gbif_key: 2402317
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -138,8 +141,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: L. Guo-Qing and M. V. H. Wilson. 1994. An Eocene Species of Hiodon from Montana, Its Phylogenetic Relationships, and
-    the Evolution of the Postcranial Skeleton in the Hiodontidae (Teleostei). Journal of Paleontology 14(2):153-162
+  text: L. Guo-Qing and M. V. H. Wilson. 1994. An Eocene Species of Hiodon from Montana, Its Phylogenetic Relationships,
+    and the Evolution of the Postcranial Skeleton in the Hiodontidae (Teleostei). Journal of Paleontology 14(2):153-162
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hiodon (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hiodon
@@ -149,6 +152,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Mooneye”. English Wikipedia, revision 1376848590.
   url: https://en.wikipedia.org/w/index.php?title=Mooneye&oldid=1376848590
+- kind: database
+  text: GBIF.org — occurrence records of Hiodon per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402317
 curation:
   status: draft
   origin: ai-draft

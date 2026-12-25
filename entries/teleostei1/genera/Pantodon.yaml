@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BJ, CG]
+  introduced: []
+  records: 18
+  gbif_key: 2402306
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -80,8 +90,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: J. S. Albert, D. M. Johnson, and J. H. Knouft. 2009. Fossils provide better estimates of ancestral body size than
-    do extant taxa in fishes. Acta Zoologica 90(s1):357-384
+  text: J. S. Albert, D. M. Johnson, and J. H. Knouft. 2009. Fossils provide better estimates of ancestral body
+    size than do extant taxa in fishes. Acta Zoologica 90(s1):357-384
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Pantodon (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pantodon
@@ -91,6 +101,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Freshwater butterflyfish”. English Wikipedia, revision 1366541714.
   url: https://en.wikipedia.org/w/index.php?title=Freshwater_butterflyfish&oldid=1366541714
+- kind: database
+  text: GBIF.org — occurrence records of Pantodon per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402306
 curation:
   status: draft
   origin: ai-draft

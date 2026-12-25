@@ -274,43 +274,52 @@ species:
 formations:
 - formation: Unnamed unit
   group: ''
-  members:
-  - Te Piki
+  members: [Te Piki]
   country: New Zealand
-  regions:
-  - North Island
-  - South Island
-  - Southland
+  regions: [North Island, South Island, Southland]
   interval: Mangaorapan–Castlecliffian
   occurrences: 27
-  ma:
-  - 0.34
-  - 52.0
+  ma: [0.34, 52.0]
+  id:
+  - unnamed-bay-of-plenty-new-zealand
+  - unnamed-brothers-stream-new-zealand
+  - unnamed-hinakura-road-new-zealand
+  - unnamed-kellys-farm-new-zealand
+  - unnamed-lake-ferry-east-new-zealand
+  - unnamed-long-beach-clifden-new-zealand
+  - unnamed-masterton-stronvar-road-new-zealand
+  - unnamed-meyers-creek-new-zealand
+  - unnamed-oamaru-beach-road-section-new-zealand
+  - unnamed-pareora-river-new-zealand
+  - unnamed-pentland-hills-new-zealand
+  - unnamed-raincliff-stream-new-zealand
+  - unnamed-roro-o-kuri-napier-new-zealand
+  - unnamed-target-gully-new-zealand
+  - unnamed-te-araroa-east-cape-road-new-zealand
+  - unnamed-te-piki-outcrop-new-zealand
+  - unnamed-waihao-river-south-branch-new-zealand
+  - unnamed-weka-creek-diversion-new-zealand
 - formation: Mount Harris
   group: ''
-  members:
-  - Ardgowan Shellbed
+  members: [Ardgowan Shellbed]
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Otaian–Altonian
   occurrences: 6
-  ma:
-  - 15.9
-  - 21.7
+  ma: [15.9, 21.7]
+  id: mount-harris-new-zealand
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Greneva
-  - Peloponnese
-  - Rhodes
+  regions: [Greneva, Peloponnese, Rhodes]
   interval: Chattian–Gelasian
   occurrences: 4
-  ma:
-  - 1.8
-  - 27.3
+  ma: [1.8, 27.3]
+  id:
+  - unnamed-agia-triada-greece
+  - unnamed-felli-section-greece
+  - unnamed-kritika-north-greece
 - formation: Navidad
   group: ''
   members: []
@@ -318,20 +327,17 @@ formations:
   regions: []
   interval: Early Miocene
   occurrences: 4
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: navidad-chile
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Sicily
+  regions: [Sicily]
   interval: Tortonian–Zanclean
   occurrences: 3
-  ma:
-  - 3.6
-  - 11.63
+  ma: [3.6, 11.63]
+  id: unnamed-agrigento-east-italy
 - formation: Unnamed unit
   group: ''
   members: []
@@ -339,111 +345,91 @@ formations:
   regions: []
   interval: Aquitanian–Langhian
   occurrences: 3
-  ma:
-  - 13.82
-  - 23.04
+  ma: [13.82, 23.04]
+  id:
+  - unnamed-saubriges-paleocanyon-burdigalian-france
+  - unnamed-saubriges-paleocanyon-langhian-france
 - formation: Southburn Sand
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Altonian
   occurrences: 3
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: southburn-sand-new-zealand
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Chattian–Langhian
   occurrences: 2
-  ma:
-  - 13.82
-  - 27.3
+  ma: [13.82, 27.3]
+  id: [unnamed-balcombe-bay-langhian-australia, unnamed-bells-beach-australia]
 - formation: Rifle Butts Siltstone
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Altonian
   occurrences: 2
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: rifle-butts-siltstone-new-zealand
 - formation: Makaretu Mudstone
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - North Island
+  regions: [North Island]
   interval: Nukumaruan
   occurrences: 2
-  ma:
-  - 1.63
-  - 2.4
+  ma: [1.63, 2.4]
+  id: makaretu-mudstone-new-zealand
 - formation: Yokosuka
   group: ''
-  members:
-  - Otsu Sand and Mud
+  members: [Otsu Sand and Mud]
   country: Japan
-  regions:
-  - Kanagawa
+  regions: [Kanagawa]
   interval: Late Pleistocene
   occurrences: 2
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: yokosuka-japan
 - formation: Unnamed unit
   group: ''
   members: []
   country: Belgium
-  regions:
-  - East Flanders
-  - Limburg
+  regions: [East Flanders, Limburg]
   interval: Oligocene–Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 33.9
+  ma: [5.333, 33.9]
+  id: [berchem-belgium, unnamed-grimmertingen-belgium]
 - formation: Rosefield
   group: Vicksburg
   members: []
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: rosefield-united-states
 - formation: Bashi
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: bashi-united-states
 - formation: Yazoo
   group: Jackson
-  members:
-  - Tullos
+  members: [Tullos]
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: yazoo-united-states
 - formation: Bowden
   group: ''
   members: []
@@ -451,54 +437,44 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: bowden-jamaica
 - formation: Lindos Bay
   group: ''
   members: []
   country: Greece
-  regions:
-  - Rhodes
+  regions: [Rhodes]
   interval: Ionian
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: lindos-bay-greece
 - formation: Berchem
   group: ''
-  members:
-  - Kiel Sand
+  members: [Kiel Sand]
   country: Belgium
   regions: []
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: berchem-belgium
 - formation: Port Campbell Limestone
   group: ''
-  members:
-  - Bochara Limestone
+  members: [Bochara Limestone]
   country: Australia
-  regions:
-  - Victoria
+  regions: [Victoria]
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: port-campbell-limestone-australia
 - formation: Otekaike Limestone
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Waitakian
   occurrences: 1
-  ma:
-  - 21.7
-  - 25.2
+  ma: [21.7, 25.2]
+  id: otekaike-limestone-new-zealand
 - formation: Rifle Butts
   group: Kaierero
   members: []
@@ -506,99 +482,90 @@ formations:
   regions: []
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: rifle-butts-new-zealand
 - formation: Kokoamu Greensand
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Duntroonian
   occurrences: 1
-  ma:
-  - 25.2
-  - 27.3
+  ma: [25.2, 27.3]
+  id: kokoamu-greensand-new-zealand
 - formation: Slip Point Siltstone
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Clifdenian
   occurrences: 1
-  ma:
-  - 15.1
-  - 15.9
+  ma: [15.1, 15.9]
+  id: slip-point-siltstone-new-zealand
 - formation: Calamity Point Sandstone
   group: ''
-  members:
-  - Long Beach Shellbed
+  members: [Long Beach Shellbed]
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: calamity-point-sandstone-new-zealand
 - formation: Fouraye Siltstone
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: fouraye-siltstone-new-zealand
 - formation: Chatton
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Duntroonian
   occurrences: 1
-  ma:
-  - 25.2
-  - 27.3
+  ma: [25.2, 27.3]
+  id: chatton-new-zealand
 - formation: Whenuataru Tuff
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - Chatham Islands
+  regions: [Chatham Islands]
   interval: Waipipian
   occurrences: 1
-  ma:
-  - 3.0
-  - 3.7
+  ma: [3.0, 3.7]
+  id: whenuataru-tuff-new-zealand
 - formation: Miyata
   group: ''
-  members:
-  - Sha’ana Tuffaceous Sand
+  members: [Sha’ana Tuffaceous Sand]
   country: Japan
-  regions:
-  - Kanagawa
+  regions: [Kanagawa]
   interval: Middle Pleistocene–Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.774
+  ma: [0.0117, 0.774]
+  id: miyata-japan
 - formation: Unnamed unit
   group: Yazoo Clay
   members: []
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: yazoo-clay-united-states
+distribution:
+  summary: ''
+  countries: [AU, ES, FR, IL, IT, JP, MX, NC, NZ, TW, US, ZA]
+  introduced: []
+  records: 1483
+  gbif_key: 2403284
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -665,7 +632,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Gnathophis (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gnathophis
@@ -675,6 +643,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Gnathophis”. English Wikipedia, revision 1366512055.
   url: https://en.wikipedia.org/w/index.php?title=Gnathophis&oldid=1366512055
+- kind: database
+  text: GBIF.org — occurrence records of Gnathophis per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403284
 curation:
   status: draft
   origin: ai-draft

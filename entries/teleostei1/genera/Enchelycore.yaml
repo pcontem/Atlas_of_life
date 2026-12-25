@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Moray eels with curved jaws that cannot fully close.
 extant: true
 size:
-  length_m:
-  - 0.61
-  - 1.8
+  length_m: [0.61, 1.8]
   note: Most species 61 to 91 cm, the largest up to 180 cm; from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -100,6 +98,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BL, BQ, BR, BZ, CO, CR, CY, EC, ES, GP, GR, ID, IT, JP, KY, MQ, MX, NC, NF, NZ, PA, PF, PH, PT,
+    RE, SN, ST, TR, TW, UM, US, VI, WF]
+  introduced: []
+  records: 1321
+  gbif_key: 2404184
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -171,6 +180,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Enchelycore”. English Wikipedia, revision 1371816458.
   url: https://en.wikipedia.org/w/index.php?title=Enchelycore&oldid=1371816458
+- kind: database
+  text: GBIF.org — occurrence records of Enchelycore per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404184
 curation:
   status: draft
   origin: ai-draft

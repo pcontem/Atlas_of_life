@@ -33,9 +33,8 @@ formations:
   regions: []
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: unnamed-mahenge-tanzania
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +53,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: L. Taverne. 2016. Chanopsis lombardi (Teleostei, Osteoglossiformes) from the continental Lower Cretaceous of the Democratic
-    Republic of Congo. Comments on the evolution of the caudal skeleton within osteoglossiform fishes. Geologica Belgica 19(3-4):291-301
+  text: L. Taverne. 2016. Chanopsis lombardi (Teleostei, Osteoglossiformes) from the continental Lower Cretaceous
+    of the Democratic Republic of Congo. Comments on the evolution of the caudal skeleton within osteoglossiform
+    fishes. Geologica Belgica 19(3-4):291-301
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Chauliopareion (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chauliopareion
@@ -68,8 +68,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'Named in the cited classification (Osteoglossidae) without further data: read the original description for species, age,
-    locality and material.'
+  - 'Named in the cited classification (Osteoglossidae) without further data: read the original description for
+    species, age, locality and material.'
   - Summary built only from the database record or a classification list; rewrite it from the original description.
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
   reviews: []

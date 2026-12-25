@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1354658609.
 summary: Heavy-bodied pike congers of the Atlantic and eastern Pacific.
 extant: true
 size:
-  length_m:
-  - 2.02
-  - 2.02
+  length_m: [2.02, 2.02]
   note: Largest published total length, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -40,6 +38,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BJ, CD, CG, CI, CM, CO, GA, GH, GN, GQ, GW, LR, MX, NG, SL, TG]
+  introduced: []
+  records: 762
+  gbif_key: 2403264
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -94,11 +102,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Cynoponticus Costa, 1845 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Cynoponticus Costa, 1845 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV6XM
 - kind: encyclopedia
   text: Wikipedia contributors. “Cynoponticus”. English Wikipedia, revision 1354658609.
   url: https://en.wikipedia.org/w/index.php?title=Cynoponticus&oldid=1354658609
+- kind: database
+  text: GBIF.org — occurrence records of Cynoponticus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403264
 curation:
   status: draft
   origin: ai-draft

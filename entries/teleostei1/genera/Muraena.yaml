@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Large morays common in the Mediterranean and in tropical and subtropical seas.
 extant: true
 size:
-  length_m:
-  - 1.5
-  - 1.5
+  length_m: [1.5, 1.5]
   note: Some tropical species exceed 150 cm, from the cited Wikipedia revision.
 age:
   first_ma: 11.63
@@ -101,79 +99,81 @@ formations:
   regions: []
   interval: Tortonian–Middle Pleistocene
   occurrences: 5
-  ma:
-  - 0.129
-  - 11.63
+  ma: [0.129, 11.63]
+  id:
+  - unnamed-alba-italy
+  - unnamed-gravina-italy
+  - unnamed-montalbano-jonico-italy
+  - unnamed-morrona-italy
+  - unnamed-stirone-river-italy
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Argolida
-  - Peloponnese
-  - Rhodes
+  regions: [Argolida, Peloponnese, Rhodes]
   interval: Zanclean–Gelasian
   occurrences: 4
-  ma:
-  - 1.8
-  - 5.333
+  ma: [1.8, 5.333]
+  id:
+  - unnamed-agia-triada-greece
+  - unnamed-faliraki-south-greece
+  - unnamed-franchthi-cave-greece
+  - unnamed-kritika-north-greece
 - formation: Unnamed unit
   group: ''
   members: []
   country: Portugal
-  regions:
-  - Faro
-  - Setúbal District
+  regions: [Faro, Setúbal District]
   interval: Holocene
   occurrences: 3
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: [unnamed-largo-do-coreto-portugal, unnamed-silves-portugal]
 - formation: Lindos Bay
   group: ''
   members: []
   country: Greece
-  regions:
-  - Rhodes
+  regions: [Rhodes]
   interval: Gelasian–Ionian
   occurrences: 2
-  ma:
-  - 0.129
-  - 2.58
+  ma: [0.129, 2.58]
+  id: lindos-bay-greece
 - formation: Unnamed unit
   group: ''
-  members:
-  - '2'
+  members: ['2']
   country: France
-  regions:
-  - Alpes Maritimes
+  regions: [Alpes Maritimes]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: unnamed-vallonnet-cave-bed-3-faunal-level-roquebrune-cap-martin-alpes-maritimes-france
 - formation: Raz-el-Ain
   group: ''
   members: []
   country: Algeria
-  regions:
-  - Oran
+  regions: [Oran]
   interval: Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 7.246
+  ma: [5.333, 7.246]
+  id: raz-el-ain-algeria
 - formation: Unnamed unit
   group: ''
   members: []
   country: Spain
-  regions:
-  - Vizcaya
+  regions: [Vizcaya]
   interval: Late Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 0.129
+  ma: [0.0117, 0.129]
+  id: unnamed-cueva-de-laminak-ii-spain
+distribution:
+  summary: ''
+  countries: [AL, BR, CO, CR, CV, CY, EC, EG, ES, FR, GR, HR, IL, IT, MA, ME, MT, MX, PA, PT, SH, SN, ST, TR, US]
+  introduced: []
+  records: 16668
+  gbif_key: 2352074
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -218,8 +218,8 @@ images:
   height: 436
   review: unreviewed
 - kind: photo
-  file: Gymnothorax buroensis - 1864 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
-    IZ15300089.jpg
+  file: Gymnothorax buroensis - 1864 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ15300089.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Gymnothorax_buroensis_-_1864_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15300089.jpg/960px-Gymnothorax_buroensis_-_1864_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15300089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Gymnothorax_buroensis_-_1864_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15300089.jpg
   artist: Unknown (no author on the Commons page)
@@ -241,13 +241,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Smith, David G.; Bogorodsky, Sergey V.; Mal, Ahmad O.; Alpermann, Tilman J. 2019. Review of the moray eels (Anguilliformes:
-    Muraenidae) of the Red Sea, with description of a new species. Zootaxa 4704(1): 1–87. doi:10.11646/zootaxa.4704.1.1'
+  text: 'Smith, David G.; Bogorodsky, Sergey V.; Mal, Ahmad O.; Alpermann, Tilman J. 2019. Review of the moray eels
+    (Anguilliformes: Muraenidae) of the Red Sea, with description of a new species. Zootaxa 4704(1): 1–87. doi:10.11646/zootaxa.4704.1.1'
 - kind: literature
-  text: 'Böhlke, E. B.; McCosker, J. E. 2001. The moray eels of Australia and New Zealand, with the description of two new
-    species (Anguilliformes: Muraenidae). Records of the Australian Museum 53(1): 71–102. doi:10.3853/j.0067-1975.53.2001.1325'
+  text: 'Böhlke, E. B.; McCosker, J. E. 2001. The moray eels of Australia and New Zealand, with the description
+    of two new species (Anguilliformes: Muraenidae). Records of the Australian Museum 53(1): 71–102. doi:10.3853/j.0067-1975.53.2001.1325'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Muraena (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Muraena
@@ -257,6 +258,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Muraena”. English Wikipedia, revision 1388073629.
   url: https://en.wikipedia.org/w/index.php?title=Muraena&oldid=1388073629
+- kind: database
+  text: GBIF.org — occurrence records of Muraena per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2352074
 curation:
   status: draft
   origin: ai-draft

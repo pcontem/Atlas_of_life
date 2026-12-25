@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [GP, MQ, RE, SH, ST]
+  introduced: []
+  records: 49
+  gbif_key: 2404366
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -43,8 +53,8 @@ images:
   file: Channomuraena vittata (10.3897-zookeys.646.11132) Figure 6.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Channomuraena_vittata_%2810.3897-zookeys.646.11132%29_Figure_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Channomuraena_vittata_(10.3897-zookeys.646.11132)_Figure_6.jpg
-  artist: 'Lemaitre R (2017) Discovery of a new species of hermit crab of the genus Pylopaguropsis Alcock, 1905 from the Caribbean:
-    “den commensal” or “cleaner”? (Crustacea, Anomura, Paguridae). ZooKeys 646: 139-158. https://doi.org/10.3897/zookeys.646.11132'
+  artist: 'Lemaitre R (2017) Discovery of a new species of hermit crab of the genus Pylopaguropsis Alcock, 1905
+    from the Caribbean: “den commensal” or “cleaner”? (Crustacea, Anomura, Paguridae). ZooKeys 646: 139-158. https://doi.org/10.3897/zookeys.646.11132'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2017-01-19'
@@ -75,11 +85,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Channomuraena Richardson, 1848 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Channomuraena Richardson, 1848 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV4XM
 - kind: encyclopedia
   text: Wikipedia contributors. “Channomuraena”. English Wikipedia, revision 1366726202.
   url: https://en.wikipedia.org/w/index.php?title=Channomuraena&oldid=1366726202
+- kind: database
+  text: GBIF.org — occurrence records of Channomuraena per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404366
 curation:
   status: draft
   origin: ai-draft

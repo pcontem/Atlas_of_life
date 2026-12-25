@@ -54,46 +54,48 @@ formations:
   group: ''
   members: []
   country: India
-  regions:
-  - Andhra Pradesh
+  regions: [Andhra Pradesh]
   interval: Late Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: unnamed-naskal-microvertebrate-site-india
 - formation: Unnamed unit
   group: ''
   members: []
   country: Australia
-  regions:
-  - Queensland
+  regions: [Queensland]
   interval: Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: unnamed-the-narrows-gladstone-australia
 - formation: Xiawuanpu
   group: ''
   members: []
   country: China
-  regions:
-  - Hunan
+  regions: [Hunan]
   interval: Early Eocene–Middle Eocene
   occurrences: 1
-  ma:
-  - 37.71
-  - 56.0
+  ma: [37.71, 56.0]
+  id: xiawuanpu-china
 - formation: Xiawanpu
   group: ''
   members: []
   country: China
-  regions:
-  - Hubei
+  regions: [Hubei]
   interval: Eocene
   occurrences: 1
-  ma:
-  - 33.9
-  - 56.0
+  ma: [33.9, 56.0]
+  id: xiawanpu-china
+distribution:
+  summary: ''
+  countries: [AU, SG]
+  introduced: []
+  records: 184
+  gbif_key: 2402229
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -160,31 +162,36 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: E. Sherbon Hills. 1943. Tertiary fresh-water fishes and crocodilian remains from Gladstone, and Duaringa, Queensland.
-    Memoirs of the Queensland Museum 12(2):96-101
+  text: E. Sherbon Hills. 1943. Tertiary fresh-water fishes and crocodilian remains from Gladstone, and Duaringa,
+    Queensland. Memoirs of the Queensland Museum 12(2):96-101
 - kind: literature
-  text: 'Mohd-Shamsudin, M.I.; Zahedi Fard, M.; Mather, P.B.; Suleiman, Z.; Hassan, R.; Othman, R.Y.; Bhassu, S. 2011. Molecular
-    characterization of relatedness among colour variants of Asian Arowana (''''Scleropages formosus''''). Gene 490(1–2):
-    47–53. doi:10.1016/j.gene.2011.08.025'
+  text: 'Mohd-Shamsudin, M.I.; Zahedi Fard, M.; Mather, P.B.; Suleiman, Z.; Hassan, R.; Othman, R.Y.; Bhassu, S.
+    2011. Molecular characterization of relatedness among colour variants of Asian Arowana (''''Scleropages formosus'''').
+    Gene 490(1–2): 47–53. doi:10.1016/j.gene.2011.08.025'
 - kind: literature
-  text: 'Mu, X.-D.; Song, H.-M.; Wang, X.-J.; Yang, Y.-X.; Luo, D.; Gu, D.-E.; Luo, J.-R.; Hu, Y.-C. 2012. Genetic variability
-    of the Asian arowana, ''''Scleropages formosus'''', based on mitochondrial DNA genes. Biochemical Systematics and Ecology
-    44: 141–148. doi:10.1016/j.bse.2012.04.017'
+  text: 'Mu, X.-D.; Song, H.-M.; Wang, X.-J.; Yang, Y.-X.; Luo, D.; Gu, D.-E.; Luo, J.-R.; Hu, Y.-C. 2012. Genetic
+    variability of the Asian arowana, ''''Scleropages formosus'''', based on mitochondrial DNA genes. Biochemical
+    Systematics and Ecology 44: 141–148. doi:10.1016/j.bse.2012.04.017'
 - kind: literature
-  text: 'Kumazawa, Yoshinori; Nishida, Mutsumi 2000. Molecular Phylogeny of Osteoglossoids: A New Model for Gondwanian Origin
-    and Plate Tectonic Transportation of the Asian Arowana. Molecular Biology and Evolution 17(12): 1869–1878. doi:10.1093/oxfordjournals.molbev.a026288'
+  text: 'Kumazawa, Yoshinori; Nishida, Mutsumi 2000. Molecular Phylogeny of Osteoglossoids: A New Model for Gondwanian
+    Origin and Plate Tectonic Transportation of the Asian Arowana. Molecular Biology and Evolution 17(12): 1869–1878.
+    doi:10.1093/oxfordjournals.molbev.a026288'
 - kind: literature
-  text: 'Lavoué, Sébastien 2015. Testing a time hypothesis in the biogeography of the arowana genus Scleropages (Osteoglossidae).
-    Journal of Biogeography 42(12): 2427–2439. doi:10.1111/jbi.12585'
+  text: 'Lavoué, Sébastien 2015. Testing a time hypothesis in the biogeography of the arowana genus Scleropages
+    (Osteoglossidae). Journal of Biogeography 42(12): 2427–2439. doi:10.1111/jbi.12585'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Scleropages (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Scleropages
 - kind: database
-  text: Catalogue of Life, latest release — Scleropages Günther, 1864 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Scleropages Günther, 1864 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVSS9
 - kind: encyclopedia
   text: Wikipedia contributors. “Scleropages”. English Wikipedia, revision 1379959993.
   url: https://en.wikipedia.org/w/index.php?title=Scleropages&oldid=1379959993
+- kind: database
+  text: GBIF.org — occurrence records of Scleropages per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402229
 curation:
   status: draft
   origin: ai-draft

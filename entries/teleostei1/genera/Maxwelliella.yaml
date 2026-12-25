@@ -2,8 +2,8 @@ name: Maxwelliella
 rank: genus
 parent: congridae
 incertae_sedis: true
-placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Anguilliformes /
-  Congridae. No recent phylogenetic analysis placing it was read (pending).
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Anguilliformes
+  / Congridae. No recent phylogenetic analysis placing it was read (pending).
 authority: Schwarzhans 1980
 type_species: Maxwelliella urbana
 type_species_note: The only valid species.
@@ -30,13 +30,14 @@ formations:
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Mangaorapan–Bortonian
   occurrences: 5
-  ma:
-  - 39.1
-  - 52.0
+  ma: [39.1, 52.0]
+  id:
+  - unnamed-meyers-creek-new-zealand
+  - unnamed-pentland-hills-new-zealand
+  - unnamed-waihao-river-south-branch-new-zealand
 fossil_material:
   holotype: ''
   material: ''
@@ -55,7 +56,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: W. W. Schwarzhans. 1980. Fish otoliths from the New Zealand Tertiary. New Zealand Geological Survey Report 113:1-269
+  text: W. W. Schwarzhans. 1980. Fish otoliths from the New Zealand Tertiary. New Zealand Geological Survey Report
+    113:1-269
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Maxwelliella (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Maxwelliella

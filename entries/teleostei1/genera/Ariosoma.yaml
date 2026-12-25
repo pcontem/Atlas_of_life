@@ -303,65 +303,56 @@ formations:
   regions: []
   interval: Aquitanian–Langhian
   occurrences: 4
-  ma:
-  - 13.82
-  - 23.04
+  ma: [13.82, 23.04]
+  id:
+  - unnamed-jean-tic-france
+  - unnamed-saubriges-paleocanyon-burdigalian-france
+  - unnamed-saubriges-paleocanyon-langhian-france
 - formation: Gatun
   group: ''
-  members:
-  - lower Gatun
+  members: [lower Gatun]
   country: Panama
   regions: []
   interval: Tortonian
   occurrences: 3
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: gatun-panama
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Greneva
+  regions: [Greneva]
   interval: Chattian–Early Miocene
   occurrences: 2
-  ma:
-  - 15.98
-  - 27.3
+  ma: [15.98, 27.3]
+  id: unnamed-felli-section-greece
 - formation: Rosefield
   group: Vicksburg
   members: []
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: rosefield-united-states
 - formation: Yazoo
   group: Jackson
-  members:
-  - Tullos
+  members: [Tullos]
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: yazoo-united-states
 - formation: Cantaure
   group: ''
   members: []
   country: Venezuela
-  regions:
-  - Paraguana
+  regions: [Paraguana]
   interval: Early Miocene
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: cantaure-venezuela
 - formation: Bowden
   group: ''
   members: []
@@ -369,31 +360,26 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: bowden-jamaica
 - formation: Mission Valley
   group: Poway
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: mission-valley-united-states
 - formation: Stone City
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: stone-city-united-states
 - formation: Liuchungchi
   group: ''
   members: []
@@ -401,20 +387,17 @@ formations:
   regions: []
   interval: Calabrian
   occurrences: 1
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: liuchungchi-taiwan
 - formation: Tapu
   group: ''
   members: []
   country: Taiwan
-  regions:
-  - Taiwan
+  regions: [Taiwan]
   interval: Late Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: tapu-taiwan
 - formation: Seria
   group: ''
   members: []
@@ -422,75 +405,73 @@ formations:
   regions: []
   interval: Late Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: seria-bn
 - formation: Bashi
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: bashi-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Austria
-  regions:
-  - Styria
+  regions: [Styria]
   interval: Badenian
   occurrences: 1
-  ma:
-  - 12.8
-  - 13.82
+  ma: [12.8, 13.82]
+  id: unnamed-wetzelsdorf-austria
 - formation: Santa Cruz
   group: ''
   members: []
   country: Philippines
-  regions:
-  - Pangasinan
+  regions: [Pangasinan]
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: santa-cruz-philippines
 - formation: Erchiu
   group: ''
   members: []
   country: Taiwan
-  regions:
-  - New Taipei City
+  regions: [New Taipei City]
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: erchiu-taiwan
 - formation: Upper Kueichulin
   group: ''
   members: []
   country: Taiwan
-  regions:
-  - Taiwan
+  regions: [Taiwan]
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: upper-kueichulin-taiwan
 - formation: Cholan
   group: ''
   members: []
   country: Taiwan
-  regions:
-  - Taoyuan
+  regions: [Taoyuan]
   interval: Early Pleistocene
   occurrences: 1
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: cholan-taiwan
+distribution:
+  summary: ''
+  countries: [AU, BR, CR, CU, CY, DZ, EC, ES, FR, GF, GR, HR, ID, IL, IT, JP, MH, MT, MX, NC, PF, PH, SC, TR, UM,
+    US]
+  introduced: []
+  records: 1088
+  gbif_key: 2403171
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -557,22 +538,27 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Paramasivam Kodeeswaran 2022. Description of A New Congrid Eel, ''''Ariosoma albimaculata'''' sp. nov. (Anguilliformes:
-    Congridae), from the southwest coast of India, Arabian Sea. Ichthyological Research. doi:10.1007/s10228-022-00882-1'
+  text: 'Paramasivam Kodeeswaran 2022. Description of A New Congrid Eel, ''''Ariosoma albimaculata'''' sp. nov.
+    (Anguilliformes: Congridae), from the southwest coast of India, Arabian Sea. Ichthyological Research. doi:10.1007/s10228-022-00882-1'
 - kind: literature
-  text: 'Karmovskaya, E.S. 2015. New species of the genus ''''Ariosoma'''', ''''A. dolichopterum'''' (Bathymyrinae), from
-    the waters of Central Vietnam. Journal of Ichthyology 55(6): 906–910. doi:10.1134/S0032945215060077'
+  text: 'Karmovskaya, E.S. 2015. New species of the genus ''''Ariosoma'''', ''''A. dolichopterum'''' (Bathymyrinae),
+    from the waters of Central Vietnam. Journal of Ichthyology 55(6): 906–910. doi:10.1134/S0032945215060077'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Ariosoma (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ariosoma
 - kind: database
-  text: Catalogue of Life, latest release — Ariosoma Swainson, 1838 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Ariosoma Swainson, 1838 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KTXF7
 - kind: encyclopedia
   text: Wikipedia contributors. “Ariosoma”. English Wikipedia, revision 1367725955.
   url: https://en.wikipedia.org/w/index.php?title=Ariosoma&oldid=1367725955
+- kind: database
+  text: GBIF.org — occurrence records of Ariosoma per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403171
 curation:
   status: draft
   origin: ai-draft

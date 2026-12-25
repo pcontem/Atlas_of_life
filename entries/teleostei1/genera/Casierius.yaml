@@ -22,28 +22,22 @@ species: []
 formations:
 - formation: Glen Rose Limestone
   group: Trinity
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Early Albian
   occurrences: 1
-  ma:
-  - 110.1
-  - 113.2
+  ma: [110.1, 113.2]
+  id: glen-rose-limestone-united-states
 - formation: Paluxy
   group: Trinity
-  members:
-  - Lower
+  members: [Lower]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Albian
   occurrences: 1
-  ma:
-  - 100.5
-  - 113.2
+  ma: [100.5, 113.2]
+  id: paluxy-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -62,17 +56,19 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: literature
-  text: 'Guinot, Guillaume; Cavin, Lionel 2018. Body size evolution and habitat colonization across 100 million years (Late
-    Jurassic–Paleocene) of the actinopterygian evolutionary history. Fish and Fisheries 19(4): 577–597. doi:10.1111/faf.12275'
+  text: 'Guinot, Guillaume; Cavin, Lionel 2018. Body size evolution and habitat colonization across 100 million
+    years (Late Jurassic–Paleocene) of the actinopterygian evolutionary history. Fish and Fisheries 19(4): 577–597.
+    doi:10.1111/faf.12275'
 - kind: literature
-  text: 'Halliday, Thomas J. D.; Cuff, Andrew R.; Prasad, Guntupalli V. R.; Thanglemmoi, Mechek S.; Goswami, Anjali 2016.
-    New record of E gertonia (Elopiformes, Phyllodontidae) from the Late Cretaceous of South India. Papers in Palaeontology
-    2(2): 287–294. doi:10.1002/spp2.1040'
+  text: 'Halliday, Thomas J. D.; Cuff, Andrew R.; Prasad, Guntupalli V. R.; Thanglemmoi, Mechek S.; Goswami, Anjali
+    2016. New record of E gertonia (Elopiformes, Phyllodontidae) from the Late Cretaceous of South India. Papers
+    in Palaeontology 2(2): 287–294. doi:10.1002/spp2.1040'
 - kind: literature
-  text: Schwarzhans, Werner; Stringer, Gary L.; Welton, Bruce 2022. Oldest Teleostean Otolith Assemblage from North America
-    (Pawpaw Formation, Lower Cretaceous, upper Albian, northeast Texas, USA). Cretaceous Research 140. doi:10.1016/j.cretres.2022.105307
+  text: Schwarzhans, Werner; Stringer, Gary L.; Welton, Bruce 2022. Oldest Teleostean Otolith Assemblage from North
+    America (Pawpaw Formation, Lower Cretaceous, upper Albian, northeast Texas, USA). Cretaceous Research 140. doi:10.1016/j.cretres.2022.105307
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Casierius (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Casierius

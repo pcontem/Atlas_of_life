@@ -152,6 +152,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BJ, BW, CF, CI, KE, ML, MW, MZ, NG, TD, UG, ZW]
+  introduced: []
+  records: 789
+  gbif_key: 2402694
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -219,13 +229,18 @@ silhouette:
 sources:
 - kind: literature
   text: 'Bullock, Theodore H.; Bodznick, D. A.; Northcutt, R. G. 1983. The phylogenetic distribution of electroreception:
-    Evidence for convergent evolution of a primitive vertebrate sense modality. Brain Research Reviews 6(1): 25–46. doi:10.1016/0165-0173(83)90003-6'
+    Evidence for convergent evolution of a primitive vertebrate sense modality. Brain Research Reviews 6(1): 25–46.
+    doi:10.1016/0165-0173(83)90003-6'
 - kind: database
-  text: Catalogue of Life, latest release — Mormyrus Linnaeus, 1758 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Mormyrus Linnaeus, 1758 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVK55
 - kind: encyclopedia
   text: Wikipedia contributors. “Mormyrus”. English Wikipedia, revision 1387142832.
   url: https://en.wikipedia.org/w/index.php?title=Mormyrus&oldid=1387142832
+- kind: database
+  text: GBIF.org — occurrence records of Mormyrus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402694
 curation:
   status: draft
   origin: ai-draft

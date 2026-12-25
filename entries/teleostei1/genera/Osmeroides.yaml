@@ -2,8 +2,8 @@ name: Osmeroides
 rank: genus
 parent: elopiformes
 incertae_sedis: true
-placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Elopiformes / Osmeroididae.
-  No recent phylogenetic analysis placing it was read (pending).
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Elopiformes
+  / Osmeroididae. No recent phylogenetic analysis placing it was read (pending).
 authority: Agassiz 1835
 type_species: ''
 type_species_note: ''
@@ -111,20 +111,17 @@ formations:
   regions: []
   interval: Late Cenomanian–Late Santonian
   occurrences: 7
-  ma:
-  - 83.6
-  - 100.5
+  ma: [83.6, 100.5]
+  id: [unnamed-haqel-lebanon, unnamed-sahil-alma-lebanon]
 - formation: London Clay
   group: Thames
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 4
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Argile des Flandres
   group: ''
   members: []
@@ -132,20 +129,17 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 4
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: argile-des-flandres-belgium
 - formation: Holleywell, New Pit, Lewes
   group: White Chalk
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Cenomanian–Turonian
   occurrences: 3
-  ma:
-  - 89.8
-  - 100.5
+  ma: [89.8, 100.5]
+  id: holleywell-new-pit-lewes-united-kingdom
 - formation: Ahlen
   group: ''
   members: []
@@ -153,42 +147,35 @@ formations:
   regions: []
   interval: Late Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: ahlen-germany
 - formation: Unnamed unit
   group: ''
   members: []
   country: Canada
-  regions:
-  - Northwest Territories
+  regions: [Northwest Territories]
   interval: Early Turonian
   occurrences: 2
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: unnamed-gsc-84342-lac-des-bois-canada
 - formation: Shaftesbury
   group: ''
   members: []
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Albian–Cenomanian
   occurrences: 1
-  ma:
-  - 93.9
-  - 113.2
+  ma: [93.9, 113.2]
+  id: shaftesbury-canada
 - formation: Unnamed unit
   group: ''
   members: []
   country: Morocco
-  regions:
-  - Meknès - Tafilalt
+  regions: [Meknès - Tafilalt]
   interval: Early Turonian
   occurrences: 1
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: unnamed-goulmima-morocco
 - formation: Bilá
   group: ''
   members: []
@@ -196,9 +183,8 @@ formations:
   regions: []
   interval: Early Turonian
   occurrences: 1
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: bila-czech-republic
 - formation: Unnamed unit
   group: Ieper
   members: []
@@ -206,21 +192,17 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 1
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: argile-des-flandres-belgium
 - formation: Kaskapau
   group: Smoky
-  members:
-  - Vimy
+  members: [Vimy]
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Early Turonian
   occurrences: 1
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: kaskapau-canada
 - formation: Pattenau
   group: ''
   members: []
@@ -228,31 +210,26 @@ formations:
   regions: []
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: pattenau-germany
 - formation: Gault
   group: ''
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Albian
   occurrences: 1
-  ma:
-  - 100.5
-  - 113.2
+  ma: [100.5, 113.2]
+  id: gault-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
   country: Greece
-  regions:
-  - Lamia
+  regions: [Lamia]
   interval: Maastrichtian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: unnamed-near-karpenisi-greece
 - formation: Jizera
   group: ''
   members: []
@@ -260,9 +237,8 @@ formations:
   regions: []
   interval: Late Turonian
   occurrences: 1
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: jizera-czech-republic
 fossil_material:
   holotype: ''
   material: ''

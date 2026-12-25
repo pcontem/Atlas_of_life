@@ -3,7 +3,7 @@ rank: genus
 parent: muraeninae
 incertae_sedis: false
 placement_note: ''
-authority: Cuvier 1797
+authority: Forster 1788
 type_species: ''
 type_species_note: ''
 summary: Moray eels without canine teeth, which feed mostly on crustaceans.
@@ -12,12 +12,13 @@ size:
   length_m: null
   note: No size given in the harvested sources (pending).
 age:
-  first_ma: 2.58
+  first_ma: 0.0117
   last_ma: 0
-  early_interval: Gelasian
+  early_interval: Holocene
   late_interval: Holocene
-  pbdb_occurrences: 6
-  note: ''
+  pbdb_occurrences: 0
+  note: The Paleobiology Database records under this name belong to the mammal genus Echidna (now Tachyglossus)
+    and are not used; living genus without a fossil record in the harvested sources.
 species:
 - name: Echidna amblyodon
   authority: (Bleeker 1856)
@@ -25,23 +26,11 @@ species:
   last_ma: null
   interval: ''
   reference: ''
-- name: Echidna australis
-  authority: Lesson 1836
-  first_ma: 2.58
-  last_ma: 0
-  interval: Gelasian–Holocene
-  reference: ''
 - name: Echidna awa
   authority: Fujita, Oomori, Senou & Wada 2026
   first_ma: null
   last_ma: null
   interval: ''
-  reference: ''
-- name: Echidna breviaculeata
-  authority: Tiedemann 1808
-  first_ma: 2.58
-  last_ma: 0
-  interval: Gelasian–Holocene
   reference: ''
 - name: Echidna catenata
   authority: (Bloch 1795)
@@ -54,12 +43,6 @@ species:
   first_ma: null
   last_ma: null
   interval: ''
-  reference: ''
-- name: Echidna hystrix
-  authority: (Home 1802)
-  first_ma: 2.58
-  last_ma: 0
-  interval: Gelasian–Holocene
   reference: ''
 - name: Echidna leucotaenia
   authority: Schultz 1943
@@ -116,6 +99,14 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-25
+  note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
   material: ''
@@ -182,19 +173,13 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: R. Owen. 1884. Evidence of a Large Extinct Monotreme (echidna Ramsayi, Ow) from the Wellington Breccia Cave, New South
-    Wales. Philosophical Transactions of the Royal Society of London 175:273-275
-- kind: literature
-  text: 'Reece, Joshua S.; Bowen, Brian W.; Smith, David G.; Larson, Allan 2010. Molecular phylogenetics of moray eels (Muraenidae)
-    demonstrates multiple origins of a shell-crushing jaw (Gymnomuraena, Echidna) and multiple colonizations of the Atlantic
-    Ocean. Molecular Phylogenetics and Evolution 57(2): 829–835. doi:10.1016/j.ympev.2010.07.013'
+  text: 'Reece, Joshua S.; Bowen, Brian W.; Smith, David G.; Larson, Allan 2010. Molecular phylogenetics of moray
+    eels (Muraenidae) demonstrates multiple origins of a shell-crushing jaw (Gymnomuraena, Echidna) and multiple
+    colonizations of the Atlantic Ocean. Molecular Phylogenetics and Evolution 57(2): 829–835. doi:10.1016/j.ympev.2010.07.013'
 - kind: literature
   text: 'Arun Kumar, M.; Venu, S.; Padmavati, G. 2016. First Record of the Pink Lipped Moray Eel, ''''Echidna rhodochilus''''
-    (Bleeker 1863) (Family: Muraenidae), from Andaman and Nicobar Islands, India. International Journal of Oceanography 2016:
-    1–4. doi:10.1155/2016/6098027'
-- kind: database
-  text: Paleobiology Database — taxon and occurrence records for Echidna (downloaded 2026-12-25).
-  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Echidna
+    (Bleeker 1863) (Family: Muraenidae), from Andaman and Nicobar Islands, India. International Journal of Oceanography
+    2016: 1–4. doi:10.1155/2016/6098027'
 - kind: database
   text: Catalogue of Life, latest release — Echidna Forster, 1788 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV7CX

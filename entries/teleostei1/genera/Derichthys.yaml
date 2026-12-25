@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The narrownecked oceanic eel, found in all oceans between 500 and 2,000 m.
 extant: true
 size:
-  length_m:
-  - 0.4
-  - 0.4
+  length_m: [0.4, 0.4]
   note: Up to 40 cm, from the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [CA, IS, US]
+  introduced: []
+  records: 86
+  gbif_key: 2405399
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -75,6 +83,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Narrownecked oceanic eel”. English Wikipedia, revision 1362842541.
   url: https://en.wikipedia.org/w/index.php?title=Narrownecked_oceanic_eel&oldid=1362842541
+- kind: database
+  text: GBIF.org — occurrence records of Derichthys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405399
 curation:
   status: draft
   origin: ai-draft

@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The pelican eel, a deep-sea fish with a loosely hinged mouth far larger than its body.
 extant: true
 size:
-  length_m:
-  - 0.75
-  - 1.0
+  length_m: [0.75, 1.0]
   note: From the cited Wikipedia revision.
 age:
   first_ma: 0.0117
@@ -28,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, CA, GL, ID, IS, NZ, PW, US]
+  introduced: []
+  records: 209
+  gbif_key: 2415380
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -94,24 +102,29 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Poulsen, Jan Y.; Miller, Michael J.; Sado, Tetsuya; Hanel, Reinhold; Tsukamoto, Katsumi; Miya, Masaki; Fugmann, Sebastian
-    D. 2018. Resolving deep-sea pelagic saccopharyngiform eel mysteries: Identification of Neocyema and Monognathidae leptocephali
-    and establishment of a new fish family "Neocyematidae" based on larvae, adults and mitogenomic gene orders. PLOS ONE 13(7).
-    doi:10.1371/journal.pone.0199982'
+  text: 'Poulsen, Jan Y.; Miller, Michael J.; Sado, Tetsuya; Hanel, Reinhold; Tsukamoto, Katsumi; Miya, Masaki;
+    Fugmann, Sebastian D. 2018. Resolving deep-sea pelagic saccopharyngiform eel mysteries: Identification of Neocyema
+    and Monognathidae leptocephali and establishment of a new fish family "Neocyematidae" based on larvae, adults
+    and mitogenomic gene orders. PLOS ONE 13(7). doi:10.1371/journal.pone.0199982'
 - kind: literature
-  text: 'Nielsen, Jørgen G. 1989. The Biology of Eurypharynx pelecanoides (Pisces, Eurypharyngidae). Acta Zoologica 70(3):
-    187–197. doi:10.1111/j.1463-6395.1989.tb01069.x'
+  text: 'Nielsen, Jørgen G. 1989. The Biology of Eurypharynx pelecanoides (Pisces, Eurypharyngidae). Acta Zoologica
+    70(3): 187–197. doi:10.1111/j.1463-6395.1989.tb01069.x'
 - kind: literature
   text: Kim, Woongbae 2019. Bioinspired dual-morphing stretchable origami. Science Robotics 4(36). doi:10.1126/scirobotics.aay3493
 - kind: literature
-  text: 'Ozaka, Chieko; Yamamoto, Naoyuki; Nielsen, Jørgen G.; Somiya, Hiroaki 2011. The aglomerular kidney of the deep-sea
-    gulper eel Saccopharynx ampullaceus (Saccopharyngiformes: Saccopharyngidae). Ichthyological Research 58(4): 297–301. doi:10.1007/s10228-011-0227-1'
+  text: 'Ozaka, Chieko; Yamamoto, Naoyuki; Nielsen, Jørgen G.; Somiya, Hiroaki 2011. The aglomerular kidney of the
+    deep-sea gulper eel Saccopharynx ampullaceus (Saccopharyngiformes: Saccopharyngidae). Ichthyological Research
+    58(4): 297–301. doi:10.1007/s10228-011-0227-1'
 - kind: database
-  text: Catalogue of Life, latest release — Eurypharynx Vaillant, 1882 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Eurypharynx Vaillant, 1882 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVBFV
 - kind: encyclopedia
   text: Wikipedia contributors. “Pelican eel”. English Wikipedia, revision 1382182344.
   url: https://en.wikipedia.org/w/index.php?title=Pelican_eel&oldid=1382182344
+- kind: database
+  text: GBIF.org — occurrence records of Eurypharynx per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2415380
 curation:
   status: draft
   origin: ai-draft

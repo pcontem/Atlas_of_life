@@ -56,6 +56,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [NC, PF, VI, WF]
+  introduced: []
+  records: 100
+  gbif_key: 2405447
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -79,7 +89,8 @@ images:
   file: Kaupichthys brachychirus biofluorescence.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Kaupichthys_brachychirus_biofluorescence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Kaupichthys_brachychirus_biofluorescence.jpg
-  artist: Sparks, J. S.; Schelly, R. C.; Smith, W. L.; Davis, M. P.; Tchernov, D.; Pieribone, V. A.; Gruber, D. F.
+  artist: Sparks, J. S.; Schelly, R. C.; Smith, W. L.; Davis, M. P.; Tchernov, D.; Pieribone, V. A.; Gruber, D.
+    F.
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2014-01-09'
@@ -110,11 +121,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Kaupichthys Schultz, 1943 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Kaupichthys Schultz, 1943 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVHXC
 - kind: encyclopedia
   text: Wikipedia contributors. “Kaupichthys”. English Wikipedia, revision 1255718487.
   url: https://en.wikipedia.org/w/index.php?title=Kaupichthys&oldid=1255718487
+- kind: database
+  text: GBIF.org — occurrence records of Kaupichthys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2405447
 curation:
   status: draft
   origin: ai-draft

@@ -2,7 +2,8 @@ name: Jinanichthys
 rank: genus
 parent: osteoglossomorpha
 incertae_sedis: true
-placement_note: Closest relatives inside this clade not settled. No recent phylogenetic analysis placing it was read (pending).
+placement_note: Closest relatives inside this clade not settled. No recent phylogenetic analysis placing it was
+  read (pending).
 authority: Ma and Sun 1988
 type_species: Jinanichthys longicephalus
 type_species_note: Wikipedia taxobox, revision 1389832278.
@@ -27,27 +28,22 @@ species:
 formations:
 - formation: Yixian
   group: Jehol
-  members:
-  - Dakangpu
+  members: [Dakangpu]
   country: China
-  regions:
-  - Liaoning
+  regions: [Liaoning]
   interval: Late Barremian–Early Aptian
   occurrences: 1
-  ma:
-  - 119.57
-  - 125.77
+  ma: [119.57, 125.77]
+  id: yixian-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: China
-  regions:
-  - Inner Mongolia
+  regions: [Inner Mongolia]
   interval: Aptian
   occurrences: 1
-  ma:
-  - 113.2
-  - 121.4
+  ma: [113.2, 121.4]
+  id: unnamed-moqi-fauna-china
 fossil_material:
   holotype: ''
   material: ''
@@ -78,8 +74,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: F.-Z. Ma and J.-R. Sun. 1988. Jura-Cretaceous ichthyofaunas from Sankeyushu section of Tonghoa, Jilin. Acta Palaeontologica
-    Sinica 27(6):694-711
+  text: F.-Z. Ma and J.-R. Sun. 1988. Jura-Cretaceous ichthyofaunas from Sankeyushu section of Tonghoa, Jilin. Acta
+    Palaeontologica Sinica 27(6):694-711
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Jinanichthys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jinanichthys

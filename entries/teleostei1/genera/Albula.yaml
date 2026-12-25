@@ -3,23 +3,21 @@ rank: genus
 parent: albulidae
 incertae_sedis: false
 placement_note: ''
-authority: Röding 1798
+authority: Scopoli 1777
 type_species: ''
 type_species_note: ''
 summary: The bonefishes, prized game fishes that dig for prey on tropical sand flats.
 extant: true
 size:
-  length_m:
-  - 0.4
-  - 1.0
+  length_m: [0.4, 1.0]
   note: Adult range of the genus, from the Wikipedia revision on the family.
 age:
-  first_ma: 250.8
+  first_ma: 93.9
   last_ma: 0
-  early_interval: Olenekian
+  early_interval: Turonian
   late_interval: Holocene
-  pbdb_occurrences: 1332
-  note: ''
+  pbdb_occurrences: 68
+  note: From the fish occurrences of the Paleobiology Database only; its taxon record is the snail Albula Röding.
 species:
 - name: Albula argentea
   authority: (Forster 1801)
@@ -90,41 +88,34 @@ species:
 formations:
 - formation: Tallahatta
   group: Claiborne
-  members:
-  - Lower
+  members: [Lower]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Ypresian–Lutetian
   occurrences: 8
-  ma:
-  - 41.03
-  - 56.0
+  ma: [41.03, 56.0]
+  id: tallahatta-united-states
 - formation: Unnamed unit
   group: Selma
   members: []
   country: United States
-  regions:
-  - Alabama
-  - Louisiana
-  - Texas
+  regions: [Alabama, Louisiana, Texas]
   interval: Santonian–Priabonian
   occurrences: 3
-  ma:
-  - 33.9
-  - 85.7
+  ma: [33.9, 85.7]
+  id:
+  - selma-group-united-states
+  - stone-city-united-states
+  - yazoo-clay-united-states
 - formation: London Clay
   group: Thames
-  members:
-  - Middle Clay
+  members: [Middle Clay]
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Ypresian
   occurrences: 3
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
 - formation: Unnamed unit
   group: ''
   members: []
@@ -132,134 +123,110 @@ formations:
   regions: []
   interval: Chattian–Langhian
   occurrences: 3
-  ma:
-  - 13.82
-  - 27.3
+  ma: [13.82, 27.3]
+  id:
+  - unnamed-saubriges-paleocanyon-burdigalian-france
+  - unnamed-saubriges-paleocanyon-chattian-france
+  - unnamed-saubriges-paleocanyon-langhian-france
 - formation: Unnamed unit
   group: ''
   members: []
   country: Italy
-  regions:
-  - Veneto
+  regions: [Veneto]
   interval: Early Miocene
   occurrences: 3
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: unnamed-monte-bolca-italy
 - formation: Tar Heel
   group: Black Creek
   members: []
   country: United States
-  regions:
-  - North Carolina
+  regions: [North Carolina]
   interval: Early Campanian–Middle Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: tar-heel-united-states
 - formation: Mooreville Chalk
   group: Selma
   members: []
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Late Santonian–Early Campanian
   occurrences: 2
-  ma:
-  - 72.2
-  - 85.7
+  ma: [72.2, 85.7]
+  id: mooreville-chalk-united-states
 - formation: Nanjemoy
   group: ''
-  members:
-  - Potapaco
+  members: [Potapaco]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: nanjemoy-united-states
 - formation: Moodys Branch
   group: Jackson
   members: []
   country: United States
-  regions:
-  - Louisiana
-  - Mississippi
+  regions: [Louisiana, Mississippi]
   interval: Bartonian
   occurrences: 2
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: moodys-branch-united-states
 - formation: Bissekty
   group: ''
   members: []
   country: Uzbekistan
-  regions:
-  - Navoi
+  regions: [Navoi]
   interval: Middle Turonian–Late Turonian
   occurrences: 2
-  ma:
-  - 89.8
-  - 93.9
+  ma: [89.8, 93.9]
+  id: bissekty-uzbekistan
 - formation: Tuscahoma
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Early Eocene
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: tuscahoma-united-states
 - formation: Calvert
   group: Chesapeake
-  members:
-  - Plum Point
+  members: [Plum Point]
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Langhian–Serravallian
   occurrences: 2
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: calvert-united-states
 - formation: Stone City
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Lutetian
   occurrences: 2
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: stone-city-united-states
 - formation: Lisbon
   group: Claiborne
-  members:
-  - Upper
+  members: [Upper]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Lutetian
   occurrences: 2
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: lisbon-united-states
 - formation: Gosport Sand
   group: Claiborne
   members: []
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Bartonian
   occurrences: 2
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: gosport-sand-united-states
 - formation: Unnamed unit
   group: Ieper
   members: []
@@ -267,9 +234,8 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: argile-des-flandres-belgium
 - formation: Argile des Flandres
   group: ''
   members: []
@@ -277,122 +243,98 @@ formations:
   regions: []
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: argile-des-flandres-belgium
 - formation: Ashley
   group: Cooper
-  members:
-  - Givhans Ferry
+  members: [Givhans Ferry]
   country: United States
-  regions:
-  - South Carolina
+  regions: [South Carolina]
   interval: Rupelian
   occurrences: 2
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: ashley-united-states
 - formation: Bashi
   group: ''
   members: []
   country: United States
-  regions:
-  - Mississippi
+  regions: [Mississippi]
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: bashi-united-states
 - formation: Alai Beds
   group: ''
   members: []
   country: Kyrgyzstan
-  regions:
-  - Osh
+  regions: [Osh]
   interval: Ypresian
   occurrences: 2
-  ma:
-  - 48.07
-  - 56.0
+  ma: [48.07, 56.0]
+  id: alai-beds-kyrgyzstan
 - formation: Blufftown
   group: ''
   members: []
   country: United States
-  regions:
-  - Georgia
+  regions: [Georgia]
   interval: Late Santonian–Middle Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 85.7
+  ma: [72.2, 85.7]
+  id: blufftown-united-states
 - formation: Selsey
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: selsey-united-kingdom
 - formation: Elmore
   group: Bracklesham
   members: []
   country: United Kingdom
-  regions:
-  - England
+  regions: [England]
   interval: Lutetian
   occurrences: 1
-  ma:
-  - 41.03
-  - 48.07
+  ma: [41.03, 48.07]
+  id: elmore-united-kingdom
 - formation: Cusseta
   group: ''
   members: []
   country: United States
-  regions:
-  - Georgia
+  regions: [Georgia]
   interval: Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: cusseta-united-states
 - formation: Donoho Creek
   group: Black Creek
   members: []
   country: United States
-  regions:
-  - South Carolina
+  regions: [South Carolina]
   interval: Late Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: donoho-creek-united-states
 - formation: Yazoo
   group: Jackson
-  members:
-  - Tullos
+  members: [Tullos]
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: yazoo-united-states
 - formation: Porters Creek
   group: Midway
-  members:
-  - Matthews Landing Marl
+  members: [Matthews Landing Marl]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Selandian
   occurrences: 1
-  ma:
-  - 59.24
-  - 61.66
+  ma: [59.24, 61.66]
+  id: porters-creek-united-states
 - formation: Bowden
   group: ''
   members: []
@@ -400,43 +342,35 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: bowden-jamaica
 - formation: Choptank
   group: Chesapeake
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Serravallian
   occurrences: 1
-  ma:
-  - 11.63
-  - 13.82
+  ma: [11.63, 13.82]
+  id: choptank-united-states
 - formation: St. Marys
   group: Chesapeake
   members: []
   country: United States
-  regions:
-  - Virginia
+  regions: [Virginia]
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: st-marys-united-states
 - formation: Williamsburg
   group: ''
-  members:
-  - Chicora
+  members: [Chicora]
   country: United States
-  regions:
-  - South Carolina
+  regions: [South Carolina]
   interval: Late Paleocene
   occurrences: 1
-  ma:
-  - 56.0
-  - 59.24
+  ma: [56.0, 59.24]
+  id: williamsburg-united-states
 - formation: Unnamed unit
   group: ''
   members: []
@@ -444,32 +378,26 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-ia-gora-site-unit-j-middle-caicos-tc
 - formation: Otaio Gorge Sandstone
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Waipawan–Mangaorapan
   occurrences: 1
-  ma:
-  - 48.9
-  - 56.0
+  ma: [48.9, 56.0]
+  id: otaio-gorge-sandstone-new-zealand
 - formation: Aguja
   group: ''
-  members:
-  - Rattlesnake Mountain
+  members: [Rattlesnake Mountain]
   country: United States
-  regions:
-  - Texas
+  regions: [Texas]
   interval: Middle Campanian
   occurrences: 1
-  ma:
-  - 72.2
-  - 83.6
+  ma: [72.2, 83.6]
+  id: aguja-united-states
 - formation: Liuchungchi
   group: ''
   members: []
@@ -477,44 +405,43 @@ formations:
   regions: []
   interval: Calabrian
   occurrences: 1
-  ma:
-  - 0.774
-  - 1.8
+  ma: [0.774, 1.8]
+  id: liuchungchi-taiwan
 - formation: Byram
   group: ''
-  members:
-  - Glendon Limestone
+  members: [Glendon Limestone]
   country: United States
-  regions:
-  - Alabama
+  regions: [Alabama]
   interval: Rupelian
   occurrences: 1
-  ma:
-  - 27.3
-  - 33.9
+  ma: [27.3, 33.9]
+  id: byram-united-states
 - formation: Unnamed unit
   group: ''
   members: []
   country: Romania
-  regions:
-  - Cluj
+  regions: [Cluj]
   interval: Bartonian
   occurrences: 1
-  ma:
-  - 37.71
-  - 41.03
+  ma: [37.71, 41.03]
+  id: unnamed-calata-romania
 - formation: Tupelo Bay
   group: ''
-  members:
-  - Pregnall
+  members: [Pregnall]
   country: United States
-  regions:
-  - South Carolina
+  regions: [South Carolina]
   interval: Priabonian
   occurrences: 1
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: tupelo-bay-united-states
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: null
+  basis: GBIF backbone, searched 2026-12-25
+  note: 'Not mapped: no exact genus match (HIGHERRANK).'
 fossil_material:
   holotype: ''
   material: ''
@@ -557,19 +484,16 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'A. R. Kabat. 1991. The classification of the Naticidae (Mollusca: Gastropoda): Review and analysis of the supraspecific
-    taxa. Bulletin of the Museum of Comparative Zoology 152(7):417-449'
+  text: 'Filous, Alexander; Lennox, Robert J.; Coleman, Richard R.; Friedlander, Alan M.; Clua, Eric E. G.; Danylchuk,
+    Andy J. 2019. Life‐history characteristics of an exploited bonefish Albula glossodonta population in a remote
+    South Pacific atoll. Journal of Fish Biology 95(2): 562–574. doi:10.1111/jfb.14057'
 - kind: literature
-  text: 'Filous, Alexander; Lennox, Robert J.; Coleman, Richard R.; Friedlander, Alan M.; Clua, Eric E. G.; Danylchuk, Andy
-    J. 2019. Life‐history characteristics of an exploited bonefish Albula glossodonta population in a remote South Pacific
-    atoll. Journal of Fish Biology 95(2): 562–574. doi:10.1111/jfb.14057'
+  text: 'Colborn, Jeff; Crabtree, Roy E.; Shaklee, James B.; Pfeiler, Edward; Bowen, Brian W. 2001. The Evolutionary
+    Enigma of Bonefishes (Albula SPP.): Cryptic Species and Ancient Separations in a Globally Distributed Shorefish.
+    Evolution 55(4): 807–820. doi:10.1554/0014-3820(2001)055[0807:TEEOBA]2.0.CO;2'
 - kind: literature
-  text: 'Colborn, Jeff; Crabtree, Roy E.; Shaklee, James B.; Pfeiler, Edward; Bowen, Brian W. 2001. The Evolutionary Enigma
-    of Bonefishes (Albula SPP.): Cryptic Species and Ancient Separations in a Globally Distributed Shorefish. Evolution 55(4):
-    807–820. doi:10.1554/0014-3820(2001)055[0807:TEEOBA]2.0.CO;2'
-- kind: literature
-  text: 'Hidaka, Iwatsuki & Randall 2008. A review of the Indo-Pacific bonefishes of the ''''Albula argentea'''' complex,
-    with a description of a new species. Ichthyological Research 55(1): 53–64. doi:10.1007/s10228-007-0010-5'
+  text: 'Hidaka, Iwatsuki & Randall 2008. A review of the Indo-Pacific bonefishes of the ''''Albula argentea''''
+    complex, with a description of a new species. Ichthyological Research 55(1): 53–64. doi:10.1007/s10228-007-0010-5'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Albula (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Albula
@@ -585,8 +509,8 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'The Paleobiology Database mixes this fish with the snail Albula Röding: ages, occurrences and formations have to be checked.
-    Authority and living species follow the Catalogue of Life.'
+  - 'The Paleobiology Database mixes this fish with the snail Albula Röding: ages, occurrences and formations have
+    to be checked. Authority and living species follow the Catalogue of Life.'
   - 'Sources disagree on validity: PBDB: subjective synonym of Polinices.'
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []

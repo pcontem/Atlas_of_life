@@ -158,6 +158,17 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, BR, CR, FJ, FR, GU, ID, IN, IO, JP, MH, MX, NC, PA, PF, PG, PH, RE, SC, TW, UM, US, VI, WF, YT,
+    ZA]
+  introduced: []
+  records: 852
+  gbif_key: 2404132
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -224,18 +235,24 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Huang, Wen-Chien; Hibino, Yusuke; Balisco, Rodulf Anthony; Liao, Te-Yu 2024. Description of a new uniformly brown
-    estuarine moray eel (Anguilliformes, Muraenidae) from the Central Indo-Pacific Ocean. ZooKeys(1220): 15–34. doi:10.3897/ZOOKEYS.1220.129685'
+  text: 'Huang, Wen-Chien; Hibino, Yusuke; Balisco, Rodulf Anthony; Liao, Te-Yu 2024. Description of a new uniformly
+    brown estuarine moray eel (Anguilliformes, Muraenidae) from the Central Indo-Pacific Ocean. ZooKeys(1220): 15–34.
+    doi:10.3897/ZOOKEYS.1220.129685'
 - kind: literature
-  text: 'Huang, Wen-Chien; Balisco, Rodulf Anthony; Evacitas, Florence Chan; Liao, Te-Yu 2023. Description of a new moray
-    eel (Anguilliformes: Muraenidae) from the Philippines, with a preliminary assessment of genetic and morphological variations
-    of the Uropterygius concolor species complex. Journal of Fish Biology 103(3): 593–602. doi:10.1111/jfb.15472'
+  text: 'Huang, Wen-Chien; Balisco, Rodulf Anthony; Evacitas, Florence Chan; Liao, Te-Yu 2023. Description of a
+    new moray eel (Anguilliformes: Muraenidae) from the Philippines, with a preliminary assessment of genetic and
+    morphological variations of the Uropterygius concolor species complex. Journal of Fish Biology 103(3): 593–602.
+    doi:10.1111/jfb.15472'
 - kind: database
-  text: Catalogue of Life, latest release — Uropterygius Rüppell, 1838 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Uropterygius Rüppell, 1838 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVXQC
 - kind: encyclopedia
   text: Wikipedia contributors. “Uropterygius”. English Wikipedia, revision 1383379654.
   url: https://en.wikipedia.org/w/index.php?title=Uropterygius&oldid=1383379654
+- kind: database
+  text: GBIF.org — occurrence records of Uropterygius per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404132
 curation:
   status: draft
   origin: ai-draft

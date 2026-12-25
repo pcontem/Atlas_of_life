@@ -58,16 +58,23 @@ species:
 formations:
 - formation: Waihao Greensand
   group: ''
-  members:
-  - upper
+  members: [upper]
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Kaiatan
   occurrences: 1
-  ma:
-  - 36.7
-  - 39.1
+  ma: [36.7, 39.1]
+  id: waihao-greensand-new-zealand
+distribution:
+  summary: ''
+  countries: [AU, CI, CM, ES, GA, GH, GN, GQ, GW, JP, LR, NC, NG, NZ, SL, US]
+  introduced: []
+  records: 549
+  gbif_key: 2402859
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -134,16 +141,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Nettastoma (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nettastoma
 - kind: database
-  text: Catalogue of Life, latest release — Nettastoma Rafinesque, 1810 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Nettastoma Rafinesque, 1810 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVKFP
 - kind: encyclopedia
   text: Wikipedia contributors. “Nettastoma”. English Wikipedia, revision 1306092050.
   url: https://en.wikipedia.org/w/index.php?title=Nettastoma&oldid=1306092050
+- kind: database
+  text: GBIF.org — occurrence records of Nettastoma per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2402859
 curation:
   status: draft
   origin: ai-draft

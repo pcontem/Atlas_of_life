@@ -42,46 +42,48 @@ formations:
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Waitakian–Otaian
   occurrences: 2
-  ma:
-  - 18.7
-  - 25.2
+  ma: [18.7, 25.2]
+  id: mount-harris-new-zealand
 - formation: Rifle Butts Siltstone
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: rifle-butts-siltstone-new-zealand
 - formation: Southburn Sand
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: southburn-sand-new-zealand
 - formation: Unnamed unit
   group: ''
   members: []
   country: New Zealand
-  regions:
-  - South Island
+  regions: [South Island]
   interval: Altonian
   occurrences: 1
-  ma:
-  - 15.9
-  - 18.7
+  ma: [15.9, 18.7]
+  id: unnamed-pareora-river-new-zealand
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 6
+  gbif_key: 2403275
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -100,18 +102,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: W. Schwarzhans. 2019. Reconstruction of the fossil marine bony fish fauna (Teleostei) from the Eocene to Pleistocene
-    of New Zealand by means of otoliths. With studies of Recent congroid, morid and trachinoid otoliths. Memorie Della Societa
-    Italianà di Scienze Naturali e del Museo di Storia Naturale di Milano 46:1-326
+  text: W. Schwarzhans. 2019. Reconstruction of the fossil marine bony fish fauna (Teleostei) from the Eocene to
+    Pleistocene of New Zealand by means of otoliths. With studies of Recent congroid, morid and trachinoid otoliths.
+    Memorie Della Societa Italianà di Scienze Naturali e del Museo di Storia Naturale di Milano 46:1-326
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Blachea (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Blachea
 - kind: database
-  text: Catalogue of Life, latest release — Blachea Karrer & Smith, 1980 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Blachea Karrer & Smith, 1980 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV2KK
 - kind: encyclopedia
   text: Wikipedia contributors. “Blachea”. English Wikipedia, revision 1367473094.
   url: https://en.wikipedia.org/w/index.php?title=Blachea&oldid=1367473094
+- kind: database
+  text: GBIF.org — occurrence records of Blachea per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2403275
 curation:
   status: draft
   origin: ai-draft

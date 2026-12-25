@@ -7,7 +7,8 @@ placement_note: Closest relatives inside this clade not settled; the Paleobiolog
 authority: Murray et al. 2016
 type_species: Wilsonichthys aridinsulensis
 type_species_note: The only valid species.
-summary: An osteoglossiform from the Late Cretaceous of the United States and Canada, known from one species, W. aridinsulensis.
+summary: An osteoglossiform from the Late Cretaceous of the United States and Canada, known from one species, W.
+  aridinsulensis.
 size:
   length_m: null
   note: No size given in the harvested sources (pending).
@@ -28,51 +29,40 @@ species:
 formations:
 - formation: Hell Creek
   group: Montana
-  members:
-  - Lower
-  - Upper
+  members: [Lower, Upper]
   country: United States
-  regions:
-  - Montana
+  regions: [Montana]
   interval: Lancian
   occurrences: 14
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: hell-creek-united-states
 - formation: Milk River
   group: ''
-  members:
-  - Deadhorse Coulee
+  members: [Deadhorse Coulee]
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Late Santonian
   occurrences: 5
-  ma:
-  - 83.6
-  - 85.7
+  ma: [83.6, 85.7]
+  id: milk-river-canada
 - formation: Scollard
   group: ''
   members: []
   country: Canada
-  regions:
-  - Alberta
+  regions: [Alberta]
   interval: Late Maastrichtian
   occurrences: 2
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: scollard-canada
 - formation: Lance
   group: ''
   members: []
   country: United States
-  regions:
-  - Wyoming
+  regions: [Wyoming]
   interval: Lancian
   occurrences: 1
-  ma:
-  - 66.0
-  - 72.2
+  ma: [66.0, 72.2]
+  id: lance-united-states
 fossil_material:
   holotype: ''
   material: ''
@@ -91,8 +81,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: A. M. Murray, M. G. Newbrey, A. G. Neuman, and D. B. Brinkman. 2016. New articulated osteoglossomorph from Late Cretaceous
-    freshwater deposits (Maastrichtian, Scollard Formation) of Alberta, Canada. Journal of Vertebrate Paleontology
+  text: A. M. Murray, M. G. Newbrey, A. G. Neuman, and D. B. Brinkman. 2016. New articulated osteoglossomorph from
+    Late Cretaceous freshwater deposits (Maastrichtian, Scollard Formation) of Alberta, Canada. Journal of Vertebrate
+    Paleontology
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Wilsonichthys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wilsonichthys

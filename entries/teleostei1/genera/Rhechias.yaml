@@ -2,8 +2,8 @@ name: Rhechias
 rank: genus
 parent: congridae
 incertae_sedis: true
-placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Anguilliformes /
-  Congridae. No recent phylogenetic analysis placing it was read (pending).
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Anguilliformes
+  / Congridae. No recent phylogenetic analysis placing it was read (pending).
 authority: Jordan 1922
 type_species: ''
 type_species_note: ''
@@ -45,9 +45,10 @@ formations:
   regions: []
   interval: Chattian–Burdigalian
   occurrences: 6
-  ma:
-  - 15.98
-  - 27.3
+  ma: [15.98, 27.3]
+  id:
+  - unnamed-saubriges-paleocanyon-burdigalian-france
+  - unnamed-saubriges-paleocanyon-chattian-france
 - formation: Lellinge Greensand
   group: ''
   members: []
@@ -55,9 +56,8 @@ formations:
   regions: []
   interval: Selandian
   occurrences: 2
-  ma:
-  - 59.24
-  - 61.66
+  ma: [59.24, 61.66]
+  id: lellinge-greensand-denmark
 - formation: Unnamed unit
   group: ''
   members: []
@@ -65,31 +65,26 @@ formations:
   regions: []
   interval: Selandian
   occurrences: 2
-  ma:
-  - 59.24
-  - 61.66
+  ma: [59.24, 61.66]
+  id: [unnamed-kongedyb-denmark, unnamed-vestre-gasvrk-denmark]
 - formation: Gatun
   group: ''
-  members:
-  - lower Gatun
+  members: [lower Gatun]
   country: Panama
   regions: []
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: gatun-panama
 - formation: Unnamed unit
   group: ''
   members: []
   country: United States
-  regions:
-  - Louisiana
+  regions: [Louisiana]
   interval: Late Pleistocene–Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.129
+  ma: [0.0, 0.129]
+  id: unnamed-delta-south-pass-mudlump-united-states
 - formation: Bowden
   group: ''
   members: []
@@ -97,9 +92,8 @@ formations:
   regions: []
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: bowden-jamaica
 fossil_material:
   holotype: ''
   material: ''
@@ -118,7 +112,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rhechias (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhechias
@@ -128,7 +123,7 @@ curation:
   checked_by: ''
   checked_on: ''
   notes:
-  - 'The Paleobiology Database marks the genus as living, but the Catalogue of Life has no accepted living genus of this name:
-    probably a synonym (M1). Kept as a fossil name until checked.'
+  - 'The Paleobiology Database marks the genus as living, but the Catalogue of Life has no accepted living genus
+    of this name: probably a synonym (M1). Kept as a fossil name until checked.'
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
   reviews: []
