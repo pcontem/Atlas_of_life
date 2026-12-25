@@ -469,7 +469,11 @@ def write(R, vol, batch, force=False, raw_vol=None):
         if h.get("original"):
             sources.append(dict(kind="original", text=cite_text(cites[h["original"] - 1])))
         elif r.get("primary_reference") and not h.get("pbdb_ref_is_literature"):
-            sources.append(dict(kind="original", text=re.sub(r"<[^>]+>", "", r["primary_reference"])))
+            ref = re.sub(r"<[^>]+>", "", r["primary_reference"])
+            # PBDB's reference is often a later faunal list: it is the naming work only when its year is the authority's
+            named, refyears = re.findall(r"\d{4}", h.get("authority") or r.get("taxon_attr") or ""), re.findall(r"\b(?:1[789]|20)\d\d\b", ref)
+            late = named and refyears and named[0] not in refyears[:2]
+            sources.append(dict(kind="literature" if late else "original", text=ref))
         for k in h.get("literature", []):
             sources.append(dict(kind="literature", text=cite_text(cites[k - 1])))
         pp = R["papers"].get(g, [])
