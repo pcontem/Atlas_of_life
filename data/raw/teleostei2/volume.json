@@ -10,20 +10,20 @@
 "census_date": "2026-12-25",
 "built": "2026-12-25",
 "counts": {
-"valid": 219,
-"extinct": 93,
+"valid": 257,
+"extinct": 131,
 "living": 126,
 "with_entry": 0,
 "gaps": {
-"authority": 2,
-"type_species": 96,
-"species": 31,
-"age": 17,
-"formations": 32,
-"wikipedia": 73,
-"literature": 56,
-"images": 119,
-"silhouette": 15,
+"authority": 29,
+"type_species": 128,
+"species": 64,
+"age": 48,
+"formations": 64,
+"wikipedia": 106,
+"literature": 71,
+"images": 156,
+"silhouette": 37,
 "distribution": 2
 }
 },
@@ -219,6 +219,50 @@
 "species",
 "type_species",
 "formations"
+]
+},
+"Aijaichthys": {
+"name": "Aijaichthys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Aijaichthys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Alepocephalus": {
@@ -1620,6 +1664,50 @@
 "type_species"
 ]
 },
+"Ancashichthys": {
+"name": "Ancashichthys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Ancashichthys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Anchoa": {
 "name": "Anchoa",
 "extant": true,
@@ -2578,6 +2666,73 @@
 "type_species"
 ]
 },
+"Ancylostylos": {
+"name": "Ancylostylos",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gorjanović-Kramberger 1895",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Ancylostylos gibbus",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Ancylostylos gibbus",
+"authority": "Gorjanović-Kramberger 1895",
+"first_ma": 100.5,
+"last_ma": 93.9
+}
+],
+"age": {
+"first_ma": 100.5,
+"last_ma": 93.9,
+"early": "Cenomanian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Slovenia",
+"interval": "Cenomanian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Ancylostylidae",
+"family": "Ancylostylidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "D. Gorjanović-Kramberger. 1895. Fosilne ribe Komena, Mrzleka, Hvara i M. Libanona uz dodatak o Oligocenskim ribama Tüffera, Zagora i Trifalja.",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Ancylostylos.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Anodontostoma": {
 "name": "Anodontostoma",
 "extant": true,
@@ -2895,6 +3050,54 @@
 "gaps": [
 "species",
 "type_species",
+"images"
+]
+},
+"Apulichthys": {
+"name": "Apulichthys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "Gonorynchiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Apulichthys.jpg"
+},
+"silhouette": {
+"matched": "Gonorynchiformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
 "images"
 ]
 },
@@ -4661,6 +4864,121 @@
 },
 "gaps": []
 },
+"Beksinskiella": {
+"name": "Beksinskiella",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Beksinskiella.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
+"Beurlenichthys": {
+"name": "Beurlenichthys",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "de Figueiredo and Gallo 2004",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 119.57,
+"last_ma": 113.2,
+"early": "Aptian",
+"late": "",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Romualdo",
+"country": "Brazil",
+"interval": "Late Aptian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Clupeocephala",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "F. J. de Figueiredo and V. Gallo. 2004. A New Teleost Fish from the Early Cretaceous of Northeastern Brazil. Boletim Do Museu Nacional Geologia 73(23):1-23",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Rudah R.C. Duque",
+"title": "New Fossiliferous Sites of the Romualdo Formation, Lower Cretaceous, Araripe Basin, Exu, Pernambuco, Northeast of Brazil",
+"doi": "10.11137/2018_1_05_14",
+"oa": true,
+"in_title": false,
+"abstract": "Aqui são apresentados antigos e novos sítios fossilíferos da Formação Romualdo, Albiano da Bacia do Araripe, no município de Exu, Pernambuco, Nordeste do Brasil, com o levantamento da sua diversidade fossilífera, com ênfase em paleovertebrados. Foram estudadas sete localidades da porção sudoeste da Bacia Sedimentar do Araripe, sendo identificados 16 táxons de paleovertebrados, incluindo peixes: Vinctifer comptoni, Rhacolepis buccalis, Calamopleurus cylindricus, Cladocyclus gardneri, Neoproscinetes penalvai, Paraelops cearenses, Tharrhias araripis, Notelops brama, Araripelepdotes temnurus, Brannerion sp. e Beurlenichthys ouricuriensis; pterossauros Anhangueridae e quelônios (Araripemys barret"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Beurlenichthys.jpg"
+},
+"silhouette": {
+"matched": "Clupeocephala",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"wikipedia",
+"images"
+]
+},
 "Bolcaichthys": {
 "name": "Bolcaichthys",
 "extant": false,
@@ -5016,6 +5334,114 @@
 "gaps": [
 "type_species",
 "wikipedia"
+]
+},
+"Cabindachanos": {
+"name": "Cabindachanos",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "Louis Paul Taverne, Thierry De Putter, Florias Mees, Thierry",
+"title": "Cabindachanos dartevellei gen. and sp. nov., a new chanid fish (Ostariophysi, Gonorynchiformes) from the marine Paleocene of Cabinda (Centra",
+"doi": "10.20341/gb.2018.011",
+"oa": true,
+"in_title": true,
+"abstract": "The osteology of Cabindachanos dartevellei gen. and sp. nov., a fossil fish from the marine Danian or early Selandian deposits of Landana (Cabinda Territory, Central Africa), is here studied in detail. This fish is known by only one partially preserved specimen that shows typical characters. The opercle is greatly hypertrophied. The preopercle has a very broad dorsal limb and a long narrower ventral limb. There is a wide plate-like suprapreopercle. The lower jaw is deep, with a well-marked coronoid process formed by the dentary. The articulation between the quadrate and the mandible is located before the orbit. The first supraneurals are enlarged. These characters indicate that C. dartevelle"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Cabindachanos.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
+"Caboellimma": {
+"name": "Caboellimma",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Francisco José De Figueiredo, Valéria Gallo",
+"title": "Caboellimma, a new genus for “Ellimma” cruzae Santos, 1990, an ellimmichthyiform fish (Teleostei: Clupeomorpha) from the Cabo Formation (Low",
+"doi": "10.1016/j.cretres.2022.105393",
+"oa": false,
+"in_title": true,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Caboellimma.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Caeus": {
@@ -9409,6 +9835,60 @@
 },
 "gaps": []
 },
+"Cynoclupea": {
+"name": "Cynoclupea",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2025,
+"authors": "Freyhof, Jörg, Yoğurtçuoğlu, Baran, Arash Jouladeh‐Roudbar, ",
+"title": "Clupeiformes",
+"doi": "10.5281/zenodo.17819525",
+"oa": true,
+"in_title": false,
+"abstract": "Order Clupeiformes Herrings A large group of pelagic fishes living in all seas except the Antarctic. Clupeiformes is one of the most important fish orders in all open-ocean ecosystems. It plays an important role in fisheries. Most species are marine, but many enter estuaries to forage or spawn. Some are anadromous or permanent freshwater inhabitants. Clupeiformes are unmistakably distinct from other freshwater fish in the area, identified by the presence of a ventral keel with scute-like scales forming a toothed edge when viewed in profile, a large fleshy eyelid, no lateral line, and no adipose fin. The order has recently been reviewed, and a new family structure was proposed, which is follo"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Cynoclupea.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Daitingichthys": {
 "name": "Daitingichthys",
 "extant": false,
@@ -12542,6 +13022,107 @@
 "images"
 ]
 },
+"Eoengraulis": {
+"name": "Eoengraulis",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2015,
+"authors": "Giuseppe Marramà, Giorgio Carnevale",
+"title": "An Eocene anchovy from Monte Bolca, Italy: The earliest known record for the family Engraulidae",
+"doi": "10.1017/s0016756815000278",
+"oa": false,
+"in_title": false,
+"abstract": "Engraulids, also known as anchovies, are a distinctive group of clupeoid fishes characterized by a series of derived morphological features of the snout and infraorbital bones, suspensorium and branchial arches. Although anchovies are very abundant today, they are scarcely represented in the fossil record. A new genus and species of anchovy, †Eoengraulis fasoloi gen. et sp. nov., is described from the Eocene (late Ypresian,c. 50 Ma) locality of Monte Bolca, Italy. It is based on a single well-preserved articulated skeleton that exhibits a unique combination of characters that supports its recognition as a new genus of the family Engraulidae, including: nine branchiostegal rays; 40 preural ve"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Eoengraulis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
+"Erythrinolepis": {
+"name": "Erythrinolepis",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Cockerell 1919",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Erythrinolepidae",
+"family": "Erythrinolepidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. van der Laan. 2019. Family-group names of fossil fishes. European Journal of Taxonomy 466:1-167",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Erythrinolepis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
+},
 "Escualosa": {
 "name": "Escualosa",
 "extant": true,
@@ -13462,6 +14043,108 @@
 "type_species"
 ]
 },
+"Eucoelogaster": {
+"name": "Eucoelogaster",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [
+"GBIF: synonym of Coelogaster Eastman, 1905"
+],
+"has_entry": false,
+"authority": {
+"value": "White and Moy-Thomas 1940",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": {
+"first_ma": 56,
+"last_ma": 48.07,
+"early": "Ypresian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [],
+"placement": {
+"pbdb_parent": "Anotophysa",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "E. I. White and J. A. Moy-Thomas. 1940. Notes on the nomenclature of fossil fishes - Part I. Homonyms A-C. The Annals and Magazine of Natural History, Eleventh Series 5:502-507",
+"wikipedia": {
+"title": "Coelogaster",
+"revid": 1360631410,
+"lead": "Coelogaster is an extinct genus of marine ray-finned fish that lived during the early Eocene. It contains a single species, C. leptostea, known from the famous Monte Bolca site of Italy. It is classified in the Anotophysi, and is generally considered a chanid of uncertain affinities, making it related to modern milkfish. It was initially named without formal description by Louis Agassiz in 1835 as Clupea leptostea, alongside another fish known as Coelogaster analis.",
+"facts": "In 1905, Eastman officially described C. White & Moy-Thomas (1940) suggested the genus name Eucoelogaster as a replacement, as the previous genus name Coelogaster was already preoccupied by a weevil genus, but most authorities have since kept Coelogaster as the genus name, with the weevil genus instead going by Dietzella.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera",
+"doi": ""
+},
+{
+"n": 2,
+"who": "",
+"year": "",
+"title": "PBDB Taxon",
+"doi": ""
+},
+{
+"n": 3,
+"who": "Carnevale",
+"year": "2014",
+"title": "The Bolca Fossil-Lagerstätte: A window into the Eocene World. 5. The Pesciara- Monte Postale Fossil-Lagerstätt",
+"doi": ""
+},
+{
+"n": 4,
+"who": "Patterson",
+"year": "1984",
+"title": "Chanoides, a marine Eocene otophysan fish (Teleostei: Ostariophysi)",
+"doi": "10.1080/02724634.1984.10012021"
+},
+{
+"n": 5,
+"who": "Murray",
+"year": "2023",
+"title": "A large, freshwater chanid fish (Ostariophysi: Gonorynchiformes) from the Upper Cretaceous of Madagascar",
+"doi": "10.1080/02724634.2023.2255630"
+},
+{
+"n": 6,
+"who": "Marramà",
+"year": "2014",
+"title": "Eocene round herring (Teleostei: Clupeidae) from Monte Bolca, Italy",
+"doi": "10.4202/app.00057.2014"
+}
+],
+"papers": [],
+"images": {
+"candidates": 2,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Eucoelogaster.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"formations",
+"images",
+"silhouette"
+]
+},
 "Ezkutuberezi": {
 "name": "Ezkutuberezi",
 "extant": false,
@@ -13634,6 +14317,60 @@
 "wikipedia",
 "literature",
 "images"
+]
+},
+"Francischanos": {
+"name": "Francischanos",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Alexandre Cunha Ribeiro, Flávio A. Bockmann, Francisco José ",
+"title": "Francischanos, a replacement genus for Dastilbe moraesi Silva-Santos, 1955, from the Quiricó Formation, Lower Cretaceous of the Sanfrancisca",
+"doi": "10.1016/j.cretres.2022.105212",
+"oa": false,
+"in_title": true,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Francischanos.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Ganoessus": {
@@ -13868,6 +14605,54 @@
 "literature",
 "images",
 "silhouette"
+]
+},
+"Garganoclupea": {
+"name": "Garganoclupea",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Garganoclupeidae",
+"order": "Clupeiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Garganoclupea.jpg"
+},
+"silhouette": {
+"matched": "Clupeiformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
 ]
 },
 "Gasteroclupea": {
@@ -14519,6 +15304,94 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Gordichthys": {
+"name": "Gordichthys",
+"extant": false,
+"sources": [
+"pbdb",
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Poyato-Ariza 1994",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Gordichthys conquensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Gordichthys conquensis",
+"authority": "Poyato-Ariza 1994",
+"first_ma": 125.77,
+"last_ma": 121.4
+}
+],
+"age": {
+"first_ma": 125.77,
+"last_ma": 121.4,
+"early": "Barremian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "La Huérguina",
+"country": "Spain",
+"interval": "Late Barremian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Anotophysa",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "F. J. Poyato-Ariza. 1994. A new Early Cretaceous Gonorynchiform fish (Teleostei: Ostariophysi) from Las Hoyas (Cuenca, Spain). Occassional papers of the Museum of Natural History, The University of Kansas, Lawrence, Kansas 164:1-37",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2024,
+"authors": "Carla San Román, Hugo Martín‐Abad, Jesús Marugán‐Lobón",
+"title": "A geometric morphometric protocol to correct postmortem body arching in fossil fishes",
+"doi": "10.7717/peerj.17436",
+"oa": true,
+"in_title": false,
+"abstract": "Postmortem body curvature introduces error in fish morphometric data. Compared to living fish, the causes of such body curvature in fossils may be due to additive taphonomic processes that have been widely studied. However, a protocol that helps to correct its effect upon morphometric data remains unexplored. Here, we test two different mathematical approaches (multivariate regression and the so-called 'unbending functions') available to tackle fish geometric morphometric data in two exceptionally preserved gonorynchiformes fossil fishes, Rubiesichthys gregalis and Gordichthys conquensis, from the Las Hoyas deposits (Early Cretaceous, Spain). Although both methods successfully correct body c"
+},
+{
+"n": 2,
+"year": 1999,
+"authors": "Terry C. Grande, Francisco José Poyato-Ariza",
+"title": "Phylogenetic relationships of fossil and Recent gonorynchiform fishes (Teleostei: Ostariophysi)",
+"doi": "10.1111/j.1096-3642.1999.tb00591.x",
+"oa": false,
+"in_title": false,
+"abstract": "This paper represents the first cladistic analysis of the interrelationships of all nominal fossil and living gonorynchiform genera. Gonorynchiformes is the basal group of the superorder Ostariophysi, and is confirmed as monophyletic on the basis of 12 synapomorphies. The Gonorynchiformes is be subdivided into two monophyletic suborders, Chanoidei and Gonorynchoidei. The Chanoidei includes the family Chanidae, which in turn includes the Recent Chanos plus five fossil genera, grouped in two subfamilies: Chaninae ((Chanos+† Tharrhiai) +†Parachanos +†Dastilbe) and †Rubiesichthyinae (†Rubiesichthys+†Gordichthys). †Aethalionopsis is the sister-group to the Chanidae. Gonorynchoidei includes two fa"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 2,
+"sheet": "sheets/teleostei2: Gordichthys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Gosiutichthys": {
@@ -17065,6 +17938,54 @@
 },
 "gaps": []
 },
+"Italoclupea": {
+"name": "Italoclupea",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Clupeidae",
+"order": "Clupeiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/teleostei2: Italoclupea.jpg"
+},
+"silhouette": {
+"matched": "Clupeidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Jenkinsia": {
 "name": "Jenkinsia",
 "extant": true,
@@ -17260,6 +18181,60 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Jhingrania": {
+"name": "Jhingrania",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1959,
+"authors": "K. S. Misra, R. S. Saxena",
+"title": "A New Fossil Fish, Jhingrania Roonwali, from the Rajmahal Hills, India",
+"doi": "10.1177/0552936019590105",
+"oa": false,
+"in_title": true,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Jhingrania.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Jianghanichthys": {
@@ -17692,6 +18667,64 @@
 "introduced": []
 },
 "gaps": [
+"wikipedia",
+"images"
+]
+},
+"Karaganops": {
+"name": "Karaganops",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Clupeidae",
+"order": "Clupeiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2016,
+"authors": "E. M. Baykina, Werner W. Schwarzhans",
+"title": "Description of Karaganops n. gen. perratus (Daniltshenko 1970) with otoliths in situ, an endemic Karaganian (Middle Miocene) herring (Clupei",
+"doi": "10.1007/s13358-016-0115-4",
+"oa": false,
+"in_title": true,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Karaganops.jpg"
+},
+"silhouette": {
+"matched": "Clupeidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
 "wikipedia",
 "images"
 ]
@@ -18482,6 +19515,60 @@
 },
 "gaps": []
 },
+"Kwangoclupea": {
+"name": "Kwangoclupea",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2010,
+"authors": "Valéria Gallo, Jorge Orlando Calvo, Alexander W. A. Kellner",
+"title": "First record of a clupeomorph fish in the Neuquén Group (Portezuelo Formation), Upper Cretaceous of Patagonia, Argentina",
+"doi": "10.1016/j.cretres.2010.12.006",
+"oa": true,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Kwangoclupea.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Laeviscutella": {
 "name": "Laeviscutella",
 "extant": true,
@@ -18544,6 +19631,102 @@
 "introduced": []
 },
 "gaps": [
+"wikipedia",
+"literature",
+"images"
+]
+},
+"Lecceclupea": {
+"name": "Lecceclupea",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Clupeidae",
+"order": "Clupeiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/teleostei2: Lecceclupea.jpg"
+},
+"silhouette": {
+"matched": "Clupeidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
+]
+},
+"Lecceichthys": {
+"name": "Lecceichthys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "Gonorynchiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Lecceichthys.jpg"
+},
+"silhouette": {
+"matched": "Gonorynchiformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
 "wikipedia",
 "literature",
 "images"
@@ -18975,6 +20158,97 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Leufuichthys": {
+"name": "Leufuichthys",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Gallo et al. 2011",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Leufuichthys minimus",
+"source": "Wikipedia taxobox, revision 1287470117"
+},
+"species": [
+{
+"name": "Leufuichthys minimus",
+"authority": "Gallo et al. 2011",
+"first_ma": 93.9,
+"last_ma": 85.7
+}
+],
+"age": {
+"first_ma": 93.9,
+"last_ma": 85.7,
+"early": "Turonian",
+"late": "Coniacian",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Portezuelo",
+"country": "Argentina",
+"interval": "Late Turonian–Early Coniacian",
+"n": 2
+}
+],
+"placement": {
+"pbdb_parent": "Clupeomorpha",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "V. Gallo, J. O. Calvo, and A. W. A. Kellner. 2011. First record of a clupeomorph fish in the Neuquén Group (Portezuelo Formation), Upper Cretaceous of Patagonia, Argentina. Cretaceous Research 32:223-235",
+"wikipedia": {
+"title": "Leufuichthys",
+"revid": 1287470117,
+"lead": "Leufuichthys (\"Leufú fish\") is an extinct genus of clupeomorph fish which existed in Patagonia, Argentina during the late Cretaceous epoch (Turonian or Coniacian stage). It is known from the holotype – MUCPv 371, an incomplete specimen missing most of the cephalic skeleton and from the paratypes – MUCPv 344 incomplete specimen lacking head; MUCPv 346, incomplete specimen lacking most of skull; MUCPv 347,  specimen bearing scales; MUCPv 348, incomplete specimen with skull and part of trunk. Leufuichthys was recovered from the Portezuelo Formation of the Rio Neuquén Subgroup (Neuquén Group). It was first named by Valéria Gallo, Jorge O. Calvo and Alexander W.A.",
+"facts": "Kellner in 2011 and the type species is Leufuichthys minimus.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "2011",
+"title": "First record of a clupeomorph fish in the Neuquén Group (Portezuelo Formation), Upper Cretaceous of Patagonia,",
+"doi": "10.1016/j.cretres.2010.12.006"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2010,
+"authors": "Valéria Gallo, Jorge Orlando Calvo, Alexander W. A. Kellner",
+"title": "First record of a clupeomorph fish in the Neuquén Group (Portezuelo Formation), Upper Cretaceous of Patagonia, Argentina",
+"doi": "10.1016/j.cretres.2010.12.006",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Leufuichthys.jpg"
+},
+"silhouette": {
+"matched": "Clupeomorpha",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
 ]
 },
 "Lile": {
@@ -19921,6 +21195,60 @@
 "wikipedia",
 "literature",
 "images"
+]
+},
+"Marambionella": {
+"name": "Marambionella",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1991,
+"authors": "Anna Jerzmańska",
+"title": "First articulated teleost fish from the Paleogene of West Antarctica",
+"doi": "10.1017/s0954102091000366",
+"oa": false,
+"in_title": false,
+"abstract": "Marambionella andreae gen. et sp. nov. from the La Meseta Formation (Upper Eocene–?Lower Oligocene) on Seymour Island is the first fossil clupeid found in Antarctica and the first articulated teleost from the Antarctic Paleogene. It shows a mosaic of similarities and differences compared with various clupeid genera. This and the uncertainty about the polarity of characters within clupeids do not allow precise assessment of the phylogenetic relationships of Marambionella."
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Marambionella.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Matsuichthys": {
@@ -20965,6 +22293,83 @@
 "distribution": null,
 "gaps": []
 },
+"Nanaichthys": {
+"name": "Nanaichthys",
+"extant": false,
+"sources": [
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Chanidae",
+"order": "Gonorynchiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Beatriz Miguez Nascimento",
+"title": "The paleoichthyofauna of the Marizal Formation (Tucano Basin, Lower Cretaceous of Northeastern Brazil): a new paleoenvironmental interpretat",
+"doi": null,
+"oa": true,
+"in_title": false,
+"abstract": "O presente trabalho teve como objetivo revisar a validade das espécies de Actinopterygii encontradas no Cretáceo Inferior da Formação Marizal, Bacia de Tucano, apresentando uma diagnose emendada para cada espécie e uma nova interpretação paleoambiental, comparando a ictiofauna analisada com outras ictiofaunas da parte oeste do Gondwana. Os primeiros depósitos de fósseis do Cretáceo encontrados na Formação Marizal foram descobertos nas décadas de 1950 e 1960. Na fauna associada predominam os Teleostei Clupavus brasiliensis e Britoichthys marizalensis, estando presentes ainda: Vinctifer longirostris, Placidichthys tucanensis, Nanaichthys longipinnus e Ogunichthys triangularis, além de um Vidal"
+},
+{
+"n": 2,
+"year": 2012,
+"authors": "Cesar R. L. Amaral, Paulo M. Brito",
+"title": "A New Chanidae (Ostariophysii: Gonorynchiformes) from the Cretaceous of Brazil with Affinities to Laurasian Gonorynchiforms from Spain",
+"doi": "10.1371/journal.pone.0037247",
+"oa": true,
+"in_title": false,
+"abstract": "Based on specimens originally referred to as \"Dastilbe minor\", a nomem-nudum, we describe a new genus of Chanidae †Nanaichthys longipinnus nov. gen. and sp. which exhibits several diagnostic characters such as the absence of orbitosphenoid and basisphenoid, anteriorly displaced quadrate-mandibular articulation, laterally expanded supraneurals, an acute angle between the preopercular limbs, expansion at the angle between the preopercular limbs, and a curved maxillary articular process. Its occurrence and supposed relationship within the Chanidae reinforce the influence of the Mediterranean Tethys over the Gondwanan main rift system prior to the Aptian/Albian highstands."
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+1,
+"fossil",
+"Nanaichthys 1.jpg"
+],
+[
+2,
+"fossil",
+"Nanaichthys.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 6,
+"sheet": "sheets/teleostei2: Nanaichthys.jpg"
+},
+"silhouette": {
+"matched": "Chanidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia"
+]
+},
 "Nannothrissa": {
 "name": "Nannothrissa",
 "extant": true,
@@ -21199,6 +22604,118 @@
 "introduced": []
 },
 "gaps": []
+},
+"Nardoclupea": {
+"name": "Nardoclupea",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Clupeidae",
+"order": "Clupeiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/teleostei2: Nardoclupea.jpg"
+},
+"silhouette": {
+"matched": "Clupeidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
+]
+},
+"Nardonoides": {
+"name": "Nardonoides",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "Diogo Mayrinck",
+"title": "The otophysan Mesozoic fossil record: origin, diversification and synapomorphies",
+"doi": "10.3389/conf.fmars.2019.07.00084",
+"oa": true,
+"in_title": false,
+"abstract": "The otophysan mesozoic fossil record is well documented since the 80’s and was the mainline of heated debates about the origin, diversification and homology of key anatomical structures of the clade. This known fossil assemblage was composed by eight species (cf. †Lusitanichthys characiformis, †Lusitanichthys africanus, †Salminops ibericus, †Santanichthys diasii, †Clupavus brasiliensis, †Clupavus maroccanus, †Sorbinicharax verraesi, and †Nardonoides chardoni ) all present in marine sediments from the Cretaceous of Europe, Africa and South America, and identified as stem Characiformes or Cypriniformes. This attribution led to the proposition of multiples dispersion events through oceans to ex"
+},
+{
+"n": 2,
+"year": 2014,
+"authors": "Diogo Mayrinck, Paulo M. Brito, Olga Otero",
+"title": "Review of the osteology of the fossil fish formerly attributed to the genus †Chanoides and implications for the definition of otophysan bony",
+"doi": "10.1080/14772019.2014.893260",
+"oa": false,
+"in_title": false,
+"abstract": "Three fossil species were formerly referred to the stem otophysan genus †Chanoides: †C. macropoma from the Middle Eocene of Monte Bolca, Italy, ‘†Chanoides’ chardoni from the Campano–Maastrichtian of Nardò, Italy, and †C. weberi from the Santonian of Apricena, Italy. Moreover, a monogeneric family Chanoididae was proposed as a consequence of the 40 million year range covered by this fossil record. The stem position of these species amongst otophysans, a large clade with debated interrelationships, leads us to review their anatomy with the double aim of improving their systematics and bringing new elements to understand otophysan character evolution. We clarify the anatomy of the two valid sp"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Nardonoides.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
 },
 "Nematalosa": {
 "name": "Nematalosa",
@@ -22833,6 +24350,73 @@
 "images"
 ]
 },
+"Paleopiquitinga": {
+"name": "Paleopiquitinga",
+"extant": false,
+"sources": [
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Clupeidae",
+"order": "Clupeiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2015,
+"authors": "Paulo M. Brito, Martha Richter",
+"title": "The contribution of Sir Arthur Smith Woodward to the palaeoichthyology of Brazil – Smith Woodward's types from Brazil",
+"doi": "10.1144/sp430.12",
+"oa": false,
+"in_title": false,
+"abstract": "Sir Arthur Smith Woodward published many scientific works on fossil fishes from Brazil, among them the description of 14 new species and the redefinition of two lectotypes. This paper provides an illustrated, taxonomic update on the following taxa, together with comments on their repository and other relevant remarks: Lissodus nitidus (Woodward, 1888), Rhinoptera prisca Woodward, 1907, ‘ Lepidotes ’ mawsoni Woodward, 1888, ‘ Lepidotes ’ souzai Woodward, 1908 a, Calamopleurus mawsoni (Woodward, 1902), ‘ Belonostomus ’ carinatus Mawson & Woodward, 1907, Paleopiquitinga brasiliensis (Woodward, 1939), Lignobrycon ligniticus (Woodward, 1898), Brycon avus (Woodward, 1898), Steindachneridion iherin"
+},
+{
+"n": 2,
+"year": 2010,
+"authors": "Francisco José De Figueiredo",
+"title": "Morphological and systematic reassessment of †Knightia brasiliensis Woodward, 1939 (Teleostei: Clupeiformes) from the Pliocene of Parnaíba B",
+"doi": "10.11646/zootaxa.2440.1.1",
+"oa": false,
+"in_title": false,
+"abstract": "†Knightia brasiliensis, a small clupeoid fish found in the Tertiary beds of Nova Iorque, State of Maranhão (Brazil), is morphologically redescribed in detail. It is separated from nominal species of †Knightia, including the type-species †Knightia eoceana from the Lower Eocene of Wyoming, mainly by the absence of dorsal scutes, presence of two supramaxillae, and one epural, and is therefore placed in a new genus, †Paleopiquitinga gen. nov. The caudal skeleton of †Paleopiquitinga gen. nov. shows some advanced features (one epural, parhypurapophysis, and pleurostyle) in comparison with other well-known fossil clupeomorphs from the Cretaceous and Tertiary of South America and Africa, and a combi"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Paleopiquitinga.jpg"
+},
+"silhouette": {
+"matched": "Clupeidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Papuengraulis": {
 "name": "Papuengraulis",
 "extant": true,
@@ -23260,6 +24844,50 @@
 },
 "gaps": [
 "images"
+]
+},
+"Paretrumeus": {
+"name": "Paretrumeus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Paretrumeus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Pectinantus": {
@@ -24250,6 +25878,70 @@
 "images"
 ]
 },
+"Poecilothrissa": {
+"name": "Poecilothrissa",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": {
+"value": "Poll 1974",
+"source": "Wikipedia taxobox, revision 1366546872"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Dorosomatidae",
+"order": "Clupeiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Poecilothrissa",
+"revid": 1366546872,
+"lead": "Poecilothrissa centralis, the Central Zaire pellonuline, is a very small fish of the Dorosomatidae family which is found only in Lake Tumba and the Ruki River as well as the Congo and Busira Rivers. It is the only member of the genus Poecilothrissa. == References == Froese, Rainer; Pauly, Daniel (eds.). \"Poecilothrissa centralis\". FishBase.",
+"facts": "June 2011 version.",
+"original_guess": null
+},
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.5a6mv7",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Poecilothrissa.jpg"
+},
+"silhouette": {
+"matched": "Dorosomatidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"images"
+]
+},
 "Pomolobus": {
 "name": "Pomolobus",
 "extant": true,
@@ -24335,6 +26027,54 @@
 "literature",
 "images",
 "distribution"
+]
+},
+"Portoselvaggioclupea": {
+"name": "Portoselvaggioclupea",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Clupeidae",
+"order": "Clupeiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/teleostei2: Portoselvaggioclupea.jpg"
+},
+"silhouette": {
+"matched": "Clupeidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
 ]
 },
 "Potamalosa": {
@@ -24527,6 +26267,50 @@
 "gaps": [
 "type_species",
 "images"
+]
+},
+"Primisardinella": {
+"name": "Primisardinella",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/teleostei2: Primisardinella.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Pristigaster": {
@@ -24857,6 +26641,54 @@
 "gaps": [
 "wikipedia",
 "literature"
+]
+},
+"Pugliaclupea": {
+"name": "Pugliaclupea",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Clupeidae",
+"order": "Clupeiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 1,
+"sheet": "sheets/teleostei2: Pugliaclupea.jpg"
+},
+"silhouette": {
+"matched": "Clupeidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
 ]
 },
 "Quisque": {
@@ -25235,6 +27067,108 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Ranulfoichthys": {
+"name": "Ranulfoichthys",
+"extant": false,
+"sources": [
+"pbdb",
+"wikipedia",
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Alvarado-Ortega 2014",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Ranulfoichthys dorsonudum",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Ranulfoichthys dorsonudum",
+"authority": "Alvarado-Ortega 2014",
+"first_ma": 110.1,
+"last_ma": 100.5
+}
+],
+"age": {
+"first_ma": 110.1,
+"last_ma": 100.5,
+"early": "Albian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Tlayúa",
+"country": "Mexico",
+"interval": "Middle Albian–Late Albian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Clupeomorpha",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. Alvarado-Ortega. 2014. Ancient herring from the Tlayúa Quarry (Cretaceous, Albian) near Tepexi de Rodíguez, Puebla State, central Mexico, closing the gap in the early diversification of Clupeomorpha. Cretaceous Research 50:171-186",
+"wikipedia": {
+"title": "Ranulfoichthys",
+"revid": 1302933079,
+"lead": "Ranulfoichthys is an extinct genus of clupeomorph that lived during the Albian stage of the Early Cretaceous epoch. == Distribution == Ranulfoichthys dorsonudum is known from the Tlayúa Quarry of Puebla, Mexico. == References ==",
+"facts": "",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Alvarado-Ortega",
+"year": "July",
+"title": "Ancient herring from the Tlayúa Quarry (Cretaceous, Albian) near Tepexi de Rodíguez, Puebla State, central Mex",
+"doi": "10.1016/j.cretres.2014.02.022"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2016,
+"authors": "Oksana V. Vernygora, Alison M. Murray, Mark V. H. Wilson",
+"title": "A primitive clupeomorph from the Albian Loon River Formation (Northwest Territories, Canada)",
+"doi": "10.1139/cjes-2015-0172",
+"oa": true,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2014,
+"authors": "Jesús Alvarado‐Ortega",
+"title": "Ancient herring from the Tlayúa Quarry (Cretaceous, Albian) near Tepexi de Rodíguez, Puebla State, central Mexico, closing the gap in the ea",
+"doi": "10.1016/j.cretres.2014.02.022",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Ranulfoichthys.jpg"
+},
+"silhouette": {
+"matched": "Clupeomorpha",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
 ]
 },
 "Rhinosardinia": {
@@ -28816,6 +30750,63 @@
 "distribution": null,
 "gaps": []
 },
+"Sorbininardus": {
+"name": "Sorbininardus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Taverne 1999",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "Sorbininardidae",
+"family": "Sorbininardidae",
+"order": "Sorbininardiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "R. van der Laan. 2019. Family-group names of fossil fishes. European Journal of Taxonomy 466:1-167",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2009,
+"authors": "Rui Diogo",
+"title": "Origin, Evolution and Homologies of the Weberian Apparatus: A New Insight",
+"doi": "10.4067/s0717-95022009000200008",
+"oa": true,
+"in_title": false,
+"abstract": "The Weberian apparatus is essentially a mechanical device improving audition, consisting of a double chain of ossicles joining the air bladder to the inner ear. Despite being one of the most notable complex systems of teleost fishes and the subject of several comparative, developmental and functional studies, there is still much controversy concerning the origin, evolution and homologies of the structures forming this apparatus. In this paper I provide a new insight on these topics, which takes into account the results of recent works on comparative anatomy, paleontology, and ontogeny as well as of a recent extensive phylogenetic analysis including not only numerous otophysan and non-otophys"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Sorbininardus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Spathodactylus": {
 "name": "Spathodactylus",
 "extant": false,
@@ -29213,6 +31204,85 @@
 "wikipedia",
 "literature",
 "images"
+]
+},
+"Spratticeps": {
+"name": "Spratticeps",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Patterson 1970",
+"source": "Wikipedia taxobox, revision 1245830736"
+},
+"type_species": {
+"value": "Spratticeps gaultinus",
+"source": "Wikipedia taxobox, revision 1245830736"
+},
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Spratticeps",
+"revid": 1245830736,
+"lead": "Spratticeps is an extinct genus of clupeiform fish which existed in what is now England during the lower Cretaceous period. It contains the species Spratticeps gaultinus. == References ==",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "1970",
+"title": "A clupeomorph fish from the Gault (Lower Cretaceous)",
+"doi": "10.1111/j.1096-3642.1970.tb00733.x"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2009,
+"authors": "Francisco José De Figueiredo",
+"title": "A new clupeiform fish from the Lower Cretaceous (Barremian) of Sergipe-Alagoas Basin, northeastern Brazil",
+"doi": "10.1671/039.029.0402",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 1970,
+"authors": "Colin Patterson",
+"title": "A clupeomorph fish from the Gault (Lower Cretaceous)",
+"doi": "10.1111/j.1096-3642.1970.tb00733.x",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Spratticeps.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"species",
+"age",
+"formations",
+"images",
+"silhouette"
 ]
 },
 "Sprattus": {
@@ -31334,6 +33404,85 @@
 "images"
 ]
 },
+"Tischlingerichthys": {
+"name": "Tischlingerichthys",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Arratia 1997",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Tischlingerichthys viohli",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Tischlingerichthys viohli",
+"authority": "Arratia 1997",
+"first_ma": 149.2,
+"last_ma": 145.06
+}
+],
+"age": {
+"first_ma": 149.2,
+"last_ma": 145.06,
+"early": "Tithonian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Solnhofen",
+"country": "Germany",
+"interval": "Early Tithonian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Ostariophysi",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "G. Arratia. 1997. Basal teleosts and teleostean phylogeny. Palaeo-Ichthyologica 7:1-168",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2009,
+"authors": "Rui Diogo",
+"title": "Origin, Evolution and Homologies of the Weberian Apparatus: A New Insight",
+"doi": "10.4067/s0717-95022009000200008",
+"oa": true,
+"in_title": false,
+"abstract": "The Weberian apparatus is essentially a mechanical device improving audition, consisting of a double chain of ossicles joining the air bladder to the inner ear. Despite being one of the most notable complex systems of teleost fishes and the subject of several comparative, developmental and functional studies, there is still much controversy concerning the origin, evolution and homologies of the structures forming this apparatus. In this paper I provide a new insight on these topics, which takes into account the results of recent works on comparative anatomy, paleontology, and ontogeny as well as of a recent extensive phylogenetic analysis including not only numerous otophysan and non-otophys"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Tischlingerichthys.jpg"
+},
+"silhouette": {
+"matched": "Ostariophysi",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"images"
+]
+},
 "Triplomystus": {
 "name": "Triplomystus",
 "extant": false,
@@ -31477,6 +33626,60 @@
 "wikipedia",
 "literature",
 "images"
+]
+},
+"Tunisiaclupea": {
+"name": "Tunisiaclupea",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2018,
+"authors": "Kamel Boukhalfa, Feixiang Wu, Walid Ben Ali, Gengyu Fang",
+"title": "A new paraclupeid fish (Clupeomorpha: Ellimmichthyiformes) from the Lower Cretaceous Sidi Aich Formation of southern Tunisia: phylogenetic a",
+"doi": "10.1080/02724634.2018.1529675",
+"oa": false,
+"in_title": false,
+"abstract": "A new paraclupeid fish, Tunisiaclupea speratus, gen. et sp. nov., is described from the Upper Barremian (Early Cretaceous) of the Chotts Basin, southern Tunisia. With a series of predorsal scutes of different size and shape, it is distinguished from other paraclupeids by the following combination of characters: anterior neural spines unfused; first uroneural bearing a dorsal laminar expansion and extending anteriorly nearly to third preural centrum; and hypural diastema present. The results of a phylogenetic analysis reconfirmed the monophyly of Ellimmichthyiformes and resolved Sorbinichthyoidei (Gasteroclupeidae + Sorbinichthyidae) as the most basal clade, with the Diplomystus clade the nex"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Tunisiaclupea.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Tycheroichthys": {
@@ -31689,6 +33892,60 @@
 "species",
 "type_species",
 "formations",
+"images",
+"silhouette"
+]
+},
+"Vectichthys": {
+"name": "Vectichthys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1988,
+"authors": "Jean Gaudant, W.J. Quayle",
+"title": "New palaeontological studies on the Chapelcorner Fish Bed (Upper Eocene, Isle of Wight)",
+"doi": "10.5281/zenodo.16608667",
+"oa": true,
+"in_title": false,
+"abstract": "Recent excavations in the Chapelcorner Fish Bed (Osborne beds, Upper Eocene) of the Isle of Wight have yielded new specimens of crustaceans and fishes.A more complete description of the prawn Propalaemon osborniensis Woodward is given while it is suggested that the specimens previously referred to P. minor Woodward are really young of P. osborniensis Woodward. Three fish species have also been identified. The most abundant is a clupeid originally described as Clupea vectensis Newton; the new genus Vectichthys is created for it. The second is a relatively scarce gobiid which resembles Pomatoschistus (?) bleicheri (Sauvage), from the Lower Oligocene of Alsace. Isolated scales and vertebrae of "
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei2: Vectichthys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
 "images",
 "silhouette"
 ]

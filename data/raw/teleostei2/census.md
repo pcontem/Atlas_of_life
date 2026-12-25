@@ -1,41 +1,79 @@
 ## Atlas census: teleostei2 — Clupeiformes, Ellimmichthyiformes, Alepocephaliformes, Gonorynchiformes (2026-12-25)
 
-**219 valid genera** (93 extinct, 126 living; 0 already have an entry), 4 doubtful, 161 rejected, 3 left to other volumes.
+**174 valid genera** (173 extinct, 1 living; 0 already have an entry), 44 doubtful, 152 rejected, 5 left to other volumes.
 
-- Sources: PBDB 114 valid + 3 invalid names; GBIF 308 names (138 accepted); Catalogue of Life 122 living genera; Wikipedia 166 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 35, Wikipedia 14, COL 1.
-- PBDB base: `Clupeiformes,Ellimmichthyiformes,Alepocephaliformes,Gonorynchiformes,Chanoididae,Clupavidae,Ganolytidae,Scombroclupea,Ornategulum`; COL bases: Clupeiformes, Alepocephaliformes, Gonorynchiformes.
+- Sources: PBDB 11 valid + 0 invalid names; GBIF 308 names (138 accepted); Catalogue of Life 1 living genera; Wikipedia 138 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 0, Wikipedia 48, COL 0.
+- PBDB base: `Aijaichthys,Ancashichthys,Ancylostylos,Apulichthys,Beksinskiella,Beurlenichthys,Cabindachanos,Caboellimma,Cynoclupea,Eoengraulis,Erythrinolepis,Eucoelogaster,Francischanos,Garganoclupea,Gordichthys,Italoclupea,Jhingrania,Karaganops,Kwangoclupea,Lecceclupea,Lecceichthys,Leufuichthys,Marambionella,Nanaichthys,Nardoclupea,Nardonoides,Paleopiquitinga,Paretrumeus,Poecilothrissa,Portoselvaggioclupea,Primisardinella,Pugliaclupea,Ranulfoichthys,Sooinichthys,Sorbininardus,Spratticeps,Tischlingerichthys,Tunisiaclupea,Vectichthys`; COL bases: Phractolaemidae.
 - **GBIF has no backbone taxon named** Ellimmichthyiformes, Alepocephaliformes (give its families or orders as clades).
 - Wikipedia categories not found: Category:Clupeomorpha, Category:Ellimmichthyiformes, Category:Prehistoric clupeiformes, Category:Prehistoric Clupeiformes, Category:Bathylaconidae, Category:Prehistoric ostariophysi, Category:Prehistoric Ostariophysi.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
-- *Aethalionopsis* (pbdb, wikipedia): GBIF: doubtful
-- *Austroclupea* (pbdb, wikipedia): GBIF: doubtful
-- *Azalois* (pbdb): GBIF: doubtful
-- *Charitopsis* (pbdb, wikipedia): GBIF: doubtful
-- *Clupavus* (pbdb, wikipedia): GBIF: doubtful
-- *Coelogaster* (wikipedia): GBIF: synonym of Coelogaster Eastman, 1905
-- *Engraulites* (pbdb): GBIF: doubtful
-- *Gosiutichthys* (pbdb): GBIF: doubtful
-- *Hacquetia* (pbdb): GBIF: doubtful
-- *Hakeliosomus* (pbdb): GBIF: doubtful
-- *Moldavichthys* (pbdb): GBIF: doubtful
-- *Neohalecopsis* (pbdb): GBIF: doubtful
-- *Pomolobus* (pbdb): GBIF: synonym of Alosa Linck, 1790
-- *Pseudohilsa* (pbdb): GBIF: doubtful
-- *Sapperichthys* (pbdb): GBIF: doubtful
-- *Spathodactylus* (pbdb): GBIF: doubtful
-- *Tharrhias* (pbdb): GBIF: doubtful
+- *Aethalionopsis* (wikipedia): GBIF: doubtful
+- *Apulichthys* (owner): GBIF: doubtful
+- *Austroclupea* (wikipedia): GBIF: doubtful
+- *Charitopsis* (wikipedia): GBIF: doubtful
+- *Clupavus* (wikipedia): GBIF: doubtful
+- *Coelogaster* (wikipedia): PBDB: replaced by Eucoelogaster; GBIF: synonym of Coelogaster Eastman, 1905
+- *Eucoelogaster* (pbdb, owner): GBIF: synonym of Coelogaster Eastman, 1905
+- *Garganoclupea* (owner): GBIF: doubtful
+- *Italoclupea* (owner): GBIF: doubtful
+- *Karaganops* (owner): GBIF: doubtful
+- *Lecceclupea* (owner): GBIF: doubtful
+- *Lecceichthys* (owner): GBIF: doubtful
+- *Nardoclupea* (owner): GBIF: doubtful
+- *Poecilothrissa* (owner): GBIF: doubtful
+- *Portoselvaggioclupea* (owner): GBIF: doubtful
+- *Pugliaclupea* (owner): GBIF: doubtful
 - *Thrissina* (wikipedia): GBIF: synonym of Thryssa Cuvier, 1829
-- *Xenophanis* (pbdb): GBIF: doubtful
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
+- *Amazonsprattus* Roberts, 1984 (Engraulidae)
 - *Apterogasterus* De la Pylaie, 1835 (Clupeidae)
-- *Nanaichthys* Leal do Amaral & Brito, 2012 (Chanidae)
-- *Paleopiquitinga* de Figueiredo, 2010 (Clupeidae)
+- *Audenaerdia* Taverne, 1973 (Clupeidae)
+- *Bolcaichthys* Marramà & Carnevale, 2015 (Clupeidae)
+- *Chanos* Lacepède, 1803 (Chanidae)
+- *Chasmoclupea* Murray, Simons & Attia, 2005 (Clupeidae)
+- *Chirocentrodon* Günther, 1868 (Pristigasteridae)
+- *Chirocentrus* Cuvier, 1816 (Chirocentridae)
+- *Clupanodon* Lacepède, 1803 (Clupeidae)
+- *Clupeidarum* (Cuvier, 1817) (Clupeidae)
+- *Clupeopsis* Casier, 1946 (Clupeoidei)
+- *Congothrissa* Poll, 1964 (Clupeidae)
+- *Dayella* Talwar & Whitehead, 1971 (Clupeidae)
+- *Denticeps* Clausen, 1959 (Denticipitidae)
+- *Ehirava* Deraniyagala, 1929 (Clupeidae)
+- *Eoalosa* Marrama' & Carnevale, 2018 (Clupeidae)
+- *Ethmalosa* Regan, 1917 (Clupeidae)
+- *Ganolytes* Jordan, 1919 (Clupeidae)
+- *Gasteroclupea* Signeux, 1964 ()
+- *Gilchristella* Fowler, 1935 (Clupeidae)
+- *Grasseichthys* Géry, 1964 (Kneriidae)
+- *Hilsa* Regan, 1917 (Clupeidae)
+- *Jurengraulis* Whitehead, 1988 (Engraulidae)
+- *Konosirus* Jordan & Snyder, 1900 (Clupeidae)
+- *Laeviscutella* Poll, Whitehead & Hopson, 1965 (Clupeidae)
+- *Lygisma* Jordan & Gilbert, 1919 (Clupeoidei)
+- *Minyclupeoides* Roberts, 2008 (Clupeidae)
+- *Nolfia* Taverne, 1976 (Clupeidae)
+- *Pseudoetringus* David, 1946 (Clupeoidei)
 - *Pseudosetipinna* Peng & Zhao, 1988 (Engraulidae)
+- *Pterengraulis* Günther, 1868 (Engraulidae)
+- *Rupelia* Kovalchuk et al., 2020 (Clupeidae)
+- *Sardina* Antipa, 1904 (Clupeidae)
+- *Sarmatella* Menner, 1949 (Clupeidae)
+- *Sierrathrissa* Thys van den Audenaerde, 1969 (Clupeidae)
+- *Smithites* Jordan & Gilbert, 1919 (Clupeoidei)
+- *Spratellomorpha* Bertin, 1946 (Clupeidae)
+- *Stolothrissa* Regan, 1917 (Clupeidae)
+- *Strangomera* Whitehead, 1965 (Clupeidae)
+- *Thrattidion* Roberts, 1972 (Clupeidae)
+- *Trollichthys* Marramà & Carnevale, 2015 (Clupeidae)
+- *Waihaoclupea* Schwarzhans, 2019 (Clupeidae)
+- *Wisslerius* David, 1946 (Clupeidae)
+- *Xyrinius* Jordan & Gilbert, 1919 (Clupeidae)
 
 ### Rejected
 
@@ -44,7 +82,6 @@
 | *Acanthothrissa* | GBIF: synonym of Denticeps Clausen, 1959 |
 | *Alausa* | GBIF: synonym of Alosa Linck, 1790 |
 | *Alausella* | GBIF: synonym of Alosa Linck, 1790 |
-| *Alepocephalidarum* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Alpismaris* | GBIF: synonym of Engraulis Cuvier, 1816 |
 | *Ambligaster* | GBIF: synonym of Amblygaster Bleeker, 1849 |
 | *Amblyogaster* | GBIF: synonym of Amblygaster Bleeker, 1849 |
@@ -59,10 +96,10 @@
 | *Antu* | GBIF: synonym of Sprattus Girgensohn, 1846 |
 | *Apricenaclupea* | GBIF: doubtful |
 | *Apterygia* | GBIF: synonym of Raconda Gray, 1831 |
-| *Apulichthys* | GBIF: doubtful |
 | *Arengus* | GBIF: synonym of Sardina Antipa, 1904 |
 | *Arizaichthys* | GBIF: doubtful |
 | *Austranchovia* | GBIF: doubtful |
+| *Azalois* | GBIF: doubtful |
 | *Cacus* | GBIF: synonym of Caeus Costa, 1853-60 |
 | *Caspialosa* | GBIF: synonym of Alosa Linck, 1790 |
 | *Caspiolosa* | GBIF: synonym of Alosa Linck, 1790 |
@@ -70,7 +107,6 @@
 | *Chaetoessus* | GBIF: synonym of Dorosoma Rafinesque, 1820 |
 | *Chaetomus* | GBIF: synonym of Coilia Gray, 1830 |
 | *Channo* | GBIF: synonym of Chanos Lacepède, 1803 |
-| *Chanopsis* | GBIF: doubtful |
 | *Chatoessus* | GBIF: synonym of Dorosoma Rafinesque, 1820 |
 | *Chatoesus* | GBIF: synonym of Dorosoma Rafinesque, 1820 |
 | *Chirocentreus* | GBIF: synonym of Chirocentrus Cuvier, 1816 |
@@ -78,18 +114,15 @@
 | *Choetomus* | GBIF: synonym of Coilia Gray, 1830 |
 | *Clupaea* | GBIF: synonym of Clupea Linnaeus, 1758 |
 | *Clupalosa* | GBIF: synonym of Sardinella Valenciennes, 1847 |
-| *Clupeidarum* | form taxon (ichnogenus or oogenus; PBDB flags F) |
 | *Clupeonia* | GBIF: synonym of Sardinella Valenciennes, 1847 |
 | *Clupoides* | GBIF: synonym of Clupeoides Bleeker, 1851 |
 | *Colia* | GBIF: synonym of Coilia Gray, 1830 |
 | *Collia* | GBIF: synonym of Coilia Gray, 1830 |
-| *Copeichthys* | PBDB: objective synonym of Diplomystus |
 | *Corcia* | GBIF: synonym of Corica Hamilton, 1822 |
 | *Cynathrissa* | GBIF: synonym of Odaxothrissa Boulenger, 1899 |
 | *Cynothrissa* | GBIF: synonym of Odaxothrissa Boulenger, 1899 |
 | *Demicoilia* | GBIF: synonym of Coilia Gray, 1830 |
 | *Democoilia* | GBIF: synonym of Coilia Gray, 1830 |
-| *Diradias* | PBDB: subjective synonym of Ganolytes |
 | *Dorysoma* | GBIF: synonym of Dorosoma Rafinesque, 1820 |
 | *Dussuieria* | GBIF: synonym of Dussumieria Valenciennes, 1847 |
 | *Dussumeiria* | GBIF: synonym of Dussumieria Valenciennes, 1847 |
@@ -99,11 +132,10 @@
 | *Encrasicolina* | GBIF: synonym of Encrasicholina Fowler, 1938 |
 | *Encrasicolus* | GBIF: synonym of Engraulis Cuvier, 1816 |
 | *Engrantis* | GBIF: synonym of Engraulis Cuvier, 1816 |
+| *Engraulites* | GBIF: doubtful |
 | *Engraulus* | GBIF: synonym of Engraulis Cuvier, 1816 |
-| *Epelichthys* | PBDB: invalid subgroup of Clupeidae |
 | *Esculaosa* | GBIF: synonym of Escualosa Whitley, 1940 |
 | *Etremeus* | GBIF: synonym of Etrumeus Bleeker, 1853 |
-| *Eucoelogaster* | not_written.yaml: other volume |
 | *Euplatygaster* | GBIF: synonym of Ilisha Richardson, 1846 |
 | *Filialosa* | GBIF: doubtful |
 | *Fimbriclupea* | GBIF: synonym of Sardinella Valenciennes, 1847 |
@@ -111,11 +143,13 @@
 | *Fluvialosa* | GBIF: synonym of Nematalosa Regan, 1917 |
 | *Fusiclupea* | GBIF: synonym of Amblygaster Bleeker, 1849 |
 | *Gadusia* | GBIF: synonym of Gudusia Fowler, 1911 |
-| *Garganoclupea* | GBIF: doubtful |
 | *Gnathobolus* | GBIF: synonym of Odontognathus Lacepède, 1800 |
 | *Gonorhynchus* | GBIF: doubtful |
 | *Gonostoma* | GBIF: synonym of Anodontostoma Bleeker, 1849 |
-| *Gordichthys* | not_written.yaml: other volume |
+| *Gosiutichthys* | GBIF: doubtful |
+| *Hacquetia* | GBIF: doubtful |
+| *Hakeliosomus* | GBIF: doubtful |
+| *Halecopsis* | not_written.yaml: other volume |
 | *Harengus* | GBIF: synonym of Clupea Linnaeus, 1758 |
 | *Herclotsichthys* | GBIF: synonym of Herklotsichthys Whitley, 1951 |
 | *Heringia* | GBIF: synonym of Rhinosardinia Eigenmann, 1912 |
@@ -127,18 +161,12 @@
 | *Herkotslichthys* | GBIF: synonym of Herklotsichthys Whitley, 1951 |
 | *Heterothrissa* | GBIF: synonym of Setipinna Swainson, 1839 |
 | *Hildebrandichthys* | GBIF: synonym of Engraulis Cuvier, 1816 |
-| *Histiurus* | PBDB: nomen oblitum Armigatus |
 | *Hyalosprattus* | GBIF: synonym of Hyperlophus Ogilby, 1892 |
 | *Hyrtlinus* | GBIF: synonym of Harengula Valenciennes, 1847 |
 | *Igborichthys* | GBIF: doubtful |
 | *Indialosa* | GBIF: synonym of Gonialosa Regan, 1917 |
-| *Italoclupea* | GBIF: doubtful |
 | *Jenjinsia* | GBIF: synonym of Jenkinsia Jordan & Evermann, 1896 |
-| *Karaganops* | GBIF: doubtful |
 | *Kowala* | GBIF: synonym of Sardinella Valenciennes, 1847 |
-| *Lecceclupea* | GBIF: doubtful |
-| *Lecceichthys* | GBIF: doubtful |
-| *Lembicus* | PBDB: subjective synonym of Ganoessus |
 | *Leptonurus* | GBIF: synonym of Coilia Gray, 1830 |
 | *Lucengraulis* | GBIF: synonym of Lycengraulis Günther, 1868 |
 | *Lutodeira* | GBIF: synonym of Chanos Lacepède, 1803 |
@@ -147,11 +175,12 @@
 | *Maugeclupea* | GBIF: doubtful |
 | *Medipellona* | GBIF: doubtful |
 | *Meletta* | GBIF: synonym of Sprattus Girgensohn, 1846 |
+| *Moldavichthys* | GBIF: doubtful |
 | *Montalbania* | GBIF: synonym of Dussumieria Valenciennes, 1847 |
-| *Nardoclupea* | GBIF: doubtful |
 | *Nealosa* | GBIF: synonym of Konosirus Jordan & Snyder, 1900 |
 | *Nematalosus* | GBIF: synonym of Nematalosa Regan, 1917 |
 | *Nematolosa* | GBIF: synonym of Nematalosa Regan, 1917 |
+| *Neohalecopsis* | GBIF: doubtful |
 | *Neosteus* | GBIF: synonym of Pellona Valenciennes, 1847 |
 | *Odontagnathus* | GBIF: synonym of Odontognathus Lacepède, 1800 |
 | *Odontengraulis* | GBIF: synonym of Lycothrissa Günther, 1868 |
@@ -167,18 +196,15 @@
 | *Pelonula* | GBIF: synonym of Pellonula Günther, 1868 |
 | *Perkinsia* | GBIF: synonym of Etrumeus Bleeker, 1853 |
 | *Platygaster* | GBIF: synonym of Ilisha Richardson, 1846 |
-| *Poecilothrissa* | GBIF: doubtful |
 | *Pollonula* | GBIF: synonym of Pellonula Günther, 1868 |
 | *Pomatolobus* | GBIF: synonym of Alosa Linck, 1790 |
-| *Portoselvaggioclupea* | GBIF: doubtful |
+| *Pomolobus* | GBIF: synonym of Alosa Linck, 1790 |
 | *Pristogaster* | GBIF: synonym of Pristigaster Cuvier, 1816 |
-| *Protocatostomus* | PBDB: subjective synonym of Notogoneus |
 | *Pseudochirocentrodon* | GBIF: synonym of Ilisha Richardson, 1846 |
-| *Pseudoellimma* | form taxon (ichnogenus or oogenus; PBDB flags F) |
-| *Pugliaclupea* | GBIF: doubtful |
-| *Ranulfoichthys* | not_written.yaml: other volume |
+| *Pseudohilsa* | GBIF: doubtful |
 | *Rhynchaena* | GBIF: synonym of Gonorynchus Scopoli, 1777 |
 | *Rogenia* | GBIF: synonym of Clupea Linnaeus, 1758 |
+| *Sapperichthys* | GBIF: doubtful |
 | *Sardinelis* | GBIF: synonym of Sardinella Valenciennes, 1847 |
 | *Sardinelola* | GBIF: synonym of Sardinella Valenciennes, 1847 |
 | *Sardinia* | GBIF: synonym of Sardinella Valenciennes, 1847 |
@@ -187,11 +213,14 @@
 | *Scutengraulis* | GBIF: synonym of Thryssa Cuvier, 1829 |
 | *Setifinna* | GBIF: synonym of Setipinna Swainson, 1839 |
 | *Signalosa* | GBIF: synonym of Dorosoma Rafinesque, 1820 |
+| *Sooinichthys* | not_written.yaml: other volume |
+| *Spathodactylus* | GBIF: doubtful |
 | *Spratella* | GBIF: synonym of Sprattus Girgensohn, 1846 |
 | *Spratus* | GBIF: synonym of Sprattus Girgensohn, 1846 |
 | *Sternbergia* | excluded.yaml: junior synonym |
 | *Stylothrissa* | GBIF: synonym of Stolothrissa Regan, 1917 |
 | *Tenulalosa* | GBIF: synonym of Tenualosa Fowler, 1934 |
+| *Tharrhias* | GBIF: doubtful |
 | *Thrissa* | GBIF: synonym of Clupanodon Lacepède, 1803 |
 | *Thrissocles* | GBIF: synonym of Thryssa Cuvier, 1829 |
 | *Thryssina* | GBIF: synonym of Thryssa Cuvier, 1829 |
@@ -199,11 +228,11 @@
 | *Trichosoma* | GBIF: synonym of Thryssa Cuvier, 1829 |
 | *Wilkesina* | GBIF: synonym of Sardinella Valenciennes, 1847 |
 | *Xenengraulis* | GBIF: synonym of Thryssa Cuvier, 1829 |
+| *Xenophanis* | GBIF: doubtful |
 | *Xenopomatichthys* | GBIF: synonym of Kneria Steindachner, 1866 |
 | *Xenopomichthys* | GBIF: synonym of Kneria Steindachner, 1866 |
-| *Xenothrissa* | PBDB: invalid subgroup of Clupeidae |
 
 ### Left to the volume that already has them
 
-*Coeus* (actinopterygii2), *Platinx* (actinopterygii2), *Salminops* (actinopterygii2)
+*Chanopsis* (teleostei1), *Coeus* (actinopterygii2), *Hypsospondylus* (teleostei1), *Platinx* (actinopterygii2), *Salminops* (actinopterygii2)
 
