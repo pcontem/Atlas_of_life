@@ -1,0 +1,98 @@
+name: Megapleuron
+rank: genus
+parent: dipnoi
+incertae_sedis: true
+placement_note: Analyses of the Devonian and Carboniferous lungfishes order these genera differently and their old
+  families are not supported, so it stands directly in Dipnoi (M2).
+authority: Gaudry 1881
+type_species: Megapleuron rochei
+type_species_note: Wikipedia taxobox, revision 1258131488.
+summary: Lungfish of the Carboniferous and Permian of France and Illinois.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 315.2
+  last_ma: 283.3
+  early_interval: Moscovian
+  late_interval: Artinskian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Megapleuron rochei
+  authority: Gaudry 1881
+  first_ma: 298.9
+  last_ma: 283.3
+  interval: Asselian–Artinskian
+  reference: original description
+- name: Megapleuron zangerli
+  authority: Schultze 1977
+  first_ma: 315.2
+  last_ma: 307
+  interval: Moscovian
+  reference: ''
+formations:
+- formation: Carbondale
+  group: ''
+  members: [Francis Creek Shale]
+  country: United States
+  regions: [Illinois]
+  interval: Middle Pennsylvanian
+  occurrences: 1
+  ma: [307.0, 315.2]
+  id: carbondale-united-states
+- formation: Assise de Millery
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Autunian
+  occurrences: 1
+  ma: [283.3, 298.9]
+  id: assise-de-millery-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Megapleuron rochei 4.JPG
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Megapleuron_rochei_4.JPG/960px-Megapleuron_rochei_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Megapleuron_rochei_4.JPG
+  artist: Ghedoghedo
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-08-08'
+  caption: Megapleuron
+  width: 3116
+  height: 1643
+  review: unreviewed
+  local: img/gallery/Megapleuron_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/vector.svg
+  png: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/raster/512x120.png
+  page: https://www.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e
+  attribution: T. Michael Keesey (after Heinrich Harder)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ceratodus
+  matched: Dipnoi
+  genus_level: false
+sources:
+- kind: literature
+  text: H.-P. Schultze. 2004. Mesozoic sarcopterygians. Mesozoic Fishes 3 - Systematics, Paleoenvironments and Biodiversity
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Megapleuron (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Megapleuron
+- kind: encyclopedia
+  text: Wikipedia contributors. “Megapleuron”. English Wikipedia, revision 1258131488.
+  url: https://en.wikipedia.org/w/index.php?title=Megapleuron&oldid=1258131488
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -7,14 +7,19 @@ regions: [Illinois]
 location:
   lat: 41.216
   lng: -88.21
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 315.2
+  first_ma: 318.7
   last_ma: 307.0
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deltaic indet., fluvial-deltaic indet.]
-lithology: [mudstone, '"shale"']
-pbdb_collections: ['79598', '122493', '201784']
+environment:
+- deltaic indet.
+- fluvial indet.
+- marine indet.
+- fluvial-deltaic indet.
+- interdistributary bay
+lithology: [mudstone, '"shale"', not reported]
+pbdb_collections: ['11189', '79598', '112630', '122493', '132297', '194740', '201784']
 includes: []
 summary: ''
 paleoenvironment: ''

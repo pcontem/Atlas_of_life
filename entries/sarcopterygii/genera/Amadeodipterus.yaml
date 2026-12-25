@@ -1,0 +1,71 @@
+name: Amadeodipterus
+rank: genus
+parent: dipnoi
+incertae_sedis: true
+placement_note: Analyses of the Devonian and Carboniferous lungfishes order these genera differently and their old
+  families are not supported, so it stands directly in Dipnoi (M2).
+authority: Young and Schultze 2005
+type_species: Amadeodipterus kencampbelli
+type_species_note: The only valid species.
+summary: Early to Middle Devonian lungfish from central Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 387.95
+  early_interval: Emsian
+  late_interval: Eifelian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Amadeodipterus kencampbelli
+  authority: Young and Schultze 2005
+  first_ma: 410.62
+  last_ma: 387.95
+  interval: Emsian–Eifelian
+  reference: original description
+formations:
+- formation: Parkes Siltstone
+  group: ''
+  members: [Deering Siltstone]
+  country: Australia
+  regions: [Northern Territory]
+  interval: Emsian–Eifelian
+  occurrences: 1
+  ma: [387.95, 410.62]
+  id: parkes-siltstone-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/vector.svg
+  png: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/raster/512x120.png
+  page: https://www.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e
+  attribution: T. Michael Keesey (after Heinrich Harder)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ceratodus
+  matched: Dipnoi
+  genus_level: false
+sources:
+- kind: original
+  text: G. C. Young and H.-P. Schultze. 2005. New osteichthyans (bony fishes) from the Devonian of Central Australia.
+    Mitteilungen aus dem Museum für Naturkunde in Berlin, Geowissenschaften Reihe 8:13-35
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Amadeodipterus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amadeodipterus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Amadeodipterus”. English Wikipedia, revision 1366836292.
+  url: https://en.wikipedia.org/w/index.php?title=Amadeodipterus&oldid=1366836292
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,33 @@
+id: strzelecki-group-australia
+name: Strzelecki Group (beds not assigned to a formation)
+rank: formation
+group: Strzelecki
+country: Australia
+regions: [Victoria]
+location:
+  lat: -38.578
+  lng: 145.988
+  basis: median of 2 PBDB collections that yielded the atlas genera
+age:
+  first_ma: 113.2
+  last_ma: 110.1
+  note: Span of the PBDB ages of the beds that yielded the atlas genera.
+environment: [fluvial indet., pond]
+lithology: [mudstone, claystone]
+pbdb_collections: ['77192', '140631']
+includes:
+- PBDB places these beds in the Strzelecki Group without naming the formation.
+summary: ''
+paleoenvironment: ''
+sources:
+- kind: database
+  text: Paleobiology Database — collections of the Strzelecki Group (beds not assigned to a formation) (coordinates,
+    environment, lithology; downloaded 2026-11-16).
+  url: https://paleobiodb.org/classic/displayCollResults?formation=
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: []
+  reviews: []

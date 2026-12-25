@@ -1,0 +1,66 @@
+name: Spermatodus
+rank: genus
+parent: rhabdodermatidae
+incertae_sedis: false
+placement_note: In the cladogram after Ferrante & Cavin 2025 it groups with the rhabdodermatids; the Paleobiology
+  Database files it in Sasseniidae.
+authority: Cope 1894
+type_species: Spermatodus pustulosus
+type_species_note: The only valid species.
+summary: Early Permian coelacanth from Texas and Oklahoma.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 290.1
+  last_ma: 274.4
+  early_interval: Artinskian
+  late_interval: Kungurian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Spermatodus pustulosus
+  authority: Cope 1894
+  first_ma: 290.1
+  last_ma: 274.4
+  interval: Artinskian–Kungurian
+  reference: original description
+formations:
+- formation: Lueders
+  group: Wichita
+  members: [Maybelle limestone]
+  country: United States
+  regions: [Texas]
+  interval: Artinskian–Kungurian
+  occurrences: 2
+  ma: [274.4, 290.1]
+  id: lueders-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: E. D. Cope. 1894. New and little known Paleozoic and Mesozoic fishes. Journal of the Academy of Natural
+    Sciences Philadelphia (Series 2) 9:427-448
+- kind: literature
+  text: 'Romano, Carlo; Koot, Martha B.; Kogan, Ilja; Brayard, Arnaud; Minikh, Alla V.; Brinkmann, Winand; Bucher,
+    Hugo; Kriwet, Jürgen 2016. Permian-Triassic Osteichthyes (bony fishes): diversity dynamics and body size evolution.
+    Biological Reviews 91(1): 106–147. doi:10.1111/brv.12161'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Spermatodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spermatodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Spermatodus”. English Wikipedia, revision 1376493027.
+  url: https://en.wikipedia.org/w/index.php?title=Spermatodus&oldid=1376493027
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

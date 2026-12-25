@@ -1,0 +1,90 @@
+name: Microceratodus
+rank: genus
+parent: ceratodontiformes
+incertae_sedis: true
+placement_note: A later lungfish whose family is not agreed on by recent studies; it stands in the deepest group
+  on which they agree (M2).
+authority: Texeira 1954
+type_species: Microceratodus angolensis
+type_species_note: The only valid species.
+summary: Early Triassic lungfish from Angola, Madagascar and Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 251.902
+  last_ma: 247
+  early_interval: Induan
+  late_interval: Olenekian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Microceratodus angolensis
+  authority: (Texeira 1947)
+  first_ma: 251.902
+  last_ma: 247
+  interval: Induan–Olenekian
+  reference: original description
+formations:
+- formation: Camadas com peixes
+  group: Cassange
+  members: []
+  country: Angola
+  regions: []
+  interval: Early Triassic
+  occurrences: 1
+  ma: [247.0, 251.902]
+  id: camadas-com-peixes-angola
+- formation: Lipovskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Volgograd]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: lipovskaya-russia
+- formation: Middle Sakamena
+  group: Sakamena
+  members: []
+  country: Madagascar
+  regions: [Atsimo-Andrefana]
+  interval: Dienerian
+  occurrences: 1
+  ma: [250.8, 251.1]
+  id: middle-sakamena-madagascar
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/vector.svg
+  png: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/raster/512x120.png
+  page: https://www.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e
+  attribution: T. Michael Keesey (after Heinrich Harder)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ceratodus
+  matched: Ceratodontidae
+  genus_level: false
+sources:
+- kind: literature
+  text: M. Martin. 1982. Nouvelles données sur la phylogénie et la systématique des dipneustes postpaléozoïques
+    [New data on the phylogeny and systematics of post-Paleozoic dipnoans]. Comptes Rendues de l'Academie des Sciences,
+    Paris, Série II 294:611-614
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Microceratodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microceratodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Microceratodus”. English Wikipedia, revision 1173097499.
+  url: https://en.wikipedia.org/w/index.php?title=Microceratodus&oldid=1173097499
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
