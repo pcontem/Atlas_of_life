@@ -5,7 +5,7 @@
   "Gymnotiformes"
  ],
  "exclude": [],
- "pbdb_base": "Characiformes,Gymnotiformes,Sorbinicharacidae",
+ "pbdb_base": "Arabocharax,Paleotetra,Alestoides,Parapteronotus,Eurocharax,Tiupampichthys,Cynodon,Sindacharax,Mahengecharax,Bunocharax,Bryconetes,Eotexachara,Primuluchara,Plesiocurimata,Megacheirodon,Duboisialestes,Psellogrammus",
  "date": "2026-12-25",
  "since": 2023,
  "wikipedia_config": {
@@ -125,7 +125,8 @@
  "gbif_missing": [],
  "col_bases": [
   "Characiformes",
-  "Gymnotiformes"
+  "Gymnotiformes",
+  "Cynodontidae"
  ],
  "valid": {
   "Abramites": {
@@ -4610,6 +4611,203 @@
    "family": "Stevardiidae",
    "order": "Characiformes",
    "wikipedia": "Xenurobrycon"
+  },
+  "Alestoides": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Arabocharax": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Bryconetes": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Characidae",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Bunocharax": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Duboisialestes": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Alestidae",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Eotexachara": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Eurocharax": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Characidae",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Mahengecharax": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Megacheirodon": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Paleotetra": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "Characidae",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Parapteronotus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Apteronotidae",
+   "order": "Gymnotiformes",
+   "wikipedia": "Parapteronotus"
+  },
+  "Plesiocurimata": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Primuluchara": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "GBIF: doubtful"
+   ],
+   "has_entry": false,
+   "family": "",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Psellogrammus": {
+   "sources": [
+    "gbif",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Characidae",
+   "order": "Characiformes",
+   "wikipedia": null
+  },
+  "Sindacharax": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Tiupampichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   }
  },
  "doubtful": {
@@ -4690,6 +4888,192 @@
    "family": "Characidae",
    "authority": "Geoffroy, 1767",
    "gbif_key": 6759108
+  },
+  "Akawaio": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Hypopomidae",
+   "authority": "Maldonado-Ocampo, López Fernández et al., 2013",
+   "gbif_key": 8072603
+  },
+  "Alestion": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Alestidae",
+   "authority": "Roberts, 2019",
+   "gbif_key": 11158025
+  },
+  "Arnoldichthys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Alestidae",
+   "authority": "Myers, 1926",
+   "gbif_key": 2356194
+  },
+  "Aulixidens": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Characidae",
+   "authority": "Böhlke, 1952",
+   "gbif_key": 2354102
+  },
+  "Bivibranchia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Hemiodontidae",
+   "authority": "Eigenmann, 1912",
+   "gbif_key": 2354846
+  },
+  "Bramocharax": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Characidae",
+   "authority": "Gill, 1877",
+   "gbif_key": 2354107
+  },
+  "Citharinops": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Citharinidae",
+   "authority": "Daget, 1962",
+   "gbif_key": 2355308
+  },
+  "Colossoma": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Serrasalmidae",
+   "authority": "Eigenmann & Kennedy, 1903",
+   "gbif_key": 2353151
+  },
+  "Crenuchus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Crenuchidae",
+   "authority": "Günther, 1863",
+   "gbif_key": 8080240
+  },
+  "Distocyclus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Sternopygidae",
+   "authority": "Mago-Leccia, 1978",
+   "gbif_key": 2402048
+  },
+  "Electrophorus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Gymnotidae",
+   "authority": "Gill, 1864",
+   "gbif_key": 2401957
+  },
+  "Eocitharinus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "",
+   "authority": "Murray, 2003",
+   "gbif_key": 4841346
+  },
+  "Exodon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Characidae",
+   "authority": "Müller & Troschel, 1844",
+   "gbif_key": 2354406
+  },
+  "Genycharax": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Characidae",
+   "authority": "Eigenmann, 1912",
+   "gbif_key": 2353411
+  },
+  "Geryichthys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Crenuchidae",
+   "authority": "Zarske, 1997",
+   "gbif_key": 2352321
+  },
+  "Gymnocharacinus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Characidae",
+   "authority": "Steindachner, 1903",
+   "gbif_key": 2354299
+  },
+  "Hemistichodus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Distichodontidae",
+   "authority": "Pellegrin, 1900",
+   "gbif_key": 2355802
+  },
+  "Iracema": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Rhamphichthyidae",
+   "authority": "Triques, 1996",
+   "gbif_key": 2401946
+  },
+  "Ladigesia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Alestidae",
+   "authority": "Géry, 1968",
+   "gbif_key": 2356279
+  },
+  "Lepidarchus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Alestidae",
+   "authority": "Roberts, 1966",
+   "gbif_key": 2356452
+  },
+  "Megaleporinus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Anostomidae",
+   "authority": "Ramirez, Birindelli & Galetti, 2017",
+   "gbif_key": 9872025
+  },
+  "Megapiranha": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Serrasalmidae",
+   "authority": "Cione, Dahdul, Lundberg & Machado-Allison, 2009",
+   "gbif_key": 4837575
+  },
+  "Nannostomus": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Lebiasinidae",
+   "authority": "Günther, 1872",
+   "gbif_key": 2352439
+  },
+  "Oligobrycon": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Characidae",
+   "authority": "Eigenmann, 1915",
+   "gbif_key": 2354314
+  },
+  "Paragoniates": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Characidae",
+   "authority": "Steindachner, 1876",
+   "gbif_key": 2354018
+  },
+  "Petersius": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Alestidae",
+   "authority": "Hilgendorf, 1894",
+   "gbif_key": 2356191
+  },
+  "Piabucina": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Lebiasinidae",
+   "authority": "Valenciennes, 1850",
+   "gbif_key": 2355595
+  },
+  "Racenisia": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Hypopomidae",
+   "authority": "Mago-Leccia, 1994",
+   "gbif_key": 2401767
+  },
+  "Santanichthys": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "",
+   "authority": "Silva Santos, 1991",
+   "gbif_key": 8596497
+  },
+  "Tricuspidalestes": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Alestidae",
+   "authority": "Poll, 1967",
+   "gbif_key": 2356160
+  },
+  "Xenagoniates": {
+   "reason": "only GBIF lists it as accepted (no PBDB record, Wikipedia genus article or COL living genus): check, then add it with \"extra\"",
+   "family": "Characidae",
+   "authority": "Myers, 1942",
+   "gbif_key": 2352697
   }
  },
  "rejected": {
@@ -4992,11 +5376,15 @@
   "Xiphostomus": "GBIF: synonym of Boulengerella Eigenmann, 1903",
   "Xiphystoma": "GBIF: synonym of Boulengerella Eigenmann, 1903",
   "Xyrocharax": "GBIF: synonym of Cyphocharax Fowler, 1906",
-  "Zygogaster": "GBIF: synonym of Astyanax Baird & Girard, 1854"
+  "Zygogaster": "GBIF: synonym of Astyanax Baird & Girard, 1854",
+  "Miletes": "GBIF: synonym of Alestes Müller & Troschel, 1844",
+  "Rhodsia": "GBIF: doubtful",
+  "Sorbinicharax": "GBIF: doubtful"
  },
  "other_volume": {
   "Hydrocyon": "carnivora",
-  "Xiphorhynchus": "aves5"
+  "Xiphorhynchus": "aves5",
+  "Amphicynodon": "carnivora"
  },
  "leads": [
   {

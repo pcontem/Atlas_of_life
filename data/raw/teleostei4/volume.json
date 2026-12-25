@@ -8,20 +8,20 @@
 "census_date": "2026-12-25",
 "built": "2026-12-25",
 "counts": {
-"valid": 346,
-"extinct": 22,
+"valid": 362,
+"extinct": 38,
 "living": 324,
 "with_entry": 0,
 "gaps": {
-"authority": 0,
-"type_species": 143,
-"species": 27,
-"age": 18,
-"formations": 20,
-"wikipedia": 28,
-"literature": 44,
-"images": 117,
-"silhouette": 3,
+"authority": 14,
+"type_species": 159,
+"species": 43,
+"age": 34,
+"formations": 36,
+"wikipedia": 42,
+"literature": 48,
+"images": 132,
+"silhouette": 7,
 "distribution": 7
 }
 },
@@ -2144,6 +2144,64 @@
 },
 "gaps": [
 "literature",
+"images"
+]
+},
+"Alestoides": {
+"name": "Alestoides",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1998,
+"authors": "Théodore Monod, Jean Gaudant",
+"title": "Un nom pour les poissons characiformes de l’Éocène inférieur et moyen du Bassin de Paris et du sud de la France : Alestoides eocaenicus nov.",
+"doi": "10.26028/cybium/1998-221-002",
+"oa": true,
+"in_title": true,
+"abstract": "Afin de clarifier le statut taxonomique des poissons characiformes fossiles de l’Éocène d’Europe occidentale, le genre Alestoides nov. gen. est créé pour les dents isolées déjà décrites dans l’Éocène inférieur du Bassin de Paris. Son espèce-type est nommée A. eocaenicus nov. gen., nov. sp. La présence du genre Alestoides nov. gen. est également signalée dans l’Éocène moyen d’Issel (Aude), ce qui a pour effet d’étendre la répartition stratigraphique de ce genre qui n’était connu jusqu’alors que de l’Éocène inférieur."
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Alestoides.jpg"
+},
+"silhouette": {
+"matched": "Characiformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
 "images"
 ]
 },
@@ -4797,6 +4855,50 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Arabocharax": {
+"name": "Arabocharax",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Arabocharax.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Archolaemus": {
@@ -12457,6 +12559,73 @@
 },
 "gaps": []
 },
+"Bryconetes": {
+"name": "Bryconetes",
+"extant": false,
+"sources": [
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Characidae",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2019,
+"authors": "Mirande JM.",
+"title": "Morphology, molecules and the phylogeny of Characidae (Teleostei, Characiformes)",
+"doi": null,
+"oa": false,
+"in_title": false,
+"abstract": "This is the most comprehensive phylogenetic analysis of the Characidae to date and the first large‐scale hypothesis of the family, combining myriad morphological data with molecular information. A total of 520 morphological characters were analysed herein, of which 98 are newly defined. Among the analysed taxa, 259 species were coded by examining specimens, three fossil species were coded from the literature, one species was coded almost completely from published figures, 122 were partially coded from the literature, and 88 were analysed exclusively from molecular data. The total number of species in the analysed dataset is 473. Analyses were made by parsimony under equal and extended implie"
+},
+{
+"n": 2,
+"year": 2019,
+"authors": "Mirande JM.",
+"title": "Morphology, molecules and the phylogeny of Characidae (Teleostei, Characiformes).",
+"doi": "10.1111/cla.12345",
+"oa": false,
+"in_title": false,
+"abstract": "This is the most comprehensive phylogenetic analysis of the Characidae to date and the first large-scale hypothesis of the family, combining myriad morphological data with molecular information. A total of 520 morphological characters were analysed herein, of which 98 are newly defined. Among the analysed taxa, 259 species were coded by examining specimens, three fossil species were coded from the literature, one species was coded almost completely from published figures, 122 were partially coded from the literature, and 88 were analysed exclusively from molecular data. The total number of species in the analysed dataset is 473. Analyses were made by parsimony under equal and extended implie"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Bryconetes.jpg"
+},
+"silhouette": {
+"matched": "Characidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Bryconexodon": {
 "name": "Bryconexodon",
 "extant": true,
@@ -13146,6 +13315,50 @@
 "introduced": []
 },
 "gaps": []
+},
+"Bunocharax": {
+"name": "Bunocharax",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Bunocharax.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
+]
 },
 "Caenotropus": {
 "name": "Caenotropus",
@@ -23945,6 +24158,54 @@
 "type_species"
 ]
 },
+"Duboisialestes": {
+"name": "Duboisialestes",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Alestidae",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Duboisialestes.jpg"
+},
+"silhouette": {
+"matched": "Characiformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Dundocharax": {
 "name": "Dundocharax",
 "extant": true,
@@ -25551,6 +25812,64 @@
 "images"
 ]
 },
+"Eotexachara": {
+"name": "Eotexachara",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Steven L. Wick",
+"title": "New early Campanian characiform fishes (Otophysi: Characiformes) from West Texas support a South American origin for known Late Cretaceous c",
+"doi": "10.1016/j.cretres.2021.104993",
+"oa": false,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Eotexachara.jpg"
+},
+"silhouette": {
+"matched": "Characiformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Eretmobrycon": {
 "name": "Eretmobrycon",
 "extant": true,
@@ -26236,6 +26555,64 @@
 "introduced": []
 },
 "gaps": []
+},
+"Eurocharax": {
+"name": "Eurocharax",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Characidae",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1980,
+"authors": "Jean Gaudant",
+"title": "Eurocharax Tourainei nov. gen., nov. sp. (poisson teleosteen, Ostariophysi): Nouveau Characidae fossile des «Calcaires a Bythinies du Var",
+"doi": "10.1016/s0016-6995(80)80051-9",
+"oa": false,
+"in_title": true,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Eurocharax.jpg"
+},
+"silhouette": {
+"matched": "Characidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
 },
 "Exodon": {
 "name": "Exodon",
@@ -40687,6 +41064,64 @@
 "images"
 ]
 },
+"Mahengecharax": {
+"name": "Mahengecharax",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2003,
+"authors": "Alison M. Murray",
+"title": "A new characiform fish (Teleostei: Ostariophysi) from the Eocene of Tanzania",
+"doi": "10.1139/e02-108",
+"oa": false,
+"in_title": false,
+"abstract": "Four specimens of a small fossil fish were collected from the Eocene Mahenge site of Tanzania. The specimens, preserved as part and counterpart natural moulds, are identified, predominantly based on the structure of the caudal skeleton, as members of the Characiformes, probably the sister group to the living African Alestidae. The area just behind the skull, in the two specimens that include this area, is distorted, and therefore it is difficult to identify the bones of the Weberian apparatus, although that structure does appear to be present. The fossil record of characiforms includes few articulated skeletons, with only one other African species previously reported from much younger deposi"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Mahengecharax.jpg"
+},
+"silhouette": {
+"matched": "Characiformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Makunaima": {
 "name": "Makunaima",
 "extant": false,
@@ -40885,6 +41320,64 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Megacheirodon": {
+"name": "Megacheirodon",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2008,
+"authors": "Cristina M. Bührnheim, Tiago Pinto Carvalho, Luiz Roberto Ma",
+"title": "A new genus and species of characid fish from the Amazon basin: the recognition of a relictual lineage of characid fishes (Ostariophysi: Che",
+"doi": "10.1590/s1679-62252008000400016",
+"oa": true,
+"in_title": false,
+"abstract": "Amazonspinther dalmata, a new miniature characid from the streams of rio Purus and rio Madeira, right bank tributaries of the rio Amazonas, is described as a new genus and species of the subfamily Cheirodontinae. The unique characters of the new genus and species are the three remarkable black blotches on the base of the dorsal, anal, and caudal fins, the anteriormost proximal radial of the anal fin with an anteriorly extended lamina entering the abdominal cavity, and the extremely elongate caudal peduncle. The reduced number of ventral procurrent caudal-fin rays (7-9), and the hemal spines of only posterior one, two, or sometimes three caudal vertebrae directly articulating with the ventral"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Megacheirodon.jpg"
+},
+"silhouette": {
+"matched": "Characiformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
 ]
 },
 "Megadontognathus": {
@@ -48595,6 +49088,101 @@
 "images"
 ]
 },
+"Paleotetra": {
+"name": "Paleotetra",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Characidae",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2012,
+"authors": "Fernanda E. Weiss, Luiz Roberto Malabarba, Maria Claudia Mal",
+"title": "Phylogenetic relationships of Paleotetra, a new characiform fish (Ostariophysi) with two new species from the Eocene-Oligocene of south-east",
+"doi": "10.1080/14772019.2011.565082",
+"oa": false,
+"in_title": true,
+"abstract": "Paleotetra, a new characiform genus with two new species (P. entrecorregos and P. aiuruoca) from Palaeogene deposits of south-eastern Brazil is described. The fossil material is made up of two articulated specimens preserved as impressions in lateral view and including some bones and teeth. The new genus is hypothesized to be deeply inserted within the Characidae based on the apomorphic lack of a supraorbital bone, the low number of vertebrae (35), and the presence of four teeth in the inner series of the premaxilla; however, the new species cannot be assigned to any modern genus. Relationships of the two new species are further tested in a phylogenetic analysis along with 160 other characif"
+},
+{
+"n": 2,
+"year": 2019,
+"authors": "Mirande JM.",
+"title": "Morphology, molecules and the phylogeny of Characidae (Teleostei, Characiformes)",
+"doi": null,
+"oa": false,
+"in_title": false,
+"abstract": "This is the most comprehensive phylogenetic analysis of the Characidae to date and the first large‐scale hypothesis of the family, combining myriad morphological data with molecular information. A total of 520 morphological characters were analysed herein, of which 98 are newly defined. Among the analysed taxa, 259 species were coded by examining specimens, three fossil species were coded from the literature, one species was coded almost completely from published figures, 122 were partially coded from the literature, and 88 were analysed exclusively from molecular data. The total number of species in the analysed dataset is 473. Analyses were made by parsimony under equal and extended implie"
+},
+{
+"n": 3,
+"year": 2018,
+"authors": "Juan Marcos Mirande",
+"title": "Morphology, molecules and the phylogeny of Characidae (Teleostei, Characiformes)",
+"doi": "10.1111/cla.12345",
+"oa": true,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2018,
+"authors": "M Mirande",
+"title": "Morphology, molecules, and the phylogeny of the Characidae (Teleostei, Characiformes) (project)",
+"doi": "10.7934/p2722",
+"oa": true,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2014,
+"authors": "Fernanda E. Weiss, Maria Claudia Malabarba, Luiz Roberto Mal",
+"title": "A new stem fossil characid (Teleostei: Ostariophysi) from the Eocene-Oligocene of southeastern Brazil",
+"doi": "10.1590/1982-0224-20140072",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Paleotetra.jpg"
+},
+"silhouette": {
+"matched": "Characidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
+]
+},
 "Paracheirodon": {
 "name": "Paracheirodon",
 "extant": true,
@@ -49203,6 +49791,74 @@
 "gaps": [
 "type_species",
 "literature"
+]
+},
+"Parapteronotus": {
+"name": "Parapteronotus",
+"extant": false,
+"sources": [
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "M. M. Ellis 1913",
+"source": "Wikipedia taxobox, revision 1345032501"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Apteronotidae",
+"order": "Gymnotiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Parapteronotus",
+"revid": 1345032501,
+"lead": "Parapteronotus hasemani, the duckbill knifefish, is a species of ghost knifefish found in main river channels and along the margins in the Amazon basin of Brazil and Peru. It is the only member of the genus Parapteronotus. This dark-colored knifefish reaches up to about 38 cm (15 in) in total length. Named in honor of John D. Haseman (1887-1969), field collector in the Carnegie Museum of Natural History's Department of Ichthyology from 1908 to 1911, who collected the type specimen.",
+"facts": "",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "2017",
+"title": "Field Guide to the Fishes of the Amazon, Orinoco, and Guianas",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Christopher Scharpf",
+"year": "22 S",
+"title": "Order GYMNOTIFORMES (Neotropical Knifefishes)",
+"doi": ""
+}
+],
+"papers": [],
+"images": {
+"candidates": 1,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Parapteronotus.jpg"
+},
+"silhouette": {
+"matched": "Apteronotidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations",
+"images"
 ]
 },
 "Pararcholaemus": {
@@ -52345,6 +53001,54 @@
 "images"
 ]
 },
+"Plesiocurimata": {
+"name": "Plesiocurimata",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Plesiocurimata.jpg"
+},
+"silhouette": {
+"matched": "Characiformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Poecilocharax": {
 "name": "Poecilocharax",
 "extant": true,
@@ -53025,6 +53729,64 @@
 },
 "gaps": [
 "type_species"
+]
+},
+"Primuluchara": {
+"name": "Primuluchara",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [
+"GBIF: doubtful"
+],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2021,
+"authors": "Steven L. Wick",
+"title": "New early Campanian characiform fishes (Otophysi: Characiformes) from West Texas support a South American origin for known Late Cretaceous c",
+"doi": "10.1016/j.cretres.2021.104993",
+"oa": false,
+"in_title": false,
+"abstract": ""
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Primuluchara.jpg"
+},
+"silhouette": {
+"matched": "Characiformes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images"
 ]
 },
 "Priocharax": {
@@ -54871,6 +55633,82 @@
 "introduced": []
 },
 "gaps": []
+},
+"Psellogrammus": {
+"name": "Psellogrammus",
+"extant": false,
+"sources": [
+"gbif",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "C. H. Eigenmann 1903)<ref name = \"Cof genus\">{{Cof genus|genus=Ctenobrycon|access-date=21 September 2025}}</ref>",
+"source": "Wikipedia taxobox, revision 1321755345"
+},
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "Characidae",
+"order": "Characiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": {
+"title": "Ctenobrycon kennedyi",
+"revid": 1321755345,
+"lead": "Ctenobrycon kennedyi  is a species of freshwater ray-finned fish belonging to the family Acestrorhamphidae, the American characins. This fish is found in Argentina, Brazil, and Paraguay  It is found in the Paraguay and São Francisco River basins. It is sometimes classified as the only species in the monospecific genus Psellogrammus. The fish is named in honor of Clarence Hamilton Kennedy (1879-1952), Eigenmann’s student, later a renowned entomologist, who co-authored work on Paraguayan fishes in which appeared this description. == References == Froese, Rainer; Pauly, Daniel (eds.).",
+"facts": "October 2011 version.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "3 Oc",
+"title": "Family ACESTRORHAMPHIDAE Eigenmann 1907 (American Tetras)",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "GBIF.org User",
+"title": "Occurrence Download",
+"doi": "10.15468/dl.7sk7te",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 2,
+"suggested": [
+[
+2,
+"life",
+"Psellogrammus kennedyi illustration (1917).jpg"
+]
+],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Psellogrammus.jpg"
+},
+"silhouette": {
+"matched": "Characidae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"species",
+"type_species",
+"age",
+"formations"
+]
 },
 "Pseudanos": {
 "name": "Pseudanos",
@@ -61063,6 +61901,115 @@
 "type_species"
 ]
 },
+"Sindacharax": {
+"name": "Sindacharax",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 1997,
+"authors": "Kathlyn M. Stewart",
+"title": "A new species of Sindacharax(Teleostei: Characidae) from Lothagam, Kenya, and some implications for the genus",
+"doi": "10.1080/02724634.1997.10010950",
+"oa": false,
+"in_title": true,
+"abstract": "Hundreds of bone elements and teeth were recovered between 1990 and 1993 from the late Miocene-Pliocene site of Lothagam, in northern Kenya. One of the fossils found in deposits dated slightly younger than 4 my was the occluded upper and lower jaw of Sindacharax, an extinct characid. Sindacharax had previously primarily been known from isolated teeth, and this recovery provides much-needed information on the morphology of the dentaries, premaxillae, and position of teeth. The jaws have been referred to a new species, Sindacharax greenwoodi. Sindacharax greenwoodi differs primarily from the other two species of Sindacharax by clearly distinguishable tooth shape and cusp patterns. While cusped"
+},
+{
+"n": 2,
+"year": 2017,
+"authors": "Olga Otero, Géraldine Garcia, Xavier Valentin, Fabrice Lihor",
+"title": "A glimpse at the ectotherms of the earliest fauna from the East African Rift (Lokone, late Oligocene of Kenya)",
+"doi": "10.1080/02724634.2017.1312691",
+"oa": false,
+"in_title": false,
+"abstract": "We describe here an ichthyological and herpetological assemblage that was obtained from washing-screening sediments from the early late Oligocene locality of Lokone, Kenya. This provides original information on the hitherto oldest known fauna from the East African Rift since it started to open from north to south during the Oligocene. The description of the fossil remains allows the identification of crocodiles (crocodylids), squamates (lacertid and Serpentes), turtles (pelomedusoids cf. Erymnochelys group), dipnoan (?Protopterus sp.), and actinopterygian fishes (Polypterus sp., Heterotis sp., Gymnarchus sp., Hydrocynus sp., Sindacharax sp. and other alestids, a claroteid, a cichlid, possibl"
+},
+{
+"n": 3,
+"year": 2010,
+"authors": "Olga Otero, Aurélie Pinton, Hassan Taïsso Mackaye, Andossa L",
+"title": "The fish assemblage associated with the Late Miocene Chadian hominid (Toros-Menalla, Western Djurab) and its palaeoenvironmental significanc",
+"doi": "10.1127/pala/292/2010/21",
+"oa": false,
+"in_title": false
+},
+{
+"n": 4,
+"year": 2009,
+"authors": "Olga Otero, Aurélie Pinton, Hassan Taïsso Mackaye, Andossa L",
+"title": "First description of a Pliocene ichthyofauna from Central Africa (site KL2, Kolle area, Eastern Djurab, Chad): What do we learn?",
+"doi": "10.1016/j.jafrearsci.2009.03.004",
+"oa": false,
+"in_title": false
+},
+{
+"n": 5,
+"year": 2008,
+"authors": "Kathlyn M. Stewart, Alison M. Murray",
+"title": "Fish remains from the Plio-Pleistocene Shungura Formation, Omo River basin, Ethiopia",
+"doi": "10.1016/j.geobios.2007.06.004",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2004,
+"authors": "Alison M. Murray",
+"title": "Osteology and morphology of the characiform fish Alestes stuhlmannii Pfeffer, 1896(Alestidae) from the Rufiji River basin, East Africa",
+"doi": "10.1111/j.0022-1112.2004.00540.x",
+"oa": false,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2001,
+"authors": "Kathlyn M. Stewart",
+"title": "The freshwater fish of Neogene Africa (Miocene–Pleistocene): systematics and biogeography",
+"doi": "10.1046/j.1467-2960.2001.00052.x",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Sindacharax.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Skiotocharax": {
 "name": "Skiotocharax",
 "extant": true,
@@ -64420,6 +65367,60 @@
 "gaps": [
 "literature",
 "images"
+]
+},
+"Tiupampichthys": {
+"name": "Tiupampichthys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2022,
+"authors": "Bruno Francelino de Melo, Mário C. C. de Pinna, Lúcia Helena",
+"title": "Paleogene emergence and evolutionary history of the Amazonian fossorial fish genus Tarumania (Teleostei: Tarumaniidae)",
+"doi": "10.3389/fevo.2022.924860",
+"oa": true,
+"in_title": false,
+"abstract": "Tarumania walkerae is a rare fossorial freshwater fish species from the lower Rio Negro, Central Amazonia, composing the monotypic and recently described family Tarumaniidae. The family has been proposed as the sister group of Erythrinidae by both morphological and molecular studies despite distinct arrangements of the superfamily Erythrinoidea within Characiformes. Recent phylogenomic studies and time-calibrated analyses of characoid fishes have not included specimens of Tarumania in their analyses. We obtained genomic data for T. walkerae and constructed a phylogeny based on 1795 nuclear loci with 488,434 characters of ultraconserved elements (UCEs) for 108 terminals including specimens of"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/teleostei4: Tiupampichthys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
 ]
 },
 "Tometes": {
