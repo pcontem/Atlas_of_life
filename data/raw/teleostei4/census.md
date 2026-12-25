@@ -1,46 +1,80 @@
 ## Atlas census: teleostei4 — Characiformes, Gymnotiformes (2026-12-25)
 
-**346 valid genera** (22 extinct, 324 living; 0 already have an entry), 13 doubtful, 300 rejected, 2 left to other volumes.
+**326 valid genera** (324 extinct, 2 living; 0 already have an entry), 41 doubtful, 294 rejected, 3 left to other volumes.
 
-- Sources: PBDB 15 valid + 0 invalid names; GBIF 653 names (336 accepted); Catalogue of Life 323 living genera; Wikipedia 333 genus articles (categories: data/census/sources.yaml).
-- Valid through one source only: PBDB 3, Wikipedia 15, COL 2.
-- PBDB base: `Characiformes,Gymnotiformes,Sorbinicharacidae`; COL bases: Characiformes, Gymnotiformes.
+- Sources: PBDB 2 valid + 0 invalid names; GBIF 653 names (336 accepted); Catalogue of Life 3 living genera; Wikipedia 310 genus articles (categories: data/census/sources.yaml).
+- Valid through one source only: PBDB 0, Wikipedia 19, COL 0.
+- PBDB base: `Arabocharax,Paleotetra,Alestoides,Parapteronotus,Eurocharax,Tiupampichthys,Cynodon,Sindacharax,Mahengecharax,Bunocharax,Bryconetes,Eotexachara,Primuluchara,Plesiocurimata,Megacheirodon,Duboisialestes,Psellogrammus`; COL bases: Cynodontidae.
 - Wikipedia categories not found: Category:Tetragonopterinae, Category:Citharinoidei, Category:Prehistoric characiformes, Category:Prehistoric Characiformes.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
+- *Alestoides* (owner): GBIF: doubtful
 - *Amblystilbe* (wikipedia): GBIF: synonym of Prodontocharax Eigenmann & Pearson, 1924
 - *Andromakhe* (wikipedia): GBIF: doubtful
 - *Brachyalestes* (wikipedia): GBIF: synonym of Alestes Müller & Troschel, 1844
 - *Carlastyanax* (wikipedia): GBIF: doubtful
+- *Duboisialestes* (owner): GBIF: doubtful
+- *Eotexachara* (owner): GBIF: doubtful
+- *Eurocharax* (owner): GBIF: doubtful
 - *Holopristis* (wikipedia): GBIF: synonym of Hemigrammus Gill, 1858
 - *Holoshesthes* (wikipedia): GBIF: synonym of Odontostilbe Cope, 1870
 - *Humboldtichthys* (wikipedia): GBIF: doubtful
+- *Mahengecharax* (owner): GBIF: doubtful
 - *Makunaima* (wikipedia): GBIF: doubtful
+- *Megacheirodon* (owner): GBIF: doubtful
 - *Megalamphodus* (wikipedia): GBIF: synonym of Hyphessobrycon Durbin, 1908
-- *Miletes* (pbdb): GBIF: synonym of Alestes Müller & Troschel, 1844
 - *Paleohoplias* (wikipedia): GBIF: doubtful
+- *Paleotetra* (owner): GBIF: doubtful
 - *Paramyloplus* (wikipedia): GBIF: synonym of Myloplus Gill, 1896
+- *Plesiocurimata* (owner): GBIF: doubtful
+- *Primuluchara* (owner): GBIF: doubtful
 - *Prosomyleus* (wikipedia): GBIF: synonym of Myleus Müller & Troschel, 1844
 - *Ramirezella* (wikipedia): GBIF: synonym of Hemigrammus Gill, 1858
-- *Rhodsia* (pbdb): GBIF: doubtful
-- *Sorbinicharax* (pbdb): GBIF: doubtful
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
+- *Akawaio* Maldonado-Ocampo, López Fernández et al., 2013 (Hypopomidae)
+- *Alestion* Roberts, 2019 (Alestidae)
 - *Annulotrematoidess*  (Characidae)
-- *Bryconetes* Weiss, Malabarba & Malabarba, 2014 (Characidae)
+- *Arnoldichthys* Myers, 1926 (Alestidae)
+- *Aulixidens* Böhlke, 1952 (Characidae)
+- *Bivibranchia* Eigenmann, 1912 (Hemiodontidae)
+- *Bramocharax* Gill, 1877 (Characidae)
+- *Citharinops* Daget, 1962 (Citharinidae)
+- *Colossoma* Eigenmann & Kennedy, 1903 (Serrasalmidae)
+- *Crenuchus* Günther, 1863 (Crenuchidae)
 - *Cyanocharax* Malabarba & Weitzman, 2003 (Characidae)
+- *Distocyclus* Mago-Leccia, 1978 (Sternopygidae)
+- *Electrophorus* Gill, 1864 (Gymnotidae)
+- *Eocitharinus* Murray, 2003 ()
+- *Exodon* Müller & Troschel, 1844 (Characidae)
+- *Genycharax* Eigenmann, 1912 (Characidae)
+- *Geryichthys* Zarske, 1997 (Crenuchidae)
+- *Gymnocharacinus* Steindachner, 1903 (Characidae)
 - *Gymnotichthys* Fernández-Yépez, 1950 (Characidae)
+- *Hemistichodus* Pellegrin, 1900 (Distichodontidae)
 - *Hypobrycon* Malabarba & Malabarba, 1994 (Characidae)
+- *Iracema* Triques, 1996 (Rhamphichthyidae)
+- *Ladigesia* Géry, 1968 (Alestidae)
+- *Lepidarchus* Roberts, 1966 (Alestidae)
+- *Megaleporinus* Ramirez, Birindelli & Galetti, 2017 (Anostomidae)
+- *Megapiranha* Cione, Dahdul, Lundberg & Machado-Allison, 2009 (Serrasalmidae)
+- *Nannostomus* Günther, 1872 (Lebiasinidae)
 - *Nantis* Mirande, Aguilera & Azpelicueta, 2006 (Characidae)
 - *Odontostoechus* Gomes, 1947 (Characidae)
-- *Parapteronotus* Albert, 2001 (Apteronotidae)
+- *Oligobrycon* Eigenmann, 1915 (Characidae)
+- *Paragoniates* Steindachner, 1876 (Characidae)
+- *Petersius* Hilgendorf, 1894 (Alestidae)
+- *Piabucina* Valenciennes, 1850 (Lebiasinidae)
 - *Pristobrycon* Eigenmann, 1915 (Serrasalmidae)
 - *Probolodus* Eigenmann, 1911 (Characidae)
-- *Psellogrammus* Eigenmann, 1908 (Characidae)
+- *Racenisia* Mago-Leccia, 1994 (Hypopomidae)
+- *Santanichthys* Silva Santos, 1991 ()
 - *Stegostenopos* Triques, 1997 (Hypopomidae)
+- *Tricuspidalestes* Poll, 1967 (Alestidae)
 - *Trutta* Geoffroy, 1767 (Characidae)
+- *Xenagoniates* Myers, 1942 (Characidae)
 
 ### Rejected
 
@@ -53,7 +87,6 @@
 | *Alestiops* | GBIF: synonym of Alestes Müller & Troschel, 1844 |
 | *Alestobrycon* | GBIF: synonym of Bryconalestes Hoedeman, 1951 |
 | *Alestogrammus* | GBIF: synonym of Bathyaethiops Fowler, 1949 |
-| *Alestoides* | GBIF: doubtful |
 | *Allenina* | GBIF: synonym of Curimata Bosc, 1817 |
 | *Ammochryptocharax* | GBIF: synonym of Ammocryptocharax Weitzman & Kanazawa, 1976 |
 | *Anacanthorus* | GBIF: doubtful |
@@ -132,11 +165,9 @@
 | *Distichodura* | GBIF: synonym of Distichodus Müller & Troschel, 1844 |
 | *Distichus* | GBIF: synonym of Distichodus Müller & Troschel, 1844 |
 | *Distoechus* | GBIF: synonym of Deuterodon Eigenmann, 1907 |
-| *Duboisialestes* | GBIF: doubtful |
 | *Eigenmannina* | GBIF: synonym of Anodus Cuvier, 1829 |
 | *Ellisella* | GBIF: synonym of Humboldtichthys Gayet & Meunier, 2000 |
 | *Elopomorphus* | GBIF: synonym of Anodus Cuvier, 1829 |
-| *Eotexachara* | GBIF: doubtful |
 | *Ephippicharax* | GBIF: synonym of Poptella Eigenmann, 1908 |
 | *Epicyrtus* | GBIF: synonym of Charax Scopoli, 1777 |
 | *Epycirtus* | GBIF: synonym of Charax Scopoli, 1777 |
@@ -144,7 +175,6 @@
 | *Erythrichthys* | GBIF: synonym of Erythrinus Scopoli, 1777 |
 | *Euchelus* | GBIF: doubtful |
 | *Eucynopotamus* | GBIF: synonym of Roeboides Günther, 1864 |
-| *Eurocharax* | GBIF: doubtful |
 | *Evenichthys* | GBIF: doubtful |
 | *Fowlerina* | GBIF: doubtful |
 | *Garmanina* | GBIF: synonym of Rhytiodus Kner, 1858 |
@@ -214,8 +244,6 @@
 | *Luetkenia* | GBIF: synonym of Stichonodon Eigenmann, 1903 |
 | *Lutkenia* | GBIF: synonym of Stichonodon Eigenmann, 1903 |
 | *Magalamphodus* | GBIF: synonym of Hyphessobrycon Durbin, 1908 |
-| *Mahengecharax* | GBIF: doubtful |
-| *Megacheirodon* | GBIF: doubtful |
 | *Megalobrycon* | GBIF: synonym of Brycon Müller & Troschel, 1844 |
 | *Megalomphodus* | GBIF: synonym of Hyphessobrycon Durbin, 1908 |
 | *Melloina* | GBIF: synonym of Colossoma Eigenmann & Kennedy, 1903 |
@@ -225,6 +253,7 @@
 | *Microdistichodus* | GBIF: synonym of Nannocharax Günther, 1867 |
 | *Microdus* | GBIF: synonym of Caenotropus Günther, 1864 |
 | *Microlepidalestes* | GBIF: synonym of Bathyaethiops Fowler, 1949 |
+| *Miletes* | GBIF: synonym of Alestes Müller & Troschel, 1844 |
 | *Moojenichthys* | GBIF: synonym of Lignobrycon Eigenmann & Myers, 1929 |
 | *Moralesia* | GBIF: synonym of Charax Scopoli, 1777 |
 | *Moralesicus* | GBIF: doubtful |
@@ -256,7 +285,6 @@
 | *Paca* | not_written.yaml: not a genus |
 | *Pacu* | GBIF: synonym of Prochilodus Agassiz, 1829 |
 | *Palaeocharax* | GBIF: doubtful |
-| *Paleotetra* | GBIF: doubtful |
 | *Paradon* | GBIF: synonym of Parodon Valenciennes, 1850 |
 | *Parodontops* | GBIF: doubtful |
 | *Paroligosarcus* | GBIF: synonym of Oligosarcus Günther, 1864 |
@@ -273,12 +301,10 @@
 | *Piabucidium* | GBIF: synonym of Piabucus Oken, 1817 |
 | *Piabucu* | GBIF: synonym of Piabucus Oken, 1817 |
 | *Pithecocharax* | GBIF: synonym of Anostomus Scopoli, 1777 |
-| *Plesiocurimata* | GBIF: doubtful |
 | *Plethodectes* | GBIF: synonym of Chalceus Cuvier, 1818 |
 | *Poecilobrycon* | GBIF: synonym of Nannostomus Günther, 1872 |
 | *Poecilosomatops* | GBIF: synonym of Characidium Reinhardt, 1867 |
 | *Poecilurichthys* | GBIF: synonym of Hemigrammus Gill, 1858 |
-| *Primuluchara* | GBIF: doubtful |
 | *Pristicharax* | GBIF: synonym of Hasemania Ellis, 1911 |
 | *Psalidostoma* | GBIF: synonym of Ichthyborus Günther, 1864 |
 | *Pseuderythrinus* | GBIF: synonym of Hoplerythrinus Gill, 1896 |
@@ -297,6 +323,7 @@
 | *Rhamphosternarchus* | GBIF: synonym of Sternarchorhynchus Castelnau, 1855 |
 | *Rhaphiodontichthys* | GBIF: synonym of Rhaphiodon Agassiz, 1829 |
 | *Rhaphodon* | GBIF: synonym of Rhaphiodon Agassiz, 1829 |
+| *Rhodsia* | GBIF: doubtful |
 | *Rivasella* | GBIF: synonym of Steindachnerina Fowler, 1906 |
 | *Rooseveltiella* | GBIF: synonym of Pygocentrus Müller & Troschel, 1844 |
 | *Sarcodaces* | GBIF: synonym of Hepsetus Swainson, 1838 |
@@ -311,6 +338,7 @@
 | *Serrasalme* | GBIF: synonym of Serrasalmus Lacepède, 1803 |
 | *Serrasalmo* | GBIF: synonym of Serrasalmus Lacepède, 1803 |
 | *Serrosalmus* | GBIF: synonym of Serrasalmus Lacepède, 1803 |
+| *Sorbinicharax* | GBIF: doubtful |
 | *Sphyraenocharax* | GBIF: synonym of Acestrorhynchus Eigenmann & Kennedy, 1903 |
 | *Steatogenes* | GBIF: synonym of Steatogenys Boulenger, 1898 |
 | *Stenarchus* | GBIF: synonym of Apteronotus Lacepède, 1800 |
@@ -349,7 +377,7 @@
 
 ### Left to the volume that already has them
 
-*Hydrocyon* (carnivora), *Xiphorhynchus* (aves5)
+*Amphicynodon* (carnivora), *Hydrocyon* (carnivora), *Xiphorhynchus* (aves5)
 
 ### Literature leads (new names in titles; check each, then add with `extra`)
 
