@@ -1535,3 +1535,15 @@ Sources: the Wikipedia revisions cited in the clade entries (with their cladogra
 - **Microhylidae**: subfamilies with one or two genera get no entry, so *Dyscophus*, *Kalophrynus*, *Phrynomantis*, *Otophryne*, *Synapturanus*, *Hoplophryne* and others stand directly in the family.
 - *Trichobatrachus* (the hairy frog) is a synonym of *Astylosternus*, and *Chaparana* of *Nanorana* (cited Wikipedia revisions).
 - *Allopaa* (Dicroglossidae) and *Tsingymantis* (Mantellidae) are *incertae sedis* in their families.
+
+## 2026-12-25 — Sarcopterygii
+Sources: the Wikipedia revisions cited in the clade entries (with their cladograms), PBDB and the Catalogue of Life.
+- **Sarcopterygii** is a volume clade attached to Osteichthyes; its tree entry and that of Tetrapodomorpha move into the volume.
+- **Rhipidistia** (= Dipnotetrapodomorpha) added between Sarcopterygii and Dipnomorpha + Tetrapodomorpha.
+- **Tetrapoda** moved from Tetrapodomorpha to **Elpistostegalia**, inside the new clade **Eotetrapodiformes** (Coates and Friedman 2010; Swartz 2012).
+- **Actinistia**: Hadronectoridae, Rhabdodermatidae and Coelacanthiformes (Laugiidae, Whiteiidae, Latimerioidei) after Ferrante and Cavin (2025); Mawsoniidae and Latimeriidae after the cladogram of Manuelli and colleagues (2026).
+  Piveteauia is a laugiid, Garnbergia a whiteiid, Heptanema and Indocoelacanthus mawsoniids, against PBDB.
+- **Dipnoi**: only Dipnorhynchidae and the living order Ceratodontiformes are used as groups. The other Devonian families of PBDB (Dipteridae, Chirodipteridae, Holodipteridae, Rhynchodipteridae...) are not supported by the cladograms read.
+  Lepidosirenidae in the wide sense, with Protopterus.
+- **"Osteolepiformes"** and Osteolepididae are grades and are not used. Megalichthyiformes holds the genera Swartz (2012) and Clement and colleagues (2021) place near Megalichthys; the others stand in Tetrapodomorpha *incertae sedis*.
+- Guiyu, Psarolepis, Achoania, Sparalepis, Styloichthys and Ptyctolepis stand directly in Sarcopterygii *incertae sedis*.

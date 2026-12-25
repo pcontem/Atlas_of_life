@@ -1136,3 +1136,12 @@ A merge run of `atlas.py` for a few genera no longer overwrites what `census.jso
 ## 2026-12-25 — Hylarana split, and genera the Catalogue of Life does not have
 *Hylarana* is kept to four species and the nine genera split from it in 2015 have their own entries, although Amphibian Species of the World put them back in 2023: English Wikipedia and AmphibiaWeb keep them. Each entry
 has a note; the owner may prefer one large genus. Genera split so recently that the Catalogue of Life still files their species elsewhere (*Rohanixalus*, *Wijayarana*, *Phrynoderma*, *Orixalus*) also have entries.
+
+## 2026-12-25 — After the amphibians: Sarcopterygii and the first ray-finned fishes
+The owner asked for the next two volumes without naming them. The amphibians are complete, so the next groups along the tree are the bony fishes: **Sarcopterygii** (lobe-finned fishes outside
+Tetrapoda, about 300 genera) and **Actinopterygii I** (ray-finned fishes outside crown Neopterygii: bichirs, sturgeons, "palaeoniscoids", saurichthyids and the extinct lines leading to Neopterygii).
+All ray-finned fishes outside the teleosts would be about 750 genera, too many for one volume, so gars, bowfins, pycnodonts, semionotiforms, pachycormids and aspidorhynchids follow in a volume of their own, then the teleosts.
+Fishes from the stem of all bony fishes (Andreolepis, Lophosteus, Dialipina, Ligulalepis, Megamastax, Eosteus) stand directly in Osteichthyes, in the Sarcopterygii volume.
+
+## 2026-12-25 — PBDB bases with several exclusions
+In a PBDB `base_name` such as `A^X,B^A` the exclusions apply to every base of the list, not to the one they follow: the second base removed the first. Give one base per request, or list the orders wanted.

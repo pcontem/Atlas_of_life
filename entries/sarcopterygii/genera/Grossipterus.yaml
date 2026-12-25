@@ -1,0 +1,84 @@
+name: Grossipterus
+rank: genus
+parent: dipnoi
+incertae_sedis: true
+placement_note: Analyses of the Devonian and Carboniferous lungfishes order these genera differently and their old
+  families are not supported, so it stands directly in Dipnoi (M2).
+authority: Obruchev 1964
+type_species: ''
+type_species_note: ''
+summary: Devonian lungfish of Latvia and Russia, close to Dipterus and treated by some as the same genus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 383.4
+  last_ma: 365.2
+  early_interval: Givetian
+  late_interval: Famennian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Grossipterus crassus
+  authority: (Gross 1933)
+  first_ma: 383.4
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+- name: Grossipterus venustus
+  authority: Krupina 2000
+  first_ma: 368.5
+  last_ma: 365.2
+  interval: Famennian
+  reference: ''
+formations:
+- formation: Gauja
+  group: ''
+  members: [' Lode']
+  country: Latvia
+  regions: []
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: gauja-latvia
+- formation: Turgenevo
+  group: ''
+  members: [Oryol-Saburovo Beds]
+  country: Russia
+  regions: []
+  interval: Middle Famennian
+  occurrences: 1
+  ma: [365.2, 368.5]
+  id: turgenevo-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c7d76f9f-9119-4034-a4d5-7c574a8f595d/vector.svg
+  png: https://images.phylopic.org/images/c7d76f9f-9119-4034-a4d5-7c574a8f595d/raster/512x154.png
+  page: https://www.phylopic.org/images/c7d76f9f-9119-4034-a4d5-7c574a8f595d
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scaumenacia curta
+  matched: Dipteridae
+  genus_level: false
+sources:
+- kind: original
+  text: E. I. Vorobyeva and D. V. Obruchev. 1964. Class Osteichthyes, bony fishes.  Sublass Sarcopterygii. In D.
+    V. Obruchev (ed.), Fundamentals of Paleontology.  Vol. XI.  Agnatha, Pisces.  Izdatel'stvo "Nauka", Moscow
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Grossipterus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Grossipterus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'English Wikipedia redirects the name to Dipterus: check whether it is a synonym (M1).'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

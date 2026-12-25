@@ -1,0 +1,68 @@
+name: Pinnalongus
+rank: genus
+parent: dipnoi
+incertae_sedis: true
+placement_note: Analyses of the Devonian and Carboniferous lungfishes order these genera differently and their old
+  families are not supported, so it stands directly in Dipnoi (M2).
+authority: Newman and den Blaauwen 2007
+type_species: Pinnalongus saxoni
+type_species_note: The only valid species.
+summary: Middle Devonian lungfish from the Caithness flagstones of Scotland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 393.47
+  last_ma: 387.95
+  early_interval: Eifelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pinnalongus saxoni
+  authority: Newman and den Blaauwen 2007
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: original description
+formations:
+- formation: Lybster Flagstone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: lybster-flagstone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/vector.svg
+  png: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/raster/512x120.png
+  page: https://www.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e
+  attribution: T. Michael Keesey (after Heinrich Harder)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ceratodus
+  matched: Dipnoi
+  genus_level: false
+sources:
+- kind: literature
+  text: M. J. Newman and J. L. Den Blaauwen. 2010. Developmental anomalies on the skull of the Scottish Middle Devonian
+    lungfish Pinnalongus saxoni. Scottish Journal of Geology 46:85-88
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pinnalongus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pinnalongus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

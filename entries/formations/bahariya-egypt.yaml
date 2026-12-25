@@ -5,16 +5,28 @@ group: ''
 country: Egypt
 regions: [Al Jizah, Giza]
 location:
-  lat: 28.333
-  lng: 29.063
-  basis: median of 4 PBDB collections that yielded the atlas genera
+  lat: 28.423
+  lng: 28.925
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 100.5
   last_ma: 93.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"floodplain"']
-lithology: [claystone, sandstone, not reported, marl]
-pbdb_collections: ['25126', '51751', '153671', '226126']
+environment: [marginal marine indet., terrestrial indet., '"floodplain"']
+lithology: [claystone, '"siliciclastic"', marl, not reported]
+pbdb_collections:
+- '25126'
+- '51751'
+- '153671'
+- '214404'
+- '214408'
+- '214445'
+- '214496'
+- '214498'
+- '214499'
+- '214500'
+- '214501'
+- '226126'
 includes:
 - PBDB collection “Bahariya” has no formation but is a locality of the Bahariya.
 summary: ''

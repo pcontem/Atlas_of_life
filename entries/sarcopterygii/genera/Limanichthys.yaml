@@ -1,0 +1,69 @@
+name: Limanichthys
+rank: genus
+parent: dipnoi
+incertae_sedis: true
+placement_note: Analyses of the Devonian and Carboniferous lungfishes order these genera differently and their old
+  families are not supported, so it stands directly in Dipnoi (M2).
+authority: Challands et al. 2019
+type_species: Limanichthys fraseri
+type_species_note: The only valid species.
+summary: Early Carboniferous lungfish from Scotland, from the time just after the end-Devonian extinction.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 358.86
+  last_ma: 346.7
+  early_interval: Tournaisian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Limanichthys fraseri
+  authority: Challands et al. 2019
+  first_ma: 358.86
+  last_ma: 346.7
+  interval: Tournaisian
+  reference: original description
+formations:
+- formation: Ballagan
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Tournaisian
+  occurrences: 1
+  ma: [346.7, 358.86]
+  id: ballagan-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/vector.svg
+  png: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/raster/512x120.png
+  page: https://www.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e
+  attribution: T. Michael Keesey (after Heinrich Harder)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ceratodus
+  matched: Dipnoi
+  genus_level: false
+sources:
+- kind: original
+  text: "T. J. Challands, T. R. Smithson, J. A. Clack, C. E. Bennett, J. E. A. Marshall, S. M. Wallace-Johnson,\
+    \ and H. Hill. 2019. A lungfish survivor of the end-Devonian extinction\r\nand an Early Carboniferous dipnoan\
+    \ radiation. Journal of Systematic Palaeontology"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Limanichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Limanichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

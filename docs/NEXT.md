@@ -5,6 +5,22 @@
 
 
 
+# Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods (2026-12-25)
+
+Done: atlas.yml runs 45, 47 and 50, 30 clade entries, 298 genus drafts (4 living), one-line summaries written by hand from the harvested text. Placement in docs/TREE_REVIEW.md.
+
+Open:
+- Most genera still lack size, holotype, material and biology. The images were looked at on contact sheets (plants called Chrysolepis and Cryptolepis, moths, the town of Canowindra, Mount Pelion, a bichir
+  under Ligulalepis, comparison plates, maps and flipped copies taken out): check them in the triage page.
+- **Onychodontida**: one analysis (Mondéjar-Fernández 2020) finds a grade, not a natural group. For the owner: keep the clade or dissolve it.
+- **Whiteiidae**: recovered by Ferrante and Cavin (2025), not by Toriño and colleagues (2021).
+- **Devonian lungfishes** stand directly in Dipnoi, *incertae sedis*, except Dipnorhynchidae: read a recent phylogeny to place them.
+- Validity (M1): Dumfregia (Rhabdoderma?), Grossipterus (Dipterus?), Jarvikina (Eusthenopteron?), Sunwapta (sunk in Chirodipterus by PBDB), Synthetodus. Spelling: Sauripterus or Sauripteris, Lupaceradotus or Lupaceratodus.
+- Fishes known only from the revision of Borgen and Nakrem (2016) or from old names have no age or formation (Geptolepis, Lamprotolepis, Lohsania, Megapomus, Peregrina, Shirolepis, Thysanolepis, Viluichthys...).
+- Old names with a PBDB record and nothing else are in data/census/not_written.yaml (Apedodus, Coelosteus, Diplopterus, Glyptolaemus, Peplorhina...).
+- Palaeophichthys: the census finds it both among the lungfishes and the ray-finned fishes; it is written here as a lungfish.
+- Clades marked DEF need a primary diagnosis.
+
 # Neobatrachia II — Ranoidea: true frogs, narrow-mouthed frogs, reed frogs and relatives (2026-12-25)
 
 Done: atlas.yml runs 40 to 42, 29 clade entries, 202 genus drafts, one-line summaries written by hand from the harvested text. Placement in docs/TREE_REVIEW.md. Australobatrachus came with this harvest and

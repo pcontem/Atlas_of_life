@@ -1,0 +1,85 @@
+name: Proceratodus
+rank: genus
+parent: dipnoi
+incertae_sedis: true
+placement_note: A later lungfish whose family is not agreed on by recent studies; it stands in the deepest group
+  on which they agree (M2).
+authority: Cope 1884
+type_species: ''
+type_species_note: ''
+summary: Late Carboniferous lungfish from New Mexico.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 307
+  last_ma: 298.9
+  early_interval: Kasimovian
+  late_interval: Gzhelian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Proceratodus carlinvillensis
+  authority: Romer and Smith 1934
+  first_ma: 315.2
+  last_ma: 307
+  interval: Moscovian
+  reference: ''
+- name: Proceratodus favosus
+  authority: Cope 1884
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Proceratodus wagneri
+  authority: Newberry 1889
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Wild Cow
+  group: Madera
+  members: [Pine Shadow]
+  country: United States
+  regions: [New Mexico]
+  interval: Kasimovian–Virgilian
+  occurrences: 2
+  ma: [298.9, 307.0]
+  id: wild-cow-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/vector.svg
+  png: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/raster/512x120.png
+  page: https://www.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e
+  attribution: T. Michael Keesey (after Heinrich Harder)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ceratodus
+  matched: Dipnoi
+  genus_level: false
+sources:
+- kind: literature
+  text: H.-P. Schultze. 2004. Mesozoic sarcopterygians. Mesozoic Fishes 3 - Systematics, Paleoenvironments and Biodiversity
+- kind: literature
+  text: 'Kemp, A. 1996. Sagenodus (Proceratodus) carlinvillensis (Romer and Smith 1934), (Osteichthyes: Dipnoi),
+    short ridge anomaly and classification of dipnoans. Journal of Vertebrate Paleontology 16(1): 16–19. doi:10.1080/02724634.1996.10011279'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Proceratodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Proceratodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Proceratodus”. English Wikipedia, revision 1258136156.
+  url: https://en.wikipedia.org/w/index.php?title=Proceratodus&oldid=1258136156
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

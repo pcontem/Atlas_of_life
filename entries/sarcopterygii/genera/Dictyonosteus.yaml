@@ -1,0 +1,71 @@
+name: Dictyonosteus
+rank: genus
+parent: actinistia
+incertae_sedis: true
+placement_note: Coelacanth whose family is not agreed on; Toriño et al. 2021 and Ferrante & Cavin 2025 differ in
+  the order of the genera outside the main families (M2).
+authority: Stensiö 1918
+type_species: Dictyonosteus arcticus
+type_species_note: The only valid species.
+summary: Devonian coelacanth from Spitsbergen.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dictyonosteus arcticus
+  authority: Stensiö 1918
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Tordalen
+  group: Mimerdalen
+  members: [Fiskekløfta]
+  country: Svalbard
+  regions: [Spitsbergen]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: tordalen-svalbard
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c/vector.svg
+  png: https://images.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c/raster/512x204.png
+  page: https://www.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Miguashaia bureaui
+  matched: Actinistia
+  genus_level: false
+sources:
+- kind: literature
+  text: M. J. Newman, C. J. Burrow, and J. L. den Blaauwen. 2019. The Givetian vertebrate fauna from the Fiskekløfta
+    Member (Mimerdalen Subgroup), Svalbard. Norwegian Journal of Geology 99(1):1-16
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dictyonosteus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dictyonosteus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Dictyonosteus”. English Wikipedia, revision 1386048957.
+  url: https://en.wikipedia.org/w/index.php?title=Dictyonosteus&oldid=1386048957
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,98 @@
+name: Sauripterus
+rank: genus
+parent: rhizodontida
+incertae_sedis: false
+placement_note: ''
+authority: Hall 1843
+pbdb_name: Sauripteris
+type_species: ''
+type_species_note: ''
+summary: Late Devonian rhizodont from Pennsylvania with strong bones inside its fins, stiffened by special joints.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 372.15
+  last_ma: 358.86
+  early_interval: Famennian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Sauripterus anglicus
+  authority: Woodward 1891
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: ''
+- name: Sauripterus favosus
+  authority: (Agassiz 1844)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Sauripterus taylori
+  authority: Hall 1843
+  first_ma: 419.62
+  last_ma: 358.86
+  interval: Lochkovian–Famennian
+  reference: ''
+formations:
+- formation: Catskill
+  group: ''
+  members: [Sherman Creek]
+  country: United States
+  regions: [Pennsylvania]
+  interval: Devonian
+  occurrences: 1
+  ma: [358.86, 419.62]
+  id: catskill-united-states
+- formation: Old Red Sandstone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [Somerset]
+  interval: Famennian
+  occurrences: 1
+  ma: [358.86, 372.15]
+  id: old-red-sandstone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Sauripterus22DB.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Sauripterus22DB.jpg/960px-Sauripterus22DB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Sauripterus22DB.jpg
+  artist: ДиБгд
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2022-06-12'
+  caption: Sauripterus
+  width: 3898
+  height: 2512
+  review: unreviewed
+  local: img/gallery/Sauripterus_001.webp
+sources:
+- kind: original
+  text: J. Hall. 1843. Geology of New York. Part IV, comprising the survey of the fourth geological district. Natural
+    History of New York 4:1-683
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sauripterus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sauripterus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Sauripterus”. English Wikipedia, revision 1380311740.
+  url: https://en.wikipedia.org/w/index.php?title=Sauripterus&oldid=1380311740
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - PBDB files the genus as Sauripteris; Sauripterus is the spelling of the cited Wikipedia revision. Check the
+    original spelling of Hall 1843.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

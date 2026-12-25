@@ -1,0 +1,77 @@
+name: Quayia
+rank: genus
+parent: coelacanthiformes
+incertae_sedis: true
+placement_note: Coelacanth whose family is not agreed on; Toriño et al. 2021 and Ferrante & Cavin 2025 differ in
+  the order of the genera outside the main families (M2).
+authority: Hunt 1997
+type_species: Quayia zideki
+type_species_note: The only valid species.
+summary: Late Triassic freshwater coelacanth from New Mexico and Texas.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 227.3
+  last_ma: 205.7
+  early_interval: Norian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Quayia zideki
+  authority: Hunt 1997
+  first_ma: 227.3
+  last_ma: 205.7
+  interval: Norian
+  reference: original description
+formations:
+- formation: Bull Canyon
+  group: Dockum
+  members: []
+  country: United States
+  regions: [New Mexico]
+  interval: Norian
+  occurrences: 1
+  ma: [205.7, 227.3]
+  id: bull-canyon-united-states
+- formation: Tecovas
+  group: Chinle
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Norian
+  occurrences: 1
+  ma: [205.7, 227.3]
+  id: tecovas-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c/vector.svg
+  png: https://images.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c/raster/512x204.png
+  page: https://www.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Miguashaia bureaui
+  matched: Coelacanthidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'A. P. Hunt. 1997. A new coelacanth (Osteichthyes: Actinistia) from the continental Upper Triassic of New
+    Mexico. New Mexico Museum of Natural History and Science Bulletin 11:25-27'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Quayia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Quayia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
