@@ -1132,3 +1132,7 @@ Neobatrachia I takes over the tree node; Neobatrachia II hangs from its root cla
 English Wikipedia often covers a genus with one species under the species' name. `harvest.py` marked such articles as "not about the genus" and the drafts lost their text and source. `about_genus`
 now accepts them ("the only species in the genus X"), and pages are also asked for as "<Genus> (frog)". Older volumes still miss these articles (about 20 genera in each reptile and amphibian volume checked).
 A merge run of `atlas.py` for a few genera no longer overwrites what `census.json` knew about the others.
+
+## 2026-12-25 — Hylarana split, and genera the Catalogue of Life does not have
+*Hylarana* is kept to four species and the nine genera split from it in 2015 have their own entries, although Amphibian Species of the World put them back in 2023: English Wikipedia and AmphibiaWeb keep them. Each entry
+has a note; the owner may prefer one large genus. Genera split so recently that the Catalogue of Life still files their species elsewhere (*Rohanixalus*, *Wijayarana*, *Phrynoderma*, *Orixalus*) also have entries.

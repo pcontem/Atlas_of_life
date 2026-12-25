@@ -1526,3 +1526,12 @@ Sources: the Wikipedia revisions cited in the clade entries (with their cladogra
 - **Fossils**: the Cretaceous and Paleogene frogs PBDB files in the old, wide Leptodactylidae or in Ceratophryidae stand in Neobatrachia *incertae sedis* (Eorubeta in Anura). Beelzebufo stands in Hyloidea
   *incertae sedis*. Indobatrachus is no longer tied to the Australian frogs.
 - **Ranoidea** is a new tree node under Neobatrachia until Neobatrachia II is merged. The tree frog genus Ranoidea (Pelodryadidae) shares its name.
+
+## 2026-12-25 — Neobatrachia II
+Sources: the Wikipedia revisions cited in the clade entries (with their cladograms), PBDB and the Catalogue of Life.
+- **Ranoidea** is the root of the volume, attached to Neobatrachia; its waiting tree node is removed. Three branches: Microhylidae, Afrobatrachia (Arthroleptidae, Brevicipitidae, Hyperoliidae, *Hemisus*) and Natatanura.
+- **Natatanura**: its families hang directly from it, since the order of its branches is not settled.
+- Families with one genus get no entry (M6): Hemisotidae, Conrauidae, Micrixalidae, Phrynobatrachidae, Odontobatrachidae. *Ericabatrachus* also stands directly in Natatanura.
+- **Microhylidae**: subfamilies with one or two genera get no entry, so *Dyscophus*, *Kalophrynus*, *Phrynomantis*, *Otophryne*, *Synapturanus*, *Hoplophryne* and others stand directly in the family.
+- *Trichobatrachus* (the hairy frog) is a synonym of *Astylosternus*, and *Chaparana* of *Nanorana* (cited Wikipedia revisions).
+- *Allopaa* (Dicroglossidae) and *Tsingymantis* (Mantellidae) are *incertae sedis* in their families.

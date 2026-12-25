@@ -5,6 +5,18 @@
 
 
 
+# Neobatrachia II — Ranoidea: true frogs, narrow-mouthed frogs, reed frogs and relatives (2026-12-25)
+
+Done: atlas.yml runs 40 to 42, 29 clade entries, 202 genus drafts, one-line summaries written by hand from the harvested text. Placement in docs/TREE_REVIEW.md. Australobatrachus came with this harvest and
+stands in Neobatrachia I.
+
+Open:
+- Most genera still lack size, holotype, material and biology. Images: check them in the triage page.
+- To confirm: the nine genera split from Hylarana (docs/DECISIONS.md).
+- Genera without a species list: Rohanixalus, Pterorana, Phrynoderma, Thaumastosaurus, Ericabatrachus, Wijayarana, Sylvirana. Phrynoderma has no genus article and rests on one paper.
+- Fossil frogs named "Rana" and other old names in PBDB were not revised. Indorana and Thaumastosaurus: read the recent descriptions.
+- Clades marked DEF need a primary diagnosis.
+
 # Neobatrachia I — modern frogs and toads outside Ranoidea (2026-12-25)
 
 Done: atlas.yml runs 39, 43 and 44 (run 39 stopped at the time limit of the workflow, after the data and before the contact sheets), 45 clade entries, 299 genus drafts, one-line summaries written by hand from
