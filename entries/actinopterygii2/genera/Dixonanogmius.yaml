@@ -1,0 +1,102 @@
+name: Dixonanogmius
+rank: genus
+parent: plethodidae
+incertae_sedis: false
+placement_note: ''
+authority: Taverne 2000
+type_species: ''
+type_species_note: ''
+summary: A plethodid from the Late Cretaceous of Italy, Croatia and elsewhere, with two species in the Paleobiology
+  Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 83.6
+  early_interval: Cenomanian
+  late_interval: Santonian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Dixonanogmius birmanicus
+  authority: Taverne 1977
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+- name: Dixonanogmius dalmatius
+  authority: (Bardack and Teller-Marshall 1980)
+  first_ma: 100.5
+  last_ma: 89.8
+  interval: Cenomanian–Turonian
+  reference: ''
+formations:
+- formation: Scaglia Variegata Alpina
+  group: ''
+  members: []
+  country: Italy
+  regions: [Vicenza]
+  interval: Late Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id: scaglia-variegata-alpina-italy
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Croatia
+  regions: []
+  interval: Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: unnamed-prapatnica-croatia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Myanmar
+  regions: [Magway Division]
+  interval: Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-kyi-chaung-myanmar
+- formation: Niobrara
+  group: ''
+  members: [Smoky Hill Chalk]
+  country: United States
+  regions: [Kansas]
+  interval: Middle Santonian–Late Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: niobrara-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9bf0d646-de13-4c81-96b0-f7b74ac0dd0c/vector.svg
+  png: https://images.phylopic.org/images/9bf0d646-de13-4c81-96b0-f7b74ac0dd0c/raster/512x217.png
+  page: https://www.phylopic.org/images/9bf0d646-de13-4c81-96b0-f7b74ac0dd0c
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Thryptodus
+  matched: Plethodidae
+  genus_level: false
+sources:
+- kind: literature
+  text: J. Amalfitano, L. Giusberti, E. Fornaciari, and G. Carnevale. 2020. Upper Cenomanian fishes from the Bonarelli
+    level (OAE2) of northeastern Italy. Rivista Italiana di Paleontologia e Stratigrafia 126:261-314
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dixonanogmius (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dixonanogmius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

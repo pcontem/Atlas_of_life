@@ -1,0 +1,59 @@
+name: Voelklichthys
+rank: genus
+parent: macrosemiidae
+incertae_sedis: false
+placement_note: ''
+authority: Arratia and Schultze 2012
+type_species: Voelklichthys comitatus
+type_species_note: The only valid species.
+summary: A macrosemiid from the Late Jurassic (Kimmeridgian) of Germany, known from one species, V. comitatus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 152.21
+  last_ma: 149.2
+  early_interval: Kimmeridgian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Voelklichthys comitatus
+  authority: Arratia and Schultze 2012
+  first_ma: 152.21
+  last_ma: 149.2
+  interval: Kimmeridgian
+  reference: original description
+formations:
+- formation: Painten
+  group: Weißjura
+  members: []
+  country: Germany
+  regions: [Bayern]
+  interval: Late Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 152.21]
+  id: painten-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Arratia and H.-P. Schultze. 2012. The macrosemiiform fish companion of the Late Jurassic theropod Juravenator
+    from Schamhaupten, Bavaria, Germany. Fossil Record 15(5):5-25
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Voelklichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Voelklichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

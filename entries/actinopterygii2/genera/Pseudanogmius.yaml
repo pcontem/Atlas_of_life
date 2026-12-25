@@ -1,0 +1,59 @@
+name: Pseudanogmius
+rank: genus
+parent: tselfatiiformes
+incertae_sedis: false
+placement_note: ''
+authority: Taverne 2002
+type_species: Pseudanogmius maiseyi
+type_species_note: The only valid species.
+summary: A tselfatiiform from the Late Cretaceous of the United States, known from one species, P. maiseyi.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 89.8
+  last_ma: 83.6
+  early_interval: Coniacian
+  late_interval: Santonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Pseudanogmius maiseyi
+  authority: Taverne 2002
+  first_ma: 89.8
+  last_ma: 83.6
+  interval: Coniacian–Santonian
+  reference: original description
+formations:
+- formation: Niobrara
+  group: ''
+  members: [Smoky Hill Chalk]
+  country: United States
+  regions: [Kansas]
+  interval: Late Coniacian–Santonian
+  occurrences: 2
+  ma: [83.6, 89.8]
+  id: niobrara-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: L. Taverne. 2002. Étude de Pseudanogmius maiseyi gen. et sp. nov., poisson marin (Teleostei, Tselfatiiformes)
+    du Crétacé supérieur du Kansas (États-Unis). Geobios 35:605-614
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pseudanogmius (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pseudanogmius
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

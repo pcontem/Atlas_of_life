@@ -1,0 +1,68 @@
+name: Macrosemiocotzus
+rank: genus
+parent: macrosemiidae
+incertae_sedis: false
+placement_note: ''
+authority: González-Rodríguez et al. 2004
+type_species: Macrosemiocotzus americanus
+type_species_note: The only valid species.
+summary: A macrosemiid from the Early Cretaceous of Mexico, known from one species, M. americanus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 121.4
+  last_ma: 100.5
+  early_interval: Aptian
+  late_interval: Albian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Macrosemiocotzus americanus
+  authority: González-Rodríguez et al. 2004
+  first_ma: 110.1
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Sierra Madre
+  group: ''
+  members: []
+  country: Mexico
+  regions: [Chiapas]
+  interval: Aptian
+  occurrences: 1
+  ma: [113.2, 121.4]
+  id: sierra-madre-mexico
+- formation: Tlayúa
+  group: ''
+  members: [Middle]
+  country: Mexico
+  regions: [Puebla]
+  interval: Middle Albian–Late Albian
+  occurrences: 1
+  ma: [100.5, 110.1]
+  id: tlayua-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'K. González-Rodríguez, S. P. Applegate, and L. Espinosa-Arrubarrena. 2004. A New World macrosemiid (Pisces:
+    Neopterygii-Halecostomi) from the Albian of México. Journal of Vertebrate Paleontology 24(2):281-289'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Macrosemiocotzus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Macrosemiocotzus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

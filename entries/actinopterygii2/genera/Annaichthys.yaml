@@ -1,0 +1,59 @@
+name: Annaichthys
+rank: genus
+parent: pholidophoridae
+incertae_sedis: false
+placement_note: ''
+authority: Arratia 2013
+type_species: Annaichthys pontegiurinensis
+type_species_note: The only valid species.
+summary: A pholidophorid from the Late Triassic (Norian) of Italy, known from one species, A. pontegiurinensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 215.38
+  last_ma: 211.18
+  early_interval: Norian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Annaichthys pontegiurinensis
+  authority: Arratia 2013
+  first_ma: 215.38
+  last_ma: 211.18
+  interval: Norian
+  reference: original description
+formations:
+- formation: Calcare di Zorzino
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Alaunian
+  occurrences: 1
+  ma: [211.18, 215.38]
+  id: calcare-di-zorzino-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Arratia. 2013. Morphology, taxonomy, and phylogeny of Triassic Pholidophorid fishes (Actinopterygii,
+    Teleostei). Journal of Vertebrate Paleontology 33:1-138
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Annaichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Annaichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,69 @@
+name: Longdeichthys
+rank: genus
+parent: teleostei
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled. No recent phylogenetic analysis placing it was
+  read (pending).
+authority: Liu 1982
+type_species: Longdeichthys luojiaxiaensis
+type_species_note: The only valid species.
+summary: An early teleost from the Early Cretaceous of China, known from one species, L. luojiaxiaensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 119.57
+  early_interval: Barremian
+  late_interval: Aptian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Longdeichthys luojiaxiaensis
+  authority: Liu 1982
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Yixian
+  group: Jehol
+  members: [Dakangpu]
+  country: China
+  regions: [Liaoning]
+  interval: Late Barremian–Early Aptian
+  occurrences: 1
+  ma: [119.57, 125.77]
+  id: yixian-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/vector.svg
+  png: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/raster/512x245.png
+  page: https://www.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hiodon tergisus
+  matched: Teleostei
+  genus_level: false
+sources:
+- kind: literature
+  text: Z. -H. Zhou and Y. Wang. 2010. Vertebrate diversity of the Jehol Biota as compared with other Lagerstätten.
+    Science China, Earth Sciences 53(12):1895-1907
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Longdeichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Longdeichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

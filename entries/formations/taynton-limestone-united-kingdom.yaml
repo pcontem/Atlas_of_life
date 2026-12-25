@@ -5,17 +5,19 @@ group: Great Oolite
 country: United Kingdom
 regions: [England]
 location:
-  lat: 51.858
-  lng: -1.431
-  basis: median of 2 PBDB collections that yielded the atlas genera
+  lat: 51.86
+  lng: -1.43
+  basis: median of 3 PBDB collections that yielded the atlas genera
 age:
   first_ma: 168.2
   last_ma: 165.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marginal marine indet., marine indet.]
-lithology: [sandstone, '"shale"']
-pbdb_collections: ['59357', '59716']
-includes: []
+environment: [marine indet., marginal marine indet.]
+lithology: ['"shale"', slate, sandstone]
+pbdb_collections: ['59357', '59716', '131844']
+includes:
+- Beds recorded without a formation in PBDB (Stonesfield Slate, near Oxford (BMNH fish)) belong to the Stonesfield
+  Slate, a member of the Taynton Limestone Formation.
 summary: ''
 paleoenvironment: ''
 sources:

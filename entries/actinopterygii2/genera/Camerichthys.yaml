@@ -1,0 +1,59 @@
+name: Camerichthys
+rank: genus
+parent: lepidotidae
+incertae_sedis: false
+placement_note: ''
+authority: Bermúdez-Rochas and Poyato-Ariza 2015
+type_species: Camerichthys lunae
+type_species_note: The only valid species.
+summary: A lepidotid from the Late Jurassic to Early Cretaceous of Spain, known from one species, C. lunae.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 149.2
+  last_ma: 137.05
+  early_interval: Tithonian
+  late_interval: Berriasian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Camerichthys lunae
+  authority: Bermúdez-Rochas and Poyato-Ariza 2015
+  first_ma: 149.2
+  last_ma: 137.05
+  interval: Tithonian–Berriasian
+  reference: original description
+formations:
+- formation: Matute
+  group: Tera
+  members: []
+  country: Spain
+  regions: [Castile and Leon]
+  interval: Tithonian–Berriasian
+  occurrences: 1
+  ma: [137.05, 149.2]
+  id: matute-spain
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: D. D. Bermúdez-Rochas and F. J. Poyato-Ariza. 2015. A new semionotiform actinopterygian fish from the Mesozoic
+    of Spain and its phylogenetic implications. Journal of Systematic Palaeontology 13(4):265-285
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Camerichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Camerichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

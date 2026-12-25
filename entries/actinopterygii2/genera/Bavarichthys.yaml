@@ -1,0 +1,59 @@
+name: Bavarichthys
+rank: genus
+parent: crossognathiformes
+incertae_sedis: false
+placement_note: ''
+authority: Arratia and Tischlinger 2010
+type_species: Bavarichthys incognitus
+type_species_note: The only valid species.
+summary: A crossognathiform from the Late Jurassic (Tithonian) of Germany, known from one species, B. incognitus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 149.2
+  last_ma: 145.06
+  early_interval: Tithonian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Bavarichthys incognitus
+  authority: Arratia and Tischlinger 2010
+  first_ma: 149.2
+  last_ma: 145.06
+  interval: Tithonian
+  reference: original description
+formations:
+- formation: Solnhofen
+  group: ''
+  members: [Kelsbach]
+  country: Germany
+  regions: [Bavaria, Bayern]
+  interval: Early Tithonian
+  occurrences: 2
+  ma: [145.06, 149.2]
+  id: altmuhltal-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Arratia and H. Tischlinger. 2010. The first record of Late Jurassic crossognathiform fishes from Europe
+    and their phylogenetic importance for teleostean phylogeny. Fossil Record 13(2):317-341
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Bavarichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Bavarichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,108 @@
+name: Phacodus
+rank: genus
+parent: pycnodontiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Pycnodontiformes.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: Dixon 1850
+type_species: ''
+type_species_note: ''
+summary: A pycnodont from the Late Cretaceous to Miocene of the United States, Britain and elsewhere, with three
+  species in the Paleobiology Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 15.98
+  early_interval: Cenomanian
+  late_interval: Burdigalian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Phacodus irregularis
+  authority: Cope 1869
+  first_ma: 20.45
+  last_ma: 15.98
+  interval: Burdigalian
+  reference: ''
+- name: Phacodus punctatus
+  authority: Dixon 1850
+  first_ma: 85.7
+  last_ma: 83.6
+  interval: Santonian
+  reference: ''
+- name: Phacodus sergipensis
+  authority: Santos and Figueiredo 1988
+  first_ma: 85.7
+  last_ma: 83.6
+  interval: Santonian
+  reference: ''
+formations:
+- formation: Eutaw
+  group: ''
+  members: [Tombigbee Sand]
+  country: United States
+  regions: [Alabama]
+  interval: Santonian
+  occurrences: 1
+  ma: [83.6, 85.7]
+  id: eutaw-united-states
+- formation: Kirkwood
+  group: ''
+  members: [Alloway Clay]
+  country: United States
+  regions: [New Jersey]
+  interval: Burdigalian
+  occurrences: 1
+  ma: [15.98, 20.45]
+  id: kirkwood-united-states
+- formation: Holleywell, New Pit, Lewes
+  group: White Chalk
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Cenomanian–Turonian
+  occurrences: 1
+  ma: [89.8, 100.5]
+  id: holleywell-new-pit-lewes-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Romania
+  regions: [Cluj]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: unnamed-calata-romania
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/vector.svg
+  png: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/raster/512x401.png
+  page: https://www.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gyrodus circularis
+  matched: Pycnodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: F. Dixon. 1850. The Geology and Fossils of the Tertiary and Cretaceous Formations of Sussex
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Phacodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phacodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,59 @@
+name: Eoplethodus
+rank: genus
+parent: tselfatiiformes
+incertae_sedis: false
+placement_note: ''
+authority: Taverne 2000
+type_species: Eoplethodus chaneti
+type_species_note: The only valid species.
+summary: A tselfatiiform from the Early Cretaceous (Albian) of France, known from one species, E. chaneti.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 110.1
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Eoplethodus chaneti
+  authority: Taverne 2000
+  first_ma: 113.2
+  last_ma: 110.1
+  interval: Albian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: unnamed-les-subis-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'L. Taverne. 2000. Eoplethodus chaneti gen. et sp. nov. de l''Albien (Cretace) marin de Provence (France)
+    et l''evolution du squelette caudal chez les Tselfatiiformes (Osteichthyes: Teleostei). Cybium 24:371-381'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eoplethodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eoplethodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

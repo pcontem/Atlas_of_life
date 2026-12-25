@@ -1,0 +1,59 @@
+name: Gurvanichthys
+rank: genus
+parent: archaeomaenidae
+incertae_sedis: false
+placement_note: ''
+authority: Jakovlev 1986
+type_species: Gurvanichthys mongoliensis
+type_species_note: The only valid species.
+summary: An archaeomaenid from the Early Cretaceous (Aptian) of Mongolia, known from one species, G. mongoliensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 121.4
+  last_ma: 113.2
+  early_interval: Aptian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Gurvanichthys mongoliensis
+  authority: Jakovlev 1986
+  first_ma: 121.4
+  last_ma: 113.2
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Gurvan-Eren
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Govi-Altai]
+  interval: Aptian
+  occurrences: 1
+  ma: [113.2, 121.4]
+  id: gurvan-eren-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: Y. N. Jakovlev. 1986. Acipenseriformes, in Nasekomye v rannemelovykh ekosistemakh zapadnoy Mongolii.  In
+    A. P. Rasnitsyn (ed.), The Joint Soviet-Mongolian Palaeontological Expedition 28:178-182
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gurvanichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gurvanichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

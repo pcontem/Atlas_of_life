@@ -1,0 +1,71 @@
+name: Stenoprotome
+rank: genus
+parent: gladiopycnodontidae
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Saurichthyiformes
+  / Saurichthyidae. No recent phylogenetic analysis placing it was read (pending).
+authority: Hay 1903
+type_species: Stenoprotome hamata
+type_species_note: The only valid species.
+summary: A gladiopycnodontid from the Late Cretaceous (Cenomanian) of Lebanon, known from one species, S. hamata.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Stenoprotome hamata
+  authority: Hay 1903
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-haqel-lebanon
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/e8a9d578-7f94-4e87-b548-4e834ca8f27f/vector.svg
+  png: https://images.phylopic.org/images/e8a9d578-7f94-4e87-b548-4e834ca8f27f/raster/512x209.png
+  page: https://www.phylopic.org/images/e8a9d578-7f94-4e87-b548-4e834ca8f27f
+  attribution: Jonathan Pople
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Saurichthys curionii
+  matched: Saurichthyidae
+  genus_level: false
+sources:
+- kind: original
+  text: O. P. Hay. 1903. On a collection of upper Cretaceous fishes from Mount Lebanon, Syria, with descriptions
+    of four new genera and nineteen new species. Bulletin of the American Museum of Natural History 19:395-452
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stenoprotome (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stenoprotome
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - PBDB files it in Saurichthyidae, an unlikely place for a Cenomanian fish; the cited classification of pycnodonts
+    lists it in Gladiopycnodontidae.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

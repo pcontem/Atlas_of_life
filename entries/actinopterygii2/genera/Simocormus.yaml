@@ -1,0 +1,80 @@
+name: Simocormus
+rank: genus
+parent: protosphyraenidae
+incertae_sedis: false
+placement_note: ''
+authority: Maxwell et al. 2020
+type_species: Simocormus macrolepidotus
+type_species_note: The only valid species.
+summary: A protosphyraenid from the Late Jurassic (Kimmeridgian) of Germany, known from one species, S. macrolepidotus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 152.21
+  last_ma: 149.2
+  early_interval: Kimmeridgian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Simocormus macrolepidotus
+  authority: Maxwell et al. 2020
+  first_ma: 152.21
+  last_ma: 149.2
+  interval: Kimmeridgian
+  reference: original description
+formations:
+- formation: Liegende Bankkalk
+  group: ''
+  members: []
+  country: Germany
+  regions: [Baden-Württemberg]
+  interval: Late Kimmeridgian
+  occurrences: 1
+  ma: [149.2, 152.21]
+  id: liegende-bankkalk-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Simocormus seyboldi (holotype, SMNS 97055-2).png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Simocormus_seyboldi_%28holotype%2C_SMNS_97055-2%29.png/960px-Simocormus_seyboldi_%28holotype%2C_SMNS_97055-2%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Simocormus_seyboldi_(holotype,_SMNS_97055-2).png
+  artist: Erin Maxwell
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  date: '2024-10-28'
+  caption: Simocormus
+  width: 2146
+  height: 1291
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/2f4688e9-8fc6-4af0-828d-dc01f36d64c4/vector.svg
+  png: https://images.phylopic.org/images/2f4688e9-8fc6-4af0-828d-dc01f36d64c4/raster/512x140.png
+  page: https://www.phylopic.org/images/2f4688e9-8fc6-4af0-828d-dc01f36d64c4
+  attribution: JaimeLG
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ohmdenia multidentata
+  matched: Pachycormidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. Maxwell, P. Lambers, A. Lopez-Arbarello, and G. Schweigert. 2020. Re-evaluation of pachycormid fishes
+    from the Late Jurassic of Southwestern Germany. Acta Palaeontologica Polonica 65(2718):429-453
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Simocormus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Simocormus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

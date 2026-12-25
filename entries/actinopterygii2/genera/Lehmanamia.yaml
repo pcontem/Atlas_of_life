@@ -1,0 +1,59 @@
+name: Lehmanamia
+rank: genus
+parent: amiidae
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Amiiformes
+  / Amiidae. No recent phylogenetic analysis placing it was read (pending).
+authority: Casier 1966
+type_species: Lehmanamia sheppeyensis
+type_species_note: The only valid species.
+summary: An amiid from the Eocene (Ypresian) of Britain, known from one species, L. sheppeyensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lehmanamia sheppeyensis
+  authority: Casier 1966
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: London Clay
+  group: Thames
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: london-clay-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: E. Casier. 1966. Faune ichthyologique du London Clay
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lehmanamia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lehmanamia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
