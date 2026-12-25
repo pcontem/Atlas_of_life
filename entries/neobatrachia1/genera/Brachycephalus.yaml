@@ -278,6 +278,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR]
+  introduced: []
+  records: 744
+  gbif_key: 2424890
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -350,6 +360,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Saddleback toad”. English Wikipedia, revision 1392846526.
   url: https://en.wikipedia.org/w/index.php?title=Saddleback_toad&oldid=1392846526
+- kind: database
+  text: GBIF.org — occurrence records of Brachycephalus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2424890
 curation:
   status: draft
   origin: ai-draft

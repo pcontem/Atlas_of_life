@@ -242,6 +242,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BO, PE]
+  introduced: []
+  records: 16
+  gbif_key: 2422059
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -304,6 +314,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Phrynopus”. English Wikipedia, revision 1365276948.
   url: https://en.wikipedia.org/w/index.php?title=Phrynopus&oldid=1365276948
+- kind: database
+  text: GBIF.org — occurrence records of Phrynopus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2422059
 curation:
   status: draft
   origin: ai-draft

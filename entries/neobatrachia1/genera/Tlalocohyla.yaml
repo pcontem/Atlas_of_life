@@ -50,6 +50,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BZ, CR, GT, HN, MX, NI]
+  introduced: []
+  records: 1400
+  gbif_key: 2428272
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -145,6 +155,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Tlalocohyla”. English Wikipedia, revision 1374704296.
   url: https://en.wikipedia.org/w/index.php?title=Tlalocohyla&oldid=1374704296
+- kind: database
+  text: GBIF.org — occurrence records of Tlalocohyla per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2428272
 curation:
   status: draft
   origin: ai-draft

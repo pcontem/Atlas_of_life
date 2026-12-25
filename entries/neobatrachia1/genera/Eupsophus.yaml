@@ -89,6 +89,16 @@ formations:
   occurrences: 1
   ma: [23.04, 27.3]
   id: sarmiento-argentina
+distribution:
+  summary: ''
+  countries: [AR, CL]
+  introduced: []
+  records: 1280
+  gbif_key: 2424369
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -154,6 +164,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Eupsophus”. English Wikipedia, revision 1368671089.
   url: https://en.wikipedia.org/w/index.php?title=Eupsophus&oldid=1368671089
+- kind: database
+  text: GBIF.org — occurrence records of Eupsophus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2424369
 curation:
   status: draft
   origin: ai-draft

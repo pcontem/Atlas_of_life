@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [LK]
+  introduced: []
+  records: 67
+  gbif_key: 2423083
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -87,6 +97,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Adenomus”. English Wikipedia, revision 1328145007.
   url: https://en.wikipedia.org/w/index.php?title=Adenomus&oldid=1328145007
+- kind: database
+  text: GBIF.org — occurrence records of Adenomus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2423083
 curation:
   status: draft
   origin: ai-draft

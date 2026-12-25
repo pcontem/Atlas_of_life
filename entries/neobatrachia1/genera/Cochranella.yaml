@@ -104,6 +104,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, CO, CR, EC, GF, PA, PE]
+  introduced: []
+  records: 429
+  gbif_key: 11014084
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -207,6 +217,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Cochranella”. English Wikipedia, revision 1380896605.
   url: https://en.wikipedia.org/w/index.php?title=Cochranella&oldid=1380896605
+- kind: database
+  text: GBIF.org — occurrence records of Cochranella per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/11014084
 curation:
   status: draft
   origin: ai-draft

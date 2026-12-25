@@ -280,6 +280,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [PH]
+  introduced: []
+  records: 11
+  gbif_key: 2461745
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -371,6 +381,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Brachymeles”. English Wikipedia, revision 1354819822.
   url: https://en.wikipedia.org/w/index.php?title=Brachymeles&oldid=1354819822
+- kind: database
+  text: GBIF.org — occurrence records of Brachymeles per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2461745
 curation:
   status: draft
   origin: ai-draft

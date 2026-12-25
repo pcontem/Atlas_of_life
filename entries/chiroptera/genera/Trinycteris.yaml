@@ -31,6 +31,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: [BR, CO, CR, GF, PE]
+  introduced: []
+  records: 219
+  gbif_key: 4265370
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -68,6 +78,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Niceforo's big-eared bat”. English Wikipedia, revision 1315106532.
   url: https://en.wikipedia.org/w/index.php?title=Niceforo's_big-eared_bat&oldid=1315106532
+- kind: database
+  text: GBIF.org — occurrence records of Trinycteris per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/4265370
 curation:
   status: draft
   origin: ai-draft
