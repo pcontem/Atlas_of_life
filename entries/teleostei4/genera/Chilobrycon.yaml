@@ -1,0 +1,75 @@
+name: Chilobrycon
+rank: genus
+parent: bryconidae
+incertae_sedis: false
+placement_note: ''
+authority: Géry & de Rham 1981
+type_species: Chilobrycon deuterodon
+type_species_note: The only valid species.
+summary: Characin of coastal rivers of Peru and Ecuador, close to Brycon.
+extant: true
+size:
+  length_m:
+  - 0.108
+  - 0.108
+  note: Greatest length (standard or total not said) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Chilobrycon deuterodon
+  authority: Géry & de Rham 1981
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2354316
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/834f05f1-6a4a-47ed-b7d6-e23fc4e47793/vector.svg
+  png: https://images.phylopic.org/images/834f05f1-6a4a-47ed-b7d6-e23fc4e47793/raster/512x212.png
+  page: https://www.phylopic.org/images/834f05f1-6a4a-47ed-b7d6-e23fc4e47793
+  attribution: Grupo de Ictiología de la Universidad de Antioquia
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Brycon oligolepis
+  matched: Bryconidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Chilobrycon Géry & de Rham, 1981 and its accepted living species (downloaded 2026-12-25).
+  url: https://www.catalogueoflife.org/data/taxon/KV5ZW
+- kind: encyclopedia
+  text: Wikipedia contributors. “Chilobrycon”. English Wikipedia, revision 1371528635.
+  url: https://en.wikipedia.org/w/index.php?title=Chilobrycon&oldid=1371528635
+- kind: database
+  text: GBIF.org — occurrence records of Chilobrycon per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2354316
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
