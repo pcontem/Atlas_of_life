@@ -1,0 +1,68 @@
+name: Knerichthys
+rank: genus
+parent: pholidophoridae
+incertae_sedis: false
+placement_note: ''
+authority: Arratia 2013
+type_species: Knerichthys bronni
+type_species_note: The only valid species.
+summary: A pholidophorid from the Late Triassic (Carnian) of Italy, known from one species, K. bronni.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 233.6
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Knerichthys bronni
+  authority: (Kner 1866)
+  first_ma: 237
+  last_ma: 233.6
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Raibl
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Julian
+  occurrences: 2
+  ma: [233.6, 237.0]
+  id: raibl-italy
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Julian
+  occurrences: 1
+  ma: [233.6, 237.0]
+  id: raibl-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Arratia. 2013. Morphology, taxonomy, and phylogeny of Triassic Pholidophorid fishes (Actinopterygii,
+    Teleostei). Journal of Vertebrate Paleontology 33:1-138
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Knerichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Knerichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

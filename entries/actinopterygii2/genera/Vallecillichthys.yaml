@@ -1,0 +1,68 @@
+name: Vallecillichthys
+rank: genus
+parent: ichthyodectiformes
+incertae_sedis: false
+placement_note: ''
+authority: Blanco and Cavin 2003
+type_species: Vallecillichthys multivertebratum
+type_species_note: The only valid species.
+summary: An ichthyodectiform from the Late Cretaceous (Turonian) of Mexico, known from one species, V. multivertebratum.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 93.9
+  last_ma: 89.8
+  early_interval: Turonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Vallecillichthys multivertebratum
+  authority: Blanco and Cavin 2003
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: original description
+formations:
+- formation: Agua Nueva
+  group: ''
+  members: [Vallecillo Platy Limestone]
+  country: Mexico
+  regions: [Nuevo León]
+  interval: Early Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: agua-nueva-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/vector.svg
+  png: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/raster/512x164.png
+  page: https://www.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ichthyodectes ctenodon
+  matched: Ichthyodectiformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. Blanco and L. Cavin. 2003. New Teleostei from the Agua Nueva Formation (Turonian), Vallecillo (NE Mexico).
+    Comptes Rendus Palevol 2:299-306
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Vallecillichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Vallecillichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

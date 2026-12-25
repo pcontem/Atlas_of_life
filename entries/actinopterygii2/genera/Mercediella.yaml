@@ -1,0 +1,75 @@
+name: Mercediella
+rank: genus
+parent: pycnodontiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Pycnodontiformes.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: Koerber 2012
+pbdb_name: Camposichthys
+type_species: Mercediella riachuelensis
+type_species_note: The only valid species.
+summary: A pycnodont from the Early Cretaceous (Aptian) of Brazil, known from one species, C. riachuelensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 121.4
+  last_ma: 113.2
+  early_interval: Aptian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Mercediella riachuelensis
+  authority: (De Figueiredo and Silva Santos 1991)
+  first_ma: 121.4
+  last_ma: 113.2
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Riachuelo
+  group: ''
+  members: [Taquari]
+  country: Brazil
+  regions: [Sergipe]
+  interval: Aptian
+  occurrences: 1
+  ma: [113.2, 121.4]
+  id: riachuelo-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/vector.svg
+  png: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/raster/512x401.png
+  page: https://www.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gyrodus circularis
+  matched: Pycnodontiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: F. J. De Figueiredo and R. da. Silva Santos. 1991. Picnodontes da Formacao Riachuelo, Membro Tauqari, Estado
+    de Sergipe, Nordeste do Brasil. Anais da Academia Brasileira de Ciencias 63(4):369-379
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Camposichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Camposichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pycnodontiformes”. English Wikipedia, revision 1389439141.
+  url: https://en.wikipedia.org/w/index.php?title=Pycnodontiformes&oldid=1389439141
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - Mercediella is the published replacement name of Camposichthys, a name already used for another animal; the
+    Paleobiology Database still files the genus under the old name (pbdb_name).
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

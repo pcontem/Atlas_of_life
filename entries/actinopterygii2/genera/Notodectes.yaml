@@ -1,0 +1,70 @@
+name: Notodectes
+rank: genus
+parent: pachycormiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Pachycormiformes
+  / Pachycormidae. No recent phylogenetic analysis placing it was read (pending).
+authority: Dolgopol de Sáez 1949
+type_species: Notodectes argentinus
+type_species_note: The only valid species.
+summary: A pachycormiform from the Late Jurassic (Tithonian) of Argentina, known from one species, N. argentinus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 149.2
+  last_ma: 143.1
+  early_interval: Tithonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Notodectes argentinus
+  authority: Dolgopol de Sáez 1949
+  first_ma: 149.2
+  last_ma: 143.1
+  interval: Tithonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Mendoza]
+  interval: Tithonian
+  occurrences: 1
+  ma: [143.1, 149.2]
+  id: unnamed-la-valenciana-mine-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/2f4688e9-8fc6-4af0-828d-dc01f36d64c4/vector.svg
+  png: https://images.phylopic.org/images/2f4688e9-8fc6-4af0-828d-dc01f36d64c4/raster/512x140.png
+  page: https://www.phylopic.org/images/2f4688e9-8fc6-4af0-828d-dc01f36d64c4
+  attribution: JaimeLG
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ohmdenia multidentata
+  matched: Pachycormidae
+  genus_level: false
+sources:
+- kind: literature
+  text: 'C. Rodríguez Canalis, A. Carnicero, S. Gouiric-Cavalli, and Y. Herrera. 2026. Type specimens of fossil
+    fishes at the Museo de La Plata: a catalog. Publicación Electrónica de la Asociación Paleontológica Argentina
+    26(2):1-29'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Notodectes (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Notodectes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,75 @@
+name: Dentilepisosteus
+rank: genus
+parent: obaichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Grande 2010
+type_species: ''
+type_species_note: ''
+summary: An obaichthyid from the Late Cretaceous (Cenomanian) of Algeria, with two species in the Paleobiology Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Dentilepisosteus kemkemensis
+  authority: Grande 2010
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+- name: Dentilepisosteus laevis
+  authority: (Grande 2010)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Grès rouges
+  group: ''
+  members: []
+  country: Algeria
+  regions: [Béchar]
+  interval: Cenomanian
+  occurrences: 2
+  ma: [93.9, 100.5]
+  id: gres-rouges-algeria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798/vector.svg
+  png: https://images.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798/raster/512x94.png
+  page: https://www.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798
+  attribution: Milton Tan
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Lepisosteus oculatus
+  matched: Lepisosteiformes
+  genus_level: false
+sources:
+- kind: original
+  text: L. Grande. 2010. An empirical synthetic pattern study of gars (Lepisosteiformes) and closely related species,
+    based mostly on skeletal anatomy. The resurrection of Holostei. American Society of Ichthyologists and Herpetologists
+    Special Publication 6. Copeia 10(2A):i-x, 1-871
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dentilepisosteus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dentilepisosteus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

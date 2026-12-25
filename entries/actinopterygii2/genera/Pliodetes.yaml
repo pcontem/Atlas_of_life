@@ -1,0 +1,81 @@
+name: Pliodetes
+rank: genus
+parent: lepisosteiformes
+incertae_sedis: false
+placement_note: ''
+authority: Wenz 1999
+type_species: Pliodetes nigeriensis
+type_species_note: The only valid species.
+summary: A lepisosteiform from the Early Cretaceous (Aptian) of Niger, known from one species, P. nigeriensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 121.4
+  last_ma: 113.2
+  early_interval: Aptian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pliodetes nigeriensis
+  authority: Wenz 1999
+  first_ma: 121.4
+  last_ma: 113.2
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Elrhaz
+  group: Tegama
+  members: []
+  country: Niger
+  regions: [Agadez]
+  interval: Aptian
+  occurrences: 1
+  ma: [113.2, 121.4]
+  id: elrhaz-niger
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Pliodetes reconstruction.png
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Pliodetes_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Pliodetes_reconstruction.png
+  artist: Ta-tea-two-te-to
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2024-05-17'
+  caption: Pliodetes
+  width: 906
+  height: 650
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798/vector.svg
+  png: https://images.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798/raster/512x94.png
+  page: https://www.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798
+  attribution: Milton Tan
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Lepisosteus oculatus
+  matched: Lepisosteiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'S. Wenz. 1999. Pliodetes nigeriensis, gen. nov. et. sp. nov., a new semionotid fish from the Lower Cretaceous
+    of Gadoufaoua (Niger Republic): phylogenetic comments.  In G. Arratia & H.-P. Schultz (ed.), Mesozoic Fishes
+    2—Systematics and Fossil Record'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pliodetes (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pliodetes
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,60 @@
+name: Polcynichthys
+rank: genus
+parent: pachyrhizodontidae
+incertae_sedis: false
+placement_note: ''
+authority: London and Shimada 2020
+type_species: Polcynichthys lloydhilli
+type_species_note: The only valid species.
+summary: A pachyrhizodontid from the Late Cretaceous (Cenomanian) of the United States, known from one species,
+  P. lloydhilli.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Polcynichthys lloydhilli
+  authority: London and Shimada 2020
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Tarrant
+  group: Eagle Ford
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Middle Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: tarrant-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'M. G. London and K. Shimada. 2020. A new pachyrhizodontid fish (Actinopterygii: Teleostei) from the Tarrant
+    Formation (Cenomanian) of the Upper Cretaceous Eagle Ford Group in Texas, USA. Cretaceous Research 113(104490)'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Polcynichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Polcynichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

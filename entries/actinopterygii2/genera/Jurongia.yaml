@@ -1,0 +1,68 @@
+name: Jurongia
+rank: genus
+parent: parasemionotidae
+incertae_sedis: false
+placement_note: ''
+authority: Liu 2002
+type_species: Jurongia fusiformis
+type_species_note: The only valid species.
+summary: A parasemionotid from the Early Triassic (Olenekian) of China, known from one species, J. fusiformis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 248.6
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Jurongia fusiformis
+  authority: Liu 2002
+  first_ma: 250.8
+  last_ma: 248.6
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Qinglong
+  group: ''
+  members: []
+  country: China
+  regions: [Jiangsu]
+  interval: Smithian
+  occurrences: 1
+  ma: [248.6, 250.8]
+  id: qinglong-china
+- formation: Helongshan
+  group: ''
+  members: []
+  country: China
+  regions: [Anhui]
+  interval: Smithian
+  occurrences: 1
+  ma: [248.6, 250.8]
+  id: helongshan-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. B. Liu. 2002. Taxonomic names, in Early Triassic fishes from Jurong, Jiangsu. Acta Palaeontologica Sinica
+    41:27-52
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Jurongia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Jurongia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

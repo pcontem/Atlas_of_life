@@ -7,14 +7,19 @@ regions: [Bolzano]
 location:
   lat: 46.44
   lng: 13.57
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  basis: median of 11 PBDB collections that yielded the atlas genera
 age:
   first_ma: 237.0
   last_ma: 227.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [basinal (carbonate), terrestrial indet., marine indet.]
-lithology: ['"limestone"', sandstone, not reported]
-pbdb_collections: ['106510', '122164', '122165', '122166', '122360', '122361', '139875', '153363', '197689']
+environment:
+- basinal (carbonate)
+- lagoonal/restricted shallow subtidal
+- marine indet.
+- terrestrial indet.
+lithology: ['"limestone"', not reported, sandstone]
+pbdb_collections: ['106510', '122164', '122165', '122166', '122360', '122361', '139875', '153334', '153335', '153363',
+  '197689']
 includes:
 - PBDB collection “Raibl, Carinthia (BMNH collection)” has no formation but is a locality of the Raibl.
 - PBDB collection “Raibl, Carinthia (Stur collection)” has no formation but is a locality of the Raibl.

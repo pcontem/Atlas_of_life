@@ -1,0 +1,72 @@
+name: Protamia
+rank: genus
+parent: amiidae
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Amiiformes
+  / Amiidae. No recent phylogenetic analysis placing it was read (pending).
+authority: Leidy 1873
+type_species: ''
+type_species_note: ''
+summary: An amiid from the Late Cretaceous (Maastrichtian) of the United States and Canada.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 4
+  note: ''
+species: []
+formations:
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions: [Wyoming]
+  interval: Late Maastrichtian
+  occurrences: 3
+  ma: [66.0, 72.2]
+  id: lance-united-states
+- formation: Scollard
+  group: Edmonton
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: scollard-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c957bd69-9ca4-465e-b86e-f28824ab739d/vector.svg
+  png: https://images.phylopic.org/images/c957bd69-9ca4-465e-b86e-f28824ab739d/raster/512x126.png
+  page: https://www.phylopic.org/images/c957bd69-9ca4-465e-b86e-f28824ab739d
+  attribution: Duane Raver (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Amia calva
+  matched: Protamia
+  genus_level: true
+sources:
+- kind: original
+  text: J. Leidy. 1873. Notice of remains of fishes in the Bridger Tertiary formation of Wyoming. Proceedings of
+    the Academy of Natural Sciences of Philadelphia 25:97-99
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Protamia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Protamia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  reviews: []

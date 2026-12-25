@@ -5,6 +5,19 @@
 
 
 
+# Actinopterygii II — gars, bowfins, pycnodonts and the stem teleosts (2026-12-25)
+
+Done: atlas.yml runs 55, 57 and 59, 60 clade entries, 487 genus drafts (3 living), 52 excluded names. One-line summaries written by hand from the harvested text or, for genera without an article, from the PBDB record.
+Placement in docs/TREE_REVIEW.md.
+
+Open:
+- About half of the genera have no Wikipedia article, and 282 have no picture: their primary literature has to be read. Most genera still lack size, holotype, material and biology.
+- 136 genera are *incertae sedis*, most of them directly in Teleostei or Pycnodontiformes. Next step: read a recent phylogeny of the stem teleosts.
+- **Old wastebasket genera** whose PBDB species list and age range have to be cleaned: Pholidophorus, Leptolepis, Lepidotes, Semionotus, Pycnodus, Gyronchus.
+- Validity (M1): Liodesmus, Raphiosaurus, Kankatodus, Paralepidosteus, Polypsephis; Conosaurus has a Miocene age in PBDB, far too young for its supposed relatives.
+- Uydenia (early Permian, Kazakhstan) belongs to Actinopterygii I and still has to be written there. Names left for later teleost volumes are in data/census/not_written.yaml.
+- Clades marked DEF need a primary diagnosis.
+
 # Actinopterygii I — bichirs, sturgeons, paddlefishes and the early ray-finned fishes (2026-12-25)
 
 Done: atlas.yml runs 46, 48, 49, 53 and 54, 27 clade entries, 463 genus drafts (8 of them with living species), one-line summaries written by hand from the harvested text or, for the many genera without an article, from

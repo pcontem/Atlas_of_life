@@ -1,0 +1,60 @@
+name: Placidichthys
+rank: genus
+parent: ophiopsiellidae
+incertae_sedis: false
+placement_note: ''
+authority: Brito 2000
+type_species: Placidichthys bidorsalis
+type_species_note: The only valid species.
+summary: An ophiopsiellid from the Early Cretaceous (Aptian) of Brazil, known from one species, P. bidorsalis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 119.57
+  last_ma: 113.2
+  early_interval: Aptian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Placidichthys bidorsalis
+  authority: Brito 2000
+  first_ma: 119.57
+  last_ma: 113.2
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Romualdo
+  group: Santana
+  members: []
+  country: Brazil
+  regions: [Ceará]
+  interval: Late Aptian
+  occurrences: 1
+  ma: [113.2, 119.57]
+  id: romualdo-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'P. M. Brito. 2000. A new halecomorph with two dorsal fins, Placidichthys bidorsalis n. g., n. sp. (Actinopterygii:
+    Halecomorphi) from the Lower Cretaceous of the Araripe Basin, northeast Brazil. Comptes Rendus de l''Academie
+    des Sciences Paris, Sciences de la Terre et des planètes 331:749-754'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Placidichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Placidichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

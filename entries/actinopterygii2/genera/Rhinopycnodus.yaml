@@ -1,0 +1,68 @@
+name: Rhinopycnodus
+rank: genus
+parent: pycnodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Taverne and Capasso 2013
+type_species: Rhinopycnodus gabriellae
+type_species_note: The only valid species.
+summary: A pycnodontid from the Late Cretaceous (Cenomanian) of Lebanon, known from one species, R. gabriellae.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Rhinopycnodus gabriellae
+  authority: Taverne and Capasso 2013
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-haqel-lebanon
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/39920b6c-3c18-4e8a-a91c-3ee4a225c6f7/vector.svg
+  png: https://images.phylopic.org/images/39920b6c-3c18-4e8a-a91c-3ee4a225c6f7/raster/512x326.png
+  page: https://www.phylopic.org/images/39920b6c-3c18-4e8a-a91c-3ee4a225c6f7
+  attribution: Ryan Santos Soledade
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Rhinopycnodus gabriellae
+  matched: Rhinopycnodus
+  genus_level: true
+sources:
+- kind: original
+  text: L. Taverne and L. Capasso. 2013. Osteology and relationships of Rhinopycnodus gabriellae gen. et sp. nov.
+    (Pycnodontiformes) from the marine Late Cretaceous of Lebanon. European Journal of Taxonomy 67:1-14
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Rhinopycnodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhinopycnodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

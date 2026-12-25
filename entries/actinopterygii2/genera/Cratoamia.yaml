@@ -1,0 +1,59 @@
+name: Cratoamia
+rank: genus
+parent: vidalamiinae
+incertae_sedis: false
+placement_note: ''
+authority: Brito et al. 2008
+type_species: Cratoamia gondwanica
+type_species_note: The only valid species.
+summary: An amiid from the Early Cretaceous (Aptian) of Brazil, known from one species, C. gondwanica.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 119.57
+  last_ma: 113.2
+  early_interval: Aptian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Cratoamia gondwanica
+  authority: Brito et al. 2008
+  first_ma: 119.57
+  last_ma: 113.2
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Crato
+  group: Santana
+  members: [Nova Olinda]
+  country: Brazil
+  regions: [Ceara]
+  interval: Late Aptian
+  occurrences: 1
+  ma: [113.2, 119.57]
+  id: crato-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: 'P. M. Brito, Y. Yabumoto, and L. Grande. 2008. New amiid fish (Halecomorphi: Amiiformes) from the Lower
+    Cretaceous Crato Formation, Araripe Basin, Northeast Brazil. Journal of Vertebrate Paleontology 28(4):1007-1014'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cratoamia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cratoamia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

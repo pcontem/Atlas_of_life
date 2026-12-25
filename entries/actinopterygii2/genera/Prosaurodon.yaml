@@ -1,0 +1,69 @@
+name: Prosaurodon
+rank: genus
+parent: saurodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Stewart 1999
+type_species: Prosaurodon pygmaeus
+type_species_note: The only valid species.
+summary: A saurodontid from the Late Cretaceous of Britain, known from one species, P. pygmaeus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 89.8
+  early_interval: Cenomanian
+  late_interval: Turonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Prosaurodon pygmaeus
+  authority: Stewart 1999
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Holleywell, New Pit, Lewes
+  group: White Chalk
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Cenomanian–Turonian
+  occurrences: 1
+  ma: [89.8, 100.5]
+  id: holleywell-new-pit-lewes-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/vector.svg
+  png: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/raster/512x164.png
+  page: https://www.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ichthyodectes ctenodon
+  matched: Ichthyodectiformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. D. Stewart. 1999. A new genus of Saurodontidae (Teleostei, †Ichthyodectiformes) from Upper Cretaceous
+    rocks of the Western Interior of North America.  In G. Arratia & H.-P. Schultz (ed.), Mesozoic Fishes 2—Systematics
+    and Fossil Record
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prosaurodon (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prosaurodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

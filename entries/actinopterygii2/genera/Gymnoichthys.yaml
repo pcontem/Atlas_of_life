@@ -1,0 +1,60 @@
+name: Gymnoichthys
+rank: genus
+parent: caturoidea
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Amiiformes.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: Tintori et al. 2010
+type_species: Gymnoichthys inopinatus
+type_species_note: The only valid species.
+summary: A caturoid from the Middle Triassic (Anisian) of China, known from one species, G. inopinatus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 244.4
+  last_ma: 243.43
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Gymnoichthys inopinatus
+  authority: Tintori et al. 2010
+  first_ma: 244.4
+  last_ma: 243.43
+  interval: Anisian
+  reference: original description
+formations:
+- formation: Guanling
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Yunnan]
+  interval: Pelsonian
+  occurrences: 2
+  ma: [243.43, 244.4]
+  id: guanling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: A. Tintori, Z. Y. Sun, C. Lombardo, D. Y. Jiang, Y. L. Sun, and W. C. Hao. 2010. A new basal neopterygian
+    from the Middle Triassic of Luoping county (south China). Rivista Italiana di Paleontologia e Stratigrafia 116:161-172
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gymnoichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gymnoichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

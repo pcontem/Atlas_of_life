@@ -1,0 +1,68 @@
+name: Plesiofuro
+rank: genus
+parent: neopterygii
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled. No recent phylogenetic analysis placing it was
+  read (pending).
+authority: Su 1993
+type_species: Plesiofuro mingshuica
+type_species_note: The only valid species.
+summary: A neopterygian from the Early Triassic (Olenekian) of China, known from one species, P. mingshuica.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 250.8
+  last_ma: 247
+  early_interval: Olenekian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Plesiofuro mingshuica
+  authority: Su 1993
+  first_ma: 250.8
+  last_ma: 247
+  interval: Olenekian
+  reference: original description
+formations:
+- formation: Hongyanjing
+  group: ''
+  members: []
+  country: China
+  regions: [Gansu]
+  interval: Olenekian
+  occurrences: 1
+  ma: [247.0, 250.8]
+  id: hongyanjing-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c527d63a-32dc-428a-8a1f-ed2022c111be/vector.svg
+  png: https://images.phylopic.org/images/c527d63a-32dc-428a-8a1f-ed2022c111be/raster/512x191.png
+  page: https://www.phylopic.org/images/c527d63a-32dc-428a-8a1f-ed2022c111be
+  attribution: Ghedo (vectorized by T. Michael Keesey)
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Perleidus
+  matched: Plesiofuro
+  genus_level: true
+sources:
+- kind: original
+  text: D.Z. Su. 1993. New Jurassic ganoid fishes from northwestern Gansu, China. Vertebrata PalAsiatica 31:1-14
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plesiofuro (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plesiofuro
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

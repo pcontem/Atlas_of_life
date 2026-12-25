@@ -3,20 +3,33 @@ name: Jackson Group (beds not assigned to a formation)
 rank: formation
 group: Jackson
 country: United States
-regions: [Alabama, Arkansas, Florida, Mississippi, Montana, Tennessee, Texas, Wyoming]
+regions:
+- Alabama
+- Arkansas
+- Florida
+- Georgia
+- Mississippi
+- Montana
+- Nebraska
+- North Carolina
+- South Dakota
+- Tennessee
+- Texas
+- Wyoming
 location:
-  lat: 32.392
-  lng: -90.039
-  basis: median of 15 PBDB collections that yielded the atlas genera
+  lat: 32.397
+  lng: -90.06
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 56.0
   last_ma: 33.9
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment: [coastal indet., marine indet., estuary/bay]
-lithology: [not reported, marl, claystone]
+lithology: [not reported, marl, mudstone, claystone]
 pbdb_collections:
 - '16549'
 - '32902'
+- '45641'
 - '84058'
 - '122718'
 - '131909'

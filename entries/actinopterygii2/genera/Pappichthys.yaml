@@ -1,0 +1,80 @@
+name: Pappichthys
+rank: genus
+parent: amiidae
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Amiiformes
+  / Amiidae. No recent phylogenetic analysis placing it was read (pending).
+authority: ''
+type_species: Pappichthys medius
+type_species_note: The only valid species.
+summary: An amiid from the Late Cretaceous to Eocene of Canada, Argentina and elsewhere, known from one species,
+  P. medius.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 37.71
+  early_interval: Maastrichtian
+  late_interval: Bartonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Pappichthys medius
+  authority: Cope 1884
+  first_ma: 83.6
+  last_ma: 33.9
+  interval: Campanian–Priabonian
+  reference: original description
+formations:
+- formation: Frenchman
+  group: ''
+  members: []
+  country: Canada
+  regions: [Saskatchewan]
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: frenchman-canada
+- formation: Sarmiento
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Bartonian
+  occurrences: 1
+  ma: [37.71, 41.03]
+  id: sarmiento-argentina
+- formation: Uinta
+  group: ''
+  members: [Wagonhound]
+  country: United States
+  regions: [Utah]
+  interval: Uintan
+  occurrences: 1
+  ma: [39.7, 45.9]
+  id: uinta-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: L. Grande and W. E. Bemis. 1998. A comprehensive phylogenetic study of amiid fishes (Amiidae) based on comparative
+    skeletal anatomy. An empirical search for interconnected patterns of natural history. Society of Vertebrate
+    Paleontology Memoir 4. Journal of Vertebrate Paleontology 18(1, suppl.):1-690
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pappichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pappichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

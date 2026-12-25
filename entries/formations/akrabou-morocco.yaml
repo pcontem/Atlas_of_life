@@ -3,18 +3,21 @@ name: Akrabou
 rank: formation
 group: ''
 country: Morocco
-regions: [Er-Rachidia]
+regions: [Er Rachida, Er-Rachidia, Meknes-Tafilalet]
 location:
-  lat: 31.85
-  lng: -4.933
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 30.508
+  lng: -4.843
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 93.9
+  first_ma: 100.5
   last_ma: 89.8
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [open shallow subtidal]
-lithology: ['"limestone"']
-pbdb_collections: ['103973']
+environment:
+- lagoonal/restricted shallow subtidal
+- offshore shelf
+- open shallow subtidal
+lithology: [lime mudstone, '"limestone"', dolomite]
+pbdb_collections: ['103973', '120457', '133317', '136753', '150881', '229373', '230286']
 includes: []
 summary: ''
 paleoenvironment: ''

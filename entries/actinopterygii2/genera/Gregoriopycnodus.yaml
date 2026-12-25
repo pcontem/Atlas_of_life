@@ -1,0 +1,69 @@
+name: Gregoriopycnodus
+rank: genus
+parent: pycnodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Taverne et al. 2020
+type_species: Gregoriopycnodus bassanii
+type_species_note: The only valid species.
+summary: A pycnodontid from the Early Cretaceous (Albian) of Italy, known from one species, G. bassanii.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 110.1
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Gregoriopycnodus bassanii
+  authority: Taverne et al. 2020
+  first_ma: 113.2
+  last_ma: 110.1
+  interval: Albian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Campania]
+  interval: Early Albian
+  occurrences: 2
+  ma: [110.1, 113.2]
+  id: unnamed-la-cavere-pietraroja-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57/vector.svg
+  png: https://images.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57/raster/512x411.png
+  page: https://www.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Proscinetes elegans
+  matched: Pycnodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Taverne, L. Capasso, and M. Del Re. 2020. Osteology and phylogenetic relationships of Gregoriopycnodus
+    bassanii gen. nov., a pycnodont fish (Pycnodontidae) from the marine Albian (Lower Cretaceous) of Pietraroja
+    (southern Italy). Geo-Eco-Trop 44(1):161-174
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gregoriopycnodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gregoriopycnodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

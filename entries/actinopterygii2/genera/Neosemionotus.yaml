@@ -1,0 +1,59 @@
+name: Neosemionotus
+rank: genus
+parent: lepisosteiformes
+incertae_sedis: false
+placement_note: ''
+authority: Bocchino 1973
+type_species: Neosemionotus puntanus
+type_species_note: The only valid species.
+summary: A lepisosteiform from the Early Cretaceous (Albian) of Argentina, known from one species, N. puntanus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Neosemionotus puntanus
+  authority: López-Arbarello and Codorniú 2007
+  first_ma: 113.2
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Lagarcito
+  group: El Gigante
+  members: [Lower]
+  country: Argentina
+  regions: [San Luis]
+  interval: Cretaceous
+  occurrences: 2
+  ma: [66.0, 143.1]
+  id: lagarcito-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: 'A. López-Arbarello. 2012. Phylogenetic interrelationships of ginglymodian fishes (Actinopterygii: Neopterygii).
+    PLoS ONE 7(7):e39370:1-44'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neosemionotus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neosemionotus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

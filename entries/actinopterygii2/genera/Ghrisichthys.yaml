@@ -1,0 +1,69 @@
+name: Ghrisichthys
+rank: genus
+parent: ichthyodectidae
+incertae_sedis: false
+placement_note: ''
+authority: Cavin et al. 2013
+type_species: Ghrisichthys bardacki
+type_species_note: The only valid species.
+summary: An ichthyodectid from the Late Cretaceous (Turonian) of Morocco, known from one species, G. bardacki.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 93.9
+  last_ma: 89.8
+  early_interval: Turonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ghrisichthys bardacki
+  authority: (Cavin 1997)
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Morocco
+  regions: [Meknès - Tafilalt]
+  interval: Early Turonian
+  occurrences: 1
+  ma: [89.8, 93.9]
+  id: unnamed-goulmima-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/vector.svg
+  png: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/raster/512x164.png
+  page: https://www.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ichthyodectes ctenodon
+  matched: Ichthyodectidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'L. Cavin, P. L. Forey, and S. Giersch. 2013. Osteology of Eubiodectes libanicus (Pictet & Humbert, 1866)
+    and some other ichthyodectiformes (Teleostei): phylogenetic implications. Journal of Systematic Palaeontology
+    11(2):115-177'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ghrisichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ghrisichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
