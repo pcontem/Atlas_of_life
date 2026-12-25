@@ -1150,3 +1150,8 @@ In a PBDB `base_name` such as `A^X,B^A` the exclusions apply to every base of th
 The owner asked for the next two volumes without naming them. **Actinopterygii II** takes what was left before the crown teleosts: gars, bowfins, pycnodonts, pachycormids, aspidorhynchids, ichthyodectiforms and the other stem
 teleosts (about 490 genera). **Teleostei I** opens the crown teleosts with its two first living branches, Elopomorpha (tarpons, bonefishes, eels) and Osteoglossomorpha (bonytongues, elephantfishes), about 390 genera; the other teleosts follow.
 Three PBDB names already used for other animals carry their published replacement names, with the old one in `pbdb_name`: *Texasensis* (Callodus), *Mercediella* (Camposichthys) and *Thurmondella* (Paramicrodon).
+
+## 2026-12-25 — After Teleostei I: the otocephalans in volumes II to IV
+The owner asked for new volumes to run in parallel (four, then three) without naming them, to be merged after Actinopterygii II and Teleostei I. The next group along the tree is Otocephala: **Teleostei II** = Clupeomorpha,
+Alepocephaliformes, Gonorynchiformes and the stem members of Otophysi; **Teleostei III** = Cypriniformes; **Teleostei IV** = Characiformes and Gymnotiformes. Siluriformes (about 500 genera) are left for the volume after them.
+Volumes III and IV hang from Otophysi, a clade of volume II. Drawings and engravings of living fishes are filed as `life`, since `photo` is kept for photographs (§4.4).

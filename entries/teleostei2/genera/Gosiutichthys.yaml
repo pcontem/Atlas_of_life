@@ -1,0 +1,69 @@
+name: Gosiutichthys
+rank: genus
+parent: clupeoidei
+incertae_sedis: true
+placement_note: The cited sources place it in Clupeoidei but do not settle its position inside the group.
+authority: Grande 1982
+type_species: Gosiutichthys parvus
+type_species_note: The only valid species.
+summary: Small freshwater herring of the Eocene Green River lakes, similar to Knightia.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 51.1
+  last_ma: 45.9
+  early_interval: Ypresian
+  late_interval: Lutetian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Gosiutichthys parvus
+  authority: Grande 1982
+  first_ma: 51.1
+  last_ma: 45.9
+  interval: Ypresian–Lutetian
+  reference: original description
+formations:
+- formation: Green River
+  group: ''
+  members: [Laney]
+  country: United States
+  regions: [Wyoming]
+  interval: Bridgerian
+  occurrences: 1
+  ma: [45.9, 51.1]
+  id: green-river-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/vector.svg
+  png: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/raster/512x170.png
+  page: https://www.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2
+  attribution: xgirouxb
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Clupea pallasii
+  matched: Clupeidae
+  genus_level: false
+sources:
+- kind: literature
+  text: L. Grande. 1984. Paleontology of the Green River Formation, with a review of the fish fauna. Bulletin of
+    the Geological Survey of Wyoming 63:1-333
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gosiutichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gosiutichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

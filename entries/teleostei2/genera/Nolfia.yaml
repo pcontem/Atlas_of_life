@@ -1,0 +1,69 @@
+name: Nolfia
+rank: genus
+parent: clupeoidei
+incertae_sedis: true
+placement_note: The cited sources place it in Clupeoidei but do not settle its position inside the group.
+authority: Taverje 1976
+type_species: Nolfia riachuelensis
+type_species_note: The only valid species.
+summary: Early herring from the Albian sea of north-eastern Brazil, one of the oldest members of the living herring
+  group.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Nolfia riachuelensis
+  authority: De Figueiredo 2009
+  first_ma: 113.2
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Riachuelo
+  group: ''
+  members: [Taquari]
+  country: Brazil
+  regions: [Sergipe]
+  interval: Albian
+  occurrences: 1
+  ma: [100.5, 113.2]
+  id: riachuelo-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/vector.svg
+  png: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/raster/512x170.png
+  page: https://www.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2
+  attribution: xgirouxb
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Clupea pallasii
+  matched: Clupeidae
+  genus_level: false
+sources:
+- kind: literature
+  text: F. J. De Figueiredo. 2009. A new marine clupeoid fish from the Lower Cretaceous of the Sergipe-Alagoas Basin,
+    northeastern Brazil. Zootaxa 2164:21-32
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nolfia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nolfia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,71 @@
+name: Tischlingerichthys
+rank: genus
+parent: ostariophysi
+incertae_sedis: true
+placement_note: The cited sources place it in Ostariophysi but do not settle its position inside the group.
+authority: Arratia 1997
+type_species: Tischlingerichthys viohli
+type_species_note: The only valid species.
+summary: Late Jurassic fish from the Solnhofen region of Germany, possibly the oldest relative of the carps and
+  milkfish.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 149.2
+  last_ma: 145.06
+  early_interval: Tithonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Tischlingerichthys viohli
+  authority: Arratia 1997
+  first_ma: 149.2
+  last_ma: 145.06
+  interval: Tithonian
+  reference: original description
+formations:
+- formation: Solnhofen
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bayern]
+  interval: Early Tithonian
+  occurrences: 1
+  ma: [145.06, 149.2]
+  id: altmuhltal-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/199829d3-183a-4eb3-a35a-a8705d28cb56/vector.svg
+  png: https://images.phylopic.org/images/199829d3-183a-4eb3-a35a-a8705d28cb56/raster/512x185.png
+  page: https://www.phylopic.org/images/199829d3-183a-4eb3-a35a-a8705d28cb56
+  attribution: www.studiospectre.com
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Hemigrammus rhodostomus
+  matched: Ostariophysi
+  genus_level: false
+sources:
+- kind: original
+  text: G. Arratia. 1997. Basal teleosts and teleostean phylogeny. Palaeo-Ichthyologica 7:1-168
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tischlingerichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tischlingerichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Otocephala”. English Wikipedia, revision 1367836118.
+  url: https://en.wikipedia.org/w/index.php?title=Otocephala&oldid=1367836118
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -5,16 +5,24 @@ group: Puca
 country: Bolivia
 regions: [Chuquisaca, Cochabamba, Potosí]
 location:
-  lat: -18.115
-  lng: -65.809
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  lat: -19.142
+  lng: -65.852
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 72.2
-  last_ma: 66.0
+  last_ma: 61.66
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., lacustrine - large, estuary/bay, terrestrial indet.]
-lithology: [sandstone, '"limestone"', '"carbonate"', not reported]
-pbdb_collections: ['12855', '36234', '67656', '114971', '214890']
+environment:
+- marine indet.
+- terrestrial indet.
+- lacustrine - large
+- estuary/bay
+- fluvial-lacustrine indet.
+- marginal marine indet.
+- fluvial-deltaic indet.
+lithology: [not reported, sandstone, '"shale"', '"limestone"']
+pbdb_collections: ['12855', '36234', '67656', '114971', '214890', '219905', '219909', '219925', '219926', '219929',
+  '219930', '229878']
 includes: []
 summary: ''
 paleoenvironment: ''
