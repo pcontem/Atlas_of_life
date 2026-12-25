@@ -187,6 +187,18 @@ def taxobox(wt):
 GENUS_WORDS = re.compile(r"\b(genus|genera)\b", re.I)
 
 
+def about_genus(g, text):
+    """True when an article is about the genus: it says that the genus is (or was, are, were) one, or it is the article of
+    the only species of a genus with a single species ("the only species in the monotypic genus Anilany", 2026-12-25)."""
+    head, e = text[:1500], re.escape(g)
+    if re.search(rf"\b{e}\b[^.]{{0,120}}\b(is|was|are|were)\b[^.]{{0,80}}{GENUS_WORDS.pattern}", head):
+        return True
+    if re.search(rf"\bspecies of [^.]{{0,40}}\bin the genus,? {e}\b, the only genus\b", head):
+        return True
+    return bool(re.search(rf"\b(only|sole|single)\b[^.]{{0,60}}\b(species|member|representative)\b[^.]{{0,60}}\bgenus,? {e}\b"
+                          rf"|\bmonotypic genus,? {e}\b|\bmonotypic\b[^.]{{0,40}}\bgenus {e}\b", head))
+
+
 def wiki(names, titles=None):
     """titles: {genus: article title to ask for instead of the genus name} (e.g. "Mei (dinosaur)")."""
     titles = titles or {}
@@ -222,12 +234,11 @@ def wiki(names, titles=None):
         pg = (e.get("query", {}).get("pages") or [{}])[0]
         w["text"] = pg.get("extract", "")
         # a redirect to a family or a broader article is flagged so the entry does not mistake it for the genus
-        w["about_genus"] = bool(re.search(rf"\b{re.escape(g)}\b[^.]{{0,120}}\b(is|was)\b[^.]{{0,80}}{GENUS_WORDS.pattern}",
-                                          w["text"][:1500]))
+        w["about_genus"] = about_genus(g, w["text"])
     return res
 
 
-RETRY_TAGS = ("genus", "dinosaur", "bird", "reptile", "animal", "mammal", "pterosaur")
+RETRY_TAGS = ("genus", "frog", "dinosaur", "bird", "reptile", "animal", "mammal", "pterosaur")
 
 
 def wiki_retry(wk, tags=RETRY_TAGS):
