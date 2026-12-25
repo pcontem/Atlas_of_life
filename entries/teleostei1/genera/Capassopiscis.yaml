@@ -1,0 +1,78 @@
+name: Capassopiscis
+rank: genus
+parent: pantodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Taverne 2022
+type_species: Capassopiscis pankowskii
+type_species_note: The only valid species.
+summary: A pantodontid from the Late Cretaceous (Cenomanian) of Lebanon, known from one species, C. pankowskii.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Capassopiscis pankowskii
+  authority: Taverne 2022
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-haqel-lebanon
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/aa64ea26-f075-4851-b654-27f9a21ad99f/vector.svg
+  png: https://images.phylopic.org/images/aa64ea26-f075-4851-b654-27f9a21ad99f/raster/512x356.png
+  page: https://www.phylopic.org/images/aa64ea26-f075-4851-b654-27f9a21ad99f
+  attribution: Maija Karala
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Pantodon buccholzi
+  matched: Pantodontidae
+  genus_level: false
+  w: 512
+  h: 356
+sources:
+- kind: original
+  text: 'Taverne, L. 2022. The Pantodontidae (Teleostei, Osteoglossomorpha) from the marine Cenomanian (Upper Cretaceous)
+    of Lebanon. 4°. Capassopiscis pankowskii gen. and sp. nov. Geo-Eco-Trop. 46(1): 149–158.'
+- kind: original
+  text: "L. Taverne. 2022. The Pantodontidae (Teleostei, Osteoglossomorpha) from the marine Cenomanian\r\n(Upper\
+    \ Cretaceous) of Lebanon. 4°. Capassopiscis pankowskii gen. and sp. nov. Geo-Eco-Trop 46:149-158"
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Capassopiscis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Capassopiscis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Pantodontidae”. English Wikipedia, revision 1355281751.
+  url: https://en.wikipedia.org/w/index.php?title=Pantodontidae&oldid=1355281751
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Pantodontidae) without further data: read the original description for species,
+    age, locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

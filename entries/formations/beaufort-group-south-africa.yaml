@@ -19,19 +19,20 @@ regions:
 - Venterstad
 - Western Cape
 location:
-  lat: -31.981
-  lng: 24.311
-  basis: median of 152 PBDB collections that yielded the atlas genera
+  lat: -31.95
+  lng: 24.467
+  basis: median of 167 PBDB collections that yielded the atlas genera
 age:
   first_ma: 298.9
-  last_ma: 241.464
+  last_ma: 201.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
 - terrestrial indet.
-- fluvial-deltaic indet.
 - fluvial-lacustrine indet.
-- fluvial indet.
 - lacustrine indet.
+- fluvial indet.
+- fluvial-deltaic indet.
+- '"channel"'
 lithology: [not reported, '"siliciclastic"', sandstone, mudstone]
 pbdb_collections:
 - '75451'
@@ -39,6 +40,8 @@ pbdb_collections:
 - '92414'
 - '92419'
 - '94365'
+- '96328'
+- '101956'
 - '105603'
 - '105607'
 - '105609'
@@ -47,10 +50,17 @@ pbdb_collections:
 - '115685'
 - '115686'
 - '116452'
+- '131108'
 - '131112'
+- '131927'
+- '143714'
 - '144271'
 - '144272'
 - '144333'
+- '145516'
+- '145593'
+- '145594'
+- '145597'
 - '171029'
 - '171146'
 - '171337'
@@ -183,9 +193,15 @@ pbdb_collections:
 - '196325'
 - '196326'
 - '196819'
+- '196999'
 - '197000'
 - '197271'
+- '220878'
+- '220879'
 - '221402'
+- '231863'
+- '231864'
+- '231865'
 includes:
 - PBDB places these beds in the Beaufort Group without naming the formation.
 summary: ''

@@ -1,0 +1,69 @@
+name: Moldavichthys
+rank: genus
+parent: alosidae
+incertae_sedis: false
+placement_note: ''
+authority: Baykina and Schwarzhans 2017
+type_species: Moldavichthys switshenskae
+type_species_note: The only valid species.
+summary: Small shad from the middle Miocene sea that covered Moldova.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 13.82
+  last_ma: 11.63
+  early_interval: Serravallian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Moldavichthys switshenskae
+  authority: Baykina and Schwarzhans 2017
+  first_ma: 13.82
+  last_ma: 11.63
+  interval: Serravallian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Moldova
+  regions: []
+  interval: Serravallian
+  occurrences: 1
+  ma: [11.63, 13.82]
+  id: unnamed-karpov-yar-locality-moldova
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3c305765-28b7-4bfb-897f-6f516992a965/vector.svg
+  png: https://images.phylopic.org/images/3c305765-28b7-4bfb-897f-6f516992a965/raster/512x217.png
+  page: https://www.phylopic.org/images/3c305765-28b7-4bfb-897f-6f516992a965
+  attribution: Felix Vaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Alosa sapidissima
+  matched: Alosidae
+  genus_level: false
+sources:
+- kind: original
+  text: E. M. Baykina and W. W. Schwarzhans. 2017. Review of “Clupea humilis” from the Sarmatian of Moldova and
+    description of Moldavichthys switshenskae gen. et sp. nov. Swiss Journal of Palaeontology 136(1):141-149
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Moldavichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Moldavichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'Sources disagree on validity: GBIF: doubtful.'
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

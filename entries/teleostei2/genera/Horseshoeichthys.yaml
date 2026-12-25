@@ -1,0 +1,105 @@
+name: Horseshoeichthys
+rank: genus
+parent: ellimmichthyiformes
+incertae_sedis: true
+placement_note: The cited sources place it in Ellimmichthyiformes but do not settle its position inside the group.
+authority: Newbrey et al. 2010
+type_species: Horseshoeichthys armaserratus
+type_species_note: The only valid species.
+summary: Freshwater double-armoured herring from the Late Cretaceous of Alberta, Canada.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 66
+  early_interval: Santonian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Horseshoeichthys armaserratus
+  authority: Newbrey et al. 2010
+  first_ma: 83.6
+  last_ma: 66
+  interval: Campanian–Maastrichtian
+  reference: original description
+formations:
+- formation: Milk River
+  group: ''
+  members: [Deadhorse Coulee]
+  country: Canada
+  regions: [Alberta]
+  interval: Late Santonian
+  occurrences: 2
+  ma: [83.6, 85.7]
+  id: milk-river-canada
+- formation: Dinosaur Park
+  group: Belly River
+  members: []
+  country: Canada
+  regions: [Alberta, Saskatchewan]
+  interval: Middle Campanian–Late Campanian
+  occurrences: 2
+  ma: [72.2, 83.6]
+  id: dinosaur-park-canada
+- formation: Foremost
+  group: ''
+  members: []
+  country: Canada
+  regions: [Alberta]
+  interval: Middle Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: foremost-canada
+- formation: Horseshoe Canyon
+  group: Edmonton
+  members: [Tolman]
+  country: Canada
+  regions: [Alberta]
+  interval: Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: horseshoe-canyon-canada
+- formation: Prince Creek
+  group: ''
+  members: []
+  country: United States
+  regions: [Alaska]
+  interval: Late Campanian
+  occurrences: 1
+  ma: [72.2, 83.6]
+  id: prince-creek-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a10c47a0-c06d-4bba-8c2e-218c69aef500/vector.svg
+  png: https://images.phylopic.org/images/a10c47a0-c06d-4bba-8c2e-218c69aef500/raster/512x204.png
+  page: https://www.phylopic.org/images/a10c47a0-c06d-4bba-8c2e-218c69aef500
+  attribution: Andrew A. Farke
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Diplomystus dentatus
+  matched: Ellimmichthyiformes
+  genus_level: false
+sources:
+- kind: original
+  text: M. G. Newbrey, A. M. Murray, D. B. Brinkman, M. V. H. Wilson, and A. G. Neuman. 2010. A new articulated
+    freshwater fish (Clupeomorpha, Ellimmichthyiformes) from the Horseshoe Canyon Formation, Maastrichtian, of Alberta,
+    Canada. Canadian Journal of Earth Sciences 47:1183-1196
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Horseshoeichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Horseshoeichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

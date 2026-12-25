@@ -1,0 +1,62 @@
+name: Ancylostylos
+rank: genus
+parent: ostariophysi
+incertae_sedis: true
+placement_note: The cited sources place it in Ostariophysi but do not settle its position inside the group.
+authority: Gorjanović-Kramberger 1895
+type_species: Ancylostylos gibbus
+type_species_note: The only valid species.
+summary: Cretaceous fish from Slovenia known from scales, doubtfully an early relative of the milkfish and carps.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ancylostylos gibbus
+  authority: Gorjanović-Kramberger 1895
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Slovenia
+  regions: []
+  interval: Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-mrzlek-slovenia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: D. Gorjanović-Kramberger. 1895. Fosilne ribe Komena, Mrzleka, Hvara i M. Libanona uz dodatak o Oligocenskim
+    ribama Tüffera, Zagora i Trifalja.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ancylostylos (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ancylostylos
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ostariophysi”. English Wikipedia, revision 1380641156.
+  url: https://en.wikipedia.org/w/index.php?title=Ostariophysi&oldid=1380641156
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
