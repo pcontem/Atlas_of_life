@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Large flannel-mouthed characins of rivers west of the Andes in Colombia and Ecuador, with thick lips.
 extant: true
 size:
-  length_m:
-  - 0.8
-  - 0.8
+  length_m: [0.8, 0.8]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -36,15 +34,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CO
-  - EC
+  countries: [CO, EC]
   introduced: []
   records: 5079
   gbif_key: 2352118
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -88,9 +84,10 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: Jimenez-Segura, L. 2016. ''Ichthyoelephas longirostris''. The IUCN Red List of Threatened Species 2016. doi:10.2305/IUCN.UK.2016-1.RLTS.T49830164A61473798.en
+  text: Jimenez-Segura, L. 2016. Ichthyoelephas longirostris. The IUCN Red List of Threatened Species 2016. doi:10.2305/IUCN.UK.2016-1.RLTS.T49830164A61473798.en
 - kind: database
-  text: Catalogue of Life, latest release — Ichthyoelephas Posada, 1909 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Ichthyoelephas Posada, 1909 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVG6N
 - kind: encyclopedia
   text: Wikipedia contributors. “Ichthyoelephas”. English Wikipedia, revision 1354661011.

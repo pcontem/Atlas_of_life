@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1354661694.
 summary: Predatory tetras of southern and eastern South America, with fang-like teeth.
 extant: true
 size:
-  length_m:
-  - 0.31
-  - 0.31
+  length_m: [0.31, 0.31]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -156,16 +154,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BR
-  - UY
+  countries: [AR, BR, UY]
   introduced: []
   records: 1768
   gbif_key: 2353945
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -262,8 +257,8 @@ images:
   file: Oligosarcus pintoi (875-31977).jpg
   url: https://upload.wikimedia.org/wikipedia/commons/d/da/Oligosarcus_pintoi_%28875-31977%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Oligosarcus_pintoi_(875-31977).jpg
-  artist: 'Ribeiro DC, Chagas JMA, Thereza MR, Langeani F (2019) Checklist and key for the identification of fish fauna of
-    the Uberaba River, Upper Paraná River system, Brazil. ZooKeys 875: 129-155. https://doi.org/10.3897/zookeys.875.31977'
+  artist: 'Ribeiro DC, Chagas JMA, Thereza MR, Langeani F (2019) Checklist and key for the identification of fish
+    fauna of the Uberaba River, Upper Paraná River system, Brazil. ZooKeys 875: 129-155. https://doi.org/10.3897/zookeys.875.31977'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2019-09-16'
@@ -330,7 +325,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Oligosarcus Günther, 1864 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Oligosarcus Günther, 1864 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVM53
 - kind: encyclopedia
   text: Wikipedia contributors. “Oligosarcus”. English Wikipedia, revision 1354661694.

@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Bluntnose knifefishes, small electric fishes that hide among plants and roots by day, from Panama to Argentina.
 extant: true
 size:
-  length_m:
-  - 0.46
-  - 0.46
+  length_m: [0.46, 0.46]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -198,21 +196,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BO
-  - BR
-  - CO
-  - EC
-  - GF
-  - PA
-  - PY
+  countries: [AR, BO, BR, CO, EC, GF, PA, PY]
   introduced: []
   records: 969
   gbif_key: 2401789
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -273,8 +263,8 @@ images:
   file: Brachyhypopomus sulivanni 99mm.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Brachyhypopomus_sulivanni_99mm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Brachyhypopomus_sulivanni_99mm.jpg
-  artist: Dihon Leone Zdradek, Universidade Federal de Rondônia ; Fabíola Silva Tomaz, Universidade Federal de Rondônia ;
-    Willian Massaharu Ohara, Universidade Federal do Amazonas. Instituto de Ciências Biológicas
+  artist: Dihon Leone Zdradek, Universidade Federal de Rondônia ; Fabíola Silva Tomaz, Universidade Federal de Rondônia
+    ; Willian Massaharu Ohara, Universidade Federal do Amazonas. Instituto de Ciências Biológicas
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2025-01-30'
@@ -293,8 +283,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Carvalho, L.N. 2013. Second floor, please: the fish fauna of floating litter banks in Amazonian streams and rivers.
-    Neotrop. Ichthyol. 11(1): 78–91. doi:10.1590/S1679-62252013000100010'
+  text: 'Carvalho, L.N. 2013. Second floor, please: the fish fauna of floating litter banks in Amazonian streams
+    and rivers. Neotrop. Ichthyol. 11(1): 78–91. doi:10.1590/S1679-62252013000100010'
 - kind: database
   text: Catalogue of Life, latest release — Brachyhypopomus Mago-Leccia, 1994 and its accepted living species (downloaded
     2026-12-25).

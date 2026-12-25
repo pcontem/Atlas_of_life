@@ -262,18 +262,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - CO
-  - EC
-  - GF
-  - TT
+  countries: [BR, CO, EC, GF, TT]
   introduced: []
   records: 8901
   gbif_key: 2352642
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -437,16 +432,17 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Thomaz, T. 2015. Molecular phylogeny of the subfamily Stevardiinae Gill, 1858 (Characiformes: Characidae): classification
-    and the evolution of reproductive traits. BMC Evolutionary Biology 15(1). doi:10.1186/s12862-015-0403-4'
+  text: 'Thomaz, T. 2015. Molecular phylogeny of the subfamily Stevardiinae Gill, 1858 (Characiformes: Characidae):
+    classification and the evolution of reproductive traits. BMC Evolutionary Biology 15(1). doi:10.1186/s12862-015-0403-4'
 - kind: literature
-  text: 'Román-Valencia, C. 2013. Three new species of ''''Hemibrycon'''' (Characiformes: Characidae) from the Magdalena River
-    Basin, Colombia. Revista de Biología Tropical 61(3): 1365–1387. doi:10.15517/rbt.v61i3.11965'
+  text: 'Román-Valencia, C. 2013. Three new species of Hemibrycon (Characiformes: Characidae) from the Magdalena
+    River Basin, Colombia. Revista de Biología Tropical 61(3): 1365–1387. doi:10.15517/rbt.v61i3.11965'
 - kind: literature
-  text: 'Román-Valencia, C. 2014. A new species of ''''Hemibrycon'''' (Characiformes, Characidae) from the upper San Juan
+  text: 'Román-Valencia, C. 2014. A new species of Hemibrycon (Characiformes, Characidae) from the upper San Juan
     River drainage, Pacific versant, Colombia. ZooKeys(454): 109–125. doi:10.3897/zookeys.454.6954'
 - kind: database
-  text: Catalogue of Life, latest release — Hemibrycon Günther, 1864 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Hemibrycon Günther, 1864 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVCWX
 - kind: encyclopedia
   text: Wikipedia contributors. “Hemibrycon”. English Wikipedia, revision 1392641958.

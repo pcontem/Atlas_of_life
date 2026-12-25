@@ -42,35 +42,20 @@ formations:
   group: ''
   members: []
   country: Colombia
-  regions:
-  - Guajira
+  regions: [Guajira]
   interval: Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: castilletes-colombia
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BO
-  - BR
-  - CO
-  - EC
-  - ID
-  - IN
-  - PE
-  - SG
-  - TH
-  - US
-  - VE
-  - VN
+  countries: [AR, BO, BR, CO, EC, ID, IN, PE, SG, TH, US, VE, VN]
   introduced: []
   records: 3588
   gbif_key: 2353218
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -138,16 +123,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: G. A. Ballen, C. Jaramillo, F. C. P. Dagosta, and M. C. C. de Pinna. 2022. A fossil fish assemblage from the middle
-    Miocene of the Cocinetas Basin, northern Colombia. Papers in Palaeontology
+  text: G. A. Ballen, C. Jaramillo, F. C. P. Dagosta, and M. C. C. de Pinna. 2022. A fossil fish assemblage from
+    the middle Miocene of the Cocinetas Basin, northern Colombia. Papers in Palaeontology
 - kind: literature
-  text: 'Escobar, M.D. 2019. A new species of ''''Piaractus'''' (Characiformes: Serrasalmidae) from the Orinoco Basin with
-    a redescription of ''''Piaractus brachypomus''''. Journal of Fish Biology 95(2): 411–427. doi:10.1111/jfb.13990'
+  text: 'Escobar, M.D. 2019. A new species of Piaractus (Characiformes: Serrasalmidae) from the Orinoco Basin with
+    a redescription of Piaractus brachypomus. Journal of Fish Biology 95(2): 411–427. doi:10.1111/jfb.13990'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Piaractus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Piaractus
 - kind: database
-  text: Catalogue of Life, latest release — Piaractus Eigenmann, 1903 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Piaractus Eigenmann, 1903 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVQ7G
 - kind: encyclopedia
   text: Wikipedia contributors. “Piaractus”. English Wikipedia, revision 1356527909.

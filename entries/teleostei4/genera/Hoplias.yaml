@@ -138,53 +138,38 @@ formations:
   group: ''
   members: []
   country: Bolivia
-  regions:
-  - Mizque
+  regions: [Mizque]
   interval: Danian
   occurrences: 1
-  ma:
-  - 61.66
-  - 66.0
+  ma: [61.66, 66.0]
+  id: santa-lucia-bolivia
 - formation: San Gregorio
   group: ''
-  members:
-  - Vergel
+  members: [Vergel]
   country: Venezuela
-  regions:
-  - Falcon
+  regions: [Falcon]
   interval: Late Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: san-gregorio-venezuela
 - formation: Pebas
   group: ''
   members: []
   country: Peru
-  regions:
-  - Loreto
+  regions: [Loreto]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: pebas-peru
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BO
-  - BR
-  - CO
-  - EC
-  - GF
-  - PE
-  - SR
+  countries: [AR, BO, BR, CO, EC, GF, PE, SR]
   introduced: []
   records: 32135
   gbif_key: 2352224
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -336,8 +321,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: C. de Muizon, M. Gayet, A. Lavenu, L. G. Marshall, B. Sige, and C. Villaroel. 1983. Late Cretaceous vertebrates, including
-    mammals, from Tiupampa, Southcentral Bolivia. Geobios 16(6):747-753
+  text: C. de Muizon, M. Gayet, A. Lavenu, L. G. Marshall, B. Sige, and C. Villaroel. 1983. Late Cretaceous vertebrates,
+    including mammals, from Tiupampa, Southcentral Bolivia. Geobios 16(6):747-753
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hoplias (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hoplias

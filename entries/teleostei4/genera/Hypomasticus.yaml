@@ -88,16 +88,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - GF
-  - SR
+  countries: [BR, GF, SR]
   introduced: []
   records: 727
   gbif_key: 4837869
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -165,7 +162,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Hypomasticus Borodin, 1929 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Hypomasticus Borodin, 1929 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVF48
 - kind: encyclopedia
   text: Wikipedia contributors. “Hypomasticus”. English Wikipedia, revision 1355333933.

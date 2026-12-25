@@ -196,18 +196,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - CO
-  - GF
-  - SR
-  - VE
+  countries: [BR, CO, GF, SR, VE]
   introduced: []
   records: 1391
   gbif_key: 2353546
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -217,17 +212,17 @@ fossil_material:
 biology: ''
 images:
 - kind: photo
-  file: Astyanax anterior, MPEG 18207, 81.6 mm Fish species collected in the southern Guiana Shield tributaries of the Amazonas
-    River-1 (cropped).jpg
+  file: Astyanax anterior, MPEG 18207, 81.6 mm Fish species collected in the southern Guiana Shield tributaries
+    of the Amazonas River-1 (cropped).jpg
   url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Astyanax_anterior%2C_MPEG_18207%2C_81.6_mm_Fish_species_collected_in_the_southern_Guiana_Shield_tributaries_of_the_Amazonas_River-1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Astyanax_anterior,_MPEG_18207,_81.6_mm_Fish_species_collected_in_the_southern_Guiana_Shield_tributaries_of_the_Amazonas_River-1_(cropped).jpg
-  artist: Dutra, G.M.; Freitas, T.M.S.; Prudente, B.S.; Salvador, G.N.; Leão, M.D.V.; Peixoto, L.A.W.; Mendonça, M.B.; Netto-Ferreira,
-    A.L.; Silva, F.R.; Montag, L.F.A.; Wosiacki, W.B.
+  artist: Dutra, G.M.; Freitas, T.M.S.; Prudente, B.S.; Salvador, G.N.; Leão, M.D.V.; Peixoto, L.A.W.; Mendonça,
+    M.B.; Netto-Ferreira, A.L.; Silva, F.R.; Montag, L.F.A.; Wosiacki, W.B.
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-03-02'
-  caption: 'Jupiaba: Astyanax anterior, MPEG 18207, 81.6 mm Fish species collected in the southern Guiana Shield tributaries
-    of the Amazonas River-1 (cropped)'
+  caption: 'Jupiaba: Astyanax anterior, MPEG 18207, 81.6 mm Fish species collected in the southern Guiana Shield
+    tributaries of the Amazonas River-1 (cropped)'
   width: 249
   height: 103
   review: unreviewed
@@ -374,10 +369,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Melo, Bruno F; Ota, Rafaela P; Benine, Ricardo C; Carvalho, Fernando R; Lima, Flavio C T; Mattox, George M T; Souza,
-    Camila S; Faria, Tiago C; Reia, Lais; Roxo, Fabio F; Valdez-Moreno, Martha; Near, Thomas J; Oliveira, Claudio 2024. Phylogenomics
-    of Characidae, a hyper-diverse Neotropical freshwater fish lineage, with a phylogenetic classification including four
-    families (Teleostei: Characiformes). Zoological Journal of the Linnean Society 202(1). doi:10.1093/zoolinnean/zlae101'
+  text: 'Melo, Bruno F; Ota, Rafaela P; Benine, Ricardo C; Carvalho, Fernando R; Lima, Flavio C T; Mattox, George
+    M T; Souza, Camila S; Faria, Tiago C; Reia, Lais; Roxo, Fabio F; Valdez-Moreno, Martha; Near, Thomas J; Oliveira,
+    Claudio 2024. Phylogenomics of Characidae, a hyper-diverse Neotropical freshwater fish lineage, with a phylogenetic
+    classification including four families (Teleostei: Characiformes). Zoological Journal of the Linnean Society
+    202(1). doi:10.1093/zoolinnean/zlae101'
 - kind: database
   text: Catalogue of Life, latest release — Jupiaba Zanata, 1997 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVHKZ

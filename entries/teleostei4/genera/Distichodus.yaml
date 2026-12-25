@@ -195,21 +195,17 @@ formations:
   regions: []
   interval: Miocene–Pliocene
   occurrences: 6
-  ma:
-  - 2.58
-  - 23.04
+  ma: [2.58, 23.04]
+  id: nkondo-uganda
 - formation: Koobi Fora
   group: ''
-  members:
-  - Okote
-  - Upper Burgi
+  members: [Okote, Upper Burgi]
   country: Kenya
   regions: []
   interval: Gelasian–Calabrian
   occurrences: 2
-  ma:
-  - 0.774
-  - 2.58
+  ma: [0.774, 2.58]
+  id: koobi-fora-kenya
 - formation: Nyaburogo
   group: Albertine
   members: []
@@ -217,9 +213,8 @@ formations:
   regions: []
   interval: Miocene–Pliocene
   occurrences: 2
-  ma:
-  - 2.58
-  - 23.04
+  ma: [2.58, 23.04]
+  id: nyaburogo-uganda
 - formation: Kakara
   group: Albertine
   members: []
@@ -227,9 +222,8 @@ formations:
   regions: []
   interval: Late Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: kakara-uganda
 - formation: Lusso Beds
   group: Semliki
   members: []
@@ -237,31 +231,26 @@ formations:
   regions: []
   interval: Pliocene–Pleistocene
   occurrences: 1
-  ma:
-  - 0.0117
-  - 5.333
+  ma: [0.0117, 5.333]
+  id: lusso-beds-dr-congo
 - formation: Nawata
   group: ''
-  members:
-  - Lower Nawata
+  members: [Lower Nawata]
   country: Kenya
   regions: []
   interval: Tortonian–Messinian
   occurrences: 1
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: nawata-kenya
 - formation: Nachukui
   group: ''
-  members:
-  - Apak
+  members: [Apak]
   country: Kenya
   regions: []
   interval: Zanclean–Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: nachukui-kenya
 - formation: Lokone Sandstone
   group: ''
   members: []
@@ -269,38 +258,26 @@ formations:
   regions: []
   interval: Late Oligocene
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: lokone-sandstone-kenya
 - formation: Maradah
   group: ''
-  members:
-  - Qarat Jahanam
+  members: [Qarat Jahanam]
   country: Libya
   regions: []
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: maradah-libya
 distribution:
   summary: ''
-  countries:
-  - CD
-  - CF
-  - CI
-  - GA
-  - ML
-  - MZ
-  - TD
-  - UG
-  - ZW
+  countries: [CD, CF, CI, GA, ML, MZ, TD, UG, ZW]
   introduced: []
   records: 153
   gbif_key: 2355309
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -464,20 +441,21 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: T. Argyriou, T. D. Cook, A. M. Muftah, P. Pavlakis, N. T. Boaz, and A. M. Murray. 2015. A fish assemblage from an
-    early Miocene horizon from Jabal Zaltan, Libya. Journal of African Earth Sciences 102:86-101
+  text: T. Argyriou, T. D. Cook, A. M. Muftah, P. Pavlakis, N. T. Boaz, and A. M. Murray. 2015. A fish assemblage
+    from an early Miocene horizon from Jabal Zaltan, Libya. Journal of African Earth Sciences 102:86-101
 - kind: literature
-  text: 2010. Diet comparison in three species of Distichodus Müller & Troschel, 1845 (Distichodontidae, Pisces) of Pool Malebo,
-    Congo River (Democratic Republic of Congo). International Journal of Biological and Chemical Sciences 4(1). doi:10.4314/ijbcs.v4i1.54240
+  text: 2010. Diet comparison in three species of Distichodus Müller & Troschel, 1845 (Distichodontidae, Pisces)
+    of Pool Malebo, Congo River (Democratic Republic of Congo). International Journal of Biological and Chemical
+    Sciences 4(1). doi:10.4314/ijbcs.v4i1.54240
 - kind: literature
-  text: '2020. Pattern and timing of diversification in the African freshwater fish genus Distichodus (Characiformes: Distichodontidae).
-    BMC Evolutionary Biology 20. doi:10.1186/s12862-020-01615-6'
+  text: '2020. Pattern and timing of diversification in the African freshwater fish genus Distichodus (Characiformes:
+    Distichodontidae). BMC Evolutionary Biology 20. doi:10.1186/s12862-020-01615-6'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Distichodus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Distichodus
 - kind: database
-  text: Catalogue of Life, latest release — Distichodus Müller & Troschel, 1844 and its accepted living species (downloaded
-    2026-12-25).
+  text: Catalogue of Life, latest release — Distichodus Müller & Troschel, 1844 and its accepted living species
+    (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV72L
 - kind: encyclopedia
   text: Wikipedia contributors. “Distichodus”. English Wikipedia, revision 1372352557.

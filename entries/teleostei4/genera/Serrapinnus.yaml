@@ -118,18 +118,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BR
-  - CO
-  - GF
-  - PY
+  countries: [AR, BR, CO, GF, PY]
   introduced: []
   records: 1182
   gbif_key: 2353306
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -154,8 +149,8 @@ images:
   file: Serrapinnus piaba.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/2/23/Serrapinnus_piaba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Serrapinnus_piaba.jpg
-  artist: Nathalia Kaluana Rodrigues da Costa, Roney Emanuel Costa de Paiva, Márcio Joaquim da Silva, Telton Pedro Anselmo
-    Ramos, Sergio Maia Queiroz Lima
+  artist: Nathalia Kaluana Rodrigues da Costa, Roney Emanuel Costa de Paiva, Márcio Joaquim da Silva, Telton Pedro
+    Anselmo Ramos, Sergio Maia Queiroz Lima
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   date: '2017-11-13'
@@ -222,7 +217,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Serrapinnus Malabarba, 1998 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Serrapinnus Malabarba, 1998 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVSGD
 - kind: encyclopedia
   text: Wikipedia contributors. “Serrapinnus”. English Wikipedia, revision 1360319297.

@@ -592,24 +592,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BO
-  - BR
-  - CO
-  - EC
-  - GF
-  - PE
-  - PY
-  - SR
-  - UY
-  - VE
+  countries: [AR, BO, BR, CO, EC, GF, PE, PY, SR, UY, VE]
   introduced: []
   records: 4578
   gbif_key: 2352343
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -773,12 +762,13 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Oliveira-Silva, Leonardo; Britzke, Ricardo; Meza-Vargas, Vanessa; Hidalgo, Max H.; Faustino-Fuster, Dario; Oliveira,
-    Claudio; Zanata, Angela Maria 2026. Morphological and molecular evidence reveals a new species of Characidium from the
-    Ucayali-Urubamba Piedmont, Peru, and novel molecular clades are proposed within the genus. Journal of Fish Biology 108(2):
-    584–595. doi:10.1111/jfb.70261'
+  text: 'Oliveira-Silva, Leonardo; Britzke, Ricardo; Meza-Vargas, Vanessa; Hidalgo, Max H.; Faustino-Fuster, Dario;
+    Oliveira, Claudio; Zanata, Angela Maria 2026. Morphological and molecular evidence reveals a new species of
+    Characidium from the Ucayali-Urubamba Piedmont, Peru, and novel molecular clades are proposed within the genus.
+    Journal of Fish Biology 108(2): 584–595. doi:10.1111/jfb.70261'
 - kind: database
-  text: Catalogue of Life, latest release — Characidium Reinhardt, 1867 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Characidium Reinhardt, 1867 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV4ZS
 - kind: encyclopedia
   text: Wikipedia contributors. “Characidium”. English Wikipedia, revision 1389210065.

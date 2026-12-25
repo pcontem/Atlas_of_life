@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Voladoras of Panama, Colombia and Ecuador, often merged into Lebiasina.
 extant: true
 size:
-  length_m:
-  - 0.16
-  - 0.16
+  length_m: [0.16, 0.16]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -78,17 +76,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CO
-  - CR
-  - EC
-  - PA
+  countries: [CO, CR, EC, PA]
   introduced: []
   records: 140
   gbif_key: 2355595
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -132,7 +126,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Piabucina Valenciennes, 1850 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Piabucina Valenciennes, 1850 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVQ77
 - kind: encyclopedia
   text: Wikipedia contributors. “Lebiasina”. English Wikipedia, revision 1354662076.

@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Flagtail prochilodus, with a banded tail fin, migrating detritus eaters of the Amazon and Orinoco.
 extant: true
 size:
-  length_m:
-  - 0.54
-  - 0.54
+  length_m: [0.54, 0.54]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -60,17 +58,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - CO
-  - GF
-  - PE
+  countries: [BR, CO, GF, PE]
   introduced: []
   records: 12237
   gbif_key: 2352125
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -210,7 +204,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Semaprochilodus Fowler, 1941 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Semaprochilodus Fowler, 1941 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVTP4
 - kind: encyclopedia
   text: Wikipedia contributors. “Semaprochilodus”. English Wikipedia, revision 1355333632.

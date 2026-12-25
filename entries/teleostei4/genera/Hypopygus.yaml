@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Dwarf knifefishes, among the smallest electric fishes, from the Amazon, Orinoco and Guianas.
 extant: true
 size:
-  length_m:
-  - 0.122
-  - 0.122
+  length_m: [0.122, 0.122]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -84,17 +82,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - CO
-  - GF
-  - VE
+  countries: [BR, CO, GF, VE]
   introduced: []
   records: 355
   gbif_key: 2401763
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -126,21 +120,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'de Santana, C.D. 2011. Phylogenetic interrelationships, taxonomy, and reductive evolution in the Neotropical electric
-    fish genus ''''Hypopygus'''' (Teleostei, Ostariophysi, Gymnotiformes). Zoological Journal of the Linnean Society 163(4):
-    1096–1156. doi:10.1111/j.1096-3642.2011.00736.x'
+  text: 'de Santana, C.D. 2011. Phylogenetic interrelationships, taxonomy, and reductive evolution in the Neotropical
+    electric fish genus Hypopygus (Teleostei, Ostariophysi, Gymnotiformes). Zoological Journal of the Linnean Society
+    163(4): 1096–1156. doi:10.1111/j.1096-3642.2011.00736.x'
 - kind: literature
-  text: 'Peixoto, Luiz Antônio Wanderley; Dutra, Guilherme Moreira; de Santana, Carlos David; Wosiacki, Wolmar Benjamin 2013.
-    A new species of the electric fish genus ''''Hypopygus'''' (Gymnotiformes: Hypopomidae) from the Lower Amazon Basin, Brazil.
-    Copeia 2013(2): 232–237. doi:10.1643/CI-12-087'
+  text: 'Peixoto, Luiz Antônio Wanderley; Dutra, Guilherme Moreira; de Santana, Carlos David; Wosiacki, Wolmar Benjamin
+    2013. A new species of the electric fish genus Hypopygus (Gymnotiformes: Hypopomidae) from the Lower Amazon
+    Basin, Brazil. Copeia 2013(2): 232–237. doi:10.1643/CI-12-087'
 - kind: literature
-  text: 'Carvalho, L.N. 2013. Second floor, please: the fish fauna of floating litter banks in Amazonian streams and rivers.
-    Neotropical Ichthyology 11(1): 78–91. doi:10.1590/S1679-62252013000100010'
+  text: 'Carvalho, L.N. 2013. Second floor, please: the fish fauna of floating litter banks in Amazonian streams
+    and rivers. Neotropical Ichthyology 11(1): 78–91. doi:10.1590/S1679-62252013000100010'
 - kind: literature
-  text: 'Crampton, W.G.R. 2004. ''''Steatogenys ocellatus'''': a new species of neotropical electric fish (Gymnotiformes:
+  text: 'Crampton, W.G.R. 2004. Steatogenys ocellatus: a new species of neotropical electric fish (Gymnotiformes:
     Hypopomidae) from the Lowland Amazon Basin. Copeia 2004(1): 78–91. doi:10.1643/ci-03-072ri'
 - kind: database
-  text: Catalogue of Life, latest release — Hypopygus Hoedeman, 1962 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Hypopygus Hoedeman, 1962 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVFBB
 - kind: encyclopedia
   text: Wikipedia contributors. “Hypopygus”. English Wikipedia, revision 1363071548.

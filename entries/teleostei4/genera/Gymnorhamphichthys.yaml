@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1293700405.
 summary: Sand knifefishes that bury themselves in sand by day, with a long tubular snout.
 extant: true
 size:
-  length_m:
-  - 0.23
-  - 0.23
+  length_m: [0.23, 0.23]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -60,16 +58,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - CO
-  - VE
+  countries: [BR, CO, VE]
   introduced: []
   records: 364
   gbif_key: 2401950
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -94,8 +89,8 @@ images:
   file: Gymnorhamphichthys rondoni 130mm.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/b/b7/Gymnorhamphichthys_rondoni_130mm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Gymnorhamphichthys_rondoni_130mm.jpg
-  artist: Dihon Leone Zdradek, Universidade Federal de Rondônia ; Fabíola Silva Tomaz, Universidade Federal de Rondônia ;
-    Willian Massaharu Ohara, Universidade Federal do Amazonas. Instituto de Ciências Biológicas
+  artist: Dihon Leone Zdradek, Universidade Federal de Rondônia ; Fabíola Silva Tomaz, Universidade Federal de Rondônia
+    ; Willian Massaharu Ohara, Universidade Federal do Amazonas. Instituto de Ciências Biológicas
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2025-01-30'
@@ -138,16 +133,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Nijssen, H. 1976. On the species of Gymnorhamphichthys Ellis, 1912, translucent sand-dwelling Gymnotid fishes from
-    South America (Pisces, Cypriniformes, Gymnotoidei). Studies on Neotropical Fauna and Environment 11(1–2): 37–63. doi:10.1080/01650527609360496'
+  text: 'Nijssen, H. 1976. On the species of Gymnorhamphichthys Ellis, 1912, translucent sand-dwelling Gymnotid
+    fishes from South America (Pisces, Cypriniformes, Gymnotoidei). Studies on Neotropical Fauna and Environment
+    11(1–2): 37–63. doi:10.1080/01650527609360496'
 - kind: literature
   text: 'Carvalho, T.P. 2011. A New Species of Gymnorhamphichthys (Gymnotiformes: Rhamphichthyidae) from the Paraná–Paraguay
     Basin. Copeia 2011(3): 400–406. doi:10.1643/ci-10-154'
 - kind: literature
-  text: 'Zuanon, J. 2006. A remarkable sand-dwelling fish assemblage from central Amazonia, with comments on the evolution
-    of psammophily in South American freshwater fishes. Neotrop. Ichthyol. 4(1): 107–118. doi:10.1590/S1679-62252006000100012'
+  text: 'Zuanon, J. 2006. A remarkable sand-dwelling fish assemblage from central Amazonia, with comments on the
+    evolution of psammophily in South American freshwater fishes. Neotrop. Ichthyol. 4(1): 107–118. doi:10.1590/S1679-62252006000100012'
 - kind: database
-  text: Catalogue of Life, latest release — Gymnorhamphichthys Ellis, 1912 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Gymnorhamphichthys Ellis, 1912 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVB8T
 - kind: encyclopedia
   text: Wikipedia contributors. “Gymnorhamphichthys”. English Wikipedia, revision 1293700405.

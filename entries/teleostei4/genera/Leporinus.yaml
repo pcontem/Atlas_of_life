@@ -574,20 +574,13 @@ species:
 formations:
 - formation: Pozo
   group: ''
-  members:
-  - Gran Barranca
-  - Pozo Shale
-  - lower
+  members: [Gran Barranca, Pozo Shale, lower]
   country: Peru
-  regions:
-  - Loreto
-  - San Martin
-  - San Martín
+  regions: [Loreto, San Martin, San Martín]
   interval: Middle Eocene–Chattian
   occurrences: 18
-  ma:
-  - 23.04
-  - 48.07
+  ma: [23.04, 48.07]
+  id: pozo-peru
 - formation: Pebas
   group: ''
   members: []
@@ -595,45 +588,35 @@ formations:
   regions: []
   interval: Colhuehuapian–Tortonian
   occurrences: 5
-  ma:
-  - 7.246
-  - 21.0
+  ma: [7.246, 21.0]
+  id: pebas-peru
 - formation: Chambira
   group: ''
   members: []
   country: Peru
-  regions:
-  - Loreto
+  regions: [Loreto]
   interval: Chattian
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: chambira-peru
 - formation: La Victoria
   group: Honda
   members: []
   country: Colombia
-  regions:
-  - Huila
+  regions: [Huila]
   interval: Laventan
   occurrences: 1
-  ma:
-  - 11.0
-  - 13.8
+  ma: [11.0, 13.8]
+  id: la-victoria-colombia
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BR
-  - CO
-  - GF
-  - SR
+  countries: [AR, BR, CO, GF, SR]
   introduced: []
   records: 39410
   gbif_key: 2352324
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -754,8 +737,8 @@ images:
   file: Fish fauna (10.3897-zookeys.875.31977) Figure 6.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/f/fb/Fish_fauna_%2810.3897-zookeys.875.31977%29_Figure_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Fish_fauna_(10.3897-zookeys.875.31977)_Figure_6.jpg
-  artist: 'Ribeiro DC, Chagas JMA, Thereza MR, Langeani F (2019) Checklist and key for the identification of fish fauna of
-    the Uberaba River, Upper Paraná River system, Brazil. ZooKeys 875: 129-155. https://doi.org/10.3897/zookeys.875.31977'
+  artist: 'Ribeiro DC, Chagas JMA, Thereza MR, Langeani F (2019) Checklist and key for the identification of fish
+    fauna of the Uberaba River, Upper Paraná River system, Brazil. ZooKeys 875: 129-155. https://doi.org/10.3897/zookeys.875.31977'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2019-09-16'
@@ -798,17 +781,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. Lundberg. 1997. Freshwater Fishes and their paleobiotic implications.  In R. Kay, R. Madden, R. Cifelli, J. Flynn
-    (eds.), Vertebrate Paleontology in the Neotropics. The Miocene Fauna from La Venta, Colombia
+  text: J. Lundberg. 1997. Freshwater Fishes and their paleobiotic implications.  In R. Kay, R. Madden, R. Cifelli,
+    J. Flynn (eds.), Vertebrate Paleontology in the Neotropics. The Miocene Fauna from La Venta, Colombia
 - kind: literature
-  text: 'Birindelli, José L. O.; Melo, Bruno F.; Ribeiro-Silva, Luís R.; Diniz, Debora; Oliveira, Claudio 2020. A New Species
-    of ''''Hypomasticus'''' from Eastern Brazil Based on Morphological and Molecular Data (Characiformes, Anostomidae). Copeia
-    108(2): 416–425. doi:10.1643/CI-19-335'
+  text: 'Birindelli, José L. O.; Melo, Bruno F.; Ribeiro-Silva, Luís R.; Diniz, Debora; Oliveira, Claudio 2020.
+    A New Species of Hypomasticus from Eastern Brazil Based on Morphological and Molecular Data (Characiformes,
+    Anostomidae). Copeia 108(2): 416–425. doi:10.1643/CI-19-335'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Leporinus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Leporinus
 - kind: database
-  text: Catalogue of Life, latest release — Leporinus Agassiz, 1829 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Leporinus Agassiz, 1829 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVHRK
 - kind: encyclopedia
   text: Wikipedia contributors. “Leporinus”. English Wikipedia, revision 1366346227.

@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Fast, streamlined characins with a dark spot on the side, able to leap from the water.
 extant: true
 size:
-  length_m:
-  - 0.3
-  - 0.3
+  length_m: [0.3, 0.3]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -162,20 +160,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BO
-  - BR
-  - CO
-  - GF
-  - SR
-  - VE
+  countries: [AR, BO, BR, CO, GF, SR, VE]
   introduced: []
   records: 1828
   gbif_key: 2354862
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -339,15 +330,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Beltrão, H. 2012. ''''Hemiodus langeanii'''' (Characiformes: Hemiodontidae), a new species from rio Amana, rio Maués-Açú
-    drainage, Amazon basin, Brazil. Neotropical Ichthyology 10(2): 255-262. doi:10.1590/S1679-62252012000200004'
+  text: 'Beltrão, H. 2012. Hemiodus langeanii (Characiformes: Hemiodontidae), a new species from rio Amana, rio
+    Maués-Açú drainage, Amazon basin, Brazil. Neotropical Ichthyology 10(2): 255-262. doi:10.1590/S1679-62252012000200004'
 - kind: literature
-  text: '2023. Reproductive cycle of the flying fish Hemiodus unimaculatus (Bloch, 1794) (Characiforms: Hemiodontidae) in
-    the upstream area of the Tucurui hydroelectric plant, Pará, Brazil. Acta Zoologica 105(4): 439-449. doi:10.1111/azo.12481'
+  text: '2023. Reproductive cycle of the flying fish Hemiodus unimaculatus (Bloch, 1794) (Characiforms: Hemiodontidae)
+    in the upstream area of the Tucurui hydroelectric plant, Pará, Brazil. Acta Zoologica 105(4): 439-449. doi:10.1111/azo.12481'
 - kind: literature
-  text: 'Carrillo-Briceño, Jorge D.; Aguilera, Orangel A.; Benites-Palomino, Aldo; Hsiou, Annie S.; Birindelli, José L. O.;
-    Adnet, Sylvain; Cadena, Edwin-Alberto; Scheyer, Torsten M. 2021. A historical vertebrate collection from the Middle Miocene
-    of the Peruvian Amazon. Swiss Journal of Palaeontology 140(1): 26. doi:10.1186/s13358-021-00239-7'
+  text: 'Carrillo-Briceño, Jorge D.; Aguilera, Orangel A.; Benites-Palomino, Aldo; Hsiou, Annie S.; Birindelli,
+    José L. O.; Adnet, Sylvain; Cadena, Edwin-Alberto; Scheyer, Torsten M. 2021. A historical vertebrate collection
+    from the Middle Miocene of the Peruvian Amazon. Swiss Journal of Palaeontology 140(1): 26. doi:10.1186/s13358-021-00239-7'
 - kind: database
   text: Catalogue of Life, latest release — Hemiodus Müller, 1842 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVDBY

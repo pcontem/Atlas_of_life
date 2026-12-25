@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Small biting tetra with a keeled chest, from the Amazon and Orinoco.
 extant: true
 size:
-  length_m:
-  - 0.05
-  - 0.05
+  length_m: [0.05, 0.05]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,15 +28,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - CO
+  countries: [BR, CO]
   introduced: []
   records: 66
   gbif_key: 2352752
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -82,7 +78,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Gnathocharax Fowler, 1913 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Gnathocharax Fowler, 1913 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVB8R
 - kind: encyclopedia
   text: Wikipedia contributors. “Gnathocharax”. English Wikipedia, revision 1359362262.

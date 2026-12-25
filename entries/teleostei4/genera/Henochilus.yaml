@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Rare large characin of the Rio Doce in Brazil, long known from old specimens before being found again.
 extant: true
 size:
-  length_m:
-  - 0.413
-  - 0.413
+  length_m: [0.413, 0.413]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,14 +28,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
+  countries: [BR]
   introduced: []
   records: 10
   gbif_key: 2354100
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -57,17 +54,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Vieira, Fábio; Bernardo Mascarenhas Alves, Carlos 2001. Threatened fishes of the world: ''''Henochilus wheatlandii''''
+  text: 'Vieira, Fábio; Bernardo Mascarenhas Alves, Carlos 2001. Threatened fishes of the world: Henochilus wheatlandii
     Garman, 1890 (Characidae). Environmental Biology of Fishes 62(4). doi:10.1023/A:1012233128362'
 - kind: literature
-  text: Silva, Priscilla C.; Santos, Udson; Travenzoli, Natália M.; Zanuncio, Jose C.; Cioffi, Marcelo de B.; Dergam, Jorge
-    A. 2012. The Unique Karyotype of ''Henochilus wheatlandii'', a Critically Endangered Fish Living in a Fast-Developing
+  text: Silva, Priscilla C.; Santos, Udson; Travenzoli, Natália M.; Zanuncio, Jose C.; Cioffi, Marcelo de B.; Dergam,
+    Jorge A. 2012. The Unique Karyotype of Henochilus wheatlandii, a Critically Endangered Fish Living in a Fast-Developing
     Region in Minas Gerais State, Brazil. PLOS ONE 7(7). doi:10.1371/journal.pone.0042278
 - kind: literature
-  text: '2004. Phylogenetic Analysis and Redescription of the Genus Henochilus (Characiformes: Characidae). Copeia 3: 496-506.
-    doi:10.1643/CI-03-202R2'
+  text: '2004. Phylogenetic Analysis and Redescription of the Genus Henochilus (Characiformes: Characidae). Copeia
+    3: 496-506. doi:10.1643/CI-03-202R2'
 - kind: database
-  text: Catalogue of Life, latest release — Henochilus Garman, 1890 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Henochilus Garman, 1890 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVDXV
 - kind: encyclopedia
   text: Wikipedia contributors. “Henochilus”. English Wikipedia, revision 1391780185.

@@ -154,18 +154,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BO
-  - BR
-  - CO
-  - CR
+  countries: [AR, BO, BR, CO, CR]
   introduced: []
   records: 13792
   gbif_key: 2354047
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -281,7 +276,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Roeboides Günther, 1864 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Roeboides Günther, 1864 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KTY9J
 - kind: encyclopedia
   text: Wikipedia contributors. “Roeboides”. English Wikipedia, revision 1362515116.

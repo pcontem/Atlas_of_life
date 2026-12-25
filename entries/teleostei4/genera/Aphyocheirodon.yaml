@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Tetra of the upper Paraná basin in Brazil.
 extant: true
 size:
-  length_m:
-  - 0.15
-  - 0.15
+  length_m: [0.15, 0.15]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,14 +28,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
+  countries: [BR]
   introduced: []
   records: 11
   gbif_key: 2352749
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -57,7 +54,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Aphyocheirodon Eigenmann, 1915 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Aphyocheirodon Eigenmann, 1915 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KTXPR
 - kind: encyclopedia
   text: Wikipedia contributors. “Aphyocheirodon”. English Wikipedia, revision 1355334019.

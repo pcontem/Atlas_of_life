@@ -34,17 +34,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - CO
-  - GF
-  - VE
+  countries: [BR, CO, GF, VE]
   introduced: []
   records: 168
   gbif_key: 2354919
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -57,10 +53,10 @@ images:
   file: Argonectes robertsi from the Lajeado reservoir (1 of 2) (cropped).png
   url: https://upload.wikimedia.org/wikipedia/commons/2/27/Argonectes_robertsi_from_the_Lajeado_reservoir_%281_of_2%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Argonectes_robertsi_from_the_Lajeado_reservoir_(1_of_2)_(cropped).png
-  artist: Renata Bartolette, Carolina Santos Vieira, amille Ferreira Lima Santos, Carlos Danillo Costa Santos, Jefferson Santos
-    Vitória Luduvice, Tamires Silva Passos, Thiago D’avilla, Bruna Oliveira Nascimento, Dário Ernesto, Fernando Henrique Argolo,
-    Alexandre José Mendonça Aguiar, Fernanda Argolo, Marlene Silva Almeida Pereira, Tainara Farias Santos, and Marcelo Fulgêncio
-    Guedes Brito
+  artist: Renata Bartolette, Carolina Santos Vieira, amille Ferreira Lima Santos, Carlos Danillo Costa Santos, Jefferson
+    Santos Vitória Luduvice, Tamires Silva Passos, Thiago D’avilla, Bruna Oliveira Nascimento, Dário Ernesto, Fernando
+    Henrique Argolo, Alexandre José Mendonça Aguiar, Fernanda Argolo, Marlene Silva Almeida Pereira, Tainara Farias
+    Santos, and Marcelo Fulgêncio Guedes Brito
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2017-06-28'
@@ -91,7 +87,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Argonectes Böhlke & Myers, 1956 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Argonectes Böhlke & Myers, 1956 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KTZK3
 - kind: encyclopedia
   text: Wikipedia contributors. “Argonectes”. English Wikipedia, revision 1355334766.

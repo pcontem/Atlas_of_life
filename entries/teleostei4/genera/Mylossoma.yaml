@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Medium-sized disc-shaped pacus of the Amazon, Orinoco and Paraná, important food fishes.
 extant: true
 size:
-  length_m:
-  - 0.285
-  - 0.285
+  length_m: [0.285, 0.285]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 15.98
@@ -54,53 +52,40 @@ species:
 formations:
 - formation: San Gregorio
   group: ''
-  members:
-  - Vergel
+  members: [Vergel]
   country: Venezuela
-  regions:
-  - Falcon
+  regions: [Falcon]
   interval: Late Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: san-gregorio-venezuela
 - formation: Pebas
   group: ''
   members: []
   country: Peru
-  regions:
-  - Loreto
+  regions: [Loreto]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: pebas-peru
 - formation: Castilletes
   group: ''
   members: []
   country: Colombia
-  regions:
-  - Guajira
+  regions: [Guajira]
   interval: Langhian
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: castilletes-colombia
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BO
-  - BR
-  - CO
-  - EC
-  - PE
+  countries: [AR, BO, BR, CO, EC, PE]
   introduced: []
   records: 4053
   gbif_key: 2352709
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -228,18 +213,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: G. A. Ballen, C. Jaramillo, F. C. P. Dagosta, and M. C. C. de Pinna. 2022. A fossil fish assemblage from the middle
-    Miocene of the Cocinetas Basin, northern Colombia. Papers in Palaeontology
+  text: G. A. Ballen, C. Jaramillo, F. C. P. Dagosta, and M. C. C. de Pinna. 2022. A fossil fish assemblage from
+    the middle Miocene of the Cocinetas Basin, northern Colombia. Papers in Palaeontology
 - kind: literature
-  text: 'Carrillo-Briceño, Jorge D.; Aguilera, Orangel A.; Benites-Palomino, Aldo; Hsiou, Annie S.; Birindelli, José L. O.;
-    Adnet, Sylvain; Cadena, Edwin-Alberto; Scheyer, Torsten M. 2021. A historical vertebrate collection from the Middle Miocene
-    of the Peruvian Amazon. Swiss Journal of Palaeontology 140(1): 26. doi:10.1186/s13358-021-00239-7'
+  text: 'Carrillo-Briceño, Jorge D.; Aguilera, Orangel A.; Benites-Palomino, Aldo; Hsiou, Annie S.; Birindelli,
+    José L. O.; Adnet, Sylvain; Cadena, Edwin-Alberto; Scheyer, Torsten M. 2021. A historical vertebrate collection
+    from the Middle Miocene of the Peruvian Amazon. Swiss Journal of Palaeontology 140(1): 26. doi:10.1186/s13358-021-00239-7'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Mylossoma (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mylossoma
 - kind: database
-  text: Catalogue of Life, latest release — Mylossoma Eigenmann & Kennedy, 1903 and its accepted living species (downloaded
-    2026-12-25).
+  text: Catalogue of Life, latest release — Mylossoma Eigenmann & Kennedy, 1903 and its accepted living species
+    (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVLKM
 - kind: encyclopedia
   text: Wikipedia contributors. “Mylossoma”. English Wikipedia, revision 1363688453.

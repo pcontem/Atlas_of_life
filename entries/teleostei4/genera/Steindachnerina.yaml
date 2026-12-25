@@ -166,21 +166,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BO
-  - BR
-  - CO
-  - GF
-  - PE
-  - PY
-  - VE
+  countries: [AR, BO, BR, CO, GF, PE, PY, VE]
   introduced: []
   records: 1307
   gbif_key: 2352147
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -344,7 +336,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Steindachnerina Fowler, 1906 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Steindachnerina Fowler, 1906 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV7H5
 - kind: encyclopedia
   text: Wikipedia contributors. “Steindachnerina”. English Wikipedia, revision 1355334671.

@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1345029078.
 summary: Tucanfishes, pinktail characins with very large scales on the back, from the Amazon, Orinoco and Guianas.
 extant: true
 size:
-  length_m:
-  - 0.3
-  - 0.3
+  length_m: [0.3, 0.3]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -72,18 +70,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - CO
-  - GF
-  - PE
-  - SR
+  countries: [BR, CO, GF, PE, SR]
   introduced: []
   records: 340
   gbif_key: 2353793
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -250,8 +243,8 @@ sources:
   text: 'Richard van der Laan 2014. Family-group names of recent fishes. Zootaxa 3882(2): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: literature
   text: 'Zanata, A.M. 2004. Taxonomic revision of the South American fish genus Chalceus Cuvier (Teleostei: Ostariophysi:
-    Characiformes) with the description of three new species. Zoological Journal of the Linnean Society 140(11): 103–135.
-    doi:10.1111/j.1096-3642.2004.00090.x'
+    Characiformes) with the description of three new species. Zoological Journal of the Linnean Society 140(11):
+    103–135. doi:10.1111/j.1096-3642.2004.00090.x'
 - kind: database
   text: Catalogue of Life, latest release — Chalceus Cuvier, 1818 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV4MP

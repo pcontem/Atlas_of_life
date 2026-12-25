@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Payaras or vampire fishes, large predators with huge lower fangs that fit into holes in the upper jaw.
 extant: true
 size:
-  length_m:
-  - 1.17
-  - 1.17
+  length_m: [1.17, 1.17]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 48.07
@@ -48,20 +46,13 @@ species:
 formations:
 - formation: Pozo
   group: ''
-  members:
-  - Pozo Shale
-  - Pozo Shales
-  - lower
+  members: [Pozo Shale, Pozo Shales, lower]
   country: Peru
-  regions:
-  - Loreto
-  - San Martin
-  - San Martín
+  regions: [Loreto, San Martin, San Martín]
   interval: Middle Eocene–Chattian
   occurrences: 10
-  ma:
-  - 23.04
-  - 48.07
+  ma: [23.04, 48.07]
+  id: pozo-peru
 - formation: Pebas
   group: ''
   members: []
@@ -69,69 +60,53 @@ formations:
   regions: []
   interval: Colhuehuapian–Tortonian
   occurrences: 6
-  ma:
-  - 7.246
-  - 21.0
+  ma: [7.246, 21.0]
+  id: pebas-peru
 - formation: Chambira
   group: ''
-  members:
-  - base
+  members: [base]
   country: Peru
-  regions:
-  - Loreto
+  regions: [Loreto]
   interval: Chattian
   occurrences: 3
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: chambira-peru
 - formation: Ware
   group: ''
   members: []
   country: Colombia
-  regions:
-  - La Guajira
+  regions: [La Guajira]
   interval: Piacenzian
   occurrences: 2
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: ware-colombia
 - formation: La Victoria
   group: Honda
   members: []
   country: Colombia
-  regions:
-  - Huila
+  regions: [Huila]
   interval: Laventan
   occurrences: 1
-  ma:
-  - 11.0
-  - 13.8
+  ma: [11.0, 13.8]
+  id: la-victoria-colombia
 - formation: Villavieja
   group: Honda
   members: []
   country: Colombia
-  regions:
-  - Huila
+  regions: [Huila]
   interval: Laventan
   occurrences: 1
-  ma:
-  - 11.0
-  - 13.8
+  ma: [11.0, 13.8]
+  id: villavieja-colombia
 distribution:
   summary: ''
-  countries:
-  - BO
-  - BR
-  - CO
-  - EC
-  - PE
-  - VE
+  countries: [BO, BR, CO, EC, PE, VE]
   introduced: []
   records: 3902
   gbif_key: 2352280
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -283,8 +258,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. Lundberg. 1997. Freshwater Fishes and their paleobiotic implications.  In R. Kay, R. Madden, R. Cifelli, J. Flynn
-    (eds.), Vertebrate Paleontology in the Neotropics. The Miocene Fauna from La Venta, Colombia
+  text: J. Lundberg. 1997. Freshwater Fishes and their paleobiotic implications.  In R. Kay, R. Madden, R. Cifelli,
+    J. Flynn (eds.), Vertebrate Paleontology in the Neotropics. The Miocene Fauna from La Venta, Colombia
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Hydrolycus (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hydrolycus

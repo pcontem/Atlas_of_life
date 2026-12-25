@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Glass knifefish of rivers of French Guiana, with a single species.
 extant: true
 size:
-  length_m:
-  - 0.22
-  - 0.22
+  length_m: [0.22, 0.22]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,14 +28,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - GF
+  countries: [GF]
   introduced: []
   records: 6
   gbif_key: 7009778
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -57,11 +54,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Torgersen, Kevin T.; Galindo-Cuervo, Aleidy M.; Reis, Roberto E.; Albert, James S. 2023. A new species of barred
-    Sternopygus (Gymnotiformes: Sternopygidae) from the Orinoco River. Neotropical Ichthyology 21(1). doi:10.1590/1982-0224-2022-0088'
+  text: 'Torgersen, Kevin T.; Galindo-Cuervo, Aleidy M.; Reis, Roberto E.; Albert, James S. 2023. A new species
+    of barred Sternopygus (Gymnotiformes: Sternopygidae) from the Orinoco River. Neotropical Ichthyology 21(1).
+    doi:10.1590/1982-0224-2022-0088'
 - kind: database
-  text: Catalogue of Life, latest release — Japigny Meunier, Jégy & Keith, 2011 and its accepted living species (downloaded
-    2026-12-25).
+  text: Catalogue of Life, latest release — Japigny Meunier, Jégy & Keith, 2011 and its accepted living species
+    (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVGRF
 - kind: encyclopedia
   text: Wikipedia contributors. “Japigny”. English Wikipedia, revision 1355334844.

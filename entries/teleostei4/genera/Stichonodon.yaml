@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Deep-bodied silvery tetra of the Amazon basin.
 extant: true
 size:
-  length_m:
-  - 0.08
-  - 0.08
+  length_m: [0.08, 0.08]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -34,9 +32,9 @@ distribution:
   introduced: []
   records: 2
   gbif_key: 2353857
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
@@ -80,7 +78,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Stichonodon Eigenmann, 1903 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Stichonodon Eigenmann, 1903 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVVY9
 - kind: encyclopedia
   text: Wikipedia contributors. “Stichonodon”. English Wikipedia, revision 1355334510.

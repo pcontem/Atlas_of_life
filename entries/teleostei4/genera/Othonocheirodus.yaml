@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Small tetra of the upper Marañón basin of Peru.
 extant: true
 size:
-  length_m:
-  - 0.047
-  - 0.047
+  length_m: [0.047, 0.047]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,14 +28,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CO
+  countries: [CO]
   introduced: []
   records: 9
   gbif_key: 2352459
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -57,10 +54,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Thomaz, A.T. 2015. Molecular phylogeny of the subfamily Stevardiinae Gill, 1858 (Characiformes: Characidae): classification
-    and the evolution of reproductive traits. BMC Evolutionary Biology 15(1). doi:10.1186/s12862-015-0403-4'
+  text: 'Thomaz, A.T. 2015. Molecular phylogeny of the subfamily Stevardiinae Gill, 1858 (Characiformes: Characidae):
+    classification and the evolution of reproductive traits. BMC Evolutionary Biology 15(1). doi:10.1186/s12862-015-0403-4'
 - kind: database
-  text: Catalogue of Life, latest release — Othonocheirodus Myers, 1927 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Othonocheirodus Myers, 1927 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVLGT
 - kind: encyclopedia
   text: Wikipedia contributors. “Othonocheirodus”. English Wikipedia, revision 1355334389.

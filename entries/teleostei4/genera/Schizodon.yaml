@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1365334431.
 summary: Plant-eating headstanders of South American rivers, with flat many-cusped teeth.
 extant: true
 size:
-  length_m:
-  - 0.4
-  - 0.4
+  length_m: [0.4, 0.4]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -132,22 +130,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AR
-  - BO
-  - BR
-  - CO
-  - EC
-  - GF
-  - PE
-  - PY
-  - VE
+  countries: [AR, BO, BR, CO, EC, GF, PE, PY, VE]
   introduced: []
   records: 1853
   gbif_key: 2355480
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -311,7 +300,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Schizodon Agassiz, 1829 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Schizodon Agassiz, 1829 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVS7P
 - kind: encyclopedia
   text: Wikipedia contributors. “Schizodon”. English Wikipedia, revision 1365334431.
