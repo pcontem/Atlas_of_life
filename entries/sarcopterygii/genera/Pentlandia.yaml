@@ -12,12 +12,13 @@ size:
   length_m: null
   note: No size given in the harvested sources (pending).
 age:
-  first_ma: 443.1
+  first_ma: 387.95
   last_ma: 382.31
-  early_interval: Rhuddanian
-  late_interval: Givetian
-  pbdb_occurrences: 5
-  note: ''
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: Occurrences of the species P. macroptera only; the Silurian records PBDB files under this name (P. glypta,
+    Wisconsin and Norway) belong to an unrelated animal.
 species:
 - name: Pentlandia macroptera
   authority: Watson and Day 1916
@@ -26,15 +27,6 @@ species:
   interval: Givetian
   reference: original description
 formations:
-- formation: Racine
-  group: ''
-  members: [lower]
-  country: United States
-  regions: [Wisconsin]
-  interval: Silurian–Wenlock
-  occurrences: 2
-  ma: [426.7, 443.1]
-  id: racine-united-states
 - formation: Last House
   group: John O'Groats Sandstone
   members: []
@@ -44,15 +36,6 @@ formations:
   occurrences: 2
   ma: [382.31, 387.95]
   id: last-house-united-kingdom
-- formation: Solvik
-  group: ''
-  members: [Leangen]
-  country: Norway
-  regions: []
-  interval: Aeronian
-  occurrences: 1
-  ma: [438.6, 440.5]
-  id: solvik-norway
 fossil_material:
   holotype: ''
   material: ''
@@ -102,4 +85,5 @@ curation:
   checked_on: ''
   notes:
   - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'Homonym: PBDB mixes this lungfish with a Silurian invertebrate of the same name; report it to PBDB.'
   reviews: []
