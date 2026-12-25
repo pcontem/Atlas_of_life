@@ -31,6 +31,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 1
+  gbif_key: 2451791
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -59,6 +69,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Cuban night lizard”. English Wikipedia, revision 1328125095.
   url: https://en.wikipedia.org/w/index.php?title=Cuban_night_lizard&oldid=1328125095
+- kind: database
+  text: GBIF.org — occurrence records of Cricosaura per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2451791
 curation:
   status: draft
   origin: ai-draft

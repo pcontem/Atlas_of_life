@@ -1,0 +1,67 @@
+name: Eorubeta
+rank: genus
+parent: anura
+incertae_sedis: true
+placement_note: PBDB files it in Leptodactylidae, following old work; its place among the frogs is to be read in
+  the recent redescription.
+authority: Hecht 1960
+type_species: Eorubeta nevadensis
+type_species_note: The only valid species.
+summary: A frog from the latest Cretaceous to Paleocene of Nevada, first found in an oil-well core.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 56
+  early_interval: Maastrichtian
+  late_interval: Thanetian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Eorubeta nevadensis
+  authority: Hecht 1960
+  first_ma: 72.2
+  last_ma: 56
+  interval: Maastrichtian–Thanetian
+  reference: original description
+formations:
+- formation: Sheep Pass
+  group: ''
+  members: [B, C]
+  country: United States
+  regions: [Nevada]
+  interval: Late Maastrichtian–Paleocene
+  occurrences: 2
+  ma: [56.0, 72.2]
+  id: sheep-pass-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/12ff59b0-3ad4-4b23-aa3a-176ee61b99af/vector.svg
+  png: https://images.phylopic.org/images/12ff59b0-3ad4-4b23-aa3a-176ee61b99af/raster/512x444.png
+  page: https://www.phylopic.org/images/12ff59b0-3ad4-4b23-aa3a-176ee61b99af
+  attribution: plag665
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Pseudopaludicola florencei
+  matched: Leptodactylidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. K. Hecht. 1960. A new frog from an Eocene oil-well core in Nevada. American Museum Novitates 2006:1-14
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eorubeta (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eorubeta
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

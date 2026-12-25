@@ -1510,3 +1510,19 @@ Sources: the Wikipedia revisions cited in the clade entries (with their cladogra
   Ascaphus and Leiopelma stand directly in Anura. "Archaeobatrachia" is a grade and is not used.
 - **Neobatrachia** is a new tree node under Anura for genera still to be written.
 - Fossil frogs PBDB files in Discoglossidae because of primitive features stand in Anura *incertae sedis* (M2).
+
+## 2026-12-25 — Neobatrachia I
+Sources: the Wikipedia revisions cited in the clade entries (with their cladograms), PBDB and the Catalogue of Life.
+- **Neobatrachia** is a volume clade under Anura. Heleophrynidae, Sooglossoidea, Australobatrachia, Hyloidea and Ranoidea hang directly from it: analyses disagree on whether Sooglossoidea is
+  closer to Ranoidea or to the others.
+- **Australobatrachia** = Calyptocephalellidae + Myobatrachoidea (Limnodynastidae, Myobatrachidae), the sister group of Hyloidea in Feng and colleagues (2017).
+- **Hyloidea**: its families hang directly from it, since they split within a short time and their order is not settled. Only two clades above the family are used: Brachycephaloidea and Dendrobatoidea.
+- **Pelodryadidae and Phyllomedusidae** are families beside Hylidae, against PBDB, which has them as subfamilies (Duellman and colleagues 2016; Feng and colleagues 2017). Pelodryadidae follows the
+  revision of 2025 (Donnellan and colleagues), which splits Litoria into 35 genera, as the Catalogue of Life already does.
+- **Hylidae**: Hylini, Cophomantini and Dendropsophini (in the wide sense of 2005, with Scinax and Pseudis) are entries. The casque-headed tree frogs and their relatives (Osteocephalus, Trachycephalus, Phyllodytes...)
+  stand directly in Hylidae, because no source text for their tribe was found.
+- **Craugastoridae and Strabomantidae** in the narrow sense of AmphibiaWeb; Amphibian Species of the World unites them. Tachiramantis, placed in one or the other, stands in Brachycephaloidea *incertae sedis*.
+- Families with one genus get no entry (M6): Nasikabatrachidae, Telmatobiidae, Allophrynidae, Ceuthomantidae, Neblinaphrynidae, Caligophrynidae.
+- **Fossils**: the Cretaceous and Paleogene frogs PBDB files in the old, wide Leptodactylidae or in Ceratophryidae stand in Neobatrachia *incertae sedis* (Eorubeta in Anura). Beelzebufo stands in Hyloidea
+  *incertae sedis*. Indobatrachus is no longer tied to the Australian frogs.
+- **Ranoidea** is a new tree node under Neobatrachia until Neobatrachia II is merged. The tree frog genus Ranoidea (Pelodryadidae) shares its name.
