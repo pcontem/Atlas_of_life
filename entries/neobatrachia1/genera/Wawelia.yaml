@@ -1,0 +1,66 @@
+name: Wawelia
+rank: genus
+parent: neobatrachia
+incertae_sedis: true
+placement_note: PBDB files it in Ceratophryidae; no recent analysis was read.
+authority: Casamiquela 1963
+type_species: Wawelia gerholdi
+type_species_note: The only valid species.
+summary: A Miocene frog from Patagonia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 15.98
+  last_ma: 13.82
+  early_interval: Langhian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Wawelia gerholdi
+  authority: Casamiquela 1963
+  first_ma: 15.98
+  last_ma: 13.82
+  interval: Langhian
+  reference: original description
+formations:
+- formation: Collón Curá
+  group: ''
+  members: [La Pava]
+  country: Argentina
+  regions: [Río Negro]
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: collon-cura-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4799b30d-119b-4fab-a78a-bd3425b248a2/vector.svg
+  png: https://images.phylopic.org/images/4799b30d-119b-4fab-a78a-bd3425b248a2/raster/512x342.png
+  page: https://www.phylopic.org/images/4799b30d-119b-4fab-a78a-bd3425b248a2
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Chacophrys pierottii
+  matched: Ceratophryidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. L. Carroll. 1988. Vertebrate Paleontology and Evolution.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Wawelia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wawelia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

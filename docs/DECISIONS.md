@@ -1122,3 +1122,13 @@ stays as downloaded (it holds no pictures and is never edited by hand); every sc
 ## 2026-12-25 — The About page says how AI is used (owner)
 A card says what the AI model does (drafts text, looks at candidate pictures to sort them, helps with the code) and what it does not (make or alter pictures; the atlas trains no
 model). A second card tells artists how to have their work taken out, whatever its licence. Keep both true: update them when the way of working changes.
+
+## 2026-12-25 — Neobatrachia in two volumes
+The owner asked for the next two volumes without naming them. The next group along the tree is Neobatrachia, the modern frogs, with about 500 genera: too many for one volume. It is cut at its
+largest natural division: **Neobatrachia I** = the modern frogs outside Ranoidea (hyloids, southern frogs, Seychelles and purple frogs, ghost frogs) and **Neobatrachia II** = Ranoidea.
+Neobatrachia I takes over the tree node; Neobatrachia II hangs from its root clade.
+
+## 2026-12-25 — The harvest reads the articles of single-species genera
+English Wikipedia often covers a genus with one species under the species' name. `harvest.py` marked such articles as "not about the genus" and the drafts lost their text and source. `about_genus`
+now accepts them ("the only species in the genus X"), and pages are also asked for as "<Genus> (frog)". Older volumes still miss these articles (about 20 genera in each reptile and amphibian volume checked).
+A merge run of `atlas.py` for a few genera no longer overwrites what `census.json` knew about the others.

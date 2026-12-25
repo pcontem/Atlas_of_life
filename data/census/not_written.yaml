@@ -1934,13 +1934,13 @@
   source: Paleobiology Database and GBIF (atlas.yml run 35, 2026-12-24)
 - name: Engystoma
   volume: lissamphibia1
-  reason: other volume
-  note: An old name for narrow-mouthed frogs (Neobatrachia); decide in the Neobatrachia volume.
+  reason: no source
+  note: 'An old name for narrow-mouthed frogs. None of the sources read for the Neobatrachia volumes says which living genus it belongs to.'
   source: Paleobiology Database and GBIF (atlas.yml run 35, 2026-12-24)
 - name: Epirhexis
   volume: lissamphibia1
-  reason: other volume
-  note: An old name in Neobatrachia, without species in PBDB; decide in the Neobatrachia volume.
+  reason: no source
+  note: 'An old name in Neobatrachia, without species in PBDB. None of the sources read for the Neobatrachia volumes says which living genus it belongs to.'
   source: Paleobiology Database and GBIF (atlas.yml run 35, 2026-12-24)
 - name: Bogdania
   volume: tetrapoda1
@@ -2037,3 +2037,13 @@
   reason: other volume
   note: A Late Cretaceous marine reptile (Wikipedia).
   source: atlas.yml runs 34 and 38, 2026-12-24
+- name: Eusophus
+  volume: neobatrachia1
+  reason: misspelling
+  note: 'PBDB name without species or occurrences, attributed to Fitzinger 1843 like Eupsophus, which has an entry; GBIF calls it doubtful.'
+  source: atlas.yml run 39, 2026-12-25
+- name: Syrrhopus
+  volume: neobatrachia1
+  reason: misspelling
+  note: 'Spelling variant of Syrrhophus (excluded.yaml), a synonym of Eleutherodactylus in the GBIF backbone; no species in PBDB.'
+  source: atlas.yml run 39, 2026-12-25
