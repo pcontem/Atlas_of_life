@@ -1,0 +1,81 @@
+name: Hypsodon
+rank: genus
+parent: elopiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Elopiformes / Elopidae.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: Agassiz 1837
+type_species: Hypsodon lewesiensis
+type_species_note: The only valid species.
+summary: An elopiform from the Late Cretaceous of the United States and New Zealand, known from one species, H. lewesiensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 72.2
+  early_interval: Cenomanian
+  late_interval: Campanian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Hypsodon lewesiensis
+  authority: Agassiz 1837
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Mancos Shale
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Wyoming
+  interval: Middle Coniacian–Santonian
+  occurrences: 3
+  ma:
+  - 83.6
+  - 89.8
+- formation: Conway
+  group: ''
+  members: []
+  country: New Zealand
+  regions:
+  - South Island
+  interval: Campanian
+  occurrences: 1
+  ma:
+  - 72.2
+  - 83.6
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/vector.svg
+  png: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/raster/512x216.png
+  page: https://www.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Megalops cyprinoides
+  matched: Elopidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Agassiz. 1837. Recherches Sur Les Poissons Fossiles. Tome V (8me, 9me livraison)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Hypsodon (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Hypsodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,71 @@
+name: Singida
+rank: genus
+parent: osteoglossiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Osteoglossiformes
+  / Osteoglossidae. No recent phylogenetic analysis placing it was read (pending).
+authority: Greenwood and Patterson 1967
+type_species: Singida jacksonoides
+type_species_note: The only valid species.
+summary: An osteoglossiform from the Eocene (Lutetian) of Tanzania, known from one species, S. jacksonoides.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 48.07
+  last_ma: 41.03
+  early_interval: Lutetian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Singida jacksonoides
+  authority: Greenwood and Patterson 1967
+  first_ma: 48.07
+  last_ma: 41.03
+  interval: Lutetian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Tanzania
+  regions: []
+  interval: Lutetian
+  occurrences: 1
+  ma:
+  - 41.03
+  - 48.07
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3320e016-792a-4f55-9257-7a7be55c2194/vector.svg
+  png: https://images.phylopic.org/images/3320e016-792a-4f55-9257-7a7be55c2194/raster/512x234.png
+  page: https://www.phylopic.org/images/3320e016-792a-4f55-9257-7a7be55c2194
+  attribution: Maija Karala
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Scleropages formosus
+  matched: Osteoglossidae
+  genus_level: false
+sources:
+- kind: literature
+  text: G.-q. Lim. 1996. A new species of Late Cretaceous osteoglossid. (Teleostei) from the Oldman Formation of Alberta,
+    Canada, and its phylogenetic relationships.  In G. Arratia, G. Viohl (eds.), Mesozoic Fishes – Systematics and Paleoecology.
+    Verlag Dr. Friedrich Pfeil, München
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Singida (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Singida
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

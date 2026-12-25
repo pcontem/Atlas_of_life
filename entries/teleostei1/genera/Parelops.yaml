@@ -1,0 +1,69 @@
+name: Parelops
+rank: genus
+parent: elopiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Elopiformes / Elopidae.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: Bayer 1902
+type_species: Parelops prazakii
+type_species_note: The only valid species.
+summary: An elopiform from the Late Cretaceous (Turonian) of the Czech Republic, known from one species, P. prazakii.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 93.9
+  last_ma: 89.8
+  early_interval: Turonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Parelops prazakii
+  authority: Bayer 1902
+  first_ma: 93.9
+  last_ma: 89.8
+  interval: Turonian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Czech Republic
+  regions: []
+  interval: Middle Turonian
+  occurrences: 1
+  ma:
+  - 89.8
+  - 93.9
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/vector.svg
+  png: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/raster/512x216.png
+  page: https://www.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Megalops cyprinoides
+  matched: Elopidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Bayer. 1902. Taxonomic names, in Nové ryby českého útvaru křídového. Palaeontographica Bohemiae 7:1-18
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Parelops (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Parelops
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

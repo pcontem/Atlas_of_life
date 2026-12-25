@@ -1,0 +1,71 @@
+name: Macabi
+rank: genus
+parent: albulidae
+incertae_sedis: false
+placement_note: ''
+authority: L-Recinos et al. 2023
+type_species: Macabi tojolabalensis
+type_species_note: The only valid species.
+summary: An albulid from the Late Cretaceous (Campanian) of Mexico, known from one species, M. tojolabalensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 83.6
+  last_ma: 72.2
+  early_interval: Campanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Macabi tojolabalensis
+  authority: L-Recinos et al. 2023
+  first_ma: 83.6
+  last_ma: 72.2
+  interval: Campanian
+  reference: original description
+formations:
+- formation: Angostura
+  group: ''
+  members: []
+  country: Mexico
+  regions:
+  - Chiapas
+  interval: Campanian
+  occurrences: 1
+  ma:
+  - 72.2
+  - 83.6
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/vector.svg
+  png: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/raster/512x245.png
+  page: https://www.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hiodon tergisus
+  matched: Albulidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'M. L-Recinos, K. M. Cantalice, C. Caballero-Viñas, and J. Alvarado-Ortega. 2023. A new Mesozoic teleost of the subfamily
+    Albulinae (Albuliformes: Albulidae) highlights the proto-Gulf of Mexico in the early diversification of extant bonefishes.
+    Journal of Systematic Palaeontology 21(2223797)'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Macabi (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Macabi
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,71 @@
+name: Chandlerichthys
+rank: genus
+parent: osteoglossomorpha
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled. No recent phylogenetic analysis placing it was read (pending).
+authority: Grande 1986
+type_species: Chandlerichthys strickeri
+type_species_note: The only valid species.
+summary: An osteoglossomorph from the Late Cretaceous (Cenomanian) of the United States, known from one species, C. strickeri.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Chandlerichthys strickeri
+  authority: Grande 1986
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Nanushuk
+  group: ''
+  members:
+  - Killik Tongue
+  country: United States
+  regions:
+  - Alaska
+  interval: Early Cenomanian
+  occurrences: 1
+  ma:
+  - 93.9
+  - 100.5
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/vector.svg
+  png: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/raster/512x245.png
+  page: https://www.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hiodon tergisus
+  matched: Osteoglossomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: L. Grande. 1986. The first articulated freshwater teleost fish from the Cretaceous of North America. Palaeontology
+    29(2):365-371
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Chandlerichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chandlerichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

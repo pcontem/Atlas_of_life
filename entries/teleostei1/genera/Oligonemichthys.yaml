@@ -1,0 +1,68 @@
+name: Oligonemichthys
+rank: genus
+parent: nemichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Ciobanu 1977
+type_species: Oligonemichthys photophorae
+type_species_note: The only valid species.
+summary: A snipe eel from the Oligocene (Rupelian) of Romania, known from one species, O. photophorae.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Oligonemichthys photophorae
+  authority: Ciobanu 1977
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Romania
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma:
+  - 27.3
+  - 33.9
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/vector.svg
+  png: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/raster/512x180.png
+  page: https://www.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f
+  attribution: Richard J. Harris
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Monognathus
+  matched: Anguilliformes
+  genus_level: false
+sources:
+- kind: original
+  text: M. Ciobanu. 1977. Fauna Fosila din Oligocenul de la Piatra Neamt.
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Oligonemichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Oligonemichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

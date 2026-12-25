@@ -1,0 +1,87 @@
+name: Paraelops
+rank: genus
+parent: elopiformes
+incertae_sedis: false
+placement_note: ''
+authority: Silva Santos 1971
+type_species: Paraelops cearensis
+type_species_note: The only valid species.
+summary: An elopiform from the Early Cretaceous of Brazil, known from one species, P. cearensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 119.57
+  last_ma: 110.1
+  early_interval: Aptian
+  late_interval: Albian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Paraelops cearensis
+  authority: Silva Santos 1971
+  first_ma: 119.57
+  last_ma: 113.2
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Romualdo
+  group: Santana
+  members: []
+  country: Brazil
+  regions:
+  - Pernacumbo
+  - Pernambuco
+  interval: Late Aptian–Early Albian
+  occurrences: 3
+  ma:
+  - 110.1
+  - 119.57
+- formation: Unnamed unit
+  group: Santana
+  members: []
+  country: Brazil
+  regions:
+  - Ceara
+  interval: Late Aptian
+  occurrences: 1
+  ma:
+  - 113.2
+  - 119.57
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/vector.svg
+  png: https://images.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c/raster/512x216.png
+  page: https://www.phylopic.org/images/3491012a-91eb-49ea-bd20-479e6b58935c
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Megalops cyprinoides
+  matched: Elopidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. da. Silva Santos. 1971. Nouveau genre et Espece d'Elopidae du Bassin Sedimentaire de la Chapada do Araripe. Anais
+    da Academia Brasileira de Ciencias 43(2):439-442
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Paraelops (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Paraelops
+- kind: encyclopedia
+  text: Wikipedia contributors. “Elopiformes”. English Wikipedia, revision 1388923736.
+  url: https://en.wikipedia.org/w/index.php?title=Elopiformes&oldid=1388923736
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Elopiformes) without further data: read the original description for species, age,
+    locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

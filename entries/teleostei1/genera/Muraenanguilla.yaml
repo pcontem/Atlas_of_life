@@ -1,0 +1,101 @@
+name: Muraenanguilla
+rank: genus
+parent: anguilliformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Anguilliformes.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: Schwarzhans 2019
+type_species: ''
+type_species_note: ''
+summary: An eel from the Eocene of New Zealand and the United States, with two species in the Paleobiology Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 33.9
+  early_interval: Ypresian
+  late_interval: Priabonian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Muraenanguilla balegemensis
+  authority: Schwarzhans 2019
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Muraenanguilla lacinata
+  authority: Schwarzhans 2019
+  first_ma: 56
+  last_ma: 48.9
+  interval: Ypresian
+  reference: ''
+formations:
+- formation: Otaio Gorge Sandstone
+  group: ''
+  members: []
+  country: New Zealand
+  regions:
+  - South Island
+  interval: Waipawan–Mangaorapan
+  occurrences: 1
+  ma:
+  - 48.9
+  - 56.0
+- formation: Nanjemoy
+  group: ''
+  members:
+  - Potapaco
+  country: United States
+  regions:
+  - Virginia
+  interval: Ypresian
+  occurrences: 1
+  ma:
+  - 48.07
+  - 56.0
+- formation: Unnamed unit
+  group: Yazoo Clay
+  members: []
+  country: United States
+  regions:
+  - Louisiana
+  interval: Priabonian
+  occurrences: 1
+  ma:
+  - 33.9
+  - 37.71
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/vector.svg
+  png: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/raster/512x180.png
+  page: https://www.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f
+  attribution: Richard J. Harris
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Monognathus
+  matched: Anguilliformes
+  genus_level: false
+sources:
+- kind: original
+  text: W. Schwarzhans. 2019. Reconstruction of the fossil marine bony fish fauna (Teleostei) from the Eocene to Pleistocene
+    of New Zealand by means of otoliths. With studies of Recent congroid, morid and trachinoid otoliths. Memorie Della Societa
+    Italianà di Scienze Naturali e del Museo di Storia Naturale di Milano 46:1-326
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Muraenanguilla (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Muraenanguilla
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

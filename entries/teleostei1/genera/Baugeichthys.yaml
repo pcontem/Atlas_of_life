@@ -1,0 +1,75 @@
+name: Baugeichthys
+rank: genus
+parent: albuliformes
+incertae_sedis: false
+placement_note: ''
+authority: Filleul 2000
+type_species: Baugeichthys caeruleus
+type_species_note: The only valid species.
+summary: An albuliform from the Early Cretaceous (Hauterivian) of France, known from one species, B. caeruleus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 132.6
+  last_ma: 125.77
+  early_interval: Hauterivian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Baugeichthys caeruleus
+  authority: Filleul 2000
+  first_ma: 132.6
+  last_ma: 125.77
+  interval: Hauterivian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions:
+  - Lyon
+  interval: Early Hauterivian
+  occurrences: 1
+  ma:
+  - 125.77
+  - 132.6
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/vector.svg
+  png: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/raster/512x245.png
+  page: https://www.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hiodon tergisus
+  matched: Albuliformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. Filleul. 2000. Baugeichthys caeruleus, gen. et sp. nov., a New Albulifrom Fish from the Hauterivian of the Massif
+    Des Bauges (France). Journal of Vertebrate Paleontology 20(4):637-644
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Baugeichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Baugeichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Bonefishes”. English Wikipedia, revision 1368583793.
+  url: https://en.wikipedia.org/w/index.php?title=Bonefishes&oldid=1368583793
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Bonefishes) without further data: read the original description for species, age,
+    locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

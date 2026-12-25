@@ -1,0 +1,107 @@
+name: Wilsonichthys
+rank: genus
+parent: osteoglossiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Osteoglossiformes.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: Murray et al. 2016
+type_species: Wilsonichthys aridinsulensis
+type_species_note: The only valid species.
+summary: An osteoglossiform from the Late Cretaceous of the United States and Canada, known from one species, W. aridinsulensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 85.7
+  last_ma: 66
+  early_interval: Santonian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 22
+  note: ''
+species:
+- name: Wilsonichthys aridinsulensis
+  authority: Murray et al. 2016
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: Hell Creek
+  group: Montana
+  members:
+  - Lower
+  - Upper
+  country: United States
+  regions:
+  - Montana
+  interval: Lancian
+  occurrences: 14
+  ma:
+  - 66.0
+  - 72.2
+- formation: Milk River
+  group: ''
+  members:
+  - Deadhorse Coulee
+  country: Canada
+  regions:
+  - Alberta
+  interval: Late Santonian
+  occurrences: 5
+  ma:
+  - 83.6
+  - 85.7
+- formation: Scollard
+  group: ''
+  members: []
+  country: Canada
+  regions:
+  - Alberta
+  interval: Late Maastrichtian
+  occurrences: 2
+  ma:
+  - 66.0
+  - 72.2
+- formation: Lance
+  group: ''
+  members: []
+  country: United States
+  regions:
+  - Wyoming
+  interval: Lancian
+  occurrences: 1
+  ma:
+  - 66.0
+  - 72.2
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/38c87c03-55b1-419f-bac9-ce3f5f6feb51/vector.svg
+  png: https://images.phylopic.org/images/38c87c03-55b1-419f-bac9-ce3f5f6feb51/raster/512x191.png
+  page: https://www.phylopic.org/images/38c87c03-55b1-419f-bac9-ce3f5f6feb51
+  attribution: J. Green
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Petrocephalus bovei
+  matched: Osteoglossiformes
+  genus_level: false
+sources:
+- kind: original
+  text: A. M. Murray, M. G. Newbrey, A. G. Neuman, and D. B. Brinkman. 2016. New articulated osteoglossomorph from Late Cretaceous
+    freshwater deposits (Maastrichtian, Scollard Formation) of Alberta, Canada. Journal of Vertebrate Paleontology
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Wilsonichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Wilsonichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

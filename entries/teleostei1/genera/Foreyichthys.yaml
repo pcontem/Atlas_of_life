@@ -1,0 +1,75 @@
+name: Foreyichthys
+rank: genus
+parent: osteoglossiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Osteoglossiformes
+  / Foreyichthyidae. No recent phylogenetic analysis placing it was read (pending).
+authority: Taverne 1979
+type_species: Foreyichthys bolcensis
+type_species_note: The only valid species.
+summary: An osteoglossiform from the Eocene (Ypresian) of Italy, known from one species, F. bolcensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Foreyichthys bolcensis
+  authority: Taverne 1979
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Ypresian
+  occurrences: 1
+  ma:
+  - 48.07
+  - 56.0
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/38c87c03-55b1-419f-bac9-ce3f5f6feb51/vector.svg
+  png: https://images.phylopic.org/images/38c87c03-55b1-419f-bac9-ce3f5f6feb51/raster/512x191.png
+  page: https://www.phylopic.org/images/38c87c03-55b1-419f-bac9-ce3f5f6feb51
+  attribution: J. Green
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Petrocephalus bovei
+  matched: Osteoglossiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: A. F. Bannikov. 2014. The systematic composition of the Eocene actinopterygian fish fauna from Monte Bolca, northern
+    Italy, as known to date. Studi e ricerche sui giacimenti terziari di Bolca, XV - Miscellanea paleontologica 12:23-34
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Foreyichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Foreyichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Osteoglossidae”. English Wikipedia, revision 1362501841.
+  url: https://en.wikipedia.org/w/index.php?title=Osteoglossidae&oldid=1362501841
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Osteoglossidae) without further data: read the original description for species, age,
+    locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
