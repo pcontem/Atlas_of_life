@@ -9,8 +9,8 @@ type_species_note: The only valid species.
 summary: The West African pygmy herring, one of the smallest herrings.
 extant: true
 size:
-  length_m: null
-  note: No size taken from the harvested sources (pending).
+  length_m: [0.03, 0.03]
+  note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
   last_ma: 0
@@ -26,6 +26,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 4
+  gbif_key: 2413365
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -50,6 +60,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “West African pygmy herring”. English Wikipedia, revision 1367803914.
   url: https://en.wikipedia.org/w/index.php?title=West_African_pygmy_herring&oldid=1367803914
+- kind: database
+  text: GBIF.org — occurrence records of Sierrathrissa per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2413365
 curation:
   status: draft
   origin: ai-draft

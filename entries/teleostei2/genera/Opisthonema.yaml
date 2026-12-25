@@ -80,6 +80,16 @@ formations:
   occurrences: 1
   ma: [12.5, 16.3]
   id: monterey-united-states
+distribution:
+  summary: ''
+  countries: [BR, CO, EC, GF, GP, GT, MX, PA, US]
+  introduced: []
+  records: 9806
+  gbif_key: 2413254
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -200,6 +210,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Opisthonema”. English Wikipedia, revision 1258951185.
   url: https://en.wikipedia.org/w/index.php?title=Opisthonema&oldid=1258951185
+- kind: database
+  text: GBIF.org — occurrence records of Opisthonema per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2413254
 curation:
   status: draft
   origin: ai-draft
