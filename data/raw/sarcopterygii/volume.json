@@ -9,20 +9,20 @@
 "census_date": "2026-12-25",
 "built": "2026-12-25",
 "counts": {
-"valid": 316,
-"extinct": 312,
+"valid": 326,
+"extinct": 322,
 "living": 4,
 "with_entry": 0,
 "gaps": {
-"authority": 4,
-"type_species": 76,
-"species": 30,
-"age": 47,
-"formations": 64,
-"wikipedia": 107,
-"literature": 95,
-"images": 197,
-"silhouette": 55,
+"authority": 9,
+"type_species": 82,
+"species": 35,
+"age": 52,
+"formations": 69,
+"wikipedia": 113,
+"literature": 100,
+"images": 205,
+"silhouette": 62,
 "distribution": 0
 }
 },
@@ -9190,6 +9190,165 @@
 "images"
 ]
 },
+"Dialipina": {
+"name": "Dialipina",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Schultze 1968",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Dialipina salgueiroensis",
+"source": "Wikipedia taxobox, revision 1385963081"
+},
+"species": [
+{
+"name": "Dialipina markae",
+"authority": "Schultze 1992",
+"first_ma": 419.62,
+"last_ma": 413.02
+},
+{
+"name": "Dialipina salgueiroensis",
+"authority": "Schultze 1968",
+"first_ma": 410.62,
+"last_ma": 393.47
+}
+],
+"age": {
+"first_ma": 419.62,
+"last_ma": 393.47,
+"early": "Lochkovian",
+"late": "Emsian",
+"source": "PBDB",
+"occurrences": 2
+},
+"formations": [
+{
+"formation": "Unnamed unit",
+"country": "Russia",
+"interval": "Lochkovian",
+"n": 1
+},
+{
+"formation": "Bear Rock",
+"country": "Canada",
+"interval": "Emsian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Dialipiniformes",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "Dialipiniformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Dialipina",
+"revid": 1385963081,
+"lead": "Dialipina is an extinct genus of prehistoric marine bony fish from the Early Devonian. It is the only member of the order Dialipiniformes and the family Dialipinidae. It contains two species, both known from the high Arctic of Asia and North America. It was initially thought to be and sometimes still is treated as an early, basal actinopterygian, but recent phylogenetic analyses suggest that it may instead be a stem-osteichthyan. The following species are known: †D.",
+"facts": "salgueiroensis was initially described in 1968 by Hans-Peter Schultze from isolated scales identified from the Canadian Arctic, and initially interpreted as a paleoniscoid ray-finned fish. Based on analyses of complete specimens, Dialipina was different from any other known bony fish, having two dorsal fins and a three-lobed (triphycercal) caudal fin, and appeared to not belong to either ray-finned or lobe-finned fish. In 2026, several authors, including Schultze, would re-analyze the anatomy of Dialipina and taxonomically revise it.",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "",
+"year": "",
+"title": "PBDB Taxon",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Zhao",
+"year": "1 Ma",
+"title": "Siluro-Devonian vertebrate biostratigraphy and biogeography of China",
+"doi": "10.1016/j.palwor.2009.11.007"
+},
+{
+"n": 3,
+"who": "Schultze",
+"year": "2026",
+"title": "Anatomical revision and homology problems concerning the outstanding osteichthyan Dialipina salgueiroensis fro",
+"doi": "10.1139/cjz-2026-0005"
+},
+{
+"n": 4,
+"who": "",
+"year": "2001",
+"title": "Major Events in Early Vertebrate Evolution",
+"doi": "10.1201/b12434"
+},
+{
+"n": 5,
+"who": "Zhu",
+"year": "2006",
+"title": "A primitive fish provides key characters bearing on deep osteichthyan phylogeny",
+"doi": "10.1038/nature04563"
+},
+{
+"n": 6,
+"who": "Schultze",
+"year": "2017",
+"title": "A new Early Devonian (Emsian) arthrodire from the Northwest Territories, Canada, and its significance for pale",
+"doi": "10.1139/cjes-2017-0013"
+},
+{
+"n": 7,
+"who": "Friedman",
+"year": "Janu",
+"title": "Styloichthys as the oldest coelacanth: Implications for early osteichthyan interrelationships",
+"doi": "10.1017/S1477201907002052"
+},
+{
+"n": 8,
+"who": "Giles",
+"year": "2 Ap",
+"title": "Osteichthyan-like cranial conditions in an Early Devonian stem gnathostome",
+"doi": "10.1038/nature14065"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2007,
+"authors": "Matt Friedman",
+"title": "Styloichthys as the oldest coelacanth: Implications for early osteichthyan interrelationships",
+"doi": "10.1017/s1477201907002052",
+"oa": false,
+"in_title": false
+},
+{
+"n": 2,
+"year": 2006,
+"authors": "Min Zhu, Xiaobo Yu, Wei Wang, Wenjin Zhao, Liantao Jia",
+"title": "A primitive fish provides key characters bearing on deep osteichthyan phylogeny",
+"doi": "10.1038/nature04563",
+"oa": false,
+"in_title": false
+}
+],
+"images": {
+"candidates": 7,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/sarcopterygii: Dialipina.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"images",
+"silhouette"
+]
+},
 "Dianodipterus": {
 "name": "Dianodipterus",
 "extant": false,
@@ -11663,6 +11822,87 @@
 "gaps": [
 "images",
 "silhouette"
+]
+},
+"Eosteus": {
+"name": "Eosteus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Zhu et al. 2026",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Eosteus chongqingensis",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Eosteus chongqingensis",
+"authority": "Zhu et al. 2026",
+"first_ma": 438.6,
+"last_ma": 432.9
+}
+],
+"age": {
+"first_ma": 438.6,
+"last_ma": 432.9,
+"early": "Telychian",
+"late": "",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Huixingshao",
+"country": "China",
+"interval": "Telychian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Osteichthyes",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "Y. Zhu, Y. Chen, Q. Li, W. Zhao, Z. Zhou, L. Jia, Y. Yu, H. Yu, G. Wei, P. E. Ahlberg, J. Lu, and M. Zhu. 2026. The oldest articulated bony fish from the early Silurian period. Nature 651(8104):128-134",
+"wikipedia": {
+"title": "Eosteus",
+"revid": 1352429009,
+"lead": "Eosteus is an extinct monotypic genus of basal bony fish that lived in what is now China during the Telychian stage of the Llandovery epoch. == Description == Eosteus chongqingensis was fusiform in overall body appearance. It possessed caudal fulcra and a single dorsal fin, features characteristic of actinopterygians. It also had pectoral, dorsal, and anal fin spines, serial dorsal plates, and an absence of lepidotrichia, features shared with stem group chondrichthyans. == References ==",
+"facts": "",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Zhu",
+"year": "5 Ma",
+"title": "The oldest articulated bony fish from the early Silurian period",
+"doi": "10.1038/s41586-026-10125-2"
+}
+],
+"papers": [],
+"images": {
+"candidates": 3,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/sarcopterygii: Eosteus.jpg"
+},
+"silhouette": {
+"matched": "Osteichthyes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"images"
 ]
 },
 "Epiceratodus": {
@@ -18694,6 +18934,75 @@
 "images"
 ]
 },
+"Hongkongichthys": {
+"name": "Hongkongichthys",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Wang 1997",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Hongkongichthys youngi",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Hongkongichthys youngi",
+"authority": "Wang 1997",
+"first_ma": 393.47,
+"last_ma": 382.31
+}
+],
+"age": {
+"first_ma": 393.47,
+"last_ma": 382.31,
+"early": "Eifelian",
+"late": "Givetian",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Bluff Head",
+"country": "HK",
+"interval": "Middle Devonian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Tristichopteridae",
+"family": "Tristichopteridae",
+"order": "Osteolepidiformes",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "N. Wang. 1997. Taxonomic names, in Devonian lobe-finned fishes and ray-finned fishes of Plover Cove, Hong Kong.  In C. Lee, J. Chen, G. He (eds.), Palaeontology and Stratigraphy of Hong Kong. Vol. 1",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/sarcopterygii: Hongkongichthys.jpg"
+},
+"silhouette": {
+"matched": "Tristichopteridae",
+"genus_level": false
+},
+"distribution": null,
+"gaps": [
+"wikipedia",
+"literature",
+"images"
+]
+},
 "Hongyu": {
 "name": "Hongyu",
 "extant": false,
@@ -18879,6 +19188,50 @@
 "distribution": null,
 "gaps": [
 "images"
+]
+},
+"Howittichthys": {
+"name": "Howittichthys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/sarcopterygii: Howittichthys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Hyneria": {
@@ -22172,6 +22525,223 @@
 "images"
 ]
 },
+"Lophosteus": {
+"name": "Lophosteus",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Pander 1856",
+"source": "PBDB"
+},
+"type_species": null,
+"species": [
+{
+"name": "Lophosteus canadensis",
+"authority": "Schultze and Märss 2004",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Lophosteus connexus",
+"authority": "Schultze and Märss 2004",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Lophosteus incrementus",
+"authority": "Burrow 1995",
+"first_ma": 419.62,
+"last_ma": 410.62
+},
+{
+"name": "Lophosteus ohesaarensis",
+"authority": "Schultze and Märss 2004",
+"first_ma": null,
+"last_ma": null
+},
+{
+"name": "Lophosteus superbus",
+"authority": "Pander 1856",
+"first_ma": 426.7,
+"last_ma": 419.62
+},
+{
+"name": "Lophosteus uralensis",
+"authority": "Schultze and Märss 2004",
+"first_ma": null,
+"last_ma": null
+}
+],
+"age": {
+"first_ma": 426.7,
+"last_ma": 410.62,
+"early": "Gorstian",
+"late": "Pragian",
+"source": "PBDB",
+"occurrences": 4
+},
+"formations": [
+{
+"formation": "Ohesaare",
+"country": "Estonia",
+"interval": "Ohesaare",
+"n": 1
+},
+{
+"formation": "Lapes",
+"country": "Lithuania",
+"interval": "Pridoli",
+"n": 1
+},
+{
+"formation": "Jack",
+"country": "Australia",
+"interval": "Ludlow",
+"n": 1
+},
+{
+"formation": "Garra",
+"country": "Australia",
+"interval": "Lochkovian–Pragian",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Lophosteidae",
+"family": "Lophosteidae",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology 363:1-560",
+"wikipedia": {
+"title": "Lophosteus",
+"revid": 1392548901,
+"lead": "Lophosteus is an extinct genus of prehistoric marine bony fish known from the Pridoli Ohesaare Formation of Estonia. It contains a single species, L. superbus. One of the few known definitive stem-group bony fish, it is known from numerous bone fragments, scales, and fin spines. One jaw of L.",
+"facts": "superbus has allowed for a visualization of the process of tooth replacement in early bony fish, with dental structures starting off as odontodes before being replaced over time with proper teeth. == References == == External links == Donglei Chen et al.: The developmental relationship between teeth and dermal odontodes in the most primitive bony fish Lophosteus. Dec 15, 2020. Along with: Primitive fish fossils reveal developmental origins of teeth. 15-Dec-2020",
+"original_guess": null
+},
+"citations": [
+{
+"n": 1,
+"who": "Sepkoski",
+"year": "2002",
+"title": "A compendium of fossil marine animal genera",
+"doi": ""
+},
+{
+"n": 2,
+"who": "Jerve",
+"year": "2016",
+"title": "Three-dimensional paleohistology of the scale and median fin spine of ''Lophosteus superbus'' (Pander 1856)",
+"doi": "10.7717/peerj.2521"
+},
+{
+"n": 3,
+"who": "Chen",
+"year": "2020",
+"title": "The developmental relationship between teeth and dermal odontodes in the most primitive bony fish Lophosteus",
+"doi": "10.7554/eLife.60985"
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2020,
+"authors": "Chen D, Blom H, Sanchez S, Tafforeau P, Märss T, Ahlberg PE.",
+"title": "The developmental relationship between teeth and dermal odontodes in the most primitive bony fish <i>Lophosteus</i>.",
+"doi": "10.7554/elife.60985",
+"oa": true,
+"in_title": true
+},
+{
+"n": 2,
+"year": 2017,
+"authors": "Chen D, Blom H, Sanchez S, Tafforeau P, Märss T, Ahlberg PE.",
+"title": "Development of cyclic shedding teeth from semi-shedding teeth: the inner dental arcade of the stem osteichthyan <i>Lophosteus</i>.",
+"doi": "10.1098/rsos.161084",
+"oa": true,
+"in_title": true
+},
+{
+"n": 3,
+"year": 2016,
+"authors": "Jerve A, Qu Q, Sanchez S, Blom H, Ahlberg PE.",
+"title": "Three-dimensional paleohistology of the scale and median fin spine of <i>Lophosteus superbus</i> (Pander 1856).",
+"doi": "10.7717/peerj.2521",
+"oa": true,
+"in_title": true
+},
+{
+"n": 4,
+"year": 2012,
+"authors": "Cunningham JA, Rücklin M, Blom H, Botella H, Donoghue PC.",
+"title": "Testing models of dental development in the earliest bony vertebrates, Andreolepis and Lophosteus.",
+"doi": "10.1098/rsbl.2012.0357",
+"oa": false,
+"in_title": true
+},
+{
+"n": 5,
+"year": 2021,
+"authors": "Mondéjar-Fernández J, Meunier FJ, Cloutier R, Clément G, Lau",
+"title": "A microanatomical and histological study of the scales of the Devonian sarcopterygian Miguashaia bureaui and the evolution of the squamation",
+"doi": "10.1111/joa.13428",
+"oa": false,
+"in_title": false
+},
+{
+"n": 6,
+"year": 2017,
+"authors": "Jerve A, Qu Q, Sanchez S, Ahlberg PE, Haitina T.",
+"title": "Vascularization and odontode structure of a dorsal ridge spine of Romundina stellina Ørvig 1975.",
+"doi": "10.1371/journal.pone.0189833",
+"oa": true,
+"in_title": false
+},
+{
+"n": 7,
+"year": 2016,
+"authors": "Qiao T, King B, Long JA, Ahlberg PE, Zhu M.",
+"title": "Early Gnathostome Phylogeny Revisited: Multiple Method Consensus.",
+"doi": "10.1371/journal.pone.0163157",
+"oa": true,
+"in_title": false
+},
+{
+"n": 8,
+"year": 2012,
+"authors": "Zhu M, Yu X, Choo B, Qu Q, Jia L, Zhao W, Qiao T, Lu J.",
+"title": "Fossil fishes from china provide first evidence of dermal pelvic girdles in osteichthyans.",
+"doi": "10.1371/journal.pone.0035103",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 6,
+"suggested": [
+[
+2,
+"fossil",
+"Lophosteus superbus jawbone morphology.jpg"
+]
+],
+"unsure": [],
+"oa_figures": 13,
+"sheet": "sheets/sarcopterygii: Lophosteus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"type_species",
+"silhouette"
+]
+},
 "Lualabaea": {
 "name": "Lualabaea",
 "extant": false,
@@ -23680,6 +24250,50 @@
 "wikipedia",
 "literature",
 "images"
+]
+},
+"Megadonichthys": {
+"name": "Megadonichthys",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 13,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/sarcopterygii: Megadonichthys.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Megalichthys": {
@@ -28753,6 +29367,50 @@
 "formations",
 "wikipedia",
 "images"
+]
+},
+"Permoceratodus": {
+"name": "Permoceratodus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/sarcopterygii: Permoceratodus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Persephonichthys": {
@@ -34672,6 +35330,60 @@
 "images"
 ]
 },
+"Sinoceratodus": {
+"name": "Sinoceratodus",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [
+{
+"n": 1,
+"year": 2026,
+"authors": "Bo Luo, Guanghui Xu, Tingyun Ren, Xin-Ying Ma, Qing-Dong Wan",
+"title": "A new lungfish (Ceratodontoidei, Dipnoi) from the Early Jurassic of Chongqing, China",
+"doi": "10.1038/s41598-026-48164-4",
+"oa": true,
+"in_title": false,
+"abstract": "Dipnoi (lungfishes) are a group of air-breathing sarcopterygian fishes that survived over hundreds of millions of years and their crown members (Neoceratodus, Lepidosiren and Protopterus) are among the closest living relatives of the tetrapods. After the end-Triassic mass extinction, dipnoan diversity was supposedly low, and all Early Jurassic remains were once ascribed to a single genus, Ceratodus on the basis of isolated tooth plates. Later studies indicate that Ceratodus might be an assemblage of forms with disparate cranial morphology. Here, we report the discovery of a new lungfish, Sinoceratodus fortunus gen. et sp. nov., based on three articulated specimens from the Early Jurassic (Si"
+}
+],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/sarcopterygii: Sinoceratodus.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"images",
+"silhouette"
+]
+},
 "Sinocoelacanthus": {
 "name": "Sinocoelacanthus",
 "extant": false,
@@ -35027,6 +35739,133 @@
 "gaps": [
 "images"
 ]
+},
+"Sparalepis": {
+"name": "Sparalepis",
+"extant": false,
+"sources": [
+"pbdb",
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": {
+"value": "Choo et al. 2017",
+"source": "PBDB"
+},
+"type_species": {
+"value": "Sparalepis tingi",
+"source": "the only valid species"
+},
+"species": [
+{
+"name": "Sparalepis tingi",
+"authority": "Choo et al. 2017",
+"first_ma": 426.7,
+"last_ma": 422.7
+}
+],
+"age": {
+"first_ma": 426.7,
+"last_ma": 422.7,
+"early": "Gorstian",
+"late": "Ludfordian",
+"source": "PBDB",
+"occurrences": 1
+},
+"formations": [
+{
+"formation": "Kuanti",
+"country": "China",
+"interval": "Ludlow",
+"n": 1
+}
+],
+"placement": {
+"pbdb_parent": "Osteichthyes",
+"family": "NO_FAMILY_SPECIFIED",
+"order": "NO_ORDER_SPECIFIED",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "B. Choo, M. Zhu, Q. Qu, X. Yu, L. Jia, and W. Zhao. 2017. A new osteichthyan from the late Silurian of Yunnan, China. PLOS ONE 12(3):e0170929",
+"wikipedia": {
+"title": "Sparalepis",
+"revid": 1364863298,
+"lead": "Sparalepis is an extinct genus of osteichthyan fish that lived during the Late Silurian period of Yunnan, China around 423 million years ago. It contains a single species, Sparalepis tingi. It is a member of the Xiaoxiang Fauna. == Discovery == It was discovered from Southwestern China, Yunnan in the Kuanti Formation. The holotype specimen includes partial post cranium material and associated cleithrum, interclavicle and pelvic girdle.",
+"facts": "",
+"original_guess": 1
+},
+"citations": [
+{
+"n": 1,
+"who": "Choo",
+"year": "2017",
+"title": "A new osteichthyan from the late Silurian of Yunnan, China",
+"doi": "10.1371/journal.pone.0170929"
+},
+{
+"n": 2,
+"who": "",
+"year": "",
+"title": "Ancient southern China fish may have evolved prior to the 'Age of Fish'",
+"doi": ""
+}
+],
+"papers": [
+{
+"n": 1,
+"year": 2017,
+"authors": "Brian Choo, Min Zhu, Qingming Qu, Xiaobo Yu, Liantao Jia, We",
+"title": "A new osteichthyan from the late Silurian of Yunnan, China",
+"doi": "10.1371/journal.pone.0170929",
+"oa": true,
+"in_title": false
+}
+],
+"images": {
+"candidates": 10,
+"suggested": [
+[
+2,
+"life",
+"Life restoration of Sparalepis tingi.tiff"
+],
+[
+8,
+"life",
+"Sparalepis tingi reconstruction.png"
+],
+[
+4,
+"fossil",
+"Osteichthyan dermal pelvic girdles.png"
+],
+[
+6,
+"fossil",
+"Sparalepis tingi holotype.png"
+],
+[
+7,
+"fossil",
+"Sparalepis tingi median dorsal plates and fin girdles.png"
+],
+[
+10,
+"fossil",
+"Xiaoxiang fauna stratigraphy.png"
+]
+],
+"unsure": [],
+"oa_figures": 11,
+"sheet": "sheets/sarcopterygii: Sparalepis.jpg"
+},
+"silhouette": {
+"matched": "Osteichthyes",
+"genus_level": false
+},
+"distribution": null,
+"gaps": []
 },
 "Speonesydrion": {
 "name": "Speonesydrion",
@@ -36431,6 +37270,50 @@
 "wikipedia",
 "literature",
 "images"
+]
+},
+"Thaumatolepis": {
+"name": "Thaumatolepis",
+"extant": false,
+"sources": [
+"owner"
+],
+"conflicts": [],
+"has_entry": false,
+"authority": null,
+"type_species": null,
+"species": [],
+"age": null,
+"formations": [],
+"placement": {
+"pbdb_parent": "",
+"family": "",
+"order": "",
+"wikipedia_parent": ""
+},
+"pbdb_reference": "",
+"wikipedia": null,
+"citations": [],
+"papers": [],
+"images": {
+"candidates": 0,
+"suggested": [],
+"unsure": [],
+"oa_figures": 0,
+"sheet": "sheets/sarcopterygii: Thaumatolepis.jpg"
+},
+"silhouette": null,
+"distribution": null,
+"gaps": [
+"authority",
+"species",
+"type_species",
+"age",
+"formations",
+"wikipedia",
+"literature",
+"images",
+"silhouette"
 ]
 },
 "Thursius": {
