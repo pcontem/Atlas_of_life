@@ -1,0 +1,68 @@
+name: Dajetella
+rank: genus
+parent: cladistia
+incertae_sedis: true
+placement_note: Filed in or near the bichir family by the Paleobiology Database or its describers, but listed outside
+  Polypteridae in the strict sense by the cited Cladistia revision; it stands in Cladistia (M2).
+authority: Gayet and Meuniere 1992
+type_species: Dajetella sudamericana
+type_species_note: The only valid species.
+summary: Late Cretaceous relative of the bichirs from Bolivia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 72.2
+  last_ma: 66
+  early_interval: Maastrichtian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Dajetella sudamericana
+  authority: Gayet and Meuniere 1992
+  first_ma: 72.2
+  last_ma: 66
+  interval: Maastrichtian
+  reference: original description
+formations:
+- formation: El Molino
+  group: Puca
+  members: [Lower]
+  country: Bolivia
+  regions: [Cochabamba]
+  interval: Late Maastrichtian
+  occurrences: 1
+  ma: [66.0, 72.2]
+  id: el-molino-bolivia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/59c88fc6-9586-4884-81dc-63d392a7944b/vector.svg
+  png: https://images.phylopic.org/images/59c88fc6-9586-4884-81dc-63d392a7944b/raster/512x99.png
+  page: https://www.phylopic.org/images/59c88fc6-9586-4884-81dc-63d392a7944b
+  attribution: Maija Karala
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Polypterus senegalus
+  matched: Polypteridae
+  genus_level: false
+sources:
+- kind: original
+  text: M. Gayet and F. Meuniere. 1992. Polypteriformes (Pisces, Cladistia) du Maastrichtien et du Paleocene de
+    Bolivie. Geobios 24:463-466
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Dajetella (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Dajetella
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

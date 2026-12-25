@@ -1,0 +1,37 @@
+id: thaynes-group-united-states
+name: Thaynes Group (beds not assigned to a formation)
+rank: formation
+group: Thaynes
+country: United States
+regions: [Idaho, Nevada]
+location:
+  lat: 41.382
+  lng: -114.672
+  basis: median of 6 PBDB collections that yielded the atlas genera
+age:
+  first_ma: 250.8
+  last_ma: 247.0
+  note: Span of the PBDB ages of the beds that yielded the atlas genera.
+environment:
+- marine indet.
+- offshore indet.
+- transition zone/lower shoreface
+- deep subtidal indet.
+lithology: ['"limestone"', '"shale"', lime mudstone, mudstone]
+pbdb_collections: ['188752', '188753', '188754', '202191', '211751', '211753']
+includes:
+- PBDB places these beds in the Thaynes Group without naming the formation.
+summary: ''
+paleoenvironment: ''
+sources:
+- kind: database
+  text: Paleobiology Database — collections of the Thaynes Group (beds not assigned to a formation) (coordinates,
+    environment, lithology; downloaded 2026-11-16).
+  url: https://paleobiodb.org/classic/displayCollResults?formation=
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes: []
+  reviews: []

@@ -1,0 +1,71 @@
+name: Meidiichthys
+rank: genus
+parent: neopterygii
+incertae_sedis: true
+placement_note: Early relative of the modern neopterygians, formerly filed in “Perleidiformes” or other groups that
+  recent analyses do not recover; it stands in the deepest clade agreed on (M2).
+authority: Brough 1931
+type_species: Meidiichthys browni
+type_species_note: The only valid species.
+summary: Triassic fish from South Africa, reported also from Spain.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 241.464
+  last_ma: 237
+  early_interval: Ladinian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Meidiichthys browni
+  authority: Brough 1931
+  first_ma: 237
+  last_ma: 201.4
+  interval: Carnian–Rhaetian
+  reference: original description
+formations:
+- formation: Muschelkalk
+  group: ''
+  members: []
+  country: Spain
+  regions: [Tarragona]
+  interval: Ladinian–Longobardian
+  occurrences: 2
+  ma: [237.0, 241.464]
+  id: muschelkalk-spain
+- formation: Unnamed unit
+  group: Beaufort
+  members: []
+  country: South Africa
+  regions: [Free State]
+  interval: Late Triassic
+  occurrences: 1
+  ma: [201.4, 237.0]
+  id: beaufort-group-south-africa
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Meidiichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Meidiichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Meidiichthys”. English Wikipedia, revision 1362509098.
+  url: https://en.wikipedia.org/w/index.php?title=Meidiichthys&oldid=1362509098
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

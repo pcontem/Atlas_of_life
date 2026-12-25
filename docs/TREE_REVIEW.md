@@ -1547,3 +1547,15 @@ Sources: the Wikipedia revisions cited in the clade entries (with their cladogra
   Lepidosirenidae in the wide sense, with Protopterus.
 - **"Osteolepiformes"** and Osteolepididae are grades and are not used. Megalichthyiformes holds the genera Swartz (2012) and Clement and colleagues (2021) place near Megalichthys; the others stand in Tetrapodomorpha *incertae sedis*.
 - Guiyu, Psarolepis, Achoania, Sparalepis, Styloichthys and Ptyctolepis stand directly in Sarcopterygii *incertae sedis*.
+
+## 2026-12-25 — Actinopterygii I
+Sources: the Wikipedia revisions cited in the clade entries (with their cladograms), PBDB and the Catalogue of Life.
+- **Actinopterygii** is now a volume clade attached to Osteichthyes. Its backbone node is removed, and **Teleostei** moves from Actinopterygii to **Neopterygii** (volume clade).
+- Two living branches: **Cladistia** and **Actinopteri** (Chondrostei + Neopterygii).
+- **"Palaeonisciformes"** and its old families are grades and are not used. Kept as small groups: Aeduellidae, Acrolepididae, Bobasatraniiformes, Guildayichthyidae, Tarrasiiformes, Saurichthyiformes and Coccolepididae, all directly in
+  Actinopterygii; the other genera stand there *incertae sedis*.
+- **Scanilepiformes** stand in Cladistia after Giles and colleagues (2017), against PBDB. The fossil bichir relatives known from finlet spines stand in Cladistia, outside Polypteridae.
+- **Saurichthyiformes**, **Coccolepididae**, *Birgeria*, *Errolichthys* and *Trawdenia* are often linked with the sturgeons; this is disputed, so they stand in Actinopterygii.
+- **Ptycholepiformes** stand in Actinopteri.
+- **Neopterygii** is used in the wide sense, with Redfieldiiformes, Pholidopleuriformes, Platysiagidae, Colobodontidae and Peltopleuriformes. "Perleidiformes" is not supported by recent analyses; its other genera stand in Neopterygii *incertae sedis*.
+- **Acipenseridae**: *Acipenser*, *Huso* and *Sinosturio* after the revision of 2025.

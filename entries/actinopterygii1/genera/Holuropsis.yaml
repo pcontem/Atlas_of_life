@@ -1,0 +1,69 @@
+name: Holuropsis
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Berg 1947
+type_species: Holuropsis yavorskyi
+type_species_note: The only valid species.
+summary: Early Permian fish from the Kuznetsk Basin of Siberia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 277.3
+  last_ma: 274.4
+  early_interval: Kungurian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Holuropsis yavorskyi
+  authority: Berg 1947
+  first_ma: 277.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: original description
+formations:
+- formation: Starokuznetsk
+  group: ''
+  members: []
+  country: Russia
+  regions: [Kemerovo]
+  interval: Ufimian
+  occurrences: 1
+  ma: [274.4, 277.3]
+  id: starokuznetsk-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/vector.svg
+  png: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/raster/512x143.png
+  page: https://www.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4
+  attribution: R. H. Traquair
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Palaeoniscum freieslebeni
+  matched: Actinopterygii
+  genus_level: false
+sources:
+- kind: original
+  text: L. Berg. 1947. A new fish, Holuropsis yavorskyi n. g., n. sp. (Palaeoniscoidei), from the Permian deposits
+    of the Kuznets Basin. Vestnik Zapadno-Sibirskogo Geologischeskogo Upravleniya 3:53-58
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Holuropsis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Holuropsis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

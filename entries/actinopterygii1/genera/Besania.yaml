@@ -1,0 +1,102 @@
+name: Besania
+rank: genus
+parent: neopterygii
+incertae_sedis: true
+placement_note: Early relative of the modern neopterygians, formerly filed in “Perleidiformes” or other groups that
+  recent analyses do not recover; it stands in the deepest clade agreed on (M2).
+authority: Brough 1939
+type_species: Besania micrognathus
+type_species_note: Wikipedia taxobox, revision 1362509046.
+summary: Tiny Middle Triassic marine fish from Monte San Giorgio and the Swiss Alps, about 3 to 4 cm long.
+size:
+  length_m: [0.031, 0.044]
+  note: Length stated by the cited Wikipedia revision.
+age:
+  first_ma: 243.43
+  last_ma: 239.48
+  early_interval: Anisian
+  late_interval: Ladinian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Besania micrognathus
+  authority: Brough 1939
+  first_ma: 243.43
+  last_ma: 241.464
+  interval: Anisian
+  reference: original description
+- name: Besania schaufelbergeri
+  authority: Herzog and Bürgin 2005
+  first_ma: 241.464
+  last_ma: 239.48
+  interval: Ladinian
+  reference: ''
+formations:
+- formation: Besano
+  group: ''
+  members: [Grenzbitumenzone]
+  country: Italy
+  regions: []
+  interval: Illyrian
+  occurrences: 2
+  ma: [241.464, 243.43]
+  id: besano-italy
+- formation: Prosanto
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Fassanian
+  occurrences: 2
+  ma: [239.48, 241.464]
+  id: prosanto-switzerland
+- formation: Cassina
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Fassanian
+  occurrences: 2
+  ma: [239.48, 241.464]
+  id: cassina-switzerland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Besania sp.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/8/86/Besania_sp.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Besania_sp.JPG
+  artist: Ghedoghedo
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  date: '2012-08-19'
+  caption: Besania
+  width: 374
+  height: 380
+  review: unreviewed
+  local: img/gallery/Besania_001.webp
+sources:
+- kind: original
+  text: J. Brough. 1939. The Triassic fishes of Besano, Lombardy
+- kind: literature
+  text: 'Herzog, Annette; Bürgin, Toni 2005. A new species of the genus Besania Brough 1939 from the Middle Triassic
+    of Canton Grisons (Switzerland) with a discussion of the phylogenetic status of the taxon. Swiss Journal of
+    Geosciences 98: 113–122. doi:10.1007/s00015-005-1169-2'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Besania (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Besania
+- kind: encyclopedia
+  text: Wikipedia contributors. “Besania”. English Wikipedia, revision 1362509046.
+  url: https://en.wikipedia.org/w/index.php?title=Besania&oldid=1362509046
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

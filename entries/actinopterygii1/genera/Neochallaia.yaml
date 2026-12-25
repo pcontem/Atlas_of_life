@@ -1,0 +1,84 @@
+name: Neochallaia
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Rusconi 1949
+type_species: ''
+type_species_note: ''
+summary: Middle to Late Triassic freshwater fish from Mendoza, Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 241.464
+  last_ma: 227.3
+  early_interval: Ladinian
+  late_interval: Carnian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Neochallaia tellechai
+  authority: Rusconi 1948
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Neochallaia tellecheai
+  authority: (Rusconi 1948)
+  first_ma: 241.464
+  last_ma: 227.3
+  interval: Ladinian–Carnian
+  reference: ''
+formations:
+- formation: Cerro de Las Cabras
+  group: Uspallata
+  members: []
+  country: Argentina
+  regions: [Mendoza]
+  interval: Ladinian–Carnian
+  occurrences: 1
+  ma: [227.3, 241.464]
+  id: cerro-de-las-cabras-argentina
+- formation: Potrerillos
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Mendoza]
+  interval: Late Triassic
+  occurrences: 1
+  ma: [201.4, 237.0]
+  id: potrerillos-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/6b1cea8d-376e-401f-bb2c-e41bfabceeca/vector.svg
+  png: https://images.phylopic.org/images/6b1cea8d-376e-401f-bb2c-e41bfabceeca/raster/512x173.png
+  page: https://www.phylopic.org/images/6b1cea8d-376e-401f-bb2c-e41bfabceeca
+  attribution: Arthur Smith Woodward
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Chondrosteus acipenseroides
+  matched: Chondrostei
+  genus_level: false
+sources:
+- kind: literature
+  text: A. López-Arbarello, O. W. R. Rauhut, and E. Cerdeño. 2010. The Triassic fish faunas of the Cuyana Basin,
+    Western Argentina. Palaeontology 53:249-276
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Neochallaia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Neochallaia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

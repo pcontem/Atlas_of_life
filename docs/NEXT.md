@@ -5,6 +5,24 @@
 
 
 
+# Actinopterygii I — bichirs, sturgeons, paddlefishes and the early ray-finned fishes (2026-12-25)
+
+Done: atlas.yml runs 46, 48, 49, 53 and 54, 27 clade entries, 463 genus drafts (8 of them with living species), one-line summaries written by hand from the harvested text or, for the many genera without an article, from
+the PBDB record. Placement in docs/TREE_REVIEW.md. Built on top of Sarcopterygii, which must be merged first.
+
+Open:
+- Most genera still lack size, holotype, material and biology, and about 290 have no Wikipedia article: their primary literature has to be read. The images were looked at on contact sheets (plants, coats of arms, maps, a butterfly
+  and comparison plates taken out): check them in the triage page.
+- **"Palaeonisciformes"** is a grade: about 260 genera stand directly in Actinopterygii, *incertae sedis*. Next step: read a recent phylogeny of the Palaeozoic forms (eurynotiforms, haplolepids, eurynotoidiforms,
+  discordichthyiforms, Rhadinichthyidae...) and add the groups it supports.
+- **Sturgeon genera** follow the revision of 2025 (Huso and Sinosturio in a wide sense). PBDB, the Catalogue of Life and GBIF still use Acipenser, so Huso and Sinosturio have no distribution map, and the map of Acipenser counts all three.
+- **Next volume**: gars, bowfins and their extinct relatives (Holostei, Pycnodontiformes, stem teleosts). Names left for it are in data/census/not_written.yaml (Angolaichthys, Guizhoubrachysomus, Eurypoma, Kankatodus, Tahnaichthys...).
+- Validity (M1): Chirodus beside Amphicentrum; Tatarstanichthys, Franchessella and Stephaniella (2026) known only through Wikipedia lists; Ameghinichthys, Asarotus and Aethocephalichthys (no agreed relatives).
+- Genera known only from the lists of the cited clade revisions have no age or formation (Denwoodichthys, Endemichthys, Geitonichthys, Hiascoactinus, Molybdichthys, Phlyctaenichthys, Schizurichthys, Duwaichthys, Shuniscus,
+  Triassodus, Turgoniscus, Xingshikous and the fossil bichir relatives named in 1996 and 1997).
+- Ages to check: Helichthys (one species from Namibia is far older than the others), Procheirichthys (named from Australia by Wade, but PBDB has only a Moroccan record).
+- Clades marked DEF need a primary diagnosis.
+
 # Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods (2026-12-25)
 
 Done: atlas.yml runs 45, 47 and 50, 30 clade entries, 298 genus drafts (4 living), one-line summaries written by hand from the harvested text. Placement in docs/TREE_REVIEW.md.

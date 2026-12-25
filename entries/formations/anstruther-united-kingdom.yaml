@@ -1,20 +1,24 @@
 id: anstruther-united-kingdom
 name: Anstruther
 rank: formation
-group: ''
+group: Cementstone
 country: United Kingdom
 regions: [Scotland]
 location:
-  lat: 56.321
+  lat: 56.238
   lng: -2.685
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  basis: median of 7 PBDB collections that yielded the atlas genera
 age:
   first_ma: 346.7
   last_ma: 330.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lacustrine indet.]
-lithology: [mudstone]
-pbdb_collections: ['188401']
+environment:
+- fluvial-deltaic indet.
+- lacustrine indet.
+- lacustrine - large
+- deltaic indet.
+lithology: [not reported, mudstone]
+pbdb_collections: ['188401', '229831', '230297', '230366', '230368', '230394', '230433']
 includes: []
 summary: ''
 paleoenvironment: ''

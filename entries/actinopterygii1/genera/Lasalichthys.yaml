@@ -1,0 +1,115 @@
+name: Lasalichthys
+rank: genus
+parent: redfieldiiformes
+incertae_sedis: false
+placement_note: ''
+authority: Schaeffer 1967
+type_species: ''
+type_species_note: ''
+summary: Late Triassic redfieldiiform from the rivers and lakes of the western and eastern United States.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 201.4
+  early_interval: Carnian
+  late_interval: Rhaetian
+  pbdb_occurrences: 19
+  note: ''
+species:
+- name: Lasalichthys hillsi
+  authority: Schaeffer 1967
+  first_ma: 227.3
+  last_ma: 201.4
+  interval: Norian–Rhaetian
+  reference: ''
+- name: Lasalichthys otischalkensis
+  authority: Gibson 2018
+  first_ma: 237
+  last_ma: 205.7
+  interval: Carnian–Norian
+  reference: ''
+- name: Lasalichthys stewarti
+  authority: Gibson 2018
+  first_ma: 227.3
+  last_ma: 201.4
+  interval: Norian–Rhaetian
+  reference: ''
+formations:
+- formation: Chinle
+  group: ''
+  members: [Mesa Redondo, Owl Rock, Siltstone]
+  country: United States
+  regions: [Arizona, Colorado, New Mexico, Utah]
+  interval: Norian–Rhaetian
+  occurrences: 9
+  ma: [201.4, 227.3]
+  id: chinle-united-states
+- formation: Redonda
+  group: Chinle
+  members: [Duke Ranch]
+  country: United States
+  regions: [New Mexico]
+  interval: Norian
+  occurrences: 3
+  ma: [205.7, 227.3]
+  id: redonda-united-states
+- formation: Colorado City
+  group: Dockum
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Carnian–Norian
+  occurrences: 3
+  ma: [205.7, 237.0]
+  id: colorado-city-united-states
+- formation: Tecovas
+  group: Dockum
+  members: []
+  country: United States
+  regions: [Texas]
+  interval: Carnian–Norian
+  occurrences: 2
+  ma: [205.7, 237.0]
+  id: tecovas-united-states
+- formation: Lockatong
+  group: Chatham
+  members: [Ewing Creek, Nursey]
+  country: United States
+  regions: [New Jersey]
+  interval: Norian
+  occurrences: 2
+  ma: [205.7, 227.3]
+  id: lockatong-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: original
+  text: B. Schaeffer. 1967. Late Triassic fishes from the western United States. Bulletin of the American Museum
+    of Natural History 135(6):285-342
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lasalichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lasalichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,84 @@
+name: Microhaplolepis
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Lowney 1980
+type_species: ''
+type_species_note: ''
+summary: Late Carboniferous haplolepid fish from Ohio and Pennsylvania.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 312.8
+  last_ma: 306
+  early_interval: Moscovian
+  late_interval: Kasimovian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Microhaplolepis ovoidea
+  authority: (Newberry 1856)
+  first_ma: 309.8
+  last_ma: 307.4
+  interval: Moscovian
+  reference: ''
+- name: Microhaplolepis serrata
+  authority: (Newberry 1856)
+  first_ma: 312.8
+  last_ma: 306
+  interval: Moscovian–Kasimovian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: Allegheny
+  members: [Upper Freeport Coal]
+  country: United States
+  regions: [Ohio]
+  interval: Westphalian D
+  occurrences: 2
+  ma: [307.4, 309.8]
+  id: allegheny-group-united-states
+- formation: Upper Kittanning Coal
+  group: Allegheny
+  members: []
+  country: United States
+  regions: [Pennsylvania]
+  interval: Desmoinesian
+  occurrences: 1
+  ma: [306.0, 312.8]
+  id: upper-kittanning-coal-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/131bc937-df96-464e-9926-74f63b69eba3/vector.svg
+  png: https://images.phylopic.org/images/131bc937-df96-464e-9926-74f63b69eba3/raster/512x191.png
+  page: https://www.phylopic.org/images/131bc937-df96-464e-9926-74f63b69eba3
+  attribution: Daniel Gonçalves
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Aeduella blainvillei
+  matched: Aeduelliformes
+  genus_level: false
+sources:
+- kind: original
+  text: K. A. Lowney. 1980. A Revision of the Family Haplolepidae (Actinopterygii, Paleonisciformes) from Linton,
+    Ohio (Westphalian D, Pennsylvanian). Journal of Paleontology 54(5):942-953
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Microhaplolepis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Microhaplolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

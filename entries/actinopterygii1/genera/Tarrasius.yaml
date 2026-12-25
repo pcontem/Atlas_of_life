@@ -1,0 +1,87 @@
+name: Tarrasius
+rank: genus
+parent: tarrasiiformes
+incertae_sedis: false
+placement_note: ''
+authority: Traquair 1881
+type_species: Tarrasius problematicus
+type_species_note: The only valid species.
+summary: Early Carboniferous fish from Glencartholm, Scotland, with a backbone divided into five regions like that
+  of a land animal.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 346.7
+  last_ma: 335.9
+  early_interval: Visean
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Tarrasius problematicus
+  authority: Traquair 1881
+  first_ma: 346.7
+  last_ma: 335.9
+  interval: Visean
+  reference: original description
+formations:
+- formation: Glencartholm Volcanic Beds
+  group: Upper Border
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Arundian
+  occurrences: 1
+  ma: [339.9, 346.7]
+  id: glencartholm-volcanic-beds-united-kingdom
+- formation: Tyne limestone
+  group: Yoredale
+  members: [Glencartholm volcanic]
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Asbian
+  occurrences: 1
+  ma: [335.9, 339.9]
+  id: tyne-limestone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: †Paratarrasius hibbardi Carboniferous Bear Gulch, Montana.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%E2%80%A0Paratarrasius_hibbardi_Carboniferous_Bear_Gulch%2C_Montana.jpg/960px-%E2%80%A0Paratarrasius_hibbardi_Carboniferous_Bear_Gulch%2C_Montana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:%E2%80%A0Paratarrasius_hibbardi_Carboniferous_Bear_Gulch,_Montana.jpg
+  artist: Oilshale
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2020-06-04'
+  caption: Tarrasius
+  width: 4608
+  height: 3456
+  review: unreviewed
+  local: img/gallery/Tarrasius_001.webp
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Lauren Cole Sallan 2012. Tetrapod-like axial regionalization in an early ray-finned fish. Proceedings of
+    the Royal Society B 279(1741): 3264–3271. doi:10.1098/rspb.2012.0784'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tarrasius (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tarrasius
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tarrasiiformes”. English Wikipedia, revision 1379410669.
+  url: https://en.wikipedia.org/w/index.php?title=Tarrasiiformes&oldid=1379410669
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,107 @@
+name: Howqualepis
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Long 1988
+type_species: ''
+type_species_note: ''
+summary: Middle Devonian ray-finned fish from Victoria, Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 393.47
+  last_ma: 382.31
+  early_interval: Eifelian
+  late_interval: Givetian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Howqualepis rostridens
+  authority: Long 1988
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+- name: Howqualepis youngorum
+  authority: Choo 2009
+  first_ma: 393.47
+  last_ma: 387.95
+  interval: Eifelian
+  reference: ''
+formations:
+- formation: Bunga
+  group: Boyd Volcanic Complex
+  members: []
+  country: Australia
+  regions: [New South Wales]
+  interval: Eifelian
+  occurrences: 1
+  ma: [387.95, 393.47]
+  id: bunga-australia
+- formation: Lower mudstone unit
+  group: Avon River
+  members: []
+  country: Australia
+  regions: [Victoria]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: lower-mudstone-unit-australia
+- formation: Bindaree
+  group: Wellington Volcanic
+  members: []
+  country: Australia
+  regions: [Victoria]
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: bindaree-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Howqualepis rostridens mandibles.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Howqualepis_rostridens_mandibles.jpg/960px-Howqualepis_rostridens_mandibles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Howqualepis_rostridens_mandibles.jpg
+  artist: Ben Igielman, Rodrigo Tinoco Figueroa, Robert R. Higgins, Stephanie E. Pierce, Michael I. Coates, Emily
+    M. Troyer, Vincent Fernandez, Kathleen Dollman, Jing Lu, Matt Friedman and Sam Giles
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2025'
+  caption: Howqualepis
+  width: 2128
+  height: 1388
+  review: unreviewed
+  local: img/gallery/Howqualepis_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. A. Long. 1988. New Palaeoniscoid fishes from the Late Devonian - Early Carboniferous of Victoria, Australia.
+    Memoirs of the Association of Australasian Palaeontologists (7):1-64
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Howqualepis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Howqualepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

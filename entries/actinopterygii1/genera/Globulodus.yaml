@@ -1,0 +1,96 @@
+name: Globulodus
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Münster 1842
+type_species: Globulodus elegans
+type_species_note: The only valid species.
+summary: Permian fish of the German Kupferschiefer and of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 277.3
+  last_ma: 254.14
+  early_interval: Kungurian
+  late_interval: Wuchiapingian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Globulodus elegans
+  authority: (Münster 1842)
+  first_ma: 259.857
+  last_ma: 254.14
+  interval: Wuchiapingian
+  reference: original description
+formations:
+- formation: Kupferschiefer
+  group: ''
+  members: []
+  country: Germany
+  regions: []
+  interval: Wuchiapingian
+  occurrences: 1
+  ma: [254.14, 259.857]
+  id: kupferschiefer-germany
+- formation: '''First'''
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Wordian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: first-russia
+- formation: '''Second'''
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Wordian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: second-russia
+- formation: Baytugan
+  group: ''
+  members: []
+  country: Russia
+  regions: [Udmurtia]
+  interval: Ufimian–Late Kazanian
+  occurrences: 1
+  ma: [266.9, 277.3]
+  id: baytugan-russia
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Roadian
+  occurrences: 1
+  ma: [266.9, 274.4]
+  id: unnamed-mendeleevsk-bondyuga-quarry-locality-4919-34-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Münster. 1842. Beschreibung einiger merkwürdigen Fische aus den Kupferschiefern von Richelsdorf und Eisleben.
+    Beiträge zur Petrefacten-Kunde 5:35-54
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Globulodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Globulodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

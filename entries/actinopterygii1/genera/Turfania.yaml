@@ -1,0 +1,94 @@
+name: Turfania
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Liu and Ma 1973
+type_species: ''
+type_species_note: ''
+summary: Permian freshwater fish from Xinjiang and Gansu, China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 274.4
+  last_ma: 251.902
+  early_interval: Roadian
+  late_interval: Changhsingian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Turfania taoshuyuanensis
+  authority: Liu and Ma 1973
+  first_ma: 274.4
+  last_ma: 251.902
+  interval: Roadian–Changhsingian
+  reference: ''
+- name: Turfania vartus
+  authority: Wang 1979
+  first_ma: 274.4
+  last_ma: 259.857
+  interval: Roadian–Capitanian
+  reference: ''
+formations:
+- formation: Lucaogou
+  group: Jijicao
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Guadalupian
+  occurrences: 2
+  ma: [259.857, 274.4]
+  id: lucaogou-china
+- formation: Chichitsao
+  group: ''
+  members: []
+  country: China
+  regions: [Xinjiang]
+  interval: Wuchiapingian–Changhsingian
+  occurrences: 1
+  ma: [251.902, 259.857]
+  id: chichitsao-china
+- formation: Fangshankou
+  group: ''
+  members: []
+  country: China
+  regions: [Gansu]
+  interval: Wuchiapingian–Changhsingian
+  occurrences: 1
+  ma: [251.902, 259.857]
+  id: fangshankou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/vector.svg
+  png: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/raster/512x143.png
+  page: https://www.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4
+  attribution: R. H. Traquair
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Palaeoniscum freieslebeni
+  matched: Palaeoniscidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'H.-t. Liu and F.-c. Ma. 1973. A new palaeoniscid fish from the Chichitsao Series (Permian) of Sinkiang.
+    Reports of Paleontological Expedition to Sinkiang (I): Permo-Triassic Vertebrate Fossils of Turfan Basin. Memoirs
+    of the Institute of Vertebrate Paleontology and Paleoanthropology Academia Sinica 10:6-14'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Turfania (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Turfania
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

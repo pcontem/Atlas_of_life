@@ -3,21 +3,35 @@ name: Muschelkalk
 rank: formation
 group: ''
 country: Spain
-regions: [Aragon, Tarragona]
+regions: [Aragon, Catalonia, Tarragona]
 location:
-  lat: 41.255
+  lat: 41.267
   lng: 1.14
-  basis: median of 5 PBDB collections that yielded the atlas genera
+  basis: median of 13 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 241.464
-  last_ma: 237.0
+  first_ma: 247.0
+  last_ma: 227.3
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
 environment:
-- lagoonal/restricted shallow subtidal
-- shallow subtidal indet.
 - marine indet.
-lithology: [dolomite, marl, lime mudstone, not reported]
-pbdb_collections: ['109252', '109710', '110826', '149852', '149853']
+- lagoonal/restricted shallow subtidal
+- carbonate indet.
+- shallow subtidal indet.
+lithology: ['"limestone"', dolomite, not reported, marl]
+pbdb_collections:
+- '109252'
+- '109710'
+- '110826'
+- '148730'
+- '148731'
+- '148733'
+- '149466'
+- '149468'
+- '149852'
+- '149853'
+- '153774'
+- '222559'
+- '222560'
 includes: []
 summary: ''
 paleoenvironment: ''

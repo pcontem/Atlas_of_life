@@ -1,0 +1,78 @@
+name: Ischnolepis
+rank: genus
+parent: redfieldiiformes
+incertae_sedis: false
+placement_note: ''
+authority: Haughton 1934
+type_species: Ischnolepis bancrofti
+type_species_note: The only valid species.
+summary: Permian and Triassic redfieldiiform from Zambia and Morocco.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 259.857
+  last_ma: 227.3
+  early_interval: Wuchiapingian
+  late_interval: Carnian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ischnolepis bancrofti
+  authority: Haughton 1934
+  first_ma: 259.857
+  last_ma: 251.902
+  interval: Wuchiapingian–Changhsingian
+  reference: original description
+formations:
+- formation: Timezgadiouine
+  group: Argana
+  members: [Irohalene]
+  country: Morocco
+  regions: [Marrakech-Safi]
+  interval: Carnian
+  occurrences: 1
+  ma: [227.3, 237.0]
+  id: timezgadiouine-morocco
+- formation: Madumabisa Shales
+  group: ''
+  members: []
+  country: Zambia
+  regions: [Southern]
+  interval: Lopingian
+  occurrences: 1
+  ma: [251.902, 259.857]
+  id: madumabisa-shales-zambia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: literature
+  text: M. Martin. 1982. Les Actinoptérygiens (Perleidifomes et Redfieldiiformes) du Trias supérieur continental
+    du couloir d'Argana (Atlas occidental, Maroc) [The actinopterygians (Perleidiformes and Redfieldiiformes) from
+    the continental Upper Triassic of the Argana valley (western Atlas, Morocco)]. Neues Jahrbuch für Geologie und
+    Paläontologie Abhandlungen 162(3):352-372
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ischnolepis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ischnolepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

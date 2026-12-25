@@ -1,0 +1,99 @@
+name: Usolia
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Yankevich 1998
+type_species: ''
+type_species_note: ''
+summary: Permian fish from the Komi region of Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 266.9
+  early_interval: Kungurian
+  late_interval: Roadian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Usolia eximia
+  authority: Yankevich 1996
+  first_ma: 283.3
+  last_ma: 274.4
+  interval: Kungurian
+  reference: ''
+- name: Usolia orsa
+  authority: Yankevich and Minikh 1998
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+- name: Usolia vicina
+  authority: Yankevich 1996
+  first_ma: 274.4
+  last_ma: 266.9
+  interval: Roadian
+  reference: ''
+formations:
+- formation: Seidin
+  group: ''
+  members: [Sheshminsky]
+  country: Russia
+  regions: [Perm]
+  interval: Roadian
+  occurrences: 2
+  ma: [266.9, 274.4]
+  id: seidin-russia
+- formation: Kozhimrudnik
+  group: ''
+  members: []
+  country: Russia
+  regions: [Respublika Komi]
+  interval: Ufimian
+  occurrences: 1
+  ma: [274.4, 277.3]
+  id: kozhimrudnik-russia
+- formation: Intinsky
+  group: ''
+  members: []
+  country: Russia
+  regions: [Komi Republic]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: intinsky-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b93fddc6-9d06-45cd-b4ad-7f9a1a28deed/vector.svg
+  png: https://images.phylopic.org/images/b93fddc6-9d06-45cd-b4ad-7f9a1a28deed/raster/512x217.png
+  page: https://www.phylopic.org/images/b93fddc6-9d06-45cd-b4ad-7f9a1a28deed
+  attribution: Tree of Life App
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Acrolepis
+  matched: Elonichthyiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: A. S. Bakaev, I. Kogan, and D. I. Yankevich. 2020. On the validity of names of some Permian actinopterygians
+    from European Russia. Neues Jahrbuch für Geologie und Paläontologie Abhandlungen 296(3):305-316
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Usolia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Usolia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

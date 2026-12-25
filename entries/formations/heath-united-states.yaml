@@ -7,14 +7,33 @@ regions: [Montana]
 location:
   lat: 46.945
   lng: -108.965
-  basis: median of 7 PBDB collections that yielded the atlas genera
+  basis: median of 19 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 326.9
-  last_ma: 323.6
+  first_ma: 335.4
+  last_ma: 323.4
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [lagoonal/restricted shallow subtidal, open shallow subtidal]
-lithology: ['"limestone"']
-pbdb_collections: ['90681', '116656', '116657', '116660', '227056', '227065', '227066']
+environment: [lagoonal/restricted shallow subtidal, open shallow subtidal, estuary/bay]
+lithology: ['"limestone"', lime mudstone]
+pbdb_collections:
+- '90681'
+- '116654'
+- '116655'
+- '116656'
+- '116657'
+- '116658'
+- '116659'
+- '116660'
+- '116762'
+- '116763'
+- '116764'
+- '130890'
+- '136169'
+- '226838'
+- '227056'
+- '227061'
+- '227064'
+- '227065'
+- '227066'
 includes: []
 summary: ''
 paleoenvironment: ''

@@ -1,0 +1,67 @@
+name: Diplospondichthys
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: Affinities within the ray-finned fishes unknown (M2).
+authority: Filleul and Dutheil 2004
+type_species: Diplospondichthys moreaui
+type_species_note: The only valid species.
+summary: Peculiar Late Cretaceous fish from Morocco with two vertebral centra to each body segment.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Diplospondichthys moreaui
+  authority: Filleul and Dutheil 2004
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: Kem Kem
+  members: [Unit 2]
+  country: Morocco
+  regions: [Souss-Massa]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: kem-kem-group-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/vector.svg
+  png: https://images.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4/raster/512x143.png
+  page: https://www.phylopic.org/images/7360374f-8860-44c5-b74b-af53ca1a8af4
+  attribution: R. H. Traquair
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Palaeoniscum freieslebeni
+  matched: Actinopterygii
+  genus_level: false
+sources:
+- kind: original
+  text: A. Filleul and D. B. Dutheil. 2004. A Peculiar Diplospondylous Actinopterygian Fish from the Cretaceous
+    of Morocco. Journal of Vertebrate Paleontology 24(2):290-298
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Diplospondichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Diplospondichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

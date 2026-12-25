@@ -1,0 +1,77 @@
+name: Stichopterus
+rank: genus
+parent: peipiaosteidae
+incertae_sedis: false
+placement_note: ''
+authority: Reis 1909
+type_species: Stichopterus popovi
+type_species_note: The only valid species.
+summary: Early Cretaceous freshwater relative of the sturgeons from Russia and Mongolia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 137.05
+  last_ma: 113.2
+  early_interval: Valanginian
+  late_interval: Aptian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Stichopterus popovi
+  authority: Jakovlev 1986
+  first_ma: 121.4
+  last_ma: 113.2
+  interval: Aptian
+  reference: original description
+formations:
+- formation: Murtoi
+  group: ''
+  members: [Mogoito]
+  country: Russia
+  regions: [Buryat]
+  interval: Valanginian
+  occurrences: 1
+  ma: [132.6, 137.05]
+  id: murtoi-russia
+- formation: Gurvan-Eren
+  group: ''
+  members: []
+  country: Mongolia
+  regions: [Govi-Altai]
+  interval: Aptian
+  occurrences: 1
+  ma: [113.2, 121.4]
+  id: gurvan-eren-mongolia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Bemis, William E.; Findeis, Eric K.; Grande, Lance 1997. An overview of Acipenseriformes. Environmental
+    Biology of Fishes 48(1–4): 25–71. doi:10.1023/A:1007370213924'
+- kind: literature
+  text: 'Hilton, Eric J.; Grande, Lance; Jin, Fan 2021. Redescription of †Yanosteus longidorsalis Jin et al., 1995
+    (Chondrostei, Acipenseriformes, †Peipiaosteidae) from the Early Cretaceous of China. Journal of Paleontology
+    95(1): 170–183. doi:10.1017/jpa.2020.80'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Stichopterus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Stichopterus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Stichopterus”. English Wikipedia, revision 1354843735.
+  url: https://en.wikipedia.org/w/index.php?title=Stichopterus&oldid=1354843735
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

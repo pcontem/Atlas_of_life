@@ -1,0 +1,72 @@
+name: Sakamenichthys
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Lehman et al. 1959
+type_species: Sakamenichthys germaini
+type_species_note: The only valid species.
+summary: Early Triassic fish from southern Madagascar.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 251.1
+  last_ma: 250.8
+  early_interval: Induan
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Sakamenichthys germaini
+  authority: Lehman et al. 1959
+  first_ma: 251.1
+  last_ma: 250.8
+  interval: Induan
+  reference: original description
+formations:
+- formation: Middle Sakamena
+  group: Sakamena
+  members: []
+  country: Madagascar
+  regions: [Atsimo-Andrefana]
+  interval: Dienerian
+  occurrences: 1
+  ma: [250.8, 251.1]
+  id: middle-sakamena-madagascar
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: original
+  text: J.-P. Lehman, C. Chateau, M. Laurain, and M. Nauche. 1959. Paléontologie de Madagascar XXVIII. - Les poissons
+    de la Sakamena moyenne. Annales de Paléontologie 45:175-219
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sakamenichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sakamenichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Sakamenichthys”. English Wikipedia, revision 1354739392.
+  url: https://en.wikipedia.org/w/index.php?title=Sakamenichthys&oldid=1354739392
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

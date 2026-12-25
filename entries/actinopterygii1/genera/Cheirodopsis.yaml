@@ -1,0 +1,89 @@
+name: Cheirodopsis
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Traquair 1881
+type_species: Cheirodopsis geikiei
+type_species_note: The only valid species.
+summary: Early Carboniferous marine fish from Glencartholm, Scotland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 346.7
+  last_ma: 335.9
+  early_interval: Visean
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Cheirodopsis geikiei
+  authority: Traquair 1881
+  first_ma: 346.7
+  last_ma: 335.9
+  interval: Visean
+  reference: original description
+formations:
+- formation: Glencartholm Volcanic Beds
+  group: Upper Border
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Arundian
+  occurrences: 1
+  ma: [339.9, 346.7]
+  id: glencartholm-volcanic-beds-united-kingdom
+- formation: Tyne limestone
+  group: Yoredale
+  members: [Glencartholm volcanic]
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Asbian
+  occurrences: 1
+  ma: [335.9, 339.9]
+  id: tyne-limestone-united-kingdom
+- formation: Calciferous Sandstone
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: []
+  interval: Arundian
+  occurrences: 1
+  ma: [339.9, 346.7]
+  id: calciferous-sandstone-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Moy-Thomas, J. A.; Dyne, M. Bradley 1938. XVII.—The Actinopterygian Fishes from the Lower Carboniferous
+    of Glencartholm, Eskdale, Dumfriesshire. Earth and Environmental Science Transactions of the Royal Society of
+    Edinburgh 59(2): 437–480. doi:10.1017/S0080456800009170'
+- kind: literature
+  text: 'Sallan, Lauren Cole; Coates, Michael I. 2013. Styracopterid (Actinopterygii) ontogeny and the multiple
+    origins of post-Hangenberg deep-bodied fishes: Early CArboniferous Styracopterid Fishes. Zoological Journal
+    of the Linnean Society 169(1): 156–199. doi:10.1111/zoj.12054'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cheirodopsis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cheirodopsis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Cheirodopsis”. English Wikipedia, revision 1387275276.
+  url: https://en.wikipedia.org/w/index.php?title=Cheirodopsis&oldid=1387275276
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

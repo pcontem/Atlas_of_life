@@ -1,0 +1,121 @@
+name: Palaeostrugia
+rank: genus
+parent: acrolepididae
+incertae_sedis: false
+placement_note: ''
+authority: Esin 1995
+type_species: Palaeostrugia rhombifera
+type_species_note: The only valid species.
+summary: Permian fish from European Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 283.3
+  last_ma: 259.857
+  early_interval: Kungurian
+  late_interval: Capitanian
+  pbdb_occurrences: 8
+  note: ''
+species:
+- name: Palaeostrugia rhombifera
+  authority: (Eichwald 1860)
+  first_ma: 283.3
+  last_ma: 259.857
+  interval: Kungurian–Capitanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: [Perm]
+  interval: Kungurian–Roadian
+  occurrences: 2
+  ma: [266.9, 283.3]
+  id: unnamed-dozmer-pechora-river-russia
+- formation: '''First'''
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Wordian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: first-russia
+- formation: Isheevo
+  group: ''
+  members: [Crimson Mud]
+  country: Russia
+  regions: [Chuvasia Republic]
+  interval: Urzhumian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: isheevo-russia
+- formation: Kotelnich
+  group: ''
+  members: [Sloboda]
+  country: Russia
+  regions: [Chuvasia Republic]
+  interval: Early Severodvinian
+  occurrences: 1
+  ma: [259.857, 264.28]
+  id: kotelnich-russia
+- formation: Baytugan
+  group: ''
+  members: []
+  country: Russia
+  regions: [Udmurtia]
+  interval: Ufimian–Late Kazanian
+  occurrences: 1
+  ma: [266.9, 277.3]
+  id: baytugan-russia
+- formation: Amanakskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg]
+  interval: Urzhumian
+  occurrences: 1
+  ma: [264.28, 266.9]
+  id: amanakskaya-russia
+- formation: Intinsky
+  group: ''
+  members: [Solikamsk]
+  country: Russia
+  regions: [Perm]
+  interval: Kungurian
+  occurrences: 1
+  ma: [274.4, 283.3]
+  id: intinsky-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: literature
+  text: 'H-P. Schultze, K. E. Mickle, C. Poplin, E. J. Hilton, and L. Grande. 2021. Handbook of Paleoichthyology,
+    Volume 8A: Actinopterygii I.'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeostrugia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeostrugia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

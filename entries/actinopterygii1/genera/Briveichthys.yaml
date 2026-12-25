@@ -1,0 +1,69 @@
+name: Briveichthys
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Štamberg and Steyer 2021
+type_species: Briveichthys chantepieorum
+type_species_note: The only valid species.
+summary: Early Permian freshwater fish from the Brive Basin of the French Massif Central.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 293.52
+  last_ma: 290.1
+  early_interval: Sakmarian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Briveichthys chantepieorum
+  authority: Štamberg and Steyer 2021
+  first_ma: 293.52
+  last_ma: 290.1
+  interval: Sakmarian
+  reference: original description
+formations:
+- formation: Saint Antoine Limestone
+  group: ''
+  members: []
+  country: France
+  regions: [Massif Central]
+  interval: Sakmarian
+  occurrences: 1
+  ma: [290.1, 293.52]
+  id: saint-antoine-limestone-france
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/vector.svg
+  png: https://images.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22/raster/512x155.png
+  page: https://www.phylopic.org/images/279159c1-67b0-4b36-bb87-9cde492fcd22
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Cheirolepis trailli
+  matched: Palaeonisciformes
+  genus_level: false
+sources:
+- kind: original
+  text: S. Štamberg and J.-S. Steyer. 2021. New actinopterygians from the Permian of the Brive Basin, and the ichthyofaunas
+    of the French Massif Central. Fossil Imprint 77(1):145-165
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Briveichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Briveichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

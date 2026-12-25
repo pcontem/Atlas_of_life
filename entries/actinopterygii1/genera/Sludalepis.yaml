@@ -1,0 +1,78 @@
+name: Sludalepis
+rank: genus
+parent: actinopterygii
+incertae_sedis: true
+placement_note: One of the early ray-finned fishes once grouped as “palaeoniscoids”, a grade and not a clade; its
+  position among them is not settled by the analyses read for this entry, so it stands directly in Actinopterygii
+  (M2).
+authority: Minikh 2001
+type_species: Sludalepis spinosa
+type_species_note: The only valid species.
+summary: Middle to Late Permian fish from European Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 266.9
+  last_ma: 256.8
+  early_interval: Wordian
+  late_interval: Wuchiapingian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Sludalepis spinosa
+  authority: Minikh 2001
+  first_ma: 266.9
+  last_ma: 256.8
+  interval: Wordian–Wuchiapingian
+  reference: original description
+formations:
+- formation: Poldarsa
+  group: ''
+  members: [Kichuga, Purtovino]
+  country: Russia
+  regions: [Vologda]
+  interval: Late Severodvinian
+  occurrences: 2
+  ma: [259.857, 264.28]
+  id: poldarsa-russia
+- formation: Malokinelskaya
+  group: ''
+  members: []
+  country: Russia
+  regions: [Orenburg]
+  interval: Tatarian
+  occurrences: 1
+  ma: [256.8, 266.9]
+  id: malokinelskaya-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/b93fddc6-9d06-45cd-b4ad-7f9a1a28deed/vector.svg
+  png: https://images.phylopic.org/images/b93fddc6-9d06-45cd-b4ad-7f9a1a28deed/raster/512x217.png
+  page: https://www.phylopic.org/images/b93fddc6-9d06-45cd-b4ad-7f9a1a28deed
+  attribution: Tree of Life App
+  license: https://creativecommons.org/licenses/by/4.0/
+  depicts: Acrolepis
+  matched: Elonichthyiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: V. P. Tverdokhlebov, G. I. Tverdokhlebova, A. V. Minikh, M. V. Surkov, and M. J. Benton. 2005. Upper Permian
+    vertebrates and their sedimentological context in the South Urals, Russia. Earth-Science Reviews 69:27-77
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sludalepis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sludalepis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

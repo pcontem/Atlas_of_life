@@ -1,0 +1,68 @@
+name: Pholidurus
+rank: genus
+parent: polyodontidae
+incertae_sedis: true
+placement_note: 'Placement tentative: it follows the cited clade revision or the Paleobiology Database and has not
+  been confirmed by a recent analysis read for this entry.'
+authority: Woodward 1885
+type_species: Pholidurus disjectus
+type_species_note: The only valid species.
+summary: Late Cretaceous marine fish from the chalk of England, thought to be related to the paddlefishes.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 89.8
+  early_interval: Cenomanian
+  late_interval: Turonian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Pholidurus disjectus
+  authority: Woodward 1889
+  first_ma: 100.5
+  last_ma: 89.8
+  interval: Cenomanian–Turonian
+  reference: original description
+formations:
+- formation: Holleywell, New Pit, Lewes
+  group: White Chalk
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Cenomanian–Turonian
+  occurrences: 1
+  ma: [89.8, 100.5]
+  id: holleywell-new-pit-lewes-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/01d1b294-736a-4f66-9ad2-2082427d9574/vector.svg
+  png: https://images.phylopic.org/images/01d1b294-736a-4f66-9ad2-2082427d9574/raster/512x154.png
+  page: https://www.phylopic.org/images/01d1b294-736a-4f66-9ad2-2082427d9574
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Protopsephurus liui
+  matched: Polyodontidae
+  genus_level: false
+sources:
+- kind: literature
+  text: A. S. Woodward. 1895. Catalogue of the Fossil Fishes in the British Museum (Natural History), Part III.
+    Catalogue of the Fossil Fishes in the British Museum (Natural History) III:1-544
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Pholidurus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Pholidurus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
