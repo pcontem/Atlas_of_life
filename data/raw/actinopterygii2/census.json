@@ -4,7 +4,7 @@
   "Neopterygii"
  ],
  "exclude": [],
- "pbdb_base": "Neopterygii^Teleostei",
+ "pbdb_base": "Amiiformes,Ionoscopiformes,Ophiopsiformes,Parasemionotiformes,Lepisosteiformes,Macrosemiiformes,Semionotiformes,Dapediiformes,Kyphosichthyiformes,Panxianichthyiformes,Pycnodontiformes,Gyrodontiformes,Pholidophoriformes,Dorsetichthyiformes,Leptolepidiformes,Ascalaboidiformes,Araripchthyiformes,Ichthyodectiformes,Crossognathiformes,Tselfatiiformes,Pachycormiformes,Aspidorhynchiformes,Acrognathus,Adrianaichthys,Akromystax,Allolepidotus,Aminiichthys,Ammutichthys,Angolaichthys,Aphanepygus,Apricenapiscis,Aquilopiscis,Archaeopycnodon,Australopachycormus,Barschichthys,Beiduyu,Beurlenichthys,Bolbocara,Buapichthys,Bunoderma,Catervariolus,Chandlerichthys,Chongichthys,Cipactlichthys,Clupavus,Corusichthys,Cumbaaichthys,Dalgoichthys,Damergouia,Diandongichthys,Disticholepis,Ducrotayichthys,Dugaldia,Eoserrasalmimus,Erichalcis,Errachidia,Erythrinolepis,Eucoelogaster,Eurypoma,Ferganamia,Freigichthys,Fuyuanichthys,Galkinia,Gebrayelichthys,Goodichthys,Gordichthys,Greenwoodella,Guizhoubrachysomus,Haasichthys,Haplospondylus,Hayolperichthys,Hemielopopsis,Holcodon,Hulettia,Ichthyokentema,Isopholis,Italophiopsis,Kermichthys,Kradimus,Kyphosichthys,Leptolepides,Libanopycnodus,Lombardina,Longdeichthys,Luisiella,Luoxiongichthys,Lusitanichthys,Majokia,Marcopoloichthys,Mercediella,Motlayoichthys,Nardopiscis,Nasrinsotoudehichthys,Navidadichthys,Neonotagogus,Neosemionotus,Nonaphalagodus,Notelops,Oncolepis,Ophirachis,Orthogonikleithrus,Palaeolabrus,Paleotorus,Paracoccodus,Paraliodesmus,Paraorthocormus,Pattersonichthys,Phoenicolepis,Pholidophorus,Platinx,Plesiodus,Plesiofuro,Polygyrodus,Praesemionotus,Prohalecites,Promecosomina,Prosantichthys,Pseudoleptolepis,Pseudopycnodus,Quetzalichthys,Ranulfoichthys,Rhacolepis,Ruedersdorfia,Saldenioichthys,Sangiorgioichthys,Seinstedtia,Serrasalmimus,Siemensichthys,Sigmapycnodus,Signeuxella,Siyuichthys,Sphaerodus,Sphaeronchus,Spinocaudichthys,Stanhopella,Stenoprotome,Steurbautichthys,Stichopteryx,Tergestinia,Texasensis,Thurmondella,Ticinolepis,Tingitanichthys,Tischlingerichthys,Tomognathus,Tricerichthys,Turboscinetes,Woodthropea,Xinjiangodus,Ypsiloichthys,Zaxilepis",
  "date": "2026-12-25",
  "since": 2023,
  "wikipedia_config": {
@@ -160,6 +160,18 @@
    "order": "Pycnodontiformes",
    "wikipedia": null
   },
+  "Abisaadichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Protobramidae",
+   "order": "Tselfatiiformes",
+   "wikipedia": null
+  },
   "Acanthopleurus": {
    "sources": [
     "wikipedia"
@@ -240,13 +252,14 @@
   },
   "Acrognathus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Aulopiformes",
    "wikipedia": "Acrognathus"
   },
   "Acronichthys": {
@@ -293,6 +306,17 @@
    "family": "",
    "order": "",
    "wikipedia": "Adriacentrus"
+  },
+  "Adrianaichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Aeoliscoides": {
    "sources": [
@@ -407,13 +431,14 @@
   },
   "Aidachar": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Aidachar"
   },
   "Ainia": {
@@ -449,6 +474,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Aipichthys"
+  },
+  "Akromystax": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pycnodontiformes",
+   "wikipedia": null
   },
   "Albertonia": {
    "sources": [
@@ -521,24 +558,26 @@
   },
   "Allothrissops": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Allothrissopidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Allothrissops"
   },
   "Altamuraichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Heckelichthyidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Altamuraichthys"
   },
   "Altmuehlfuro": {
@@ -554,13 +593,14 @@
   },
   "Amakusaichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Heckelichthyidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Amakusaichthys"
   },
   "Amblysemius": {
@@ -587,6 +627,17 @@
    "order": "Amiiformes",
    "wikipedia": null
   },
+  "Aminiichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Amiopsis": {
    "sources": [
     "pbdb",
@@ -598,6 +649,18 @@
    "family": "Amiidae",
    "order": "Amiiformes",
    "wikipedia": "Amiopsis"
+  },
+  "Ammutichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
   },
   "Ampheristus": {
    "sources": [
@@ -665,6 +728,18 @@
    "order": "",
    "wikipedia": "Anenchelum"
   },
+  "Angolaichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Anguillavus": {
    "sources": [
     "wikipedia"
@@ -689,14 +764,27 @@
   },
   "Ankylophorus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Ankylophoridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Ankylophorus"
+  },
+  "Annaichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
   },
   "Anomoeodus": {
    "sources": [
@@ -709,6 +797,18 @@
    "family": "Pycnodontidae",
    "order": "Pycnodontiformes",
    "wikipedia": "Anomoeodus"
+  },
+  "Antarctithrissops": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
   },
   "Antofagastaichthys": {
    "sources": [
@@ -767,13 +867,14 @@
   },
   "Aphanepygus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Aphanepygus"
   },
   "Aphelolepis": {
@@ -811,16 +912,40 @@
    "order": "Pycnodontiformes",
    "wikipedia": null
   },
-  "Apsopelix": {
+  "Apricenapiscis": {
    "sources": [
-    "wikipedia"
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
+   "wikipedia": null
+  },
+  "Apsopelix": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Crossognathidae",
+   "order": "Crossognathiformes",
    "wikipedia": "Apsopelix"
+  },
+  "Aquilopiscis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
   },
   "Araeosteus": {
    "sources": [
@@ -858,13 +983,14 @@
   },
   "Araripichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Araripichthyidae",
+   "order": "Araripchthyiformes",
    "wikipedia": "Araripichthys"
   },
   "Archaeolepidotus": {
@@ -881,14 +1007,26 @@
   },
   "Archaeomaene": {
    "sources": [
+    "pbdb",
     "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": "Archaeomaene"
+  },
+  "Archaeopycnodon": {
+   "sources": [
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Archaeomaene"
+   "wikipedia": null
   },
   "Archaeosemionotus": {
    "sources": [
@@ -989,27 +1127,29 @@
    "order": "",
    "wikipedia": "Armigatus"
   },
-  "Arotus": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "NO_FAMILY_SPECIFIED",
-   "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
-  },
   "Ascalabos": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Ascalabos"
+  },
+  "Ascalabothrissops": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
   },
   "Asialepidotus": {
    "sources": [
@@ -1036,13 +1176,14 @@
   },
   "Aspidorhynchus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Aspidorhynchidae",
+   "order": "Aspidorhynchiformes",
    "wikipedia": "Aspidorhynchus"
   },
   "Astephus": {
@@ -1058,24 +1199,26 @@
   },
   "Asthenocormus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
-   "extant": false,
+   "extant": true,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Asthenocormus"
   },
   "Atacamichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Aspidorhynchiformes",
    "wikipedia": "Atacamichthys"
   },
   "Atractosteus": {
@@ -1124,6 +1267,19 @@
    "order": "",
    "wikipedia": "Aulostomoides"
   },
+  "Australopachycormus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Protosphyraena"
+   ],
+   "has_entry": false,
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
+   "wikipedia": null
+  },
   "Austroclupea": {
    "sources": [
     "wikipedia"
@@ -1170,13 +1326,14 @@
   },
   "Austropleuropholis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Austropleuropholis"
   },
   "Avitolabrax": {
@@ -1225,13 +1382,14 @@
   },
   "Baleiichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Baleiichthys"
   },
   "Balistomorphus": {
@@ -1247,13 +1405,14 @@
   },
   "Bananogmius": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
    "wikipedia": "Bananogmius"
   },
   "Barcarenichthys": {
@@ -1267,6 +1426,30 @@
    "order": "",
    "wikipedia": "Barcarenichthys"
   },
+  "Bardackichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bardackichthyidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
+  },
+  "Barschichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Barschichthyidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Bathysoma": {
    "sources": [
     "wikipedia"
@@ -1277,6 +1460,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Bathysoma"
+  },
+  "Bavarichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Crossognathiformes",
+   "wikipedia": null
   },
   "Beaumontoperca": {
    "sources": [
@@ -1311,15 +1506,27 @@
    "order": "",
    "wikipedia": "Beerichthys"
   },
-  "Belonostomus": {
+  "Beiduyu": {
    "sources": [
-    "wikipedia"
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
+   "wikipedia": null
+  },
+  "Belonostomus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspidorhynchidae",
+   "order": "Aspidorhynchiformes",
    "wikipedia": "Belonostomus"
   },
   "Berybolcensis": {
@@ -1366,6 +1573,18 @@
    "order": "",
    "wikipedia": "Berycopsis"
   },
+  "Beurlenichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Blabe": {
    "sources": [
     "wikipedia"
@@ -1390,24 +1609,26 @@
   },
   "Bobbichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Bobbichthys"
   },
   "Bolbocara": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Macrouridae",
+   "order": "Gadiformes",
    "wikipedia": "Bolbocara"
   },
   "Bolcanguilla": {
@@ -1434,13 +1655,14 @@
   },
   "Bonnerichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Bonnerichthys"
   },
   "Boreiohydrias": {
@@ -1589,6 +1811,17 @@
    "order": "",
    "wikipedia": "Brychaetus"
   },
+  "Buapichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Bullichthys": {
    "sources": [
     "wikipedia"
@@ -1599,6 +1832,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Bullichthys"
+  },
+  "Bunoderma": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
   },
   "Burtinia": {
    "sources": [
@@ -1790,6 +2035,18 @@
    "order": "",
    "wikipedia": "Casieroides"
   },
+  "Catervariolus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Caturus": {
    "sources": [
     "pbdb",
@@ -1826,14 +2083,52 @@
   },
   "Cavenderichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Cavenderichthys"
+  },
+  "Cavinichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachyrhizodontidae",
+   "order": "Crossognathiformes",
+   "wikipedia": null
+  },
+  "Ceneichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
+  },
+  "Ceramurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": "Ceramurus"
   },
   "Ceratoichthys": {
    "sources": [
@@ -1868,6 +2163,30 @@
    "order": "",
    "wikipedia": "Chalcidichthys"
   },
+  "Chandlerichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Changoichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heckelichthyidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
+  },
   "Chanoides": {
    "sources": [
     "wikipedia"
@@ -1889,6 +2208,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Chanopsis"
+  },
+  "Chardonius": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Chardonius"
   },
   "Charitopsis": {
    "sources": [
@@ -1936,46 +2267,50 @@
   },
   "Chirocentrites": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Cladocyclidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Chirocentrites"
   },
   "Chiromystus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Cladocyclidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Chiromystus"
   },
   "Chongichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Chongichthyidae",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Chongichthys"
   },
   "Chuhsiungichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Chuhsiungichthys"
   },
   "Cimolichthys": {
@@ -2001,6 +2336,19 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Cipactlichthys"
   },
+  "Cladocyclus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cladocyclidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": "Cladocyclus"
+  },
   "Clidoderma": {
    "sources": [
     "wikipedia"
@@ -2014,13 +2362,14 @@
   },
   "Clupavus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Clupavidae",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Clupavus"
   },
   "Coccodus": {
@@ -2063,11 +2412,25 @@
     "wikipedia"
    ],
    "extant": false,
+   "conflicts": [
+    "PBDB: replaced by Eucoelogaster"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Coelogaster"
+  },
+  "Coeus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
-   "wikipedia": "Coelogaster"
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
+   "wikipedia": null
   },
   "Concavotectum": {
    "sources": [
@@ -2113,6 +2476,18 @@
    "order": "",
    "wikipedia": "Congorhynchus"
   },
+  "Conosaurus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachyrhizodontidae",
+   "order": "Crossognathiformes",
+   "wikipedia": null
+  },
   "Contemptor": {
    "sources": [
     "wikipedia"
@@ -2126,13 +2501,14 @@
   },
   "Cooyoo": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Cooyoo"
   },
   "Coriops": {
@@ -2157,6 +2533,17 @@
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Semionotiformes",
    "wikipedia": "Corunegenys"
+  },
+  "Corusichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Corusichthys"
   },
   "Coryphaenopsis": {
    "sources": [
@@ -2237,13 +2624,14 @@
   },
   "Crossognathus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Crossognathidae",
+   "order": "Crossognathiformes",
    "wikipedia": "Crossognathus"
   },
   "Cryptobalistes": {
@@ -2303,13 +2691,14 @@
   },
   "Cumbaaichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Polymixiiformes",
    "wikipedia": "Cumbaaichthys"
   },
   "Cuneatus": {
@@ -2380,6 +2769,18 @@
    "order": "",
    "wikipedia": "Daitingichthys"
   },
+  "Dalgoichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Dalmatichthys": {
    "sources": [
     "wikipedia"
@@ -2401,6 +2802,17 @@
    "family": "",
    "order": "",
    "wikipedia": "Dalpiazella"
+  },
+  "Damergouia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Danatinia": {
    "sources": [
@@ -2464,10 +2876,12 @@
     "wikipedia"
    ],
    "extant": false,
-   "conflicts": [],
+   "conflicts": [
+    "PBDB: subjective synonym of Saurocephalus"
+   ],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Saurodontidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Daptinus"
   },
   "Dastilbe": {
@@ -2602,27 +3016,74 @@
    "order": "",
    "wikipedia": "Diplomystus"
   },
-  "Domeykos": {
+  "Disticholepis": {
    "sources": [
-    "wikipedia"
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
+   "wikipedia": null
+  },
+  "Dixonanogmius": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
+   "wikipedia": null
+  },
+  "Domeykos": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Domeykos"
   },
   "Dorsetichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Dorsetichthyidae",
+   "order": "Dorsetichthyiformes",
+   "wikipedia": "Dorsetichthys"
+  },
+  "Ducrotayichthys": {
+   "sources": [
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Dorsetichthys"
+   "wikipedia": null
+  },
+  "Dugaldia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Eaglesomia": {
    "sources": [
@@ -2634,6 +3095,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Eaglesomia"
+  },
+  "Ebertichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ascalaboidae",
+   "order": "Ascalaboidiformes",
+   "wikipedia": null
   },
   "Echidnocephalus": {
    "sources": [
@@ -2736,14 +3209,28 @@
   },
   "Elopopsis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachyrhizodontidae",
+   "order": "Crossognathiformes",
    "wikipedia": "Elopopsis"
+  },
+  "Elpistoichthys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ichthyokentemidae",
+   "order": "Pholidophoriformes",
+   "wikipedia": "Elpistoichthys"
   },
   "Enchelion": {
    "sources": [
@@ -2801,6 +3288,18 @@
    "family": "NO_FAMILY_SPECIFIED",
    "order": "Semionotiformes",
    "wikipedia": "Enigmatichthys"
+  },
+  "Enischorhynchus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Crossognathiformes",
+   "wikipedia": null
   },
   "Enniskillenus": {
    "sources": [
@@ -3101,6 +3600,18 @@
    "order": "",
    "wikipedia": "Eopeyeria"
   },
+  "Eopholidophorus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
+  },
   "Eophycis": {
    "sources": [
     "wikipedia"
@@ -3134,15 +3645,28 @@
    "order": "",
    "wikipedia": "Eoplectus"
   },
+  "Eoplethodus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Tselfatiiformes",
+   "wikipedia": null
+  },
   "Eoprotelops": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Protelopidae",
+   "order": "Leptolepidiformes",
    "wikipedia": "Eoprotelops"
   },
   "Eosalmo": {
@@ -3189,6 +3713,17 @@
    "family": "",
    "order": "",
    "wikipedia": "Eoserranus"
+  },
+  "Eoserrasalmimus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Eospinus": {
    "sources": [
@@ -3256,6 +3791,18 @@
    "order": "",
    "wikipedia": "Eozanclus"
   },
+  "Erichalcis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Eriquius": {
    "sources": [
     "wikipedia"
@@ -3278,6 +3825,18 @@
    "order": "",
    "wikipedia": "Erismatopterus"
   },
+  "Errachidia": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Erugocentrus": {
    "sources": [
     "wikipedia"
@@ -3288,6 +3847,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Erugocentrus"
+  },
+  "Erythrinolepis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Erythrinolepidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
   },
   "Esocelops": {
    "sources": [
@@ -3313,35 +3884,50 @@
   },
   "Eubiodectes": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Cladocyclidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Eubiodectes"
+  },
+  "Eucoelogaster": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
   },
   "Eugnathides": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Eugnathides"
   },
   "Eurycormus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Eurycormidae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Eurycormus"
   },
   "Eurypholis": {
@@ -3355,16 +3941,41 @@
    "order": "",
    "wikipedia": "Eurypholis"
   },
+  "Eurypoma": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Eurystichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Eurystichthys"
+  },
+  "Eusebichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Protobramidae",
+   "order": "Tselfatiiformes",
+   "wikipedia": null
   },
   "Eusemius": {
    "sources": [
@@ -3380,13 +3991,14 @@
   },
   "Euthynotus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Euthynotus"
   },
   "Eutrichiurides": {
@@ -3455,6 +4067,29 @@
    "order": "",
    "wikipedia": "Exocoetoides"
   },
+  "Faugichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ichthyodectidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
+  },
+  "Ferganamia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Fistularioides": {
    "sources": [
     "wikipedia"
@@ -3490,14 +4125,39 @@
   },
   "Flugopterus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Flugopterus"
+  },
+  "Freigichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Furloichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ichthyodectidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
   },
   "Furo": {
    "sources": [
@@ -3522,6 +4182,18 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
+  "Galkinia": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Ganoessus": {
    "sources": [
     "wikipedia"
@@ -3532,6 +4204,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Ganoessus"
+  },
+  "Garganoichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heckelichthyidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
   },
   "Gasteroclupea": {
    "sources": [
@@ -3589,6 +4273,18 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Gebrayelichthys"
   },
+  "Germanostomus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
+   "wikipedia": null
+  },
   "Gharbouria": {
    "sources": [
     "wikipedia"
@@ -3599,6 +4295,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Gharbouria"
+  },
+  "Ghrisichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ichthyodectidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
   },
   "Gibbodon": {
    "sources": [
@@ -3611,6 +4319,19 @@
    "family": "Brembodontidae",
    "order": "Pycnodontiformes",
    "wikipedia": "Gibbodon"
+  },
+  "Gillicus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Saurodontidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": "Gillicus"
   },
   "Ginsburgia": {
    "sources": [
@@ -3646,6 +4367,30 @@
    "order": "",
    "wikipedia": "Gnathoberyx"
   },
+  "Gondwanacanthus": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Gondwanacanthus"
+  },
+  "Gondwanapleuropholis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pleuropholidae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
+  },
   "Goniocranion": {
    "sources": [
     "wikipedia"
@@ -3656,6 +4401,29 @@
    "family": "",
    "order": "",
    "wikipedia": "Goniocranion"
+  },
+  "Goodichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Gordichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
   },
   "Goslinophis": {
    "sources": [
@@ -3681,13 +4449,14 @@
   },
   "Goulmimichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachyrhizodontidae",
+   "order": "Crossognathiformes",
    "wikipedia": "Goulmimichthys"
   },
   "Grandemarinus": {
@@ -3704,13 +4473,14 @@
   },
   "Greenwoodella": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Albulidae",
+   "order": "Albuliformes",
    "wikipedia": "Greenwoodella"
   },
   "Gregoriopycnodus": {
@@ -3722,6 +4492,18 @@
    "has_entry": false,
    "family": "Pycnodontidae",
    "order": "Pycnodontiformes",
+   "wikipedia": null
+  },
+  "Grimmenichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pholidophoriformes",
    "wikipedia": null
   },
   "Grimmenodon": {
@@ -3746,6 +4528,18 @@
    "order": "Amiiformes",
    "wikipedia": null
   },
+  "Guizhoubrachysomus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Luganoiidae",
+   "order": "Luganoiiformes",
+   "wikipedia": null
+  },
   "Guntherichthys": {
    "sources": [
     "wikipedia"
@@ -3756,6 +4550,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Guntherichthys"
+  },
+  "Gurvanichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Archaeomaenidae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
   },
   "Gymnoichthys": {
    "sources": [
@@ -3792,6 +4598,17 @@
    "order": "Pycnodontiformes",
    "wikipedia": "Gyronchus"
   },
+  "Haasichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Hacquetia": {
    "sources": [
     "wikipedia"
@@ -3812,6 +4629,29 @@
    "has_entry": false,
    "family": "Pycnodontidae",
    "order": "Pycnodontiformes",
+   "wikipedia": null
+  },
+  "Hadromos": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hadromos"
+  },
+  "Hagionella": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
   "Hajulia": {
@@ -3847,6 +4687,18 @@
    "order": "",
    "wikipedia": "Halecopsis"
   },
+  "Haplospondylus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Haqelpycnodus": {
    "sources": [
     "pbdb"
@@ -3868,6 +4720,29 @@
    "family": "",
    "order": "",
    "wikipedia": "Harenaichthys"
+  },
+  "Hayolperichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Heckelichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heckelichthyidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
   },
   "Helgolandichthys": {
    "sources": [
@@ -3891,6 +4766,18 @@
    "family": "Semionotidae",
    "order": "Semionotiformes",
    "wikipedia": "Hemicalypterus"
+  },
+  "Hemielopopsis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Elopidae",
+   "order": "Elopiformes",
+   "wikipedia": null
   },
   "Hemilampronites": {
    "sources": [
@@ -3927,13 +4814,14 @@
   },
   "Hengnania": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Hengnania"
   },
   "Hensodon": {
@@ -4141,13 +5029,14 @@
   },
   "Hulettia": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Hulettia"
   },
   "Humboldtichthys": {
@@ -4174,13 +5063,14 @@
   },
   "Hungkiichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Hungkiichthys"
   },
   "Hypsidoris": {
@@ -4204,6 +5094,19 @@
    "family": "",
    "order": "",
    "wikipedia": "Hypsocephalus"
+  },
+  "Hypsocormus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
+   "wikipedia": "Hypsocormus"
   },
   "Icarealcyon": {
    "sources": [
@@ -4230,24 +5133,26 @@
   },
   "Ichthyodectes": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Ichthyodectidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Ichthyodectes"
   },
   "Ichthyokentema": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Ichthyokentema"
   },
   "Ichthyotringa": {
@@ -4384,6 +5289,17 @@
    "family": "",
    "order": "",
    "wikipedia": "Isurichthys"
+  },
+  "Italophiopsis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Izuus": {
    "sources": [
@@ -4562,6 +5478,18 @@
    "order": "Amiiformes",
    "wikipedia": null
   },
+  "Kankatodus": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Kankatodus"
+  },
   "Kansius": {
    "sources": [
     "wikipedia"
@@ -4573,6 +5501,18 @@
    "order": "",
    "wikipedia": "Kansius"
   },
+  "Kaykay": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
+   "wikipedia": null
+  },
   "Kelliaichthys": {
    "sources": [
     "wikipedia"
@@ -4583,6 +5523,17 @@
    "family": "",
    "order": "",
    "wikipedia": "Kelliaichthys"
+  },
+  "Kermichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Khoratamia": {
    "sources": [
@@ -4607,6 +5558,18 @@
    "order": "Lepisosteiformes",
    "wikipedia": "Khoratichthys"
   },
+  "Knerichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
+  },
   "Knightia": {
    "sources": [
     "wikipedia"
@@ -4617,6 +5580,30 @@
    "family": "",
    "order": "",
    "wikipedia": "Knightia"
+  },
+  "Koonwarria": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
+   "wikipedia": "Koonwarria"
+  },
+  "Kradimus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Kushlukia": {
    "sources": [
@@ -4707,6 +5694,18 @@
    "order": "",
    "wikipedia": "Laytonia"
   },
+  "Lebrunichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachyrhizodontidae",
+   "order": "Crossognathiformes",
+   "wikipedia": null
+  },
   "Lednevia": {
    "sources": [
     "wikipedia"
@@ -4720,13 +5719,14 @@
   },
   "Leedsichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Leedsichthys"
   },
   "Legnonotus": {
@@ -4824,25 +5824,39 @@
   },
   "Leptolepides": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Orthogonikleithridae",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Leptolepides"
   },
   "Leptolepis": {
    "sources": [
+    "pbdb",
     "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Leptolepididae",
+   "order": "Leptolepidiformes",
+   "wikipedia": "Leptolepis"
+  },
+  "Leufuichthys": {
+   "sources": [
+    "wikipedia",
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Leptolepis"
+   "wikipedia": "Leufuichthys"
   },
   "Libanoberyx": {
    "sources": [
@@ -4854,6 +5868,17 @@
    "family": "",
    "order": "",
    "wikipedia": "Libanoberyx"
+  },
+  "Libanopycnodus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Libotonius": {
    "sources": [
@@ -4868,13 +5893,14 @@
   },
   "Ligulella": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Ligulellidae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Ligulella"
   },
   "Liodesmus": {
@@ -4922,6 +5948,18 @@
    "order": "",
    "wikipedia": "Lobopterus"
   },
+  "Lombardichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
+  },
   "Lombardina": {
    "sources": [
     "pbdb"
@@ -4943,6 +5981,30 @@
    "family": "",
    "order": "",
    "wikipedia": "Lompoquia"
+  },
+  "Longdeichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Longileptolepis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Leptolepididae",
+   "order": "Leptolepidiformes",
+   "wikipedia": null
   },
   "Lophar": {
    "sources": [
@@ -4980,24 +6042,26 @@
   },
   "Luisichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Luisichthys"
   },
   "Luisiella": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Luisiella"
   },
   "Luoxiongichthys": {
@@ -5014,24 +6078,38 @@
   },
   "Lusitanichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Clupavidae",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Lusitanichthys"
+  },
+  "Luxembourgichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
   },
   "Luxilites": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Crossognathiformes",
    "wikipedia": "Luxilites"
   },
   "Lycoptera": {
@@ -5114,6 +6192,29 @@
    "order": "Macrosemiiformes",
    "wikipedia": "Macrosemius"
   },
+  "Madariscus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
+  },
+  "Majokia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Malacopygaeus": {
    "sources": [
     "wikipedia"
@@ -5136,6 +6237,18 @@
    "family": "Amiidae",
    "order": "Amiiformes",
    "wikipedia": "Maliamia"
+  },
+  "Malingichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
   },
   "Mamulichthys": {
    "sources": [
@@ -5161,13 +6274,14 @@
   },
   "Marcopoloichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Marcopoloichthyidae",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Marcopoloichthys"
   },
   "Marosichthys": {
@@ -5183,24 +6297,26 @@
   },
   "Martillichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Martillichthys"
   },
   "Martinichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Crossognathiformes",
    "wikipedia": "Martinichthys"
   },
   "Masillosteus": {
@@ -5260,6 +6376,30 @@
    "order": "Lepisosteiformes",
    "wikipedia": null
   },
+  "Mercediella": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Mesoclupea": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
+   "wikipedia": "Mesoclupea"
+  },
   "Mesodon": {
    "sources": [
     "pbdb"
@@ -5282,6 +6422,18 @@
    "family": "Mesturidae",
    "order": "Pycnodontiformes",
    "wikipedia": "Mesturus"
+  },
+  "Michin": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Crossognathiformes",
+   "wikipedia": null
   },
   "Microdon": {
    "sources": [
@@ -5341,14 +6493,26 @@
   },
   "Moorevillia": {
    "sources": [
+    "pbdb",
     "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
+   "wikipedia": "Moorevillia"
+  },
+  "Motlayoichthys": {
+   "sources": [
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Moorevillia"
+   "wikipedia": null
   },
   "Musperia": {
    "sources": [
@@ -5372,6 +6536,17 @@
    "order": "",
    "wikipedia": "Nardoichthys"
   },
+  "Nardopiscis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Nardorex": {
    "sources": [
     "wikipedia"
@@ -5394,6 +6569,17 @@
    "order": "",
    "wikipedia": "Naseus"
   },
+  "Nasrinsotoudehichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Natgeosocus": {
    "sources": [
     "wikipedia"
@@ -5415,6 +6601,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Natlandia"
+  },
+  "Navidadichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Prototroctidae",
+   "order": "Galaxiiformes",
+   "wikipedia": null
   },
   "Neocybium": {
    "sources": [
@@ -5450,26 +6648,39 @@
    "order": "Pycnodontiformes",
    "wikipedia": "Neomesturus"
   },
-  "Neopachycormus": {
+  "Neonotagogus": {
    "sources": [
-    "wikipedia"
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
+   "wikipedia": null
+  },
+  "Neopachycormus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Neopachycormus"
   },
   "Neopholidophoropsis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Neopholidophoropsis"
   },
   "Neoproscinetes": {
@@ -5496,6 +6707,30 @@
    "order": "Ophiopsiformes",
    "wikipedia": "Neorhombolepis"
   },
+  "Neosemionotus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Nephrotus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Leptolepidiformes",
+   "wikipedia": null
+  },
   "Nhanulepisosteus": {
    "sources": [
     "pbdb",
@@ -5518,6 +6753,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Nigerium"
+  },
+  "Niobrara": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
+   "wikipedia": null
   },
   "Nipponamia": {
    "sources": [
@@ -5564,6 +6811,18 @@
    "order": "",
    "wikipedia": "Nolfophidion"
   },
+  "Nonaphalagodus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Notaeus": {
    "sources": [
     "pbdb"
@@ -5589,14 +6848,27 @@
   },
   "Notelops": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Elopidae",
+   "order": "Elopiformes",
    "wikipedia": "Notelops"
+  },
+  "Notodectes": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
+   "wikipedia": null
   },
   "Notogoneus": {
    "sources": [
@@ -5609,6 +6881,18 @@
    "order": "",
    "wikipedia": "Notogoneus"
   },
+  "Nunikuluk": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Nunikuluk"
+  },
   "Nursallia": {
    "sources": [
     "pbdb",
@@ -5620,6 +6904,18 @@
    "family": "Pycnodontidae",
    "order": "Pycnodontiformes",
    "wikipedia": "Nursallia"
+  },
+  "Nusaviichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Notelopidae",
+   "order": "Crossognathiformes",
+   "wikipedia": null
   },
   "Nybelinoides": {
    "sources": [
@@ -5657,13 +6953,14 @@
   },
   "Occithrissops": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Allothrissopidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Occithrissops"
   },
   "Ocloedus": {
@@ -5699,6 +6996,30 @@
    "order": "",
    "wikipedia": "Odonteobolca"
   },
+  "Oeonoscopus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Oligopleuridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
+  },
+  "Ogunichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
+  },
   "Ohmdenfuro": {
    "sources": [
     "pbdb"
@@ -5712,13 +7033,14 @@
   },
   "Ohmdenia": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Ohmdenia"
   },
   "Ohuus": {
@@ -5743,15 +7065,28 @@
    "order": "",
    "wikipedia": "Oligodiodon"
   },
+  "Oligopleura": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Oligopleuridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
+  },
   "Oligopleurus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Oligopleuridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Oligopleurus"
   },
   "Ombilinichthys": {
@@ -5789,13 +7124,14 @@
   },
   "Oncolepis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Oncolepis"
   },
   "Oniichthys": {
@@ -5835,6 +7171,18 @@
    "order": "Ophiopsiformes",
    "wikipedia": "Ophiopsis"
   },
+  "Ophirachis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Opisthomyzon": {
    "sources": [
     "wikipedia"
@@ -5857,6 +7205,30 @@
    "order": "",
    "wikipedia": "Opistopteryx"
   },
+  "Oreochima": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
+  },
+  "Oricardinus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachyrhizodontidae",
+   "order": "Crossognathiformes",
+   "wikipedia": null
+  },
   "Oropycnodus": {
    "sources": [
     "pbdb"
@@ -5870,24 +7242,26 @@
   },
   "Orthocormus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Orthocormus"
   },
   "Orthogonikleithrus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Orthogonikleithridae",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Orthogonikleithrus"
   },
   "Orthurus": {
@@ -5974,36 +7348,51 @@
   },
   "Pachycormus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Pachycormus (fish)"
   },
   "Pachyrhizodus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Crossognathiformes",
    "wikipedia": "Pachyrhizodus"
   },
   "Pachythrissops": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Pachythrissops"
+  },
+  "Pachytrissops": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
+   "wikipedia": null
   },
   "Padangia": {
    "sources": [
@@ -6061,6 +7450,18 @@
    "order": "",
    "wikipedia": "Palaeogadus"
   },
+  "Palaeolabrus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Palaeomacrosemius": {
    "sources": [
     "pbdb"
@@ -6115,6 +7516,17 @@
    "family": "",
    "order": "",
    "wikipedia": "Palaeothunnus"
+  },
+  "Paleotorus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Palimphyes": {
    "sources": [
@@ -6183,6 +7595,17 @@
    "order": "Semionotiformes",
    "wikipedia": "Paracentrophorus"
   },
+  "Paracoccodus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Paractichthys": {
    "sources": [
     "wikipedia"
@@ -6239,6 +7662,17 @@
    "order": "Semionotiformes",
    "wikipedia": "Paralepidotus"
   },
+  "Paraliodesmus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Paramesturus": {
    "sources": [
     "pbdb"
@@ -6261,6 +7695,19 @@
    "order": "Pycnodontiformes",
    "wikipedia": null
   },
+  "Paranogmius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
+   "wikipedia": "Paranogmius"
+  },
   "Paranursallia": {
    "sources": [
     "pbdb",
@@ -6273,15 +7720,27 @@
    "order": "Pycnodontiformes",
    "wikipedia": "Paranursallia"
   },
-  "Parapholidophorus": {
+  "Paraorthocormus": {
    "sources": [
-    "wikipedia"
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
+   "wikipedia": null
+  },
+  "Parapholidophorus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Parapholidophorus"
   },
   "Paraplatax": {
@@ -6297,13 +7756,14 @@
   },
   "Parapleuropholis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Parapleuropholis"
   },
   "Parapygaeus": {
@@ -6406,6 +7866,18 @@
    "order": "",
    "wikipedia": "Pasaichthys"
   },
+  "Pattersonichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pattersonichthyidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Pauciuncus": {
    "sources": [
     "wikipedia"
@@ -6442,13 +7914,14 @@
   },
   "Pentanogmius": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
    "wikipedia": "Pentanogmius"
   },
   "Pepemkay": {
@@ -6551,81 +8024,114 @@
    "order": "",
    "wikipedia": "Pharmacichthys"
   },
+  "Phoenicolepis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pattersonichthyidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Pholidoctenus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Pholidoctenus"
   },
   "Pholidolepis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Pholidolepis"
   },
   "Pholidophoretes": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Pholidophoretes"
   },
   "Pholidophoristion": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Pholidophoristion"
   },
   "Pholidophoroides": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Pholidophoroides"
   },
   "Pholidophoropsis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Pholidophoropsis"
+  },
+  "Pholidophorus": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: objective synonym of"
+   ],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": "Pholidophorus"
   },
   "Pholidorhynchodon": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Ankylophoridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Pholidorhynchodon"
   },
   "Phosphichthys": {
@@ -6649,17 +8155,6 @@
    "family": "",
    "order": "",
    "wikipedia": "Phyllodus"
-  },
-  "Pingolepis": {
-   "sources": [
-    "pbdb"
-   ],
-   "extant": false,
-   "conflicts": [],
-   "has_entry": false,
-   "family": "Pingolepidae",
-   "order": "NO_ORDER_SPECIFIED",
-   "wikipedia": null
   },
   "Pinichthys": {
    "sources": [
@@ -6740,13 +8235,14 @@
   },
   "Platinx": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Chirocentridae",
+   "order": "Clupeiformes",
    "wikipedia": "Platinx"
   },
   "Platylaemus": {
@@ -6852,24 +8348,26 @@
   },
   "Plethodus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
    "wikipedia": "Plethodus"
   },
   "Pleuropholis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pleuropholidae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Pleuropholis"
   },
   "Pliodetes": {
@@ -6894,6 +8392,18 @@
    "family": "Pycnodontidae",
    "order": "Pycnodontiformes",
    "wikipedia": "Polazzodus"
+  },
+  "Polcynichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachyrhizodontidae",
+   "order": "Crossognathiformes",
+   "wikipedia": null
   },
   "Polygyrodus": {
    "sources": [
@@ -6928,6 +8438,30 @@
    "family": "Pycnodontidae",
    "order": "Pycnodontiformes",
    "wikipedia": null
+  },
+  "Portheus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ichthyodectidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
+  },
+  "Postredectes": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Postredectes"
   },
   "Potiguara": {
    "sources": [
@@ -7043,13 +8577,14 @@
   },
   "Prohalecites": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Prohaleciteidae",
+   "order": "Prohaleciteiformes",
    "wikipedia": "Prohalecites"
   },
   "Prolates": {
@@ -7065,13 +8600,14 @@
   },
   "Proleptolepis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Leptolepididae",
+   "order": "Leptolepidiformes",
    "wikipedia": "Proleptolepis"
   },
   "Promecosomina": {
@@ -7107,6 +8643,18 @@
    "order": "",
    "wikipedia": "Propercarina"
   },
+  "Proportheus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
+  },
   "Propterus": {
    "sources": [
     "pbdb",
@@ -7128,6 +8676,30 @@
    "has_entry": false,
    "family": "NO_FAMILY_SPECIFIED",
    "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Prosaurodon": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Saurodontidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
+  },
+  "Prosauropsis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": null
   },
   "Proscinetes": {
@@ -7210,35 +8782,38 @@
   },
   "Protobrama": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Protobramidae",
+   "order": "Tselfatiiformes",
    "wikipedia": "Protobrama"
   },
   "Protoclupea": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Protoclupea"
   },
   "Protosphyraena": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Protosphyraena"
   },
   "Protosyngnathus": {
@@ -7265,13 +8840,14 @@
   },
   "Prymnetes": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
    "wikipedia": "Prymnetes"
   },
   "Psenicubiceps": {
@@ -7294,6 +8870,18 @@
    "has_entry": false,
    "family": "Amiidae",
    "order": "Amiiformes",
+   "wikipedia": null
+  },
+  "Pseudanogmius": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Tselfatiiformes",
    "wikipedia": null
   },
   "Pseudoasthenocormus": {
@@ -7320,14 +8908,38 @@
   },
   "Pseudoleptolepis": {
    "sources": [
+    "pbdb",
     "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Salmoniformes",
+   "wikipedia": "Pseudoleptolepis"
+  },
+  "Pseudopholidoctenus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": null
+  },
+  "Pseudopycnodus": {
+   "sources": [
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Pseudoleptolepis"
+   "wikipedia": null
   },
   "Pseudoraniceps": {
    "sources": [
@@ -7372,6 +8984,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Pseudoumbrina"
+  },
+  "Pseudovinctifer": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Aspidorhynchiformes",
+   "wikipedia": null
   },
   "Pycnodus": {
    "sources": [
@@ -7440,6 +9064,18 @@
    "order": "Semionotiformes",
    "wikipedia": null
   },
+  "Quetzalichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ionoscopidae",
+   "order": "Amiiformes",
+   "wikipedia": null
+  },
   "Ramphosus": {
    "sources": [
     "wikipedia"
@@ -7453,35 +9089,50 @@
   },
   "Ranulfoichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
    "wikipedia": "Ranulfoichthys"
+  },
+  "Raphiosaurus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachyrhizodontidae",
+   "order": "Crossognathiformes",
+   "wikipedia": null
   },
   "Rhacolepis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Elopidae",
+   "order": "Elopiformes",
    "wikipedia": "Rhacolepis"
   },
   "Rhamphoichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
    "wikipedia": "Rhamphoichthys"
   },
   "Rhenanoperca": {
@@ -7497,13 +9148,14 @@
   },
   "Rhinconichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Rhinconichthys"
   },
   "Rhinocephalus": {
@@ -7552,13 +9204,14 @@
   },
   "Richmondichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Aspidorhynchidae",
+   "order": "Aspidorhynchiformes",
    "wikipedia": "Richmondichthys"
   },
   "Ridewoodichthys": {
@@ -7606,6 +9259,18 @@
    "order": "",
    "wikipedia": "Rubiesichthys"
   },
+  "Ruedersdorfia": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Sahelinia": {
    "sources": [
     "wikipedia"
@@ -7627,6 +9292,30 @@
    "family": "",
    "order": "",
    "wikipedia": "Sakhalinia"
+  },
+  "Saldenioichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Perciformes",
+   "wikipedia": null
+  },
+  "Salminops": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Salminopsidae",
+   "order": "Crossognathiformes",
+   "wikipedia": null
   },
   "Sanalosa": {
    "sources": [
@@ -7708,24 +9397,52 @@
   },
   "Saurocephalus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Saurodontidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Saurocephalus"
+  },
+  "Saurodon": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Saurodontidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": "Saurodon"
+  },
+  "Sauropsis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
+   "wikipedia": "Sauropsis"
   },
   "Saurostomus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": "Saurostomus"
   },
   "Scalacurvichthys": {
@@ -7820,14 +9537,26 @@
   },
   "Seefeldia": {
    "sources": [
+    "pbdb",
     "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Pachycormiformes",
+   "wikipedia": "Seefeldia"
+  },
+  "Seinstedtia": {
+   "sources": [
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
-   "wikipedia": "Seefeldia"
+   "wikipedia": null
   },
   "Semiolepis": {
    "sources": [
@@ -7862,6 +9591,17 @@
    "family": "",
    "order": "",
    "wikipedia": "Serranopsis"
+  },
+  "Serrasalmimus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Serrolepis": {
    "sources": [
@@ -7909,6 +9649,17 @@
    "order": "Amiiformes",
    "wikipedia": "Siamamia"
   },
+  "Siemensichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Siganopygaeus": {
    "sources": [
     "wikipedia"
@@ -7920,6 +9671,17 @@
    "order": "",
    "wikipedia": "Siganopygaeus"
   },
+  "Sigmapycnodus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Signeuxella": {
    "sources": [
     "pbdb"
@@ -7929,6 +9691,18 @@
    "has_entry": false,
    "family": "Signeuxellidae",
    "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
+  "Simocormus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachycormidae",
+   "order": "Pachycormiformes",
    "wikipedia": null
   },
   "Sinamia": {
@@ -7988,6 +9762,17 @@
    "order": "",
    "wikipedia": "Sivulliusalmo"
   },
+  "Siyuichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Solnhofenamia": {
    "sources": [
     "pbdb"
@@ -7997,6 +9782,17 @@
    "has_entry": false,
    "family": "Amiidae",
    "order": "Amiiformes",
+   "wikipedia": null
+  },
+  "Songanella": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
    "wikipedia": null
   },
   "Sorbinicapros": {
@@ -8055,6 +9851,17 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
+  "Sphaeronchus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Sphathiurus": {
    "sources": [
     "pbdb"
@@ -8077,6 +9884,18 @@
    "order": "",
    "wikipedia": "Sphyraenodus"
   },
+  "Spinocaudichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Spratticeps": {
    "sources": [
     "wikipedia"
@@ -8087,6 +9906,29 @@
    "family": "",
    "order": "",
    "wikipedia": "Spratticeps"
+  },
+  "Stanhopeichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pachyrhizodontidae",
+   "order": "Crossognathiformes",
+   "wikipedia": null
+  },
+  "Stanhopella": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Stemmatodus": {
    "sources": [
@@ -8109,6 +9951,18 @@
    "has_entry": false,
    "family": "Pycnodontidae",
    "order": "Pycnodontiformes",
+   "wikipedia": null
+  },
+  "Stenoprotome": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Saurichthyidae",
+   "order": "Saurichthyiformes",
    "wikipedia": null
   },
   "Stensionotus": {
@@ -8134,15 +9988,27 @@
    "order": "",
    "wikipedia": "Stephanodus"
   },
-  "Stichopteryx": {
+  "Steurbautichthys": {
    "sources": [
-    "wikipedia"
+    "owner"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
    "family": "",
    "order": "",
+   "wikipedia": null
+  },
+  "Stichopteryx": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Beryciformes",
    "wikipedia": "Stichopteryx"
   },
   "Stratodus": {
@@ -8169,14 +10035,13 @@
   },
   "Stromerichthys": {
    "sources": [
-    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "Gigantodontidae",
-   "order": "NO_ORDER_SPECIFIED",
+   "family": "",
+   "order": "",
    "wikipedia": "Stromerichthys"
   },
   "Subortichthys": {
@@ -8203,13 +10068,14 @@
   },
   "Sultanuvaisia": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Sultanuvaisia"
   },
   "Sundabarbus": {
@@ -8245,6 +10111,18 @@
    "order": "",
    "wikipedia": "Syntegmodus"
   },
+  "Syntengmodus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Crossognathiformes",
+   "wikipedia": null
+  },
   "Tachynectes": {
    "sources": [
     "wikipedia"
@@ -8255,6 +10133,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Tachynectes"
+  },
+  "Tahnaichthys": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tahnaichthys"
   },
   "Taverneichthys": {
    "sources": [
@@ -8289,6 +10179,17 @@
    "order": "Pycnodontiformes",
    "wikipedia": null
   },
+  "Tergestinia": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Tetragonolepis": {
    "sources": [
     "pbdb",
@@ -8300,6 +10201,17 @@
    "family": "Semionotidae",
    "order": "Semionotiformes",
    "wikipedia": "Tetragonolepis"
+  },
+  "Texasensis": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Thaiichthys": {
    "sources": [
@@ -8325,13 +10237,14 @@
   },
   "Tharsis": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Ascalaboidae",
+   "order": "Ascalaboidiformes",
    "wikipedia": "Tharsis (fish)"
   },
   "Thaumaturus": {
@@ -8367,6 +10280,42 @@
    "family": "Parasemionotidae",
    "order": "Parasemionotiformes",
    "wikipedia": "Thomasinotus"
+  },
+  "Thrissops": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Allothrissopidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": "Thrissops"
+  },
+  "Thryptodus": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
+   "wikipedia": null
+  },
+  "Thurmondella": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Thyrsitocephalus": {
    "sources": [
@@ -8413,6 +10362,29 @@
    "order": "NO_ORDER_SPECIFIED",
    "wikipedia": null
   },
+  "Tingitanichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
+  "Tischlingerichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Tlayuamichin": {
    "sources": [
     "pbdb"
@@ -8423,6 +10395,31 @@
    "family": "Callipurbeckiidae",
    "order": "Semionotiformes",
    "wikipedia": null
+  },
+  "Todiltia": {
+   "sources": [
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Todiltia"
+  },
+  "Tomognathus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Tomognathidae",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": "Tomognathus"
   },
   "Tranawuen": {
    "sources": [
@@ -8446,6 +10443,17 @@
    "family": "Coccodontidae",
    "order": "Pycnodontiformes",
    "wikipedia": "Trewavasia"
+  },
+  "Tricerichthys": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
   },
   "Trichiurichthys": {
    "sources": [
@@ -8482,13 +10490,14 @@
   },
   "Tselfatia": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
    "wikipedia": "Tselfatia"
   },
   "Tungtingichthys": {
@@ -8535,6 +10544,17 @@
    "order": "Pycnodontiformes",
    "wikipedia": null
   },
+  "Turboscinetes": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Tylerichthys": {
    "sources": [
     "wikipedia"
@@ -8557,6 +10577,18 @@
    "family": "Uarbryichthyidae",
    "order": "Semionotiformes",
    "wikipedia": "Uarbryichthys"
+  },
+  "Unamichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Allothrissopidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
   },
   "Uranoplosus": {
    "sources": [
@@ -8602,6 +10634,18 @@
    "order": "Gyrodontiformes",
    "wikipedia": null
   },
+  "Vallecillichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
+  },
   "Vango": {
    "sources": [
     "wikipedia"
@@ -8615,14 +10659,27 @@
   },
   "Varasichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Varasichthyidae",
+   "order": "Crossognathiformes",
    "wikipedia": "Varasichthys"
+  },
+  "Verraesichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Saurodontidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
   },
   "Vidalamia": {
    "sources": [
@@ -8637,13 +10694,14 @@
   },
   "Vinctifer": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Aspidorhynchidae",
+   "order": "Aspidorhynchiformes",
    "wikipedia": "Vinctifer"
   },
   "Voelklichthys": {
@@ -8678,6 +10736,31 @@
    "family": "",
    "order": "",
    "wikipedia": "Vorhisia"
+  },
+  "Wadeichthys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
+   "wikipedia": "Wadeichthys"
+  },
+  "Wadiichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Saurodontidae",
+   "order": "Ichthyodectiformes",
+   "wikipedia": null
   },
   "Wakinoichthys": {
    "sources": [
@@ -8735,6 +10818,17 @@
    "order": "",
    "wikipedia": "Wetherellus"
   },
+  "Woodthropea": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": null
+  },
   "Xingyia": {
    "sources": [
     "pbdb"
@@ -8746,15 +10840,29 @@
    "order": "Ophiopsiformes",
    "wikipedia": null
   },
+  "Xinjiangodus": {
+   "sources": [
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [
+    "PBDB: subjective synonym of Hagionella"
+   ],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Xiphactinus": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Ichthyodectidae",
+   "order": "Ichthyodectiformes",
    "wikipedia": "Xiphactinus"
   },
   "Xiphiorhynchoides": {
@@ -8801,6 +10909,18 @@
    "order": "",
    "wikipedia": "Xixiaichthys"
   },
+  "Ypsiloichthys": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "NO_ORDER_SPECIFIED",
+   "wikipedia": null
+  },
   "Yudaiichthys": {
    "sources": [
     "pbdb"
@@ -8814,14 +10934,28 @@
   },
   "Zambellichthys": {
    "sources": [
+    "pbdb",
     "wikipedia"
    ],
    "extant": false,
    "conflicts": [],
    "has_entry": false,
-   "family": "",
-   "order": "",
+   "family": "Pholidophoridae",
+   "order": "Pholidophoriformes",
    "wikipedia": "Zambellichthys"
+  },
+  "Zanclites": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plethodidae",
+   "order": "Tselfatiiformes",
+   "wikipedia": "Zanclites"
   },
   "Zandtfuro": {
    "sources": [
@@ -8844,6 +10978,18 @@
    "family": "",
    "order": "",
    "wikipedia": "Zaphlegulus"
+  },
+  "Zaxilepis": {
+   "sources": [
+    "pbdb",
+    "owner"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Palaeonisciformes",
+   "wikipedia": null
   },
   "Zealandorhynchus": {
    "sources": [
@@ -8882,86 +11028,69 @@
  "doubtful": {},
  "rejected": {
   "Aechmodus": "PBDB: subjective synonym of Dapedium",
-  "Akromystax": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Amblyurus": "PBDB: subjective synonym of Dapedium",
   "Amiatus": "PBDB: subjective synonym of Amia",
   "Amphilaphurus": "PBDB: subjective synonym of Spathiurus",
-  "Anatoia": "PBDB: nomen dubium Pseudobeaconiidae",
+  "Ananogmius": "PBDB: objective synonym of Bananogmius",
+  "Anogmius": "PBDB: replaced by Bananogmius",
   "Anomiophthalmus": "PBDB: subjective synonym of Coelodus",
-  "Asterodon": "excluded.yaml: junior synonym",
   "Athrodon": "excluded.yaml: junior synonym",
   "Attakeopsis": "PBDB: subjective synonym of Ionoscopus",
   "Blenniomoeus": "PBDB: subjective synonym of Notagogus",
   "Brachysomus": "PBDB: replaced by Guizhoubrachysomus",
   "Calignathus": "PBDB: subjective synonym of Notagogus",
-  "Caminchaia": "PBDB: nomen dubium Pseudobeaconiidae",
-  "Ceramurus": "not_written.yaml: other volume",
-  "Chardonius": "not_written.yaml: other volume",
   "Clastes": "PBDB: subjective synonym of Lepisosteus",
   "Conodus": "PBDB: subjective synonym of Caturus",
-  "Crenolepis": "not_written.yaml: misspelling",
-  "Dactylolepis": "excluded.yaml: junior synonym",
-  "Dimorpholepis": "excluded.yaml: junior synonym",
+  "Conosaurops": "PBDB: subjective synonym of Conosaurus",
+  "Diphyodus": "PBDB: subjective synonym of Belonostomus",
   "Ditaxiodus": "PBDB: subjective synonym of Caturus",
-  "Echentaia": "PBDB: nomen dubium Pseudobeaconiidae",
-  "Elpistoichthys": "not_written.yaml: other volume",
   "Endactis": "PBDB: subjective synonym of Caturus",
   "Enneles": "PBDB: subjective synonym of Calamopleurus",
   "Eugnathus": "PBDB: replaced by Furo",
   "Eulepidotus": "PBDB: subjective synonym of Heterolepidotus",
-  "Eupleurodus": "excluded.yaml: junior synonym",
   "Glossodus": "PBDB: subjective synonym of Coelodus",
-  "Gondwanacanthus": "not_written.yaml: other volume",
-  "Guizhoubrachysomus": "not_written.yaml: other volume",
+  "Glyptites": "PBDB: subjective synonym of Hagionella",
   "Guizhouella": "PBDB: subjective synonym of Asialepidotus",
   "Guizhoueugnathus": "PBDB: subjective synonym of Asialepidotus",
+  "Gwawinapterus": "PBDB: nomen dubium Saurodontidae",
   "Gyrolepidoides": "excluded.yaml: nomen dubium",
-  "Hadromos": "not_written.yaml: other volume",
   "Homoeolepis": "PBDB: subjective synonym of Tetragonolepis",
   "Ischypterus": "PBDB: subjective synonym of Semionotus",
   "Isocolum": "PBDB: subjective synonym of Osteorachis",
-  "Kankatodus": "not_written.yaml: other volume",
   "Kindleia": "PBDB: subjective synonym of Cyclurus",
-  "Leufuichthys": "not_written.yaml: other volume",
+  "Leedsia": "PBDB: objective synonym of Leedsichthys",
+  "Lycodus": "PBDB: subjective synonym of Saurostomus",
   "Macropycnodon": "PBDB: subjective synonym of Acrotemnus",
   "Macrorhipis": "PBDB: subjective synonym of Ionoscopus",
-  "Mendocinia": "PBDB: replaced by Mendocinichthys",
-  "Neavichthys": "excluded.yaml: junior synonym",
-  "Neosemionotus": "form taxon (ichnogenus or oogenus; PBDB flags F)",
+  "Megalopterus": "PBDB: replaced by Flugopterus",
+  "Megastoma": "PBDB: subjective synonym of Leptolepis",
+  "Microps": "PBDB: subjective synonym of Pholidophorus",
   "Nesides": "excluded.yaml: junior synonym",
-  "Nonaphalagodus": "not_written.yaml: other volume",
-  "Nunikuluk": "not_written.yaml: other volume",
   "Omalopleurus": "PBDB: subjective synonym of Dapedium",
-  "Omphalodus": "excluded.yaml: junior synonym",
+  "Oxygonius": "PBDB: subjective synonym of Leptolepis",
   "Pachyodon": "PBDB: subjective synonym of Notagogus",
+  "Palaeaulopus": "PBDB: subjective synonym of Crossognathus",
   "Paleamia": "PBDB: nomen dubium Amiidae",
+  "Paraleptolepis": "PBDB: replaced by Longileptolepis",
   "Paramia": "PBDB: subjective synonym of Cyclurus",
   "Paramiatus": "PBDB: subjective synonym of Cyclurus",
-  "Pasambaya": "PBDB: nomen dubium Pseudobeaconiidae",
+  "Parathrissops": "PBDB: subjective synonym of Euthynotus",
   "Pleurolepis": "PBDB: subjective synonym of Tetragonolepis",
   "Pneumatosteus": "PBDB: subjective synonym of Lepisosteus",
-  "Postredectes": "not_written.yaml: other volume",
   "Prolepidotus": "PBDB: subjective synonym of Lepidotes",
   "Pseudamia": "PBDB: replaced by Pseudamiatus",
-  "Pterygopterus": "excluded.yaml: junior synonym",
-  "Quetzalichthys": "form taxon (ichnogenus or oogenus; PBDB flags F)",
   "Rhynchoncodes": "PBDB: subjective synonym of Propterus",
-  "Saurichthyes": "not_written.yaml: misspelling",
+  "Sarginites": "PBDB: subjective synonym of Leptolepis",
   "Scrobodus": "PBDB: subjective synonym of Lepidotes",
   "Spaniolepis": "PBDB: replaced by Dandya",
   "Sponysedrion": "not_written.yaml: misspelling",
   "Stylomyleodon": "PBDB: subjective synonym of Cyclurus",
-  "Tahnaichthys": "not_written.yaml: other volume",
   "Thlattodus": "PBDB: subjective synonym of Caturus",
-  "Todiltia": "not_written.yaml: other volume",
   "Uraeus": "PBDB: replaced by Caturus",
   "Urocles": "PBDB: subjective synonym of Amiopsis",
-  "Venusichthys": "excluded.yaml: junior synonym",
   "Vidalia": "PBDB: replaced by Vidalamia",
   "Watsonia": "PBDB: replaced by Watsonulus",
-  "Xenopholoides": "PBDB: objective synonym of Trewavasia",
-  "Zanclites": "not_written.yaml: other volume",
-  "Zhangina": "excluded.yaml: junior synonym"
+  "Xenopholoides": "PBDB: objective synonym of Trewavasia"
  },
  "other_volume": {
   "Achoania": "sarcopterygii",
@@ -8971,8 +11100,6 @@
   "Aesopichthys": "actinopterygii1",
   "Aetheodontus": "actinopterygii1",
   "Aetheretmon": "actinopterygii1",
-  "Altisolepis": "actinopterygii1",
-  "Alvinia": "actinopterygii1",
   "Amblypterus": "actinopterygii1",
   "Andreolepis": "sarcopterygii",
   "Arctosomus": "actinopterygii1",
@@ -9013,7 +11140,6 @@
   "Chondrosteus": "actinopterygii1",
   "Chrotichthys": "actinopterygii1",
   "Cladarosymblema": "sarcopterygii",
-  "Cleithrolepidina": "actinopterygii1",
   "Cleithrolepis": "actinopterygii1",
   "Coccocephalus": "actinopterygii1",
   "Coccoderma": "sarcopterygii",
@@ -9029,26 +11155,21 @@
   "Cycloptychius": "actinopterygii1",
   "Cyranorhis": "actinopterygii1",
   "Daedalichthys": "actinopterygii1",
-  "Daninia": "actinopterygii1",
   "Decazella": "actinopterygii1",
   "Densignathus": "tetrapoda1",
   "Devonosteus": "sarcopterygii",
   "Dialipina": "sarcopterygii",
-  "Diandongperleidus": "actinopterygii1",
   "Dicellopyge": "actinopterygii1",
   "Dictyonosteus": "sarcopterygii",
   "Dictyopyge": "actinopterygii1",
   "Diplocercides": "sarcopterygii",
   "Diplurus": "sarcopterygii",
   "Dipteronotus": "actinopterygii1",
-  "Discoserra": "actinopterygii1",
-  "Dolichopterus": "aves1",
   "Dollopterus": "actinopterygii1",
   "Donnrosenia": "actinopterygii1",
   "Dorsolepis": "actinopterygii1",
   "Dorypterus": "actinopterygii1",
   "Drydenius": "actinopterygii1",
-  "Ducanichthys": "actinopterygii1",
   "Duffichthys": "sarcopterygii",
   "Dwykia": "actinopterygii1",
   "Ecrinesomus": "actinopterygii1",
@@ -9057,31 +11178,23 @@
   "Elginerpeton": "tetrapoda1",
   "Elonichthys": "actinopterygii1",
   "Elpistostege": "sarcopterygii",
-  "Endennia": "actinopterygii1",
-  "Engycolobodus": "actinopterygii1",
   "Eoactinistia": "sarcopterygii",
   "Eochondrosteus": "actinopterygii1",
   "Eoctenodus": "sarcopterygii",
-  "Eoperleidus": "actinopterygii1",
   "Eosaurichthys": "actinopterygii1",
   "Eosteus": "sarcopterygii",
   "Euporosteus": "sarcopterygii",
   "Eurynotoides": "actinopterygii1",
   "Eusthenodon": "sarcopterygii",
   "Eusthenopteron": "sarcopterygii",
-  "Felberia": "actinopterygii1",
-  "Feroxichthys": "actinopterygii1",
   "Foreyia": "sarcopterygii",
-  "Frodoichthys": "actinopterygii1",
   "Fukangichthys": "actinopterygii1",
-  "Fuyuanperleidus": "actinopterygii1",
   "Gabanellia": "actinopterygii1",
   "Ganopristodus": "sarcopterygii",
   "Gardinerichthys": "actinopterygii1",
   "Gardinerpiscis": "actinopterygii1",
   "Gavinia": "sarcopterygii",
   "Gigantopterus": "actinopterygii1",
-  "Gimlichthys": "actinopterygii1",
   "Glyptolepis": "sarcopterygii",
   "Glyptopomus": "sarcopterygii",
   "Gogonasus": "sarcopterygii",
@@ -9094,7 +11207,6 @@
   "Gyrolepis": "actinopterygii1",
   "Gyroptychius": "sarcopterygii",
   "Gyrosteus": "actinopterygii1",
-  "Habroichthys": "actinopterygii1",
   "Hainbergia": "sarcopterygii",
   "Haplolepis": "actinopterygii1",
   "Heddleichthys": "sarcopterygii",
@@ -9113,7 +11225,6 @@
   "Iowadipterus": "sarcopterygii",
   "Iranorhynchus": "sarcopterygii",
   "Isadia": "actinopterygii1",
-  "Italopterus": "actinopterygii1",
   "Jakubsonia": "tetrapoda1",
   "Kalops": "actinopterygii1",
   "Kenichthys": "sarcopterygii",
@@ -9133,13 +11244,10 @@
   "Livoniana": "sarcopterygii",
   "Lochmocercus": "sarcopterygii",
   "Lophosteus": "sarcopterygii",
-  "Louwoichthys": "actinopterygii1",
   "Lualabaea": "sarcopterygii",
   "Luckeus": "sarcopterygii",
   "Luganoia": "actinopterygii1",
   "Luopingcoelacanthus": "sarcopterygii",
-  "Luopingichthys": "actinopterygii1",
-  "Luopingperleidus": "actinopterygii1",
   "Macropomoides": "sarcopterygii",
   "Manlietta": "actinopterygii1",
   "Marsdenichthys": "sarcopterygii",
@@ -9149,12 +11257,10 @@
   "Megalichthys": "sarcopterygii",
   "Megalurus": "aves7",
   "Megamastax": "sarcopterygii",
-  "Megaperleidus": "actinopterygii1",
   "Megapleuron": "sarcopterygii",
   "Megapomus": "sarcopterygii",
   "Megistolepis": "sarcopterygii",
   "Meidiichthys": "actinopterygii1",
-  "Mendocinichthys": "actinopterygii1",
   "Meridensia": "actinopterygii1",
   "Metaceratodus": "sarcopterygii",
   "Metaxygnathus": "tetrapoda1",
@@ -9163,7 +11269,6 @@
   "Millerolepis": "actinopterygii1",
   "Mimipiscis": "actinopterygii1",
   "Moenkopia": "sarcopterygii",
-  "Moradebrichthys": "actinopterygii1",
   "Mylacanthus": "sarcopterygii",
   "Namatozodia": "sarcopterygii",
   "Nannolepis": "actinopterygii1",
@@ -9183,7 +11288,6 @@
   "Paraceratodus": "sarcopterygii",
   "Paralogoniscus": "actinopterygii1",
   "Paramblypterus": "actinopterygii1",
-  "Paraperleidus": "actinopterygii1",
   "Parapsephurus": "actinopterygii1",
   "Parmastega": "tetrapoda1",
   "Parnaibaia": "sarcopterygii",
@@ -9212,7 +11316,6 @@
   "Proceratodus": "sarcopterygii",
   "Procheirichthys": "actinopterygii1",
   "Protopsephurus": "actinopterygii1",
-  "Pseudobeaconia": "actinopterygii1",
   "Pseudosauripterus": "sarcopterygii",
   "Pteroniscus": "actinopterygii1",
   "Ptychoceratodus": "sarcopterygii",
@@ -9246,7 +11349,6 @@
   "Spodichthys": "sarcopterygii",
   "Stichopterus": "actinopterygii1",
   "Stomiahykus": "sarcopterygii",
-  "Stoppania": "actinopterygii1",
   "Straitonia": "sarcopterygii",
   "Strepheoschema": "actinopterygii1",
   "Strepsodus": "sarcopterygii",
@@ -9262,7 +11364,6 @@
   "Thoracopterus": "actinopterygii1",
   "Thursius": "sarcopterygii",
   "Ticinepomis": "sarcopterygii",
-  "Ticinocolobodus": "actinopterygii1",
   "Tienshaniscus": "actinopterygii1",
   "Tiktaalik": "sarcopterygii",
   "Trachymetopon": "sarcopterygii",
@@ -9279,7 +11380,6 @@
   "Westollrhynchus": "sarcopterygii",
   "Whiteia": "sarcopterygii",
   "Wimania": "sarcopterygii",
-  "Wushaichthys": "actinopterygii1",
   "Xenopholis": "lepidosauria7",
   "Yelangichthys": "actinopterygii1",
   "Ymeria": "tetrapoda1",
