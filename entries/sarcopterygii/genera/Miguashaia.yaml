@@ -1,0 +1,116 @@
+name: Miguashaia
+rank: genus
+parent: actinistia
+incertae_sedis: true
+placement_note: Coelacanth whose family is not agreed on; Toriño et al. 2021 and Ferrante & Cavin 2025 differ in
+  the order of the genera outside the main families (M2).
+authority: Schultze 1973
+type_species: ''
+type_species_note: ''
+summary: Devonian fish from Miguasha in Quebec and from Latvia, one of the most primitive coelacanths.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 372.15
+  early_interval: Givetian
+  late_interval: Frasnian
+  pbdb_occurrences: 4
+  note: ''
+species:
+- name: Miguashaia bureaui
+  authority: Schultze 1973
+  first_ma: 382.31
+  last_ma: 372.15
+  interval: Frasnian
+  reference: ''
+- name: Miguashaia grossi
+  authority: Forey et al. 2000
+  first_ma: 387.95
+  last_ma: 382.31
+  interval: Givetian
+  reference: ''
+formations:
+- formation: Lode
+  group: ''
+  members: []
+  country: Latvia
+  regions: [Cesis]
+  interval: Givetian
+  occurrences: 1
+  ma: [382.31, 387.95]
+  id: lode-latvia
+- formation: Escuminac
+  group: ''
+  members: []
+  country: Canada
+  regions: [Quebec]
+  interval: Frasnian
+  occurrences: 1
+  ma: [372.15, 382.31]
+  id: escuminac-canada
+- formation: Gauja
+  group: ''
+  members: [' Lode']
+  country: Latvia
+  regions: []
+  interval: Late Givetian
+  occurrences: 1
+  ma: [382.31, 383.4]
+  id: gauja-latvia
+- formation: Yam-Tesovo
+  group: ''
+  members: []
+  country: Russia
+  regions: [Leningrad Oblast]
+  interval: Early Frasnian
+  occurrences: 1
+  ma: [379.0, 382.31]
+  id: yam-tesovo-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Miguashaia DB112 (cropped).jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Miguashaia_DB112_%28cropped%29.jpg/960px-Miguashaia_DB112_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Miguashaia_DB112_(cropped).jpg
+  artist: DiBgd
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2015-07-02'
+  caption: Miguashaia
+  width: 2362
+  height: 1181
+  review: unreviewed
+silhouette:
+  src: https://images.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c/vector.svg
+  png: https://images.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c/raster/512x204.png
+  page: https://www.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Miguashaia bureaui
+  matched: Miguashaia
+  genus_level: true
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Miguashaia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Miguashaia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Miguashaia”. English Wikipedia, revision 1376492139.
+  url: https://en.wikipedia.org/w/index.php?title=Miguashaia&oldid=1376492139
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

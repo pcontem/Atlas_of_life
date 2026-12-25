@@ -3,20 +3,27 @@ name: Middle Sakamena
 rank: formation
 group: Sakamena
 country: Madagascar
-regions: [Diana]
+regions: [Atsimo-Andrefana, Diana]
 location:
-  lat: -13.392
-  lng: 48.925
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  lat: -13.367
+  lng: 48.917
+  basis: median of 15 PBDB collections that yielded the atlas genera
 age:
   first_ma: 251.902
   last_ma: 248.6
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deltaic indet., coastal indet., paralic indet.]
-lithology: ['"siliciclastic"', claystone, '"shale"']
+environment:
+- deltaic indet.
+- coastal indet.
+- marine indet.
+- lagoonal/restricted shallow subtidal
+- paralic indet.
+lithology: ['"siliciclastic"', '"shale"', claystone]
 pbdb_collections:
 - '92079'
 - '92493'
+- '117105'
+- '117215'
 - '144038'
 - '144080'
 - '144081'
@@ -27,6 +34,7 @@ pbdb_collections:
 - '144090'
 - '144094'
 - '144100'
+- '154183'
 includes: []
 summary: ''
 paleoenvironment: ''

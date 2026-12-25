@@ -1,0 +1,92 @@
+name: Powichthys
+rank: genus
+parent: dipnomorpha
+incertae_sedis: true
+placement_note: Lies near the base of the line to the lungfishes; its exact position differs between analyses (M2).
+authority: Jessen 1975
+type_species: ''
+type_species_note: ''
+summary: Small Early Devonian fish from Arctic Canada and Spitsbergen, near the origin of lungfishes and porolepiforms.
+size:
+  length_m: [0.3, 0.3]
+  note: Length stated by the cited Wikipedia revision.
+age:
+  first_ma: 419.62
+  last_ma: 410.62
+  early_interval: Lochkovian
+  late_interval: Pragian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Powichthys spitsbergensis
+  authority: Clement and Janvier 2004
+  first_ma: 414.6
+  last_ma: 410.62
+  interval: Lochkovian–Pragian
+  reference: ''
+- name: Powichthys thorsteinssoni
+  authority: Jessen 1975
+  first_ma: 419.62
+  last_ma: 410.62
+  interval: Lochkovian–Pragian
+  reference: ''
+formations:
+- formation: Wood Bay
+  group: ''
+  members: [Sigurdfjellet]
+  country: Svalbard
+  regions: []
+  interval: Late Lochkovian–Pragian
+  occurrences: 2
+  ma: [410.62, 414.6]
+  id: wood-bay-svalbard
+- formation: Drake Bay
+  group: ''
+  members: []
+  country: Canada
+  regions: [Nunavut]
+  interval: Lochkovian–Pragian
+  occurrences: 1
+  ma: [410.62, 419.62]
+  id: drake-bay-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Powichthys thorsteinssoni lower jaw.jpg
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Powichthys_thorsteinssoni_lower_jaw.jpg/960px-Powichthys_thorsteinssoni_lower_jaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Powichthys_thorsteinssoni_lower_jaw.jpg
+  artist: Benedict King, Federica Marone & Martin Rücklin
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2021'
+  caption: Powichthys
+  width: 2128
+  height: 2970
+  review: unreviewed
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Clément, G.; Janvier, P. 2004. Powichthys spitsbergensis sp. nov., a new member of the Dipnomorpha (Sarcopterygii,
+    lobe-finned fishes) from the Lower Devonian of Spitsbergen, with remarks on basal dipnomorph anatomy. Fossils
+    and Strata 50: 92–112. doi:10.18261/9781405169868-2004-07'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Powichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Powichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Powichthys”. English Wikipedia, revision 1350233759.
+  url: https://en.wikipedia.org/w/index.php?title=Powichthys&oldid=1350233759
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

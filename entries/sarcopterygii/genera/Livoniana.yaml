@@ -1,0 +1,79 @@
+name: Livoniana
+rank: genus
+parent: elpistostegalia
+incertae_sedis: true
+placement_note: Position within the elpistostegalians not settled by the analyses read for this entry (M2).
+authority: Ahlberg et al. 2000
+type_species: Livoniana multidentata
+type_species_note: The only valid species.
+summary: Devonian animal between fish and tetrapod from Latvia and Russia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 383.4
+  last_ma: 379
+  early_interval: Givetian
+  late_interval: Frasnian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Livoniana multidentata
+  authority: Ahlberg et al. 2000
+  first_ma: 383.4
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Gauja
+  group: ''
+  members: [' Lode', ' Sietini']
+  country: Latvia
+  regions: [Līgatne Municipality]
+  interval: Late Givetian
+  occurrences: 2
+  ma: [382.31, 383.4]
+  id: gauja-latvia
+- formation: Yam-Tesovo
+  group: ''
+  members: []
+  country: Russia
+  regions: [Leningrad Oblast]
+  interval: Early Frasnian
+  occurrences: 1
+  ma: [379.0, 382.31]
+  id: yam-tesovo-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f10b942f-87a2-4eb6-8080-e4b4bd35888d/vector.svg
+  png: https://images.phylopic.org/images/f10b942f-87a2-4eb6-8080-e4b4bd35888d/raster/512x265.png
+  page: https://www.phylopic.org/images/f10b942f-87a2-4eb6-8080-e4b4bd35888d
+  attribution: ДиБгд
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gooloogongia loomesi
+  matched: Tetrapodomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: P. E. Ahlberg, E. Lukševis, and E. Mark-Kurik. 2000. A near-tetrapod from the Baltic Middle Devonian. Palaeontology
+    43(3):533-548
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Livoniana (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Livoniana
+- kind: encyclopedia
+  text: Wikipedia contributors. “Livoniana”. English Wikipedia, revision 1390469228.
+  url: https://en.wikipedia.org/w/index.php?title=Livoniana&oldid=1390469228
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

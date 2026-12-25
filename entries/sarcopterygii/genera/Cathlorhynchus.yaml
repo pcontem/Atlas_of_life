@@ -1,0 +1,83 @@
+name: Cathlorhynchus
+rank: genus
+parent: dipnoi
+incertae_sedis: true
+placement_note: Analyses of the Devonian and Carboniferous lungfishes order these genera differently and their old
+  families are not supported, so it stands directly in Dipnoi (M2).
+authority: Campbell et al. 2009
+type_species: ''
+type_species_note: ''
+summary: Early Devonian lungfish known from Australia and China.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 410.62
+  last_ma: 393.47
+  early_interval: Emsian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Cathlorhynchus trismodipterus
+  authority: Campbell et al. 2009
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: ''
+- name: Cathlorhynchus zengi
+  authority: Qiao and Zhu 2015
+  first_ma: 410.62
+  last_ma: 399.5
+  interval: Emsian
+  reference: ''
+formations:
+- formation: Yukiang
+  group: ''
+  members: [Shigou]
+  country: China
+  regions: [Guangxi]
+  interval: Early Emsian
+  occurrences: 1
+  ma: [399.5, 410.62]
+  id: yukiang-china
+- formation: Taemas
+  group: ''
+  members: [Currajong Limestone]
+  country: Australia
+  regions: [New South Wales]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: taemas-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/vector.svg
+  png: https://images.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e/raster/512x120.png
+  page: https://www.phylopic.org/images/de33e9bd-643d-4a68-a3c4-c3206f9b508e
+  attribution: T. Michael Keesey (after Heinrich Harder)
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Ceratodus
+  matched: Dipnoi
+  genus_level: false
+sources:
+- kind: original
+  text: K. S. W. Campbell, R. E. Barwick, and T. J. Senden. 2009. Evolution of dipnoans (lungfish) in the Early
+    Devonian of southeastern Australia. Alcheringa 33:59-78
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Cathlorhynchus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cathlorhynchus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,79 @@
+name: Spodichthys
+rank: genus
+parent: eotetrapodiformes
+incertae_sedis: true
+placement_note: Swartz 2012 places it between the tristichopterids and the elpistostegalians or at their base; other
+  authors place it in Tristichopteridae (M2).
+authority: Jarvik 1985
+type_species: Spodichthys buetleri
+type_species_note: The only valid species.
+summary: Devonian fish from Greenland, at or near the base of the tristichopterids.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 372.15
+  early_interval: Givetian
+  late_interval: Frasnian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Spodichthys buetleri
+  authority: Jarvik 1985
+  first_ma: 387.95
+  last_ma: 372.15
+  interval: Givetian–Frasnian
+  reference: original description
+formations:
+- formation: Sofia Sund
+  group: Kap Kolthoff
+  members: []
+  country: Greenland
+  regions: []
+  interval: Givetian–Frasnian
+  occurrences: 1
+  ma: [372.15, 387.95]
+  id: sofia-sund-greenland
+- formation: Rødebjerg and Sofia Sund
+  group: Kap Kolthoff
+  members: []
+  country: Greenland
+  regions: []
+  interval: Givetian–Frasnian
+  occurrences: 1
+  ma: [372.15, 387.95]
+  id: rdebjerg-and-sofia-sund-greenland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/f10b942f-87a2-4eb6-8080-e4b4bd35888d/vector.svg
+  png: https://images.phylopic.org/images/f10b942f-87a2-4eb6-8080-e4b4bd35888d/raster/512x265.png
+  page: https://www.phylopic.org/images/f10b942f-87a2-4eb6-8080-e4b4bd35888d
+  attribution: ДиБгд
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Gooloogongia loomesi
+  matched: Tetrapodomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: E. Jarvik. 1985. Devonian osteolepiform fishes from Greenland. Meddeleser om Gronland 13:1-52
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Spodichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Spodichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Spodichthys”. English Wikipedia, revision 1334380512.
+  url: https://en.wikipedia.org/w/index.php?title=Spodichthys&oldid=1334380512
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

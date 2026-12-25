@@ -1,0 +1,67 @@
+name: Speonesydrion
+rank: genus
+parent: dipnorhynchidae
+incertae_sedis: false
+placement_note: ''
+authority: Campbell and Barwick 1983
+type_species: Speonesydrion iani
+type_species_note: The only valid species.
+summary: Early Devonian lungfish from the Taemas limestones of New South Wales, Australia.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: null
+  last_ma: null
+  early_interval: ''
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: 'Age not yet established: no harvested source (PBDB, Catalogue of Life, Wikipedia) gives one (pending).'
+species:
+- name: Speonesydrion iani
+  authority: Campbell and Barwick 1983
+  first_ma: 410.62
+  last_ma: 393.47
+  interval: Emsian
+  reference: original description
+formations:
+- formation: Taemas
+  group: ''
+  members: [Bloomfield Limestone]
+  country: Australia
+  regions: [New South Wales]
+  interval: Emsian
+  occurrences: 1
+  ma: [393.47, 410.62]
+  id: taemas-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c7d76f9f-9119-4034-a4d5-7c574a8f595d/vector.svg
+  png: https://images.phylopic.org/images/c7d76f9f-9119-4034-a4d5-7c574a8f595d/raster/512x154.png
+  page: https://www.phylopic.org/images/c7d76f9f-9119-4034-a4d5-7c574a8f595d
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Scaumenacia curta
+  matched: Dipteriformes
+  genus_level: false
+sources:
+- kind: original
+  text: K. Campbell and R. Barwick. 1983. Early evolution of dipnoan dentitions and a new genus of Speonesydrion.
+    Memoirs of the Association of Australasian Palaeontology 1:17-47
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Speonesydrion (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Speonesydrion
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): age; holotype; material; biology; completeness.'
+  reviews: []

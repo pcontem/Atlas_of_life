@@ -1,0 +1,89 @@
+name: Ganopristodus
+rank: genus
+parent: dipnoi
+incertae_sedis: true
+placement_note: Analyses of the Devonian and Carboniferous lungfishes order these genera differently and their old
+  families are not supported, so it stands directly in Dipnoi (M2).
+authority: Traquair 1891
+type_species: ''
+type_species_note: ''
+summary: Early Carboniferous lungfish from Scotland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 339.9
+  last_ma: 326.9
+  early_interval: Visean
+  late_interval: Serpukhovian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Ganopristodus lobatus
+  authority: Agassiz 1844
+  first_ma: 339.9
+  last_ma: 330.3
+  interval: Visean
+  reference: ''
+- name: Ganopristodus splendens
+  authority: Traquair 1881
+  first_ma: 330.3
+  last_ma: 326.9
+  interval: Serpukhovian
+  reference: ''
+formations:
+- formation: Unnamed unit
+  group: Limestone Coal
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Pendleian
+  occurrences: 1
+  ma: [326.9, 330.3]
+  id: limestone-coal-group-united-kingdom
+- formation: Limestone Coal
+  group: Clackmannan
+  members: []
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Pendleian
+  occurrences: 1
+  ma: [326.9, 330.3]
+  id: limestone-coal-united-kingdom
+- formation: West Lothian Oil Shale
+  group: Strathclyde
+  members: [Hopetoun]
+  country: United Kingdom
+  regions: [Scotland]
+  interval: Asbian–Brigantian
+  occurrences: 1
+  ma: [330.3, 339.9]
+  id: west-lothian-oil-shale-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: R. H. Traquair. 1891. List of the Fossil Dipnoi and Ganoidei of Fife and the Lothians. Proceedings of the
+    Royal Society of Edinburgh 17(56):385-400
+- kind: literature
+  text: 'Schultze, Hans-Peter 1992. A New Long-Headed Dipnoan (Osteichthyes) from the Middle Devonian of Iowa, USA.
+    Journal of Vertebrate Paleontology 12(1): 42–58. doi:10.1080/02724634.1992.10011430'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ganopristodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ganopristodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ganopristodus”. English Wikipedia, revision 1386053175.
+  url: https://en.wikipedia.org/w/index.php?title=Ganopristodus&oldid=1386053175
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

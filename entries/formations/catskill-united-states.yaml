@@ -5,16 +5,22 @@ group: ''
 country: United States
 regions: [Pennsylvania]
 location:
-  lat: 41.344
-  lng: -77.68
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 41.434
+  lng: -77.126
+  basis: median of 9 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 365.2
+  first_ma: 419.62
   last_ma: 358.86
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: ['"channel"']
-lithology: [sandstone]
-pbdb_collections: ['35044']
+environment:
+- delta plain
+- terrestrial indet.
+- marine indet.
+- delta front
+- crevasse splay
+- '"channel"'
+lithology: [sandstone, siltstone, not reported]
+pbdb_collections: ['35044', '136079', '164511', '196360', '196763', '196769', '238265', '238737', '239487']
 includes: []
 summary: ''
 paleoenvironment: ''

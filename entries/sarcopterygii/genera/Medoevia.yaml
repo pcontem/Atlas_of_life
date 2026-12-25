@@ -1,0 +1,75 @@
+name: Medoevia
+rank: genus
+parent: megalichthyiformes
+incertae_sedis: false
+placement_note: ''
+authority: Lebedev 1995
+type_species: Medoevia lata
+type_species_note: The only valid species.
+summary: Late Devonian fish from Russia and Belarus, known from a detailed 1995 description of its skull and skeleton.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 372.15
+  last_ma: 346.7
+  early_interval: Famennian
+  late_interval: Tournaisian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Medoevia lata
+  authority: Lebedev 1995
+  first_ma: 372.15
+  last_ma: 358.86
+  interval: Famennian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Belarus
+  regions: [Homel]
+  interval: Tournaisian
+  occurrences: 1
+  ma: [346.7, 358.86]
+  id: unnamed-boreholes-around-turov-and-petrikov-upa-regional-stage-belarus
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Russia
+  regions: []
+  interval: Famennian
+  occurrences: 1
+  ma: [358.86, 372.15]
+  id: unnamed-medoevia-type-locality-russia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/999c0bc9-597d-4460-919e-64002cf3f3a4/vector.svg
+  png: https://images.phylopic.org/images/999c0bc9-597d-4460-919e-64002cf3f3a4/raster/512x97.png
+  page: https://www.phylopic.org/images/999c0bc9-597d-4460-919e-64002cf3f3a4
+  attribution: Nobu Tamura
+  license: https://creativecommons.org/licenses/by-sa/3.0/
+  depicts: Osteolepis
+  matched: Osteolepidiformes
+  genus_level: false
+sources:
+- kind: original
+  text: O. Lebedev. 1995. Morphology of a new osteolepidid fish from Russia. Bull Mus Nat Hist Natur, Sect C 17:287-341
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Medoevia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Medoevia
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

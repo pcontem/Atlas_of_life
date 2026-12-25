@@ -3,11 +3,11 @@ name: Romualdo
 rank: formation
 group: Santana
 country: Brazil
-regions: [Ceará, Pernambuco, Piauí]
+regions: [Ceará, Pernacumbo, Pernambuco, Piauí]
 location:
-  lat: -7.183
-  lng: -39.718
-  basis: median of 9 PBDB collections that yielded the atlas genera
+  lat: -7.217
+  lng: -39.645
+  basis: median of 12 PBDB collections that yielded the atlas genera
 age:
   first_ma: 119.57
   last_ma: 110.1
@@ -15,10 +15,12 @@ age:
 environment:
 - lagoonal/restricted shallow subtidal
 - terrestrial indet.
-- fluvial-lacustrine indet.
+- marine indet.
 - lagoonal
-lithology: ['"shale"', mudstone, not reported]
-pbdb_collections: ['28050', '28052', '67712', '92290', '94694', '123478', '128565', '194497', '224474']
+- fluvial-lacustrine indet.
+lithology: ['"shale"', siltstone, mudstone, not reported]
+pbdb_collections: ['28050', '28052', '67712', '92290', '94694', '123478', '128565', '165422', '193050', '193051',
+  '194497', '224474']
 includes: []
 summary: ''
 paleoenvironment: ''

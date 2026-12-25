@@ -1,0 +1,74 @@
+name: Tranodis
+rank: genus
+parent: dipnoi
+incertae_sedis: true
+placement_note: Analyses of the Devonian and Carboniferous lungfishes order these genera differently and their old
+  families are not supported, so it stands directly in Dipnoi (M2).
+authority: Thomson 1965
+type_species: Tranodis castrensis
+type_species_note: The only valid species.
+summary: Early Carboniferous lungfish from the United States and Scotland.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 339.9
+  last_ma: 323.6
+  early_interval: Visean
+  late_interval: Serpukhovian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Tranodis castrensis
+  authority: Thomson 1965
+  first_ma: 326.9
+  last_ma: 323.6
+  interval: Serpukhovian
+  reference: original description
+formations:
+- formation: St. Louis
+  group: ''
+  members: [Waugh]
+  country: United States
+  regions: [Iowa]
+  interval: Asbian
+  occurrences: 1
+  ma: [335.9, 339.9]
+  id: st-louis-united-states
+- formation: Kinkaid
+  group: ''
+  members: [Cave Hill]
+  country: United States
+  regions: [Illinois]
+  interval: Arnsbergian
+  occurrences: 1
+  ma: [323.6, 326.9]
+  id: kinkaid-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: 'K. S. W. Campbell and R. E. Barwick. 1990. Paleozoic dipnoan phylogeny: functional complexes and evolution
+    without parsimony. Paleobiology 16(2):143-169'
+- kind: literature
+  text: 'Kemp, Anne 2019. Ctenodus boudariensis nov. sp., a ctenodont lungfish from the mid-Viséan Ducabrook Formation
+    of Queensland, Australia. Alcheringa: An Australasian Journal of Palaeontology 43(3): 423–429. doi:10.1080/03115518.2019.1587786'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tranodis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tranodis
+- kind: encyclopedia
+  text: Wikipedia contributors. “Tranodis”. English Wikipedia, revision 1292627712.
+  url: https://en.wikipedia.org/w/index.php?title=Tranodis&oldid=1292627712
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

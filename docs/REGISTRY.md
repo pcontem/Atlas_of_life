@@ -71,8 +71,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (`tetrapoda1`) | 2026-12-24 | 489 | 0 | 0 | 489 | 0 | 59 | 198 | 299 | 1 |
 | Neobatrachia I — modern frogs and toads outside Ranoidea (`neobatrachia1`) | 2026-12-25 | 300 | 0 | 0 | 300 | 0 | 45 | 54 | 1 | 0 |
 | Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives (`neobatrachia2`) | 2026-12-25 | 202 | 0 | 0 | 202 | 0 | 29 | 34 | 0 | 0 |
-| Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **18414** | **1497** | **621** | **16296** | **0** | **1687** | **8740** | **5652** | **10** |
+| Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods (`sarcopterygii`) | 2026-12-25 | 298 | 0 | 15 | 283 | 0 | 30 | 183 | 98 | 0 |
+| Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 |
+| **Total** | | **18712** | **1497** | **636** | **16579** | **0** | **1715** | **8923** | **5750** | **10** |
 
 ## NEXT
 
@@ -81,10 +82,10 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 5 | 10 |
-| Thin drafts to rewrite | 643 | 16296 |
-| Partial entries to complete | 37 | 621 |
-| Images | 63 | 8740 |
-| Scope checks | 24 | 185 |
+| Thin drafts to rewrite | 654 | 16579 |
+| Partial entries to complete | 38 | 636 |
+| Images | 64 | 8923 |
+| Scope checks | 25 | 455 |
 
 ### 1. Genera to write
 
@@ -1391,6 +1392,28 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Abavorana, Amnirana, Amolops, Babina, Boreorana, Chalcorana, Clinotarsus, Glandirana, Huia, Humerana, Hydrophylax, Hylarana, Indosylvirana, Lithobates, Meristogenys, Nidirana, Odorrana, Papurana, Pelophylax, Pseudorana, Pterorana, Pulchrana, Rana, Sanguirana, Staurois, Sumaterana, Sylvirana, Wijayarana, Indirana, Walkerana
 - [ ] **`thin-neobatrachia2-08`** — Rewrite thin drafts — Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: Rhacophoridae, Rhacophorinae (26)
   Buergeria, Indorana, Beddomixalus, Chirixalus, Chiromantis, Feihyla, Ghatixalus, Gracixalus, Kurixalus, Leptomantis, Liuixalus, Mercurana, Nasutixalus, Nyctixalus, Orixalus, Philautus, Polypedates, Pseudophilautus, Raorchestes, Rhacophorus, Rohanixalus, Tamixalus, Taruga, Theloderma, Vampyrius, Zhangixalus
+- [ ] **`thin-sarcopterygii-01`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Sarcopterygii, Actinistia (coelacanths) (28)
+  Achoania, Bogdanovia, Devonosteus, Guiyu, Langdenia, Osteoplax, Psarolepis, Ptyctolepis, Sparalepis, Styloichthys, Chagrinia, Coelacanthopsis, Dictyonosteus, Diplocercides, Dumfregia, Eoactinistia, Euporosteus, Gavinia, Hainbergia, Holopterygius, Lochmocercus, Miguashaia, Ngamugawi, Sassenia, Serenichthys, Shoshonia, Synaptotylus, Youngichthys
+- [ ] **`thin-sarcopterygii-02`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Coelacanthiformes, Latimeriidae (24)
+  Aemilia, Atacamaia, Axelia, Chaohuichthys, Graphiurichthys, Luopingcoelacanthus, Moenkopia, Mylacanthus, Quayia, Scleracanthus, Sinocoelacanthus, Wimania, Dobrogeria, Foreyia, Graulia, Holophagus, Libys, Macropoma, Macropomoides, Megalocoelacanthus, Rieppelia, Swenzia, Ticinepomis, Undina
+- [ ] **`thin-sarcopterygii-03`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Mawsoniidae, Laugiidae, Whiteiidae, Hadronectoridae, Rhabdodermatidae, Onychodontida (29)
+  Alcoveria, Changxingia, Chinlea, Diplurus, Heptanema, Indocoelacanthus, Lualabaea, Parnaibaia, Reidus, Rhipis, Trachymetopon, Yunnancoelacanthus, Belemnocerca, Coccoderma, Laugia, Piveteauia, Garnbergia, Guizhoucoelacanthus, Whiteia, Hadronector, Polyosteorhynchus, Rhabdoderma, Spermatodus, Bukkanodus, Grossius, Luckeus, Pycnacanthus, Qingmenodus, Strunius
+- [ ] **`thin-sarcopterygii-04`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Rhipidistia, Dipnomorpha, Dipnoi (lungfishes) (30)
+  Arquatichthys, Grenfellia, Powichthys, Youngolepis, Adelargo, Adololopas, Amadeodipterus, Andreyevichthys, Apatorhynchus, Aphelodus, Archaeonectes, Asthenorhynchus, Ballagadus, Barwickia, Cathlorhynchus, Celsiodon, Chirodipterus, Coccovedus, Conchodus, Conchopoma, Ctenodus, Delatitia, Diabolepis, Dianodipterus, Dipnotuberculus, Dongshanodus, Eoctenodus, Fleurantia, Ganopristodus, Ganorhynchus
+- [ ] **`thin-sarcopterygii-05`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Dipnoi (lungfishes) (30)
+  Gogodipterus, Grossipterus, Harajicadipterus, Heliodus, Holodipterus, Howidipterus, Ichnomylax, Iowadipterus, Iranorhynchus, Jarvikia, Jessenia, Jumisodus, Limanichthys, Megapleuron, Melanognathus, Monongahela, Nielsenia, Occludus, Oervigia, Orlovichthys, Palaedaphus, Palaeophichthys, Paleolophus, Parasagenodus, Pentlandia, Persephonichthys, Phaneropleuron, Pillararhynchus, Pinnalongus, Proceratodus
+- [ ] **`thin-sarcopterygii-06`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Dipnoi (lungfishes), Ceratodontiformes (29)
+  Rhinodipterus, Rhynchodipterus, Robinsondipterus, Sagenodus, Scaumenacia, Sinodipterus, Soederberghia, Sorbitorhynchus, Stomiahykus, Straitonia, Sunwapta, Synthetodus, Talentichthys, Tarachomylax, Tranodis, Uranolophus, Westollrhynchus, Xeradipterus, Xylognathus, Asiatoceratodus, Chaoceratodus, Ferganoceratodus, Gosfordia, Microceratodus, Paraceratodus, Potamoceratodus, Ptychoceratodus, Retodus, Sinoceratodus
+- [ ] **`thin-sarcopterygii-07`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Ceratodontidae, Gnathorhizidae, Lepidosirenidae, Neoceratodontidae, Dipnorhynchidae, Porolepiformes (30)
+  Arganodus, Ariguna, Asperideceratodus, Atlantoceratodus, Ceratodus, Lupaceradotus, Metaceratodus, Rinconodus, Tekoaceratodus, Beltanodus, Gnathorhiza, Namatozodia, Lavocatodus, Lepidosiren, Protopterus, Archaeoceratodus, Mioceratodus, Neoceratodus, Dipnorhynchus, Erikia, Speonesydrion, Duffichthys, Durialepis, Hamodus, Heimenia, Nasogaluakus, Paraglyptolepis, Porolepis, Pseudosauripterus, Ventalepis
+- [ ] **`thin-sarcopterygii-08`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Holoptychiidae (2)
+  Glyptolepis, Quebecius
+- [ ] **`thin-sarcopterygii-09`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Tetrapodomorpha (29)
+  Callistiopterus, Chrysolepis, Cryptolepis, Geptolepis, Glyptopomus, Greiserolepis, Harajicadectes, Kenichthys, Lamprotolepis, Litoptychus, Lohsania, Marsdenichthys, Megadonichthys, Megapomus, Megistolepis, Muranjilepis, Owensia, Peregrina, Platyethmoidia, Rhizodopsis, Shirolepis, Sterropterygion, Thursius, Thysanolepis, Tungsenia, Uzunbulaklepis, Viluichthys, Vorobjevaia, Yambira
+- [ ] **`thin-sarcopterygii-10`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Canowindridae, Eotetrapodiformes, Elpistostegalia, Tristichopteridae, Megalichthyiformes (29)
+  Beelarongia, Canowindra, Koharalepis, Platycephalichthys, Spodichthys, Tinirau, Elpistostege, Howittichthys, Livoniana, Panderichthys, Parapanderichthys, Qikiqtania, Rubrognathus, Bruehnopteron, Cabonnichthys, Edenopteron, Eusthenodon, Heddleichthys, Hyneria, Jarvikina, Langlieria, Mandageria, Notorhizodon, Tristichopterus, Gogonasus, Gyroptychius, Latvius, Medoevia, Osteolepis
+- [ ] **`thin-sarcopterygii-11`** — Rewrite thin drafts — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Megalichthyidae, Rhizodontida, Osteichthyes (23)
+  Askerichthys, Cladarosymblema, Ectosteorhachis, Mahalalepis, Megalichthys, Palatinichthys, Sengoerichthys, Archichthys, Aztecia, Barameda, Gooloogongia, Hongyu, Letognathus, Pycnoctenion, Rhizodus, Sauripterus, Screbinodus, Strepsodus, Andreolepis, Dialipina, Eosteus, Ligulalepis, Megamastax
 
 ### 3. Partial entries to complete
 
@@ -1470,6 +1493,8 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Fordonia
 - [ ] **`partial-lissamphibia1-01`** — Complete partial entries — Lissamphibia I — salamanders, caecilians, albanerpetontids and the frogs outside Neobatrachia: Karauridae, Cryptobranchoidea, Pipoidea, Typhlonectidae (4)
   Kuzbassia, Neimengtriton, Nevobatrachus, Potamotyphlus
+- [ ] **`partial-sarcopterygii-01`** — Complete partial entries — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Actinistia (coelacanths), Coelacanthiformes, Latimeriidae, Mawsoniidae, Rhabdodermatidae, Onychodontida, Dipnoi (lungfishes), Holoptychiidae, Elpistostegalia, Tristichopteridae, Osteichthyes (15)
+  Allenypterus, Coelacanthus, Rebellatrix, Latimeria, Axelrodichthys, Mawsonia, Caridosuctor, Onychodus, Dipterus, Griphognathus, Holoptychius, Laccognathus, Tiktaalik, Eusthenopteron, Lophosteus
 
 ### 4. Images
 
@@ -1599,6 +1624,8 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Adhaerobufo, Arariphrynus, Atopophrynus, Australobatrachus, Baurubatrachus, Caligophryne, Celsiella, Chaltenobatrachus, Churamiti, Cratia, Dischidodactylus, Dryaderces, Ectopoglossus, Eophractus, Eorubeta, Estesiella, Etnabatrachus, Eurycephalella, Exedrobatrachus, Gigantobatrachus, Holoaden, Hungarobatrachus, Hyalotos, Ischnohyla, Kallistobatrachus, Kenyaphrynoides, Lathrana, Laurentophryne, Mariliabatrachus, Megastomatohyla, Melvillihyla, Metaphryniscus, Microkayla, Minyobates, Myersiohyla, Nasutibatrachus, Neblinaphryne, Neoprocoela, Nesorohyla, Nyctimystes, Papuahyla, Parapelophryne, Paruwrobates, Phyzelaphryne, Proacris, Qosqophryne, Rulyrana, Scythrophrys, Sigalegalephrynus, Teretistes, Truebella, Uberabatrachus, Viridihyla, Wawelia
 - [ ] **`images-neobatrachia2-01`** — Images of Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: 34 genera without image, 0 life restorations not yet accepted (I4) (34)
   Adelastes, Aphantophryne, Arlequinus, Asterophrys, Balebreviceps, Barygenys, Boreorana, Callixalus, Chrysobatrachus, Congolius, Copiula, Cryptothylax, Dasypops, Gastrophrynoides, Hylambates, Indorana, Kassinula, Lanzarana, Liurana, Madecassophryne, Morerella, Oninia, Orixalus, Paracassina, Parhoplophryne, Phrynella, Phrynoderma, Pseudorana, Pterorana, Spelaeophryne, Tsingymantis, Vampyrius, Vietnamophryne, Wakea
+- [ ] **`images-sarcopterygii-01`** — Images of Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: 183 genera without image, 98 life restorations not yet accepted (I4) (183)
+  Achoania, Adelargo, Adololopas, Aemilia, Amadeodipterus, Andreolepis, Andreyevichthys, Apatorhynchus, Aphelodus, Archaeoceratodus, Archaeonectes, Archichthys, Ariguna, Arquatichthys, Asiatoceratodus, Askerichthys, Asperideceratodus, Asthenorhynchus, Atacamaia, Atlantoceratodus, Axelia, Aztecia, Ballagadus, Barwickia, Beelarongia, Belemnocerca, Beltanodus, Bogdanovia, Bruehnopteron, Bukkanodus, Callistiopterus, Cathlorhynchus, Celsiodon, Chagrinia, Chaoceratodus, Chaohuichthys, Chrysolepis, Coccovedus, Coelacanthopsis, Conchodus, Cryptolepis, Ctenodus, Delatitia, Devonosteus, Diabolepis, Dialipina, Dianodipterus, Dictyonosteus, Dipnotuberculus, Dobrogeria, Dongshanodus, Duffichthys, Dumfregia, Eoactinistia, Eoctenodus, Eosteus, Erikia, Ferganoceratodus, Fleurantia, Ganopristodus, Ganorhynchus, Gavinia, Geptolepis, Glyptopomus, Gogodipterus, Greiserolepis, Grenfellia, Grossipterus, Guizhoucoelacanthus, Hadronector, Hainbergia, Hamodus, Harajicadipterus, Heddleichthys, Heliodus, Holodipterus, Howidipterus, Howittichthys, Ichnomylax, Indocoelacanthus, Iowadipterus, Iranorhynchus, Jarvikia, Jessenia, Jumisodus, Koharalepis, Lamprotolepis, Langdenia, Langlieria, Latvius, Lavocatodus, Letognathus, Limanichthys, Litoptychus, Livoniana, Lochmocercus, Lohsania, Lualabaea, Luckeus, Luopingcoelacanthus, Lupaceradotus, Mahalalepis, Marsdenichthys, Medoevia, Megadonichthys, Megapomus, Megistolepis, Melanognathus, Microceratodus, Mioceratodus, Moenkopia, Monongahela, Muranjilepis, Mylacanthus, Namatozodia, Nasogaluakus, Ngamugawi, Nielsenia, Notorhizodon, Occludus, Oervigia, Orlovichthys, Osteoplax, Owensia, Palatinichthys, Paleolophus, Paraglyptolepis, Parapanderichthys, Parasagenodus, Peregrina, Persephonichthys, Phaneropleuron, Pillararhynchus, Pinnalongus, Platyethmoidia, Proceratodus, Pseudosauripterus, Pycnacanthus, Pycnoctenion, Quayia, Reidus, Rhinodipterus, Rhipis, Rhynchodipterus, Rinconodus, Robinsondipterus, Rubrognathus, Sassenia, Scleracanthus, Screbinodus, Sengoerichthys, Shirolepis, Shoshonia, Sinoceratodus, Sinodipterus, Soederberghia, Sorbitorhynchus, Speonesydrion, Spermatodus, Spodichthys, Sterropterygion, Stomiahykus, Straitonia, Styloichthys, Sunwapta, Swenzia, Synaptotylus, Synthetodus, Tarachomylax, Tekoaceratodus, Thysanolepis, Tranodis, Uzunbulaklepis, Ventalepis, Viluichthys, Vorobjevaia, Westollrhynchus, Wimania, Xeradipterus, Xylognathus, Yambira, Youngichthys, Yunnancoelacanthus
 
 ### 5. Scope checks
 
@@ -1652,6 +1679,8 @@ _decide: another volume, excluded.yaml, or not a genus (Wikipedia vernacular pag
   Anaconda
 - [ ] **`scope-lepidosauria7-01`** — Check scope: harvested with Lepidosauria VII — colubrid snakes, family outside its clades (2)
   Dromophis, Ophidium
+- [ ] **`scope-sarcopterygii-01`** — Check scope: harvested with Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods, family outside its clades (270)
+  Acropholis, Aesopichthys, Aetheretmon, Aethocephalichthys, Agecephalichthys, Akanichthys, Akanolepis, Alvinichthys, Amazinyomakhulu, Amblypterina, Amblypterus, Ambodipia, Ameghinichthys, Anapterus, Aneurolepis, Apateolepis, Apholidotus, Archimylacris, Arratiaichthys, Asarotus, Atherstonia, Atkinsonella, Atopocephala, Australichthys, Avamia, Avonichthys, Baoqingichthys, Beagiascus, Beckius, Bianchengichthys, Birgeria, Bishofia, Blanzychthys, Bluefieldius, Bobasatrania, Boreolepis, Borichthys, Brachydegma, Brachypareion, Brazilichthys, Briveichthys, Brookvalia, Browneichthys, Burbonella, Burguklia, Caelatichthys, Cancrinos, Canobius, Carboveles, Catastropheichthys, Centrolepis, Challaia, Charleuxia, Chirothrix, Cionichthys, Coelacanth, Commentrya, Coregonus, Cornuboniscus, Cosmolepis, Cosmoptychius, Crenilepis, Cryphiolepis, Cuneognathus, Cyclolepoides, Cycloptychius, Cyclotomodon, Cylindrichthys, Cyranorhis, Daedalichthys, Daemodontiscus, Daphnaechelus, Daqingshaniscus, Darlingtonichthys, Decazella, Dicellopyge, Dictyopyge, Diplospondichthys, Discordichthys, Discoscapa, Disichthys, Donnrosenia, Dorsolepis, Dorypterus, Drydenius, Ebenaqua, Echidnocephalus, Eoplectreurys, Eospinus, Eurylepidoides, Eurypoma, Exocoetoides, Ferganiscus, Fukangichthys, Ganolepis, Gardinerichthys, Gardinerpiscis, Geryonichthys, Glenconnorichthys, Globulodus, Gonatodus, Gondwanichthys, Grandfieldia, Grassator, Grygorichthys, Guizhouniscus, Guntherichthys, Gyrolepidotus, Gyrolepis, Haywardia, Helichthys, Heteronectes, Histiothrissa, Holuropsis, Holurus, Howqualepis, Huanghelepis, Igornella, Igornichthys, Illiniichthys, Inichthys, Irajapintoseidon, Ischnolepis, Itararichthys, Kalops, Kansasiella, Karaunguria, Kasanilepis, Kelliaichthys, Kentuckia, Khantausia, Koinichthys, Korutichthys, Krasnoyarichthys, Kutaichthys, Lasalichthys, Lawnia, Lawrenciella, Lepidoleprus, Letovichthys, Lineagruan, Luederia, Mallotus, Mamulichthys, Mansfieldiscus, Mauritanichthys, Meemannia, Meisenheimichthys, Melittosphex, Mentzichthys, Mesolepis, Mesonichthys, Mimipiscis, Minicrania, Ministrella, Monesedeiphus, Muensterichthys, Mutovinia, Myriolepis, Nadteyichthys, Namaichthys, Naxilepis, Neuburgella, Neuburgichthys, Notacmon, Nothosoma, Nozamichthys, Opistopteryx, Opsigonus, Orvikuina, Osorioichthys, Otolithopsis, Oxygnathus, Oxypteriscus, Pachylebias, Palaeoneiros, Palaeoniscinotus, Palaeoniscum, Palaeostrugia, Palaeothrissum, Paradrydenius, Paraeurynotus, Paragonatodus, Paralepidosteus, Paralogoniscus, Paramblypterus, Parastenodus, Peleichthys, Percidarum, Phanerorhynchus, Phanerosteon, Phoebeannaia, Phthipodochiton, Piratata, Plegmolepis, Plesiococcolepis, Praeolepis, Preophiodon, Proballostomus, Proceramala, Progyrolepis, Promissum, Protamblyptera, Protaulopsis, Protoaulacoceras, Psilichthys, Pygopterus, Qilinyu, Raynerius, Redfieldius, Reticulolepis, Rhabdolepis, Rhadinichthys, Rhadinoniscus, Rhynchorhinus, Rhyniella, Rhyniognatha, Rhytiodus, Roslerichthys, Rubidus, Sakamenichthys, Saurophthirus, Scanilepis, Sceletophorus, Schaefferius, Schizolepis, Schizospondylus, Senekichthys, Setlikia, Sinoniscus, Sixtelia, Songanella, Sphaerolepis, Sphyragnathus, Spinofacia, Stambergichthys, Stegotrachelus, Strepheoschema, Suchonichthys, Sundayichthys, Synorichthys, Tanaocrossus, Tanypterichthys, Tanyrhinichthys, Tchekardichthys, Tegeolepis, Tetragonopterus, Tholonosteon, Tholonotus, Trachelacanthus, Trawdenia, Triassosculda, Turfania, Turseodus, Tythonichthys, Uranichthys, Urosthenes, Uydenia, Uydenichthys, Watsonichthys, Wayaobulepis, Wendyichthys, Westollia, Whiteichthys, Willomorichthys, Yaomoshania, Zaborichthys, Zaxilepis, Zhejiangichthys, Zhongweilepis
 
 ## Left out on purpose
 
@@ -1978,6 +2007,31 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Orientallactaga | `rodentia3` | subgenus | A subgenus of Allactaga in the cited Allactaginae and Dipodoidea revisions (GBIF accepts it as a genus). |
 | Gerbua | `rodentia5` | no source | PBDB lists a living murid genus Gerbua Cuvier 1825 with no species or occurrence, and no other harvested source names it; probably an old name of Gerbillus. |
 | Hulatherium | `sanu` | no source | A genus node of the tree outline (Toxodontia) with no PBDB record and no English Wikipedia article found by the South American ungulates harvest (atlas.yml run 2, 2026-12-13); back to NEXT once a source is found. |
+| Cualabaea | `sarcopterygii` | misspelling | PBDB record without author or species; Wikipedia redirects it to Lualabaea, which has an entry. |
+| Eustenopteron | `sarcopterygii` | misspelling | PBDB record without species; misspelling of Eusthenopteron, which has an entry (its occurrences belong there). |
+| Holoptychus | `sarcopterygii` | misspelling | PBDB record without species; misspelling of Holoptychius, which has an entry. |
+| Sauripteris | `sarcopterygii` | misspelling | PBDB spelling of Sauripterus Hall 1843, which has an entry with pbdb_name Sauripteris. |
+| Sponysedrion | `sarcopterygii` | misspelling | Misspelling of Speonesydrion (Campbell and Barwick 1983) in a Wikipedia stub; Speonesydrion has an entry. |
+| Apedodus | `sarcopterygii` | no source | Leidy 1856, listed by PBDB from the catalogue of Hay 1902 only, without occurrences. |
+| Canningius | `sarcopterygii` | no source | PBDB record without author or species; Wikipedia redirects it to Gyroptychius. |
+| Coelosteus | `sarcopterygii` | no source | Newberry 1887, listed by PBDB from the catalogue of Hay 1902 only, without occurrences. |
+| Diplopterus | `sarcopterygii` | no source | Agassiz 1843, PBDB record without occurrences; a junior homonym according to the Wikipedia revision on Osteolepididae. |
+| Diploterax | `sarcopterygii` | no source | M'Coy 1855, PBDB record without species or occurrences. |
+| Epiceratodus | `sarcopterygii` | no source | PBDB record without author; old name of the Queensland lungfish line, to be compared with Neoceratodus once a revision is read. |
+| Glyptolaemus | `sarcopterygii` | no source | Huxley 1859, PBDB record without species or occurrences. |
+| Hongkongichthys | `sarcopterygii` | no source | Wang 1997, listed among taxonomic names of a conference volume; PBDB flags it as a form taxon. |
+| Parabatrachus | `sarcopterygii` | no source | Owen 1853, listed by PBDB from the catalogue of Hay 1902 only, without occurrences. |
+| Peplorhina | `sarcopterygii` | no source | Cope 1873, PBDB record without occurrences. |
+| Permoceratodus | `sarcopterygii` | no source | Named only in a list of the Wikipedia revision on Ceratodontiformes; nothing else harvested. |
+| Platygnathus | `sarcopterygii` | no source | Agassiz 1843, PBDB record without species or occurrences. |
+| Pleiopterus | `sarcopterygii` | no source | Agassiz 1843, PBDB record without species or occurrences. |
+| Thaumatolepis | `sarcopterygii` | no source | Named only in a list of the Wikipedia revision on Sarcopterygii (Obruchev 1941); nothing else harvested. |
+| Triplopterus | `sarcopterygii` | no source | M'Coy 1855, PBDB record without species or occurrences. |
+| Goniocephalus | `sarcopterygii` | other volume | Broili 1913, an early tetrapod filed by PBDB in Stegocephali, without other data; the name is also that of a living lizard. |
+| Ichthyostegopsis | `sarcopterygii` | other volume | Early tetrapod (Ichthyostegidae); PBDB record without species or occurrences. |
+| Lysorocephalus | `sarcopterygii` | other volume | Huene and Bock 1954, filed by PBDB in Lysorophidae (Tetrapoda I); no occurrences. |
+| Micrerpeton | `sarcopterygii` | other volume | Moodie 1909, an amphibian of the Tetrapoda I group; PBDB record without species. |
+| Pelion | `sarcopterygii` | other volume | Wyman, an early tetrapod; PBDB record without species. |
 | Galveosaurus | `sauropodomorpha` | misspelling | Variant spelling of Galvesaurus (both published for the same Spanish brachiosaurid); the entry is Galvesaurus. |
 | Jichuanlong | `sauropodomorpha` | no source | Genus node of the tree outline (Mamenchisauridae); the harvest of 2026-11-29 found no PBDB record, English Wikipedia page or article naming it. Its backbone node was removed on 2026-11-29 (no source, golden rule 1); add it back with an entry when a source is read. |
 | Tapinosaurus | `sauropodomorpha` | no source | PBDB lists a sauropod genus Tapinosaurus Rabeck 1925 with one occurrence; its Wikipedia title redirects to the dinocephalian Tapinocephalus, so there is no page about it. |
@@ -3909,7 +3963,41 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Rhacophoridae**: ○Buergeria, ○Indorana ⌀
 - **Rhacophorinae**: ○Beddomixalus, ○Chirixalus, ○Chiromantis, ○Feihyla, ○Ghatixalus, ○Gracixalus, ○Kurixalus, ○Leptomantis, ○Liuixalus, ○Mercurana, ○Nasutixalus, ○Nyctixalus, ○Orixalus ⌀, ○Philautus, ○Polypedates, ○Pseudophilautus, ○Raorchestes, ○Rhacophorus, ○Rohanixalus, ○Tamixalus, ○Taruga, ○Theloderma, ○Vampyrius ⌀, ○Zhangixalus
 
-### Tree of life (backbone clades) (`tree`) — 0 genera, 35 clades
+### Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods (`sarcopterygii`) — 298 genera, 30 clades
+
+- **Sarcopterygii**: ○Achoania ⌀, ○Bogdanovia ⌀, ○Devonosteus ⌀, ○Guiyu, ○Langdenia ⌀, ○Osteoplax ⌀, ○Psarolepis, ○Ptyctolepis, ○Sparalepis, ○Styloichthys ⌀
+- **Actinistia (coelacanths)**: ◐Allenypterus, ○Chagrinia ⌀, ○Coelacanthopsis ⌀, ○Dictyonosteus ⌀, ○Diplocercides, ○Dumfregia ⌀, ○Eoactinistia ⌀, ○Euporosteus, ○Gavinia ⌀, ○Hainbergia ⌀, ○Holopterygius, ○Lochmocercus ⌀, ○Miguashaia, ○Ngamugawi ⌀, ○Sassenia ⌀, ○Serenichthys, ○Shoshonia ⌀, ○Synaptotylus ⌀, ○Youngichthys ⌀
+- **Coelacanthiformes**: ○Aemilia ⌀, ○Atacamaia ⌀, ○Axelia ⌀, ○Chaohuichthys ⌀, ◐Coelacanthus, ○Graphiurichthys, ○Luopingcoelacanthus ⌀, ○Moenkopia ⌀, ○Mylacanthus ⌀, ○Quayia ⌀, ◐Rebellatrix, ○Scleracanthus ⌀, ○Sinocoelacanthus, ○Wimania ⌀
+- **Latimerioidei**
+- **Latimeriidae**: ○Dobrogeria ⌀, ○Foreyia, ○Graulia, ○Holophagus, ◐Latimeria, ○Libys, ○Macropoma, ○Macropomoides, ○Megalocoelacanthus, ○Rieppelia, ○Swenzia ⌀, ○Ticinepomis, ○Undina
+- **Mawsoniidae**: ○Alcoveria, ◐Axelrodichthys, ○Changxingia, ○Chinlea, ○Diplurus, ○Heptanema, ○Indocoelacanthus ⌀, ○Lualabaea ⌀, ◐Mawsonia, ○Parnaibaia, ○Reidus ⌀, ○Rhipis ⌀, ○Trachymetopon, ○Yunnancoelacanthus ⌀
+- **Laugiidae**: ○Belemnocerca ⌀, ○Coccoderma, ○Laugia, ○Piveteauia
+- **Whiteiidae**: ○Garnbergia, ○Guizhoucoelacanthus ⌀, ○Whiteia
+- **Hadronectoridae**: ○Hadronector ⌀, ○Polyosteorhynchus
+- **Rhabdodermatidae**: ◐Caridosuctor, ○Rhabdoderma, ○Spermatodus ⌀
+- **Onychodontida**: ○Bukkanodus ⌀, ○Grossius, ○Luckeus ⌀, ◐Onychodus, ○Pycnacanthus ⌀, ○Qingmenodus, ○Strunius
+- **Rhipidistia**: ○Arquatichthys ⌀, ○Grenfellia ⌀
+- **Dipnomorpha**: ○Powichthys, ○Youngolepis
+- **Dipnoi (lungfishes)**: ○Adelargo ⌀, ○Adololopas ⌀, ○Amadeodipterus ⌀, ○Andreyevichthys ⌀, ○Apatorhynchus ⌀, ○Aphelodus ⌀, ○Archaeonectes ⌀, ○Asthenorhynchus ⌀, ○Ballagadus ⌀, ○Barwickia ⌀, ○Cathlorhynchus ⌀, ○Celsiodon ⌀, ○Chirodipterus, ○Coccovedus ⌀, ○Conchodus ⌀, ○Conchopoma, ○Ctenodus ⌀, ○Delatitia ⌀, ○Diabolepis ⌀, ○Dianodipterus ⌀, ○Dipnotuberculus ⌀, ◐Dipterus, ○Dongshanodus ⌀, ○Eoctenodus ⌀, ○Fleurantia ⌀, ○Ganopristodus ⌀, ○Ganorhynchus ⌀, ○Gogodipterus ⌀, ◐Griphognathus, ○Grossipterus ⌀, ○Harajicadipterus ⌀, ○Heliodus ⌀, ○Holodipterus ⌀, ○Howidipterus ⌀, ○Ichnomylax ⌀, ○Iowadipterus ⌀, ○Iranorhynchus ⌀, ○Jarvikia ⌀, ○Jessenia ⌀, ○Jumisodus ⌀, ○Limanichthys ⌀, ○Megapleuron, ○Melanognathus ⌀, ○Monongahela ⌀, ○Nielsenia ⌀, ○Occludus ⌀, ○Oervigia ⌀, ○Orlovichthys ⌀, ○Palaedaphus, ○Palaeophichthys, ○Paleolophus ⌀, ○Parasagenodus ⌀, ○Pentlandia, ○Persephonichthys ⌀, ○Phaneropleuron ⌀, ○Pillararhynchus ⌀, ○Pinnalongus ⌀, ○Proceratodus ⌀, ○Rhinodipterus ⌀, ○Rhynchodipterus ⌀, ○Robinsondipterus ⌀, ○Sagenodus, ○Scaumenacia, ○Sinodipterus ⌀, ○Soederberghia ⌀, ○Sorbitorhynchus ⌀, ○Stomiahykus ⌀, ○Straitonia ⌀, ○Sunwapta ⌀, ○Synthetodus ⌀, ○Talentichthys, ○Tarachomylax ⌀, ○Tranodis ⌀, ○Uranolophus, ○Westollrhynchus ⌀, ○Xeradipterus ⌀, ○Xylognathus ⌀
+- **Ceratodontiformes**: ○Asiatoceratodus ⌀, ○Chaoceratodus ⌀, ○Ferganoceratodus ⌀, ○Gosfordia, ○Microceratodus ⌀, ○Paraceratodus, ○Potamoceratodus, ○Ptychoceratodus, ○Retodus, ○Sinoceratodus ⌀
+- **Ceratodontidae**: ○Arganodus, ○Ariguna ⌀, ○Asperideceratodus ⌀, ○Atlantoceratodus ⌀, ○Ceratodus, ○Lupaceradotus ⌀, ○Metaceratodus, ○Rinconodus ⌀, ○Tekoaceratodus ⌀
+- **Gnathorhizidae**: ○Beltanodus ⌀, ○Gnathorhiza, ○Namatozodia ⌀
+- **Lepidosirenidae**: ○Lavocatodus ⌀, ○Lepidosiren, ○Protopterus
+- **Neoceratodontidae**: ○Archaeoceratodus ⌀, ○Mioceratodus ⌀, ○Neoceratodus
+- **Dipnorhynchidae**: ○Dipnorhynchus, ○Erikia ⌀, ○Speonesydrion ⌀
+- **Porolepiformes**: ○Duffichthys ⌀, ○Durialepis, ○Hamodus ⌀, ○Heimenia, ○Nasogaluakus ⌀, ○Paraglyptolepis ⌀, ○Porolepis, ○Pseudosauripterus ⌀, ○Ventalepis ⌀
+- **Holoptychiidae**: ○Glyptolepis, ◐Holoptychius, ◐Laccognathus, ○Quebecius
+- **Tetrapodomorpha**: ○Callistiopterus ⌀, ○Chrysolepis ⌀, ○Cryptolepis ⌀, ○Geptolepis ⌀, ○Glyptopomus ⌀, ○Greiserolepis ⌀, ○Harajicadectes, ○Kenichthys, ○Lamprotolepis ⌀, ○Litoptychus ⌀, ○Lohsania ⌀, ○Marsdenichthys ⌀, ○Megadonichthys ⌀, ○Megapomus ⌀, ○Megistolepis ⌀, ○Muranjilepis ⌀, ○Owensia ⌀, ○Peregrina ⌀, ○Platyethmoidia ⌀, ○Rhizodopsis, ○Shirolepis ⌀, ○Sterropterygion ⌀, ○Thursius, ○Thysanolepis ⌀, ○Tungsenia, ○Uzunbulaklepis ⌀, ○Viluichthys ⌀, ○Vorobjevaia ⌀, ○Yambira ⌀
+- **Canowindridae**: ○Beelarongia ⌀, ○Canowindra, ○Koharalepis ⌀
+- **Eotetrapodiformes**: ○Platycephalichthys, ○Spodichthys ⌀, ○Tinirau
+- **Elpistostegalia**: ○Elpistostege, ○Howittichthys ⌀, ○Livoniana ⌀, ○Panderichthys, ○Parapanderichthys ⌀, ○Qikiqtania, ○Rubrognathus ⌀, ◐Tiktaalik
+- **Tristichopteridae**: ○Bruehnopteron ⌀, ○Cabonnichthys, ○Edenopteron, ○Eusthenodon, ◐Eusthenopteron, ○Heddleichthys ⌀, ○Hyneria, ○Jarvikina, ○Langlieria ⌀, ○Mandageria, ○Notorhizodon ⌀, ○Tristichopterus
+- **Megalichthyiformes**: ○Gogonasus, ○Gyroptychius, ○Latvius ⌀, ○Medoevia ⌀, ○Osteolepis
+- **Megalichthyidae**: ○Askerichthys ⌀, ○Cladarosymblema, ○Ectosteorhachis, ○Mahalalepis ⌀, ○Megalichthys, ○Palatinichthys ⌀, ○Sengoerichthys ⌀
+- **Rhizodontida**: ○Archichthys ⌀, ○Aztecia ⌀, ○Barameda, ○Gooloogongia, ○Hongyu, ○Letognathus ⌀, ○Pycnoctenion ⌀, ○Rhizodus, ○Sauripterus, ○Screbinodus ⌀, ○Strepsodus
+- **Osteichthyes**: ○Andreolepis ⌀, ○Dialipina ⌀, ○Eosteus ⌀, ○Ligulalepis, ◐Lophosteus, ○Megamastax
+
+### Tree of life (backbone clades) (`tree`) — 0 genera, 33 clades
 
 - **Amniota**
 - **Amorphea**
@@ -3937,11 +4025,9 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Opisthokonta**
 - **Osteichthyes**
 - **Rhodophyta**
-- **Sarcopterygii**
 - **Sauropsida**
 - **Streptophyta**
 - **Tetrapoda**
-- **Tetrapodomorpha**
 - **Tracheophyta**
 - **Vertebrata**
 - **Life**

@@ -1,0 +1,80 @@
+name: Gavinia
+rank: genus
+parent: actinistia
+incertae_sedis: true
+placement_note: Coelacanth whose family is not agreed on; Toriño et al. 2021 and Ferrante & Cavin 2025 differ in
+  the order of the genera outside the main families (M2).
+authority: Long 1999
+type_species: Gavinia syntrips
+type_species_note: The only valid species.
+summary: Middle Devonian coelacanth from Mount Howitt in Victoria, Australia, near the base of the group.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 387.95
+  last_ma: 382.31
+  early_interval: Givetian
+  late_interval: ''
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Gavinia syntrips
+  authority: Long 1999
+  first_ma: 383.4
+  last_ma: 382.31
+  interval: Givetian
+  reference: original description
+formations:
+- formation: Bindaree
+  group: Wellington Volcanic
+  members: []
+  country: Australia
+  regions: [Victoria]
+  interval: Late Givetian
+  occurrences: 2
+  ma: [382.31, 383.4]
+  id: bindaree-australia
+- formation: Boyd Volcanic Complex
+  group: ''
+  members: [Facies 3]
+  country: Australia
+  regions: [New South Wales]
+  interval: Early Givetian–Middle Givetian
+  occurrences: 1
+  ma: [383.4, 387.95]
+  id: boyd-volcanic-complex-australia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c/vector.svg
+  png: https://images.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c/raster/512x204.png
+  page: https://www.phylopic.org/images/ff131fa9-0ac4-4e6d-8df9-c44226ea4e7c
+  attribution: Steven Coombs
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Miguashaia bureaui
+  matched: Miguashaiidae
+  genus_level: false
+sources:
+- kind: original
+  text: 'J. A. Long. 1999. A new genus of fossil coelacanth (Osteichthyes: Coelacanthiformes) from the Middle Devonian
+    of southeastern Australia. Records of the Western Australian Museum Supplement 57:37-53'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gavinia (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gavinia
+- kind: encyclopedia
+  text: Wikipedia contributors. “Gavinia”. English Wikipedia, revision 1377201883.
+  url: https://en.wikipedia.org/w/index.php?title=Gavinia&oldid=1377201883
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
