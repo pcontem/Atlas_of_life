@@ -20,6 +20,16 @@ age:
   note: Living genus without fossil occurrences in PBDB; shown from the Holocene to the present.
 species: []
 formations: []
+distribution:
+  summary: ''
+  countries: [CN, HK, MO, SG, TH, TW, VN]
+  introduced: []
+  records: 30058
+  gbif_key: 2426853
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -57,6 +67,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Sylvirana”. English Wikipedia, revision 1352597360.
   url: https://en.wikipedia.org/w/index.php?title=Sylvirana&oldid=1352597360
+- kind: database
+  text: GBIF.org — occurrence records of Sylvirana per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2426853
 curation:
   status: draft
   origin: ai-draft

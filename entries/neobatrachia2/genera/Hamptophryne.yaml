@@ -32,6 +32,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [BO, BR, CO, EC, GF, PE, SR]
+  introduced: []
+  records: 1249
+  gbif_key: 2422072
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -98,6 +108,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Hamptophryne”. English Wikipedia, revision 1188095491.
   url: https://en.wikipedia.org/w/index.php?title=Hamptophryne&oldid=1188095491
+- kind: database
+  text: GBIF.org — occurrence records of Hamptophryne per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2422072
 curation:
   status: draft
   origin: ai-draft

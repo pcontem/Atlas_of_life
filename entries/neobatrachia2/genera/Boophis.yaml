@@ -542,6 +542,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [MG, YT]
+  introduced: []
+  records: 2101
+  gbif_key: 2423372
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -629,6 +639,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Boophis”. English Wikipedia, revision 1385995843.
   url: https://en.wikipedia.org/w/index.php?title=Boophis&oldid=1385995843
+- kind: database
+  text: GBIF.org — occurrence records of Boophis per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2423372
 curation:
   status: draft
   origin: ai-draft

@@ -554,6 +554,16 @@ formations:
   occurrences: 1
   ma: [5.333, 11.63]
   id: ituzaingo-argentina
+distribution:
+  summary: ''
+  countries: [AR, BO, BR, CO, CR, EC, GF, GY, HN, MX, NI, PA, PE, PR, PY, SR, TT, UY, VE]
+  introduced: []
+  records: 51519
+  gbif_key: 2424034
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -627,6 +637,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Leptodactylus”. English Wikipedia, revision 1314475201.
   url: https://en.wikipedia.org/w/index.php?title=Leptodactylus&oldid=1314475201
+- kind: database
+  text: GBIF.org — occurrence records of Leptodactylus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2424034
 curation:
   status: draft
   origin: ai-draft
