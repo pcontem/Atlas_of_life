@@ -234,6 +234,7 @@ images:
   width: 667
   height: 500
   review: unreviewed
+  local: img/gallery/Bufotes_001.webp
 - kind: photo
   file: Bufo viridis07.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/c/cf/Bufo_viridis07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -246,6 +247,7 @@ images:
   width: 500
   height: 318
   review: unreviewed
+  local: img/gallery/Bufotes_002.webp
 - kind: photo
   file: Bufotes balearicus female quadrat.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bufotes_balearicus_female_quadrat.jpg/960px-Bufotes_balearicus_female_quadrat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
@@ -258,6 +260,7 @@ images:
   width: 1816
   height: 1816
   review: unreviewed
+  local: img/gallery/Bufotes_003.webp
 - kind: photo
   file: Bufotes luristanicus.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Bufotes_luristanicus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -270,6 +273,7 @@ images:
   width: 684
   height: 470
   review: unreviewed
+  local: img/gallery/Bufotes_004.webp
 silhouette:
   src: https://images.phylopic.org/images/88683793-5daa-4a04-bf55-477dc415659b/vector.svg
   png: https://images.phylopic.org/images/88683793-5daa-4a04-bf55-477dc415659b/raster/512x257.png
@@ -279,8 +283,10 @@ silhouette:
   depicts: Bufotes viridis
   matched: Bufotes
   genus_level: true
+  w: 512
+  h: 257
 sources:
-- kind: original
+- kind: literature
   text: 'E. Syromyatnikova, A. Tesakov, S. Mayda, T. Kaya, and G. Saraç. 2019. Plio-Pleistocene amphibians and reptiles
     from Central Turkey: new faunas and faunal records with comments on their biochronological position based on
     small mammals. Fossil Imprint 75(3–4):343-358'
