@@ -1,0 +1,71 @@
+name: Mariliabatrachus
+rank: genus
+parent: neobatrachia
+incertae_sedis: true
+placement_note: An early neobatrachian, perhaps close to the hyloids; analyses leave its place uncertain (cited
+  Wikipedia revision).
+authority: Santos et al. 2023
+type_species: Mariliabatrachus navai
+type_species_note: The only valid species.
+summary: A Late Cretaceous frog from Brazil with a grooved, flanged skull roof.
+size:
+  length_m: [0.0385, 0.0385]
+  note: Snout to vent, adults, as given in the cited Wikipedia revision for the genus.
+age:
+  first_ma: 83.6
+  last_ma: 66
+  early_interval: Campanian
+  late_interval: Maastrichtian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Mariliabatrachus navai
+  authority: Santos et al. 2023
+  first_ma: 83.6
+  last_ma: 66
+  interval: Campanian–Maastrichtian
+  reference: original description
+formations:
+- formation: Adamantina
+  group: Bauru
+  members: []
+  country: Brazil
+  regions: [São Paulo]
+  interval: Late Campanian–Early Maastrichtian
+  occurrences: 1
+  ma: [66.0, 83.6]
+  id: adamantina-brazil
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/1def0586-8f6b-46ca-8a22-cb1d189ca72e/vector.svg
+  png: https://images.phylopic.org/images/1def0586-8f6b-46ca-8a22-cb1d189ca72e/raster/512x341.png
+  page: https://www.phylopic.org/images/1def0586-8f6b-46ca-8a22-cb1d189ca72e
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Hadromophryne natalensis
+  matched: Neobatrachia
+  genus_level: false
+sources:
+- kind: original
+  text: 'R. O. Santos, A. B. Carvalho, and H. Zaher. 2023. A new fossil frog (Lissamphibia: Anura) from the Late
+    Cretaceous of Brazil and the early evolution of neobatrachians. Zoological Journal of the Linnean Society'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Mariliabatrachus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Mariliabatrachus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Mariliabatrachus”. English Wikipedia, revision 1351038889.
+  url: https://en.wikipedia.org/w/index.php?title=Mariliabatrachus&oldid=1351038889
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

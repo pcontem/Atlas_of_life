@@ -57,6 +57,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 3
+  gbif_key: 2464159
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -93,6 +103,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Voeltzkowia”. English Wikipedia, revision 1349759832.
   url: https://en.wikipedia.org/w/index.php?title=Voeltzkowia&oldid=1349759832
+- kind: database
+  text: GBIF.org — occurrence records of Voeltzkowia per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2464159
 curation:
   status: draft
   origin: ai-draft

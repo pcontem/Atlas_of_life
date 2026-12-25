@@ -5,6 +5,34 @@
 
 
 
+# Neobatrachia II — Ranoidea: true frogs, narrow-mouthed frogs, reed frogs and relatives (2026-12-25)
+
+Done: atlas.yml runs 40 to 42, 29 clade entries, 202 genus drafts, one-line summaries written by hand from the harvested text. Placement in docs/TREE_REVIEW.md. Australobatrachus came with this harvest and
+stands in Neobatrachia I.
+
+Open:
+- Most genera still lack size, holotype, material and biology. Images: check them in the triage page.
+- To confirm: the nine genera split from Hylarana (docs/DECISIONS.md).
+- Genera without a species list: Rohanixalus, Pterorana, Phrynoderma, Thaumastosaurus, Ericabatrachus, Wijayarana, Sylvirana. Phrynoderma has no genus article and rests on one paper.
+- Fossil frogs named "Rana" and other old names in PBDB were not revised. Indorana and Thaumastosaurus: read the recent descriptions.
+- Clades marked DEF need a primary diagnosis.
+
+# Neobatrachia I — modern frogs and toads outside Ranoidea (2026-12-25)
+
+Done: atlas.yml runs 39, 43 and 44 (run 39 stopped at the time limit of the workflow, after the data and before the contact sheets), 45 clade entries, 299 genus drafts, one-line summaries written by hand from
+the harvested text. Placement in docs/TREE_REVIEW.md.
+
+Open:
+- Most genera still lack size, holotype, material and biology. The images were looked at on contact sheets (plates with many species, distribution maps, call diagrams, drawings, tadpoles and other animals taken out):
+  check them in the triage page.
+- Frogs are measured without the legs (snout to vent), so a length is given only when a source states it for the genus.
+- Clades marked DEF need a primary diagnosis, above all the families known only by molecular data. Hylini: check its content against Faivovich and colleagues (2005, 2018).
+- **Pelodryadidae**: the 35 genera of 2025 are new; some have no species list yet (Colleeneremia, Drymomantis, Dryopsophus, Mahonabatrachus, Mosleyia, Pengilleyia, Rawlinsonia, Sandyrana, Saganura, Coggerdonia).
+- Validity (M1): Julianus (often sunk in Scinax); Atopophrynus and Geobatrachus (no agreed family); Gigantobatrachus beside Calyptocephalella; Wawelia; Etnabatrachus (doubtful in GBIF).
+- Fossils without a recent analysis read: Eophractus, Eorubeta, Estesiella, Neoprocoela, Uberabatrachus, Wawelia. Eorubeta and Neoprocoela have recent redescriptions (named in the harvested articles).
+- Genera without a picture: see the registry. The free pictures of Nyctimystes on Commons show species that now stand in other genera.
+- **Older volumes**: articles of single-species genera were not read before 2026-12-25 (docs/DECISIONS.md). A `wiki_retry` run would add their text to the thin drafts.
+
 # Lissamphibia I — salamanders, caecilians, albanerpetontids and frogs outside Neobatrachia (2026-12-24)
 
 Done: atlas.yml run 35 (Wikipedia categories, Catalogue of Life) and run 37 (five genera the first run missed), 42 clade entries, 307 genus drafts (131 living),
@@ -17,9 +45,6 @@ Open:
 - Ages still missing for fossils without PBDB occurrences: Lutetiobatrachus, Messelobatrachus, Miopelobates, Orthophyia, Opisthocoelellus, Wolterstorffiella and others.
 - Neighbours in Megophryidae (Atympanophrys, Boulenophrys, Brachytarsophrys, Ophryophryne, Pelobatrachus, Xenophrys...): the Catalogue of Life splits what other lists keep in
   Megophrys. All are written as valid genera; for the owner to confirm.
-- **Neobatrachia** (most living frogs) is the next volume of this group. The 18 of its genera met here wait as nodes under `neobatrachia` in the tree. Indobatrachus stands there
-  although its superfamily is disputed: both candidates are neobatrachians.
-- Names in data/census/not_written.yaml (Engystoma, Epirhexis) are to be decided in the Neobatrachia volume.
 
 # Tetrapoda I — four-limbed vertebrates outside the amniotes and the living amphibians (2026-12-24)
 

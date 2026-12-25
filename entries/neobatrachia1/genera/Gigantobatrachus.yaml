@@ -1,0 +1,92 @@
+name: Gigantobatrachus
+rank: genus
+parent: calyptocephalellidae
+incertae_sedis: false
+placement_note: ''
+authority: Casamiquela 1958
+type_species: ''
+type_species_note: ''
+summary: Giant extinct relatives of the helmeted water toad, from the Paleocene to Miocene of Argentina.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 13.82
+  early_interval: Danian
+  late_interval: Langhian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Gigantobatrachus casamiquelai
+  authority: Agnolin 2012
+  first_ma: 66
+  last_ma: 48.07
+  interval: Danian–Ypresian
+  reference: ''
+- name: Gigantobatrachus parodii
+  authority: Casamiquela 1958
+  first_ma: 20.45
+  last_ma: 13.82
+  interval: Burdigalian–Langhian
+  reference: ''
+formations:
+- formation: Salamanca
+  group: ''
+  members: [Hansen]
+  country: Argentina
+  regions: [Chubut]
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: salamanca-argentina
+- formation: Las Flores
+  group: Río Chico
+  members: []
+  country: Argentina
+  regions: [Chubut]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: las-flores-argentina
+- formation: Río Frías
+  group: ''
+  members: []
+  country: Argentina
+  regions: [Santa Cruz]
+  interval: Burdigalian–Langhian
+  occurrences: 1
+  ma: [13.82, 20.45]
+  id: rio-frias-argentina
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/c9fd1b0c-b269-48ae-9fd9-76189beafa5c/vector.svg
+  png: https://images.phylopic.org/images/c9fd1b0c-b269-48ae-9fd9-76189beafa5c/raster/512x254.png
+  page: https://www.phylopic.org/images/c9fd1b0c-b269-48ae-9fd9-76189beafa5c
+  attribution: Jose Carlos Arenas-Monroy
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Calyptocephallela gayi
+  matched: Calyptocephalellidae
+  genus_level: false
+sources:
+- kind: original
+  text: R. M. Casamiquela. 1958. Un anuro gigante del Mioceno de Patagonia. Revista de la Asociación Geológica Argentina
+    13(3):171-183
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Gigantobatrachus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Gigantobatrachus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Sources disagree on validity: GBIF: synonym of Calyptocephalella Strand, 1928.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

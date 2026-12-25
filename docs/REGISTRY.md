@@ -69,8 +69,10 @@ Content level: **full** = holotype, material and biology written from the source
 | Lepidosauria VII — colubrid snakes (`lepidosauria7`) | 2026-12-24 | 289 | 0 | 0 | 289 | 0 | 10 | 93 | 0 | 0 |
 | Lissamphibia I — salamanders, caecilians, albanerpetontids and the frogs outside Neobatrachia (`lissamphibia1`) | 2026-12-24 | 307 | 0 | 4 | 303 | 0 | 42 | 145 | 29 | 1 |
 | Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes (`tetrapoda1`) | 2026-12-24 | 489 | 0 | 0 | 489 | 0 | 59 | 198 | 299 | 1 |
+| Neobatrachia I — modern frogs and toads outside Ranoidea (`neobatrachia1`) | 2026-12-25 | 300 | 0 | 0 | 300 | 0 | 45 | 54 | 1 | 0 |
+| Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives (`neobatrachia2`) | 2026-12-25 | 202 | 0 | 0 | 202 | 0 | 29 | 34 | 0 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 35 | 0 | 0 | 0 |
-| **Total** | | **17912** | **1497** | **621** | **15794** | **0** | **1613** | **8652** | **5651** | **10** |
+| **Total** | | **18414** | **1497** | **621** | **16296** | **0** | **1687** | **8740** | **5652** | **10** |
 
 ## NEXT
 
@@ -79,9 +81,9 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 5 | 10 |
-| Thin drafts to rewrite | 623 | 15794 |
+| Thin drafts to rewrite | 643 | 16296 |
 | Partial entries to complete | 37 | 621 |
-| Images | 61 | 8652 |
+| Images | 63 | 8740 |
 | Scope checks | 24 | 185 |
 
 ### 1. Genera to write
@@ -1349,6 +1351,46 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Densignathus, Diploradus, Doragnathus, Eldeceeon, Elginerpeton, Gaiasia, Hynerpeton, Ichthyerpeton, Ichthyostega, Jakubsonia, Kirktonecta, Koilops, Kraterokheirodon, Mesanerpeton, Metaxygnathus, Obruchevichthys, Ossirarus, Pariostegus, Parmastega, Perittodus, Sigournea, Silvanerpeton, Sinostega, Tantallognathus, Tanyka, Termonerpeton, Tulerpeton, Tutusius, Umzantsia, Utaherpeton
 - [ ] **`thin-tetrapoda1-19`** — Rewrite thin drafts — Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: Tetrapoda (3)
   Ventastega, Westlothiana, Ymeria
+- [ ] **`thin-neobatrachia1-01`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Neobatrachia, Calyptocephalellidae, Limnodynastidae (23)
+  Arariphrynus, Baurubatrachus, Cratia, Cretadhefdaa, Eophractus, Estesiella, Eurycephalella, Hungarobatrachus, Indobatrachus, Mariliabatrachus, Neoprocoela, Uberabatrachus, Wawelia, Calyptocephalella, Gigantobatrachus, Telmatobufo, Adelotus, Heleioporus, Limnodynastes, Neobatrachus, Notaden, Philoria, Platyplectrum
+- [ ] **`thin-neobatrachia1-02`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Myobatrachidae, Heleophrynidae, Hyloidea, Alsodidae, Batrachylidae (26)
+  Anstisia, Arenophryne, Assa, Crinia, Geocrinia, Metacrinia, Mixophyes, Myobatrachus, Paracrinia, Pseudophryne, Rheobatrachus, Spicospina, Taudactylus, Uperoleia, Hadromophryne, Heleophryne, Allophryne, Beelzebufo, Limnomedusa, Telmatobius, Alsodes, Eupsophus, Atelognathus, Batrachyla, Chaltenobatrachus, Hylorina
+- [ ] **`thin-neobatrachia1-03`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Brachycephaloidea, Brachycephalidae, Craugastoridae, Eleutherodactylidae, Strabomantidae, Holoadeninae (27)
+  Atopophrynus, Caligophryne, Ceuthomantis, Dischidodactylus, Geobatrachus, Neblinaphryne, Tachiramantis, Brachycephalus, Ischnocnema, Craugastor, Haddadus, Adelophryne, Diasporus, Eleutherodactylus, Phyzelaphryne, Niceforonia, Strabomantis, Bahius, Barycholos, Bryophryne, Euparkerella, Holoaden, Microkayla, Noblella, Phyllonastes, Qosqophryne, Urkuphryne
+- [ ] **`thin-neobatrachia1-04`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Pristimantinae, Bufonidae (30)
+  Lynchius, Oreobates, Phrynopus, Pristimantis, Serranobatrachus, Yunganastes, Adenomus, Adhaerobufo, Altiphrynoides, Amazophrynella, Anaxyrus, Ansonia, Atelopus, Barbarophryne, Beduka, Blaira, Blythophryne, Bufo, Bufoides, Bufotes, Capensibufo, Churamiti, Dendrophryniscus, Didynamipus, Duttaphrynus, Epidalea, Firouzophrynus, Frostius, Incilius, Ingerophrynus
+- [ ] **`thin-neobatrachia1-05`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Bufonidae (30)
+  Kenyaphrynoides, Laurentophryne, Leptophryne, Melanophryniscus, Mertensophryne, Metaphryniscus, Nannophryne, Nectophryne, Nectophrynoides, Nimbaphrynoides, Oreophrynella, Osornophryne, Parapelophryne, Pedostibes, Pelophryne, Peltophryne, Phrynoidis, Poyntonophrynus, Pseudobufo, Rentapia, Rhaebo, Rhinella, Sabahphrynus, Schismaderma, Sclerophrys, Sigalegalephrynus, Strauchbufo, Truebella, Vandijkophrynus, Werneria
+- [ ] **`thin-neobatrachia1-06`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Bufonidae, Centrolenidae, Centroleninae, Hyalinobatrachinae, Ceratophryidae, Cycloramphidae, Aromobatidae, Colostethinae (30)
+  Wolterstorffina, Ikakogi, Centrolene, Chimerella, Cochranella, Espadarana, Nymphargus, Rulyrana, Sachatamia, Teratohyla, Vitreorana, Celsiella, Hyalinobatrachium, Ceratophrys, Chacophrys, Lepidobatrachus, Cycloramphus, Thoropa, Zachaenus, Allobates, Anomaloglossus, Aromobates, Dryadobates, Mannophryne, Rheobates, Ameerega, Colostethus, Epipedobates, Leucostethus, Silverstoneia
+- [ ] **`thin-neobatrachia1-07`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Dendrobatinae, Hyloxalinae, Hemiphractidae, Hylidae (29)
+  Adelphobates, Andinobates, Dendrobates, Excidobates, Minyobates, Oophaga, Phyllobates, Ranitomeya, Ectopoglossus, Hyloxalus, Paruwrobates, Cryptobatrachus, Flectonotus, Fritziana, Gastrotheca, Hemiphractus, Stefania, Corythomantis, Dryaderces, Itapotihyla, Nyctimantis, Osteocephalus, Osteopilus, Phyllodytes, Phytotriades, Proacris, Sphaenorhynchus, Tepuihyla, Trachycephalus
+- [ ] **`thin-neobatrachia1-08`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Cophomantini, Dendropsophini (14)
+  Aplastodiscus, Boana, Bokermannohyla, Hyloscirtus, Myersiohyla, Nesorohyla, Dendropsophus, Julianus, Lysapsus, Ololygon, Pseudis, Scarthyla, Scinax, Xenohyla
+- [ ] **`thin-neobatrachia1-09`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Hylini, Hylodidae, Leiuperinae (29)
+  Acris, Atlantihyla, Bromeliohyla, Charadrahyla, Dryophytes, Duellmanohyla, Ecnomiohyla, Exerodonta, Hyla, Isthmohyla, Megastomatohyla, Plectrohyla, Pseudacris, Ptychohyla, Quilticohyla, Rheohyla, Sarcohyla, Smilisca, Tlalocohyla, Triprion, Crossodactylus, Hylodes, Megaelosia, Phantasmarana, Edalorhina, Engystomops, Physalaemus, Pleurodema, Pseudopaludicola
+- [ ] **`thin-neobatrachia1-10`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Leptodactylinae, Paratelmatobiinae, Odontophrynidae, Pelodryadidae (30)
+  Adenomera, Hydrolaetare, Leptodactylus, Lithodytes, Crossodactylodes, Paratelmatobius, Rupirana, Scythrophrys, Macrogenioglottus, Odontophrynus, Proceratophrys, Amnihyla, Australobatrachus, Carichyla, Chlorohyla, Coggerdonia, Colleeneremia, Cyclorana, Drymomantis, Dryopsophus, Eremnoculus, Etnabatrachus, Exedrobatrachus, Exochohyla, Hyalotos, Ischnohyla, Kallistobatrachus, Lathrana, Leptobatrachus, Litoria
+- [ ] **`thin-neobatrachia1-11`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Pelodryadidae, Phyllomedusidae, Rhinodermatidae, Sooglossoidea (29)
+  Mahonabatrachus, Megatestis, Melvillihyla, Mosleyia, Nasutibatrachus, Nyctimystes, Papuahyla, Pelodryas, Pengilleyia, Ranoidea, Rawlinsonia, Rhyaconastes, Saganura, Sandyrana, Spicicalyx, Sylvagemma, Teretistes, Viridihyla, Agalychnis, Callimedusa, Cruziohyla, Hylomantis, Phasmahyla, Phrynomedusa, Phyllomedusa, Pithecopus, Insuetophrynus, Rhinoderma, Nasikabatrachus
+- [ ] **`thin-neobatrachia1-12`** — Rewrite thin drafts — Neobatrachia I — modern frogs and toads outside Ranoidea: Sooglossidae, Anura (3)
+  Sechellophryne, Sooglossus, Eorubeta
+- [ ] **`thin-neobatrachia2-01`** — Rewrite thin drafts — Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: Afrobatrachia, Arthroleptidae, Brevicipitidae (13)
+  Hemisus, Arthroleptis, Astylosternus, Cardioglossa, Leptodactylodon, Leptopelis, Nyctibates, Scotobleps, Balebreviceps, Breviceps, Callulina, Probreviceps, Spelaeophryne
+- [ ] **`thin-neobatrachia2-02`** — Rewrite thin drafts — Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: Hyperoliidae, Microhylidae (28)
+  Acanthixalus, Afrixalus, Arlequinus, Callixalus, Chrysobatrachus, Congolius, Cryptothylax, Heterixalus, Hylambates, Hyperolius, Kassina, Kassinula, Morerella, Opisthothylax, Paracassina, Phlyctimantis, Semnodactylus, Tachycnemis, Adelastes, Chaperina, Dyscophus, Hoplophryne, Kalophrynus, Melanobatrachus, Otophryne, Parhoplophryne, Phrynomantis, Synapturanus
+- [ ] **`thin-neobatrachia2-03`** — Rewrite thin drafts — Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: Asterophryinae, Cophylinae (26)
+  Aphantophryne, Asterophrys, Austrochaperina, Barygenys, Callulops, Choerophryne, Cophixalus, Copiula, Gastrophrynoides, Hylophorbus, Mantophryne, Oninia, Oreophryne, Paedophryne, Siamophryne, Sphenophryne, Vietnamophryne, Xenorhina, Anilany, Anodonthyla, Cophyla, Madecassophryne, Mini, Plethodontohyla, Rhombophryne, Stumpffia
+- [ ] **`thin-neobatrachia2-04`** — Rewrite thin drafts — Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: Gastrophryninae, Microhylinae, Scaphiophryninae, Natatanura (27)
+  Arcovomer, Chiasmocleis, Ctenophryne, Dasypops, Dermatonotus, Elachistocleis, Gastrophryne, Hamptophryne, Hypopachus, Myersiella, Stereocyclops, Glyphoglossus, Kaloula, Metaphrynella, Microhyla, Micryletta, Mysticellus, Nanohyla, Phrynella, Uperodon, Paradoxophyla, Scaphiophryne, Conraua, Ericabatrachus, Micrixalus, Odontobatrachus, Phrynobatrachus
+- [ ] **`thin-neobatrachia2-05`** — Rewrite thin drafts — Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: Ceratobatrachidae, Dicroglossidae, Dicroglossinae, Occidozyginae, Mantellidae, Laliostominae (23)
+  Alcalus, Cornufer, Liurana, Platymantis, Allopaa, Chrysopaa, Euphlyctis, Fejervarya, Hoplobatrachus, Limnonectes, Minervarya, Nannophrys, Nanorana, Ombrana, Phrynoderma, Quasipaa, Sphaerotheca, Ingerana, Occidozyga, Boophis, Tsingymantis, Aglyptodactylus, Laliostoma
+- [ ] **`thin-neobatrachia2-06`** — Rewrite thin drafts — Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: Mantellinae, Nyctibatrachidae, Petropedetidae, Ptychadenidae, Cacosterninae, Pyxicephalinae (29)
+  Blommersia, Boehmantis, Gephyromantis, Guibemantis, Mantella, Mantidactylus, Spinomantis, Wakea, Astrobatrachus, Lankanectes, Nyctibatrachus, Arthroleptides, Petropedetes, Hildebrandtia, Lanzarana, Ptychadena, Amietia, Anhydrophryne, Arthroleptella, Cacosternum, Microbatrachella, Natalobatrachus, Nothophryne, Poyntonia, Strongylopus, Tomopterna, Aubria, Pyxicephalus, Thaumastosaurus
+- [ ] **`thin-neobatrachia2-07`** — Rewrite thin drafts — Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: Ranidae, Ranixalidae (30)
+  Abavorana, Amnirana, Amolops, Babina, Boreorana, Chalcorana, Clinotarsus, Glandirana, Huia, Humerana, Hydrophylax, Hylarana, Indosylvirana, Lithobates, Meristogenys, Nidirana, Odorrana, Papurana, Pelophylax, Pseudorana, Pterorana, Pulchrana, Rana, Sanguirana, Staurois, Sumaterana, Sylvirana, Wijayarana, Indirana, Walkerana
+- [ ] **`thin-neobatrachia2-08`** — Rewrite thin drafts — Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: Rhacophoridae, Rhacophorinae (26)
+  Buergeria, Indorana, Beddomixalus, Chirixalus, Chiromantis, Feihyla, Ghatixalus, Gracixalus, Kurixalus, Leptomantis, Liuixalus, Mercurana, Nasutixalus, Nyctixalus, Orixalus, Philautus, Polypedates, Pseudophilautus, Raorchestes, Rhacophorus, Rohanixalus, Tamixalus, Taruga, Theloderma, Vampyrius, Zhangixalus
 
 ### 3. Partial entries to complete
 
@@ -1553,6 +1595,10 @@ _triage page tools/triage/atlas-image-picker.html for this volume (CLAUDE.md §4
   Adelphesiren, Albionbatrachus, Altanulia, Amazops, Amphitriton, Apodops, Apricosiren, Aralobatrachus, Archaeotriton, Atympanophrys, Avitabatrachus, Aviturus, Aygroua, Bakonybatrachus, Balveherpeton, Baranophrys, Bargmannia, Beiyanerpeton, Bishara, Bissektia, Brachycormus, Brasilotyphlus, Carpathotriton, Changchunerpeton, Chelomophrynus, Chrysotriton, Cratopipa, Cretasalia, Crotaphatrema, Dendrotriton, Dynamognathus, Egoria, Elkobatrachus, Enigmatosaurus, Enneabatrachus, Eobarbourula, Eorhinophrynus, Eoscapherpeton, Eoxenopoides, Estesina, Euronecturus, Galverpeton, Gansubatrachus, Gegeneophis, Geyeriella, Gobiates, Gobiatoides, Gracilibatrachus, Grillitschia, Hatzegobatrachus, Hemitrypus, Hensonbatrachus, Heteroclitotriton, Horezmia, Hypogeophis, Iberobatrachus, Idiocranium, Inbecetenanura, Indotyphlus, Iridotriton, Itemirella, Jingophrys, Kababisha, Kiyatriton, Kizylkuma, Koalliella, Kokartus, Kuruleufenia, Kuzbassia, Linglongtriton, Lisserpeton, Lithobatrachus, Liua, Llankibatrachus, Luetkenotyphlus, Lutetiobatrachus, Megalotriton, Messelobatrachus, Mimosiphonops, Miopelobates, Miopelodytes, Monsechobatrachus, Nectocaecilia, Neimengtriton, Nesovtriton, Nevobatrachus, Nezpercius, Noterpeton, Nukusurus, Nuominerpeton, Oligosemia, Opisthocoelellus, Opisthotriton, Orthophyia, Ostrombatrachos, Oumtkoutia, Pachycentrata, Paradiscoglossus, Parahynobius, Paranecturus, Parrisia, Parvimolge, Patagopipa, Pelobatrachus, Peratosauroides, Piceoerpeton, Pliobatrachus, Praslinia, Proamphiuma, Procerobatrachus, Prodesmodon, Prodiscoglossus, Prosiren, Prospea, Pseudhymenochirus, Ramonellus, Rhadinosteus, Rhinatrema, Rocekophryne, Saevesoederberghia, Sarawakiphrys, Scotiophryne, Shelania, Sinerpeton, Sunnybatrachus, Sylvacaecilia, Synorerpeton, Tephrodytes, Theatonius, Thoraciliacus, Tregobatrachus, Tyrrellbatrachus, Ukrainurus, Uldzinia, Urupia, Valdotriton, Varibatrachus, Vulcanobatrachus, Wealdenbatrachus, Wolterstorffiella, Yaksha, Yizhoubatrachus, Ymboirana, Zaissanurus, Zaphrissa
 - [ ] **`images-tetrapoda1-01`** — Images of Tetrapoda I — early four-limbed vertebrates, temnospondyls and the relatives of amniotes: 198 genera without image, 299 life restorations not yet accepted (I4) (198)
   Abiadisaurus, Acerastea, Actiobates, Adamanterpeton, Adelogyrinus, Adenoderma, Aletrimyti, Almasaurus, Altenglanerpeton, Ambedus, Angusaurus, Anisodexis, Anthracobamus, Antlerpeton, Arachana, Aranetsia, Arizonerpeton, Astreptorhachis, Aversor, Aytonerpeton, Baphetes, Bashkirosaurus, Bathignathus, Bathyglyptus, Batrachosuchoides, Benthosphenus, Bermanerpeton, Biarmica, Bolterpeton, Brevidorsum, Bromerpeton, Bukobaja, Buxierophus, Calamops, Calligenethlon, Capulomala, Carbonoherpeton, Chamasaurus, Chelydosaurus, Chinlestegophis, Chomatobatrachus, Cosgriffius, Cricotillus, Crinodon, Crossotelos, Cymatorhiza, Dawsonerpeton, Deltacephalus, Deltaherpeton, Dendrysekos, Desmatodon, Diabloroter, Diploradus, Doleserpeton, Dolichopareias, Doragnathus, Ductilodon, Dvellecanus, Eimerisaurus, Elfridia, Erpetosaurus, Erythrobatrachus, Eugyrinus, Eurycervix, Eusauropleura, Ferganobatrachus, Glanochthon, Glaukerpeton, Gobiops, Hapsidopareion, Hassiacoscutum, Hemiprichisaurus, Huangfuchuansuchus, Huskerpeton, Hylerpeton, Hyperokynodon, Infernovenator, Inflectosaurus, Iratusaurus, Jakubsonia, Jiyuanitectum, Kashmirosaurus, Kestrosaurus, Kirktonecta, Kitiakia, Klauswaldia, Koinia, Komatosuchus, Korkonterpeton, Kraterokheirodon, Kuttycephalus, Kuwavaatakdectes, Kyrinion, Laccosaurus, Lafonius, Lepterpeton, Leptorophus, Lethiscus, Limnerpeton, Lyrocephaliscus, Lysipterygium, Macrerpeton, Macromerium, Mattauschia, Megamolgophis, Melanerpeton, Melanopelta, Mentosaurus, Mesanerpeton, Metaxygnathus, Meyerosuchus, Milnererpeton, Miobatrachus, Montcellia, Nanobamus, Negevodus, Novascoticus, Nummulosaurus, Nyranerpeton, Obruchevichthys, Ostodolepis, Palaeoherpeton, Palatinerpeton, Palodromeus, Panthasaurus, Papposaurus, Paramicrobrachis, Pariostegus, Pariotichus, Parioxys, Pasawioops, Perittodus, Peronedon, Perryella, Phanerosaurus, Phratochronis, Plagiobatrachus, Plagiorophus, Plagioscutum, Platycepsion, Platystega, Platystegos, Plemmyradytes, Pleuronoura, Pneumatostega, Porierpeton, Potamochoston, Procochleosaurus, Procyclotosaurus, Promastodonsaurus, Prothoosuchus, Ptyonius, Qantas, Quasicyclotosaurus, Reiszerpeton, Rhadalognathus, Rhigerpeton, Rhinesuchoides, Ricnodon, Rileymillerus, Rotaurisaurus, Samarabatrachus, Schoenfelderpeton, Selenocara, Sigournea, Sillerpeton, Slaugenhopia, Sparagmites, Sparodus, Spinarerpeton, Spondylerpeton, Stegotretus, Stoschiosaurus, Synesuchus, Syrtosuchus, Tambaroter, Tantallognathus, Tatrasuchus, Tertremoides, Tomeia, Tomicosaurus, Trachystegos, Trematosuchoides, Trematotegmen, Trihecaton, Tyrannoroter, Uralosuchus, Uruyiella, Vanastega, Vladlenosaurus, Volgosuchus, Vyborosaurus, Vyushkoviana, Waggoneria, Wellesaurus, Xerodromeus, Yarengia, Yumenerpeton
+- [ ] **`images-neobatrachia1-01`** — Images of Neobatrachia I — modern frogs and toads outside Ranoidea: 54 genera without image, 1 life restorations not yet accepted (I4) (54)
+  Adhaerobufo, Arariphrynus, Atopophrynus, Australobatrachus, Baurubatrachus, Caligophryne, Celsiella, Chaltenobatrachus, Churamiti, Cratia, Dischidodactylus, Dryaderces, Ectopoglossus, Eophractus, Eorubeta, Estesiella, Etnabatrachus, Eurycephalella, Exedrobatrachus, Gigantobatrachus, Holoaden, Hungarobatrachus, Hyalotos, Ischnohyla, Kallistobatrachus, Kenyaphrynoides, Lathrana, Laurentophryne, Mariliabatrachus, Megastomatohyla, Melvillihyla, Metaphryniscus, Microkayla, Minyobates, Myersiohyla, Nasutibatrachus, Neblinaphryne, Neoprocoela, Nesorohyla, Nyctimystes, Papuahyla, Parapelophryne, Paruwrobates, Phyzelaphryne, Proacris, Qosqophryne, Rulyrana, Scythrophrys, Sigalegalephrynus, Teretistes, Truebella, Uberabatrachus, Viridihyla, Wawelia
+- [ ] **`images-neobatrachia2-01`** — Images of Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives: 34 genera without image, 0 life restorations not yet accepted (I4) (34)
+  Adelastes, Aphantophryne, Arlequinus, Asterophrys, Balebreviceps, Barygenys, Boreorana, Callixalus, Chrysobatrachus, Congolius, Copiula, Cryptothylax, Dasypops, Gastrophrynoides, Hylambates, Indorana, Kassinula, Lanzarana, Liurana, Madecassophryne, Morerella, Oninia, Orixalus, Paracassina, Parhoplophryne, Phrynella, Phrynoderma, Pseudorana, Pterorana, Spelaeophryne, Tsingymantis, Vampyrius, Vietnamophryne, Wakea
 
 ### 5. Scope checks
 
@@ -1768,10 +1814,10 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Amblystoma | `lissamphibia1` | misspelling | Variant spelling of Ambystoma Tschudi 1838, which has an entry; PBDB keeps the fossil species A. minshalli under it. |
 | Koaliella | `lissamphibia1` | misspelling | PBDB misspelling of Koalliella Herre 1950, which has an entry. |
 | Montsechobatrachus | `lissamphibia1` | misspelling | Variant spelling of Monsechobatrachus, which has an entry; PBDB calls it a nomen dubium. |
+| Engystoma | `lissamphibia1` | no source | An old name for narrow-mouthed frogs. None of the sources read for the Neobatrachia volumes says which living genus it belongs to. |
+| Epirhexis | `lissamphibia1` | no source | An old name in Neobatrachia, without species in PBDB. None of the sources read for the Neobatrachia volumes says which living genus it belongs to. |
 | Pelophilus | `lissamphibia1` | no source | Pelophilus Tschudi 1838: PBDB lists it as living, without species or occurrences, and GBIF as doubtful. What the name refers to has to be read in a primary source. |
 | Polysemia | `lissamphibia1` | no source | Polysemia Meyer 1860: a PBDB name without species, age or occurrences, doubtful in GBIF. |
-| Engystoma | `lissamphibia1` | other volume | An old name for narrow-mouthed frogs (Neobatrachia); decide in the Neobatrachia volume. |
-| Epirhexis | `lissamphibia1` | other volume | An old name in Neobatrachia, without species in PBDB; decide in the Neobatrachia volume. |
 | Echidna | `mammalia1` | homonym | The census matched the English Wikipedia page Echidna (the monotremes, family Tachyglossidae); the genus Echidna is a moray eel. |
 | Volaticotherini | `mammalia1` | misspelling | A clade name (eutriconodont gliders), not a genus; it entered the census through a Wikipedia category. |
 | Arrhinolemur | `mammalia1` | other volume | A freshwater fish (Anostomidae) that Ameghino took for a primate; PBDB still files it among the mammals. |
@@ -1902,6 +1948,11 @@ Harvested names that get neither an entry nor an `excluded.yaml` item ([`data/ce
 | Thylophorops | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
 | Wirunodon | `metatheria2` | other volume | PBDB places it in Marsupialia outside Australidelphia; written in Metatheria I. |
 | Zeballothentes | `metatheria2` | other volume | A South American metatherian outside Australidelphia (cited Wikipedia revision); written in Metatheria I. |
+| Eusophus | `neobatrachia1` | misspelling | PBDB name without species or occurrences, attributed to Fitzinger 1843 like Eupsophus, which has an entry; GBIF calls it doubtful. |
+| Syrrhopus | `neobatrachia1` | misspelling | Spelling variant of Syrrhophus (excluded.yaml), a synonym of Eleutherodactylus in the GBIF backbone; no species in PBDB. |
+| Asphaerion | `neobatrachia2` | no source | PBDB name (von Meyer 1847) without species or occurrences; GBIF calls it doubtful. |
+| Bijurana | `neobatrachia2` | no source | Listed only by GBIF, without species; no article or publication found in the harvest. |
+| Ranomorphus | `neobatrachia2` | no source | PBDB name (Ratnikov 1993) without species or occurrences; GBIF calls it doubtful. |
 | Krzyzanowskisaurus | `ornithischia` | other volume | A tooth taxon from the Chinle Formation first called a probable ornithischian; Irmis et al. (2006) challenged the ornithischian feature it rests on, so it is an archosaur of uncertain position, outside the Ornithischia volumes. |
 | Nectosaurus | `ornithopoda` | no source | PBDB lists a hadrosaurid Nectosaurus Versluys 1910 with no species or occurrence; the English Wikipedia page of that name is about a Triassic thalattosaur (Merriam), so nothing about the hadrosaurid can be sourced. |
 | Asinus | `perissodactyla` | not a genus | Used for asses as a subgenus of Equus; the asses are listed in the Equus entry. |
@@ -3776,6 +3827,87 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Diplocaulidae**: ○Batrachiderpeton, ○Diceratosaurus, ○Diplocaulus, ○Diploceraspis, ○Ductilodon ⌀, ○Keraterpeton, ○Peronedon ⌀
 - **Urocordylidae**: ○Crossotelos ⌀, ○Ctenerpeton, ○Lepterpeton ⌀, ○Montcellia ⌀, ○Ptyonius ⌀, ○Sauropleura, ○Urocordylus
 - **Tetrapoda**: ○Acanthostega, ○Antlerpeton ⌀, ○Aytonerpeton ⌀, ○Brittagnathus, ○Caerorhachis, ○Casineria, ○Crassigyrinus, ○Densignathus, ○Diploradus ⌀, ○Doragnathus ⌀, ○Eldeceeon, ○Elginerpeton, ○Gaiasia, ○Hynerpeton, ○Ichthyerpeton, ○Ichthyostega, ○Jakubsonia ⌀, ○Kirktonecta ⌀, ○Koilops, ○Kraterokheirodon ⌀, ○Mesanerpeton ⌀, ○Metaxygnathus ⌀, ○Obruchevichthys ⌀, ○Ossirarus, ○Pariostegus ⌀, ○Parmastega, ○Perittodus ⌀, ○Sigournea ⌀, ○Silvanerpeton, ○Sinostega, ○Tantallognathus ⌀, ○Tanyka, ○Termonerpeton, ○Tulerpeton, ○Tutusius, ○Umzantsia, ○Utaherpeton, ○Ventastega, ○Westlothiana, ○Ymeria
+
+### Neobatrachia I — modern frogs and toads outside Ranoidea (`neobatrachia1`) — 300 genera, 45 clades
+
+- **Neobatrachia**: ○Arariphrynus ⌀, ○Baurubatrachus ⌀, ○Cratia ⌀, ○Cretadhefdaa, ○Eophractus ⌀, ○Estesiella ⌀, ○Eurycephalella ⌀, ○Hungarobatrachus ⌀, ○Indobatrachus, ○Mariliabatrachus ⌀, ○Neoprocoela ⌀, ○Uberabatrachus ⌀, ○Wawelia ⌀
+- **Australobatrachia**
+- **Calyptocephalellidae**: ○Calyptocephalella, ○Gigantobatrachus ⌀, ○Telmatobufo
+- **Myobatrachoidea**
+- **Limnodynastidae**: ○Adelotus, ○Heleioporus, ○Limnodynastes, ○Neobatrachus, ○Notaden, ○Philoria, ○Platyplectrum
+- **Myobatrachidae**: ○Anstisia, ○Arenophryne, ○Assa, ○Crinia, ○Geocrinia, ○Metacrinia, ○Mixophyes, ○Myobatrachus, ○Paracrinia, ○Pseudophryne, ○Rheobatrachus, ○Spicospina, ○Taudactylus, ○Uperoleia
+- **Heleophrynidae**: ○Hadromophryne, ○Heleophryne
+- **Hyloidea**: ○Allophryne, ○Beelzebufo, ○Limnomedusa, ○Telmatobius
+- **Alsodidae**: ○Alsodes, ○Eupsophus
+- **Batrachylidae**: ○Atelognathus, ○Batrachyla, ○Chaltenobatrachus ⌀, ○Hylorina
+- **Brachycephaloidea**: ○Atopophrynus ⌀, ○Caligophryne ⌀, ○Ceuthomantis, ○Dischidodactylus ⌀, ○Geobatrachus, ○Neblinaphryne ⌀, ○Tachiramantis
+- **Brachycephalidae**: ○Brachycephalus, ○Ischnocnema
+- **Craugastoridae**: ○Craugastor, ○Haddadus
+- **Eleutherodactylidae**: ○Adelophryne, ○Diasporus, ○Eleutherodactylus, ○Phyzelaphryne ⌀
+- **Strabomantidae**: ○Niceforonia, ○Strabomantis
+- **Holoadeninae**: ○Bahius, ○Barycholos, ○Bryophryne, ○Euparkerella, ○Holoaden ⌀, ○Microkayla ⌀, ○Noblella, ○Phyllonastes, ○Qosqophryne ⌀, ○Urkuphryne
+- **Pristimantinae**: ○Lynchius, ○Oreobates, ○Phrynopus, ○Pristimantis, ○Serranobatrachus, ○Yunganastes
+- **Bufonidae**: ○Adenomus, ○Adhaerobufo ⌀, ○Altiphrynoides, ○Amazophrynella, ○Anaxyrus, ○Ansonia, ○Atelopus, ○Barbarophryne, ○Beduka, ○Blaira, ○Blythophryne, ○Bufo, ○Bufoides, ○Bufotes, ○Capensibufo, ○Churamiti ⌀, ○Dendrophryniscus, ○Didynamipus, ○Duttaphrynus, ○Epidalea, ○Firouzophrynus, ○Frostius, ○Incilius, ○Ingerophrynus, ○Kenyaphrynoides ⌀, ○Laurentophryne ⌀, ○Leptophryne, ○Melanophryniscus, ○Mertensophryne, ○Metaphryniscus ⌀, ○Nannophryne, ○Nectophryne, ○Nectophrynoides, ○Nimbaphrynoides, ○Oreophrynella, ○Osornophryne, ○Parapelophryne ⌀, ○Pedostibes, ○Pelophryne, ○Peltophryne, ○Phrynoidis, ○Poyntonophrynus, ○Pseudobufo, ○Rentapia, ○Rhaebo, ○Rhinella, ○Sabahphrynus, ○Schismaderma, ○Sclerophrys, ○Sigalegalephrynus ⌀, ○Strauchbufo, ○Truebella ⌀, ○Vandijkophrynus, ○Werneria, ○Wolterstorffina
+- **Centrolenidae**: ○Ikakogi
+- **Centroleninae**: ○Centrolene, ○Chimerella, ○Cochranella, ○Espadarana, ○Nymphargus, ○Rulyrana ⌀, ○Sachatamia, ○Teratohyla, ○Vitreorana
+- **Hyalinobatrachinae**: ○Celsiella ⌀, ○Hyalinobatrachium
+- **Ceratophryidae**: ○Ceratophrys, ○Chacophrys, ○Lepidobatrachus
+- **Cycloramphidae**: ○Cycloramphus, ○Thoropa, ○Zachaenus
+- **Dendrobatoidea**
+- **Aromobatidae**: ○Allobates, ○Anomaloglossus, ○Aromobates, ○Dryadobates, ○Mannophryne, ○Rheobates
+- **Dendrobatidae**
+- **Colostethinae**: ○Ameerega, ○Colostethus, ○Epipedobates, ○Leucostethus, ○Silverstoneia
+- **Dendrobatinae**: ○Adelphobates, ○Andinobates, ○Dendrobates, ○Excidobates, ○Minyobates ⌀, ○Oophaga, ○Phyllobates, ○Ranitomeya
+- **Hyloxalinae**: ○Ectopoglossus ⌀, ○Hyloxalus, ○Paruwrobates ⌀
+- **Hemiphractidae**: ○Cryptobatrachus, ○Flectonotus, ○Fritziana, ○Gastrotheca, ○Hemiphractus, ○Stefania
+- **Hylidae**: ○Corythomantis, ○Dryaderces ⌀, ○Itapotihyla, ○Nyctimantis, ○Osteocephalus, ○Osteopilus, ○Phyllodytes, ○Phytotriades, ○Proacris ⌀, ○Sphaenorhynchus, ○Tepuihyla, ○Trachycephalus
+- **Cophomantini**: ○Aplastodiscus, ○Boana, ○Bokermannohyla, ○Hyloscirtus, ○Myersiohyla ⌀, ○Nesorohyla ⌀
+- **Dendropsophini**: ○Dendropsophus, ○Julianus, ○Lysapsus, ○Ololygon, ○Pseudis, ○Scarthyla, ○Scinax, ○Xenohyla
+- **Hylini**: ○Acris, ○Atlantihyla, ○Bromeliohyla, ○Charadrahyla, ○Dryophytes, ○Duellmanohyla, ○Ecnomiohyla, ○Exerodonta, ○Hyla, ○Isthmohyla, ○Megastomatohyla ⌀, ○Plectrohyla, ○Pseudacris, ○Ptychohyla, ○Quilticohyla, ○Rheohyla, ○Sarcohyla, ○Smilisca, ○Tlalocohyla, ○Triprion
+- **Hylodidae**: ○Crossodactylus, ○Hylodes, ○Megaelosia, ○Phantasmarana
+- **Leptodactylidae**
+- **Leiuperinae**: ○Edalorhina, ○Engystomops, ○Physalaemus, ○Pleurodema, ○Pseudopaludicola
+- **Leptodactylinae**: ○Adenomera, ○Hydrolaetare, ○Leptodactylus, ○Lithodytes
+- **Paratelmatobiinae**: ○Crossodactylodes, ○Paratelmatobius, ○Rupirana, ○Scythrophrys ⌀
+- **Odontophrynidae**: ○Macrogenioglottus, ○Odontophrynus, ○Proceratophrys
+- **Pelodryadidae**: ○Amnihyla, ○Australobatrachus ⌀, ○Carichyla, ○Chlorohyla, ○Coggerdonia, ○Colleeneremia, ○Cyclorana, ○Drymomantis, ○Dryopsophus, ○Eremnoculus, ○Etnabatrachus ⌀, ○Exedrobatrachus ⌀, ○Exochohyla, ○Hyalotos ⌀, ○Ischnohyla ⌀, ○Kallistobatrachus ⌀, ○Lathrana ⌀, ○Leptobatrachus, ○Litoria, ○Mahonabatrachus, ○Megatestis, ○Melvillihyla ⌀, ○Mosleyia, ○Nasutibatrachus ⌀, ○Nyctimystes ⌀, ○Papuahyla ⌀, ○Pelodryas, ○Pengilleyia, ○Ranoidea, ○Rawlinsonia, ○Rhyaconastes, ○Saganura, ○Sandyrana, ○Spicicalyx, ○Sylvagemma, ○Teretistes ⌀, ○Viridihyla ⌀
+- **Phyllomedusidae**: ○Agalychnis, ○Callimedusa, ○Cruziohyla, ○Hylomantis, ○Phasmahyla, ○Phrynomedusa, ○Phyllomedusa, ○Pithecopus
+- **Rhinodermatidae**: ○Insuetophrynus, ○Rhinoderma
+- **Sooglossoidea**: ○Nasikabatrachus
+- **Sooglossidae**: ○Sechellophryne, ○Sooglossus
+- **Anura**: ○Eorubeta ⌀
+
+### Neobatrachia II — Ranoidea, the true frogs, narrow-mouthed frogs, reed frogs and their relatives (`neobatrachia2`) — 202 genera, 29 clades
+
+- **Ranoidea**
+- **Afrobatrachia**: ○Hemisus
+- **Arthroleptidae**: ○Arthroleptis, ○Astylosternus, ○Cardioglossa, ○Leptodactylodon, ○Leptopelis, ○Nyctibates, ○Scotobleps
+- **Brevicipitidae**: ○Balebreviceps ⌀, ○Breviceps, ○Callulina, ○Probreviceps, ○Spelaeophryne ⌀
+- **Hyperoliidae**: ○Acanthixalus, ○Afrixalus, ○Arlequinus ⌀, ○Callixalus ⌀, ○Chrysobatrachus ⌀, ○Congolius ⌀, ○Cryptothylax ⌀, ○Heterixalus, ○Hylambates ⌀, ○Hyperolius, ○Kassina, ○Kassinula ⌀, ○Morerella ⌀, ○Opisthothylax, ○Paracassina ⌀, ○Phlyctimantis, ○Semnodactylus, ○Tachycnemis
+- **Microhylidae**: ○Adelastes ⌀, ○Chaperina, ○Dyscophus, ○Hoplophryne, ○Kalophrynus, ○Melanobatrachus, ○Otophryne, ○Parhoplophryne ⌀, ○Phrynomantis, ○Synapturanus
+- **Asterophryinae**: ○Aphantophryne ⌀, ○Asterophrys ⌀, ○Austrochaperina, ○Barygenys ⌀, ○Callulops, ○Choerophryne, ○Cophixalus, ○Copiula ⌀, ○Gastrophrynoides ⌀, ○Hylophorbus, ○Mantophryne, ○Oninia ⌀, ○Oreophryne, ○Paedophryne, ○Siamophryne, ○Sphenophryne, ○Vietnamophryne ⌀, ○Xenorhina
+- **Cophylinae**: ○Anilany, ○Anodonthyla, ○Cophyla, ○Madecassophryne ⌀, ○Mini, ○Plethodontohyla, ○Rhombophryne, ○Stumpffia
+- **Gastrophryninae**: ○Arcovomer, ○Chiasmocleis, ○Ctenophryne, ○Dasypops ⌀, ○Dermatonotus, ○Elachistocleis, ○Gastrophryne, ○Hamptophryne, ○Hypopachus, ○Myersiella, ○Stereocyclops
+- **Microhylinae**: ○Glyphoglossus, ○Kaloula, ○Metaphrynella, ○Microhyla, ○Micryletta, ○Mysticellus, ○Nanohyla, ○Phrynella ⌀, ○Uperodon
+- **Scaphiophryninae**: ○Paradoxophyla, ○Scaphiophryne
+- **Natatanura**: ○Conraua, ○Ericabatrachus, ○Micrixalus, ○Odontobatrachus, ○Phrynobatrachus
+- **Ceratobatrachidae**: ○Alcalus, ○Cornufer, ○Liurana ⌀, ○Platymantis
+- **Dicroglossidae**: ○Allopaa
+- **Dicroglossinae**: ○Chrysopaa, ○Euphlyctis, ○Fejervarya, ○Hoplobatrachus, ○Limnonectes, ○Minervarya, ○Nannophrys, ○Nanorana, ○Ombrana, ○Phrynoderma ⌀, ○Quasipaa, ○Sphaerotheca
+- **Occidozyginae**: ○Ingerana, ○Occidozyga
+- **Mantellidae**: ○Boophis, ○Tsingymantis ⌀
+- **Laliostominae**: ○Aglyptodactylus, ○Laliostoma
+- **Mantellinae**: ○Blommersia, ○Boehmantis, ○Gephyromantis, ○Guibemantis, ○Mantella, ○Mantidactylus, ○Spinomantis, ○Wakea ⌀
+- **Nyctibatrachidae**: ○Astrobatrachus, ○Lankanectes, ○Nyctibatrachus
+- **Petropedetidae**: ○Arthroleptides, ○Petropedetes
+- **Ptychadenidae**: ○Hildebrandtia, ○Lanzarana ⌀, ○Ptychadena
+- **Pyxicephalidae**
+- **Cacosterninae**: ○Amietia, ○Anhydrophryne, ○Arthroleptella, ○Cacosternum, ○Microbatrachella, ○Natalobatrachus, ○Nothophryne, ○Poyntonia, ○Strongylopus, ○Tomopterna
+- **Pyxicephalinae**: ○Aubria, ○Pyxicephalus, ○Thaumastosaurus
+- **Ranidae**: ○Abavorana, ○Amnirana, ○Amolops, ○Babina, ○Boreorana ⌀, ○Chalcorana, ○Clinotarsus, ○Glandirana, ○Huia, ○Humerana, ○Hydrophylax, ○Hylarana, ○Indosylvirana, ○Lithobates, ○Meristogenys, ○Nidirana, ○Odorrana, ○Papurana, ○Pelophylax, ○Pseudorana ⌀, ○Pterorana ⌀, ○Pulchrana, ○Rana, ○Sanguirana, ○Staurois, ○Sumaterana, ○Sylvirana, ○Wijayarana
+- **Ranixalidae**: ○Indirana, ○Walkerana
+- **Rhacophoridae**: ○Buergeria, ○Indorana ⌀
+- **Rhacophorinae**: ○Beddomixalus, ○Chirixalus, ○Chiromantis, ○Feihyla, ○Ghatixalus, ○Gracixalus, ○Kurixalus, ○Leptomantis, ○Liuixalus, ○Mercurana, ○Nasutixalus, ○Nyctixalus, ○Orixalus ⌀, ○Philautus, ○Polypedates, ○Pseudophilautus, ○Raorchestes, ○Rhacophorus, ○Rohanixalus, ○Tamixalus, ○Taruga, ○Theloderma, ○Vampyrius ⌀, ○Zhangixalus
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 35 clades
 

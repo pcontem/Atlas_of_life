@@ -627,7 +627,10 @@ def main():
                                  "wikipedia_missing_categories", "gbif_missing", "col_bases")}, **t)
     merging = "--merge" in a
     if merging and (raw / "census.json").exists():
-        cj = merge(json.loads((raw / "census.json").read_text()), cj)
+        old = json.loads((raw / "census.json").read_text())
+        cj = merge(old, cj)
+        if only:  # a run for a few genera of a narrower clade knows less about the others: they keep their record (2026-12-25)
+            cj["valid"].update({n: x for n, x in old.get("valid", {}).items() if n not in only})
     (raw / "census.json").write_text(json.dumps(cj, ensure_ascii=False, indent=1))
     md = report(c, t)
     (raw / "census.md").write_text(md + "\n")
