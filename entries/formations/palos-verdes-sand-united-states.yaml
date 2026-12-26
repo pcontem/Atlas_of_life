@@ -7,7 +7,7 @@ regions: [California]
 location:
   lat: 33.763
   lng: -118.281
-  basis: median of 23 PBDB collections that yielded the atlas genera
+  basis: median of 25 PBDB collections that yielded the atlas genera
 age:
   first_ma: 1.4
   last_ma: 0.0117
@@ -17,9 +17,10 @@ environment:
 - marine indet.
 - marginal marine indet.
 - foreshore
-- shoreface
 - estuary/bay
-lithology: [not reported, sandstone]
+- shoreface
+- coastal indet.
+lithology: [sandstone, not reported]
 pbdb_collections:
 - '20338'
 - '20570'
@@ -42,6 +43,8 @@ pbdb_collections:
 - '152093'
 - '154223'
 - '190889'
+- '219031'
+- '226585'
 - '240612'
 - '240617'
 includes: []

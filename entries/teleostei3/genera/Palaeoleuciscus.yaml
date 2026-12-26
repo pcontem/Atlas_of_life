@@ -1,0 +1,105 @@
+name: Palaeoleuciscus
+rank: genus
+parent: leuciscidae
+incertae_sedis: true
+placement_note: The cited sources place it in Leuciscidae but do not settle its position inside the group.
+authority: Obrhelová 1969
+type_species: Palaeoleuciscus chartaceus
+type_species_note: The only valid species.
+summary: Extinct minnow of Miocene lakes of Germany.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 7.246
+  early_interval: Aquitanian
+  late_interval: Tortonian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Palaeoleuciscus chartaceus
+  authority: (Laube 1905)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Upper Freshwater Molasse
+  group: Molasse
+  members: [Fluviatile Untere Serie, Untere Fluviatile Serie]
+  country: Germany
+  regions: [Baden-Wurttemberg, Baden-Württemberg, Bavaria]
+  interval: Langhian
+  occurrences: 5
+  ma: [13.82, 15.98]
+  id: upper-freshwater-molasse-germany
+- formation: Ville
+  group: ''
+  members: [Frimmersdorf]
+  country: Germany
+  regions: []
+  interval: MN 5
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: ville-germany
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Greece
+  regions: [Lesvos]
+  interval: Early Miocene
+  occurrences: 1
+  ma: [15.98, 23.04]
+  id: unnamed-gavathas-greece
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: France
+  regions: []
+  interval: Langhian
+  occurrences: 1
+  ma: [13.82, 15.98]
+  id: unnamed-contres-loir-et-cher-france
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions: [Bavaria]
+  interval: Tortonian
+  occurrences: 1
+  ma: [7.246, 11.63]
+  id: unnamed-hammerschmiede-5-channel-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/vector.svg
+  png: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/raster/512x196.png
+  page: https://www.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Luciobarbus graellsii
+  matched: Cyprinidae
+  genus_level: false
+sources:
+- kind: literature
+  text: T. Mors, F. Hocht, and B. Wutzler. 2000. Die erst Wirbeltierfauna aus der miozanen Braunkohle der Niederrheinischen
+    Bucht (Ville-Schichten, Tagebau Hambach) [The first vertebrate fauna from the Miocene Ville Series of the Lower
+    Rhine Embayment (Hambach open cast mine, western Germany)]. Paläontologische Zeitschrift 74(1/2):145-170
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Palaeoleuciscus (downloaded 2026-12-26).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeoleuciscus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

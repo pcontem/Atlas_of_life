@@ -1,0 +1,75 @@
+name: Caeus
+rank: genus
+parent: chanidae
+incertae_sedis: false
+placement_note: ''
+authority: Costa 1853
+type_species: Caeus leopoldi
+type_species_note: The only valid species.
+summary: Large relative of the milkfish from the Early Cretaceous of Pietraroja, Italy, known from a single specimen.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 110.1
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Caeus leopoldi
+  authority: Costa 1853
+  first_ma: 113.2
+  last_ma: 110.1
+  interval: Albian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Campania]
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: unnamed-la-cavere-pietraroja-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/7e282f99-579d-4115-a128-f83af138bfab/vector.svg
+  png: https://images.phylopic.org/images/7e282f99-579d-4115-a128-f83af138bfab/raster/512x195.png
+  page: https://www.phylopic.org/images/7e282f99-579d-4115-a128-f83af138bfab
+  attribution: Erika Schumacher
+  license: https://creativecommons.org/licenses/by-nc/3.0/
+  depicts: Chanos chanos
+  matched: Gonorynchiformes
+  genus_level: false
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Murray, Alison M.; Brinkman, Donald B.; Friedman, Matt; Krause, David W. 2023. A large, freshwater chanid
+    fish (Ostariophysi: Gonorynchiformes) from the Upper Cretaceous of Madagascar. Journal of Vertebrate Paleontology
+    43(2). doi:10.1080/02724634.2023.2255630'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Caeus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Caeus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Caeus”. English Wikipedia, revision 1360624180.
+  url: https://en.wikipedia.org/w/index.php?title=Caeus&oldid=1360624180
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,95 @@
+name: Ganoessus
+rank: genus
+parent: clupeoidei
+incertae_sedis: true
+placement_note: The cited sources place it in Clupeoidei but do not settle its position inside the group.
+authority: ''
+type_species: ''
+type_species_note: ''
+summary: Miocene herring of the coast of California, with three species.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Aquitanian
+  late_interval: Messinian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Ganoessus clepsydra
+  authority: (Jordan and Gilbert 1919)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Ganoessus meiklejohni
+  authority: (Jordan 1925)
+  first_ma: 11.63
+  last_ma: 5.333
+  interval: Tortonian–Messinian
+  reference: ''
+- name: Ganoessus michaelis
+  authority: (Jordan 1925)
+  first_ma: 23.04
+  last_ma: 5.333
+  interval: Aquitanian–Messinian
+  reference: ''
+formations:
+- formation: Puente
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Late Miocene
+  occurrences: 1
+  ma: [5.333, 11.63]
+  id: puente-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: United States
+  regions: [California]
+  interval: Miocene
+  occurrences: 1
+  ma: [5.333, 23.04]
+  id: unnamed-kieselguhr-quarry-united-states
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/vector.svg
+  png: https://images.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2/raster/512x170.png
+  page: https://www.phylopic.org/images/0b89df58-7eae-40c5-9676-d35e3449afb2
+  attribution: xgirouxb
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Clupea pallasii
+  matched: Clupeidae
+  genus_level: false
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Marramà, Giuseppe; Carnevale, Giorgio 2018. Eoalosa janvieri gen. et sp. nov., a new clupeid fish (Teleostei,
+    Clupeiformes) from the Eocene of Monte Bolca, Italy. Paläontologische Zeitschrift 92(1): 107–120. doi:10.1007/s12542-017-0378-0'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ganoessus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ganoessus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ganoessus”. English Wikipedia, revision 1364198219.
+  url: https://en.wikipedia.org/w/index.php?title=Ganoessus&oldid=1364198219
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): authority; type species; holotype; material; biology; completeness.'
+  reviews: []

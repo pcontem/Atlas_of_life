@@ -1,0 +1,87 @@
+name: Rastrineobola
+rank: genus
+parent: chedrinae
+incertae_sedis: false
+placement_note: ''
+authority: Fowler 1936
+type_species: Rastrineobola argentea
+type_species_note: The only valid species.
+summary: The dagaa or omena, a small silvery fish of Lake Victoria and the basis of a great fishery.
+extant: true
+size:
+  length_m: [0.09, 0.09]
+  note: Greatest length (standard or total not said) given by the cited Wikipedia article.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Rastrineobola argentea
+  authority: (Pellegrin 1904)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations: []
+distribution:
+  summary: ''
+  countries: [UG]
+  introduced: []
+  records: 32
+  gbif_key: 2361165
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: Lives mostly in the upper 20 m of the lake, eating plankton and insects at the surface.
+images:
+- kind: photo
+  file: iNaturalist photo 63950435
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/63950435/large.jpg
+  page: https://www.inaturalist.org/photos/63950435
+  artist: Diogo Luiz
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  date: ''
+  caption: Rastrineobola, photographed in the wild (iNaturalist)
+  width: 1024
+  height: 498
+  review: unreviewed
+  local: img/gallery/Rastrineobola_001.webp
+silhouette:
+  src: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/vector.svg
+  png: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/raster/512x196.png
+  page: https://www.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Luciobarbus graellsii
+  matched: Cyprinidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Rastrineobola Fowler, 1936 and its accepted living species (downloaded
+    2026-12-26).
+  url: https://www.catalogueoflife.org/data/taxon/KV7MN
+- kind: encyclopedia
+  text: Wikipedia contributors. “Silver cyprinid”. English Wikipedia, revision 1366513689.
+  url: https://en.wikipedia.org/w/index.php?title=Silver_cyprinid&oldid=1366513689
+- kind: database
+  text: GBIF.org — occurrence records of Rastrineobola per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2361165
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
+  reviews: []
