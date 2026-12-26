@@ -1,6 +1,6 @@
-## Atlas census: teleostei4 — Characiformes, Gymnotiformes (2026-12-25)
+## Atlas census: teleostei4 — Characiformes, Gymnotiformes (2026-12-26)
 
-**326 valid genera** (324 extinct, 2 living; 0 already have an entry), 41 doubtful, 294 rejected, 3 left to other volumes.
+**325 valid genera** (323 extinct, 2 living; 323 already have an entry), 40 doubtful, 296 rejected, 3 left to other volumes.
 
 - Sources: PBDB 2 valid + 0 invalid names; GBIF 653 names (336 accepted); Catalogue of Life 3 living genera; Wikipedia 310 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 0, Wikipedia 19, COL 0.
@@ -58,7 +58,6 @@
 - *Iracema* Triques, 1996 (Rhamphichthyidae)
 - *Ladigesia* Géry, 1968 (Alestidae)
 - *Lepidarchus* Roberts, 1966 (Alestidae)
-- *Megaleporinus* Ramirez, Birindelli & Galetti, 2017 (Anostomidae)
 - *Megapiranha* Cione, Dahdul, Lundberg & Machado-Allison, 2009 (Serrasalmidae)
 - *Nannostomus* Günther, 1872 (Lebiasinidae)
 - *Nantis* Mirande, Aguilera & Azpelicueta, 2006 (Characidae)
@@ -244,6 +243,7 @@
 | *Luetkenia* | GBIF: synonym of Stichonodon Eigenmann, 1903 |
 | *Lutkenia* | GBIF: synonym of Stichonodon Eigenmann, 1903 |
 | *Magalamphodus* | GBIF: synonym of Hyphessobrycon Durbin, 1908 |
+| *Megaleporinus* | excluded.yaml: junior synonym |
 | *Megalobrycon* | GBIF: synonym of Brycon Müller & Troschel, 1844 |
 | *Megalomphodus* | GBIF: synonym of Hyphessobrycon Durbin, 1908 |
 | *Melloina* | GBIF: synonym of Colossoma Eigenmann & Kennedy, 1903 |
@@ -307,6 +307,7 @@
 | *Poecilurichthys* | GBIF: synonym of Hemigrammus Gill, 1858 |
 | *Pristicharax* | GBIF: synonym of Hasemania Ellis, 1911 |
 | *Psalidostoma* | GBIF: synonym of Ichthyborus Günther, 1864 |
+| *Psellogrammus* | not_written.yaml: replaced name |
 | *Pseuderythrinus* | GBIF: synonym of Hoplerythrinus Gill, 1896 |
 | *Pseudopristella* | GBIF: doubtful |
 | *Pseudopsectrogaster* | GBIF: synonym of Psectrogaster Eigenmann & Eigenmann, 1889 |
@@ -323,7 +324,7 @@
 | *Rhamphosternarchus* | GBIF: synonym of Sternarchorhynchus Castelnau, 1855 |
 | *Rhaphiodontichthys* | GBIF: synonym of Rhaphiodon Agassiz, 1829 |
 | *Rhaphodon* | GBIF: synonym of Rhaphiodon Agassiz, 1829 |
-| *Rhodsia* | GBIF: doubtful |
+| *Rhodsia* | not_written.yaml: misspelling |
 | *Rivasella* | GBIF: synonym of Steindachnerina Fowler, 1906 |
 | *Rooseveltiella* | GBIF: synonym of Pygocentrus Müller & Troschel, 1844 |
 | *Sarcodaces* | GBIF: synonym of Hepsetus Swainson, 1838 |
