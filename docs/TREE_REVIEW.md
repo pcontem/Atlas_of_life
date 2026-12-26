@@ -1589,6 +1589,14 @@ New clades under Teleostei, from the cited Wikipedia revisions and the studies t
 - **Ostariophysi** = Gonorynchiformes + Otophysi. Chanoides, Acronichthys and Clupavidae are stem members of Otophysi; Tischlingerichthys, Nardonoides, Sorbininardus, Ancylostylos and Erythrinolepis are *incertae sedis* in Ostariophysi.
 - Families with a single genus (Chirocentridae, Phractolaemidae, Chanoididae, Halecopsidae...) have no clade entry; their genus stands in the next clade up (M6).
 
+## 2026-12-26 — Teleostei III
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Cypriniformes** hangs from Otophysi (volume clade of Teleostei II), with Catostomidae, Cobitoidei and Cyprinoidei inside it.
+- **Cyprinidae** is kept in the strict sense (Tan and Armbruster 2018): Danionidae, Xenocyprididae, Gobionidae, Acheilognathidae, Sundadanionidae and Leuciscidae are families of their own. PBDB and the Catalogue of Life still use the wide sense.
+- Families with one or two genera get no clade (M6): *Gyrinocheilus* and *Jianghanichthys* stand in Cypriniformes; *Vaillantella*, *Ellopostoma*, *Barbucca* and *Serpenticobitis* in Cobitoidei; *Psilorhynchus*, *Paedocypris*, *Leptobarbus*, *Tinca* and *Tanichthys* in Cyprinoidei.
+- North American minnows stand in Pogonichthyinae, Plagopterinae and Laviniinae; fossil minnows that fit none of them stand in Leuciscidae *incertae sedis*.
+- *Phreatichthys* and *Horalabiosa* are left in *Garra*, *Varicorhinus* in *Labeobarbus*, *Catla* in *Labeo*, *Aspius* in *Leuciscus*.
+
 ## 2026-12-26 — Teleostei IV
 Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
 - **Characiformes** and **Gymnotiformes** hang from Otophysi (volume clade of Teleostei II). How the otophysan orders branch is debated, so Siluriphysi (knifefishes + catfishes) is not used yet.
