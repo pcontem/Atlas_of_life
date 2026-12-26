@@ -1577,3 +1577,23 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - The fossil eel families of Monte Bolca and Lebanon with one or two genera are not used: their genera stand in Anguilliformes, mostly *incertae sedis*.
 - **Phyllodontidae** stand in Albuliformes, against PBDB (Elopiformes).
 - **Osteoglossomorpha**: Lycopteridae, Hiodontiformes and Osteoglossiformes. Arapaimidae (with *Heterotis*) is a family beside Osteoglossidae, which keeps Osteoglossinae and Phareodontinae.
+
+## 2026-12-25 — Teleostei II
+
+New clades under Teleostei, from the cited Wikipedia revisions and the studies they follow (Near and Thacker 2024 for the living groups; Marramà and Carnevale 2026 for clupeomorphs), checked against PBDB:
+- **Otocephala** holds Clupeomorpha, Alepocephaliformes and Ostariophysi. Slickheads were placed near the argentines in older classifications; molecular studies put them here.
+- **Clupeidae** is kept to Clupea and Sprattus. Alosidae, Dorosomatidae, Ehiravidae, Spratelloididae, Dussumieriidae and Hyperlophidae are families of their own. PBDB still files most of their genera in Clupeidae.
+- Fossil "clupeids" without a modern placement (Knightia, Ganolytes, Xyne, Quisque...) stand in Clupeoidei, *incertae sedis*.
+- **Ellimmichthyiformes** follow the families of Marramà and Carnevale (2026): Ancashichthyidae, Scutatuspinosidae, Gasteroclupeidae (with Diplomystus), Armigatidae, Paraclupeidae. Sorbinichthys, Codoichthys, Horseshoeichthys,
+  Ornategulum and Ranulfoichthys stand directly in the order.
+- **Ostariophysi** = Gonorynchiformes + Otophysi. Chanoides, Acronichthys and Clupavidae are stem members of Otophysi; Tischlingerichthys, Nardonoides, Sorbininardus, Ancylostylos and Erythrinolepis are *incertae sedis* in Ostariophysi.
+- Families with a single genus (Chirocentridae, Phractolaemidae, Chanoididae, Halecopsidae...) have no clade entry; their genus stands in the next clade up (M6).
+
+## 2026-12-26 — Teleostei IV
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Characiformes** and **Gymnotiformes** hang from Otophysi (volume clade of Teleostei II). How the otophysan orders branch is debated, so Siluriphysi (knifefishes + catfishes) is not used yet.
+- **Characiformes**: Citharinoidei and Characoidei. Some studies raise the first to an order; it is kept inside Characiformes, as in the Catalogue of Life.
+- **Characidae** is kept in the strict sense of Melo and colleagues (2024): Acestrorhamphidae, Stevardiidae and Spintherobolidae are families of their own. PBDB still uses the wide sense.
+- *Chalceus*, *Hepsetus*, *Lepidarchus*, *Arnoldichthys* and *Tarumania* stand directly in Characoidei: their families hold one or two genera (M6).
+- *Santanichthys* and *Sorbinicharax*, once taken for characins, stand in Otophysi *incertae sedis*.
+- *Humboldtichthys* stands in Sternopygidae; *Arhinolemur*, named as a primate, in Anostomidae.

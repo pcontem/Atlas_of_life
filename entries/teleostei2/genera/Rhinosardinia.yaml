@@ -1,0 +1,80 @@
+name: Rhinosardinia
+rank: genus
+parent: dorosomatidae
+incertae_sedis: false
+placement_note: ''
+authority: Eigenmann 1912
+type_species: ''
+type_species_note: ''
+summary: Small sprats restricted to rivers of northern South America, with two species.
+extant: true
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Rhinosardinia amazonica
+  authority: (Steindachner 1879)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Rhinosardinia bahiensis
+  authority: (Steindachner 1879)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations: []
+distribution:
+  summary: ''
+  countries: [BR, GF]
+  introduced: []
+  records: 198
+  gbif_key: 2413529
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/91c7bbe0-f3b2-4fe2-a81e-0ad519fd1c34/vector.svg
+  png: https://images.phylopic.org/images/91c7bbe0-f3b2-4fe2-a81e-0ad519fd1c34/raster/512x195.png
+  page: https://www.phylopic.org/images/91c7bbe0-f3b2-4fe2-a81e-0ad519fd1c34
+  attribution: John Hlavin
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Ophisthonema oglinum
+  matched: Dorosomatidae
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Rhinosardinia Eigenmann, 1912 and its accepted living species (downloaded
+    2026-12-25).
+  url: https://www.catalogueoflife.org/data/taxon/KVR66
+- kind: encyclopedia
+  text: Wikipedia contributors. “Rhinosardinia”. English Wikipedia, revision 1258959698.
+  url: https://en.wikipedia.org/w/index.php?title=Rhinosardinia&oldid=1258959698
+- kind: database
+  text: GBIF.org — occurrence records of Rhinosardinia per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2413529
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

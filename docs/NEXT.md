@@ -5,6 +5,39 @@
 
 
 
+# Teleostei IV — characins and Neotropical knifefishes (2026-12-26)
+
+Done: atlas.yml runs 62 and 64, 45 clade entries, 356 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
+present-day distribution filled from the harvested data. Placement in docs/TREE_REVIEW.md. Hangs from Otophysi, a clade of Teleostei II, which must be merged first.
+
+Open:
+- **Cynodon** (dogtooth characins, a valid living genus) has no entry: the same name stands in the excluded names of another volume as a junior synonym of a mammal, and rule G1 forbids both. For the owner: decide how a valid genus
+  and an excluded homonym can stand side by side.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets (photographs of the Akawaio people, landscapes of Bario, statues of Astyanax, plates of many species and tooth scans taken out);
+  drawings of living fishes are filed as `life`: check them in the triage page.
+- Living genera placed directly in Acestrorhamphidae and Stevardiidae: the subfamilies of Melo and colleagues (2024) are still to be added.
+- Validity (M1): Amblystilbe, Brachyalestes, Holoshesthes, Holopristis, Paramyloplus, Bramocharax (often in Astyanax), Piabucina (often in Lebiasina), Hemistichodus and Monostichodus.
+- Fossils known only from the lists of the cited clade revisions (Alestoides, Arabocharax, Bunocharax, Eurocharax, Sindacharax, Mahengecharax, Eotexachara, Primuluchara, Tiupampichthys, Paleotetra, Bryconetes, Plesiocurimata):
+  species, formations and exact ages to add from the naming papers.
+- **Arhinolemur** takes in Megaleporinus (Panzeri 2026): the living leporins of that genus stand under the older name.
+- **Next volume**: Siluriformes (catfishes), about 500 genera: propose a division before the harvest.
+- Clades marked DEF need a primary diagnosis.
+
+# Teleostei II — herrings, anchovies, slickheads, milkfish and the first otophysans (2026-12-25)
+
+Done: atlas.yml runs 60 and 63, 35 clade entries, 246 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them.
+Placement in docs/TREE_REVIEW.md. Built on top of Teleostei I, which must be merged first.
+
+Open:
+- Most genera still lack size, holotype, material and biology. The images were looked at on contact sheets (sumacs under Searsia, food dishes, charts, album pages, larva plates and multi-species plates taken out); drawings of living
+  fishes are filed as `life`: check them in the triage page.
+- **Fossil clupeoids**: many genera once in Clupeidae stand directly in Clupeoidei, *incertae sedis*, after Marramà and Carnevale (2026). Next step: read that paper and place them.
+- Genera without an article, known only from the lists of the cited clade revisions (Aijaichthys, Ancashichthys, Apulichthys, Caboellimma, Cynoclupea, Garganoclupea, Italoclupea, Karaganops, Kwangoclupea, Lecceclupea...): find the
+  naming papers, ages and formations.
+- Validity (M1): Thrissina (often sunk in Thryssa), Hakeliosomus (perhaps Ramallichthys), Pseudohilsa, Xenophanis, Azalois. Eucoelogaster replaces Coelogaster, a name already in use.
+- **Next volumes**: Teleostei III (Cypriniformes), Teleostei IV (Characiformes and Gymnotiformes); Siluriformes (catfishes) come after them.
+- Clades marked DEF need a primary diagnosis.
+
 # Teleostei I — tarpons, bonefishes, eels and bonytongues (2026-12-25)
 
 Done: atlas.yml runs 56 and 58, 49 clade entries, 389 genus drafts (206 living), one-line summaries written by hand from the harvested text or, where there is no article, from the PBDB record or the Catalogue of Life.

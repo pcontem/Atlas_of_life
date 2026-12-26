@@ -1,0 +1,77 @@
+name: Clupeopsis
+rank: genus
+parent: clupeopsidae
+incertae_sedis: false
+placement_note: ''
+authority: Casier 1946
+type_species: Clupeopsis straeleni
+type_species_note: The only valid species.
+summary: Predatory Eocene relative of the anchovies from Belgium, with fangs set for catching other fishes.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 56
+  last_ma: 48.07
+  early_interval: Ypresian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Clupeopsis straeleni
+  authority: Casier 1946
+  first_ma: 56
+  last_ma: 48.07
+  interval: Ypresian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: [Orchies Clay]
+  country: Belgium
+  regions: [Hainaut]
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: unnamed-dubois-clay-pit-belgium
+- formation: Argile des Flandres
+  group: ''
+  members: []
+  country: Belgium
+  regions: []
+  interval: Ypresian
+  occurrences: 1
+  ma: [48.07, 56.0]
+  id: argile-des-flandres-belgium
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/198fab1c-ac89-40c1-8243-8615c4133d80/vector.svg
+  png: https://images.phylopic.org/images/198fab1c-ac89-40c1-8243-8615c4133d80/raster/512x152.png
+  page: https://www.phylopic.org/images/198fab1c-ac89-40c1-8243-8615c4133d80
+  attribution: Emma Glenn
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Denticeps clupeoides
+  matched: Clupeiformes
+  genus_level: false
+sources:
+- kind: original
+  text: E. Casier. 1946. La faune ichthyologique de l'Ypresien de la Belgique. Memoires Musée Royal d'Histoire Naturelle
+    de Belgique 104:1-267
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Clupeopsis (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Clupeopsis
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
