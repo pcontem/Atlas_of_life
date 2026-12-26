@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1354662076.
 summary: Voladoras, cylindrical fishes of highland streams of the northern Andes and Panama.
 extant: true
 size:
-  length_m:
-  - 0.16
-  - 0.16
+  length_m: [0.16, 0.16]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -132,25 +130,21 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - CO
-  - EC
-  - PE
+  countries: [BR, CO, EC, PE]
   introduced: []
   records: 328
   gbif_key: 2355614
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: Well-oxygenated upland streams of the northern Andes, the Guiana highlands and southern Central America, each species
-  usually within a small area.
+biology: Well-oxygenated upland streams of the northern Andes, the Guiana highlands and southern Central America,
+  each species usually within a small area.
 images:
 - kind: photo
   file: Charcoca.jpg
@@ -215,7 +209,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Lebiasina Valenciennes, 1847 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Lebiasina Valenciennes, 1847 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVFRY
 - kind: encyclopedia
   text: Wikipedia contributors. “Lebiasina”. English Wikipedia, revision 1354662076.

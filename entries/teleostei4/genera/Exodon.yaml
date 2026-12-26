@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The bucktooth tetra, a small scale eater with outward-pointing teeth that attacks other fishes in packs.
 extant: true
 size:
-  length_m:
-  - 0.075
-  - 0.075
+  length_m: [0.075, 0.075]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,15 +28,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BR
-  - CO
+  countries: [BR, CO]
   introduced: []
   records: 25
   gbif_key: 2354406
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -73,7 +69,8 @@ sources:
 - kind: literature
   text: 'Richard van der Laan 2014. Family-group names of recent fishes. Zootaxa 3882(2): 1–230. doi:10.11646/zootaxa.3882.1.1'
 - kind: database
-  text: Catalogue of Life, latest release — Exodon Müller & Troschel, 1844 and its accepted living species (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Exodon Müller & Troschel, 1844 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVCTC
 - kind: encyclopedia
   text: Wikipedia contributors. “Bucktooth tetra”. English Wikipedia, revision 1378217472.

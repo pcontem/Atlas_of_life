@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1368648773.
 summary: Elongate hatchet characins with a keeled chest and long pectoral fins, common in South American rivers.
 extant: true
 size:
-  length_m:
-  - 0.36
-  - 0.36
+  length_m: [0.36, 0.36]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -132,26 +130,21 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BO
-  - BR
-  - CO
-  - GF
-  - PE
+  countries: [BO, BR, CO, GF, PE]
   introduced: []
   records: 39320
   gbif_key: 2353238
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: Eat seeds among other food and may spread them. The larvae live in open water, the young among water plants near
-  the banks.
+biology: Eat seeds among other food and may spread them. The larvae live in open water, the young among water plants
+  near the banks.
 images:
 - kind: photo
   file: Armbrustsalmler (Triportheus angulatus).jpg
@@ -320,19 +313,20 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: Hay, Abbie C.; Sandoval-Castillo, Jonathan; Cooke, Georgina M.; Chao, Ning L.; Beheregaray, Luciano B. 2022. Riverscape
-    Genomics Clarifies Neutral and Adaptive Evolution in an Amazonian Characin Fish (Triportheus albus). Frontiers in Ecology
-    and Evolution 10. doi:10.3389/fevo.2022.825406
+  text: Hay, Abbie C.; Sandoval-Castillo, Jonathan; Cooke, Georgina M.; Chao, Ning L.; Beheregaray, Luciano B. 2022.
+    Riverscape Genomics Clarifies Neutral and Adaptive Evolution in an Amazonian Characin Fish (Triportheus albus).
+    Frontiers in Ecology and Evolution 10. doi:10.3389/fevo.2022.825406
 - kind: literature
-  text: 'Araújo, José D. A.; Ghelfi, Andrea; Val, Adalberto L. 2017. Triportheus albus Cope, 1872 in the Blackwater, Clearwater,
-    and Whitewater of the Amazon: A Case of Phenotypic Plasticity?. Frontiers in Genetics 8. doi:10.3389/fgene.2017.00114'
+  text: 'Araújo, José D. A.; Ghelfi, Andrea; Val, Adalberto L. 2017. Triportheus albus Cope, 1872 in the Blackwater,
+    Clearwater, and Whitewater of the Amazon: A Case of Phenotypic Plasticity?. Frontiers in Genetics 8. doi:10.3389/fgene.2017.00114'
 - kind: literature
-  text: 2023. Open-access Early life history of two Neotropical Triportheidae fish (Characiformes). Neotropical Ichthyology
-    21(1). doi:10.1590/1982-0224-2022-0102
+  text: 2023. Open-access Early life history of two Neotropical Triportheidae fish (Characiformes). Neotropical
+    Ichthyology 21(1). doi:10.1590/1982-0224-2022-0102
 - kind: literature
-  text: Salomão, Clara Brito; Gonçalves, Vitor Dalmacio; Soares, Jessyana Maria de Sousa; Oliveira, Marcos Sidney Brito; Soares,
-    Maria Gercilia Mota; Prestes, Luiza 2023. Stock assessment and population parameters for Triportheus spp. and Pellona
-    flavipinnis in floodplain lakes, central of Amazon, Brazil. Boletim do Instituto de Pesca 49. doi:10.20950/1678-2305/bip.2023.49.e723
+  text: Salomão, Clara Brito; Gonçalves, Vitor Dalmacio; Soares, Jessyana Maria de Sousa; Oliveira, Marcos Sidney
+    Brito; Soares, Maria Gercilia Mota; Prestes, Luiza 2023. Stock assessment and population parameters for Triportheus
+    spp. and Pellona flavipinnis in floodplain lakes, central of Amazon, Brazil. Boletim do Instituto de Pesca 49.
+    doi:10.20950/1678-2305/bip.2023.49.e723
 - kind: database
   text: Catalogue of Life, latest release — Triportheus Cope, 1872 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVX24

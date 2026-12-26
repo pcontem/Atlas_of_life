@@ -76,9 +76,9 @@ Content level: **full** = holotype, material and biology written from the source
 | Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods (`sarcopterygii`) | 2026-12-25 | 298 | 0 | 15 | 283 | 0 | 30 | 183 | 98 | 0 |
 | Teleostei I — tarpons, eels, bonytongues, elephantfishes and their relatives (`teleostei1`) | 2026-12-25 | 389 | 0 | 0 | 389 | 0 | 49 | 226 | 7 | 0 |
 | Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives (`teleostei2`) | 2026-12-25 | 246 | 0 | 0 | 246 | 0 | 35 | 151 | 120 | 1 |
-| Teleostei IV — characins and Neotropical knifefishes (`teleostei4`) | 2026-12-25 | 356 | 0 | 0 | 356 | 0 | 45 | 137 | 154 | 0 |
+| Teleostei IV — characins and Neotropical knifefishes (`teleostei4`) | 2026-12-25 | 356 | 0 | 37 | 319 | 0 | 45 | 137 | 154 | 0 |
 | Tree of life (backbone clades) (`tree`) |  | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 |
-| **Total** | | **20653** | **1497** | **639** | **18517** | **0** | **1931** | **10061** | **6173** | **13** |
+| **Total** | | **20653** | **1497** | **676** | **18480** | **0** | **1931** | **10061** | **6173** | **13** |
 
 ## NEXT
 
@@ -87,8 +87,8 @@ Ordered work units. **When the owner says “continue” / “next”, take the 
 | Kind | Units | Genera |
 |---|--:|--:|
 | Genera to write | 7 | 13 |
-| Thin drafts to rewrite | 729 | 18517 |
-| Partial entries to complete | 39 | 639 |
+| Thin drafts to rewrite | 727 | 18480 |
+| Partial entries to complete | 41 | 676 |
 | Images | 69 | 10061 |
 | Scope checks | 29 | 532 |
 
@@ -1546,33 +1546,29 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
 - [ ] **`thin-teleostei2-10`** — Rewrite thin drafts — Teleostei II — herrings, anchovies, slickheads, milkfish and their relatives: Gonorynchidae, Kneriidae, Otophysi, Clupavidae (17)
   Charitopsis, Charitosomus, Gonorynchus, Hakeliosomus, Judeichthys, Lecceichthys, Notogoneus, Ramallichthys, Sapperichthys, Cromeria, Grasseichthys, Kneria, Parakneria, Acronichthys, Chanoides, Clupavus, Lusitanichthys
 - [ ] **`thin-teleostei4-01`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Characiformes, Characoidei, Acestrorhamphidae (30)
-  Eotexachara, Primuluchara, Arnoldichthys, Bryconetes, Chalceus, Hepsetus, Lepidarchus, Paleotetra, Tarumania, Tiupampichthys, Andromakhe, Aphyodite, Astyanacinus, Astyanax, Axelrodia, Bario, Bramocharax, Brittanichthys, Bryconella, Carlana, Coptobrycon, Ctenobrycon, Dectobrycon, Deuterodon, Dinotopterygium, Erythrocharax, Genycharax, Grundulus, Gymnocharacinus, Gymnocorymbus
+  Eotexachara, Primuluchara, Bryconetes, Chalceus, Hepsetus, Lepidarchus, Paleotetra, Tiupampichthys, Andromakhe, Aphyodite, Astyanacinus, Axelrodia, Bario, Bramocharax, Brittanichthys, Bryconella, Carlana, Coptobrycon, Ctenobrycon, Dectobrycon, Deuterodon, Dinotopterygium, Erythrocharax, Genycharax, Grundulus, Gymnocharacinus, Gymnocorymbus, Hasemania, Hemigrammus, Hollandichthys
 - [ ] **`thin-teleostei4-02`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Acestrorhamphidae (30)
-  Hasemania, Hemigrammus, Hollandichthys, Holopristis, Hyphessobrycon, Inpaichthys, Jupiaba, Leptobrycon, Makunaima, Megalamphodus, Mixobrycon, Moenkhausia, Myxiops, Nematobrycon, Nematocharax, Oligobrycon, Oligosarcus, Oxybrycon, Paracheirodon, Parapristella, Parastremma, Parecbasis, Petitella, Phycocharax, Priocharax, Pristella, Psalidodon, Pseudochalceus, Rachoviscus, Ramirezella
-- [ ] **`thin-teleostei4-03`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Acestrorhamphidae, Stethaprioninae, Acestrorhynchidae, Heterocharacinae (23)
-  Rhoadsia, Schultzites, Scissor, Serrabrycon, Stichonodon, Stygichthys, Thayeria, Thrissobrycon, Trochilocharax, Tucanoichthys, Tyttobrycon, Brachychalcinus, Ectrepopterus, Orthospinus, Poptella, Stethaprion, Acestrorhynchus, Gilbertolus, Roestes, Gnathocharax, Heterocharax, Hoplocharax, Lonchogenys
-- [ ] **`thin-teleostei4-04`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Alestidae (26)
-  Alestes, Alestion, Alestoides, Alestopetersius, Arabocharax, Bathyaethiops, Brachyalestes, Brachypetersius, Brycinus, Bryconaethiops, Bryconalestes, Bunocharax, Clavocharax, Clupeocharax, Eurocharax, Hemigrammopetersius, Hydrocynus, Ladigesia, Mahengecharax, Micralestes, Nannopetersius, Petersius, Phenacogrammus, Rhabdalestes, Sindacharax, Tricuspidalestes
-- [ ] **`thin-teleostei4-05`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Anostomidae, Bryconidae, Characidae (25)
-  Abramites, Anostomoides, Anostomus, Arhinolemur, Brevidens, Gnathodolus, Hypomasticus, Insperanos, Laemolyta, Leporellus, Leporinus, Petulanos, Pseudanos, Rhytiodus, Sartor, Schizodon, Synaptolaemus, Brycon, Chilobrycon, Henochilus, Salminus, Bryconexodon, Exodon, Roeboexodon, Tetragonopterus
-- [ ] **`thin-teleostei4-06`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Aphyocharacinae, Characinae (18)
-  Amazonichthys, Aphyocharacidium, Aphyocharax, Cyanogaster, Leptagoniates, Paragoniates, Phenagoniates, Prionobrama, Xenagoniates, Acanthocharax, Acestrocephalus, Atopomesus, Charax, Cynopotamus, Galeocharax, Microschemobrycon, Phenacogaster, Roeboides
-- [ ] **`thin-teleostei4-07`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Cheirodontinae, Chilodidae, Characidiinae (30)
-  Acinocheirodon, Amblystilbe, Aphyocheirodon, Cheirodon, Cheirodontops, Compsura, Ctenocheirodon, Heterocheirodon, Holoshesthes, Kolpotocheirodon, Macropsobrycon, Nanocheirodon, Odontostilbe, Prodontocharax, Protocheirodon, Pseudocheirodon, Saccoderma, Serrapinnus, Caenotropus, Chilodus, Ammocryptocharax, Characidium, Elachocharax, Geryichthys, Klausewitzia, Leptocharacidium, Melanocharacidium, Microcharacidium, Odontocharacidium, Skiotocharax
-- [ ] **`thin-teleostei4-08`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Crenuchinae, Ctenoluciidae, Curimatidae, Cynodontidae, Erythrinidae, Gasteropelecidae, Hemiodontidae, Iguanodectidae (30)
-  Crenuchus, Poecilocharax, Boulengerella, Ctenolucius, Curimata, Curimatella, Curimatopsis, Cyphocharax, Plesiocurimata, Potamorhina, Psectrogaster, Pseudocurimata, Steindachnerina, Hydrolycus, Rhaphiodon, Erythrinus, Hoplerythrinus, Hoplias, Paleohoplias, Carnegiella, Gasteropelecus, Thoracocharax, Anodus, Argonectes, Bivibranchia, Hemiodus, Micromischodus, Bryconops, Iguanodectes, Piabucus
-- [ ] **`thin-teleostei4-09`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Lebiasinidae, Parodontidae, Prochilodontidae, Colossomatinae, Myleinae (25)
-  Copeina, Copella, Derhamia, Lebiasina, Nannostomus, Piabucina, Pyrrhulina, Apareiodon, Parodon, Saccodon, Ichthyoelephas, Prochilodus, Semaprochilodus, Colossoma, Mylossoma, Piaractus, Acnodon, Mylesinus, Myleus, Myloplus, Ossubtus, Paramyloplus, Prosomyleus, Tometes, Utiaritichthys
-- [ ] **`thin-teleostei4-10`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Serrasalminae, Spintherobolidae, Stevardiidae (30)
-  Catoprion, Megapiranha, Metynnis, Pygocentrus, Pygopristis, Serrasalmus, Amazonspinther, Spintherobolus, Acrobrycon, Argopleura, Attonitus, Aulixidens, Boehlkea, Bryconacidnus, Bryconadenos, Bryconamericus, Caiapobrycon, Carlastyanax, Ceratobranchia, Creagrutus, Diapoma, Eretmobrycon, Glandulocauda, Hemibrycon, Iotabrycon, Knodus, Landonia, Lepidocharax, Lophiobrycon, Markiana
-- [ ] **`thin-teleostei4-11`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Stevardiidae, Stevardiinae, Triportheidae, Citharinoidei (28)
-  Microgenys, Mimagoniates, Monotocheirodon, Othonocheirodus, Phallobrycon, Phenacobrycon, Piabarchus, Piabina, Planaltina, Ptychocharax, Rhinobrycon, Rhinopetitia, Scopaeocharax, Tyttocharax, Xenurobrycon, Chrysobrycon, Corynopoma, Gephyrocharax, Hysteronotus, Pseudocorynopoma, Pterobrycon, Varicharax, Agoniates, Clupeacharax, Engraulisoma, Lignobrycon, Triportheus, Eocitharinus
-- [ ] **`thin-teleostei4-12`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Citharinidae, Distichodontidae (20)
-  Citharidium, Citharinops, Citharinus, Belonophago, Congocharax, Distichodus, Dundocharax, Eugnathichthys, Hemistichodus, Ichthyborus, Mesoborus, Microstomatichthyoborus, Monostichodus, Nannaethiops, Nannocharax, Neolebias, Paradistichodus, Paraphago, Phago, Xenocharax
-- [ ] **`thin-teleostei4-13`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Apteronotidae, Gymnotidae, Hypopomidae, Rhamphichthyidae (30)
-  Adontosternarchus, Apteronotus, Compsaraia, Magosternarchus, Megadontognathus, Melanosternarchus, Orthosternarchus, Parapteronotus, Pariosternarchus, Platyurosternarchus, Porotergus, Sternarchella, Sternarchogiton, Sternarchorhamphus, Sternarchorhynchus, Tembeassu, Tenebrosternarchus, Electrophorus, Gymnotus, Akawaio, Brachyhypopomus, Hypopomus, Microsternarchus, Procerusternarchus, Racenisia, Gymnorhamphichthys, Hypopygus, Iracema, Rhamphichthys, Steatogenys
-- [ ] **`thin-teleostei4-14`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Sternopygidae, Eigenmanniinae, Otophysi (11)
-  Humboldtichthys, Sternopygus, Archolaemus, Distocyclus, Eigenmannia, Japigny, Pararcholaemus, Rhabdolichops, Rhinosternarchus, Santanichthys, Sorbinicharax
+  Holopristis, Inpaichthys, Jupiaba, Leptobrycon, Makunaima, Megalamphodus, Mixobrycon, Moenkhausia, Myxiops, Nematobrycon, Nematocharax, Oligobrycon, Oligosarcus, Oxybrycon, Paracheirodon, Parapristella, Parastremma, Parecbasis, Petitella, Phycocharax, Priocharax, Pristella, Psalidodon, Pseudochalceus, Rachoviscus, Ramirezella, Rhoadsia, Schultzites, Scissor, Serrabrycon
+- [ ] **`thin-teleostei4-03`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Acestrorhamphidae, Stethaprioninae, Acestrorhynchidae, Heterocharacinae (18)
+  Stichonodon, Thayeria, Thrissobrycon, Trochilocharax, Tucanoichthys, Tyttobrycon, Brachychalcinus, Ectrepopterus, Orthospinus, Poptella, Stethaprion, Acestrorhynchus, Gilbertolus, Roestes, Gnathocharax, Heterocharax, Hoplocharax, Lonchogenys
+- [ ] **`thin-teleostei4-04`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Alestidae (25)
+  Alestes, Alestion, Alestoides, Alestopetersius, Arabocharax, Bathyaethiops, Brachyalestes, Brachypetersius, Brycinus, Bryconaethiops, Bryconalestes, Bunocharax, Clavocharax, Clupeocharax, Eurocharax, Hemigrammopetersius, Hydrocynus, Mahengecharax, Micralestes, Nannopetersius, Petersius, Phenacogrammus, Rhabdalestes, Sindacharax, Tricuspidalestes
+- [ ] **`thin-teleostei4-05`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Anostomidae, Bryconidae, Characidae, Aphyocharacinae (30)
+  Abramites, Anostomoides, Anostomus, Arhinolemur, Gnathodolus, Hypomasticus, Insperanos, Laemolyta, Leporellus, Leporinus, Petulanos, Pseudanos, Rhytiodus, Sartor, Schizodon, Synaptolaemus, Chilobrycon, Henochilus, Bryconexodon, Roeboexodon, Tetragonopterus, Amazonichthys, Aphyocharacidium, Aphyocharax, Cyanogaster, Leptagoniates, Paragoniates, Phenagoniates, Prionobrama, Xenagoniates
+- [ ] **`thin-teleostei4-06`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Characinae, Cheirodontinae, Chilodidae (29)
+  Acanthocharax, Acestrocephalus, Atopomesus, Charax, Cynopotamus, Galeocharax, Microschemobrycon, Phenacogaster, Roeboides, Acinocheirodon, Amblystilbe, Aphyocheirodon, Cheirodon, Cheirodontops, Compsura, Ctenocheirodon, Heterocheirodon, Holoshesthes, Kolpotocheirodon, Macropsobrycon, Nanocheirodon, Odontostilbe, Prodontocharax, Protocheirodon, Pseudocheirodon, Saccoderma, Serrapinnus, Caenotropus, Chilodus
+- [ ] **`thin-teleostei4-07`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Characidiinae, Crenuchinae, Ctenoluciidae, Curimatidae, Cynodontidae, Erythrinidae (29)
+  Ammocryptocharax, Characidium, Elachocharax, Geryichthys, Klausewitzia, Leptocharacidium, Melanocharacidium, Microcharacidium, Odontocharacidium, Skiotocharax, Crenuchus, Poecilocharax, Boulengerella, Ctenolucius, Curimata, Curimatella, Curimatopsis, Cyphocharax, Plesiocurimata, Potamorhina, Psectrogaster, Pseudocurimata, Steindachnerina, Hydrolycus, Rhaphiodon, Erythrinus, Hoplerythrinus, Hoplias, Paleohoplias
+- [ ] **`thin-teleostei4-08`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Gasteropelecidae, Hemiodontidae, Iguanodectidae, Lebiasinidae, Parodontidae, Prochilodontidae, Colossomatinae, Myleinae, Serrasalminae (30)
+  Carnegiella, Gasteropelecus, Thoracocharax, Anodus, Argonectes, Bivibranchia, Hemiodus, Micromischodus, Bryconops, Piabucus, Copeina, Nannostomus, Piabucina, Pyrrhulina, Apareiodon, Parodon, Ichthyoelephas, Prochilodus, Semaprochilodus, Mylossoma, Piaractus, Acnodon, Mylesinus, Myleus, Paramyloplus, Prosomyleus, Utiaritichthys, Catoprion, Pygocentrus, Serrasalmus
+- [ ] **`thin-teleostei4-09`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Spintherobolidae, Stevardiidae (30)
+  Amazonspinther, Spintherobolus, Acrobrycon, Argopleura, Attonitus, Aulixidens, Boehlkea, Bryconacidnus, Bryconadenos, Bryconamericus, Caiapobrycon, Carlastyanax, Ceratobranchia, Creagrutus, Diapoma, Eretmobrycon, Glandulocauda, Hemibrycon, Iotabrycon, Knodus, Landonia, Lepidocharax, Lophiobrycon, Markiana, Microgenys, Mimagoniates, Monotocheirodon, Othonocheirodus, Phallobrycon, Phenacobrycon
+- [ ] **`thin-teleostei4-10`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Stevardiidae, Stevardiinae, Triportheidae, Citharinoidei, Citharinidae (22)
+  Piabarchus, Piabina, Planaltina, Ptychocharax, Rhinobrycon, Rhinopetitia, Scopaeocharax, Tyttocharax, Xenurobrycon, Chrysobrycon, Gephyrocharax, Hysteronotus, Pseudocorynopoma, Pterobrycon, Varicharax, Agoniates, Clupeacharax, Engraulisoma, Lignobrycon, Eocitharinus, Citharinops, Citharinus
+- [ ] **`thin-teleostei4-11`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Distichodontidae, Apteronotidae (29)
+  Belonophago, Congocharax, Dundocharax, Eugnathichthys, Hemistichodus, Ichthyborus, Mesoborus, Microstomatichthyoborus, Monostichodus, Nannaethiops, Nannocharax, Neolebias, Paradistichodus, Paraphago, Phago, Xenocharax, Adontosternarchus, Apteronotus, Compsaraia, Megadontognathus, Melanosternarchus, Parapteronotus, Pariosternarchus, Platyurosternarchus, Porotergus, Sternarchella, Sternarchogiton, Sternarchorhamphus, Tembeassu
+- [ ] **`thin-teleostei4-12`** — Rewrite thin drafts — Teleostei IV — characins and Neotropical knifefishes: Hypopomidae, Rhamphichthyidae, Eigenmanniinae, Otophysi (17)
+  Akawaio, Brachyhypopomus, Hypopomus, Microsternarchus, Procerusternarchus, Racenisia, Gymnorhamphichthys, Hypopygus, Iracema, Steatogenys, Archolaemus, Eigenmannia, Japigny, Pararcholaemus, Rhabdolichops, Rhinosternarchus, Sorbinicharax
 
 ### 3. Partial entries to complete
 
@@ -1656,6 +1652,10 @@ _read the cited Wikipedia revision and the primary paper (papers.json); write su
   Cheirolepis, Platysomus, Bobasatrania
 - [ ] **`partial-sarcopterygii-01`** — Complete partial entries — Sarcopterygii — coelacanths, lungfishes and the fish-like relatives of tetrapods: Actinistia (coelacanths), Coelacanthiformes, Latimeriidae, Mawsoniidae, Rhabdodermatidae, Onychodontida, Dipnoi (lungfishes), Holoptychiidae, Elpistostegalia, Tristichopteridae, Osteichthyes (15)
   Allenypterus, Coelacanthus, Rebellatrix, Latimeria, Axelrodichthys, Mawsonia, Caridosuctor, Onychodus, Dipterus, Griphognathus, Holoptychius, Laccognathus, Tiktaalik, Eusthenopteron, Lophosteus
+- [ ] **`partial-teleostei4-01`** — Complete partial entries — Teleostei IV — characins and Neotropical knifefishes: Characoidei, Acestrorhamphidae, Alestidae, Anostomidae, Bryconidae, Characidae, Iguanodectidae, Lebiasinidae, Parodontidae, Colossomatinae, Myleinae, Serrasalminae, Stevardiinae, Triportheidae, Citharinidae, Distichodontidae, Apteronotidae (30)
+  Arnoldichthys, Tarumania, Astyanax, Hyphessobrycon, Stygichthys, Ladigesia, Brevidens, Brycon, Salminus, Exodon, Iguanodectes, Copella, Derhamia, Lebiasina, Saccodon, Colossoma, Myloplus, Ossubtus, Tometes, Megapiranha, Metynnis, Pygopristis, Corynopoma, Triportheus, Citharidium, Distichodus, Magosternarchus, Orthosternarchus, Sternarchorhynchus, Tenebrosternarchus
+- [ ] **`partial-teleostei4-02`** — Complete partial entries — Teleostei IV — characins and Neotropical knifefishes: Gymnotidae, Rhamphichthyidae, Sternopygidae, Eigenmanniinae, Otophysi (7)
+  Electrophorus, Gymnotus, Rhamphichthys, Humboldtichthys, Sternopygus, Distocyclus, Santanichthys
 
 ### 4. Images
 
@@ -4455,15 +4455,15 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 ### Teleostei IV — characins and Neotropical knifefishes (`teleostei4`) — 356 genera, 45 clades
 
 - **Characiformes**: ○Eotexachara ⌀, ○Primuluchara ⌀
-- **Characoidei**: ○Arnoldichthys, ○Bryconetes ⌀, ○Chalceus, ○Hepsetus, ○Lepidarchus ⌀, ○Paleotetra ⌀, ○Tarumania ⌀, ○Tiupampichthys ⌀
-- **Acestrorhamphidae**: ○Andromakhe, ○Aphyodite ⌀, ○Astyanacinus, ○Astyanax, ○Axelrodia, ○Bario ⌀, ○Bramocharax ⌀, ○Brittanichthys, ○Bryconella, ○Carlana, ○Coptobrycon ⌀, ○Ctenobrycon, ○Dectobrycon ⌀, ○Deuterodon, ○Dinotopterygium ⌀, ○Erythrocharax, ○Genycharax, ○Grundulus, ○Gymnocharacinus ⌀, ○Gymnocorymbus, ○Hasemania, ○Hemigrammus, ○Hollandichthys, ○Holopristis ⌀, ○Hyphessobrycon, ○Inpaichthys, ○Jupiaba, ○Leptobrycon ⌀, ○Makunaima, ○Megalamphodus ⌀, ○Mixobrycon ⌀, ○Moenkhausia, ○Myxiops ⌀, ○Nematobrycon, ○Nematocharax, ○Oligobrycon ⌀, ○Oligosarcus, ○Oxybrycon ⌀, ○Paracheirodon, ○Parapristella, ○Parastremma, ○Parecbasis, ○Petitella, ○Phycocharax, ○Priocharax, ○Pristella, ○Psalidodon, ○Pseudochalceus, ○Rachoviscus, ○Ramirezella ⌀, ○Rhoadsia, ○Schultzites ⌀, ○Scissor ⌀, ○Serrabrycon ⌀, ○Stichonodon, ○Stygichthys, ○Thayeria, ○Thrissobrycon ⌀, ○Trochilocharax ⌀, ○Tucanoichthys ⌀, ○Tyttobrycon
+- **Characoidei**: ◐Arnoldichthys, ○Bryconetes ⌀, ○Chalceus, ○Hepsetus, ○Lepidarchus ⌀, ○Paleotetra ⌀, ◐Tarumania ⌀, ○Tiupampichthys ⌀
+- **Acestrorhamphidae**: ○Andromakhe, ○Aphyodite ⌀, ○Astyanacinus, ◐Astyanax, ○Axelrodia, ○Bario ⌀, ○Bramocharax ⌀, ○Brittanichthys, ○Bryconella, ○Carlana, ○Coptobrycon ⌀, ○Ctenobrycon, ○Dectobrycon ⌀, ○Deuterodon, ○Dinotopterygium ⌀, ○Erythrocharax, ○Genycharax, ○Grundulus, ○Gymnocharacinus ⌀, ○Gymnocorymbus, ○Hasemania, ○Hemigrammus, ○Hollandichthys, ○Holopristis ⌀, ◐Hyphessobrycon, ○Inpaichthys, ○Jupiaba, ○Leptobrycon ⌀, ○Makunaima, ○Megalamphodus ⌀, ○Mixobrycon ⌀, ○Moenkhausia, ○Myxiops ⌀, ○Nematobrycon, ○Nematocharax, ○Oligobrycon ⌀, ○Oligosarcus, ○Oxybrycon ⌀, ○Paracheirodon, ○Parapristella, ○Parastremma, ○Parecbasis, ○Petitella, ○Phycocharax, ○Priocharax, ○Pristella, ○Psalidodon, ○Pseudochalceus, ○Rachoviscus, ○Ramirezella ⌀, ○Rhoadsia, ○Schultzites ⌀, ○Scissor ⌀, ○Serrabrycon ⌀, ○Stichonodon, ◐Stygichthys, ○Thayeria, ○Thrissobrycon ⌀, ○Trochilocharax ⌀, ○Tucanoichthys ⌀, ○Tyttobrycon
 - **Stethaprioninae**: ○Brachychalcinus, ○Ectrepopterus, ○Orthospinus, ○Poptella, ○Stethaprion
 - **Acestrorhynchidae**: ○Acestrorhynchus, ○Gilbertolus ⌀, ○Roestes
 - **Heterocharacinae**: ○Gnathocharax, ○Heterocharax, ○Hoplocharax, ○Lonchogenys ⌀
-- **Alestidae**: ○Alestes, ○Alestion ⌀, ○Alestoides ⌀, ○Alestopetersius, ○Arabocharax ⌀, ○Bathyaethiops, ○Brachyalestes ⌀, ○Brachypetersius, ○Brycinus, ○Bryconaethiops, ○Bryconalestes, ○Bunocharax ⌀, ○Clavocharax ⌀, ○Clupeocharax ⌀, ○Eurocharax ⌀, ○Hemigrammopetersius ⌀, ○Hydrocynus, ○Ladigesia, ○Mahengecharax ⌀, ○Micralestes, ○Nannopetersius, ○Petersius ⌀, ○Phenacogrammus, ○Rhabdalestes, ○Sindacharax ⌀, ○Tricuspidalestes ⌀
-- **Anostomidae**: ○Abramites, ○Anostomoides, ○Anostomus, ○Arhinolemur, ○Brevidens ⌀, ○Gnathodolus ⌀, ○Hypomasticus, ○Insperanos ⌀, ○Laemolyta, ○Leporellus, ○Leporinus, ○Petulanos, ○Pseudanos, ○Rhytiodus, ○Sartor ⌀, ○Schizodon, ○Synaptolaemus
-- **Bryconidae**: ○Brycon, ○Chilobrycon ⌀, ○Henochilus ⌀, ○Salminus
-- **Characidae**: ○Bryconexodon, ○Exodon, ○Roeboexodon ⌀, ○Tetragonopterus
+- **Alestidae**: ○Alestes, ○Alestion ⌀, ○Alestoides ⌀, ○Alestopetersius, ○Arabocharax ⌀, ○Bathyaethiops, ○Brachyalestes ⌀, ○Brachypetersius, ○Brycinus, ○Bryconaethiops, ○Bryconalestes, ○Bunocharax ⌀, ○Clavocharax ⌀, ○Clupeocharax ⌀, ○Eurocharax ⌀, ○Hemigrammopetersius ⌀, ○Hydrocynus, ◐Ladigesia, ○Mahengecharax ⌀, ○Micralestes, ○Nannopetersius, ○Petersius ⌀, ○Phenacogrammus, ○Rhabdalestes, ○Sindacharax ⌀, ○Tricuspidalestes ⌀
+- **Anostomidae**: ○Abramites, ○Anostomoides, ○Anostomus, ○Arhinolemur, ◐Brevidens ⌀, ○Gnathodolus ⌀, ○Hypomasticus, ○Insperanos ⌀, ○Laemolyta, ○Leporellus, ○Leporinus, ○Petulanos, ○Pseudanos, ○Rhytiodus, ○Sartor ⌀, ○Schizodon, ○Synaptolaemus
+- **Bryconidae**: ◐Brycon, ○Chilobrycon ⌀, ○Henochilus ⌀, ◐Salminus
+- **Characidae**: ○Bryconexodon, ◐Exodon, ○Roeboexodon ⌀, ○Tetragonopterus
 - **Aphyocharacinae**: ○Amazonichthys ⌀, ○Aphyocharacidium, ○Aphyocharax, ○Cyanogaster ⌀, ○Leptagoniates ⌀, ○Paragoniates ⌀, ○Phenagoniates ⌀, ○Prionobrama, ○Xenagoniates
 - **Characinae**: ○Acanthocharax ⌀, ○Acestrocephalus, ○Atopomesus, ○Charax, ○Cynopotamus, ○Galeocharax, ○Microschemobrycon ⌀, ○Phenacogaster, ○Roeboides
 - **Cheirodontinae**: ○Acinocheirodon ⌀, ○Amblystilbe ⌀, ○Aphyocheirodon ⌀, ○Cheirodon, ○Cheirodontops ⌀, ○Compsura, ○Ctenocheirodon ⌀, ○Heterocheirodon, ○Holoshesthes ⌀, ○Kolpotocheirodon ⌀, ○Macropsobrycon, ○Nanocheirodon ⌀, ○Odontostilbe, ○Prodontocharax ⌀, ○Protocheirodon, ○Pseudocheirodon ⌀, ○Saccoderma, ○Serrapinnus
@@ -4477,29 +4477,29 @@ Marks: ● full · ◐ partial · ○ thin · ✓ checked · ⌀ no image.
 - **Erythrinidae**: ○Erythrinus, ○Hoplerythrinus, ○Hoplias, ○Paleohoplias ⌀
 - **Gasteropelecidae**: ○Carnegiella, ○Gasteropelecus, ○Thoracocharax
 - **Hemiodontidae**: ○Anodus, ○Argonectes, ○Bivibranchia, ○Hemiodus, ○Micromischodus ⌀
-- **Iguanodectidae**: ○Bryconops, ○Iguanodectes, ○Piabucus
-- **Lebiasinidae**: ○Copeina ⌀, ○Copella, ○Derhamia ⌀, ○Lebiasina, ○Nannostomus, ○Piabucina, ○Pyrrhulina
-- **Parodontidae**: ○Apareiodon, ○Parodon, ○Saccodon
+- **Iguanodectidae**: ○Bryconops, ◐Iguanodectes, ○Piabucus
+- **Lebiasinidae**: ○Copeina ⌀, ◐Copella, ◐Derhamia ⌀, ◐Lebiasina, ○Nannostomus, ○Piabucina, ○Pyrrhulina
+- **Parodontidae**: ○Apareiodon, ○Parodon, ◐Saccodon
 - **Prochilodontidae**: ○Ichthyoelephas, ○Prochilodus, ○Semaprochilodus
 - **Serrasalmidae**
-- **Colossomatinae**: ○Colossoma, ○Mylossoma, ○Piaractus
-- **Myleinae**: ○Acnodon, ○Mylesinus, ○Myleus, ○Myloplus, ○Ossubtus, ○Paramyloplus ⌀, ○Prosomyleus ⌀, ○Tometes, ○Utiaritichthys ⌀
-- **Serrasalminae**: ○Catoprion, ○Megapiranha, ○Metynnis, ○Pygocentrus, ○Pygopristis, ○Serrasalmus
+- **Colossomatinae**: ◐Colossoma, ○Mylossoma, ○Piaractus
+- **Myleinae**: ○Acnodon, ○Mylesinus, ○Myleus, ◐Myloplus, ◐Ossubtus, ○Paramyloplus ⌀, ○Prosomyleus ⌀, ◐Tometes, ○Utiaritichthys ⌀
+- **Serrasalminae**: ○Catoprion, ◐Megapiranha, ◐Metynnis, ○Pygocentrus, ◐Pygopristis, ○Serrasalmus
 - **Spintherobolidae**: ○Amazonspinther, ○Spintherobolus ⌀
 - **Stevardiidae**: ○Acrobrycon, ○Argopleura, ○Attonitus, ○Aulixidens, ○Boehlkea, ○Bryconacidnus ⌀, ○Bryconadenos ⌀, ○Bryconamericus, ○Caiapobrycon ⌀, ○Carlastyanax, ○Ceratobranchia, ○Creagrutus, ○Diapoma, ○Eretmobrycon, ○Glandulocauda ⌀, ○Hemibrycon, ○Iotabrycon ⌀, ○Knodus, ○Landonia ⌀, ○Lepidocharax ⌀, ○Lophiobrycon ⌀, ○Markiana, ○Microgenys, ○Mimagoniates, ○Monotocheirodon ⌀, ○Othonocheirodus ⌀, ○Phallobrycon ⌀, ○Phenacobrycon ⌀, ○Piabarchus ⌀, ○Piabina, ○Planaltina ⌀, ○Ptychocharax ⌀, ○Rhinobrycon ⌀, ○Rhinopetitia ⌀, ○Scopaeocharax ⌀, ○Tyttocharax ⌀, ○Xenurobrycon
-- **Stevardiinae**: ○Chrysobrycon ⌀, ○Corynopoma, ○Gephyrocharax, ○Hysteronotus ⌀, ○Pseudocorynopoma, ○Pterobrycon ⌀, ○Varicharax ⌀
-- **Triportheidae**: ○Agoniates, ○Clupeacharax ⌀, ○Engraulisoma ⌀, ○Lignobrycon, ○Triportheus
+- **Stevardiinae**: ○Chrysobrycon ⌀, ◐Corynopoma, ○Gephyrocharax, ○Hysteronotus ⌀, ○Pseudocorynopoma, ○Pterobrycon ⌀, ○Varicharax ⌀
+- **Triportheidae**: ○Agoniates, ○Clupeacharax ⌀, ○Engraulisoma ⌀, ○Lignobrycon, ◐Triportheus
 - **Citharinoidei**: ○Eocitharinus ⌀
-- **Citharinidae**: ○Citharidium ⌀, ○Citharinops ⌀, ○Citharinus
-- **Distichodontidae**: ○Belonophago, ○Congocharax ⌀, ○Distichodus, ○Dundocharax ⌀, ○Eugnathichthys, ○Hemistichodus ⌀, ○Ichthyborus, ○Mesoborus, ○Microstomatichthyoborus, ○Monostichodus, ○Nannaethiops, ○Nannocharax, ○Neolebias, ○Paradistichodus, ○Paraphago, ○Phago, ○Xenocharax
+- **Citharinidae**: ◐Citharidium ⌀, ○Citharinops ⌀, ○Citharinus
+- **Distichodontidae**: ○Belonophago, ○Congocharax ⌀, ◐Distichodus, ○Dundocharax ⌀, ○Eugnathichthys, ○Hemistichodus ⌀, ○Ichthyborus, ○Mesoborus, ○Microstomatichthyoborus, ○Monostichodus, ○Nannaethiops, ○Nannocharax, ○Neolebias, ○Paradistichodus, ○Paraphago, ○Phago, ○Xenocharax
 - **Gymnotiformes**
-- **Apteronotidae**: ○Adontosternarchus, ○Apteronotus, ○Compsaraia, ○Magosternarchus ⌀, ○Megadontognathus ⌀, ○Melanosternarchus, ○Orthosternarchus, ○Parapteronotus ⌀, ○Pariosternarchus ⌀, ○Platyurosternarchus ⌀, ○Porotergus ⌀, ○Sternarchella ⌀, ○Sternarchogiton, ○Sternarchorhamphus ⌀, ○Sternarchorhynchus, ○Tembeassu ⌀, ○Tenebrosternarchus ⌀
-- **Gymnotidae**: ○Electrophorus, ○Gymnotus
+- **Apteronotidae**: ○Adontosternarchus, ○Apteronotus, ○Compsaraia, ◐Magosternarchus ⌀, ○Megadontognathus ⌀, ○Melanosternarchus, ◐Orthosternarchus, ○Parapteronotus ⌀, ○Pariosternarchus ⌀, ○Platyurosternarchus ⌀, ○Porotergus ⌀, ○Sternarchella ⌀, ○Sternarchogiton, ○Sternarchorhamphus ⌀, ◐Sternarchorhynchus, ○Tembeassu ⌀, ◐Tenebrosternarchus ⌀
+- **Gymnotidae**: ◐Electrophorus, ◐Gymnotus
 - **Hypopomidae**: ○Akawaio ⌀, ○Brachyhypopomus, ○Hypopomus, ○Microsternarchus ⌀, ○Procerusternarchus ⌀, ○Racenisia ⌀
-- **Rhamphichthyidae**: ○Gymnorhamphichthys, ○Hypopygus, ○Iracema ⌀, ○Rhamphichthys, ○Steatogenys
-- **Sternopygidae**: ○Humboldtichthys ⌀, ○Sternopygus
-- **Eigenmanniinae**: ○Archolaemus ⌀, ○Distocyclus, ○Eigenmannia, ○Japigny ⌀, ○Pararcholaemus ⌀, ○Rhabdolichops ⌀, ○Rhinosternarchus ⌀
-- **Otophysi**: ○Santanichthys, ○Sorbinicharax ⌀
+- **Rhamphichthyidae**: ○Gymnorhamphichthys, ○Hypopygus, ○Iracema ⌀, ◐Rhamphichthys, ○Steatogenys
+- **Sternopygidae**: ◐Humboldtichthys ⌀, ◐Sternopygus
+- **Eigenmanniinae**: ○Archolaemus ⌀, ◐Distocyclus, ○Eigenmannia, ○Japigny ⌀, ○Pararcholaemus ⌀, ○Rhabdolichops ⌀, ○Rhinosternarchus ⌀
+- **Otophysi**: ◐Santanichthys, ○Sorbinicharax ⌀
 
 ### Tree of life (backbone clades) (`tree`) — 0 genera, 33 clades
 
