@@ -9,7 +9,9 @@ type_species_note: ''
 summary: Dorados, large golden predators of South American rivers and prized game fishes.
 extant: true
 size:
-  length_m: [1.4, 1.4]
+  length_m:
+  - 1.4
+  - 1.4
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -46,20 +48,28 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AR, BO, BR, CO, EC, PE, PY, UY]
+  countries:
+  - AR
+  - BO
+  - BR
+  - CO
+  - EC
+  - PE
+  - PY
+  - UY
   introduced: []
   records: 4668
   gbif_key: 2354767
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Predators of large rivers that migrate in the rainy season to spawn.
 images:
 - kind: photo
   file: 2010 - Aquario Belo Horizonte - Dourado (2).jpg
@@ -93,8 +103,7 @@ images:
   license: CC BY-SA 3.0
   license_url: https://creativecommons.org/licenses/by-sa/3.0
   date: Taken on 1
-  caption: Dourado(Salminus maxillosus) e Jacaré do Pantanal(Caiman crocodilus yacare) - Aquário de São Paulo -
-    panoramio
+  caption: Dourado(Salminus maxillosus) e Jacaré do Pantanal(Caiman crocodilus yacare) - Aquário de São Paulo - panoramio
   width: 2048
   height: 1536
   review: unreviewed
@@ -222,9 +231,9 @@ sources:
   text: 'Lima, F. C. T. 2007. Salminus franciscanus, a new species from the rio São Francisco basin, Brazil (Ostariophysi:
     Characiformes: Characidae). Neotrop. Ichthyol. 5(3): 237–244. doi:10.1590/S1679-62252007000300001'
 - kind: literature
-  text: 'Alberto Luis Cione 2013. The First Fossil Species of Salminus, a conspicuous South American freshwater
-    predatory fish (Teleostei, Characiformes), found in the Miocene of Argentina. Journal of Vertebrate Paleontology
-    33(5): 1051–1060. doi:10.1080/02724634.2013.769000'
+  text: 'Alberto Luis Cione 2013. The First Fossil Species of Salminus, a conspicuous South American freshwater predatory
+    fish (Teleostei, Characiformes), found in the Miocene of Argentina. Journal of Vertebrate Paleontology 33(5): 1051–1060.
+    doi:10.1080/02724634.2013.769000'
 - kind: database
   text: Catalogue of Life, latest release — Salminus Agassiz, 1829 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVRR7
@@ -241,5 +250,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; completeness.'
   reviews: []

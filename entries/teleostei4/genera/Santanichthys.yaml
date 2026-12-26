@@ -11,12 +11,12 @@ size:
   length_m: null
   note: No size taken from the harvested sources (pending).
 age:
-  first_ma: null
-  last_ma: null
-  early_interval: ''
+  first_ma: 113.2
+  last_ma: 100.5
+  early_interval: Albian
   late_interval: ''
   pbdb_occurrences: 0
-  note: 'Age not yet established: no harvested source (PBDB, Catalogue of Life, Wikipedia) gives one (pending).'
+  note: Interval given by the cited Wikipedia article or paper; limits of the ICS unit.
 species:
 - name: Santanichthys diasii
   authority: (Silva Santos 1958)
@@ -26,8 +26,8 @@ species:
   reference: original description
 formations: []
 fossil_material:
-  holotype: ''
-  material: ''
+  holotype: DGM-DNPM 647P, Romualdo beds, Araripe Basin, Brazil (S. diasii).
+  material: At least two dozen specimens; also found in the Riachuelo Formation of Sergipe.
   completeness: unknown
   exceptional: ''
 biology: ''
@@ -55,9 +55,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: A. Filleul and J. G. Maisey. 2004. Redescription of Santanichthys diasii (Otophysi, Characiformes) from
-    the Albian of the Santana Formation and comments on its implications for otophysan relationships. American Museum
-    Novitates 3455:1-21
+  text: A. Filleul and J. G. Maisey. 2004. Redescription of Santanichthys diasii (Otophysi, Characiformes) from the Albian
+    of the Santana Formation and comments on its implications for otophysan relationships. American Museum Novitates 3455:1-21
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Santanichthys (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Santanichthys
@@ -71,5 +70,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): age; geological formation; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): age; geological formation; biology; completeness.'
   reviews: []

@@ -9,7 +9,9 @@ type_species_note: ''
 summary: Lizard tetras, slender silvery fishes with a coloured stripe, from the Amazon and Orinoco.
 extant: true
 size:
-  length_m: [0.103, 0.103]
+  length_m:
+  - 0.103
+  - 0.103
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -70,20 +72,23 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [BR, CO, VE]
+  countries:
+  - BR
+  - CO
+  - VE
   introduced: []
   records: 255
   gbif_key: 2354229
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Mainly plant eaters.
 images:
 - kind: photo
   file: Characidae Iguanodectes sp 2 (5807040796).jpg
@@ -144,19 +149,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Böhlke, James E. 1954. XV.—Studies on fishes of the family Characidae.—No. 6. A synopsis of the Iguanodectinae.
-    Annals and Magazine of Natural History 7(74): 97–104. doi:10.1080/00222935408651699'
+  text: 'Böhlke, James E. 1954. XV.—Studies on fishes of the family Characidae.—No. 6. A synopsis of the Iguanodectinae. Annals
+    and Magazine of Natural History 7(74): 97–104. doi:10.1080/00222935408651699'
 - kind: literature
-  text: 'Lourenço da Silva, E.; Piscor, D.; Ponzeto, J. M.; Centofante, L.; Alves, A. L.; Parise-Maltempi, P. P.
-    2012. Cytogenetic characterisation of the ornamental freshwater fish, Piabucus melanostomus (Iguanodectinae)
-    from Brazilian wetlands and its relation with species of Characidae basal group. Reviews in Fish Biology and
-    Fisheries 22(2): 477–484. doi:10.1007/s11160-011-9238-2'
+  text: 'Lourenço da Silva, E.; Piscor, D.; Ponzeto, J. M.; Centofante, L.; Alves, A. L.; Parise-Maltempi, P. P. 2012. Cytogenetic
+    characterisation of the ornamental freshwater fish, Piabucus melanostomus (Iguanodectinae) from Brazilian wetlands and
+    its relation with species of Characidae basal group. Reviews in Fish Biology and Fisheries 22(2): 477–484. doi:10.1007/s11160-011-9238-2'
 - kind: literature
-  text: Eigenmann, Carl H. 1910. Catalogue and bibliography of the fresh water fishes of the Americas south of the
-    Tropic of Cancer. Press of the New Era Printing Co.. doi:10.5962/bhl.title.11953
+  text: Eigenmann, Carl H. 1910. Catalogue and bibliography of the fresh water fishes of the Americas south of the Tropic
+    of Cancer. Press of the New Era Printing Co.. doi:10.5962/bhl.title.11953
 - kind: database
-  text: Catalogue of Life, latest release — Iguanodectes Cope, 1872 and its accepted living species (downloaded
-    2026-12-25).
+  text: Catalogue of Life, latest release — Iguanodectes Cope, 1872 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVGHZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Iguanodectes”. English Wikipedia, revision 1355334252.
@@ -171,5 +174,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; completeness.'
   reviews: []

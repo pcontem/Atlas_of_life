@@ -6,8 +6,7 @@ placement_note: ''
 authority: Müller & Troschel 1844
 type_species: Pygopristis denticulata
 type_species_note: The only valid species.
-summary: The lobetoothed piranha, a small piranha of the Guianas and Orinoco that eats insects and plants as well
-  as fish.
+summary: The lobetoothed piranha, a small piranha of the Guianas and Orinoco that eats insects and plants as well as fish.
 extant: true
 size:
   length_m: null
@@ -29,20 +28,23 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [BR, CO, GF]
+  countries:
+  - BR
+  - CO
+  - GF
   introduced: []
   records: 74
   gbif_key: 2354697
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Clear or black acid waters. The young eat scales of other fishes; adults take insects, small fishes and fruits.
 images:
 - kind: photo
   file: Aquarium tropical du Palais de la Porte Dorée - Pygopristis denticulata (cropped).jpg
@@ -115,17 +117,17 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Fink, William L. 1989. Ontogeny and phylogeny of shape and diet in the South American fishes called piranhas.
-    Geobios 22: 167–172. doi:10.1016/S0016-6995(89)80017-8'
+  text: 'Fink, William L. 1989. Ontogeny and phylogeny of shape and diet in the South American fishes called piranhas. Geobios
+    22: 167–172. doi:10.1016/S0016-6995(89)80017-8'
 - kind: literature
-  text: 'Kolmann, Matthew A.; Huie, Jonathan M.; Evans, Kory; Summers, Adam P. 2018. Specialized specialists and
-    the narrow niche fallacy: a tale of scale-feeding fishes. Royal Society Open Science 5(1). doi:10.1098/rsos.171581'
+  text: 'Kolmann, Matthew A.; Huie, Jonathan M.; Evans, Kory; Summers, Adam P. 2018. Specialized specialists and the narrow
+    niche fallacy: a tale of scale-feeding fishes. Royal Society Open Science 5(1). doi:10.1098/rsos.171581'
 - kind: literature
-  text: 'Freeman, Barbie 2007. Molecular systematics of Serrasalmidae: Deciphering the identities of piranha species
-    and unraveling their evolutionary histories. Zootaxa 1484: 1–38. doi:10.1046/j.1439-0469.2000.384132.x'
+  text: 'Freeman, Barbie 2007. Molecular systematics of Serrasalmidae: Deciphering the identities of piranha species and unraveling
+    their evolutionary histories. Zootaxa 1484: 1–38. doi:10.1046/j.1439-0469.2000.384132.x'
 - kind: database
-  text: Catalogue of Life, latest release — Pygopristis Müller & Troschel, 1844 and its accepted living species
-    (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Pygopristis Müller & Troschel, 1844 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVQDM
 - kind: encyclopedia
   text: Wikipedia contributors. “Pygopristis”. English Wikipedia, revision 1380067511.
@@ -140,5 +142,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

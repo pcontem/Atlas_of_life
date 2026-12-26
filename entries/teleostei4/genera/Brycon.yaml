@@ -9,7 +9,9 @@ type_species_note: Wikipedia taxobox, revision 1370477184.
 summary: Large, trout-like characins that eat fruits, seeds and insects, from Mexico to Argentina.
 extant: true
 size:
-  length_m: [0.795, 0.795]
+  length_m:
+  - 0.795
+  - 0.795
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -298,20 +300,30 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AR, BO, BR, CO, CR, EC, GF, PE, SR]
+  countries:
+  - AR
+  - BO
+  - BR
+  - CO
+  - CR
+  - EC
+  - GF
+  - PE
+  - SR
   introduced: []
   records: 16455
   gbif_key: 2353451
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Feed largely on fruits and seeds, with some other plants, invertebrates and small fishes, and spread the seeds of
+  forest plants. Some species migrate to breed.
 images:
 - kind: photo
   file: Alevino Brycon amazonicus- Karen D Prada Mejia.jpg
@@ -468,19 +480,18 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Reysa, P.; Sabino, J.; Galetti, M. 2009. Frugivory by the fish Brycon hilarii (Characidae) in western Brazil.
-    Acta Oecologica 35(1): 136–141. doi:10.1016/j.actao.2008.09.007'
+  text: 'Reysa, P.; Sabino, J.; Galetti, M. 2009. Frugivory by the fish Brycon hilarii (Characidae) in western Brazil. Acta
+    Oecologica 35(1): 136–141. doi:10.1016/j.actao.2008.09.007'
 - kind: literature
-  text: 'Abe, Kelly T.; Mariguela, Tatiane C.; Avelino, Gleisy S.; Foresti, Fausto; Oliveira, Claudio 2014. Systematic
-    and historical biogeography of the Bryconidae (Ostariophysi: Characiformes) suggesting a new rearrangement of
-    its genera and an old origin of Mesoamerican ichthyofauna. BMC Evolutionary Biology 14(1). doi:10.1186/1471-2148-14-152'
+  text: 'Abe, Kelly T.; Mariguela, Tatiane C.; Avelino, Gleisy S.; Foresti, Fausto; Oliveira, Claudio 2014. Systematic and
+    historical biogeography of the Bryconidae (Ostariophysi: Characiformes) suggesting a new rearrangement of its genera and
+    an old origin of Mesoamerican ichthyofauna. BMC Evolutionary Biology 14(1). doi:10.1186/1471-2148-14-152'
 - kind: literature
-  text: 'Márquez, Edna Judith; Gómez-Chavarría, Daniel Alfredo; Alzate, Juan Fernando 2024. Exploring the mitochondrial
-    genomes and phylogenetic relationships of trans-Andean Bryconidae species (Actinopterygii: Ostariophysi: Characiformes).
-    PLOS ONE 19(8). doi:10.1371/journal.pone.0300830'
+  text: 'Márquez, Edna Judith; Gómez-Chavarría, Daniel Alfredo; Alzate, Juan Fernando 2024. Exploring the mitochondrial genomes
+    and phylogenetic relationships of trans-Andean Bryconidae species (Actinopterygii: Ostariophysi: Characiformes). PLOS
+    ONE 19(8). doi:10.1371/journal.pone.0300830'
 - kind: database
-  text: Catalogue of Life, latest release — Brycon Müller & Troschel, 1844 and its accepted living species (downloaded
-    2026-12-25).
+  text: Catalogue of Life, latest release — Brycon Müller & Troschel, 1844 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV3BH
 - kind: encyclopedia
   text: Wikipedia contributors. “Brycon”. English Wikipedia, revision 1370477184.
@@ -495,5 +506,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

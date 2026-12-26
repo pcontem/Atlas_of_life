@@ -6,11 +6,12 @@ placement_note: ''
 authority: Cuvier 1818
 type_species: Colossoma macropomum
 type_species_note: The only valid species.
-summary: The tambaqui, a giant pacu of the Amazon and Orinoco that crushes fallen fruits and seeds with molar-like
-  teeth.
+summary: The tambaqui, a giant pacu of the Amazon and Orinoco that crushes fallen fruits and seeds with molar-like teeth.
 extant: true
 size:
-  length_m: [1.1, 1.1]
+  length_m:
+  - 1.1
+  - 1.1
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 48.07
@@ -31,63 +32,86 @@ formations:
   group: Honda
   members: []
   country: Colombia
-  regions: [Huila]
+  regions:
+  - Huila
   interval: Laventan
   occurrences: 3
-  ma: [11.0, 13.8]
+  ma:
+  - 11.0
+  - 13.8
   id: villavieja-colombia
 - formation: Pebas
   group: ''
   members: []
   country: Peru
-  regions: [Loreto]
+  regions:
+  - Loreto
   interval: Middle Miocene
   occurrences: 3
-  ma: [11.63, 15.98]
+  ma:
+  - 11.63
+  - 15.98
   id: pebas-peru
 - formation: Ituzaingo
   group: ''
   members: []
   country: Argentina
-  regions: [Entre Rios]
+  regions:
+  - Entre Rios
   interval: Huayquerian
   occurrences: 1
-  ma: [5.0, 8.0]
+  ma:
+  - 5.0
+  - 8.0
   id: ituzaingo-argentina
 - formation: Solimoes
   group: ''
   members: []
   country: Brazil
-  regions: [Acre]
+  regions:
+  - Acre
   interval: Tortonian
   occurrences: 1
-  ma: [7.246, 11.63]
+  ma:
+  - 7.246
+  - 11.63
   id: solimoes-brazil
 - formation: Pozo
   group: ''
-  members: [lower]
+  members:
+  - lower
   country: Peru
-  regions: [Loreto]
+  regions:
+  - Loreto
   interval: Middle Eocene
   occurrences: 1
-  ma: [37.71, 48.07]
+  ma:
+  - 37.71
+  - 48.07
   id: pozo-peru
 distribution:
   summary: ''
-  countries: [BO, BR, CO, EC, PE, US]
+  countries:
+  - BO
+  - BR
+  - CO
+  - EC
+  - PE
+  - US
   introduced: []
   records: 8812
   gbif_key: 2353151
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Crushes seeds and nuts with molar-like teeth. Adults live alone in flooded forests for part of the year and gather
+  in large schools to migrate.
 images:
 - kind: photo
   file: Black Pacu.jpg
@@ -208,28 +232,27 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'J. Lundberg, A. Machado-Allison, and R. Kay. 1986. Miocene Characid Fishes from Colombia: Evolutionary
-    Stasis and Extirpation. Science 234(4773):208-209'
+  text: 'J. Lundberg, A. Machado-Allison, and R. Kay. 1986. Miocene Characid Fishes from Colombia: Evolutionary Stasis and
+    Extirpation. Science 234(4773):208-209'
 - kind: literature
-  text: Ballen, Gustavo A.; Jaramillo, Carlos; Dagosta, Fernando C. P.; de Pinna, Mario C. C. 2022. A fossil fish
-    assemblage from the middle Miocene of the Cocinetas Basin, northern Colombia. Papers in Palaeontology 8(1).
-    doi:10.1002/spp2.1405
+  text: Ballen, Gustavo A.; Jaramillo, Carlos; Dagosta, Fernando C. P.; de Pinna, Mario C. C. 2022. A fossil fish assemblage
+    from the middle Miocene of the Cocinetas Basin, northern Colombia. Papers in Palaeontology 8(1). doi:10.1002/spp2.1405
 - kind: literature
-  text: Carrillo-Briceño, Jorge D.; Aguilera, Orangel A.; Benites-Palomino, Aldo; Hsiou, Annie S.; Birindelli, José
-    L. O.; Adnet, Sylvain; Cadena, Edwin-Alberto; Scheyer, Torsten M. 2021. A historical vertebrate collection from
-    the Middle Miocene of the Peruvian Amazon. Swiss Journal of Palaeontology 140(1). doi:10.1186/s13358-021-00239-7
+  text: Carrillo-Briceño, Jorge D.; Aguilera, Orangel A.; Benites-Palomino, Aldo; Hsiou, Annie S.; Birindelli, José L. O.;
+    Adnet, Sylvain; Cadena, Edwin-Alberto; Scheyer, Torsten M. 2021. A historical vertebrate collection from the Middle Miocene
+    of the Peruvian Amazon. Swiss Journal of Palaeontology 140(1). doi:10.1186/s13358-021-00239-7
 - kind: literature
-  text: 'Goulding, M. 1982. Life history and management of the tambaqui (Colossoma macropomum, Characidae): an important
-    Amazonian food fish. Revista Brasileira de Zoologia 1(2): 107–133. doi:10.1590/S0101-81751982000200001'
+  text: 'Goulding, M. 1982. Life history and management of the tambaqui (Colossoma macropomum, Characidae): an important Amazonian
+    food fish. Revista Brasileira de Zoologia 1(2): 107–133. doi:10.1590/S0101-81751982000200001'
 - kind: literature
-  text: 'Gomes, Schneider, Barros, Sampaio, Hashimoto, Porto-Foresti, Sampaio 2012. Innovative molecular approach
-    to the identification of Colossoma macropomum and its hybrids. An. Acad. Bras. Ciênc. 84(2): 517–526. doi:10.1590/S0001-37652012005000025'
+  text: 'Gomes, Schneider, Barros, Sampaio, Hashimoto, Porto-Foresti, Sampaio 2012. Innovative molecular approach to the identification
+    of Colossoma macropomum and its hybrids. An. Acad. Bras. Ciênc. 84(2): 517–526. doi:10.1590/S0001-37652012005000025'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Colossoma (downloaded 2026-12-25).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Colossoma
 - kind: database
-  text: Catalogue of Life, latest release — Colossoma Eigenmann & Kennedy, 1903 and its accepted living species
-    (downloaded 2026-12-25).
+  text: Catalogue of Life, latest release — Colossoma Eigenmann & Kennedy, 1903 and its accepted living species (downloaded
+    2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KV54N
 - kind: encyclopedia
   text: Wikipedia contributors. “Tambaqui”. English Wikipedia, revision 1383586456.
@@ -244,5 +267,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

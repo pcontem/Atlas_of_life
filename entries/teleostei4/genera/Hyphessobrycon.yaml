@@ -9,7 +9,9 @@ type_species_note: ''
 summary: The largest genus of tetras, with well over a hundred small, often colourful species from Mexico to Argentina.
 extant: true
 size:
-  length_m: [0.096, 0.096]
+  length_m:
+  - 0.096
+  - 0.096
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -982,20 +984,30 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries: [AR, BO, BR, CO, GF, GT, PE, PY, SR, VE]
+  countries:
+  - AR
+  - BO
+  - BR
+  - CO
+  - GF
+  - GT
+  - PE
+  - PY
+  - SR
+  - VE
   introduced: []
   records: 7129
   gbif_key: 2354506
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
-    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
-    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
+    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
+    country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Eat small crustaceans, insects, worms and plankton. They scatter their eggs and do not guard them.
 images:
 - kind: photo
   file: 05.Hyphessobrycon herbertaxelrodi.JPG
@@ -1152,23 +1164,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Lucena, C.A.S.d. 2003. New characid fish, Hyphessobrycon scutulatus, from the rio Teles Pires drainage,
-    upper rio Tapajós system (Ostariophysi: Characiformes: Characidae). Neotropical Ichthyology 1(2): 93–96. doi:10.1590/S1679-62252003000200003'
+  text: 'Lucena, C.A.S.d. 2003. New characid fish, Hyphessobrycon scutulatus, from the rio Teles Pires drainage, upper rio
+    Tapajós system (Ostariophysi: Characiformes: Characidae). Neotropical Ichthyology 1(2): 93–96. doi:10.1590/S1679-62252003000200003'
 - kind: literature
-  text: 'Melo, Bruno F; Ota, Rafaela P; Benine, Ricardo C; Carvalho, Fernando R; Lima, Flavio C T; Mattox, George
-    M T; Souza, Camila S; Faria, Tiago C; Reia, Lais; Roxo, Fabio F; Valdez-Moreno, Martha; Near, Thomas J; Oliveira,
-    Claudio 2024. Phylogenomics of Characidae, a hyper-diverse Neotropical freshwater fish lineage, with a phylogenetic
-    classification including four families (Teleostei: Characiformes). Zoological Journal of the Linnean Society
-    202(1). doi:10.1093/zoolinnean/zlae101'
+  text: 'Melo, Bruno F; Ota, Rafaela P; Benine, Ricardo C; Carvalho, Fernando R; Lima, Flavio C T; Mattox, George M T; Souza,
+    Camila S; Faria, Tiago C; Reia, Lais; Roxo, Fabio F; Valdez-Moreno, Martha; Near, Thomas J; Oliveira, Claudio 2024. Phylogenomics
+    of Characidae, a hyper-diverse Neotropical freshwater fish lineage, with a phylogenetic classification including four
+    families (Teleostei: Characiformes). Zoological Journal of the Linnean Society 202(1). doi:10.1093/zoolinnean/zlae101'
 - kind: literature
-  text: 'Lima, F.C.T. 2003. Three new species of Hyphessobrycon (Characiformes: Characidae) from the upper rio Araguaia
-    basin in Brazil. Neotropical Ichthyology 1(1): 21–33. doi:10.1590/S1679-62252003000100003'
+  text: 'Lima, F.C.T. 2003. Three new species of Hyphessobrycon (Characiformes: Characidae) from the upper rio Araguaia basin
+    in Brazil. Neotropical Ichthyology 1(1): 21–33. doi:10.1590/S1679-62252003000100003'
 - kind: literature
-  text: 'Bertaco, V.A. 2005. A new species of Hyphessobrycon (Teleostei: Characidae) from the upper Rio Tocantins
-    drainage, with bony hooks on fins. Neotropical Ichthyology 3(1): 83–88. doi:10.1590/S1679-62252005000100004'
+  text: 'Bertaco, V.A. 2005. A new species of Hyphessobrycon (Teleostei: Characidae) from the upper Rio Tocantins drainage,
+    with bony hooks on fins. Neotropical Ichthyology 3(1): 83–88. doi:10.1590/S1679-62252005000100004'
 - kind: database
-  text: Catalogue of Life, latest release — Hyphessobrycon Durbin, 1908 and its accepted living species (downloaded
-    2026-12-25).
+  text: Catalogue of Life, latest release — Hyphessobrycon Durbin, 1908 and its accepted living species (downloaded 2026-12-25).
   url: https://www.catalogueoflife.org/data/taxon/KVD65
 - kind: encyclopedia
   text: Wikipedia contributors. “Hyphessobrycon”. English Wikipedia, revision 1367892787.
@@ -1183,5 +1193,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; completeness.'
   reviews: []

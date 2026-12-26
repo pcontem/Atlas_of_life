@@ -11,16 +11,16 @@ size:
   length_m: null
   note: No size taken from the harvested sources (pending).
 age:
-  first_ma: null
-  last_ma: null
-  early_interval: ''
+  first_ma: 23.04
+  last_ma: 5.333
+  early_interval: Miocene
   late_interval: ''
   pbdb_occurrences: 0
-  note: 'Age not yet established: no harvested source (PBDB, Catalogue of Life, Wikipedia) gives one (pending).'
+  note: Interval given by the cited Wikipedia article or paper; limits of the ICS unit.
 species: []
 formations: []
 fossil_material:
-  holotype: ''
+  holotype: RL 1596-4, an incomplete fish from the Yecua Formation of Bolivia (H. kirschbaumi).
   material: ''
   completeness: unknown
   exceptional: ''
@@ -37,8 +37,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Albert, J.S.; Fink, W.L. 2007. Phylogenetic relationships of fossil Neotropical electric fishes (Osteichthyes:
-    Gymnotiformes) from the Upper Miocene of Bolivia. Journal of Vertebrate Paleontology 27(1): 17–25. doi:10.1671/0272-4634(2007)27[17:PROFNE]2.0.CO;2'
+  text: 'Albert, J.S.; Fink, W.L. 2007. Phylogenetic relationships of fossil Neotropical electric fishes (Osteichthyes: Gymnotiformes)
+    from the Upper Miocene of Bolivia. Journal of Vertebrate Paleontology 27(1): 17–25. doi:10.1671/0272-4634(2007)27[17:PROFNE]2.0.CO;2'
 - kind: encyclopedia
   text: Wikipedia contributors. “Humboldtichthys”. English Wikipedia, revision 1384895269.
   url: https://en.wikipedia.org/w/index.php?title=Humboldtichthys&oldid=1384895269
@@ -50,6 +50,6 @@ curation:
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
   - 'Sources disagree on validity: GBIF: doubtful.'
-  - 'PENDING (not given by the harvested sources): type species; species list; age; geological formation; holotype;
-    material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; species list; age; geological formation; material; biology;
+    completeness.'
   reviews: []
