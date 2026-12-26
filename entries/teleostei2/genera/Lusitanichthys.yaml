@@ -1,0 +1,84 @@
+name: Lusitanichthys
+rank: genus
+parent: clupavidae
+incertae_sedis: false
+placement_note: ''
+authority: Gavet 1980
+type_species: Lusitanichthys africanus
+type_species_note: The only valid species listed by PBDB.
+summary: Small marine fish of the Cenomanian of Portugal and Morocco, first described as an early characin.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lusitanichthys africanus
+  authority: Cavin 1999
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Akrabou
+  group: ''
+  members: []
+  country: Morocco
+  regions: [Er Rachida]
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: akrabou-morocco
+- formation: Unnamed unit
+  group: Kem Kem
+  members: []
+  country: Morocco
+  regions: [Drâa-Tafilalet]
+  interval: Early Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: kem-kem-group-morocco
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: literature
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: 'Fink, Sara V.; Greenwood, P. Humphry; Fink, William L. 1984. A Critique of Recent Work on Fosil Ostariophysan
+    Fishes. Copeia 1984(4): 1033–1041. doi:10.2307/1445364'
+- kind: literature
+  text: 'Chardon, M.; Vandewalle, P. 1996. Evolutionary Trends and Possible Origin of the Weberian Apparatus. Netherlands
+    Journal of Zoology 47(4): 383–403. doi:10.1163/156854297x00076'
+- kind: literature
+  text: Amalfitano, Jacopo; Giusberti, Luca; Fornaciari, Eliana; Carnevale, Giorgio 2020. UPPER CENOMANIAN FISHES
+    FROM THE BONARELLI LEVEL (OAE2) OF NORTHEASTERN ITALY. RIVISTA ITALIANA DI PALEONTOLOGIA E STRATIGRAFIA 126(2).
+    doi:10.13130/2039-4942/13224
+- kind: literature
+  text: 'Cavin, Lionel 1999. A new clupavidae (teleostei, ostariophysi) from the Cenomanian of Daoura (Morocco).
+    Comptes Rendus de l''Académie des Sciences - Series IIA - Earth and Planetary Science 329(9): 689–695. doi:10.1016/S1251-8050(00)87647-8'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lusitanichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lusitanichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lusitanichthys”. English Wikipedia, revision 1393215272.
+  url: https://en.wikipedia.org/w/index.php?title=Lusitanichthys&oldid=1393215272
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
