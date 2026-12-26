@@ -16,13 +16,13 @@ regions:
 location:
   lat: 43.2
   lng: -107.1
-  basis: median of 31 PBDB collections that yielded the atlas genera
+  basis: median of 35 PBDB collections that yielded the atlas genera
 age:
   first_ma: 37.0
   last_ma: 18.5
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., '"channel"']
-lithology: [not reported, sandstone, siltstone]
+environment: [terrestrial indet., '"channel"', fluvial indet.]
+lithology: [not reported, siltstone, sandstone, mudstone]
 pbdb_collections:
 - '13296'
 - '16896'
@@ -53,8 +53,12 @@ pbdb_collections:
 - '17197'
 - '17426'
 - '17492'
+- '99678'
 - '156988'
+- '181608'
 - '207058'
+- '232916'
+- '232918'
 includes:
 - PBDB collection “Bates Hole Upper White River 2” has no formation but is a locality of the White River.
 summary: ''

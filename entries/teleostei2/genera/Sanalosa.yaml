@@ -1,0 +1,71 @@
+name: Sanalosa
+rank: genus
+parent: alosidae
+incertae_sedis: false
+placement_note: ''
+authority: Bienkowska-Wasiluk et al. 2024
+type_species: Sanalosa janulosa
+type_species_note: The only valid species.
+summary: Oligocene shad from the Menilite beds of southern Poland.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 33.9
+  last_ma: 27.3
+  early_interval: Rupelian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Sanalosa janulosa
+  authority: Bienkowska-Wasiluk et al. 2024
+  first_ma: 33.9
+  last_ma: 27.3
+  interval: Rupelian
+  reference: original description
+formations:
+- formation: Menilite
+  group: ''
+  members: [Rudawka Tractionite]
+  country: Poland
+  regions: []
+  interval: Rupelian
+  occurrences: 1
+  ma: [27.3, 33.9]
+  id: menilite-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/3c305765-28b7-4bfb-897f-6f516992a965/vector.svg
+  png: https://images.phylopic.org/images/3c305765-28b7-4bfb-897f-6f516992a965/raster/512x217.png
+  page: https://www.phylopic.org/images/3c305765-28b7-4bfb-897f-6f516992a965
+  attribution: Felix Vaux
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Alosa sapidissima
+  matched: Alosidae
+  genus_level: false
+sources:
+- kind: original
+  text: M. Bienkowska-Wasiluk, M. Granica, and O. Kovalchuk. 2024. A new extinct shad from Poland in the light of
+    clupeiform diversity and distribution within the Paratethys during the Oligocene. Acta Geologica Polonica 74(3):23-23
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Sanalosa (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Sanalosa
+- kind: encyclopedia
+  text: Wikipedia contributors. “Sanalosa”. English Wikipedia, revision 1371822689.
+  url: https://en.wikipedia.org/w/index.php?title=Sanalosa&oldid=1371822689
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

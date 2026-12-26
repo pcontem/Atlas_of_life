@@ -1,0 +1,75 @@
+name: Ranulfoichthys
+rank: genus
+parent: ellimmichthyiformes
+incertae_sedis: true
+placement_note: The cited sources place it in Ellimmichthyiformes but do not settle its position inside the group.
+authority: Alvarado-Ortega 2014
+type_species: Ranulfoichthys dorsonudum
+type_species_note: The only valid species.
+summary: Marine double-armoured herring relative from the Albian Tlayúa Quarry of Puebla, Mexico.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 110.1
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ranulfoichthys dorsonudum
+  authority: Alvarado-Ortega 2014
+  first_ma: 110.1
+  last_ma: 100.5
+  interval: Albian
+  reference: original description
+formations:
+- formation: Tlayúa
+  group: ''
+  members: [Middle]
+  country: Mexico
+  regions: [Puebla]
+  interval: Middle Albian–Late Albian
+  occurrences: 1
+  ma: [100.5, 110.1]
+  id: tlayua-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/198fab1c-ac89-40c1-8243-8615c4133d80/vector.svg
+  png: https://images.phylopic.org/images/198fab1c-ac89-40c1-8243-8615c4133d80/raster/512x152.png
+  page: https://www.phylopic.org/images/198fab1c-ac89-40c1-8243-8615c4133d80
+  attribution: Emma Glenn
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Denticeps clupeoides
+  matched: Clupeomorpha
+  genus_level: false
+sources:
+- kind: original
+  text: J. Alvarado-Ortega. 2014. Ancient herring from the Tlayúa Quarry (Cretaceous, Albian) near Tepexi de Rodíguez,
+    Puebla State, central Mexico, closing the gap in the early diversification of Clupeomorpha. Cretaceous Research
+    50:171-186
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ranulfoichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ranulfoichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ranulfoichthys”. English Wikipedia, revision 1302933079.
+  url: https://en.wikipedia.org/w/index.php?title=Ranulfoichthys&oldid=1302933079
+- kind: encyclopedia
+  text: Wikipedia contributors. “Ellimmichthyiformes”. English Wikipedia, revision 1374376658.
+  url: https://en.wikipedia.org/w/index.php?title=Ellimmichthyiformes&oldid=1374376658
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

@@ -5,9 +5,9 @@ group: Chesapeake
 country: United States
 regions: [Florida, Kansas, Maryland, Oklahoma, Oregon, South Dakota, Texas, Virginia]
 location:
-  lat: 38.354
+  lat: 38.347
   lng: -76.422
-  basis: median of 15 PBDB collections that yielded the atlas genera
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 23.04
   last_ma: 5.333
@@ -15,13 +15,14 @@ age:
 environment:
 - coastal indet.
 - marine indet.
-- offshore shelf
 - foreshore
-- shallow subtidal indet.
-- lagoonal
+- offshore shelf
 - estuary/bay
+- lagoonal
 - terrestrial indet.
-lithology: [not reported, claystone, '"siliciclastic"', mudstone]
+- shallow subtidal indet.
+- paralic indet.
+lithology: [claystone, not reported, mudstone, '"siliciclastic"']
 pbdb_collections:
 - '18593'
 - '51717'
@@ -34,6 +35,7 @@ pbdb_collections:
 - '81588'
 - '86500'
 - '123487'
+- '135808'
 - '152251'
 - '219172'
 - '221449'

@@ -3,18 +3,28 @@ name: Unnamed beds, Orciano Pisano
 rank: formation
 group: ''
 country: Italy
-regions: [Catanzaro, Emilia Romagna, Marche, Piacenza, Sicily, Siena, Sienna, Toscana, Tuscany]
+regions:
+- Catanzaro
+- Emilia Romagna
+- Marche
+- Piacenza
+- Piedmont
+- Sicily
+- Siena
+- Sienna
+- Toscana
+- Tuscany
 location:
-  lat: 43.496
-  lng: 10.513
-  basis: median of 3 PBDB collections that yielded the atlas genera
+  lat: 43.482
+  lng: 10.443
+  basis: median of 6 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 5.333
+  first_ma: 7.246
   last_ma: 2.58
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet., marine indet., open shallow subtidal]
-lithology: [mudstone, not reported]
-pbdb_collections: ['47428', '52064', '76975']
+environment: [marine indet., open shallow subtidal, coastal indet.]
+lithology: [not reported, mudstone, marl]
+pbdb_collections: ['47428', '52064', '76975', '186581', '210628', '220507']
 includes: []
 summary: ''
 paleoenvironment: ''

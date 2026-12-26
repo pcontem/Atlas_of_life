@@ -1568,3 +1568,31 @@ Sources: the Wikipedia revisions cited in the clade entries (with their cladogra
 - **Pachycormiformes** and Aspidorhynchidae stand in Teleosteomorpha, outside Teleostei.
 - **Ichthyodectiformes**, **Tselfatiiformes** and **Crossognathiformes** stand directly in Teleostei: analyses disagree about their order. Varasichthyidae stand there too, outside Crossognathiformes.
 - "Pholidophoriformes" and "Leptolepiformes" of PBDB are grades and are not used; the genera without an agreed place stand in Teleostei *incertae sedis*.
+
+## 2026-12-25 — Teleostei I
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Elopomorpha** and **Osteoglossomorpha** hang from Teleostei (volume clade of Actinopterygii II). Which of the two split first is disputed, so both stand directly in Teleostei.
+- **Elopomorpha**: Elopiformes, Albuliformes, Notacanthiformes and Anguilliformes. The gulper eels are a suborder inside the eels (Saccopharyngoidei), not an order of their own.
+- Families with a single genus are not made into clades: *Protanguilla* and *Coloconger* stand in Anguilliformes, *Myroconger* in Muraenoidei, *Simenchelys* in Synaphobranchidae, *Gymnarchus* in Mormyroidea, *Petrocephalus* in Mormyridae.
+- The fossil eel families of Monte Bolca and Lebanon with one or two genera are not used: their genera stand in Anguilliformes, mostly *incertae sedis*.
+- **Phyllodontidae** stand in Albuliformes, against PBDB (Elopiformes).
+- **Osteoglossomorpha**: Lycopteridae, Hiodontiformes and Osteoglossiformes. Arapaimidae (with *Heterotis*) is a family beside Osteoglossidae, which keeps Osteoglossinae and Phareodontinae.
+
+## 2026-12-25 — Teleostei II
+
+New clades under Teleostei, from the cited Wikipedia revisions and the studies they follow (Near and Thacker 2024 for the living groups; Marramà and Carnevale 2026 for clupeomorphs), checked against PBDB:
+- **Otocephala** holds Clupeomorpha, Alepocephaliformes and Ostariophysi. Slickheads were placed near the argentines in older classifications; molecular studies put them here.
+- **Clupeidae** is kept to Clupea and Sprattus. Alosidae, Dorosomatidae, Ehiravidae, Spratelloididae, Dussumieriidae and Hyperlophidae are families of their own. PBDB still files most of their genera in Clupeidae.
+- Fossil "clupeids" without a modern placement (Knightia, Ganolytes, Xyne, Quisque...) stand in Clupeoidei, *incertae sedis*.
+- **Ellimmichthyiformes** follow the families of Marramà and Carnevale (2026): Ancashichthyidae, Scutatuspinosidae, Gasteroclupeidae (with Diplomystus), Armigatidae, Paraclupeidae. Sorbinichthys, Codoichthys, Horseshoeichthys,
+  Ornategulum and Ranulfoichthys stand directly in the order.
+- **Ostariophysi** = Gonorynchiformes + Otophysi. Chanoides, Acronichthys and Clupavidae are stem members of Otophysi; Tischlingerichthys, Nardonoides, Sorbininardus, Ancylostylos and Erythrinolepis are *incertae sedis* in Ostariophysi.
+- Families with a single genus (Chirocentridae, Phractolaemidae, Chanoididae, Halecopsidae...) have no clade entry; their genus stands in the next clade up (M6).
+
+## 2026-12-26 — Teleostei III
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Cypriniformes** hangs from Otophysi (volume clade of Teleostei II), with Catostomidae, Cobitoidei and Cyprinoidei inside it.
+- **Cyprinidae** is kept in the strict sense (Tan and Armbruster 2018): Danionidae, Xenocyprididae, Gobionidae, Acheilognathidae, Sundadanionidae and Leuciscidae are families of their own. PBDB and the Catalogue of Life still use the wide sense.
+- Families with one or two genera get no clade (M6): *Gyrinocheilus* and *Jianghanichthys* stand in Cypriniformes; *Vaillantella*, *Ellopostoma*, *Barbucca* and *Serpenticobitis* in Cobitoidei; *Psilorhynchus*, *Paedocypris*, *Leptobarbus*, *Tinca* and *Tanichthys* in Cyprinoidei.
+- North American minnows stand in Pogonichthyinae, Plagopterinae and Laviniinae; fossil minnows that fit none of them stand in Leuciscidae *incertae sedis*.
+- *Phreatichthys* and *Horalabiosa* are left in *Garra*, *Varicorhinus* in *Labeobarbus*, *Catla* in *Labeo*, *Aspius* in *Leuciscus*.

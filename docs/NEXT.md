@@ -5,6 +5,54 @@
 
 
 
+# Teleostei III — carps, minnows, loaches and suckers (2026-12-26)
+
+Done: atlas.yml runs 61 and 66, 31 clade entries, @N@ genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
+present-day distribution filled from the harvested data. Placement in docs/TREE_REVIEW.md. Hangs from Otophysi, a clade of Teleostei II, which must be merged first.
+
+Open:
+- **Orthodon** (the Sacramento blackfish, a valid living genus) has no entry: the same name stands in the excluded names of another volume, and rule G1 forbids both (same case as *Cynodon* in Teleostei IV). For the owner.
+- **Salmostoma / Salmophasia**: the razorbelly minnows are written once; which name is correct has to be settled from the literature.
+- Most genera still lack holotype, material and biology. The images were looked at on contact sheets (maps, landscapes, people, jars, fin and tooth plates taken out); drawings of living fishes are filed as `life`: check them in the triage page.
+- The subfamilies of Cyprinidae and the tribes of Labeoninae and Smiliogastrinae move between recent studies; genera listed only in Cyprinidae are *incertae sedis*.
+- Validity (M1): genera named or raised again since 2022 (stone loaches, shiners split from Notropis, gudgeons, labeonines) rest on the Catalog of Fishes lists quoted by Wikipedia; GBIF often still has them as synonyms.
+- Fossils known only from the lists of the cited clade revisions (Plesiomyxocyprinus, Vasnetzovia, Wilsonium, Dezaoia, Eoctenopharyngodon, Eoxenocypris, Ikiculter, Palaeogobio, Yucypris, Tianshanicus, Mystocheilus, Hsianwenia,
+  Paleoschizothorax, Plesioschizothorax, Tchunglinius, Pauciuncus, Eosytchevskia, Hadromos): species, formations and exact ages to add from the naming papers.
+- Alisodon, Aphelichthys, Diastichus, Hexapsephus, Idadon and Mylocyprinus have no dated occurrence in PBDB: ages pending.
+
+# Teleostei II — herrings, anchovies, slickheads, milkfish and the first otophysans (2026-12-25)
+
+Done: atlas.yml runs 60 and 63, 35 clade entries, 246 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them.
+Placement in docs/TREE_REVIEW.md. Built on top of Teleostei I, which must be merged first.
+
+Open:
+- Most genera still lack size, holotype, material and biology. The images were looked at on contact sheets (sumacs under Searsia, food dishes, charts, album pages, larva plates and multi-species plates taken out); drawings of living
+  fishes are filed as `life`: check them in the triage page.
+- **Fossil clupeoids**: many genera once in Clupeidae stand directly in Clupeoidei, *incertae sedis*, after Marramà and Carnevale (2026). Next step: read that paper and place them.
+- Genera without an article, known only from the lists of the cited clade revisions (Aijaichthys, Ancashichthys, Apulichthys, Caboellimma, Cynoclupea, Garganoclupea, Italoclupea, Karaganops, Kwangoclupea, Lecceclupea...): find the
+  naming papers, ages and formations.
+- Validity (M1): Thrissina (often sunk in Thryssa), Hakeliosomus (perhaps Ramallichthys), Pseudohilsa, Xenophanis, Azalois. Eucoelogaster replaces Coelogaster, a name already in use.
+- **Next volumes**: Teleostei III (Cypriniformes), Teleostei IV (Characiformes and Gymnotiformes); Siluriformes (catfishes) come after them.
+- Clades marked DEF need a primary diagnosis.
+
+# Teleostei I — tarpons, bonefishes, eels and bonytongues (2026-12-25)
+
+Done: atlas.yml runs 56 and 58, 49 clade entries, 389 genus drafts (206 living), one-line summaries written by hand from the harvested text or, where there is no article, from the PBDB record or the Catalogue of Life.
+Placement in docs/TREE_REVIEW.md. Built on top of Actinopterygii II, which must be merged first.
+
+Open:
+- Most genera still lack size, holotype, material and biology; 104 are *incertae sedis*. The primary literature has to be read, above all for the fossils without a Wikipedia article.
+- **Pictures**: at most four candidates per living genus were looked at; the triage page holds several hundred more photographs of morays, snake eels and elephantfishes.
+- **Genera known only from ear stones** (Pollerspoeckia, Protanago, Tonganago, Notoconger, Maxwelliella...) are written because PBDB lists them as valid; check their material and relatives.
+- **Living names the Catalogue of Life does not have**: Congermuraena, Rhechias, Pseudoxenomystax, Lemkea, Parbatmya and Heterenchelys are probably synonyms (M1). They are kept as fossil names until checked.
+- Validity (M1): Eohiodon beside Hiodon; Dapedoglossus and Phareoides beside Phareodus. Gymnothorax is not a natural group.
+- **Albula** and **Echidna** share their names with a snail and a mammal in PBDB: authority and species come from the Catalogue of Life; check the fossil occurrences of Albula.
+- Tanichthys Jin 1991 (Early Cretaceous, Shandong) has the name of a living minnow: find its replacement name before writing it.
+- Genera known only from the lists of the cited clade revisions have no age or formation (Eoenchelys, Histialosa, Laminospondylus, Parasyllaemus, Albulelops, Phosphonatator, Thrissipteroides, Chetungichthys, Yanbiania, Plesiolycoptera,
+  Brychaetoides, Furichthys, Magnigena, Phareodusichthys, Sinoglossus).
+- **Next volume**: Clupeocephala (herrings, carps, catfishes, characins...), to be cut at its large natural divisions.
+- Clades marked DEF need a primary diagnosis.
+
 # Actinopterygii II — gars, bowfins, pycnodonts and the stem teleosts (2026-12-25)
 
 Done: atlas.yml runs 55, 57 and 59, 60 clade entries, 487 genus drafts (3 living), 52 excluded names. One-line summaries written by hand from the harvested text or, for genera without an article, from the PBDB record.

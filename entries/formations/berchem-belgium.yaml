@@ -3,20 +3,39 @@ name: Berchem
 rank: formation
 group: ''
 country: Belgium
-regions: [Antwerpen, Flanders, Flemish Region, Nijlen]
+regions: [Antwerpen, East Flanders, Flanders, Flemish Region, Limburg, Nijlen]
 location:
   lat: 51.193
   lng: 4.434
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 23.04
-  last_ma: 11.63
+  first_ma: 33.9
+  last_ma: 5.333
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [marine indet., open shallow subtidal, shallow subtidal indet.]
+environment:
+- marine indet.
+- open shallow subtidal
+- shallow subtidal indet.
+- transition zone/lower shoreface
+- terrestrial indet.
 lithology: [sandstone, not reported]
-pbdb_collections: ['51680', '51685', '53679', '59123', '65588', '66961', '95167', '96462', '114830', '138669', '275668',
-  '277687']
-includes: []
+pbdb_collections:
+- '51680'
+- '51685'
+- '53679'
+- '59123'
+- '65588'
+- '66961'
+- '95167'
+- '96462'
+- '114830'
+- '138669'
+- '208831'
+- '275668'
+- '277687'
+- '280390'
+includes:
+- PBDB collection “Berchem” has no formation but is a locality of the Berchem.
 summary: ''
 paleoenvironment: ''
 sources:

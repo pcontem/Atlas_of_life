@@ -1,0 +1,79 @@
+name: Phyllophichthus
+rank: genus
+parent: ophichthinae
+incertae_sedis: false
+placement_note: ''
+authority: Gosline 1951
+type_species: ''
+type_species_note: ''
+summary: The flappy snake eel of the Indo-Pacific.
+extant: true
+size:
+  length_m: [0.42, 0.42]
+  note: Maximum total length of males, from the cited Wikipedia revision.
+age:
+  first_ma: 0.0117
+  last_ma: 0
+  early_interval: Holocene
+  late_interval: ''
+  pbdb_occurrences: 0
+  note: Age from living genus without fossil record in PBDB.
+species:
+- name: Phyllophichthus diandrus
+  authority: Hibino, Endo & Ho 2024
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Phyllophichthus xenodontus
+  authority: Gosline 1951
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations: []
+distribution:
+  summary: ''
+  countries: [PF]
+  introduced: []
+  records: 12
+  gbif_key: 2404435
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/vector.svg
+  png: https://images.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f/raster/512x180.png
+  page: https://www.phylopic.org/images/72dcce7c-2ec4-4a95-95e3-591c51b0145f
+  attribution: Richard J. Harris
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Monognathus
+  matched: Anguilliformes
+  genus_level: false
+sources:
+- kind: database
+  text: Catalogue of Life, latest release — Phyllophichthus Gosline, 1951 and its accepted living species (downloaded
+    2026-12-25).
+  url: https://www.catalogueoflife.org/data/taxon/KVPBV
+- kind: encyclopedia
+  text: Wikipedia contributors. “Flappy snake-eel”. English Wikipedia, revision 1362967764.
+  url: https://en.wikipedia.org/w/index.php?title=Flappy_snake-eel&oldid=1362967764
+- kind: database
+  text: GBIF.org — occurrence records of Phyllophichthus per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2404435
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

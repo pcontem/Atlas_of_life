@@ -1,21 +1,23 @@
 id: narita-japan
 name: Narita
 rank: formation
-group: ''
+group: Morozaki
 country: Japan
-regions: [Chiba]
+regions: [Aichi, Chiba, Chiba Prefecture, Kanagawa Prefecture, Saitama Prefecture]
 location:
-  lat: 35.724
-  lng: 140.224
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 35.439
+  lng: 140.073
+  basis: median of 8 PBDB collections that yielded the atlas genera
 age:
-  first_ma: 0.774
-  last_ma: 0.129
+  first_ma: 2.58
+  last_ma: 0.0117
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet.]
+environment: [terrestrial indet., coastal indet., marine indet.]
 lithology: [not reported]
-pbdb_collections: ['102984']
-includes: []
+pbdb_collections: ['102984', '204384', '279926', '279988', '279992', '279993', '279995', '279996']
+includes:
+- PBDB collection “Narita Formation (Iriyamazu)” has no formation but is a locality of the Narita.
+- PBDB collection “Narita Formation (Kamenari)” has no formation but is a locality of the Narita.
 summary: ''
 paleoenvironment: ''
 sources:

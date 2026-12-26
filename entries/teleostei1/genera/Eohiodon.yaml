@@ -1,0 +1,118 @@
+name: Eohiodon
+rank: genus
+parent: hiodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Cavender 1966
+type_species: ''
+type_species_note: ''
+summary: A mooneye from the Paleocene to Eocene of the United States, Canada and elsewhere, with three species in
+  the Paleobiology Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 66
+  last_ma: 37.71
+  early_interval: Danian
+  late_interval: Bartonian
+  pbdb_occurrences: 9
+  note: ''
+species:
+- name: Eohiodon falcatus
+  authority: Grande 1979
+  first_ma: 56
+  last_ma: 51.1
+  interval: Ypresian
+  reference: ''
+- name: Eohiodon rosei
+  authority: (Hussakof 1916)
+  first_ma: 48.07
+  last_ma: 37.71
+  interval: Lutetian–Bartonian
+  reference: ''
+- name: Eohiodon woodruffi
+  authority: Wilson 1978
+  first_ma: 56
+  last_ma: 41.03
+  interval: Ypresian–Lutetian
+  reference: ''
+formations:
+- formation: Green River
+  group: ''
+  members: [Fossil Butte]
+  country: United States
+  regions: [Wyoming]
+  interval: Wasatchian
+  occurrences: 3
+  ma: [51.1, 56.0]
+  id: green-river-united-states
+- formation: Klondike Mountain
+  group: ''
+  members: [Tom Thumb Tuff]
+  country: United States
+  regions: [Washington]
+  interval: Lutetian
+  occurrences: 2
+  ma: [41.03, 48.07]
+  id: klondike-mountain-united-states
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Ypresian
+  occurrences: 2
+  ma: [48.07, 56.0]
+  id: [unnamed-h3-horsefly-river-locality-canada, unnamed-horsefly-mine-canada]
+- formation: Santa Lucía
+  group: ''
+  members: []
+  country: Bolivia
+  regions: [Mizque]
+  interval: Danian
+  occurrences: 1
+  ma: [61.66, 66.0]
+  id: santa-lucia-bolivia
+- formation: Tranquille Beds
+  group: Kamloops
+  members: []
+  country: Canada
+  regions: [British Columbia]
+  interval: Middle Eocene
+  occurrences: 1
+  ma: [37.71, 48.07]
+  id: tranquille-beds-canada
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/vector.svg
+  png: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/raster/512x245.png
+  page: https://www.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hiodon tergisus
+  matched: Hiodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: T. Cavender. 1966. Systematic Position of the North American Eocene Fish, "Leuciscus" rosei Hussakof. Copeia
+    1966(2):311-320
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Eohiodon (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Eohiodon
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'Often treated as a synonym of Hiodon (M1): check against the recent literature.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
