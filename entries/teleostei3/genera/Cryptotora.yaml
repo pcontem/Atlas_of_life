@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The waterfall-climbing cave fish of Thailand, a blind loach that walks up wet rock like a four-legged animal.
 extant: true
 size:
-  length_m:
-  - 0.028
-  - 0.028
+  length_m: [0.028, 0.028]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -34,16 +32,16 @@ distribution:
   introduced: []
   records: 0
   gbif_key: 2358137
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Climbs waterfalls in caves, walking with a gait like that of four-legged land animals.
 images:
 - kind: photo
   file: Cryptotora thamicola 2.jpg
@@ -80,7 +78,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Cryptotora Kottelat, 1998 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Cryptotora Kottelat, 1998 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV6LC
 - kind: encyclopedia
   text: Wikipedia contributors. “Waterfall climbing cave fish”. English Wikipedia, revision 1363697261.
@@ -95,5 +94,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

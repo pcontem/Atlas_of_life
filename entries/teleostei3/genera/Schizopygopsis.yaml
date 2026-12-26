@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1369821085.
 summary: Nearly scaleless fishes of the rivers and lakes of the Tibetan Plateau, some living above 4,500 m.
 extant: true
 size:
-  length_m:
-  - 0.5
-  - 0.5
+  length_m: [0.5, 0.5]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -120,22 +118,21 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CN
-  - TJ
+  countries: [CN, TJ]
   introduced: []
   records: 71
   gbif_key: 2364463
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Scrape algae from stones with a horny sheath on the lower jaw and spoon-shaped teeth, and also eat bottom
+  invertebrates.
 images:
 - kind: life
   file: Schizopygopsis stoliczkae Achilles 124.jpg
@@ -196,14 +193,14 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Delin Qi 2015. The biogeography and phylogeny of schizothoracine fishes (Schizopygopsis) in the Qinghai-Tibetan Plateau.
-    Zoologica Scripta 44(5): 523–533. doi:10.1111/zsc.12116'
+  text: 'Delin Qi 2015. The biogeography and phylogeny of schizothoracine fishes (Schizopygopsis) in the Qinghai-Tibetan
+    Plateau. Zoologica Scripta 44(5): 523–533. doi:10.1111/zsc.12116'
 - kind: literature
-  text: 'Tang, Y. 2019. Convergent evolution misled taxonomy in schizothoracine fishes (Cypriniformes: Cyprinidae). Molecular
-    Phylogenetics and Evolution 134: 323–337. doi:10.1016/j.ympev.2019.01.008'
+  text: 'Tang, Y. 2019. Convergent evolution misled taxonomy in schizothoracine fishes (Cypriniformes: Cyprinidae).
+    Molecular Phylogenetics and Evolution 134: 323–337. doi:10.1016/j.ympev.2019.01.008'
 - kind: literature
-  text: Qi, D. 2016. Landscape and Ecosystem Diversity, Dynamics and Management in the Yellow River Source Zone. Springer
-    Geography. doi:10.1007/978-3-319-30475-5_11
+  text: Qi, D. 2016. Landscape and Ecosystem Diversity, Dynamics and Management in the Yellow River Source Zone.
+    Springer Geography. doi:10.1007/978-3-319-30475-5_11
 - kind: literature
   text: Qi, D. 2012. Convergent, Parallel and Correlated Evolution of Trophic Morphologies in the Subfamily Schizothoracinae
     from the Qinghai-Tibetan Plateau. PLOS ONE 7(3). doi:10.1371/journal.pone.0034070
@@ -224,5 +221,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

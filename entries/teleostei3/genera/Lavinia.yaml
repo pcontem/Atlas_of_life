@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The hitch of central Californian lakes and slow rivers.
 extant: true
 size:
-  length_m:
-  - 0.36
-  - 0.36
+  length_m: [0.36, 0.36]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 5.333
@@ -32,23 +30,20 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Early Pliocene
   occurrences: 1
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: unnamed-madeline-plains-united-states
 distribution:
   summary: ''
-  countries:
-  - US
+  countries: [US]
   introduced: []
   records: 162
   gbif_key: 2361594
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -80,22 +75,22 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'H. L. Fierstine, R. W. Huddleston, and G. T. Takeuchi. 2012. Catalog of the Neogene bony fishes of California: A
-    systematic inventory of all published accounts. Occasional Papers of the California Academy of Sciences 159:1-206'
+  text: 'H. L. Fierstine, R. W. Huddleston, and G. T. Takeuchi. 2012. Catalog of the Neogene bony fishes of California:
+    A systematic inventory of all published accounts. Occasional Papers of the California Academy of Sciences 159:1-206'
 - kind: literature
   text: 'Jason Baumsteiger 2019. A reappraisal of the California Roach/Hitch (Cypriniformes, Cyprinidae, Hesperoleucus/Lavinia)
     species complex. Zootaxa 4543(2): 221–240. doi:10.11646/zootaxa.4543.2.3'
 - kind: literature
-  text: 'Schönhuth, Susana; Vukić, Jasna; Šanda, Radek; Yang, Lei; Mayden, Richard L. 2018. Phylogenetic relationships and
-    classification of the Holarctic family Leucisidae (Cypriniformes: Cyprinoidei). Molecular Phylogenetics and Evolution
-    127: 781–799. doi:10.1016/j.ympev.2018.06.026'
+  text: 'Schönhuth, Susana; Vukić, Jasna; Šanda, Radek; Yang, Lei; Mayden, Richard L. 2018. Phylogenetic relationships
+    and classification of the Holarctic family Leucisidae (Cypriniformes: Cyprinoidei). Molecular Phylogenetics
+    and Evolution 127: 781–799. doi:10.1016/j.ympev.2018.06.026'
 - kind: literature
-  text: 'Baumsteiger, Jason; Young, Matthew; Moyle, Peter B. 2019. Using the Distinct Population Segment (DPS) Concept to
-    Protect Fishes with Low Levels of Genomic Differentiation: Conservation of an Endemic Minnow (Hitch). Transactions of
-    the American Fisheries Society 148(2): 406–416. doi:10.1002/tafs.10144'
+  text: 'Baumsteiger, Jason; Young, Matthew; Moyle, Peter B. 2019. Using the Distinct Population Segment (DPS) Concept
+    to Protect Fishes with Low Levels of Genomic Differentiation: Conservation of an Endemic Minnow (Hitch). Transactions
+    of the American Fisheries Society 148(2): 406–416. doi:10.1002/tafs.10144'
 - kind: literature
-  text: 'Miller, Robert B. 1945. The Status of Lavinia ardesiaca, a Cyprinid Fish from the Pajaro-Salinas River Basin, California.
-    Copeia 1945(4): 197–204. doi:10.2307/1438351'
+  text: 'Miller, Robert B. 1945. The Status of Lavinia ardesiaca, a Cyprinid Fish from the Pajaro-Salinas River
+    Basin, California. Copeia 1945(4): 197–204. doi:10.2307/1438351'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Lavinia (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lavinia

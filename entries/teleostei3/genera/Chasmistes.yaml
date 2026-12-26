@@ -54,36 +54,33 @@ formations:
   group: ''
   members: []
   country: United States
-  regions:
-  - California
-  - Nevada
-  - Oregon
+  regions: [California, Nevada, Oregon]
   interval: Pliocene–Blancan
   occurrences: 7
-  ma:
-  - 1.4
-  - 5.333
+  ma: [1.4, 5.333]
+  id:
+  - unnamed-fish-spring-flat-united-states
+  - unnamed-madeline-plains-united-states
+  - unnamed-secret-valley-l-f-united-states
+  - unnamed-ulgm-v60-paisley-fish-locality-united-states
 - formation: Alturas
   group: ''
   members: []
   country: United States
-  regions:
-  - California
+  regions: [California]
   interval: Pliocene–Blancan
   occurrences: 2
-  ma:
-  - 1.4
-  - 5.333
+  ma: [1.4, 5.333]
+  id: alturas-united-states
 distribution:
   summary: ''
-  countries:
-  - US
+  countries: [US]
   introduced: []
   records: 41
   gbif_key: 2359088
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -211,13 +208,14 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'H. L. Fierstine, R. W. Huddleston, and G. T. Takeuchi. 2012. Catalog of the Neogene bony fishes of California: A
-    systematic inventory of all published accounts. Occasional Papers of the California Academy of Sciences 159:1-206'
+  text: 'H. L. Fierstine, R. W. Huddleston, and G. T. Takeuchi. 2012. Catalog of the Neogene bony fishes of California:
+    A systematic inventory of all published accounts. Occasional Papers of the California Academy of Sciences 159:1-206'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Chasmistes (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Chasmistes
 - kind: database
-  text: Catalogue of Life, latest release — Chasmistes Jordan, 1878 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Chasmistes Jordan, 1878 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV59B
 - kind: encyclopedia
   text: Wikipedia contributors. “Chasmistes”. English Wikipedia, revision 1284595752.

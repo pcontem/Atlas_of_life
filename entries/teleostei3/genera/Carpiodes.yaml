@@ -42,25 +42,20 @@ formations:
   group: ''
   members: []
   country: Canada
-  regions:
-  - Quebec
+  regions: [Quebec]
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-hector-trudel-site-pointe-du-buisson-canada
 distribution:
   summary: ''
-  countries:
-  - CA
-  - MX
-  - US
+  countries: [CA, MX, US]
   introduced: []
   records: 5602
   gbif_key: 2358947
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -212,18 +207,19 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: R. L. Wilson. 1967. The Pleistocene vertebrates of Michigan. Papers of the Michigan Academy of Science, Arts, and
-    Letters 52:197-234
+  text: R. L. Wilson. 1967. The Pleistocene vertebrates of Michigan. Papers of the Michigan Academy of Science,
+    Arts, and Letters 52:197-234
 - kind: literature
-  text: Lackmann, Alec R.; Lyons, John; Kuber, Kimberly A.; Parks, Timothy P.; Walchak, Daniel L.; Bielak-Lackmann, Ewelina
-    S.; Vaughan, Charles R.; Robertson, Sarah D.; Woodling, John D.; Clark, Mark E. 2025. Otolith Age Analysis Reveals Lifespans
-    Greater Than 50 Years for the Three Species of Carpsucker (Carpiodes spp.) in Wisconsin. Aquaculture, Fish and Fisheries
-    5(6). doi:10.1002/aff2.70136
+  text: Lackmann, Alec R.; Lyons, John; Kuber, Kimberly A.; Parks, Timothy P.; Walchak, Daniel L.; Bielak-Lackmann,
+    Ewelina S.; Vaughan, Charles R.; Robertson, Sarah D.; Woodling, John D.; Clark, Mark E. 2025. Otolith Age Analysis
+    Reveals Lifespans Greater Than 50 Years for the Three Species of Carpsucker (Carpiodes spp.) in Wisconsin. Aquaculture,
+    Fish and Fisheries 5(6). doi:10.1002/aff2.70136
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Carpiodes (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Carpiodes
 - kind: database
-  text: Catalogue of Life, latest release — Carpiodes Rafinesque, 1820 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Carpiodes Rafinesque, 1820 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV2KM
 - kind: encyclopedia
   text: Wikipedia contributors. “Carpiodes”. English Wikipedia, revision 1337699899.

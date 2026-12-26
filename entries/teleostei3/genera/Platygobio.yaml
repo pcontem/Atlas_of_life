@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The flathead chub of muddy plains rivers of North America.
 extant: true
 size:
-  length_m:
-  - 0.26
-  - 0.26
+  length_m: [0.26, 0.26]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,15 +28,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CA
-  - US
+  countries: [CA, US]
   introduced: []
   records: 1172
   gbif_key: 2362459
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''

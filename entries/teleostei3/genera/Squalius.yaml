@@ -364,26 +364,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AT
-  - BE
-  - CH
-  - DE
-  - ES
-  - FR
-  - GB
-  - IT
-  - NL
-  - PT
-  - RU
-  - SE
-  - UA
+  countries: [AT, BE, CH, DE, ES, FR, GB, IT, NL, PT, RU, SE, UA]
   introduced: []
   records: 947219
   gbif_key: 2365677
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -547,13 +534,14 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: H. E. Sauvage. 1873. Memoire sur la faune ichthyologigue de la periode Tertiare et plus specialement sur les poissons
-    fossiles d'Oran et de Licata. Annales des Sciences Geologiques 4:1-272
+  text: H. E. Sauvage. 1873. Memoire sur la faune ichthyologigue de la periode Tertiare et plus specialement sur
+    les poissons fossiles d'Oran et de Licata. Annales des Sciences Geologiques 4:1-272
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Squalius (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Squalius
 - kind: database
-  text: Catalogue of Life, latest release — Squalius Bonaparte, 1837 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Squalius Bonaparte, 1837 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVGF5
 - kind: encyclopedia
   text: Wikipedia contributors. “Squalius”. English Wikipedia, revision 1354834389.

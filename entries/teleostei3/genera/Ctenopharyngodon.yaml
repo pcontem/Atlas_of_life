@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The grass carp, a large plant eater of eastern Asia, farmed and released worldwide to control water weeds.
 extant: true
 size:
-  length_m:
-  - 2.0
-  - 2.0
+  length_m: [2.0, 2.0]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,51 +28,21 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AR
-  - AT
-  - BE
-  - CA
-  - CH
-  - CN
-  - CZ
-  - DE
-  - DK
-  - ES
-  - FR
-  - GB
-  - HK
-  - HU
-  - IN
-  - IT
-  - JP
-  - LU
-  - MX
-  - NL
-  - NZ
-  - PL
-  - RO
-  - RU
-  - SE
-  - SG
-  - SK
-  - TW
-  - UA
-  - US
-  - ZA
+  countries: [AR, AT, BE, CA, CH, CN, CZ, DE, DK, ES, FR, GB, HK, HU, IN, IT, JP, LU, MX, NL, NZ, PL, RO, RU, SE,
+    SG, SK, TW, UA, US, ZA]
   introduced: []
   records: 8586
   gbif_key: 2362029
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Large turbid rivers and their floodplain lakes; spawns in water of 20 to 30 °C.
 images:
 - kind: photo
   file: Ctenopharyngodon idella 01 Pengo.jpg
@@ -111,19 +79,19 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Su, Ruifeng; Chang, Mee-Mann; Chen, Gengjiao 2021. Fossil pharyngeal teeth of grass carp group and their implications
-    for evolution, temporal and spatial distribution pattern, and paleoenvironment. Science China Earth Sciences 64(11): 1844–1859.
-    doi:10.1007/s11430-020-9724-7'
+  text: 'Su, Ruifeng; Chang, Mee-Mann; Chen, Gengjiao 2021. Fossil pharyngeal teeth of grass carp group and their
+    implications for evolution, temporal and spatial distribution pattern, and paleoenvironment. Science China Earth
+    Sciences 64(11): 1844–1859. doi:10.1007/s11430-020-9724-7'
 - kind: literature
-  text: 'Chapman, Duane C.; Davis, Jeremiah J.; Jenkins, Jill A.; Kocovsky, Patrick M.; Miner, Jeffrey G.; Farver, John; Jackson,
-    P. Ryan 2013. First evidence of grass carp recruitment in the Great Lakes Basin. Journal of Great Lakes Research 39(4):
-    547–554. doi:10.1016/j.jglr.2013.09.019'
+  text: 'Chapman, Duane C.; Davis, Jeremiah J.; Jenkins, Jill A.; Kocovsky, Patrick M.; Miner, Jeffrey G.; Farver,
+    John; Jackson, P. Ryan 2013. First evidence of grass carp recruitment in the Great Lakes Basin. Journal of Great
+    Lakes Research 39(4): 547–554. doi:10.1016/j.jglr.2013.09.019'
 - kind: literature
-  text: 'Cho YD, Yoon YH, Choi SH, Park SM, Kim JY 2013. Acute hepatitis and acute kidney insufficiency caused by ingestion
-    of raw grass carp gall bladder. Emergency Medicine Australasia 25(6): 608–609. doi:10.1111/1742-6723.12137'
+  text: 'Cho YD, Yoon YH, Choi SH, Park SM, Kim JY 2013. Acute hepatitis and acute kidney insufficiency caused by
+    ingestion of raw grass carp gall bladder. Emergency Medicine Australasia 25(6): 608–609. doi:10.1111/1742-6723.12137'
 - kind: database
-  text: Catalogue of Life, latest release — Ctenopharyngodon Steindachner, 1866 and its accepted living species (downloaded
-    2026-12-26).
+  text: Catalogue of Life, latest release — Ctenopharyngodon Steindachner, 1866 and its accepted living species
+    (downloaded 2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV6TF
 - kind: encyclopedia
   text: Wikipedia contributors. “Grass carp”. English Wikipedia, revision 1386491101.
@@ -138,5 +106,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

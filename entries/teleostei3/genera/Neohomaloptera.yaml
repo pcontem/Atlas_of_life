@@ -28,21 +28,21 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - ID
+  countries: [ID]
   introduced: []
   records: 9
   gbif_key: 2358749
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Known for decades from two specimens collected in 1940; fish from blackwater are much more orange than
+  those from clear water.
 images:
 - kind: photo
   file: Neohomaloptera johorensis.jpg
@@ -67,7 +67,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Neohomaloptera Herre, 1944 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Neohomaloptera Herre, 1944 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVCJ6
 - kind: encyclopedia
   text: Wikipedia contributors. “Neohomaloptera”. English Wikipedia, revision 1363067889.
@@ -82,5 +83,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

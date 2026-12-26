@@ -9,10 +9,8 @@ type_species_note: ''
 summary: Naked carps of Tibetan lakes, among them the scaleless carp of Qinghai Lake.
 extant: true
 size:
-  length_m:
-  - 0.5
-  - 0.5
-  note: Greatest total length given by the cited Wikipedia article.
+  length_m: null
+  note: No size of its own in the harvested sources (pending).
 age:
   first_ma: 0.0117
   last_ma: 0
@@ -84,14 +82,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CN
+  countries: [CN]
   introduced: []
   records: 54
   gbif_key: 2361995
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -135,7 +132,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Gymnocypris Günther, 1868 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Gymnocypris Günther, 1868 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVB42
 - kind: encyclopedia
   text: Wikipedia contributors. “Schizopygopsis”. English Wikipedia, revision 1369821085.
@@ -151,4 +149,5 @@ curation:
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - 'Validity (M1): accepted by the Catalogue of Life, but English Wikipedia places its species in Schizopygopsis.'
   reviews: []

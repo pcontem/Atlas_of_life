@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Carplets, small fishes of south Asian ponds rich in vitamin A and eaten whole.
 extant: true
 size:
-  length_m:
-  - 0.2
-  - 0.2
+  length_m: [0.2, 0.2]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -54,17 +52,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BD
-  - IN
-  - MM
-  - TH
+  countries: [BD, IN, MM, TH]
   introduced: []
   records: 49
   gbif_key: 2361125
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -185,7 +179,8 @@ sources:
   text: Paleobiology Database — taxon and occurrence records for Amblypharyngodon (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Amblypharyngodon
 - kind: database
-  text: Catalogue of Life, latest release — Amblypharyngodon Bleeker, 1860 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Amblypharyngodon Bleeker, 1860 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KTWXG
 - kind: encyclopedia
   text: Wikipedia contributors. “Carplet”. English Wikipedia, revision 1354657398.

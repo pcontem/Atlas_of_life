@@ -328,28 +328,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BE
-  - CH
-  - DE
-  - DK
-  - ES
-  - FI
-  - FR
-  - GB
-  - IT
-  - NL
-  - 'NO'
-  - PT
-  - RU
-  - SE
-  - UA
+  countries: [BE, CH, DE, DK, ES, FI, FR, GB, IT, NL, 'NO', PT, RU, SE, UA]
   introduced: []
   records: 335710
   gbif_key: 2362898
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -513,14 +498,15 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Buj I. 2010. Morphological comparison of bleaks (Alburnus, Cyprinidae) from the Adriatic Basin with the description
-    of a new species. Folia Zoologica 59(2): 129–141. doi:10.25225/fozo.v59.i2.a8.2010'
+  text: 'Buj I. 2010. Morphological comparison of bleaks (Alburnus, Cyprinidae) from the Adriatic Basin with the
+    description of a new species. Folia Zoologica 59(2): 129–141. doi:10.25225/fozo.v59.i2.a8.2010'
 - kind: literature
   text: 'Sheraliev, Bakhtiyor; Khalimov, Sharofiddin; Rakhmonov, Murodjon; Komilova, Dildorakhon; Nazarov, Mukhammadrasul;
-    Umarov, Fayoziddin; Azamov, Obboskhon 2025. New records and range extension of Alburnus chalcoides (Güldenstädt, 1772)
-    (Teleostei, Cyprinidae) from the upper  Syr Darya River, Uzbekistan. Check List 21(4): 755–761. doi:10.15560/21.4.755'
+    Umarov, Fayoziddin; Azamov, Obboskhon 2025. New records and range extension of Alburnus chalcoides (Güldenstädt,
+    1772) (Teleostei, Cyprinidae) from the upper  Syr Darya River, Uzbekistan. Check List 21(4): 755–761. doi:10.15560/21.4.755'
 - kind: database
-  text: Catalogue of Life, latest release — Alburnus Rafinesque, 1820 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Alburnus Rafinesque, 1820 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KTWV8
 - kind: encyclopedia
   text: Wikipedia contributors. “Alburnus”. English Wikipedia, revision 1382800898.

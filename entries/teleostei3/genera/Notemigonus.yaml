@@ -28,22 +28,20 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CA
-  - US
+  countries: [CA, US]
   introduced: []
   records: 21869
   gbif_key: 2363713
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Eats plankton, small crustaceans, insects, plants and algae.
 images:
 - kind: photo
   file: Notemigonus chrysoleucas.jpg
@@ -92,17 +90,18 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Schönhuth, Susana; Vukić, Jasna; Šanda, Radek; Yang, Lei; Mayden, Richard L. 2018. Phylogenetic relationships and
-    classification of the Holarctic family Leuciscidae (Cypriniformes: Cyprinoidei). Molecular Phylogenetics and Evolution
-    127: 781–799. doi:10.1016/j.ympev.2018.06.026'
+  text: 'Schönhuth, Susana; Vukić, Jasna; Šanda, Radek; Yang, Lei; Mayden, Richard L. 2018. Phylogenetic relationships
+    and classification of the Holarctic family Leuciscidae (Cypriniformes: Cyprinoidei). Molecular Phylogenetics
+    and Evolution 127: 781–799. doi:10.1016/j.ympev.2018.06.026'
 - kind: literature
-  text: 'Stone, N.S.; Kelly, A.M.; Roy, L.A. 2016. A Fish of Weedy Waters: Golden Shiner Biology and Culture. Journal of the
-    World Aquaculture Society 47(2): 152-200. doi:10.1111/jwas.12269'
+  text: 'Stone, N.S.; Kelly, A.M.; Roy, L.A. 2016. A Fish of Weedy Waters: Golden Shiner Biology and Culture. Journal
+    of the World Aquaculture Society 47(2): 152-200. doi:10.1111/jwas.12269'
 - kind: literature
-  text: 'Burkhead, N.M.; Williams, J.D. 1991. An intergeneric hybrid of a native minnow, the golden shiner, and an exotic
-    minnow, the rudd. Transactions of the American Fisheries Society 120(6): 781–795. doi:10.1577/1548-8659(1991)120<0781:AIHOAN>2.3.CO;2'
+  text: 'Burkhead, N.M.; Williams, J.D. 1991. An intergeneric hybrid of a native minnow, the golden shiner, and
+    an exotic minnow, the rudd. Transactions of the American Fisheries Society 120(6): 781–795. doi:10.1577/1548-8659(1991)120<0781:AIHOAN>2.3.CO;2'
 - kind: database
-  text: Catalogue of Life, latest release — Notemigonus Rafinesque, 1819 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Notemigonus Rafinesque, 1819 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVLYH
 - kind: encyclopedia
   text: Wikipedia contributors. “Golden shiner”. English Wikipedia, revision 1380222732.
@@ -117,5 +116,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

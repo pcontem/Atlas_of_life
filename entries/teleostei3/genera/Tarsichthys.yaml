@@ -29,25 +29,20 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bavaria
-  - North Rhine-Westfalia
+  regions: [Bavaria, North Rhine-Westfalia]
   interval: MP 30
   occurrences: 3
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: [unnamed-oberleichtersbach-germany, unnamed-rott-germany]
 - formation: Niveau du gypse d'Aix
   group: ''
   members: []
   country: France
-  regions:
-  - Bouches-Du-Rhone
+  regions: [Bouches-Du-Rhone]
   interval: Chattian
   occurrences: 2
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: niveau-du-gypse-d-aix-france
 fossil_material:
   holotype: ''
   material: ''
@@ -66,8 +61,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: F. G. Troschel. 1854. Ueber die fossilen Fische aus der Braunkohle des Siebengebirges. Verhandlungen des Naturhistorischen
-    Vereines der preussischen Rheinlande und Westfalens 11:1-28
+  text: F. G. Troschel. 1854. Ueber die fossilen Fische aus der Braunkohle des Siebengebirges. Verhandlungen des
+    Naturhistorischen Vereines der preussischen Rheinlande und Westfalens 11:1-28
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Tarsichthys (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tarsichthys

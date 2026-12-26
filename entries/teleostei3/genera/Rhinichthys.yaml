@@ -82,15 +82,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CA
-  - US
+  countries: [CA, US]
   introduced: []
   records: 20687
   gbif_key: 2359788
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -218,11 +216,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Earley, Timothy S.; Whitlock, Naomi; Taylor, Samuel J.; Machado-Allison, Antonio; Chernoff, Barry 2024. Description
-    and phylogenetic implications of a de novo mitochondrial genome of Rhinichthys atratulus (Teleostei: Leuciscidae) from
-    Connecticut. Scientific Reports 14(1). doi:10.1038/s41598-024-83134-8'
+  text: 'Earley, Timothy S.; Whitlock, Naomi; Taylor, Samuel J.; Machado-Allison, Antonio; Chernoff, Barry 2024.
+    Description and phylogenetic implications of a de novo mitochondrial genome of Rhinichthys atratulus (Teleostei:
+    Leuciscidae) from Connecticut. Scientific Reports 14(1). doi:10.1038/s41598-024-83134-8'
 - kind: database
-  text: Catalogue of Life, latest release — Rhinichthys Agassiz, 1849 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Rhinichthys Agassiz, 1849 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVR3S
 - kind: encyclopedia
   text: Wikipedia contributors. “Rhinichthys”. English Wikipedia, revision 1383933174.

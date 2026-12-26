@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The gora chela, a slender silver fish of northern India and Bangladesh.
 extant: true
 size:
-  length_m:
-  - 0.245
-  - 0.245
+  length_m: [0.245, 0.245]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -34,16 +32,16 @@ distribution:
   introduced: []
   records: 1
   gbif_key: 2367600
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Takes insects, larvae and crustaceans at or near the surface.
 images: []
 silhouette:
   src: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/vector.svg
@@ -56,10 +54,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Nirupama Agrawal 1988. A new species of the monogenea genus Heteromazocraes Mamaev, 1981, from a freshwater cyprinid
-    Securicula gora (Ham.) from the Lucknow district, India. Systematic Parasitology 11(1): 59–64. doi:10.1007/BF00006977'
+  text: 'Nirupama Agrawal 1988. A new species of the monogenea genus Heteromazocraes Mamaev, 1981, from a freshwater
+    cyprinid Securicula gora (Ham.) from the Lucknow district, India. Systematic Parasitology 11(1): 59–64. doi:10.1007/BF00006977'
 - kind: database
-  text: Catalogue of Life, latest release — Securicula Günther, 1868 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Securicula Günther, 1868 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV5NN
 - kind: encyclopedia
   text: Wikipedia contributors. “Securicula”. English Wikipedia, revision 1355333734.
@@ -74,5 +73,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

@@ -6,13 +6,11 @@ placement_note: ''
 authority: Fang 1936
 type_species: ''
 type_species_note: ''
-summary: Golden-line barbels, the largest group of cave fishes in the world, some blind and with a horn on the head, from
-  south-western China.
+summary: Golden-line barbels, the largest group of cave fishes in the world, some blind and with a horn on the head,
+  from south-western China.
 extant: true
 size:
-  length_m:
-  - 0.23
-  - 0.23
+  length_m: [0.23, 0.23]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -547,21 +545,21 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CN
+  countries: [CN]
   introduced: []
   records: 8
   gbif_key: 2359891
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Almost all species live in or near caves. Many have lost scales, colour or sight, and some have a hump
+  or a horn on the head whose use is unknown.
 images:
 - kind: photo
   file: Zhao et al. - 2011 - Out of sight out of mind current knowledge of Chinese cave fishes 2.png
@@ -571,7 +569,8 @@ images:
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2011-12-01'
-  caption: 'Sinocyclocheilus: Zhao et al. - 2011 - Out of sight out of mind current knowledge of Chinese cave fishes 2'
+  caption: 'Sinocyclocheilus: Zhao et al. - 2011 - Out of sight out of mind current knowledge of Chinese cave fishes
+    2'
   width: 1422
   height: 960
   review: unreviewed
@@ -600,17 +599,18 @@ sources:
 - kind: literature
   text: 'Aldemaro Romero 2009. The Hypogean fishes of China. Environ Biol Fish 86(1): 211–278. doi:10.1007/s10641-009-9441-3'
 - kind: literature
-  text: 'Yang, Na 2021. Molecular phylogenetics and evolutionary history of Sinocyclocheilus (Cypriniformes: Cyprinidae) species
-    within Barbinae in China. Environmental Biology of Fishes 104(9): 1149–1162. doi:10.1007/s10641-021-01143-2'
+  text: 'Yang, Na 2021. Molecular phylogenetics and evolutionary history of Sinocyclocheilus (Cypriniformes: Cyprinidae)
+    species within Barbinae in China. Environmental Biology of Fishes 104(9): 1149–1162. doi:10.1007/s10641-021-01143-2'
 - kind: literature
-  text: 'Zhao, Y.-H.; Gozlan, R. E.; Zhang, C.-G. 2011. Out of sight out of mind: current knowledge of Chinese cave fishes.
-    Journal of Fish Biology 79(6): 1545–1562. doi:10.1111/j.1095-8649.2011.03066.x'
+  text: 'Zhao, Y.-H.; Gozlan, R. E.; Zhang, C.-G. 2011. Out of sight out of mind: current knowledge of Chinese cave
+    fishes. Journal of Fish Biology 79(6): 1545–1562. doi:10.1111/j.1095-8649.2011.03066.x'
 - kind: literature
-  text: 'Yang, Lei; Mayden, Richard L.; Sado, Tetsuya; He, Shunping; Saitoh, Kenji; Miya, Masaki 2010. Molecular phylogeny
-    of the fishes traditionally referred to Cyprinini sensu stricto (Teleostei: Cypriniformes): Molecular phylogeny of Cyprinini
-    sensu stricto. Zoologica Scripta 39(6): 527–550. doi:10.1111/j.1463-6409.2010.00443.x'
+  text: 'Yang, Lei; Mayden, Richard L.; Sado, Tetsuya; He, Shunping; Saitoh, Kenji; Miya, Masaki 2010. Molecular
+    phylogeny of the fishes traditionally referred to Cyprinini sensu stricto (Teleostei: Cypriniformes): Molecular
+    phylogeny of Cyprinini sensu stricto. Zoologica Scripta 39(6): 527–550. doi:10.1111/j.1463-6409.2010.00443.x'
 - kind: database
-  text: Catalogue of Life, latest release — Sinocyclocheilus Fang, 1936 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Sinocyclocheilus Fang, 1936 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVTHS
 - kind: encyclopedia
   text: Wikipedia contributors. “Sinocyclocheilus”. English Wikipedia, revision 1380623937.
@@ -625,5 +625,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; completeness.'
   reviews: []

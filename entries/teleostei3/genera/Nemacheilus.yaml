@@ -358,17 +358,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - ID
-  - IN
-  - MY
-  - TH
+  countries: [ID, IN, MY, TH]
   introduced: []
   records: 115
   gbif_key: 6759124
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -513,8 +509,8 @@ images:
   file: Nemacheilus fasciatus Bleeker.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/4/41/Nemacheilus_fasciatus_Bleeker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Nemacheilus_fasciatus_Bleeker.jpg
-  artist: Published by Zoologische Mededelingen, at http://www.zoologischemededelingen.nl . Creative commons license published
-    on main page.
+  artist: Published by Zoologische Mededelingen, at http://www.zoologischemededelingen.nl . Creative commons license
+    published on main page.
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: '2012-11-12'
@@ -533,11 +529,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Page, Lawrence M.; Pfeiffer, John M.; Suksri, Siriwan; Randall, Zachary S.; Boyd, David A. 2020. Variation in the
-    Arrow Loach, Nemacheilus masyae (Cypriniformes: Nemacheilidae), in Mainland Southeast Asia with Description of a New Species.
-    Copeia 108(2): 392–402. doi:10.1643/CI-19-305'
+  text: 'Page, Lawrence M.; Pfeiffer, John M.; Suksri, Siriwan; Randall, Zachary S.; Boyd, David A. 2020. Variation
+    in the Arrow Loach, Nemacheilus masyae (Cypriniformes: Nemacheilidae), in Mainland Southeast Asia with Description
+    of a New Species. Copeia 108(2): 392–402. doi:10.1643/CI-19-305'
 - kind: database
-  text: Catalogue of Life, latest release — Nemacheilus Bleeker, 1863 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Nemacheilus Bleeker, 1863 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVL3V
 - kind: encyclopedia
   text: Wikipedia contributors. “Nemacheilus”. English Wikipedia, revision 1369403695.

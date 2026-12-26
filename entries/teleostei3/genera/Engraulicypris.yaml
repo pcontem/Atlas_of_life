@@ -70,18 +70,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - MW
-  - MZ
-  - SZ
-  - UG
-  - ZA
+  countries: [MW, MZ, SZ, UG, ZA]
   introduced: []
   records: 3022
   gbif_key: 2367505
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -113,10 +108,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Megan A. Riddin 2016. Phylogeographic, morphometric and taxonomic re-evaluation of the river sardine, Mesobola brevianalis
-    (Boulenger, 1908) (Teleostei, Cyprinidae, Chedrini). ZooKeys(641): 121–150. doi:10.3897/zookeys.641.10434'
+  text: 'Megan A. Riddin 2016. Phylogeographic, morphometric and taxonomic re-evaluation of the river sardine, Mesobola
+    brevianalis (Boulenger, 1908) (Teleostei, Cyprinidae, Chedrini). ZooKeys(641): 121–150. doi:10.3897/zookeys.641.10434'
 - kind: database
-  text: Catalogue of Life, latest release — Engraulicypris Günther, 1894 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Engraulicypris Günther, 1894 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV7MM
 - kind: encyclopedia
   text: Wikipedia contributors. “Engraulicypris”. English Wikipedia, revision 1354648626.

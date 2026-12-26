@@ -78,23 +78,20 @@ formations:
   group: ''
   members: []
   country: Greece
-  regions:
-  - Lesvos
+  regions: [Lesvos]
   interval: Early Miocene
   occurrences: 1
-  ma:
-  - 15.98
-  - 23.04
+  ma: [15.98, 23.04]
+  id: unnamed-gavathas-greece
 distribution:
   summary: ''
-  countries:
-  - OM
+  countries: [OM]
   introduced: []
   records: 22
   gbif_key: 2363435
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -150,8 +147,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: T. Argyriou. 2022. The Fossil Record of Ray-Finned Fishes (Actinopterygii) in Greece. Fossil Vertebrates of Greece
-    1:91-142
+  text: T. Argyriou. 2022. The Fossil Record of Ray-Finned Fishes (Actinopterygii) in Greece. Fossil Vertebrates
+    of Greece 1:91-142
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cyprinion (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cyprinion

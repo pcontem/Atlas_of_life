@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The longfin dace of desert streams of Arizona, New Mexico and Mexico.
 extant: true
 size:
-  length_m:
-  - 0.1
-  - 0.1
+  length_m: [0.1, 0.1]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,21 +28,20 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - US
+  countries: [US]
   introduced: []
   records: 272
   gbif_key: 2359112
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Eats invertebrates, plankton, algae and detritus. In droughts it can shelter in mats of algae and detritus.
 images:
 - kind: photo
   file: Agosia chrysogaster 188561078.jpg
@@ -132,5 +129,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

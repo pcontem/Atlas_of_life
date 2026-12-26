@@ -27,26 +27,22 @@ species:
 formations:
 - formation: Ville
   group: ''
-  members:
-  - Frimmersdorf
+  members: [Frimmersdorf]
   country: Germany
   regions: []
   interval: MN 5
   occurrences: 1
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: ville-germany
 - formation: Niveau du gypse d'Aix
   group: ''
   members: []
   country: France
-  regions:
-  - Bouches-Du-Rhone
+  regions: [Bouches-Du-Rhone]
   interval: Chattian
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: niveau-du-gypse-d-aix-france
 fossil_material:
   holotype: ''
   material: ''
@@ -66,8 +62,8 @@ silhouette:
 sources:
 - kind: literature
   text: T. Mors, F. Hocht, and B. Wutzler. 2000. Die erst Wirbeltierfauna aus der miozanen Braunkohle der Niederrheinischen
-    Bucht (Ville-Schichten, Tagebau Hambach) [The first vertebrate fauna from the Miocene Ville Series of the Lower Rhine
-    Embayment (Hambach open cast mine, western Germany)]. Paläontologische Zeitschrift 74(1/2):145-170
+    Bucht (Ville-Schichten, Tagebau Hambach) [The first vertebrate fauna from the Miocene Ville Series of the Lower
+    Rhine Embayment (Hambach open cast mine, western Germany)]. Paläontologische Zeitschrift 74(1/2):145-170
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Palaeotinca (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeotinca

@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The South European nase of northern Italy and Slovenia, now critically endangered.
 extant: true
 size:
-  length_m:
-  - 0.3
-  - 0.3
+  length_m: [0.3, 0.3]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,21 +28,20 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - IT
+  countries: [IT]
   introduced: []
   records: 1355
   gbif_key: 2360198
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Eats algae and water insects. It migrates in groups to spawn over gravel in fast water.
 images:
 - kind: photo
   file: Protochondrostoma genei.jpg
@@ -69,11 +66,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Robalo, J. I. 2007. Re-examination and phylogeny of the genus Chondrostoma based on mitochondrial and nuclear data
-    and the definition of 5 new genera. Molecular Phylogenetics and Evolution 42(2): 362–372. doi:10.1016/j.ympev.2006.07.003'
+  text: 'Robalo, J. I. 2007. Re-examination and phylogeny of the genus Chondrostoma based on mitochondrial and nuclear
+    data and the definition of 5 new genera. Molecular Phylogenetics and Evolution 42(2): 362–372. doi:10.1016/j.ympev.2006.07.003'
 - kind: database
-  text: Catalogue of Life, latest release — Protochondrostoma Robalo, Almada, Levy & Doadrio, 2007 and its accepted living
-    species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Protochondrostoma Robalo, Almada, Levy & Doadrio, 2007 and its accepted
+    living species (downloaded 2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV4LR
 - kind: encyclopedia
   text: Wikipedia contributors. “South European nase”. English Wikipedia, revision 1362652774.
@@ -88,5 +85,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

@@ -35,25 +35,20 @@ formations:
   group: ''
   members: []
   country: Germany
-  regions:
-  - Bavaria
-  - North Rhine-Westfalia
+  regions: [Bavaria, North Rhine-Westfalia]
   interval: MP 30
   occurrences: 4
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: [unnamed-oberleichtersbach-germany, unnamed-rott-germany]
 - formation: Enspel
   group: ''
   members: []
   country: Germany
-  regions:
-  - Rheinland-Pfalz
+  regions: [Rheinland-Pfalz]
   interval: MP 28
   occurrences: 1
-  ma:
-  - 23.04
-  - 27.3
+  ma: [23.04, 27.3]
+  id: enspel-germany
 fossil_material:
   holotype: ''
   material: ''
@@ -72,9 +67,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: J. Gaudant. 1988. Mise au point sur lʼichthyofaune oligocène de Rott, Stösschen et Orsberg (Allemagne) [A rectification
-    of the oligocene fish-fauna from Rott, Stösschen and Orsberg(Germany)]. Comptes Rendus de l'Academie des Sciences Paris,
-    Série II 306:831-834
+  text: J. Gaudant. 1988. Mise au point sur lʼichthyofaune oligocène de Rott, Stösschen et Orsberg (Allemagne) [A
+    rectification of the oligocene fish-fauna from Rott, Stösschen and Orsberg(Germany)]. Comptes Rendus de l'Academie
+    des Sciences Paris, Série II 306:831-834
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Palaeorutilus (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeorutilus

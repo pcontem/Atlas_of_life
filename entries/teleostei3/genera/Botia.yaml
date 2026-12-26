@@ -82,21 +82,20 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - IN
+  countries: [IN]
   introduced: []
   records: 16
   gbif_key: 2358815
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Raises sharp spines when threatened and makes a loud clicking noise, often while feeding.
 images:
 - kind: life
   file: Botia almorhae Day 154.jpg
@@ -253,8 +252,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Kottelat, M. 2004. Botia kubotai, a new species of loach (Teleostei: Cobitidae) from the Ataran River basin (Myanmar),
-    with comments on botiine nomenclature and diagnosis of a new genus. Zootaxa 401: 1–18. doi:10.11646/zootaxa.401.1.1'
+  text: 'Kottelat, M. 2004. Botia kubotai, a new species of loach (Teleostei: Cobitidae) from the Ataran River basin
+    (Myanmar), with comments on botiine nomenclature and diagnosis of a new genus. Zootaxa 401: 1–18. doi:10.11646/zootaxa.401.1.1'
 - kind: database
   text: Catalogue of Life, latest release — Botia Gray, 1831 and its accepted living species (downloaded 2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KTZP9
@@ -271,5 +270,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

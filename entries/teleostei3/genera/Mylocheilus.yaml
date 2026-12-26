@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The peamouth of north-western North America and its Pliocene relatives.
 extant: true
 size:
-  length_m:
-  - 0.36
-  - 0.36
+  length_m: [0.36, 0.36]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,22 +28,20 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CA
-  - US
+  countries: [CA, US]
   introduced: []
   records: 270
   gbif_key: 2360912
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Stays near the bottom. Breeding males have a red stripe along the sides.
 images:
 - kind: life
   file: FMIB 34322 Mylocheilus caurinus (Rich) Columbia chub.jpeg
@@ -130,13 +126,15 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'N. Aspinwall 1993. A long-term study of hybridization between the peamouth, Mylocheilus caurinus, and the redside
-    shiner, Richardsonius balteatus, at Stave Lake, British Columbia. Canadian Journal of Zoology 71(3): 550–560. doi:10.1139/Z93-076'
+  text: 'N. Aspinwall 1993. A long-term study of hybridization between the peamouth, Mylocheilus caurinus, and the
+    redside shiner, Richardsonius balteatus, at Stave Lake, British Columbia. Canadian Journal of Zoology 71(3):
+    550–560. doi:10.1139/Z93-076'
 - kind: literature
   text: 'George F. Weisel 1954. A Rediscovered Cyprinid Hybrid from Western Montana, Mylocheilus caurinum × Richardsonius
     balteatus balteatus. Copeia 1954(4): 278–282. doi:10.2307/1440042'
 - kind: database
-  text: Catalogue of Life, latest release — Mylocheilus Agassiz, 1855 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Mylocheilus Agassiz, 1855 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVLKC
 - kind: encyclopedia
   text: Wikipedia contributors. “Peamouth”. English Wikipedia, revision 1388979608.
@@ -151,5 +149,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

@@ -28,21 +28,20 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - US
+  countries: [US]
   introduced: []
   records: 10
   gbif_key: 2362068
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Lives in water as warm as 38 °C. A horny sheath on both jaws and a long gut fit its mixed diet.
 images: []
 silhouette:
   src: https://images.phylopic.org/images/8027b226-bb3c-4b6d-a049-0ff58836ab9f/vector.svg
@@ -55,7 +54,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Eremichthys Hubbs & Miller, 1948 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Eremichthys Hubbs & Miller, 1948 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVB3K
 - kind: encyclopedia
   text: Wikipedia contributors. “Desert dace”. English Wikipedia, revision 1384140537.
@@ -70,5 +70,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

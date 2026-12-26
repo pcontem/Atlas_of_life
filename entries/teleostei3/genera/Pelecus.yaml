@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The sabre carp or ziege, a blade-shaped open-water fish of eastern Europe and western Asia.
 extant: true
 size:
-  length_m:
-  - 0.4
-  - 0.4
+  length_m: [0.4, 0.4]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,20 +28,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AT
-  - DE
-  - FI
-  - HU
-  - RU
-  - SE
-  - UA
+  countries: [AT, DE, FI, HU, RU, SE, UA]
   introduced: []
   records: 1333
   gbif_key: 2367037
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -77,15 +68,16 @@ images:
   height: 345
   review: unreviewed
 - kind: photo
-  file: Pelecus cultratus - 1726 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ15000156.tif
+  file: Pelecus cultratus - 1726 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ15000156.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Pelecus_cultratus_-_1726_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15000156.tif/lossy-page1-960px-Pelecus_cultratus_-_1726_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15000156.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Pelecus_cultratus_-_1726_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15000156.tif
   artist: Unknown (no author on the Commons page)
   license: Public domain
   license_url: ''
   date: '1726 date '
-  caption: Pelecus cultratus - 1726 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
-    IZ15000156
+  caption: Pelecus cultratus - 1726 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ15000156
   width: 4827
   height: 3242
   review: unreviewed
@@ -136,8 +128,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Liu, Zhengwen; Herzig, Alois 1996. Food and feeding behaviour of a planktivorous cyprinid, Pelecus cultratus (L.),
-    in a shallow eutrophic lake, Neusiedler See (Austria). Hydrobiologia 333(2): 71–77. doi:10.1007/BF00017569'
+  text: 'Liu, Zhengwen; Herzig, Alois 1996. Food and feeding behaviour of a planktivorous cyprinid, Pelecus cultratus
+    (L.), in a shallow eutrophic lake, Neusiedler See (Austria). Hydrobiologia 333(2): 71–77. doi:10.1007/BF00017569'
 - kind: database
   text: Catalogue of Life, latest release — Pelecus Agassiz, 1835 and its accepted living species (downloaded 2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVNXM

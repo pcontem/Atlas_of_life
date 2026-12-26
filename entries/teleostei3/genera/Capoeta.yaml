@@ -244,16 +244,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AM
-  - IL
-  - PS
+  countries: [AM, IL, PS]
   introduced: []
   records: 500
   gbif_key: 2360412
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -371,15 +368,16 @@ images:
   height: 1225
   review: unreviewed
 - kind: photo
-  file: Cyprinus capoeta - 1788 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ15000093.tif
+  file: Cyprinus capoeta - 1788 - Print - Iconographia Zoologica - Special Collections University of Amsterdam -
+    UBA01 IZ15000093.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cyprinus_capoeta_-_1788_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15000093.tif/lossy-page1-960px-Cyprinus_capoeta_-_1788_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15000093.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Cyprinus_capoeta_-_1788_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15000093.tif
   artist: Unknown (no author on the Commons page)
   license: Public domain
   license_url: ''
   date: '1788 date '
-  caption: Cyprinus capoeta - 1788 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
-    IZ15000093
+  caption: Cyprinus capoeta - 1788 - Print - Iconographia Zoologica - Special Collections University of Amsterdam
+    - UBA01 IZ15000093
   width: 2538
   height: 3258
   review: unreviewed
@@ -387,12 +385,13 @@ images:
   file: Fishes in upper Kura and Aras river drainages (10.3897-zse.96.52241) Figure 2 (cropped) Barbus cyri.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Fishes_in_upper_Kura_and_Aras_river_drainages_%2810.3897-zse.96.52241%29_Figure_2_%28cropped%29_Barbus_cyri.jpg/960px-Fishes_in_upper_Kura_and_Aras_river_drainages_%2810.3897-zse.96.52241%29_Figure_2_%28cropped%29_Barbus_cyri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Fishes_in_upper_Kura_and_Aras_river_drainages_(10.3897-zse.96.52241)_Figure_2_(cropped)_Barbus_cyri.jpg
-  artist: 'Kaya C, Bayçelebi E, Turan D (2020) Taxonomic assessment and distribution of fishes in upper Kura and Aras river
-    drainages. Zoosystematics and Evolution 96(2): 325-344. https://doi.org/10.3897/zse.96.52241'
+  artist: 'Kaya C, Bayçelebi E, Turan D (2020) Taxonomic assessment and distribution of fishes in upper Kura and
+    Aras river drainages. Zoosystematics and Evolution 96(2): 325-344. https://doi.org/10.3897/zse.96.52241'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-06-15'
-  caption: 'Capoeta: Fishes in upper Kura and Aras river drainages (10.3897-zse.96.52241) Figure 2 (cropped) Barbus cyri'
+  caption: 'Capoeta: Fishes in upper Kura and Aras river drainages (10.3897-zse.96.52241) Figure 2 (cropped) Barbus
+    cyri'
   width: 1961
   height: 580
   review: unreviewed
@@ -400,8 +399,8 @@ images:
   file: Fishes in upper Kura and Aras river drainages (10.3897-zse.96.52241) Figure 2.jpg
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Fishes_in_upper_Kura_and_Aras_river_drainages_%2810.3897-zse.96.52241%29_Figure_2.jpg/960px-Fishes_in_upper_Kura_and_Aras_river_drainages_%2810.3897-zse.96.52241%29_Figure_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Fishes_in_upper_Kura_and_Aras_river_drainages_(10.3897-zse.96.52241)_Figure_2.jpg
-  artist: 'Kaya C, Bayçelebi E, Turan D (2020) Taxonomic assessment and distribution of fishes in upper Kura and Aras river
-    drainages. Zoosystematics and Evolution 96(2): 325-344. https://doi.org/10.3897/zse.96.52241'
+  artist: 'Kaya C, Bayçelebi E, Turan D (2020) Taxonomic assessment and distribution of fishes in upper Kura and
+    Aras river drainages. Zoosystematics and Evolution 96(2): 325-344. https://doi.org/10.3897/zse.96.52241'
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2020-06-15'
@@ -420,17 +419,19 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Levin, Boris A.; Freyhof, Jörg; Lajbner, Zdeněk; Perea, Silvia; Abdoli, Asghar; Gaffaroğlu, Muhammet; Özuluğ, Müfit;
-    Rubenyan, Haikaz R.; Salnikov, Vladimir B. 2012. Phylogenetic relationships of the algae scraping cyprinid genus Capoeta
-    (Teleostei: Cyprinidae). Molecular Phylogenetics and Evolution 62(1): 542–549. doi:10.1016/j.ympev.2011.09.004'
+  text: 'Levin, Boris A.; Freyhof, Jörg; Lajbner, Zdeněk; Perea, Silvia; Abdoli, Asghar; Gaffaroğlu, Muhammet; Özuluğ,
+    Müfit; Rubenyan, Haikaz R.; Salnikov, Vladimir B. 2012. Phylogenetic relationships of the algae scraping cyprinid
+    genus Capoeta (Teleostei: Cyprinidae). Molecular Phylogenetics and Evolution 62(1): 542–549. doi:10.1016/j.ympev.2011.09.004'
 - kind: literature
-  text: 'Ghanavi, Hamid Reza; Gonzalez, Elena G.; Doadrio, Ignacio 2016. Phylogenetic relationships of freshwater fishes of
-    the genus Capoeta (Actinopterygii, Cyprinidae) in Iran. Ecology and Evolution 6(22): 8205–8222. doi:10.1002/ece3.2411'
+  text: 'Ghanavi, Hamid Reza; Gonzalez, Elena G.; Doadrio, Ignacio 2016. Phylogenetic relationships of freshwater
+    fishes of the genus Capoeta (Actinopterygii, Cyprinidae) in Iran. Ecology and Evolution 6(22): 8205–8222. doi:10.1002/ece3.2411'
 - kind: literature
-  text: 'Turan, Davut; Kaya, Cüneyt; Aksu, İsmail; Bektaş, Yusuf 2022. Paracapoeta, a new genus of the Cyprinidae from Mesopotamia,
-    Cilicia and Levant (Teleostei, Cypriniformes). Zoosystematics and Evolution 98(2): 201–212. doi:10.3897/ZSE.98.81463'
+  text: 'Turan, Davut; Kaya, Cüneyt; Aksu, İsmail; Bektaş, Yusuf 2022. Paracapoeta, a new genus of the Cyprinidae
+    from Mesopotamia, Cilicia and Levant (Teleostei, Cypriniformes). Zoosystematics and Evolution 98(2): 201–212.
+    doi:10.3897/ZSE.98.81463'
 - kind: database
-  text: Catalogue of Life, latest release — Capoeta Valenciennes, 1842 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Capoeta Valenciennes, 1842 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV36C
 - kind: encyclopedia
   text: Wikipedia contributors. “Capoeta”. English Wikipedia, revision 1370868628.

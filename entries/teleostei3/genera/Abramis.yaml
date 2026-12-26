@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The common bream, a deep-bodied bottom feeder of European lakes and slow rivers.
 extant: true
 size:
-  length_m:
-  - 0.9
-  - 0.9
+  length_m: [0.9, 0.9]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,32 +28,20 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BE
-  - CH
-  - DE
-  - DK
-  - FI
-  - FR
-  - GB
-  - NL
-  - 'NO'
-  - RU
-  - SE
-  - UA
+  countries: [BE, CH, DE, DK, FI, FR, GB, NL, 'NO', RU, SE, UA]
   introduced: []
   records: 271717
   gbif_key: 2363407
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Lower reaches of rivers and nutrient-rich lakes and ponds with muddy bottoms and plenty of algae.
 images:
 - kind: photo
   file: Abramis brama (Pieni).jpg
@@ -82,14 +68,16 @@ images:
   height: 2112
   review: unreviewed
 - kind: photo
-  file: Abramis brama - 1726 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ15000124.tif
+  file: Abramis brama - 1726 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01
+    IZ15000124.tif
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Abramis_brama_-_1726_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15000124.tif/lossy-page1-960px-Abramis_brama_-_1726_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15000124.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Abramis_brama_-_1726_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15000124.tif
   artist: Unknown (no author on the Commons page)
   license: Public domain
   license_url: ''
   date: '1726 date '
-  caption: Abramis brama - 1726 - Print - Iconographia Zoologica - Special Collections University of Amsterdam - UBA01 IZ15000124
+  caption: Abramis brama - 1726 - Print - Iconographia Zoologica - Special Collections University of Amsterdam -
+    UBA01 IZ15000124
   width: 4838
   height: 3235
   review: unreviewed
@@ -191,5 +179,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

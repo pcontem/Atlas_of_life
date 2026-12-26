@@ -186,37 +186,32 @@ formations:
   group: ''
   members: []
   country: China
-  regions:
-  - Guangdong
-  - Shensi
-  - Yunnan
+  regions: [Guangdong, Shensi, Yunnan]
   interval: Late Eocene–Piacenzian
   occurrences: 3
-  ma:
-  - 2.58
-  - 37.71
+  ma: [2.58, 37.71]
+  id:
+  - unnamed-lufeng-china
+  - unnamed-tat-ang-maoming-china
+  - unnamed-you-he-lower-river-you-weinan-shensi-china
 - formation: Xiacaowan
   group: ''
   members: []
   country: China
-  regions:
-  - Jiangsu
+  regions: [Jiangsu]
   interval: Burdigalian
   occurrences: 2
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: xiacaowan-china
 - formation: Unnamed unit
   group: ''
   members: []
   country: France
-  regions:
-  - Ile-de-France Region
+  regions: [Ile-de-France Region]
   interval: Priabonian
   occurrences: 2
-  ma:
-  - 33.9
-  - 37.71
+  ma: [33.9, 37.71]
+  id: unnamed-montmartre-france
 - formation: Unnamed unit
   group: ''
   members: []
@@ -224,31 +219,26 @@ formations:
   regions: []
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-harkstead-united-kingdom
 - formation: Bukpyeong
   group: ''
   members: []
   country: South Korea
-  regions:
-  - Gangwon-do
+  regions: [Gangwon-do]
   interval: Miocene
   occurrences: 1
-  ma:
-  - 5.333
-  - 23.04
+  ma: [5.333, 23.04]
+  id: bukpyeong-south-korea
 - formation: Youganwo
   group: ''
   members: []
   country: China
-  regions:
-  - Guangdong
+  regions: [Guangdong]
   interval: Lutetian–Bartonian
   occurrences: 1
-  ma:
-  - 37.71
-  - 48.07
+  ma: [37.71, 48.07]
+  id: youganwo-china
 - formation: Yage
   group: ''
   members: []
@@ -256,9 +246,8 @@ formations:
   regions: []
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: yage-japan
 - formation: Unnamed unit
   group: ''
   members: []
@@ -266,46 +255,18 @@ formations:
   regions: []
   interval: Holocene
   occurrences: 1
-  ma:
-  - 0.0
-  - 0.0117
+  ma: [0.0, 0.0117]
+  id: unnamed-sozopol-bulgaria
 distribution:
   summary: ''
-  countries:
-  - AR
-  - AT
-  - AU
-  - BE
-  - BR
-  - CA
-  - CH
-  - CL
-  - CN
-  - CZ
-  - DE
-  - DK
-  - ES
-  - FR
-  - GB
-  - IT
-  - JP
-  - KR
-  - MX
-  - NL
-  - NZ
-  - PT
-  - RU
-  - SE
-  - TW
-  - UA
-  - US
-  - ZA
+  countries: [AR, AT, AU, BE, BR, CA, CH, CL, CN, CZ, DE, DK, ES, FR, GB, IT, JP, KR, MX, NL, NZ, PT, RU, SE, TW,
+    UA, US, ZA]
   introduced: []
   records: 223531
   gbif_key: 2347697
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -366,8 +327,8 @@ images:
   file: Cyprinus rubrofuscus Bleeker.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Cyprinus_rubrofuscus_Bleeker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Cyprinus_rubrofuscus_Bleeker.jpg
-  artist: Published by Zoologische Mededelingen, at http://www.zoologischemededelingen.nl . Creative commons license published
-    on main page.
+  artist: Published by Zoologische Mededelingen, at http://www.zoologischemededelingen.nl . Creative commons license
+    published on main page.
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: '2012-11-12'
@@ -398,13 +359,14 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum Characteribus,
-    Differentiis, Synonymis, Locis. Editio Decima 1:1-824
+  text: C. Linnaeus. 1758. Systema Naturae per Regna Tria Naturae, Secundum Classes, Ordines, Genera, Species, cum
+    Characteribus, Differentiis, Synonymis, Locis. Editio Decima 1:1-824
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Cyprinus (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Cyprinus
 - kind: database
-  text: Catalogue of Life, latest release — Cyprinus Linnaeus, 1758 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Cyprinus Linnaeus, 1758 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV7D2
 - kind: encyclopedia
   text: Wikipedia contributors. “Cyprinus”. English Wikipedia, revision 1387169662.

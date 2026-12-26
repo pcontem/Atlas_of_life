@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Algae-scraping fish of the rivers of China and Russia, close to Xenocypris.
 extant: true
 size:
-  length_m:
-  - 0.7
-  - 0.7
+  length_m: [0.7, 0.7]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,14 +28,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CN
+  countries: [CN]
   introduced: []
   records: 5
   gbif_key: 2360602
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -57,7 +54,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Plagiognathops Berg, 1907 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Plagiognathops Berg, 1907 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVP9K
 - kind: encyclopedia
   text: Wikipedia contributors. “Smallscale yellowfin”. English Wikipedia, revision 1355333515.

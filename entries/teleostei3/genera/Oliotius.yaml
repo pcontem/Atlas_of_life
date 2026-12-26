@@ -6,12 +6,10 @@ placement_note: ''
 authority: Kottelat 2013
 type_species: Oliotius oligolepis
 type_species_note: The only valid species.
-summary: The spotted-band barb of Borneo, Sumatra and the Malay Peninsula.
+summary: The checker barb of Sumatra; adult males have red fins with black tips.
 extant: true
 size:
-  length_m:
-  - 0.05
-  - 0.05
+  length_m: [0.05, 0.05]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -34,16 +32,16 @@ distribution:
   introduced: []
   records: 5
   gbif_key: 8365288
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Creeks, rivers and lakes of Sumatra; eats worms, crustaceans, insects and plants.
 images:
 - kind: photo
   file: iNaturalist photo 251523900
@@ -80,7 +78,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Oliotius Kottelat, 2013 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Oliotius Kottelat, 2013 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVM6X
 - kind: encyclopedia
   text: Wikipedia contributors. “Checker barb”. English Wikipedia, revision 1381944396.
@@ -95,5 +94,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

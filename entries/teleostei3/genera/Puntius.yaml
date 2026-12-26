@@ -360,36 +360,27 @@ formations:
   group: ''
   members: []
   country: Thailand
-  regions:
-  - Tak
+  regions: [Tak]
   interval: Early Miocene–Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 23.04
+  ma: [11.63, 23.04]
+  id: mae-sot-thailand
 distribution:
   summary: ''
-  countries:
-  - BD
-  - ID
-  - IN
-  - LK
-  - MM
-  - MY
-  - TH
+  countries: [BD, ID, IN, LK, MM, MY, TH]
   introduced: []
   records: 160
   gbif_key: 2363821
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Eat small invertebrates and plants, and scatter their eggs near dense plants without caring for them.
 images:
 - kind: photo
   file: Akwa18 puntius2.jpg
@@ -467,8 +458,8 @@ images:
   file: Puntius (Barbodes) obtusirostris Bleeker 1860.JPG
   url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Puntius_%28Barbodes%29_obtusirostris_Bleeker_1860.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Puntius_(Barbodes)_obtusirostris_Bleeker_1860.JPG
-  artist: Published by Zoologische Mededelingen, at http://www.zoologischemededelingen.nl . Creative commons license published
-    on main page.
+  artist: Published by Zoologische Mededelingen, at http://www.zoologischemededelingen.nl . Creative commons license
+    published on main page.
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0
   date: '2026-01-23'
@@ -504,8 +495,8 @@ images:
   file: Puntius bramoides Bleeker.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/4/42/Puntius_bramoides_Bleeker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Puntius_bramoides_Bleeker.jpg
-  artist: Published by Zoologische Mededelingen, at http://www.zoologischemededelingen.nl . Creative commons license published
-    on main page.
+  artist: Published by Zoologische Mededelingen, at http://www.zoologischemededelingen.nl . Creative commons license
+    published on main page.
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: '2012-11-13'
@@ -529,8 +520,8 @@ images:
   file: Puntius brevis Bleeker.jpg
   url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Puntius_brevis_Bleeker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
   page: https://commons.wikimedia.org/wiki/File:Puntius_brevis_Bleeker.jpg
-  artist: Published by Zoologische Mededelingen, at http://www.zoologischemededelingen.nl . Creative commons license published
-    on main page.
+  artist: Published by Zoologische Mededelingen, at http://www.zoologischemededelingen.nl . Creative commons license
+    published on main page.
   license: CC BY 3.0
   license_url: https://creativecommons.org/licenses/by/3.0
   date: '2012-11-13'
@@ -549,11 +540,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: "T. Uyeno. 1969. Miocene cyprinid fishes from Mae Sot Basin, northwestern Thailand\r\n. Contributions to the Geology\
-    \ and Paleontology of Southeast Asia, LXXVI 76:93-96"
+  text: "T. Uyeno. 1969. Miocene cyprinid fishes from Mae Sot Basin, northwestern Thailand\r\n. Contributions to\
+    \ the Geology and Paleontology of Southeast Asia, LXXVI 76:93-96"
 - kind: literature
-  text: 'Murray, Alison M. 2020. Early Cenozoic Cyprinoids (Ostariophysi: Cypriniformes: Cyprinidae and Danionidae) from Sumatra,
-    Indonesia. Journal of Vertebrate Paleontology 40(1). doi:10.1080/02724634.2020.1762627'
+  text: 'Murray, Alison M. 2020. Early Cenozoic Cyprinoids (Ostariophysi: Cypriniformes: Cyprinidae and Danionidae)
+    from Sumatra, Indonesia. Journal of Vertebrate Paleontology 40(1). doi:10.1080/02724634.2020.1762627'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Puntius (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Puntius
@@ -573,5 +564,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; completeness.'
   reviews: []

@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: Predatory mountain barbel of the upper Brahmaputra in Tibet.
 extant: true
 size:
-  length_m:
-  - 0.676
-  - 0.676
+  length_m: [0.676, 0.676]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -34,16 +32,16 @@ distribution:
   introduced: []
   records: 0
   gbif_key: 2364655
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Deep parts of clear, fast rivers with rocky beds. It hunts fishes and water insects.
 images:
 - kind: photo
   file: Oxygymnocypris stewartii.jpg
@@ -68,11 +66,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Huo, B.; Xie, C. X.; Madenjian, C. P.; Ma, B. S.; Yang, X. F.; Huang, H. P. 2014. Feeding habits of an endemic fish,
-    Oxygymnocypris stewartii, in the Yarlung Zangbo River in Tibet, China. Environmental Biology of Fishes 97(11): 1279–1293.
-    doi:10.1007/s10641-013-0213-8'
+  text: 'Huo, B.; Xie, C. X.; Madenjian, C. P.; Ma, B. S.; Yang, X. F.; Huang, H. P. 2014. Feeding habits of an
+    endemic fish, Oxygymnocypris stewartii, in the Yarlung Zangbo River in Tibet, China. Environmental Biology of
+    Fishes 97(11): 1279–1293. doi:10.1007/s10641-013-0213-8'
 - kind: database
-  text: Catalogue of Life, latest release — Oxygymnocypris Tsao, 1964 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Oxygymnocypris Tsao, 1964 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVB43
 - kind: encyclopedia
   text: Wikipedia contributors. “Oxygymnocypris”. English Wikipedia, revision 1355333491.
@@ -87,5 +86,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

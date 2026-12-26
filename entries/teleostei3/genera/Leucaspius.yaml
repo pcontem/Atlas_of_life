@@ -9,9 +9,7 @@ type_species_note: ''
 summary: The sunbleak or moderlieschen, a tiny fish of ponds of Europe and western Asia.
 extant: true
 size:
-  length_m:
-  - 0.1
-  - 0.1
+  length_m: [0.1, 0.1]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -36,26 +34,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BE
-  - CH
-  - DE
-  - DK
-  - FI
-  - FR
-  - GB
-  - LU
-  - NL
-  - PL
-  - RU
-  - SE
-  - UA
+  countries: [BE, CH, DE, DK, FI, FR, GB, LU, NL, PL, RU, SE, UA]
   introduced: []
   records: 28598
   gbif_key: 2362880
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -207,10 +192,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Grzegorz Zięba 2010. Recent releases and dispersal of non-native fishes in England and Wales, with emphasis on sunbleak
-    Leucaspius delineatus (Heckel, 1843). Aquatic Invasions 5(2): 155–161. doi:10.3391/ai.2010.5.2.04'
+  text: 'Grzegorz Zięba 2010. Recent releases and dispersal of non-native fishes in England and Wales, with emphasis
+    on sunbleak Leucaspius delineatus (Heckel, 1843). Aquatic Invasions 5(2): 155–161. doi:10.3391/ai.2010.5.2.04'
 - kind: database
-  text: Catalogue of Life, latest release — Leucaspius Heckel & Kner, 1857 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Leucaspius Heckel & Kner, 1857 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVGCZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Leucaspius”. English Wikipedia, revision 1355305859.

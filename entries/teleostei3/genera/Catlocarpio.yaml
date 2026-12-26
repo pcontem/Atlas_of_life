@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The Siamese giant carp, the largest member of the carp family, from the Mekong and Chao Phraya.
 extant: true
 size:
-  length_m:
-  - 3.0
-  - 3.0
+  length_m: [3.0, 3.0]
   note: Greatest length given by the cited Wikipedia article; standard or total length not always said.
 age:
   first_ma: 0.0117
@@ -30,21 +28,21 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - TH
+  countries: [TH]
   introduced: []
   records: 7
   gbif_key: 2359466
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Migrates in the Mae Klong, Mekong and Chao Phraya basins. Critically endangered by overfishing and loss
+  of habitat.
 images:
 - kind: photo
   file: Giant Barb.jpg
@@ -81,7 +79,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Catlocarpio Boulenger, 1898 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Catlocarpio Boulenger, 1898 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV38C
 - kind: encyclopedia
   text: Wikipedia contributors. “Giant barb”. English Wikipedia, revision 1390888140.
@@ -96,5 +95,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

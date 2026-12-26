@@ -724,39 +724,14 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BD
-  - BW
-  - CD
-  - CF
-  - CI
-  - CN
-  - GA
-  - GH
-  - HK
-  - IN
-  - KE
-  - LA
-  - LK
-  - ML
-  - MM
-  - MW
-  - MZ
-  - NA
-  - TD
-  - TH
-  - TZ
-  - UG
-  - VN
-  - ZA
-  - ZM
-  - ZW
+  countries: [BD, BW, CD, CF, CI, CN, GA, GH, HK, IN, KE, LA, LK, ML, MM, MW, MZ, NA, TD, TH, TZ, UG, VN, ZA, ZM,
+    ZW]
   introduced: []
   records: 2848
   gbif_key: 2361601
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -920,20 +895,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Stiassny, Melanie L. J.; Getahun, Abebe 2007. An overview of labeonin relationships and the phylogenetic placement
-    of the Afro-Asian genus Garra Hamilton, 1922 (Teleostei: Cyprinidae), with the description of five new species of Garra
-    from Ethiopia, and a key to all African species. Zoological Journal of the Linnean Society 150: 41–83. doi:10.1111/j.1096-3642.2007.00281.x'
+  text: 'Stiassny, Melanie L. J.; Getahun, Abebe 2007. An overview of labeonin relationships and the phylogenetic
+    placement of the Afro-Asian genus Garra Hamilton, 1922 (Teleostei: Cyprinidae), with the description of five
+    new species of Garra from Ethiopia, and a key to all African species. Zoological Journal of the Linnean Society
+    150: 41–83. doi:10.1111/j.1096-3642.2007.00281.x'
 - kind: literature
-  text: Rahul G. Kumar 2025. Identity of Labeo nigrescens Day, 1870 with descriptions of two new Labeo species from the Southern
-    Western Ghats. Indian Journal of Fisheries 72(1). doi:10.21077/ijf.2025.72.1.146813-04
+  text: Rahul G. Kumar 2025. Identity of Labeo nigrescens Day, 1870 with descriptions of two new Labeo species from
+    the Southern Western Ghats. Indian Journal of Fisheries 72(1). doi:10.21077/ijf.2025.72.1.146813-04
 - kind: literature
-  text: 'Kumar, Rahul G.; Ravi, Charan; Krishnaprasoon, Nadumury Pradeep; Basheer, Valaparambil Saidumohmed 2026. Labeo kaage
-    sp. nov., a new species of cyprinid fish (Teleostei: Cyprinidae) from the Cauvery River basin, India. Journal of Fish
-    Biology. doi:10.1111/jfb.70446'
+  text: 'Kumar, Rahul G.; Ravi, Charan; Krishnaprasoon, Nadumury Pradeep; Basheer, Valaparambil Saidumohmed 2026.
+    Labeo kaage sp. nov., a new species of cyprinid fish (Teleostei: Cyprinidae) from the Cauvery River basin, India.
+    Journal of Fish Biology. doi:10.1111/jfb.70446'
 - kind: literature
-  text: 'Ramoejane, Mpho; Zarei, Fatah; Mathebula, Xiluva; Chakona, Albert 2026. On the conflict between science and ethics:
-    the case of the moggel, Labeo umbratus (Teleostei: Cyprinidae) from South Africa. Journal of Fish Biology 108(2): 596–608.
-    doi:10.1111/jfb.70263'
+  text: 'Ramoejane, Mpho; Zarei, Fatah; Mathebula, Xiluva; Chakona, Albert 2026. On the conflict between science
+    and ethics: the case of the moggel, Labeo umbratus (Teleostei: Cyprinidae) from South Africa. Journal of Fish
+    Biology 108(2): 596–608. doi:10.1111/jfb.70263'
 - kind: database
   text: Catalogue of Life, latest release — Labeo Cuvier, 1816 and its accepted living species (downloaded 2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVFWC

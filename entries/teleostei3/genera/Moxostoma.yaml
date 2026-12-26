@@ -178,16 +178,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CA
-  - MX
-  - US
+  countries: [CA, MX, US]
   introduced: []
   records: 15409
   gbif_key: 2358961
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -351,22 +348,24 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Lackmann, Alec R.; Bielak-Lackmann, Ewelina S.; Jacobson, Reed I.; Andrews, Allen H.; Butler, Malcolm G.; Clark,
-    Mark E. 2023. Harvest trends, growth and longevity, and population dynamics reveal traditional assumptions for redhorse
-    (Moxostoma spp.) management in Minnesota are not supported. Environmental Biology of Fishes 107(12): 1573–1591. doi:10.1007/s10641-023-01460-8'
+  text: 'Lackmann, Alec R.; Bielak-Lackmann, Ewelina S.; Jacobson, Reed I.; Andrews, Allen H.; Butler, Malcolm G.;
+    Clark, Mark E. 2023. Harvest trends, growth and longevity, and population dynamics reveal traditional assumptions
+    for redhorse (Moxostoma spp.) management in Minnesota are not supported. Environmental Biology of Fishes 107(12):
+    1573–1591. doi:10.1007/s10641-023-01460-8'
 - kind: literature
-  text: 'Reid, S. M. 2006. Timing and Demographic Characteristics of Redhorse Spawning Runs in Three Great Lakes Basin Rivers.
-    Journal of Freshwater Ecology 21(2): 249–258. doi:10.1080/02705060.2006.9664993'
+  text: 'Reid, S. M. 2006. Timing and Demographic Characteristics of Redhorse Spawning Runs in Three Great Lakes
+    Basin Rivers. Journal of Freshwater Ecology 21(2): 249–258. doi:10.1080/02705060.2006.9664993'
 - kind: literature
-  text: 'Reid, S. M. 2009. Age, growth and mortality of black redhorse ( Moxostoma duquesnei ) and shorthead redhorse ( M.
-    macrolepidotum ) in the Grand River, Ontario. Journal of Applied Ichthyology 25(2): 178–183. doi:10.1111/j.1439-0426.2009.01214.x'
+  text: 'Reid, S. M. 2009. Age, growth and mortality of black redhorse ( Moxostoma duquesnei ) and shorthead redhorse
+    ( M. macrolepidotum ) in the Grand River, Ontario. Journal of Applied Ichthyology 25(2): 178–183. doi:10.1111/j.1439-0426.2009.01214.x'
 - kind: literature
-  text: 'Jelks, Howard L.; Walsh, Stephen J.; Burkhead, Noel M.; Contreras-Balderas, Salvador; Diaz-Pardo, Edmundo; Hendrickson,
-    Dean A.; Lyons, John; Mandrak, Nicholas E.; McCormick, Frank; Nelson, Joseph S.; Platania, Steven P.; Porter, Brady A.;
-    Renaud, Claude B.; Schmitter-Soto, Juan Jacobo; Taylor, Eric B. 2008. Conservation Status of Imperiled North American
-    Freshwater and Diadromous Fishes. Fisheries 33(8): 372–407. doi:10.1577/1548-8446-33.8.372'
+  text: 'Jelks, Howard L.; Walsh, Stephen J.; Burkhead, Noel M.; Contreras-Balderas, Salvador; Diaz-Pardo, Edmundo;
+    Hendrickson, Dean A.; Lyons, John; Mandrak, Nicholas E.; McCormick, Frank; Nelson, Joseph S.; Platania, Steven
+    P.; Porter, Brady A.; Renaud, Claude B.; Schmitter-Soto, Juan Jacobo; Taylor, Eric B. 2008. Conservation Status
+    of Imperiled North American Freshwater and Diadromous Fishes. Fisheries 33(8): 372–407. doi:10.1577/1548-8446-33.8.372'
 - kind: database
-  text: Catalogue of Life, latest release — Moxostoma Rafinesque, 1820 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Moxostoma Rafinesque, 1820 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV3B8
 - kind: encyclopedia
   text: Wikipedia contributors. “Moxostoma”. English Wikipedia, revision 1366729979.

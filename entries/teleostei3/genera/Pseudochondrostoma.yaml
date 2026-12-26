@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Iberian nases, algae scrapers of rivers of Spain and Portugal.
 extant: true
 size:
-  length_m:
-  - 0.4
-  - 0.4
+  length_m: [0.4, 0.4]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -42,15 +40,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - ES
-  - PT
+  countries: [ES, PT]
   introduced: []
   records: 6432
   gbif_key: 2360362
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -190,11 +186,11 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: 'Robalo, J. I. 2007. Re-examination and phylogeny of the genus Chondrostoma based on mitochondrial and nuclear data
-    and the definition of 5 new genera. Molecular Phylogenetics and Evolution 42(2): 362–372. doi:10.1016/j.ympev.2006.07.003'
+  text: 'Robalo, J. I. 2007. Re-examination and phylogeny of the genus Chondrostoma based on mitochondrial and nuclear
+    data and the definition of 5 new genera. Molecular Phylogenetics and Evolution 42(2): 362–372. doi:10.1016/j.ympev.2006.07.003'
 - kind: database
-  text: Catalogue of Life, latest release — Pseudochondrostoma Robalo, Almada, Levy & Doadrio, 2007 and its accepted living
-    species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Pseudochondrostoma Robalo, Almada, Levy & Doadrio, 2007 and its accepted
+    living species (downloaded 2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV4LS
 - kind: encyclopedia
   text: Wikipedia contributors. “Pseudochondrostoma”. English Wikipedia, revision 1362661716.

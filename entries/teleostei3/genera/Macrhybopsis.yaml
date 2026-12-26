@@ -94,16 +94,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CA
-  - MX
-  - US
+  countries: [CA, MX, US]
   introduced: []
   records: 5492
   gbif_key: 2362042
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -255,8 +252,8 @@ silhouette:
   genus_level: true
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Macrhybopsis Cockerell & Allison, 1909 and its accepted living species (downloaded
-    2026-12-26).
+  text: Catalogue of Life, latest release — Macrhybopsis Cockerell & Allison, 1909 and its accepted living species
+    (downloaded 2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVFR8
 - kind: encyclopedia
   text: Wikipedia contributors. “Macrhybopsis”. English Wikipedia, revision 1362847271.

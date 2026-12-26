@@ -142,23 +142,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - AT
-  - DE
-  - FI
-  - GR
-  - HU
-  - IT
-  - NL
-  - PL
-  - RU
-  - UA
+  countries: [AT, DE, FI, GR, HU, IT, NL, PL, RU, UA]
   introduced: []
   records: 1113
   gbif_key: 2360736
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -322,7 +312,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Romanogobio Bănărescu, 1961 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Romanogobio Bănărescu, 1961 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVBGV
 - kind: encyclopedia
   text: Wikipedia contributors. “Romanogobio”. English Wikipedia, revision 1355333673.

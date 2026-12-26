@@ -9,9 +9,7 @@ type_species_note: ''
 summary: The Moapa dace, an endangered minnow of warm springs in southern Nevada.
 extant: true
 size:
-  length_m:
-  - 0.09
-  - 0.09
+  length_m: [0.09, 0.09]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -24,21 +22,21 @@ species: []
 formations: []
 distribution:
   summary: ''
-  countries:
-  - US
+  countries: [US]
   introduced: []
   records: 8
   gbif_key: 2362733
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Warm spring waters with algae and shade; eats plants and animals and spawns near the spring heads at 30
+  to 32 °C.
 images:
 - kind: photo
   file: Moapa Dace (5258120121).jpg
@@ -75,7 +73,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Moapa Hubbs & Miller, 1948 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Moapa Hubbs & Miller, 1948 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVLFG
 - kind: encyclopedia
   text: Wikipedia contributors. “Moapa dace”. English Wikipedia, revision 1355296513.
@@ -90,5 +89,6 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; species list; holotype; material; completeness.'
+  - 'Validity (M1): accepted by the Catalogue of Life, but English Wikipedia places its species in Gila.'
   reviews: []

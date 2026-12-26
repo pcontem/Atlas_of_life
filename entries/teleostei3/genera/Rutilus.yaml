@@ -9,9 +9,7 @@ type_species_note: ''
 summary: Roaches, among the commonest fishes of European lakes and rivers.
 extant: true
 size:
-  length_m:
-  - 0.7
-  - 0.7
+  length_m: [0.7, 0.7]
   note: Greatest total length given by the cited Wikipedia article.
 age:
   first_ma: 20.45
@@ -110,24 +108,20 @@ formations:
   group: ''
   members: []
   country: Spain
-  regions:
-  - Segovia
+  regions: [Segovia]
   interval: Vallesian
   occurrences: 2
-  ma:
-  - 8.725
-  - 11.63
+  ma: [8.725, 11.63]
+  id: unnamed-macrofauna-los-valles-de-fuentiduenya-spain
 - formation: Unnamed unit
   group: ''
   members: []
   country: Russia
-  regions:
-  - Rostovskaya Oblast'
+  regions: [Rostovskaya Oblast']
   interval: Turolian
   occurrences: 2
-  ma:
-  - 5.09
-  - 8.725
+  ma: [5.09, 8.725]
+  id: unnamed-morskaya-2-locality-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -135,9 +129,8 @@ formations:
   regions: []
   interval: Late Miocene
   occurrences: 2
-  ma:
-  - 5.333
-  - 11.63
+  ma: [5.333, 11.63]
+  id: unnamed-shkodova-gora-ukraine
 - formation: Unnamed unit
   group: ''
   members: []
@@ -145,20 +138,17 @@ formations:
   regions: []
   interval: Early Pliocene
   occurrences: 2
-  ma:
-  - 3.6
-  - 5.333
+  ma: [3.6, 5.333]
+  id: unnamed-priozernoe-moldova
 - formation: Khapry
   group: ''
   members: []
   country: Russia
-  regions:
-  - Rostovskaya Oblast'
+  regions: [Rostovskaya Oblast']
   interval: Pliocene
   occurrences: 1
-  ma:
-  - 2.58
-  - 5.333
+  ma: [2.58, 5.333]
+  id: khapry-russia
 - formation: Unnamed unit
   group: ''
   members: []
@@ -166,21 +156,17 @@ formations:
   regions: []
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-harkstead-united-kingdom
 - formation: Brackwater Molasse
   group: Molasse
-  members:
-  - Kirchberg beds
+  members: [Kirchberg beds]
   country: Germany
-  regions:
-  - Baden-Württemberg
+  regions: [Baden-Württemberg]
   interval: Burdigalian
   occurrences: 1
-  ma:
-  - 15.98
-  - 20.45
+  ma: [15.98, 20.45]
+  id: brackwater-molasse-germany
 - formation: Chersonian
   group: Balta
   members: []
@@ -188,41 +174,26 @@ formations:
   regions: []
   interval: Tortonian
   occurrences: 1
-  ma:
-  - 7.246
-  - 11.63
+  ma: [7.246, 11.63]
+  id: chersonian-moldova
 - formation: Reuver clay
   group: ''
   members: []
   country: Germany
-  regions:
-  - North Rhine-Westphalia
+  regions: [North Rhine-Westphalia]
   interval: Piacenzian
   occurrences: 1
-  ma:
-  - 2.58
-  - 3.6
+  ma: [2.58, 3.6]
+  id: reuver-clay-germany
 distribution:
   summary: ''
-  countries:
-  - BE
-  - CH
-  - DE
-  - DK
-  - FI
-  - FR
-  - GB
-  - NL
-  - 'NO'
-  - RU
-  - SE
-  - UA
+  countries: [BE, CH, DE, DK, FI, FR, GB, NL, 'NO', RU, SE, UA]
   introduced: []
   records: 1085140
   gbif_key: 2359646
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -350,19 +321,21 @@ silhouette:
   genus_level: true
 sources:
 - kind: literature
-  text: O. P. Hay. 1902. Bibliography and Catalogue of the Fossil Vertebrata of North America. Bulletin of the United States
-    Geological Survey 179:1-868
+  text: O. P. Hay. 1902. Bibliography and Catalogue of the Fossil Vertebrata of North America. Bulletin of the United
+    States Geological Survey 179:1-868
 - kind: literature
-  text: 'Bianco, P.G. 2014. A revision of the Rutilus complex from Mediterranean Europe with description of a new genus, Sarmarutilus,
-    and a new species, Rutilus stoumboudae (Teleostei: Cyprinidae). Zootaxa 3841(3): 379–402. doi:10.11646/zootaxa.3841.3.4'
+  text: 'Bianco, P.G. 2014. A revision of the Rutilus complex from Mediterranean Europe with description of a new
+    genus, Sarmarutilus, and a new species, Rutilus stoumboudae (Teleostei: Cyprinidae). Zootaxa 3841(3): 379–402.
+    doi:10.11646/zootaxa.3841.3.4'
 - kind: literature
-  text: 'B. A. Levin 2016. Phylogeny and phylogeography of the roaches, genus Rutilus (Cyprinidae), at the Eastern part of
-    its range as inferred from mtDNA analysis. Hydrobiologia 788(1): 33-46. doi:10.1007/s10750-016-2984-3'
+  text: 'B. A. Levin 2016. Phylogeny and phylogeography of the roaches, genus Rutilus (Cyprinidae), at the Eastern
+    part of its range as inferred from mtDNA analysis. Hydrobiologia 788(1): 33-46. doi:10.1007/s10750-016-2984-3'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rutilus (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rutilus
 - kind: database
-  text: Catalogue of Life, latest release — Rutilus Rafinesque, 1820 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Rutilus Rafinesque, 1820 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVRZ6
 - kind: encyclopedia
   text: Wikipedia contributors. “Rutilus”. English Wikipedia, revision 1386045226.

@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The giant salmon carp of the Mekong, a rare predator with a hooked jaw, up to 1.3 m long.
 extant: true
 size:
-  length_m:
-  - 1.3
-  - 1.3
+  length_m: [1.3, 1.3]
   note: Greatest length given by the cited Wikipedia article; standard or total length not always said.
 age:
   first_ma: 0.0117
@@ -34,16 +32,17 @@ distribution:
   introduced: []
   records: 0
   gbif_key: 2363805
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Predatory fish of the Mekong. Its numbers have fallen by more than 90% through overfishing and loss of
+  habitat, and it is critically endangered; no adult was confirmed for years after 2004.
 images:
 - kind: photo
   file: Aaptosyax grypus.JPG
@@ -80,7 +79,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Aaptosyax Rainboth, 1991 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Aaptosyax Rainboth, 1991 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KTYZL
 - kind: encyclopedia
   text: Wikipedia contributors. “Giant salmon carp”. English Wikipedia, revision 1375477394.
@@ -95,5 +95,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

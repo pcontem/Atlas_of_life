@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The yellowcheek, a pike-like predator of large rivers of eastern Asia up to 2 m long.
 extant: true
 size:
-  length_m:
-  - 2.0
-  - 2.0
+  length_m: [2.0, 2.0]
   note: Greatest length given by the cited Wikipedia article; standard or total length not always said.
 age:
   first_ma: 0.0117
@@ -30,21 +28,21 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CN
+  countries: [CN]
   introduced: []
   records: 26
   gbif_key: 2362831
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Spawns in streams in summer. It matures after six years, then feeds on floodplains and winters in the main
+  rivers.
 images:
 - kind: photo
   file: Желтощёк (Elopichthys bambusa).JPG
@@ -81,10 +79,11 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Xie, J.Y. 2018. Fish assemblage changes over half a century in the Yellow River, China. Ecology and Evolution 8(8):
-    4173–4182. doi:10.1002/ece3.3890'
+  text: 'Xie, J.Y. 2018. Fish assemblage changes over half a century in the Yellow River, China. Ecology and Evolution
+    8(8): 4173–4182. doi:10.1002/ece3.3890'
 - kind: database
-  text: Catalogue of Life, latest release — Elopichthys Bleeker, 1860 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Elopichthys Bleeker, 1860 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV94S
 - kind: encyclopedia
   text: Wikipedia contributors. “Elopichthys”. English Wikipedia, revision 1371253386.
@@ -99,5 +98,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; material; completeness.'
   reviews: []

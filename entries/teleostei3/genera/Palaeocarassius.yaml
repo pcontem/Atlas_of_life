@@ -21,29 +21,22 @@ species: []
 formations:
 - formation: Upper Freshwater Molasse
   group: Molasse
-  members:
-  - Untere Fluviatile Serie
+  members: [Untere Fluviatile Serie]
   country: Germany
-  regions:
-  - Baden-Wurttemberg
-  - Baden-Württemberg
-  - Bavaria
+  regions: [Baden-Wurttemberg, Baden-Württemberg, Bavaria]
   interval: MN 5
   occurrences: 4
-  ma:
-  - 13.82
-  - 15.98
+  ma: [13.82, 15.98]
+  id: upper-freshwater-molasse-germany
 - formation: Unnamed unit
   group: Upper Freshwater Molasse
   members: []
   country: Switzerland
-  regions:
-  - Aargau
+  regions: [Aargau]
   interval: Middle Miocene
   occurrences: 2
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: upper-freshwater-molasse-group-switzerland
 fossil_material:
   holotype: ''
   material: ''
@@ -74,9 +67,9 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: M. Böhme. 2010. Ectothermic vertebrates (Actinopterygii, Allocaudata, Urodela, Anura, Crocodylia, Squamata) from the
-    Miocene of Sandelzhausen (Germany, Bavaria) and their implications for environment reconstruction and palaeoclimate. Paläontologische
-    Zeitschrift 84(1):3-41
+  text: M. Böhme. 2010. Ectothermic vertebrates (Actinopterygii, Allocaudata, Urodela, Anura, Crocodylia, Squamata)
+    from the Miocene of Sandelzhausen (Germany, Bavaria) and their implications for environment reconstruction and
+    palaeoclimate. Paläontologische Zeitschrift 84(1):3-41
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Palaeocarassius (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Palaeocarassius

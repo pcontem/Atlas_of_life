@@ -29,13 +29,11 @@ formations:
   group: Iki
   members: []
   country: Japan
-  regions:
-  - Nagasaki
+  regions: [Nagasaki]
   interval: Middle Miocene
   occurrences: 1
-  ma:
-  - 11.63
-  - 15.98
+  ma: [11.63, 15.98]
+  id: chojabaru-japan
 fossil_material:
   holotype: ''
   material: ''
@@ -54,8 +52,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: original
-  text: D. S. Jordan. 1919. Description of a new fossil fish from Japan. Proceedings of the California Academy of Sciences
-    9(9):271-272
+  text: D. S. Jordan. 1919. Description of a new fossil fish from Japan. Proceedings of the California Academy of
+    Sciences 9(9):271-272
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Iquius (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Iquius

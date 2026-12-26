@@ -268,17 +268,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CN
-  - JP
-  - KR
-  - RU
+  countries: [CN, JP, KR, RU]
   introduced: []
   records: 4457
   gbif_key: 2359376
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -442,10 +438,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Kim, Y.H.; Yun, B.H.; Sung, M.S.; Bang, I.-C. 2022. Taxonomic Status of Acheilognathus sp. HR (Cypriniformes: Acheilognathidae)
-    Found in the Dalcheon River, a Tributary of Hangang River, Korea. Korean Journal of Ichthyology 34(4): 231–243. doi:10.35399/ISK.34.4.2'
+  text: 'Kim, Y.H.; Yun, B.H.; Sung, M.S.; Bang, I.-C. 2022. Taxonomic Status of Acheilognathus sp. HR (Cypriniformes:
+    Acheilognathidae) Found in the Dalcheon River, a Tributary of Hangang River, Korea. Korean Journal of Ichthyology
+    34(4): 231–243. doi:10.35399/ISK.34.4.2'
 - kind: database
-  text: Catalogue of Life, latest release — Acheilognathus Bleeker, 1859 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Acheilognathus Bleeker, 1859 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KV29R
 - kind: encyclopedia
   text: Wikipedia contributors. “Acheilognathus”. English Wikipedia, revision 1393159314.

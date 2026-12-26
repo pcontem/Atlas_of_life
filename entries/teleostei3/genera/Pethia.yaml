@@ -310,19 +310,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BD
-  - CN
-  - IN
-  - LK
-  - PR
-  - TH
+  countries: [BD, CN, IN, LK, PR, TH]
   introduced: []
   records: 125
   gbif_key: 8138523
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -486,8 +480,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Pethia Pethiyagoda, Meegaskumbura & Maduwage, 2012 and its accepted living species
-    (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Pethia Pethiyagoda, Meegaskumbura & Maduwage, 2012 and its accepted
+    living species (downloaded 2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVNCP
 - kind: encyclopedia
   text: Wikipedia contributors. “Pethia”. English Wikipedia, revision 1354872939.

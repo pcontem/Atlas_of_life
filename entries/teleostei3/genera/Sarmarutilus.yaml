@@ -9,9 +9,7 @@ type_species_note: The only valid species.
 summary: The South European roach or pigo-like fish of the Tiber and other Italian rivers.
 extant: true
 size:
-  length_m:
-  - 0.18
-  - 0.18
+  length_m: [0.18, 0.18]
   note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -30,14 +28,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - IT
+  countries: [IT]
   introduced: []
   records: 903
   gbif_key: 7839967
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -69,11 +66,12 @@ silhouette:
   genus_level: false
 sources:
 - kind: literature
-  text: 'Bianco, P.G. 2014. A revision of the Rutilus complex from Mediterranean Europe with description of a new genus, Sarmarutilus,
-    and a new species, Rutilus stoumboudae (Teleostei: Cyprinidae). Zootaxa 3841(3): 379–402. doi:10.11646/zootaxa.3841.3.4'
+  text: 'Bianco, P.G. 2014. A revision of the Rutilus complex from Mediterranean Europe with description of a new
+    genus, Sarmarutilus, and a new species, Rutilus stoumboudae (Teleostei: Cyprinidae). Zootaxa 3841(3): 379–402.
+    doi:10.11646/zootaxa.3841.3.4'
 - kind: database
-  text: Catalogue of Life, latest release — Sarmarutilus Bianco & Ketmaier, 2014 and its accepted living species (downloaded
-    2026-12-26).
+  text: Catalogue of Life, latest release — Sarmarutilus Bianco & Ketmaier, 2014 and its accepted living species
+    (downloaded 2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVSDT
 - kind: encyclopedia
   text: Wikipedia contributors. “Sarmarutilus”. English Wikipedia, revision 1358785870.

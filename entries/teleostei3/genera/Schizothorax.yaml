@@ -412,19 +412,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - BT
-  - CN
-  - IN
-  - KZ
-  - TJ
-  - UZ
+  countries: [BT, CN, IN, KZ, TJ, UZ]
   introduced: []
   records: 102
   gbif_key: 2363554
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -589,21 +583,22 @@ silhouette:
 sources:
 - kind: literature
   text: 'Yang, J. 2012. A re-examination of the molecular phylogeny and biogeography of the genus Schizothorax (Teleostei:
-    Cyprinidae) through enhanced sampling, with emphasis on the species in the Yunnan–Guizhou Plateau, China. Journal of Zoological
-    Systematics and Evolutionary Research 50(3). doi:10.1111/j.1439-0469.2012.00661.x'
+    Cyprinidae) through enhanced sampling, with emphasis on the species in the Yunnan–Guizhou Plateau, China. Journal
+    of Zoological Systematics and Evolutionary Research 50(3). doi:10.1111/j.1439-0469.2012.00661.x'
 - kind: literature
-  text: 'Coad, B.W. 2004. On the systematics and distribution of the snow trout Schizothorax pelzami Kessler, 1870, in Iran
-    (Actinopterygii: Cyprinidae). Zoology in the Middle East 32(1): 57-62. doi:10.1080/09397140.2004.10638044'
+  text: 'Coad, B.W. 2004. On the systematics and distribution of the snow trout Schizothorax pelzami Kessler, 1870,
+    in Iran (Actinopterygii: Cyprinidae). Zoology in the Middle East 32(1): 57-62. doi:10.1080/09397140.2004.10638044'
 - kind: literature
-  text: Xiao, Shijun; Mou, Zhenbo; Fan, Dingding; Zhou, He; Zou, Ming; Zou, Yu; Zhou, Chaowei; Yang, Ruibin; Liu, Jiaqi; Zhu,
-    Shilin; Li, Yajuan; Liu, Yanchao; Liu, Fei; Wang, Wanliang; Zeng, Benhe; Li, Hong; Wang, Di; Liu, Haiping 2020. Genome
-    of Tetraploid Fish Schizothorax o'connori Provides Insights into Early Re-diploidization and High-Altitude Adaptation.
-    iScience 23(9). doi:10.1016/j.isci.2020.101497
+  text: Xiao, Shijun; Mou, Zhenbo; Fan, Dingding; Zhou, He; Zou, Ming; Zou, Yu; Zhou, Chaowei; Yang, Ruibin; Liu,
+    Jiaqi; Zhu, Shilin; Li, Yajuan; Liu, Yanchao; Liu, Fei; Wang, Wanliang; Zeng, Benhe; Li, Hong; Wang, Di; Liu,
+    Haiping 2020. Genome of Tetraploid Fish Schizothorax o'connori Provides Insights into Early Re-diploidization
+    and High-Altitude Adaptation. iScience 23(9). doi:10.1016/j.isci.2020.101497
 - kind: literature
   text: Xie, Chuanshuai; Li, Yuanhang; Zhou, Yan; Cui, Yili; Wang, Haoyu; Xu, Luohao; Liu, Haiping 2026. Haplotype-resolved
     chromosome-level genome assembly of Schizothorax davidi. Scientific Data. doi:10.1038/s41597-026-07328-7
 - kind: database
-  text: Catalogue of Life, latest release — Schizothorax Heckel, 1838 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Schizothorax Heckel, 1838 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVSB5
 - kind: encyclopedia
   text: Wikipedia contributors. “Schizothorax”. English Wikipedia, revision 1362298007.

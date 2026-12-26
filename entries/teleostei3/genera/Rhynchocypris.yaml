@@ -64,18 +64,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CN
-  - JP
-  - KR
-  - RU
-  - UA
+  countries: [CN, JP, KR, RU, UA]
   introduced: []
   records: 13447
   gbif_key: 2361885
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -203,7 +198,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Rhynchocypris Günther, 1889 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Rhynchocypris Günther, 1889 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVS34
 - kind: encyclopedia
   text: Wikipedia contributors. “Rhynchocypris”. English Wikipedia, revision 1368484501.

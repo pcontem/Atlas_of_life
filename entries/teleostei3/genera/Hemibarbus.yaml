@@ -94,17 +94,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CN
-  - JP
-  - KR
-  - TW
+  countries: [CN, JP, KR, TW]
   introduced: []
   records: 15545
   gbif_key: 2365979
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -220,7 +216,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Hemibarbus Bleeker, 1860 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Hemibarbus Bleeker, 1860 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVCWC
 - kind: encyclopedia
   text: Wikipedia contributors. “Hemibarbus”. English Wikipedia, revision 1355333141.

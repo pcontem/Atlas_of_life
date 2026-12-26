@@ -9,9 +9,7 @@ type_species_note: Wikipedia taxobox, revision 1362533481.
 summary: Barils of streams of south and south-east Asia, many with blue bars.
 extant: true
 size:
-  length_m:
-  - 0.15
-  - 0.15
+  length_m: [0.15, 0.15]
   note: Greatest length (standard or total not said) given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
@@ -240,15 +238,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CN
-  - TH
+  countries: [CN, TH]
   introduced: []
   records: 43
   gbif_key: 5205416
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -316,7 +312,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Opsarius McClelland, 1838 and its accepted living species (downloaded 2026-12-26).
+  text: Catalogue of Life, latest release — Opsarius McClelland, 1838 and its accepted living species (downloaded
+    2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVLQZ
 - kind: encyclopedia
   text: Wikipedia contributors. “Opsarius”. English Wikipedia, revision 1362533481.

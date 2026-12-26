@@ -34,20 +34,13 @@ species:
 formations: []
 distribution:
   summary: ''
-  countries:
-  - CH
-  - CN
-  - HK
-  - JP
-  - KR
-  - TW
-  - VN
+  countries: [CH, CN, HK, JP, KR, TW, VN]
   introduced: []
   records: 737
   gbif_key: 7756499
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
@@ -67,8 +60,8 @@ silhouette:
   genus_level: false
 sources:
 - kind: database
-  text: Catalogue of Life, latest release — Paramisgurnus Dabry de Thiersant, 1872 and its accepted living species (downloaded
-    2026-12-26).
+  text: Catalogue of Life, latest release — Paramisgurnus Dabry de Thiersant, 1872 and its accepted living species
+    (downloaded 2026-12-26).
   url: https://www.catalogueoflife.org/data/taxon/KVNLJ
 - kind: encyclopedia
   text: Wikipedia contributors. “Misgurnus”. English Wikipedia, revision 1386045130.
@@ -84,4 +77,5 @@ curation:
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
   - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - 'Validity (M1): accepted by the Catalogue of Life, but English Wikipedia places its species in Misgurnus.'
   reviews: []

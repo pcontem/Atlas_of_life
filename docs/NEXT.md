@@ -7,18 +7,20 @@
 
 # Teleostei III — carps, minnows, loaches and suckers (2026-12-26)
 
-Done: atlas.yml runs 61 and 66, 31 clade entries, @N@ genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
+Done: atlas.yml runs 61 and 66, 31 clade entries, 601 genus drafts. One-line summaries written by hand from the harvested text and general knowledge of the group; every entry carries a note to check them. Greatest lengths and
 present-day distribution filled from the harvested data. Placement in docs/TREE_REVIEW.md. Hangs from Otophysi, a clade of Teleostei II, which must be merged first.
 
 Open:
 - **Orthodon** (the Sacramento blackfish, a valid living genus) has no entry: the same name stands in the excluded names of another volume, and rule G1 forbids both (same case as *Cynodon* in Teleostei IV). For the owner.
-- **Salmostoma / Salmophasia**: the razorbelly minnows are written once; which name is correct has to be settled from the literature.
+- **Salmostoma / Salmophasia**: written as Salmostoma (Wikipedia); the Catalogue of Life uses Salmophasia.
 - Most genera still lack holotype, material and biology. The images were looked at on contact sheets (maps, landscapes, people, jars, fin and tooth plates taken out); drawings of living fishes are filed as `life`: check them in the triage page.
 - The subfamilies of Cyprinidae and the tribes of Labeoninae and Smiliogastrinae move between recent studies; genera listed only in Cyprinidae are *incertae sedis*.
 - Validity (M1): genera named or raised again since 2022 (stone loaches, shiners split from Notropis, gudgeons, labeonines) rest on the Catalog of Fishes lists quoted by Wikipedia; GBIF often still has them as synonyms.
 - Fossils known only from the lists of the cited clade revisions (Plesiomyxocyprinus, Vasnetzovia, Wilsonium, Dezaoia, Eoctenopharyngodon, Eoxenocypris, Ikiculter, Palaeogobio, Yucypris, Tianshanicus, Mystocheilus, Hsianwenia,
   Paleoschizothorax, Plesioschizothorax, Tchunglinius, Pauciuncus, Eosytchevskia, Hadromos): species, formations and exact ages to add from the naming papers.
-- Alisodon, Aphelichthys, Diastichus, Hexapsephus, Idadon and Mylocyprinus have no dated occurrence in PBDB: ages pending.
+- **Genera the Catalogue of Life accepts but Wikipedia sinks** (Acrocheilus and Moapa in Gila; Chuanchia, Gymnocypris, Herzensteinia and Platypharodon in Schizopygopsis; Iksookimia, Kichulchoia and Niwaella in Cobitis; Akrokolioplax, Anematichthys, Discolabeo,
+  Heminoemacheilus, Huigobio, Paramisgurnus, Parasqualidus): written, each with a note; decide their validity (M1).
+- Alisodon, Aphelichthys, Diastichus, Hexapsephus, and Idadon have no dated occurrence in PBDB: ages pending.
 
 # Teleostei II — herrings, anchovies, slickheads, milkfish and the first otophysans (2026-12-25)
 

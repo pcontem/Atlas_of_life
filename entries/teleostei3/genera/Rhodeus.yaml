@@ -204,42 +204,27 @@ formations:
   group: ''
   members: []
   country: Hungary
-  regions:
-  - Budapest
+  regions: [Budapest]
   interval: Middle Pleistocene
   occurrences: 1
-  ma:
-  - 0.129
-  - 0.774
+  ma: [0.129, 0.774]
+  id: unnamed-uromhegy-hungary
 distribution:
   summary: ''
-  countries:
-  - BE
-  - CH
-  - CN
-  - DE
-  - FR
-  - GB
-  - IT
-  - JP
-  - KR
-  - NL
-  - RU
-  - TW
-  - UA
+  countries: [BE, CH, CN, DE, FR, GB, IT, JP, KR, NL, RU, TW, UA]
   introduced: []
   records: 176555
   gbif_key: 2360802
-  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted: records
-    flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living specimens. A
-    country is listed with at least 5 records and 0.1% of those counted.'
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
   note: ''
 fossil_material:
   holotype: ''
   material: ''
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: Still or slow waters. The female lays her eggs through a long tube into a living mussel, between its gills.
 images:
 - kind: photo
   file: BittervoornRhodeusAmarusVrouwtje (cropped).JPG
@@ -396,11 +381,11 @@ silhouette:
   genus_level: true
 sources:
 - kind: original
-  text: L. Agassiz. 1832. Untersuchungen über die fossilen Süßwasser-Fische der tertiären Formationen. Jahrbuch für Mineralogie,
-    Geognosie, Geologie und Petrefaktenkunde 3:129-138
+  text: L. Agassiz. 1832. Untersuchungen über die fossilen Süßwasser-Fische der tertiären Formationen. Jahrbuch
+    für Mineralogie, Geognosie, Geologie und Petrefaktenkunde 3:129-138
 - kind: literature
-  text: 'Barnes, B. O.; Kanter, A. E.; Klawans, A. H. 1936. Bitterling Ovipositor Lengthening Produced By Adrenal Extracts.
-    [[Science (journal) 84(2179): 310. doi:10.1126/science.84.2179.310-a'
+  text: 'Barnes, B. O.; Kanter, A. E.; Klawans, A. H. 1936. Bitterling Ovipositor Lengthening Produced By Adrenal
+    Extracts. [[Science (journal) 84(2179): 310. doi:10.1126/science.84.2179.310-a'
 - kind: database
   text: Paleobiology Database — taxon and occurrence records for Rhodeus (downloaded 2026-12-26).
   url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Rhodeus
@@ -420,5 +405,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; completeness.'
   reviews: []
