@@ -1,0 +1,60 @@
+name: Prosantichthys
+rank: genus
+parent: halecomorphi
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled. No recent phylogenetic analysis placing it was
+  read (pending).
+authority: Arratia and Herzog 2007
+type_species: Prosantichthys buergini
+type_species_note: The only valid species.
+summary: A neopterygian from the Middle Triassic (Ladinian) of Switzerland, known from one species, P. buergini.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 241.464
+  last_ma: 239.48
+  early_interval: Ladinian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Prosantichthys buergini
+  authority: Arratia and Herzog 2007
+  first_ma: 241.464
+  last_ma: 239.48
+  interval: Ladinian
+  reference: original description
+formations:
+- formation: Prosanto
+  group: ''
+  members: []
+  country: Switzerland
+  regions: []
+  interval: Fassanian
+  occurrences: 1
+  ma: [239.48, 241.464]
+  id: prosanto-switzerland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. Arratia and A. Herzog. 2007. A New Halecomorph Fish from the Middle Triassic of Switzerland and its Systematic
+    Implications. Journal of Vertebrate Paleontology 27(4):838-849
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prosantichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prosantichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

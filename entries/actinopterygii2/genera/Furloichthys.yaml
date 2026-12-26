@@ -1,0 +1,69 @@
+name: Furloichthys
+rank: genus
+parent: ichthyodectidae
+incertae_sedis: false
+placement_note: ''
+authority: Taverne and Capasso 2018
+type_species: Furloichthys bonarellii
+type_species_note: The only valid species.
+summary: An ichthyodectid from the Late Cretaceous (Cenomanian) of Italy, known from one species, F. bonarellii.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Furloichthys bonarellii
+  authority: Taverne and Capasso 2018
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Pesaro]
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-cava-della-contessa-italy
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/vector.svg
+  png: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/raster/512x164.png
+  page: https://www.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ichthyodectes ctenodon
+  matched: Ichthyodectidae
+  genus_level: false
+sources:
+- kind: original
+  text: L. Taverne and L. Capasso. 2018. Osteology and phylogenetic relationships of Furloichthys bonarellii gen.
+    and sp. nov. (Teleostei, Ichthyodectidae), a tropical fish from the Upper Cretaceous of central Italy. Geo-Eco-Trop
+    42(1):75-88
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Furloichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Furloichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

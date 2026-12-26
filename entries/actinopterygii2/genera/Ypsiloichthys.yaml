@@ -1,0 +1,95 @@
+name: Ypsiloichthys
+rank: genus
+parent: teleostei
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled. No recent phylogenetic analysis placing it was
+  read (pending).
+authority: El Hossny and Cavin 2023
+type_species: Ypsiloichthys sibelleae
+type_species_note: The only valid species.
+summary: An early teleost from the Late Cretaceous (Cenomanian) of Lebanon, known from one species, Y. sibelleae.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Ypsiloichthys sibelleae
+  authority: El Hossny and Cavin 2023
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Sannine
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: sannine-lebanon
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: life
+  file: Ypsiloichthys reconstruction.png
+  url: https://upload.wikimedia.org/wikipedia/commons/2/28/Ypsiloichthys_reconstruction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Ypsiloichthys_reconstruction.png
+  artist: Tamara El Hossny and Lionel Cavin
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2023-07-08'
+  caption: Ypsiloichthys
+  width: 1571
+  height: 1532
+  review: unreviewed
+  local: img/gallery/Ypsiloichthys_001.webp
+- kind: fossil
+  file: Ypsiloichthys holotype.png
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ypsiloichthys_holotype.png/960px-Ypsiloichthys_holotype.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Ypsiloichthys_holotype.png
+  artist: Tamara El Hossny and Lionel Cavin
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  date: '2023-07-08'
+  caption: Ypsiloichthys
+  width: 2831
+  height: 1582
+  review: unreviewed
+  local: img/gallery/Ypsiloichthys_002.webp
+silhouette:
+  src: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/vector.svg
+  png: https://images.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890/raster/512x245.png
+  page: https://www.phylopic.org/images/ad7e6eb0-82fe-4c1a-9b3b-e07fe42d3890
+  attribution: T. Michael Keesey
+  license: https://creativecommons.org/publicdomain/mark/1.0/
+  depicts: Hiodon tergisus
+  matched: Teleostei
+  genus_level: false
+sources:
+- kind: original
+  text: T. El Hossny and L. Cavin. 2023. A new enigmatic teleost fish from the mid-Cretaceous of Lebanon. Diversity
+    15(839)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ypsiloichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ypsiloichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

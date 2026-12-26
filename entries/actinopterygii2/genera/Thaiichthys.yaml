@@ -1,0 +1,77 @@
+name: Thaiichthys
+rank: genus
+parent: lepisosteiformes
+incertae_sedis: false
+placement_note: ''
+authority: Cavin et al. 2013
+type_species: Thaiichthys buddhabutrensis
+type_species_note: The only valid species.
+summary: A lepisosteiform from the Late Jurassic to Early Cretaceous of Thailand, known from one species, T. buddhabutrensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 149.2
+  last_ma: 121.4
+  early_interval: Tithonian
+  late_interval: Barremian
+  pbdb_occurrences: 3
+  note: ''
+species:
+- name: Thaiichthys buddhabutrensis
+  authority: (Cavin et al. 2003)
+  first_ma: 149.2
+  last_ma: 137.05
+  interval: Tithonian–Berriasian
+  reference: original description
+formations:
+- formation: Phu Kradung
+  group: Khorat
+  members: []
+  country: Thailand
+  regions: [Kalasin, Nong Bua Lum Phu]
+  interval: Tithonian–Berriasian
+  occurrences: 2
+  ma: [137.05, 149.2]
+  id: phu-kradung-thailand
+- formation: Sao Khua
+  group: Khorat
+  members: []
+  country: Thailand
+  regions: [Udon Thani]
+  interval: Late Barremian
+  occurrences: 1
+  ma: [121.4, 125.77]
+  id: sao-khua-thailand
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798/vector.svg
+  png: https://images.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798/raster/512x94.png
+  page: https://www.phylopic.org/images/fd00131d-7916-44bb-9420-2aaac7cf6798
+  attribution: Milton Tan
+  license: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  depicts: Lepisosteus oculatus
+  matched: Lepisosteiformes
+  genus_level: false
+sources:
+- kind: original
+  text: 'L. Cavin, U. Deesri, and V. Suteethorn. 2013. Osteology and relationships of Thaiichthys nov. gen.: a Ginglymodi
+    from the Late Jurassic – Early Cretaceous of Thailand. Palaeontology 56(1):183-208'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Thaiichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Thaiichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

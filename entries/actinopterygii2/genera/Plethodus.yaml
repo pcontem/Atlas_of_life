@@ -1,0 +1,94 @@
+name: Plethodus
+rank: genus
+parent: plethodidae
+incertae_sedis: false
+placement_note: ''
+authority: Dixon 1850
+type_species: ''
+type_species_note: ''
+summary: A Late Cretaceous fish of Europe, Egypt and Texas, the type genus of the plethodids.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 89.8
+  early_interval: Cenomanian
+  late_interval: Turonian
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Plethodus expansus
+  authority: Dixon 1850
+  first_ma: 100.5
+  last_ma: 89.8
+  interval: Cenomanian–Turonian
+  reference: ''
+- name: Plethodus libycus
+  authority: Weiler 1935
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+- name: Plethodus oblongus
+  authority: Dixon 1850
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+formations:
+- formation: Bahariya
+  group: ''
+  members: [Gebel Dist]
+  country: Egypt
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: bahariya-egypt
+- formation: Holleywell, New Pit, Lewes
+  group: White Chalk
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Cenomanian–Turonian
+  occurrences: 1
+  ma: [89.8, 100.5]
+  id: holleywell-new-pit-lewes-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/9bf0d646-de13-4c81-96b0-f7b74ac0dd0c/vector.svg
+  png: https://images.phylopic.org/images/9bf0d646-de13-4c81-96b0-f7b74ac0dd0c/raster/512x217.png
+  page: https://www.phylopic.org/images/9bf0d646-de13-4c81-96b0-f7b74ac0dd0c
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Thryptodus
+  matched: Plethodidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. Dixon. 1850. The Geology and Fossils of the Tertiary and Cretaceous Formations of Sussex
+- kind: literature
+  text: 'Shimada, Kenshu 2020. An Enigmatic Snouted Bony Fish, Plethodus sp. (Actinopterygii: Tselfatiiformes),
+    from the Upper Cretaceous Eagle Ford Group of Texas, U.S.A. Transactions of the Kansas Academy of Science 123(3-4):
+    429–434. doi:10.1660/062.123.0312'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plethodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plethodus
+- kind: encyclopedia
+  text: Wikipedia contributors. “Plethodus”. English Wikipedia, revision 1349231861.
+  url: https://en.wikipedia.org/w/index.php?title=Plethodus&oldid=1349231861
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

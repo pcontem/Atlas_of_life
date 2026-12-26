@@ -1,0 +1,59 @@
+name: Phaidrosoma
+rank: genus
+parent: parasemionotidae
+incertae_sedis: false
+placement_note: ''
+authority: Griffith 1977
+type_species: Phaidrosoma lunzensis
+type_species_note: The only valid species.
+summary: A parasemionotid from the Late Triassic (Carnian) of Austria, known from one species, P. lunzensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 237
+  last_ma: 233.6
+  early_interval: Carnian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Phaidrosoma lunzensis
+  authority: Griffith 1977
+  first_ma: 237
+  last_ma: 233.6
+  interval: Carnian
+  reference: original description
+formations:
+- formation: Reingrabener Schiefer
+  group: ''
+  members: []
+  country: Austria
+  regions: []
+  interval: Julian
+  occurrences: 1
+  ma: [233.6, 237.0]
+  id: reingrabener-schiefer-austria
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. Griffith. 1977. The Upper Triassic Fishes from Polzberg bei Lunz, Austria. Zoological Journal of the
+    Linnean Society 60:1-93
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Phaidrosoma (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Phaidrosoma
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

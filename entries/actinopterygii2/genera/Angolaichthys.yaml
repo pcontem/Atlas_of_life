@@ -1,0 +1,69 @@
+name: Angolaichthys
+rank: genus
+parent: neopterygii
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled. No recent phylogenetic analysis placing it was
+  read (pending).
+authority: Teixeira 1947
+type_species: Angolaichthys lerichei
+type_species_note: The only valid species.
+summary: A neopterygian from the Early Triassic of Angola, known from one species, A. lerichei.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 251.902
+  last_ma: 247
+  early_interval: Induan
+  late_interval: Olenekian
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Angolaichthys lerichei
+  authority: Teixeira 1947
+  first_ma: 251.902
+  last_ma: 247
+  interval: Induan–Olenekian
+  reference: original description
+formations:
+- formation: Camadas com peixes
+  group: Cassange
+  members: []
+  country: Angola
+  regions: []
+  interval: Early Triassic
+  occurrences: 5
+  ma: [247.0, 251.902]
+  id: camadas-com-peixes-angola
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/vector.svg
+  png: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/raster/512x401.png
+  page: https://www.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gyrodus circularis
+  matched: Halecostomi
+  genus_level: false
+sources:
+- kind: literature
+  text: B. Schaeffer. 1990. Osteichthyes, in Triassic Fishes from the Cassange Depression (R. P. De Angola). Ciências
+    da Terra (UNL), Número Especial
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Angolaichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Angolaichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

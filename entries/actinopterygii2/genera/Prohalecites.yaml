@@ -1,0 +1,111 @@
+name: Prohalecites
+rank: genus
+parent: teleosteomorpha
+incertae_sedis: false
+placement_note: ''
+authority: ''
+type_species: Prohalecites porroi
+type_species_note: The only valid species.
+summary: A very small Middle Triassic fish of northern Italy and Switzerland, one of the oldest of the teleost line.
+size:
+  length_m: [0.04, 0.04]
+  note: Often no more than 4 cm, from the cited Wikipedia revision.
+age:
+  first_ma: 241.464
+  last_ma: 237
+  early_interval: Ladinian
+  late_interval: ''
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Prohalecites porroi
+  authority: (Bellotti 1857)
+  first_ma: 239.48
+  last_ma: 237
+  interval: Ladinian
+  reference: original description
+formations:
+- formation: Meride
+  group: ''
+  members: [Kalkschiefer]
+  country: Italy
+  regions: []
+  interval: Longobardian
+  occurrences: 2
+  ma: [237.0, 239.48]
+  id: meride-italy
+- formation: Meride
+  group: ''
+  members: [Kalkschiefer]
+  country: Switzerland
+  regions: []
+  interval: Longobardian
+  occurrences: 2
+  ma: [237.0, 239.48]
+  id: meride-switzerland
+- formation: Perledo-Varenna
+  group: ''
+  members: [Perledo]
+  country: Italy
+  regions: []
+  interval: Longobardian
+  occurrences: 1
+  ma: [237.0, 239.48]
+  id: perledo-varenna-italy
+- formation: Lower Keuper
+  group: ''
+  members: []
+  country: Poland
+  regions: []
+  interval: Ladinian
+  occurrences: 1
+  ma: [237.0, 241.464]
+  id: lower-keuper-poland
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images:
+- kind: fossil
+  file: Prohalecites sp Rasa.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/6/67/Prohalecites_sp_Rasa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  page: https://commons.wikimedia.org/wiki/File:Prohalecites_sp_Rasa.JPG
+  artist: Ghedoghedo
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  date: '2013-02-25'
+  caption: Prohalecites
+  width: 1393
+  height: 921
+  review: unreviewed
+  local: img/gallery/Prohalecites_001.webp
+sources:
+- kind: original
+  text: J. J. Sepkoski Jr. 2002. A compendium of fossil marine animal genera. Bulletins of American Paleontology
+    363:1-560
+- kind: literature
+  text: Arratia, G. 2017. New Triassic teleosts (Actinopterygii, Teleosteomorpha) from northern Italy and their
+    phylogenetic relationships among the most basal teleosts. Journal of Vertebrate Paleontology 37(2). doi:10.1080/02724634.2017.1312690
+- kind: literature
+  text: 'Arratia, G. 2015. Complexities of early teleostei and the evolution of particular morphological structures
+    through time. Copeia 103(4): 999–1025. doi:10.1643/CG-14-184'
+- kind: literature
+  text: 'Romano, Carlo; Koot, Martha B.; Kogan, Ilja; Brayard, Arnaud; Minikh, Alla V.; Brinkmann, Winand; Bucher,
+    Hugo; Kriwet, Jürgen 2016. Permian-Triassic Osteichthyes (bony fishes): diversity dynamics and body size evolution.
+    Biological Reviews 91(1): 106–147. doi:10.1111/brv.12161'
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Prohalecites (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Prohalecites
+- kind: encyclopedia
+  text: Wikipedia contributors. “Prohalecites”. English Wikipedia, revision 1358289515.
+  url: https://en.wikipedia.org/w/index.php?title=Prohalecites&oldid=1358289515
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'PENDING (not given by the harvested sources): authority; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,77 @@
+name: Akromystax
+rank: genus
+parent: pycnodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Poyato-Ariza and Wenz 2005
+type_species: Akromystax tilmachiton
+type_species_note: The only valid species.
+summary: A pycnodontid from the Late Cretaceous (Cenomanian) of Lebanon, known from one species, A. tilmachiton.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 100.5
+  last_ma: 93.9
+  early_interval: Cenomanian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Akromystax tilmachiton
+  authority: Poyato-Ariza and Wenz 2005
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: original description
+formations:
+- formation: Sannine
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Middle Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: sannine-lebanon
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Lebanon
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: unnamed-haqel-lebanon
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/vector.svg
+  png: https://images.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a/raster/512x401.png
+  page: https://www.phylopic.org/images/cb9f4a84-068b-4ac4-b0ca-1b6da752817a
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Gyrodus circularis
+  matched: Pycnodontiformes
+  genus_level: false
+sources:
+- kind: original
+  text: J. Poyato-Ariza and S. E. K. Wenz. 2005. Akromystax tilmachiton Gen. Et Sp. Nov., a New Pycnodontid Fish
+    from the Lebanese Late Cretaceous of Haqel and En Nammoura. Journal of Vertebrate Paleontology 25(1):27-45
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Akromystax (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Akromystax
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

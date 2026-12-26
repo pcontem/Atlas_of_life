@@ -1,0 +1,65 @@
+name: Nusaviichthys
+rank: genus
+parent: crossognathiformes
+incertae_sedis: false
+placement_note: ''
+authority: Alvarado-Ortega and Alves 2022
+type_species: ''
+type_species_note: ''
+summary: A crossognathiform from the Early Cretaceous (Albian) of Mexico, with two species in the Paleobiology Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 100.5
+  early_interval: Albian
+  late_interval: ''
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Nusaviichthys antigonae
+  authority: Lupercio-Espericueta and Alvarado-Ortega 2026
+  first_ma: 113.2
+  last_ma: 100.5
+  interval: Albian
+  reference: ''
+- name: Nusaviichthys nerivelai
+  authority: Alvarado-Ortega and Alves 2022
+  first_ma: 110.1
+  last_ma: 100.5
+  interval: Albian
+  reference: ''
+formations:
+- formation: Tlayúa
+  group: ''
+  members: [Middle]
+  country: Mexico
+  regions: [Puebla]
+  interval: Albian–Late Albian
+  occurrences: 7
+  ma: [100.5, 113.2]
+  id: tlayua-mexico
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. Alvarado-Ortega and Y. M. Alves. 2022. Nusaviichthys nerivelai gen. et sp. nov., an Albian crossognathiform
+    fish from the Tlayúa lagerstätte, Mexico. Cretaceous Research 135(105189)
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Nusaviichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Nusaviichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

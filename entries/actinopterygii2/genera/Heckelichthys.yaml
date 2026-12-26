@@ -1,0 +1,118 @@
+name: Heckelichthys
+rank: genus
+parent: heckelichthyidae
+incertae_sedis: false
+placement_note: ''
+authority: Taverne 2008
+type_species: ''
+type_species_note: ''
+summary: A heckelichthyid from the Early Cretaceous to Late Cretaceous of Croatia, Italy and elsewhere, with three
+  species in the Paleobiology Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 113.2
+  last_ma: 93.9
+  early_interval: Albian
+  late_interval: Cenomanian
+  pbdb_occurrences: 7
+  note: ''
+species:
+- name: Heckelichthys microdon
+  authority: (Heckel 1849)
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+- name: Heckelichthys preopercularis
+  authority: Banos-Rodriguez et al. 2020
+  first_ma: 113.2
+  last_ma: 93.9
+  interval: Albian–Cenomanian
+  reference: ''
+- name: Heckelichthys vexillifer
+  authority: (Heckel 1856)
+  first_ma: 100.5
+  last_ma: 93.9
+  interval: Cenomanian
+  reference: ''
+formations:
+- formation: Starigrad Limestone
+  group: ''
+  members: []
+  country: Croatia
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 3
+  ma: [93.9, 100.5]
+  id: starigrad-limestone-croatia
+- formation: Scaglia Variegata Alpina
+  group: ''
+  members: []
+  country: Italy
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: scaglia-variegata-alpina-italy
+- formation: El Doctor
+  group: ''
+  members: [La Negra]
+  country: Mexico
+  regions: [Hidalgo]
+  interval: Albian–Cenomanian
+  occurrences: 1
+  ma: [93.9, 113.2]
+  id: el-doctor-mexico
+- formation: Milna
+  group: ''
+  members: []
+  country: Croatia
+  regions: []
+  interval: Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: milna-croatia
+- formation: Povir
+  group: ''
+  members: []
+  country: Slovenia
+  regions: []
+  interval: Late Cenomanian
+  occurrences: 1
+  ma: [93.9, 100.5]
+  id: povir-slovenia
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/vector.svg
+  png: https://images.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a/raster/512x164.png
+  page: https://www.phylopic.org/images/4fff35fb-3394-437e-861d-dccbd1312d5a
+  attribution: Scott Hartman
+  license: https://creativecommons.org/licenses/by/3.0/
+  depicts: Ichthyodectes ctenodon
+  matched: Ichthyodectiformes
+  genus_level: false
+sources:
+- kind: original
+  text: L. Taverne. 2008. Considerations about the Late Cretaceous genus Chirocentrites and erection of the new
+    genus Heckelichthys (Teleostei, Ichthyodectiformes) - A new visit inside the ichthyodectid phylogeny. Bulletin
+    de l'Institut Royal des Sciences Naturelles de Belgique, Sciences de la Terre 78:209-228
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Heckelichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Heckelichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

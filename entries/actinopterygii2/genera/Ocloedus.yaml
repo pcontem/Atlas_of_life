@@ -1,0 +1,110 @@
+name: Ocloedus
+rank: genus
+parent: pycnodontidae
+incertae_sedis: false
+placement_note: ''
+authority: Poyato-Ariza and Wenz 2002
+type_species: ''
+type_species_note: ''
+summary: A pycnodontid from the Early Cretaceous of Spain, Britain and elsewhere, with two species in the Paleobiology
+  Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 137.05
+  last_ma: 110.1
+  early_interval: Valanginian
+  late_interval: Albian
+  pbdb_occurrences: 6
+  note: ''
+species:
+- name: Ocloedus rosadoi
+  authority: (Silva Santos 1963)
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: ''
+- name: Ocloedus subdiscus
+  authority: (Wenz 1989)
+  first_ma: 125.77
+  last_ma: 121.4
+  interval: Barremian
+  reference: ''
+formations:
+- formation: La Huérguina
+  group: ''
+  members: []
+  country: Spain
+  regions: [Castilla-La Mancha, Cuenca]
+  interval: Late Barremian
+  occurrences: 2
+  ma: [121.4, 125.77]
+  id: la-huerguina-spain
+- formation: Wadhurst Clay
+  group: Wealden
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Valanginian
+  occurrences: 1
+  ma: [132.6, 137.05]
+  id: wadhurst-clay-united-kingdom
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Italy
+  regions: [Campania]
+  interval: Early Albian
+  occurrences: 1
+  ma: [110.1, 113.2]
+  id: unnamed-la-cavere-pietraroja-italy
+- formation: Woburn Sands
+  group: ''
+  members: []
+  country: United Kingdom
+  regions: [England]
+  interval: Late Aptian–Early Albian
+  occurrences: 1
+  ma: [110.1, 119.57]
+  id: woburn-sands-united-kingdom
+- formation: Sandgate
+  group: ''
+  members: [Redhill Sands]
+  country: United Kingdom
+  regions: [England]
+  interval: Late Aptian
+  occurrences: 1
+  ma: [113.2, 119.57]
+  id: sandgate-united-kingdom
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57/vector.svg
+  png: https://images.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57/raster/512x411.png
+  page: https://www.phylopic.org/images/a79e6610-2a32-4797-8281-02e8640f3b57
+  attribution: Dean Schnabel
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Proscinetes elegans
+  matched: Pycnodontidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. J. Poyato-Ariza and S. Wenz. 2002. New insight into pycnodontiform fishes. Geodiversitas 24(1):139-248
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Ocloedus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Ocloedus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []

@@ -1,0 +1,60 @@
+name: Plesiodus
+rank: genus
+parent: pycnodontiformes
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Sphaerodontidae.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: Wagner 1863
+type_species: Plesiodus pustulosus
+type_species_note: The only valid species.
+summary: A pycnodont from the Late Jurassic (Tithonian) of Germany, known from one species, P. pustulosus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 149.2
+  last_ma: 145.06
+  early_interval: Tithonian
+  late_interval: ''
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Plesiodus pustulosus
+  authority: Wagner 1863
+  first_ma: 149.2
+  last_ma: 145.06
+  interval: Tithonian
+  reference: original description
+formations:
+- formation: Solnhofen
+  group: ''
+  members: []
+  country: Germany
+  regions: [Land Bayern]
+  interval: Early Tithonian
+  occurrences: 1
+  ma: [145.06, 149.2]
+  id: altmuhltal-germany
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: J. Wagner. 1863. Monographie der fossilien Fische aus den Lithographischen Schiefern Bayerns. Abh. Bayer.
+    Akad. Wiss. Munich 9:613-748
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Plesiodus (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Plesiodus
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

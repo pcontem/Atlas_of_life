@@ -1559,3 +1559,12 @@ Sources: the Wikipedia revisions cited in the clade entries (with their cladogra
 - **Ptycholepiformes** stand in Actinopteri.
 - **Neopterygii** is used in the wide sense, with Redfieldiiformes, Pholidopleuriformes, Platysiagidae, Colobodontidae and Peltopleuriformes. "Perleidiformes" is not supported by recent analyses; its other genera stand in Neopterygii *incertae sedis*.
 - **Acipenseridae**: *Acipenser*, *Huso* and *Sinosturio* after the revision of 2025.
+
+## 2026-12-25 — Actinopterygii II
+Sources: the Wikipedia revisions cited in the clade entries (with their cladograms) and PBDB.
+- Three root clades hang from Neopterygii: **Holostei**, **Pycnodontiformes** and **Teleosteomorpha**. Where the pycnodonts stand inside Neopterygii is disputed, so they are not put in either of the other two.
+- **Teleostei** becomes a volume clade inside Teleosteomorpha, in the wide sense that includes *Pholidophorus* and the other stem teleosts. Its backbone node is removed; Syngnathiformes keeps it as parent.
+- **Holostei** = Ginglymodi (Kyphosichthyiformes, Lepisosteiformes, Semionotiformes) + Halecomorphi (Parasemionotidae, Amiiformes, Ionoscopiformes), with Dapediidae directly in Holostei.
+- **Pachycormiformes** and Aspidorhynchidae stand in Teleosteomorpha, outside Teleostei.
+- **Ichthyodectiformes**, **Tselfatiiformes** and **Crossognathiformes** stand directly in Teleostei: analyses disagree about their order. Varasichthyidae stand there too, outside Crossognathiformes.
+- "Pholidophoriformes" and "Leptolepiformes" of PBDB are grades and are not used; the genera without an agreed place stand in Teleostei *incertae sedis*.

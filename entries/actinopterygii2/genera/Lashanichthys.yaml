@@ -1,0 +1,65 @@
+name: Lashanichthys
+rank: genus
+parent: kyphosichthyiformes
+incertae_sedis: false
+placement_note: ''
+authority: Xu et al. 2019
+type_species: ''
+type_species_note: ''
+summary: A kyphosichthyiform from the Middle Triassic (Anisian) of China, with two species in the Paleobiology Database.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 244.4
+  last_ma: 243.43
+  early_interval: Anisian
+  late_interval: ''
+  pbdb_occurrences: 2
+  note: ''
+species:
+- name: Lashanichthys sui
+  authority: (López-Arbarello et al. 2011)
+  first_ma: 244.4
+  last_ma: 243.43
+  interval: Anisian
+  reference: ''
+- name: Lashanichthys yangjuanensis
+  authority: (Chen et al. 2014)
+  first_ma: 244.4
+  last_ma: 243.43
+  interval: Anisian
+  reference: ''
+formations:
+- formation: Guanling
+  group: ''
+  members: [Upper]
+  country: China
+  regions: [Guizhou]
+  interval: Pelsonian
+  occurrences: 2
+  ma: [243.43, 244.4]
+  id: guanling-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: G. H. Xu, X. Y. Ma, F. X. Wu, and Y. Ren. 2019. A Middle Triassic kyphosichthyiform from Yunnan, China,
+    and phylogenetic reassessment of early ginglymodians. Vertebrata PalAsiatica 57:181-204
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Lashanichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Lashanichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): type species; holotype; material; biology; completeness.'
+  reviews: []
