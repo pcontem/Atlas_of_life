@@ -8,8 +8,8 @@ type_species: Diplomystus dentatus
 type_species_note: Wikipedia taxobox, revision 1367870144.
 summary: Deep-bodied double-armoured herring, one of the best-known fossils of the Eocene Green River lakes of Wyoming.
 size:
-  length_m: null
-  note: No size taken from the harvested sources (pending).
+  length_m: [0.65, 0.65]
+  note: Greatest length given by the cited Wikipedia article.
 age:
   first_ma: 143.1
   last_ma: 33.9
@@ -213,10 +213,11 @@ formations:
   id: ravenscrag-canada
 fossil_material:
   holotype: ''
-  material: ''
+  material: Many complete skeletons of D. dentatus from the Green River Formation, from larvae to large adults,
+    and some fossil eggs.
   completeness: unknown
   exceptional: ''
-biology: ''
+biology: 'Voracious predator of smaller fishes: many specimens died with a Knightia lodged in the mouth.'
 images:
 - kind: life
   file: '"Diplomystus dentatsus" is a prehistoric herring like fish. It lived in fresh water lakes during the Eocene
@@ -313,5 +314,5 @@ curation:
   checked_on: ''
   notes:
   - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
-  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  - 'PENDING (not given by the harvested sources): holotype; completeness.'
   reviews: []
