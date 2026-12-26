@@ -3,19 +3,20 @@ name: Sternberg
 rank: formation
 group: ''
 country: Germany
-regions: [Mecklenburg-Vorpommern]
+regions: ['Lower Saxony,', Mecklenburg-Vorpommern]
 location:
-  lat: 53.675
-  lng: 11.82
-  basis: median of 1 PBDB collections that yielded the atlas genera
+  lat: 53.696
+  lng: 11.818
+  basis: median of 2 PBDB collections that yielded the atlas genera
 age:
   first_ma: 27.3
   last_ma: 23.04
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [coastal indet.]
+environment: [coastal indet., shoreface]
 lithology: [sandstone]
-pbdb_collections: ['80366']
-includes: []
+pbdb_collections: ['32012', '80366']
+includes:
+- PBDB collection “Echinoderms, Late Oligocene, Sternberg” has no formation but is a locality of the Sternberg.
 summary: ''
 paleoenvironment: ''
 sources:

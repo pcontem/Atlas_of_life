@@ -1,0 +1,65 @@
+name: Changichthys
+rank: genus
+parent: osteoglossomorpha
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Lycopteriformes
+  / Lycopteridae. No recent phylogenetic analysis placing it was read (pending).
+authority: Su 1991
+type_species: Changichthys dalinghensis
+type_species_note: The only valid species.
+summary: An osteoglossomorph from the Early Cretaceous of China, known from one species, C. dalinghensis.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 125.77
+  last_ma: 119.57
+  early_interval: Barremian
+  late_interval: Aptian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Changichthys dalinghensis
+  authority: Su 1991
+  first_ma: 125.77
+  last_ma: 119.57
+  interval: Barremian–Aptian
+  reference: original description
+formations:
+- formation: Yixian
+  group: Jehol
+  members: []
+  country: China
+  regions: [Liaoning]
+  interval: Late Barremian–Early Aptian
+  occurrences: 1
+  ma: [119.57, 125.77]
+  id: yixian-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: D. Su. 1991. [A new fossil hiodontoid fish from Fuxin Group of western Liaoning, China]. Vertebrata PalAsiatica
+    29(1):38-45
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Changichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Changichthys
+- kind: encyclopedia
+  text: Wikipedia contributors. “Lycopteridae”. English Wikipedia, revision 1384098288.
+  url: https://en.wikipedia.org/w/index.php?title=Lycopteridae&oldid=1384098288
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - 'Named in the cited classification (Lycopteridae) without further data: read the original description for species,
+    age, locality and material.'
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

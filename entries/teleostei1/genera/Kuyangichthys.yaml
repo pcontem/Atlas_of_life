@@ -1,0 +1,61 @@
+name: Kuyangichthys
+rank: genus
+parent: osteoglossomorpha
+incertae_sedis: true
+placement_note: Closest relatives inside this clade not settled; the Paleobiology Database files it under Kuyangichthyidae.
+  No recent phylogenetic analysis placing it was read (pending).
+authority: Liu and Wang 1986
+type_species: Kuyangichthys microdus
+type_species_note: The only valid species.
+summary: An osteoglossomorph from the Early Cretaceous of China, known from one species, K. microdus.
+size:
+  length_m: null
+  note: No size given in the harvested sources (pending).
+age:
+  first_ma: 143.1
+  last_ma: 100.5
+  early_interval: Berriasian
+  late_interval: Albian
+  pbdb_occurrences: 1
+  note: ''
+species:
+- name: Kuyangichthys microdus
+  authority: Liu and Wang 1986
+  first_ma: null
+  last_ma: null
+  interval: ''
+  reference: original description
+formations:
+- formation: Lisangou
+  group: Guyang
+  members: []
+  country: China
+  regions: [Nei Mongol]
+  interval: Early Cretaceous
+  occurrences: 1
+  ma: [100.5, 143.1]
+  id: lisangou-china
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+sources:
+- kind: original
+  text: X. Liu and S. Wang. 1986. [Pisces].  In Y. Hao, D. Su, J. Yu, P. Li, Y. Li, N. Wang, H. Qi, S. Guan, H.
+    Hu, X. Liu, W. Yang, L. Ye, Z. Shou, & Q. Zhang (eds.), Ching-kuo Ti Pao o Hsi [The Cretaceous System of China.
+    The Stratigraphy of China] 12:65-67
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Kuyangichthys (downloaded 2026-12-25).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Kuyangichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary built only from the database record or a classification list; rewrite it from the original description.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []

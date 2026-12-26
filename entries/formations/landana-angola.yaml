@@ -7,15 +7,20 @@ regions: [Cabinda]
 location:
   lat: -5.223
   lng: 12.139
-  basis: median of 12 PBDB collections that yielded the atlas genera
+  basis: median of 14 PBDB collections that yielded the atlas genera
 age:
   first_ma: 66.0
-  last_ma: 56.0
+  last_ma: 41.03
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [deep subtidal indet., deep subtidal ramp, marginal marine indet.]
-lithology: [wackestone, packstone, '"limestone"', grainstone]
+environment:
+- deep subtidal indet.
+- open shallow subtidal
+- deep subtidal ramp
+- marginal marine indet.
+lithology: [packstone, '"limestone"', wackestone, grainstone]
 pbdb_collections:
 - '82060'
+- '83988'
 - '113759'
 - '195086'
 - '195087'
@@ -27,6 +32,7 @@ pbdb_collections:
 - '195093'
 - '195094'
 - '203526'
+- '203528'
 includes: []
 summary: ''
 paleoenvironment: ''

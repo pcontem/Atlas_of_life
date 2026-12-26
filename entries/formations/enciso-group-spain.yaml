@@ -12,23 +12,31 @@ regions:
 - Valenciana
 location:
   lat: 42.201
-  lng: -2.281
-  basis: median of 13 PBDB collections that yielded the atlas genera
+  lng: -2.285
+  basis: median of 16 PBDB collections that yielded the atlas genera
 age:
   first_ma: 132.6
   last_ma: 113.2
   note: Span of the PBDB ages of the beds that yielded the atlas genera.
-environment: [terrestrial indet., lacustrine indet., delta plain]
-lithology: [sandstone, not reported, claystone, wackestone]
+environment:
+- terrestrial indet.
+- delta plain
+- lacustrine indet.
+- lacustrine prodelta
+- deltaic indet.
+lithology: [not reported, sandstone, siltstone, claystone]
 pbdb_collections:
+- '59091'
 - '59099'
 - '131493'
 - '139454'
 - '170037'
+- '173546'
 - '173547'
 - '173556'
 - '173557'
 - '173558'
+- '227099'
 - '227100'
 - '227101'
 - '227102'
