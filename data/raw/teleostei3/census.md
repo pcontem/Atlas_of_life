@@ -1,59 +1,75 @@
-## Atlas census: teleostei3 — Cypriniformes (2026-12-25)
+## Atlas census: teleostei3 — Cypriniformes (2026-12-26)
 
-**593 valid genera** (62 extinct, 531 living; 0 already have an entry), 12 doubtful, 606 rejected, 6 left to other volumes.
+**626 valid genera** (95 extinct, 531 living; 0 already have an entry), 9 doubtful, 585 rejected, 6 left to other volumes.
 
 - Sources: PBDB 50 valid + 0 invalid names; GBIF 1177 names (541 accepted); Catalogue of Life 529 living genera; Wikipedia 534 genus articles (categories: data/census/sources.yaml).
 - Valid through one source only: PBDB 3, Wikipedia 40, COL 8.
 - PBDB base: `Cypriniformes`; COL bases: Cypriniformes.
-- Wikipedia categories not found: Category:Cyprinid genera, Category:Xenocypridinae, Category:Gobioninae, Category:Labeonini, Category:Barbini, Category:Cyprinini, Category:Torini, Category:Smiliogastrini, Category:Poropuntiinae, Category:Poropuntiini, Category:Schizothoracini, Category:Spinibarbini, Category:Acrossocheilini, Category:Probarbini, Category:Tincidae, Category:Tanichthyidae, Category:Paedocyprididae, Category:Leptobarbidae, Category:Phoxininae, Category:Cobitoidea, Category:Loaches, Category:Prehistoric Cypriniformes, Category:Prehistoric cyprinid genera.
+- Wikipedia categories not found: Category:Cyprinid genera, Category:Xenocypridinae, Category:Gobioninae, Category:Labeonini, Category:Barbini, Category:Cyprinini, Category:Torini, Category:Smiliogastrini, Category:Poropuntiinae, Category:Poropuntiini, Category:Schizothoracini, Category:Spinibarbini, Category:Acrossocheilini, Category:Probarbini, Category:Tincidae, Category:Tanichthyidae, Category:Paedocyprididae, Category:Leptobarbidae, Category:Phoxininae, Category:Cobitoidea, Category:Loaches, Category:Prehistoric cypriniformes, Category:Prehistoric Cypriniformes, Category:Prehistoric cyprinid genera.
 
 ### Valid, but a source disagrees (written; the disagreement goes into the entry's notes)
 
+- *Acoura* (owner): GBIF: synonym of Schistura McClelland, 1838
 - *Ageneiogarra* (wikipedia): GBIF: synonym of Garra Hamilton, 1822
 - *Alburnops* (wikipedia): GBIF: synonym of Notropis Rafinesque, 1818
+- *Amatolacypris* (owner): GBIF: doubtful
 - *Aperioptus* (wikipedia): GBIF: doubtful
 - *Aspius* (pbdb, wikipedia): GBIF: synonym of Leuciscus Cuvier, 1816
+- *Bengala* (owner): GBIF: doubtful
 - *Coccotis* (wikipedia): GBIF: synonym of Luxilus Rafinesque, 1820
 - *Decorus* (wikipedia): GBIF: doubtful
+- *Dezaoia* (owner): GBIF: doubtful
+- *Eoctenopharyngodon* (owner): GBIF: doubtful
 - *Eonemachilus* (wikipedia): GBIF: doubtful
+- *Eoxenocypris* (owner): GBIF: doubtful
+- *Erimonax* (owner): GBIF: doubtful
 - *Graodus* (wikipedia): GBIF: synonym of Notropis Rafinesque, 1818
 - *Guigarra* (wikipedia): GBIF: doubtful
+- *Hsianwenia* (owner): GBIF: doubtful
 - *Hudsonius* (wikipedia): GBIF: synonym of Notropis Rafinesque, 1818
 - *Hydrophlox* (wikipedia): GBIF: synonym of Notropis Rafinesque, 1818
+- *Ikiculter* (owner): GBIF: doubtful
 - *Incisilabeo* (wikipedia): GBIF: doubtful
+- *Labiatophysa* (owner): GBIF: doubtful
 - *Labigastromyzon* (wikipedia): GBIF: synonym of Pseudogastromyzon Nichols, 1925
 - *Masticbarbus* (wikipedia): GBIF: synonym of Acrossocheilus Oshima, 1919
 - *Messinobarbus* (wikipedia): GBIF: doubtful
 - *Miniellus* (wikipedia): GBIF: synonym of Notropis Rafinesque, 1818
+- *Namaquacypris* (owner): GBIF: doubtful
 - *Nemachilus* (pbdb): GBIF: synonym of Nemacheilus Bleeker, 1863
+- *Neochela* (owner): GBIF: doubtful
+- *Orthroleucos* (owner): GBIF: synonym of Rutilus Rafinesque, 1820
 - *Palaeocarassius* (pbdb, wikipedia): GBIF: doubtful
+- *Palaeogobio* (owner): GBIF: doubtful
 - *Pantosteus* (wikipedia): GBIF: synonym of Catostomus Lesueur, 1817
 - *Paranotropis* (wikipedia): GBIF: synonym of Notropis Rafinesque, 1818
 - *Pararasbora* (wikipedia): GBIF: doubtful
 - *Petruichthys* (wikipedia): GBIF: doubtful
+- *Plesiomyxocyprinus* (owner): GBIF: doubtful
 - *Prolixicheilus* (wikipedia): GBIF: doubtful
+- *Pseudorhodeus* (owner): GBIF: doubtful
 - *Pseudosinocyclocheilus* (wikipedia): GBIF: doubtful
 - *Pterocapoeta* (wikipedia): GBIF: doubtful
 - *Sedercypris* (wikipedia): GBIF: doubtful
 - *Siniichthys* (wikipedia): GBIF: synonym of Hemiculter Bleeker, 1860
 - *Squalius* (wikipedia, col, gbif): PBDB: subjective synonym of Leuciscus
 - *Thynichthys* (pbdb): GBIF: doubtful
+- *Tianshanicus* (owner): GBIF: doubtful
+- *Tiaroga* (owner): GBIF: doubtful
 - *Tylognathus* (wikipedia): GBIF: synonym of Bangana Hamilton, 1822
+- *Wilsonium* (owner): GBIF: doubtful
 
 ### Doubtful: only GBIF accepts them (not collected; add with `extra` after checking)
 
 - *Acanthorhodeus* Bleeker, 1871 (Cyprinidae)
 - *Gibelion* Heckel, 1843 (Cyprinidae)
 - *Hemymizon*  (Balitoridae)
-- *Paleoschizothorax* Yang, 2018 (Cyprinidae)
 - *Parabarbus* Franz, 1910 (Cyprinidae)
 - *Paraprocypris* Fang, 1936 (Cyprinidae)
 - *Pogonocharax* Regan, 1907 (Cyprinidae)
 - *Rasborella* Fowler & Bean, 1923 (Cyprinidae)
-- *Salmostoma* Swainson, 1839 (Cyprinidae)
 - *Sincrossocheilus*  (Cyprinidae)
 - *Sinibarbus* Sauvage, 1874 (Cyprinidae)
-- *Turcichondrostoma* Turan, Küçük, Güçlü & Aksu, 2021 (Leuciscidae)
 
 ### Rejected
 
@@ -79,7 +95,6 @@
 | *Acheliognathus* | GBIF: synonym of Acheilognathus Bleeker, 1859 |
 | *Achilognathus* | GBIF: synonym of Acheilognathus Bleeker, 1859 |
 | *Acomus* | GBIF: synonym of Catostomus Lesueur, 1817 |
-| *Acoura* | GBIF: synonym of Schistura McClelland, 1838 |
 | *Acourus* | GBIF: synonym of Schistura McClelland, 1838 |
 | *Acra* | GBIF: synonym of Labeo Cuvier, 1816 |
 | *Acrocheilichthys* | GBIF: synonym of Sarcocheilichthys Bleeker, 1860 |
@@ -97,7 +112,6 @@
 | *Algoma* | GBIF: synonym of Hybognathus Agassiz, 1855 |
 | *Allochela* | GBIF: synonym of Chela Hamilton, 1822 |
 | *Allodanio* | GBIF: synonym of Danio Hamilton, 1822 |
-| *Amatolacypris* | GBIF: doubtful; Wikipedia redirects to Border barb |
 | *Ambharygodon* | GBIF: synonym of Amblypharyngodon Bleeker, 1860 |
 | *Amblodon* | GBIF: synonym of Ictiobus Rafinesque, 1820 |
 | *Amblyodon* | excluded.yaml: junior synonym |
@@ -135,7 +149,6 @@
 | *Bathystoma* | GBIF: synonym of Leuciscus Cuvier, 1816 |
 | *Beirabarbus* | GBIF: synonym of Enteromius Cope, 1867 |
 | *Bendilisis* | GBIF: synonym of Opsarius McClelland, 1838 |
-| *Bengala* | GBIF: doubtful |
 | *Bengana* | GBIF: proparte synonym of Cyprinus Linnaeus, 1758 |
 | *Bertinichthys* | GBIF: synonym of Luciobarbus Heckel, 1843 |
 | *Bertinius* | GBIF: synonym of Luciobarbus Heckel, 1843 |
@@ -238,7 +251,6 @@
 | *Decadactylus* | GBIF: synonym of Catostomus Lesueur, 1817 |
 | *Deuario* | GBIF: synonym of Devario Heckel, 1843 |
 | *Deuterophysa* | GBIF: synonym of Triplophysa Rendahl, 1933 |
-| *Dezaoia* | GBIF: doubtful |
 | *Diacantha* | GBIF: synonym of Botia Gray, 1831 |
 | *Diacanthus* | GBIF: synonym of Botia Gray, 1831 |
 | *Diardichthys* | GBIF: synonym of Sewellia Hora, 1932 |
@@ -257,11 +269,8 @@
 | *Engraulicyrpis* | GBIF: synonym of Engraulicypris Günther, 1894 |
 | *Enobarbichthys* | GBIF: synonym of Lepidocephalichthys Bleeker, 1863 |
 | *Enobarbus* | GBIF: synonym of Lepidocephalichthys Bleeker, 1863 |
-| *Eoctenopharyngodon* | GBIF: doubtful |
-| *Eoxenocypris* | GBIF: doubtful |
 | *Epalzeorhynchus* | GBIF: synonym of Epalzeorhynchos Bleeker, 1855 |
 | *Episema* | GBIF: synonym of Notropis Rafinesque, 1818 |
-| *Erimonax* | GBIF: doubtful; Wikipedia redirects to Spotfin chub |
 | *Erinemus* | GBIF: synonym of Notropis Rafinesque, 1818 |
 | *Eritrema* | GBIF: synonym of Rhinichthys Agassiz, 1849 |
 | *Erogala* | GBIF: synonym of Cyprinella Girard, 1856 |
@@ -305,7 +314,6 @@
 | *Habrolepis* | GBIF: synonym of Telestes Bonaparte, 1840 |
 | *Habrolopis* | GBIF: doubtful |
 | *Habrostomus* | GBIF: synonym of Labeo Cuvier, 1816 |
-| *Hadromos* | not_written.yaml: other volume |
 | *Hamibarbus* | GBIF: synonym of Hemibarbus Bleeker, 1860 |
 | *Heegerius* | GBIF: synonym of Scardinius Bonaparte, 1837 |
 | *Hegerius* | GBIF: synonym of Scardinius Bonaparte, 1837 |
@@ -322,7 +330,6 @@
 | *Hingobio* | GBIF: synonym of Huigobio Fang, 1938 |
 | *Holotylognathus* | GBIF: synonym of Crossocheilus Kuhl & van Hasselt, 1823 |
 | *Homalosoma* | GBIF: doubtful |
-| *Hsianwenia* | GBIF: doubtful |
 | *Huashancyprinus* | GBIF: doubtful |
 | *Hybobsis* | GBIF: synonym of Notropis Rafinesque, 1818 |
 | *Hyborhynchus* | GBIF: synonym of Pimephales Rafinesque, 1820 |
@@ -339,7 +346,6 @@
 | *Ichthyobus* | GBIF: synonym of Ictiobus Rafinesque, 1820 |
 | *Ictiorus* | GBIF: synonym of Ictiobus Rafinesque, 1820 |
 | *Idus* | GBIF: synonym of Leuciscus Cuvier, 1816 |
-| *Ikiculter* | GBIF: doubtful |
 | *Ikssokimia* | GBIF: synonym of Iksookimia Nalbant, 1993 |
 | *Ilamnemacheilus* | GBIF: doubtful |
 | *Indotriplophysa* | GBIF: doubtful |
@@ -352,7 +358,6 @@
 | *Kendallia* | GBIF: synonym of Hemiculter Bleeker, 1860 |
 | *Klamathella* | GBIF: synonym of Gila Baird & Girard, 1853 |
 | *Kosswigobarbus* | GBIF: doubtful |
-| *Labiatophysa* | GBIF: doubtful |
 | *Lagochila* | GBIF: synonym of Moxostoma Rafinesque, 1820 |
 | *Lagowskiella* | GBIF: doubtful |
 | *Laichowcypris* | GBIF: synonym of Cyprinus Linnaeus, 1758 |
@@ -425,14 +430,12 @@
 | *Mystacoleus* | GBIF: synonym of Mystacoleucus Günther, 1868 |
 | *Mystus* | GBIF: synonym of Barbus Cuvier & Cloquet, 1816 |
 | *Myxostoma* | GBIF: synonym of Moxostoma Rafinesque, 1820 |
-| *Namaquacypris* | GBIF: doubtful |
 | *Nasus* | GBIF: synonym of Chondrostoma Agassiz, 1832 |
 | *Nazatexico* | GBIF: synonym of Notropis Rafinesque, 1818 |
 | *Neacanthopsis* | GBIF: synonym of Acanthopsoides Fowler, 1934 |
 | *Nemacheilichthys* | GBIF: synonym of Nemacheilus Bleeker, 1863 |
 | *Neoastromyzon* | GBIF: synonym of Neogastromyzon Popta, 1905 |
 | *Neocarassius* | GBIF: synonym of Carassius Jarocki, 1822 |
-| *Neochela* | GBIF: doubtful; Wikipedia redirects to Dadio |
 | *Neocorassius* | GBIF: doubtful |
 | *Neolissocheilus* | GBIF: synonym of Neolissochilus Rainboth, 1985 |
 | *Neolissocilus* | GBIF: synonym of Neolissochilus Rainboth, 1985 |
@@ -459,6 +462,19 @@
 | *Opsarus* | GBIF: synonym of Opsarius McClelland, 1838 |
 | *Opsopoea* | GBIF: synonym of Notropis Rafinesque, 1818 |
 | *Orcella* | excluded.yaml: junior synonym |
+| *Orcula* | GBIF: synonym of Notropis Rafinesque, 1818 |
+| *Oreias* | GBIF: synonym of Schistura McClelland, 1838 |
+| *Oreina* | GBIF: synonym of Schizothorax Heckel, 1838 |
+| *Oreodaimon* | GBIF: synonym of Pseudobarbus Smith, 1841 |
+| *Orfus* | GBIF: synonym of Rutilus Rafinesque, 1820 |
+| *Orinus* | GBIF: synonym of Schizothorax Heckel, 1838 |
+| *Orthodon* | excluded.yaml: junior synonym |
+| *Ortholeucos* | GBIF: synonym of Rutilus Rafinesque, 1820 |
+| *Orthrias* | GBIF: synonym of Barbatula Linck, 1790 |
+| *Osparius* | GBIF: synonym of Opsarius McClelland, 1838 |
+| *Ospatulus* | GBIF: doubtful |
+| *Osteocheilus* | GBIF: synonym of Osteochilus Günther, 1868 |
+| *Otakia* | GBIF: synonym of Gnathopogon Bleeker, 1860 |
 
 ### Left to the volume that already has them
 
