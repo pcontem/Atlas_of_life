@@ -1596,3 +1596,12 @@ Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalo
 - Families with one or two genera get no clade (M6): *Gyrinocheilus* and *Jianghanichthys* stand in Cypriniformes; *Vaillantella*, *Ellopostoma*, *Barbucca* and *Serpenticobitis* in Cobitoidei; *Psilorhynchus*, *Paedocypris*, *Leptobarbus*, *Tinca* and *Tanichthys* in Cyprinoidei.
 - North American minnows stand in Pogonichthyinae, Plagopterinae and Laviniinae; fossil minnows that fit none of them stand in Leuciscidae *incertae sedis*.
 - *Phreatichthys* and *Horalabiosa* are left in *Garra*, *Varicorhinus* in *Labeobarbus*, *Catla* in *Labeo*, *Aspius* in *Leuciscus*.
+
+## 2026-12-26 — Teleostei IV
+Sources: the Wikipedia revisions cited in the clade entries, PBDB and the Catalogue of Life.
+- **Characiformes** and **Gymnotiformes** hang from Otophysi (volume clade of Teleostei II). How the otophysan orders branch is debated, so Siluriphysi (knifefishes + catfishes) is not used yet.
+- **Characiformes**: Citharinoidei and Characoidei. Some studies raise the first to an order; it is kept inside Characiformes, as in the Catalogue of Life.
+- **Characidae** is kept in the strict sense of Melo and colleagues (2024): Acestrorhamphidae, Stevardiidae and Spintherobolidae are families of their own. PBDB still uses the wide sense.
+- *Chalceus*, *Hepsetus*, *Lepidarchus*, *Arnoldichthys* and *Tarumania* stand directly in Characoidei: their families hold one or two genera (M6).
+- *Santanichthys* and *Sorbinicharax*, once taken for characins, stand in Otophysi *incertae sedis*.
+- *Humboldtichthys* stands in Sternopygidae; *Arhinolemur*, named as a primate, in Anostomidae.
