@@ -1,0 +1,6361 @@
+{
+ "volume": "teleostei6",
+ "clades": [
+  "Siluriformes"
+ ],
+ "exclude": [
+  "Diplomystidae",
+  "Nematogenyidae",
+  "Trichomycteridae",
+  "Callichthyidae",
+  "Scoloplacidae",
+  "Astroblepidae",
+  "Loricariidae",
+  "Hypsidoridae",
+  "Bachmanniidae"
+ ],
+ "pbdb_base": "Siluriformes^Diplomystidae^Nematogenyidae^Trichomycteridae^Callichthyidae^Scoloplacidae^Astroblepidae^Loricariidae^Hypsidoridae^Bachmanniidae",
+ "date": "2026-12-26",
+ "since": 2023,
+ "wikipedia_config": {
+  "pbdb": "Siluriformes",
+  "wikipedia": {
+   "categories": [
+    "Siluriformes",
+    "Catfish",
+    "Catfish genera",
+    "Siluroidei",
+    "Siluridae",
+    "Ictaluridae",
+    "Bagridae",
+    "Clariidae",
+    "Heteropneustidae",
+    "Ariidae",
+    "Plotosidae",
+    "Pimelodidae",
+    "Heptapteridae",
+    "Pseudopimelodidae",
+    "Doradidae",
+    "Auchenipteridae",
+    "Aspredinidae",
+    "Sisoridae",
+    "Sisorinae",
+    "Glyptosterninae",
+    "Amblycipitidae",
+    "Akysidae",
+    "Erethistidae",
+    "Schilbeidae",
+    "Pangasiidae",
+    "Mochokidae",
+    "Malapteruridae",
+    "Amphiliidae",
+    "Doumeinae",
+    "Claroteidae",
+    "Auchenoglanididae",
+    "Chacidae",
+    "Cetopsidae",
+    "Cranoglanididae",
+    "Horabagridae",
+    "Ailiidae",
+    "Ritidae",
+    "Austroglanididae",
+    "Anchariidae",
+    "Lacantuniidae",
+    "Kryptoglanidae",
+    "Phreatobiidae",
+    "Conorhynchidae",
+    "Andinichthyidae",
+    "Prehistoric catfish",
+    "Fossil catfish"
+   ],
+   "depth": 1,
+   "probe": [
+    "Silurus",
+    "Ictalurus",
+    "Bagrus",
+    "Mystus",
+    "Clarias",
+    "Heteropneustes",
+    "Arius",
+    "Plotosus",
+    "Pimelodus",
+    "Heptapterus",
+    "Pseudopimelodus",
+    "Doras",
+    "Auchenipterus",
+    "Bunocephalus",
+    "Sisor",
+    "Glyptosternon",
+    "Amblyceps",
+    "Akysis",
+    "Erethistes",
+    "Schilbe",
+    "Pangasius",
+    "Synodontis",
+    "Malapterurus",
+    "Amphilius",
+    "Clarotes",
+    "Auchenoglanis",
+    "Chaca",
+    "Cetopsis",
+    "Cranoglanis",
+    "Horabagrus",
+    "Ailia",
+    "Rita",
+    "Austroglanis",
+    "Ancharius",
+    "Lacantunia",
+    "Kryptoglanis",
+    "Phreatobius",
+    "Conorhynchos",
+    "Andinichthys"
+   ]
+  },
+  "literature": [
+   "siluriform",
+   "silurid",
+   "ictalurid",
+   "bagrid",
+   "clariid",
+   "ariid",
+   "sea catfish",
+   "pimelodid",
+   "heptapterid",
+   "doradid",
+   "auchenipterid",
+   "sisorid",
+   "mochokid",
+   "amphiliid",
+   "claroteid",
+   "schilbeid",
+   "catfish"
+  ],
+  "source": "data/census/sources.yaml"
+ },
+ "wikipedia_missing_categories": [
+  "Category:Siluroidei",
+  "Category:Heteropneustidae",
+  "Category:Sisorinae",
+  "Category:Glyptosterninae",
+  "Category:Auchenoglanididae",
+  "Category:Ritidae",
+  "Category:Austroglanididae",
+  "Category:Kryptoglanidae",
+  "Category:Phreatobiidae",
+  "Category:Conorhynchidae",
+  "Category:Andinichthyidae",
+  "Category:Prehistoric catfish",
+  "Category:Fossil catfish"
+ ],
+ "gbif_missing": [
+  "Siluriformes"
+ ],
+ "col_bases": [
+  "Siluriformes"
+ ],
+ "valid": {
+  "Acanthicus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Acanthicus"
+  },
+  "Acanthobunocephalus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Acanthobunocephalus"
+  },
+  "Acanthocleithron": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": "Acanthocleithron"
+  },
+  "Acanthodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Acanthodoras"
+  },
+  "Acentronichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Acentronichthys"
+  },
+  "Aceroichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Aceroichthys"
+  },
+  "Acestridium": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Acestridium"
+  },
+  "Acrochordonichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Akysidae",
+   "order": "Siluriformes",
+   "wikipedia": "Acrochordonichthys"
+  },
+  "Agamyxis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Agamyxis"
+  },
+  "Ageneiosus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Ageneiosus"
+  },
+  "Aguarunichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Aguarunichthys"
+  },
+  "Ailia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ailiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Ailia"
+  },
+  "Ailiichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ailiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Ailiichthys"
+  },
+  "Akysis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Akysidae",
+   "order": "Siluriformes",
+   "wikipedia": "Akysis"
+  },
+  "Amaralia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Amaralia"
+  },
+  "Amarginops": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Amarginops"
+  },
+  "Amblyceps": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amblycipitidae",
+   "order": "Siluriformes",
+   "wikipedia": "Amblyceps"
+  },
+  "Amblydoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Amblydoras"
+  },
+  "Ameiurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Ameiurus"
+  },
+  "Amissidens": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Amiurus": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Ammoglanis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ammoglanis"
+  },
+  "Amphiarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Amphiarius"
+  },
+  "Amphilius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Amphilius"
+  },
+  "Anadoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Anadoras"
+  },
+  "Ancharius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anchariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Ancharius (fish)"
+  },
+  "Ancistomus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ancistomus"
+  },
+  "Ancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ancistrus"
+  },
+  "Andersonia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Andersonia (fish)"
+  },
+  "Andinichthys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Andinichthyidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Anduzedoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Anduzedoras"
+  },
+  "Anodontiglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plotosidae",
+   "order": "Siluriformes",
+   "wikipedia": "Anodontiglanis"
+  },
+  "Aphanotorulus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Aphanotorulus"
+  },
+  "Apomatoceros": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Apomatoceros"
+  },
+  "Ariopsis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Ariopsis (fish)"
+  },
+  "Arius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Arius (fish)"
+  },
+  "Aspidoras": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Aspidoras"
+  },
+  "Aspistor": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Aspistor"
+  },
+  "Aspredinichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Aspredinichthys"
+  },
+  "Aspredo": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Aspredo"
+  },
+  "Asterophysus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Asterophysus"
+  },
+  "Astroblepus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Astroblepus"
+  },
+  "Astrodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Astrodoras"
+  },
+  "Atopochilus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": "Atopochilus"
+  },
+  "Atopodontus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": "Atopodontus"
+  },
+  "Auchenipterichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Auchenipterichthys"
+  },
+  "Auchenipterus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Auchenipterus"
+  },
+  "Auchenoglanis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Auchenoglanis"
+  },
+  "Austroglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Austroglanididae",
+   "order": "Siluriformes",
+   "wikipedia": "Austroglanis"
+  },
+  "Ayarnangra": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Ayarnangra"
+  },
+  "Bagarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Bagarius"
+  },
+  "Bagre": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Bagre (fish)"
+  },
+  "Bagrichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Bagrichthys"
+  },
+  "Bagroides": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Bagroides"
+  },
+  "Bagropsis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Bagropsis"
+  },
+  "Bagrus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Bagrus"
+  },
+  "Balroglanis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Barbeuchiloglanis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Baryancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Baryancistrus"
+  },
+  "Batasio": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Batasio"
+  },
+  "Bathybagrus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Bathyclarias": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Bathyclarias"
+  },
+  "Batrachocephalus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Batrachocephalus"
+  },
+  "Batrochoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudopimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Batrochoglanis"
+  },
+  "Belodontichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Belodontichthys"
+  },
+  "Belonoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Belonoglanis"
+  },
+  "Bergiaria": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Bergiaria"
+  },
+  "Betancurichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Betancurichthys"
+  },
+  "Bleekeriella": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Bleekeriella"
+  },
+  "Brachyglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Brachyglanis"
+  },
+  "Brachyplatystoma": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Brachyplatystoma"
+  },
+  "Brachyrhamdia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Brachyrhamdia"
+  },
+  "Brachysynodontis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Breitensteinia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Akysidae",
+   "order": "Siluriformes",
+   "wikipedia": "Breitensteinia"
+  },
+  "Brochiloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Brochiloricaria"
+  },
+  "Brochis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Brochis"
+  },
+  "Brustiarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Brustiarius"
+  },
+  "Bucklandium": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Bunocephalus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Bunocephalus"
+  },
+  "Caelatoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Caelatoglanis"
+  },
+  "Callichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Callichthys"
+  },
+  "Calophysus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Cambeva": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Cambeva"
+  },
+  "Cantarius": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Carlarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Carlarius"
+  },
+  "Cathorops": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cathorops"
+  },
+  "Centrochir": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Centrochir"
+  },
+  "Centrodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Centrodoras"
+  },
+  "Centromochlus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Centromochlus"
+  },
+  "Cephalocassis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cephalocassis"
+  },
+  "Cephalosilurus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudopimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cephalosilurus"
+  },
+  "Ceratoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Ceratoglanis"
+  },
+  "Cetopsidium": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cetopsidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cetopsidium"
+  },
+  "Cetopsis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cetopsidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cetopsis"
+  },
+  "Cetopsorhamdia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Cetopsorhamdia"
+  },
+  "Chaca": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Chacidae",
+   "order": "Siluriformes",
+   "wikipedia": "Chaca (fish)"
+  },
+  "Chaetostoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Chaetostoma"
+  },
+  "Chandramara": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Chandramara"
+  },
+  "Channallabes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Channallabes"
+  },
+  "Chasmocranus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Chasmocranus"
+  },
+  "Chauliocheilos": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Chauliocheilos"
+  },
+  "Cheilonimata": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Cheilonimata"
+  },
+  "Cheirocerus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cheirocerus"
+  },
+  "Chiloglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": "Chiloglanis"
+  },
+  "Chimarrichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Chimarrichthys"
+  },
+  "Chinchaysuyoa": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Chinchaysuyoa"
+  },
+  "Chrysichthys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Claroteidae",
+   "order": "Siluriformes",
+   "wikipedia": "Chrysichthys"
+  },
+  "Cinetodus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cinetodus"
+  },
+  "Claibornichthys": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Clariallabes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Clariallabes"
+  },
+  "Clarias": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Clarias"
+  },
+  "Clarotes": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Claroteidae",
+   "order": "Siluriformes",
+   "wikipedia": "Clarotes"
+  },
+  "Clupisoma": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ailiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Clupisoma"
+  },
+  "Cnidoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plotosidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cnidoglanis"
+  },
+  "Cochlefelis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cochlefelis"
+  },
+  "Congoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Congoglanis"
+  },
+  "Conorhynchos": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "Siluriformes",
+   "wikipedia": "Conorhynchos"
+  },
+  "Conta": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Conta"
+  },
+  "Copionodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Copionodon"
+  },
+  "Cordylancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Cordylancistrus"
+  },
+  "Coreobagrus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Corumbataia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Corumbataia"
+  },
+  "Corydoras": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Corydoras"
+  },
+  "Corymbophanes": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Corymbophanes"
+  },
+  "Cranoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cranoglanididae",
+   "order": "Siluriformes",
+   "wikipedia": "Cranoglanis"
+  },
+  "Creteuchiloglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Creteuchiloglanis"
+  },
+  "Crossoloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Crossoloricaria"
+  },
+  "Cruciglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudopimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cruciglanis"
+  },
+  "Cryptarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Cryptarius"
+  },
+  "Cteniloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Cteniloricaria"
+  },
+  "Curculionichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Curculionichthys"
+  },
+  "Dasyloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dasyloricaria"
+  },
+  "Dekeyseria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dekeyseria"
+  },
+  "Delturus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Delturus"
+  },
+  "Dentectus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dentectus"
+  },
+  "Denticetopsis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cetopsidae",
+   "order": "Siluriformes",
+   "wikipedia": "Denticetopsis"
+  },
+  "Dianema": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dianema"
+  },
+  "Dinotopterus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Dinotopterus"
+  },
+  "Diplomystes": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Diplomystes"
+  },
+  "Dolichallabes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Dolichallabes"
+  },
+  "Dolichamphilius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Dolichamphilius"
+  },
+  "Dolichancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Dolichancistrus"
+  },
+  "Doraops": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Doraops"
+  },
+  "Doras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Doras"
+  },
+  "Doumea": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Doumea"
+  },
+  "Duopalatinus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Duopalatinus"
+  },
+  "Dupouyichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Dupouyichthys"
+  },
+  "Duringlanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Duringlanis"
+  },
+  "Eaglesomia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Eaglesomia"
+  },
+  "Encheloclarias": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Encheloclarias"
+  },
+  "Entomocorus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Entomocorus"
+  },
+  "Eomacrones": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Eopeyeria": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Siluriformes",
+   "wikipedia": "Eopeyeria"
+  },
+  "Epactionotus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Epactionotus"
+  },
+  "Epapterus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Epapterus"
+  },
+  "Erethistes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Erethistes"
+  },
+  "Erethistoides": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Erethistoides"
+  },
+  "Ernstichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Ernstichthys"
+  },
+  "Euchilichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": "Euchilichthys"
+  },
+  "Euchiloglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Euchiloglanis"
+  },
+  "Euristhmus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plotosidae",
+   "order": "Siluriformes",
+   "wikipedia": "Euristhmus"
+  },
+  "Eurycheilichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Eurycheilichthys"
+  },
+  "Euryochus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Euryochus"
+  },
+  "Eutropiichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ailiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Eutropiichthys"
+  },
+  "Exallodontus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Exallodontus"
+  },
+  "Exastilithoxus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Exastilithoxus"
+  },
+  "Exostoma": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Exostoma"
+  },
+  "Fajumia": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Farlowella": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Farlowella"
+  },
+  "Ferrarissoaresia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Ferrarissoaresia"
+  },
+  "Fonchiiloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Fonchiiloricaria"
+  },
+  "Franciscodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Franciscodoras"
+  },
+  "Gagata": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Gagata"
+  },
+  "Galeichthys": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Galeichthys"
+  },
+  "Gastrodermus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Gastrodermus"
+  },
+  "Gelanoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Gelanoglanis"
+  },
+  "Genidens": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Genidens"
+  },
+  "Gephyroglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Gephyroglanis"
+  },
+  "Gephyromochlus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Gephyromochlus"
+  },
+  "Gladioglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Gladioglanis"
+  },
+  "Glanapteryx": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Glanapteryx"
+  },
+  "Glanidium": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Glanidium"
+  },
+  "Glaphyropoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Glaphyropoma"
+  },
+  "Glaridoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Glaridoglanis"
+  },
+  "Glyptosternon": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Glyptosternon"
+  },
+  "Glyptothorax": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Glyptothorax"
+  },
+  "Gnathobagrus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Goeldiella": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Goeldiella"
+  },
+  "Gogangra": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Gogangra"
+  },
+  "Gogo": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Anchariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Gogo (fish)"
+  },
+  "Guyanancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Guyanancistrus"
+  },
+  "Gymnallabes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Gymnallabes"
+  },
+  "Harttia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Harttia"
+  },
+  "Harttiella": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Harttiella"
+  },
+  "Hassar": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Hassar (fish)"
+  },
+  "Helicophagus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pangasiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Helicophagus"
+  },
+  "Helogenes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cetopsidae",
+   "order": "Siluriformes",
+   "wikipedia": "Helogenes"
+  },
+  "Hemiancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hemiancistrus"
+  },
+  "Hemiarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Hemiarius"
+  },
+  "Hemibagrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Hemibagrus"
+  },
+  "Hemidoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Hemidoras"
+  },
+  "Hemileiocassis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Hemileiocassis"
+  },
+  "Hemiodontichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hemiodontichthys"
+  },
+  "Hemipimelodus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hemipimelodus"
+  },
+  "Hemipsilichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hemipsilichthys"
+  },
+  "Hemisilurus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Hemisilurus"
+  },
+  "Hemisorubim": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Hemisorubim"
+  },
+  "Hemisynodontis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Henonemus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Henonemus"
+  },
+  "Heptapterus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Heptapterus"
+  },
+  "Heterobranchus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Heterobranchus"
+  },
+  "Heteropneustes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heteropneustidae",
+   "order": "Siluriformes",
+   "wikipedia": "Heteropneustes"
+  },
+  "Hexanematichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Hexanematichthys"
+  },
+  "Hildadoras": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Hisonotus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hisonotus"
+  },
+  "Hito": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Homodiaetus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Homodiaetus"
+  },
+  "Hopliancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hopliancistrus"
+  },
+  "Hoplisoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hoplisoma"
+  },
+  "Hoplomyzon": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Hoplomyzon"
+  },
+  "Hoplosternum": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Callitrichtyidae",
+   "order": "Siluriformes",
+   "wikipedia": "Hoplosternum"
+  },
+  "Horabagrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Horabagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Horabagrus"
+  },
+  "Horaglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Horaglanis"
+  },
+  "Horiomyzon": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Horiomyzon"
+  },
+  "Hyalobagrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Hyalobagrus"
+  },
+  "Hyaloglanis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hyaloglanis"
+  },
+  "Hypancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hypancistrus"
+  },
+  "Hypodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Hypodoras"
+  },
+  "Hypophthalmus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Hypophthalmus"
+  },
+  "Hypoptopoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hypoptopoma"
+  },
+  "Hypostomus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hypostomus"
+  },
+  "Hypsidoris": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Hypsidoris"
+  },
+  "Ictalurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ictaluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Ictalurus"
+  },
+  "Iheringichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Iheringichthys"
+  },
+  "Imparales": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Imparfinis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Imparfinis"
+  },
+  "Irvineia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Schilbeidae",
+   "order": "Siluriformes",
+   "wikipedia": "Irvineia"
+  },
+  "Isbrueckerichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Isbrueckerichthys"
+  },
+  "Isorineloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Isorineloricaria"
+  },
+  "Ituglanis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ituglanis"
+  },
+  "Kalyptodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Kalyptodoras"
+  },
+  "Ketengus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Ketengus"
+  },
+  "Kronichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Kronichthys"
+  },
+  "Kryptoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Kryptoglanis"
+  },
+  "Kryptopterus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Kryptopterus"
+  },
+  "Kyataphisa": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Kyataphisa"
+  },
+  "Lacantunia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Lacantuniidae",
+   "order": "Siluriformes",
+   "wikipedia": "Lacantunia"
+  },
+  "Laides": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ailiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Laides"
+  },
+  "Lamontichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lamontichthys"
+  },
+  "Lampiella": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lampiella"
+  },
+  "Lasiancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lasiancistrus"
+  },
+  "Leiarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Leiarius"
+  },
+  "Leiocassis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Leiocassis"
+  },
+  "Leporacanthicus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Leporacanthicus"
+  },
+  "Lepthoplosternum": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lepthoplosternum"
+  },
+  "Leptoancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Leptoancistrus"
+  },
+  "Leptodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Leptodoras"
+  },
+  "Leptoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Leptoglanis"
+  },
+  "Leptorhamdia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Leptorhamdia"
+  },
+  "Leptotocinclus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Leptotocinclus"
+  },
+  "Liauchenoglanis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Claroteidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Limatulichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Limatulichthys"
+  },
+  "Liobagrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amblycipitidae",
+   "order": "Siluriformes",
+   "wikipedia": "Liobagrus"
+  },
+  "Liosomadoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Liosomadoras"
+  },
+  "Listrura": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Listrura"
+  },
+  "Lithodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Lithodoras"
+  },
+  "Lithogenes": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lithogenes"
+  },
+  "Lithoxancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Lithoxancistrus"
+  },
+  "Lophiobagrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Lophiobagrus"
+  },
+  "Lophiosilurus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudopimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Lophiosilurus"
+  },
+  "Loricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Loricaria"
+  },
+  "Loricariichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Loricariichthys"
+  },
+  "Luciopimelodus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Luciopimelodus"
+  },
+  "Madtom": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Madtom"
+  },
+  "Magdalenichthys": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Malacoglanis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Malacoglanis"
+  },
+  "Malapterurus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Malapteruridae",
+   "order": "Siluriformes",
+   "wikipedia": "Malapterurus"
+  },
+  "Mastiglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Mastiglanis"
+  },
+  "Megalancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Megalancistrus"
+  },
+  "Megalechis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Megalechis"
+  },
+  "Megalodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Megalodoras"
+  },
+  "Megalonema": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Megalonema"
+  },
+  "Megalosciades": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Megalosciades"
+  },
+  "Merodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Merodoras"
+  },
+  "Metaloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Metaloricaria"
+  },
+  "Microcambeva": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Microcambeva"
+  },
+  "Microglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudopimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Microglanis"
+  },
+  "Microlepidogaster": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Microlepidogaster"
+  },
+  "Micromyzon": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Micromyzon"
+  },
+  "Micronema": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Micronema"
+  },
+  "Microplecostomus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Microplecostomus"
+  },
+  "Microsynodontis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": "Microsynodontis"
+  },
+  "Miuroglanis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Miuroglanis"
+  },
+  "Mochokiella": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": "Mochokiella"
+  },
+  "Mochokus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": "Mochokus"
+  },
+  "Myersglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Myersglanis"
+  },
+  "Myoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Myoglanis"
+  },
+  "Mystus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Mystus"
+  },
+  "Nahangbagrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amblycipitidae",
+   "order": "Siluriformes",
+   "wikipedia": "Nahangbagrus"
+  },
+  "Nangra": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Nangra"
+  },
+  "Nannoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Nannoglanis"
+  },
+  "Nannoplecostomus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Nannoplecostomus"
+  },
+  "Nannoptopoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Nannoptopoma"
+  },
+  "Nannoxyropsis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Nannoxyropsis"
+  },
+  "Nanobagrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Nanobagrus"
+  },
+  "Neblinichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Neblinichthys"
+  },
+  "Nedystoma": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Nedystoma"
+  },
+  "Nemadoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Nemadoras"
+  },
+  "Nemapteryx": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Nemapteryx"
+  },
+  "Nematogenys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Nematogenys"
+  },
+  "Nemuroglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Nemuroglanis"
+  },
+  "Neoarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Neoarius"
+  },
+  "Neoplecostomus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Neoplecostomus"
+  },
+  "Neosiluroides": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plotosidae",
+   "order": "Siluriformes",
+   "wikipedia": "Neosiluroides"
+  },
+  "Neosilurus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plotosidae",
+   "order": "Siluriformes",
+   "wikipedia": "Neosilurus"
+  },
+  "Neotropius": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Schilbeidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Netuma": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Netuma"
+  },
+  "Nigerium": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Nigerium"
+  },
+  "Niobichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Niobichthys"
+  },
+  "Notarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Notarius (fish)"
+  },
+  "Notoglanidium": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenoglanididae",
+   "order": "Siluriformes",
+   "wikipedia": "Notoglanidium"
+  },
+  "Noturus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ictaluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Noturus"
+  },
+  "Occidentarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Occidentarius"
+  },
+  "Ochmacanthus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Ochmacanthus"
+  },
+  "Oloplotosus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plotosidae",
+   "order": "Siluriformes",
+   "wikipedia": "Oloplotosus"
+  },
+  "Olyra": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Olyra (fish)"
+  },
+  "Ompok": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Ompok"
+  },
+  "Opsodoras": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Oreiadoglanis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Oreiadoglanis"
+  },
+  "Oreoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Oreoglanis"
+  },
+  "Orinocodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Orinocodoras"
+  },
+  "Ossancora": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Ossancora"
+  },
+  "Osteogaster": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Osteogaster"
+  },
+  "Osteogeneiosus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Osteogeneiosus"
+  },
+  "Otocinclus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Otocinclus"
+  },
+  "Otothyris": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Otothyris"
+  },
+  "Otothyropsis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Otothyropsis"
+  },
+  "Oxydoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Oxydoras"
+  },
+  "Oxyropsis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Oxyropsis"
+  },
+  "Pachypterus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pachypterus"
+  },
+  "Pachyula": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pachyula"
+  },
+  "Panaque": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Panaque"
+  },
+  "Pangasianodon": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pangasiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pangasianodon"
+  },
+  "Pangasius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pangasiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pangasius"
+  },
+  "Papuarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Papuarius"
+  },
+  "Paracanthopoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Paracanthopoma"
+  },
+  "Paracetopsis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Cetopsidae",
+   "order": "Siluriformes",
+   "wikipedia": "Paracetopsis"
+  },
+  "Parachiloglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Parachiloglanis"
+  },
+  "Paracinetodus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Paracinetodus"
+  },
+  "Paradoxoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Malapteruridae",
+   "order": "Siluriformes",
+   "wikipedia": "Paradoxoglanis"
+  },
+  "Paragenidens": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Paragenidens"
+  },
+  "Parailia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Schilbeidae",
+   "order": "Siluriformes",
+   "wikipedia": "Parailia"
+  },
+  "Parakysis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Akysidae",
+   "order": "Siluriformes",
+   "wikipedia": "Parakysis"
+  },
+  "Paralithoxus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Paralithoxus"
+  },
+  "Paraloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Paraloricaria"
+  },
+  "Paramphilius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Paramphilius"
+  },
+  "Parancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Parancistrus"
+  },
+  "Parapimelodus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Parapimelodus"
+  },
+  "Paraplotosus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plotosidae",
+   "order": "Siluriformes",
+   "wikipedia": "Paraplotosus"
+  },
+  "Pararius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pararius"
+  },
+  "Parauchenoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenoglanididae",
+   "order": "Siluriformes",
+   "wikipedia": "Parauchenoglanis"
+  },
+  "Pardiglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pardiglanis"
+  },
+  "Pareiorhaphis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pareiorhaphis"
+  },
+  "Pareiorhina": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pareiorhina"
+  },
+  "Pareuchiloglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pareuchiloglanis"
+  },
+  "Pareutropius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Schilbeidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pareutropius"
+  },
+  "Pariolius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pariolius"
+  },
+  "Parotocinclus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Parotocinclus"
+  },
+  "Peckoltia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Peckoltia"
+  },
+  "Pelteobagrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pelteobagrus"
+  },
+  "Perrunichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Perrunichthys"
+  },
+  "Phalacronotus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Phalacronotus"
+  },
+  "Phenacorhamdia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Phenacorhamdia"
+  },
+  "Phractocephalus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Phractocephalus"
+  },
+  "Phractura": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Phractura"
+  },
+  "Phreatobius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Phreatobiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Phreatobius"
+  },
+  "Phyllonemus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Phyllonemus"
+  },
+  "Physopyxis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Physopyxis"
+  },
+  "Pimelabditus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pimelabditus"
+  },
+  "Pimelodella": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pimelodella"
+  },
+  "Pimelodina": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pimelodina"
+  },
+  "Pimelodus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pimelodus"
+  },
+  "Pinirampus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pinirampus"
+  },
+  "Pinniwallago": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pinniwallago"
+  },
+  "Planiloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Planiloricaria"
+  },
+  "Platyallabes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Platyallabes"
+  },
+  "Platyclarias": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Platyclarias"
+  },
+  "Platydoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Platydoras"
+  },
+  "Platynematichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Platynematichthys"
+  },
+  "Platysilurus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Platysilurus"
+  },
+  "Platystacus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Platystacus"
+  },
+  "Platystomatichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Platystomatichthys"
+  },
+  "Platytropius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Horabagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Platytropius"
+  },
+  "Plectrochilus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Plectrochilus"
+  },
+  "Plesioptopoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Plesioptopoma"
+  },
+  "Plicofollis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Plicofollis"
+  },
+  "Plotosus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plotosidae",
+   "order": "Siluriformes",
+   "wikipedia": "Plotosus"
+  },
+  "Pogonopoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pogonopoma"
+  },
+  "Porochilus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plotosidae",
+   "order": "Siluriformes",
+   "wikipedia": "Porochilus"
+  },
+  "Potamarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Potamarius"
+  },
+  "Potamoglanis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Potamoglanis"
+  },
+  "Potamosilurus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Potamosilurus"
+  },
+  "Prietella": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ictaluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Prietella"
+  },
+  "Proeutropiichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ailiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Proeutropiichthys"
+  },
+  "Proliobagrus": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amblycipitidae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Proloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Proloricaria"
+  },
+  "Propimelodus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Propimelodus"
+  },
+  "Psammphiletria": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Psammphiletria"
+  },
+  "Pseudacanthicus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudacanthicus"
+  },
+  "Pseudancistrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudancistrus"
+  },
+  "Pseudauchenipterus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudauchenipterus"
+  },
+  "Pseudecheneis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudecheneis"
+  },
+  "Pseudepapterus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudepapterus"
+  },
+  "Pseudeutropius": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudeutropius"
+  },
+  "Pseudexostoma": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudexostoma"
+  },
+  "Pseudobagarius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Akysidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudobagarius"
+  },
+  "Pseudobagrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudobagrus"
+  },
+  "Pseudobunocephalus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudobunocephalus"
+  },
+  "Pseudohemiodon": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudohemiodon"
+  },
+  "Pseudolaguvia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudolaguvia"
+  },
+  "Pseudolais": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pangasiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudolais"
+  },
+  "Pseudolithoxus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudolithoxus"
+  },
+  "Pseudomystus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudomystus"
+  },
+  "Pseudopimelodus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudopimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudopimelodus"
+  },
+  "Pseudoplatystoma": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudoplatystoma"
+  },
+  "Pseudosciades": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudosciades"
+  },
+  "Pseudostegophilus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudostegophilus"
+  },
+  "Pseudotanganikallabes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudotanganikallabes"
+  },
+  "Pseudotatia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pseudotatia"
+  },
+  "Pseudotocinclus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudotocinclus"
+  },
+  "Pseudotothyris": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pseudotothyris"
+  },
+  "Pterobunocephalus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pterobunocephalus"
+  },
+  "Pterocryptis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pterocryptis"
+  },
+  "Pterodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Pterodoras"
+  },
+  "Pterosturisoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pterosturisoma"
+  },
+  "Pterygoplichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pterygoplichthys"
+  },
+  "Pygidianops": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pygidianops"
+  },
+  "Pylodictis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ictaluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Pylodictis"
+  },
+  "Pyxiloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Pyxiloricaria"
+  },
+  "Qarmoutus": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Qarmoutus"
+  },
+  "Rama": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Rama (fish)"
+  },
+  "Reganella": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Reganella"
+  },
+  "Rhadinoloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhadinoloricaria"
+  },
+  "Rhamdella": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Rhamdella"
+  },
+  "Rhamdia": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Rhamdia"
+  },
+  "Rhamdioglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Rhamdioglanis"
+  },
+  "Rhamdiopsis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Rhamdiopsis"
+  },
+  "Rhineastes": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Rhinelepis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhinelepis"
+  },
+  "Rhinobagrus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhinobagrus"
+  },
+  "Rhinodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Rhinodoras"
+  },
+  "Rhinolekos": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhinolekos"
+  },
+  "Rhinotocinclus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhinotocinclus"
+  },
+  "Rhinotridens": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rhinotridens"
+  },
+  "Rhyacoglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pseudopimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Rhyacoglanis"
+  },
+  "Rhynchodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Rhynchodoras"
+  },
+  "Rineloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Rineloricaria"
+  },
+  "Rita": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ritidae",
+   "order": "Siluriformes",
+   "wikipedia": "Rita (fish)"
+  },
+  "Salpynx": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Salpynx"
+  },
+  "Satan": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ictaluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Satan (fish)"
+  },
+  "Schilbe": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Schilbeidae",
+   "order": "Siluriformes",
+   "wikipedia": "Schilbe"
+  },
+  "Schultzichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Schultzichthys"
+  },
+  "Sciades": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Sciades"
+  },
+  "Scleromystax": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Scleromystax"
+  },
+  "Scleronema": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Scleronema (fish)"
+  },
+  "Scoloplax": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Scoloplax"
+  },
+  "Scorpiodoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Scorpiodoras"
+  },
+  "Selenaspis": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "NO_FAMILY_SPECIFIED",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Silonia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ailiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Silonia"
+  },
+  "Siluranodon": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Schilbeidae",
+   "order": "Siluriformes",
+   "wikipedia": "Siluranodon"
+  },
+  "Silurichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Silurichthys"
+  },
+  "Silurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Silurus"
+  },
+  "Silvinichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Silvinichthys"
+  },
+  "Sisor": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": "Sisor"
+  },
+  "Socnopaea": {
+   "sources": [
+    "pbdb"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Sorubim": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Sorubim"
+  },
+  "Sorubimichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Sorubimichthys"
+  },
+  "Spatuloricaria": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Spatuloricaria"
+  },
+  "Spectracanthicus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Spectracanthicus"
+  },
+  "Sperata": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Sperata"
+  },
+  "Spinipterus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Spinipterus"
+  },
+  "Stegophilus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Stegophilus"
+  },
+  "Steindachneridion": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Steindachneridion"
+  },
+  "Stellantia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Stellantia"
+  },
+  "Stenolicmus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Stenolicmus"
+  },
+  "Sturisoma": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Sturisoma"
+  },
+  "Sturisomatichthys": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Sturisomatichthys"
+  },
+  "Sundolyra": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Bagridae",
+   "order": "Siluriformes",
+   "wikipedia": "Sundolyra"
+  },
+  "Synodontis": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Mochokidae",
+   "order": "Siluriformes",
+   "wikipedia": "Synodontis"
+  },
+  "Tachysurus": {
+   "sources": [
+    "pbdb",
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Tachysurus"
+  },
+  "Tandanus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Plotosidae",
+   "order": "Siluriformes",
+   "wikipedia": "Tandanus"
+  },
+  "Tanganikallabes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Tanganikallabes"
+  },
+  "Tatia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Tatia"
+  },
+  "Taunayia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Heptapteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Taunayia"
+  },
+  "Tenellus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Tenellus"
+  },
+  "Tetracamphilius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Tetracamphilius"
+  },
+  "Tetranematichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Tetranematichthys"
+  },
+  "Tocantinsia": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Tocantinsia"
+  },
+  "Trachelyichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Trachelyichthys"
+  },
+  "Trachelyopterichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Trachelyopterichthys"
+  },
+  "Trachelyopterus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Trachelyopterus"
+  },
+  "Trachycorystes": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Trachycorystes"
+  },
+  "Trachydoras": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Trachydoras"
+  },
+  "Trachyglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Trachyglanis"
+  },
+  "Tremeuchiloglanis": {
+   "sources": [
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Sisoridae",
+   "order": "Siluriformes",
+   "wikipedia": null
+  },
+  "Trichogenes": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Trichogenes"
+  },
+  "Trichomycterus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Trichomycterus"
+  },
+  "Tridens": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tridens (fish)"
+  },
+  "Tridensimilis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tridensimilis"
+  },
+  "Tridentopsis": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Tridentopsis"
+  },
+  "Trogloglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Ictaluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Trogloglanis"
+  },
+  "Tympanopleura": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Auchenipteridae",
+   "order": "Siluriformes",
+   "wikipedia": "Tympanopleura"
+  },
+  "Typhlobelus": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Typhlobelus"
+  },
+  "Uegitglanis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Uegitglanis"
+  },
+  "Vandellia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Vandellia (fish)"
+  },
+  "Vorhisia": {
+   "sources": [
+    "pbdb",
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Vorhisiidae",
+   "order": "Siluriformes",
+   "wikipedia": "Vorhisia"
+  },
+  "Wallago": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Siluridae",
+   "order": "Siluriformes",
+   "wikipedia": "Wallago"
+  },
+  "Wallagonia": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Wallagonia"
+  },
+  "Wertheimeria": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Doradidae",
+   "order": "Siluriformes",
+   "wikipedia": "Wertheimeria"
+  },
+  "Xenoclarias": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Clariidae",
+   "order": "Siluriformes",
+   "wikipedia": "Xenoclarias"
+  },
+  "Xiurenbagrus": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amblycipitidae",
+   "order": "Siluriformes",
+   "wikipedia": "Xiurenbagrus"
+  },
+  "Xyliphius": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Aspredinidae",
+   "order": "Siluriformes",
+   "wikipedia": "Xyliphius"
+  },
+  "Yaluwak": {
+   "sources": [
+    "wikipedia"
+   ],
+   "extant": false,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "",
+   "order": "",
+   "wikipedia": "Yaluwak"
+  },
+  "Zaireichthys": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Amphiliidae",
+   "order": "Siluriformes",
+   "wikipedia": "Zaireichthys"
+  },
+  "Zungaro": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Zungaro"
+  },
+  "Zungaropsis": {
+   "sources": [
+    "wikipedia",
+    "col"
+   ],
+   "extant": true,
+   "conflicts": [],
+   "has_entry": false,
+   "family": "Pimelodidae",
+   "order": "Siluriformes",
+   "wikipedia": "Zungaropsis"
+  }
+ },
+ "doubtful": {},
+ "rejected": {
+  "Ariidarum": "form taxon (ichnogenus or oogenus; PBDB flags F)",
+  "Astephus": "not_written.yaml: other volume",
+  "Catfish": "not_written.yaml: not a genus"
+ },
+ "other_volume": {},
+ "leads": [
+  {
+   "name": "Tuberomeba",
+   "title": "Tuberomeba capitovia gen. et sp. nov. (Amoebozoa, Tubulinea) accommodates an incertae sedis lineage of monotactic, fish-associated amoebae",
+   "doi": "10.1016/j.ejop.2026.126222",
+   "year": 2026,
+   "journal": "Eur J Protistol",
+   "via": "europepmc",
+   "term": "catfish"
+  },
+  {
+   "name": "Chaudhuriidae",
+   "title": "&lt;i&gt;Gangaichthys indonepalicus&lt;/i&gt;, a new genus and species of miniature stygobitic earthworm eel (Synbranchiformes, Chaudhuriidae) from alluvial aquifers in the Indo-Gangetic Plain, Bihar, northern India",
+   "doi": "10.3897/zookeys.1289.188089",
+   "year": 2026,
+   "journal": "Zookeys",
+   "via": "europepmc",
+   "term": "catfish"
+  },
+  {
+   "name": "Trichomycteridae",
+   "title": "&lt;b&gt;Relationships and description of a new genus of psammophilic catfish from northeastern Brazil (Siluriformes: Trichomycteridae)&lt;/b&gt;",
+   "doi": "10.11646/zootaxa.5814.1.4",
+   "year": 2026,
+   "journal": "Zootaxa",
+   "via": "europepmc",
+   "term": "catfish"
+  },
+  {
+   "name": "Lucanidae",
+   "title": "&lt;b&gt;Description of a new genus of Sclerostomini (Coleoptera: Lucanidae: Lucaninae) from the Peruvian Andes&lt;/b&gt;",
+   "doi": "10.11646/zootaxa.5719.3.2",
+   "year": 2025,
+   "journal": "Zootaxa",
+   "via": "europepmc",
+   "term": "catfish"
+  },
+  {
+   "name": "Loricariinae",
+   "title": "A new genus and species of whiptail armored catfish (Siluriformes: Loricariinae) from southern Venezuela",
+   "doi": "10.11646/zootaxa.5315.4.2",
+   "year": 2023,
+   "journal": "Zootaxa",
+   "via": "europepmc",
+   "term": "catfish"
+  }
+ ]
+}
