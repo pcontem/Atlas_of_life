@@ -1,0 +1,82 @@
+name: Tarsichthys
+rank: genus
+parent: cyprinoidei
+incertae_sedis: true
+placement_note: The cited sources place it in Cyprinoidei but do not settle its position inside the group.
+authority: Troschel 1854
+type_species: Tarsichthys macrurus
+type_species_note: The only valid species.
+summary: Oligocene relative of the tench, from lake beds of Germany and France.
+size:
+  length_m: null
+  note: No size taken from the harvested sources (pending).
+age:
+  first_ma: 27.3
+  last_ma: 23.04
+  early_interval: Chattian
+  late_interval: ''
+  pbdb_occurrences: 5
+  note: ''
+species:
+- name: Tarsichthys macrurus
+  authority: (Agassiz 1839)
+  first_ma: 27.3
+  last_ma: 23.04
+  interval: Chattian
+  reference: original description
+formations:
+- formation: Unnamed unit
+  group: ''
+  members: []
+  country: Germany
+  regions:
+  - Bavaria
+  - North Rhine-Westfalia
+  interval: MP 30
+  occurrences: 3
+  ma:
+  - 23.04
+  - 27.3
+- formation: Niveau du gypse d'Aix
+  group: ''
+  members: []
+  country: France
+  regions:
+  - Bouches-Du-Rhone
+  interval: Chattian
+  occurrences: 2
+  ma:
+  - 23.04
+  - 27.3
+fossil_material:
+  holotype: ''
+  material: ''
+  completeness: unknown
+  exceptional: ''
+biology: ''
+images: []
+silhouette:
+  src: https://images.phylopic.org/images/35dac003-e0f9-4f52-970c-2c42d5efb719/vector.svg
+  png: https://images.phylopic.org/images/35dac003-e0f9-4f52-970c-2c42d5efb719/raster/512x236.png
+  page: https://www.phylopic.org/images/35dac003-e0f9-4f52-970c-2c42d5efb719
+  attribution: Carlos Cano-Barbacil
+  license: https://creativecommons.org/publicdomain/zero/1.0/
+  depicts: Tinca tinca
+  matched: Tincidae
+  genus_level: false
+sources:
+- kind: original
+  text: F. G. Troschel. 1854. Ueber die fossilen Fische aus der Braunkohle des Siebengebirges. Verhandlungen des Naturhistorischen
+    Vereines der preussischen Rheinlande und Westfalens 11:1-28
+- kind: database
+  text: Paleobiology Database — taxon and occurrence records for Tarsichthys (downloaded 2026-12-26).
+  url: https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=Tarsichthys
+curation:
+  status: draft
+  origin: ai-draft
+  checked_by: ''
+  checked_on: ''
+  notes:
+  - Summary written from the harvested sources and general knowledge of the group; check it against the literature.
+  - 'PENDING (not given by the harvested sources): holotype; material; biology; completeness.'
+  reviews: []
