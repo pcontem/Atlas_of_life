@@ -10,8 +10,8 @@ summary: The luminous slickhead, a deep-sea fish of the Indian and West Pacific 
   m.
 extant: true
 size:
-  length_m: null
-  note: No size taken from the harvested sources (pending).
+  length_m: [0.28, 0.28]
+  note: Greatest standard length given by the cited Wikipedia article.
 age:
   first_ma: 0.0117
   last_ma: 0
@@ -27,6 +27,16 @@ species:
   interval: ''
   reference: original description
 formations: []
+distribution:
+  summary: ''
+  countries: []
+  introduced: []
+  records: 0
+  gbif_key: 2410777
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: No country reaches the threshold of 5 records and 0.1 % of the records counted.
 fossil_material:
   holotype: ''
   material: ''
@@ -64,6 +74,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Aulastomatomorpha”. English Wikipedia, revision 1358276952.
   url: https://en.wikipedia.org/w/index.php?title=Aulastomatomorpha&oldid=1358276952
+- kind: database
+  text: GBIF.org — occurrence records of Aulastomatomorpha per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2410777
 curation:
   status: draft
   origin: ai-draft

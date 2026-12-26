@@ -92,6 +92,16 @@ species:
   interval: ''
   reference: ''
 formations: []
+distribution:
+  summary: ''
+  countries: [AU, ID, IL, JP, KE, MZ, NC, PH, RE, SG, TR, US, VU, YE, ZA]
+  introduced: []
+  records: 3528
+  gbif_key: 2413063
+  basis: 'GBIF occurrence records per country, downloaded 2026-12-25: human and machine observations; not counted:
+    records flagged captive, cultivated or managed, museum specimens, GenBank and barcode samples, fossil and living
+    specimens. A country is listed with at least 5 records and 0.1% of those counted.'
+  note: ''
 fossil_material:
   holotype: ''
   material: ''
@@ -162,6 +172,9 @@ sources:
 - kind: encyclopedia
   text: Wikipedia contributors. “Herklotsichthys”. English Wikipedia, revision 1362971101.
   url: https://en.wikipedia.org/w/index.php?title=Herklotsichthys&oldid=1362971101
+- kind: database
+  text: GBIF.org — occurrence records of Herklotsichthys per country (GBIF occurrence search, downloaded 2026-12-25).
+  url: https://www.gbif.org/species/2413063
 curation:
   status: draft
   origin: ai-draft
